@@ -1,0 +1,195 @@
+/* ==========================================================================
+   Cartes de la liste et feuille de détail d'une fiche.
+   ========================================================================== */
+import { GF, findPlace } from "./data.js";
+import { carnet, peek, entry, save, photos } from "./store.js";
+import { addPhoto, removePhoto } from "./photos.js";
+import { esc, safeUrl, mapsUrl, copyText, shareText, toast } from "./util.js";
+import { openForm } from "./form.js";
+import { flagSvg, flagStyle } from "./flags.js";
+import { miniMap } from "./map.js";
+import { isFriendPick, toggleFriendPick } from "./envies.js";
+
+/* ---------- Badges ---------- */
+function gfBadge(p) {
+  if (p.gf === "100") return `<span class="badge badge--gf100">100 % GF</span>`;
+  if (p.gf === "options") return `<span class="badge badge--gfopt">Options GF sûres</span>`;
+  if (p.gf === "confirmer" && p.category === "Restaurants & Cafés") return `<span class="badge">GF à confirmer</span>`;
+  return "";
+}
+
+function badges(p, mine) {
+  return [
+    gfBadge(p),
+    p.price ? `<span class="badge">${esc(p.price)}</span>` : "",
+    p.seasons?.length ? `<span class="badge">${esc(p.seasons.join(" · "))}</span>` : "",
+    p.toConfirm && !p.isMine ? `<span class="badge badge--confirm">Infos à reconfirmer</span>` : "",
+    p.isMine ? `<span class="badge badge--mine">Ajoutée par moi</span>` : "",
+    mine?.done ? `<span class="badge badge--done">✓ Déjà fait</span>` : "",
+  ].join("");
+}
+
+/** Bandeau cuisine : drapeau + type de cuisine, bien visible près du nom. */
+export function cuisineLine(p) {
+  if (!p.cuisine && !p.country) return "";
+  return `<span class="cuisine">${flagSvg(p.country)}${p.cuisine ? `<span>${esc(p.cuisine)}</span>` : ""}</span>`;
+}
+const walk = (p) => p.walk103 != null ? ` · ≈ ${p.walk103} min à pied de 103 St` : "";
+const kickerOf = (p) => esc(p.placeType || p.category);
+
+const stars = (n) => n ? `<span class="stars-inline" aria-label="${n} étoiles sur 5">${"★".repeat(n)}${"☆".repeat(5 - n)}</span>` : "";
+
+/* Vignettes : chargées après rendu, depuis IndexedDB. */
+export async function hydrateThumbs(root) {
+  for (const img of root.querySelectorAll("img[data-photo]")) {
+    const ph = await photos.get(img.dataset.photo);
+    if (ph) img.src = ph.dataUrl; else img.remove();
+  }
+}
+
+export function renderCards(list) {
+  if (!list.length) return `<p class="empty">Aucune adresse ne correspond. Élargissez un filtre, New York fera le reste.</p>`;
+  return `<ul class="cards">${list.map((p) => {
+    const mine = peek(p.id);
+    const thumb = mine?.photos?.[0];
+    return `<li>
+      <button class="card ${mine?.done ? "is-done" : ""} ${p.country ? "card--flag" : ""}" data-open="${esc(p.id)}" style="${flagStyle(p.country)}">
+        ${thumb ? `<img class="card__thumb" alt="" data-photo="${esc(thumb)}">` : ""}
+        <span class="card__body">
+          <span class="kicker">${kickerOf(p)}</span>
+          <h3 class="card__title">${esc(p.name)}</h3>
+          ${cuisineLine(p)}
+          <span class="card__meta">${esc(p.zone)}${walk(p)} ${stars(mine?.rating)}</span>
+          ${p.desc || p.about ? `<p class="card__about">${esc(p.desc || p.about)}</p>` : ""}
+          <span class="badges">${badges(p, mine)}</span>
+        </span>
+      </button>
+    </li>`;
+  }).join("")}</ul>`;
+}
+
+/* ---------- Feuille de détail ---------- */
+const sheet = () => document.getElementById("sheet");
+
+function fact(label, value, extra = "") {
+  return value ? `<div class="fact ${extra}"><div class="fact__label">${esc(label)}</div>${value}</div>` : "";
+}
+
+export async function openDetail(id, onChange) {
+  const p = findPlace(id);
+  if (!p) return;
+  const mine = entry(p.id);
+  const url = safeUrl(p.url);
+  // Dans le classeur, pour les lieux « Sans objet », la colonne GF sert de description.
+  const gfText = p.gf === "na" ? "" : [GF[p.gf], p.gfNote].filter(Boolean).map(esc).join(" : ");
+  const brief = p.gf === "na" && p.gfNote && !/^sans objet/i.test(p.gfNote) ? esc(p.gfNote) : "";
+
+  sheet().innerHTML = `
+    <div class="sheet__inner ${p.country ? "sheet--flag" : ""}" style="${flagStyle(p.country)}">
+      <button class="sheet__close" data-close aria-label="Fermer">×</button>
+      <span class="kicker">${kickerOf(p)} · ${esc(p.zone)}</span>
+      <h2 id="sheet-title">${esc(p.name)}</h2>
+      ${cuisineLine(p)}
+      ${p.desc || p.about ? `<p class="sheet__desc">${esc(p.desc || p.about)}</p>` : ""}
+      <div class="badges">${badges(p, mine)}</div>
+      ${p.pins?.length ? `<div class="minimap" id="minimap" role="img" aria-label="Carte : emplacement de ${esc(p.name)}"></div>` : ""}
+
+      <div class="btn-row">
+        <a class="btn btn--primary btn--small" href="${esc(mapsUrl(p.mapsQuery || p.address || p.name))}" target="_blank" rel="noopener noreferrer">Ouvrir dans Google Maps</a>
+        <a class="btn btn--ghost btn--small" href="${esc(mapsUrl(p.mapsQuery || p.address || p.name))}" target="_blank" rel="noopener noreferrer">Voir les photos</a>
+        <button class="btn btn--ghost btn--small" data-act="copy">Copier l'adresse</button>
+        <button class="btn btn--ghost btn--small" data-act="share">Partager</button>
+        <button class="btn btn--ghost btn--small" data-act="friend" aria-pressed="${isFriendPick(p.id) ? "true" : "false"}">${isFriendPick(p.id) ? "★ Dans la sélection amis" : "☆ Pour les amis de passage"}</button>
+      </div>
+
+      <section class="mine" aria-label="Mon carnet pour ce lieu">
+        <label class="check"><input type="checkbox" data-act="done" ${mine.done ? "checked" : ""}> Déjà fait</label>
+        <div class="stars" role="group" aria-label="Ma note">
+          ${[1, 2, 3, 4, 5].map((n) => `<button class="star" data-star="${n}" aria-pressed="${n <= mine.rating}" aria-label="${n} étoile${n > 1 ? "s" : ""}">★</button>`).join("")}
+        </div>
+        <label for="note" class="fact__label">Mon appréciation</label>
+        <textarea id="note" placeholder="Ce que j'ai aimé, avec qui y retourner, le plat à recommander…">${esc(mine.note)}</textarea>
+        <div class="photos" id="photos"></div>
+        <label class="btn btn--ghost btn--small">
+          + Ajouter une photo
+          <input type="file" accept="image/*" data-act="photo" hidden>
+        </label>
+      </section>
+
+      <div class="facts">
+        ${fact("En bref", [p.desc ? esc(p.about) : "", brief].filter(Boolean).join("<br>"))}
+        ${fact("Adresse", esc(p.address) + (p.walk103 != null ? `<br><span class="hint">≈ ${p.walk103} min à pied de la station 103 St (ligne 6)</span>` : ""), p.isEdited ? "fact--edited" : "")}
+        ${fact("Horaires", esc(p.hours))}
+        ${fact("Réserver", esc(p.booking))}
+        ${fact("Budget", esc([p.price, p.priceNote].filter(Boolean).join(" · ")))}
+        ${fact("Sans gluten", gfText)}
+        ${fact("Occasions", esc((p.tags || []).join(" · ")))}
+        ${url ? fact("Site", `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(url.replace(/^https?:\/\//, ""))}</a>`) : ""}
+        ${fact("Vérification", esc(p.verification))}
+        ${fact("Point de vigilance", esc(p.auditNote), "fact--audit")}
+      </div>
+
+      <div class="btn-row">
+        <button class="btn btn--ghost btn--small" data-act="edit">${p.isMine ? "Modifier l'adresse" : "Corriger une info"}</button>
+        ${p.isEdited ? `<button class="btn btn--ghost btn--small" data-act="reset">Revenir aux infos d'origine</button>` : ""}
+        ${p.isMine ? `<button class="btn btn--danger btn--small" data-act="delete">Supprimer</button>` : ""}
+      </div>
+    </div>`;
+
+  renderPhotos(p.id);
+  bindDetail(p, mine, onChange);
+  if (!sheet().open) sheet().showModal();
+  if (p.pins?.length) miniMap(document.getElementById("minimap"), p);
+}
+
+async function renderPhotos(placeId) {
+  const box = document.getElementById("photos");
+  const ids = entry(placeId).photos;
+  const items = await Promise.all(ids.map((id) => photos.get(id)));
+  box.innerHTML = items.filter(Boolean).map((ph) => `
+    <div class="photo"><img src="${ph.dataUrl}" alt="Photo souvenir"><button data-del-photo="${esc(ph.id)}" aria-label="Supprimer la photo">×</button></div>`).join("");
+}
+
+function bindDetail(p, mine, onChange) {
+  const root = sheet();
+  root.onclick = async (ev) => {
+    const t = ev.target.closest("button, [data-close]");
+    if (!t) { if (ev.target === root) root.close(); return; } // clic sur le fond
+    if (t.hasAttribute("data-close")) return root.close();
+    if (t.dataset.star) {
+      const n = Number(t.dataset.star);
+      mine.rating = mine.rating === n ? 0 : n; // re-cliquer la même étoile efface la note
+      save(); onChange(); return openDetail(p.id, onChange);
+    }
+    if (t.dataset.delPhoto) {
+      await removePhoto(p.id, t.dataset.delPhoto);
+      onChange(); return renderPhotos(p.id);
+    }
+    switch (t.dataset.act) {
+      case "friend":
+        toggleFriendPick(p.id); toast(isFriendPick(p.id) ? "Ajouté à la sélection amis" : "Retiré de la sélection amis");
+        return openDetail(p.id, onChange);
+      case "copy": return copyText(p.address || p.name, "Adresse copiée");
+      case "share": return shareText({ title: p.name, text: [p.address, p.desc || p.about].filter(Boolean).join("\n"), url: safeUrl(p.url) || mapsUrl(p.mapsQuery || p.name) });
+      case "edit": root.close(); return openForm(p, onChange);
+      case "reset":
+        mine.edits = {}; save(); onChange(); toast("Infos d'origine rétablies");
+        return openDetail(p.id, onChange);
+      case "delete":
+        if (!confirm(`Supprimer « ${p.name} » de mon carnet ?`)) return;
+        for (const ph of mine.photos) await photos.delete(ph);
+        carnet.custom = carnet.custom.filter((c) => c.id !== p.id);
+        delete carnet.places[p.id];
+        save(); onChange(); root.close(); toast("Adresse supprimée");
+    }
+  };
+  root.querySelector('[data-act="done"]').onchange = (e) => { mine.done = e.target.checked; save(); onChange(); };
+  root.querySelector("#note").oninput = (e) => { mine.note = e.target.value; save(); };
+  root.querySelector('[data-act="photo"]').onchange = async (e) => {
+    const file = e.target.files[0];
+    if (!file) return;
+    try { await addPhoto(p.id, file); toast("Photo ajoutée"); renderPhotos(p.id); onChange(); }
+    catch { toast("Cette photo n'a pas pu être lue."); }
+    e.target.value = "";
+  };
+}

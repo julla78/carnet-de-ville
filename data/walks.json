@@ -1,0 +1,536 @@
+{
+ "walks": [
+  {
+   "id": "w01",
+   "title": "Museum Mile express",
+   "theme": "Culture",
+   "duration": 30,
+   "area": "East Harlem",
+   "start": "103 St (ligne 6), 5 min à pied jusqu'à la 5e Avenue",
+   "stops": [
+    {
+     "name": "El Museo del Barrio",
+     "lat": 40.79315,
+     "lng": -73.95135,
+     "note": "Art latino et caribéen ; la cour et la boutique valent le coup d'œil.",
+     "place": "r045"
+    },
+    {
+     "name": "Museum of the City of New York",
+     "lat": 40.7925,
+     "lng": -73.9519,
+     "note": "Façade néo-géorgienne ; l'expo permanente « New York at Its Core ».",
+     "place": "r046"
+    },
+    {
+     "name": "Conservatory Garden (portail Vanderbilt)",
+     "lat": 40.7939,
+     "lng": -73.9523,
+     "note": "Entrée par les grilles en fer forgé de la 105e rue : trois jardins à la française, à l'italienne et à l'anglaise.",
+     "place": "r021"
+    }
+   ],
+   "gf": "r004",
+   "walkMinutes": 4,
+   "desc": "Trente minutes sur le Museum Mile, à deux pas de 103 St : on longe El Museo del Barrio et le Museum of the City of New York, puis on entre au Conservatory Garden par ses grilles de 1894. Idéal pour une pause entre deux rendez-vous, sans billet à acheter."
+  },
+  {
+   "id": "w02",
+   "title": "East Harlem en couleurs",
+   "theme": "Art",
+   "duration": 60,
+   "area": "East Harlem",
+   "start": "103 St (ligne 6)",
+   "stops": [
+    {
+     "name": "Fresque « The Spirit of East Harlem »",
+     "lat": 40.7902,
+     "lng": -73.9464,
+     "note": "Lexington Ave et 104e rue : la grande fresque emblématique du quartier, portraits de ses habitants."
+    },
+    {
+     "name": "Julia de Burgos Latino Cultural Center",
+     "lat": 40.7919,
+     "lng": -73.9453,
+     "note": "Lexington Ave et 106e rue : centre culturel au nom de la poétesse portoricaine ; expos gratuites."
+    },
+    {
+     "name": "Graffiti Hall of Fame",
+     "lat": 40.7939,
+     "lng": -73.947,
+     "note": "Cour de l'école à Park Ave et 106e rue : un mur légendaire du graffiti depuis 1980 (visible depuis la rue)."
+    },
+    {
+     "name": "La Marqueta",
+     "lat": 40.7987,
+     "lng": -73.9451,
+     "note": "Sous les voies de Park Ave à la 115e : marché historique portoricain.",
+     "place": "r011"
+    }
+   ],
+   "gf": "r104",
+   "walkMinutes": 17,
+   "desc": "Une heure pour voir East Harlem en couleurs : grandes fresques murales, le centre culturel Julia de Burgos, le Graffiti Hall of Fame et La Marqueta. Street art, histoire portoricaine et vie de quartier, à faire de jour."
+  },
+  {
+   "id": "w03",
+   "title": "Renaissance de Harlem",
+   "theme": "Histoire afro-américaine",
+   "duration": 60,
+   "area": "Harlem",
+   "start": "135 St (lignes 2 et 3), Malcolm X Blvd",
+   "stops": [
+    {
+     "name": "Schomburg Center",
+     "lat": 40.8143,
+     "lng": -73.9408,
+     "note": "Centre de recherche de la NYPL sur la culture noire ; expos gratuites et cosmogramme de Langston Hughes dans le hall."
+    },
+    {
+     "name": "Abyssinian Baptist Church",
+     "lat": 40.8164,
+     "lng": -73.9403,
+     "note": "Une des grandes églises noires de New York (1808, bâtiment de 1923)."
+    },
+    {
+     "name": "Strivers' Row",
+     "lat": 40.8183,
+     "lng": -73.9444,
+     "note": "Rangées de maisons de 1891 sur les 138e et 139e rues ; panneaux « Walk your horses » encore visibles."
+    },
+    {
+     "name": "Apollo Theater",
+     "lat": 40.81,
+     "lng": -73.95,
+     "note": "125e rue : la scène d'Ella Fitzgerald et de l'Amateur Night."
+    },
+    {
+     "name": "Studio Museum in Harlem",
+     "lat": 40.8086,
+     "lng": -73.9478,
+     "note": "Musée des artistes d'ascendance africaine, rouvert fin 2025 dans un nouveau bâtiment."
+    }
+   ],
+   "gf": "r037",
+   "walkMinutes": 31,
+   "desc": "Une heure sur les traces de la Harlem Renaissance : le Schomburg Center, l'Abyssinian Baptist Church, les maisons de Strivers' Row, l'Apollo Theater et le Studio Museum. Architecture, musique et histoire afro-américaine en un seul parcours."
+  },
+  {
+   "id": "w04",
+   "title": "Bed-Stuy et Weeksville",
+   "theme": "Histoire afro-américaine",
+   "duration": 60,
+   "area": "Brooklyn",
+   "start": "Utica Av (lignes A et C)",
+   "stops": [
+    {
+     "name": "Weeksville Heritage Center",
+     "lat": 40.6747,
+     "lng": -73.9258,
+     "note": "Maisons de l'une des premières communautés noires libres d'Amérique (1838)."
+    },
+    {
+     "name": "Stuyvesant Heights (MacDonough St)",
+     "lat": 40.6824,
+     "lng": -73.9342,
+     "note": "Brownstones parmi les plus beaux de Brooklyn ; rues calmes et arborées."
+    },
+    {
+     "name": "Restoration Plaza",
+     "lat": 40.68,
+     "lng": -73.9478,
+     "note": "Fulton St : premier projet de développement communautaire du pays (1967), aujourd'hui siège de Cumbe.",
+     "place": "r090"
+    }
+   ],
+   "gf": "r129",
+   "gfNote": "Pâte sans gluten sur demande, mais four à bois commun : le signaler. À 2 rues de MacDonough St.",
+   "walkMinutes": 37,
+   "desc": "Une heure à Bed-Stuy, du Weeksville Heritage Center (l'une des premières communautés noires libres d'Amérique) aux rangées de brownstones de Stuyvesant Heights, jusqu'à Restoration Plaza. Pause pizza au feu de bois chez Saraghina."
+  },
+  {
+   "id": "w05",
+   "title": "Femmes du Village",
+   "theme": "Femmes",
+   "duration": 120,
+   "area": "Downtown",
+   "start": "W 4 St–Washington Sq (lignes A, B, C, D, E, F, M)",
+   "stops": [
+    {
+     "name": "Brown Building (Triangle Shirtwaist)",
+     "lat": 40.7302,
+     "lng": -73.9955,
+     "note": "L'incendie de 1911 qui tua 146 ouvrières, en majorité des jeunes femmes immigrées ; il a changé le droit du travail."
+    },
+    {
+     "name": "29 Washington Square West",
+     "lat": 40.7316,
+     "lng": -73.9993,
+     "note": "Appartement d'Eleanor Roosevelt dans les années 1940."
+    },
+    {
+     "name": "Café Reggio",
+     "lat": 40.7303,
+     "lng": -74.0001,
+     "note": "MacDougal St : café de 1927, la pause idéale pour regarder passer le Village."
+    },
+    {
+     "name": "75½ Bedford Street",
+     "lat": 40.7307,
+     "lng": -74.005,
+     "note": "La maison la plus étroite de Manhattan, où vécut la poétesse Edna St. Vincent Millay."
+    },
+    {
+     "name": "555 Hudson Street",
+     "lat": 40.7356,
+     "lng": -74.0059,
+     "note": "Maison de Jane Jacobs, qui a sauvé le Village des autoroutes de Robert Moses."
+    }
+   ],
+   "gf": "r027",
+   "walkMinutes": 24,
+   "desc": "Deux heures dans Greenwich Village sur les pas des femmes qui l'ont marqué : l'incendie de la Triangle Shirtwaist, l'immeuble d'Eleanor Roosevelt sur Washington Square, Café Reggio, la maison étroite d'Edna St. Vincent Millay et celle de Jane Jacobs sur Hudson Street. Une balade d'histoire et d'engagement."
+  },
+  {
+   "id": "w06",
+   "title": "Le Village au cinéma",
+   "theme": "Films",
+   "duration": 60,
+   "area": "Downtown",
+   "start": "Christopher St–Sheridan Sq (lignes 1 et 2)",
+   "stops": [
+    {
+     "name": "90 Bedford Street",
+     "lat": 40.7324,
+     "lng": -74.0053,
+     "note": "L'immeuble de la série « Friends » (vue extérieure)."
+    },
+    {
+     "name": "66 Perry Street",
+     "lat": 40.7355,
+     "lng": -74.0036,
+     "note": "Le perron de Carrie Bradshaw ; merci de rester discret, des gens y vivent."
+    },
+    {
+     "name": "Café Reggio",
+     "lat": 40.7303,
+     "lng": -74.0001,
+     "note": "Apparaît dans « Le Parrain II » et « Inside Llewyn Davis »."
+    },
+    {
+     "name": "Washington Square Park",
+     "lat": 40.7308,
+     "lng": -73.9973,
+     "note": "L'arche de « Quand Harry rencontre Sally »."
+    }
+   ],
+   "gf": "r030",
+   "walkMinutes": 21,
+   "desc": "Une heure dans les rues du Village vues au cinéma et à la télévision : l'immeuble de Friends, le perron de Carrie Bradshaw, Café Reggio et Washington Square Park. Ludique à faire avec des amis de passage."
+  },
+  {
+   "id": "w07",
+   "title": "Brooklyn Heights, ponts et promenade",
+   "theme": "Architecture",
+   "duration": 120,
+   "area": "Brooklyn",
+   "start": "Borough Hall (lignes 2, 3, 4, 5)",
+   "stops": [
+    {
+     "name": "Brooklyn Borough Hall",
+     "lat": 40.693,
+     "lng": -73.99,
+     "note": "Hôtel de ville néo-grec de 1848."
+    },
+    {
+     "name": "Pierrepont Street",
+     "lat": 40.6954,
+     "lng": -73.9934,
+     "note": "Brownstones et maisons de style fédéral du premier quartier historique protégé de New York."
+    },
+    {
+     "name": "Brooklyn Heights Promenade",
+     "lat": 40.696,
+     "lng": -73.997,
+     "note": "Le panorama sur Lower Manhattan et le Brooklyn Bridge."
+    },
+    {
+     "name": "Brooklyn Bridge Park, Pier 1",
+     "lat": 40.702,
+     "lng": -73.9965,
+     "note": "Pelouses au bord de l'eau, au pied du pont."
+    },
+    {
+     "name": "Jane's Carousel",
+     "lat": 40.7046,
+     "lng": -73.9915,
+     "note": "Carrousel de 1922 sous verre, dessiné par Jean Nouvel."
+    },
+    {
+     "name": "Washington St (DUMBO)",
+     "lat": 40.7033,
+     "lng": -73.9897,
+     "note": "Le cadrage le plus célèbre du Manhattan Bridge."
+    }
+   ],
+   "gf": "r096",
+   "walkMinutes": 34,
+   "desc": "Deux heures entre maisons de brique et vues spectaculaires : Brooklyn Heights, la Promenade face à Manhattan, Brooklyn Bridge Park, le carrousel de Jane et la rue pavée de DUMBO cadrée par le Manhattan Bridge. Superbe en fin de journée."
+  },
+  {
+   "id": "w08",
+   "title": "Gowanus et Carroll Gardens gourmand",
+   "theme": "Cuisine",
+   "duration": 120,
+   "area": "Brooklyn",
+   "start": "Union St (ligne R)",
+   "stops": [
+    {
+     "name": "Sixteen Mill Bakeshop",
+     "lat": 40.6795,
+     "lng": -73.986,
+     "note": "Scones au levain, focaccia, babka : 100 % sans gluten.",
+     "place": "r114"
+    },
+    {
+     "name": "Everybody Eats",
+     "lat": 40.6782,
+     "lng": -73.9868,
+     "note": "Pain sans gluten à emporter pour la semaine.",
+     "place": "r115"
+    },
+    {
+     "name": "Pont de Union Street (Gowanus Canal)",
+     "lat": 40.679,
+     "lng": -73.9884,
+     "note": "Le canal en pleine transformation, entre usines et nouveaux parcs."
+    },
+    {
+     "name": "Carroll Street",
+     "lat": 40.68,
+     "lng": -73.9957,
+     "note": "Les maisons à jardin de devant de Carroll Gardens."
+    },
+    {
+     "name": "Smith Street",
+     "lat": 40.6862,
+     "lng": -73.9906,
+     "note": "Friperies et boutiques ; Unearth Vintage au 159.",
+     "place": "r061"
+    },
+    {
+     "name": "Sahadi's (Atlantic Ave)",
+     "lat": 40.6903,
+     "lng": -73.9955,
+     "note": "Épices, olives, fruits secs : la caverne d'Ali Baba levantine.",
+     "place": "r096"
+    }
+   ],
+   "gf": "r114",
+   "walkMinutes": 39,
+   "desc": "Deux heures gourmandes à Brooklyn, des deux boulangeries sans gluten de Gowanus (Sixteen Mill et Everybody Eats) au canal, puis Carroll Gardens et Smith Street, jusqu'à l'épicerie Sahadi's. Prévoir un sac pour les courses."
+  },
+  {
+   "id": "w09",
+   "title": "Ruelles cachées de Downtown",
+   "theme": "NYC insolite",
+   "duration": 30,
+   "area": "Downtown",
+   "start": "Canal St (lignes 6, J, Z, N, Q, R, W)",
+   "stops": [
+    {
+     "name": "Cortlandt Alley",
+     "lat": 40.718,
+     "lng": -74.002,
+     "note": "La ruelle des films de gangsters ; Artists Space et la vitrine du Mmuseumm.",
+     "place": "r053"
+    },
+    {
+     "name": "Columbus Park",
+     "lat": 40.7155,
+     "lng": -73.9997,
+     "note": "Joueurs de xiangqi et de cartes, chanteurs d'opéra chinois le week-end."
+    },
+    {
+     "name": "Doyers Street",
+     "lat": 40.7145,
+     "lng": -73.998,
+     "note": "La rue en coude de Chinatown, ancien « Bloody Angle »."
+    },
+    {
+     "name": "Pied du Manhattan Bridge",
+     "lat": 40.7163,
+     "lng": -73.9938,
+     "note": "L'arche et la colonnade de 1915 côté Canal St."
+    }
+   ],
+   "gf": "r109",
+   "walkMinutes": 15,
+   "desc": "Trente minutes dans les recoins de Downtown : Cortlandt Alley, la ruelle des tournages, Columbus Park, la courbe de Doyers Street à Chinatown et le pied du Manhattan Bridge. Insolite et rapide."
+  },
+  {
+   "id": "w10",
+   "title": "Lower East Side gourmand",
+   "theme": "Cuisine",
+   "duration": 60,
+   "area": "Downtown",
+   "start": "2 Av (ligne F)",
+   "stops": [
+    {
+     "name": "Russ & Daughters",
+     "lat": 40.7224,
+     "lng": -73.9883,
+     "note": "Saumon fumé, harengs et bagels depuis 1914.",
+     "place": "r042"
+    },
+    {
+     "name": "Tenement Museum",
+     "lat": 40.7188,
+     "lng": -73.99,
+     "note": "Les appartements d'immigrés du 97 Orchard St (visites guidées)."
+    },
+    {
+     "name": "LAAMS",
+     "lat": 40.718,
+     "lng": -73.9906,
+     "note": "Art, livres, disques et vintage au 74 Orchard.",
+     "place": "r060"
+    },
+    {
+     "name": "Essex Market",
+     "lat": 40.7186,
+     "lng": -73.9878,
+     "note": "Le marché couvert du quartier depuis 1940."
+    }
+   ],
+   "gf": "r042",
+   "walkMinutes": 13,
+   "desc": "Une heure gourmande dans le Lower East Side : Russ & Daughters, le Tenement Museum, le lieu créatif LAAMS et le marché couvert Essex Market. On goûte, on chine, on comprend l'histoire des immigrés du quartier."
+  },
+  {
+   "id": "w11",
+   "title": "Jazz et soul à Harlem",
+   "theme": "Culture",
+   "duration": 30,
+   "area": "Harlem",
+   "start": "125 St (lignes A, B, C, D)",
+   "stops": [
+    {
+     "name": "Apollo Theater",
+     "lat": 40.81,
+     "lng": -73.95,
+     "note": "La marquise rouge et le Walk of Fame sur le trottoir."
+    },
+    {
+     "name": "Sugar Monk",
+     "lat": 40.8088,
+     "lng": -73.9521,
+     "note": "Speakeasy artistique, jazz live le mardi.",
+     "place": "r036"
+    },
+    {
+     "name": "Hotel Theresa",
+     "lat": 40.8095,
+     "lng": -73.9499,
+     "note": "« Le Waldorf de Harlem », où Fidel Castro et Malcolm X se rencontrèrent en 1960."
+    }
+   ],
+   "gf": "r037",
+   "walkMinutes": 7,
+   "desc": "Trente minutes au cœur musical de Harlem : l'Apollo Theater, le speakeasy Sugar Monk et l'ancien Hotel Theresa. À faire en début de soirée, avant un concert ou un verre."
+  },
+  {
+   "id": "w12",
+   "title": "Flânerie dans le West Village",
+   "theme": "Flânerie",
+   "duration": 60,
+   "area": "Downtown",
+   "start": "Christopher St–Sheridan Sq (lignes 1 et 2)",
+   "stops": [
+    {
+     "name": "Grove Street et Grove Court",
+     "lat": 40.733,
+     "lng": -74.0047,
+     "note": "Maisons fédérales, réverbères et une cour privée cachée derrière une grille."
+    },
+    {
+     "name": "Twin Peaks (102 Bedford St)",
+     "lat": 40.7322,
+     "lng": -74.0049,
+     "note": "Une maison de 1830 transformée en chalet à colombages dans les années 1920."
+    },
+    {
+     "name": "Commerce Street",
+     "lat": 40.7312,
+     "lng": -74.0056,
+     "note": "Rue en courbe, Cherry Lane Theatre et deux maisons jumelles face à face."
+    },
+    {
+     "name": "St. Luke's Place",
+     "lat": 40.7296,
+     "lng": -74.0058,
+     "note": "La plus belle rangée de maisons à perron du Village, sous les ginkgos."
+    },
+    {
+     "name": "Bleecker Street (entre Christopher et Bank)",
+     "lat": 40.7339,
+     "lng": -74.004,
+     "note": "Vitrines, fleuristes et petites boutiques à regarder sans rien acheter."
+    },
+    {
+     "name": "Perry Street et Charles Street",
+     "lat": 40.7354,
+     "lng": -74.0038,
+     "note": "Les rues arborées les plus calmes du quartier, perrons et jardinières."
+    }
+   ],
+   "gf": "r031",
+   "walkMinutes": 17,
+   "desc": "Une heure de flânerie dans les plus jolies rues du West Village : Grove Court, la maison Twin Peaks, Commerce Street, St. Luke's Place, Bleecker Street et les rues Perry et Charles. Pour les photos et les cafés."
+  },
+  {
+   "id": "w13",
+   "title": "Flânerie à Park Slope",
+   "theme": "Flânerie",
+   "duration": 60,
+   "area": "Brooklyn",
+   "start": "Grand Army Plaza (lignes 2 et 3)",
+   "stops": [
+    {
+     "name": "Grand Army Plaza",
+     "lat": 40.674,
+     "lng": -73.9703,
+     "note": "L'arc de triomphe de Brooklyn, et le marché fermier le samedi."
+    },
+    {
+     "name": "Montgomery Place",
+     "lat": 40.6714,
+     "lng": -73.9758,
+     "note": "Une seule rue, que des maisons de 1890 toutes différentes."
+    },
+    {
+     "name": "Carroll Street (entre 8th Ave et Prospect Park West)",
+     "lat": 40.675,
+     "lng": -73.9744,
+     "note": "Les brownstones les plus photogéniques de Park Slope."
+    },
+    {
+     "name": "7th Avenue",
+     "lat": 40.6727,
+     "lng": -73.977,
+     "note": "Librairies, cafés et boutiques de quartier."
+    },
+    {
+     "name": "Prospect Park, Long Meadow",
+     "lat": 40.6682,
+     "lng": -73.972,
+     "note": "La plus longue prairie urbaine des États-Unis pour finir allongée dans l'herbe."
+    }
+   ],
+   "gf": "r114",
+   "gfNote": "100 % sans gluten, à ≈ 15 min à pied de la 7th Avenue en descendant Union Street vers Gowanus.",
+   "walkMinutes": 32,
+   "desc": "Une heure dans Park Slope, de Grand Army Plaza aux brownstones de Montgomery Place et Carroll Street, puis la 7e Avenue et la grande pelouse de Prospect Park. Pause sans gluten possible chez Sixteen Mill, à 15 minutes à pied."
+  }
+ ]
+}

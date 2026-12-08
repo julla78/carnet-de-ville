@@ -1,0 +1,100 @@
+/* ==========================================================================
+   Filtres combinables en temps réel.
+   Chaque onglet garde son propre état de filtres pendant la session.
+   ========================================================================== */
+import { ZONES, CATEGORIES, SEASONS, ref } from "./data.js";
+import { flagSvg } from "./flags.js";
+import { peek } from "./store.js";
+import { esc } from "./util.js";
+
+export const GROUPS = {
+  gf: { label: "Sans gluten", options: [["all", "Tous"], ["100", "100 % GF"], ["options", "Options GF sûres"]] },
+  zone: { label: "Quartier", options: [["all", "Tous"], ...ZONES.map((z) => [z, z])] },
+  category: { label: "Catégorie / Occasion", options: [["all", "Tous"], ...CATEGORIES.map((c) => [c, c])] },
+  cuisine: { label: "Type de cuisine", dynamic: "cuisine" },
+  placeType: { label: "Type de lieu", dynamic: "placeType" },
+  walk: { label: "À pied de 103 St", options: [["all", "Peu importe"], ["5", "≤ 5 min"], ["10", "≤ 10 min"], ["15", "≤ 15 min"]] },
+  season: { label: "Saison", options: [["all", "Toute l'année"], ...SEASONS.map((s) => [s, s])] },
+  status: {
+    label: "Mon carnet",
+    options: [["all", "Tous"], ["todo", "À faire"], ["done", "Déjà fait"], ["five", "5 étoiles"], ["mine", "Ajoutées par moi"], ["photo", "Avec photo"]],
+  },
+};
+
+/** Options tirées des données (les plus fréquentes d'abord). */
+function options(g, places) {
+  const def = GROUPS[g];
+  if (!def.dynamic) return def.options;
+  const counts = new Map();
+  for (const p of places) if (p[def.dynamic]) counts.set(p[def.dynamic], (counts.get(p[def.dynamic]) || 0) + 1);
+  const flagOf = new Map(ref.places.filter((p) => p.country && p.cuisine).map((p) => [p.cuisine, p.country]));
+  const sorted = [...counts].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], "fr"));
+  return [["all", "Tous"], ...sorted.map(([v]) => [v, v, def.dynamic === "cuisine" ? flagOf.get(v) : null])];
+}
+
+export function initialFilters() {
+  return { q: "", gf: "all", zone: "all", category: "all", cuisine: "all", placeType: "all", walk: "all", season: "all", status: "all", open: false, view: "list" };
+}
+
+const norm = (s) => String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+
+/** Applique les filtres (ET logique entre groupes). */
+export function applyFilters(places, f) {
+  const q = norm(f.q);
+  return places.filter((p) => {
+    const mine = peek(p.id);
+    if (f.gf !== "all" && p.gf !== f.gf) return false;
+    if (f.zone !== "all" && p.zone !== f.zone) return false;
+    if (f.category !== "all" && p.category !== f.category) return false;
+    if (f.cuisine !== "all" && p.cuisine !== f.cuisine) return false;
+    if (f.placeType !== "all" && p.placeType !== f.placeType) return false;
+    if (f.walk !== "all" && !(p.walk103 != null && p.walk103 <= Number(f.walk))) return false;
+    // Une fiche sans saison précisée est valable toute l'année.
+    if (f.season !== "all" && p.seasons?.length && !p.seasons.includes(f.season)) return false;
+    switch (f.status) {
+      case "todo": if (mine?.done) return false; break;
+      case "done": if (!mine?.done) return false; break;
+      case "five": if (mine?.rating !== 5) return false; break;
+      case "mine": if (!p.isMine) return false; break;
+      case "photo": if (!mine?.photos?.length) return false; break;
+    }
+    if (q) {
+      const hay = norm([p.name, p.zone, p.category, p.cuisine, p.placeType, p.address, p.about, p.desc, (p.tags || []).join(" "), mine?.note].join(" "));
+      if (!q.split(/\s+/).every((w) => hay.includes(w))) return false;
+    }
+    return true;
+  });
+}
+
+/** Nombre de filtres actifs (hors recherche texte). */
+export function activeCount(f, groups) {
+  return groups.filter((g) => f[g] !== "all").length;
+}
+
+export function renderFilters(f, groups, places = []) {
+  const n = activeCount(f, groups);
+  return `
+    <label class="visually-hidden" for="search">Rechercher</label>
+    <input id="search" class="search" type="search" placeholder="Rechercher un lieu, un quartier, une envie…" value="${esc(f.q)}" autocomplete="off">
+    <div class="btn-row filters__toggle">
+      <button class="btn btn--ghost btn--small" data-action="toggle-filters" aria-expanded="${f.open}">
+        Filtres${n ? ` (${n})` : ""}
+      </button>
+      ${n || f.q ? `<button class="btn btn--ghost btn--small" data-action="reset-filters">Tout effacer</button>` : ""}
+      <button class="btn btn--ghost btn--small" data-action="add-place">+ Ajouter</button>
+      <span class="seg" role="group" aria-label="Affichage">
+        <button class="seg__btn" data-action="view-list" aria-pressed="${f.view === "list"}">Liste</button>
+        <button class="seg__btn" data-action="view-map" aria-pressed="${f.view === "map"}">Carte</button>
+      </span>
+    </div>
+    <div class="filters" ${f.open ? "" : "hidden"}>
+      ${groups.filter((g) => options(g, places).length > 2).map((g) => `
+        <div class="filter-group" role="group" aria-label="${esc(GROUPS[g].label)}">
+          <div class="filter-group__label">${esc(GROUPS[g].label)}</div>
+          <div class="chips">
+            ${options(g, places).map(([value, label, flag]) => `
+              <button class="chip" data-filter="${g}" data-value="${esc(value)}" aria-pressed="${f[g] === value}">${flag ? flagSvg(flag, "flag flag--chip") : ""}${esc(label)}</button>`).join("")}
+          </div>
+        </div>`).join("")}
+    </div>`;
+}

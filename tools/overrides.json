@@ -1,0 +1,273 @@
+{
+ "_doc": "Réécritures éditoriales appliquées par xlsx_to_json.py (clés _ = métadonnées).",
+ "places": {
+  "1": {
+   "about": "Thaï contemporain soigné, idéal en semaine ou à emporter.",
+   "_gf": "options",
+   "gfNote": "Options sans gluten signalées sur la carte ; la plupart des plats adaptables sur demande, dont le Pad Thai (Atly, « Accommodating »). Cuisine partagée : préciser l'intolérance stricte.",
+   "hours": "Déjeuner 11h30-15h30, dîner 16h45-21h30 (site officiel ; jours de fermeture non indiqués)"
+  },
+  "2": {
+   "_audit": "Même adresse que Girasole : confirmé, les deux lieux appartiennent aux mêmes propriétaires (site de Girasole). Le téléphone partagé est donc normal ; horaires propres au bar non confirmés."
+  },
+  "3": {
+   "_audit": "Vérifié sur girasoletrattoria.com : même adresse et même téléphone que Bar Goyana (lieux jumeaux) ; horaires officiels confirmés. Aucune mention sans gluten sur le site.",
+   "verification": "Vérifié déc. 2026 (site officiel ; GF à confirmer)"
+  },
+  "5": {
+   "about": "Pâtisserie 100 % sans fruits à coque (nut-free) : idéale pour un petit cadeau gourmand à partager en groupe."
+  },
+  "19": {
+   "about": "Taqueria familiale authentique et généreuse, au sud du quartier."
+  },
+  "21": {
+   "about": "Jardin secret fleuri à l'entrée nord-est de Central Park, sans foule touristique."
+  },
+  "22": {
+   "about": "Sur Madison Ave, à deux pas du Museum Mile. Parfait pour retrouver de vraies pâtisseries françaises sans risque.",
+   "_audit": "Site officiel en .fr : vérifier que la boutique de Madison Ave est toujours ouverte (non confirmé lors de l'audit)."
+  },
+  "23": {
+   "about": "La référence pour un vrai bagel new-yorkais sans gluten, avec cinq adresses à Manhattan.",
+   "address": "UES : 1427 3rd Ave (81st St), NY 10028 | Chelsea : 139 W 14th St, NY 10011 | Midtown : 630 Lexington Ave, NY 10022 | Upper West Side : 472 Columbus Ave, NY 10024 | Tribeca : 130 Duane St, NY 10013",
+   "hours": "Brunch toute la journée 8h-15h, goûter 15h-17h ; dîner UES dim-mer 17h-21h30, jeu-sam 17h-00h (site officiel)",
+   "_audit": "Le site officiel liste toujours Tribeca et Chelsea (déc. 2026) alors que le classeur les disait fermés : à vérifier avant d'y aller."
+  },
+  "25": {
+   "_audit": "Situé à 61st St : classé « East Harlem & UES » alors qu'il est à la limite de Midtown East.",
+   "hours": "Tous les jours 12h-21h (site officiel)",
+   "gfNote": "Se présente comme une adresse de référence pour le chinois sans gluten ; guide des allergènes en ligne (lien sur le site). Sushis et dim sum à vérifier selon l'intolérance stricte."
+  },
+  "26": {
+   "about": "Le Brésil en version 100 % sans gluten (pão de queijo, tapioca, açaí). Existe aussi à Midtown.",
+   "_audit": "Adresse à l'Upper West Side, classée « Midtown » faute de zone UWS dans les filtres."
+  },
+  "28": {
+   "_audit": "La mention « Amex ou espèces uniquement » concernait en fait Senza Gluten (n° 27, 206 Sullivan St) : retirée ici. Horaires du café non publiés.",
+   "about": "Idéal pour un brunch sans gluten dans Greenwich Village (café) ou un dîner à Hell's Kitchen (restaurant).",
+   "booking": "Restaurant : OpenTable, tél. (212) 933-4845 ; café : tél. (212) 475-7771."
+  },
+  "30": {
+   "_audit": "« 100 % GF » confirmé par les avis de clients cœliaques, pas par le site officiel.",
+   "hours": "West Village : lun-mer 17h30-23h, jeu-sam 17h30-00h (dimanche non indiqué) ; Williamsburg : voir naminori.us",
+   "gfNote": "Bar à temakis présenté comme entièrement sans gluten par de nombreux avis cœliaques (Find Me Gluten Free), à l'exception de quelques bières. Le site officiel ne l'affirme pas explicitement."
+  },
+  "42": {
+   "_audit": "Statut aligné sur le supplément bagel GF déjà mentionné dans les tarifs ; disponibilité variable selon les avis.",
+   "_gf": "options",
+   "gfNote": "Bagel sans gluten signalé par plusieurs avis au Cafe (127 Orchard St) ; un avis dit qu'il n'y en avait pas ce jour-là. Disponibilité à vérifier avant d'y aller."
+  },
+  "44": {
+   "_audit": "Governors Island est rattaché à Manhattan ; classé « Queens & Îles » au sens « îles »."
+  },
+  "45": {
+   "about": "Sur le Museum Mile, côté East Harlem. Art latino, caribéen et latino-américain vibrant. Le billet donne aussi accès au MCNY voisin (nocturne du 3e samedi à reconfirmer)."
+  },
+  "46": {
+   "about": "Au coin de 103rd St et 5th Ave. Expositions passionnantes sur l'histoire de NY, la mode, le hip-hop et la vie urbaine. Nocturne gratuite le mercredi soir."
+  },
+  "48": {
+   "about": "Sur le Museum Mile. Gratuit toute la journée du samedi ! Collections d'art et de culture sur 4 000 ans, excellent audioguide."
+  },
+  "50": {
+   "about": "Architecture iconique de Frank Lloyd Wright, idéale en fin d'après-midi le mardi ou le dimanche."
+  },
+  "51": {
+   "about": "Astuce : éviter le hall principal et monter directement au Cantor Roof Garden (mai à octobre) pour une vue panoramique sur Central Park et la skyline.",
+   "tags_add": [
+    "Printemps",
+    "Été",
+    "Automne"
+   ]
+  },
+  "52": {
+   "about": "Le meilleur bon plan culturel de New York pour les résidents (et souvent 1 à 4 accompagnants selon le musée)."
+  },
+  "53": {
+   "_audit": "Le lien pointe vers can-ny.org (annuaire) et non vers les sites officiels drawingcenter.org / artistsspace.org."
+  },
+  "54": {
+   "about": "Très belle sélection de pièces de créateurs, manteaux, vaisselle et livres sur 2nd Ave (et une autre adresse pépite dans le West Village)."
+  },
+  "64": {
+   "about": "Astuce : mettre une alarme à 9h30 pour cocher les loteries du lendemain en 2 minutes avec un café.",
+   "_audit": "Jujamcyn a fusionné avec ATG en 2023 : vérifier la liste des théâtres couverts."
+  },
+  "66": {},
+  "71": {
+   "about": "Côté est, l'Esplanade longe l'East River pour courir ou marcher ; côté ouest, la piste de l'Hudson au coucher du soleil."
+  },
+  "72": {
+   "about": "Le parcours coup de cœur : passer de l'effervescence de Little Italy aux ruelles chic et créatives de Nolita et du Village (pause chez Rubirosa, Porto Rico Importing Co. ou Hudson Clearwater).",
+   "_audit": "Statut GF valable pour les adresses citées (restaurants du parcours), pas pour l'ensemble de la zone."
+  },
+  "76": {
+   "about": "Vue spectaculaire pour le prix d'un ticket de métro, idéale au coucher du soleil ou avec des amis."
+  },
+  "77": {
+   "name": "NYC Ferry (croisière panoramique : Astoria, East River, Rockaway)",
+   "address": "Embarcadères E 90th St, E 34th St, Wall St / Pier 11",
+   "about": "Le meilleur plan « croisière » de NY : embarquer à E 90th St jusqu'à Dumbo ou Wall St au coucher du soleil.",
+   "_audit": "Le tarif « 4,50 $ » figurait dans le nom alors que la colonne tarif le dit variable : retiré du nom, à reconfirmer sur ferry.nyc."
+  },
+  "78": {
+   "about": "On se croirait dans un village de pêcheurs de Nouvelle-Angleterre, sans quitter le Bronx.",
+   "_audit": "Statut GF valable pour les adresses citées (restaurants du parcours), pas pour l'ensemble de la zone."
+  },
+  "79": {
+   "about": "Combiner le jardin botanique (gratuité du mercredi à reconfirmer sur nybg.org) avec le vrai quartier italien d'Arthur Avenue, à 10 min à pied.",
+   "_audit": "Statut GF valable pour les adresses citées (restaurants du parcours), pas pour l'ensemble de la zone."
+  },
+  "81": {
+   "name": "Governors Island (vélo sans voitures, hamacs et vue sur la Statue de la Liberté)",
+   "_audit": "Statut GF valable pour les adresses citées (restaurants du parcours), pas pour l'ensemble de la zone."
+  },
+  "82": {
+   "about": "Atmosphère bienveillante et internationale : on y parle anglais, italien, portugais ou espagnol avec des gens du monde entier."
+  },
+  "84": {
+   "_audit": "BrazilAhead fonctionne surtout en cours en ligne ; pas d'adresse publique trouvée."
+  },
+  "86": {
+   "gfNote": "Café sur place ; options sans gluten à vérifier.",
+   "about": "Centre culturel historique sur Lexington Ave : céramique, sculpture, peinture, photographie et danse. Ambiance intergénérationnelle cultivée, zéro snobisme.",
+   "_audit": "La colonne « Détails Sans Gluten » contenait une description du lieu (champ décalé)."
+  },
+  "88": {
+   "about": "Formule au mois idéale pour tester la peinture ou la sculpture sans s'engager sur toute l'année."
+  },
+  "89": {
+   "_audit": "Brickhouse Ceramic Art Center est à Long Island City (Queens) : seule l'adresse de Choplet est renseignée."
+  },
+  "90": {
+   "about": "Énergie incroyable, ambiance chaleureuse et inclusive, percussions live : l'Afrique et le Brésil en mouvement."
+  },
+  "91": {
+   "about": "Le forró est la danse de couple brésilienne la plus accessible quand on vient sans partenaire : tout le monde invite tout le monde, avec le sourire."
+  },
+  "92": {
+   "about": "Zéro engagement annuel : on réserve une séance quand on a l'énergie, dans des studios mythiques."
+  },
+  "94": {
+   "name": "Bryant Park Yoga (découverte douce en plein air)",
+   "about": "Idéal pour une toute première expérience de yoga : en plein air, bienveillant et gratuit.",
+   "_audit": "« Yoga to the People » a fermé ses studios en 2020 : retiré du nom.",
+   "tags_add": [
+    "Été"
+   ]
+  },
+  "95": {
+   "about": "Le cœur de l'Afrique de l'Ouest à New York pour faire ses courses et cuisiner (accessible en bus M116).",
+   "_audit": "Statut GF valable pour les adresses citées (restaurants du parcours), pas pour l'ensemble de la zone."
+  },
+  "96": {
+   "address": "Kalustyan's : 123 Lexington Ave, New York, NY 10016 | Sahadi's : 187 Atlantic Ave, Brooklyn, NY 11201 (et Industry City, 34 35th St)",
+   "hours": "Kalustyan's : lun-sam 10h-20h, dim et jours fériés 11h-19h | Sahadi's Atlantic Ave : tous les jours 10h-19h (sites officiels)"
+  },
+  "97": {
+   "gfNote": "Sans objet.",
+   "about": "Un luxe gratuit en été : faire ses longueurs en plein air. Thomas Jefferson Pool est à East Harlem ; Astoria Pool, avec vue sur les ponts, est l'une des plus grandes piscines extérieures de NY.",
+   "_audit": "La colonne « Détails Sans Gluten » contenait une description du lieu (champ décalé)."
+  },
+  "98": {
+   "_audit": "Statut GF valable pour les adresses citées (restaurants du parcours), pas pour l'ensemble de la zone."
+  },
+  "99": {
+   "address": "Bathhouse Williamsburg : 103 N 10th St, Brooklyn, NY 11249 | AIRE Ancient Baths : 88 Franklin St, Tribeca, NY 10013 (tél. 917-563-4542)"
+  },
+  "100": {
+   "about": "Un plafond étoilé époustouflant, des débats d'idées et de magnifiques livres pour enfants.",
+   "hours": "Mar, jeu, ven, sam 10h-18h ; fermé mercredi ; dimanche et lundi non indiqués (site officiel)"
+  },
+  "101": {
+   "gfNote": "Sans objet.",
+   "about": "Books of Wonder est la plus ancienne librairie indépendante pour enfants de NY ; The Corner Bookstore est une librairie de quartier de l'Upper East Side. Deux mines d'or pour des albums en anglais ou des cadeaux pour enfants.",
+   "address": "Books of Wonder : 42 W 17th St, NY 10011 | The Corner Bookstore : 1313 Madison Ave (93rd St), NY 10128, tél. (212) 831-3554",
+   "hours": "Books of Wonder : tous les jours 11h-19h (site officiel) ; The Corner Bookstore : à vérifier"
+  },
+  "102": {
+   "about": "Papeterie fine, tampons, carnets et petits cadeaux originaux à glisser dans une valise.",
+   "_audit": "Goods for the Study a ouvert une boutique dans The Ansonia en janvier 2025 ; statut de la boutique de Nolita non confirmé.",
+   "address": "Kinokuniya : 1073 Avenue of the Americas, NY 10018 | Goods for the Study : 2105 Broadway (The Ansonia, UWS), tous les jours 11h-20h, et boutique historique de Mulberry St (Nolita)",
+   "hours": "Kinokuniya : lun-sam 10h-20h, dim 11h-19h30 ; Goods for the Study (Ansonia) : tous les jours 11h-20h"
+  },
+  "103": {
+   "about": "Idéal pour rapporter des cadeaux new-yorkais pleins d'esprit (non attrape-touristes) à ses proches.",
+   "address": "Fishs Eddy : 889 Broadway, NY 10003 | Lockwood : 32-15 33rd St, Astoria, Queens, NY 11106 (tél. 718-626-6030)"
+  },
+  "16": {
+   "_audit": "Lien générique (portail Aldi) et non la page du magasin."
+  },
+  "75": {
+   "_audit": "Statut GF valable pour les adresses citées (restaurants du parcours), pas pour l'ensemble de la zone."
+  },
+  "80": {
+   "_audit": "Statut GF valable pour les adresses citées (restaurants du parcours), pas pour l'ensemble de la zone."
+  },
+  "93": {
+   "_audit": "Statut GF valable pour les adresses citées (restaurants du parcours), pas pour l'ensemble de la zone."
+  },
+  "7": {
+   "gfNote": "Options sans gluten et végétariennes signalées (NYC Tourism), plats non précisés : demander au service."
+  },
+  "8": {
+   "_gf": "peu",
+   "gfNote": "Pas de carte GF ; options limitées (cidre, salades). Friteuse partagée, service bien informé (Find Me Gluten Free)."
+  },
+  "4": {
+   "booking": "Sans réservation (walk-in) ; commande/livraison via frenchycoffeenyc.com ; tél. (646) 891-0088 selon le classeur, (646) 664-7558 selon NYC Tourism.",
+   "_audit": "Deux numéros de téléphone différents selon les sources."
+  },
+  "9": {
+   "_gf": "options",
+   "gfNote": "Options sans gluten, végétariennes et vegan signalées (NYC Tourism) ; cuisine mexicaine à base de maïs. Préciser l'intolérance stricte."
+  },
+  "10": {
+   "gfNote": "Saluée par la communauté sans gluten pour son accueil des personnes intolérantes (Atly) ; produits précis à demander au comptoir."
+  },
+  "15": {
+   "hours": "Lun-mer 11h-22h, jeu-ven 11h-23h, sam 11h-22h, dim 12h-22h",
+   "booking": "Walk-in ou commande en ligne ; tél. 212-534-9783.",
+   "gfNote": "Une pâte à pizza sans gluten est saluée dans un avis Find Me Gluten Free, sans préciser l'adresse ; non mentionnée sur le site. À demander sur place.",
+   "verification": "Vérifié déc. 2026 (site de commande officiel ; GF à confirmer)"
+  },
+  "27": {
+   "hours": "Tous les jours 12h-23h (cuisine jusqu'à 21h45, 21h15 le dimanche) ; brunch week-end 12h-15h45",
+   "booking": "Réservation recommandée sur Resy ou tél. (212) 475-7775. Paiement : American Express ou espèces uniquement.",
+   "verification": "Vérifié déc. 2026 (site officiel)"
+  },
+  "24": {
+   "hours": "Tous les jours 8h-18h (site officiel)"
+  },
+  "29": {
+   "hours": "Horaires non publiés sur la page d'accueil : à vérifier via la page réservation du site",
+   "gfNote": "Restaurant déclaré « 100% Gluten Free » sur son site : risottos et cuisine italienne à base de riz."
+  },
+  "35": {
+   "hours": "Dîner : lun-jeu 17h-22h, ven-sam 17h-23h, dim 17h-22h (site officiel)",
+   "gfNote": "Pâtes fraîches maison ; le site ne mentionne pas de pâtes sans gluten. Demander s'il existe des plats GF (viandes, poissons, légumes).",
+   "_audit": "Statut « Options GF sûres » non confirmé par le site officiel : à vérifier par téléphone."
+  },
+  "31": {
+   "hours": "Déjeuner mar-ven 11h30-14h30 ; brunch sam-dim 11h30-14h30 ; dîner mar, mer, dim 17h-22h, jeu-sam 17h-22h30 ; lundi non indiqué (site officiel)"
+  },
+  "47": {
+   "hours": "Tous les jours 10h-18h, café 10h-17h30 ; fermé Thanksgiving et Noël (site officiel)",
+   "_audit": "Le site signale des tarifs réduits et le 3e étage fermé pendant un changement d'exposition (déc. 2026)."
+  },
+  "55": {
+   "hours": "Lun-ven 12h-19h, sam-dim 12h-18h (site officiel)"
+  },
+  "58": {
+   "_audit": "Le site du groupe ne liste plus de boutique « L Train Vintage » dans l'East Village : celle du quartier porte désormais l'enseigne No Relation Vintage (même groupe). Adresse du 204 1st Ave à reconfirmer."
+  },
+  "83": {
+   "name": "Idlewild Books (cours de langues & librairie de voyage)",
+   "address": "Manhattan : 617 Hudson St (entre W 12th St et Jane St), NY 10014 | Brooklyn : 249 Warren St (entre Court St et Smith St)",
+   "gfNote": "Librairie indépendante dédiée au voyage, qui propose des cours d'espagnol, de français et d'italien (sur place et en ligne).",
+   "about": "Cadre chaleureux au milieu des livres de voyage dans le West Village : parfait pour apprendre l'italien et rencontrer d'autres voyageurs.",
+   "tags": "Cours de langues, Italien, Espagnol, Librairie",
+   "_audit": "La librairie a déménagé (617 Hudson St) et ne propose pas de portugais, contrairement au classeur."
+  }
+ }
+}

@@ -1,0 +1,1378 @@
+{
+ "_doc": "Événements récurrents de New York (recherches du 8 déc. 2026). « sources » est un champ interne, retiré par build.py. Les dates passées sont la dernière édition confirmée ; « pattern » décrit la récurrence. IDs e001… à ne jamais renuméroter.",
+ "events": [
+  {
+   "id": "e001",
+   "name": "Dyker Heights Christmas Lights",
+   "kind": "Lumières & saison",
+   "zone": "Brooklyn",
+   "where": "Dyker Heights, de la 83rd à la 86th St, entre 11th et 13th Ave",
+   "address": "1152 84th St, Brooklyn, NY 11228",
+   "months": [
+    11,
+    12
+   ],
+   "pattern": "Chaque année, de fin novembre au 31 décembre, à la tombée de la nuit.",
+   "dates": [
+    {
+     "start": "2026-11-28",
+     "end": "2026-12-31",
+     "label": "Jusqu'au 31 déc. 2026"
+    }
+   ],
+   "free": true,
+   "price": "Gratuit",
+   "gf": "na",
+   "gfNote": "",
+   "desc": "Un quartier résidentiel entier transformé en décor de Noël : façades couvertes d'ampoules, casse-noisettes géants, pères Noël animés et musique dans les jardins. Le plus spectaculaire est sur la 84th St, à partir de la maison Spata (n° 1152), celle qui a lancé la tradition il y a une quarantaine d'années.",
+   "tip": "Arriver vers 16h30 pour voir les lumières s'allumer avant la foule. Métro D jusqu'à 79 St puis 15 min à pied, ou R jusqu'à 86 St.",
+   "url": "https://secretnyc.co/dyker-heights-christmas-lights-brooklyn-2026-guide/",
+   "sources": [
+    "https://secretnyc.co/dyker-heights-christmas-lights-brooklyn-2026-guide/",
+    "https://www.timeout.com/newyork/things-to-do/dyker-heights-christmas-lights"
+   ]
+  },
+  {
+   "id": "e002",
+   "name": "Marchés de Noël de Manhattan",
+   "kind": "Lumières & saison",
+   "zone": "Midtown",
+   "where": "Union Square, Bryant Park, entrée Columbus Circle de Central Park, Vanderbilt Hall à Grand Central",
+   "address": "Bryant Park, New York, NY 10018",
+   "months": [
+    10,
+    11,
+    12,
+    1
+   ],
+   "pattern": "Chaque année, de fin octobre ou mi-novembre jusqu'au 24 décembre (Bryant Park jusqu'à début janvier).",
+   "dates": [
+    {
+     "start": "2026-10-28",
+     "end": "2027-01-03",
+     "label": "Bryant Park : 28 oct. 2026 – 3 janv. 2027"
+    },
+    {
+     "start": "2026-11-12",
+     "end": "2026-12-24",
+     "label": "Union Square : 12 nov. – 24 déc. 2026"
+    },
+    {
+     "start": "2026-12-01",
+     "end": "2026-12-31",
+     "label": "Columbus Circle : 1er – 31 déc. 2026"
+    },
+    {
+     "start": "2026-11-09",
+     "end": "2026-12-24",
+     "label": "Grand Central : 9 nov. – 24 déc. 2026"
+    }
+   ],
+   "free": true,
+   "price": "Entrée libre ; patinoire de Bryant Park gratuite si on apporte ses patins (location payante)",
+   "gf": "confirmer",
+   "gfNote": "Stands sucrés et salés surtout à base de pâte (crêpes, gaufres, bretzels) ; les fruits secs grillés, le chocolat chaud et la raclette sur pommes de terre sont souvent sans gluten, à demander au stand.",
+   "desc": "Des chalets vitrés remplis de créateurs new-yorkais : bijoux, céramique, savons, illustrations, ornements, plus des stands de chocolat chaud et de grignotage. Bryant Park ajoute une patinoire gratuite au pied des gratte-ciel ; Grand Central installe son marché couvert sous les lustres de Vanderbilt Hall, pratique quand il fait très froid.",
+   "tip": "En semaine en fin d'après-midi, c'est nettement moins bondé que le week-end.",
+   "url": "https://secretnyc.co/nyc-holiday-markets-2026-christmas-markets-schedule/",
+   "sources": [
+    "https://secretnyc.co/nyc-holiday-markets-2026-christmas-markets-schedule/",
+    "https://www.timeout.com/newyork/shopping/holiday-markets-in-new-york-city"
+   ]
+  },
+  {
+   "id": "e003",
+   "name": "Lightscape au Brooklyn Botanic Garden",
+   "kind": "Lumières & saison",
+   "zone": "Brooklyn",
+   "where": "Brooklyn Botanic Garden, Prospect Heights",
+   "address": "990 Washington Ave, Brooklyn, NY 11225",
+   "months": [
+    11,
+    12,
+    1
+   ],
+   "pattern": "Chaque hiver, de fin novembre à début janvier, certains soirs.",
+   "dates": [
+    {
+     "start": "2026-11-20",
+     "end": "2027-01-03",
+     "label": "20 nov. 2026 – 3 janv. 2027"
+    }
+   ],
+   "free": false,
+   "price": "29 à 44 $ selon le soir (créneaux « Value » les moins chers)",
+   "gf": "confirmer",
+   "gfNote": "Stands de boissons chaudes et d'en-cas sur le parcours, sans information sans gluten publiée : prévoir un en-cas.",
+   "desc": "Une promenade nocturne d'environ une heure dans le jardin botanique illuminé : tunnels de lumière, arbres projetés de couleurs, installations sonores et un lac qui reflète le tout. Plus poétique que kitsch, avec des stands de chocolat chaud et de vin chaud.",
+   "tip": "Billets à horaire fixe : réserver tôt les soirs « Value » en semaine.",
+   "url": "https://www.bbg.org/lightscape",
+   "sources": [
+    "https://deeparrival.com/news/brooklyn-botanic-garden-lightscape-november-20-2026/",
+    "https://www.bbg.org/lightscape"
+   ]
+  },
+  {
+   "id": "e004",
+   "name": "Holiday Train Show au New York Botanical Garden",
+   "kind": "Lumières & saison",
+   "zone": "Harlem & Bronx",
+   "where": "Serre Enid A. Haupt, New York Botanical Garden, Bronx",
+   "address": "2900 Southern Blvd, Bronx, NY 10458",
+   "months": [
+    11,
+    12,
+    1
+   ],
+   "pattern": "Chaque année, de mi-novembre à mi-janvier.",
+   "dates": [
+    {
+     "start": "2026-11-14",
+     "end": "2027-01-17",
+     "label": "14 nov. 2026 – 17 janv. 2027"
+    }
+   ],
+   "free": false,
+   "price": "Billet payant à horaire fixe (tarifs sur le site)",
+   "gf": "confirmer",
+   "gfNote": "Cafés du jardin : options sans gluten à vérifier sur place.",
+   "desc": "Des trains miniatures qui roulent entre plus de 190 monuments new-yorkais (Brooklyn Bridge, Statue de la Liberté, Rockefeller Center) entièrement fabriqués en écorce, feuilles, graines et pommes de pin, dans la grande serre victorienne. Une tradition de plus de trente ans.",
+   "tip": "Depuis 103 St : Metro-North à Harlem-125th St jusqu'à Botanical Garden (environ 20 min).",
+   "url": "https://www.nybg.org",
+   "sources": [
+    "https://secretnyc.co/nyc-holiday-markets-2026-christmas-markets-schedule/",
+    "https://www.bxtimes.com/?p=130670"
+   ]
+  },
+  {
+   "id": "e005",
+   "name": "Midnight Run et feux d'artifice de Central Park",
+   "kind": "Insolite",
+   "zone": "Midtown",
+   "where": "Central Park (départ près de Tavern on the Green)",
+   "address": "Tavern on the Green, Central Park West & 67th St, New York, NY 10023",
+   "months": [
+    12
+   ],
+   "pattern": "Chaque 31 décembre, à minuit pile.",
+   "dates": [
+    {
+     "start": "2026-12-31",
+     "end": "2027-01-01",
+     "label": "31 déc. 2026, minuit"
+    }
+   ],
+   "free": true,
+   "price": "Feux et ambiance gratuits ; course payante (inscription NYRR)",
+   "gf": "na",
+   "gfNote": "",
+   "desc": "L'alternative new-yorkaise à Times Square : une course de 4 miles qui démarre à minuit sous des feux d'artifice de vingt minutes, avec beaucoup de coureurs déguisés, une ambiance de fête et du cidre chaud. On peut courir ou simplement regarder les feux depuis le parc.",
+   "tip": "Pour regarder sans courir : se placer près de Bethesda Terrace ou le long du parcours vers 23h30.",
+   "url": "https://www.centralpark.com/events/nyrr-midnight-run-and-fireworks/",
+   "sources": [
+    "https://www.centralpark.com/events/nyrr-midnight-run-and-fireworks/",
+    "https://nycgo.com/annual-events"
+   ]
+  },
+  {
+   "id": "e006",
+   "name": "Polar Bear Plunge de Coney Island",
+   "kind": "Insolite",
+   "zone": "Brooklyn",
+   "where": "Plage de Coney Island, à hauteur de Stillwell Ave",
+   "address": "Coney Island Beach, Stillwell Ave, Brooklyn, NY 11224",
+   "months": [
+    1
+   ],
+   "pattern": "Chaque 1er janvier, en fin de matinée.",
+   "dates": [
+    {
+     "start": "2027-01-01",
+     "end": "2027-01-01",
+     "label": "1er janv. 2027, 11h – 13h30"
+    }
+   ],
+   "free": true,
+   "price": "Inscription gratuite (collecte de dons pour des associations)",
+   "gf": "na",
+   "gfNote": "",
+   "desc": "Des milliers de personnes, souvent déguisées, courent se jeter dans l'Atlantique glacé pour commencer l'année. On peut plonger (inscription en ligne obligatoire) ou juste regarder depuis la promenade en bois, avec un café chaud.",
+   "tip": "Prévoir serviette, chaussures d'eau et vêtements secs ; métro D, F, N ou Q jusqu'à Coney Island-Stillwell Ave.",
+   "url": "https://runsignup.com/Race/Info/NY/Brooklyn/ConeyIslandPolarBearPlunge",
+   "sources": [
+    "https://runsignup.com/Race/Info/NY/Brooklyn/ConeyIslandPolarBearPlunge",
+    "https://nycgo.com/annual-events"
+   ]
+  },
+  {
+   "id": "e007",
+   "name": "Three Kings Day Parade (El Museo del Barrio)",
+   "kind": "Fêtes, parades & street fairs",
+   "zone": "East Harlem & UES (103 St)",
+   "where": "Départ d'El Museo del Barrio, puis rues d'East Harlem",
+   "address": "El Museo del Barrio, 1230 Fifth Ave, New York, NY 10029",
+   "months": [
+    1
+   ],
+   "pattern": "Chaque 6 janvier, jour des Rois.",
+   "dates": [
+    {
+     "start": "2027-01-06",
+     "end": "2027-01-06",
+     "label": "Mer. 6 janv. 2027, 9h – 15h"
+    }
+   ],
+   "free": true,
+   "price": "Gratuit (inscription conseillée sur le site du musée)",
+   "gf": "na",
+   "gfNote": "",
+   "desc": "La grande parade latino du quartier, à 5 minutes à pied de 103 St : chars colorés, musique portoricaine et dominicaine, chameaux, géants en papier mâché et des milliers d'enfants des écoles d'East Harlem. Après la parade, ateliers d'art et concerts au musée.",
+   "tip": "Se placer sur la 5e Avenue près de la 104th St pour voir le départ.",
+   "url": "https://elmuseo.org/event/family-program-49th-annual-three-kings-day-parade-and-community-celebration/",
+   "sources": [
+    "https://elmuseo.org/event/family-program-49th-annual-three-kings-day-parade-and-community-celebration/",
+    "https://nycgo.com/annual-events"
+   ]
+  },
+  {
+   "id": "e008",
+   "name": "NYC Winter Jazzfest",
+   "kind": "Musique & danse",
+   "zone": "Downtown",
+   "where": "Une dizaine de clubs de Greenwich Village, de l'East Village et de Brooklyn",
+   "address": "",
+   "months": [
+    1
+   ],
+   "pattern": "Chaque année, sur une dizaine de jours de début à mi-janvier ; dates 2027 à annoncer.",
+   "dates": [
+    {
+     "start": "2026-01-09",
+     "end": "2026-01-09",
+     "label": "Édition 2026 : marathon de Manhattan le 9 janv."
+    }
+   ],
+   "free": false,
+   "price": "Pass marathon ou concerts à l'unité",
+   "gf": "na",
+   "gfNote": "",
+   "desc": "Plus de 100 concerts de jazz, de l'avant-garde au groove, répartis entre les clubs mythiques du Village (Zinc Bar, The Bitter End, Nublu, LPR). Le principe des « marathons » : un pass, et on passe d'une salle à l'autre toute la nuit.",
+   "tip": "Choisir deux ou trois concerts proches à pied plutôt que traverser la ville entre deux sets.",
+   "url": "https://www.winterjazzfest.com",
+   "sources": [
+    "https://www.winterjazzfest.com/manhattan-marathon-1/9/26",
+    "https://nycgo.com/annual-events"
+   ]
+  },
+  {
+   "id": "e009",
+   "name": "NYC Restaurant Week",
+   "kind": "Food",
+   "zone": "Partout",
+   "where": "Près de 600 restaurants des cinq boroughs",
+   "address": "",
+   "months": [
+    1,
+    2,
+    7,
+    8
+   ],
+   "pattern": "Deux fois par an : fin janvier à mi-février, puis en été.",
+   "dates": [
+    {
+     "start": "2027-01-19",
+     "end": "2027-02-11",
+     "label": "19 janv. – 11 févr. 2027 (liste publiée le 6 janv.)"
+    }
+   ],
+   "free": false,
+   "price": "Menus à 30, 45 ou 60 $",
+   "gf": "confirmer",
+   "gfNote": "Chaque restaurant compose son menu : demander à la réservation si une variante sans gluten existe.",
+   "desc": "Des tables qu'on n'oserait pas forcément s'offrir proposent un menu entrée-plat-dessert à prix fixe, au déjeuner ou au dîner, du lundi au vendredi (pas le samedi). L'occasion de tester un restaurant étoilé ou un classique new-yorkais à prix doux.",
+   "tip": "Réserver dès la publication de la liste : les bonnes tables partent en quelques jours.",
+   "url": "https://www.nyctourism.com/restaurant-week/",
+   "sources": [
+    "https://www.nyctourism.com/restaurant-week/"
+   ]
+  },
+  {
+   "id": "e010",
+   "name": "Nouvel An lunaire à Chinatown (parade et pétards)",
+   "kind": "Fêtes, parades & street fairs",
+   "zone": "Downtown",
+   "where": "Mott St, East Broadway, Sara D. Roosevelt Park",
+   "address": "Mott St & Bayard St, New York, NY 10013",
+   "months": [
+    2,
+    3
+   ],
+   "pattern": "Chaque année autour du Nouvel An lunaire (6 févr. 2027) ; cérémonie des pétards le jour J, parade un dimanche suivant.",
+   "dates": [
+    {
+     "start": "2026-03-01",
+     "end": "2026-03-01",
+     "label": "Édition 2026 : parade le 1er mars"
+    }
+   ],
+   "free": true,
+   "price": "Gratuit",
+   "gf": "confirmer",
+   "gfNote": "Stands de rue variés ; la cuisine chinoise utilise beaucoup de sauce soja (blé) : prudence.",
+   "desc": "Danses du lion et du dragon, tambours, chars et confettis dans les rues de Chinatown. Le jour du Nouvel An, la cérémonie des pétards dans Sara D. Roosevelt Park fait exploser des milliers de pétards pour chasser les mauvais esprits ; le jour de la parade, des stands culturels s'installent sur Bayard St.",
+   "tip": "Venir tôt pour la cérémonie des pétards et se boucher les oreilles !",
+   "url": "https://www.timeout.com/newyork/events-festivals/chinese-new-year-parade",
+   "sources": [
+    "https://timeout.com/newyork/events-festivals/chinese-new-year-parade",
+    "https://nycgo.com/annual-events"
+   ]
+  },
+  {
+   "id": "e011",
+   "name": "The Orchid Show au New York Botanical Garden",
+   "kind": "Lumières & saison",
+   "zone": "Harlem & Bronx",
+   "where": "Serre Enid A. Haupt, New York Botanical Garden",
+   "address": "2900 Southern Blvd, Bronx, NY 10458",
+   "months": [
+    2,
+    3,
+    4
+   ],
+   "pattern": "Chaque année, de début février à fin avril ; dates 2027 à annoncer.",
+   "dates": [
+    {
+     "start": "2026-02-07",
+     "end": "2026-04-26",
+     "label": "Édition 2026 : 7 févr. – 26 avr."
+    }
+   ],
+   "free": false,
+   "price": "Billet payant ; soirées « Orchid Nights » avec bar et DJ",
+   "gf": "confirmer",
+   "gfNote": "",
+   "desc": "Des milliers d'orchidées mises en scène par un artiste différent chaque année dans la serre victorienne : un bain de couleurs et de chaleur tropicale en plein hiver. Les « Orchid Nights » ajoutent cocktails et musique le soir.",
+   "tip": "Parfait pour un dimanche gris de février.",
+   "url": "https://www.nybg.org",
+   "sources": [
+    "https://www.bxtimes.com/?p=130670",
+    "https://secretnyc.co/nyc-street-fairs-festivals-2026-schedule/"
+   ]
+  },
+  {
+   "id": "e012",
+   "name": "Phagwah Parade (Holi à Little Guyana)",
+   "kind": "Insolite",
+   "zone": "Queens & Îles",
+   "where": "Liberty Ave, Richmond Hill, Queens, jusqu'à Phil Rizzuto Park",
+   "address": "Liberty Ave & 133rd St, Queens, NY 11419",
+   "months": [
+    3,
+    4
+   ],
+   "pattern": "Chaque année, un dimanche autour de Holi (mars ou début avril).",
+   "dates": [
+    {
+     "start": "2026-03-29",
+     "end": "2026-03-29",
+     "label": "Édition 2026 : 29 mars"
+    }
+   ],
+   "free": true,
+   "price": "Gratuit",
+   "gf": "peu",
+   "gfNote": "Cuisine indo-caribéenne (roti, doubles) surtout à base de blé ; le riz et les currys sont des pistes à vérifier.",
+   "desc": "La fête des couleurs de la communauté indo-guyanaise : chars, musique chutney et soca, danseurs, puis tout le monde se lance des poudres colorées dans le parc à l'arrivée. Une des fêtes les plus joyeuses et les moins touristiques de la ville.",
+   "tip": "Porter des vêtements blancs qu'on accepte de tacher ; protéger le téléphone.",
+   "url": "https://www.timeout.com/newyork/things-to-do/phagwah-parade",
+   "sources": [
+    "https://qns.com/2026/03/mamdani-queens-phagwah-parade-richmond-hill/"
+   ]
+  },
+  {
+   "id": "e013",
+   "name": "Easter Parade & Bonnet Festival",
+   "kind": "Insolite",
+   "zone": "Midtown",
+   "where": "5e Avenue, de la 49th à la 57th St (autour de St. Patrick's)",
+   "address": "St. Patrick's Cathedral, 5th Ave, New York, NY 10022",
+   "months": [
+    3,
+    4
+   ],
+   "pattern": "Chaque dimanche de Pâques, de 10h à 16h (28 mars en 2027).",
+   "dates": [
+    {
+     "start": "2027-03-28",
+     "end": "2027-03-28",
+     "label": "Dim. 28 mars 2027 (Pâques)"
+    }
+   ],
+   "free": true,
+   "price": "Gratuit",
+   "gf": "na",
+   "gfNote": "",
+   "desc": "Une tradition des années 1870 : la 5e Avenue devient piétonne et chacun y défile avec le chapeau le plus extravagant possible (gâteaux, jardins miniatures, oiseaux, ballons). Pas de parade organisée : tout le monde peut se joindre au défilé.",
+   "tip": "Fabriquer son propre chapeau et défiler, c'est tout l'intérêt.",
+   "url": "https://www.timeout.com/newyork/things-to-do/events-festivals/easter-parade-and-bonnet-festival",
+   "sources": [
+    "https://www.cbsnews.com/newyork/news/easter-parade-nyc-2026/",
+    "https://nycgo.com/annual-events"
+   ]
+  },
+  {
+   "id": "e014",
+   "name": "Hanami Nights au Brooklyn Botanic Garden",
+   "kind": "Lumières & saison",
+   "zone": "Brooklyn",
+   "where": "Allée des cerisiers, Brooklyn Botanic Garden",
+   "address": "990 Washington Ave, Brooklyn, NY 11225",
+   "months": [
+    4
+   ],
+   "pattern": "Chaque année, quelques soirs fin avril, à la floraison des cerisiers.",
+   "dates": [
+    {
+     "start": "2026-04-21",
+     "end": "2026-04-24",
+     "label": "Édition 2026 : 21 – 24 avr., 17h – 20h30"
+    }
+   ],
+   "free": false,
+   "price": "Billet payant, souvent complet très vite",
+   "gf": "confirmer",
+   "gfNote": "Bars éphémères japonais (saké, cocktails) ; plats à vérifier.",
+   "desc": "Le jardin ouvre le soir sous les cerisiers illuminés : koto et shamisen en live, danses folkloriques, démonstrations d'arts martiaux, saké et cocktails de saison. La version la plus douce de la floraison, sans la foule du week-end.",
+   "tip": "Les billets partent en quelques heures : guetter l'ouverture de la billetterie en mars.",
+   "url": "https://www.bbg.org/visit/event/hanami_nights",
+   "sources": [
+    "https://secretnyc.co/hanami-nights-2026-brooklyn-botanic-garden/"
+   ]
+  },
+  {
+   "id": "e015",
+   "name": "Macy's Flower Show",
+   "kind": "Lumières & saison",
+   "zone": "Midtown",
+   "where": "Rez-de-chaussée et vitrines de Macy's Herald Square",
+   "address": "151 W 34th St, New York, NY 10001",
+   "months": [
+    4,
+    5
+   ],
+   "pattern": "Chaque printemps, de fin avril à mi-mai.",
+   "dates": [
+    {
+     "start": "2026-04-23",
+     "end": "2026-05-10",
+     "label": "Édition 2026 : 23 avr. – 10 mai"
+    }
+   ],
+   "free": true,
+   "price": "Gratuit",
+   "gf": "na",
+   "gfNote": "",
+   "desc": "Le grand magasin se transforme en jardin : arches de fleurs, installations géantes et vitrines florales sur un thème différent chaque année. Une bouffée de printemps en pleine ville, gratuite.",
+   "tip": "Y aller en semaine à l'ouverture pour photographier sans foule.",
+   "url": "https://secretnyc.co/nyc-street-fairs-festivals-2026-schedule/",
+   "sources": [
+    "https://secretnyc.co/nyc-street-fairs-festivals-2026-schedule/",
+    "https://nycgo.com/annual-events"
+   ]
+  },
+  {
+   "id": "e016",
+   "name": "Japan Fes",
+   "kind": "Food",
+   "zone": "Partout",
+   "where": "Une rue différente chaque week-end (East Village, Chelsea, Upper West Side, Astoria…)",
+   "address": "",
+   "months": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "pattern": "De fin mars à fin octobre, plusieurs week-ends par mois, de 10h à 18h.",
+   "dates": [
+    {
+     "start": "2026-03-28",
+     "end": "2026-10-25",
+     "label": "Saison 2026 : 28 mars – 25 oct."
+    }
+   ],
+   "free": true,
+   "price": "Entrée libre ; plats autour de 10 $",
+   "gf": "peu",
+   "gfNote": "Ramen, takoyaki, yakisoba et gyoza contiennent du blé. Pistes : onigiri, yakitori au sel (pas à la sauce), mochi, kakigori au matcha ; demander au stand.",
+   "desc": "Le plus grand festival de street food japonaise du monde : une centaine de stands sur quelques blocs, ramen, sushi, takoyaki, bubble tea, mochi et glace pilée au matcha, avec de la musique et des objets kawaii. Au printemps, la Japan Parade défile aussi sur Central Park West.",
+   "tip": "Consulter le calendrier du site pour trouver l'édition la plus proche.",
+   "url": "https://www.timeout.com/newyork/news/this-massive-japanese-street-food-festival-is-almost-back-031226",
+   "sources": [
+    "https://secretnyc.co/worlds-largest-japanese-food-festival-japan-fes-nyc-2026/"
+   ],
+   "season": true
+  },
+  {
+   "id": "e017",
+   "name": "Smorgasburg",
+   "kind": "Food",
+   "zone": "Brooklyn",
+   "where": "Williamsburg (samedi), Prospect Park (dimanche), World Trade Center (vendredi), Central Park West",
+   "address": "Breeze Hill, Prospect Park, Brooklyn, NY 11215",
+   "months": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "pattern": "Chaque semaine d'avril à fin octobre, en plein air.",
+   "dates": [
+    {
+     "start": "2026-04-05",
+     "end": "2026-10-25",
+     "label": "Saison 2026 : 5 avr. – 25 oct."
+    }
+   ],
+   "free": true,
+   "price": "Entrée libre ; plats 10 à 20 $",
+   "gf": "options",
+   "gfNote": "Plus de 70 stands : The Purple Cup (bols d'açaí et cuisine amazonienne) a une carte à base sans gluten ; arepas, tacos de maïs et grillades sont d'autres pistes, à confirmer au stand.",
+   "desc": "Le marché culinaire en plein air qui a lancé des dizaines de chefs new-yorkais : 70 stands de cuisines du monde, créations délirantes (sucettes de poitrine de porc, sliders revisités) et pique-nique sur la pelouse face à Manhattan à Williamsburg ou dans Prospect Park.",
+   "tip": "Arriver à l'ouverture (11h) pour éviter les files d'une heure.",
+   "url": "https://www.smorgasburg.com/new-york",
+   "sources": [
+    "https://www.prospectpark.org/smorgasburg-announces-new-2026-vendors/",
+    "https://www.smorgasburg.com/new-york"
+   ],
+   "season": true
+  },
+  {
+   "id": "e018",
+   "name": "Queens Night Market",
+   "kind": "Food",
+   "zone": "Queens & Îles",
+   "where": "Derrière le New York Hall of Science, Flushing Meadows Corona Park",
+   "address": "47-01 111th St, Queens, NY 11368",
+   "months": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "pattern": "Tous les samedis soir de mi-avril à fin août, puis de mi-septembre à Halloween, de 16h à minuit.",
+   "dates": [
+    {
+     "start": "2026-04-18",
+     "end": "2026-08-22",
+     "label": "Saison 2026 : 18 avr. – 22 août"
+    },
+    {
+     "start": "2026-09-19",
+     "end": "2026-10-31",
+     "label": "puis 19 sept. – 31 oct."
+    }
+   ],
+   "free": true,
+   "price": "Entrée libre ; plats plafonnés à 5-6 $ (le plafond pourrait évoluer)",
+   "gf": "options",
+   "gfNote": "Un avis Find Me Gluten Free signale des stands 100 % sans gluten : Ay Cachapas (galettes de maïs vénézuéliennes), Joon (persan) et Moon Man (desserts manioc, riz et coco). Les stands changent chaque saison.",
+   "desc": "Le tour du monde en une soirée : une centaine de stands tenus par des familles de plus de 90 pays (Népal, Trinidad, Indonésie, Bolivie…), à petits prix plafonnés, avec musique et ambiance de marché nocturne asiatique. Élu meilleur festival culinaire urbain des États-Unis par USA Today.",
+   "tip": "Métro 7 jusqu'à 111 St. Venir à plusieurs pour partager et goûter plus de choses.",
+   "url": "https://queensnightmarket.com",
+   "sources": [
+    "https://secretnyc.co/nyc-2026-night-market-schedule/",
+    "https://qns.com/2026/09/queens-night-market-fall-season/",
+    "https://www.findmeglutenfree.com/biz/queens-night-market/5321156669865984"
+   ],
+   "season": true
+  },
+  {
+   "id": "e019",
+   "name": "Ninth Avenue International Food Festival",
+   "kind": "Food",
+   "zone": "Midtown",
+   "where": "9e Avenue, de la 42nd à la 57th St (Hell's Kitchen)",
+   "address": "9th Ave & W 50th St, New York, NY 10019",
+   "months": [
+    5
+   ],
+   "pattern": "Chaque année, un week-end de mi-mai.",
+   "dates": [
+    {
+     "start": "2026-05-16",
+     "end": "2026-05-17",
+     "label": "Édition 2026 : 16 – 17 mai"
+    }
+   ],
+   "free": true,
+   "price": "Entrée libre ; nourriture payante",
+   "gf": "confirmer",
+   "gfNote": "Stands brésiliens, colombiens, mexicains, portugais : arepas, churrasco, pão de queijo (manioc) et tacos de maïs sont des pistes, à confirmer à chaque stand.",
+   "desc": "Une des plus anciennes fêtes culinaires de la ville : quinze blocs de Hell's Kitchen fermés aux voitures et occupés par les restaurants du quartier et des stands du monde entier, avec musique et brocante.",
+   "tip": "Commencer par le haut (57th St), moins bondé.",
+   "url": "https://www.nyctourism.com/events/ninth-avenue-international-food-festival/",
+   "sources": [
+    "https://www.newyorklatinculture.com/ninth-avenue-international-food-festival-2026/"
+   ]
+  },
+  {
+   "id": "e020",
+   "name": "Dance Parade",
+   "kind": "Musique & danse",
+   "zone": "Downtown",
+   "where": "De Chelsea jusqu'à Tompkins Square Park (festival à l'arrivée)",
+   "address": "Tompkins Square Park, New York, NY 10009",
+   "months": [
+    5
+   ],
+   "pattern": "Chaque année, un samedi ou dimanche de mi-mai.",
+   "dates": [
+    {
+     "start": "2026-05-17",
+     "end": "2026-05-17",
+     "label": "Édition 2026 : 17 mai"
+    }
+   ],
+   "free": true,
+   "price": "Gratuit",
+   "gf": "na",
+   "gfNote": "",
+   "desc": "Une parade où l'on danse au lieu de marcher : plus de 100 groupes de styles différents (samba, forró, salsa, bhangra, swing, voguing, hip-hop) descendent Broadway, puis grand festival de danse dans Tompkins Square Park où chacun peut s'essayer.",
+   "tip": "Les écoles de samba et de forró y défilent : on peut rejoindre un groupe en s'inscrivant à l'avance.",
+   "url": "https://secretnyc.co/nyc-street-fairs-festivals-2026-schedule/",
+   "sources": [
+    "https://secretnyc.co/nyc-street-fairs-festivals-2026-schedule/"
+   ]
+  },
+  {
+   "id": "e021",
+   "name": "Manhattanhenge",
+   "kind": "Insolite",
+   "zone": "Midtown",
+   "where": "Rues est-ouest dégagées : 14th, 23rd, 34th, 42nd, 57th St",
+   "address": "E 42nd St & Lexington Ave, New York, NY 10017",
+   "months": [
+    5,
+    7
+   ],
+   "pattern": "Quatre soirs par an : fin mai et mi-juillet, au coucher du soleil (dates publiées par l'American Museum of Natural History).",
+   "dates": [
+    {
+     "start": "2026-05-28",
+     "end": "2026-05-29",
+     "label": "Édition 2026 : 28 – 29 mai, vers 20h15"
+    },
+    {
+     "start": "2026-07-11",
+     "end": "2026-07-12",
+     "label": "et 11 – 12 juil., vers 20h20"
+    }
+   ],
+   "free": true,
+   "price": "Gratuit",
+   "gf": "na",
+   "gfNote": "",
+   "desc": "Le soleil se couche exactement dans l'axe des rues de Manhattan et embrase tout le canyon de gratte-ciel. Des centaines de New-Yorkais s'arrêtent au milieu des passages piétons pour la photo : un vrai moment collectif.",
+   "tip": "Arriver 30 minutes avant, côté est de la rue ; la 57th St est moins bondée que la 42nd.",
+   "url": "https://www.amnh.org/research/hayden-planetarium/manhattanhenge",
+   "sources": [
+    "https://www.space.com/stargazing/manhattanhenge-2026-is-coming-this-month-heres-when-and-where-to-see-the-sunset-spectacle"
+   ]
+  },
+  {
+   "id": "e022",
+   "name": "Museum Mile Festival",
+   "kind": "Culture",
+   "zone": "East Harlem & UES (103 St)",
+   "where": "5e Avenue, de la 82nd à la 110th St",
+   "address": "Fifth Ave & E 103rd St, New York, NY 10029",
+   "months": [
+    6
+   ],
+   "pattern": "Chaque année, un mardi soir de début juin, de 18h à 21h.",
+   "dates": [
+    {
+     "start": "2026-06-09",
+     "end": "2026-06-09",
+     "label": "Édition 2026 : mar. 9 juin, 18h – 21h"
+    }
+   ],
+   "free": true,
+   "price": "Gratuit, sans réservation",
+   "gf": "na",
+   "gfNote": "",
+   "desc": "La 5e Avenue devient piétonne et une vingtaine de musées ouvrent gratuitement le soir : le Met, le Guggenheim, la Neue Galerie, le Cooper Hewitt, le Musée de la Ville de New York, El Museo del Barrio. Fanfares, craies géantes et artistes de rue sur la chaussée. C'est à deux pas de 103 St.",
+   "tip": "Commencer par les musées du nord (El Museo, Museum of the City) : les files du Met et du Guggenheim sont longues.",
+   "url": "https://www.nycforfree.co/events/museum-mile-festival-2026",
+   "sources": [
+    "https://www.nycforfree.co/events/museum-mile-festival-2026"
+   ]
+  },
+  {
+   "id": "e023",
+   "name": "Jazz Age Lawn Party",
+   "kind": "Insolite",
+   "zone": "Queens & Îles",
+   "where": "Governors Island (ferry depuis Lower Manhattan ou Brooklyn)",
+   "address": "Governors Island, New York, NY 10004",
+   "months": [
+    6
+   ],
+   "pattern": "Chaque année, un week-end de mi-juin.",
+   "dates": [
+    {
+     "start": "2026-06-13",
+     "end": "2026-06-14",
+     "label": "Édition 2026 : 13 – 14 juin"
+    }
+   ],
+   "free": false,
+   "price": "Billet payant ; ferry aller-retour 5 $ (gratuit avant 11h le week-end)",
+   "gf": "confirmer",
+   "gfNote": "Stands et bars sur place ; pique-nique autorisé.",
+   "desc": "Un voyage dans les années 1920 : des milliers de personnes en robes charleston, canotiers et costumes d'époque pique-niquent sur l'herbe, dansent le lindy hop sur un grand parquet au son d'un big band, avec concours de danse et cocktails Prohibition.",
+   "tip": "Se déguiser fait partie du jeu ; un cours de charleston est proposé sur place.",
+   "url": "https://jazzagelawnparty.com/",
+   "sources": [
+    "https://www.govisland.com/blog/trust-for-governors-island-announces-2026-season",
+    "https://jazzagelawnparty.com/"
+   ]
+  },
+  {
+   "id": "e024",
+   "name": "Coney Island Mermaid Parade",
+   "kind": "Insolite",
+   "zone": "Brooklyn",
+   "where": "Surf Ave et la promenade de Coney Island",
+   "address": "W 21st St & Surf Ave, Brooklyn, NY 11224",
+   "months": [
+    6
+   ],
+   "pattern": "Chaque année, le samedi le plus proche du solstice d'été.",
+   "dates": [
+    {
+     "start": "2026-06-20",
+     "end": "2026-06-20",
+     "label": "Édition 2026 : sam. 20 juin, 13h"
+    }
+   ],
+   "free": true,
+   "price": "Gratuit pour regarder",
+   "gf": "confirmer",
+   "gfNote": "Le hot-dog de Nathan's n'est pas sans gluten ; prévoir son pique-nique.",
+   "desc": "La parade la plus déjantée de New York : sirènes pailletées, Neptune, créatures marines en carton et fanfares défilent sur Surf Avenue pour ouvrir l'été, avant une cérémonie sur la plage vers 16h. Créative, drôle, très libre.",
+   "tip": "La foule est énorme : venir tôt ou rester côté promenade.",
+   "url": "https://secretnyc.co/2026-coney-island-mermaid-parade/",
+   "sources": [
+    "https://secretnyc.co/2026-coney-island-mermaid-parade/",
+    "https://nycgo.com/annual-events"
+   ]
+  },
+  {
+   "id": "e025",
+   "name": "Make Music New York",
+   "kind": "Musique & danse",
+   "zone": "Partout",
+   "where": "Rues, parcs et places des cinq boroughs",
+   "address": "",
+   "months": [
+    6
+   ],
+   "pattern": "Chaque 21 juin, jour du solstice (la Fête de la musique new-yorkaise).",
+   "dates": [
+    {
+     "start": "2027-06-21",
+     "end": "2027-06-21",
+     "label": "21 juin 2027"
+    }
+   ],
+   "free": true,
+   "price": "Gratuit",
+   "gf": "na",
+   "gfNote": "",
+   "desc": "Plus de mille concerts gratuits en plein air toute la journée, des orchestres de rue aux chorales participatives, en passant par des rodas de samba et des sessions où le public joue. Le programme se consulte par quartier.",
+   "tip": "Repérer sur la carte du site les concerts à moins de 15 min de 103 St.",
+   "url": "https://makemusicny.org",
+   "sources": [
+    "https://www.nyctourism.com/events/make-music-new-york/",
+    "https://riversideparknyc.org/events/2026-06-21/"
+   ]
+  },
+  {
+   "id": "e026",
+   "name": "Shakespeare in the Park",
+   "kind": "Culture",
+   "zone": "Midtown",
+   "where": "Delacorte Theater, Central Park (près du Belvedere Castle)",
+   "address": "Delacorte Theater, Central Park, New York, NY 10024",
+   "months": [
+    5,
+    6,
+    7,
+    8
+   ],
+   "pattern": "Chaque été, de fin mai à août ; la saison est annoncée au printemps.",
+   "dates": [
+    {
+     "start": "2026-05-22",
+     "end": "2026-08-31",
+     "label": "Saison 2026 : Romeo and Juliet puis The Winter's Tale"
+    }
+   ],
+   "free": true,
+   "price": "Gratuit (billets par loterie en ligne et distribution le jour même)",
+   "gf": "na",
+   "gfNote": "",
+   "desc": "Du Shakespeare joué par des stars de Broadway en plein air, à la nuit tombante, dans un amphithéâtre au bord du lac de Central Park. Une institution depuis 1962, rénovée en 2025.",
+   "tip": "Tenter la loterie en ligne chaque jour ; sinon faire la queue le matin au théâtre avec un livre.",
+   "url": "https://publictheater.org/free-shakespeare-in-the-park/",
+   "sources": [
+    "https://www.newyorktheatreguide.com/theatre-news/news/2026-free-shakespeare-in-the-park-season-announced"
+   ]
+  },
+  {
+   "id": "e027",
+   "name": "Summer for the City au Lincoln Center (piste de danse et silent disco)",
+   "kind": "Musique & danse",
+   "zone": "Midtown",
+   "where": "Lincoln Center, autour de la fontaine Revson et Damrosch Park",
+   "address": "Lincoln Center, 10 Lincoln Center Plaza, New York, NY 10023",
+   "months": [
+    6,
+    7,
+    8
+   ],
+   "pattern": "Chaque été, de mi-juin à début août.",
+   "dates": [
+    {
+     "start": "2026-06-10",
+     "end": "2026-08-08",
+     "label": "Édition 2026 : 10 juin – 8 août"
+    }
+   ],
+   "free": true,
+   "price": "Majorité gratuite ; quelques spectacles « payez ce que vous voulez » dès 5 $",
+   "gf": "na",
+   "gfNote": "",
+   "desc": "Une immense piste de danse en plein air au pied de l'opéra : chaque soir un style différent (salsa, swing, cumbia, forró, disco) avec un cours d'initiation avant le bal, plusieurs silent discos par semaine et des concerts gratuits.",
+   "tip": "Consulter le calendrier : les soirées forró et samba arrivent vite à capacité, s'inscrire en « Fast Track ».",
+   "url": "https://www.lincolncenter.org/series/summer-for-the-city",
+   "sources": [
+    "https://pressroom.lincolncenter.org/press-releases/view/69dfd30b658f89d111bbb80a"
+   ]
+  },
+  {
+   "id": "e028",
+   "name": "Brazil Day au Lincoln Center",
+   "kind": "Musique & danse",
+   "zone": "Midtown",
+   "where": "Lincoln Center (dans Summer for the City)",
+   "address": "Lincoln Center, 10 Lincoln Center Plaza, New York, NY 10023",
+   "months": [
+    7
+   ],
+   "pattern": "Chaque été pendant Summer for the City ; en 2026, un jeudi de début juillet.",
+   "dates": [
+    {
+     "start": "2026-07-09",
+     "end": "2026-07-09",
+     "label": "Édition 2026 : jeu. 9 juil., dès 18h"
+    }
+   ],
+   "free": true,
+   "price": "Gratuit (inscription conseillée)",
+   "gf": "na",
+   "gfNote": "",
+   "desc": "Une soirée entière consacrée au Brésil : roda de samba, concert de bossa nova et MPB, bal forró avec Maurício Baia, projection en plein air et silent disco brésilienne. L'endroit idéal pour danser le forró sous les étoiles.",
+   "tip": "S'inscrire en « Fast Track » pour être sûre d'entrer sur la piste.",
+   "url": "https://brazilcham.com/news/posts/brazil-day-2026-brings-a-free-celebration-of-brazilian-culture-to-lincoln-center",
+   "sources": [
+    "https://brazilcham.com/news/posts/brazil-day-2026-brings-a-free-celebration-of-brazilian-culture-to-lincoln-center"
+   ]
+  },
+  {
+   "id": "e029",
+   "name": "Our Lady of Mount Carmel Feast et la danse du Giglio",
+   "kind": "Fêtes, parades & street fairs",
+   "zone": "Brooklyn",
+   "where": "North 8th St, Williamsburg",
+   "address": "275 N 8th St, Brooklyn, NY 11211",
+   "months": [
+    7
+   ],
+   "pattern": "Chaque année, douze jours en juillet ; la grande « danse du Giglio » a lieu le deuxième dimanche.",
+   "dates": [
+    {
+     "start": "2026-07-08",
+     "end": "2026-07-19",
+     "label": "Édition 2026 : 8 – 19 juil. (danse du Giglio le 12)"
+    }
+   ],
+   "free": true,
+   "price": "Gratuit",
+   "gf": "peu",
+   "gfNote": "Saucisses-poivrons, zeppole et cannoli contiennent du gluten (ou sont servis en sandwich) ; épi de maïs grillé et granita italienne sont les pistes sûres.",
+   "desc": "Une tradition napolitaine centenaire : plus de cent hommes soulèvent et font « danser » une tour de 22 mètres et 4 tonnes, avec un orchestre perché dessus, dans les rues de Williamsburg. Fête foraine, stands italiens et ferveur de quartier.",
+   "tip": "Arriver au moins une heure avant la levée du dimanche.",
+   "url": "https://secretnyc.co/our-lady-of-mount-carmel-feast-nyc-2026/",
+   "sources": [
+    "https://secretnyc.co/our-lady-of-mount-carmel-feast-nyc-2026/"
+   ]
+  },
+  {
+   "id": "e030",
+   "name": "Bastille Day on 60th Street",
+   "kind": "Fêtes, parades & street fairs",
+   "zone": "Midtown",
+   "where": "Madison Ave de la 59th à la 63rd St et 60th St (French Institute Alliance Française)",
+   "address": "22 E 60th St, New York, NY 10022",
+   "months": [
+    7
+   ],
+   "pattern": "Chaque année, un dimanche proche du 14 juillet, de 12h à 17h.",
+   "dates": [
+    {
+     "start": "2026-07-12",
+     "end": "2026-07-12",
+     "label": "Édition 2026 : dim. 12 juil."
+    }
+   ],
+   "free": true,
+   "price": "Gratuit (quelques projections et dégustations payantes)",
+   "gf": "confirmer",
+   "gfNote": "Plus de 60 stands de marché français : galettes de sarrasin et macarons peuvent être sans gluten, à vérifier au stand (contamination croisée fréquente).",
+   "desc": "Un petit morceau de France sur Madison Avenue : marché de plus de 60 stands (fromages, pâtisseries, créateurs), musique, rallye de Citroën anciennes, parade et concours de costumes pour chiens, films français.",
+   "tip": "Arriver vers midi, avant la foule de l'après-midi.",
+   "url": "https://www.lallianceny.org/bastille-day/",
+   "sources": [
+    "https://secretnyc.co/nyc-bastille-day-2026/"
+   ]
+  },
+  {
+   "id": "e031",
+   "name": "Harlem Summer Nights (marché de nuit)",
+   "kind": "Food",
+   "zone": "Harlem & Bronx",
+   "where": "Sous le viaduc de la 12th Ave, W 135th St",
+   "address": "W 135th St & 12th Ave, New York, NY 10027",
+   "months": [
+    7,
+    8
+   ],
+   "pattern": "Chaque été, le vendredi soir de juillet à fin août, de 16h à 22h.",
+   "dates": [
+    {
+     "start": "2026-07-10",
+     "end": "2026-08-21",
+     "label": "Édition 2026 : vendredis 10 juil. – 21 août"
+    }
+   ],
+   "free": true,
+   "price": "Entrée libre ; nourriture payante",
+   "gf": "confirmer",
+   "gfNote": "Stands caribéens, soul food et africains : demander à chaque stand.",
+   "desc": "Un marché de nuit sous les arches métalliques du viaduc de Harlem, au bord de l'Hudson : cuisines de Harlem et de la diaspora, DJ, artisans. Un vendredi soir d'été très local.",
+   "tip": "Combiner avec le coucher de soleil sur l'Hudson depuis Riverbank ou Harlem Piers.",
+   "url": "https://secretnyc.co/nyc-2026-night-market-schedule/",
+   "sources": [
+    "https://secretnyc.co/nyc-2026-night-market-schedule/"
+   ]
+  },
+  {
+   "id": "e032",
+   "name": "Summer Streets",
+   "kind": "Insolite",
+   "zone": "East Harlem & UES (103 St)",
+   "where": "Park Avenue et Lafayette St, du Brooklyn Bridge à la 110th St, puis Broadway jusqu'à Inwood",
+   "address": "Park Ave & E 103rd St, New York, NY 10029",
+   "months": [
+    8
+   ],
+   "pattern": "Chaque été, trois samedis d'août, de 7h à 15h.",
+   "dates": [
+    {
+     "start": "2026-08-01",
+     "end": "2026-08-15",
+     "label": "Édition 2026 : sam. 1er, 8 et 15 août"
+    }
+   ],
+   "free": true,
+   "price": "Gratuit",
+   "gf": "na",
+   "gfNote": "",
+   "desc": "Park Avenue fermée aux voitures sur des kilomètres : on marche, court ou pédale au milieu de l'avenue, sous le viaduc de Grand Central, avec des stations de jeux, de la craie, des cours de fitness et des courses gratuites. Le parcours passe à deux rues de 103 St.",
+   "tip": "Partir tôt le matin à vélo (Citi Bike) vers le sud, avant la chaleur.",
+   "url": "https://www.nyc.gov/summerstreets",
+   "sources": [
+    "https://secretnyc.co/nyc-summer-streets-2026/"
+   ]
+  },
+  {
+   "id": "e033",
+   "name": "Harlem Week",
+   "kind": "Culture",
+   "zone": "Harlem & Bronx",
+   "where": "Partout à Harlem (grands festivals sur la 135th St et autour)",
+   "address": "W 135th St & Adam Clayton Powell Jr Blvd, New York, NY 10030",
+   "months": [
+    8
+   ],
+   "pattern": "Chaque année, les deux premières semaines d'août.",
+   "dates": [
+    {
+     "start": "2026-08-01",
+     "end": "2026-08-16",
+     "label": "Édition 2026 : 1er – 16 août"
+    }
+   ],
+   "free": true,
+   "price": "Essentiellement gratuit",
+   "gf": "confirmer",
+   "gfNote": "Stands de soul food et de cuisines africaines et caribéennes ; à demander.",
+   "desc": "Plus de deux semaines de célébration de la culture de Harlem : concerts de jazz, gospel et R&B en plein air, défilés de mode, gastronomie, festival pour enfants et la grande journée « A Great Day in Harlem ». Une fête de quartier, pas un événement pour touristes.",
+   "tip": "Repérer le programme des concerts en plein air du week-end.",
+   "url": "https://amsterdamnews.com/news/2026/07/13/52nd-annual-harlem-week-returns-august-1-16/",
+   "sources": [
+    "https://amsterdamnews.com/news/2026/07/13/52nd-annual-harlem-week-returns-august-1-16/",
+    "https://nycgo.com/annual-events"
+   ]
+  },
+  {
+   "id": "e034",
+   "name": "Hong Kong Dragon Boat Festival",
+   "kind": "Fêtes, parades & street fairs",
+   "zone": "Queens & Îles",
+   "where": "Meadow Lake, Flushing Meadows Corona Park",
+   "address": "Meadow Lake, Flushing Meadows Corona Park, Queens, NY 11368",
+   "months": [
+    8
+   ],
+   "pattern": "Chaque année, un week-end d'août, de 10h à 18h.",
+   "dates": [
+    {
+     "start": "2026-08-08",
+     "end": "2026-08-09",
+     "label": "Édition 2026 : 8 – 9 août"
+    }
+   ],
+   "free": true,
+   "price": "Gratuit",
+   "gf": "confirmer",
+   "gfNote": "Food court international ; riz, brochettes grillées et fruits sont les pistes, à vérifier.",
+   "desc": "Plus de 200 équipages rament au rythme des tambours sur des bateaux-dragons sculptés, sur le lac du parc de Flushing. Au bord de l'eau : danses du lion, arts martiaux, musique et un food court du monde entier.",
+   "tip": "Métro 7 jusqu'à Mets-Willets Point, puis navette.",
+   "url": "https://secretnyc.co/hong-kong-dragon-boat-festival-nyc-2026/",
+   "sources": [
+    "https://secretnyc.co/hong-kong-dragon-boat-festival-nyc-2026/"
+   ]
+  },
+  {
+   "id": "e035",
+   "name": "Stone Street Oysterfest",
+   "kind": "Food",
+   "zone": "Downtown",
+   "where": "Stone Street, rue pavée du Financial District (et un bloc de Pearl St)",
+   "address": "58 Stone St, New York, NY 10004",
+   "months": [
+    9
+   ],
+   "pattern": "Chaque année depuis le début des années 2000, un samedi de mi-septembre, de midi à 23h.",
+   "dates": [
+    {
+     "start": "2026-09-12",
+     "end": "2026-09-12",
+     "label": "Édition 2026 : sam. 12 sept."
+    }
+   ],
+   "free": true,
+   "price": "Entrée libre ; huîtres et boissons payantes",
+   "gf": "options",
+   "gfNote": "Les huîtres crues nature, au citron ou à la mignonette sont naturellement sans gluten. Attention : la Guinness et les bières ne le sont pas, et certaines garnitures non plus ; vérifier la sauce au stand.",
+   "desc": "Le plus grand festival d'huîtres en plein air de Manhattan : la plus vieille rue de New York, pavée et piétonne, se remplit de bars à huîtres d'écaillers, de Guinness pression, de groupes live et de DJ. Les restaurants de la rue (Ulysses, Adrienne's) sortent leurs comptoirs sur les pavés, avec des huîtres de la côte Est servies nature ou à l'international.",
+   "tip": "Arriver vers midi pour les huîtres les plus fraîches ; les concerts démarrent l'après-midi.",
+   "url": "https://stonestreetnyc.squarespace.com/oysterfest",
+   "sources": [
+    "https://www.stonestreetnyc.com/news/nyc-largest-oyster-festival-stone-street-oysterfest-2023",
+    "https://stonestreetnyc.squarespace.com/oysterfest",
+    "https://ma.to/event/oysterfest-12-sep-2026"
+   ]
+  },
+  {
+   "id": "e036",
+   "name": "Morningside Lights",
+   "kind": "Insolite",
+   "zone": "Harlem & Bronx",
+   "where": "Ateliers au Miller Theatre (Columbia), procession dans Morningside Park",
+   "address": "Morningside Ave & W 116th St, New York, NY 10027",
+   "months": [
+    9
+   ],
+   "pattern": "Chaque année en septembre : une semaine d'ateliers, puis la procession un samedi soir.",
+   "dates": [
+    {
+     "start": "2026-09-12",
+     "end": "2026-09-19",
+     "label": "Édition 2026 : ateliers 12 – 18 sept., procession le 19 à 20h"
+    }
+   ],
+   "free": true,
+   "price": "Gratuit (ateliers sur inscription)",
+   "gf": "na",
+   "gfNote": "",
+   "desc": "On fabrique soi-même de grandes lanternes en papier et bambou pendant une semaine d'ateliers gratuits avec des artistes, puis on les porte dans une procession nocturne à travers Morningside Park jusqu'au campus de Columbia. Magique, et à 20 min de 103 St.",
+   "tip": "Pour porter une lanterne sans avoir fait l'atelier : être à la 120th St et Morningside Ave avant 19h.",
+   "url": "https://artsinitiative.columbia.edu/morningside-lights",
+   "sources": [
+    "https://www.broadwayworld.com/article/MORNINGSIDE-LIGHTS-to-Mark-15th-Year-With-Lantern-Procession-20260806"
+   ]
+  },
+  {
+   "id": "e037",
+   "name": "Feast of San Gennaro",
+   "kind": "Food",
+   "zone": "Downtown",
+   "where": "Mulberry Street, Little Italy (de Canal à Houston)",
+   "address": "Mulberry St & Grand St, New York, NY 10013",
+   "months": [
+    9
+   ],
+   "pattern": "Chaque année, onze jours à la mi-septembre, de 11h30 à 23h30.",
+   "dates": [
+    {
+     "start": "2026-09-17",
+     "end": "2026-09-27",
+     "label": "Édition 2026 (100e) : 17 – 27 sept."
+    }
+   ],
+   "free": true,
+   "price": "Entrée libre",
+   "gf": "peu",
+   "gfNote": "Presque tout est à base de blé (cannoli, zeppole, sandwiches, arancini panés, palourdes à la chapelure). Torrone aux amandes et granita : à demander. Mieux vaut manger avant dans une adresse sans gluten.",
+   "desc": "La fête du saint patron de Naples, depuis 100 ans : procession religieuse, guirlandes lumineuses au-dessus de Mulberry Street, stands de saucisses-poivrons, cannoli, torrone et jeux forains, dans l'ambiance du Little Italy d'autrefois.",
+   "tip": "Y aller un soir de semaine pour la lumière et moins de foule.",
+   "url": "https://secretnyc.co/feast-of-san-gennaro-2026-nyc-what-to-eat/",
+   "sources": [
+    "https://secretnyc.co/feast-of-san-gennaro-2026-nyc-what-to-eat/"
+   ]
+  },
+  {
+   "id": "e038",
+   "name": "Brooklyn Book Festival",
+   "kind": "Culture",
+   "zone": "Brooklyn",
+   "where": "Borough Hall Plaza, Downtown Brooklyn (et lectures dans toute la ville)",
+   "address": "209 Joralemon St, Brooklyn, NY 11201",
+   "months": [
+    9
+   ],
+   "pattern": "Chaque année fin septembre : une semaine de lectures, puis le grand dimanche du festival.",
+   "dates": [
+    {
+     "start": "2026-09-20",
+     "end": "2026-09-27",
+     "label": "Édition 2026 : 20 – 27 sept. (grand jour le 27)"
+    }
+   ],
+   "free": true,
+   "price": "Gratuit",
+   "gf": "na",
+   "gfNote": "",
+   "desc": "Le plus grand festival littéraire gratuit de New York : près de 500 auteurs, des lectures et débats en plein air, et un immense marché de 250 éditeurs indépendants et librairies où l'on repart les bras chargés.",
+   "tip": "Le dimanche, commencer par le marché le matin, garder l'après-midi pour les rencontres.",
+   "url": "https://brooklynbookfestival.org/",
+   "sources": [
+    "https://secretnyc.co/brooklyn-book-festival-free/"
+   ]
+  },
+  {
+   "id": "e039",
+   "name": "Atlantic Antic",
+   "kind": "Fêtes, parades & street fairs",
+   "zone": "Brooklyn",
+   "where": "Atlantic Avenue, de Brooklyn Heights à Boerum Hill",
+   "address": "Atlantic Ave & Court St, Brooklyn, NY 11201",
+   "months": [
+    9,
+    10
+   ],
+   "pattern": "Chaque année, un dimanche de fin septembre ou début octobre.",
+   "dates": [
+    {
+     "start": "2026-09-27",
+     "end": "2026-09-27",
+     "label": "Édition 2026 : dim. 27 sept."
+    }
+   ],
+   "free": true,
+   "price": "Gratuit",
+   "gf": "confirmer",
+   "gfNote": "Les épiceries moyen-orientales de l'avenue (houmous, olives, grillades) offrent des pistes sans gluten.",
+   "desc": "La plus ancienne et la plus grande fête de rue de Brooklyn : un kilomètre et demi d'Atlantic Avenue sans voitures, des scènes de musique, les restaurants et épiceries libanaises et yéménites du quartier dehors, brocante et créateurs.",
+   "tip": "Se combine avec le Brooklyn Book Festival quand ils tombent le même week-end.",
+   "url": "https://secretnyc.co/nyc-fall-street-fairs-schedule-2026/",
+   "sources": [
+    "https://secretnyc.co/nyc-fall-street-fairs-schedule-2026/",
+    "https://nycgo.com/annual-events"
+   ]
+  },
+  {
+   "id": "e040",
+   "name": "Open House New York Weekend",
+   "kind": "Culture",
+   "zone": "Partout",
+   "where": "Environ 300 lieux habituellement fermés au public, dans les cinq boroughs",
+   "address": "",
+   "months": [
+    10
+   ],
+   "pattern": "Chaque année, un week-end de mi-octobre, de 10h à 18h.",
+   "dates": [
+    {
+     "start": "2026-10-16",
+     "end": "2026-10-18",
+     "label": "Édition 2026 : 16 – 18 oct."
+    }
+   ],
+   "free": true,
+   "price": "Gratuit pour la plupart ; certains lieux sur réservation",
+   "gf": "na",
+   "gfNote": "",
+   "desc": "Trois jours pour entrer là où on ne va jamais : toits, ateliers d'artistes, hôtels particuliers, coulisses de théâtres, stations techniques, bureaux d'architectes. Le programme sort en septembre ; certains lieux se réservent en quelques minutes.",
+   "tip": "Repérer les lieux ouverts sans réservation près de chez soi : c'est là que les surprises se cachent.",
+   "url": "https://ohny.org/festival",
+   "sources": [
+    "https://ohny.org/activity/2026-ohny-weekend"
+   ]
+  },
+  {
+   "id": "e041",
+   "name": "Tompkins Square Halloween Dog Parade",
+   "kind": "Insolite",
+   "zone": "Downtown",
+   "where": "Tompkins Square Park et Avenue B, East Village",
+   "address": "Tompkins Square Park, New York, NY 10009",
+   "months": [
+    10
+   ],
+   "pattern": "Chaque année, un samedi de mi-octobre.",
+   "dates": [
+    {
+     "start": "2026-10-17",
+     "end": "2026-10-17",
+     "label": "Édition 2026 : sam. 17 oct."
+    }
+   ],
+   "free": true,
+   "price": "Gratuit",
+   "gf": "na",
+   "gfNote": "",
+   "desc": "Des centaines de chiens costumés (hot-dogs, homards, personnages de films, duos maître-chien assortis) défilent dans l'East Village pour un concours de déguisements. Absurde et irrésistible.",
+   "tip": "Se placer le long de l'Avenue B, côté parc.",
+   "url": "https://secretnyc.co/nyc-fall-street-fairs-schedule-2026/",
+   "sources": [
+    "https://secretnyc.co/nyc-fall-street-fairs-schedule-2026/"
+   ]
+  },
+  {
+   "id": "e042",
+   "name": "Village Halloween Parade",
+   "kind": "Insolite",
+   "zone": "Downtown",
+   "where": "6e Avenue, de Spring St à la 16th St (Greenwich Village)",
+   "address": "6th Ave & Spring St, New York, NY 10013",
+   "months": [
+    10
+   ],
+   "pattern": "Chaque 31 octobre, à la nuit tombée.",
+   "dates": [
+    {
+     "start": "2026-10-31",
+     "end": "2026-10-31",
+     "label": "31 oct."
+    }
+   ],
+   "free": true,
+   "price": "Gratuit (défiler aussi, en costume)",
+   "gf": "na",
+   "gfNote": "",
+   "desc": "La plus grande parade de Halloween du pays : 50 000 personnes déguisées, marionnettes géantes, fanfares et chars remontent la 6e Avenue. Tout le monde peut défiler à condition d'être costumé.",
+   "tip": "Défiler est bien plus amusant que regarder : rendez-vous costumée vers 18h30 près de Canal St et 6th Ave.",
+   "url": "https://halloween-nyc.com",
+   "sources": [
+    "https://secretnyc.co/nyc-fall-street-fairs-schedule-2026/",
+    "https://nycgo.com/annual-events"
+   ]
+  },
+  {
+   "id": "e043",
+   "name": "Canstruction",
+   "kind": "Insolite",
+   "zone": "Downtown",
+   "where": "Winter Garden, Brookfield Place",
+   "address": "230 Vesey St, New York, NY 10281",
+   "months": [
+    10,
+    11
+   ],
+   "pattern": "Chaque automne, fin octobre à mi-novembre.",
+   "dates": [
+    {
+     "start": "2026-10-30",
+     "end": "2026-11-09",
+     "label": "Édition 2026 : 30 oct. – 9 nov."
+    }
+   ],
+   "free": true,
+   "price": "Ouvert au public ; on peut apporter des conserves",
+   "gf": "na",
+   "gfNote": "",
+   "desc": "Des agences d'architecture construisent des sculptures géantes uniquement avec des boîtes de conserve empilées (animaux, monuments, personnages). À la fin, toutes les conserves sont données aux banques alimentaires de la ville.",
+   "tip": "Se combine avec une balade sur l'Hudson et le coucher de soleil à Battery Park City.",
+   "url": "https://bfplny.com/events/canstruction",
+   "sources": [
+    "https://bfplny.com/events/canstruction"
+   ]
+  },
+  {
+   "id": "e044",
+   "name": "Gonflage des ballons de la parade Macy's",
+   "kind": "Insolite",
+   "zone": "Midtown",
+   "where": "Autour de l'American Museum of Natural History (W 77th et W 81st St)",
+   "address": "W 77th St & Columbus Ave, New York, NY 10024",
+   "months": [
+    11
+   ],
+   "pattern": "Chaque veille de Thanksgiving (mercredi), de 13h à 18h.",
+   "dates": [
+    {
+     "start": "2027-11-24",
+     "end": "2027-11-24",
+     "label": "Mer. 24 nov. 2027 (veille de Thanksgiving)"
+    }
+   ],
+   "free": true,
+   "price": "Gratuit",
+   "gf": "na",
+   "gfNote": "",
+   "desc": "La veille de la parade, on voit les ballons géants (Snoopy, Pikachu, Spider-Man) se gonfler, couchés sous des filets entre les immeubles de l'Upper West Side. Bien plus calme et étonnant que la parade elle-même, qu'on peut regarder le lendemain depuis Central Park West.",
+   "tip": "Entrée par W 72nd St et Columbus Ave ; file ouverte dès midi.",
+   "url": "https://www.6sqft.com/macys-thanksgiving-day-parade-2026/",
+   "sources": [
+    "https://www.6sqft.com/macys-thanksgiving-day-parade-2026/",
+    "https://nycgo.com/annual-events"
+   ]
+  }
+ ]
+}

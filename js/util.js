@@ -1,0 +1,61 @@
+/* Petits utilitaires partagés : échappement HTML, toast, copie, partage. */
+
+/** Échappe une valeur pour l'insérer dans du HTML (toutes les données passent par ici). */
+export function esc(value) {
+  return String(value ?? "").replace(/[&<>"']/g, (c) => (
+    { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]
+  ));
+}
+
+/** N'accepte que les liens http(s) pour éviter tout lien « javascript: ». */
+export function safeUrl(url) {
+  try {
+    const u = new URL(String(url).trim());
+    return u.protocol === "https:" || u.protocol === "http:" ? u.href : "";
+  } catch { return ""; }
+}
+
+let toastTimer;
+export function toast(message, ms = 2600) {
+  const el = document.getElementById("toast");
+  el.textContent = message;
+  el.classList.add("is-visible");
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => el.classList.remove("is-visible"), ms);
+}
+
+export async function copyText(text, okMessage = "Copié") {
+  try {
+    await navigator.clipboard.writeText(text);
+    toast(okMessage);
+  } catch {
+    // Repli pour les contextes où l'API presse-papiers est refusée.
+    const ta = Object.assign(document.createElement("textarea"), { value: text });
+    document.body.append(ta); ta.select();
+    try { document.execCommand("copy"); toast(okMessage); } catch { toast("Copie impossible"); }
+    ta.remove();
+  }
+}
+
+/** Partage natif (feuille de partage iOS) avec repli sur la copie. */
+export async function shareText({ title, text, url }) {
+  if (navigator.share) {
+    try { await navigator.share({ title, text, url }); return; }
+    catch (e) { if (e.name === "AbortError") return; }
+  }
+  await copyText([title, text, url].filter(Boolean).join("\n"), "Infos copiées, prêtes à coller");
+}
+
+export function mapsUrl(query) {
+  return "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(query);
+}
+
+export function formatBytes(n) {
+  if (!n) return "0 Ko";
+  if (n > 1073741824) return (n / 1073741824).toFixed(1) + " Go";
+  return n > 1048576 ? (n / 1048576).toFixed(1) + " Mo" : Math.round(n / 1024) + " Ko";
+}
+
+export function pick(list) {
+  return list[Math.floor(Math.random() * list.length)];
+}

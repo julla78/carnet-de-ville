@@ -1,0 +1,101 @@
+/* ==========================================================================
+   Balades à thème : 30 min, 1 h, 2 h. Départ en métro, étapes dans l'ordre,
+   tracé sur la carte, pause sans gluten et lien d'itinéraire piéton.
+   ========================================================================== */
+import { ref, findPlace } from "./data.js";
+import { esc } from "./util.js";
+import { walkMap } from "./map.js";
+
+const state = { dur: "all", theme: "all" };
+const sheet = () => document.getElementById("sheet");
+const DUR = [["all", "Toutes"], ["30", "30 min"], ["60", "1 h"], ["120", "2 h"]];
+const durLabel = (d) => (d >= 120 ? `${d / 60} h` : d === 60 ? "1 h" : `${d} min`);
+
+function list() {
+  return ref.walks.filter((w) => (state.dur === "all" || String(w.duration) === state.dur) && (state.theme === "all" || w.theme === state.theme));
+}
+
+function chips(key, options) {
+  return options.map(([v, l]) => `<button class="chip" data-walk-f="${key}" data-value="${esc(v)}" aria-pressed="${state[key] === v}">${esc(l)}</button>`).join("");
+}
+
+export function renderWalks() {
+  if (!ref.walks?.length) return "";
+  const themes = [...new Set(ref.walks.map((w) => w.theme))].sort((a, b) => a.localeCompare(b, "fr"));
+  const items = list();
+  return `
+    <section class="walks" aria-labelledby="walks-title">
+      <h2 class="section-title" id="walks-title">Balades à thème</h2>
+      <p class="lede">Un départ en métro, des étapes dans l'ordre, une pause sans gluten. Ou simplement flâner.</p>
+      <div class="filter-group"><div class="filter-group__label">Durée</div><div class="chips">${chips("dur", DUR)}</div></div>
+      <div class="filter-group"><div class="filter-group__label">Thème</div><div class="chips">${chips("theme", [["all", "Tous"], ...themes.map((t) => [t, t])])}</div></div>
+      <div class="walk-list">
+        ${items.map((w) => `
+          <button class="walk-card walk-card--${w.duration}" data-walk="${esc(w.id)}">
+            <span class="walk-card__dur">${esc(durLabel(w.duration))}</span>
+            <span class="walk-card__body">
+              <span class="kicker">${esc(w.theme)} · ${esc(w.area)}</span>
+              <span class="walk-card__title">${esc(w.title)}</span>
+              <span class="walk-card__meta">${w.stops.length} étapes · ≈ ${w.walkMinutes} min de marche${w.gf ? " · pause GF" : ""}</span>
+              ${w.desc ? `<span class="walk-card__desc">${esc(w.desc)}</span>` : ""}
+            </span>
+          </button>`).join("") || `<p class="empty">Aucune balade pour cette combinaison.</p>`}
+      </div>
+    </section>
+    <h2 class="section-title">Grandes balades et plages</h2>`;
+}
+
+function directionsUrl(w) {
+  const pts = w.stops.map((s) => `${s.lat},${s.lng}`);
+  const q = new URLSearchParams({ api: "1", origin: pts[0], destination: pts[pts.length - 1], travelmode: "walking" });
+  if (pts.length > 2) q.set("waypoints", pts.slice(1, -1).join("|"));
+  return `https://www.google.com/maps/dir/?${q}`;
+}
+
+export function openWalk(id, openPlace) {
+  const w = ref.walks.find((x) => x.id === id);
+  if (!w) return;
+  const gf = w.gf ? findPlace(w.gf) : null;
+  sheet().innerHTML = `
+    <div class="sheet__inner">
+      <button class="sheet__close" data-close aria-label="Fermer">×</button>
+      <span class="kicker">${esc(w.theme)} · ${esc(durLabel(w.duration))} · ${esc(w.area)}</span>
+      <h2 id="sheet-title">${esc(w.title)}</h2>
+      ${w.desc ? `<p class="sheet__desc">${esc(w.desc)}</p>` : ""}
+      <p class="walk-start"><b>Départ</b> ${esc(w.start)}</p>
+      <div class="minimap walkmap" id="walkmap" role="img" aria-label="Carte du parcours : ${w.stops.length} étapes numérotées"></div>
+      <ol class="stops">
+        ${w.stops.map((s, i) => `
+          <li class="stop">
+            <span class="stop__n" aria-hidden="true">${i + 1}</span>
+            <span class="stop__body">
+              ${s.place ? `<button class="stop__name stop__name--link" data-open="${esc(s.place)}">${esc(s.name)}</button>` : `<span class="stop__name">${esc(s.name)}</span>`}
+              <span class="stop__note">${esc(s.note)}</span>
+            </span>
+          </li>`).join("")}
+      </ol>
+      ${gf ? `<div class="walk-gf"><span class="kicker">Pause sans gluten</span>
+        <button class="stop__name stop__name--link" data-open="${esc(gf.id)}">${esc(gf.name)}</button>
+        <span class="stop__note">${esc([gf.cuisine || gf.placeType, gf.address].filter(Boolean).join(" · "))}</span>
+        ${w.gfNote ? `<span class="stop__note">${esc(w.gfNote)}</span>` : ""}</div>`
+      : w.gfNote ? `<div class="walk-gf"><span class="kicker">Pause sans gluten</span><span class="stop__note">${esc(w.gfNote)}</span></div>` : ""}
+      <p class="hint">Marche effective ≈ ${w.walkMinutes} min ; le reste du temps est pour regarder. Tracé indicatif : Google Maps donne le chemin exact.</p>
+      <div class="btn-row">
+        <a class="btn btn--primary btn--small" href="${esc(directionsUrl(w))}" target="_blank" rel="noopener noreferrer">Itinéraire à pied dans Google Maps</a>
+      </div>
+    </div>`;
+  sheet().onclick = (e) => {
+    if (e.target === sheet() || e.target.closest("[data-close]")) return sheet().close();
+    const o = e.target.closest("[data-open]");
+    if (o) openPlace(o.dataset.open);
+  };
+  if (!sheet().open) sheet().showModal();
+  walkMap(document.getElementById("walkmap"), w);
+}
+
+/** Gère les clics de la section ; renvoie true si l'événement a été traité. */
+export function handleWalkClick(t, rerender, openPlace) {
+  if (t.dataset.walkF) { state[t.dataset.walkF] = t.dataset.value; rerender(); return true; }
+  if (t.dataset.walk) { openWalk(t.dataset.walk, openPlace); return true; }
+  return false;
+}

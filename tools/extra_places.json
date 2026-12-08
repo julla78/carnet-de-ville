@@ -1,0 +1,1371 @@
+{
+ "_doc": "Adresses ajoutées après le classeur (recherches déc. 2026). « sources » est un champ interne, non affiché. « rating » (note et source, relevée sur Google Maps) est aussi un champ interne.",
+ "places": [
+  {
+   "id": "r104",
+   "name": "The Townhouse Cafe",
+   "category": "Travailler",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "1669 Lexington Ave (105th St), New York, NY 10029",
+   "price": "$",
+   "gf": "confirmer",
+   "gfLabel": "À confirmer",
+   "gfNote": "Pâtisseries et sandwichs classiques ; options sans gluten à demander.",
+   "booking": "Sans réservation.",
+   "hours": "Lun-ven 7h-18h, sam 7h30-18h, dim 7h30-17h (à confirmer)",
+   "about": "Café de quartier avec wifi, prises et patio arrière chauffé ; ordinateurs bienvenus.",
+   "tags": [
+    "Travailler",
+    "Café cozy",
+    "Patio",
+    "Dans le quartier"
+   ],
+   "url": "",
+   "verification": "Vérifié déc. 2026 (Atly, Crema) ; horaires à confirmer",
+   "toConfirm": true,
+   "sources": [
+    "https://www.atly.com/united-states/new-york/new-york/east-harlem/best-work-friendly",
+    "https://cremaapp.com/shop/7893e2fc-12f8-41bf-b86f-d199e9093eff"
+   ],
+   "_enrich": [
+    null,
+    "Café",
+    null,
+    [
+     40.79219,
+     -73.94615
+    ]
+   ],
+   "rating": "4,9/5 sur Google (208 avis), relevé le 7 déc. 2026"
+  },
+  {
+   "id": "r105",
+   "name": "Dell'Aria (Italian Love for Coffee)",
+   "category": "Travailler",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "232 E 111th St (entre 2nd et 3rd Ave), New York, NY 10029",
+   "price": "$",
+   "gf": "confirmer",
+   "gfLabel": "À confirmer",
+   "gfNote": "Torréfacteur italien ; quelques douceurs, sans gluten à demander.",
+   "booking": "Sans réservation.",
+   "hours": "Lun-ven 7h-17h, sam-dim 9h-17h (à confirmer)",
+   "about": "Torréfacteur italien installé à East Harlem : espresso à l'italienne, grande salle calme et wifi.",
+   "tags": [
+    "Travailler",
+    "Café cozy",
+    "Italie"
+   ],
+   "url": "",
+   "verification": "Vérifié déc. 2026 (Atly, Crema, Daily Coffee News) ; horaires à confirmer",
+   "toConfirm": true,
+   "sources": [
+    "https://www.atly.com/united-states/new-york/new-york/east-harlem/best-work-friendly",
+    "https://cremaapp.com/shop/d74f7f01-ec38-4e24-b6bc-fb89bea70a66",
+    "https://dailycoffeenews.com/2021/11/04/classic-italian-espresso-meets-modern-methods-at-dellaria-in-new-york-city"
+   ],
+   "_enrich": [
+    "Café italien",
+    "Café",
+    "IT",
+    [
+     40.7943,
+     -73.9399
+    ]
+   ],
+   "rating": "4,7/5 sur Google (290 avis), relevé le 7 déc. 2026"
+  },
+  {
+   "id": "r106",
+   "name": "El Barrista Cafe",
+   "category": "Travailler",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "2154 3rd Ave (117th-118th St), New York, NY 10035",
+   "price": "$",
+   "gf": "confirmer",
+   "gfLabel": "À confirmer",
+   "gfNote": "Sandwichs, salades et pâtisseries ; sans gluten à demander.",
+   "booking": "Sans réservation.",
+   "hours": "Horaires non publiés : à vérifier avant d'y aller",
+   "about": "Café calme avec beaucoup de prises ; happy hour le soir et scène ouverte chaque semaine.",
+   "tags": [
+    "Travailler",
+    "Musique",
+    "Happy Hour"
+   ],
+   "url": "",
+   "verification": "Vérifié déc. 2026 (Atly, NYC Tourism) ; wifi et horaires à confirmer",
+   "toConfirm": true,
+   "sources": [
+    "https://www.atly.com/united-states/new-york/new-york/east-harlem/best-work-friendly",
+    "https://nyctourism.com/restaurants/el-barrista-nyc-llc"
+   ],
+   "_enrich": [
+    null,
+    "Café",
+    null,
+    [
+     40.7992,
+     -73.9382
+    ]
+   ],
+   "rating": "4,6/5 sur Google (540 avis), relevé le 7 déc. 2026"
+  },
+  {
+   "id": "r107",
+   "name": "96th Street Library (NYPL)",
+   "category": "Travailler",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "112 E 96th St (entre Park et Lexington Ave), New York, NY 10128",
+   "price": "Gratuit",
+   "gf": "na",
+   "gfLabel": "",
+   "gfNote": "Bibliothèque publique gratuite : wifi et ordinateurs.",
+   "booking": "Entrée libre.",
+   "hours": "Lun-jeu 10h-19h, ven-sam 10h-17h, fermé le dimanche (site NYPL)",
+   "about": "Bibliothèque de quartier gratuite, wifi et tables de travail : l'option la plus calme quand les cafés sont pleins.",
+   "tags": [
+    "Travailler",
+    "Gratuit",
+    "Calme",
+    "Dans le quartier"
+   ],
+   "url": "https://www.nypl.org/locations/96th-street",
+   "verification": "Vérifié déc. 2026 (site NYPL)",
+   "toConfirm": false,
+   "sources": [
+    "https://web.nypl.org/locations/96th-street"
+   ],
+   "_enrich": [
+    null,
+    "Bibliothèque",
+    null,
+    [
+     40.7861,
+     -73.9523
+    ]
+   ]
+  },
+  {
+   "id": "r108",
+   "name": "CUP @ The Africa Center",
+   "category": "Travailler",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "1280 5th Ave (rez-de-chaussée, 110th St), New York, NY 10029",
+   "price": "$",
+   "gf": "confirmer",
+   "gfLabel": "À confirmer",
+   "gfNote": "Café, thés, bissap (sorrel), ginger beer et petites bouchées ; sans gluten à demander.",
+   "booking": "Sans réservation.",
+   "hours": "Mer-ven 7h-15h, sam-dim 8h-16h (communiqué de février 2026 ; le site du centre affiche mar-dim 8h-16h)",
+   "about": "Café assis ouvert en 2026 au pied de The Africa Center, avec le torréfacteur de Bed-Stuy Coffee Uplifts People.",
+   "tags": [
+    "Afrique",
+    "Café cozy",
+    "Nouveau"
+   ],
+   "url": "https://theafricacenter.org",
+   "verification": "Vérifié déc. 2026 (The Africa Center, Patch) ; accueil des ordinateurs à vérifier",
+   "toConfirm": true,
+   "sources": [
+    "https://theafricacenter.org/post/The-Africa-Center-and-Coffee-Uplifts-People-Partner-on-New-Sit-Down-Cafe",
+    "https://patch.com/new-york/harlem/bed-stuy-caf-opens-east-harlem-outpost"
+   ],
+   "_enrich": [
+    null,
+    "Café",
+    null,
+    [
+     40.7969,
+     -73.949
+    ]
+   ],
+   "rating": "The Africa Center 4,5/5 sur Google (137 avis), relevé le 7 déc. 2026"
+  },
+  {
+   "id": "r109",
+   "name": "KIMMI",
+   "category": "Restaurants & Cafés",
+   "zone": "Downtown",
+   "address": "125 Canal St (angle Chrystie St), Chinatown / Lower East Side, NY 10002",
+   "price": "$$–$$$",
+   "gf": "100",
+   "gfLabel": "100 % GF",
+   "gfNote": "Restaurant entièrement sans gluten, approvisionné auprès de fournisseurs certifiés sans gluten.",
+   "booking": "Réservation conseillée (Resy) ; 47 couverts.",
+   "hours": "Dîner tous les soirs ; le week-end à partir de 14h (à confirmer)",
+   "about": "Cuisine d'inspiration asiatique au pied du Manhattan Bridge : grandes baies vitrées, banquettes en bois, bar en terre cuite et sol vert matcha. Ouvert fin 2025.",
+   "tags": [
+    "100% GF",
+    "Dîner",
+    "Nouveau",
+    "Vue"
+   ],
+   "url": "",
+   "verification": "Vérifié déc. 2026 (Time Out, Gluten-Free Globetrotter, Celiaquita)",
+   "toConfirm": true,
+   "sources": [
+    "https://www.timeout.com/newyork/news/this-new-restaurant-at-the-base-of-the-manhattan-bridge-caters-to-celiacs-120525",
+    "https://glutenfreeglobetrotter.com/glutenfreenyc/dedicatedglutenfreenyc/",
+    "https://www.celiaquita.food/gluten-free-brunch-new-york/"
+   ],
+   "_enrich": [
+    "Asiatique",
+    "Restaurant",
+    null,
+    [
+     40.7163,
+     -73.9938
+    ]
+   ],
+   "rating": "4,6/5 sur Google (113 avis), relevé le 7 déc. 2026"
+  },
+  {
+   "id": "r110",
+   "name": "Odo East Village",
+   "category": "Restaurants & Cafés",
+   "zone": "Downtown",
+   "address": "536 E 5th St (entre Ave A et Ave B), East Village, NY 10009",
+   "price": "$$–$$$",
+   "gf": "100",
+   "gfLabel": "100 % GF",
+   "gfNote": "Carte entièrement sans gluten, centrée sur le riz.",
+   "booking": "Réservation conseillée (Resy).",
+   "hours": "Dîner ; horaires à vérifier sur Resy",
+   "about": "L'izakaya kaiseki de l'équipe d'Odo (deux étoiles Michelin), version décontractée : petites assiettes à partager, ambiance animée tard le soir. Ouvert en février 2026.",
+   "tags": [
+    "100% GF",
+    "Dîner",
+    "Nouveau",
+    "Entre potes"
+   ],
+   "url": "",
+   "verification": "Vérifié déc. 2026 (Time Out, Resy, Gluten-Free Globetrotter)",
+   "toConfirm": true,
+   "sources": [
+    "https://www.timeout.com/newyork/news/the-team-behind-two-michelin-starred-odo-opened-an-accessible-kaiseki-izakaya-in-the-east-village-021926",
+    "https://blog.resy.com/2026/02/odo-east-village-nyc/",
+    "https://glutenfreeglobetrotter.com/glutenfreenyc/dedicatedglutenfreenyc/"
+   ],
+   "_enrich": [
+    "Japonaise",
+    "Restaurant",
+    "JP",
+    [
+     40.7238,
+     -73.983
+    ]
+   ],
+   "rating": "4,6/5 sur Google (50 avis), relevé le 7 déc. 2026"
+  },
+  {
+   "id": "r111",
+   "name": "Uzuki",
+   "category": "Restaurants & Cafés",
+   "zone": "Brooklyn",
+   "address": "95 Guernsey St, Greenpoint, Brooklyn, NY 11222",
+   "price": "$$$$",
+   "gf": "100",
+   "gfLabel": "100 % GF",
+   "gfNote": "Carte sans gluten de soba et de légumes ; listé comme restaurant dédié sans gluten par Gluten-Free Globetrotter (à reconfirmer à la réservation).",
+   "booking": "Réservation indispensable.",
+   "hours": "Horaires à vérifier avant d'y aller",
+   "about": "Soba coupées à la main par le chef Shuichi Kotani dans un ancien entrepôt de Greenpoint, servies dans des bols qu'il façonne lui-même ; cours de soba et de poterie sur place. Cité par le Guide Michelin. Cher, pour une occasion.",
+   "tags": [
+    "100% GF",
+    "Occasion spéciale",
+    "Insolite",
+    "Poterie"
+   ],
+   "url": "",
+   "verification": "Vérifié déc. 2026 (Guide Michelin, The Infatuation, Gluten-Free Globetrotter)",
+   "toConfirm": true,
+   "sources": [
+    "https://guide.michelin.com/en/new-york-state/brooklyn/restaurant/uzuki",
+    "https://www.theinfatuation.com/new-york/reviews/uzuki",
+    "https://glutenfreeglobetrotter.com/glutenfreenyc/dedicatedglutenfreenyc/"
+   ],
+   "_enrich": [
+    "Japonaise",
+    "Restaurant",
+    "JP",
+    [
+     40.7244,
+     -73.9527
+    ]
+   ],
+   "rating": "4,3/5 sur Google (370 avis), relevé le 7 déc. 2026"
+  },
+  {
+   "id": "r112",
+   "name": "Birria-Landia",
+   "category": "Restaurants & Cafés",
+   "zone": "Queens & Îles",
+   "address": "Camion : 77th St & Roosevelt Ave, Jackson Heights (Queens) ; aussi 491 Metropolitan Ave (Williamsburg) et E Houston St & Bowery (Manhattan)",
+   "price": "$",
+   "gf": "confirmer",
+   "gfLabel": "À confirmer",
+   "gfNote": "Listé comme sans gluten par Gluten-Free Globetrotter (tortillas de maïs) ; c'est un camion : demander pour la friture et le plan de travail.",
+   "booking": "Sans réservation ; prévoir de l'espèce.",
+   "hours": "Le soir ; horaires variables selon les camions",
+   "about": "Le camion de tacos de birria le plus célèbre de New York : tacos, mulitas, tostadas et consommé pour tremper. Classé parmi les meilleurs spots de tacos des États-Unis.",
+   "tags": [
+    "Street food",
+    "Pas cher",
+    "Typique NY",
+    "Tard le soir"
+   ],
+   "url": "",
+   "verification": "Vérifié déc. 2026 (Time Out, The Infatuation, Gluten-Free Globetrotter)",
+   "toConfirm": true,
+   "sources": [
+    "https://www.timeout.com/newyork/news/this-nyc-birria-destination-was-just-named-one-of-the-top-taco-spots-in-america-100325",
+    "https://theinfatuation.com/new-york/reviews/birria-landia-williamsburg",
+    "https://glutenfreeglobetrotter.com/glutenfreenyc/dedicatedglutenfreenyc/"
+   ],
+   "_enrich": [
+    "Mexicaine",
+    "Comptoir & street food",
+    "MX",
+    null
+   ],
+   "rating": "4,7/5 sur Google (2587 avis), relevé le 7 déc. 2026"
+  },
+  {
+   "id": "r113",
+   "name": "Polanco Social",
+   "category": "Restaurants & Cafés",
+   "zone": "Midtown",
+   "address": "476 Columbus Ave (82nd-83rd St), Upper West Side, NY 10024",
+   "price": "$$",
+   "gf": "100",
+   "gfLabel": "100 % GF",
+   "gfNote": "Cuisine listée comme sans gluten ; le bar sert de la bière classique : préciser l'intolérance.",
+   "booking": "Réservation possible.",
+   "hours": "Dîner et brunch le dimanche (à confirmer)",
+   "about": "Mexicain de quartier sur Columbus Ave, avec brunch le dimanche.",
+   "tags": [
+    "100% GF",
+    "Brunch",
+    "Dîner"
+   ],
+   "url": "",
+   "verification": "Vérifié déc. 2026 (Gluten-Free Globetrotter, Celiaquita)",
+   "toConfirm": true,
+   "sources": [
+    "https://glutenfreeglobetrotter.com/glutenfreenyc/dedicatedglutenfreenyc/",
+    "https://www.celiaquita.food/gluten-free-brunch-new-york/"
+   ],
+   "_enrich": [
+    "Mexicaine",
+    "Restaurant",
+    "MX",
+    [
+     40.7847,
+     -73.9749
+    ]
+   ],
+   "rating": "4,5/5 sur Google (103 avis), relevé le 7 déc. 2026"
+  },
+  {
+   "id": "r114",
+   "name": "Sixteen Mill Bakeshop",
+   "category": "Restaurants & Cafés",
+   "zone": "Brooklyn",
+   "address": "552 Union St, Gowanus, Brooklyn, NY 11215",
+   "price": "$",
+   "gf": "100",
+   "gfLabel": "100 % GF",
+   "gfNote": "Boulangerie 100 % sans gluten, végétale et sans sucre raffiné (farines bio certifiées sans gluten).",
+   "booking": "Sans réservation.",
+   "hours": "Jeu-ven 10h-17h, sam-dim 9h-17h (à confirmer)",
+   "about": "Scones au levain, focaccia au romarin, babka, croissants : la boulangerie sans gluten dont tout le monde parle à Brooklyn, sucrée au sirop d'érable.",
+   "tags": [
+    "100% GF",
+    "Boulangerie",
+    "Brunch",
+    "Week-end"
+   ],
+   "url": "",
+   "verification": "Vérifié déc. 2026 (VegOut, DiningOut 2026, Gluten-Free Globetrotter)",
+   "toConfirm": true,
+   "sources": [
+    "https://vegoutmag.com/current-affairs/gluten-free-bakery-sixteen-mill/",
+    "https://diningout.com/new-york/the-best-gluten-free-bakeries-and-cafes-in-new-york-city-for-sweet-and-savory-treats/",
+    "https://glutenfreeglobetrotter.com/glutenfreenyc/dedicatedglutenfreenyc/"
+   ],
+   "_enrich": [
+    "Pâtisserie",
+    "Boulangerie & pâtisserie",
+    null,
+    [
+     40.6795,
+     -73.986
+    ]
+   ],
+   "rating": "4,9/5 sur Google (587 avis), relevé le 7 déc. 2026"
+  },
+  {
+   "id": "r115",
+   "name": "Everybody Eats",
+   "category": "Restaurants & Cafés",
+   "zone": "Brooklyn",
+   "address": "294 3rd Ave, Gowanus, Brooklyn, NY 11215",
+   "price": "$",
+   "gf": "100",
+   "gfLabel": "100 % GF",
+   "gfNote": "Boulangerie 100 % sans gluten, sans fruits à coque ni sésame ; options sans lactose et véganes.",
+   "booking": "Sans réservation.",
+   "hours": "Lun-ven 9h-17h, sam 10h-17h (à confirmer)",
+   "about": "La boulangerie qui fait du vrai pain sans gluten : baguettes, levain, challah, pains à panini, gâteaux. À deux rues de Sixteen Mill.",
+   "tags": [
+    "100% GF",
+    "Boulangerie",
+    "Pain"
+   ],
+   "url": "",
+   "verification": "Vérifié déc. 2026 (DiningOut 2026, Gluten-Free Globetrotter, ABC7)",
+   "toConfirm": true,
+   "sources": [
+    "https://diningout.com/new-york/the-best-gluten-free-bakeries-and-cafes-in-new-york-city-for-sweet-and-savory-treats/",
+    "https://glutenfreeglobetrotter.com/glutenfreenyc/dedicatedglutenfreenyc/",
+    "https://abc7ny.com/videoClip/16783003/"
+   ],
+   "_enrich": [
+    "Pâtisserie",
+    "Boulangerie & pâtisserie",
+    null,
+    [
+     40.6782,
+     -73.9868
+    ]
+   ],
+   "rating": "4,7/5 sur Google (114 avis), relevé le 7 déc. 2026"
+  },
+  {
+   "id": "r116",
+   "name": "Posh Pop Bakeshop",
+   "category": "Restaurants & Cafés",
+   "zone": "Midtown",
+   "address": "483 Columbus Ave (83rd-84th St), Upper West Side, NY 10024 ; aussi 315 W 39th St (Midtown)",
+   "price": "$",
+   "gf": "100",
+   "gfLabel": "100 % GF",
+   "gfNote": "Pâtisserie 100 % sans gluten ; contient œufs, lait et fruits à coque selon les produits.",
+   "booking": "Sans réservation.",
+   "hours": "Horaires à vérifier",
+   "about": "Comptoir rose et gourmand : donuts, cake pops, tres leches, brownie Fluffernutter et Oreos frits le week-end.",
+   "tags": [
+    "100% GF",
+    "Goûter",
+    "Pâtisserie"
+   ],
+   "url": "",
+   "verification": "Vérifié déc. 2026 (DiningOut 2026, Gluten-Free Globetrotter) ; l'ancienne adresse de Bleecker St est à reconfirmer",
+   "toConfirm": true,
+   "sources": [
+    "https://diningout.com/new-york/the-best-gluten-free-bakeries-and-cafes-in-new-york-city-for-sweet-and-savory-treats/",
+    "https://glutenfreeglobetrotter.com/glutenfreenyc/dedicatedglutenfreenyc/"
+   ],
+   "_enrich": [
+    "Pâtisserie",
+    "Boulangerie & pâtisserie",
+    null,
+    null
+   ],
+   "rating": "UWS 4,9/5 (392 avis) ; autres adresses 4,8/5 (409 avis) et 4,1/5 (927 avis) sur Google, relevé le 7 déc. 2026"
+  },
+  {
+   "id": "r117",
+   "name": "Crepe Master & Align Coffee",
+   "category": "Restaurants & Cafés",
+   "zone": "Brooklyn",
+   "address": "319 Hooper St, Williamsburg, Brooklyn, NY 11211 ; aussi 123 E 7th St, East Village",
+   "price": "$",
+   "gf": "100",
+   "gfLabel": "100 % GF",
+   "gfNote": "Cuisine dédiée sans gluten : crêpes au sarrasin et à la farine sans gluten.",
+   "booking": "Sans réservation.",
+   "hours": "Horaires à vérifier",
+   "about": "Crêpes salées et sucrées sans gluten (œuf-bacon-fromage, Nutella-banane, poulet-pesto) et café de spécialité : un brunch simple et sûr.",
+   "tags": [
+    "100% GF",
+    "Brunch",
+    "Café"
+   ],
+   "url": "",
+   "verification": "Vérifié déc. 2026 (DiningOut 2026, Gluten-Free Globetrotter, Taking the Kids)",
+   "toConfirm": true,
+   "sources": [
+    "https://diningout.com/new-york/the-best-gluten-free-bakeries-and-cafes-in-new-york-city-for-sweet-and-savory-treats/",
+    "https://glutenfreeglobetrotter.com/glutenfreenyc/dedicatedglutenfreenyc/",
+    "https://takingthekids.com/brooklyn-new-york-gluten-free-brunch-spots-that-make-mornings-much-better-this-year/"
+   ],
+   "_enrich": [
+    "Crêperie",
+    "Café",
+    "FR",
+    null
+   ],
+   "rating": "Crepe Master 4,9/5 (827 avis), Align Coffee 4,7/5 (223 avis) sur Google, relevé le 7 déc. 2026"
+  },
+  {
+   "id": "r118",
+   "name": "Bub's Bakery",
+   "category": "Restaurants & Cafés",
+   "zone": "Downtown",
+   "address": "325 Lafayette St, NoHo, NY 10012",
+   "price": "$",
+   "gf": "100",
+   "gfLabel": "100 % GF",
+   "gfNote": "Pâtisserie sans gluten et sans les 9 grands allergènes (ni lait, ni œufs, ni fruits à coque) ; avoine certifiée sans gluten.",
+   "booking": "Sans réservation.",
+   "hours": "Mer-dim 7h-19h (Time Out, sept. 2025 ; à confirmer)",
+   "about": "La pâtisserie de l'équipe de Fish Cheeks : croissants, kouign-amann, roulés à la cannelle et biscuits « egg & cheese », avec le café Devoción.",
+   "tags": [
+    "100% GF",
+    "Goûter",
+    "Pâtisserie",
+    "Nouveau"
+   ],
+   "url": "",
+   "verification": "Vérifié le 7 déc. 2026 : ouvert selon Google Maps",
+   "toConfirm": false,
+   "rating": "4,5/5 sur Google (391 avis), relevé le 7 déc. 2026",
+   "sources": [
+    "https://www.timeout.com/newyork/news/the-team-behind-fish-cheeks-and-bangkok-supper-club-just-opened-an-allergen-free-bakery-with-gluten-free-dairy-free-pastries-galore-092525",
+    "https://www.amny.com/lifestyle/eat-and-drink/bubs-bakery-noho-baked-goods-everyone-can-enjoy/",
+    "https://www.mygfguide.com/gluten-free-new-york/",
+    "https://www.youtube.com/watch?v=ebNab_CyDF0"
+   ],
+   "_enrich": [
+    "Pâtisserie",
+    "Boulangerie & pâtisserie",
+    null,
+    [
+     40.7255,
+     -73.9948
+    ]
+   ]
+  },
+  {
+   "id": "r119",
+   "name": "Sushi Counter",
+   "category": "Restaurants & Cafés",
+   "zone": "Downtown",
+   "address": "119 Christopher St, West Village, NY 10014 ; aussi 523 E 12th St, 21 E 51st St et 1310 1st Ave",
+   "price": "$",
+   "gf": "100",
+   "gfLabel": "100 % GF",
+   "gfNote": "Comptoir de sushis 100 % sans gluten (sauce soja remplacée par du tamari).",
+   "booking": "Sans réservation.",
+   "hours": "Horaires à vérifier",
+   "about": "Sushis et bols à emporter ou sur le pouce, frais et pas chers ; le shrimp tempura et la spicy mayo font l'unanimité.",
+   "tags": [
+    "100% GF",
+    "Sur le pouce",
+    "Déjeuner"
+   ],
+   "url": "",
+   "verification": "Vérifié le 7 déc. 2026 : ouvert selon Google Maps",
+   "toConfirm": false,
+   "rating": "4,9/5 sur Google (1476 avis), relevé le 7 déc. 2026",
+   "sources": [
+    "https://www.legalnomads.com/gluten-free-nyc/",
+    "https://glutenfreestreetgang.substack.com/p/everywhere-i-ate-gluten-free-in-new",
+    "https://www.mygfguide.com/gluten-free-new-york/"
+   ],
+   "_enrich": [
+    "Japonaise",
+    "Comptoir & street food",
+    "JP",
+    null
+   ]
+  },
+  {
+   "id": "r120",
+   "name": "Kesté Pizza e Vino",
+   "category": "Restaurants & Cafés",
+   "zone": "Downtown",
+   "address": "77 Fulton St, Financial District, NY 10038",
+   "price": "$$",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "gfNote": "Pizzas sans gluten préparées dans une cuisine séparée, avec un four dédié ; bières sans gluten.",
+   "booking": "Réservation en ligne possible.",
+   "hours": "Horaires à vérifier",
+   "about": "Pizza napolitaine au feu de bois parmi les plus réputées de la ville, et la version sans gluten tient la comparaison.",
+   "tags": [
+    "Dîner",
+    "Pizza",
+    "Entre amis"
+   ],
+   "url": "",
+   "verification": "Vérifié le 7 déc. 2026 : ouvert selon Google Maps",
+   "toConfirm": false,
+   "rating": "4,6/5 sur Google (3518 avis), relevé le 7 déc. 2026",
+   "sources": [
+    "https://downtownny.com/news/gluten-free-guide-downtown/",
+    "https://www.tastingtable.com/1701556/absolute-best-gluten-free-pizza-nyc-restaurants",
+    "https://takingthekids.com/?p=89155"
+   ],
+   "_enrich": [
+    "Pizza",
+    "Restaurant",
+    "IT",
+    [
+     40.7093,
+     -74.0049
+    ]
+   ]
+  },
+  {
+   "id": "r121",
+   "name": "Don Antonio",
+   "category": "Restaurants & Cafés",
+   "zone": "Midtown",
+   "address": "309 W 50th St (8th-9th Ave), Hell's Kitchen, NY 10019",
+   "price": "$$",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "gfNote": "Une trentaine de pizzas déclinables en pâte sans gluten (supplément), préparation et friteuse séparées.",
+   "booking": "Sans réservation.",
+   "hours": "Horaires à vérifier",
+   "about": "Pizzeria napolitaine à deux pas des théâtres : parfaite avant un spectacle, la pizza fritte en version sans gluten incluse.",
+   "tags": [
+    "Avant le théâtre",
+    "Pizza",
+    "Dîner"
+   ],
+   "url": "",
+   "verification": "Vérifié le 7 déc. 2026 : ouvert selon Google Maps",
+   "toConfirm": false,
+   "rating": "4,6/5 sur Google (2414 avis), relevé le 7 déc. 2026",
+   "sources": [
+    "https://www.timeout.com/newyork/restaurants/best-gluten-free-pizza-in-nyc",
+    "https://www.tastingtable.com/1701556/absolute-best-gluten-free-pizza-nyc-restaurants",
+    "https://www.westsiderag.com/2026/08/14/the-best-gluten-free-restaurants-on-the-upper-west-side",
+    "https://www.mygfguide.com/gluten-free-new-york/"
+   ],
+   "_enrich": [
+    "Pizza",
+    "Restaurant",
+    "IT",
+    [
+     40.7627,
+     -73.9867
+    ]
+   ]
+  },
+  {
+   "id": "r122",
+   "name": "Wild",
+   "category": "Restaurants & Cafés",
+   "zone": "Downtown",
+   "address": "535 Hudson St, West Village, NY 10014",
+   "price": "$$",
+   "gf": "100",
+   "gfLabel": "100 % GF",
+   "gfNote": "Restaurant entièrement sans gluten (et sans avoine) : pizzas, pâtes, plats.",
+   "booking": "Réservation en ligne possible.",
+   "hours": "Ferme vers 22h30 (Google Maps)",
+   "about": "Pizzas, pâtes fraîches et plats réconfortants dans une salle de quartier détendue, sans aucun risque.",
+   "tags": [
+    "100% GF",
+    "Dîner",
+    "Pizza",
+    "Brunch"
+   ],
+   "url": "",
+   "verification": "Vérifié le 7 déc. 2026 : ouvert selon Google Maps",
+   "toConfirm": false,
+   "rating": "4,6/5 sur Google (3186 avis), relevé le 7 déc. 2026",
+   "sources": [
+    "https://takingthekids.com/the-new-york-gluten-free-restaurant-everyone-will-want-to-try-in-2026/",
+    "https://www.tastingtable.com/1701556/absolute-best-gluten-free-pizza-nyc-restaurants",
+    "https://checkgluten.com/blog/gluten-free-new-york-city-nyc-safest-restaurants/"
+   ],
+   "_enrich": [
+    "Italienne",
+    "Restaurant",
+    "IT",
+    [
+     40.7347,
+     -74.0063
+    ]
+   ]
+  },
+  {
+   "id": "r123",
+   "name": "COQODAQ",
+   "category": "Restaurants & Cafés",
+   "zone": "Midtown",
+   "address": "12 E 22nd St, Flatiron, NY 10010",
+   "price": "$$$$",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "gfNote": "Poulet frit coréen enrobé de farine de riz, friteuse dédiée ; certains accompagnements contiennent du gluten.",
+   "booking": "Réservation conseillée.",
+   "hours": "Horaires à vérifier",
+   "about": "Le temple du poulet frit coréen, en grande salle élégante, avec une impressionnante carte de champagnes : une adresse de fête.",
+   "tags": [
+    "Grande occasion",
+    "Dîner",
+    "Entre amis"
+   ],
+   "url": "",
+   "verification": "Vérifié le 7 déc. 2026 : ouvert selon Google Maps",
+   "toConfirm": false,
+   "rating": "4,4/5 sur Google (2388 avis), relevé le 7 déc. 2026",
+   "sources": [
+    "https://theinfatuation.com/new-york/guides/best-gluten-free-restaurants-nyc",
+    "https://www.mygfguide.com/gluten-free-new-york/"
+   ],
+   "_enrich": [
+    "Coréenne",
+    "Restaurant",
+    "KR",
+    [
+     40.7401,
+     -73.9887
+    ]
+   ]
+  },
+  {
+   "id": "r124",
+   "name": "Arepa Lady",
+   "category": "Restaurants & Cafés",
+   "zone": "Queens & Îles",
+   "address": "77-17 37th Ave, Jackson Heights, NY 11372",
+   "price": "$",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "gfNote": "La plupart des arepas (maïs) sont indiquées sans gluten ; demander pour la friture.",
+   "booking": "Sans réservation.",
+   "hours": "Horaires à vérifier",
+   "about": "L'institution colombienne de Jackson Heights : arepa de choclo fondante au fromage, à combiner avec une virée dans le quartier.",
+   "tags": [
+    "Typique NY",
+    "Déjeuner",
+    "Sur le pouce"
+   ],
+   "url": "",
+   "verification": "Vérifié le 7 déc. 2026 : ouvert selon Google Maps",
+   "toConfirm": false,
+   "rating": "4,6/5 sur Google (1434 avis), relevé le 7 déc. 2026",
+   "sources": [
+    "https://theinfatuation.com/new-york/guides/best-gluten-free-restaurants-nyc"
+   ],
+   "_enrich": [
+    "Colombienne",
+    "Restaurant",
+    "CO",
+    [
+     40.7495,
+     -73.8883
+    ]
+   ]
+  },
+  {
+   "id": "r125",
+   "name": "Hindu Temple Canteen",
+   "category": "Restaurants & Cafés",
+   "zone": "Queens & Îles",
+   "address": "143-09 Holly Ave (sous-sol du temple Ganesh), Flushing, NY 11355",
+   "price": "$",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "gfNote": "Cuisine végétarienne du sud de l'Inde ; dosas et idlis à base de riz et de lentilles, sans gluten indiqué au menu.",
+   "booking": "Sans réservation.",
+   "hours": "Ferme vers 20h30 (Google Maps)",
+   "about": "Une cantine au sous-sol d'un temple hindou : dosas croustillants géants pour une dizaine de dollars. Original et délicieux.",
+   "tags": [
+    "Original",
+    "Déjeuner",
+    "Petit budget"
+   ],
+   "url": "",
+   "verification": "Vérifié le 7 déc. 2026 : ouvert selon Google Maps",
+   "toConfirm": false,
+   "rating": "4,6/5 sur Google (2153 avis), relevé le 7 déc. 2026",
+   "sources": [
+    "https://www.legalnomads.com/gluten-free-nyc/"
+   ],
+   "_enrich": [
+    "Indienne",
+    "Restaurant",
+    "IN",
+    [
+     40.7526,
+     -73.8165
+    ]
+   ]
+  },
+  {
+   "id": "r126",
+   "name": "Cha-An Teahouse",
+   "category": "Restaurants & Cafés",
+   "zone": "Downtown",
+   "address": "230 E 9th St (1er étage), East Village, NY 10003",
+   "price": "$$",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "gfNote": "Plusieurs desserts et plats adaptables sans gluten ; le signaler en commandant.",
+   "booking": "Sans réservation.",
+   "hours": "Ferme vers 20h (Google Maps)",
+   "about": "Salon de thé japonais caché à l'étage : thés rares, cérémonie du thé et desserts délicats dans une ambiance très calme.",
+   "tags": [
+    "Cocon",
+    "Goûter",
+    "Seule"
+   ],
+   "url": "",
+   "verification": "Vérifié le 7 déc. 2026 : ouvert selon Google Maps",
+   "toConfirm": false,
+   "rating": "4,2/5 sur Google (1336 avis), relevé le 7 déc. 2026",
+   "sources": [
+    "https://www.legalnomads.com/gluten-free-nyc/"
+   ],
+   "_enrich": [
+    "Japonaise",
+    "Café",
+    "JP",
+    [
+     40.7294,
+     -73.9882
+    ]
+   ]
+  },
+  {
+   "id": "r127",
+   "name": "Cosme",
+   "category": "Restaurants & Cafés",
+   "zone": "Midtown",
+   "address": "35 E 21st St, Flatiron, NY 10010",
+   "price": "$$$$",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "gfNote": "Cuisine mexicaine en grande partie sans gluten (maïs nixtamalisé) ; quelques desserts et plats en contiennent, la carte change.",
+   "booking": "Réservation conseillée.",
+   "hours": "Horaires à vérifier",
+   "about": "La table new-yorkaise d'Enrique Olvera : carnitas de canard et meringue au maïs, dans une salle sombre et chic.",
+   "tags": [
+    "Grande occasion",
+    "Dîner"
+   ],
+   "url": "",
+   "verification": "Vérifié le 7 déc. 2026 : ouvert selon Google Maps",
+   "toConfirm": false,
+   "rating": "4,3/5 sur Google (3196 avis), relevé le 7 déc. 2026",
+   "sources": [
+    "https://wheatlesswanderlust.com/gluten-free-restaurants-nyc/",
+    "https://www.mygfguide.com/gluten-free-new-york/",
+    "https://www.legalnomads.com/gluten-free-nyc/"
+   ],
+   "_enrich": [
+    "Mexicaine",
+    "Restaurant",
+    "MX",
+    [
+     40.7396,
+     -73.9884
+    ]
+   ]
+  },
+  {
+   "id": "r128",
+   "name": "Bogota Latin Bistro",
+   "category": "Restaurants & Cafés",
+   "zone": "Brooklyn",
+   "address": "141 5th Ave, Park Slope, Brooklyn, NY 11217",
+   "price": "$$",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "gfNote": "Deux friteuses réservées au sans gluten ; plusieurs plats colombiens naturellement sans gluten.",
+   "booking": "Réservation en ligne possible.",
+   "hours": "Horaires à vérifier",
+   "about": "Bistro colombien festif et coloré : patacones, arepas, cocktails, et un brunch très animé le week-end.",
+   "tags": [
+    "Brunch",
+    "Entre amis",
+    "Dîner"
+   ],
+   "url": "",
+   "verification": "Vérifié le 7 déc. 2026 : ouvert selon Google Maps",
+   "toConfirm": false,
+   "rating": "4,3/5 sur Google (2959 avis), relevé le 7 déc. 2026",
+   "sources": [
+    "https://wheatlesswanderlust.com/gluten-free-restaurants-nyc/",
+    "https://atly.com/best/gluten-free/dedicated-gf-fryer-united-states-new-york-new-york-park-slope"
+   ],
+   "_enrich": [
+    "Colombienne",
+    "Restaurant",
+    "CO",
+    [
+     40.6782,
+     -73.979
+    ]
+   ]
+  },
+  {
+   "id": "r129",
+   "name": "Pizzeria Saraghina",
+   "category": "Restaurants & Cafés",
+   "zone": "Brooklyn",
+   "address": "350 Lewis Ave (angle Halsey St), Bed-Stuy, Brooklyn, NY 11233",
+   "price": "$$",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "gfNote": "Toutes les pizzas existent en pâte sans gluten ; four à bois commun, à signaler.",
+   "booking": "Sans réservation.",
+   "hours": "Horaires à vérifier",
+   "about": "Pizzeria au feu de bois dans un décor de brocante chaleureux, au cœur des plus belles rues de Bed-Stuy.",
+   "tags": [
+    "Dîner",
+    "Pizza",
+    "Cocon"
+   ],
+   "url": "",
+   "verification": "Vérifié le 7 déc. 2026 : ouvert selon Google Maps",
+   "toConfirm": false,
+   "rating": "4,5/5 sur Google (2368 avis), relevé le 7 déc. 2026",
+   "sources": [
+    "https://www.timeout.com/newyork/restaurants/best-gluten-free-pizza-in-nyc",
+    "https://www.atly.com/gluten-free/location/SaraghinaPizzeria2"
+   ],
+   "_enrich": [
+    "Pizza",
+    "Restaurant",
+    "IT",
+    [
+     40.6837,
+     -73.9354
+    ]
+   ]
+  },
+  {
+   "id": "r130",
+   "name": "Glace",
+   "category": "Restaurants & Cafés",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "1266 Madison Ave (90th-91st St), Upper East Side, NY 10128",
+   "price": "$",
+   "gf": "100",
+   "gfLabel": "100 % GF",
+   "gfNote": "Glacier 100 % sans gluten, cornets et garnitures compris (même maison que Noglu).",
+   "booking": "Sans réservation.",
+   "hours": "Ferme vers 21h (Google Maps)",
+   "about": "Glaces et sorbets maison (pistache de Sicile, yuzu, banoffee), soft serve et profiteroles, à un quart d'heure à pied de 103 St.",
+   "tags": [
+    "100% GF",
+    "Goûter",
+    "Été"
+   ],
+   "url": "",
+   "verification": "Vérifié le 7 déc. 2026 : ouvert selon Google Maps",
+   "toConfirm": false,
+   "rating": "4,2/5 sur Google (841 avis), relevé le 7 déc. 2026",
+   "sources": [
+    "https://eastsidefeed.com/food-and-drink/sasha-zabar-opens-new-gluten-free-ice-cream-shop/",
+    "https://www.jta.org/2023/05/31/ny/glace-a-new-upper-east-side-ice-cream-shop-carries-on-the-zabar-family-tradition",
+    "https://www.mygfguide.com/gluten-free-new-york/"
+   ],
+   "_enrich": [
+    "Glaces",
+    "Café",
+    null,
+    [
+     40.7838,
+     -73.9569
+    ]
+   ]
+  },
+  {
+   "id": "r131",
+   "name": "Agata & Valentina (épicerie sans gluten)",
+   "category": "Courses & Monde",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "1513 1st Ave (angle 79th St), Upper East Side, NY 10075",
+   "price": "$$",
+   "gf": "100",
+   "gfLabel": "100 % GF",
+   "gfNote": "Tout ce qui est préparé sur place est sans gluten (pizza, pâtes fraîches, pâtisseries) ; l'épicerie vend aussi des produits sans gluten étiquetés. Attention : le grand magasin d'en face (1505) n'est pas sans gluten.",
+   "booking": "Sans réservation.",
+   "hours": "Ferme vers 21h (Google Maps)",
+   "about": "L'épicerie fine italienne version sans gluten : focaccia, pizzette, plats chauds et cappuccino au comptoir.",
+   "tags": [
+    "100% GF",
+    "Courses",
+    "Déjeuner"
+   ],
+   "url": "",
+   "verification": "Vérifié le 7 déc. 2026 : ouvert selon Google Maps",
+   "toConfirm": false,
+   "rating": "4,3/5 sur Google (63 avis), relevé le 7 déc. 2026",
+   "sources": [
+    "https://www.timeout.com/newyork/news/a-gluten-free-dairy-free-vegan-grocer-is-opening-uptown-040622",
+    "https://appetitomagazine.com/news/agata-valentina-gluten-free-outdoor-cafe-opens-in-june",
+    "https://www.mygfguide.com/gluten-free-new-york/",
+    "https://www.tastingtable.com/1701556/absolute-best-gluten-free-pizza-nyc-restaurants"
+   ],
+   "_enrich": [
+    "Italienne",
+    "Épicerie fine",
+    "IT",
+    [
+     40.7724,
+     -73.9529
+    ]
+   ]
+  },
+  {
+   "id": "r132",
+   "name": "Nizza",
+   "category": "Restaurants & Cafés",
+   "zone": "Midtown",
+   "address": "630 9th Ave (44th-45th St), Hell's Kitchen, NY 10036",
+   "price": "$$",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "gfNote": "Carte sans gluten séparée apportée sur demande : pizzas, pâtes, socca.",
+   "booking": "Réservation en ligne possible.",
+   "hours": "Horaires à vérifier",
+   "about": "Cuisine niçoise et ligure à deux rues des théâtres de Broadway, idéale avant ou après un spectacle.",
+   "tags": [
+    "Avant le théâtre",
+    "Dîner",
+    "Brunch"
+   ],
+   "url": "",
+   "verification": "Vérifié le 7 déc. 2026 : ouvert selon Google Maps",
+   "toConfirm": false,
+   "rating": "4,7/5 sur Google (2469 avis), relevé le 7 déc. 2026",
+   "sources": [
+    "https://www.tastingtable.com/1701556/absolute-best-gluten-free-pizza-nyc-restaurants",
+    "https://www.findmeglutenfree.com/biz/nizza/238001"
+   ],
+   "_enrich": [
+    "Italienne",
+    "Restaurant",
+    "IT",
+    [
+     40.76,
+     -73.9912
+    ]
+   ]
+  },
+  {
+   "id": "r133",
+   "name": "Sobre Masa",
+   "category": "Restaurants & Cafés",
+   "zone": "Brooklyn",
+   "address": "52 Harrison Pl, Bushwick, Brooklyn, NY 11237",
+   "price": "$$",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "gfNote": "Tortillas 100 % maïs ancien nixtamalisé sur place ; presque toute la carte est sans gluten, le confirmer en commandant.",
+   "booking": "Sans réservation.",
+   "hours": "Le soir à partir de 18h (Google Maps)",
+   "about": "Tortilleria et restaurant salué par le guide Michelin : maïs mexicain ancestral, tacos et cocktails au mezcal.",
+   "tags": [
+    "Original",
+    "Dîner",
+    "Entre amis"
+   ],
+   "url": "",
+   "verification": "Vérifié le 7 déc. 2026 : ouvert selon Google Maps",
+   "toConfirm": false,
+   "rating": "4,5/5 sur Google (498 avis), relevé le 7 déc. 2026",
+   "sources": [
+    "https://guide.michelin.com/us/en/new-york-state/brooklyn/restaurant/sobre-masa",
+    "https://www.timeout.com/newyork/news/sobre-masa-expands-its-excellent-tortilla-shop-to-bushwick-101921",
+    "https://www.atly.com/gluten-free/location/SobreMasaTortilleria1"
+   ],
+   "_enrich": [
+    "Mexicaine",
+    "Restaurant",
+    "MX",
+    [
+     40.7063,
+     -73.9314
+    ]
+   ]
+  },
+  {
+   "id": "r134",
+   "name": "Colonia Verde",
+   "category": "Restaurants & Cafés",
+   "zone": "Brooklyn",
+   "address": "219 DeKalb Ave, Fort Greene, Brooklyn, NY 11205",
+   "price": "$$$",
+   "gf": "confirmer",
+   "gfLabel": "GF à confirmer",
+   "gfNote": "Nombreuses options sans gluten (dont le pain au fromage brésilien) ; un avis signale un risque de contamination croisée.",
+   "booking": "Réservation en ligne possible.",
+   "hours": "Horaires à vérifier",
+   "about": "Cuisine latino-américaine au feu de bois et une verrière-jardin à l'arrière, superbe pour un brunch ou un dîner.",
+   "tags": [
+    "Brunch",
+    "Dîner",
+    "Cocon"
+   ],
+   "url": "",
+   "verification": "Vérifié le 7 déc. 2026 : ouvert selon Google Maps",
+   "toConfirm": true,
+   "rating": "4,6/5 sur Google (1057 avis), relevé le 7 déc. 2026",
+   "sources": [
+    "https://www.atly.com/gluten-free/location/ColoniaVerde",
+    "https://www.amny.com/lifestyle/eat-and-drink/colonia-verde-wins-us-over-with-gorgeous-space-and-delicious-food-1-9556031/"
+   ],
+   "_enrich": [
+    "Latino-américaine",
+    "Restaurant",
+    null,
+    [
+     40.6897,
+     -73.9707
+    ]
+   ]
+  },
+  {
+   "id": "r135",
+   "name": "Oxomoco",
+   "category": "Restaurants & Cafés",
+   "zone": "Brooklyn",
+   "address": "128 Greenpoint Ave, Greenpoint, Brooklyn, NY 11222",
+   "price": "$$$$",
+   "gf": "confirmer",
+   "gfLabel": "GF à confirmer",
+   "gfNote": "Friteuse dédiée et nombreux plats sans gluten selon Atly ; aucun avis cœliaque détaillé trouvé.",
+   "booking": "Réservation conseillée.",
+   "hours": "Horaires à vérifier",
+   "about": "Mexicain étoilé au feu de bois, lumineux et végétal ; tacos et cocktails de haute volée.",
+   "tags": [
+    "Grande occasion",
+    "Dîner"
+   ],
+   "url": "",
+   "verification": "Vérifié le 7 déc. 2026 : ouvert selon Google Maps",
+   "toConfirm": true,
+   "rating": "4,5/5 sur Google (2583 avis), relevé le 7 déc. 2026",
+   "sources": [
+    "https://www.atly.com/gluten-free/location/Oxomoco3"
+   ],
+   "_enrich": [
+    "Mexicaine",
+    "Restaurant",
+    "MX",
+    [
+     40.7298,
+     -73.9555
+    ]
+   ]
+  },
+  {
+   "id": "r136",
+   "name": "Bistango",
+   "category": "Restaurants & Cafés",
+   "zone": "Midtown",
+   "address": "145 E 50th St (hôtel Kimberly), Midtown East, NY 10022",
+   "price": "$$",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "gfNote": "Toute la carte peut être servie sans gluten, avec un espace de préparation et un grille-pain dédiés. L'ancienne adresse de Murray Hill est fermée.",
+   "booking": "Réservation en ligne possible.",
+   "hours": "Horaires à vérifier",
+   "about": "Trattoria classique, accueil attentif : un refuge pour un dîner italien complet, du pain au dessert, sans gluten.",
+   "tags": [
+    "Dîner",
+    "Cocon"
+   ],
+   "url": "",
+   "verification": "Vérifié le 7 déc. 2026 : ouvert selon Google Maps",
+   "toConfirm": false,
+   "rating": "4,4/5 sur Google (672 avis), relevé le 7 déc. 2026",
+   "sources": [
+    "https://wheatlesswanderlust.com/gluten-free-restaurants-nyc/",
+    "https://www.mygfguide.com/gluten-free-new-york/",
+    "https://www.legalnomads.com/gluten-free-nyc/"
+   ],
+   "_enrich": [
+    "Italienne",
+    "Restaurant",
+    "IT",
+    [
+     40.7558,
+     -73.9712
+    ]
+   ]
+  }
+ ],
+ "patches": {
+  "r037": {
+   "name": "Mushtari Cafe",
+   "category": "Travailler",
+   "address": "34 W 126th St, Harlem, NY 10027 (adresse du registre sanitaire de la ville ; certains annuaires indiquent 31 W 125th St)",
+   "hours": "Lun-sam 8h-17h, fermé le dimanche (Crema ; à confirmer)",
+   "tags_add": [
+    "Travailler"
+   ],
+   "sources": [
+    "https://cremaapp.com/shop/502939bd-b0bc-4439-af8e-43f9a7e566c2",
+    "https://clean-eats-nyc-app.web.app/restaurant/50103184/mushtari-cafe.html"
+   ],
+   "pins": [
+    [
+     40.8077,
+     -73.9439
+    ]
+   ],
+   "rating": "4,6/5 sur Google (238 avis), relevé le 7 déc. 2026"
+  },
+  "r004": {
+   "tags_add": [
+    "Travailler"
+   ],
+   "sources": [
+    "https://www.atly.com/united-states/new-york/new-york/east-harlem/best-work-friendly"
+   ],
+   "rating": "4,4/5 sur Google (521 avis), relevé le 7 déc. 2026"
+  },
+  "r052": {
+   "tags_add": [
+    "Travailler"
+   ]
+  },
+  "r068": {
+   "about": "Idéal quand des amis sont en visite, ou pour rencontrer d'autres curieux en petit groupe sans se ruiner."
+  },
+  "r001": {
+   "rating": "4,8/5 sur Google (1835 avis), relevé le 7 déc. 2026"
+  },
+  "r002": {
+   "rating": "4,8/5 sur Google (336 avis), relevé le 7 déc. 2026"
+  },
+  "r003": {
+   "rating": "4,9/5 sur Google (77 avis), relevé le 7 déc. 2026"
+  },
+  "r005": {
+   "rating": "4,8/5 sur Google (672 avis), relevé le 7 déc. 2026"
+  },
+  "r006": {
+   "rating": "4,7/5 sur Google (324 avis), relevé le 7 déc. 2026"
+  },
+  "r007": {
+   "rating": "4,7/5 sur Google (219 avis), relevé le 7 déc. 2026"
+  },
+  "r008": {
+   "rating": "4,6/5 sur Google (921 avis), relevé le 7 déc. 2026"
+  },
+  "r009": {
+   "rating": "4,2/5 sur Google (534 avis), relevé le 7 déc. 2026"
+  },
+  "r010": {
+   "rating": "4,8/5 sur Google (361 avis), relevé le 7 déc. 2026"
+  },
+  "r012": {
+   "rating": "4,2/5 sur Google (1939 avis), relevé le 7 déc. 2026"
+  },
+  "r013": {
+   "rating": "4,5/5 sur Google (1625 avis), relevé le 7 déc. 2026"
+  },
+  "r014": {
+   "rating": "4,5/5 sur Google (424 avis), relevé le 7 déc. 2026"
+  },
+  "r015": {
+   "rating": "4,4/5 sur Google (3760 avis), relevé le 7 déc. 2026"
+  },
+  "r017": {
+   "rating": "4,7/5 sur Google (186 avis), relevé le 7 déc. 2026"
+  },
+  "r018": {
+   "rating": "4,8/5 sur Google (484 avis), relevé le 7 déc. 2026"
+  },
+  "r019": {
+   "rating": "4,5/5 sur Google (421 avis), relevé le 7 déc. 2026"
+  },
+  "r020": {
+   "rating": "4,6/5 sur Google (866 avis), relevé le 7 déc. 2026"
+  },
+  "r022": {
+   "rating": "3,3/5 sur Google (964 avis) : SOUS LE SEUIL de 4/5, retrait à valider, relevé le 7 déc. 2026 ; retirée le 7 déc. 2026 sur décision de Julie",
+   "_remove": true
+  },
+  "r023": {
+   "rating": "UES 4,1/5 (287 avis), Chelsea 4,4/5 (978 avis), UWS 4,3/5 (1817 avis) sur Google, relevé le 7 déc. 2026"
+  },
+  "r024": {
+   "rating": "4,5/5 sur Google (479 avis), relevé le 7 déc. 2026"
+  },
+  "r025": {
+   "rating": "4,3/5 sur Google (957 avis), relevé le 7 déc. 2026"
+  },
+  "r026": {
+   "rating": "4,7/5 sur Google (1778 avis), relevé le 7 déc. 2026"
+  },
+  "r027": {
+   "rating": "4,4/5 sur Google (1629 avis), relevé le 7 déc. 2026"
+  },
+  "r028": {
+   "rating": "Café-boulangerie 4,6/5 (424 avis), restaurant Hell's Kitchen 4,8/5 (940 avis) sur Google, relevé le 7 déc. 2026"
+  },
+  "r029": {
+   "rating": "4,7/5 sur Google (1026 avis), relevé le 7 déc. 2026"
+  },
+  "r030": {
+   "rating": "West Village 4,4/5 sur Google (1940 avis), relevé le 7 déc. 2026"
+  },
+  "r031": {
+   "rating": "4,6/5 sur Google (1280 avis), relevé le 7 déc. 2026"
+  },
+  "r032": {
+   "rating": "4,7/5 sur Google (7936 avis), relevé le 7 déc. 2026"
+  },
+  "r033": {
+   "rating": "FiDi 4,3/5 (55 avis) ; Midtown 3,8/5 (118 avis) SOUS LE SEUIL, à valider, relevé le 7 déc. 2026 ; adresse de Midtown retirée le 7 déc. 2026 sur décision de Julie",
+   "address": "100 Pearl St (FiDi) & 445 Albee Sq W (DeKalb Market Hall, Brooklyn) ; tél. 332-456-5864",
+   "pins": [
+    [
+     40.7044,
+     -74.0092
+    ],
+    [
+     40.6907,
+     -73.9832
+    ]
+   ]
+  },
+  "r034": {
+   "rating": "4,4/5 (4700 avis) et 4,8/5 (820 avis) selon l'adresse, sur Google, relevé le 7 déc. 2026"
+  },
+  "r035": {
+   "rating": "4,6/5 sur Google (786 avis), relevé le 7 déc. 2026"
+  },
+  "r036": {
+   "rating": "4,7/5 sur Google (534 avis), relevé le 7 déc. 2026"
+  },
+  "r038": {
+   "rating": "4,7/5 sur Google (273 avis), relevé le 7 déc. 2026"
+  },
+  "r039": {
+   "rating": "4,4/5 sur Google (1259 avis), relevé le 7 déc. 2026"
+  },
+  "r040": {
+   "rating": "4,7/5 sur Google (412 avis), relevé le 7 déc. 2026"
+  },
+  "r041": {
+   "rating": "4,7/5 sur Google (948 avis), relevé le 7 déc. 2026"
+  },
+  "r042": {
+   "rating": "Café 4,6/5 sur Google (3764 avis), relevé le 7 déc. 2026"
+  },
+  "r096": {
+   "rating": "Kalustyan's 4,7/5 sur Google (1741 avis), relevé le 7 déc. 2026"
+  },
+  "r095": {
+   "gfNote": "Fonio, farine de manioc/attiéké, ignames, patates douces, arachides, bissap, gingembre et plats sénégalais chez Ponty Bistro.",
+   "rating": "Ponty Bistro 4,4/5 sur Google (1237 avis) ; Pikine fermé définitivement, relevé le 7 déc. 2026"
+  }
+ }
+}

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>I ♥ NY</title>
+  <meta name="description" content="Guide éditorial et pratique de New York : adresses, balades, théâtre et carnet personnel hors ligne.">
+  <meta name="theme-color" content="#FFF7F3">
+  <meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
+  <meta name="googlebot" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <!-- iOS : mode application plein écran après « Sur l'écran d'accueil » -->
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="I ♥ NY">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/leaflet.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Aller au contenu</a>
+
+  <header class="masthead">
+    <p class="masthead__kicker">Uptown · Downtown · ailleurs</p>
+    <h1 class="masthead__title">I <span class="heart" aria-label="love">♥</span> NY</h1>
+    <p class="masthead__subtitle">My Bucket List</p>
+  </header>
+
+  <!-- Chaque onglet est rendu dans <main> par js/app.js -->
+  <main id="main" tabindex="-1"></main>
+
+  <nav class="tabbar" aria-label="Navigation principale">
+    <button class="tabbar__item" data-tab="explorer" aria-current="page">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></svg>
+      <span>Explorer</span>
+    </button>
+    <button class="tabbar__item" data-tab="theatre">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v6a8 8 0 0 1-16 0z"/><path d="M9 10h.01M15 10h.01M9 14c1.5 1.5 4.5 1.5 6 0"/></svg>
+      <span>Théâtre</span>
+    </button>
+    <button class="tabbar__item" data-tab="balades">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20l5-12 4 7 3-4 6 9z"/></svg>
+      <span>Balades</span>
+    </button>
+    <button class="tabbar__item" data-tab="local">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10l8-6 8 6v10H4z"/><path d="M10 20v-6h4v6"/></svg>
+      <span>Vie Locale</span>
+    </button>
+    <button class="tabbar__item" data-tab="yoga">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="5" r="2"/><path d="M12 8v6M5 11c2.5 1 4.5 1.2 7 1.2s4.5-.2 7-1.2M8 21l4-7 4 7"/></svg>
+      <span>Yoga</span>
+    </button>
+    <button class="tabbar__item" data-tab="carnet">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h11a1 1 0 0 1 1 1v17l-6-3-6 3V4a1 1 0 0 1 1-1z"/></svg>
+      <span>Mon Carnet</span>
+    </button>
+  </nav>
+
+  <!-- Feuille de détail d'une fiche et formulaire d'ajout/édition -->
+  <dialog id="sheet" class="sheet" aria-labelledby="sheet-title"></dialog>
+  <dialog id="form-dialog" class="sheet" aria-labelledby="form-title"></dialog>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <!-- Scripts classiques (pas de modules) : l'app marche aussi en double-cliquant sur index.html.
+       Sources lisibles dans js/*.js ; app.bundle.js est généré par tools/build.py. -->
+  <script src="data/places.js"></script>
+  <script src="data/quotes.js"></script>
+  <script src="data/moods.js"></script>
+  <script src="data/walks.js"></script>
+  <script src="data/events.js"></script>
+  <script src="js/app.bundle.js"></script>
+  <noscript>Cette application a besoin de JavaScript.</noscript>
+</body>
+</html>
