@@ -499,3 +499,14 @@ body::before{height:calc(6px + var(--safe-top));border-radius:0 0 12px 12px}
 .update-banner__close{width:36px;height:36px;border:0;border-radius:50%;background:transparent;color:#fff;font-size:1.3rem;cursor:pointer}
 .field-other{display:grid;gap:8px}
 .field-other__free[hidden]{display:none}
+
+/* ---------- Quoi de neuf (v2.2) : encart discret, fermé d'un geste ---------- */
+.news{margin:4px 0 18px;padding:14px 16px;background:var(--surface);border:1.5px solid var(--line-soft);border-radius:var(--radius)}
+.news__head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:6px}
+.news__title{font-family:var(--serif);font-size:1.05rem;margin:0}
+.news__list{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.news__item{display:flex;flex-direction:column;align-items:flex-start;gap:2px;width:100%;min-height:var(--tap);padding:6px 4px;background:none;border:0;text-align:left;font:inherit;color:var(--ink);cursor:pointer;border-radius:12px}
+.news__item:hover,.news__item:focus-visible{background:var(--sand)}
+.news__kind{font-size:.75rem;font-weight:700;color:var(--jade);text-transform:uppercase;letter-spacing:.04em}
+.news__name{font-weight:600}
+.news__detail{font-size:.85rem;color:var(--ink-soft)}

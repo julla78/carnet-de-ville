@@ -22,7 +22,7 @@ const HELP = `
       <summary>Les onglets, en un coup d'œil</summary>
       <dl class="help__tabs">
         <dt>Explorer</dt>
-        <dd>Toutes les adresses. En haut, « Envie de quoi ? » propose des idées en 3 questions, une carte surprise, des lieux proches de 103 St et une sélection à partager avec des amis de passage. Puis la citation du jour, les événements qui arrivent bientôt et les adresses de saison. Les filtres (sans gluten, cuisine, quartier…) et la vue Carte se combinent.</dd>
+        <dd>Toutes les adresses. Après une mise à jour du guide, un petit encart « Quoi de neuf » liste en tout premier les nouvelles adresses, les nouveaux événements et les dates annoncées depuis votre dernière visite : touchez un nom pour l'ouvrir, puis « Vu » pour le fermer. En dessous, « Envie de quoi ? » propose des idées en 3 questions, une carte surprise, des lieux proches de 103 St et une sélection à partager avec des amis de passage. Puis la citation du jour, les événements qui arrivent bientôt et les adresses de saison. Les filtres (sans gluten, cuisine, quartier…) et la vue Carte se combinent.</dd>
         <dt>Théâtre</dt>
         <dd>Loteries, places « rush » et cours : la routine pour voir Broadway sans payer le prix fort.</dd>
         <dt>Balades</dt>

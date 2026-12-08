@@ -14,6 +14,8 @@ import { renderMapView } from "./map.js";
 import { renderEnvies, bindEnvies } from "./envies.js";
 import { renderWalks, handleWalkClick } from "./walks.js";
 import { mountHelpButton, setupUpdates } from "./help.js";
+import { renderNews, bindNews } from "./news.js";
+import { openEvent } from "./agenda.js";
 
 const TABS = {
   explorer: {
@@ -70,6 +72,7 @@ function render(tab = current) {
   }
   const cfg = TABS[tab];
   main.innerHTML = `
+    ${cfg.envies ? renderNews() : ""}
     ${cfg.envies ? renderEnvies() : ""}
     ${cfg.boost ? renderBoost() : ""}
     ${cfg.walks ? `<div id="walks-zone">${renderWalks()}</div>` : `<h2 class="section-title">${esc(cfg.title)}</h2>`}
@@ -79,6 +82,7 @@ function render(tab = current) {
     <div id="results"></div>`;
   if (cfg.boost) bindBoost(main);
   if (cfg.envies) bindEnvies(main, (id) => openDetail(id, onChange));
+  if (cfg.envies) bindNews(main, openEvent);
   renderResults();
 }
 

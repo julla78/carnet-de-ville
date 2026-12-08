@@ -1,5 +1,9 @@
 # Journal des mises à jour
 
+## 8 décembre 2026 (v2.2.0)
+- Nouvel encart « Quoi de neuf » en haut d'Explorer (js/news.js) : nouvelles adresses, nouveaux événements et dates à venir depuis la dernière visite, calculés à partir des données ; fermé d'un geste (« Vu »). Mode d'emploi mis à jour.
+- Reprise de la vérification des lieux : r043.
+
 ## 8 décembre 2026 (v2.1.3)
 - Noglu : adresse confirmée au 1260 Madison Ave (site officiel). Ciccio Cincin : note The Infatuation 7,5/10 et plats conseillés.
 - Lieux vérifiés, aucune fermeture prouvée : r035-r042, r049, r054-r061, r104-r106, r108-r113, r115-r117 (29 lieux).

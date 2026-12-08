@@ -11247,7 +11247,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
       <summary>Les onglets, en un coup d'\u0153il</summary>
       <dl class="help__tabs">
         <dt>Explorer</dt>
-        <dd>Toutes les adresses. En haut, \xAB Envie de quoi ? \xBB propose des id\xE9es en 3 questions, une carte surprise, des lieux proches de 103 St et une s\xE9lection \xE0 partager avec des amis de passage. Puis la citation du jour, les \xE9v\xE9nements qui arrivent bient\xF4t et les adresses de saison. Les filtres (sans gluten, cuisine, quartier\u2026) et la vue Carte se combinent.</dd>
+        <dd>Toutes les adresses. Apr\xE8s une mise \xE0 jour du guide, un petit encart \xAB Quoi de neuf \xBB liste en tout premier les nouvelles adresses, les nouveaux \xE9v\xE9nements et les dates annonc\xE9es depuis votre derni\xE8re visite : touchez un nom pour l'ouvrir, puis \xAB Vu \xBB pour le fermer. En dessous, \xAB Envie de quoi ? \xBB propose des id\xE9es en 3 questions, une carte surprise, des lieux proches de 103 St et une s\xE9lection \xE0 partager avec des amis de passage. Puis la citation du jour, les \xE9v\xE9nements qui arrivent bient\xF4t et les adresses de saison. Les filtres (sans gluten, cuisine, quartier\u2026) et la vue Carte se combinent.</dd>
         <dt>Th\xE9\xE2tre</dt>
         <dd>Loteries, places \xAB rush \xBB et cours : la routine pour voir Broadway sans payer le prix fort.</dd>
         <dt>Balades</dt>
@@ -11434,6 +11434,82 @@ Ce qui n'y figure pas sera perdu.`)) return;
     });
   }
 
+  // js/news.js
+  var KEY2 = "iloveny.seen.v1";
+  var MAX = 8;
+  var news = null;
+  function snapshot() {
+    return {
+      p: ref.places.map((p) => p.id),
+      e: Object.fromEntries((ref.events || []).map((e) => [e.id, (e.dates || []).map((d) => d.start)]))
+    };
+  }
+  function save2() {
+    try {
+      localStorage.setItem(KEY2, JSON.stringify(snapshot()));
+    } catch {
+    }
+  }
+  function compute() {
+    let seen = null;
+    try {
+      seen = JSON.parse(localStorage.getItem(KEY2));
+    } catch {
+      seen = null;
+    }
+    if (!seen || !Array.isArray(seen.p) || typeof seen.e !== "object") {
+      save2();
+      return [];
+    }
+    const today2 = (/* @__PURE__ */ new Date()).toISOString().slice(0, 10);
+    const oldP = new Set(seen.p);
+    const items = [];
+    for (const p of ref.places) {
+      if (!oldP.has(p.id)) items.push({ kind: "Nouvelle adresse", name: p.name, open: p.id });
+    }
+    for (const e of ref.events || []) {
+      const before = seen.e[e.id];
+      if (!before) {
+        items.push({ kind: "Nouvel \xE9v\xE9nement", name: e.name, event: e.id });
+        continue;
+      }
+      const known = new Set(before);
+      const added = (e.dates || []).filter((d) => !known.has(d.start) && (d.end || d.start) >= today2);
+      if (added.length) items.push({ kind: "Date annonc\xE9e", name: e.name, detail: added.map((d) => d.label).join(" \xB7 "), event: e.id });
+    }
+    return items;
+  }
+  function renderNews() {
+    if (news === null) news = compute();
+    if (!news.length) return "";
+    const shown2 = news.slice(0, MAX);
+    const more = news.length - shown2.length;
+    return `
+    <section class="news" aria-labelledby="news-title">
+      <div class="news__head">
+        <h2 class="news__title" id="news-title">Quoi de neuf</h2>
+        <button class="btn btn--ghost btn--small" data-news="close" aria-label="Fermer \xAB Quoi de neuf \xBB">Vu</button>
+      </div>
+      <ul class="news__list">
+        ${shown2.map((it) => `<li><button class="news__item" ${it.open ? `data-open="${esc(it.open)}"` : `data-event="${esc(it.event)}"`}>
+          <span class="news__kind">${esc(it.kind)}</span>
+          <span class="news__name">${esc(it.name)}</span>${it.detail ? `<span class="news__detail">${esc(it.detail)}</span>` : ""}
+        </button></li>`).join("")}
+      </ul>
+      ${more > 0 ? `<p class="hint">Et ${more} autre${more > 1 ? "s" : ""} nouveaut\xE9${more > 1 ? "s" : ""} \xE0 d\xE9couvrir dans le guide.</p>` : ""}
+    </section>`;
+  }
+  function bindNews(root, openEvent2) {
+    const box = root.querySelector(".news");
+    if (!box) return;
+    box.querySelector('[data-news="close"]').onclick = () => {
+      save2();
+      news = [];
+      box.remove();
+    };
+    box.querySelectorAll("[data-event]").forEach((b) => b.onclick = () => openEvent2(b.dataset.event));
+  }
+
   // js/app.js
   var TABS = {
     explorer: {
@@ -11486,6 +11562,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
     }
     const cfg = TABS[tab];
     main.innerHTML = `
+    ${cfg.envies ? renderNews() : ""}
     ${cfg.envies ? renderEnvies() : ""}
     ${cfg.boost ? renderBoost() : ""}
     ${cfg.walks ? `<div id="walks-zone">${renderWalks()}</div>` : `<h2 class="section-title">${esc(cfg.title)}</h2>`}
@@ -11495,6 +11572,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
     <div id="results"></div>`;
     if (cfg.boost) bindBoost(main);
     if (cfg.envies) bindEnvies(main, (id) => openDetail(id, onChange));
+    if (cfg.envies) bindNews(main, openEvent);
     renderResults();
   }
   var tabPlaces = (cfg) => allPlaces().filter(cfg.match);
