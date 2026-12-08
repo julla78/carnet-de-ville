@@ -1,5 +1,9 @@
 # Journal des mises à jour
 
+## 8 décembre 2026 (v2.2.1)
+- r137 Sans Bakery : note Google 4,2/5 (25 avis), adresse précisée, pas d'horaires fixes affichés.
+- Reprise de la vérification des lieux : r043.
+
 ## 8 décembre 2026 (v2.2.0)
 - Nouvel encart « Quoi de neuf » en haut d'Explorer (js/news.js) : nouvelles adresses, nouveaux événements et dates à venir depuis la dernière visite, calculés à partir des données ; fermé d'un geste (« Vu »). Mode d'emploi mis à jour.
 - Reprise de la vérification des lieux : r043.

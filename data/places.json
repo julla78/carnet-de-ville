@@ -6053,13 +6053,13 @@
    "name": "Sans Bakery",
    "category": "Restaurants & Cafés",
    "zone": "Queens & Îles",
-   "address": "3100 47th Ave (Falchi Building), Long Island City, NY 11101",
+   "address": "The Falchi Building, 31-00 47th Ave, Long Island City, NY 11101",
    "price": "$",
    "gf": "100",
    "gfLabel": "100 % GF",
    "gfNote": "Boulangerie certifiée sans gluten (label GFCO), avec des recettes végétales.",
-   "booking": "Sans réservation ; commande en ligne et livraison possibles.",
-   "hours": "Horaires à vérifier avant de venir",
+   "booking": "Sans réservation ; commande en ligne, livraison et envoi partout aux États-Unis.",
+   "hours": "Pas d'horaires fixes affichés (Google Maps, Instagram) : petit comptoir dans le Falchi Building, surtout commande en ligne et livraison ; vérifier avant de venir",
    "about": "Boulangerie 100 % sans gluten de Long Island City : donuts, cakes du matin, brownies et lamingtons.",
    "tags": [
     "100% GF",
@@ -6067,16 +6067,17 @@
     "Sur le pouce"
    ],
    "url": "https://sansbakery-nyc.com",
-   "verification": "Vérifié le 8 déc. 2026 (site officiel actif, Edible Queens, Atly) ; horaires de la boutique à confirmer",
+   "verification": "Vérifié le 8 déc. 2026 (Google Maps, Instagram officiel, site officiel, Edible Queens)",
    "toConfirm": true,
-   "rating": "Note publique datée non trouvée le 8 déc. 2026 ; avis clients récents positifs (site officiel, nov. 2026)",
+   "rating": "4,2/5 sur Google (25 avis), relevé le 8 déc. 2026",
    "sources": [
     "https://sansbakery-nyc.com",
     "https://ediblequeens.ediblecommunities.com/eat/meet-bakery-believes-food-allergies-shouldnt-keep-you-enjoying-muffins",
     "https://www.atly.com/gluten-free/location/SansBakery3",
-    "https://www.modernluxury.com/best-gluten-free-bakeries-nyc/"
+    "https://www.modernluxury.com/best-gluten-free-bakeries-nyc/",
+    "https://www.instagram.com/sansbakery/"
    ],
-   "mapsQuery": "Sans Bakery, 3100 47th Ave",
+   "mapsQuery": "Sans Bakery, The Falchi Building, 31-00 47th Ave, Long Island City, NY 11101",
    "priceFlags": {
     "free": false,
     "min": 1,
@@ -6095,7 +6096,7 @@
     }
    ],
    "walk103": null,
-   "desc": "Boulangerie certifiée 100 % sans gluten, installée dans le Falchi Building de Long Island City. On y trouve des donuts glacés (cannelle-sucre, framboise), du banana bread, du pain à la courgette, des brownies classiques ou végétaux et des lamingtons. Tout se commande aussi en ligne."
+   "desc": "Boulangerie certifiée 100 % sans gluten, avec un petit comptoir dans le Falchi Building de Long Island City. On y trouve des donuts glacés (cannelle-sucre, framboise, cidre), du banana bread, du pain à la courgette, des brownies classiques ou végétaux, des barres à la framboise et des lamingtons. Les avis Google citent surtout les brownies et le muffin au chocolat ; tout se commande aussi en ligne."
   },
   {
    "id": "r138",
