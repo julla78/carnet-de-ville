@@ -6,7 +6,7 @@
    Le carnet personnel (localStorage / IndexedDB) n'est jamais touché ici.
    Incrémenter VERSION à chaque publication.
    ========================================================================== */
-const VERSION = "v2.0.10";
+const VERSION = "v2.0.11";
 const CACHE = `iloveny-${VERSION}`;
 
 const SHELL = [
