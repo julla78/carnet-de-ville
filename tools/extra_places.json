@@ -1197,6 +1197,122 @@
      -73.9712
     ]
    ]
+  },
+  {
+   "id": "r137",
+   "name": "Sans Bakery",
+   "category": "Restaurants & Cafés",
+   "zone": "Queens & Îles",
+   "address": "3100 47th Ave (Falchi Building), Long Island City, NY 11101",
+   "price": "$",
+   "gf": "100",
+   "gfLabel": "100 % GF",
+   "gfNote": "Boulangerie certifiée sans gluten (label GFCO), avec des recettes végétales.",
+   "booking": "Sans réservation ; commande en ligne et livraison possibles.",
+   "hours": "Horaires à vérifier avant de venir",
+   "about": "Boulangerie 100 % sans gluten de Long Island City : donuts, cakes du matin, brownies et lamingtons.",
+   "tags": [
+    "100% GF",
+    "Boulangerie",
+    "Sur le pouce"
+   ],
+   "url": "https://sansbakery-nyc.com",
+   "verification": "Vérifié le 8 déc. 2026 (site officiel actif, Edible Queens, Atly) ; horaires de la boutique à confirmer",
+   "toConfirm": true,
+   "rating": "Note publique datée non trouvée le 8 déc. 2026 ; avis clients récents positifs (site officiel, nov. 2026)",
+   "sources": [
+    "https://sansbakery-nyc.com",
+    "https://ediblequeens.ediblecommunities.com/eat/meet-bakery-believes-food-allergies-shouldnt-keep-you-enjoying-muffins",
+    "https://www.atly.com/gluten-free/location/SansBakery3",
+    "https://www.modernluxury.com/best-gluten-free-bakeries-nyc/"
+   ],
+   "_enrich": [
+    "Pâtisserie",
+    "Boulangerie & pâtisserie",
+    null,
+    [
+     40.7426,
+     -73.9357
+    ]
+   ]
+  },
+  {
+   "id": "r138",
+   "name": "Kati Shop",
+   "category": "Restaurants & Cafés",
+   "zone": "Midtown",
+   "address": "162 E 55th St, NY 10022 ; 104 W 37th St, NY 10018 ; 100 Park Ave (40th-41st St), NY",
+   "price": "$",
+   "gf": "100",
+   "gfLabel": "100 % GF",
+   "gfNote": "Toute la carte est sans gluten (et sans fruits à coque) selon les avis Find Me Gluten Free.",
+   "booking": "Sans réservation ; à emporter ou sur place.",
+   "hours": "Lun-ven 11h-20h30, fermé sam-dim",
+   "about": "Cantine thaïe rapide de Midtown : bols de riz et currys à composer, parfaite pour un déjeuner sans gluten en semaine.",
+   "tags": [
+    "100% GF",
+    "Déjeuner",
+    "Sur le pouce",
+    "Thaï"
+   ],
+   "url": "https://www.instagram.com/katishopnyc/",
+   "verification": "Vérifié le 8 déc. 2026 (Instagram officiel, Tripadvisor, Find Me Gluten Free)",
+   "toConfirm": false,
+   "rating": "5/5 sur Tripadvisor (7 avis, le dernier de mai 2026), relevé le 8 déc. 2026 ; 25 avis « Excellent » sur 28 sur Find Me Gluten Free",
+   "sources": [
+    "https://www.instagram.com/katishopnyc/",
+    "https://www.tripadvisor.com/Restaurant_Review-g60763-d19283766-Reviews-Kati_Shop-New_York_City_New_York.html",
+    "https://findmeglutenfree.com/biz/kati-shop/4642628856053760",
+    "https://www.ubereats.com/store/kati-shop-west-37th-street/LWVWxCF4RnmrEapVEQMPBA"
+   ],
+   "_enrich": [
+    "Thaïlandaise",
+    "Comptoir & street food",
+    "TH",
+    [
+     40.7596,
+     -73.9692
+    ]
+   ]
+  },
+  {
+   "id": "r139",
+   "name": "Ciccio Cincin",
+   "category": "Restaurants & Cafés",
+   "zone": "Downtown",
+   "address": "681 Washington St (angle Charles St), West Village, NY 10014",
+   "price": "$$",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "gfNote": "Peu de plats marqués sans gluten : les gnocchis maison aux Saint-Jacques et petits pois. Demander pour le reste.",
+   "booking": "Réservation conseillée le week-end.",
+   "hours": "Mar-jeu 16h45-21h45, ven-sam 16h45-22h15, dim 16h45-21h30, fermé le lundi",
+   "about": "Trattoria et bar à aperitivo du West Village, juste à côté du Hungry Llama : pâtes fraîches, spritz et negroni.",
+   "tags": [
+    "Italie",
+    "Dîner",
+    "Apéro",
+    "West Village"
+   ],
+   "url": "",
+   "verification": "Vérifié le 8 déc. 2026 (carte Toast, En Primeur Club juin 2026, Appetito nov. 2025)",
+   "toConfirm": true,
+   "rating": "8,9/10 sur Atly, relevé le 8 déc. 2026 (note Google non relevée)",
+   "sources": [
+    "https://www.toasttab.com/local/order/ciccio-wv-681-washington-street/r-7b497ab6-f6f9-4e07-964a-e904d8ea6551",
+    "https://www.enprimeurclub.com/bars/ciccio-cincin-new-york-city-bar",
+    "https://www.atly.com/location/CiccioCincin",
+    "https://appetitomagazine.com/news/appetito-hosts-brunch-at-ciccio-cincin-in-nycs-west-village"
+   ],
+   "_enrich": [
+    "Italienne",
+    "Restaurant",
+    "IT",
+    [
+     40.7345,
+     -74.0083
+    ]
+   ]
   }
  ],
  "patches": {

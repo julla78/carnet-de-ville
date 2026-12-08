@@ -188,6 +188,7 @@ def main():
             "r112": [pin((40.74690, -73.88880), "Jackson Heights"), pin((40.71430, -73.95500), "Williamsburg"), pin((40.72450, -73.99240), "E Houston St & Bowery")],
             "r116": [pin((40.78540, -73.97450), "Upper West Side"), pin((40.75620, -73.99250), "Midtown")],
             "r117": [pin((40.70860, -73.95520), "Williamsburg"), pin((40.72640, -73.98380), "East Village")],
+            "r138": [pin((40.75960, -73.96920), "E 55th St"), pin((40.75190, -73.98680), "W 37th St"), pin((40.75100, -73.97880), "100 Park Ave")],
             "r119": [pin((40.73339, -74.00562), "West Village"), pin((40.72890, -73.98000), "East Village"), pin((40.75860, -73.97610), "Midtown"), pin((40.76740, -73.95660), "Upper East Side")],
         }
         E[x["id"]] = (cu, ty, co, MULTI.get(x["id"]) or [pin(ll)])
