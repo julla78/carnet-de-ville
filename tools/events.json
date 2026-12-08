@@ -128,8 +128,8 @@
    "dates": [
     {
      "start": "2026-11-14",
-     "end": "2027-01-17",
-     "label": "14 nov. 2026 – 17 janv. 2027"
+     "end": "2027-01-10",
+     "label": "14 nov. 2026 – 10 janv. 2027"
     }
    ],
    "free": false,
@@ -141,7 +141,8 @@
    "url": "https://www.nybg.org",
    "sources": [
     "https://secretnyc.co/nyc-holiday-markets-2026-christmas-markets-schedule/",
-    "https://www.bxtimes.com/?p=130670"
+    "https://www.bxtimes.com/?p=130670",
+    "https://www.nybg.org/?p=696737"
    ]
   },
   {
@@ -250,6 +251,11 @@
      "start": "2026-01-09",
      "end": "2026-01-09",
      "label": "Édition 2026 : marathon de Manhattan le 9 janv."
+    },
+    {
+     "start": "2027-01-12",
+     "end": "2027-01-19",
+     "label": "Édition 2027 : 12 – 19 janv."
     }
    ],
    "free": false,
@@ -261,7 +267,9 @@
    "url": "https://www.winterjazzfest.com",
    "sources": [
     "https://www.winterjazzfest.com/manhattan-marathon-1/9/26",
-    "https://nycgo.com/annual-events"
+    "https://nycgo.com/annual-events",
+    "https://avantmusicnews.com/2026/10/03/nyc-winter-jazzfest-2027-william-parker-at-75-coltrane-100-and-first-wave-lineup/",
+    "https://tickets.venuepilot.com/e/marathon-winter-jazzfest-2027-2027-01-12-winter-jazzfest-new-york-28f7cf"
    ]
   },
   {
@@ -313,6 +321,11 @@
      "start": "2026-03-01",
      "end": "2026-03-01",
      "label": "Édition 2026 : parade le 1er mars"
+    },
+    {
+     "start": "2027-02-21",
+     "end": "2027-02-21",
+     "label": "Édition 2027 : parade le 21 févr."
     }
    ],
    "free": true,
@@ -324,7 +337,9 @@
    "url": "https://www.timeout.com/newyork/events-festivals/chinese-new-year-parade",
    "sources": [
     "https://timeout.com/newyork/events-festivals/chinese-new-year-parade",
-    "https://nycgo.com/annual-events"
+    "https://nycgo.com/annual-events",
+    "https://www.nyctourism.com/events/lunar-new-year-parade-festival",
+    "https://www.inyourpocket.com/united-states/articles/lunar-new-year-in-the-usa-where-to-celebrate"
    ]
   },
   {
@@ -345,6 +360,11 @@
      "start": "2026-02-07",
      "end": "2026-04-26",
      "label": "Édition 2026 : 7 févr. – 26 avr."
+    },
+    {
+     "start": "2027-02-06",
+     "end": "2027-04-25",
+     "label": "Édition 2027 : 6 févr. – 25 avr."
     }
    ],
    "free": false,
@@ -356,7 +376,9 @@
    "url": "https://www.nybg.org",
    "sources": [
     "https://www.bxtimes.com/?p=130670",
-    "https://secretnyc.co/nyc-street-fairs-festivals-2026-schedule/"
+    "https://secretnyc.co/nyc-street-fairs-festivals-2026-schedule/",
+    "https://www.iloveny.com/thebeat/post/new-york-botanical-garden-exhibitions-announced-through-2028/",
+    "https://floristsreview.com/event/the-orchid-show-2027-new-york-botanical-garden/"
    ]
   },
   {
