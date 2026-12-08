@@ -1,5 +1,10 @@
 # Journal des mises à jour
 
+## 8 décembre 2026 (v2.1.2)
+- Liste Modern Luxury des boulangeries sans gluten : 7 sur 9 déjà présentes ; ajout de r140 Postcard (West Village) et r141 Noglu (UES).
+- r139 Ciccio Cincin : aubergine cuite ajoutée aux plats sans gluten.
+- Reprise de la vérification des lieux : r035.
+
 ## 8 décembre 2026 (v2.1.1)
 - Adresses ajoutées : r137 Sans Bakery (Long Island City, 100 % GF certifiée), r138 Kati Shop (thaï 100 % GF, 3 adresses à Midtown), r139 Ciccio Cincin (italien, West Village).
 - À faire : compléter avec les boulangeries de la liste Modern Luxury.
