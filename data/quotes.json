@@ -590,13 +590,6 @@
   },
   {
    "kind": "song",
-   "text": "Hey Ya!",
-   "author": "OutKast",
-   "category": "Chanson",
-   "listen": "https://www.youtube.com/watch?v=PWgvGjAhvIw"
-  },
-  {
-   "kind": "song",
    "text": "Girl on Fire",
    "author": "Alicia Keys",
    "category": "Chanson",
@@ -629,13 +622,6 @@
    "author": "Beyoncé",
    "category": "Chanson",
    "listen": "https://www.youtube.com/watch?v=VBmMU_iwe6U"
-  },
-  {
-   "kind": "song",
-   "text": "Born This Way",
-   "author": "Lady Gaga",
-   "category": "Chanson",
-   "listen": "https://www.youtube.com/watch?v=wV1FrqwZyKw"
   },
   {
    "kind": "song",
@@ -699,13 +685,6 @@
    "author": "Angèle",
    "category": "Chanson",
    "listen": "https://www.youtube.com/watch?v=YujAn8QpOWY"
-  },
-  {
-   "kind": "song",
-   "text": "Quand on n'a que l'amour",
-   "author": "Jacques Brel",
-   "category": "Chanson",
-   "listen": "https://www.youtube.com/watch?v=WXnvi9R5KvQ"
   },
   {
    "kind": "song",
@@ -804,6 +783,90 @@
    "author": "Pomme",
    "category": "Chanson",
    "listen": "https://www.youtube.com/watch?v=VnbOcItqZPo"
+  },
+  {
+   "kind": "song",
+   "text": "Empire State of Mind (Part II) Broken Down",
+   "author": "Alicia Keys",
+   "category": "Chanson",
+   "listen": "https://www.youtube.com/watch?v=_W44NZvHc9I"
+  },
+  {
+   "kind": "song",
+   "text": "At Last",
+   "author": "Etta James",
+   "category": "Chanson",
+   "listen": "https://www.youtube.com/watch?v=1qJU8G7gR_g"
+  },
+  {
+   "kind": "song",
+   "text": "Jumpin', Jumpin'",
+   "author": "Destiny's Child",
+   "category": "Chanson",
+   "listen": "https://www.youtube.com/watch?v=Vjw92oUduEM"
+  },
+  {
+   "kind": "song",
+   "text": "Love Like This",
+   "author": "Faith Evans",
+   "category": "Chanson",
+   "listen": "https://www.youtube.com/watch?v=w1QzBQKYbag"
+  },
+  {
+   "kind": "song",
+   "text": "U Can't Touch This",
+   "author": "MC Hammer",
+   "category": "Chanson",
+   "listen": "https://www.youtube.com/watch?v=otCpCn0l4Wo"
+  },
+  {
+   "kind": "song",
+   "text": "I Want You Back",
+   "author": "The Jackson 5",
+   "category": "Chanson",
+   "listen": "https://www.youtube.com/watch?v=UvynvnxZJ3Q"
+  },
+  {
+   "kind": "song",
+   "text": "Waterfalls",
+   "author": "TLC",
+   "category": "Chanson",
+   "listen": "https://www.youtube.com/watch?v=8WEtxJ4-sh4"
+  },
+  {
+   "kind": "song",
+   "text": "Rapper's Delight",
+   "author": "The Sugarhill Gang",
+   "category": "Chanson",
+   "listen": "https://www.youtube.com/watch?v=UBRKxCg7l9E"
+  },
+  {
+   "kind": "song",
+   "text": "Like a Prayer",
+   "author": "Madonna",
+   "category": "Chanson",
+   "listen": "https://www.youtube.com/watch?v=79fzeNUqQbQ"
+  },
+  {
+   "kind": "song",
+   "text": "Faith",
+   "author": "George Michael",
+   "category": "Chanson",
+   "listen": "https://www.youtube.com/watch?v=6Cs3Pvmmv0E"
+  },
+  {
+   "kind": "song",
+   "text": "The Breaks",
+   "author": "Kurtis Blow",
+   "category": "Chanson",
+   "listen": "https://www.youtube.com/watch?v=ulBhSNEkMrM"
+  },
+  {
+   "kind": "song",
+   "text": "Jump Around",
+   "author": "House of Pain",
+   "category": "Chanson",
+   "listen": "https://www.youtube.com/watch?v=yYl597lyZvo"
   }
  ]
 }
