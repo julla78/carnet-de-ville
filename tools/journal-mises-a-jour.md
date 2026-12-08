@@ -1,5 +1,10 @@
 # Journal des mises à jour
 
+## 8 décembre 2026 (v2.1.3)
+- Noglu : adresse confirmée au 1260 Madison Ave (site officiel). Ciccio Cincin : note The Infatuation 7,5/10 et plats conseillés.
+- Lieux vérifiés, aucune fermeture prouvée : r035-r042, r049, r054-r061, r104-r106, r108-r113, r115-r117 (29 lieux).
+- Reprise de la vérification des lieux : r043-r048, r050-r053, r107, r114, puis r062 et suivants (r118-r136 contrôlés sur Google Maps le 7 déc.).
+
 ## 8 décembre 2026 (v2.1.2)
 - Liste Modern Luxury des boulangeries sans gluten : 7 sur 9 déjà présentes ; ajout de r140 Postcard (West Village) et r141 Noglu (UES).
 - r139 Ciccio Cincin : aubergine cuite ajoutée aux plats sans gluten.

@@ -6170,7 +6170,7 @@
    "gfNote": "Deux plats sans gluten repérés : les gnocchis maison aux Saint-Jacques et petits pois, et l'aubergine cuite. Demander pour le reste.",
    "booking": "Réservation conseillée le week-end.",
    "hours": "Mar-jeu 16h45-21h45, ven-sam 16h45-22h15, dim 16h45-21h30, fermé le lundi",
-   "about": "Trattoria et bar à aperitivo du West Village, juste à côté du Hungry Llama : pâtes fraîches, spritz et negroni.",
+   "about": "Trattoria italo-asiatique et bar à aperitivo du West Village, juste à côté du Hungry Llama : pâtes fraîches, lumière de bougies, idéal en tête-à-tête.",
    "tags": [
     "Italie",
     "Dîner",
@@ -6179,13 +6179,14 @@
    ],
    "url": "",
    "verification": "Vérifié le 8 déc. 2026 (carte Toast, En Primeur Club juin 2026, Appetito nov. 2025)",
-   "toConfirm": true,
-   "rating": "8,9/10 sur Atly, relevé le 8 déc. 2026 (note Google non relevée)",
+   "toConfirm": false,
+   "rating": "7,5/10 dans The Infatuation (critique de mars 2025) ; 8,9/10 sur Atly, relevé le 8 déc. 2026",
    "sources": [
     "https://www.toasttab.com/local/order/ciccio-wv-681-washington-street/r-7b497ab6-f6f9-4e07-964a-e904d8ea6551",
     "https://www.enprimeurclub.com/bars/ciccio-cincin-new-york-city-bar",
     "https://www.atly.com/location/CiccioCincin",
-    "https://appetitomagazine.com/news/appetito-hosts-brunch-at-ciccio-cincin-in-nycs-west-village"
+    "https://appetitomagazine.com/news/appetito-hosts-brunch-at-ciccio-cincin-in-nycs-west-village",
+    "https://www.theinfatuation.com/new-york/reviews/ciccio-cincin"
    ],
    "mapsQuery": "Ciccio Cincin, 681 Washington St",
    "priceFlags": {
@@ -6206,7 +6207,7 @@
     }
    ],
    "walk103": null,
-   "desc": "Restaurant italien et bar à aperitivo du West Village, voisin du Hungry Llama. À la carte : polpettine à la sauce tomate, burrata, carbonara, tagliata de bœuf et tiramisu ; les avis saluent surtout les pâtes. Côté sans gluten : les gnocchis maison aux Saint-Jacques et l'aubergine cuite."
+   "desc": "Restaurant italien aux touches asiatiques, éclairé à la bougie, juste à côté du Hungry Llama. The Infatuation conseille les mafalde au ragù de canard, la chitarra à l'oursin et au nori, les jiaozi au sanglier et les gnudi ricotta-épinards ; la carte propose aussi polpettine, burrata, carbonara et tiramisu. Côté sans gluten : les gnocchis maison aux Saint-Jacques et l'aubergine cuite."
   },
   {
    "id": "r140",
@@ -6277,11 +6278,12 @@
     "Brunch",
     "France"
    ],
-   "url": "",
-   "verification": "Vérifié le 8 déc. 2026 (Atly, Modern Luxury, Franki mai 2026) ; numéro exact (1260 ou 1266) à confirmer",
-   "toConfirm": true,
+   "url": "https://nogluny.com",
+   "verification": "Vérifié le 8 déc. 2026 (site officiel nogluny.com, Atly, Modern Luxury) ; horaires à confirmer",
+   "toConfirm": false,
    "rating": "4,8/5 sur Franki (4 avis), mis à jour en mai 2026, relevé le 8 déc. 2026",
    "sources": [
+    "https://nogluny.com",
     "https://www.atly.com/location/Noglu",
     "https://www.modernluxury.com/best-gluten-free-bakeries-nyc/",
     "https://frankiapp.com/business/noglu-47094.md",
@@ -6306,7 +6308,7 @@
     }
    ],
    "walk103": 16,
-   "desc": "Pâtisserie-boulangerie française 100 % sans gluten de Madison Avenue, avec une carte qui change au fil des saisons. On y trouve des éclairs (pistache), des choux à la crème, des brioches, des pains, des muffins, ainsi que des salades et un brunch. Le glacier Glace, voisin, appartient à la même maison."
+   "desc": "Pâtisserie-boulangerie française 100 % sans gluten de Madison Avenue, avec une carte qui change au fil des saisons. Les best-sellers : tarte au citron, éclairs, choux à la crème, muffins, donuts et scones à la myrtille, mais aussi brioches, pains, salades et brunch. Le glacier Glace, voisin, appartient à la même maison."
   }
  ]
 }

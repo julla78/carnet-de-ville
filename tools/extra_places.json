@@ -1287,7 +1287,7 @@
    "gfNote": "Deux plats sans gluten repérés : les gnocchis maison aux Saint-Jacques et petits pois, et l'aubergine cuite. Demander pour le reste.",
    "booking": "Réservation conseillée le week-end.",
    "hours": "Mar-jeu 16h45-21h45, ven-sam 16h45-22h15, dim 16h45-21h30, fermé le lundi",
-   "about": "Trattoria et bar à aperitivo du West Village, juste à côté du Hungry Llama : pâtes fraîches, spritz et negroni.",
+   "about": "Trattoria italo-asiatique et bar à aperitivo du West Village, juste à côté du Hungry Llama : pâtes fraîches, lumière de bougies, idéal en tête-à-tête.",
    "tags": [
     "Italie",
     "Dîner",
@@ -1296,13 +1296,14 @@
    ],
    "url": "",
    "verification": "Vérifié le 8 déc. 2026 (carte Toast, En Primeur Club juin 2026, Appetito nov. 2025)",
-   "toConfirm": true,
-   "rating": "8,9/10 sur Atly, relevé le 8 déc. 2026 (note Google non relevée)",
+   "toConfirm": false,
+   "rating": "7,5/10 dans The Infatuation (critique de mars 2025) ; 8,9/10 sur Atly, relevé le 8 déc. 2026",
    "sources": [
     "https://www.toasttab.com/local/order/ciccio-wv-681-washington-street/r-7b497ab6-f6f9-4e07-964a-e904d8ea6551",
     "https://www.enprimeurclub.com/bars/ciccio-cincin-new-york-city-bar",
     "https://www.atly.com/location/CiccioCincin",
-    "https://appetitomagazine.com/news/appetito-hosts-brunch-at-ciccio-cincin-in-nycs-west-village"
+    "https://appetitomagazine.com/news/appetito-hosts-brunch-at-ciccio-cincin-in-nycs-west-village",
+    "https://www.theinfatuation.com/new-york/reviews/ciccio-cincin"
    ],
    "_enrich": [
     "Italienne",
@@ -1372,11 +1373,12 @@
     "Brunch",
     "France"
    ],
-   "url": "",
-   "verification": "Vérifié le 8 déc. 2026 (Atly, Modern Luxury, Franki mai 2026) ; numéro exact (1260 ou 1266) à confirmer",
-   "toConfirm": true,
+   "url": "https://nogluny.com",
+   "verification": "Vérifié le 8 déc. 2026 (site officiel nogluny.com, Atly, Modern Luxury) ; horaires à confirmer",
+   "toConfirm": false,
    "rating": "4,8/5 sur Franki (4 avis), mis à jour en mai 2026, relevé le 8 déc. 2026",
    "sources": [
+    "https://nogluny.com",
     "https://www.atly.com/location/Noglu",
     "https://www.modernluxury.com/best-gluten-free-bakeries-nyc/",
     "https://frankiapp.com/business/noglu-47094.md",
