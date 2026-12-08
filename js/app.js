@@ -13,6 +13,7 @@ import { esc, toast } from "./util.js";
 import { renderMapView } from "./map.js";
 import { renderEnvies, bindEnvies } from "./envies.js";
 import { renderWalks, handleWalkClick } from "./walks.js";
+import { mountHelpButton, setupUpdates } from "./help.js";
 
 const TABS = {
   explorer: {
@@ -145,6 +146,7 @@ main.addEventListener("input", (e) => {
 
 /* ---------- Démarrage ---------- */
 (async function start() {
+  mountHelpButton();
   try {
     await loadReference();
   } catch {
@@ -152,12 +154,8 @@ main.addEventListener("input", (e) => {
     return;
   }
   const fromHash = location.hash.slice(1);
-  render(TABS[fromHash] ? fromHash : "explorer");
+  render(Object.hasOwn(TABS, fromHash) ? fromHash : "explorer");
   checkQuota();
   // Le service worker n'existe qu'en http(s) : ignoré quand on ouvre le fichier en local.
-  if ("serviceWorker" in navigator && location.protocol.startsWith("http")) {
-    const hadController = Boolean(navigator.serviceWorker.controller);
-    navigator.serviceWorker.register("service-worker.js").catch(() => {});
-    navigator.serviceWorker.addEventListener("controllerchange", () => { if (hadController) toast("Guide mis à jour"); });
-  }
+  setupUpdates();
 })();

@@ -167,8 +167,8 @@ export function openEvent(id, back) {
     <div class="btn-row">
       <button class="btn ${wished(e.id) ? "btn--accent" : "btn--ghost"} btn--small" data-wish aria-pressed="${wished(e.id)}">${wished(e.id) ? "♥ J'ai envie d'y aller" : "♡ J'ai envie d'y aller"}</button>
       ${n.confirmed ? `<button class="btn btn--primary btn--small" data-ics>Ajouter à mon calendrier</button>` : ""}
-      ${e.address ? `<a class="btn btn--ghost btn--small" href="${esc(mapsUrl(e.address))}" target="_blank" rel="noopener">Itinéraire</a>` : ""}
-      ${url ? `<a class="btn btn--ghost btn--small" href="${esc(url)}" target="_blank" rel="noopener">Site et programme</a>` : ""}
+      ${e.address ? `<a class="btn btn--ghost btn--small" href="${esc(mapsUrl(e.address))}" target="_blank" rel="noopener noreferrer">Itinéraire</a>` : ""}
+      ${url ? `<a class="btn btn--ghost btn--small" href="${esc(url)}" target="_blank" rel="noopener noreferrer">Site et programme</a>` : ""}
     </div>
     ${n.confirmed ? "" : `<p class="hint">Les dates de la prochaine édition sont publiées en général quelques semaines avant : le lien ci-dessus les donne dès qu'elles sortent.</p>`}
     ${back ? `<button class="btn btn--ghost btn--small" data-back>← Retour à l'agenda</button>` : ""}`,

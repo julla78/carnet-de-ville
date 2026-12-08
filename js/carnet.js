@@ -3,7 +3,7 @@
    sauvegarde / restauration JSON et espace local utilisé.
    ========================================================================== */
 import { ref } from "./data.js";
-import { carnet, save, replaceAll, photos, localStorageBytes, askPersistence } from "./store.js";
+import { carnet, save, replaceAll, photos, localStorageBytes, askPersistence, sanitizePhoto, lastBackup, markBackup } from "./store.js";
 import { renderCards } from "./cards.js";
 import { renderMyQuotes, bindMyQuotes } from "./quotes.js";
 import { esc, toast, formatBytes } from "./util.js";
@@ -42,7 +42,8 @@ export function renderCarnet() {
 
     <section class="panel" aria-labelledby="backup-title">
       <h3 id="backup-title">Sauvegarde</h3>
-      <p class="hint">Une sauvegarde par mois suffit. Sur iPhone : « Exporter », puis « Enregistrer dans Fichiers » et choisir iCloud Drive. Pour restaurer, « Importer » et sélectionner ce fichier.</p>
+      <p class="hint">Votre carnet n'existe que sur ce téléphone. La sauvegarde en fait une copie que vous rangez où vous voulez (iCloud Drive conseillé). Sur iPhone : « Exporter », puis « Enregistrer dans Fichiers ». Pour restaurer : « Importer » et choisir ce fichier. Le mode d'emploi (bouton ? en haut) explique tout.</p>
+      <p class="hint" id="last-backup">${backupLine()}</p>
       <div class="btn-row">
         <button class="btn btn--primary btn--small" data-action="export">Exporter ma sauvegarde (JSON)</button>
         <label class="btn btn--ghost btn--small">Importer une sauvegarde (JSON)
@@ -53,6 +54,12 @@ export function renderCarnet() {
       <div class="meter" id="meter"><span style="width:0%"></span></div>
       <p class="hint" id="meter-text">Calcul en cours…</p>
     </section>`;
+}
+
+function backupLine() {
+  const d = lastBackup();
+  return d ? `Dernière sauvegarde exportée depuis ce téléphone : ${esc(d.toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric" }))}.`
+    : "Aucune sauvegarde exportée depuis ce téléphone pour l'instant.";
 }
 
 export function bindCarnet(root, rerender) {
@@ -90,7 +97,7 @@ export async function checkQuota() {
 }
 
 /* ---------- Export / import ---------- */
-async function exportBackup() {
+export async function exportBackup() {
   const payload = {
     app: "i-love-ny",
     format: 1,
@@ -103,28 +110,47 @@ async function exportBackup() {
   const file = new File([blob], name, { type: "application/json" });
   // Sur iPhone, la feuille de partage propose « Enregistrer dans Fichiers ».
   if (navigator.canShare?.({ files: [file] })) {
-    try { await navigator.share({ files: [file], title: name }); return; }
+    try { await navigator.share({ files: [file], title: name }); backupDone(); return; }
     catch (e) { if (e.name === "AbortError") return; }
   }
   const a = Object.assign(document.createElement("a"), { href: URL.createObjectURL(blob), download: name });
   document.body.append(a); a.click(); a.remove();
   setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+  backupDone();
   toast("Sauvegarde exportée");
 }
 
+function backupDone() {
+  markBackup();
+  const el = document.getElementById("last-backup");
+  if (el) el.textContent = backupLine().replace(/&#39;/g, "'");
+}
+
+const MAX_BACKUP_BYTES = 200 * 1024 * 1024; // 200 Mo : bien au-delà d'un carnet normal
+
 async function importBackup(file, rerender) {
   if (!file) return;
+  if (file.size > MAX_BACKUP_BYTES) { toast("Ce fichier est trop volumineux pour être une sauvegarde I ♥ NY."); return; }
+  let data;
   try {
-    const data = JSON.parse(await file.text());
-    if (data.app !== "i-love-ny" || !data.carnet) throw new Error("format");
-    if (!confirm("Remplacer le carnet actuel par cette sauvegarde ?")) return;
+    data = JSON.parse(await file.text());
+    if (!data || data.app !== "i-love-ny" || typeof data.carnet !== "object" || !data.carnet) throw new Error("format");
+  } catch {
+    toast("Ce fichier n'est pas une sauvegarde I ♥ NY valide.");
+    return;
+  }
+  const list = (Array.isArray(data.photos) ? data.photos : []).map(sanitizePhoto).filter(Boolean);
+  const when = typeof data.exportedAt === "string" && !Number.isNaN(Date.parse(data.exportedAt))
+    ? ` du ${new Date(data.exportedAt).toLocaleDateString("fr-FR")}` : "";
+  if (!confirm(`Remplacer le carnet actuel par cette sauvegarde${when} ?\nCe qui n'y figure pas sera perdu.`)) return;
+  try {
     replaceAll(data.carnet);
     await photos.clear();
-    for (const p of data.photos || []) if (p?.id && String(p.dataUrl).startsWith("data:image/")) await photos.put(p);
+    for (const p of list) await photos.put(p);
     toast("Sauvegarde restaurée");
     rerender();
   } catch {
-    toast("Ce fichier n'est pas une sauvegarde I ♥ NY valide.");
+    toast("La restauration a échoué : la mémoire du téléphone est peut-être pleine.", 5000);
   }
 }
 

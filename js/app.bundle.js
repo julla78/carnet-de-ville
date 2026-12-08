@@ -76,10 +76,80 @@
       updatedAt: null
     };
   }
+  var BAD_KEYS = /* @__PURE__ */ new Set(["__proto__", "constructor", "prototype"]);
+  var MAX_TEXT = 8e3;
+  var MAX_ITEMS = 5e3;
+  function clean(value, depth = 0) {
+    if (depth > 6 || value == null) return null;
+    if (typeof value === "string") return value.slice(0, MAX_TEXT);
+    if (typeof value === "number") return Number.isFinite(value) ? value : null;
+    if (typeof value === "boolean") return value;
+    if (Array.isArray(value)) return value.slice(0, MAX_ITEMS).map((v) => clean(v, depth + 1));
+    if (typeof value === "object") {
+      const out = {};
+      for (const [k, v] of Object.entries(value).slice(0, MAX_ITEMS)) {
+        if (!BAD_KEYS.has(k) && k.length <= 80) out[k] = clean(v, depth + 1);
+      }
+      return out;
+    }
+    return null;
+  }
+  var str = (v, max = MAX_TEXT) => typeof v === "string" ? v.slice(0, max) : "";
+  var strList = (v) => Array.isArray(v) ? v.filter((x) => typeof x === "string") : [];
+  var obj = (v) => v && typeof v === "object" && !Array.isArray(v) ? v : {};
+  var SAFE_ID = /^[\w.-]{1,60}$/;
+  function sanitizeCarnet(raw) {
+    const c = obj(clean(raw));
+    const out = { ...c, ...blank() };
+    out.schema = 1;
+    for (const [id, e] of Object.entries(obj(c.places))) {
+      if (!SAFE_ID.test(id)) continue;
+      const x = obj(e);
+      out.places[id] = {
+        ...x,
+        done: x.done === true,
+        rating: Math.max(0, Math.min(5, Math.round(Number(x.rating) || 0))),
+        note: str(x.note),
+        photos: strList(x.photos).filter((p) => SAFE_ID.test(p)),
+        edits: sanitizePlace(obj(x.edits))
+      };
+    }
+    out.custom = (Array.isArray(c.custom) ? c.custom : []).map((p) => sanitizePlace(obj(p))).filter((p) => SAFE_ID.test(p.id || "") && p.name);
+    out.moods = c.moods ?? null;
+    out.myQuotes = (Array.isArray(c.myQuotes) ? c.myQuotes : []).map(obj).filter((q) => q.text).map((q) => ({ text: str(q.text), author: str(q.author, 300) }));
+    out.friends = strList(c.friends);
+    if ("eventWishes" in c) out.eventWishes = strList(c.eventWishes);
+    if ("hiddenQuotes" in c) out.hiddenQuotes = strList(c.hiddenQuotes);
+    if ("myVideos" in c) out.myVideos = (Array.isArray(c.myVideos) ? c.myVideos : []).map(obj).map((v) => ({ title: str(v.title, 300), url: str(v.url, 1e3) })).filter((v) => v.url);
+    out.updatedAt = typeof c.updatedAt === "string" && !Number.isNaN(Date.parse(c.updatedAt)) ? c.updatedAt : null;
+    return out;
+  }
+  function sanitizePlace(p) {
+    const out = {};
+    for (const [k, v] of Object.entries(p)) {
+      if (typeof v === "string") out[k] = v.slice(0, 4e3);
+      else if (typeof v === "boolean") out[k] = v;
+      else if (Array.isArray(v) && k !== "pins") out[k] = strList(v);
+    }
+    delete out.walk103;
+    if (typeof p.walk103 === "number" && Number.isFinite(p.walk103)) out.walk103 = Math.round(p.walk103);
+    if (Array.isArray(p.pins)) {
+      out.pins = p.pins.map(obj).filter((x) => Number.isFinite(x.lat) && Number.isFinite(x.lng) && Math.abs(x.lat) <= 90 && Math.abs(x.lng) <= 180).map((x) => ({ lat: x.lat, lng: x.lng, label: str(x.label, 200) }));
+    }
+    return out;
+  }
+  var DATA_IMAGE = /^data:image\/(jpeg|png|webp|gif);base64,[A-Za-z0-9+/]+=*$/;
+  function sanitizePhoto(ph) {
+    const x = obj(ph);
+    if (!SAFE_ID.test(String(x.id)) || typeof x.dataUrl !== "string") return null;
+    if (x.dataUrl.length > 12e6 || !DATA_IMAGE.test(x.dataUrl)) return null;
+    return { id: x.id, placeId: str(x.placeId, 60), dataUrl: x.dataUrl, createdAt: str(x.createdAt, 40) };
+  }
+  var isSafeImage = (u) => typeof u === "string" && DATA_IMAGE.test(u);
   function load() {
     try {
       const saved = JSON.parse(localStorage.getItem(KEY));
-      return saved ? { ...blank(), ...saved } : blank();
+      return saved ? sanitizeCarnet(saved) : blank();
     } catch {
       return blank();
     }
@@ -107,8 +177,19 @@
   }
   function replaceAll(data) {
     Object.keys(carnet).forEach((k) => delete carnet[k]);
-    Object.assign(carnet, blank(), data);
+    Object.assign(carnet, sanitizeCarnet(data));
     save();
+  }
+  var BACKUP_KEY = "iloveny.lastBackup";
+  function lastBackup() {
+    const v = localStorage.getItem(BACKUP_KEY);
+    return v && !Number.isNaN(Date.parse(v)) ? new Date(v) : null;
+  }
+  function markBackup() {
+    try {
+      localStorage.setItem(BACKUP_KEY, (/* @__PURE__ */ new Date()).toISOString());
+    } catch {
+    }
   }
   var dbPromise;
   function db() {
@@ -288,13 +369,14 @@
       svg: `<rect width="10" height="20" fill="#00853F"/><rect x="10" width="10" height="20" fill="#FDEF42"/><rect x="20" width="10" height="20" fill="#E31B23"/><path d="M15 6.5l.9 2.6h2.7l-2.2 1.6.8 2.6-2.2-1.6-2.2 1.6.8-2.6-2.2-1.6h2.7z" fill="#00853F"/>`
     }
   };
+  var country = (code) => typeof code === "string" && Object.hasOwn(COUNTRIES, code) ? COUNTRIES[code] : null;
   function flagSvg(code, cls = "flag") {
-    const c = COUNTRIES[code];
+    const c = country(code);
     if (!c) return "";
     return `<svg class="${cls}" viewBox="0 0 30 20" role="img" aria-label="${esc(c.name)}"><title>${esc(c.name)}</title>${c.svg}<rect width="30" height="20" fill="none" stroke="rgba(31,26,23,.25)"/></svg>`;
   }
   function flagStyle(code) {
-    const c = COUNTRIES[code];
+    const c = country(code);
     if (!c) return "";
     const n = c.stripe.length;
     const stops = c.stripe.map((col, i) => `${col} ${(i * 100 / n).toFixed(1)}% ${((i + 1) * 100 / n).toFixed(1)}%`).join(", ");
@@ -445,10 +527,25 @@
   var dialog = () => document.getElementById("form-dialog");
   var PRICES = ["\u{1F193}", "$", "$$", "$$$", "$$$$"];
   var GF_CHOICES = [["na", "Sans objet"], ["100", "100 % GF"], ["options", "Options GF s\xFBres"], ["confirmer", "\xC0 confirmer"], ["peu", "Peu d'options GF"]];
+  var OTHER = "__autre";
   var options2 = (list2, current2) => list2.map((v) => {
     const [value, label] = Array.isArray(v) ? v : [v, v];
     return `<option value="${esc(value)}" ${value === current2 ? "selected" : ""}>${esc(label)}</option>`;
   }).join("");
+  function selectOther(name, label, list2, current2) {
+    const values = list2.map((v) => Array.isArray(v) ? v[0] : v);
+    const isOther = Boolean(current2) && !values.includes(current2);
+    return `<div class="field-other">
+    <label>${esc(label)} <select name="${name}" data-other="${name}">${options2(list2, isOther ? "" : current2)}
+      <option value="${OTHER}" ${isOther ? "selected" : ""}>Autre\u2026</option></select></label>
+    <label class="field-other__free" ${isOther ? "" : "hidden"}>Pr\xE9cisez <input type="text" name="${name}Other" maxlength="80" value="${esc(isOther ? current2 : "")}"></label>
+  </div>`;
+  }
+  function readOther(fd, name) {
+    const v = fd.get(name);
+    return v === OTHER ? (fd.get(name + "Other") || "").trim() : v;
+  }
+  var distinct = (key) => [...new Set(ref.places.map((p) => p[key]).filter(Boolean))].sort((a, b) => a.localeCompare(b, "fr"));
   function priceChoices(current2) {
     const list2 = ["", ...PRICES];
     if (current2 && !list2.includes(current2)) list2.splice(1, 0, current2);
@@ -463,26 +560,30 @@
       <h2 id="form-title">${isNew ? "Ajouter une adresse" : place.isMine ? "Modifier l'adresse" : "Corriger une info"}</h2>
       ${!isNew && !place.isMine ? `<p class="hint">Vos corrections restent sur ce t\xE9l\xE9phone et priment sur les infos d'origine, sans les effacer.</p>` : ""}
       <form class="form" novalidate>
-        <label>Nom <input type="text" name="name" required value="${esc(p.name)}"></label>
-        <label>Quartier <select name="zone">${options2(ZONES, p.zone)}</select></label>
-        <label>Cat\xE9gorie <select name="category">${options2(CATEGORIES, p.category)}</select></label>
-        <label>Budget <select name="price">${options2(priceChoices(p.price), p.price || "")}</select></label>
-        <label>Sans gluten <select name="gf">${options2(GF_CHOICES, p.gf || "na")}</select></label>
-        <label>Pr\xE9cisions sans gluten <input type="text" name="gfNote" value="${esc(p.gfNote)}"></label>
+        <label>Nom <input type="text" name="name" required maxlength="120" value="${esc(p.name)}"></label>
+        <label>Ce qu'on y trouve <textarea name="desc" maxlength="1200" placeholder="Plats, ambiance, ce qui vaut le d\xE9tour\u2026">${esc(p.desc)}</textarea></label>
+        ${selectOther("zone", "Quartier", ZONES, p.zone)}
+        ${selectOther("category", "Cat\xE9gorie", CATEGORIES, p.category)}
+        ${selectOther("placeType", "Type de lieu", [["", "Non pr\xE9cis\xE9"], ...distinct("placeType")], p.placeType || "")}
+        ${selectOther("cuisine", "Cuisine", [["", "Non pr\xE9cis\xE9e"], ...distinct("cuisine")], p.cuisine || "")}
+        ${selectOther("price", "Budget", priceChoices(p.price), p.price || "")}
+        ${selectOther("gf", "Sans gluten", GF_CHOICES, p.gf || "na")}
+        <label>Pr\xE9cisions sans gluten <input type="text" name="gfNote" maxlength="300" value="${esc(p.gfNote)}"></label>
         <fieldset><legend>Saison</legend>
           <div class="inline-options">${SEASONS.map((s) => `
-            <label><input type="checkbox" name="seasons" value="${s}" ${p.seasons?.includes(s) ? "checked" : ""}> ${s}</label>`).join("")}
+            <label><input type="checkbox" name="seasons" value="${esc(s)}" ${p.seasons?.includes(s) ? "checked" : ""}> ${esc(s)}</label>`).join("")}
           </div>
+          <label>Autre p\xE9riode <input type="text" name="seasonOther" maxlength="60" value="${esc((p.seasons || []).filter((x) => !SEASONS.includes(x)).join(", "))}" placeholder="F\xEAtes de fin d'ann\xE9e, Fashion Week\u2026"></label>
           <span class="hint">Aucune case coch\xE9e = toute l'ann\xE9e.</span>
         </fieldset>
-        <label>Tags / occasions <input type="text" name="tags" value="${esc((p.tags || []).join(", "))}" placeholder="Brunch, Entre amies, Pluie\u2026"></label>
-        <label>R\xE9servation <input type="text" name="booking" value="${esc(p.booking)}"></label>
-        <label>Horaires / infos pratiques <input type="text" name="hours" value="${esc(p.hours)}"></label>
-        <label>Adresse ou lien Google Maps <input type="text" name="address" value="${esc(p.address)}"></label>
-        <label>Site web <input type="url" name="url" value="${esc(p.url)}" placeholder="https://"></label>
+        <label>Tags / occasions <input type="text" name="tags" maxlength="300" value="${esc((p.tags || []).filter((t) => !(p.seasons || []).includes(t)).join(", "))}" placeholder="Brunch, Entre amies, Pluie\u2026"></label>
+        <label>R\xE9servation <input type="text" name="booking" maxlength="300" value="${esc(p.booking)}"></label>
+        <label>Horaires / infos pratiques <input type="text" name="hours" maxlength="300" value="${esc(p.hours)}"></label>
+        <label>Adresse ou lien Google Maps <input type="text" name="address" maxlength="400" value="${esc(p.address)}"></label>
+        <label>Site web <input type="url" name="url" maxlength="500" value="${esc(p.url)}" placeholder="https://"></label>
+        <label>En bref <textarea name="about" maxlength="1200">${esc(p.about)}</textarea></label>
+        <label>Mon appr\xE9ciation <textarea name="note" maxlength="4000">${esc(isNew ? "" : peek(p.id)?.note)}</textarea></label>
         ${isNew || place.isMine ? `
-          <label>En quelques mots <textarea name="about">${esc(p.about)}</textarea></label>
-          <label>Mon appr\xE9ciation <textarea name="note">${esc(peek(p.id)?.note)}</textarea></label>
           <label>Photo (optionnelle) <input type="file" name="photo" accept="image/*"></label>` : ""}
         <div class="btn-row"><button class="btn btn--primary" type="submit">Enregistrer</button>
           <button class="btn btn--ghost" type="button" data-close>Annuler</button></div>
@@ -492,6 +593,11 @@
     d.onclick = (e) => {
       if (e.target === d || e.target.closest("[data-close]")) d.close();
     };
+    d.querySelectorAll("select[data-other]").forEach((sel) => sel.onchange = () => {
+      const free = sel.closest(".field-other").querySelector(".field-other__free");
+      free.hidden = sel.value !== OTHER;
+      if (!free.hidden) free.querySelector("input").focus();
+    });
     d.querySelector("form").onsubmit = async (e) => {
       e.preventDefault();
       const fd = new FormData(e.target);
@@ -500,25 +606,32 @@
         toast("Le nom est obligatoire");
         return;
       }
+      const extraSeasons = (fd.get("seasonOther") || "").split(",").map((t) => t.trim()).filter(Boolean);
+      const cuisine = readOther(fd, "cuisine");
       const values = {
         name,
-        zone: fd.get("zone"),
-        category: fd.get("category"),
-        price: fd.get("price"),
-        gf: fd.get("gf"),
+        desc: (fd.get("desc") || "").trim(),
+        zone: readOther(fd, "zone"),
+        category: readOther(fd, "category"),
+        placeType: readOther(fd, "placeType"),
+        cuisine,
+        // Drapeau : celui d'une cuisine connue, sinon aucun.
+        country: cuisine === (p.cuisine || "") ? p.country || "" : ref.places.find((r) => r.cuisine === cuisine && r.country)?.country || "",
+        price: readOther(fd, "price"),
+        gf: readOther(fd, "gf"),
         gfNote: fd.get("gfNote").trim(),
-        seasons: fd.getAll("seasons"),
+        seasons: [...fd.getAll("seasons"), ...extraSeasons],
         tags: fd.get("tags").split(",").map((t) => t.trim()).filter(Boolean),
         booking: fd.get("booking").trim(),
         hours: fd.get("hours").trim(),
         address: fd.get("address").trim(),
-        url: fd.get("url").trim()
+        url: fd.get("url").trim(),
+        about: (fd.get("about") || "").trim()
       };
-      values.tags = [...values.tags.filter((t) => !SEASONS.includes(t)), ...values.seasons];
+      values.tags = [...values.tags.filter((t) => !values.seasons.includes(t)), ...values.seasons];
       values.mapsQuery = /^https?:\/\//.test(values.address) ? values.name : `${values.name}, ${values.address}`;
       let id;
       if (isNew || place.isMine) {
-        values.about = (fd.get("about") || "").trim();
         if (isNew) {
           id = "u" + Date.now().toString(36);
           carnet.custom.push({ id, ...values, createdAt: (/* @__PURE__ */ new Date()).toISOString() });
@@ -526,7 +639,6 @@
           id = place.id;
           Object.assign(carnet.custom.find((c) => c.id === id), values);
         }
-        entry(id).note = (fd.get("note") || "").trim();
         const file = fd.get("photo");
         if (file && file.size) {
           try {
@@ -546,6 +658,7 @@
         if (!values.price) delete edits.price;
         entry(id).edits = edits;
       }
+      entry(id).note = (fd.get("note") || "").trim();
       save();
       d.close();
       toast(isNew ? "Adresse ajout\xE9e \xE0 mon carnet" : "Modifications enregistr\xE9es");
@@ -573,22 +686,22 @@
       return new F();
     };
   })();
-  function bind(fn, obj) {
+  function bind(fn, obj2) {
     var slice = Array.prototype.slice;
     if (fn.bind) {
       return fn.bind.apply(fn, slice.call(arguments, 1));
     }
     var args = slice.call(arguments, 2);
     return function() {
-      return fn.apply(obj, args.length ? args.concat(slice.call(arguments)) : arguments);
+      return fn.apply(obj2, args.length ? args.concat(slice.call(arguments)) : arguments);
     };
   }
   var lastId = 0;
-  function stamp(obj) {
-    if (!("_leaflet_id" in obj)) {
-      obj["_leaflet_id"] = ++lastId;
+  function stamp(obj2) {
+    if (!("_leaflet_id" in obj2)) {
+      obj2["_leaflet_id"] = ++lastId;
     }
-    return obj._leaflet_id;
+    return obj2._leaflet_id;
   }
   function throttle(fn, time, context) {
     var lock, args, wrapperFn, later;
@@ -624,42 +737,42 @@
     var pow = Math.pow(10, precision === void 0 ? 6 : precision);
     return Math.round(num * pow) / pow;
   }
-  function trim(str) {
-    return str.trim ? str.trim() : str.replace(/^\s+|\s+$/g, "");
+  function trim(str2) {
+    return str2.trim ? str2.trim() : str2.replace(/^\s+|\s+$/g, "");
   }
-  function splitWords(str) {
-    return trim(str).split(/\s+/);
+  function splitWords(str2) {
+    return trim(str2).split(/\s+/);
   }
-  function setOptions(obj, options3) {
-    if (!Object.prototype.hasOwnProperty.call(obj, "options")) {
-      obj.options = obj.options ? create$2(obj.options) : {};
+  function setOptions(obj2, options3) {
+    if (!Object.prototype.hasOwnProperty.call(obj2, "options")) {
+      obj2.options = obj2.options ? create$2(obj2.options) : {};
     }
     for (var i in options3) {
-      obj.options[i] = options3[i];
+      obj2.options[i] = options3[i];
     }
-    return obj.options;
+    return obj2.options;
   }
-  function getParamString(obj, existingUrl, uppercase) {
+  function getParamString(obj2, existingUrl, uppercase) {
     var params = [];
-    for (var i in obj) {
-      params.push(encodeURIComponent(uppercase ? i.toUpperCase() : i) + "=" + encodeURIComponent(obj[i]));
+    for (var i in obj2) {
+      params.push(encodeURIComponent(uppercase ? i.toUpperCase() : i) + "=" + encodeURIComponent(obj2[i]));
     }
     return (!existingUrl || existingUrl.indexOf("?") === -1 ? "?" : "&") + params.join("&");
   }
   var templateRe = /\{ *([\w_ -]+) *\}/g;
-  function template(str, data) {
-    return str.replace(templateRe, function(str2, key) {
+  function template(str2, data) {
+    return str2.replace(templateRe, function(str3, key) {
       var value = data[key];
       if (value === void 0) {
-        throw new Error("No value provided for variable " + str2);
+        throw new Error("No value provided for variable " + str3);
       } else if (typeof value === "function") {
         value = value(data);
       }
       return value;
     });
   }
-  var isArray = Array.isArray || function(obj) {
-    return Object.prototype.toString.call(obj) === "[object Array]";
+  var isArray = Array.isArray || function(obj2) {
+    return Object.prototype.toString.call(obj2) === "[object Array]";
   };
   function indexOf(array, el) {
     for (var i = 0; i < array.length; i++) {
@@ -978,16 +1091,16 @@
     },
     // @method addEventParent(obj: Evented): this
     // Adds an event parent - an `Evented` that will receive propagated events
-    addEventParent: function(obj) {
+    addEventParent: function(obj2) {
       this._eventParents = this._eventParents || {};
-      this._eventParents[stamp(obj)] = obj;
+      this._eventParents[stamp(obj2)] = obj2;
       return this;
     },
     // @method removeEventParent(obj: Evented): this
     // Removes an event parent, so it will stop receiving propagated events
-    removeEventParent: function(obj) {
+    removeEventParent: function(obj2) {
       if (this._eventParents) {
-        delete this._eventParents[stamp(obj)];
+        delete this._eventParents[stamp(obj2)];
       }
       return this;
     },
@@ -1168,17 +1281,17 @@
     // @alternative
     // @method extend(otherBounds: Bounds): this
     // Extend the bounds to contain the given bounds
-    extend: function(obj) {
+    extend: function(obj2) {
       var min2, max2;
-      if (!obj) {
+      if (!obj2) {
         return this;
       }
-      if (obj instanceof Point || typeof obj[0] === "number" || "x" in obj) {
-        min2 = max2 = toPoint(obj);
+      if (obj2 instanceof Point || typeof obj2[0] === "number" || "x" in obj2) {
+        min2 = max2 = toPoint(obj2);
       } else {
-        obj = toBounds(obj);
-        min2 = obj.min;
-        max2 = obj.max;
+        obj2 = toBounds(obj2);
+        min2 = obj2.min;
+        max2 = obj2.max;
         if (!min2 || !max2) {
           return this;
         }
@@ -1233,18 +1346,18 @@
     // @alternative
     // @method contains(point: Point): Boolean
     // Returns `true` if the rectangle contains the given point.
-    contains: function(obj) {
+    contains: function(obj2) {
       var min, max;
-      if (typeof obj[0] === "number" || obj instanceof Point) {
-        obj = toPoint(obj);
+      if (typeof obj2[0] === "number" || obj2 instanceof Point) {
+        obj2 = toPoint(obj2);
       } else {
-        obj = toBounds(obj);
+        obj2 = toBounds(obj2);
       }
-      if (obj instanceof Bounds) {
-        min = obj.min;
-        max = obj.max;
+      if (obj2 instanceof Bounds) {
+        min = obj2.min;
+        max = obj2.max;
       } else {
-        min = max = obj;
+        min = max = obj2;
       }
       return min.x >= this.min.x && max.x <= this.max.x && min.y >= this.min.y && max.y <= this.max.y;
     },
@@ -1311,19 +1424,19 @@
     // @alternative
     // @method extend(otherBounds: LatLngBounds): this
     // Extend the bounds to contain the given bounds
-    extend: function(obj) {
+    extend: function(obj2) {
       var sw = this._southWest, ne = this._northEast, sw2, ne2;
-      if (obj instanceof LatLng) {
-        sw2 = obj;
-        ne2 = obj;
-      } else if (obj instanceof LatLngBounds) {
-        sw2 = obj._southWest;
-        ne2 = obj._northEast;
+      if (obj2 instanceof LatLng) {
+        sw2 = obj2;
+        ne2 = obj2;
+      } else if (obj2 instanceof LatLngBounds) {
+        sw2 = obj2._southWest;
+        ne2 = obj2._northEast;
         if (!sw2 || !ne2) {
           return this;
         }
       } else {
-        return obj ? this.extend(toLatLng(obj) || toLatLngBounds(obj)) : this;
+        return obj2 ? this.extend(toLatLng(obj2) || toLatLngBounds(obj2)) : this;
       }
       if (!sw && !ne) {
         this._southWest = new LatLng(sw2.lat, sw2.lng);
@@ -1400,18 +1513,18 @@
     // @alternative
     // @method contains (latlng: LatLng): Boolean
     // Returns `true` if the rectangle contains the given point.
-    contains: function(obj) {
-      if (typeof obj[0] === "number" || obj instanceof LatLng || "lat" in obj) {
-        obj = toLatLng(obj);
+    contains: function(obj2) {
+      if (typeof obj2[0] === "number" || obj2 instanceof LatLng || "lat" in obj2) {
+        obj2 = toLatLng(obj2);
       } else {
-        obj = toLatLngBounds(obj);
+        obj2 = toLatLngBounds(obj2);
       }
       var sw = this._southWest, ne = this._northEast, sw2, ne2;
-      if (obj instanceof LatLngBounds) {
-        sw2 = obj.getSouthWest();
-        ne2 = obj.getNorthEast();
+      if (obj2 instanceof LatLngBounds) {
+        sw2 = obj2.getSouthWest();
+        ne2 = obj2.getNorthEast();
       } else {
-        sw2 = ne2 = obj;
+        sw2 = ne2 = obj2;
       }
       return sw2.lat >= sw.lat && ne2.lat <= ne.lat && sw2.lng >= sw.lng && ne2.lng <= ne.lng;
     },
@@ -1468,14 +1581,14 @@
   LatLng.prototype = {
     // @method equals(otherLatLng: LatLng, maxMargin?: Number): Boolean
     // Returns `true` if the given `LatLng` point is at the same position (within a small margin of error). The margin of error can be overridden by setting `maxMargin` to a small number.
-    equals: function(obj, maxMargin) {
-      if (!obj) {
+    equals: function(obj2, maxMargin) {
+      if (!obj2) {
         return false;
       }
-      obj = toLatLng(obj);
+      obj2 = toLatLng(obj2);
       var margin = Math.max(
-        Math.abs(this.lat - obj.lat),
-        Math.abs(this.lng - obj.lng)
+        Math.abs(this.lat - obj2.lat),
+        Math.abs(this.lng - obj2.lng)
       );
       return margin <= (maxMargin === void 0 ? 1e-9 : maxMargin);
     },
@@ -1707,16 +1820,16 @@
     return document.createElementNS("http://www.w3.org/2000/svg", name);
   }
   function pointsToPath(rings, closed) {
-    var str = "", i, j, len, len2, points, p;
+    var str2 = "", i, j, len, len2, points, p;
     for (i = 0, len = rings.length; i < len; i++) {
       points = rings[i];
       for (j = 0, len2 = points.length; j < len2; j++) {
         p = points[j];
-        str += (j ? "L" : "M") + p.x + " " + p.y;
+        str2 += (j ? "L" : "M") + p.x + " " + p.y;
       }
-      str += closed ? Browser.svg ? "z" : "x" : "";
+      str2 += closed ? Browser.svg ? "z" : "x" : "";
     }
-    return str || "M0 0";
+    return str2 || "M0 0";
   }
   var style = document.documentElement.style;
   var ie = "ActiveXObject" in window;
@@ -1784,8 +1897,8 @@
   })();
   var mac = navigator.platform.indexOf("Mac") === 0;
   var linux = navigator.platform.indexOf("Linux") === 0;
-  function userAgentContains(str) {
-    return navigator.userAgent.toLowerCase().indexOf(str) >= 0;
+  function userAgentContains(str2) {
+    return navigator.userAgent.toLowerCase().indexOf(str2) >= 0;
   }
   var Browser = {
     ie,
@@ -1842,7 +1955,7 @@
   };
   var _pointers = {};
   var _pointerDocListener = false;
-  function addPointerListener(obj, type, handler) {
+  function addPointerListener(obj2, type, handler) {
     if (type === "touchstart") {
       _addPointerDocListener();
     }
@@ -1851,15 +1964,15 @@
       return falseFn;
     }
     handler = handle[type].bind(this, handler);
-    obj.addEventListener(pEvent[type], handler, false);
+    obj2.addEventListener(pEvent[type], handler, false);
     return handler;
   }
-  function removePointerListener(obj, type, handler) {
+  function removePointerListener(obj2, type, handler) {
     if (!pEvent[type]) {
       console.warn("wrong event specified:", type);
       return;
     }
-    obj.removeEventListener(pEvent[type], handler, false);
+    obj2.removeEventListener(pEvent[type], handler, false);
   }
   function _globalPointerDown(e) {
     _pointers[e.pointerId] = e;
@@ -1912,8 +2025,8 @@
     return newEvent;
   }
   var delay = 200;
-  function addDoubleTapListener(obj, handler) {
-    obj.addEventListener("dblclick", handler);
+  function addDoubleTapListener(obj2, handler) {
+    obj2.addEventListener("dblclick", handler);
     var last = 0, detail;
     function simDblclick(e) {
       if (e.detail !== 1) {
@@ -1942,15 +2055,15 @@
       }
       last = now;
     }
-    obj.addEventListener("click", simDblclick);
+    obj2.addEventListener("click", simDblclick);
     return {
       dblclick: handler,
       simDblclick
     };
   }
-  function removeDoubleTapListener(obj, handlers) {
-    obj.removeEventListener("dblclick", handlers.dblclick);
-    obj.removeEventListener("click", handlers.simDblclick);
+  function removeDoubleTapListener(obj2, handlers) {
+    obj2.removeEventListener("dblclick", handlers.dblclick);
+    obj2.removeEventListener("click", handlers.simDblclick);
   }
   var TRANSFORM = testProp(
     ["transform", "webkitTransform", "OTransform", "MozTransform", "msTransform"]
@@ -2161,47 +2274,47 @@
       boundingClientRect: rect
     };
   }
-  function on(obj, types, fn, context) {
+  function on(obj2, types, fn, context) {
     if (types && typeof types === "object") {
       for (var type in types) {
-        addOne(obj, type, types[type], fn);
+        addOne(obj2, type, types[type], fn);
       }
     } else {
       types = splitWords(types);
       for (var i = 0, len = types.length; i < len; i++) {
-        addOne(obj, types[i], fn, context);
+        addOne(obj2, types[i], fn, context);
       }
     }
     return this;
   }
   var eventsKey = "_leaflet_events";
-  function off(obj, types, fn, context) {
+  function off(obj2, types, fn, context) {
     if (arguments.length === 1) {
-      batchRemove(obj);
-      delete obj[eventsKey];
+      batchRemove(obj2);
+      delete obj2[eventsKey];
     } else if (types && typeof types === "object") {
       for (var type in types) {
-        removeOne(obj, type, types[type], fn);
+        removeOne(obj2, type, types[type], fn);
       }
     } else {
       types = splitWords(types);
       if (arguments.length === 2) {
-        batchRemove(obj, function(type2) {
+        batchRemove(obj2, function(type2) {
           return indexOf(types, type2) !== -1;
         });
       } else {
         for (var i = 0, len = types.length; i < len; i++) {
-          removeOne(obj, types[i], fn, context);
+          removeOne(obj2, types[i], fn, context);
         }
       }
     }
     return this;
   }
-  function batchRemove(obj, filterFn) {
-    for (var id in obj[eventsKey]) {
+  function batchRemove(obj2, filterFn) {
+    for (var id in obj2[eventsKey]) {
       var type = id.split(/\d/)[0];
       if (!filterFn || filterFn(type)) {
-        removeOne(obj, type, null, null, id);
+        removeOne(obj2, type, null, null, id);
       }
     }
   }
@@ -2210,55 +2323,55 @@
     mouseleave: "mouseout",
     wheel: !("onwheel" in window) && "mousewheel"
   };
-  function addOne(obj, type, fn, context) {
+  function addOne(obj2, type, fn, context) {
     var id = type + stamp(fn) + (context ? "_" + stamp(context) : "");
-    if (obj[eventsKey] && obj[eventsKey][id]) {
+    if (obj2[eventsKey] && obj2[eventsKey][id]) {
       return this;
     }
     var handler = function(e) {
-      return fn.call(context || obj, e || window.event);
+      return fn.call(context || obj2, e || window.event);
     };
     var originalHandler = handler;
     if (!Browser.touchNative && Browser.pointer && type.indexOf("touch") === 0) {
-      handler = addPointerListener(obj, type, handler);
+      handler = addPointerListener(obj2, type, handler);
     } else if (Browser.touch && type === "dblclick") {
-      handler = addDoubleTapListener(obj, handler);
-    } else if ("addEventListener" in obj) {
+      handler = addDoubleTapListener(obj2, handler);
+    } else if ("addEventListener" in obj2) {
       if (type === "touchstart" || type === "touchmove" || type === "wheel" || type === "mousewheel") {
-        obj.addEventListener(mouseSubst[type] || type, handler, Browser.passiveEvents ? { passive: false } : false);
+        obj2.addEventListener(mouseSubst[type] || type, handler, Browser.passiveEvents ? { passive: false } : false);
       } else if (type === "mouseenter" || type === "mouseleave") {
         handler = function(e) {
           e = e || window.event;
-          if (isExternalTarget(obj, e)) {
+          if (isExternalTarget(obj2, e)) {
             originalHandler(e);
           }
         };
-        obj.addEventListener(mouseSubst[type], handler, false);
+        obj2.addEventListener(mouseSubst[type], handler, false);
       } else {
-        obj.addEventListener(type, originalHandler, false);
+        obj2.addEventListener(type, originalHandler, false);
       }
     } else {
-      obj.attachEvent("on" + type, handler);
+      obj2.attachEvent("on" + type, handler);
     }
-    obj[eventsKey] = obj[eventsKey] || {};
-    obj[eventsKey][id] = handler;
+    obj2[eventsKey] = obj2[eventsKey] || {};
+    obj2[eventsKey][id] = handler;
   }
-  function removeOne(obj, type, fn, context, id) {
+  function removeOne(obj2, type, fn, context, id) {
     id = id || type + stamp(fn) + (context ? "_" + stamp(context) : "");
-    var handler = obj[eventsKey] && obj[eventsKey][id];
+    var handler = obj2[eventsKey] && obj2[eventsKey][id];
     if (!handler) {
       return this;
     }
     if (!Browser.touchNative && Browser.pointer && type.indexOf("touch") === 0) {
-      removePointerListener(obj, type, handler);
+      removePointerListener(obj2, type, handler);
     } else if (Browser.touch && type === "dblclick") {
-      removeDoubleTapListener(obj, handler);
-    } else if ("removeEventListener" in obj) {
-      obj.removeEventListener(mouseSubst[type] || type, handler, false);
+      removeDoubleTapListener(obj2, handler);
+    } else if ("removeEventListener" in obj2) {
+      obj2.removeEventListener(mouseSubst[type] || type, handler, false);
     } else {
-      obj.detachEvent("on" + type, handler);
+      obj2.detachEvent("on" + type, handler);
     }
-    obj[eventsKey][id] = null;
+    obj2[eventsKey][id] = null;
   }
   function stopPropagation(e) {
     if (e.stopPropagation) {
@@ -3432,9 +3545,9 @@
         }
       }
     },
-    _draggableMoved: function(obj) {
-      obj = obj.dragging && obj.dragging.enabled() ? obj : this;
-      return obj.dragging && obj.dragging.moved() || this.boxZoom && this.boxZoom.moved();
+    _draggableMoved: function(obj2) {
+      obj2 = obj2.dragging && obj2.dragging.enabled() ? obj2 : this;
+      return obj2.dragging && obj2.dragging.moved() || this.boxZoom && this.boxZoom.moved();
     },
     _clearHandlers: function() {
       for (var i = 0, len = this._handlers.length; i < len; i++) {
@@ -3819,9 +3932,9 @@
     // Remove the given layer from the control.
     removeLayer: function(layer) {
       layer.off("add remove", this._onLayerChange, this);
-      var obj = this._getLayer(stamp(layer));
-      if (obj) {
-        this._layers.splice(this._layers.indexOf(obj), 1);
+      var obj2 = this._getLayer(stamp(layer));
+      if (obj2) {
+        this._layers.splice(this._layers.indexOf(obj2), 1);
       }
       return this._map ? this._update() : this;
     },
@@ -3917,13 +4030,13 @@
       empty(this._baseLayersList);
       empty(this._overlaysList);
       this._layerControlInputs = [];
-      var baseLayersPresent, overlaysPresent, i, obj, baseLayersCount = 0;
+      var baseLayersPresent, overlaysPresent, i, obj2, baseLayersCount = 0;
       for (i = 0; i < this._layers.length; i++) {
-        obj = this._layers[i];
-        this._addItem(obj);
-        overlaysPresent = overlaysPresent || obj.overlay;
-        baseLayersPresent = baseLayersPresent || !obj.overlay;
-        baseLayersCount += !obj.overlay ? 1 : 0;
+        obj2 = this._layers[i];
+        this._addItem(obj2);
+        overlaysPresent = overlaysPresent || obj2.overlay;
+        baseLayersPresent = baseLayersPresent || !obj2.overlay;
+        baseLayersCount += !obj2.overlay ? 1 : 0;
       }
       if (this.options.hideSingleBase) {
         baseLayersPresent = baseLayersPresent && baseLayersCount > 1;
@@ -3936,10 +4049,10 @@
       if (!this._handlingClick) {
         this._update();
       }
-      var obj = this._getLayer(stamp(e.target));
-      var type = obj.overlay ? e.type === "add" ? "overlayadd" : "overlayremove" : e.type === "add" ? "baselayerchange" : null;
+      var obj2 = this._getLayer(stamp(e.target));
+      var type = obj2.overlay ? e.type === "add" ? "overlayadd" : "overlayremove" : e.type === "add" ? "baselayerchange" : null;
       if (type) {
-        this._map.fire(type, obj);
+        this._map.fire(type, obj2);
       }
     },
     // IE7 bugs out if you create a radio dynamically, so you have to do it this hacky way (see https://stackoverflow.com/a/119079)
@@ -3949,9 +4062,9 @@
       radioFragment.innerHTML = radioHtml;
       return radioFragment.firstChild;
     },
-    _addItem: function(obj) {
-      var label = document.createElement("label"), checked = this._map.hasLayer(obj.layer), input;
-      if (obj.overlay) {
+    _addItem: function(obj2) {
+      var label = document.createElement("label"), checked = this._map.hasLayer(obj2.layer), input;
+      if (obj2.overlay) {
         input = document.createElement("input");
         input.type = "checkbox";
         input.className = "leaflet-control-layers-selector";
@@ -3960,15 +4073,15 @@
         input = this._createRadioElement("leaflet-base-layers_" + stamp(this), checked);
       }
       this._layerControlInputs.push(input);
-      input.layerId = stamp(obj.layer);
+      input.layerId = stamp(obj2.layer);
       on(input, "click", this._onInputClick, this);
       var name = document.createElement("span");
-      name.innerHTML = " " + obj.name;
+      name.innerHTML = " " + obj2.name;
       var holder = document.createElement("span");
       label.appendChild(holder);
       holder.appendChild(input);
       holder.appendChild(name);
-      var container = obj.overlay ? this._overlaysList : this._baseLayersList;
+      var container = obj2.overlay ? this._overlaysList : this._baseLayersList;
       container.appendChild(label);
       this._checkDisabledLayers();
       return label;
@@ -4854,9 +4967,9 @@
     // @alternative
     // @method removeFrom(group: LayerGroup): this
     // Removes the layer from the given `LayerGroup`
-    removeFrom: function(obj) {
-      if (obj) {
-        obj.removeLayer(this);
+    removeFrom: function(obj2) {
+      if (obj2) {
+        obj2.removeLayer(this);
       }
       return this;
     },
@@ -5264,8 +5377,8 @@
       return (this.options.imagePath || IconDefault.imagePath) + Icon.prototype._getIconUrl.call(this, name);
     },
     _stripUrl: function(path) {
-      var strip = function(str, re, idx) {
-        var match = re.exec(str);
+      var strip = function(str2, re, idx) {
+        var match = re.exec(str2);
         return match && match[idx];
       };
       path = strip(path, /^url\((['"])?(.+)\1\)$/, 2);
@@ -9870,19 +9983,19 @@
   var PROVIDERS = [
     {
       url: "https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}",
-      attribution: 'Fond \xA9 <a href="https://www.esri.com" target="_blank" rel="noopener">Esri</a>, HERE, Garmin, \xA9 <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>',
+      attribution: 'Fond \xA9 <a href="https://www.esri.com" target="_blank" rel="noopener noreferrer">Esri</a>, HERE, Garmin, \xA9 <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap</a>',
       maxNativeZoom: 19
     },
     {
       url: "https://{s}.tile.openstreetmap.fr/osmfr/{z}/{x}/{y}.png",
-      attribution: '\xA9 <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> \xB7 tuiles <a href="https://www.openstreetmap.fr" target="_blank" rel="noopener">OSM France</a>',
+      attribution: '\xA9 <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap</a> \xB7 tuiles <a href="https://www.openstreetmap.fr" target="_blank" rel="noopener noreferrer">OSM France</a>',
       subdomains: "abc",
       maxNativeZoom: 19
     }
   ];
   var HOME = [40.7906, -73.9475];
   function pinIcon(p) {
-    const c = COUNTRIES[p.country];
+    const c = country(p.country);
     const fill = c ? c.stripe.find((x) => x.toUpperCase() !== "#FFFFFF") : "#B3135F";
     return divIcon({
       className: "pin",
@@ -9894,7 +10007,7 @@
   }
   function baseMap(el, opts = {}) {
     const map = createMap(el, { zoomControl: true, attributionControl: true, scrollWheelZoom: false, ...opts });
-    map.attributionControl.setPrefix('<a href="https://leafletjs.com" target="_blank" rel="noopener">Leaflet</a>');
+    map.attributionControl.setPrefix('<a href="https://leafletjs.com" target="_blank" rel="noopener noreferrer">Leaflet</a>');
     addTiles(map, el, 0);
     if (!navigator.onLine) offline(el);
     return map;
@@ -10147,8 +10260,8 @@
     <div class="btn-row">
       <button class="btn ${wished(e.id) ? "btn--accent" : "btn--ghost"} btn--small" data-wish aria-pressed="${wished(e.id)}">${wished(e.id) ? "\u2665 J'ai envie d'y aller" : "\u2661 J'ai envie d'y aller"}</button>
       ${n.confirmed ? `<button class="btn btn--primary btn--small" data-ics>Ajouter \xE0 mon calendrier</button>` : ""}
-      ${e.address ? `<a class="btn btn--ghost btn--small" href="${esc(mapsUrl(e.address))}" target="_blank" rel="noopener">Itin\xE9raire</a>` : ""}
-      ${url ? `<a class="btn btn--ghost btn--small" href="${esc(url)}" target="_blank" rel="noopener">Site et programme</a>` : ""}
+      ${e.address ? `<a class="btn btn--ghost btn--small" href="${esc(mapsUrl(e.address))}" target="_blank" rel="noopener noreferrer">Itin\xE9raire</a>` : ""}
+      ${url ? `<a class="btn btn--ghost btn--small" href="${esc(url)}" target="_blank" rel="noopener noreferrer">Site et programme</a>` : ""}
     </div>
     ${n.confirmed ? "" : `<p class="hint">Les dates de la prochaine \xE9dition sont publi\xE9es en g\xE9n\xE9ral quelques semaines avant : le lien ci-dessus les donne d\xE8s qu'elles sortent.</p>`}
     ${back ? `<button class="btn btn--ghost btn--small" data-back>\u2190 Retour \xE0 l'agenda</button>` : ""}`,
@@ -10511,13 +10624,17 @@
     if (!p.cuisine && !p.country) return "";
     return `<span class="cuisine">${flagSvg(p.country)}${p.cuisine ? `<span>${esc(p.cuisine)}</span>` : ""}</span>`;
   }
-  var walk = (p) => p.walk103 != null ? ` \xB7 \u2248 ${p.walk103} min \xE0 pied de 103 St` : "";
+  var minutes = (p) => Number.isFinite(Number(p.walk103)) && p.walk103 !== null && p.walk103 !== "" ? Math.round(Number(p.walk103)) : null;
+  var walk = (p) => minutes(p) != null ? ` \xB7 \u2248 ${minutes(p)} min \xE0 pied de 103 St` : "";
   var kickerOf = (p) => esc(p.placeType || p.category);
-  var stars = (n) => n ? `<span class="stars-inline" aria-label="${n} \xE9toiles sur 5">${"\u2605".repeat(n)}${"\u2606".repeat(5 - n)}</span>` : "";
+  var stars = (v) => {
+    const n = Math.max(0, Math.min(5, Math.round(Number(v) || 0)));
+    return n ? `<span class="stars-inline" aria-label="${n} \xE9toiles sur 5">${"\u2605".repeat(n)}${"\u2606".repeat(5 - n)}</span>` : "";
+  };
   async function hydrateThumbs(root) {
     for (const img of root.querySelectorAll("img[data-photo]")) {
       const ph = await photos.get(img.dataset.photo);
-      if (ph) img.src = ph.dataUrl;
+      if (ph && isSafeImage(ph.dataUrl)) img.src = ph.dataUrl;
       else img.remove();
     }
   }
@@ -10586,7 +10703,7 @@
 
       <div class="facts">
         ${fact2("En bref", [p.desc ? esc(p.about) : "", brief].filter(Boolean).join("<br>"))}
-        ${fact2("Adresse", esc(p.address) + (p.walk103 != null ? `<br><span class="hint">\u2248 ${p.walk103} min \xE0 pied de la station 103 St (ligne 6)</span>` : ""), p.isEdited ? "fact--edited" : "")}
+        ${fact2("Adresse", esc(p.address) + (minutes(p) != null ? `<br><span class="hint">\u2248 ${minutes(p)} min \xE0 pied de la station 103 St (ligne 6)</span>` : ""), p.isEdited ? "fact--edited" : "")}
         ${fact2("Horaires", esc(p.hours))}
         ${fact2("R\xE9server", esc(p.booking))}
         ${fact2("Budget", esc([p.price, p.priceNote].filter(Boolean).join(" \xB7 ")))}
@@ -10612,8 +10729,8 @@
     const box = document.getElementById("photos");
     const ids = entry(placeId).photos;
     const items = await Promise.all(ids.map((id) => photos.get(id)));
-    box.innerHTML = items.filter(Boolean).map((ph) => `
-    <div class="photo"><img src="${ph.dataUrl}" alt="Photo souvenir"><button data-del-photo="${esc(ph.id)}" aria-label="Supprimer la photo">\xD7</button></div>`).join("");
+    box.innerHTML = items.filter((ph) => ph && isSafeImage(ph.dataUrl)).map((ph) => `
+    <div class="photo"><img src="${esc(ph.dataUrl)}" alt="Photo souvenir"><button data-del-photo="${esc(ph.id)}" aria-label="Supprimer la photo">\xD7</button></div>`).join("");
   }
   function bindDetail(p, mine, onChange2) {
     const root = sheet3();
@@ -10836,7 +10953,8 @@
 
     <section class="panel" aria-labelledby="backup-title">
       <h3 id="backup-title">Sauvegarde</h3>
-      <p class="hint">Une sauvegarde par mois suffit. Sur iPhone : \xAB Exporter \xBB, puis \xAB Enregistrer dans Fichiers \xBB et choisir iCloud Drive. Pour restaurer, \xAB Importer \xBB et s\xE9lectionner ce fichier.</p>
+      <p class="hint">Votre carnet n'existe que sur ce t\xE9l\xE9phone. La sauvegarde en fait une copie que vous rangez o\xF9 vous voulez (iCloud Drive conseill\xE9). Sur iPhone : \xAB Exporter \xBB, puis \xAB Enregistrer dans Fichiers \xBB. Pour restaurer : \xAB Importer \xBB et choisir ce fichier. Le mode d'emploi (bouton ? en haut) explique tout.</p>
+      <p class="hint" id="last-backup">${backupLine()}</p>
       <div class="btn-row">
         <button class="btn btn--primary btn--small" data-action="export">Exporter ma sauvegarde (JSON)</button>
         <label class="btn btn--ghost btn--small">Importer une sauvegarde (JSON)
@@ -10847,6 +10965,10 @@
       <div class="meter" id="meter"><span style="width:0%"></span></div>
       <p class="hint" id="meter-text">Calcul en cours\u2026</p>
     </section>`;
+  }
+  function backupLine() {
+    const d = lastBackup();
+    return d ? `Derni\xE8re sauvegarde export\xE9e depuis ce t\xE9l\xE9phone : ${esc(d.toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric" }))}.` : "Aucune sauvegarde export\xE9e depuis ce t\xE9l\xE9phone pour l'instant.";
   }
   function bindCarnet(root, rerender) {
     bindMyQuotes(root, rerender);
@@ -10894,6 +11016,7 @@
     if (navigator.canShare?.({ files: [file] })) {
       try {
         await navigator.share({ files: [file], title: name });
+        backupDone();
         return;
       } catch (e) {
         if (e.name === "AbortError") return;
@@ -10904,21 +11027,41 @@
     a.click();
     a.remove();
     setTimeout(() => URL.revokeObjectURL(a.href), 4e3);
+    backupDone();
     toast("Sauvegarde export\xE9e");
   }
+  function backupDone() {
+    markBackup();
+    const el = document.getElementById("last-backup");
+    if (el) el.textContent = backupLine().replace(/&#39;/g, "'");
+  }
+  var MAX_BACKUP_BYTES = 200 * 1024 * 1024;
   async function importBackup(file, rerender) {
     if (!file) return;
+    if (file.size > MAX_BACKUP_BYTES) {
+      toast("Ce fichier est trop volumineux pour \xEAtre une sauvegarde I \u2665 NY.");
+      return;
+    }
+    let data;
     try {
-      const data = JSON.parse(await file.text());
-      if (data.app !== "i-love-ny" || !data.carnet) throw new Error("format");
-      if (!confirm("Remplacer le carnet actuel par cette sauvegarde ?")) return;
+      data = JSON.parse(await file.text());
+      if (!data || data.app !== "i-love-ny" || typeof data.carnet !== "object" || !data.carnet) throw new Error("format");
+    } catch {
+      toast("Ce fichier n'est pas une sauvegarde I \u2665 NY valide.");
+      return;
+    }
+    const list2 = (Array.isArray(data.photos) ? data.photos : []).map(sanitizePhoto).filter(Boolean);
+    const when = typeof data.exportedAt === "string" && !Number.isNaN(Date.parse(data.exportedAt)) ? ` du ${new Date(data.exportedAt).toLocaleDateString("fr-FR")}` : "";
+    if (!confirm(`Remplacer le carnet actuel par cette sauvegarde${when} ?
+Ce qui n'y figure pas sera perdu.`)) return;
+    try {
       replaceAll(data.carnet);
       await photos.clear();
-      for (const p of data.photos || []) if (p?.id && String(p.dataUrl).startsWith("data:image/")) await photos.put(p);
+      for (const p of list2) await photos.put(p);
       toast("Sauvegarde restaur\xE9e");
       rerender();
     } catch {
-      toast("Ce fichier n'est pas une sauvegarde I \u2665 NY valide.");
+      toast("La restauration a \xE9chou\xE9 : la m\xE9moire du t\xE9l\xE9phone est peut-\xEAtre pleine.", 5e3);
     }
   }
 
@@ -11091,6 +11234,206 @@
     return false;
   }
 
+  // js/help.js
+  var isInstalled = () => window.matchMedia?.("(display-mode: standalone)").matches || navigator.standalone === true;
+  var HELP = `
+  <div class="sheet__inner help">
+    <button class="sheet__close" data-close aria-label="Fermer">\xD7</button>
+    <span class="kicker">Mode d'emploi</span>
+    <h2 id="help-title">Bien utiliser l'appli</h2>
+    <p class="help__lead">Cinq minutes pour tout comprendre. Touchez un titre pour l'ouvrir.</p>
+
+    <details class="help__block" open>
+      <summary>Les onglets, en un coup d'\u0153il</summary>
+      <dl class="help__tabs">
+        <dt>Explorer</dt>
+        <dd>Toutes les adresses. En haut, \xAB Envie de quoi ? \xBB propose des id\xE9es en 3 questions, une carte surprise, des lieux proches de 103 St et une s\xE9lection \xE0 partager avec des amis de passage. Puis la citation du jour, les \xE9v\xE9nements qui arrivent bient\xF4t et les adresses de saison. Les filtres (sans gluten, cuisine, quartier\u2026) et la vue Carte se combinent.</dd>
+        <dt>Th\xE9\xE2tre</dt>
+        <dd>Loteries, places \xAB rush \xBB et cours : la routine pour voir Broadway sans payer le prix fort.</dd>
+        <dt>Balades</dt>
+        <dd>Des balades \xE0 th\xE8me de 30 min, 1 h ou 2 h, avec carte num\xE9rot\xE9e, \xE9tapes dans l'ordre et lien d'itin\xE9raire.</dd>
+        <dt>Vie Locale</dt>
+        <dd>Le quotidien autour de 103 St et les \xE9piceries du monde entier.</dd>
+        <dt>Yoga</dt>
+        <dd>Des cha\xEEnes et s\xE9ances class\xE9es par style (somatique, doux, yin, vinyasa, visage, \xE0 la maison). Vous pouvez ajouter vos propres vid\xE9os.</dd>
+        <dt>Mon Carnet</dt>
+        <dd>Tout ce qui est \xE0 vous : lieux faits, notes en \xE9toiles, appr\xE9ciations, photos, adresses ajout\xE9es, citations, envies d'\xE9v\xE9nements, passeport des quartiers. C'est aussi l\xE0 que se font les sauvegardes.</dd>
+      </dl>
+    </details>
+
+    <details class="help__block help__block--key">
+      <summary>Sauvegarder mon carnet : pourquoi et comment</summary>
+      <p><strong>Pourquoi ?</strong> Votre carnet (notes, photos, adresses ajout\xE9es\u2026) est enregistr\xE9 <em>uniquement dans ce t\xE9l\xE9phone</em>, dans la m\xE9moire de l'appli. Il n'existe nulle part ailleurs. Il dispara\xEEt si :</p>
+      <ul>
+        <li>vous changez de t\xE9l\xE9phone ou le r\xE9initialisez ;</li>
+        <li>vous supprimez l'ic\xF4ne de l'\xE9cran d'accueil ;</li>
+        <li>vous effacez l'historique et les donn\xE9es de Safari (R\xE9glages \u203A Safari \u203A Effacer historique et donn\xE9es) ;</li>
+        <li>vous utilisez la page dans Safari sans l'installer et ne l'ouvrez pas pendant plusieurs jours : Safari peut alors faire le m\xE9nage tout seul.</li>
+      </ul>
+      <p>La sauvegarde est une copie de votre carnet dans un fichier que vous rangez o\xF9 vous voulez. Avec elle, rien n'est perdu.</p>
+      <p><strong>Comment ?</strong></p>
+      <ol>
+        <li>Onglet Mon Carnet, rubrique \xAB Sauvegarde \xBB, touchez \xAB Exporter ma sauvegarde \xBB.</li>
+        <li>Dans la fen\xEAtre de partage, choisissez \xAB Enregistrer dans Fichiers \xBB, puis iCloud Drive (le fichier sera aussi \xE0 l'abri sur vos autres appareils).</li>
+        <li>C'est fait. Le fichier s'appelle \xAB i-love-ny-sauvegarde-date.json \xBB.</li>
+      </ol>
+      <p><strong>Quand ?</strong> Une fois par mois, et toujours avant de changer de t\xE9l\xE9phone ou de faire du m\xE9nage dans Safari. Apr\xE8s une grosse s\xE9ance de notes ou de photos, \xE7a vaut aussi le coup.</p>
+      <p><strong>Restaurer :</strong> Mon Carnet \u203A \xAB Importer une sauvegarde \xBB, puis choisissez le fichier. Attention : l'import <em>remplace</em> le carnet actuel par celui du fichier.</p>
+      <p class="hint" data-help="last-backup"></p>
+      <div class="btn-row"><button class="btn btn--primary btn--small" data-help="export">Exporter ma sauvegarde maintenant</button></div>
+      <p class="hint">Un fichier de sauvegarde contient vos notes et photos : gardez-le pour vous. N'importez que vos propres sauvegardes.</p>
+    </details>
+
+    <details class="help__block">
+      <summary>Corriger une fiche, ajouter une adresse</summary>
+      <p><strong>Toutes les fiches se corrigent</strong>, y compris celles fournies avec l'appli : ouvrez la fiche, puis \xAB Corriger une info \xBB tout en bas. Nom, ce qu'on y trouve, quartier, type, cuisine, budget, sans gluten, horaires, adresse, site, appr\xE9ciation : tout est modifiable.</p>
+      <p>Vos corrections restent sur ce t\xE9l\xE9phone et passent devant les infos d'origine sans les effacer. Le bouton \xAB Revenir aux infos d'origine \xBB annule toutes vos corrections de la fiche. Elles sont incluses dans la sauvegarde.</p>
+      <p><strong>Option \xAB Autre\u2026 \xBB</strong> : dans chaque liste de choix (quartier, cat\xE9gorie, type de lieu, cuisine, budget, sans gluten), \xAB Autre\u2026 \xBB ouvre un champ libre si rien ne correspond. Pour la saison, le champ \xAB Autre p\xE9riode \xBB accepte par exemple \xAB F\xEAtes de fin d'ann\xE9e \xBB.</p>
+      <p><strong>Ajouter une adresse :</strong> Mon Carnet \u203A \xAB + Ajouter une adresse \xBB. Elle appara\xEEt ensuite dans tous les onglets, avec le badge \xAB Ajout\xE9e par moi \xBB.</p>
+    </details>
+
+    <details class="help__block">
+      <summary>Installer l'appli sur l'\xE9cran d'accueil</summary>
+      <p data-help="installed" hidden><strong>C'est d\xE9j\xE0 fait :</strong> vous utilisez l'appli install\xE9e. Ouvrez-la toujours depuis cette ic\xF4ne.</p>
+      <ol>
+        <li>Ouvrez l'adresse de l'appli dans <strong>Safari</strong>.</li>
+        <li>Touchez le bouton Partager (le carr\xE9 avec une fl\xE8che vers le haut).</li>
+        <li>Choisissez \xAB Sur l'\xE9cran d'accueil \xBB, puis \xAB Ajouter \xBB.</li>
+      </ol>
+      <p>Pourquoi l'installer : l'appli s'ouvre en plein \xE9cran, fonctionne sans r\xE9seau (dans le m\xE9tro aussi), et le carnet \xE9chappe au m\xE9nage automatique que Safari fait sur les sites peu visit\xE9s. La sauvegarde reste utile : elle seule prot\xE8ge d'un changement de t\xE9l\xE9phone.</p>
+      <p class="hint">Bon \xE0 savoir : l'appli install\xE9e et la page ouverte dans Safari ont chacune leur propre carnet. Utilisez toujours l'ic\xF4ne de l'\xE9cran d'accueil. Si vous aviez commenc\xE9 dans Safari, exportez la sauvegarde depuis Safari puis importez-la dans l'appli.</p>
+    </details>
+
+    <details class="help__block">
+      <summary>Les mises \xE0 jour</summary>
+      <p>Rien \xE0 faire : quand le t\xE9l\xE9phone a du r\xE9seau, l'appli v\xE9rifie toute seule s'il existe une nouvelle version et la t\xE9l\xE9charge. Un bandeau \xAB Nouvelle version pr\xEAte \xBB s'affiche alors en bas de l'\xE9cran : touchez \xAB Afficher \xBB pour en profiter tout de suite.</p>
+      <p>Les mises \xE0 jour ne touchent jamais \xE0 votre carnet : vos notes, photos et corrections restent en place. Inutile de r\xE9installer l'appli.</p>
+      <p class="hint">Version install\xE9e : <span data-help="version">\u2026</span></p>
+      <div class="btn-row"><button class="btn btn--ghost btn--small" data-help="check">V\xE9rifier maintenant</button></div>
+    </details>
+
+    <details class="help__block">
+      <summary>Confidentialit\xE9</summary>
+      <ul>
+        <li>Pas de compte, pas de mot de passe, pas de publicit\xE9, aucun outil de mesure d'audience. Comme tout h\xE9bergeur, GitHub (qui h\xE9berge l'appli) voit passer l'adresse internet du t\xE9l\xE9phone quand l'appli se charge.</li>
+        <li>Votre carnet ne quitte jamais le t\xE9l\xE9phone, sauf quand vous exportez vous-m\xEAme une sauvegarde ou partagez une adresse.</li>
+        <li>Le guide (adresses, balades, citations) est le m\xEAme pour tout le monde et ne contient aucune information personnelle. Il n'est pas r\xE9f\xE9renc\xE9 par les moteurs de recherche.</li>
+        <li>Les cartes viennent d'Esri ou d'OpenStreetMap : pour afficher un quartier, le t\xE9l\xE9phone leur demande les images de ce quartier, comme n'importe quelle appli de cartes. Les liens Google Maps, YouTube ou sites de lieux ouvrent ces services, qui ont leurs propres r\xE8gles.</li>
+        <li>Quelqu'un qui a votre t\xE9l\xE9phone d\xE9verrouill\xE9 peut lire le carnet : le code de verrouillage du t\xE9l\xE9phone le prot\xE8ge.</li>
+      </ul>
+    </details>
+  </div>`;
+  var dialog2;
+  function ensureDialog() {
+    if (dialog2) return dialog2;
+    dialog2 = document.createElement("dialog");
+    dialog2.id = "help-dialog";
+    dialog2.className = "sheet";
+    dialog2.setAttribute("aria-labelledby", "help-title");
+    dialog2.innerHTML = HELP;
+    document.body.append(dialog2);
+    dialog2.addEventListener("click", async (e) => {
+      if (e.target === dialog2 || e.target.closest("[data-close]")) return dialog2.close();
+      const action = e.target.closest("[data-help]")?.dataset.help;
+      if (action === "export") {
+        await exportBackup();
+        showLastBackup();
+      }
+      if (action === "check") checkForUpdate(true);
+    });
+    return dialog2;
+  }
+  function showLastBackup() {
+    const el = dialog2?.querySelector('[data-help="last-backup"]');
+    if (!el) return;
+    const d = lastBackup();
+    el.textContent = d ? `Derni\xE8re sauvegarde export\xE9e depuis ce t\xE9l\xE9phone : ${d.toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric" })}.` : "Aucune sauvegarde export\xE9e depuis ce t\xE9l\xE9phone pour l'instant.";
+  }
+  function openHelp() {
+    const d = ensureDialog();
+    d.querySelector('[data-help="installed"]').hidden = !isInstalled();
+    showLastBackup();
+    swVersion().then((v) => {
+      d.querySelector('[data-help="version"]').textContent = v || "(version web)";
+    });
+    d.showModal();
+  }
+  function mountHelpButton() {
+    const head = document.querySelector(".masthead");
+    if (!head || head.querySelector(".help-btn")) return;
+    const b = document.createElement("button");
+    b.type = "button";
+    b.className = "help-btn";
+    b.setAttribute("aria-label", "Mode d'emploi");
+    b.title = "Mode d'emploi";
+    b.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M9.6 9.3a2.5 2.5 0 0 1 4.9.7c0 1.7-2.5 2.2-2.5 3.8"/><circle cx="12" cy="17" r=".6" class="dot"/></svg>`;
+    b.onclick = openHelp;
+    head.append(b);
+  }
+  function swVersion() {
+    const sw = navigator.serviceWorker?.controller;
+    if (!sw) return Promise.resolve("");
+    return new Promise((resolve) => {
+      const ch = new MessageChannel();
+      const t = setTimeout(() => resolve(""), 1500);
+      ch.port1.onmessage = (e) => {
+        clearTimeout(t);
+        resolve(typeof e.data === "string" ? e.data : "");
+      };
+      sw.postMessage("version", [ch.port2]);
+    });
+  }
+  var registration = null;
+  var lastCheck = Date.now();
+  async function checkForUpdate(manual = false) {
+    if (!registration) {
+      if (manual) toast("Les mises \xE0 jour automatiques ne marchent qu'en ligne.");
+      return;
+    }
+    lastCheck = Date.now();
+    try {
+      await registration.update();
+      if (manual) setTimeout(() => {
+        if (!document.querySelector(".update-banner")) toast("Vous avez la derni\xE8re version.");
+      }, 2500);
+    } catch {
+      if (manual) toast("Pas de r\xE9seau : nouvel essai plus tard.");
+    }
+  }
+  function showUpdateBanner() {
+    if (document.querySelector(".update-banner")) return;
+    const bar = document.createElement("div");
+    bar.className = "update-banner";
+    bar.setAttribute("role", "status");
+    const text = document.createElement("span");
+    text.textContent = "Nouvelle version pr\xEAte.";
+    const go = document.createElement("button");
+    go.className = "btn btn--primary btn--small";
+    go.textContent = "Afficher";
+    go.onclick = () => location.reload();
+    const later = document.createElement("button");
+    later.className = "update-banner__close";
+    later.setAttribute("aria-label", "Plus tard");
+    later.textContent = "\xD7";
+    later.onclick = () => bar.remove();
+    bar.append(text, go, later);
+    document.body.append(bar);
+  }
+  function setupUpdates() {
+    if (!("serviceWorker" in navigator) || !location.protocol.startsWith("http")) return;
+    const hadController = Boolean(navigator.serviceWorker.controller);
+    navigator.serviceWorker.register("service-worker.js", { updateViaCache: "none" }).then((reg) => {
+      registration = reg;
+    }).catch(() => {
+    });
+    navigator.serviceWorker.addEventListener("controllerchange", () => {
+      if (hadController) showUpdateBanner();
+    });
+    document.addEventListener("visibilitychange", () => {
+      if (document.visibilityState === "visible" && Date.now() - lastCheck > 30 * 60 * 1e3) checkForUpdate();
+    });
+  }
+
   // js/app.js
   var TABS = {
     explorer: {
@@ -11228,6 +11571,7 @@
     }
   });
   (async function start() {
+    mountHelpButton();
     try {
       await loadReference();
     } catch {
@@ -11235,15 +11579,8 @@
       return;
     }
     const fromHash = location.hash.slice(1);
-    render(TABS[fromHash] ? fromHash : "explorer");
+    render(Object.hasOwn(TABS, fromHash) ? fromHash : "explorer");
     checkQuota();
-    if ("serviceWorker" in navigator && location.protocol.startsWith("http")) {
-      const hadController = Boolean(navigator.serviceWorker.controller);
-      navigator.serviceWorker.register("service-worker.js").catch(() => {
-      });
-      navigator.serviceWorker.addEventListener("controllerchange", () => {
-        if (hadController) toast("Guide mis \xE0 jour");
-      });
-    }
+    setupUpdates();
   })();
 })();

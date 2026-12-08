@@ -23,10 +23,99 @@ function blank() {
   };
 }
 
+/* ---------- Validation (carnet local et sauvegardes importées) ----------
+   Une sauvegarde est un fichier que l'on peut recevoir d'ailleurs : tout ce
+   qu'elle contient est re-typé ici avant d'entrer dans l'application
+   (pas de clés spéciales, textes de taille raisonnable, nombres vérifiés). */
+const BAD_KEYS = new Set(["__proto__", "constructor", "prototype"]);
+const MAX_TEXT = 8000;
+const MAX_ITEMS = 5000;
+
+/** Copie « propre » d'une valeur JSON : chaînes, nombres finis, booléens, listes, objets simples. */
+export function clean(value, depth = 0) {
+  if (depth > 6 || value == null) return null;
+  if (typeof value === "string") return value.slice(0, MAX_TEXT);
+  if (typeof value === "number") return Number.isFinite(value) ? value : null;
+  if (typeof value === "boolean") return value;
+  if (Array.isArray(value)) return value.slice(0, MAX_ITEMS).map((v) => clean(v, depth + 1));
+  if (typeof value === "object") {
+    const out = {};
+    for (const [k, v] of Object.entries(value).slice(0, MAX_ITEMS)) {
+      if (!BAD_KEYS.has(k) && k.length <= 80) out[k] = clean(v, depth + 1);
+    }
+    return out;
+  }
+  return null;
+}
+
+const str = (v, max = MAX_TEXT) => (typeof v === "string" ? v.slice(0, max) : "");
+const strList = (v) => (Array.isArray(v) ? v.filter((x) => typeof x === "string") : []);
+const obj = (v) => (v && typeof v === "object" && !Array.isArray(v) ? v : {});
+const SAFE_ID = /^[\w.-]{1,60}$/;
+
+export function sanitizeCarnet(raw) {
+  const c = obj(clean(raw));
+  const out = { ...c, ...blank() };
+  out.schema = 1;
+  for (const [id, e] of Object.entries(obj(c.places))) {
+    if (!SAFE_ID.test(id)) continue;
+    const x = obj(e);
+    out.places[id] = {
+      ...x,
+      done: x.done === true,
+      rating: Math.max(0, Math.min(5, Math.round(Number(x.rating) || 0))),
+      note: str(x.note),
+      photos: strList(x.photos).filter((p) => SAFE_ID.test(p)),
+      edits: sanitizePlace(obj(x.edits)),
+    };
+  }
+  out.custom = (Array.isArray(c.custom) ? c.custom : [])
+    .map((p) => sanitizePlace(obj(p)))
+    .filter((p) => SAFE_ID.test(p.id || "") && p.name);
+  out.moods = c.moods ?? null;
+  out.myQuotes = (Array.isArray(c.myQuotes) ? c.myQuotes : []).map(obj).filter((q) => q.text)
+    .map((q) => ({ text: str(q.text), author: str(q.author, 300) }));
+  out.friends = strList(c.friends);
+  if ("eventWishes" in c) out.eventWishes = strList(c.eventWishes);
+  if ("hiddenQuotes" in c) out.hiddenQuotes = strList(c.hiddenQuotes);
+  if ("myVideos" in c) out.myVideos = (Array.isArray(c.myVideos) ? c.myVideos : []).map(obj)
+    .map((v) => ({ title: str(v.title, 300), url: str(v.url, 1000) })).filter((v) => v.url);
+  out.updatedAt = typeof c.updatedAt === "string" && !Number.isNaN(Date.parse(c.updatedAt)) ? c.updatedAt : null;
+  return out;
+}
+
+/** Champs d'une fiche (ajoutée ou corrigée) : textes, listes de textes, coordonnées numériques. */
+function sanitizePlace(p) {
+  const out = {};
+  for (const [k, v] of Object.entries(p)) {
+    if (typeof v === "string") out[k] = v.slice(0, 4000);
+    else if (typeof v === "boolean") out[k] = v;
+    else if (Array.isArray(v) && k !== "pins") out[k] = strList(v);
+  }
+  delete out.walk103;
+  if (typeof p.walk103 === "number" && Number.isFinite(p.walk103)) out.walk103 = Math.round(p.walk103);
+  if (Array.isArray(p.pins)) {
+    out.pins = p.pins.map(obj)
+      .filter((x) => Number.isFinite(x.lat) && Number.isFinite(x.lng) && Math.abs(x.lat) <= 90 && Math.abs(x.lng) <= 180)
+      .map((x) => ({ lat: x.lat, lng: x.lng, label: str(x.label, 200) }));
+  }
+  return out;
+}
+
+/** Photo importée : identifiant simple et image encodée (jpeg, png, webp, gif) uniquement. */
+const DATA_IMAGE = /^data:image\/(jpeg|png|webp|gif);base64,[A-Za-z0-9+/]+=*$/;
+export function sanitizePhoto(ph) {
+  const x = obj(ph);
+  if (!SAFE_ID.test(String(x.id)) || typeof x.dataUrl !== "string") return null;
+  if (x.dataUrl.length > 12e6 || !DATA_IMAGE.test(x.dataUrl)) return null;
+  return { id: x.id, placeId: str(x.placeId, 60), dataUrl: x.dataUrl, createdAt: str(x.createdAt, 40) };
+}
+export const isSafeImage = (u) => typeof u === "string" && DATA_IMAGE.test(u);
+
 function load() {
   try {
     const saved = JSON.parse(localStorage.getItem(KEY));
-    return saved ? { ...blank(), ...saved } : blank();
+    return saved ? sanitizeCarnet(saved) : blank();
   } catch { return blank(); }
 }
 
@@ -57,8 +146,18 @@ export function peek(placeId) {
 
 export function replaceAll(data) {
   Object.keys(carnet).forEach((k) => delete carnet[k]);
-  Object.assign(carnet, blank(), data);
+  Object.assign(carnet, sanitizeCarnet(data));
   save();
+}
+
+/* Date de la dernière sauvegarde exportée (rappel doux, pas de compteur). */
+const BACKUP_KEY = "iloveny.lastBackup";
+export function lastBackup() {
+  const v = localStorage.getItem(BACKUP_KEY);
+  return v && !Number.isNaN(Date.parse(v)) ? new Date(v) : null;
+}
+export function markBackup() {
+  try { localStorage.setItem(BACKUP_KEY, new Date().toISOString()); } catch { /* quota */ }
 }
 
 /* ---------- IndexedDB (photos) ---------- */

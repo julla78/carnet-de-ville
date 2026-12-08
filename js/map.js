@@ -12,17 +12,17 @@
    ========================================================================== */
 import * as L from "./vendor/leaflet.js";
 import { esc } from "./util.js";
-import { COUNTRIES } from "./flags.js";
+import { country } from "./flags.js";
 
 const PROVIDERS = [
   {
     url: "https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}",
-    attribution: 'Fond © <a href="https://www.esri.com" target="_blank" rel="noopener">Esri</a>, HERE, Garmin, © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>',
+    attribution: 'Fond © <a href="https://www.esri.com" target="_blank" rel="noopener noreferrer">Esri</a>, HERE, Garmin, © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap</a>',
     maxNativeZoom: 19,
   },
   {
     url: "https://{s}.tile.openstreetmap.fr/osmfr/{z}/{x}/{y}.png",
-    attribution: '© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> · tuiles <a href="https://www.openstreetmap.fr" target="_blank" rel="noopener">OSM France</a>',
+    attribution: '© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap</a> · tuiles <a href="https://www.openstreetmap.fr" target="_blank" rel="noopener noreferrer">OSM France</a>',
     subdomains: "abc",
     maxNativeZoom: 19,
   },
@@ -30,7 +30,7 @@ const PROVIDERS = [
 const HOME = [40.7906, -73.9475]; // station 103 St (ligne 6), repère du quartier
 
 function pinIcon(p) {
-  const c = COUNTRIES[p.country];
+  const c = country(p.country);
   const fill = c ? c.stripe.find((x) => x.toUpperCase() !== "#FFFFFF") : "#B3135F";
   return L.divIcon({
     className: "pin",
@@ -41,7 +41,7 @@ function pinIcon(p) {
 
 function baseMap(el, opts = {}) {
   const map = L.map(el, { zoomControl: true, attributionControl: true, scrollWheelZoom: false, ...opts });
-  map.attributionControl.setPrefix('<a href="https://leafletjs.com" target="_blank" rel="noopener">Leaflet</a>');
+  map.attributionControl.setPrefix('<a href="https://leafletjs.com" target="_blank" rel="noopener noreferrer">Leaflet</a>');
   addTiles(map, el, 0);
   if (!navigator.onLine) offline(el);
   return map;

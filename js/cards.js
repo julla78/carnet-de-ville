@@ -2,7 +2,7 @@
    Cartes de la liste et feuille de détail d'une fiche.
    ========================================================================== */
 import { GF, findPlace } from "./data.js";
-import { carnet, peek, entry, save, photos } from "./store.js";
+import { carnet, peek, entry, save, photos, isSafeImage } from "./store.js";
 import { addPhoto, removePhoto } from "./photos.js";
 import { esc, safeUrl, mapsUrl, copyText, shareText, toast } from "./util.js";
 import { openForm } from "./form.js";
@@ -34,16 +34,17 @@ export function cuisineLine(p) {
   if (!p.cuisine && !p.country) return "";
   return `<span class="cuisine">${flagSvg(p.country)}${p.cuisine ? `<span>${esc(p.cuisine)}</span>` : ""}</span>`;
 }
-const walk = (p) => p.walk103 != null ? ` · ≈ ${p.walk103} min à pied de 103 St` : "";
+const minutes = (p) => (Number.isFinite(Number(p.walk103)) && p.walk103 !== null && p.walk103 !== "" ? Math.round(Number(p.walk103)) : null);
+const walk = (p) => minutes(p) != null ? ` · ≈ ${minutes(p)} min à pied de 103 St` : "";
 const kickerOf = (p) => esc(p.placeType || p.category);
 
-const stars = (n) => n ? `<span class="stars-inline" aria-label="${n} étoiles sur 5">${"★".repeat(n)}${"☆".repeat(5 - n)}</span>` : "";
+const stars = (v) => { const n = Math.max(0, Math.min(5, Math.round(Number(v) || 0))); return n ? `<span class="stars-inline" aria-label="${n} étoiles sur 5">${"★".repeat(n)}${"☆".repeat(5 - n)}</span>` : ""; };
 
 /* Vignettes : chargées après rendu, depuis IndexedDB. */
 export async function hydrateThumbs(root) {
   for (const img of root.querySelectorAll("img[data-photo]")) {
     const ph = await photos.get(img.dataset.photo);
-    if (ph) img.src = ph.dataUrl; else img.remove();
+    if (ph && isSafeImage(ph.dataUrl)) img.src = ph.dataUrl; else img.remove();
   }
 }
 
@@ -118,7 +119,7 @@ export async function openDetail(id, onChange) {
 
       <div class="facts">
         ${fact("En bref", [p.desc ? esc(p.about) : "", brief].filter(Boolean).join("<br>"))}
-        ${fact("Adresse", esc(p.address) + (p.walk103 != null ? `<br><span class="hint">≈ ${p.walk103} min à pied de la station 103 St (ligne 6)</span>` : ""), p.isEdited ? "fact--edited" : "")}
+        ${fact("Adresse", esc(p.address) + (minutes(p) != null ? `<br><span class="hint">≈ ${minutes(p)} min à pied de la station 103 St (ligne 6)</span>` : ""), p.isEdited ? "fact--edited" : "")}
         ${fact("Horaires", esc(p.hours))}
         ${fact("Réserver", esc(p.booking))}
         ${fact("Budget", esc([p.price, p.priceNote].filter(Boolean).join(" · ")))}
@@ -146,8 +147,8 @@ async function renderPhotos(placeId) {
   const box = document.getElementById("photos");
   const ids = entry(placeId).photos;
   const items = await Promise.all(ids.map((id) => photos.get(id)));
-  box.innerHTML = items.filter(Boolean).map((ph) => `
-    <div class="photo"><img src="${ph.dataUrl}" alt="Photo souvenir"><button data-del-photo="${esc(ph.id)}" aria-label="Supprimer la photo">×</button></div>`).join("");
+  box.innerHTML = items.filter((ph) => ph && isSafeImage(ph.dataUrl)).map((ph) => `
+    <div class="photo"><img src="${esc(ph.dataUrl)}" alt="Photo souvenir"><button data-del-photo="${esc(ph.id)}" aria-label="Supprimer la photo">×</button></div>`).join("");
 }
 
 function bindDetail(p, mine, onChange) {

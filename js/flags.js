@@ -38,15 +38,18 @@ export const COUNTRIES = {
     svg: `<rect width="10" height="20" fill="#00853F"/><rect x="10" width="10" height="20" fill="#FDEF42"/><rect x="20" width="10" height="20" fill="#E31B23"/><path d="M15 6.5l.9 2.6h2.7l-2.2 1.6.8 2.6-2.2-1.6-2.2 1.6.8-2.6-2.2-1.6h2.7z" fill="#00853F"/>` },
 };
 
+/** Pays connu uniquement (jamais une clé héritée comme « constructor »). */
+export const country = (code) => (typeof code === "string" && Object.hasOwn(COUNTRIES, code) ? COUNTRIES[code] : null);
+
 export function flagSvg(code, cls = "flag") {
-  const c = COUNTRIES[code];
+  const c = country(code);
   if (!c) return "";
   return `<svg class="${cls}" viewBox="0 0 30 20" role="img" aria-label="${esc(c.name)}"><title>${esc(c.name)}</title>${c.svg}<rect width="30" height="20" fill="none" stroke="rgba(31,26,23,.25)"/></svg>`;
 }
 
 /** Variables CSS d'une carte : liseré en bandes et teinte de fond. */
 export function flagStyle(code) {
-  const c = COUNTRIES[code];
+  const c = country(code);
   if (!c) return "";
   const n = c.stripe.length;
   const stops = c.stripe.map((col, i) => `${col} ${(i * 100 / n).toFixed(1)}% ${((i + 1) * 100 / n).toFixed(1)}%`).join(", ");

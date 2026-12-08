@@ -41,7 +41,7 @@ export const GF = {
   na: "",
 };
 /** Champs qu'on peut corriger localement sur une fiche de référence. */
-export const EDITABLE = ["name", "zone", "category", "price", "gf", "gfNote", "seasons", "tags", "booking", "hours", "address", "url", "about"];
+export const EDITABLE = ["name", "desc", "zone", "category", "placeType", "cuisine", "country", "price", "gf", "gfNote", "seasons", "tags", "booking", "hours", "address", "url", "about"];
 
 /** Fiche affichée = référence + corrections locales éventuelles. */
 export function view(place) {
