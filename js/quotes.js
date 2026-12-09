@@ -46,14 +46,55 @@ function renderPlaylist() {
     </details>`;
 }
 
+/* ---------- Paroles affichées dans le Boost ----------
+   Module officiel de Genius dans un cadre isolé (paroles.html, iframe sandbox :
+   aucun accès au carnet). Hors ligne ou si Genius ne répond pas : simple lien. */
+const LYRICS_TIMEOUT_MS = 9000;
+function lyricsFallback(el, q, why) {
+  const url = safeUrl(q.lyrics);
+  el.innerHTML = url ? `<p class="boost__meta">${why} <a href="${esc(url)}" target="_blank" rel="noopener noreferrer">Voir les paroles sur Genius</a></p>` : "";
+}
+function mountLyrics(root, q) {
+  const el = root.querySelector("[data-lyrics]");
+  if (!el) return;
+  if (!q.geniusId) return lyricsFallback(el, q, "");
+  if (!navigator.onLine) return lyricsFallback(el, q, "Paroles indisponibles hors ligne.");
+  el.innerHTML = `<p class="boost__meta lyrics__wait">Chargement des paroles…</p>
+    <iframe class="lyrics__frame" title="Paroles de ${esc(q.text)}" loading="eager"
+      sandbox="allow-scripts allow-popups allow-popups-to-escape-sandbox"
+      src="paroles.html?id=${encodeURIComponent(String(q.geniusId).replace(/\D/g, ""))}"></iframe>`;
+  const frame = el.querySelector("iframe");
+  let done = false;
+  const onMsg = (e) => {
+    if (e.source !== frame.contentWindow || !e.data || !e.data.paroles) return;
+    if (!el.isConnected) return window.removeEventListener("message", onMsg);
+    if (e.data.paroles === "ok") {
+      done = true;
+      el.classList.add("is-ready");
+      frame.style.height = Math.min(Math.max(Number(e.data.h) || 0, 120), 4000) + "px";
+    } else if (!done) {
+      window.removeEventListener("message", onMsg);
+      lyricsFallback(el, q, "Les paroles n'ont pas pu s'afficher.");
+    }
+  };
+  window.addEventListener("message", onMsg);
+  setTimeout(() => {
+    if (done || !el.isConnected) return;
+    window.removeEventListener("message", onMsg);
+    lyricsFallback(el, q, "Les paroles n'ont pas pu s'afficher.");
+  }, LYRICS_TIMEOUT_MS);
+}
+
 function quoteHtml(q) {
   if (!q) return `<p class="boost__quote" aria-hidden="true"></p>`;
   const del = `<p class="boost__meta"><button class="linklike" data-action="hide-quote">Retirer du tirage</button></p>`;
   if (q.kind === "song") {
+    const listen = safeUrl(q.listen);
     return `
     <p class="boost__quote">♪ ${esc(q.text)}</p>
     <div class="boost__meta">${esc(q.author)}</div>
-    ${songLinks(q, "boost__meta")}${del}`;
+    <div class="lyrics" data-lyrics></div>
+    ${listen ? `<p class="boost__meta"><a class="btn btn--accent btn--small" href="${esc(listen)}" target="_blank" rel="noopener noreferrer">▶ Écouter sur YouTube</a></p>` : ""}${del}`;
   }
   const who = [q.author, q.source].filter(Boolean).join(" · ");
   const lang = q.lang ? ` lang="${esc(q.lang)}"` : "";
@@ -86,6 +127,7 @@ export function bindBoost(root) {
       const i = hidden().lastIndexOf(shown.text);
       if (i > -1) hidden().splice(i, 1);
       save(); body.innerHTML = quoteHtml(shown);
+      if (shown.kind === "song") mountLyrics(body, shown);
     }
   });
   btn.onclick = () => {
@@ -94,6 +136,7 @@ export function bindBoost(root) {
     setTimeout(() => {
       shown = draw();
       body.innerHTML = quoteHtml(shown);
+      if (shown && shown.kind === "song") mountLyrics(body, shown);
       body.classList.remove("is-leaving");
     }, 350);
   };

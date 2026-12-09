@@ -517,3 +517,10 @@ body::before{height:calc(6px + var(--safe-top));border-radius:0 0 12px 12px}
 .playlist .link-list { max-height: 60vh; overflow-y: auto; gap: 10px; }
 .playlist .link-list span { white-space: normal; overflow: visible; }
 .playlist__links { margin: 2px 0 0; font-size: .82rem; }
+
+/* Paroles dans le Boost (v2.4.0) : cadre Genius sur fond blanc, lisible. */
+.lyrics { margin: 10px 0 4px; }
+.lyrics__frame { display: block; width: 100%; height: 0; border: 0; background: #fff; border-radius: 6px; }
+.lyrics.is-ready .lyrics__frame { max-height: 55vh; }
+.lyrics.is-ready .lyrics__wait { display: none; }
+.boost a.btn { color: var(--ink); text-decoration: none; }
