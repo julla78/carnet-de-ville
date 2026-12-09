@@ -1321,6 +1321,15 @@
    "listen": "https://www.youtube.com/watch?v=pIgZ7gMze7A",
    "lyrics": "https://genius.com/Wham-wake-me-up-before-you-go-go-lyrics",
    "geniusId": 118907
+  },
+  {
+   "kind": "song",
+   "text": "You're the One That I Want",
+   "author": "John Travolta & Olivia Newton-John",
+   "category": "Chanson",
+   "listen": "https://www.youtube.com/watch?v=RYk0_U7kf3g",
+   "lyrics": "https://genius.com/John-travolta-and-olivia-newton-john-youre-the-one-that-i-want-lyrics",
+   "geniusId": 710426
   }
  ]
 }
