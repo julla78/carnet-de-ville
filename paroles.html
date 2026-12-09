@@ -7,10 +7,11 @@
   <meta name="referrer" content="no-referrer-when-downgrade">
   <!-- Cadre isolé (iframe sandbox, sans accès au carnet) qui affiche le module officiel de Genius.
        Les paroles viennent de Genius à chaque affichage : elles ne sont jamais stockées dans ce dépôt. -->
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://genius.com https://*.genius.com; style-src 'unsafe-inline' https:; img-src https: data:; font-src https: data:; base-uri 'none'; form-action 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://genius.com https://*.genius.com; style-src 'unsafe-inline' https:; img-src https: data:; font-src https: data:; frame-src https://genius.com; base-uri 'none'; form-action 'none'">
   <title>Paroles</title>
   <style>
     html, body { margin: 0; padding: 0; background: #fff; }
+    body { padding: 12px 14px; box-sizing: border-box; }
     body { font: 15px/1.5 -apple-system, "Segoe UI", Roboto, sans-serif; color: #1a1a1a; }
     .rg_embed_link { display: none; }
   </style>
