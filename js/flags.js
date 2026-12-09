@@ -36,6 +36,10 @@ export const COUNTRIES = {
     svg: `<rect width="30" height="20" fill="#ED2939"/><rect y="6.7" width="30" height="6.6" fill="#fff"/>` },
   SN: { name: "Sénégal", stripe: ["#00853F", "#FDEF42", "#E31B23"], tint: "#EEF6EC",
     svg: `<rect width="10" height="20" fill="#00853F"/><rect x="10" width="10" height="20" fill="#FDEF42"/><rect x="20" width="10" height="20" fill="#E31B23"/><path d="M15 6.5l.9 2.6h2.7l-2.2 1.6.8 2.6-2.2-1.6-2.2 1.6.8-2.6-2.2-1.6h2.7z" fill="#00853F"/>` },
+  GE: { name: "Géorgie", stripe: ["#FFFFFF", "#E8112D", "#FFFFFF"], tint: "#FCEFF1",
+    svg: `<rect width="30" height="20" fill="#fff"/><rect x="13" width="4" height="20" fill="#E8112D"/><rect y="8" width="30" height="4" fill="#E8112D"/><g fill="#E8112D"><path d="M6 2.5h1v1.5h1.5v1H7v1.5H6V5H4.5V4H6zM23 2.5h1v1.5h1.5v1H24v1.5h-1V5h-1.5V4H23zM6 13.5h1V15h1.5v1H7v1.5H6V16H4.5v-1H6zM23 13.5h1V15h1.5v1H24v1.5h-1V16h-1.5v-1H23z"/></g>` },
+  MA: { name: "Maroc", stripe: ["#C1272D", "#006233", "#C1272D"], tint: "#FBEDEE",
+    svg: `<rect width="30" height="20" fill="#C1272D"/><path d="M15 5.2l2.8 8.6-7.3-5.3h9l-7.3 5.3z" fill="none" stroke="#006233" stroke-width=".9" stroke-linejoin="round"/>` },
 };
 
 /** Pays connu uniquement (jamais une clé héritée comme « constructor »). */

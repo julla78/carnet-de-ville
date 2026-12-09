@@ -1,5 +1,10 @@
 # Journal des mises à jour
 
+## 9 décembre 2026 (v2.2.2)
+- Brunchs et déjeuners avec patio, jardin ou terrasse (demande de Julie) : r142 Uva (UES), r143 Lindens (Hudson Square), r144 Rosemary's (West Village), r145 Chama Mama (Chelsea), r146 Cafe Spaghetti et r147 Frankies 457 (Carroll Gardens), r148 Cafe Mogador, r149 Sunday in Brooklyn et r150 Maison Premiere (Williamsburg), r151 Fornino (Greenpoint). Toutes ouvertes et notées 4,3 à 4,8/5 sur Google le 9 déc.
+- Tags « Patio » ajouté à r008, « Brunch » et « Jardin » à r013. Drapeaux Géorgie et Maroc ajoutés.
+- Écartés car fermés définitivement : Thyme & Tonic (UWS), Gran Eléctrica (DUMBO), Yefsi Estiatorio (UES), Rabbithole (Williamsburg) ; Gaudir (East Harlem) introuvable sur Google Maps.
+
 ## 8 décembre 2026 (v2.2.1)
 - r137 Sans Bakery : note Google 4,2/5 (25 avis), adresse précisée, pas d'horaires fixes affichés.
 - Reprise de la vérification des lieux : r043.
