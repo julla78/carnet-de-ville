@@ -1312,6 +1312,15 @@
    "listen": "https://www.youtube.com/watch?v=ayxOeCJdfII",
    "lyrics": "https://genius.com/Ayo-and-its-supposed-to-be-love-lyrics",
    "geniusId": 852683
+  },
+  {
+   "kind": "song",
+   "text": "Wake Me Up Before You Go-Go",
+   "author": "Wham!",
+   "category": "Chanson",
+   "listen": "https://www.youtube.com/watch?v=pIgZ7gMze7A",
+   "lyrics": "https://genius.com/Wham-wake-me-up-before-you-go-go-lyrics",
+   "geniusId": 118907
   }
  ]
 }

@@ -1,5 +1,8 @@
 # Journal des mises à jour
 
+## 9 décembre 2026 (v2.5.1)
+- Playlist : ajout de Wham! « Wake Me Up Before You Go-Go » (WhamVEVO, paroles Genius 118907), demande de Julie. 87 morceaux.
+
 ## 9 décembre 2026 (v2.3.0)
 - Playlist (demande de Julie) : 86 morceaux. Retiré Be My Baby ; Empire State of Mind remplacé par la version JAY-Z ft. Alicia Keys ; 40 titres ajoutés (déjà présents : Take the "A" Train, Family Affair, Crazy in Love, The Boy Is Mine, At Last, Like a Prayer, Faith). Vidéos vérifiées par oEmbed (VEVO, chaîne de l'artiste ou « Topic »).
 - Chaque morceau a un lien « Voir les paroles » vers Genius (pages vérifiées le 9 déc.) ; les paroles ne sont jamais recopiées dans le dépôt. Playlist complète repliée sous le Boost.
