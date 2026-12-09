@@ -1394,6 +1394,457 @@
      -73.956
     ]
    ]
+  },
+  {
+   "id": "r142",
+   "name": "Uva",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "1486 2nd Ave (entre 77th et 78th St), Upper East Side, NY 10075",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "gfNote": "Pâtes sans gluten sur demande et quelques plats adaptables. Attention : un avis signale que les pâtes GF cuisent dans la même eau que les autres, donc pas sûr en cas de maladie cœliaque.",
+   "booking": "Réservation sur OpenTable conseillée le week-end ; préciser « garden ».",
+   "hours": "Brunch sam-dim 11h30-15h ; dîner tous les jours dès 15h-16h (OpenTable, à confirmer)",
+   "about": "Trattoria de quartier avec un grand jardin couvert à l'arrière, ouvert toute l'année : brunch italien le week-end à 15 min de la maison.",
+   "tags": [
+    "Brunch",
+    "Patio",
+    "Jardin",
+    "Italie",
+    "Week-end"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 9 déc. 2026 : ouvert selon Google (OpenTable, Infatuation, Find Me Gluten Free)",
+   "toConfirm": false,
+   "rating": "4,3/5 sur Google (2100 avis) ; 4,5/5 sur OpenTable (1622 avis), relevé le 9 déc. 2026",
+   "sources": [
+    "https://www.opentable.com/r/uva",
+    "https://theinfatuation.com/new-york/reviews/uva",
+    "https://www.findmeglutenfree.com/biz/uva/5761246130995200",
+    "https://www.atly.com/top/brunch-outdoor_space-upper-east-side-new-york-city-new-york-united-states"
+   ],
+   "_enrich": [
+    "Italienne",
+    "Restaurant",
+    "IT",
+    [
+     40.77218,
+     -73.95561
+    ]
+   ],
+   "category": "Restaurants & Cafés",
+   "url": ""
+  },
+  {
+   "id": "r143",
+   "name": "Lindens (Arlo SoHo)",
+   "zone": "Downtown",
+   "address": "2 Renwick St (angle Canal St), Hudson Square, NY 10013",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 3
+   },
+   "gf": "options",
+   "gfLabel": "Options GF sûres",
+   "gfNote": "Pain, pizza et pâtes sans gluten ; plats GF signalés sur la carte et l'équipe demande s'il s'agit de maladie cœliaque pour prendre des précautions.",
+   "booking": "Réservation sur OpenTable ou Resy.",
+   "hours": "Petit-déjeuner en semaine, brunch sam-dim dès 10h, puis carte après-midi et dîner (horaires exacts sur lindensnyc.com)",
+   "about": "Restaurant de l'hôtel Arlo SoHo avec une cour-jardin éclairée de guirlandes : brunch lumineux et calme, loin de la foule de SoHo.",
+   "tags": [
+    "Brunch",
+    "Patio",
+    "Jardin",
+    "Déjeuner"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 9 déc. 2026 : ouvert selon Google (Atly, Find Me Gluten Free, Time Out)",
+   "toConfirm": false,
+   "rating": "4,8/5 sur Google (1000 avis), relevé le 9 déc. 2026",
+   "sources": [
+    "https://www.atly.com/united-states/new-york/new-york/best-brunch-outdoor-space",
+    "https://www.atly.com/united-states/new-york/best-brunch-gluten-free",
+    "https://www.findmeglutenfree.com/biz/lindens/4824940837208064",
+    "https://www.timeout.com/newyork/restaurants/lindens"
+   ],
+   "_enrich": [
+    "Américaine",
+    "Restaurant",
+    null,
+    [
+     40.72451,
+     -74.00843
+    ]
+   ],
+   "category": "Restaurants & Cafés",
+   "url": ""
+  },
+  {
+   "id": "r144",
+   "name": "Rosemary's West Village",
+   "zone": "Downtown",
+   "address": "18 Greenwich Ave (angle W 10th St), West Village, NY 10011",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 3
+   },
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "gfNote": "Pâtes sans gluten (nouilles GF) pour la plupart des sauces ; badge « Accommodating » sur Atly (risque de contamination croisée).",
+   "booking": "Réservation en ligne ; sans réservation possible en début de brunch.",
+   "hours": "Déjeuner lun-ven 11h30-15h30, brunch sam-dim 10h-15h30 (site officiel)",
+   "about": "Italien lumineux du West Village avec terrasse et potager sur le toit, face à la tour de la Jefferson Market Library.",
+   "tags": [
+    "Brunch",
+    "Déjeuner",
+    "Patio",
+    "Italie",
+    "West Village"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 9 déc. 2026 : ouvert selon Google (site officiel, Atly, Time Out, PureWow)",
+   "toConfirm": false,
+   "rating": "4,5/5 sur Google (3500 avis), relevé le 9 déc. 2026",
+   "sources": [
+    "https://rosemarysnyc.com/location/rosemarys-west-village",
+    "https://www.atly.com/gluten-free/location/Rosemary's5",
+    "https://www.purewow.com/food/best-outdoor-brunch-nyc",
+    "https://www.timeout.com/newyork/restaurants/the-best-outdoor-brunch-spots-in-nyc"
+   ],
+   "_enrich": [
+    "Italienne",
+    "Restaurant",
+    "IT",
+    [
+     40.73484,
+     -73.9998
+    ]
+   ],
+   "category": "Restaurants & Cafés",
+   "url": ""
+  },
+  {
+   "id": "r145",
+   "name": "Chama Mama",
+   "zone": "Downtown",
+   "address": "149 W 14th St (entre 6th et 7th Ave), Chelsea, NY 10011",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 3
+   },
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "gfNote": "Cuisine géorgienne très centrée sur le pain (khachapuri, khinkali) ; quelques plats sans gluten (brochettes, salades, aubergines aux noix) à confirmer avec l'équipe.",
+   "booking": "Réservation en ligne conseillée.",
+   "hours": "Tous les jours dès midi ; brunch le week-end (à confirmer)",
+   "about": "Cuisine géorgienne généreuse avec une cour à l'arrière : le khachapuri adjarouli (pain bateau au fromage et œuf) est l'incontournable du brunch.",
+   "tags": [
+    "Brunch",
+    "Patio",
+    "Géorgie",
+    "Entre amis"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 9 déc. 2026 : ouvert selon Google (Infatuation, Atly)",
+   "toConfirm": false,
+   "rating": "4,6/5 sur Google (2800 avis), relevé le 9 déc. 2026",
+   "sources": [
+    "https://www.theinfatuation.com/new-york/guides/best-outdoor-brunch-nyc",
+    "https://www.atly.com/gluten-free/location/ChamaMamaUWS"
+   ],
+   "_enrich": [
+    "Géorgienne",
+    "Restaurant",
+    "GE",
+    [
+     40.73844,
+     -73.9989
+    ]
+   ],
+   "category": "Restaurants & Cafés",
+   "url": ""
+  },
+  {
+   "id": "r146",
+   "name": "Cafe Spaghetti",
+   "zone": "Brooklyn",
+   "address": "126 Union St (près de Columbia St), Carroll Gardens, Brooklyn, NY 11231",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 3
+   },
+   "gf": "confirmer",
+   "gfLabel": "À confirmer",
+   "gfNote": "Aucune mention de pâtes sans gluten trouvée : demander en réservant.",
+   "booking": "Réservation sur Resy, très demandée le week-end.",
+   "hours": "Café mar-ven 8h-14h ; déjeuner ven 11h-14h30 ; brunch sam-dim 11h-14h30 ; dîner dès 17h ; fermé le lundi (à confirmer)",
+   "about": "Petite trattoria de Carroll Gardens avec une cour fermée pleine de lierre, parasols jaunes et Vespa : ambiance d'été italien, même en hiver (toit rétractable et chauffage).",
+   "tags": [
+    "Brunch",
+    "Patio",
+    "Jardin",
+    "Italie",
+    "Cocon"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 9 déc. 2026 : ouvert selon Google (Infatuation 8/10, Atly, Hotels Above Par)",
+   "toConfirm": false,
+   "rating": "4,7/5 sur Google (650 avis) ; 8/10 dans The Infatuation, relevé le 9 déc. 2026",
+   "sources": [
+    "https://theinfatuation.com/new-york/reviews/cafe-spaghetti",
+    "https://www.theinfatuation.com/new-york/guides/best-outdoor-brunch-nyc",
+    "https://hotelsabovepar.com/cafe-spaghetti-brooklyn-review",
+    "https://www.atly.com/united-states/new-york/new-york/best-brunch-outdoor-space"
+   ],
+   "_enrich": [
+    "Italienne",
+    "Restaurant",
+    "IT",
+    [
+     40.68409,
+     -74.00246
+    ]
+   ],
+   "category": "Restaurants & Cafés",
+   "url": ""
+  },
+  {
+   "id": "r147",
+   "name": "Frankies 457 Spuntino",
+   "zone": "Brooklyn",
+   "address": "457 Court St (entre 4th Pl et Luquer St), Carroll Gardens, Brooklyn, NY 11231",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "gfNote": "Pâtes sans gluten (à demander) et desserts pensés pour le GF ; badge « Accommodating » sur Atly : l'équipe prend le sujet au sérieux, risque de contamination croisée.",
+   "booking": "Réservation sur OpenTable ; jardin très demandé.",
+   "hours": "Tous les jours dès 11h (jusqu'à 22h, 23h ven-sam) ; brunch le dimanche très prisé",
+   "about": "Institution italienne de Carroll Gardens avec un jardin clos aux allures de Toscane, fermé et chauffé l'hiver.",
+   "tags": [
+    "Déjeuner",
+    "Brunch",
+    "Patio",
+    "Jardin",
+    "Italie"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 9 déc. 2026 : ouvert selon Google (OpenTable, Atly)",
+   "toConfirm": false,
+   "rating": "4,5/5 sur Google (1500 avis) ; 4,8/5 sur OpenTable (382 avis), relevé le 9 déc. 2026",
+   "sources": [
+    "https://opentable.com/r/frankies-spuntino-brooklyn",
+    "https://www.atly.com/gluten-free/location/Frankies457Spuntino1",
+    "https://www.atly.com/top/gluten-free/outdoor-seating-united-states-new-york-new-york-carroll-gardens"
+   ],
+   "_enrich": [
+    "Italienne",
+    "Restaurant",
+    "IT",
+    [
+     40.6796,
+     -73.9976
+    ]
+   ],
+   "category": "Restaurants & Cafés",
+   "url": ""
+  },
+  {
+   "id": "r148",
+   "name": "Cafe Mogador (Williamsburg)",
+   "zone": "Brooklyn",
+   "address": "133 Wythe Ave (angle N 8th St), Williamsburg, Brooklyn, NY 11249",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "gfNote": "Tajines, œufs, houmous et salades naturellement sans gluten (sans le pain pita) ; badge « Accommodating » sur Atly, options non signalées sur la carte.",
+   "booking": "Réservation en ligne ; walk-in possible.",
+   "hours": "Tous les jours, brunch le week-end (horaires sur cafemogador.com)",
+   "about": "Café marocain mythique (né dans l'East Village) avec un jardin à l'arrière fermé et chauffé : brunch épicé et convivial.",
+   "tags": [
+    "Brunch",
+    "Patio",
+    "Jardin",
+    "Maroc",
+    "Entre amis"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 9 déc. 2026 : ouvert selon Google (Atly, PureWow, Domino Park)",
+   "toConfirm": false,
+   "rating": "4,6/5 sur Google (3500 avis), relevé le 9 déc. 2026",
+   "sources": [
+    "https://www.atly.com/top/gluten-free/outdoor-seating-united-states-new-york-new-york-williamsburg",
+    "https://www.purewow.com/food/best-outdoor-brunch-nyc",
+    "https://www.dominopark.com/news/15-best-brunch-spots-in-williamsburg-brooklyn"
+   ],
+   "_enrich": [
+    "Marocaine",
+    "Restaurant",
+    "MA",
+    [
+     40.71974,
+     -73.95997
+    ]
+   ],
+   "category": "Restaurants & Cafés",
+   "url": ""
+  },
+  {
+   "id": "r149",
+   "name": "Sunday in Brooklyn",
+   "zone": "Brooklyn",
+   "address": "348 Wythe Ave (angle S 2nd St), Williamsburg, Brooklyn, NY 11249",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "gfNote": "Pain sans gluten en substitution (+2 $) pour les plats et sandwichs ; allergènes indiqués sur la carte ; pancakes non GF. Badge « Accommodating » sur Atly.",
+   "booking": "Réservation conseillée (longue attente le week-end).",
+   "hours": "Tous les jours, brunch en journée (horaires sur sundayinbrooklyn.com)",
+   "about": "Le brunch star de Williamsburg, avec une serre chauffée et un étage couvert : lumineux et animé.",
+   "tags": [
+    "Brunch",
+    "Patio",
+    "Amis en visite",
+    "Week-end"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 9 déc. 2026 : ouvert selon Google (carte officielle, Atly, Time Out, PureWow)",
+   "toConfirm": false,
+   "rating": "4,4/5 sur Google (4100 avis), relevé le 9 déc. 2026",
+   "sources": [
+    "https://www.sundayinbrooklyn.com/menu/brunch",
+    "https://www.atly.com/gluten-free/location/SundayInBrooklyn8",
+    "https://www.timeout.com/newyork/restaurants/the-best-outdoor-brunch-spots-in-nyc"
+   ],
+   "_enrich": [
+    "Américaine",
+    "Restaurant",
+    null,
+    [
+     40.7142,
+     -73.96535
+    ]
+   ],
+   "category": "Restaurants & Cafés",
+   "url": ""
+  },
+  {
+   "id": "r150",
+   "name": "Maison Premiere",
+   "zone": "Brooklyn",
+   "address": "298 Bedford Ave (angle Grand St), Williamsburg, Brooklyn, NY 11249",
+   "price": "$$$",
+   "priceFlags": {
+    "free": false,
+    "min": 3,
+    "max": 3
+   },
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "gfNote": "Huîtres et crudités de la mer naturellement sans gluten ; pas d'information GF sur le reste de la carte, à demander.",
+   "booking": "Réservation directement auprès du restaurant (pas sur OpenTable) ; jardin ouvert de juin à septembre.",
+   "hours": "Déjeuner lun-ven 14h-16h ; brunch sam-dim 11h-16h ; dîner jusqu'à 23h-minuit (OpenTable, à confirmer)",
+   "about": "Bar à huîtres façon La Nouvelle-Orléans avec un jardin secret luxuriant (juin à septembre) : une occasion spéciale pour un déjeuner d'été.",
+   "tags": [
+    "Brunch",
+    "Patio",
+    "Jardin",
+    "Occasion spéciale",
+    "Été"
+   ],
+   "seasons": [
+    "Été"
+   ],
+   "verification": "Vérifié le 9 déc. 2026 : ouvert selon Google (OpenTable, Infatuation)",
+   "toConfirm": false,
+   "rating": "4,6/5 sur Google (2200 avis) ; 4,6/5 sur OpenTable, relevé le 9 déc. 2026",
+   "sources": [
+    "https://www.opentable.com/maison-premiere-reservations-brooklyn",
+    "https://www.theinfatuation.com/new-york/guides/best-outdoor-restaurants-nyc"
+   ],
+   "_enrich": [
+    "Fruits de mer",
+    "Bar à cocktails",
+    null,
+    [
+     40.71427,
+     -73.96166
+    ]
+   ],
+   "category": "Restaurants & Cafés",
+   "url": ""
+  },
+  {
+   "id": "r151",
+   "name": "Fornino (Greenpoint)",
+   "zone": "Brooklyn",
+   "address": "849 Manhattan Ave (près de Noble St), Greenpoint, Brooklyn, NY 11222",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 2
+   },
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "gfNote": "Pâte à pizza sans gluten très appréciée (« impossible à distinguer de la normale » selon un avis) ; badge « Accommodating » sur Atly, cuisson au même four.",
+   "booking": "Sans réservation.",
+   "hours": "Tous les jours dès midi (à confirmer)",
+   "about": "Pizzeria au feu de bois avec un jardin à l'arrière : déjeuner simple et ensoleillé, pizzas sans gluten réussies.",
+   "tags": [
+    "Déjeuner",
+    "Patio",
+    "Jardin",
+    "Pizza",
+    "Pas cher"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 9 déc. 2026 : ouvert selon Google (Atly, Time Out)",
+   "toConfirm": true,
+   "rating": "4,6/5 sur Google (660 avis), relevé le 9 déc. 2026",
+   "sources": [
+    "https://www.atly.com/united-states/new-york/best-brunch-gluten-free",
+    "https://www.atly.com/gluten-free/location/Fornino4",
+    "https://www.timeout.com/newyork/restaurants/fornino-1"
+   ],
+   "_enrich": [
+    "Pizza",
+    "Restaurant",
+    "IT",
+    [
+     40.72897,
+     -73.95396
+    ]
+   ],
+   "category": "Restaurants & Cafés",
+   "url": ""
   }
  ],
  "patches": {
@@ -1453,7 +1904,13 @@
    "rating": "4,7/5 sur Google (219 avis), relevé le 7 déc. 2026"
   },
   "r008": {
-   "rating": "4,6/5 sur Google (921 avis), relevé le 7 déc. 2026"
+   "rating": "4,6/5 sur Google (921 avis), relevé le 7 déc. 2026",
+   "tags_add": [
+    "Patio"
+   ],
+   "sources": [
+    "https://theinfatuation.com/new-york/guides/where-to-eat-outside-in-harlem"
+   ]
   },
   "r009": {
    "rating": "4,2/5 sur Google (534 avis), relevé le 7 déc. 2026"
@@ -1465,7 +1922,11 @@
    "rating": "4,2/5 sur Google (1939 avis), relevé le 7 déc. 2026"
   },
   "r013": {
-   "rating": "4,5/5 sur Google (1625 avis), relevé le 7 déc. 2026"
+   "rating": "4,5/5 sur Google (1625 avis), relevé le 7 déc. 2026",
+   "tags_add": [
+    "Brunch",
+    "Jardin"
+   ]
   },
   "r014": {
    "rating": "4,5/5 sur Google (424 avis), relevé le 7 déc. 2026"
@@ -1546,7 +2007,8 @@
    "rating": "4,7/5 sur Google (273 avis), relevé le 7 déc. 2026"
   },
   "r039": {
-   "rating": "4,4/5 sur Google (1259 avis), relevé le 7 déc. 2026"
+   "rating": "4,4/5 sur Google (1259 avis), relevé le 7 déc. 2026",
+   "tags_add": []
   },
   "r040": {
    "rating": "4,7/5 sur Google (412 avis), relevé le 7 déc. 2026"
@@ -1563,6 +2025,9 @@
   "r095": {
    "gfNote": "Fonio, farine de manioc/attiéké, ignames, patates douces, arachides, bissap, gingembre et plats sénégalais chez Ponty Bistro.",
    "rating": "Ponty Bistro 4,4/5 sur Google (1237 avis) ; Pikine fermé définitivement, relevé le 7 déc. 2026"
+  },
+  "r104": {
+   "tags_add": []
   }
  }
 }
