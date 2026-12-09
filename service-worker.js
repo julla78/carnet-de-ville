@@ -17,6 +17,7 @@ const SHELL = [
   "js/app.bundle.js",
   "css/fonts.css", "css/leaflet.css",
   "icons/icon-192.png", "icons/icon-512.png", "icons/apple-touch-icon.png",
+  "paroles.html", "js/paroles-frame.js",
   "data/places.js", "data/quotes.js", "data/moods.js", "data/walks.js", "data/events.js",
   "img/yoga/yoga-somatique.webp", "img/yoga/yoga-doux.webp", "img/yoga/yoga-yin.webp",
   "img/yoga/yoga-maison.webp", "img/yoga/yoga-vinyasa.webp", "img/yoga/yoga-visage.webp",
