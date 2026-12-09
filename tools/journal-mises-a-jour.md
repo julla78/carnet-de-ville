@@ -1,5 +1,10 @@
 # Journal des mises à jour
 
+## 9 décembre 2026 (v2.3.0)
+- Playlist (demande de Julie) : 86 morceaux. Retiré Be My Baby ; Empire State of Mind remplacé par la version JAY-Z ft. Alicia Keys ; 40 titres ajoutés (déjà présents : Take the "A" Train, Family Affair, Crazy in Love, The Boy Is Mine, At Last, Like a Prayer, Faith). Vidéos vérifiées par oEmbed (VEVO, chaîne de l'artiste ou « Topic »).
+- Chaque morceau a un lien « Voir les paroles » vers Genius (pages vérifiées le 9 déc.) ; les paroles ne sont jamais recopiées dans le dépôt. Playlist complète repliée sous le Boost.
+- A-Tisket, A-Tasket = version Ella Fitzgerald (aucun enregistrement d'Etta James trouvé) ; « Revolution » = Talkin' 'Bout a Revolution ; Laissez-moi danser = Waxx & Pomme (lien donné par Julie).
+
 ## 9 décembre 2026 (v2.2.2)
 - Brunchs et déjeuners avec patio, jardin ou terrasse (demande de Julie) : r142 Uva (UES), r143 Lindens (Hudson Square), r144 Rosemary's (West Village), r145 Chama Mama (Chelsea), r146 Cafe Spaghetti et r147 Frankies 457 (Carroll Gardens), r148 Cafe Mogador, r149 Sunday in Brooklyn et r150 Maison Premiere (Williamsburg), r151 Fornino (Greenpoint). Toutes ouvertes et notées 4,3 à 4,8/5 sur Google le 9 déc.
 - Tags « Patio » ajouté à r008, « Brunch » et « Jardin » à r013. Drapeaux Géorgie et Maroc ajoutés.
