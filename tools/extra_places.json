@@ -1099,9 +1099,9 @@
    "zone": "Brooklyn",
    "address": "219 DeKalb Ave, Fort Greene, Brooklyn, NY 11205",
    "price": "$$$",
-   "gf": "confirmer",
-   "gfLabel": "GF à confirmer",
-   "gfNote": "Nombreuses options sans gluten (dont le pain au fromage brésilien) ; un avis signale un risque de contamination croisée.",
+   "gf": "options",
+   "gfLabel": "Options GF sûres",
+   "gfNote": "Presque toute la carte est sans gluten (sauf pâtes et tortillas de blé) : pain au fromage, buns au manioc, frites de patate douce en friteuse séparée ; équipe formée à la maladie cœliaque (Find Me Gluten Free).",
    "booking": "Réservation en ligne possible.",
    "hours": "Horaires à vérifier",
    "about": "Cuisine latino-américaine au feu de bois et une verrière-jardin à l'arrière, superbe pour un brunch ou un dîner.",
@@ -1135,9 +1135,9 @@
    "zone": "Brooklyn",
    "address": "128 Greenpoint Ave, Greenpoint, Brooklyn, NY 11222",
    "price": "$$$$",
-   "gf": "confirmer",
-   "gfLabel": "GF à confirmer",
-   "gfNote": "Friteuse dédiée et nombreux plats sans gluten selon Atly ; aucun avis cœliaque détaillé trouvé.",
+   "gf": "options",
+   "gfLabel": "Options GF sûres",
+   "gfNote": "Badge « Celiac friendly » sur Atly : tortillas de maïs, nombreuses options sans gluten et friteuse dédiée.",
    "booking": "Réservation conseillée.",
    "hours": "Horaires à vérifier",
    "about": "Mexicain étoilé au feu de bois, lumineux et végétal ; tacos et cocktails de haute volée.",
@@ -2527,7 +2527,7 @@
    "name": "Mushtari Cafe",
    "category": "Travailler",
    "address": "34 W 126th St, Harlem, NY 10027 (adresse du registre sanitaire de la ville ; certains annuaires indiquent 31 W 125th St)",
-   "hours": "Lun-sam 8h-17h, fermé le dimanche (Crema ; à confirmer)",
+   "hours": "Tous les jours 8h-17h (Google Maps, 9 déc. 2026)",
    "tags_add": [
     "Travailler"
    ],
@@ -2541,7 +2541,8 @@
      -73.9439
     ]
    ],
-   "rating": "4,6/5 sur Google (238 avis), relevé le 7 déc. 2026"
+   "rating": "4,6/5 sur Google (238 avis), relevé le 9 déc. 2026",
+   "verification": "Vérifié sur Google Maps le 9 déc. 2026 : ouvert, horaires et note"
   },
   "r004": {
    "tags_add": [
@@ -2550,7 +2551,9 @@
    "sources": [
     "https://www.atly.com/united-states/new-york/new-york/east-harlem/best-work-friendly"
    ],
-   "rating": "4,4/5 sur Google (521 avis), relevé le 7 déc. 2026"
+   "rating": "4,4/5 sur Google (521 avis), relevé le 9 déc. 2026",
+   "hours": "Lun-ven 7h-17h ; sam-dim 8h-16h (Google Maps, 9 déc. 2026)",
+   "verification": "Vérifié sur Google Maps le 9 déc. 2026 : ouvert, horaires et note"
   },
   "r052": {
    "tags_add": [
@@ -2561,102 +2564,181 @@
    "about": "Idéal quand des amis sont en visite, ou pour rencontrer d'autres curieux en petit groupe sans se ruiner."
   },
   "r001": {
-   "rating": "4,8/5 sur Google (1835 avis), relevé le 7 déc. 2026"
+   "rating": "4,8/5 sur Google (1837 avis), relevé le 9 déc. 2026",
+   "hours": "Tous les jours 11h30-15h30 et 16h45-21h30 (Google Maps, 9 déc. 2026)",
+   "verification": "Vérifié sur Google Maps le 9 déc. 2026 : ouvert, horaires et note",
+   "gfLabel": "Options GF",
+   "gfNote": "Atly (« Accommodating ») : pad thaï sans gluten et nombreux plats GF selon les avis ; la plupart des plats sont adaptables. Cuisine partagée : préciser l'intolérance stricte.",
+   "toConfirm": false,
+   "priceNote": "20-30 $ par personne (Google Maps, 9 déc. 2026)"
   },
   "r002": {
-   "rating": "4,8/5 sur Google (336 avis), relevé le 7 déc. 2026"
+   "rating": "4,8/5 sur Google (336 avis), relevé le 9 déc. 2026",
+   "hours": "Lun fermé ; mar-jeu 15h-21h30 ; ven 15h-22h ; sam 13h-22h ; dim 13h-21h30 (Google Maps, 9 déc. 2026)",
+   "verification": "Vérifié sur Google Maps le 9 déc. 2026 : ouvert, horaires et note"
   },
   "r003": {
-   "rating": "4,9/5 sur Google (77 avis), relevé le 7 déc. 2026"
+   "rating": "4,9/5 sur Google (77 avis), relevé le 9 déc. 2026",
+   "hours": "Lun fermé ; mar-jeu 15h-21h30 ; ven 15h-22h ; sam 12h-22h ; dim 12h-21h30 (Google Maps, 9 déc. 2026)",
+   "verification": "Vérifié sur Google Maps le 9 déc. 2026 : ouvert, horaires et note"
   },
   "r005": {
-   "rating": "4,8/5 sur Google (672 avis), relevé le 7 déc. 2026"
+   "rating": "4,8/5 sur Google (672 avis), relevé le 9 déc. 2026",
+   "hours": "Lun-sam 11h-19h ; dim fermé (Google Maps, 9 déc. 2026)",
+   "verification": "Vérifié sur Google Maps le 9 déc. 2026 : ouvert, horaires et note",
+   "gfNote": "Cupcakes sans gluten très appréciés (avis Atly), mais pas toujours disponibles : appeler avant de venir pour ça.",
+   "toConfirm": false
   },
   "r006": {
-   "rating": "4,7/5 sur Google (324 avis), relevé le 7 déc. 2026"
+   "rating": "4,7/5 sur Google (325 avis), relevé le 9 déc. 2026",
+   "hours": "Lun-sam 13h-21h45 ; dim 15h-21h45 (Google Maps, 9 déc. 2026)",
+   "verification": "Vérifié sur Google Maps le 9 déc. 2026 : ouvert, horaires et note"
   },
   "r007": {
-   "rating": "4,7/5 sur Google (219 avis), relevé le 7 déc. 2026"
+   "rating": "4,7/5 sur Google (220 avis), relevé le 9 déc. 2026",
+   "hours": "Lun-mer 17h-0h ; jeu 16h-0h ; ven-sam 16h-1h ; dim 15h-0h (Google Maps, 9 déc. 2026)",
+   "verification": "Vérifié sur Google Maps le 9 déc. 2026 : ouvert, horaires et note"
   },
   "r008": {
-   "rating": "4,6/5 sur Google (921 avis), relevé le 7 déc. 2026",
+   "rating": "4,6/5 sur Google (920 avis), relevé le 9 déc. 2026",
    "tags_add": [
     "Patio"
    ],
    "sources": [
     "https://theinfatuation.com/new-york/guides/where-to-eat-outside-in-harlem"
-   ]
+   ],
+   "hours": "Lun-ven 11h30-0h ; sam-dim 11h-0h (Google Maps, 9 déc. 2026)",
+   "verification": "Vérifié sur Google Maps le 9 déc. 2026 : ouvert, horaires et note",
+   "gfLabel": "Peu d'options GF",
+   "gfNote": "Peu d'options sans gluten : salade et cidre ; friteuse partagée, mais l'équipe connaît le risque (Find Me Gluten Free).",
+   "toConfirm": false
   },
   "r009": {
-   "rating": "4,2/5 sur Google (534 avis), relevé le 7 déc. 2026"
+   "rating": "4,2/5 sur Google (535 avis), relevé le 9 déc. 2026",
+   "hours": "Lun-ven 9h-21h30 ; sam-dim 11h-21h30 (Google Maps, 9 déc. 2026)",
+   "verification": "Vérifié sur Google Maps le 9 déc. 2026 : ouvert, horaires et note",
+   "toConfirm": false
   },
   "r010": {
-   "rating": "4,8/5 sur Google (361 avis), relevé le 7 déc. 2026"
+   "rating": "4,8/5 sur Google (362 avis), relevé le 9 déc. 2026",
+   "hours": "Lun-ven 6h30-17h ; sam-dim 8h-15h (Google Maps, 9 déc. 2026)",
+   "verification": "Vérifié sur Google Maps le 9 déc. 2026 : ouvert, horaires et note",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "gfNote": "Saluée pour son attention aux personnes qui mangent sans gluten (Atly) ; demander au comptoir les douceurs GF du jour.",
+   "toConfirm": false
   },
   "r012": {
-   "rating": "4,2/5 sur Google (1939 avis), relevé le 7 déc. 2026"
+   "rating": "4,2/5 sur Google (1939 avis), relevé le 9 déc. 2026",
+   "hours": "Lun-jeu 11h-2h ; ven-sam 10h-5h ; dim 11h-3h30 (Google Maps, 9 déc. 2026)",
+   "verification": "Vérifié sur Google Maps le 9 déc. 2026 : ouvert, horaires et note",
+   "toConfirm": false
   },
   "r013": {
-   "rating": "4,5/5 sur Google (1625 avis), relevé le 7 déc. 2026",
+   "rating": "4,5/5 sur Google (1625 avis), relevé le 9 déc. 2026",
    "tags_add": [
     "Brunch",
     "Jardin"
-   ]
+   ],
+   "hours": "Lun-jeu 15h-23h ; ven 15h-2h ; sam 13h-2h ; dim 13h-23h (Google Maps, 9 déc. 2026)",
+   "verification": "Vérifié sur Google Maps le 9 déc. 2026 : ouvert, horaires et note",
+   "toConfirm": false
   },
   "r014": {
-   "rating": "4,5/5 sur Google (424 avis), relevé le 7 déc. 2026"
+   "rating": "4,5/5 sur Google (424 avis), relevé le 9 déc. 2026",
+   "hours": "Lun fermé ; mar-ven 15h-22h ; sam 15h-23h ; dim fermé (Google Maps, 9 déc. 2026)",
+   "verification": "Vérifié sur Google Maps le 9 déc. 2026 : ouvert, horaires et note",
+   "toConfirm": false
   },
   "r015": {
-   "rating": "4,4/5 sur Google (3760 avis), relevé le 7 déc. 2026"
+   "rating": "4,4/5 sur Google (3759 avis), relevé le 9 déc. 2026",
+   "hours": "Lun-mer 11h-22h ; jeu-ven 11h-23h ; sam 11h-22h ; dim 12h-22h (Google Maps, 9 déc. 2026)",
+   "verification": "Vérifié sur Google Maps le 9 déc. 2026 : ouvert, horaires et note"
   },
   "r017": {
-   "rating": "4,7/5 sur Google (186 avis), relevé le 7 déc. 2026"
+   "rating": "4,7/5 sur Google (186 avis), relevé le 9 déc. 2026",
+   "hours": "Lun-mar fermé ; mer-jeu 14h-22h ; ven 14h-23h ; sam 12h-23h ; dim 12h-22h (Google Maps, 9 déc. 2026)",
+   "verification": "Vérifié sur Google Maps le 9 déc. 2026 : ouvert, horaires et note",
+   "toConfirm": false
   },
   "r018": {
-   "rating": "4,8/5 sur Google (484 avis), relevé le 7 déc. 2026"
+   "rating": "4,8/5 sur Google (484 avis), relevé le 9 déc. 2026",
+   "hours": "Lun-jeu 17h-0h ; ven 17h-1h ; sam 11h-1h ; dim 11h-23h (Google Maps, 9 déc. 2026)",
+   "verification": "Vérifié sur Google Maps le 9 déc. 2026 : ouvert, horaires et note",
+   "toConfirm": false
   },
   "r019": {
-   "rating": "4,5/5 sur Google (421 avis), relevé le 7 déc. 2026"
+   "rating": "4,5/5 sur Google (421 avis), relevé le 9 déc. 2026",
+   "hours": "Tous les jours 8h-23h30 (Google Maps, 9 déc. 2026)",
+   "verification": "Vérifié sur Google Maps le 9 déc. 2026 : ouvert, horaires et note",
+   "toConfirm": false
   },
   "r020": {
-   "rating": "4,6/5 sur Google (866 avis), relevé le 7 déc. 2026"
+   "rating": "4,6/5 sur Google (866 avis), relevé le 9 déc. 2026"
   },
   "r022": {
    "rating": "3,3/5 sur Google (964 avis) : SOUS LE SEUIL de 4/5, retrait à valider, relevé le 7 déc. 2026 ; retirée le 7 déc. 2026 sur décision de Julie",
    "_remove": true
   },
   "r023": {
-   "rating": "UES 4,1/5 (287 avis), Chelsea 4,4/5 (978 avis), UWS 4,3/5 (1817 avis) sur Google, relevé le 7 déc. 2026"
+   "rating": "4,1/5 sur Google (287 avis), relevé le 9 déc. 2026",
+   "hours": "UES (1427 3rd Ave) : Lun-mer 8h-21h30 ; jeu-sam 8h-1h ; dim 8h-21h30 ; autres adresses : voir Google Maps (Google Maps, 9 déc. 2026)",
+   "verification": "Vérifié sur Google Maps le 9 déc. 2026 : ouvert, horaires et note",
+   "toConfirm": false
   },
   "r024": {
-   "rating": "4,5/5 sur Google (479 avis), relevé le 7 déc. 2026"
+   "rating": "4,5/5 sur Google (480 avis), relevé le 9 déc. 2026",
+   "hours": "Tous les jours 8h-18h (Google Maps, 9 déc. 2026)",
+   "verification": "Vérifié sur Google Maps le 9 déc. 2026 : ouvert, horaires et note"
   },
   "r025": {
-   "rating": "4,3/5 sur Google (957 avis), relevé le 7 déc. 2026"
+   "rating": "4,3/5 sur Google (957 avis), relevé le 9 déc. 2026",
+   "hours": "Tous les jours 12h-21h (Google Maps, 9 déc. 2026)",
+   "verification": "Vérifié sur Google Maps le 9 déc. 2026 : ouvert, horaires et note",
+   "toConfirm": false
   },
   "r026": {
-   "rating": "4,7/5 sur Google (1778 avis), relevé le 7 déc. 2026"
+   "rating": "4,7/5 sur Google (1778 avis), relevé le 9 déc. 2026",
+   "hours": "Tous les jours 7h-20h (Google Maps, 9 déc. 2026)",
+   "verification": "Vérifié sur Google Maps le 9 déc. 2026 : ouvert, horaires et note"
   },
   "r027": {
-   "rating": "4,4/5 sur Google (1629 avis), relevé le 7 déc. 2026"
+   "rating": "4,4/5 sur Google (1631 avis), relevé le 9 déc. 2026",
+   "hours": "Tous les jours 12h-23h (Google Maps, 9 déc. 2026)",
+   "verification": "Vérifié sur Google Maps le 9 déc. 2026 : ouvert, horaires et note"
   },
   "r028": {
-   "rating": "Café-boulangerie 4,6/5 (424 avis), restaurant Hell's Kitchen 4,8/5 (940 avis) sur Google, relevé le 7 déc. 2026"
+   "rating": "4,6/5 sur Google (424 avis), relevé le 9 déc. 2026",
+   "hours": "Café-boulangerie (171 Sullivan St) : Lun 9h-16h ; mar fermé ; mer-dim 9h-16h ; autres adresses : voir Google Maps (Google Maps, 9 déc. 2026)",
+   "verification": "Vérifié sur Google Maps le 9 déc. 2026 : ouvert, horaires et note",
+   "toConfirm": false
   },
   "r029": {
-   "rating": "4,7/5 sur Google (1026 avis), relevé le 7 déc. 2026"
+   "rating": "4,7/5 sur Google (1027 avis), relevé le 9 déc. 2026",
+   "hours": "Lun-jeu 16h-22h30 ; ven 16h-23h ; sam 11h30-23h ; dim 11h30-22h30 (Google Maps, 9 déc. 2026)",
+   "verification": "Vérifié sur Google Maps le 9 déc. 2026 : ouvert, horaires et note",
+   "toConfirm": false
   },
   "r030": {
-   "rating": "West Village 4,4/5 sur Google (1940 avis), relevé le 7 déc. 2026"
+   "rating": "4,4/5 sur Google (1941 avis), relevé le 9 déc. 2026",
+   "hours": "West Village : Lun-jeu 11h30-21h30 ; ven-sam 11h30-22h ; dim 11h30-21h30 ; autres adresses : voir Google Maps (Google Maps, 9 déc. 2026)",
+   "verification": "Vérifié sur Google Maps le 9 déc. 2026 : ouvert, horaires et note",
+   "toConfirm": false
   },
   "r031": {
-   "rating": "4,6/5 sur Google (1280 avis), relevé le 7 déc. 2026"
+   "rating": "4,6/5 sur Google (1282 avis), relevé le 9 déc. 2026",
+   "hours": "Lun fermé ; mar-mer 11h30-14h30 et 17h-22h ; jeu-sam 11h30-14h30 et 17h-22h30 ; dim 11h30-14h30 et 17h-22h (Google Maps, 9 déc. 2026)",
+   "verification": "Vérifié sur Google Maps le 9 déc. 2026 : ouvert, horaires et note",
+   "toConfirm": false
   },
   "r032": {
-   "rating": "4,7/5 sur Google (7936 avis), relevé le 7 déc. 2026"
+   "rating": "4,7/5 sur Google (7949 avis), relevé le 9 déc. 2026",
+   "hours": "Tous les jours 11h-23h (Google Maps, 9 déc. 2026)",
+   "verification": "Vérifié sur Google Maps le 9 déc. 2026 : ouvert, horaires et note",
+   "toConfirm": false
   },
   "r033": {
-   "rating": "FiDi 4,3/5 (55 avis) ; Midtown 3,8/5 (118 avis) SOUS LE SEUIL, à valider, relevé le 7 déc. 2026 ; adresse de Midtown retirée le 7 déc. 2026 sur décision de Julie",
+   "rating": "4,3/5 sur Google (55 avis), relevé le 9 déc. 2026",
    "address": "100 Pearl St (FiDi) & 445 Albee Sq W (DeKalb Market Hall, Brooklyn) ; tél. 332-456-5864",
    "pins": [
     [
@@ -2667,32 +2749,53 @@
      40.6907,
      -73.9832
     ]
-   ]
+   ],
+   "hours": "FiDi (100 Pearl St) : Lun-ven 9h-21h ; sam-dim fermé ; autres adresses : voir Google Maps (Google Maps, 9 déc. 2026)",
+   "verification": "Vérifié sur Google Maps le 9 déc. 2026 : ouvert, horaires et note"
   },
   "r034": {
    "rating": "4,4/5 (4700 avis) et 4,8/5 (820 avis) selon l'adresse, sur Google, relevé le 7 déc. 2026"
   },
   "r035": {
-   "rating": "4,6/5 sur Google (786 avis), relevé le 7 déc. 2026"
+   "rating": "4,6/5 sur Google (786 avis), relevé le 9 déc. 2026",
+   "hours": "Lun-jeu 17h-22h ; ven-sam 17h-23h ; dim 17h-22h (Google Maps, 9 déc. 2026)",
+   "verification": "Vérifié sur Google Maps le 9 déc. 2026 : ouvert, horaires et note"
   },
   "r036": {
-   "rating": "4,7/5 sur Google (534 avis), relevé le 7 déc. 2026"
+   "rating": "4,7/5 sur Google (534 avis), relevé le 9 déc. 2026",
+   "hours": "Lun-mar 17h-0h ; mer-jeu 17h-1h ; ven-sam 17h-1h30 ; dim 17h-0h (Google Maps, 9 déc. 2026)",
+   "verification": "Vérifié sur Google Maps le 9 déc. 2026 : ouvert, horaires et note"
   },
   "r038": {
-   "rating": "4,7/5 sur Google (273 avis), relevé le 7 déc. 2026"
+   "rating": "4,7/5 sur Google (273 avis), relevé le 9 déc. 2026",
+   "hours": "Lun-jeu 8h-15h et 17h-23h ; ven-sam 8h-15h et 17h-0h ; dim 8h-15h et 17h-23h (Google Maps, 9 déc. 2026)",
+   "verification": "Vérifié sur Google Maps le 9 déc. 2026 : ouvert, horaires et note"
   },
   "r039": {
-   "rating": "4,4/5 sur Google (1259 avis), relevé le 7 déc. 2026",
-   "tags_add": []
+   "rating": "4,4/5 sur Google (1260 avis), relevé le 9 déc. 2026",
+   "tags_add": [],
+   "hours": "Tous les jours 8h-2h (Google Maps, 9 déc. 2026)",
+   "verification": "Vérifié sur Google Maps le 9 déc. 2026 : ouvert, horaires et note",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "gfNote": "Atly (« Accommodating ») : pain et focaccia maison sans gluten, tarte fraise-rhubarbe GF, friteuse dédiée ; prévenir l'équipe.",
+   "toConfirm": false
   },
   "r040": {
-   "rating": "4,7/5 sur Google (412 avis), relevé le 7 déc. 2026"
+   "rating": "4,7/5 sur Google (412 avis), relevé le 9 déc. 2026",
+   "hours": "Lun-ven 7h30-18h ; sam-dim 8h-18h (Google Maps, 9 déc. 2026)",
+   "verification": "Vérifié sur Google Maps le 9 déc. 2026 : ouvert, horaires et note"
   },
   "r041": {
-   "rating": "4,7/5 sur Google (948 avis), relevé le 7 déc. 2026"
+   "rating": "4,7/5 sur Google (948 avis), relevé le 9 déc. 2026",
+   "hours": "201 Bleecker St : Lun-ven 8h-19h ; sam 9h-19h ; dim 10h-18h ; autres adresses : voir Google Maps (Google Maps, 9 déc. 2026)",
+   "verification": "Vérifié sur Google Maps le 9 déc. 2026 : ouvert, horaires et note"
   },
   "r042": {
-   "rating": "Café 4,6/5 sur Google (3764 avis), relevé le 7 déc. 2026"
+   "rating": "4,6/5 sur Google (3765 avis), relevé le 9 déc. 2026",
+   "hours": "Cafe (127 Orchard St) : Lun-jeu 8h30-15h30 ; ven-dim 8h30-16h30 ; autres adresses : voir Google Maps (Google Maps, 9 déc. 2026)",
+   "verification": "Vérifié sur Google Maps le 9 déc. 2026 : ouvert, horaires et note",
+   "toConfirm": false
   },
   "r096": {
    "rating": "Kalustyan's 4,7/5 sur Google (1741 avis), relevé le 7 déc. 2026"
@@ -2703,6 +2806,62 @@
   },
   "r104": {
    "tags_add": []
+  },
+  "r011": {
+   "rating": "4,3/5 sur Google (544 avis), relevé le 9 déc. 2026",
+   "hours": "Lun fermé ; mar-mer 9h-18h ; jeu-sam 10h-19h ; dim 10h-17h (Google Maps, 9 déc. 2026)",
+   "verification": "Vérifié sur Google Maps le 9 déc. 2026 : ouvert, horaires et note"
+  },
+  "r016": {
+   "rating": "4,3/5 sur Google (1954 avis), relevé le 9 déc. 2026",
+   "hours": "Tous les jours 8h30-21h (Google Maps, 9 déc. 2026)",
+   "verification": "Vérifié sur Google Maps le 9 déc. 2026 : ouvert, horaires et note"
+  },
+  "r045": {
+   "rating": "4,4/5 sur Google (974 avis), relevé le 9 déc. 2026",
+   "hours": "Lun-mer fermé ; jeu-dim 11h-17h (Google Maps, 9 déc. 2026)",
+   "verification": "Vérifié sur Google Maps le 9 déc. 2026 : ouvert, horaires et note"
+  },
+  "r046": {
+   "rating": "4,5/5 sur Google (6553 avis), relevé le 9 déc. 2026",
+   "hours": "Lun-mar 10h-17h ; mer 10h-21h ; jeu-ven 10h-17h ; sam-dim 10h-18h (Google Maps, 9 déc. 2026)",
+   "verification": "Vérifié sur Google Maps le 9 déc. 2026 : ouvert, horaires et note"
+  },
+  "r047": {
+   "rating": "4,4/5 sur Google (3192 avis), relevé le 9 déc. 2026",
+   "hours": "Tous les jours 10h-18h (Google Maps, 9 déc. 2026)",
+   "verification": "Vérifié sur Google Maps le 9 déc. 2026 : ouvert, horaires et note"
+  },
+  "r048": {
+   "rating": "4,4/5 sur Google (1915 avis), relevé le 9 déc. 2026",
+   "hours": "Lun 11h-18h ; mar-mer fermé ; jeu 11h-20h ; ven 11h-16h ; sam-dim 11h-18h (Google Maps, 9 déc. 2026)",
+   "verification": "Vérifié sur Google Maps le 9 déc. 2026 : ouvert, horaires et note"
+  },
+  "r049": {
+   "rating": "4,4/5 sur Google (3218 avis), relevé le 9 déc. 2026",
+   "hours": "Lun 10h-18h ; mar fermé ; mer-dim 10h-18h (Google Maps, 9 déc. 2026)",
+   "verification": "Vérifié sur Google Maps le 9 déc. 2026 : ouvert, horaires et note"
+  },
+  "r050": {
+   "rating": "4,3/5 sur Google (27172 avis), relevé le 9 déc. 2026",
+   "hours": "Tous les jours 10h30-17h30 (Google Maps, 9 déc. 2026)",
+   "verification": "Vérifié sur Google Maps le 9 déc. 2026 : ouvert, horaires et note"
+  },
+  "r051": {
+   "rating": "4,8/5 sur Google (95908 avis), relevé le 9 déc. 2026",
+   "hours": "Lun-mar 10h-17h ; mer fermé ; jeu 10h-17h ; ven-sam 10h-21h ; dim 10h-17h (Google Maps, 9 déc. 2026)",
+   "verification": "Vérifié sur Google Maps le 9 déc. 2026 : ouvert, horaires et note"
+  },
+  "r053": {
+   "rating": "4,5/5 sur Google (271 avis), relevé le 9 déc. 2026",
+   "hours": "Lun-mar fermé ; mer-dim 12h-18h (Google Maps, 9 déc. 2026)",
+   "verification": "Vérifié sur Google Maps le 9 déc. 2026 : ouvert, horaires et note",
+   "toConfirm": false
+  },
+  "r055": {
+   "rating": "4,6/5 sur Google (45 avis), relevé le 9 déc. 2026",
+   "hours": "Lun-mar 10h-20h ; mer 10h-19h ; jeu-sam 10h-20h ; dim 10h-19h (Google Maps, 9 déc. 2026)",
+   "verification": "Vérifié sur Google Maps le 9 déc. 2026 : ouvert, horaires et note"
   }
  }
 }

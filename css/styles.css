@@ -119,6 +119,7 @@ main:focus { outline: none; }
 .badge--gfopt { background: var(--jade-tint); color: #0A5C4C; border-color: var(--jade); }
 .badge--confirm { background: var(--hibiscus-tint); color: #9C1249; border-color: var(--hibiscus); }
 .badge--done { background: var(--ink); color: var(--marigold); border-color: var(--ink); }
+.badge--service { background: var(--marigold-tint, #FFF1D6); border-color: var(--ink); font-weight: 700; }
 .badge--mine { background: var(--indigo); color: #fff; border-color: var(--indigo); }
 .stars-inline { color: var(--hibiscus); letter-spacing: 1px; }
 .empty { text-align: center; color: var(--ink-soft); padding: 30px 10px; font-weight: 500; }

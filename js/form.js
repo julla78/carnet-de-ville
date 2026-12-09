@@ -4,7 +4,7 @@
    - Fiche de référence : seules les différences sont stockées dans
      carnet.places[id].edits (la référence reste intacte).
    ========================================================================== */
-import { ZONES, CATEGORIES, SEASONS, ref } from "./data.js";
+import { ZONES, CATEGORIES, SEASONS, SERVICES, ref } from "./data.js";
 import { carnet, entry, peek, save } from "./store.js";
 import { addPhoto } from "./photos.js";
 import { esc, toast } from "./util.js";
@@ -76,6 +76,12 @@ export function openForm(place, onChange) {
           <label>Autre période <input type="text" name="seasonOther" maxlength="60" value="${esc((p.seasons || []).filter((x) => !SEASONS.includes(x)).join(", "))}" placeholder="Fêtes de fin d'année, Fashion Week…"></label>
           <span class="hint">Aucune case cochée = toute l'année.</span>
         </fieldset>
+        <fieldset><legend>On y vient pour</legend>
+          <div class="inline-options">${SERVICES.map((s) => `
+            <label><input type="checkbox" name="services" value="${esc(s)}" ${p.services?.includes(s) ? "checked" : ""}> ${esc(s)}</label>`).join("")}
+          </div>
+          <label>Autre <input type="text" name="serviceOther" maxlength="60" value="${esc((p.services || []).filter((x) => !SERVICES.includes(x)).join(", "))}" placeholder="Goûter, Apéro, Petit-déjeuner…"></label>
+        </fieldset>
         <label>Tags / occasions <input type="text" name="tags" maxlength="300" value="${esc((p.tags || []).filter((t) => !(p.seasons || []).includes(t)).join(", "))}" placeholder="Brunch, Entre amies, Pluie…"></label>
         <label>Réservation <input type="text" name="booking" maxlength="300" value="${esc(p.booking)}"></label>
         <label>Horaires / infos pratiques <input type="text" name="hours" maxlength="300" value="${esc(p.hours)}"></label>
@@ -118,6 +124,7 @@ export function openForm(place, onChange) {
       gf: readOther(fd, "gf"),
       gfNote: fd.get("gfNote").trim(),
       seasons: [...fd.getAll("seasons"), ...extraSeasons],
+      services: [...fd.getAll("services"), ...(fd.get("serviceOther") || "").split(",").map((t) => t.trim()).filter(Boolean)],
       tags: fd.get("tags").split(",").map((t) => t.trim()).filter(Boolean),
       booking: fd.get("booking").trim(),
       hours: fd.get("hours").trim(),

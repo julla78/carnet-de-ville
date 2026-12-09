@@ -1,0 +1,309 @@
+{
+ "_doc": "Ce que sert chaque lieu : Brunch (vrai brunch, souvent le week-end), Café (café, petit-déjeuner, pâtisseries, salon de thé), Resto (déjeuner et/ou dîner), Bar. Relevé le 9 déc. 2026 sur Google Maps (« Dining options » et horaires) et les cartes officielles. Sans entrée : valeur par défaut selon le type de lieu (tools/build.py).",
+ "places": {
+  "r001": [
+   "Resto"
+  ],
+  "r002": [
+   "Bar"
+  ],
+  "r003": [
+   "Resto"
+  ],
+  "r004": [
+   "Brunch",
+   "Café"
+  ],
+  "r005": [
+   "Café"
+  ],
+  "r006": [
+   "Resto"
+  ],
+  "r007": [
+   "Bar"
+  ],
+  "r008": [
+   "Brunch",
+   "Resto",
+   "Bar"
+  ],
+  "r009": [
+   "Brunch",
+   "Resto"
+  ],
+  "r010": [
+   "Café"
+  ],
+  "r012": [
+   "Resto"
+  ],
+  "r013": [
+   "Brunch",
+   "Resto",
+   "Bar"
+  ],
+  "r014": [
+   "Resto"
+  ],
+  "r015": [
+   "Resto"
+  ],
+  "r017": [
+   "Brunch",
+   "Resto",
+   "Bar"
+  ],
+  "r018": [
+   "Brunch",
+   "Resto"
+  ],
+  "r019": [
+   "Resto"
+  ],
+  "r020": [
+   "Bar"
+  ],
+  "r023": [
+   "Brunch",
+   "Café",
+   "Resto"
+  ],
+  "r024": [
+   "Café"
+  ],
+  "r025": [
+   "Resto"
+  ],
+  "r026": [
+   "Brunch",
+   "Café",
+   "Resto"
+  ],
+  "r027": [
+   "Brunch",
+   "Resto"
+  ],
+  "r028": [
+   "Brunch",
+   "Café"
+  ],
+  "r029": [
+   "Brunch",
+   "Resto"
+  ],
+  "r030": [
+   "Resto"
+  ],
+  "r031": [
+   "Brunch",
+   "Resto"
+  ],
+  "r032": [
+   "Resto"
+  ],
+  "r033": [
+   "Resto"
+  ],
+  "r034": [
+   "Brunch",
+   "Resto"
+  ],
+  "r035": [
+   "Resto",
+   "Bar"
+  ],
+  "r036": [
+   "Bar"
+  ],
+  "r037": [
+   "Café"
+  ],
+  "r038": [
+   "Café",
+   "Bar"
+  ],
+  "r039": [
+   "Brunch",
+   "Café",
+   "Resto"
+  ],
+  "r040": [
+   "Brunch",
+   "Café"
+  ],
+  "r041": [
+   "Café"
+  ],
+  "r042": [
+   "Brunch",
+   "Resto"
+  ],
+  "r049": [
+   "Café"
+  ],
+  "r104": [
+   "Café"
+  ],
+  "r105": [
+   "Café"
+  ],
+  "r106": [
+   "Café",
+   "Bar"
+  ],
+  "r108": [
+   "Café"
+  ],
+  "r109": [
+   "Resto"
+  ],
+  "r110": [
+   "Resto"
+  ],
+  "r111": [
+   "Resto"
+  ],
+  "r112": [
+   "Resto"
+  ],
+  "r113": [
+   "Brunch",
+   "Resto"
+  ],
+  "r114": [
+   "Café"
+  ],
+  "r115": [
+   "Café"
+  ],
+  "r116": [
+   "Café"
+  ],
+  "r117": [
+   "Brunch",
+   "Café"
+  ],
+  "r118": [
+   "Café"
+  ],
+  "r119": [
+   "Resto"
+  ],
+  "r120": [
+   "Resto"
+  ],
+  "r121": [
+   "Resto"
+  ],
+  "r122": [
+   "Brunch",
+   "Resto"
+  ],
+  "r123": [
+   "Resto",
+   "Bar"
+  ],
+  "r124": [
+   "Resto"
+  ],
+  "r125": [
+   "Resto"
+  ],
+  "r126": [
+   "Café"
+  ],
+  "r127": [
+   "Brunch",
+   "Resto"
+  ],
+  "r128": [
+   "Brunch",
+   "Resto"
+  ],
+  "r129": [
+   "Resto"
+  ],
+  "r130": [
+   "Café"
+  ],
+  "r132": [
+   "Brunch",
+   "Resto"
+  ],
+  "r133": [
+   "Resto"
+  ],
+  "r134": [
+   "Brunch",
+   "Resto"
+  ],
+  "r135": [
+   "Resto"
+  ],
+  "r136": [
+   "Resto"
+  ],
+  "r137": [
+   "Café"
+  ],
+  "r138": [
+   "Resto"
+  ],
+  "r139": [
+   "Resto",
+   "Bar"
+  ],
+  "r140": [
+   "Café"
+  ],
+  "r141": [
+   "Brunch",
+   "Café"
+  ],
+  "r142": [
+   "Brunch",
+   "Resto",
+   "Bar"
+  ],
+  "r143": [
+   "Brunch",
+   "Café",
+   "Resto"
+  ],
+  "r144": [
+   "Brunch",
+   "Resto"
+  ],
+  "r145": [
+   "Brunch",
+   "Resto"
+  ],
+  "r146": [
+   "Brunch",
+   "Café",
+   "Resto"
+  ],
+  "r147": [
+   "Brunch",
+   "Resto"
+  ],
+  "r148": [
+   "Brunch",
+   "Café",
+   "Resto"
+  ],
+  "r149": [
+   "Brunch",
+   "Resto"
+  ],
+  "r150": [
+   "Brunch",
+   "Resto",
+   "Bar"
+  ],
+  "r151": [
+   "Resto"
+  ]
+ }
+}

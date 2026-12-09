@@ -33,6 +33,8 @@ export const CATEGORIES = [
   "Cours & Ateliers", "Balades & Plages", "Spas & Piscines", "Courses & Monde", "Librairies, Papeterie & Cadeaux",
 ];
 export const SEASONS = ["Printemps", "Été", "Automne", "Hiver"];
+/** Ce que sert un lieu (un même lieu peut tout faire : brunch, café et resto). */
+export const SERVICES = ["Brunch", "Café", "Resto", "Bar"];
 export const GF = {
   "100": "100 % GF",
   options: "Options GF sûres",
@@ -41,7 +43,7 @@ export const GF = {
   na: "",
 };
 /** Champs qu'on peut corriger localement sur une fiche de référence. */
-export const EDITABLE = ["name", "desc", "zone", "category", "placeType", "cuisine", "country", "price", "gf", "gfNote", "seasons", "tags", "booking", "hours", "address", "url", "about"];
+export const EDITABLE = ["name", "desc", "zone", "category", "placeType", "cuisine", "country", "price", "gf", "gfNote", "seasons", "services", "tags", "booking", "hours", "address", "url", "about"];
 
 /** Fiche affichée = référence + corrections locales éventuelles. */
 export function view(place) {

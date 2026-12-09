@@ -23,7 +23,7 @@ const TABS = {
     lede: "Toutes les adresses, à combiner selon l'envie du moment.",
     boost: true,
     envies: true,
-    groups: ["gf", "cuisine", "placeType", "walk", "zone", "category", "season", "status"],
+    groups: ["service", "gf", "cuisine", "placeType", "walk", "zone", "category", "season", "status"],
     match: () => true,
   },
   theatre: {
@@ -42,7 +42,7 @@ const TABS = {
   local: {
     title: "Vie Locale",
     lede: "Le quotidien autour de 103 St et les courses du monde entier.",
-    groups: ["gf", "cuisine", "placeType", "walk", "category", "season", "status"],
+    groups: ["service", "gf", "cuisine", "placeType", "walk", "category", "season", "status"],
     match: (p) => p.zone === "East Harlem & UES (103 St)" || p.category === "Courses & Monde",
   },
   yoga: { title: "Yoga" },

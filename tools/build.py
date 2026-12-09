@@ -31,6 +31,24 @@ def add_descriptions():
         path.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
 add_descriptions()
 
+# Ce que sert chaque lieu (tools/services.json, relevé sur Google Maps « Dining options ») -> champ « services ».
+# Sans entrée explicite : valeur par défaut selon le type de lieu (un bar musical est un « Bar », etc.).
+SERVICE_DEFAULTS = {"Bar à cocktails": ["Bar"], "Bar": ["Bar"], "Bar à vin": ["Bar"], "Bar musical": ["Bar"],
+                    "Café": ["Café"], "Boulangerie & pâtisserie": ["Café"], "Restaurant": ["Resto"], "Comptoir & street food": ["Resto"]}
+def add_services():
+    root = pathlib.Path(__file__).resolve().parent.parent
+    src = json.loads((root / "tools" / "services.json").read_text(encoding="utf-8"))["places"]
+    path = root / "data" / "places.json"
+    data = json.loads(path.read_text(encoding="utf-8"))
+    order = ["Brunch", "Café", "Resto", "Bar"]
+    for it in data["places"]:
+        sv = src.get(it["id"], SERVICE_DEFAULTS.get(it.get("placeType"), []))
+        assert all(x in order for x in sv), (it["id"], sv)
+        if sv: it["services"] = sorted(sv, key=order.index)
+        else: it.pop("services", None)
+    path.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
+add_services()
+
 # Événements récurrents (tools/events.json) -> data/events.json, sans le champ interne « sources ».
 def build_events():
     root = pathlib.Path(__file__).resolve().parent.parent
