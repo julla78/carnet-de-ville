@@ -510,3 +510,10 @@ body::before{height:calc(6px + var(--safe-top));border-radius:0 0 12px 12px}
 .news__kind{font-size:.75rem;font-weight:700;color:var(--jade);text-transform:uppercase;letter-spacing:.04em}
 .news__name{font-weight:600}
 .news__detail{font-size:.85rem;color:var(--ink-soft)}
+
+/* Playlist repliée sous le Boost (v2.3.0) */
+.boost .playlist { margin: 14px 0 0; text-align: left; background: transparent; color: inherit; border-color: currentColor; padding: 10px 12px; }
+.playlist summary { cursor: pointer; font-weight: 700; }
+.playlist .link-list { max-height: 60vh; overflow-y: auto; gap: 10px; }
+.playlist .link-list span { white-space: normal; overflow: visible; }
+.playlist__links { margin: 2px 0 0; font-size: .82rem; }

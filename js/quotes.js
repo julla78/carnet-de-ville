@@ -25,15 +25,35 @@ function draw() {
   return list[i];
 }
 
+/** Liens d'un morceau : écoute (YouTube) et paroles (page externe, jamais recopiées ici). */
+function songLinks(q, cls) {
+  const listen = safeUrl(q.listen), lyrics = safeUrl(q.lyrics);
+  const a = (url, label) => `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${label}</a>`;
+  const links = [listen && a(listen, "Écouter le morceau"), lyrics && a(lyrics, "Voir les paroles")].filter(Boolean);
+  return links.length ? `<p class="${cls}">${links.join(" · ")}</p>` : "";
+}
+
+/** Toute la playlist, repliée sous le Boost, pour retrouver un morceau sans tirage. */
+function renderPlaylist() {
+  const songs = ref.quotes.filter((q) => q.kind === "song")
+    .sort((a, b) => a.author.localeCompare(b.author, "fr") || a.text.localeCompare(b.text, "fr"));
+  return `
+    <details class="panel playlist">
+      <summary>La playlist (${songs.length} morceaux)</summary>
+      <ul class="link-list">${songs.map((q) => `
+        <li><span><strong>${esc(q.text)}</strong> · ${esc(q.author)}${songLinks(q, "playlist__links")}</span></li>`).join("")}
+      </ul>
+    </details>`;
+}
+
 function quoteHtml(q) {
   if (!q) return `<p class="boost__quote" aria-hidden="true"></p>`;
   const del = `<p class="boost__meta"><button class="linklike" data-action="hide-quote">Retirer du tirage</button></p>`;
   if (q.kind === "song") {
-    const url = safeUrl(q.listen);
     return `
     <p class="boost__quote">♪ ${esc(q.text)}</p>
     <div class="boost__meta">${esc(q.author)}</div>
-    ${url ? `<p class="boost__meta"><a href="${esc(url)}" target="_blank" rel="noopener noreferrer">Écouter le morceau</a></p>` : ""}${del}`;
+    ${songLinks(q, "boost__meta")}${del}`;
   }
   const who = [q.author, q.source].filter(Boolean).join(" · ");
   const lang = q.lang ? ` lang="${esc(q.lang)}"` : "";
@@ -48,6 +68,7 @@ export function renderBoost() {
       <span class="kicker" id="boost-title">Boost du jour</span>
       <div class="boost__body" aria-live="polite">${quoteHtml(null)}</div>
       <div class="btn-row"><button class="btn btn--accent btn--small" data-action="draw-quote">✦ Tirer au sort</button></div>
+      ${renderPlaylist()}
     </section>`;
 }
 

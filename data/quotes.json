@@ -1,5 +1,5 @@
 {
- "_doc": "Citations en version originale avec auteur et source ; mantras ; chansons (titre, artiste, lien direct vers le morceau).",
+ "_doc": "Citations en version originale avec auteur et source ; mantras ; chansons (titre, artiste, lien direct vers le morceau, lien vers les paroles sur Genius : les paroles ne sont jamais recopiées ici).",
  "quotes": [
   {
    "text": "La culture c’est comme la confiture, moins on en a, plus on l’étale.",
@@ -544,329 +544,688 @@
    "text": "Shoop",
    "author": "Salt-N-Pepa",
    "category": "Chanson",
-   "listen": "https://www.youtube.com/watch?v=4vaN01VLYSQ"
+   "listen": "https://www.youtube.com/watch?v=4vaN01VLYSQ",
+   "lyrics": "https://genius.com/Salt-n-pepa-shoop-lyrics"
   },
   {
    "kind": "song",
    "text": "Doo Wop (That Thing)",
    "author": "Lauryn Hill",
    "category": "Chanson",
-   "listen": "https://www.youtube.com/watch?v=T6QKqFPRZSA"
+   "listen": "https://www.youtube.com/watch?v=T6QKqFPRZSA",
+   "lyrics": "https://genius.com/Lauryn-hill-doo-wop-that-thing-lyrics"
   },
   {
    "kind": "song",
    "text": "No Scrubs",
    "author": "TLC",
    "category": "Chanson",
-   "listen": "https://www.youtube.com/watch?v=FrLequ6dUdM"
+   "listen": "https://www.youtube.com/watch?v=FrLequ6dUdM",
+   "lyrics": "https://genius.com/Tlc-no-scrubs-lyrics"
   },
   {
    "kind": "song",
    "text": "Independent Women Part I",
    "author": "Destiny's Child",
    "category": "Chanson",
-   "listen": "https://www.youtube.com/watch?v=0lPQZni7I18"
+   "listen": "https://www.youtube.com/watch?v=0lPQZni7I18",
+   "lyrics": "https://genius.com/Destinys-child-independent-women-part-i-lyrics"
   },
   {
    "kind": "song",
    "text": "Survivor",
    "author": "Destiny's Child",
    "category": "Chanson",
-   "listen": "https://www.youtube.com/watch?v=Wmc8bQoL-J0"
+   "listen": "https://www.youtube.com/watch?v=Wmc8bQoL-J0",
+   "lyrics": "https://genius.com/Destinys-child-survivor-lyrics"
   },
   {
    "kind": "song",
    "text": "Family Affair",
    "author": "Mary J. Blige",
    "category": "Chanson",
-   "listen": "https://www.youtube.com/watch?v=znlFu_lemsU"
+   "listen": "https://www.youtube.com/watch?v=znlFu_lemsU",
+   "lyrics": "https://genius.com/Mary-j-blige-family-affair-lyrics"
   },
   {
    "kind": "song",
    "text": "Crazy in Love ft. Jay-Z",
    "author": "Beyoncé",
    "category": "Chanson",
-   "listen": "https://www.youtube.com/watch?v=ViwtNLUqkMY"
+   "listen": "https://www.youtube.com/watch?v=ViwtNLUqkMY",
+   "lyrics": "https://genius.com/Beyonce-crazy-in-love-lyrics"
   },
   {
    "kind": "song",
    "text": "Girl on Fire",
    "author": "Alicia Keys",
    "category": "Chanson",
-   "listen": "https://www.youtube.com/watch?v=J91ti_MpdHA"
+   "listen": "https://www.youtube.com/watch?v=J91ti_MpdHA",
+   "lyrics": "https://genius.com/Alicia-keys-girl-on-fire-lyrics"
   },
   {
    "kind": "song",
    "text": "Happy",
    "author": "Pharrell Williams",
    "category": "Chanson",
-   "listen": "https://www.youtube.com/watch?v=ZbZSe6N_BXs"
+   "listen": "https://www.youtube.com/watch?v=ZbZSe6N_BXs",
+   "lyrics": "https://genius.com/Pharrell-williams-happy-lyrics"
   },
   {
    "kind": "song",
    "text": "Uptown Funk ft. Bruno Mars",
    "author": "Mark Ronson",
    "category": "Chanson",
-   "listen": "https://www.youtube.com/watch?v=OPf0YbXqDm0"
+   "listen": "https://www.youtube.com/watch?v=OPf0YbXqDm0",
+   "lyrics": "https://genius.com/Mark-ronson-uptown-funk-lyrics"
   },
   {
    "kind": "song",
    "text": "Everything Is Everything",
    "author": "Lauryn Hill",
    "category": "Chanson",
-   "listen": "https://www.youtube.com/watch?v=i3_dOWYHS7I"
+   "listen": "https://www.youtube.com/watch?v=i3_dOWYHS7I",
+   "lyrics": "https://genius.com/Lauryn-hill-everything-is-everything-lyrics"
   },
   {
    "kind": "song",
    "text": "Run the World (Girls)",
    "author": "Beyoncé",
    "category": "Chanson",
-   "listen": "https://www.youtube.com/watch?v=VBmMU_iwe6U"
+   "listen": "https://www.youtube.com/watch?v=VBmMU_iwe6U",
+   "lyrics": "https://genius.com/Beyonce-run-the-world-girls-lyrics"
   },
   {
    "kind": "song",
    "text": "Feeling Good",
    "author": "Nina Simone",
    "category": "Chanson",
-   "listen": "https://www.youtube.com/watch?v=oHRNrgDIJfo"
+   "listen": "https://www.youtube.com/watch?v=oHRNrgDIJfo",
+   "lyrics": "https://genius.com/Nina-simone-feeling-good-lyrics"
   },
   {
    "kind": "song",
    "text": "Take the \"A\" Train",
    "author": "Duke Ellington",
    "category": "Chanson",
-   "listen": "https://www.youtube.com/watch?v=r2G1fKYFgVU"
+   "listen": "https://www.youtube.com/watch?v=r2G1fKYFgVU",
+   "lyrics": "https://genius.com/Ella-fitzgerald-and-duke-ellington-and-his-orchestra-take-the-a-train-lyrics"
   },
   {
    "kind": "song",
    "text": "My Baby Just Cares for Me",
    "author": "Nina Simone",
    "category": "Chanson",
-   "listen": "https://www.youtube.com/watch?v=MgKru4HosYs"
+   "listen": "https://www.youtube.com/watch?v=MgKru4HosYs",
+   "lyrics": "https://genius.com/Nina-simone-my-baby-just-cares-for-me-lyrics"
   },
   {
    "kind": "song",
    "text": "Ain't Got No, I Got Life",
    "author": "Nina Simone",
    "category": "Chanson",
-   "listen": "https://www.youtube.com/watch?v=GRIYZL4FxHE"
+   "listen": "https://www.youtube.com/watch?v=GRIYZL4FxHE",
+   "lyrics": "https://genius.com/Nina-simone-aint-got-no-i-got-life-lyrics"
   },
   {
    "kind": "song",
    "text": "Theme from New York, New York",
    "author": "Frank Sinatra",
    "category": "Chanson",
-   "listen": "https://www.youtube.com/watch?v=8ifjLdWj4y0"
+   "listen": "https://www.youtube.com/watch?v=8ifjLdWj4y0",
+   "lyrics": "https://genius.com/Frank-sinatra-theme-from-new-york-new-york-lyrics"
   },
   {
    "kind": "song",
    "text": "Résiste",
    "author": "France Gall",
    "category": "Chanson",
-   "listen": "https://www.youtube.com/watch?v=yfWidf08bmo"
+   "listen": "https://www.youtube.com/watch?v=yfWidf08bmo",
+   "lyrics": "https://genius.com/France-gall-resiste-lyrics"
   },
   {
    "kind": "song",
    "text": "Ella, elle l'a",
    "author": "France Gall",
    "category": "Chanson",
-   "listen": "https://www.youtube.com/watch?v=lgHGU8gqz9U"
-  },
-  {
-   "kind": "song",
-   "text": "Be My Baby",
-   "author": "Vanessa Paradis",
-   "category": "Chanson",
-   "listen": "https://www.youtube.com/watch?v=23YyHol3E-U"
+   "listen": "https://www.youtube.com/watch?v=lgHGU8gqz9U",
+   "lyrics": "https://genius.com/France-gall-ella-elle-la-lyrics"
   },
   {
    "kind": "song",
    "text": "Balance ton quoi",
    "author": "Angèle",
    "category": "Chanson",
-   "listen": "https://www.youtube.com/watch?v=YujAn8QpOWY"
+   "listen": "https://www.youtube.com/watch?v=YujAn8QpOWY",
+   "lyrics": "https://genius.com/Angele-balance-ton-quoi-lyrics"
   },
   {
    "kind": "song",
    "text": "La Bohème",
    "author": "Charles Aznavour",
    "category": "Chanson",
-   "listen": "https://www.youtube.com/watch?v=fVfnEyLOkrM"
+   "listen": "https://www.youtube.com/watch?v=fVfnEyLOkrM",
+   "lyrics": "https://genius.com/Charles-aznavour-la-boheme-lyrics"
   },
   {
    "kind": "song",
    "text": "The Boy Is Mine",
    "author": "Brandy & Monica",
    "category": "Chanson",
-   "listen": "https://www.youtube.com/watch?v=qSIOp_K5GMw"
+   "listen": "https://www.youtube.com/watch?v=qSIOp_K5GMw",
+   "lyrics": "https://genius.com/Brandy-and-monica-the-boy-is-mine-lyrics"
   },
   {
    "kind": "song",
    "text": "Get Ur Freak On",
    "author": "Missy Elliott",
    "category": "Chanson",
-   "listen": "https://www.youtube.com/watch?v=FPoKiGQzbSQ"
+   "listen": "https://www.youtube.com/watch?v=FPoKiGQzbSQ",
+   "lyrics": "https://genius.com/Missy-elliott-get-ur-freak-on-lyrics"
   },
   {
    "kind": "song",
    "text": "Don't Stop 'Til You Get Enough",
    "author": "Michael Jackson",
    "category": "Chanson",
-   "listen": "https://www.youtube.com/watch?v=yURRmWtbTbo"
+   "listen": "https://www.youtube.com/watch?v=yURRmWtbTbo",
+   "lyrics": "https://genius.com/Michael-jackson-dont-stop-til-you-get-enough-lyrics"
   },
   {
    "kind": "song",
    "text": "Wanna Be Startin' Somethin'",
    "author": "Michael Jackson",
    "category": "Chanson",
-   "listen": "https://www.youtube.com/watch?v=6QIf6hkYFAo"
+   "listen": "https://www.youtube.com/watch?v=6QIf6hkYFAo",
+   "lyrics": "https://genius.com/Michael-jackson-wanna-be-startin-somethin-lyrics"
   },
   {
    "kind": "song",
    "text": "The Way You Make Me Feel",
    "author": "Michael Jackson",
    "category": "Chanson",
-   "listen": "https://www.youtube.com/watch?v=HzZ_urpj4As"
+   "listen": "https://www.youtube.com/watch?v=HzZ_urpj4As",
+   "lyrics": "https://genius.com/Michael-jackson-the-way-you-make-me-feel-lyrics"
   },
   {
    "kind": "song",
    "text": "They Don't Care About Us",
    "author": "Michael Jackson",
    "category": "Chanson",
-   "listen": "https://www.youtube.com/watch?v=QNJL6nfu__Q"
+   "listen": "https://www.youtube.com/watch?v=QNJL6nfu__Q",
+   "lyrics": "https://genius.com/Michael-jackson-they-dont-care-about-us-lyrics"
   },
   {
    "kind": "song",
    "text": "Tease Me",
    "author": "Chaka Demus & Pliers",
    "category": "Chanson",
-   "listen": "https://www.youtube.com/watch?v=9mSNdKHLJkQ"
+   "listen": "https://www.youtube.com/watch?v=9mSNdKHLJkQ",
+   "lyrics": "https://genius.com/Chaka-demus-and-pliers-tease-me-lyrics"
   },
   {
    "kind": "song",
    "text": "Mambo No. 5 (A Little Bit of...)",
    "author": "Lou Bega",
    "category": "Chanson",
-   "listen": "https://www.youtube.com/watch?v=EK_LN3XEcnw"
+   "listen": "https://www.youtube.com/watch?v=EK_LN3XEcnw",
+   "lyrics": "https://genius.com/Lou-bega-mambo-no-5-a-little-bit-of-lyrics"
   },
   {
    "kind": "song",
    "text": "Y'a une fille qu'habite chez moi",
    "author": "Bénabar",
    "category": "Chanson",
-   "listen": "https://www.youtube.com/watch?v=COnr3L4kMVo"
+   "listen": "https://www.youtube.com/watch?v=COnr3L4kMVo",
+   "lyrics": "https://genius.com/Benabar-ya-une-fille-quhabite-chez-moi-lyrics"
   },
   {
    "kind": "song",
    "text": "Emmenez-moi",
    "author": "Vanessa Paradis",
    "category": "Chanson",
-   "listen": "https://www.youtube.com/watch?v=7x0ewK5h97w"
+   "listen": "https://www.youtube.com/watch?v=7x0ewK5h97w",
+   "lyrics": "https://genius.com/Vanessa-paradis-emmenez-moi-lyrics"
   },
   {
    "kind": "song",
    "text": "La Seine",
    "author": "Vanessa Paradis & -M-",
    "category": "Chanson",
-   "listen": "https://www.youtube.com/watch?v=vlPZLE2g0Kc"
+   "listen": "https://www.youtube.com/watch?v=vlPZLE2g0Kc",
+   "lyrics": "https://genius.com/Vanessa-paradis-la-seine-lyrics"
   },
   {
    "kind": "song",
    "text": "Chanson sur ma drôle de vie",
    "author": "Véronique Sanson",
    "category": "Chanson",
-   "listen": "https://www.youtube.com/watch?v=NAogfwwqwGY"
+   "listen": "https://www.youtube.com/watch?v=NAogfwwqwGY",
+   "lyrics": "https://genius.com/Veronique-sanson-chanson-sur-ma-drole-de-vie-lyrics"
   },
   {
    "kind": "song",
    "text": "La nuit",
    "author": "Pomme",
    "category": "Chanson",
-   "listen": "https://www.youtube.com/watch?v=VnbOcItqZPo"
+   "listen": "https://www.youtube.com/watch?v=VnbOcItqZPo",
+   "lyrics": "https://genius.com/Pomme-la-nuit-lyrics"
   },
   {
    "kind": "song",
-   "text": "Empire State of Mind (Part II) Broken Down",
-   "author": "Alicia Keys",
+   "text": "Empire State of Mind ft. Alicia Keys",
+   "author": "JAY-Z",
    "category": "Chanson",
-   "listen": "https://www.youtube.com/watch?v=_W44NZvHc9I"
+   "listen": "https://www.youtube.com/watch?v=vk6014HuxcE",
+   "lyrics": "https://genius.com/Jay-z-empire-state-of-mind-lyrics"
   },
   {
    "kind": "song",
    "text": "At Last",
    "author": "Etta James",
    "category": "Chanson",
-   "listen": "https://www.youtube.com/watch?v=1qJU8G7gR_g"
+   "listen": "https://www.youtube.com/watch?v=1qJU8G7gR_g",
+   "lyrics": "https://genius.com/Etta-james-at-last-lyrics"
   },
   {
    "kind": "song",
    "text": "Jumpin', Jumpin'",
    "author": "Destiny's Child",
    "category": "Chanson",
-   "listen": "https://www.youtube.com/watch?v=Vjw92oUduEM"
+   "listen": "https://www.youtube.com/watch?v=Vjw92oUduEM",
+   "lyrics": "https://genius.com/Destinys-child-jumpin-jumpin-lyrics"
   },
   {
    "kind": "song",
    "text": "Love Like This",
    "author": "Faith Evans",
    "category": "Chanson",
-   "listen": "https://www.youtube.com/watch?v=w1QzBQKYbag"
+   "listen": "https://www.youtube.com/watch?v=w1QzBQKYbag",
+   "lyrics": "https://genius.com/Faith-evans-love-like-this-lyrics"
   },
   {
    "kind": "song",
    "text": "U Can't Touch This",
    "author": "MC Hammer",
    "category": "Chanson",
-   "listen": "https://www.youtube.com/watch?v=otCpCn0l4Wo"
+   "listen": "https://www.youtube.com/watch?v=otCpCn0l4Wo",
+   "lyrics": "https://genius.com/Mc-hammer-u-cant-touch-this-lyrics"
   },
   {
    "kind": "song",
    "text": "I Want You Back",
    "author": "The Jackson 5",
    "category": "Chanson",
-   "listen": "https://www.youtube.com/watch?v=UvynvnxZJ3Q"
+   "listen": "https://www.youtube.com/watch?v=UvynvnxZJ3Q",
+   "lyrics": "https://genius.com/The-jackson-5-i-want-you-back-lyrics"
   },
   {
    "kind": "song",
    "text": "Waterfalls",
    "author": "TLC",
    "category": "Chanson",
-   "listen": "https://www.youtube.com/watch?v=8WEtxJ4-sh4"
+   "listen": "https://www.youtube.com/watch?v=8WEtxJ4-sh4",
+   "lyrics": "https://genius.com/Tlc-waterfalls-lyrics"
   },
   {
    "kind": "song",
    "text": "Rapper's Delight",
    "author": "The Sugarhill Gang",
    "category": "Chanson",
-   "listen": "https://www.youtube.com/watch?v=UBRKxCg7l9E"
+   "listen": "https://www.youtube.com/watch?v=UBRKxCg7l9E",
+   "lyrics": "https://genius.com/Sugarhill-gang-rappers-delight-lyrics"
   },
   {
    "kind": "song",
    "text": "Like a Prayer",
    "author": "Madonna",
    "category": "Chanson",
-   "listen": "https://www.youtube.com/watch?v=79fzeNUqQbQ"
+   "listen": "https://www.youtube.com/watch?v=79fzeNUqQbQ",
+   "lyrics": "https://genius.com/Madonna-like-a-prayer-lyrics"
   },
   {
    "kind": "song",
    "text": "Faith",
    "author": "George Michael",
    "category": "Chanson",
-   "listen": "https://www.youtube.com/watch?v=6Cs3Pvmmv0E"
+   "listen": "https://www.youtube.com/watch?v=6Cs3Pvmmv0E",
+   "lyrics": "https://genius.com/George-michael-faith-lyrics"
   },
   {
    "kind": "song",
    "text": "The Breaks",
    "author": "Kurtis Blow",
    "category": "Chanson",
-   "listen": "https://www.youtube.com/watch?v=ulBhSNEkMrM"
+   "listen": "https://www.youtube.com/watch?v=ulBhSNEkMrM",
+   "lyrics": "https://genius.com/Kurtis-blow-the-breaks-lyrics"
   },
   {
    "kind": "song",
    "text": "Jump Around",
    "author": "House of Pain",
    "category": "Chanson",
-   "listen": "https://www.youtube.com/watch?v=yYl597lyZvo"
+   "listen": "https://www.youtube.com/watch?v=yYl597lyZvo",
+   "lyrics": "https://genius.com/House-of-pain-jump-around-lyrics"
+  },
+  {
+   "kind": "song",
+   "text": "In Da Club",
+   "author": "50 Cent",
+   "category": "Chanson",
+   "listen": "https://www.youtube.com/watch?v=5qm8PH4xAss",
+   "lyrics": "https://genius.com/50-cent-in-da-club-lyrics"
+  },
+  {
+   "kind": "song",
+   "text": "Still D.R.E. ft. Snoop Dogg",
+   "author": "Dr. Dre",
+   "category": "Chanson",
+   "listen": "https://www.youtube.com/watch?v=_CL6n0FJZpk",
+   "lyrics": "https://genius.com/Dr-dre-still-dre-lyrics"
+  },
+  {
+   "kind": "song",
+   "text": "Single Ladies (Put a Ring on It)",
+   "author": "Beyoncé",
+   "category": "Chanson",
+   "listen": "https://www.youtube.com/watch?v=4m1EFMoRFvY",
+   "lyrics": "https://genius.com/Beyonce-single-ladies-put-a-ring-on-it-lyrics"
+  },
+  {
+   "kind": "song",
+   "text": "Dilemma ft. Kelly Rowland",
+   "author": "Nelly",
+   "category": "Chanson",
+   "listen": "https://www.youtube.com/watch?v=8WYHDfJDPDc",
+   "lyrics": "https://genius.com/Nelly-dilemma-lyrics"
+  },
+  {
+   "kind": "song",
+   "text": "Candy Shop ft. Olivia",
+   "author": "50 Cent",
+   "category": "Chanson",
+   "listen": "https://www.youtube.com/watch?v=SRcnnId15BA",
+   "lyrics": "https://genius.com/50-cent-candy-shop-lyrics"
+  },
+  {
+   "kind": "song",
+   "text": "The Real Slim Shady",
+   "author": "Eminem",
+   "category": "Chanson",
+   "listen": "https://www.youtube.com/watch?v=eJO5HU_7_1w",
+   "lyrics": "https://genius.com/Eminem-the-real-slim-shady-lyrics"
+  },
+  {
+   "kind": "song",
+   "text": "No One",
+   "author": "Alicia Keys",
+   "category": "Chanson",
+   "listen": "https://www.youtube.com/watch?v=rywUS-ohqeE",
+   "lyrics": "https://genius.com/Alicia-keys-no-one-lyrics"
+  },
+  {
+   "kind": "song",
+   "text": "The Next Episode ft. Snoop Dogg",
+   "author": "Dr. Dre",
+   "category": "Chanson",
+   "listen": "https://www.youtube.com/watch?v=QZXc39hT8t4",
+   "lyrics": "https://genius.com/Dr-dre-the-next-episode-lyrics"
+  },
+  {
+   "kind": "song",
+   "text": "L-O-V-E",
+   "author": "Joss Stone",
+   "category": "Chanson",
+   "listen": "https://www.youtube.com/watch?v=69zk3neDqI4",
+   "lyrics": "https://genius.com/Joss-stone-l-o-v-e-lyrics"
+  },
+  {
+   "kind": "song",
+   "text": "I Just Want to Make Love to You",
+   "author": "Etta James",
+   "category": "Chanson",
+   "listen": "https://www.youtube.com/watch?v=f3ml-G-77I0",
+   "lyrics": "https://genius.com/Etta-james-i-just-want-to-make-love-to-you-lyrics"
+  },
+  {
+   "kind": "song",
+   "text": "A-Tisket, A-Tasket",
+   "author": "Ella Fitzgerald",
+   "category": "Chanson",
+   "listen": "https://www.youtube.com/watch?v=ETbyLdCoJPw",
+   "lyrics": "https://genius.com/Ella-fitzgerald-a-tisket-a-tasket-lyrics"
+  },
+  {
+   "kind": "song",
+   "text": "Sorcières",
+   "author": "Pomme",
+   "category": "Chanson",
+   "listen": "https://www.youtube.com/watch?v=TJYQ-l-xZ6s",
+   "lyrics": "https://genius.com/Pomme-sorcieres-lyrics"
+  },
+  {
+   "kind": "song",
+   "text": "Laissez-moi danser",
+   "author": "Waxx & Pomme",
+   "category": "Chanson",
+   "listen": "https://www.youtube.com/watch?v=CDxmFqgGnU0",
+   "lyrics": "https://genius.com/Waxx-laissez-moi-danser-lyrics"
+  },
+  {
+   "kind": "song",
+   "text": "Dance Little Sister",
+   "author": "Terence Trent D'Arby",
+   "category": "Chanson",
+   "listen": "https://www.youtube.com/watch?v=N6h4pPlnaHM",
+   "lyrics": "https://genius.com/Sananda-maitreya-dance-little-sister-lyrics"
+  },
+  {
+   "kind": "song",
+   "text": "I Want to Hold Your Hand",
+   "author": "The Beatles",
+   "category": "Chanson",
+   "listen": "https://www.youtube.com/watch?v=jenWdylTtzs",
+   "lyrics": "https://genius.com/The-beatles-i-want-to-hold-your-hand-lyrics"
+  },
+  {
+   "kind": "song",
+   "text": "Love Me Do",
+   "author": "The Beatles",
+   "category": "Chanson",
+   "listen": "https://www.youtube.com/watch?v=0pGOFX1D_jg",
+   "lyrics": "https://genius.com/The-beatles-love-me-do-lyrics"
+  },
+  {
+   "kind": "song",
+   "text": "Eight Days a Week",
+   "author": "The Beatles",
+   "category": "Chanson",
+   "listen": "https://www.youtube.com/watch?v=kle2xHhRHg4",
+   "lyrics": "https://genius.com/The-beatles-eight-days-a-week-lyrics"
+  },
+  {
+   "kind": "song",
+   "text": "Twist and Shout",
+   "author": "The Beatles",
+   "category": "Chanson",
+   "listen": "https://www.youtube.com/watch?v=2RicaUqd9Hg",
+   "lyrics": "https://genius.com/The-beatles-twist-and-shout-lyrics"
+  },
+  {
+   "kind": "song",
+   "text": "Can't Buy Me Love",
+   "author": "The Beatles",
+   "category": "Chanson",
+   "listen": "https://www.youtube.com/watch?v=srwxJUXPHvE",
+   "lyrics": "https://genius.com/The-beatles-cant-buy-me-love-lyrics"
+  },
+  {
+   "kind": "song",
+   "text": "Girls Just Want to Have Fun",
+   "author": "Cyndi Lauper",
+   "category": "Chanson",
+   "listen": "https://www.youtube.com/watch?v=PIb6AZdTr-A",
+   "lyrics": "https://genius.com/Cyndi-lauper-girls-just-want-to-have-fun-lyrics"
+  },
+  {
+   "kind": "song",
+   "text": "Vogue",
+   "author": "Madonna",
+   "category": "Chanson",
+   "listen": "https://www.youtube.com/watch?v=GuJQSAiODqI",
+   "lyrics": "https://genius.com/Madonna-vogue-lyrics"
+  },
+  {
+   "kind": "song",
+   "text": "Holiday",
+   "author": "Madonna",
+   "category": "Chanson",
+   "listen": "https://www.youtube.com/watch?v=kJQ8boTf0wo",
+   "lyrics": "https://genius.com/Madonna-holiday-lyrics"
+  },
+  {
+   "kind": "song",
+   "text": "Don't Tell Me",
+   "author": "Madonna",
+   "category": "Chanson",
+   "listen": "https://www.youtube.com/watch?v=gLFWRDsx5AI",
+   "lyrics": "https://genius.com/Madonna-dont-tell-me-lyrics"
+  },
+  {
+   "kind": "song",
+   "text": "Freedom! '90",
+   "author": "George Michael",
+   "category": "Chanson",
+   "listen": "https://www.youtube.com/watch?v=diYAc7gB-0A",
+   "lyrics": "https://genius.com/George-michael-freedom-90-lyrics"
+  },
+  {
+   "kind": "song",
+   "text": "Shape of You",
+   "author": "Ed Sheeran",
+   "category": "Chanson",
+   "listen": "https://www.youtube.com/watch?v=JGwWNGJdvx8",
+   "lyrics": "https://genius.com/Ed-sheeran-shape-of-you-lyrics"
+  },
+  {
+   "kind": "song",
+   "text": "My All",
+   "author": "Mariah Carey",
+   "category": "Chanson",
+   "listen": "https://www.youtube.com/watch?v=mIhI23gBBPQ",
+   "lyrics": "https://genius.com/Mariah-carey-my-all-lyrics"
+  },
+  {
+   "kind": "song",
+   "text": "Without You",
+   "author": "Mariah Carey",
+   "category": "Chanson",
+   "listen": "https://www.youtube.com/watch?v=Hat1Hc9SNwE",
+   "lyrics": "https://genius.com/Mariah-carey-without-you-lyrics"
+  },
+  {
+   "kind": "song",
+   "text": "Burn One Down",
+   "author": "Ben Harper",
+   "category": "Chanson",
+   "listen": "https://www.youtube.com/watch?v=zKfGKLui5HM",
+   "lyrics": "https://genius.com/Ben-harper-burn-one-down-lyrics"
+  },
+  {
+   "kind": "song",
+   "text": "Forever",
+   "author": "Ben Harper",
+   "category": "Chanson",
+   "listen": "https://www.youtube.com/watch?v=o95lI6pFGZA",
+   "lyrics": "https://genius.com/Ben-harper-forever-lyrics"
+  },
+  {
+   "kind": "song",
+   "text": "Sexual Healing (live)",
+   "author": "Ben Harper",
+   "category": "Chanson",
+   "listen": "https://www.youtube.com/watch?v=UvN2HELguXA",
+   "lyrics": "https://genius.com/Ben-harper-sexual-healing-lyrics"
+  },
+  {
+   "kind": "song",
+   "text": "Waiting on an Angel",
+   "author": "Ben Harper",
+   "category": "Chanson",
+   "listen": "https://www.youtube.com/watch?v=9Ro3OYiIERA",
+   "lyrics": "https://genius.com/Ben-harper-waiting-on-an-angel-lyrics"
+  },
+  {
+   "kind": "song",
+   "text": "Walk Away",
+   "author": "Ben Harper",
+   "category": "Chanson",
+   "listen": "https://www.youtube.com/watch?v=zFRGdkSL35M",
+   "lyrics": "https://genius.com/Ben-harper-walk-away-lyrics"
+  },
+  {
+   "kind": "song",
+   "text": "Another Lonely Day",
+   "author": "Ben Harper",
+   "category": "Chanson",
+   "listen": "https://www.youtube.com/watch?v=F-0HtO3bgDk",
+   "lyrics": "https://genius.com/Ben-harper-another-lonely-day-lyrics"
+  },
+  {
+   "kind": "song",
+   "text": "By My Side",
+   "author": "Ben Harper",
+   "category": "Chanson",
+   "listen": "https://www.youtube.com/watch?v=1HE6esHuxYs",
+   "lyrics": "https://genius.com/Ben-harper-by-my-side-lyrics"
+  },
+  {
+   "kind": "song",
+   "text": "Give Me One Reason",
+   "author": "Tracy Chapman",
+   "category": "Chanson",
+   "listen": "https://www.youtube.com/watch?v=V6hQ9HSKlIE",
+   "lyrics": "https://genius.com/Tracy-chapman-give-me-one-reason-lyrics"
+  },
+  {
+   "kind": "song",
+   "text": "Talkin' 'Bout a Revolution",
+   "author": "Tracy Chapman",
+   "category": "Chanson",
+   "listen": "https://www.youtube.com/watch?v=Xv8FBjo1Y8I",
+   "lyrics": "https://genius.com/Tracy-chapman-talkin-bout-a-revolution-lyrics"
+  },
+  {
+   "kind": "song",
+   "text": "She's Got Her Ticket",
+   "author": "Tracy Chapman",
+   "category": "Chanson",
+   "listen": "https://www.youtube.com/watch?v=6Qr2c68ypDA",
+   "lyrics": "https://genius.com/Tracy-chapman-shes-got-her-ticket-lyrics"
+  },
+  {
+   "kind": "song",
+   "text": "For You",
+   "author": "Tracy Chapman",
+   "category": "Chanson",
+   "listen": "https://www.youtube.com/watch?v=9ypZMGNoN7g",
+   "lyrics": "https://genius.com/Tracy-chapman-for-you-lyrics"
+  },
+  {
+   "kind": "song",
+   "text": "Down on My Knees",
+   "author": "Ayọ",
+   "category": "Chanson",
+   "listen": "https://www.youtube.com/watch?v=NZOJsIlAgpE",
+   "lyrics": "https://genius.com/Ayo-down-on-my-knees-lyrics"
+  },
+  {
+   "kind": "song",
+   "text": "And It's Supposed to Be Love",
+   "author": "Ayọ",
+   "category": "Chanson",
+   "listen": "https://www.youtube.com/watch?v=ayxOeCJdfII",
+   "lyrics": "https://genius.com/Ayo-and-its-supposed-to-be-love-lyrics"
   }
  ]
 }
