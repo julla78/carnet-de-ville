@@ -1330,6 +1330,15 @@
    "listen": "https://www.youtube.com/watch?v=RYk0_U7kf3g",
    "lyrics": "https://genius.com/John-travolta-and-olivia-newton-john-youre-the-one-that-i-want-lyrics",
    "geniusId": 710426
+  },
+  {
+   "kind": "song",
+   "text": "Hey! Baby",
+   "author": "Bruce Channel",
+   "category": "Chanson",
+   "listen": "https://www.youtube.com/watch?v=knwhV_uUNb0",
+   "lyrics": "https://genius.com/Bruce-channel-hey-baby-lyrics",
+   "geniusId": 957781
   }
  ]
 }
