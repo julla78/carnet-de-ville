@@ -308,6 +308,12 @@
       tint: "#EAF6EC",
       svg: `<rect width="30" height="20" fill="#009C3B"/><path d="M15 2.5 27.5 10 15 17.5 2.5 10z" fill="#FFDF00"/><circle cx="15" cy="10" r="4.2" fill="#002776"/>`
     },
+    CU: {
+      name: "Cuba",
+      stripe: ["#002A8F", "#FFFFFF", "#CF142B"],
+      tint: "#EEF1F9",
+      svg: `<rect width="30" height="20" fill="#002A8F"/><rect y="4" width="30" height="4" fill="#fff"/><rect y="12" width="30" height="4" fill="#fff"/><path d="M0 0 13 10 0 20z" fill="#CF142B"/><path d="M4.3 7.6l.6 1.8h1.9l-1.5 1.1.6 1.8-1.6-1.1-1.5 1.1.6-1.8-1.5-1.1h1.9z" fill="#fff"/>`
+    },
     MX: {
       name: "Mexique",
       stripe: ["#006847", "#FFFFFF", "#CE1126"],
