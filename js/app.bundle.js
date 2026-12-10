@@ -254,7 +254,8 @@
     "Balades & Plages",
     "Spas & Piscines",
     "Courses & Monde",
-    "Librairies, Papeterie & Cadeaux"
+    "Librairies, Papeterie & Cadeaux",
+    "Comme une New-Yorkaise"
   ];
   var SEASONS = ["Printemps", "\xC9t\xE9", "Automne", "Hiver"];
   var GF = {
