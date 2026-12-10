@@ -1,5 +1,13 @@
 # Journal des mises à jour
 
+## 10 décembre 2026 (v2.10.0 : cours d'art, boxe, self-défense, ateliers femmes)
+- Demande de Julie : tous les cours de peinture, sculpture, dessin, poterie et céramique, boxe et self-défense pour femmes, et ateliers pour femmes qui s'assument, avec prix, format, niveau débutant et distance depuis 103 St.
+- 19 fiches r561-r579 dans « Cours & ateliers » : self-défense r561-r566 (FIT HIT, SMASH gratuit, Active Studios, Prepare/IMPACT, CAE gratuit, FEAR LESS GRRL) ; boxe r567-r570 (G.A.N.G. UP cours femmes, Mendez Harlem, Church Street, Gleason's) ; poterie r571-r573 (Mila's à 5 min, Earthworks, Pottery Studio 1 UWS) ; dessin r574-r575 (Sketch Night Society of Illustrators, Drop-in Drawing du Met Cloisters) ; sculpture r576-r577 (NY School of the Arts, Compleat Sculptor) ; ateliers femmes r578-r579 (NY School of Burlesque, Body & Pole).
+- Mises à jour : r086 92NY (céramique et acrylique débutantes, prix), r088 Art Students League (séances libres à 15 $), r087 et r089 en « Poterie & céramique ».
+- Nouveaux champs format (format et niveau) et trip (trajet depuis 103 St), affichés dans la fiche et corrigeables. Nouveaux types : Poterie & céramique, Dessin & peinture, Sculpture, Boxe, Self-défense, Burlesque & pole dance.
+- Vérifié le 10 déc. sur les sites officiels (prix, dates) et notes Google/Bing/Yelp. Coordonnées : Nominatim.
+- Écartés : WWBOX (salle fermée en 2024), HAVEN Boxing (fermeture), HEX Boxing (Massachusetts), Female Fight Club (Riverdale, surtout fitness), Self Offense (aucun prix publié).
+
 ## 10 décembre 2026 (v2.9.1 : friperies et seconde main)
 - Demande de Julie : toutes les friperies adaptées à un style moderne et bohème, seconde main pas chère mais de qualité, portable au quotidien.
 - 19 fiches r621-r639 dans la rubrique Shopping : Goodwill, Vintage Thrift Shop, City Opera Thrift, Buffalo Exchange, Crossroads, Beacon's Closet, Flamingos (au poids), AuH2O, Screaming Mimis, Monk, Awoke, 10 Ft Single, Antoinette, Mirth, Urban Jungle ; marchés Artists & Fleas, Chelsea Flea, Brooklyn Flea ; calendrier des bonnes affaires (r639).

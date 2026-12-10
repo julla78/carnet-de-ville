@@ -148,7 +148,9 @@ export async function openDetail(id, onChange) {
 
       <div class="facts">
         ${fact("En bref", [p.desc ? esc(p.about) : "", brief].filter(Boolean).join("<br>"))}
-        ${fact("Adresse", esc(p.address) + (minutes(p) != null ? `<br><span class="hint">≈ ${minutes(p)} min à pied de la station 103 St (ligne 6)</span>` : ""), p.isEdited ? "fact--edited" : "")}
+        ${fact("Format et niveau", esc(p.format || ""))}
+        ${fact("Adresse", esc(p.address) + (minutes(p) != null ? `<br><span class="hint">≈ ${minutes(p)} min à pied de la station 103 St (ligne 6)</span>` : "")
+          + (p.trip && !(minutes(p) != null && /^≈?\s*\d+ min à pied$/.test(p.trip)) ? `<br><span class="hint">Depuis 103 St : ${esc(p.trip)}</span>` : ""), p.isEdited ? "fact--edited" : "")}
         ${fact("Horaires", esc(p.hours) + openLine(p))}
         ${fact("Par temps de pluie", esc(SHELTER[p.shelter] || ""))}
         ${fact("Réserver", esc(p.booking))}
