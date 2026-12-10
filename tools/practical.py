@@ -35,6 +35,7 @@ SHELTER_BY_ID = {
     "r411": "abri", "r413": "abri", "r414": "abri", "r415": "abri",
     "r416": "abri",    # Dia Beacon (musée couvert)
     "r417": "dehors",
+    "r514": "dehors",  # Shakespeare gratuit à Marcus Garvey Park
     # Fiches des autres versions (sans effet si absentes)
     "r335": "abri", "r336": "mixte", "r337": "dehors", "r338": "dehors",
 }
