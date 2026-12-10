@@ -1,6 +1,6 @@
 {
  "source": "xlsx",
- "count": 234,
+ "count": 263,
  "places": [
   {
    "id": "r001",
@@ -12791,6 +12791,1413 @@
    "country": null,
    "pins": [],
    "desc": "Tout résident de New York peut l'obtenir, quel que soit son statut. En la montrant à l'accueil, on reçoit une adhésion gratuite d'un an au Met, au MoMA, au Muséum d'histoire naturelle, au Museum of the City of New York, à El Museo del Barrio, au Lincoln Center, à Film Forum, à The Shed, au zoo de Central Park et à une vingtaine d'autres lieux. Une seule adhésion gratuite par lieu tous les cinq ans."
+  },
+  {
+   "id": "r471",
+   "name": "Musées gratuits ou à prix libre : le calendrier de la semaine",
+   "zone": "Midtown",
+   "address": "Plusieurs musées de New York",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Réservation en ligne souvent demandée pour les créneaux gratuits ; justificatif de résidence pour les tarifs « résidents ».",
+   "hours": "Selon les musées (détail ci-dessous)",
+   "about": "Le planning des New-Yorkais pour ne jamais payer plein tarif au musée.",
+   "tags": [
+    "Gratuit",
+    "Prix libre",
+    "Musées",
+    "Astuce",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (Secret NYC, avril 2026 ; sites des musées)",
+   "toConfirm": true,
+   "rating": "",
+   "sources": [
+    "https://secretnyc.co/free-museum-days-nyc-2026-schedule/",
+    "https://www.nyc.gov/site/dcla/resources/free-and-suggested-admission.page"
+   ],
+   "category": "Comme une New-Yorkaise",
+   "url": "",
+   "mapsQuery": "Musées gratuits ou à prix libre : le calendrier de la semaine, Plusieurs musées de New York",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Carte & bon plan",
+   "country": null,
+   "pins": [],
+   "desc": "Lundi : Museum at Eldridge Street gratuit. Mardi et dimanche : Guggenheim à prix libre de 16h à 17h30. Mercredi : MCNY gratuit toute la journée, Frick à prix libre 13h30-17h30, Bronx Zoo gratuit (réserver). Jeudi : Wave Hill gratuit, Museum of the Moving Image 14h-18h, Museum of Jewish Heritage 16h-20h. Vendredi : Whitney 17h-22h, MoMA 17h30-20h30 (résidents de l'État), Morgan Library 17h-19h ; premier vendredi du mois : Frick, Noguchi, Japan Society, Poster House. Samedi : Jewish Museum gratuit. Toujours à prix libre pour les résidents : le Met, l'American Museum of Natural History, El Museo del Barrio. Toujours gratuits : MoMA PS1 (depuis janvier 2026), Bronx Museum, Queens Museum, Museum at FIT, National Museum of the American Indian. Avec une carte Bank of America, « Museums on Us » ouvre des dizaines de musées le premier week-end complet du mois. Et la carte IDNYC et le Culture Pass de la bibliothèque (fiches du guide) donnent des entrées gratuites."
+  },
+  {
+   "id": "r472",
+   "name": "Whitney Museum : gratuit le vendredi soir",
+   "zone": "Downtown",
+   "address": "99 Gansevoort St, New York, NY 10014",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Billets gratuits à réserver en ligne pour le vendredi 17h-22h et le deuxième dimanche du mois ; gratuit tous les jours jusqu'à 24 inclus.",
+   "hours": "Vendredi 17h-22h gratuit ; 2e dimanche du mois gratuit",
+   "about": "Art américain contemporain et terrasses sur l'Hudson, gratuit chaque vendredi soir.",
+   "tags": [
+    "Gratuit",
+    "Musées",
+    "Vendredi soir",
+    "Coucher de soleil",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (Secret NYC, avril 2026)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://secretnyc.co/free-museum-days-nyc-2026-schedule/"
+   ],
+   "category": "Musées & Art",
+   "url": "",
+   "mapsQuery": "Whitney Museum : gratuit le vendredi soir, 99 Gansevoort St, New York, NY 10014",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Musée & galerie",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7396,
+     "lng": -74.0089
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Le musée d'art américain du Meatpacking District, au pied de la High Line : Hopper, O'Keeffe, artistes vivants, et surtout ses terrasses en escalier avec vue sur l'Hudson au coucher du soleil. Le vendredi de 17h à 22h, l'entrée est gratuite pour tout le monde : réserver un créneau en ligne et finir par un verre dans le quartier."
+  },
+  {
+   "id": "r473",
+   "name": "MoMA : gratuit le vendredi soir pour les résidents",
+   "zone": "Midtown",
+   "address": "11 W 53rd St, New York, NY 10019",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Vendredi 17h30-20h30, gratuit pour les résidents de l'État de New York (justificatif d'adresse) : réserver en ligne.",
+   "hours": "Vendredi 17h30-20h30 gratuit (résidents)",
+   "about": "Monet, Van Gogh, Frida Kahlo et le jardin de sculptures, gratuitement le vendredi soir.",
+   "tags": [
+    "Gratuit",
+    "Musées",
+    "Vendredi soir",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (Secret NYC, avril 2026)",
+   "toConfirm": true,
+   "rating": "",
+   "sources": [
+    "https://secretnyc.co/free-museum-days-nyc-2026-schedule/"
+   ],
+   "category": "Musées & Art",
+   "url": "",
+   "mapsQuery": "MoMA : gratuit le vendredi soir pour les résidents, 11 W 53rd St, New York, NY 10019",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Musée & galerie",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7614,
+     "lng": -73.9776
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Le musée d'art moderne : Les Nymphéas, La Nuit étoilée, Les Demoiselles d'Avignon, le design et le jardin de sculptures Abby Aldrich Rockefeller. Gratuit le vendredi soir pour les résidents de l'État de New York, sur réservation : y aller vers 19h, quand la première vague repart. Le MoMA PS1, son antenne de Long Island City, est désormais gratuit pour tous."
+  },
+  {
+   "id": "r474",
+   "name": "American Museum of Natural History : prix libre pour les New-Yorkais",
+   "zone": "Midtown",
+   "address": "200 Central Park West, New York, NY 10024",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Prix libre pour l'entrée générale (et le Gilder Center) sur présentation d'un justificatif de résidence ; expositions spéciales payantes.",
+   "hours": "Tous les jours 10h-17h30 (site du musée)",
+   "about": "Le musée des dinosaures et de la baleine bleue, au prix que l'on veut quand on habite New York.",
+   "tags": [
+    "Prix libre",
+    "Musées",
+    "Pluie",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (Secret NYC, avril 2026)",
+   "toConfirm": true,
+   "rating": "",
+   "sources": [
+    "https://secretnyc.co/free-museum-days-nyc-2026-schedule/"
+   ],
+   "category": "Musées & Art",
+   "url": "",
+   "mapsQuery": "American Museum of Natural History : prix libre pour les New-Yorkais, 200 Central Park West, New York, NY 10024",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Musée & galerie",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7813,
+     "lng": -73.974
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      600,
+      1050
+     ]
+    ],
+    "1": [
+     [
+      600,
+      1050
+     ]
+    ],
+    "2": [
+     [
+      600,
+      1050
+     ]
+    ],
+    "3": [
+     [
+      600,
+      1050
+     ]
+    ],
+    "4": [
+     [
+      600,
+      1050
+     ]
+    ],
+    "5": [
+     [
+      600,
+      1050
+     ]
+    ],
+    "6": [
+     [
+      600,
+      1050
+     ]
+    ]
+   },
+   "desc": "Dinosaures, baleine bleue suspendue, dioramas des années 1930 et l'architecture organique du Gilder Center, avec son insectarium et son vivarium de papillons. Les résidents de New York paient ce qu'ils veulent pour l'entrée générale : idéal pour y venir une heure, souvent, plutôt qu'une journée épuisante."
+  },
+  {
+   "id": "r475",
+   "name": "The Frick Collection : gratuit le premier vendredi du mois",
+   "zone": "Midtown",
+   "address": "1 E 70th St, New York, NY 10021",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Premier vendredi du mois 17h30-21h gratuit (sauf janvier et septembre), mercredi 13h30-17h30 à prix libre : réserver en ligne.",
+   "hours": "Premier vendredi 17h30-21h ; mercredi après-midi à prix libre",
+   "about": "Vermeer, Rembrandt et Fragonard dans un hôtel particulier de la 5e Avenue, rouvert en 2025.",
+   "tags": [
+    "Gratuit",
+    "Prix libre",
+    "Musées",
+    "Vendredi soir",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (Secret NYC, avril 2026)",
+   "toConfirm": true,
+   "rating": "",
+   "sources": [
+    "https://secretnyc.co/free-museum-days-nyc-2026-schedule/"
+   ],
+   "category": "Musées & Art",
+   "url": "",
+   "mapsQuery": "The Frick Collection : gratuit le premier vendredi du mois, 1 E 70th St, New York, NY 10021",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Musée & galerie",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7712,
+     "lng": -73.9673
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "La demeure d'Henry Clay Frick, rénovée et rouverte en 2025 : trois Vermeer, des Rembrandt, la salle Fragonard, une cour intérieure avec fontaine, et désormais des salles à l'étage. Une collection de chefs-d'œuvre à taille humaine. Les soirs gratuits partent vite : réserver dès l'ouverture des billets."
+  },
+  {
+   "id": "r476",
+   "name": "Morgan Library & Museum : gratuit le vendredi 17h-19h",
+   "zone": "Midtown",
+   "address": "225 Madison Ave, New York, NY 10016",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Vendredi 17h-19h gratuit : réserver en ligne.",
+   "hours": "Vendredi 17h-19h gratuit",
+   "about": "La bibliothèque de J.P. Morgan, ses boiseries et ses manuscrits rares, gratuite le vendredi soir.",
+   "tags": [
+    "Gratuit",
+    "Musées",
+    "Livres",
+    "Vendredi soir",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (Secret NYC, avril 2026)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://secretnyc.co/free-museum-days-nyc-2026-schedule/"
+   ],
+   "category": "Musées & Art",
+   "url": "",
+   "mapsQuery": "Morgan Library & Museum : gratuit le vendredi 17h-19h, 225 Madison Ave, New York, NY 10016",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Musée & galerie",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7492,
+     "lng": -73.9814
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "La bibliothèque privée du banquier J.P. Morgan : trois étages de livres anciens sous un plafond peint, des manuscrits de Dickens, de Mozart et des Bibles de Gutenberg, plus des expositions de dessins et de littérature. Une parenthèse silencieuse en plein Murray Hill, gratuite le vendredi de 17h à 19h."
+  },
+  {
+   "id": "r477",
+   "name": "TDF : la carte des billets de théâtre à prix réduit",
+   "zone": "Midtown",
+   "address": "TDF, en ligne (tdf.org)",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Adhésion en ligne avec justificatif d'éligibilité ; billets ensuite sur le site.",
+   "hours": "En ligne",
+   "about": "L'association qui vend aux New-Yorkais éligibles des places de Broadway jusqu'à -70 %.",
+   "tags": [
+    "Théâtre",
+    "Billets",
+    "Petit prix",
+    "Astuce",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (tdf.org)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://www.tdf.org/discount-ticket-programs/tdf-membership/tdf-membership-qualifications/"
+   ],
+   "category": "Théâtre & Spectacles",
+   "url": "",
+   "mapsQuery": "TDF : la carte des billets de théâtre à prix réduit, TDF, en ligne",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Carte & bon plan",
+   "country": null,
+   "pins": [],
+   "desc": "TDF (l'association qui gère aussi TKTS) propose à ses membres des places de Broadway, d'Off-Broadway, de danse et de concerts à prix très réduit (Broadway autour de 50-60 $). Sont éligibles notamment : étudiants, personnel enseignant, jeunes jusqu'à l'âge de 30, artistes et professionnels des arts, salariés d'associations, indépendants et freelances, fonctionnaires, syndiqués, retraités. On s'inscrit en ligne avec un justificatif."
+  },
+  {
+   "id": "r478",
+   "name": "LincTix : Lincoln Center Theater à 35 $ (18-35)",
+   "zone": "Midtown",
+   "address": "Lincoln Center Theater, 150 W 65th St, New York, NY 10023",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Inscription gratuite en ligne pour les 18-35 ; billets environ 32-35 $ frais compris pour chaque nouvelle production.",
+   "hours": "En ligne",
+   "about": "Une adhésion gratuite qui donne des places à 35 $ pour chaque pièce du Lincoln Center Theater.",
+   "tags": [
+    "Théâtre",
+    "Billets",
+    "Petit prix",
+    "Lincoln Center",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (BroadwayWorld, mai 2026)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://www.broadwayworld.com/article/Where-to-Find-Free-Discounted-Cheap-Tickets-in-2026-20260505"
+   ],
+   "category": "Théâtre & Spectacles",
+   "url": "",
+   "mapsQuery": "LincTix : Lincoln Center Theater à 35 $ (18-35), Lincoln Center Theater, 150 W 65th St, New York, NY 10023",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Carte & bon plan",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7737,
+     "lng": -73.9838
+    }
+   ],
+   "walk103": null,
+   "desc": "Lincoln Center Theater produit des pièces et comédies musicales primées (au Vivian Beaumont, au Mitzi Newhouse, au Claire Tow et parfois à Broadway). Le programme LincTix, gratuit pour les 18-35, donne accès à des billets à 32-35 $ frais compris pour chaque nouvelle production."
+  },
+  {
+   "id": "r479",
+   "name": "Jazz et cabaret à 10-15 $ : Hot Seats et 54 Below",
+   "zone": "Midtown",
+   "address": "Jazz at Lincoln Center, 10 Columbus Circle, New York, NY 10019",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Hot Seats de Jazz at Lincoln Center : 10 $, en personne au guichet, mis en vente le mercredi précédant le concert (2 max). 54 Below : billets subventionnés à 15 $ (18 $ avec frais), nouveaux chaque lundi, sans minimum de consommation.",
+   "hours": "Selon les programmations",
+   "about": "Des concerts de jazz avec vue sur Central Park pour 10 $, et le cabaret de Broadway pour 15 $.",
+   "tags": [
+    "Jazz",
+    "Cabaret",
+    "Petit prix",
+    "Billets",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (BroadwayWorld, mai 2026)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://www.broadwayworld.com/article/Where-to-Find-Free-Discounted-Cheap-Tickets-in-2026-20260505"
+   ],
+   "category": "Théâtre & Spectacles",
+   "url": "",
+   "mapsQuery": "Jazz et cabaret à 10-15 $ : Hot Seats et 54 Below, Jazz at Lincoln Center, 10 Columbus Circle, New York, NY 10019",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Carte & bon plan",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7686,
+     "lng": -73.9829
+    }
+   ],
+   "walk103": null,
+   "desc": "Jazz at Lincoln Center (dirigé par Wynton Marsalis) vend des « Hot Seats » à 10 $ pour certains concerts au Rose Theater et à l'Appel Room, la salle avec baie vitrée sur Central Park : au guichet seulement, à partir du mercredi précédent. 54 Below, le cabaret des stars de Broadway (254 W 54th St), met en ligne chaque lundi des places subventionnées à 15 $ sans minimum de consommation."
+  },
+  {
+   "id": "r480",
+   "name": "Assister gratuitement à une émission de télé (Fallon, Seth Meyers, Daily Show)",
+   "zone": "Midtown",
+   "address": "Studios NBC, 30 Rockefeller Plaza, New York, NY 10112",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Réservation gratuite sur 1iota.com (places rares, à guetter) ; files « standby » le jour même ; 16 ou 18 ans minimum selon l'émission ; loterie d'août pour SNL.",
+   "hours": "Selon les tournages",
+   "about": "Être dans le public du Tonight Show ou de Saturday Night Live : gratuit, à condition d'être réactive.",
+   "tags": [
+    "Gratuit",
+    "Télé",
+    "Insolite",
+    "Anglais",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (NYC Tourism, mis à jour juillet 2026)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://nyctourism.com/articles/live-tv-show-tapings-and-tickets"
+   ],
+   "category": "Comme une New-Yorkaise",
+   "url": "",
+   "mapsQuery": "Assister gratuitement à une émission de télé (Fallon, Seth Meyers, Daily Show), Studios NBC, 30 Rockefeller Plaza, New York, NY 10112",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Carte & bon plan",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7587,
+     "lng": -73.9787
+    }
+   ],
+   "walk103": null,
+   "desc": "La plupart des talk-shows américains se tournent à New York, et le public est gratuit : The Tonight Show Starring Jimmy Fallon, Late Night with Seth Meyers, The Daily Show, The View, The Drew Barrymore Show… On réserve sur 1iota (les places sortent au compte-gouttes), ou on tente la file « standby » le matin du tournage. Pour Saturday Night Live : loterie par e-mail en août, ou réservation « standby » virtuelle. Le Today Show se regarde en direct depuis la place du Rockefeller Center, sans billet."
+  },
+  {
+   "id": "r481",
+   "name": "Juilliard : concerts, danse et théâtre gratuits ou à prix libre",
+   "zone": "Midtown",
+   "address": "The Juilliard School, 60 Lincoln Center Plaza, New York, NY 10023",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Calendrier sur juilliard.edu : certaines représentations sont gratuites sans billet, d'autres gratuites avec billet, d'autres à prix libre (à partir de 1 $). Guichet au 155 W 65th St.",
+   "hours": "Pendant l'année universitaire (septembre à mai)",
+   "about": "Les futurs grands musiciens, danseurs et acteurs, gratuitement ou presque, au Lincoln Center.",
+   "tags": [
+    "Gratuit",
+    "Musique classique",
+    "Danse",
+    "Lincoln Center",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (juilliard.edu)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://www.juilliard.edu/stage-beyond/performances/performance-tickets"
+   ],
+   "category": "Théâtre & Spectacles",
+   "url": "",
+   "mapsQuery": "Juilliard : concerts, danse et théâtre gratuits ou à prix libre, The Juilliard School, 60 Lincoln Center Plaza, New York, NY 10023",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Carte & bon plan",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7738,
+     "lng": -73.9829
+    }
+   ],
+   "walk103": null,
+   "desc": "La plus célèbre école d'arts du pays donne des centaines de représentations par an : récitals, orchestres, opéras, spectacles de danse et de théâtre. Beaucoup sont gratuites ou à prix libre : il suffit de consulter le calendrier et de réserver dès l'ouverture. Le niveau est souvent celui des grandes salles, pour le prix d'un café."
+  },
+  {
+   "id": "r482",
+   "name": "The Skint et les newsletters des New-Yorkais",
+   "zone": "Midtown",
+   "address": "En ligne (theskint.com)",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Inscription gratuite par e-mail.",
+   "hours": "Chaque jour",
+   "about": "La newsletter quotidienne des sorties gratuites ou à petit prix, la bible des New-Yorkais fauchés.",
+   "tags": [
+    "Gratuit",
+    "Petit prix",
+    "Astuce",
+    "Sorties",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (BroadwayWorld, mai 2026)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://www.broadwayworld.com/article/Where-to-Find-Free-Discounted-Cheap-Tickets-in-2026-20260505"
+   ],
+   "category": "Comme une New-Yorkaise",
+   "url": "",
+   "mapsQuery": "The Skint et les newsletters des New-Yorkais, En ligne",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Carte & bon plan",
+   "country": null,
+   "pins": [],
+   "desc": "The Skint liste chaque jour les concerts, lectures, comédie, vernissages et soirées gratuits ou presque, avec parfois des offres exclusives (places à 30 $ pour Carnegie Hall). À compléter avec Secret NYC et Time Out pour les nouveautés, et NY Art Beat pour les vernissages. Le réflexe des New-Yorkais : ouvrir The Skint le matin, choisir sa soirée."
+  },
+  {
+   "id": "r483",
+   "name": "OMNY : le plafond de 35 $ par semaine (métro et bus)",
+   "zone": "Midtown",
+   "address": "Métro et bus de New York (MTA)",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Payer toujours avec la même carte bancaire ou le même téléphone.",
+   "hours": "Tous les jours",
+   "about": "Plus besoin d'acheter de carte illimitée : au-delà de 35 $ sur 7 jours, les trajets deviennent gratuits.",
+   "tags": [
+    "Transports",
+    "Métro",
+    "Astuce",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (mta.info)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://mta.info/fares/omny/fare-capping"
+   ],
+   "category": "Comme une New-Yorkaise",
+   "url": "",
+   "mapsQuery": "OMNY : le plafond de 35 $ par semaine (métro et bus), Métro et bus de New York",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Carte & bon plan",
+   "country": null,
+   "pins": [],
+   "desc": "On paie le métro et le bus en tapant sa carte bancaire, son téléphone ou sa montre sur le lecteur OMNY. Dès que 35 $ ont été dépensés sur une période de 7 jours (comptée à partir du premier passage), tous les trajets suivants sont gratuits jusqu'à la fin de la période. Condition : toujours utiliser le même moyen de paiement (même carte, même téléphone). Les correspondances métro-bus dans les 2 h sont gratuites."
+  },
+  {
+   "id": "r484",
+   "name": "CityTicket : le train de banlieue au prix (presque) du métro",
+   "zone": "Harlem & Bronx",
+   "address": "Harlem-125th St (Metro-North), 125th St & Park Ave, New York, NY 10035",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Billet sur l'appli TrainTime ou aux distributeurs avant de monter (supplément à bord).",
+   "hours": "Tous les jours ; tarif heures creuses moins cher",
+   "about": "Le Metro-North relie Harlem-125th St à Grand Central en 10 minutes pour 5,25 $ en heures creuses.",
+   "tags": [
+    "Transports",
+    "Train",
+    "Astuce",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (mta.info)",
+   "toConfirm": true,
+   "rating": "",
+   "sources": [
+    "https://www.mta.info/fares-tolls/lirr-metro-north/cityticket"
+   ],
+   "category": "Comme une New-Yorkaise",
+   "url": "",
+   "mapsQuery": "CityTicket : le train de banlieue au prix (presque) du métro, Harlem-125th St",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Carte & bon plan",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.8053,
+     "lng": -73.9391
+    }
+   ],
+   "walk103": 24,
+   "desc": "À l'intérieur de New York, les trains Metro-North et LIRR coûtent 5,25 $ en heures creuses et 7,25 $ en pointe avec le CityTicket (pass journée 10,50 $ le week-end). Depuis la gare de Harlem-125th St, Grand Central est à 10 minutes, sans changement : pratique les jours de grosse pluie ou de métro perturbé. Côté Queens, la LIRR rejoint Jamaica (AirTrain de JFK) bien plus vite que la ligne E."
+  },
+  {
+   "id": "r485",
+   "name": "Citi Bike : l'abonnement annuel des New-Yorkais",
+   "zone": "Midtown",
+   "address": "Stations Citi Bike dans toute la ville",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Abonnement annuel dans l'appli Citi Bike ; trajets de 45 minutes inclus en vélo classique.",
+   "hours": "24 h/24",
+   "about": "L'abonnement qui transforme Manhattan en ville à vélo : 45 minutes incluses par trajet.",
+   "tags": [
+    "Transports",
+    "Vélo",
+    "Astuce",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (ABC7, nov. 2026)",
+   "toConfirm": true,
+   "rating": "",
+   "sources": [
+    "https://abc7ny.com/post/nyc-citi-bike-caps-member-fares-365-freezes-prices-2029/20070440/"
+   ],
+   "category": "Comme une New-Yorkaise",
+   "url": "",
+   "mapsQuery": "Citi Bike : l'abonnement annuel des New-Yorkais, Stations Citi Bike dans toute la ville",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Carte & bon plan",
+   "country": null,
+   "pins": [],
+   "desc": "Avec l'abonnement annuel, chaque trajet en vélo classique jusqu'à 45 minutes est inclus ; les vélos électriques sont facturés à la minute, avec un plafond de 3,65 $ par trajet (jusqu'à 45 min) à partir du 19 janvier 2027, et des tarifs gelés jusqu'en 2029. Le Hudson River Greenway et l'East River Esplanade (fiche du guide) deviennent le plus beau trajet domicile-travail de la ville."
+  },
+  {
+   "id": "r486",
+   "name": "Staten Island Ferry : la croisière gratuite des New-Yorkais",
+   "zone": "Downtown",
+   "address": "Whitehall Terminal, 4 South St, New York, NY 10004",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Gratuit, sans réservation ; départs toutes les 15 à 30 minutes.",
+   "hours": "24 h/24, 7 j/7",
+   "about": "25 minutes de traversée gratuite devant la Statue de la Liberté, idéale au coucher du soleil.",
+   "tags": [
+    "Gratuit",
+    "Bateau",
+    "Vue",
+    "Coucher de soleil",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (NYC DOT)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "NYC DOT, site officiel du Staten Island Ferry"
+   ],
+   "category": "Comme une New-Yorkaise",
+   "url": "",
+   "mapsQuery": "Staten Island Ferry : la croisière gratuite des New-Yorkais, Whitehall Terminal, 4 South St, New York, NY 10004",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Carte & bon plan",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7014,
+     "lng": -74.0132
+    }
+   ],
+   "walk103": null,
+   "desc": "Le ferry orange qui relie Manhattan à Staten Island est gratuit, jour et nuit. Se placer à droite (côté tribord) à l'aller pour passer devant la Statue de la Liberté, puis revenir avec la skyline de Downtown en face, idéalement au coucher du soleil. On doit débarquer à St. George puis reprendre le ferry suivant : compter 1 h aller-retour."
+  },
+  {
+   "id": "r487",
+   "name": "Too Good To Go : les invendus des boulangeries à -70 %",
+   "zone": "Midtown",
+   "address": "Appli Too Good To Go (partout à New York)",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "",
+   "gf": "confirmer",
+   "gfLabel": "À confirmer",
+   "gfNote": "Contenu surprise : la plupart des paniers de boulangerie contiennent du gluten ; certaines adresses sans gluten du guide proposent parfois des paniers.",
+   "booking": "Réserver le panier dans l'appli, le récupérer au créneau indiqué.",
+   "hours": "Créneaux de fin de journée",
+   "about": "Des « paniers surprise » d'invendus de boulangeries, cafés et restaurants pour quelques dollars.",
+   "tags": [
+    "Petit prix",
+    "Appli",
+    "Anti-gaspillage",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (Time Out)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://timeout.com/newyork/news/let-me-tell-youthis-app-is-the-key-to-finding-great-cheap-food-in-nyc-062723"
+   ],
+   "category": "Comme une New-Yorkaise",
+   "url": "",
+   "mapsQuery": "Too Good To Go : les invendus des boulangeries à -70 %, Appli Too Good To Go",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Carte & bon plan",
+   "country": null,
+   "pins": [],
+   "desc": "Les commerces mettent en vente leurs invendus du jour sous forme de « surprise bags » à environ un tiers du prix : viennoiseries, bagels, plats, fleurs parfois. On réserve dans l'appli et on passe à l'heure de fermeture. Mettre en favoris les adresses du guide (notamment sans gluten) pour être alertée."
+  },
+  {
+   "id": "r488",
+   "name": "Les ventes privées de créateurs (sample sales)",
+   "zone": "Midtown",
+   "address": "260 Sample Sale et autres lieux de Manhattan",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Calendrier sur Chicmi ou 260samplesale.com ; souvent sans cabine d'essayage ni retour, parfois espèces ou carte seulement.",
+   "hours": "Toute l'année ; pics d'avril à juin et d'octobre à décembre",
+   "about": "Les fins de séries des marques de mode, de 70 à 90 % moins cher, dans des showrooms de Manhattan.",
+   "tags": [
+    "Mode",
+    "Petit prix",
+    "Shopping",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (Chicmi)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://www.chicmi.com/new-york/sales/",
+    "https://260samplesale.com/pages/about-us"
+   ],
+   "category": "Comme une New-Yorkaise",
+   "url": "",
+   "mapsQuery": "Les ventes privées de créateurs (sample sales), 260 Sample Sale et autres lieux de Manhattan",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Carte & bon plan",
+   "country": null,
+   "pins": [],
+   "desc": "Les marques new-yorkaises et européennes écoulent collections passées, prototypes et invendus dans des ventes de quelques jours : 260 Sample Sale (plusieurs adresses à Manhattan), Metropolitan Pavilion, showrooms. Remises de 70 à 90 %. Les conseils des habituées : venir le premier jour tôt pour le choix ou le dernier jour pour les prix, porter une tenue facile à essayer par-dessus, vérifier chaque pièce (pas de retour)."
+  },
+  {
+   "id": "r489",
+   "name": "Vernissages de Chelsea le jeudi soir",
+   "zone": "Midtown",
+   "address": "Chelsea, entre la 10e et la 11e Avenue, de la 19th à la 26th St, New York, NY 10011",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Entrée libre ; listes des vernissages sur NY Art Beat ou Time Out.",
+   "hours": "Jeudi, en général 18h-20h",
+   "about": "Le jeudi soir, des dizaines de galeries inaugurent leurs expositions, verre de vin offert.",
+   "tags": [
+    "Gratuit",
+    "Art",
+    "Soirée",
+    "Vin",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (Spotted by Locals, avril 2025)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://spottedbylocals.com/new-york/art-gallery-hopping"
+   ],
+   "category": "Musées & Art",
+   "url": "",
+   "mapsQuery": "Vernissages de Chelsea le jeudi soir, Chelsea, entre la 10e et la 11e Avenue, de la 19th à la 26th St, New York, NY 10011",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Carte & bon plan",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.748,
+     "lng": -74.0054
+    }
+   ],
+   "walk103": null,
+   "desc": "Chelsea concentre plus de galeries que n'importe quel quartier du monde. Le jeudi est le soir des vernissages (souvent 18h-20h) : on passe d'une galerie à l'autre, on voit les artistes, on boit parfois un verre de vin offert. Choisir 5 ou 6 adresses sur NY Art Beat et rester dans le même quartier, puis finir sur la High Line toute proche."
+  },
+  {
+   "id": "r490",
+   "name": "The Ten Bells (huîtres à 1 $ jusqu'à 19h, Lower East Side)",
+   "zone": "Downtown",
+   "address": "247 Broome St, New York, NY 10002",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "",
+   "gf": "100",
+   "gfLabel": "100 % GF",
+   "gfNote": "Huîtres crues : sans gluten par nature (mignonette, citron, raifort) ; le reste de la carte est à vérifier.",
+   "booking": "Sans réservation pour le bar.",
+   "hours": "Tous les jours, happy hour jusqu'à 19h",
+   "about": "Bar à vins naturels aux bougies où les huîtres sont à 1 $ tous les jours jusqu'à 19h.",
+   "tags": [
+    "Happy hour",
+    "Huîtres",
+    "Vin naturel",
+    "Verre entre amies",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,4/5 sur Google (888 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://theinfatuation.com/new-york/guides/best-oyster-happy-hour-nyc-oyster-bar-nyc",
+    "Google Maps, fiche du lieu (10 déc. 2026)"
+   ],
+   "category": "Restaurants & Cafés",
+   "url": "",
+   "mapsQuery": "The Ten Bells (huîtres à 1 $ jusqu'à 19h, Lower East Side), 247 Broome St, New York, NY 10002",
+   "auditNote": "",
+   "cuisine": "Fruits de mer",
+   "placeType": "Bar à vin",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.71783,
+     "lng": -73.98985
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Une salle sombre éclairée aux bougies, l'ardoise des vins naturels et les huîtres à 1 $ pièce tous les jours jusqu'à 19h (selon The Infatuation, mai 2026). Une deuxième adresse à Bushwick avec la même offre. Arriver vers 17h30 pour avoir une place au comptoir."
+  },
+  {
+   "id": "r491",
+   "name": "The Mermaid Inn (huîtres à 1,50 $, Chelsea)",
+   "zone": "Downtown",
+   "address": "227 10th Ave, New York, NY 10011",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "gfNote": "Huîtres crues : sans gluten par nature (mignonette, citron, raifort) ; le reste de la carte est à vérifier. Restaurant de poisson : grillades et salades à demander sans gluten.",
+   "booking": "Réservation possible ; happy hour au bar.",
+   "hours": "Tous les jours, happy hour 16h30-18h",
+   "about": "Le restaurant de poisson façon Cap Cod, avec happy hour d'huîtres « choix du chef » à 1,50 $.",
+   "tags": [
+    "Happy hour",
+    "Huîtres",
+    "Fruits de mer",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,7/5 sur Google (652 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://theinfatuation.com/new-york/guides/best-oyster-happy-hour-nyc-oyster-bar-nyc",
+    "Google Maps, fiche du lieu (10 déc. 2026)"
+   ],
+   "category": "Restaurants & Cafés",
+   "url": "",
+   "mapsQuery": "The Mermaid Inn (huîtres à 1,50 $, Chelsea), 227 10th Ave, New York, NY 10011",
+   "auditNote": "",
+   "cuisine": "Fruits de mer",
+   "placeType": "Restaurant",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.74813,
+     "lng": -74.0042
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Une salle façon maison de pêcheurs de Nouvelle-Angleterre, à deux pas de la High Line. De 16h30 à 18h, les huîtres du jour sont à 1,50 $ : parfait avant un vernissage à Chelsea le jeudi."
+  },
+  {
+   "id": "r492",
+   "name": "Bar Belly (huîtres à 1 $, Lower East Side)",
+   "zone": "Downtown",
+   "address": "14 Orchard St, New York, NY 10002",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "",
+   "gf": "100",
+   "gfLabel": "100 % GF",
+   "gfNote": "Huîtres crues : sans gluten par nature (mignonette, citron, raifort) ; le reste de la carte est à vérifier. Limite de 12 huîtres par personne.",
+   "booking": "Sans réservation.",
+   "hours": "Tous les jours, happy hour 17h-19h",
+   "about": "Bar à cocktails avec terrasse, huîtres à 1 $ de 17h à 19h.",
+   "tags": [
+    "Happy hour",
+    "Huîtres",
+    "Cocktails",
+    "Terrasse",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,5/5 sur Google (828 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://theinfatuation.com/new-york/guides/best-oyster-happy-hour-nyc-oyster-bar-nyc",
+    "Google Maps, fiche du lieu (10 déc. 2026)"
+   ],
+   "category": "Restaurants & Cafés",
+   "url": "",
+   "mapsQuery": "Bar Belly (huîtres à 1 $, Lower East Side), 14 Orchard St, New York, NY 10002",
+   "auditNote": "",
+   "cuisine": "Fruits de mer",
+   "placeType": "Bar à cocktails",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.71514,
+     "lng": -73.99164
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Un petit bar de Orchard Street, terrasse aux beaux jours, huîtres à 1 $ (12 maximum par personne) chaque soir de 17h à 19h. On enchaîne facilement avec le Lower East Side."
+  },
+  {
+   "id": "r493",
+   "name": "Nobody Told Me (huîtres à 2 $, Upper West Side 106th St)",
+   "zone": "Harlem & Bronx",
+   "address": "951 Amsterdam Ave, New York, NY 10025",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "",
+   "gf": "100",
+   "gfLabel": "100 % GF",
+   "gfNote": "Huîtres crues : sans gluten par nature (mignonette, citron, raifort) ; le reste de la carte est à vérifier.",
+   "booking": "Sans réservation.",
+   "hours": "Tous les jours, happy hour 15h-18h",
+   "about": "Le bar à cocktails de quartier près de Columbia, huîtres à 2 $ de 15h à 18h.",
+   "tags": [
+    "Happy hour",
+    "Huîtres",
+    "Cocktails",
+    "Quartier",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,5/5 sur Google (558 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://theinfatuation.com/new-york/guides/best-oyster-happy-hour-nyc-oyster-bar-nyc",
+    "Google Maps, fiche du lieu (10 déc. 2026)"
+   ],
+   "category": "Restaurants & Cafés",
+   "url": "",
+   "mapsQuery": "Nobody Told Me (huîtres à 2 $, Upper West Side 106th St), 951 Amsterdam Ave, New York, NY 10025",
+   "auditNote": "",
+   "cuisine": "Fruits de mer",
+   "placeType": "Bar à cocktails",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.80081,
+     "lng": -73.96519
+    }
+   ],
+   "walk103": 27,
+   "shelter": "abri",
+   "desc": "Le happy hour d'huîtres le plus proche du nord de Central Park : 2 $ pièce tous les jours de 15h à 18h, cocktails soignés et mini-burgers. Une adresse de quartier, pas un spot à touristes."
+  },
+  {
+   "id": "r494",
+   "name": "Crave Fishbar (happy hour huîtres, Midtown East)",
+   "zone": "Midtown",
+   "address": "945 2nd Ave, New York, NY 10022",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "gfNote": "Huîtres crues : sans gluten par nature (mignonette, citron, raifort) ; le reste de la carte est à vérifier. Restaurant de poisson : plats grillés à demander sans gluten.",
+   "booking": "Réservation possible.",
+   "hours": "Tous les jours, happy hour 17h-18h30",
+   "about": "Huîtres de 2 à 3,50 $ selon la variété, plats et verres à prix réduit à l'apéritif.",
+   "tags": [
+    "Happy hour",
+    "Huîtres",
+    "Fruits de mer",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,6/5 sur Google (1249 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://theinfatuation.com/new-york/guides/best-oyster-happy-hour-nyc-oyster-bar-nyc",
+    "Google Maps, fiche du lieu (10 déc. 2026)"
+   ],
+   "category": "Restaurants & Cafés",
+   "url": "",
+   "mapsQuery": "Crave Fishbar (happy hour huîtres, Midtown East), 945 2nd Ave, New York, NY 10022",
+   "auditNote": "",
+   "cuisine": "Fruits de mer",
+   "placeType": "Restaurant",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.75513,
+     "lng": -73.96869
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Un restaurant de poisson engagé pour la pêche durable : de 17h à 18h30, huîtres entre 2 et 3,50 $ selon la variété, avec plats et boissons à prix doux. Pratique après le travail à Midtown."
+  },
+  {
+   "id": "r495",
+   "name": "Greenpoint Fish & Lobster (huîtres à 2 $ tout l'après-midi)",
+   "zone": "Brooklyn",
+   "address": "114 Nassau Ave, Brooklyn, NY 11222",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "gfNote": "Huîtres crues : sans gluten par nature (mignonette, citron, raifort) ; le reste de la carte est à vérifier. Poissonnerie-restaurant : poissons grillés et ceviche à demander sans gluten.",
+   "booking": "Sans réservation.",
+   "hours": "Tous les jours, happy hour 12h-18h",
+   "about": "Poissonnerie et comptoir de quartier : huîtres de la côte Est à 2 $ de midi à 18h.",
+   "tags": [
+    "Happy hour",
+    "Huîtres",
+    "Poissonnerie",
+    "Brooklyn",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,5/5 sur Google (1072 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://theinfatuation.com/new-york/guides/best-oyster-happy-hour-nyc-oyster-bar-nyc",
+    "Google Maps, fiche du lieu (10 déc. 2026)"
+   ],
+   "category": "Restaurants & Cafés",
+   "url": "",
+   "mapsQuery": "Greenpoint Fish & Lobster (huîtres à 2 $ tout l'après-midi), 114 Nassau Ave, Brooklyn, NY 11222",
+   "auditNote": "",
+   "cuisine": "Fruits de mer",
+   "placeType": "Restaurant",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.72415,
+     "lng": -73.94912
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Une poissonnerie avec un comptoir où l'on mange le poisson du jour, des palourdes, de l'oursin et des huîtres de la côte Est à 2 $ de midi à 18h, avec verres à prix réduit. Le meilleur plan pour un déjeuner tardif à Greenpoint."
+  },
+  {
+   "id": "r496",
+   "name": "Brooklyn Crab (huîtres à 1 $ et rooftop, Red Hook)",
+   "zone": "Brooklyn",
+   "address": "24 Reed St, Brooklyn, NY 11231",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "gfNote": "Huîtres crues : sans gluten par nature (mignonette, citron, raifort) ; le reste de la carte est à vérifier. Crabes et fruits de mer vapeur sans gluten par nature ; fritures à éviter.",
+   "booking": "Sans réservation le plus souvent.",
+   "hours": "En semaine, happy hour 15h-18h",
+   "about": "Trois étages face au port de Red Hook, huîtres à 1 $ en semaine et vue sur la Statue de la Liberté.",
+   "tags": [
+    "Happy hour",
+    "Huîtres",
+    "Rooftop",
+    "Été",
+    "Brooklyn",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [
+    "Printemps",
+    "Été",
+    "Automne"
+   ],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,2/5 sur Google (3095 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://theinfatuation.com/new-york/guides/best-oyster-happy-hour-nyc-oyster-bar-nyc",
+    "Google Maps, fiche du lieu (10 déc. 2026)"
+   ],
+   "category": "Restaurants & Cafés",
+   "url": "",
+   "mapsQuery": "Brooklyn Crab (huîtres à 1 $ et rooftop, Red Hook), 24 Reed St, Brooklyn, NY 11231",
+   "auditNote": "",
+   "cuisine": "Fruits de mer",
+   "placeType": "Restaurant",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.67522,
+     "lng": -74.01659
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Une cabane de crabes sur trois niveaux, avec mini-golf et jeux, et un toit-terrasse face au port. Huîtres à 1 $ en semaine de 15h à 18h. Red Hook se rejoint en NYC Ferry (arrêt Red Hook/Atlantic Basin) : une sortie d'été parfaite."
+  },
+  {
+   "id": "r497",
+   "name": "Bryant Park Winter Village : patiner gratuitement",
+   "zone": "Midtown",
+   "address": "Bryant Park, 6th Ave & W 42nd St, New York, NY 10018",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Gratuit avec ses propres patins, sur réservation d'un créneau (mis en ligne une semaine avant) ; location de patins environ 19 à 65 $.",
+   "hours": "Patinoire tous les jours 8h-22h jusqu'au 28 fév. 2027 ; marché de Noël jusqu'au 3 janv.",
+   "about": "La seule patinoire de Manhattan gratuite, au milieu des gratte-ciel et du marché de Noël.",
+   "tags": [
+    "Gratuit",
+    "Patin à glace",
+    "Hiver",
+    "Noël",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [
+    "Hiver"
+   ],
+   "verification": "Vérifié le 10 déc. 2026 (Fox 5, saison 2026-2027)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://www.fox5ny.com/news/bank-america-winter-village-bryant-park-2026-hours-free-admission-skating-holiday-shops"
+   ],
+   "category": "Comme une New-Yorkaise",
+   "url": "",
+   "mapsQuery": "Bryant Park Winter Village : patiner gratuitement, Bryant Park, 6th Ave & W 42nd St, New York, NY 10018",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Activité en plein air",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7536,
+     "lng": -73.9834
+    }
+   ],
+   "walk103": null,
+   "shelter": "dehors",
+   "desc": "D'octobre à fin février, Bryant Park devient un village d'hiver : patinoire, chalets de créateurs, igloos chauffés. L'entrée sur la glace est gratuite pour qui apporte ses patins (créneau à réserver en ligne une semaine avant, une session par jour). Astuce de New-Yorkaise : acheter une paire de patins d'occasion et patiner tôt le matin en semaine, avant le bureau."
+  },
+  {
+   "id": "r498",
+   "name": "Greenacre Park (la cascade secrète de Midtown)",
+   "zone": "Midtown",
+   "address": "217 E 51st St, New York, NY 10022",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Accès libre.",
+   "hours": "Tous les jours en journée (fermé l'hiver par grand froid)",
+   "about": "Un « pocket park » avec une cascade de 7,5 m : le refuge des New-Yorkais à l'heure du déjeuner.",
+   "tags": [
+    "Gratuit",
+    "Calme",
+    "Pause",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (Time Out)",
+   "toConfirm": true,
+   "rating": "",
+   "sources": [
+    "https://www.timeout.com/newyork/things-to-do/new-york-hacks-to-make-your-life-easier"
+   ],
+   "category": "Comme une New-Yorkaise",
+   "url": "",
+   "mapsQuery": "Greenacre Park (la cascade secrète de Midtown), 217 E 51st St, New York, NY 10022",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Parc & jardin",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.756,
+     "lng": -73.9691
+    }
+   ],
+   "walk103": null,
+   "shelter": "dehors",
+   "desc": "Entre deux immeubles de bureaux, une cascade de 7,5 mètres couvre le bruit de la ville. Chaises mobiles, arbres, petit kiosque à snacks : on y déjeune en semaine dans un calme irréel. Le Paley Park (E 53rd St) offre le même genre de pause, avec sa propre chute d'eau."
+  },
+  {
+   "id": "r499",
+   "name": "Les astuces de métro et de rue des New-Yorkais",
+   "zone": "Midtown",
+   "address": "Partout à New York",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "",
+   "hours": "Tous les jours",
+   "about": "Les petits codes qui font gagner du temps et passer pour une vraie New-Yorkaise.",
+   "tags": [
+    "Astuce",
+    "Transports",
+    "Vie quotidienne",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (Time Out)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://www.timeout.com/newyork/things-to-do/new-york-hacks-to-make-your-life-easier"
+   ],
+   "category": "Comme une New-Yorkaise",
+   "url": "",
+   "mapsQuery": "Les astuces de métro et de rue des New-Yorkais, Partout à New York",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Carte & bon plan",
+   "country": null,
+   "pins": [],
+   "desc": "Dans le métro, attendre là où le marquage jaune du quai est le plus usé : c'est là que s'ouvrent les portes. Les voitures près du panneau à rayures (celle du contrôleur) sont les plus pleines : marcher jusqu'au bout du quai. Dans Central Park, les 4 chiffres des lampadaires donnent la rue la plus proche (« 7702 » = 77th St). Les adresses impaires des rues numérotées sont côté nord. Pour éviter les foules de Midtown, emprunter la « 6 ½ Avenue », une enfilade de passages piétons entre la 51st et la 57th St. Le Trader Joe's de Union Square est calme en semaine avant midi. Et Housing Works met en rayon ses nouveautés le samedi matin."
   }
  ]
 }

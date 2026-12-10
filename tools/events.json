@@ -1688,6 +1688,73 @@
    "sources": [
     "https://www.ilovetheupperwestside.com/?p=155283"
    ]
+  },
+  {
+   "id": "e111",
+   "name": "NYC Broadway Week (places à 2 pour 1)",
+   "kind": "Culture",
+   "zone": "Midtown",
+   "where": "Théâtres de Broadway, billets sur nyctourism.com",
+   "address": "Times Square, New York, NY 10036",
+   "months": [
+    1,
+    2,
+    9
+   ],
+   "pattern": "Deux fois par an : fin janvier-février et septembre ; billets en vente environ 3 semaines avant.",
+   "dates": [
+    {
+     "start": "2026-01-20",
+     "end": "2026-02-12",
+     "label": "20 janv. – 12 févr. 2026"
+    },
+    {
+     "start": "2026-09-08",
+     "end": "2026-09-20",
+     "label": "8 – 20 sept. 2026"
+    }
+   ],
+   "free": false,
+   "price": "Deux billets pour le prix d'un (25 spectacles environ)",
+   "gf": "na",
+   "gfNote": "",
+   "desc": "Deux fois par an, une vingtaine de comédies musicales et pièces de Broadway (Hadestown, Chicago, Six, Wicked…) vendent deux places pour le prix d'une, avec un code promo sur le site de NYC Tourism. Le bon plan pour enfin voir un grand spectacle avec une amie.",
+   "tip": "Noter la date d'ouverture des ventes (mi-août pour septembre, début janvier pour l'hiver) : les meilleures dates partent le premier jour.",
+   "url": "https://www.nyctourism.com/broadway-week",
+   "sources": [
+    "https://www.broadwaynews.com/fall-2026-nyc-broadway-week-announces-dates-and-participating-shows/",
+    "https://www.cbsnews.com/newyork/news/nyc-broadway-week-2026-january-february"
+   ]
+  },
+  {
+   "id": "e112",
+   "name": "NYC Off-Broadway Week (spectacles à moitié prix)",
+   "kind": "Culture",
+   "zone": "Downtown",
+   "where": "Théâtres Off-Broadway, billets sur nyctourism.com",
+   "address": "Off-Broadway, New York, NY",
+   "months": [
+    3,
+    10
+   ],
+   "pattern": "Deux fois par an, au printemps et en octobre.",
+   "dates": [
+    {
+     "start": "2026-10-06",
+     "end": "2026-10-18",
+     "label": "6 – 18 oct. 2026"
+    }
+   ],
+   "free": false,
+   "price": "Deux billets pour le prix d'un",
+   "gf": "na",
+   "gfNote": "",
+   "desc": "Le petit frère de Broadway Week : les théâtres Off-Broadway (plus petits, plus audacieux) proposent des places à 2 pour 1. L'occasion de découvrir des spectacles immersifs, des pièces d'auteurs et des comédies musicales cultes pour 40-60 $ les deux places.",
+   "tip": "Regarder la liste dès l'ouverture et choisir un spectacle qu'on ne verrait pas autrement.",
+   "url": "https://www.nyctourism.com/off-broadway-week/",
+   "sources": [
+    "https://www.timeout.com/newyork/news/off-broadway-week-is-back-with-matchless-two-for-one-ticket-deals-100626"
+   ]
   }
  ]
 }
