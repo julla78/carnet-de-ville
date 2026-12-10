@@ -13,6 +13,7 @@
 import * as L from "./vendor/leaflet.js";
 import { esc } from "./util.js";
 import { country } from "./flags.js";
+import { CIRCLES, AREAS, ZONES_PERIOD } from "./zones.js";
 
 const PROVIDERS = [
   {
@@ -44,7 +45,22 @@ function baseMap(el, opts = {}) {
   map.attributionControl.setPrefix('<a href="https://leafletjs.com" target="_blank" rel="noopener noreferrer">Leaflet</a>');
   addTiles(map, el, 0);
   if (!navigator.onLine) offline(el);
+  drawZones(map);
   return map;
+}
+
+/** Zones à éviter le soir et la nuit (js/zones.js), en rouge hachuré, sous les pins. */
+const ZONE_STYLE = { color: "#C0392B", weight: 1.5, dashArray: "4 4", fillColor: "#E74C3C", fillOpacity: 0.16, interactive: true };
+function drawZones(map) {
+  const tip = (title, why) => `<strong>⚠️ ${esc(title)}</strong><br>À éviter le soir et la nuit.<br><span class="hint">${esc(why)}</span>`;
+  for (const [lat, lng, r, n] of CIRCLES) {
+    L.circle([lat, lng], { ...ZONE_STYLE, radius: r })
+      .addTo(map).bindPopup(tip("Zone à éviter", `${n} fusillades à moins de ${r} m (NYPD, ${ZONES_PERIOD}).`));
+  }
+  for (const a of AREAS) {
+    const shape = a.poly ? L.polygon(a.poly, ZONE_STYLE) : L.polyline(a.line, { ...ZONE_STYLE, weight: 12, opacity: 0.45 });
+    shape.addTo(map).bindPopup(tip(a.name, a.why));
+  }
 }
 
 /** Pose le fond de carte ; si le fournisseur échoue avant d'afficher une

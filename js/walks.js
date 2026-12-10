@@ -5,6 +5,7 @@
 import { ref, findPlace } from "./data.js";
 import { esc } from "./util.js";
 import { walkMap } from "./map.js";
+import { zoneAt } from "./zones.js";
 
 const state = { dur: "all", theme: "all", zone: "all" };
 const ZONES = ["Uptown", "Midtown", "Downtown", "Brooklyn", "Queens", "Bronx", "Staten Island"];
@@ -77,6 +78,7 @@ export function openWalk(id, openPlace) {
       <p class="walk-start"><b>Départ</b> ${esc(w.start)}</p>
       ${w.season ? `<p class="walk-season"><b>Au fil des saisons</b> ${esc(w.season)}</p>` : ""}
       ${w.safety ? `<p class="walk-safety walk-safety--${esc(w.safety.level)}"><b>${w.safety.level === "jour" ? "De jour" : "Le soir"}</b> ${esc(w.safety.text)}</p>` : ""}
+      ${walkZoneNote(w)}
       <div class="minimap walkmap" id="walkmap" role="img" aria-label="Carte du parcours : ${w.stops.length} étapes numérotées"></div>
       <ol class="stops">
         ${w.stops.map((s, i) => `
@@ -113,4 +115,11 @@ export function handleWalkClick(t, rerender, openPlace) {
   if (t.dataset.walkF) { state[t.dataset.walkF] = t.dataset.value; rerender(); return true; }
   if (t.dataset.walk) { openWalk(t.dataset.walk, openPlace); return true; }
   return false;
+}
+
+/** Étapes situées dans une zone à éviter le soir et la nuit (js/zones.js). */
+function walkZoneNote(w) {
+  const hit = w.stops.map((s, i) => (zoneAt(s.lat, s.lng) ? i + 1 : 0)).filter(Boolean);
+  if (!hit.length) return "";
+  return `<p class="walk-safety walk-safety--jour"><b>Le soir</b> ${hit.length > 1 ? "Les étapes" : "L'étape"} ${hit.join(", ")} ${hit.length > 1 ? "sont" : "est"} dans un secteur à éviter le soir et la nuit (en rouge sur la carte) : faire cette balade de jour.</p>`;
 }

@@ -9,6 +9,7 @@ import { esc, safeUrl, mapsUrl, copyText, shareText, toast } from "./util.js";
 import { openForm } from "./form.js";
 import { flagSvg, flagStyle } from "./flags.js";
 import { miniMap } from "./map.js";
+import { zoneAt, zoneWarning } from "./zones.js";
 import { isFriendPick, toggleFriendPick } from "./envies.js";
 
 /* ---------- Badges ---------- */
@@ -164,6 +165,7 @@ export async function openDetail(id, onChange) {
         ${url ? fact("Site", `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(url.replace(/^https?:\/\//, ""))}</a>`) : ""}
         ${fact("Vérification", esc(p.verification))}
         ${fact("Point de vigilance", esc(p.auditNote), "fact--audit")}
+        ${fact("Le soir dans le quartier", esc(placeZoneWarning(p)), "fact--audit")}
       </div>
 
       <div class="btn-row">
@@ -177,6 +179,15 @@ export async function openDetail(id, onChange) {
   bindDetail(p, mine, onChange);
   if (!sheet().open) sheet().showModal();
   if (p.pins?.length) miniMap(document.getElementById("minimap"), p);
+}
+
+/** Avertissement si l'un des lieux de la fiche est dans une zone à éviter le soir. */
+function placeZoneWarning(p) {
+  for (const x of p.pins || []) {
+    const z = zoneAt(x.lat, x.lng);
+    if (z) return zoneWarning(z);
+  }
+  return "";
 }
 
 async function renderPhotos(placeId) {
