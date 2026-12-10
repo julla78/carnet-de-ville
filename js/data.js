@@ -3,7 +3,7 @@
    ========================================================================== */
 import { carnet, peek } from "./store.js";
 
-export const ref = { places: [], quotes: [], moods: [], walks: [], events: [], rituals: [] };
+export const ref = { places: [], quotes: [], moods: [], walks: [], events: [], rituals: [], english: [] };
 
 /**
  * Les données sont chargées par des <script src="data/*.js"> classiques
@@ -17,7 +17,7 @@ export async function loadReference() {
       if (!r.ok) throw new Error(name);
       return r.json();
     });
-  const [places, quotes, moods, walks, events, rituals] = await Promise.all([get("places"), get("quotes"), get("moods"), get("walks").catch(() => ({ walks: [] })), get("events").catch(() => ({ events: [] })), get("rituals").catch(() => ({ rituals: [] }))]);
+  const [places, quotes, moods, walks, events, rituals, english] = await Promise.all([get("places"), get("quotes"), get("moods"), get("walks").catch(() => ({ walks: [] })), get("events").catch(() => ({ events: [] })), get("rituals").catch(() => ({ rituals: [] })), get("english").catch(() => ({ english: [] }))]);
   ref.places = places.places;
   ref.quotes = quotes.quotes;
   ref.moods = moods.moods;
@@ -25,6 +25,7 @@ export async function loadReference() {
   ref.walks = walks.walks;
   ref.events = events.events;
   ref.rituals = rituals.rituals;
+  ref.english = english.english;
 }
 
 /* Listes officielles des filtres (ordre d'affichage). */

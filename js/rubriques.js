@@ -48,6 +48,7 @@ export const RUBRIQUES = [
     groups: FOOD, match: (p) => p.zone === "East Harlem & UES (103 St)" },
   { id: "courses", fam: "vivre", title: "Courses & marchés", lede: "Supermarchés (classiques, pas chers, bio), pharmacies, épiceries du monde et marchés.",
     groups: ["placeType", "zone", "status"], match: (p) => cat(p, "Courses & Monde") || type(p, "Marché & épicerie", "Épicerie fine", "Supermarché") },
+  { id: "anglais", fam: "vivre", title: "Anglais", lede: "Flashcards B2 à C2 : phrasal verbs, idioms, proverbes et collocations, en situation à New York.", english: true },
   { id: "travailler", fam: "vivre", title: "Travailler dehors", lede: "Cafés et bibliothèques où poser l'ordinateur : wifi, prises, calme.",
     groups: ["placeType", "zone", "status"], match: (p) => cat(p, "Travailler") || has(p, "Travailler") },
   { id: "bien-etre", fam: "soin", title: "Bien-être", lede: "Massages, spas, bains, saunas et piscines, avec les bons plans pour payer moins cher.",
