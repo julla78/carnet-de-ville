@@ -25,27 +25,6 @@ function draw() {
   return list[i];
 }
 
-/** Liens d'un morceau : écoute (YouTube) et paroles (page externe, jamais recopiées ici). */
-function songLinks(q, cls) {
-  const listen = safeUrl(q.listen), lyrics = safeUrl(q.lyrics);
-  const a = (url, label) => `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${label}</a>`;
-  const links = [listen && a(listen, "Écouter le morceau"), lyrics && a(lyrics, "Voir les paroles")].filter(Boolean);
-  return links.length ? `<p class="${cls}">${links.join(" · ")}</p>` : "";
-}
-
-/** Toute la playlist, repliée sous le Boost, pour retrouver un morceau sans tirage. */
-function renderPlaylist() {
-  const songs = ref.quotes.filter((q) => q.kind === "song")
-    .sort((a, b) => a.author.localeCompare(b.author, "fr") || a.text.localeCompare(b.text, "fr"));
-  return `
-    <details class="panel playlist">
-      <summary>La playlist (${songs.length} morceaux)</summary>
-      <ul class="link-list">${songs.map((q) => `
-        <li><span><strong>${esc(q.text)}</strong> · ${esc(q.author)}${songLinks(q, "playlist__links")}</span></li>`).join("")}
-      </ul>
-    </details>`;
-}
-
 /* ---------- Paroles affichées dans le Boost ----------
    Module officiel de Genius dans un cadre isolé (paroles.html, iframe sandbox :
    aucun accès au carnet). Hors ligne ou si Genius ne répond pas : simple lien. */
@@ -54,9 +33,18 @@ function lyricsFallback(el, q, why) {
   const url = safeUrl(q.lyrics);
   el.innerHTML = url ? `<p class="boost__meta">${why} <a href="${esc(url)}" target="_blank" rel="noopener noreferrer">Voir les paroles sur Genius</a></p>` : "";
 }
+const LYRICS_PREF = "iloveny.lyrics"; // "off" = paroles cachées (préférence de cet appareil)
+const lyricsOn = () => { try { return localStorage.getItem(LYRICS_PREF) !== "off"; } catch { return true; } };
+function setLyricsOn(on) { try { localStorage.setItem(LYRICS_PREF, on ? "on" : "off"); } catch { /* stockage indisponible */ } }
+function lyricsToggle(on) {
+  return `<button class="linklike lyrics__toggle" data-action="toggle-lyrics" aria-expanded="${on}">${on ? "Masquer les paroles" : "Afficher les paroles"}</button>`;
+}
 function mountLyrics(root, q) {
   const el = root.querySelector("[data-lyrics]");
   if (!el) return;
+  const t = root.querySelector('[data-action="toggle-lyrics"]');
+  if (t) t.outerHTML = lyricsToggle(lyricsOn());
+  if (!lyricsOn()) { el.innerHTML = ""; return; }
   if (!q.geniusId) return lyricsFallback(el, q, "");
   if (!navigator.onLine) return lyricsFallback(el, q, "Paroles indisponibles hors ligne.");
   el.innerHTML = `<p class="boost__meta lyrics__wait">Chargement des paroles…</p>
@@ -86,15 +74,16 @@ function mountLyrics(root, q) {
 }
 
 function quoteHtml(q) {
-  if (!q) return `<p class="boost__quote" aria-hidden="true"></p>`;
+  if (!q) return "";
   const del = `<p class="boost__meta"><button class="linklike" data-action="hide-quote">Retirer du tirage</button></p>`;
   if (q.kind === "song") {
     const listen = safeUrl(q.listen);
     return `
     <p class="boost__quote">♪ ${esc(q.text)}</p>
     <div class="boost__meta">${esc(q.author)}</div>
+    ${q.geniusId || q.lyrics ? `<p class="boost__meta">${lyricsToggle(lyricsOn())}</p>` : ""}
     <div class="lyrics" data-lyrics></div>
-    ${listen ? `<p class="boost__meta"><a class="btn btn--accent btn--small" href="${esc(listen)}" target="_blank" rel="noopener noreferrer">▶ Écouter sur YouTube</a></p>` : ""}${del}`;
+    ${listen ? `<p class="boost__listen"><a class="btn btn--listen btn--small" href="${esc(listen)}" target="_blank" rel="noopener noreferrer">▶ Écouter sur YouTube</a></p>` : ""}${del}`;
   }
   const who = [q.author, q.source].filter(Boolean).join(" · ");
   const lang = q.lang ? ` lang="${esc(q.lang)}"` : "";
@@ -107,9 +96,8 @@ export function renderBoost() {
   return `
     <section class="boost" aria-labelledby="boost-title">
       <span class="kicker" id="boost-title">Boost du jour</span>
-      <div class="boost__body" aria-live="polite">${quoteHtml(null)}</div>
+      <div class="boost__body is-empty" aria-live="polite"></div>
       <div class="btn-row"><button class="btn btn--accent btn--small" data-action="draw-quote">✦ Tirer au sort</button></div>
-      ${renderPlaylist()}
     </section>`;
 }
 
@@ -120,7 +108,10 @@ export function bindBoost(root) {
   body.addEventListener("click", (e) => {
     const b = e.target.closest("[data-action]");
     if (!b || !shown) return;
-    if (b.dataset.action === "hide-quote") {
+    if (b.dataset.action === "toggle-lyrics") {
+      setLyricsOn(!lyricsOn());
+      mountLyrics(body, shown);
+    } else if (b.dataset.action === "hide-quote") {
       hidden().push(shown.text); save();
       body.innerHTML = `<p class="boost__meta">Retirée du tirage. <button class="linklike" data-action="undo-hide">Annuler</button></p>`;
     } else if (b.dataset.action === "undo-hide") {
@@ -136,6 +127,7 @@ export function bindBoost(root) {
     setTimeout(() => {
       shown = draw();
       body.innerHTML = quoteHtml(shown);
+      body.classList.toggle("is-empty", !shown);
       if (shown && shown.kind === "song") mountLyrics(body, shown);
       body.classList.remove("is-leaving");
     }, 350);
