@@ -12118,7 +12118,7 @@
    "toConfirm": false,
    "_enrich": [
     null,
-    "Corps & féminisme",
+    "Histoire des femmes",
     null,
     [
      40.67095,
@@ -12224,6 +12224,238 @@
       -73.99023,
       "Union Square"
      ]
+    ]
+   ]
+  },
+  {
+   "id": "r584",
+   "name": "Dykes With Drills : ateliers de bricolage et menuiserie (Brooklyn Army Terminal)",
+   "category": "Cours & Ateliers",
+   "zone": "Brooklyn",
+   "address": "Futureworks NYC Makerspace, Brooklyn Army Terminal, 140 58th St, Brooklyn, NY 11220",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "150 $ l'atelier de 3 h, matériaux compris ; aide financière possible sur demande",
+   "format": "Atelier d'un samedi (11h-14h), débutantes complètes : on apprend la scie à onglet, la scie à ruban et la perceuse, puis on repart avec l'objet fabriqué. Ouvert à toutes et à tous, animé par des femmes.",
+   "trip": "≈ 1 h 10 : ligne 6 jusqu'à 86 St, 4 jusqu'à Atlantic Av, R jusqu'à 59 St, puis 12 min à pied ; ou NYC Ferry (ligne South Brooklyn) depuis Wall St-Pier 11",
+   "booking": "Réserver sur dykeswithdrills.com (page de chaque atelier, bouton « Sign Up ») ; petits groupes.",
+   "hours": "Samedis 11h-14h : porte-bouteilles suspendu le 19 déc. 2026, support à vinyles le 9 janv. 2027, rangement d'entrée le 23 janv., outils à main le 7 févr. et le 21 mars, tabouret-marchepied le 21 févr., étagère à plantes le 14 mars",
+   "about": "Un collectif né pour rendre les outils aux femmes : chaque mois, un vrai meuble à fabriquer de ses mains.",
+   "tags": [
+    "Cours",
+    "Bricolage",
+    "Femmes",
+    "Débutante",
+    "Week-end",
+    "Confiance en soi"
+   ],
+   "rating": "Collectif présent dans 5 villes ; programme vérifié le 10 déc. 2026",
+   "verification": "Vérifié le 10 déc. 2026 sur dykeswithdrills.com (dates, prix, lieu, ouverture à toutes)",
+   "sources": [
+    "https://www.dykeswithdrills.com"
+   ],
+   "url": "https://www.dykeswithdrills.com",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "seasons": [],
+   "toConfirm": false,
+   "_enrich": [
+    null,
+    "Bricolage & menuiserie",
+    null,
+    [
+     40.64486,
+     -74.0244
+    ]
+   ]
+  },
+  {
+   "id": "r585",
+   "name": "Makeville Studio : menuiserie pour femmes (Gowanus)",
+   "category": "Cours & Ateliers",
+   "zone": "Brooklyn",
+   "address": "125 8th St (Gowanus), Brooklyn, NY 11215",
+   "price": "$$$",
+   "priceFlags": {
+    "free": false,
+    "min": 3,
+    "max": 3
+   },
+   "priceNote": "595 $ les 5 séances (15 h), dont 100 $ de bois et d'équipement",
+   "format": "Session de 5 soirées de 3 h réservée aux femmes et personnes trans ou non binaires, grandes débutantes : physique du bois, sécurité, assemblages, machines. On fabrique une petite table d'appoint. Ensuite, on peut louer l'atelier pour ses propres projets.",
+   "trip": "≈ 55 min : ligne 6 jusqu'à 86 St, 4 jusqu'à Atlantic Av, R jusqu'à 9 St, puis 8 min à pied vers l'ouest",
+   "booking": "Sur CourseHorse ou makeville.com ; la dernière session était complète et les prochaines dates ne sont pas encore publiées (alerte possible sur CourseHorse).",
+   "hours": "Soirées 19h-22h, en sessions de 5 jours",
+   "about": "Le grand atelier de menuiserie de Brooklyn, qui tient à ouvrir le métier à celles qui n'y ont jamais eu leur place.",
+   "tags": [
+    "Cours",
+    "Bricolage",
+    "Femmes",
+    "Débutante"
+   ],
+   "rating": "4,7/5 sur CourseHorse (110 avis), relevé le 10 déc. 2026",
+   "verification": "Vérifié le 10 déc. 2026 sur coursehorse.com (prix, contenu, places)",
+   "sources": [
+    "https://coursehorse.com/nyc/classes/art/woodworking/woodworking-for-women-2",
+    "https://coursehorse.com/brooklyn/classes/art/woodworking/woodworking-for-women-boot-camp"
+   ],
+   "url": "https://coursehorse.com/nyc/classes/art/woodworking/woodworking-for-women-2",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "seasons": [],
+   "toConfirm": false,
+   "_enrich": [
+    null,
+    "Bricolage & menuiserie",
+    null,
+    [
+     40.6724,
+     -73.991
+    ]
+   ]
+  },
+  {
+   "id": "r586",
+   "name": "East Side Toastmasters : club de prise de parole au 92NY",
+   "category": "Cours & Ateliers",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "92NY, salle M3, 1395 Lexington Ave (entrée sur 91st St), New York, NY 10128",
+   "price": "🆓",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 1
+   },
+   "priceNote": "Visite gratuite en invitée ; pour devenir membre : 25 $ d'inscription puis 72 $ par semestre de cotisation internationale, plus la part du club",
+   "format": "Réunion chaque vendredi soir : discours préparés, improvisations d'une à deux minutes sur un sujet tiré au sort, et retours bienveillants et précis de chaque prestation. Les invitées peuvent seulement écouter tant qu'elles ne se sentent pas prêtes.",
+   "booking": "Venir le vendredi soir en invitée, sans réservation ; prévenir via la page du club sur toastmasters.org.",
+   "hours": "Vendredi 19h15 (participation en ligne possible)",
+   "about": "La méthode Toastmasters, à 10 minutes à pied : on apprend à parler en public en le faisant, chaque semaine.",
+   "tags": [
+    "Cours",
+    "Prise de parole",
+    "Confiance en soi",
+    "Gratuit",
+    "Débutante"
+   ],
+   "rating": "Club officiel Toastmasters International (n° 6138) ; fiche vérifiée le 10 déc. 2026",
+   "verification": "Vérifié le 10 déc. 2026 sur toastmasters.org (lieu, horaire, accueil des invitées, cotisations)",
+   "sources": [
+    "https://www.toastmasters.org/Find-a-Club/00006138-east-side-toastmasters",
+    "https://toastmasters.org/footer/faq/Membership-Dues"
+   ],
+   "url": "https://www.toastmasters.org/Find-a-Club/00006138-east-side-toastmasters",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "seasons": [],
+   "toConfirm": false,
+   "_enrich": [
+    null,
+    "Prise de parole & affirmation",
+    null,
+    [
+     40.78304,
+     -73.95277
+    ]
+   ]
+  },
+  {
+   "id": "r587",
+   "name": "She Was Here : visite guidée de l'histoire des femmes de Midtown",
+   "category": "Balades & Plages",
+   "zone": "Midtown",
+   "address": "Départ 51st St et 6th Ave (Radio City), arrivée au Women's Rights Pioneers Monument de Central Park",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "50 $ la visite publique ; privée à partir de 300 $",
+   "format": "Visite à pied de 2 h, moins de 3 km, 15 personnes maximum, avec des bancs en chemin. Aucun prérequis.",
+   "trip": "≈ 25 min : ligne 6 jusqu'à 51 St, puis 10 min à pied vers l'ouest",
+   "booking": "Réserver sur womenshistorynyc.com (visite publique) ; maintenue par tous les temps.",
+   "hours": "Samedi et dimanche, horaires sur le site de réservation",
+   "about": "Deux heures dans Midtown pour découvrir les femmes qui ont fait New York, et que les plaques oublient.",
+   "tags": [
+    "Balade",
+    "Histoire des femmes",
+    "Femmes",
+    "Week-end"
+   ],
+   "rating": "Témoignages très positifs (avril à novembre 2026) ; recommandée par Time Out (mars 2026)",
+   "verification": "Vérifié le 10 déc. 2026 sur shewashere.co (prix, durée, jours) et nyctourism.com",
+   "sources": [
+    "https://www.shewashere.co",
+    "https://nyctourism.com/attractions-tours/she-was-here/",
+    "https://www.timeout.com/newyork/news/a-new-nyc-walking-tour-is-telling-the-stories-of-the-citys-most-badass-women-031326"
+   ],
+   "url": "https://www.shewashere.co",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "seasons": [],
+   "toConfirm": false,
+   "_enrich": [
+    null,
+    "Histoire des femmes",
+    null,
+    [
+     40.75981,
+     -73.97928
+    ]
+   ]
+  },
+  {
+   "id": "r588",
+   "name": "Lesbian Herstory Archives : archives féministes dans une maison de Park Slope",
+   "category": "Musées & Art",
+   "zone": "Brooklyn",
+   "address": "484 14th St (Park Slope), Brooklyn, NY 11215",
+   "price": "🆓",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "Aucun prix affiché ; les archives vivent de dons",
+   "format": "Portes ouvertes environ une fois par mois, sans rendez-vous ; ou créneaux de consultation libre (une réservation par mois et par personne). Possibilité de bénévolat sur place.",
+   "trip": "≈ 1 h : ligne 6 jusqu'à 86 St, 4 jusqu'à Atlantic Av, R jusqu'à 9 St, puis 15 min à pied vers l'est",
+   "booking": "Calendrier mis à jour chaque fin de mois sur lesbianherstoryarchives.org ; réserver les créneaux de consultation en ligne.",
+   "hours": "Portes ouvertes mensuelles et créneaux de consultation : voir le calendrier du site",
+   "about": "Les plus grandes archives au monde consacrées à l'histoire des femmes lesbiennes, fondées en 1974.",
+   "tags": [
+    "Musée",
+    "Histoire des femmes",
+    "Femmes",
+    "Gratuit"
+   ],
+   "rating": "Lieu historique reconnu (NYC Tourism, CBS, Hyperallergic) ; relevé le 10 déc. 2026",
+   "verification": "Vérifié le 10 déc. 2026 sur lesbianherstoryarchives.org (adresse, modes de visite)",
+   "sources": [
+    "https://lesbianherstoryarchives.org/calendar/",
+    "https://www.nyctourism.com/museums-galleries/lesbian-herstory-archives"
+   ],
+   "url": "https://lesbianherstoryarchives.org/calendar/",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "seasons": [],
+   "toConfirm": false,
+   "_enrich": [
+    null,
+    "Histoire des femmes",
+    null,
+    [
+     40.66187,
+     -73.98036
     ]
    ]
   }

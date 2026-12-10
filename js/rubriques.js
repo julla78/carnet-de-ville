@@ -56,8 +56,8 @@ export const RUBRIQUES = [
     groups: ["placeType", "zone", "status"], match: (p) => cat(p, "Beauté") },
   { id: "rencontres", fam: "soin", title: "Rencontres", lede: "Échanges de langues, clubs de lecture, bénévolat, culture francophone : se faire des amies.",
     groups: ["placeType", "zone", "status"], match: (p) => cat(p, "Rencontres") || has(p, "Rencontres") },
-  { id: "cours", fam: "soin", title: "Cours & ateliers", lede: "Poterie, dessin, peinture, sculpture, boxe, self-défense, burlesque, théâtre et langues, plus des lieux insolites autour du corps et du féminisme : prix, format et niveau débutant pour chaque cours.",
-    groups: PLACES, match: (p) => cat(p, "Cours & Ateliers") || type(p, "Corps & féminisme") },
+  { id: "cours", fam: "soin", title: "Cours & ateliers", lede: "Poterie, dessin, peinture, sculpture, boxe, self-défense, burlesque, théâtre et langues, bricolage, prise de parole, plus des lieux insolites autour du féminisme et de l'histoire des femmes : prix, format et niveau débutant pour chaque cours.",
+    groups: PLACES, match: (p) => cat(p, "Cours & Ateliers") || type(p, "Corps & féminisme", "Histoire des femmes") },
   { id: "shopping", fam: "soin", title: "Shopping", lede: "Friperies, librairies, papeteries, cadeaux, grands magasins, déco et cuisine à petits prix.",
     groups: PLACES, match: (p) => cat(p, "Librairies, Papeterie & Cadeaux") || type(p, "Friperie & vintage", "Déguisements", "Marché aux puces", "Grand magasin", "Déco & maison", "Ustensiles de cuisine") },
 ];

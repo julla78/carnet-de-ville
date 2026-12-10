@@ -11901,9 +11901,9 @@ Ce qui n'y figure pas sera perdu.`)) return;
       id: "cours",
       fam: "soin",
       title: "Cours & ateliers",
-      lede: "Poterie, dessin, peinture, sculpture, boxe, self-d\xE9fense, burlesque, th\xE9\xE2tre et langues, plus des lieux insolites autour du corps et du f\xE9minisme : prix, format et niveau d\xE9butant pour chaque cours.",
+      lede: "Poterie, dessin, peinture, sculpture, boxe, self-d\xE9fense, burlesque, th\xE9\xE2tre et langues, bricolage, prise de parole, plus des lieux insolites autour du f\xE9minisme et de l'histoire des femmes : prix, format et niveau d\xE9butant pour chaque cours.",
       groups: PLACES,
-      match: (p) => cat(p, "Cours & Ateliers") || type(p, "Corps & f\xE9minisme")
+      match: (p) => cat(p, "Cours & Ateliers") || type(p, "Corps & f\xE9minisme", "Histoire des femmes")
     },
     {
       id: "shopping",
