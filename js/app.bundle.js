@@ -11413,7 +11413,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
             <span class="walk-card__body">
               <span class="kicker">${esc(w.theme)} \xB7 ${esc(w.area)}</span>
               <span class="walk-card__title">${esc(w.title)}</span>
-              <span class="walk-card__meta">${w.stops.length} \xE9tapes \xB7 \u2248 ${w.walkMinutes} min de marche${w.gf ? " \xB7 pause GF" : ""}</span>
+              <span class="walk-card__meta">${w.stops.length} \xE9tapes \xB7 \u2248 ${w.walkMinutes} min de marche${w.cafe ? " \xB7 caf\xE9" : ""}${w.gf ? " \xB7 pause GF" : ""}${w.safety && w.safety.level === "jour" ? " \xB7 plut\xF4t de jour" : ""}</span>
               ${w.desc ? `<span class="walk-card__desc">${esc(w.desc)}</span>` : ""}
             </span>
           </button>`).join("") || `<p class="empty">Aucune balade pour cette combinaison.</p>`}
@@ -11427,6 +11427,14 @@ Ce qui n'y figure pas sera perdu.`)) return;
     if (pts.length > 2) q.set("waypoints", pts.slice(1, -1).join("|"));
     return `https://www.google.com/maps/dir/?${q}`;
   }
+  function cafeBlock(w) {
+    const c = w.cafe;
+    if (!c) return "";
+    const p = c.place ? findPlace(c.place) : null;
+    const name = p ? `<button class="stop__name stop__name--link" data-open="${esc(p.id)}">${esc(c.name)}</button>` : `<span class="stop__name">${esc(c.name)}</span>`;
+    const line = [c.address, c.rating].filter(Boolean).join(" \xB7 ");
+    return `<div class="walk-gf walk-cafe"><span class="kicker">Caf\xE9 en route</span>${name}<span class="stop__note">${esc(line)}</span>${c.note ? `<span class="stop__note">${esc(c.note)}</span>` : ""}</div>`;
+  }
   function openWalk(id, openPlace2) {
     const w = ref.walks.find((x) => x.id === id);
     if (!w) return;
@@ -11439,6 +11447,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
       ${w.desc ? `<p class="sheet__desc">${esc(w.desc)}</p>` : ""}
       <p class="walk-start"><b>D\xE9part</b> ${esc(w.start)}</p>
       ${w.season ? `<p class="walk-season"><b>Au fil des saisons</b> ${esc(w.season)}</p>` : ""}
+      ${w.safety ? `<p class="walk-safety walk-safety--${esc(w.safety.level)}"><b>${w.safety.level === "jour" ? "Plut\xF4t de jour" : "Le soir"}</b> ${esc(w.safety.text)}</p>` : ""}
       <div class="minimap walkmap" id="walkmap" role="img" aria-label="Carte du parcours : ${w.stops.length} \xE9tapes num\xE9rot\xE9es"></div>
       <ol class="stops">
         ${w.stops.map((s, i) => `
@@ -11454,6 +11463,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
         <button class="stop__name stop__name--link" data-open="${esc(gf.id)}">${esc(gf.name)}</button>
         <span class="stop__note">${esc([gf.cuisine || gf.placeType, gf.address].filter(Boolean).join(" \xB7 "))}</span>
         ${w.gfNote ? `<span class="stop__note">${esc(w.gfNote)}</span>` : ""}</div>` : w.gfNote ? `<div class="walk-gf"><span class="kicker">Pause sans gluten</span><span class="stop__note">${esc(w.gfNote)}</span></div>` : ""}
+      ${cafeBlock(w)}
       <p class="hint">Marche effective \u2248 ${w.walkMinutes} min ; le reste du temps est pour regarder. Trac\xE9 indicatif : Google Maps donne le chemin exact.</p>
       <div class="btn-row">
         <a class="btn btn--primary btn--small" href="${esc(directionsUrl(w))}" target="_blank" rel="noopener noreferrer">Itin\xE9raire \xE0 pied dans Google Maps</a>

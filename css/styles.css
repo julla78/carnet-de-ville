@@ -561,3 +561,9 @@ body::before{height:calc(6px + var(--safe-top));border-radius:0 0 12px 12px}
 .ritual__desc{color:var(--ink-soft);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .tips{margin:4px 0 0;padding-left:1.1em}.tips li{margin:4px 0}
 .extra__block{margin:10px 0}.extra__block .chip{text-decoration:none;color:var(--ink);display:inline-flex;margin:0 4px 4px 0}
+
+/* Balades : conseil sécurité */
+.walk-safety { margin: 8px 0; font-size: .92rem; line-height: 1.45; }
+.walk-safety b { display: inline-block; background: #E6F0FF; color: #1D3F8F; border-radius: 999px; padding: 3px 10px; margin-right: 6px; font-size: .74rem; text-transform: uppercase; letter-spacing: .08em; }
+.walk-safety--jour b { background: #FFF0D6; color: #8A4B00; }
+.walk-cafe { margin-top: 10px; }

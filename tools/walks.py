@@ -5,7 +5,7 @@ Coordonnées relevées à la main ; la durée de marche est recalculée ici
 (distance x 1,3 pour les détours de rue, 80 m/min) et contrôlée contre la
 durée annoncée. Lancé par tools/build.py.
 """
-import json, math, pathlib
+import json, math, pathlib, re
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 
 def S(name, lat, lng, note, place=None):
@@ -550,11 +550,7 @@ WALKS = [
              S('Independence Avenue', 40.89967, -73.91053, "Grandes maisons sous les arbres ; le n° 5040 fut la maison d'enfance de John F. Kennedy (1927-1929)."),
              S('Villas de Palisade Avenue', 40.88071, -73.92253, "Au n° 2501, un ensemble de villas à l'italienne de 1926, murs crépis et tuiles rouges, suspendues au-dessus du fleuve."),
              S('Henry Hudson Park', 40.88098, -73.92093, 'La colonne et la statue de Henry Hudson, vue sur le Spuyten Duyvil.')], gf=None, gfNote='Pas de pause sans gluten vérifiée ; café sur place à Wave Hill.', season='Printemps et automne pour les jardins ; en hiver, les serres de Wave Hill restent chaudes et fleuries.'),
- dict(id='w77', zone='Bronx', title='Mott Haven, les plus vieilles maisons du Bronx', theme='Architecture', duration=30, area='Mott Haven',
-      start='3 Av–138 St (ligne 6)',
-      stops=[S('Alexander Avenue', 40.81083, -73.92430, "Maisons à perron du XIXe siècle et l'église St. Jerome, au cœur du quartier historique."),
-             S('Bertine Block', 40.80741, -73.92328, 'East 136th Street entre Willis et Brook : une rangée de maisons de 1877-1895, restée intacte.'),
-             S("Église St. Ann's", 40.80940, -73.91650, "L'église en pierre de 1841, où repose Gouverneur Morris, un des rédacteurs de la Constitution.")], gf=None, gfNote='Pas de pause sans gluten vérifiée dans le quartier.'),
+ # w77 (Mott Haven) retirée le 10 déc. 2026 : trop d'agressions signalées (NYPD 2026). Ne pas réutiliser l'ID.
  dict(id='w78', zone='Midtown', title='Flower District au petit matin, puis Koreatown', theme='NYC insolite', duration=30, area='Chelsea',
       start='28 St (lignes 1, N, R, W)',
       stops=[S('West 28th Street, marché aux fleurs', 40.74653, -73.99230, 'Entre la 6e et la 7e Avenue : trottoirs transformés en jungle de plantes et de fleurs coupées, tôt le matin jusque vers midi en semaine.'),
@@ -573,9 +569,32 @@ def walk_min(a, b):
     dn = (a["lat"] - b["lat"]) * 111_000; de = (a["lng"] - b["lng"]) * 84_300
     return math.hypot(dn, de) * 1.3 / 80
 
+def extras():
+    """Sécurité (données NYPD 2026) et café bien noté sur le trajet : tools/walks_extra.json."""
+    ex = json.loads((ROOT / "tools" / "walks_extra.json").read_text(encoding="utf-8"))
+    places = {p["id"]: p for p in json.loads((ROOT / "data" / "places.json").read_text(encoding="utf-8"))["places"]}
+    return ex, places
+
+def cafe_for(c, places):
+    if c.get("place"):
+        p = places[c["place"]]
+        m = re.search(r"(\d,\d)/5(?: sur Google)? \(([\d\s ]+) avis\)", p.get("rating") or "")
+        return {"place": p["id"], "name": c.get("name") or p["name"].split(" (")[0],
+                "address": c.get("address") or re.sub(r",? (New York, )?NY \d{5}.*$", "", p["address"].split(" ; ")[0].split(" | ")[0].split(" (tél")[0]),
+                "rating": c.get("rating") or (f"{m.group(1)}/5 ({m.group(2).strip()} avis Google)" if m else ""), "note": c.get("note", "")}
+    return {k: c[k] for k in ("name", "address", "rating", "note") if c.get(k)}
+
 def main():
     out = []
+    ex, places = extras()
     for w in WALKS:
+        if w["id"] in ex["removed"]:
+            continue
+        lvl = ex["safety"].get(w["id"])
+        if lvl:
+            w["safety"] = {"level": lvl, "text": ex["safetyText"][lvl] if w["id"] not in ex["safetyNote"] else ex["safetyNote"][w["id"]]}
+        if w["id"] in ex["cafes"]:
+            w["cafe"] = cafe_for(ex["cafes"][w["id"]], places)
         legs = [walk_min(w["stops"][i], w["stops"][i + 1]) for i in range(len(w["stops"]) - 1)]
         w["walkMinutes"] = round(sum(legs))
         stop_time = w["duration"] - w["walkMinutes"]
