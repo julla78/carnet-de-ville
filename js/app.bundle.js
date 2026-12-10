@@ -11764,6 +11764,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
         <li><strong>Chercher</strong> : une seule recherche pour tout (adresses, balades, \xE9v\xE9nements, cartes d'anglais), avec des filtres \xAB Plan pluie \xBB, \xAB Ouvert maintenant \xBB, \xAB Gratuit \xBB.</li>
         <li><strong>Balades</strong> : d\xE9part en m\xE9tro, \xE9tapes dans l'ordre, une pause sans gluten et un caf\xE9 sur le trajet. Quand c'est le m\xEAme endroit, il n'appara\xEEt qu'une fois.</li>
         <li><strong>Agenda</strong> : les \xE9v\xE9nements de l'ann\xE9e, mois par mois.</li>
+        <li><strong>Amis de passage</strong> : rubrique \xAB Dix jours \xE0 New York \xBB \u203A \xAB Envoyer le guide \xBB. Ils re\xE7oivent un lien vers une page en fran\xE7ais et en anglais (adresses, horaires, r\xE9servations, cartes), sans rien \xE0 installer.</li>
         <li><strong>Yoga</strong> : des s\xE9ances class\xE9es par style.</li>
         <li><strong>Mon Carnet</strong> : vos lieux faits, notes, photos, souvenirs et la sauvegarde.</li>
       </ul>
@@ -12406,8 +12407,28 @@ Ce qui n'y figure pas sera perdu.`)) return;
     return e ? `<button class="pick" data-event="${esc(e.id)}"><span class="pick__name">${esc(e.name)}</span><span class="pick__meta">Agenda \xB7 ${esc(e.kind)}</span></button>` : "";
   };
   var picks = (it) => [...(it.walks || []).map(walkPick), ...(it.places || []).map(placePick), ...(it.events || []).map(eventPick)].join("");
+  var GUIDE_URL = () => new URL("guide.html", location.href).href;
+  var guideBox = () => `
+    <div class="visit-card visit-guide">
+      <h3 class="visit-card__title">Le guide \xE0 envoyer aux amis</h3>
+      <p>Une page en fran\xE7ais et en anglais, \xE0 ouvrir sur n'importe quel t\xE9l\xE9phone, sans rien installer :</p>
+      <ul>
+        <li>chaque jour, les \xE9tapes dans l'ordre avec une heure conseill\xE9e ;</li>
+        <li>pour chaque lieu : adresse, horaires, prix, r\xE9servation, heures \xE0 \xE9viter ;</li>
+        <li>un bouton \xAB Itin\xE9raire \xBB vers Google Maps et une carte par jour ;</li>
+        <li>en t\xEAte, tout ce qu'il faut r\xE9server avant de partir.</li>
+      </ul>
+      <div class="btn-row">
+        <button class="btn btn--primary btn--small" data-guide-share>Envoyer le guide</button>
+        <a class="btn btn--ghost btn--small" href="guide.html" target="_blank" rel="noopener">Ouvrir le guide</a>
+      </div>
+    </div>`;
+  document.addEventListener("click", (e) => {
+    if (!e.target.closest("[data-guide-share]")) return;
+    shareText({ title: "New York en 10 jours \xB7 New York in 10 days", text: "Le guide pratique pour votre s\xE9jour (fran\xE7ais / English) :", url: GUIDE_URL() });
+  });
   function programme(v) {
-    return `<ol class="visit-days">${v.programme.map((d) => `
+    return `${guideBox()}<ol class="visit-days">${v.programme.map((d) => `
     <li class="visit-card">
       <span class="kicker">Jour ${d.day}</span>
       <h3 class="visit-card__title">${esc(d.title)}</h3>
