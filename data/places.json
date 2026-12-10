@@ -1,6 +1,6 @@
 {
  "source": "xlsx",
- "count": 263,
+ "count": 294,
  "places": [
   {
    "id": "r001",
@@ -3927,25 +3927,27 @@
     "min": 2,
     "max": 2
    },
-   "priceNote": "Ateliers et cours payants (tarifs variables selon cours, durée et session)",
+   "priceNote": "Barrow Group : 575 $ les 10 semaines (débutants) ; HB Studio : Acting 1 à 675 $ les 10 semaines",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "Deux écoles de théâtre mythiques et bienveillantes à NY, ouvertes aux amateurs adultes comme aux passionnés.",
    "booking": "Inscription en ligne sur barrowgroup.org ou hbstudio.org selon disponibilité.",
-   "hours": "Horaires variables selon sessions et cours (soirées et week-ends) ; à vérifier sur les sites officiels",
+   "hours": "Barrow Group : samedi 15h-18h (Beginner Acting Class I) ; HB Studio : une séance par semaine pendant 10 semaines (sessions dès le 4 janv. 2027)",
    "about": "Parfait pour pratiquer le théâtre en anglais dans une ambiance chaleureuse et internationale, sans esprit de compétition.",
    "tags": [
     "Théâtre en anglais",
     "Rencontres",
-    "Cours"
+    "Cours",
+    "Anglais",
+    "École d'acteurs"
    ],
    "seasons": [],
    "url": "https://www.barrowgroup.org",
-   "verification": "Vérifié web déc. 2026 (tarifs/horaires variables)",
-   "toConfirm": true,
+   "verification": "Vérifié le 10 déc. 2026 (barrowgroup.org, hbstudio.coursestorm.com, Google Maps)",
+   "toConfirm": false,
    "auditNote": "",
    "cuisine": null,
-   "placeType": "Atelier & cours",
+   "placeType": "Cours de théâtre & impro",
    "country": null,
    "pins": [
     {
@@ -3960,7 +3962,7 @@
     }
    ],
    "walk103": null,
-   "desc": "Deux écoles de théâtre en anglais ouvertes aux amatrices : The Barrow Group, en Midtown, et HB Studio, l'école fondée par Uta Hagen et Herbert Berghof. On peut suivre un atelier court ou un cours sur une session, dans une ambiance bienveillante et internationale. Inscription en ligne ; tarifs selon le cours.",
+   "desc": "Deux écoles de théâtre en anglais ouvertes aux amatrices. The Barrow Group, en Midtown, propose une Beginner Acting Class I pour adultes sans expérience : 10 samedis de 15h à 18h, 575 $. HB Studio, l'école fondée par Uta Hagen et Herbert Berghof dans le West Village, ouvre ses classes « Acting 1 » à tous : une séance par semaine pendant 10 semaines, 675 $, avec possibilité d'assister à un cours en auditrice. Ambiance bienveillante et internationale.",
    "shelter": "abri"
   },
   {
@@ -4795,7 +4797,7 @@
     }
    ],
    "walk103": 12,
-   "desc": "Centre culturel historique de Lexington Avenue, avec un grand atelier de céramique et des cours de bijouterie, de peinture, de photographie et de danse pour adultes. Ambiance intergénérationnelle et cultivée, sans snobisme. Inscription en ligne, à la session.",
+   "desc": "Centre culturel historique de Lexington Avenue, avec un grand atelier de céramique et des cours de bijouterie, de peinture, de photographie et de danse pour adultes. Ambiance intergénérationnelle et cultivée, sans snobisme. Inscription en ligne, à la session. Son centre sportif, avec piscine, a sa propre fiche (92NY May Center).",
    "shelter": "abri"
   },
   {
@@ -10391,7 +10393,7 @@
     "min": 1,
     "max": 1
    },
-   "priceNote": "",
+   "priceNote": "Cours Improv Level 1 : 375 $ la session (frais compris) ; ateliers d'essai à la séance",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "",
@@ -10403,7 +10405,8 @@
     "Impro",
     "Petit prix",
     "Brooklyn",
-    "Bon plan new-yorkais"
+    "Bon plan new-yorkais",
+    "Cours"
    ],
    "seasons": [],
    "verification": "Vérifié le 9 déc. 2026 sur Google Maps : ouvert",
@@ -10427,7 +10430,7 @@
    ],
    "walk103": null,
    "shelter": "abri",
-   "desc": "Un collectif d'humoristes qui gère sa propre salle (dans le bar Eris) et son école : on y voit les comiques de demain, des soirées d'improvisation et des formats expérimentaux, pour le prix d'un cocktail. Public jeune et local."
+   "desc": "Un collectif d'humoristes qui gère sa propre salle (dans le bar Eris) et son école : on y voit les comiques de demain, des soirées d'improvisation et des formats expérimentaux, pour le prix d'un cocktail. Public jeune et local. Le collectif donne aussi des cours d'impro : Improv Level 1 à 375 $ la session, ou des ateliers d'essai à la séance."
   },
   {
    "id": "r324",
@@ -12494,7 +12497,7 @@
     "min": 1,
     "max": 3
    },
-   "priceNote": "Spectacles à petit prix ; cours d'initiation payants (prix sur le site)",
+   "priceNote": "Improv Level One : 299 $ les 8 séances de 2 h, avec spectacle de fin",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "Sans objet.",
@@ -12505,7 +12508,9 @@
     "Rencontres",
     "Cours",
     "Rire",
-    "Soirée"
+    "Soirée",
+    "Impro",
+    "Anglais"
    ],
    "seasons": [],
    "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
@@ -12530,7 +12535,7 @@
    ],
    "walk103": null,
    "shelter": "abri",
-   "desc": "Une salle d'impro où l'on vient d'abord voir des spectacles à petit prix, puis où beaucoup s'inscrivent au cours d'initiation. Les groupes restent ensemble plusieurs semaines : c'est l'une des façons les plus citées de se faire des amis à New York. Aucune expérience de scène n'est demandée."
+   "desc": "Une salle d'impro où l'on vient d'abord voir des spectacles à petit prix, puis où beaucoup s'inscrivent au cours d'initiation. Les groupes restent ensemble plusieurs semaines : c'est l'une des façons les plus citées de se faire des amis à New York. Aucune expérience de scène n'est demandée. Le cours Improv Level One coûte 299 $ : huit séances de 2 heures, puis un spectacle de fin devant le public du Magnet."
   },
   {
    "id": "r415",
@@ -12791,6 +12796,1636 @@
    "country": null,
    "pins": [],
    "desc": "Tout résident de New York peut l'obtenir, quel que soit son statut. En la montrant à l'accueil, on reçoit une adhésion gratuite d'un an au Met, au MoMA, au Muséum d'histoire naturelle, au Museum of the City of New York, à El Museo del Barrio, au Lincoln Center, à Film Forum, à The Shed, au zoo de Central Park et à une vingtaine d'autres lieux. Une seule adhésion gratuite par lieu tous les cinq ans."
+  },
+  {
+   "id": "r501",
+   "name": "Theatre for a New Audience (Shakespeare et classiques, Brooklyn)",
+   "zone": "Brooklyn",
+   "address": "Polonsky Shakespeare Center, 262 Ashland Pl, Brooklyn, NY 11217",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 3
+   },
+   "priceNote": "Billets à 20 $ « New Deal » sous conditions ; sinon environ 60-130 $",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Billets sur tfana.org. 20 $ « New Deal » (code NEWDEAL) pour les 30 et moins (sur justificatif d'âge) ou les étudiants à temps plein.",
+   "hours": "Selon la programmation (soirées du mardi au dimanche, matinées le week-end)",
+   "about": "La compagnie new-yorkaise de référence pour Shakespeare et le grand répertoire classique.",
+   "tags": [
+    "Théâtre",
+    "Classique",
+    "Shakespeare",
+    "Pluie",
+    "Seule"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,7/5 sur Google (280 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://tfana.org"
+   ],
+   "category": "Théâtre & Spectacles",
+   "url": "https://tfana.org",
+   "mapsQuery": "Theatre for a New Audience (Shakespeare et classiques, Brooklyn), Polonsky Shakespeare Center, 262 Ashland Pl, Brooklyn, NY 11217",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Théâtre & scène",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.68752,
+     "lng": -73.97854
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "La salle de Brooklyn la plus sérieuse pour Shakespeare : une scène modulable où le public entoure parfois les acteurs, des metteurs en scène anglais et américains de premier plan, et des classiques modernes (Ibsen, Tchekhov, Beckett). Conférences avant certaines représentations. À deux rues de BAM."
+  },
+  {
+   "id": "r502",
+   "name": "Classic Stage Company (le répertoire classique, East Village)",
+   "zone": "Downtown",
+   "address": "136 E 13th St, New York, NY 10003",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 3
+   },
+   "priceNote": "Rush 40 $ au guichet une heure avant",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Billets sur classicstage.org. Rush à 40 $ au guichet une heure avant le lever de rideau ; rush étudiant à 30 $.",
+   "hours": "Selon la programmation (soirées, matinées le week-end)",
+   "about": "Petite salle Off-Broadway de 200 places consacrée aux classiques, souvent avec des acteurs connus.",
+   "tags": [
+    "Théâtre",
+    "Classique",
+    "Off-Broadway",
+    "Pluie",
+    "Seule"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,6/5 sur Google (331 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://www.classicstage.org/box-office-information"
+   ],
+   "category": "Théâtre & Spectacles",
+   "url": "https://www.classicstage.org",
+   "mapsQuery": "Classic Stage Company (le répertoire classique, East Village), 136 E 13th St, New York, NY 10003",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Théâtre & scène",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.73271,
+     "lng": -73.98833
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Une salle intime de l'East Village où l'on voit Tchekhov, Shakespeare, Brecht ou des comédies musicales de Sondheim en version épurée, souvent avec des acteurs de cinéma ou de Broadway. On est à quelques mètres de la scène. Rush à 40 $ au guichet une heure avant."
+  },
+  {
+   "id": "r503",
+   "name": "BAM (Brooklyn Academy of Music) : théâtre international et Next Wave",
+   "zone": "Brooklyn",
+   "address": "Howard Gilman Opera House, 30 Lafayette Ave, Brooklyn, NY 11217 (et BAM Harvey Theater, 651 Fulton St)",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 3
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Billets sur bam.org ; les spectacles étrangers sont surtitrés en anglais.",
+   "hours": "Selon la programmation (saison de septembre à juin)",
+   "about": "La grande scène des metteurs en scène internationaux, Peter Brook, Ivo van Hove ou Ariane Mnouchkine y sont passés.",
+   "tags": [
+    "Théâtre",
+    "Classique",
+    "International",
+    "Danse",
+    "Pluie"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,6/5 sur Google (821 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://www.bam.org"
+   ],
+   "category": "Théâtre & Spectacles",
+   "url": "https://www.bam.org",
+   "mapsQuery": "BAM (Brooklyn Academy of Music) : théâtre international et Next Wave, Howard Gilman Opera House, 30 Lafayette Ave, Brooklyn, NY 11217",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Théâtre & scène",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.68675,
+     "lng": -73.9777
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Le grand théâtre de Brooklyn, à côté du métro Atlantic Av. On y voit les mises en scène internationales les plus attendues (souvent en langue originale surtitrée, parfois en français), de la danse et de l'opéra contemporain, surtout pendant le festival Next Wave à l'automne. Cinéma et café-bar sur place."
+  },
+  {
+   "id": "r504",
+   "name": "St. Ann's Warehouse (théâtre international, Dumbo)",
+   "zone": "Brooklyn",
+   "address": "45 Water St, Brooklyn, NY 11201",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 3
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Billets sur stannswarehouse.org ; quelques places à petit prix mises en vente pour chaque spectacle.",
+   "hours": "Selon la programmation",
+   "about": "Un ancien entrepôt au bord de l'East River, sous le pont de Brooklyn, qui accueille les meilleures troupes étrangères.",
+   "tags": [
+    "Théâtre",
+    "International",
+    "Pluie",
+    "Entre amies"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,7/5 sur Google (652 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://stannswarehouse.org"
+   ],
+   "category": "Théâtre & Spectacles",
+   "url": "https://stannswarehouse.org",
+   "mapsQuery": "St. Ann's Warehouse (théâtre international, Dumbo), 45 Water St, Brooklyn, NY 11201",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Théâtre & scène",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.70377,
+     "lng": -73.99283
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Un ancien entrepôt en briques au pied du pont de Brooklyn, à Dumbo. Programmation exigeante de compagnies étrangères (Royaume-Uni, Irlande, Europe) et de créations new-yorkaises, dans une grande salle sans fauteuils fixes qui change de configuration à chaque spectacle. À combiner avec une balade sur les quais."
+  },
+  {
+   "id": "r505",
+   "name": "Park Avenue Armory (spectacles monumentaux, Upper East Side)",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "643 Park Ave, New York, NY 10065",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 3
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Billets sur armoryonpark.org.",
+   "hours": "Selon la programmation (grandes productions plusieurs fois par an)",
+   "about": "Une immense halle d'armurerie de 1881 transformée en scène pour des créations hors norme.",
+   "tags": [
+    "Théâtre",
+    "Art",
+    "Pluie",
+    "Ligne 6"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": true,
+   "rating": "4,6/5 sur Google (1 376 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://www.armoryonpark.org"
+   ],
+   "category": "Théâtre & Spectacles",
+   "url": "https://www.armoryonpark.org",
+   "mapsQuery": "Park Avenue Armory (spectacles monumentaux, Upper East Side), 643 Park Ave, New York, NY 10065",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Théâtre & scène",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7673,
+     "lng": -73.96563
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Une immense salle d'exercices militaires de 1881, sur Park Avenue, transformée en lieu de création : opéra mis en scène, théâtre, installations géantes. Les salons d'époque se visitent pendant certains spectacles. Accessible directement par la ligne 6 (68 St)."
+  },
+  {
+   "id": "r506",
+   "name": "The Public Theater (Astor Place, Joe's Pub)",
+   "zone": "Downtown",
+   "address": "425 Lafayette St, New York, NY 10003",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 3
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Billets sur publictheater.org ; rush numérique le jour même (9h) sur certains spectacles ; festival Under the Radar en janvier.",
+   "hours": "Selon la programmation (cinq salles, plus Joe's Pub)",
+   "about": "La maison qui a créé Hair, A Chorus Line et Hamilton, et qui organise Shakespeare in the Park.",
+   "tags": [
+    "Théâtre",
+    "Off-Broadway",
+    "Création",
+    "Pluie",
+    "Seule"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,7/5 sur Google (1 793 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://publictheater.org"
+   ],
+   "category": "Théâtre & Spectacles",
+   "url": "https://publictheater.org",
+   "mapsQuery": "The Public Theater (Astor Place, Joe's Pub), 425 Lafayette St, New York, NY 10003",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Théâtre & scène",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.72907,
+     "lng": -73.9919
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Le théâtre public historique de New York, près d'Astor Place : cinq salles de créations contemporaines, des classiques revisités, le cabaret Joe's Pub et, en janvier, le festival Under the Radar pour le théâtre d'avant-garde. Rush numérique le jour même sur certains spectacles."
+  },
+  {
+   "id": "r507",
+   "name": "New York Theatre Workshop (East Village)",
+   "zone": "Downtown",
+   "address": "79 E 4th St, New York, NY 10003",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 2
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Billets sur nytw.org ; places à petit prix « CheapTix » sur certaines dates.",
+   "hours": "Selon la programmation",
+   "about": "La salle Off-Broadway où sont nés Rent et Once : de la création exigeante.",
+   "tags": [
+    "Théâtre",
+    "Off-Broadway",
+    "Création",
+    "Pluie"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,8/5 sur Google (343 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://www.nytw.org/2026-27-season"
+   ],
+   "category": "Théâtre & Spectacles",
+   "url": "https://www.nytw.org",
+   "mapsQuery": "New York Theatre Workshop (East Village), 79 E 4th St, New York, NY 10003",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Théâtre & scène",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.72659,
+     "lng": -73.99013
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Une salle de 200 places de l'East Village qui produit des auteurs exigeants et des créations : Rent et Once y ont commencé avant Broadway. Programme 2026-2027 : un hommage à Basquiat, puis Wild Rose. Quelques places à petit prix sur certaines dates."
+  },
+  {
+   "id": "r508",
+   "name": "La MaMa (Off-Off-Broadway expérimental depuis 1961)",
+   "zone": "Downtown",
+   "address": "66 E 4th St, New York, NY 10003",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 2
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Billets sur lamama.org, souvent entre 20 et 40 $.",
+   "hours": "Selon la programmation",
+   "about": "Le berceau du Off-Off-Broadway : théâtre d'avant-garde, marionnettes, performances venues du monde entier.",
+   "tags": [
+    "Théâtre",
+    "Off-Off-Broadway",
+    "Expérimental",
+    "Pluie"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,7/5 sur Google (382 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://www.lamama.org"
+   ],
+   "category": "Théâtre & Spectacles",
+   "url": "https://www.lamama.org",
+   "mapsQuery": "La MaMa (Off-Off-Broadway expérimental depuis 1961), 66 E 4th St, New York, NY 10003",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Théâtre & scène",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.72641,
+     "lng": -73.99045
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Fondé en 1961 par Ellen Stewart, La MaMa est le berceau du Off-Off-Broadway : théâtre expérimental, marionnettes, troupes venues d'Asie, d'Afrique ou d'Europe, souvent à petit prix. On y découvre ce qui sera peut-être joué partout dans dix ans."
+  },
+  {
+   "id": "r509",
+   "name": "Signature Theatre (Pershing Square Signature Center)",
+   "zone": "Midtown",
+   "address": "480 W 42nd St, New York, NY 10036",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 2
+   },
+   "priceNote": "Places subventionnées en début d'exploitation (tarif à vérifier pour chaque spectacle)",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Billets sur signaturetheatre.org ; la « Signature Ticket Initiative » subventionne des places à petit prix pendant les premières semaines de chaque spectacle.",
+   "hours": "Selon la programmation (trois salles)",
+   "about": "Un théâtre consacré à des auteurs en résidence (Albee, Fugard, Suzan-Lori Parks), avec un grand foyer-café ouvert.",
+   "tags": [
+    "Théâtre",
+    "Off-Broadway",
+    "Auteurs",
+    "Pluie",
+    "Seule"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": true,
+   "rating": "4,7/5 sur Google (1 055 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://signaturetheatre.org"
+   ],
+   "category": "Théâtre & Spectacles",
+   "url": "https://signaturetheatre.org",
+   "mapsQuery": "Signature Theatre (Pershing Square Signature Center), 480 W 42nd St, New York, NY 10036",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Théâtre & scène",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.75918,
+     "lng": -73.99505
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Un centre conçu par Frank Gehry sur la 42e rue Ouest, avec trois salles consacrées à des dramaturges en résidence et un grand foyer-café ouvert, où l'on peut lire ou travailler. Des places subventionnées sont proposées pendant les premières semaines de chaque spectacle."
+  },
+  {
+   "id": "r510",
+   "name": "Lincoln Center Theater (Vivian Beaumont et Mitzi E. Newhouse)",
+   "zone": "Midtown",
+   "address": "150 W 65th St, New York, NY 10023",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 3
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Billets sur lct.org ; avec LincTix (gratuit, 18-35, résidents américains), places à 35-40,50 $.",
+   "hours": "Selon la programmation",
+   "about": "La grande scène du Lincoln Center pour les reprises de classiques et le théâtre musical de qualité.",
+   "tags": [
+    "Théâtre",
+    "Classique",
+    "Broadway",
+    "Pluie"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,7/5 sur Google (1 013 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://www.lct.org/linctix"
+   ],
+   "category": "Théâtre & Spectacles",
+   "url": "https://www.lct.org",
+   "mapsQuery": "Lincoln Center Theater (Vivian Beaumont et Mitzi E. Newhouse), 150 W 65th St, New York, NY 10023",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Théâtre & scène",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.77367,
+     "lng": -73.98414
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Les deux salles de théâtre du Lincoln Center : grandes reprises de classiques américains, comédies musicales de qualité et créations. Avec LincTix (gratuit, de 18 à 35 inclus, pour les résidents américains), les places coûtent 35 à 40,50 $."
+  },
+  {
+   "id": "r511",
+   "name": "Irish Repertory Theatre (Wilde, Shaw, Beckett, Chelsea)",
+   "zone": "Midtown",
+   "address": "132 W 22nd St, New York, NY 10011",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 2
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Billets sur irishrep.org.",
+   "hours": "Selon la programmation",
+   "about": "Une petite troupe de Chelsea qui joue le répertoire irlandais, des classiques aux auteurs d'aujourd'hui.",
+   "tags": [
+    "Théâtre",
+    "Classique",
+    "Pluie",
+    "Seule"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,8/5 sur Google (362 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://irishrep.org"
+   ],
+   "category": "Théâtre & Spectacles",
+   "url": "https://irishrep.org",
+   "mapsQuery": "Irish Repertory Theatre (Wilde, Shaw, Beckett, Chelsea), 132 W 22nd St, New York, NY 10011",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Théâtre & scène",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.74263,
+     "lng": -73.99475
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Une troupe de Chelsea dédiée au répertoire irlandais et irlando-américain : Oscar Wilde, George Bernard Shaw, Samuel Beckett, Brian Friel, et des auteurs vivants. Deux petites salles, beaucoup d'intimité."
+  },
+  {
+   "id": "r512",
+   "name": "Masquerade (Le Fantôme de l'Opéra en théâtre immersif)",
+   "zone": "Midtown",
+   "address": "218 W 57th St, New York, NY 10019",
+   "price": "$$$",
+   "priceFlags": {
+    "free": false,
+    "min": 3,
+    "max": 3
+   },
+   "priceNote": "Cher : à partir d'environ 199 $",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Billets sur masqueradenyc.com, à partir d'environ 199 $ ; réservations ouvertes jusqu'en 2027.",
+   "hours": "Plusieurs représentations par jour, du mardi au dimanche (selon calendrier)",
+   "about": "Le grand spectacle immersif du moment, par le producteur de Sleep No More (fermé en 2025).",
+   "tags": [
+    "Théâtre",
+    "Immersif",
+    "Musique",
+    "Entre amies",
+    "Pluie"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,8/5 sur Google (602 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://masqueradenyc.com/buy-tickets",
+    "https://gothamist.com/arts-entertainment/is-this-phantom-of-the-opera-revival-the-new-sleep-no-more"
+   ],
+   "category": "Théâtre & Spectacles",
+   "url": "https://masqueradenyc.com",
+   "mapsQuery": "Masquerade (Le Fantôme de l'Opéra en théâtre immersif), 218 W 57th St, New York, NY 10019",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Théâtre immersif",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.76572,
+     "lng": -73.98121
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Une version immersive du Fantôme de l'Opéra, dans un immeuble entier de la 57e rue : on suit les personnages d'étage en étage, en petits groupes, avec l'orchestre et les chansons du spectacle original. Produit par l'équipe de Sleep No More. Cher, mais c'est l'expérience immersive phare de New York depuis la fermeture de Sleep No More."
+  },
+  {
+   "id": "r513",
+   "name": "Drunk Shakespeare (Shakespeare à la sauce new-yorkaise, 21+)",
+   "zone": "Midtown",
+   "address": "The Ruby Theatre, 35 W 39th St, New York, NY 10018",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 3
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Billets sur drunkshakespeare.com (environ 49 à 119 $). Entrée 21+ (pièce d'identité).",
+   "hours": "Tous les soirs ou presque, selon calendrier",
+   "about": "Cinq acteurs jouent Macbeth ou Hamlet dans une fausse bibliothèque, l'un d'eux après cinq verres : drôle et vraiment shakespearien.",
+   "tags": [
+    "Théâtre",
+    "Shakespeare",
+    "Immersif",
+    "Rire",
+    "Entre amies",
+    "Amis de passage"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,8/5 sur Google (2 830 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://drunkshakespeare.com/nyc"
+   ],
+   "category": "Théâtre & Spectacles",
+   "url": "https://drunkshakespeare.com/nyc",
+   "mapsQuery": "Drunk Shakespeare (Shakespeare à la sauce new-yorkaise, 21+), The Ruby Theatre, 35 W 39th St, New York, NY 10018",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Théâtre immersif",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.75187,
+     "lng": -73.98383
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Dans une fausse bibliothèque victorienne avec bar, cinq acteurs jouent une pièce de Shakespeare en 90 minutes, l'un d'eux après cinq verres. Le texte est vraiment dit, les improvisations du comédien ivre font le reste. Idéal entre amies ou avec des amis de passage. 21+."
+  },
+  {
+   "id": "r514",
+   "name": "Classical Theatre of Harlem : Shakespeare gratuit à Marcus Garvey Park",
+   "zone": "Harlem & Bronx",
+   "address": "Richard Rodgers Amphitheater, Marcus Garvey Park (E 122nd St et Mount Morris Park W), New York, NY 10027",
+   "price": "🆓",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Gratuit, sans réservation pour la plupart des places ; arriver tôt.",
+   "hours": "En juillet, du mardi au dimanche vers 20h30 (Othello du 5 au 27 juillet 2026)",
+   "about": "Le « Shakespeare in the Park » de Harlem, en plein air et gratuit, avec des troupes majoritairement noires.",
+   "tags": [
+    "Théâtre",
+    "Shakespeare",
+    "Classique",
+    "Gratuit",
+    "Plein air",
+    "Été"
+   ],
+   "seasons": [
+    "Été"
+   ],
+   "verification": "Vérifié le 10 déc. 2026 (cthnyc.org)",
+   "toConfirm": false,
+   "rating": "Saison 2026 relevée sur cthnyc.org le 10 déc. 2026",
+   "sources": [
+    "https://www.cthnyc.org/othello"
+   ],
+   "category": "Théâtre & Spectacles",
+   "url": "https://www.cthnyc.org",
+   "mapsQuery": "Classical Theatre of Harlem : Shakespeare gratuit à Marcus Garvey Park, Richard Rodgers Amphitheater, Marcus Garvey Park",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Théâtre & scène",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.8042,
+     "lng": -73.9438
+    }
+   ],
+   "walk103": 24,
+   "shelter": "dehors",
+   "desc": "Chaque été, la Classical Theatre of Harlem joue une pièce classique gratuitement dans l'amphithéâtre de Marcus Garvey Park, avec des troupes majoritairement noires et des mises en scène très vivantes. En 2026 : Othello, en juillet, du mardi au dimanche. Petit marché avant le spectacle."
+  },
+  {
+   "id": "r515",
+   "name": "The Shakespeare Society (soirées et agenda Shakespeare à New York)",
+   "zone": "Midtown",
+   "address": "Lieux variables dans Manhattan (programme sur shakespearesociety.org)",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 0,
+    "max": 2
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Programme et billets sur shakespearesociety.org ; la page « Local Productions » liste toutes les pièces de Shakespeare jouées autour de New York.",
+   "hours": "Soirées ponctuelles (conférences, lectures, scènes jouées)",
+   "about": "Une association qui fait vivre Shakespeare hors des salles : conférences, lectures, scènes jouées par de jeunes acteurs.",
+   "tags": [
+    "Théâtre",
+    "Shakespeare",
+    "Conférence",
+    "Intello"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (site et page Facebook)",
+   "toConfirm": true,
+   "rating": "4,4/5 sur Facebook (37 votes), relevé le 10 déc. 2026",
+   "sources": [
+    "https://www.shakespearesociety.org/local-productions"
+   ],
+   "category": "Théâtre & Spectacles",
+   "url": "https://www.shakespearesociety.org",
+   "mapsQuery": "The Shakespeare Society (soirées et agenda Shakespeare à New York), Lieux variables dans Manhattan",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Théâtre & scène",
+   "country": null,
+   "pins": [],
+   "shelter": "abri",
+   "desc": "Une association new-yorkaise qui organise des soirées autour de Shakespeare : conférences, lectures, scènes jouées par ses jeunes acteurs. Sa page « Local Productions » est la meilleure liste à jour de toutes les pièces de Shakespeare jouées dans la région."
+  },
+  {
+   "id": "r516",
+   "name": "L'Alliance New York : théâtre et danse en français (Florence Gould Theater)",
+   "zone": "Midtown",
+   "address": "Florence Gould Theater, 55 E 59th St, New York, NY 10022",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 2
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Billets sur lallianceny.org ; tarifs réduits pour les membres. Spectacles en français surtitrés en anglais.",
+   "hours": "Selon la programmation ; festival Crossing the Line de mi-septembre à décembre",
+   "about": "La scène francophone de New York : théâtre, danse et performances d'artistes français, belges, suisses, africains.",
+   "tags": [
+    "Théâtre",
+    "En français",
+    "France",
+    "Danse",
+    "Pluie"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,5/5 sur Google (92 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://lallianceny.org/event/crossing-the-line-2026/",
+    "https://www.tickettailor.com/events/lalliancenewyork"
+   ],
+   "category": "Théâtre & Spectacles",
+   "url": "https://lallianceny.org",
+   "mapsQuery": "L'Alliance New York : théâtre et danse en français (Florence Gould Theater), Florence Gould Theater, 55 E 59th St, New York, NY 10022",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Théâtre & scène",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.76359,
+     "lng": -73.97068
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "La salle de spectacle de L'Alliance New York (ex-FIAF), à deux pas de Central Park : théâtre, danse et performances d'artistes francophones, en français surtitré en anglais. De septembre à décembre, le festival Crossing the Line essaime dans toute la ville. Tarifs réduits pour les membres."
+  },
+  {
+   "id": "r517",
+   "name": "Cultural Center du Lycée Français (théâtre et rencontres en français)",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "Lycée Français de New York, 505 E 75th St, New York, NY 10021",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 0,
+    "max": 2
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Programme et billets sur culturalcenter.lfny.org (page en français).",
+   "hours": "Selon la programmation (soirées et week-ends)",
+   "about": "Le centre culturel du lycée français : pièces en français, auteurs invités, « Rencontres culturelles francophones ».",
+   "tags": [
+    "Théâtre",
+    "En français",
+    "France",
+    "Conférence"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (site du Cultural Center, Google Maps)",
+   "toConfirm": true,
+   "rating": "",
+   "sources": [
+    "https://culturalcenter.lfny.org/home-french",
+    "https://culturalcenter.lfny.org/fr/event/moliere-pour-les-nuls-moliere-for-dummies/"
+   ],
+   "category": "Théâtre & Spectacles",
+   "url": "https://culturalcenter.lfny.org/home-french",
+   "mapsQuery": "Cultural Center du Lycée Français (théâtre et rencontres en français), Lycée Français de New York, 505 E 75th St, New York, NY 10021",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Théâtre & scène",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.76884,
+     "lng": -73.95137
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Le centre culturel du Lycée Français de New York, dans l'Upper East Side, programme des pièces en français (créations et premières américaines), des lectures, des rencontres avec des auteurs et les « Rencontres culturelles francophones ». Le public mélange familles françaises et New-Yorkais francophiles."
+  },
+  {
+   "id": "r518",
+   "name": "L'Atelier Théâtre New York (troupe francophone et ateliers en français)",
+   "zone": "Midtown",
+   "address": "Lieux variables (spectacles récents au Chain Theatre, 312 W 36th St)",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 2
+   },
+   "priceNote": "Tarifs des ateliers non publiés : à demander",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Spectacles et ateliers annoncés sur ateliertheatreny.com et Instagram (@ateliertheatreny).",
+   "hours": "Ateliers pendant l'année scolaire ; spectacles en fin de saison et ponctuellement",
+   "about": "Une troupe de Français de New York qui joue en français (surtitré) et propose des ateliers de théâtre pour adultes.",
+   "tags": [
+    "Théâtre",
+    "En français",
+    "France",
+    "Cours",
+    "Rencontres"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (French Morning, Instagram)",
+   "toConfirm": true,
+   "rating": "",
+   "sources": [
+    "https://www.frenchmorning.com/eventspage/latelier-theatre-new-york-7-minutes-au-chain-theatre/",
+    "https://ateliertheatreny.com/"
+   ],
+   "category": "Théâtre & Spectacles",
+   "url": "https://ateliertheatreny.com",
+   "mapsQuery": "L'Atelier Théâtre New York (troupe francophone et ateliers en français), Lieux variables",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Théâtre & scène",
+   "country": null,
+   "pins": [],
+   "shelter": "abri",
+   "desc": "Une troupe de Français de New York qui monte chaque saison une ou deux pièces en français surtitrées en anglais (7 minutes de Stefano Massini en juin 2026, au Chain Theatre). Elle propose aussi des ateliers de théâtre en français pour adultes : un bon moyen de jouer dans sa langue et de rencontrer du monde."
+  },
+  {
+   "id": "r519",
+   "name": "Seuls en Scène : festival gratuit de théâtre français à Princeton",
+   "zone": "Hors de New York",
+   "address": "Lewis Center for the Arts, Princeton University, Princeton, NJ (environ 1 h 15 en train NJ Transit depuis Penn Station)",
+   "price": "🆓",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Gratuit, réservation conseillée sur arts.princeton.edu.",
+   "hours": "Une semaine fin septembre (18-26 sept. en 2026)",
+   "about": "Chaque automne, Princeton invite des comédiens et metteurs en scène français pour une semaine de spectacles en français.",
+   "tags": [
+    "Théâtre",
+    "En français",
+    "France",
+    "Gratuit",
+    "Escapade",
+    "Automne"
+   ],
+   "seasons": [
+    "Automne"
+   ],
+   "verification": "Vérifié le 10 déc. 2026 (arts.princeton.edu)",
+   "toConfirm": false,
+   "rating": "Édition 2026 relevée le 10 déc. 2026",
+   "sources": [
+    "https://arts.princeton.edu/frenchtheater/"
+   ],
+   "category": "Théâtre & Spectacles",
+   "url": "https://arts.princeton.edu/frenchtheater/",
+   "mapsQuery": "Seuls en Scène : festival gratuit de théâtre français à Princeton, Lewis Center for the Arts, Princeton University, Princeton, NJ",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Théâtre & scène",
+   "country": null,
+   "pins": [],
+   "shelter": "abri",
+   "desc": "Pendant une semaine fin septembre, l'université de Princeton accueille des metteurs en scène et comédiens français pour des spectacles en français, des lectures et des rencontres, tous gratuits. À environ 1 h 15 de Penn Station en train : une escapade d'une journée pour voir du théâtre français contemporain."
+  },
+  {
+   "id": "r520",
+   "name": "TDF : l'adhésion qui fait tomber le prix des places",
+   "zone": "Midtown",
+   "address": "En ligne sur tdf.org (toute la ville)",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 2
+   },
+   "priceNote": "42 $ par an ; Broadway 53,50-62,50 $, Off-Broadway dès 11 $",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Adhésion de 42 $ par an sur tdf.org, avec justificatif (30 et moins, étudiante, freelance ou indépendante, artiste, syndiquée, salariée éligible aux heures sup…).",
+   "hours": "Achat en ligne jusqu'à 4 semaines à l'avance",
+   "about": "L'organisme à but non lucratif qui gère aussi TKTS : jusqu'à 70 % de réduction sur Broadway, Off et Off-Off-Broadway.",
+   "tags": [
+    "Théâtre",
+    "Bon plan",
+    "Broadway",
+    "Off-Broadway"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur tdf.org",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://www.tdf.org/membership"
+   ],
+   "category": "Théâtre & Spectacles",
+   "url": "https://www.tdf.org/membership",
+   "mapsQuery": "TDF : l'adhésion qui fait tomber le prix des places, En ligne sur tdf.org",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Billets & loteries",
+   "country": null,
+   "pins": [],
+   "shelter": "abri",
+   "desc": "Le Theatre Development Fund, qui gère aussi les guichets TKTS, vend à ses membres des places à prix cassés : 53,50 à 62,50 $ pour Broadway, dès 11 $ pour l'Off et l'Off-Off-Broadway, jusqu'à 70 % moins cher. Adhésion de 42 $ par an, sous conditions (30 et moins, étudiante, indépendante, artiste, syndiquée, etc.)."
+  },
+  {
+   "id": "r521",
+   "name": "Cartes jeunes des théâtres (Hiptix, LincTix, MTC35, New Deal)",
+   "zone": "Midtown",
+   "address": "En ligne, sur les sites de chaque théâtre",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "Inscription gratuite ; places à 20-40,50 $",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Inscription gratuite en ligne avec pièce d'identité : Hiptix (Roundabout, 18-40), LincTix (Lincoln Center Theater, 18-35), MTC35 (Manhattan Theatre Club, 35 et moins), New Deal (TFANA, 30 et moins ou étudiants).",
+   "hours": "Selon chaque théâtre",
+   "about": "Les programmes gratuits qui donnent des places à 20-40 $ dans les grands théâtres subventionnés.",
+   "tags": [
+    "Théâtre",
+    "Bon plan",
+    "Broadway",
+    "Off-Broadway"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur les sites des théâtres",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://www.roundabouttheatre.org/get-tickets/hiptix/",
+    "https://www.lct.org/linctix",
+    "https://www.manhattantheatreclub.com/join",
+    "https://tfana.org"
+   ],
+   "category": "Théâtre & Spectacles",
+   "url": "https://www.roundabouttheatre.org/get-tickets/hiptix/",
+   "mapsQuery": "Cartes jeunes des théâtres (Hiptix, LincTix, MTC35, New Deal), En ligne, sur les sites de chaque théâtre",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Billets & loteries",
+   "country": null,
+   "pins": [],
+   "shelter": "abri",
+   "desc": "Plusieurs grands théâtres subventionnés ont un programme gratuit qui donne des places à prix fixe : Hiptix au Roundabout (30 $, de 18 à 40 inclus), LincTix au Lincoln Center Theater (35-40,50 $, de 18 à 35 inclus), MTC35 au Manhattan Theatre Club (35 $, 35 et moins) et New Deal à Theatre for a New Audience (20 $, 30 et moins ou étudiants). Inscription en ligne avec une pièce d'identité."
+  },
+  {
+   "id": "r522",
+   "name": "UCB : cours d'impro Improv 101 (Upright Citizens Brigade)",
+   "zone": "Downtown",
+   "address": "Upright Citizens Brigade Theatre, 242 E 14th St, New York, NY 10003",
+   "price": "$$$",
+   "priceFlags": {
+    "free": false,
+    "min": 3,
+    "max": 3
+   },
+   "priceNote": "500-525 $ les 8 séances ; intensif 475 $",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Inscription sur ucbcomedy.com (rubrique Training Center) ; les sessions se remplissent vite.",
+   "hours": "Huit séances de 3 h (une par semaine), ou intensif d'une semaine en journée",
+   "about": "L'école d'impro la plus connue des États-Unis, rouverte à New York en 2024.",
+   "tags": [
+    "Cours",
+    "Impro",
+    "Anglais",
+    "Rencontres",
+    "Rire"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,6/5 sur Google (138 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://ucbcomedy.com/ucb-improv-classes-in-nyc",
+    "https://en.wikipedia.org/wiki/Upright_Citizens_Brigade"
+   ],
+   "category": "Cours & Ateliers",
+   "url": "https://ucbcomedy.com/training-center/improv-101/",
+   "mapsQuery": "UCB : cours d'impro Improv 101 (Upright Citizens Brigade), Upright Citizens Brigade Theatre, 242 E 14th St, New York, NY 10003",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Cours de théâtre & impro",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7325,
+     "lng": -73.98567
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "L'école d'improvisation fondée par Amy Poehler et ses complices, rouverte sur la 14e rue en 2024. Improv 101 : huit séances de 3 heures avec un professeur formé par UCB, pour débutants complets, qui se terminent par un petit spectacle. Environ 500 à 525 $ la session, ou 475 $ en intensif d'une semaine. Réservé aux adultes (18+)."
+  },
+  {
+   "id": "r523",
+   "name": "The PIT (cours d'impro à la séance, Chelsea)",
+   "zone": "Midtown",
+   "address": "154 W 29th St, New York, NY 10001",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "35 $ la séance",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Réservation sur thepit-nyc.com : 15 $ en ligne + 20 $ en espèces sur place (35 $ au total) ; cursus complets aussi.",
+   "hours": "Cours à la séance (drop-in) plusieurs fois par semaine, par exemple le vendredi 13h30-15h30",
+   "about": "Le Peoples Improv Theater : on peut essayer l'impro une seule fois, sans s'engager pour une session.",
+   "tags": [
+    "Cours",
+    "Impro",
+    "Anglais",
+    "Rencontres",
+    "Rire"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,5/5 sur Google (571 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://thepit-nyc.com/drop-in-classes"
+   ],
+   "category": "Cours & Ateliers",
+   "url": "https://thepit-nyc.com",
+   "mapsQuery": "The PIT (cours d'impro à la séance, Chelsea), 154 W 29th St, New York, NY 10001",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Cours de théâtre & impro",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.74737,
+     "lng": -73.9923
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Le Peoples Improv Theater, à Chelsea, propose des cours à la séance : on réserve en ligne (15 $), on paie 20 $ en espèces à l'entrée et on improvise deux heures avec des débutants comme avec des habitués. Parfait pour essayer avant de s'engager. Cursus complets possibles ensuite."
+  },
+  {
+   "id": "r524",
+   "name": "The Shakespeare Forum : atelier ouvert du mardi (East Harlem)",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "El Barrio's Artspace PS109, 215 E 99th St, New York, NY 10029",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 0,
+    "max": 1
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Sans réservation : on arrive, on joue ou on regarde. Don suggéré de 5 $.",
+   "hours": "Le mardi de 20h à 22h (vérifier la page Workshops avant de venir)",
+   "about": "Un atelier Shakespeare ouvert à tous, bienveillant, où l'on travaille un monologue devant le groupe.",
+   "tags": [
+    "Cours",
+    "Shakespeare",
+    "Anglais",
+    "Rencontres",
+    "Dans le quartier",
+    "Bon plan"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (site, Facebook juin 2026, Google Maps)",
+   "toConfirm": true,
+   "rating": "5,0/5 sur Google (21 avis) ; lieu : 4,9/5 (187 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://www.theshakespeareforum.org/workshops"
+   ],
+   "category": "Cours & Ateliers",
+   "url": "https://www.theshakespeareforum.org/workshops",
+   "mapsQuery": "The Shakespeare Forum : atelier ouvert du mardi (East Harlem), El Barrio's Artspace PS109, 215 E 99th St, New York, NY 10029",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Cours de théâtre & impro",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.78709,
+     "lng": -73.94668
+    }
+   ],
+   "walk103": 7,
+   "shelter": "abri",
+   "openHours": {
+    "1": [
+     [
+      1200,
+      1320
+     ]
+    ]
+   },
+   "desc": "Chaque mardi soir, The Shakespeare Forum tient un atelier ouvert dans l'ancienne école PS109 devenue résidence d'artistes, sur la 99e rue. Chacun peut présenter un monologue ou une scène et reçoit des retours bienveillants, ou simplement regarder. Pas de réservation, don suggéré de 5 $. À quelques minutes de la station 103 St."
+  },
+  {
+   "id": "r525",
+   "name": "Stella Adler Studio : programme du soir pour débutants",
+   "zone": "Downtown",
+   "address": "65 Broadway, 2nd Floor, New York, NY 10006",
+   "price": "$$$",
+   "priceFlags": {
+    "free": false,
+    "min": 3,
+    "max": 3
+   },
+   "priceNote": "2 050 $ les 8 semaines (12 h par semaine)",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Candidature en ligne sur stellaadler.com, puis entretien.",
+   "hours": "8 semaines, mardi, mercredi et jeudi 18h-22h (session du 2 février au 1er avril 2027)",
+   "about": "L'école fondée par Stella Adler (qui a formé Marlon Brando), avec un programme d'initiation du soir.",
+   "tags": [
+    "Cours",
+    "Anglais",
+    "École d'acteurs"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,5/5 sur Google (71 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://classes.stellaadler.com/workshops/eip"
+   ],
+   "category": "Cours & Ateliers",
+   "url": "https://classes.stellaadler.com/workshops/eip",
+   "mapsQuery": "Stella Adler Studio : programme du soir pour débutants, 65 Broadway, 2nd Floor, New York, NY 10006",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Cours de théâtre & impro",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.70718,
+     "lng": -74.01241
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Dans les locaux de l'école fondée par Stella Adler, près de Wall Street : le programme d'initiation du soir dure 8 semaines, trois soirs par semaine de 18h à 22h (technique, voix, mouvement, scènes). 2 050 $ la session. Candidature en ligne puis entretien, sans audition annoncée."
+  },
+  {
+   "id": "r526",
+   "name": "Atlantic Acting School : Beginners Acting Lab",
+   "zone": "Downtown",
+   "address": "76 9th Ave, Suite 313, New York, NY 10011",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 3
+   },
+   "priceNote": "Tarif non publié",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Inscription sur atlanticactingschool.org (cours à temps partiel) ; tarif à demander à admissions@atlantictheater.org.",
+   "hours": "6 semaines, à chaque saison (automne, hiver, printemps, été)",
+   "about": "L'école de la troupe Atlantic Theater Company (David Mamet, William H. Macy), méthode Practical Aesthetics.",
+   "tags": [
+    "Cours",
+    "Anglais",
+    "École d'acteurs"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": true,
+   "rating": "4,4/5 sur Google (26 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://atlanticactingschool.org/programs/part-time-classes/"
+   ],
+   "category": "Cours & Ateliers",
+   "url": "https://atlanticactingschool.org/programs/part-time-classes/",
+   "mapsQuery": "Atlantic Acting School : Beginners Acting Lab, 76 9th Ave, Suite 313, New York, NY 10011",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Cours de théâtre & impro",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.74178,
+     "lng": -74.0045
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "L'école de la troupe Atlantic Theater Company, à Chelsea. Le Beginners Acting Lab est une initiation de 6 semaines au jeu d'acteur, proposée à chaque saison, avec la méthode « Practical Aesthetics » de David Mamet et William H. Macy. Tarif communiqué sur demande."
+  },
+  {
+   "id": "r527",
+   "name": "T. Schreiber Studio : Meisner pour débutants (Chelsea)",
+   "zone": "Midtown",
+   "address": "151 W 26th St, 10th Floor, New York, NY 10001",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "595 $ les 10 semaines (+ 49 $ à l'inscription)",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Inscription sur tschreiber.org (frais de 49 $ à la première inscription).",
+   "hours": "10 semaines, le mercredi 18h30-21h30",
+   "about": "Un studio indépendant réputé pour la technique Meisner, avec des classes de débutants en soirée.",
+   "tags": [
+    "Cours",
+    "Anglais",
+    "École d'acteurs"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,7/5 sur Google (38 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://tschreiber.org"
+   ],
+   "category": "Cours & Ateliers",
+   "url": "https://tschreiber.org",
+   "mapsQuery": "T. Schreiber Studio : Meisner pour débutants (Chelsea), 151 W 26th St, 10th Floor, New York, NY 10001",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Cours de théâtre & impro",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.74579,
+     "lng": -73.99315
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Un studio indépendant de Chelsea, spécialisé dans la technique Meisner (jouer à partir de l'écoute de l'autre). La classe de débutants se réunit le mercredi de 18h30 à 21h30 pendant 10 semaines, pour 595 $ (plus 49 $ à la première inscription)."
+  },
+  {
+   "id": "r528",
+   "name": "Lee Strasberg Theatre & Film Institute (conservatoire à temps partiel)",
+   "zone": "Downtown",
+   "address": "115 E 15th St, New York, NY 10003",
+   "price": "$$$",
+   "priceFlags": {
+    "free": false,
+    "min": 3,
+    "max": 3
+   },
+   "priceNote": "Environ 3 700-4 400 $ le trimestre",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Candidature sur strasberg.edu.",
+   "hours": "Temps partiel : 10 à 12 h par semaine, par trimestres de 12 semaines",
+   "about": "L'institut de la « Méthode » (Al Pacino, Marilyn Monroe) : un vrai cursus, pour qui veut aller loin.",
+   "tags": [
+    "Cours",
+    "Anglais",
+    "École d'acteurs"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,8/5 sur Google (79 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://strasberg.edu/new-york/prospective-students/"
+   ],
+   "category": "Cours & Ateliers",
+   "url": "https://strasberg.edu",
+   "mapsQuery": "Lee Strasberg Theatre & Film Institute (conservatoire à temps partiel), 115 E 15th St, New York, NY 10003",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Cours de théâtre & impro",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.73509,
+     "lng": -73.98877
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "L'institut de la « Méthode », à Union Square. Le conservatoire à temps partiel demande 10 à 12 heures par semaine pendant plusieurs trimestres de 12 semaines (environ 3 700 à 4 400 $ le trimestre) : à réserver à une envie de formation sérieuse, pas à une simple découverte."
+  },
+  {
+   "id": "r529",
+   "name": "Harlem YMCA (piscine, salle de sport, cours collectifs)",
+   "zone": "Harlem & Bronx",
+   "address": "180 W 135th St, New York, NY 10030",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "84 $ par mois (Harlem + 10 passes par an pour les autres Y), 124 $ pour tous les YMCA",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Adhésion sur ymcanyc.org (sans frais d'inscription) ; aide financière possible.",
+   "hours": "Lun-ven 6h30-20h30, sam-dim 8h-17h",
+   "about": "Le YMCA le plus proche de la station 103 St, historique (1932), avec piscine couverte, sauna et hammam.",
+   "tags": [
+    "Sport",
+    "Piscine",
+    "Pluie",
+    "Seule"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "3,8/5 sur Google (202 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://ymcanyc.org/locations/harlem-ymca",
+    "https://ymcanyc.org/locations/harlem-ymca/membership"
+   ],
+   "category": "Spas & Piscines",
+   "url": "https://ymcanyc.org/locations/harlem-ymca",
+   "mapsQuery": "Harlem YMCA (piscine, salle de sport, cours collectifs), 180 W 135th St, New York, NY 10030",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Salle de sport & piscine",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.81471,
+     "lng": -73.94301
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      390,
+      1230
+     ]
+    ],
+    "1": [
+     [
+      390,
+      1230
+     ]
+    ],
+    "2": [
+     [
+      390,
+      1230
+     ]
+    ],
+    "3": [
+     [
+      390,
+      1230
+     ]
+    ],
+    "4": [
+     [
+      390,
+      1230
+     ]
+    ],
+    "5": [
+     [
+      480,
+      1020
+     ]
+    ],
+    "6": [
+     [
+      480,
+      1020
+     ]
+    ]
+   },
+   "desc": "Le YMCA historique de Harlem, au 135e rue, où Langston Hughes a vécu. Piscine couverte (nage en couloirs), salle de cardio et de musculation, cours collectifs, Pilates, sauna et hammam. 84 $ par mois pour ce YMCA (avec 10 passes par an pour les autres), 124 $ pour tous les YMCA de la ville, sans frais d'inscription."
+  },
+  {
+   "id": "r530",
+   "name": "Vanderbilt YMCA (deux piscines, direct par la ligne 6)",
+   "zone": "Midtown",
+   "address": "224 E 47th St, New York, NY 10017",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "129 $ par mois (Vanderbilt + 6 passes par an pour les autres YMCA)",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Adhésion sur ymcanyc.org (sans frais d'inscription) ; aide financière possible.",
+   "hours": "Lun-ven 6h-21h, sam-dim 8h-17h",
+   "about": "Le YMCA le plus rapide à rejoindre depuis la station 103 St : la ligne 6 y mène sans changement.",
+   "tags": [
+    "Sport",
+    "Piscine",
+    "Pluie",
+    "Seule",
+    "Ligne 6"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps et le site officiel : ouvert",
+   "toConfirm": false,
+   "rating": "3,4/5 sur Google (529 avis, fiche commune avec l'hôtel du YMCA), relevé le 10 déc. 2026",
+   "sources": [
+    "https://ymcanyc.org/locations/vanderbilt-ymca",
+    "https://ymcanyc.org/locations/vanderbilt-ymca/membership"
+   ],
+   "category": "Spas & Piscines",
+   "url": "https://ymcanyc.org/locations/vanderbilt-ymca",
+   "mapsQuery": "Vanderbilt YMCA (deux piscines, direct par la ligne 6), 224 E 47th St, New York, NY 10017",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Salle de sport & piscine",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.75328,
+     "lng": -73.97106
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      360,
+      1260
+     ]
+    ],
+    "1": [
+     [
+      360,
+      1260
+     ]
+    ],
+    "2": [
+     [
+      360,
+      1260
+     ]
+    ],
+    "3": [
+     [
+      360,
+      1260
+     ]
+    ],
+    "4": [
+     [
+      360,
+      1260
+     ]
+    ],
+    "5": [
+     [
+      480,
+      1020
+     ]
+    ],
+    "6": [
+     [
+      480,
+      1020
+     ]
+    ]
+   },
+   "desc": "Un grand YMCA de Midtown East, près de Grand Central : deux piscines couvertes (nage en couloirs et bassin familial), piste de course, salle de cardio et de musculation, cours collectifs, Pilates, pickleball, sauna et hammam. Depuis la station 103 St, la ligne 6 va directement à 51 St (6 stations, environ 12 minutes de métro), puis 5 minutes à pied : compter une vingtaine de minutes de porte à porte. 129 $ par mois, sans frais d'inscription."
+  },
+  {
+   "id": "r531",
+   "name": "92NY May Center (piscine, salle de sport et cours collectifs)",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "1395 Lexington Ave (at 92nd St), New York, NY 10128",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "Pass journée 35 $ ; abonnement mensuel sur rendez-vous",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Abonnement à choisir avec un conseiller du May Center (tarifs non affichés en ligne) ; pass journée à 35 $.",
+   "hours": "Lun-jeu 6h-22h, ven 6h-20h, sam-dim 8h-20h",
+   "about": "Le centre sportif du 92NY : pas un YMCA, mais le « Y » le plus proche, à pied ou à une station de la ligne 6.",
+   "tags": [
+    "Sport",
+    "Piscine",
+    "Pluie",
+    "Seule",
+    "Dans le quartier",
+    "Ligne 6"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (92ny.org, Google Maps)",
+   "toConfirm": true,
+   "rating": "4,1/5 sur Google pour le 92NY (290 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://92ny.org/maycenter/membership",
+    "https://92ny.org/maycenter/training-wellness/aquatic-services"
+   ],
+   "category": "Spas & Piscines",
+   "url": "https://92ny.org/maycenter/membership",
+   "mapsQuery": "92NY May Center (piscine, salle de sport et cours collectifs), 1395 Lexington Ave",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Salle de sport & piscine",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.78294,
+     "lng": -73.95253
+    }
+   ],
+   "walk103": 12,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      360,
+      1320
+     ]
+    ],
+    "1": [
+     [
+      360,
+      1320
+     ]
+    ],
+    "2": [
+     [
+      360,
+      1320
+     ]
+    ],
+    "3": [
+     [
+      360,
+      1320
+     ]
+    ],
+    "4": [
+     [
+      360,
+      1200
+     ]
+    ],
+    "5": [
+     [
+      480,
+      1200
+     ]
+    ],
+    "6": [
+     [
+      480,
+      1200
+     ]
+    ]
+   },
+   "desc": "Le centre sportif du 92NY, sur Lexington Avenue à la 92e rue : piscine couverte chauffée, salle de cardio et de musculation, terrains de basket, sauna et hammam, serviettes et produits fournis, et cours collectifs gratuits pour les membres (spinning, yoga, zumba). Ce n'est pas un YMCA, mais c'est le plus proche : environ 12 minutes à pied de la station 103 St, ou une station de ligne 6 (96 St). Pass journée à 35 $ ; l'abonnement se choisit avec un conseiller, les tarifs ne sont pas affichés en ligne."
   },
   {
    "id": "r420",
