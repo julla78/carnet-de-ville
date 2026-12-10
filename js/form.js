@@ -86,6 +86,8 @@ export function openForm(place, onChange) {
         <label>Tags / occasions <input type="text" name="tags" maxlength="300" value="${esc((p.tags || []).filter((t) => !(p.seasons || []).includes(t)).join(", "))}" placeholder="Brunch, Entre amies, Pluie…"></label>
         <label>Réservation <input type="text" name="booking" maxlength="300" value="${esc(p.booking)}"></label>
         <label>Horaires / infos pratiques <input type="text" name="hours" maxlength="300" value="${esc(p.hours)}"></label>
+        <label>Format et niveau (cours) <input type="text" name="format" maxlength="500" value="${esc(p.format)}" placeholder="Cours d'essai, à la séance, session de 6 semaines…"></label>
+        <label>Trajet depuis 103 St <input type="text" name="trip" maxlength="300" value="${esc(p.trip)}" placeholder="Ligne 6 jusqu'à…, puis 10 min à pied"></label>
         <label>Adresse ou lien Google Maps <input type="text" name="address" maxlength="400" value="${esc(p.address)}"></label>
         <label>Site web <input type="url" name="url" maxlength="500" value="${esc(p.url)}" placeholder="https://"></label>
         <label>En bref <textarea name="about" maxlength="1200">${esc(p.about)}</textarea></label>
@@ -130,6 +132,8 @@ export function openForm(place, onChange) {
       tags: fd.get("tags").split(",").map((t) => t.trim()).filter(Boolean),
       booking: fd.get("booking").trim(),
       hours: fd.get("hours").trim(),
+      format: (fd.get("format") || "").trim(),
+      trip: (fd.get("trip") || "").trim(),
       address: fd.get("address").trim(),
       url: fd.get("url").trim(),
       about: (fd.get("about") || "").trim(),

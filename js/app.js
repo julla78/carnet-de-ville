@@ -20,6 +20,7 @@ import { mountHelpButton, setupUpdates } from "./help.js";
 import { renderNews, bindNews } from "./news.js";
 import { openEvent, renderAgendaPage, bindAgendaPage } from "./agenda.js";
 import { isOpenNow } from "./hours.js";
+import { renderEnglish, bindEnglish, renderDayCard, searchCards, focusCard } from "./anglais.js";
 import { RUBRIQUES, rubrique, renderGrid, renderRubStrip, revealCurrent, renderRituals, ritualSheet } from "./rubriques.js";
 
 const ALL_GROUPS = ["service", "gf", "cuisine", "placeType", "walk", "zone", "category", "season", "status"];
@@ -46,12 +47,13 @@ function render(route = current) {
     if (b.dataset.tab === tab) b.setAttribute("aria-current", "page"); else b.removeAttribute("aria-current");
   });
   cfg = null;
+  main.onclick = main.oninput = main.onchange = null; // gestionnaires posés par la rubrique Anglais
 
   if (route === "yoga") { main.innerHTML = renderYoga(); bindYoga(main, () => render("yoga")); return; }
   if (route === "carnet") { main.innerHTML = renderCarnet(); bindCarnet(main, () => render("carnet")); hydrateThumbs(main); return; }
   if (route === "agenda") { main.innerHTML = renderAgendaPage(); bindAgendaPage(main); return; }
   if (route === "accueil") {
-    main.innerHTML = `${renderNews()}${renderBoost()}${renderGrid()}${renderEnvies()}`;
+    main.innerHTML = `${renderNews()}${renderBoost()}${renderDayCard()}${renderGrid()}${renderEnvies()}`;
     bindBoost(main);
     bindEnvies(main, (id) => openDetail(id, onChange));
     bindNews(main, openEvent);
@@ -60,6 +62,12 @@ function render(route = current) {
 
   cfg = route === "chercher" ? SEARCH : rubrique(route.slice(2));
   const isRub = route.startsWith("r-");
+  if (cfg.english) {
+    const draw = () => { main.innerHTML = `${renderRubStrip(cfg.id)}${renderEnglish()}`; revealCurrent(main); };
+    draw();
+    bindEnglish(main, draw);
+    return;
+  }
   main.innerHTML = `
     ${isRub ? renderRubStrip(cfg.id) : ""}
     ${cfg.walks ? `<div id="walks-zone">${renderWalks()}</div>` : `<h2 class="section-title">${esc(cfg.title)}</h2><p class="lede">${esc(cfg.lede)}</p>`}
@@ -110,11 +118,13 @@ function renderExtra(q) {
   const evs = (ref.events || []).filter((e) => hit([e.name, e.kind, e.zone, e.desc].join(" "))).slice(0, 6);
   const rits = (ref.rituals || []).filter((r) => hit([r.name, r.desc].join(" "))).slice(0, 4);
   const rubs = RUBRIQUES.filter((r) => hit(r.title));
+  const cards = searchCards(q).slice(0, 6);
   const block = (title, items) => items ? `<div class="extra__block"><div class="filter-group__label">${title}</div>${items}</div>` : "";
   box.innerHTML =
     block("Rubriques", rubs.map((r) => `<a class="chip" href="#r-${r.id}">${esc(r.title)}</a>`).join(" ")) +
     block("Balades", walks.map((w) => `<button class="pick" data-walk-open="${esc(w.id)}"><span class="pick__name">${esc(w.title)}</span><span class="pick__meta">${esc(w.area)}</span></button>`).join("")) +
     block("Événements", evs.map((e) => `<button class="pick" data-event="${esc(e.id)}"><span class="pick__name">${esc(e.name)}</span><span class="pick__meta">${esc(e.kind)}</span></button>`).join("")) +
+    block("Anglais", cards.map((c) => `<button class="pick" data-en-open="${esc(c.id)}"><span class="pick__name">${esc(c.expr)}</span><span class="pick__meta">${esc(c.level)}</span></button>`).join("")) +
     block("Fêtes & rituels", rits.map((r) => `<button class="pick" data-ritual="${esc(r.id)}"><span class="pick__name">${esc(r.name)}</span><span class="pick__meta">${esc(r.when)}</span></button>`).join(""));
 }
 
@@ -157,6 +167,7 @@ main.addEventListener("click", (e) => {
   if (!t) return;
   if (t.dataset.open) return openDetail(t.dataset.open, onChange);
   if (t.dataset.ritual) return openRitual(t.dataset.ritual);
+  if (t.dataset.enOpen) { focusCard(t.dataset.enOpen); return go("r-anglais"); }
   if (t.dataset.walkOpen) return openWalk(t.dataset.walkOpen, (id) => openDetail(id, onChange));
   if (t.dataset.event && current === "chercher") return openEvent(t.dataset.event);
   if (t.dataset.action === "add-place") return openForm(null, (id) => { onChange(); if (id) openDetail(id, onChange); });

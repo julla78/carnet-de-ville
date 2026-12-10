@@ -562,3 +562,43 @@ body::before{height:calc(6px + var(--safe-top));border-radius:0 0 12px 12px}
 .ritual__desc{color:var(--ink-soft);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .tips{margin:4px 0 0;padding-left:1.1em}.tips li{margin:4px 0}
 .extra__block{margin:10px 0}.extra__block .chip{text-decoration:none;color:var(--ink);display:inline-flex;margin:0 4px 4px 0}
+
+/* Balades : conseil sécurité */
+.walk-safety { margin: 8px 0; font-size: .92rem; line-height: 1.45; }
+.walk-safety b { display: inline-block; background: #E6F0FF; color: #1D3F8F; border-radius: 999px; padding: 3px 10px; margin-right: 6px; font-size: .74rem; text-transform: uppercase; letter-spacing: .08em; }
+.walk-safety--jour b { background: #FFF0D6; color: #8A4B00; }
+.walk-cafe { margin-top: 10px; }
+/* ---------- Rubrique Anglais (flashcards) ---------- */
+.en-tabs{display:flex;gap:8px;margin:0 0 12px}
+.en-filters .chips{display:flex;flex-wrap:wrap;gap:6px}
+.en-filters .filter-group{margin-bottom:10px}
+.en-card{background:var(--surface);border:2px solid var(--ink);border-radius:var(--radius);padding:18px;margin:8px 0 10px}
+.en-card__expr{font:700 1.35rem/1.2 var(--serif);margin:6px 0 10px}
+.en-card__answer{font:700 1.15rem/1.25 var(--serif);color:var(--jade);margin:4px 0 8px}
+.en-card__ex{margin:0 0 10px;padding-left:1.1em}.en-card__ex li{margin:6px 0;line-height:1.45}
+.en-card mark,.en-day mark,.en-fold mark{background:var(--marigold);color:var(--ink);padding:0 3px;border-radius:4px}
+.en-card mark.en-gap{background:var(--sand)}
+.en-card__back{border-top:2px dashed var(--line-soft);margin-top:12px;padding-top:12px}
+.en-card__expl{font-weight:600;margin:0 0 8px;line-height:1.45}
+.en-card__origin,.en-card__note{color:var(--ink-soft);font-size:.9rem;margin:0 0 6px}
+.en-card__tags{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.en-card__actions{display:flex;gap:10px;margin-top:14px}.en-card__actions .btn{flex:1}
+.en-start{background:var(--surface);border:2px solid var(--ink);border-radius:var(--radius);padding:16px;margin:8px 0 12px}
+.en-start p{margin:0 0 10px}
+.en-done{font-weight:600;color:var(--jade)}
+.en-rev{display:flex;gap:10px;align-items:flex-start;font-size:.9rem;color:var(--ink-soft);margin:6px 0 14px}
+.en-rev input{width:20px;height:20px;flex:0 0 auto;margin-top:2px}
+.linkish{background:none;border:0;padding:0;color:var(--jade);text-decoration:underline;font:inherit;min-height:0}
+.en-list{display:grid;gap:8px}
+.en-fold{background:var(--surface);border:2px solid var(--ink);border-radius:16px;padding:0}
+.en-fold summary{list-style:none;cursor:pointer;padding:12px 14px;display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+.en-fold summary::-webkit-details-marker{display:none}
+.en-fold__expr{font-weight:700}
+.en-fold__meta{font-size:.8rem;color:var(--ink-soft);white-space:nowrap}
+.en-fold__body{padding:0 14px 12px}
+.en-fold__foot{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.en-day{background:var(--surface);border:2px solid var(--ink);border-radius:var(--radius);padding:16px 18px;margin:0 0 18px;box-shadow:6px 6px 0 var(--jade)}
+.en-day .en-card__expr{margin-top:8px}
+.en-day__more summary{cursor:pointer;font-weight:600;color:var(--jade);margin:4px 0 8px}
+.en-day__foot{display:flex;gap:12px;align-items:center;justify-content:space-between;margin-top:6px}
+.en-day__foot a{color:var(--jade);font-weight:600}

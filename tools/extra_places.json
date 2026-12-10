@@ -235,7 +235,7 @@
    "gfLabel": "100 % GF",
    "gfNote": "Carte entièrement sans gluten, centrée sur le riz.",
    "booking": "Réservation conseillée (Resy).",
-   "hours": "Mer-lun dès 17h, dernière table à 21h30 ; fermé le mardi (Time Out)",
+   "hours": "Mer-lun dès 17h (dernière table à 21h30), fermé le mardi",
    "about": "L'izakaya kaiseki de l'équipe d'Odo (deux étoiles Michelin), version décontractée : petites assiettes à partager, ambiance animée tard le soir. Ouvert en février 2026.",
    "tags": [
     "100% GF",
@@ -249,7 +249,8 @@
    "sources": [
     "https://www.timeout.com/newyork/news/the-team-behind-two-michelin-starred-odo-opened-an-accessible-kaiseki-izakaya-in-the-east-village-021926",
     "https://blog.resy.com/2026/02/odo-east-village-nyc/",
-    "https://glutenfreeglobetrotter.com/glutenfreenyc/dedicatedglutenfreenyc/"
+    "https://glutenfreeglobetrotter.com/glutenfreenyc/dedicatedglutenfreenyc/",
+    "https://www.timeout.com/newyork/restaurants/odo-east-village"
    ],
    "_enrich": [
     "Japonaise",
@@ -1893,13 +1894,13 @@
     "min": 2,
     "max": 2
    },
-   "priceNote": "Entrée 10 $ après 21h le jeudi, gratuite le dimanche (Salsa Vida, déc. 2026) ; plats 20-40 $",
+   "priceNote": "Entrée 10 $ le jeudi après 21h, gratuite le dimanche (Salsa Vida) ; plats 20-40 $",
    "gf": "peu",
    "gfLabel": "Peu d'options GF",
-   "gfNote": "Cuisine mexicaine (tacos, quesadillas, paella) : rien n'est signalé sans gluten sur la carte ni dans les avis Google.",
+   "gfNote": "Aucun avis Google ni guide sans gluten ne mentionne ce restaurant : demander sur place.",
    "booking": "Sans réservation pour danser ; réservation possible pour dîner.",
-   "hours": "Tous les jours jusqu'à minuit au moins ; soirée salsa avec orchestre le jeudi et le dimanche de 21h à 2h (Salsa Vida, déc. 2026)",
-   "about": "L'adresse la plus fiable de Manhattan pour danser la salsa sur un orchestre live, avec un petit cours débutant certains soirs.",
+   "hours": "Jeu et dim 16h-2h, ven-sam 16h-4h ; fermé lun-mar (Google Maps)",
+   "about": "L'adresse la plus fiable de Manhattan pour danser la salsa sur un orchestre live, avec un cours débutant avant le concert.",
    "tags": [
     "Salsa",
     "Musique live",
@@ -1908,8 +1909,8 @@
     "Soirée"
    ],
    "seasons": [],
-   "verification": "Vérifié le 9 déc. 2026 sur Google Maps : ouvert",
-   "toConfirm": true,
+   "verification": "Revérifié le 10 déc. 2026 (Google Maps : horaires et avis ; sites officiels)",
+   "toConfirm": false,
    "rating": "4,0/5 sur Google (2 161 avis), relevé le 9 déc. 2026",
    "sources": [
     "https://where-to-dance-salsa.com/guides/salsa-dancing-in-new-york/",
@@ -1954,8 +1955,8 @@
     "East Village"
    ],
    "seasons": [],
-   "verification": "Vérifié le 9 déc. 2026 sur Google Maps : ouvert",
-   "toConfirm": true,
+   "verification": "Revérifié le 10 déc. 2026 (Google Maps : horaires et avis ; sites officiels)",
+   "toConfirm": false,
    "rating": "3,9/5 sur Google (1 033 avis), relevé le 9 déc. 2026",
    "sources": [
     "https://where-to-dance-salsa.com/guides/salsa-dancing-in-new-york/",
@@ -1987,10 +1988,10 @@
    "priceNote": "Plats 20-40 $ ; 20-70 $ par personne selon Google",
    "gf": "peu",
    "gfLabel": "Peu d'options GF",
-   "gfNote": "Beaucoup de plats cubains sont sans gluten par nature (riz, haricots noirs, yuca, plantains), mais rien n'est signalé (carte, avis Google, NYC Tourism).",
+   "gfNote": "Ni le menu, ni les avis Google, ni les guides sans gluten ne disent rien : à demander. Beaucoup de plats cubains sont naturellement sans gluten (riz, haricots noirs, yuca, plantains), attention à la friture.",
    "booking": "Réservation conseillée le week-end (guantanamerany.com ou (212) 262-5354).",
-   "hours": "Tous les jours jusqu'à minuit (Google)",
-   "about": "Restaurant cubain festif à deux pas de Broadway : orchestre, mojitos et parfois danse entre les tables.",
+   "hours": "Dîner dim-jeu 16h-minuit, ven-sam 16h-1h ; déjeuner mer-dim 12h-16h (site officiel)",
+   "about": "Restaurant cubain festif à deux pas de Broadway : orchestre cubain tous les soirs, mojitos et danse entre les tables.",
    "tags": [
     "Cuba",
     "Musique live",
@@ -1999,8 +2000,8 @@
     "Entre amies"
    ],
    "seasons": [],
-   "verification": "Vérifié le 9 déc. 2026 sur Google Maps : ouvert",
-   "toConfirm": true,
+   "verification": "Revérifié le 10 déc. 2026 (Google Maps : horaires et avis ; sites officiels) ; coordonnées relevées sur Google Maps",
+   "toConfirm": false,
    "rating": "4,5/5 sur Google (3 376 avis), relevé le 9 déc. 2026",
    "sources": [
     "https://www.nyctourism.com/places/guantanamera-midtown-west"
@@ -2010,8 +2011,8 @@
     "Bar musical",
     "CU",
     [
-     40.7655,
-     -73.9838
+     40.7659,
+     -73.98382
     ]
    ],
    "category": "Danse & Musique",
@@ -2028,12 +2029,12 @@
     "min": 1,
     "max": 2
    },
-   "priceNote": "Entrée gratuite le mardi, environ 20 $ le samedi (Atly) ; boissons autour de 8-12 $",
+   "priceNote": "Entrée gratuite le mardi, 20 $ le samedi (Atly) ; espèces seulement (Time Out)",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "Bar sans cuisine.",
    "booking": "Sans réservation ; souvent plein après 23h le week-end.",
-   "hours": "Tous les soirs dès 21h environ, jusqu'à 4h",
+   "hours": "Mar-sam 21h-4h ; fermé dim-lun (Google Maps)",
    "about": "Petit lounge éclairé à la bougie où l'on danse sur des rythmes afro-latins, avec des percussionnistes live.",
    "tags": [
     "Salsa",
@@ -2043,8 +2044,8 @@
     "Brooklyn"
    ],
    "seasons": [],
-   "verification": "Vérifié le 9 déc. 2026 sur Google Maps : ouvert",
-   "toConfirm": true,
+   "verification": "Revérifié le 10 déc. 2026 (Google Maps : horaires et avis ; sites officiels) ; coordonnées relevées sur Google Maps",
+   "toConfirm": false,
    "rating": "4,3/5 sur Google (1 388 avis), relevé le 9 déc. 2026",
    "sources": [
     "https://www.timeout.com/newyork/bars/bembe",
@@ -2056,8 +2057,8 @@
     "Bar musical",
     null,
     [
-     40.7107,
-     -73.9654
+     40.7111,
+     -73.96516
     ]
    ],
    "category": "Danse & Musique",
@@ -2077,10 +2078,10 @@
    "priceNote": "Plats 15-30 $",
    "gf": "options",
    "gfLabel": "Options GF",
-   "gfNote": "« Gluten-free friendly » et « de bonnes options sans gluten » selon les avis Google ; pão de queijo (tapioca) et feijoada.",
-   "booking": "Sans réservation.",
-   "hours": "Tous les jours du petit-déjeuner au dîner ; musique live et percussions le week-end pendant le brunch (The Infatuation)",
-   "about": "Petit bar brésilien bohème, comme un « boteco » de Rio : caïpirinhas, cuisine de comptoir et bossa nova.",
+   "gfNote": "Avis Google : « gluten-free friendly », « great gluten free options », pão de queijo sans gluten (à base de tapioca).",
+   "booking": "Sans réservation (groupes de six et plus : info@becobar.com).",
+   "hours": "Lun-ven 12h-23h, sam-dim 11h-23h (site officiel)",
+   "about": "Petit « botequim » brésilien de quartier depuis 2009 : caïpirinhas, cuisine de comptoir, musique brésilienne et concerts certains soirs.",
    "tags": [
     "Brésil",
     "Musique",
@@ -2089,8 +2090,8 @@
     "Brooklyn"
    ],
    "seasons": [],
-   "verification": "Vérifié le 9 déc. 2026 sur Google Maps : ouvert",
-   "toConfirm": true,
+   "verification": "Revérifié le 10 déc. 2026 (Google Maps : horaires et avis ; sites officiels)",
+   "toConfirm": false,
    "rating": "4,5/5 sur Google (912 avis), relevé le 9 déc. 2026",
    "sources": [
     "https://www.nyctourism.com/articles/where-to-experience-brazilian-culture-in-nyc",
@@ -2122,10 +2123,10 @@
    "priceNote": "Déjeuner en semaine à 16 $ jusqu'à 17h (Atly) ; plats 20-35 $",
    "gf": "peu",
    "gfLabel": "Peu d'options GF",
-   "gfNote": "Pão de queijo et feijoada souvent sans gluten par nature, mais rien n'est signalé (carte, avis Google).",
+   "gfNote": "Aucun avis Google ni guide sans gluten ne mentionne ce restaurant : demander. Le pão de queijo est normalement à base de tapioca.",
    "booking": "Réservation possible sur OpenTable ; conseillée les soirs de samba.",
-   "hours": "Tous les jours jusqu'à 23h (Google)",
-   "about": "Restaurant brésilien fleuri et chaleureux où l'on danse le week-end sur de la samba et du pagode live.",
+   "hours": "Lun-jeu 11h-23h, ven-sam 11h-3h, dim 12h-minuit (Google Maps)",
+   "about": "Restaurant brésilien fleuri, point de ralliement de la communauté brésilienne : musique live le vendredi, samba et pagode le samedi, forró le dimanche.",
    "tags": [
     "Brésil",
     "Samba",
@@ -2134,8 +2135,8 @@
     "Week-end"
    ],
    "seasons": [],
-   "verification": "Vérifié le 9 déc. 2026 sur Google Maps : ouvert",
-   "toConfirm": true,
+   "verification": "Revérifié le 10 déc. 2026 (Google Maps : horaires et avis ; sites officiels)",
+   "toConfirm": false,
    "rating": "4,5/5 sur Google (1 214 avis), relevé le 9 déc. 2026",
    "sources": [
     "https://www.atly.com/location/BeijaFlor",
@@ -2167,7 +2168,7 @@
    "priceNote": "Concerts 40 $ par personne (vendredi et samedi), consommations en plus",
    "gf": "peu",
    "gfLabel": "Peu d'options GF",
-   "gfNote": "Restaurant italien : aucune option sans gluten signalée (avis Google) ; le dire à la réservation.",
+   "gfNote": "Aucun avis Google ni guide sans gluten ne le mentionne : demander à la réservation (cuisine italienne, risottos naturellement sans gluten).",
    "booking": "Réserver chaque concert sur Resy (liens sur fasanorestaurantny.com/baretto) ou au +1 646-869-5400.",
    "hours": "Concerts le vendredi et le samedi à 20h30",
    "about": "Le petit bar chic à l'étage du restaurant brésilien-italien Fasano : chanteuses de jazz et de bossa nova le week-end.",
@@ -2179,7 +2180,7 @@
     "Soirée"
    ],
    "seasons": [],
-   "verification": "Vérifié le 9 déc. 2026 : programme de décembre sur le site, restaurant ouvert selon Google Maps",
+   "verification": "Revérifié le 10 déc. 2026 (Google Maps : horaires et avis ; sites officiels)",
    "toConfirm": false,
    "rating": "4,6/5 sur Google (389 avis), relevé le 9 déc. 2026",
    "sources": [
@@ -2208,23 +2209,23 @@
     "min": 2,
     "max": 2
    },
-   "priceNote": "Petites assiettes 10-20 $ ; chapeau pour les musiciens",
-   "gf": "peu",
-   "gfLabel": "Peu d'options GF",
-   "gfNote": "Petites assiettes : rien n'est signalé sans gluten (carte, avis Google).",
+   "priceNote": "Participation suggérée 10 $ par personne pour les musiciens, en espèces ; petites assiettes 6-15 $",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "gfNote": "Le menu signale les plats sans gluten (gf) et ceux adaptables (gfo) : olives, haricots gigantes, houmous sans pita…",
    "booking": "Sans réservation : arriver tôt, la salle est étroite.",
-   "hours": "Tous les jours jusqu'à 1h (Google)",
-   "about": "Bar de Bed-Stuy ouvert en 2014 avec une soirée forró, où des musiciens jouent chaque soir : brésilien, jazz manouche, folk.",
+   "hours": "Tous les soirs 17h-1h ; happy hour 17h-19h ; dîner 18h-23h ; musique dès 21h (site officiel)",
+   "about": "Bar-restaurant tenu par des artistes à Bed-Stuy : concert de jazz tous les soirs dès 21h, souvent teinté de musique brésilienne.",
    "tags": [
+    "Jazz",
     "Brésil",
     "Musique live",
     "Cocon",
-    "Verre entre amies",
     "Brooklyn"
    ],
    "seasons": [],
-   "verification": "Vérifié le 9 déc. 2026 sur Google Maps : ouvert",
-   "toConfirm": true,
+   "verification": "Revérifié le 10 déc. 2026 (Google Maps : horaires et avis ; sites officiels)",
+   "toConfirm": false,
    "rating": "4,7/5 sur Google (1 082 avis), relevé le 9 déc. 2026",
    "sources": [
     "https://www.theinfatuation.com/new-york/reviews/bar-lunatico",
@@ -2254,13 +2255,13 @@
     "min": 2,
     "max": 2
    },
-   "priceNote": "Entrée 20-40 $ selon le concert + 1 consommation minimum par set ; billets en ligne ou sur place (NYC Live Jazz, déc. 2026)",
+   "priceNote": "Concerts 35 $ à l'entrée ; bar sans droit d'entrée",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "Club de jazz : consommations seulement.",
-   "booking": "Billets ou entrée sur place selon les soirs (zincbar.com).",
-   "hours": "Tous les soirs jusqu'à 1h (Google)",
-   "about": "Club de jazz en sous-sol à Greenwich Village, spécialisé dans les rythmes latins, africains et brésiliens.",
+   "booking": "Sans réservation : arriver 20-30 min avant le concert (site officiel).",
+   "hours": "Lun-mer 17h-minuit, jeu 17h-1h, ven 17h-2h, sam 14h-2h, dim 17h-minuit (site officiel)",
+   "about": "Club de jazz en sous-sol, ancien Cinderella Club où chantait Billie Holiday : Cuban Jam le jeudi, musique brésilienne le dimanche.",
    "tags": [
     "Jazz",
     "Brésil",
@@ -2269,8 +2270,8 @@
     "Soirée"
    ],
    "seasons": [],
-   "verification": "Vérifié le 9 déc. 2026 sur Google Maps : ouvert",
-   "toConfirm": true,
+   "verification": "Revérifié le 10 déc. 2026 (Google Maps : horaires et avis ; sites officiels)",
+   "toConfirm": false,
    "rating": "4,4/5 sur Google (925 avis), relevé le 9 déc. 2026",
    "sources": [
     "https://www.jazznearyou.com/nyc/venue/zinc-bar"
@@ -2298,12 +2299,12 @@
     "min": 1,
     "max": 1
    },
-   "priceNote": "20-30 $ par personne (Google) ; sandwich sabich autour de 9 $",
+   "priceNote": "Concerts le plus souvent gratuits ; 10 $ certains soirs de week-end après 22h, 20 $ pour les spectacles d'humour (avis Google)",
    "gf": "options",
    "gfLabel": "Options GF",
-   "gfNote": "Carte sans gluten et pita sans gluten selon les avis Google (2023-2025) ; demander pour la friture des falafels.",
+   "gfNote": "Avis Google : menu sans gluten et pita sans gluten ; un avis signale que les fritures sans gluten partagent la même friteuse.",
    "booking": "Sans réservation.",
-   "hours": "Tous les jours jusqu'à minuit (Google)",
+   "hours": "Lun-mer 9h-minuit, jeu-ven 9h-3h45, sam 10h-3h45, dim 10h-minuit (Google Maps)",
    "about": "Café-boutique moyen-oriental le jour, petite scène au sous-sol le soir : trois ou quatre groupes, puis un DJ et on danse.",
    "tags": [
     "Musique live",
@@ -2313,8 +2314,8 @@
     "Harlem"
    ],
    "seasons": [],
-   "verification": "Vérifié le 9 déc. 2026 sur Google Maps : ouvert",
-   "toConfirm": true,
+   "verification": "Revérifié le 10 déc. 2026 (Google Maps : horaires et avis ; sites officiels)",
+   "toConfirm": false,
    "rating": "4,4/5 sur Google (1 556 avis), relevé le 9 déc. 2026",
    "sources": [
     "https://spottedbylocals.com/newyork/silvana"
@@ -2342,12 +2343,12 @@
     "min": 1,
     "max": 2
    },
-   "priceNote": "Entrée souvent gratuite, parfois payante pour un concert : le prix est indiqué sur le calendrier de shrinenyc.com ; entrée 21+ (pièce d'identité exigée) (shrinenyc.com)",
+   "priceNote": "Entrée 10 $ certains soirs (avis Google 2025), sinon gratuite ; bières 6-9 $",
    "gf": "peu",
    "gfLabel": "Peu d'options GF",
-   "gfNote": "Cuisine de bar (steak, moules, shepherd's pie) : rien n'est signalé sans gluten (carte, avis Google).",
+   "gfNote": "Cuisine de bar (steak, moules, shepherd's pie) : aucun avis ni guide ne parle du sans gluten, à demander.",
    "booking": "Sans réservation ; arriver tôt les soirs de concert.",
-   "hours": "Tous les soirs dès 18h30 environ (Google)",
+   "hours": "Tous les soirs 18h30-4h (Google Maps)",
    "about": "Bar-scène de Harlem nommé d'après le Shrine de Fela Kuti à Lagos : afrobeat, reggae, jazz, funk, tous les soirs.",
    "tags": [
     "Afrobeat",
@@ -2357,8 +2358,8 @@
     "Soirée"
    ],
    "seasons": [],
-   "verification": "Vérifié le 9 déc. 2026 sur Google Maps : ouvert",
-   "toConfirm": true,
+   "verification": "Revérifié le 10 déc. 2026 (Google Maps : horaires et avis ; sites officiels)",
+   "toConfirm": false,
    "rating": "4,5/5 sur Google (2 047 avis), relevé le 9 déc. 2026",
    "sources": [
     "https://theinfatuation.com/new-york/reviews/shrine",
@@ -2402,8 +2403,8 @@
     "Insolite"
    ],
    "seasons": [],
-   "verification": "Vérifié le 9 déc. 2026 sur Google Maps : ouvert",
-   "toConfirm": true,
+   "verification": "Revérifié le 10 déc. 2026 (Google Maps : horaires et avis ; sites officiels)",
+   "toConfirm": false,
    "rating": "4,5/5 sur Google (1 047 avis), relevé le 9 déc. 2026",
    "sources": [
     "https://www.newyorklatinculture.com/terraza-7-latin/",
@@ -2432,13 +2433,13 @@
     "min": 1,
     "max": 1
    },
-   "priceNote": "Participation suggérée de 15 à 20 $ par concert dans la salle du fond (ex. Mandingo Ambassadors le mercredi à 22h, 20 $) ; prévoir du liquide pour les musiciens (New York Latin Culture, 2026)",
+   "priceNote": "Participation suggérée 15-20 $ par concert, plus un pourboire en espèces pour les musiciens (New York Latin Culture)",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "Bar : consommations seulement.",
    "booking": "Sans réservation.",
    "hours": "Tous les jours jusqu'à 2h (Google)",
-   "about": "Bar tenu par deux musiciens français, avec une petite salle au fond où jouent chaque soir des groupes du monde.",
+   "about": "Bar tenu par deux musiciens français, avec une petite salle au fond où jouent chaque soir deux ou trois groupes du monde.",
    "tags": [
     "Musique live",
     "Cumbia",
@@ -2447,8 +2448,8 @@
     "Original"
    ],
    "seasons": [],
-   "verification": "Vérifié le 9 déc. 2026 sur Google Maps : ouvert",
-   "toConfirm": true,
+   "verification": "Revérifié le 10 déc. 2026 (Google Maps : horaires et avis ; sites officiels)",
+   "toConfirm": false,
    "rating": "4,7/5 sur Google (920 avis), relevé le 9 déc. 2026",
    "sources": [
     "https://www.barbesbrooklyn.com",
@@ -2522,12 +2523,12 @@
     "min": 2,
     "max": 2
    },
-   "priceNote": "Billet à prendre en ligne (prix sur billsplaceharlem.com) ; on apporte ses boissons",
+   "priceNote": "Billet 38 $ en ligne, non remboursable (site officiel) ; on apporte ses boissons",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "Pas de cuisine ; on peut apporter ses boissons.",
    "booking": "Réservation obligatoire sur billsplaceharlem.com.",
-   "hours": "Vendredi et samedi, deux sets à 19h et 21h30",
+   "hours": "Vendredi et samedi, deux sets (19h et 21h30 selon le site ; certaines dates à 18h)",
    "about": "Salon de jazz minuscule dans une maison de la « Swing Street » de Harlem, où l'on écoute en silence et où l'on apporte sa bouteille.",
    "tags": [
     "Jazz",
@@ -2537,8 +2538,8 @@
     "Amis en visite"
    ],
    "seasons": [],
-   "verification": "Vérifié le 9 déc. 2026 sur Google Maps : ouvert",
-   "toConfirm": true,
+   "verification": "Revérifié le 10 déc. 2026 (Google Maps : horaires et avis ; sites officiels)",
+   "toConfirm": false,
    "rating": "4,8/5 sur Google (422 avis), relevé le 9 déc. 2026",
    "sources": [
     "https://billsplaceharlem.com",
@@ -11185,6 +11186,1269 @@
    "gfLabel": "",
    "seasons": [],
    "priceNote": ""
+  },
+  {
+   "id": "r561",
+   "name": "FIT HIT : self-défense pour femmes en 6 semaines (Chelsea)",
+   "category": "Cours & Ateliers",
+   "zone": "Midtown",
+   "address": "122 W 27th St (entre 6th et 7th Ave), New York, NY 10001",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "99 $ les 6 séances, sans abonnement ni reconduction",
+   "format": "Session de 6 cours d'une heure, une fois par semaine. Débutante complète : la plupart des inscrites n'ont jamais tapé dans un sac. Séminaires découverte ponctuels pour les femmes (inscription sur le site).",
+   "trip": "≈ 30 min : ligne 6 jusqu'à 28 St, puis 10 min à pied vers l'ouest",
+   "booking": "Réserver sa session sur fithit.com (Book Now) ; 22 places par groupe, les sessions d'automne étaient complètes.",
+   "hours": "Lundi, mardi ou jeudi 19h30-20h30, ou jeudi 13h-14h ; prochaines sessions à partir du 4, 5 et 7 janvier 2027",
+   "about": "Programme de self-défense réservé aux femmes : repérer, éviter, puis se dégager, en six semaines.",
+   "tags": [
+    "Cours",
+    "Self-défense",
+    "Femmes",
+    "Débutante",
+    "Confiance en soi"
+   ],
+   "rating": "4,7/5 sur Google (301 avis), relevé le 10 déc. 2026",
+   "verification": "Vérifié le 10 déc. 2026 sur fithit.com (dates, prix, places restantes)",
+   "sources": [
+    "https://fithit.com/women-self-defense-6-weeks-program/",
+    "https://fithit.com/women-self-defense-seminars/"
+   ],
+   "url": "https://fithit.com/women-self-defense-6-weeks-program/",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "seasons": [],
+   "toConfirm": false,
+   "_enrich": [
+    null,
+    "Self-défense",
+    null,
+    [
+     40.74575,
+     -73.9923
+    ]
+   ]
+  },
+  {
+   "id": "r562",
+   "name": "SMASH! : self-défense gratuite pour femmes (Chinese Hawaiian Kenpo Academy)",
+   "category": "Cours & Ateliers",
+   "zone": "Midtown",
+   "address": "Kung Fu School, 227 W 29th St (entre 7th et 8th Ave), New York, NY 10001",
+   "price": "🆓",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "Gratuit, à vie ; on demande seulement d'acheter une fois le t-shirt du club (25 $)",
+   "format": "Cours hebdomadaire sans inscription, à la séance : on vient quand on veut, autant de fois qu'on veut. Ouvert aux femmes de 14 ans et plus, tous niveaux. Une séance par semaine aussi sur Zoom.",
+   "trip": "≈ 35 min : ligne 6 jusqu'à 28 St, puis 15 min à pied vers l'ouest",
+   "booking": "Sans réservation ; signer la décharge en ligne (lien « Smash Waiver » sur la page) avant le premier cours. Pour le Zoom, s'inscrire par e-mail.",
+   "hours": "Lundi 18h-19h en présentiel ; mardi 18h-19h en ligne (planning de la semaine sur le site)",
+   "about": "Le plus ancien cours gratuit de self-défense pour femmes de New York, donné sans interruption depuis plus de trente ans.",
+   "tags": [
+    "Cours",
+    "Self-défense",
+    "Femmes",
+    "Gratuit",
+    "Bon plan",
+    "Débutante"
+   ],
+   "rating": "4,9/5 (56 avis Facebook relevés par Bing), le 10 déc. 2026",
+   "verification": "Vérifié le 10 déc. 2026 sur chka.studio (horaires, lieu, conditions)",
+   "sources": [
+    "https://chka.studio/smash-self-defense",
+    "https://documentedny.com/2023/10/13/self-defense-classes-nyc-basics"
+   ],
+   "url": "https://chka.studio/smash-self-defense",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "seasons": [],
+   "toConfirm": false,
+   "_enrich": [
+    null,
+    "Self-défense",
+    null,
+    [
+     40.74855,
+     -73.99397
+    ]
+   ]
+  },
+  {
+   "id": "r563",
+   "name": "Active Studios NYC : self-défense pour femmes (Upper East Side)",
+   "category": "Cours & Ateliers",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "1521 York Ave (entre 80th et 81st St), New York, NY 10028",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "1er cours gratuit, puis 35 $ la séance ; carnets disponibles",
+   "format": "Cours hebdomadaire à la séance (drop-in), pour adultes débutantes. Premier cours offert.",
+   "trip": "≈ 20 min : ligne 6 jusqu'à 77 St, puis 12 min à pied vers l'est (ou 33 min à pied)",
+   "booking": "Réserver le cours d'essai gratuit sur activestudiosnyc.com (bouton « Book Your Free Self-Defense Class »).",
+   "hours": "Lundi 18h-18h50",
+   "about": "Le cours de self-défense pour femmes le plus proche : vigilance, voix, gestes de dégagement, pas à pas.",
+   "tags": [
+    "Cours",
+    "Self-défense",
+    "Femmes",
+    "Débutante",
+    "Essai gratuit"
+   ],
+   "rating": "4,9/5 sur Google (56 avis), relevé le 10 déc. 2026",
+   "verification": "Vérifié le 10 déc. 2026 sur activestudiosnyc.com (horaire, prix)",
+   "sources": [
+    "https://www.activestudiosnyc.com/womens-self-defense/"
+   ],
+   "url": "https://www.activestudiosnyc.com/womens-self-defense/",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "seasons": [],
+   "toConfirm": false,
+   "_enrich": [
+    null,
+    "Self-défense",
+    null,
+    [
+     40.77252,
+     -73.94994
+    ]
+   ]
+  },
+  {
+   "id": "r564",
+   "name": "Prepare Inc. (IMPACT) : self-défense « empowerment » avec mises en situation",
+   "category": "Cours & Ateliers",
+   "zone": "Midtown",
+   "address": "147 W 25th St, 8e étage (entre 6th et 7th Ave), New York, NY 10001",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "Atelier d'initiation 3 h : 75 $ ; stage complet 16 h : payez ce que vous pouvez (acompte 150 $, valeur 495 $), aide financière possible",
+   "format": "Deux formats pour débutantes : un atelier d'initiation de 3 heures, ou le stage « Basics » de 16 heures sur deux week-ends. Mixte (toutes identités de genre), à partir de 16 ans.",
+   "trip": "≈ 30 min : ligne 6 jusqu'à 23 St, puis 10 min à pied vers l'ouest",
+   "booking": "Inscription et paiement sur prepareinc.com/register (PayPal ou paiement hors ligne par téléphone).",
+   "hours": "Initiation : dimanche 13 décembre 2026, 15h-18h ; Basics : 30-31 janvier et 6-7 février 2027, 12h-16h",
+   "about": "La méthode IMPACT : on rejoue des agressions réalistes face à un instructeur protégé, et on frappe pour de vrai.",
+   "tags": [
+    "Cours",
+    "Self-défense",
+    "Confiance en soi",
+    "Débutante"
+   ],
+   "rating": "5,0/5 sur Google (4 avis), relevé le 10 déc. 2026",
+   "verification": "Vérifié le 10 déc. 2026 sur prepareinc.com (dates, prix)",
+   "sources": [
+    "https://www.prepareinc.com/register/",
+    "https://www.prepareinc.com/events/adult-and-older-teens-16-hr-basics-all-genders-6/"
+   ],
+   "url": "https://www.prepareinc.com/register/",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "seasons": [],
+   "toConfirm": false,
+   "_enrich": [
+    null,
+    "Self-défense",
+    null,
+    [
+     40.74514,
+     -73.99358
+    ]
+   ]
+  },
+  {
+   "id": "r565",
+   "name": "Center for Anti-Violence Education (CAE) : ateliers gratuits de self-défense",
+   "category": "Cours & Ateliers",
+   "zone": "Brooklyn",
+   "address": "30 Third Ave, Suite 104 (YWCA, Boerum Hill), Brooklyn, NY 11217",
+   "price": "🆓",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "Ateliers communautaires gratuits",
+   "format": "Ateliers ponctuels gratuits, ouverts à toutes, accessibles aux débutantes ; en présentiel ou en ligne selon les dates.",
+   "trip": "≈ 45 min : ligne 6 jusqu'à 86 St, express 4/5 jusqu'à Atlantic Av-Barclays Ctr, puis 5 min à pied",
+   "booking": "Voir les ateliers à venir et s'inscrire sur caeny.org (page Programs) ; s'abonner à la lettre pour recevoir les dates.",
+   "hours": "Selon le programme des ateliers communautaires",
+   "about": "Association fondée par des féministes queer : self-défense physique, verbale et émotionnelle, gratuite.",
+   "tags": [
+    "Cours",
+    "Self-défense",
+    "Femmes",
+    "Gratuit",
+    "Confiance en soi"
+   ],
+   "rating": "Association reconnue (rapport annuel 2026 publié), relevé le 10 déc. 2026",
+   "verification": "Vérifié le 10 déc. 2026 sur caeny.org (programmes gratuits, adresse)",
+   "sources": [
+    "https://www.caeny.org/caeprograms",
+    "https://documentedny.com/2023/10/13/self-defense-classes-nyc-basics"
+   ],
+   "url": "https://www.caeny.org/caeprograms",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "seasons": [],
+   "toConfirm": false,
+   "_enrich": [
+    null,
+    "Self-défense",
+    null,
+    [
+     40.68574,
+     -73.98059
+    ]
+   ]
+  },
+  {
+   "id": "r566",
+   "name": "FEAR LESS GRRL : atelier de self-défense entre amies (Bring Your Bestie)",
+   "category": "Cours & Ateliers",
+   "zone": "Brooklyn",
+   "address": "Atelier privé à NYC, lieu fixé à la réservation (Brooklyn ou Manhattan)",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "100 $ par personne ; 2 amies pour 150 $ (+50 $ par amie en plus) ; groupe jusqu'à 3 : 240 $",
+   "format": "Atelier privé de 2 heures pour débutantes : 45 min d'outils mentaux et verbaux, puis 1h15 de technique physique « stun & run » (sonner et fuir).",
+   "trip": "Selon le lieu convenu",
+   "booking": "Formulaire de contact sur fearlessgrrl.com/booknow (choisir la formule « Bring Your Bestie »).",
+   "hours": "Sur rendez-vous",
+   "about": "Un atelier de deux heures à réserver avec une ou plusieurs copines, pensé pour les New-Yorkaises.",
+   "tags": [
+    "Cours",
+    "Self-défense",
+    "Femmes",
+    "Débutante",
+    "Entre amies"
+   ],
+   "rating": "Instructrice certifiée, ateliers depuis 2016 (site officiel), relevé le 10 déc. 2026",
+   "verification": "Vérifié le 10 déc. 2026 sur fearlessgrrl.com (formules et tarifs)",
+   "sources": [
+    "https://www.fearlessgrrl.com/",
+    "https://www.fearlessgrrl.com/booknow"
+   ],
+   "url": "https://www.fearlessgrrl.com/",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "seasons": [],
+   "toConfirm": false,
+   "_enrich": [
+    null,
+    "Self-défense",
+    null,
+    null
+   ]
+  },
+  {
+   "id": "r567",
+   "name": "G.A.N.G. UP Boxing : cours de boxe réservé aux femmes (East Village)",
+   "category": "Cours & Ateliers",
+   "zone": "Downtown",
+   "address": "51 Astor Pl (face à 8th St), New York, NY 10003",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 2
+   },
+   "priceNote": "Cours d'essai 15 $ ; semaine découverte 3 cours pour 75 $ (déduits du 1er mois) ; à la séance 50 $, 5 cours 200 $",
+   "format": "Cours « Women's Only Boxing » tous niveaux, et cours « Beginner Boxing » pour partir de zéro. Essai à 15 $, puis cours à la séance ou en carnet.",
+   "trip": "≈ 25 min : ligne 6 directe jusqu'à Astor Pl, la salle est à la sortie",
+   "booking": "Réserver le cours sur le planning MindBody (lien sur gangupboxing.com/trial-class).",
+   "hours": "Planning de la semaine sur le site (matin, midi, soir et week-end)",
+   "about": "Salle de vrais boxeurs, co-dirigée par une femme, avec un cours entre femmes donné par la co-fondatrice.",
+   "tags": [
+    "Cours",
+    "Boxe",
+    "Femmes",
+    "Débutante",
+    "Confiance en soi"
+   ],
+   "rating": "5,0/5 sur Google (52 avis), relevé le 10 déc. 2026",
+   "verification": "Vérifié le 10 déc. 2026 sur gangupboxing.com (cours, tarifs, offre d'essai)",
+   "sources": [
+    "https://www.gangupboxing.com/classes",
+    "https://www.gangupboxing.com/trial-class",
+    "https://www.gangupboxing.com/new-page-1"
+   ],
+   "url": "https://www.gangupboxing.com/classes",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "seasons": [],
+   "toConfirm": false,
+   "_enrich": [
+    null,
+    "Boxe",
+    null,
+    [
+     40.73017,
+     -73.99013
+    ]
+   ]
+  },
+  {
+   "id": "r568",
+   "name": "Mendez Boxing Harlem (125th St)",
+   "category": "Cours & Ateliers",
+   "zone": "Harlem & Bronx",
+   "address": "56 W 125th St (entre 5th et Lenox Ave), New York, NY 10027",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "Pass journée avec coach 39 $ (hors taxes) ; abonnement 209 $/mois",
+   "format": "Pass d'un jour avec entraîneur, sans engagement : idéal pour un premier essai. Les coachs entraînent aussi bien des débutantes en forme que des boxeurs amateurs et pros.",
+   "trip": "≈ 20 min : ligne 6 jusqu'à 125 St, puis 10 min à pied vers l'ouest (ou 30 min à pied)",
+   "booking": "Sans réservation pour le pass jour ; sonner à l'interphone Mendez Boxing pour entrer.",
+   "hours": "Lundi-vendredi 7h-21h, samedi 8h-20h, dimanche 9h-17h",
+   "about": "L'antenne de Harlem d'une salle de boxe new-yorkaise réputée, la plus proche pour un vrai cours avec coach.",
+   "tags": [
+    "Cours",
+    "Boxe",
+    "Débutante"
+   ],
+   "rating": "4,5/5 sur Google (64 avis), relevé le 10 déc. 2026",
+   "verification": "Vérifié le 10 déc. 2026 sur mendezboxinggym.com (horaires, tarifs)",
+   "sources": [
+    "https://www.mendezboxinggym.com/"
+   ],
+   "url": "https://www.mendezboxinggym.com/",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "seasons": [],
+   "toConfirm": false,
+   "_enrich": [
+    null,
+    "Boxe",
+    null,
+    [
+     40.80705,
+     -73.94438
+    ]
+   ]
+  },
+  {
+   "id": "r569",
+   "name": "Church Street Boxing Gym (TriBeCa)",
+   "category": "Cours & Ateliers",
+   "zone": "Downtown",
+   "address": "25 Park Pl (entre Church St et Broadway), New York, NY 10007",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "Cours d'essai gratuit ; abonnements et carnets à voir sur place",
+   "format": "Cours collectifs tous niveaux (« no experience necessary ») ; essai gratuit à réserver. Des coachs femmes, dont un cours du samedi midi très apprécié.",
+   "trip": "≈ 35 min : ligne 6 jusqu'à Brooklyn Bridge-City Hall, puis 5 min à pied",
+   "booking": "Réserver l'essai gratuit avec l'équipe sur csboxinggymparkplace.com (bouton « Free Trial »).",
+   "hours": "Ouvert dès 6h ; planning des cours sur le site",
+   "about": "La « fight gym » mythique de Downtown, ouverte en 1997, au sous-sol voûté d'un immeuble ancien.",
+   "tags": [
+    "Cours",
+    "Boxe",
+    "Débutante",
+    "Essai gratuit",
+    "Institution"
+   ],
+   "rating": "4,8/5 sur Google (258 avis), relevé le 10 déc. 2026",
+   "verification": "Vérifié le 10 déc. 2026 sur csboxinggymparkplace.com (essai gratuit, adresse)",
+   "sources": [
+    "https://csboxinggymparkplace.com/"
+   ],
+   "url": "https://csboxinggymparkplace.com/",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "seasons": [],
+   "toConfirm": false,
+   "_enrich": [
+    null,
+    "Boxe",
+    null,
+    [
+     40.71338,
+     -74.00875
+    ]
+   ]
+  },
+  {
+   "id": "r570",
+   "name": "Gleason's Gym (DUMBO), la salle de boxe légendaire",
+   "category": "Cours & Ateliers",
+   "zone": "Brooklyn",
+   "address": "130 Water St, Brooklyn, NY 11201",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "Pass jour 25 $ (salle seule) ; semaine 85 $ ; mois 120 $ ; coach personnel en plus",
+   "format": "Accès à la journée : on s'entraîne seule ou on demande à l'accueil d'être présentée à un entraîneur (séances payées en plus). Pour une première fois, prévoir une séance avec coach.",
+   "trip": "≈ 50 min : ligne 6 jusqu'à 86 St, express 4/5 jusqu'à Fulton St, puis A/C jusqu'à High St et 5 min à pied",
+   "booking": "Sans réservation pour le pass jour ; coach à demander à l'accueil.",
+   "hours": "Lundi-vendredi 5h-22h, samedi-dimanche 6h-18h",
+   "about": "La plus célèbre salle de boxe du monde, sous le pont de Brooklyn : on y vient aussi pour l'ambiance.",
+   "tags": [
+    "Cours",
+    "Boxe",
+    "Institution",
+    "Typique NY"
+   ],
+   "rating": "Salle historique ; tarifs relevés sur gleasonsgym.com le 10 déc. 2026",
+   "verification": "Vérifié le 10 déc. 2026 sur gleasonsgym.com (tarifs, horaires)",
+   "sources": [
+    "https://gleasonsgym.com/memberships"
+   ],
+   "url": "https://gleasonsgym.com/",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "seasons": [],
+   "toConfirm": false,
+   "_enrich": [
+    null,
+    "Boxe",
+    null,
+    [
+     40.70309,
+     -73.98989
+    ]
+   ]
+  },
+  {
+   "id": "r571",
+   "name": "Mila's Porcelain Bar : poterie à 5 minutes de 103 St",
+   "category": "Cours & Ateliers",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "1798 3rd Ave (entre 99th et 100th St), New York, NY 10029",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 3
+   },
+   "priceNote": "Cours d'essai 1h30 : 125 $ ; cours de 6 semaines : 540 $ tout compris ; soirée à deux : 295 $ le duo",
+   "format": "Trois portes d'entrée pour débutantes : le « Try-It Wheel Class » (1h30, 3 personnes maximum), le cours de 6 semaines au tour (2 h par semaine, 5 personnes maximum), ou la « Date Night » à deux.",
+   "booking": "Réserver en ligne (Acuity) depuis milasporcelainbar.com/offerings.",
+   "hours": "Cours mardi et jeudi matin, mercredi, jeudi et vendredi soir, samedi matin",
+   "about": "Le premier atelier de poterie d'East Harlem : tout petit, chaleureux, ouvert par une maman céramiste.",
+   "tags": [
+    "Cours",
+    "Poterie",
+    "Débutante",
+    "Dans le quartier",
+    "Entre amies"
+   ],
+   "rating": "5,0/5 sur Google (16 avis), relevé le 10 déc. 2026",
+   "verification": "Vérifié le 10 déc. 2026 sur milasporcelainbar.com et sa page de réservation (prix, formats)",
+   "sources": [
+    "https://www.milasporcelainbar.com/offerings",
+    "https://www.milasporcelainbar.com/wheelthrowingclasses",
+    "https://app.acuityscheduling.com/schedule.php?owner=36443027"
+   ],
+   "url": "https://www.milasporcelainbar.com/offerings",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "seasons": [],
+   "toConfirm": false,
+   "_enrich": [
+    null,
+    "Poterie & céramique",
+    null,
+    [
+     40.7877,
+     -73.94785
+    ]
+   ]
+  },
+  {
+   "id": "r572",
+   "name": "Earthworks Pottery (Yorkville)",
+   "category": "Cours & Ateliers",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "1705 1st Ave (entre 88th et 89th St), New York, NY 10128",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 3
+   },
+   "priceNote": "6 semaines de 3 h : 495 $ ; cuisson en plus (un mug ≈ 3 $)",
+   "format": "Cours en session de plusieurs semaines, une séance de 3 h par semaine, tous niveaux : tour électrique, modelage à la demande, décor et émaillage. Inscriptions de l'hiver 2027 ouvertes le 21 décembre à midi.",
+   "trip": "Ou ligne 6 jusqu'à 86 St, puis 10 min à pied vers l'est",
+   "booking": "Inscription en ligne sur earthworksnyc.com/classes dès l'ouverture (les places partent vite) ; groupes privés de 5 à 9 personnes le week-end en soirée.",
+   "hours": "Selon la session (une séance de 3 h par semaine)",
+   "about": "Atelier d'enseignement de quartier de plus de trente ans, repris par une nouvelle équipe.",
+   "tags": [
+    "Cours",
+    "Poterie",
+    "Débutante"
+   ],
+   "rating": "4,7/5 sur Google (26 avis), relevé le 10 déc. 2026",
+   "verification": "Vérifié le 10 déc. 2026 sur earthworksnyc.com (tarifs, calendrier)",
+   "sources": [
+    "https://earthworksnyc.com/classes",
+    "https://secretnyc.co/pottery-classes-in-nyc"
+   ],
+   "url": "https://earthworksnyc.com/classes",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "seasons": [],
+   "toConfirm": false,
+   "_enrich": [
+    null,
+    "Poterie & céramique",
+    null,
+    [
+     40.77855,
+     -73.94858
+    ]
+   ]
+  },
+  {
+   "id": "r573",
+   "name": "Pottery Studio 1 (Upper West Side) : cours unique de 2 heures",
+   "category": "Cours & Ateliers",
+   "zone": "Midtown",
+   "address": "216 W 104th St (près de Broadway), New York, NY 10025",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "Cours de 2 h : 90 $ ; avec peinture et émaillage : 130 $ ; en duo : 200 $",
+   "format": "Cours unique de 2 heures, sans engagement, pour grandes débutantes : tour et modelage, argile, outils et cuisson compris.",
+   "trip": "≈ 25 min : à pied par Central Park, ou bus M106 sur la 106th St",
+   "booking": "Réserver en ligne sur pottery1.com/nyc (offres Groupon valables à cette adresse).",
+   "hours": "Tous les jours, de 10h à 21h",
+   "about": "Le cours d'essai le plus simple : on arrive, on tourne, on repart avec une pièce cuite.",
+   "tags": [
+    "Cours",
+    "Poterie",
+    "Débutante",
+    "Entre amies"
+   ],
+   "rating": "5,0/5 sur Google (1 200 avis) ; Yelp 4,5/5 (31 avis), relevé le 10 déc. 2026",
+   "verification": "Vérifié le 10 déc. 2026 sur pottery1.com et newyorkpottery.com (prix, adresse)",
+   "sources": [
+    "https://pottery1.com/nyc",
+    "https://newyorkpottery.com/poyttry-upper"
+   ],
+   "url": "https://pottery1.com/nyc",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "seasons": [],
+   "toConfirm": false,
+   "_enrich": [
+    null,
+    "Poterie & céramique",
+    null,
+    [
+     40.79929,
+     -73.96757
+    ]
+   ]
+  },
+  {
+   "id": "r574",
+   "name": "Society of Illustrators : Sketch Night du mercredi",
+   "category": "Cours & Ateliers",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "128 E 63rd St (entre Park et Lexington Ave), New York, NY 10065",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "10 à 20 $ la soirée",
+   "format": "Séance de dessin d'après modèle vivant, à la soirée, tous niveaux ; une semaine sur deux, modèle costumé. Pas de cours magistral : on dessine, entourée d'illustrateurs.",
+   "trip": "≈ 15 min : ligne 6 jusqu'à 68 St-Hunter College, puis 6 min à pied",
+   "booking": "Billet en ligne sur societyillustrators.org (souvent complet : réserver quelques jours avant ; non remboursable).",
+   "hours": "Mercredi 18h30-20h30 (portes à 18h) ; prochaines dates : 23 et 30 décembre, 6, 13 et 20 janvier",
+   "about": "Dessiner un modèle, cocktail à la main, dans la maison des illustrateurs américains.",
+   "tags": [
+    "Cours",
+    "Dessin",
+    "Débutante",
+    "Soirée",
+    "Typique NY"
+   ],
+   "rating": "Rendez-vous hebdomadaire complet plusieurs semaines (calendrier du site), relevé le 10 déc. 2026",
+   "verification": "Vérifié le 10 déc. 2026 sur societyillustrators.org (dates, prix)",
+   "sources": [
+    "https://societyillustrators.org/events/category/sketch-night/list/",
+    "https://societyillustrators.org/event/sketch-night-12-16-2026/"
+   ],
+   "url": "https://societyillustrators.org/events/category/sketch-night/list/",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "seasons": [],
+   "toConfirm": false,
+   "_enrich": [
+    null,
+    "Dessin & peinture",
+    null,
+    [
+     40.7647,
+     -73.96691
+    ]
+   ]
+  },
+  {
+   "id": "r575",
+   "name": "Drop-in Drawing au Met Cloisters (gratuit avec l'entrée)",
+   "category": "Cours & Ateliers",
+   "zone": "Harlem & Bronx",
+   "address": "The Met Cloisters, 99 Margaret Corbin Dr, Fort Tryon Park, New York, NY 10040",
+   "price": "🆓 / $",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 1
+   },
+   "priceNote": "Gratuit avec l'entrée ; entrée à prix libre pour les résidents de l'État de New York",
+   "format": "Atelier libre de 2 heures, sans inscription : on passe quand on veut. Défis de dessin guidés par des artistes enseignants, matériel fourni. Tous âges, tous niveaux.",
+   "trip": "≈ 1 h : bus M4 direct depuis Madison Ave (terminus Fort Tryon Park-The Cloisters), trajet très joli",
+   "booking": "Sans réservation ; rendez-vous au Main Hall. Seuls les crayons à papier sont autorisés dans les salles.",
+   "hours": "Un samedi par mois, 13h-15h (2026 : 12 décembre ; les dates 2027 paraissent dans le calendrier du Met)",
+   "about": "Dessiner cloîtres, licornes et sculptures médiévales, guidée par des artistes, dans le plus beau coin du Met.",
+   "tags": [
+    "Cours",
+    "Dessin",
+    "Gratuit",
+    "Musée",
+    "Débutante",
+    "Week-end"
+   ],
+   "rating": "Le Cloisters : 4,7/5 sur Google (5 200 avis), relevé le 10 déc. 2026",
+   "verification": "Vérifié le 10 déc. 2026 sur metmuseum.org (dates 2026, horaires, conditions)",
+   "sources": [
+    "https://engage.metmuseum.org/events/education/workshops-and-classes/cloisters/drop-in-drawing-at-the-met-cloisters/fy27/drop-in-drawing-at-the-met-cloisters-2026"
+   ],
+   "url": "https://www.metmuseum.org/events/calendar",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "seasons": [],
+   "toConfirm": false,
+   "_enrich": [
+    null,
+    "Dessin & peinture",
+    null,
+    [
+     40.86487,
+     -73.93192
+    ]
+   ]
+  },
+  {
+   "id": "r576",
+   "name": "New York School of the Arts : initiation à la sculpture (Upper East Side)",
+   "category": "Cours & Ateliers",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "315 E 62nd St (entre 1st et 2nd Ave), New York, NY 10065",
+   "price": "$$$",
+   "priceFlags": {
+    "free": false,
+    "min": 3,
+    "max": 3
+   },
+   "priceNote": "8 séances de 3 h : 460 $ (initiation) ou 480 $ (sculpture en argile, portrait)",
+   "format": "Cours de 8 séances de 3 heures, niveau débutant : argile, bois, métal et plâtre, ou modelage d'argile, ou portrait sculpté (tous niveaux).",
+   "trip": "≈ 20 min : ligne 6 jusqu'à 68 St-Hunter College, puis 10 min à pied vers le sud-est",
+   "booking": "Réserver sur CourseHorse (page « Introduction to Sculpture ») ; une dizaine de places par session.",
+   "hours": "Initiation : mercredi 13h-16h dès le 27 janvier 2027 (puis le 31 mars) ; portrait : mercredi 16h30-19h30 dès le 28 janvier ou vendredi 13h30-16h30 dès le 30 janvier",
+   "about": "Une école d'art de quartier pour s'initier à la sculpture en touchant plusieurs matières.",
+   "tags": [
+    "Cours",
+    "Sculpture",
+    "Débutante"
+   ],
+   "rating": "92 avis sur CourseHorse ; 4/5 sur Bing (9 avis), relevé le 10 déc. 2026",
+   "verification": "Vérifié le 10 déc. 2026 sur coursehorse.com (dates, prix)",
+   "sources": [
+    "https://coursehorse.com/nyc/classes/art/sculpture"
+   ],
+   "url": "https://coursehorse.com/nyc/classes/art/sculpture",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "seasons": [],
+   "toConfirm": false,
+   "_enrich": [
+    null,
+    "Sculpture",
+    null,
+    [
+     40.76237,
+     -73.96213
+    ]
+   ]
+  },
+  {
+   "id": "r577",
+   "name": "The Compleat Sculptor : taille de pierre et de bois (Chelsea)",
+   "category": "Cours & Ateliers",
+   "zone": "Downtown",
+   "address": "110 W 19th St (entre 6th et 7th Ave), New York, NY 10011",
+   "price": "$$$",
+   "priceFlags": {
+    "free": false,
+    "min": 3,
+    "max": 3
+   },
+   "priceNote": "4 séances de 3 h : 375 $ (pierre ou bois), heures d'atelier libre comprises",
+   "format": "Atelier de 4 matinées, tous niveaux : on apprend à tailler, affiner et polir la pierre (ou le bois) avec les outils traditionnels, puis on avance à son rythme pendant les heures d'atelier libre. Aussi : atelier de moulage sur le vif « Life Casting » (alginate et silicone, 5 h, 295 $), où l'on moule sa propre main ; complet le 10 déc. 2026, nouvelles dates à guetter sur CourseHorse.",
+   "trip": "≈ 30 min : ligne 6 jusqu'à 23 St, puis 10 min à pied vers le sud-ouest",
+   "booking": "Réserver sur CourseHorse (« Stone Carving with Alex Khalifa ») ; 5 à 10 places par session.",
+   "hours": "Samedi 10h-13h, sessions à partir du 9 janvier et du 6 février 2027",
+   "about": "Le magasin-atelier des sculpteurs new-yorkais : on y taille son premier bloc de pierre.",
+   "tags": [
+    "Cours",
+    "Sculpture",
+    "Débutante",
+    "Week-end",
+    "Moulage"
+   ],
+   "rating": "61 avis sur CourseHorse, relevé le 10 déc. 2026",
+   "verification": "Vérifié le 10 déc. 2026 sur coursehorse.com (dates, prix)",
+   "sources": [
+    "https://coursehorse.com/nyc/classes/art/sculpture",
+    "https://coursehorse.com/nyc/classes/art/sculpture/life-casting-molding-the-head"
+   ],
+   "url": "https://coursehorse.com/nyc/classes/art/sculpture",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "seasons": [],
+   "toConfirm": false,
+   "_enrich": [
+    null,
+    "Sculpture",
+    null,
+    [
+     40.74073,
+     -73.99552
+    ]
+   ]
+  },
+  {
+   "id": "r578",
+   "name": "New York School of Burlesque : Essential Burlesque",
+   "category": "Cours & Ateliers",
+   "zone": "Downtown",
+   "address": "440 Lafayette St, 4e étage, salle 4C (NoHo), New York, NY 10003",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "165 $ les 4 cours (pas de cours à l'unité), prépaiement",
+   "format": "Série de 4 cours le dimanche, pour curieuses débutantes, sans spectacle à la fin. Aussi : chorégraphie le lundi, « Channeling The Wild Within » le mardi, et des cours en ligne.",
+   "trip": "≈ 25 min : ligne 6 directe jusqu'à Astor Pl, puis 2 min à pied",
+   "booking": "Inscription et paiement en ligne (PayPal) sur schoolofburlesque.com ; les séries affichent souvent complet.",
+   "hours": "Dimanche 13h-14h45 : 10, 17, 24 et 31 janvier 2027",
+   "about": "L'école de Jo Weldon, référence mondiale du burlesque, pour se sentir belle et puissante dans son corps.",
+   "tags": [
+    "Cours",
+    "Femmes",
+    "Danse",
+    "Confiance en soi",
+    "Débutante"
+   ],
+   "rating": "4,5/5 sur Bing (11 avis) ; 4,8/5 sur DanceHow (5 avis), relevé le 10 déc. 2026",
+   "verification": "Vérifié le 10 déc. 2026 sur schoolofburlesque.com (dates, prix, lieu)",
+   "sources": [
+    "https://www.schoolofburlesque.com/",
+    "https://www.schoolofburlesque.com/burlesqueseries.shtml"
+   ],
+   "url": "https://www.schoolofburlesque.com/burlesqueseries.shtml",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "seasons": [],
+   "toConfirm": false,
+   "_enrich": [
+    null,
+    "Burlesque & pole dance",
+    null,
+    [
+     40.7295,
+     -73.99199
+    ]
+   ]
+  },
+  {
+   "id": "r579",
+   "name": "Body & Pole : initiation à la pole dance et aux arts aériens (Chelsea)",
+   "category": "Cours & Ateliers",
+   "zone": "Midtown",
+   "address": "115 W 27th St (entre 6th et 7th Ave), New York, NY 10001",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "1er cours 25 $, ou 5 premiers cours pour 99 $ (valables 30 jours)",
+   "format": "Cours « Intro to Pole », « Intro to Hoop », « Intro to Hammock » ou « Intro to Silk » pour celles qui n'en ont jamais fait ; offre découverte pour les nouvelles.",
+   "trip": "≈ 30 min : ligne 6 jusqu'à 28 St, puis 8 min à pied vers l'ouest",
+   "booking": "Acheter l'offre découverte et réserver son cours d'initiation sur bodyandpole.com/new-student.",
+   "hours": "Planning des cours d'initiation sur le site",
+   "about": "Le plus grand studio de pole dance et d'arts aériens de New York : force, souplesse et confiance.",
+   "tags": [
+    "Cours",
+    "Femmes",
+    "Danse",
+    "Confiance en soi",
+    "Débutante"
+   ],
+   "rating": "4,1/5 sur Yelp (317 avis), relevé le 10 déc. 2026",
+   "verification": "Vérifié le 10 déc. 2026 sur bodyandpole.com (offres découverte)",
+   "sources": [
+    "https://bodyandpole.com/new-student/",
+    "https://polecommunity.com/studios/ny/body-and-pole"
+   ],
+   "url": "https://bodyandpole.com/new-student/",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "seasons": [],
+   "toConfirm": false,
+   "_enrich": [
+    null,
+    "Burlesque & pole dance",
+    null,
+    [
+     40.74602,
+     -73.99168
+    ]
+   ]
+  },
+  {
+   "id": "r580",
+   "name": "Museum of Sex : histoire et culture de la sexualité (NoMad)",
+   "category": "Musées & Art",
+   "zone": "Midtown",
+   "address": "233 5th Ave (angle 27th St), New York, NY 10016",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "À partir de 33 $ en semaine (billet Fever), plus cher le week-end ; 18+ uniquement, pièce d'identité demandée",
+   "format": "Visite libre d'environ 1 h 30 : expositions temporaires d'art et d'histoire, plus les étages ludiques de « Super Funland ». Aucun niveau requis.",
+   "trip": "≈ 25 min : ligne 6 jusqu'à 28 St, puis 5 min à pied vers l'ouest",
+   "booking": "Billets horodatés sur museumofsex.com ou Fever ; venir en semaine pour payer moins et éviter la foule.",
+   "hours": "Lundi-jeudi 13h-22h, vendredi 13h-minuit, samedi 12h-minuit, dimanche 12h-22h (dernière entrée 2 h avant la fermeture)",
+   "about": "Un vrai musée sur l'histoire, la science et l'art de la sexualité humaine, sérieux et plein d'humour.",
+   "tags": [
+    "Musée",
+    "Corps & féminisme",
+    "Femmes",
+    "Confiance en soi",
+    "Soirée",
+    "Pluie"
+   ],
+   "rating": "4,6/5 sur Bing (1 200 avis) ; 4,6/5 sur Fever (753 avis), relevé le 10 déc. 2026",
+   "verification": "Vérifié le 10 déc. 2026 sur museumofsex.com (horaires, expositions, règle 18+) et Fever (prix)",
+   "sources": [
+    "https://museumofsex.com/",
+    "https://www.museumofsex.com/faqs",
+    "https://feverup.com/m/93300"
+   ],
+   "url": "https://museumofsex.com/",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "seasons": [],
+   "toConfirm": false,
+   "_enrich": [
+    null,
+    "Corps & féminisme",
+    null,
+    [
+     40.74404,
+     -73.98736
+    ]
+   ]
+  },
+  {
+   "id": "r581",
+   "name": "Brooklyn Museum : « The Dinner Party » de Judy Chicago et le centre d'art féministe",
+   "category": "Musées & Art",
+   "zone": "Brooklyn",
+   "address": "200 Eastern Pkwy, 4e étage (Elizabeth A. Sackler Center for Feminist Art), Brooklyn, NY 11238",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "Prix suggéré 20 $ (prix libre au guichet) ; gratuit lors des First Saturdays, sur inscription",
+   "format": "Visite libre, sans niveau requis. Les First Saturdays (premier samedi de certains mois, en soirée) ajoutent visites guidées, conférences flash, ateliers d'art et concerts, gratuits.",
+   "trip": "≈ 50 min : ligne 6 jusqu'à 86 St, express 4 jusqu'à Nevins St, puis ligne 3 jusqu'à Eastern Pkwy-Brooklyn Museum",
+   "booking": "Billet sur brooklynmuseum.org, ou prix libre au guichet ; pour les First Saturdays, inscription gratuite en ligne (places ouvertes en janvier).",
+   "hours": "Mercredi-dimanche 11h-18h ; fermé lundi et mardi",
+   "about": "Le seul centre d'un grand musée américain consacré à l'art féministe, autour d'une œuvre culte.",
+   "tags": [
+    "Musée",
+    "Corps & féminisme",
+    "Femmes",
+    "Pluie",
+    "Week-end"
+   ],
+   "rating": "4,5/5 sur Bing (1 700 avis), relevé le 10 déc. 2026",
+   "verification": "Vérifié le 10 déc. 2026 sur brooklynmuseum.org (horaires, tarifs, First Saturdays)",
+   "sources": [
+    "https://www.brooklynmuseum.org/eascfa",
+    "https://www.brooklynmuseum.org/visit",
+    "https://brooklynmuseum.org/visit/tickets",
+    "https://brooklynmuseum.org/press/first-saturdays-2026"
+   ],
+   "url": "https://www.brooklynmuseum.org/eascfa",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "seasons": [],
+   "toConfirm": false,
+   "_enrich": [
+    null,
+    "Histoire des femmes",
+    null,
+    [
+     40.67095,
+     -73.96329
+    ]
+   ]
+  },
+  {
+   "id": "r582",
+   "name": "The Pleasure Chest : ateliers gratuits d'éducation au plaisir (Upper East Side)",
+   "category": "Cours & Ateliers",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "1150 2nd Ave (entre 60th et 61st St, entrée sur 2nd Ave), New York, NY 10065",
+   "price": "🆓",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "Ateliers gratuits ; quelques soirées payantes (spectacle d'humour à partir de 10 $)",
+   "format": "Ateliers d'environ 1 h 30 en soirée, animés par des sexologues et éducatrices, adultes uniquement, tous niveaux. Contenu franc et pratique (plaisir, corps, communication, nouvelles technologies), plus concret qu'intellectuel.",
+   "trip": "≈ 20 min : ligne 6 jusqu'à 59 St, puis 7 min à pied vers l'est",
+   "booking": "Inscription gratuite sur la page Eventbrite de The Pleasure Chest (programme publié quelques semaines à l'avance).",
+   "hours": "Boutique ouverte tous les jours 12h-22h ; ateliers surtout le vendredi ou le samedi vers 19h",
+   "about": "Boutique pionnière (depuis 1971) qui propose chaque semaine des ateliers gratuits d'éducation sexuelle.",
+   "tags": [
+    "Cours",
+    "Corps & féminisme",
+    "Femmes",
+    "Gratuit",
+    "Confiance en soi",
+    "Soirée"
+   ],
+   "rating": "4,3/5 sur Bing (80 avis), relevé le 10 déc. 2026",
+   "verification": "Vérifié le 10 déc. 2026 sur Eventbrite (programme et gratuité des ateliers) et Yelp (adresse, horaires relevés via Bing)",
+   "sources": [
+    "https://www.eventbrite.com/o/the-pleasure-chest-65136776923"
+   ],
+   "url": "https://www.eventbrite.com/o/the-pleasure-chest-65136776923",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "seasons": [],
+   "toConfirm": false,
+   "_enrich": [
+    null,
+    "Corps & féminisme",
+    null,
+    [
+     40.76144,
+     -73.96334
+    ]
+   ]
+  },
+  {
+   "id": "r583",
+   "name": "Le Studio NYC : séance photo boudoir (Brooklyn et Union Square)",
+   "category": "Cours & Ateliers",
+   "zone": "Brooklyn",
+   "address": "74 Verona St, Carroll Gardens, Brooklyn, NY 11231 ; ou 873 Broadway (Union Square), New York, NY 10003",
+   "price": "$$$",
+   "priceFlags": {
+    "free": false,
+    "min": 3,
+    "max": 3
+   },
+   "priceNote": "Séance de 45 min : 550 $ (10 photos haute définition, 2 retouchées) ; 2 h : 850 $ ; coiffure et maquillage 200 $ chacun ; +250 $ au studio de Manhattan",
+   "format": "Séance privée en studio, sans expérience : la photographe guide les poses, on apporte 2 à 4 tenues. Pas un cours, mais une expérience pour se voir autrement.",
+   "trip": "Union Square : ≈ 25 min, ligne 6 jusqu'à 23 St puis 7 min à pied ; Carroll Gardens : ≈ 55 min, ligne 6 jusqu'à Bleecker St, puis F de Broadway-Lafayette jusqu'à Carroll St et 10 min à pied",
+   "booking": "Appel découverte ou formulaire sur lestudionyc.com ; réserver quelques semaines à l'avance.",
+   "hours": "Sur rendez-vous",
+   "about": "Un studio réputé pour des photos boudoir élégantes, pensées pour prendre confiance en son corps.",
+   "tags": [
+    "Corps & féminisme",
+    "Femmes",
+    "Confiance en soi"
+   ],
+   "rating": "4,9/5 sur Google (130+ avis, affiché par le studio), relevé le 10 déc. 2026",
+   "verification": "Vérifié le 10 déc. 2026 sur lestudionyc.com (tarifs, adresses) et boudoirbynomi.com (tarifs)",
+   "sources": [
+    "https://www.lestudionyc.com/investment/boudoir-photography",
+    "https://www.lestudionyc.com",
+    "https://boudoirbynomi.com/contact"
+   ],
+   "url": "https://www.lestudionyc.com/investment/boudoir-photography",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "seasons": [],
+   "toConfirm": false,
+   "_enrich": [
+    null,
+    "Corps & féminisme",
+    null,
+    [
+     [
+      40.67928,
+      -74.00855,
+      "Carroll Gardens"
+     ],
+     [
+      40.73798,
+      -73.99023,
+      "Union Square"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "r584",
+   "name": "Dykes With Drills : ateliers de bricolage et menuiserie (Brooklyn Army Terminal)",
+   "category": "Cours & Ateliers",
+   "zone": "Brooklyn",
+   "address": "Futureworks NYC Makerspace, Brooklyn Army Terminal, 140 58th St, Brooklyn, NY 11220",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "150 $ l'atelier de 3 h, matériaux compris ; aide financière possible sur demande",
+   "format": "Atelier d'un samedi (11h-14h), débutantes complètes : on apprend la scie à onglet, la scie à ruban et la perceuse, puis on repart avec l'objet fabriqué. Ouvert à toutes et à tous, animé par des femmes.",
+   "trip": "≈ 1 h 10 : ligne 6 jusqu'à 86 St, 4 jusqu'à Atlantic Av, R jusqu'à 59 St, puis 12 min à pied ; ou NYC Ferry (ligne South Brooklyn) depuis Wall St-Pier 11",
+   "booking": "Réserver sur dykeswithdrills.com (page de chaque atelier, bouton « Sign Up ») ; petits groupes.",
+   "hours": "Samedis 11h-14h : porte-bouteilles suspendu le 19 déc. 2026, support à vinyles le 9 janv. 2027, rangement d'entrée le 23 janv., outils à main le 7 févr. et le 21 mars, tabouret-marchepied le 21 févr., étagère à plantes le 14 mars",
+   "about": "Un collectif né pour rendre les outils aux femmes : chaque mois, un vrai meuble à fabriquer de ses mains.",
+   "tags": [
+    "Cours",
+    "Bricolage",
+    "Femmes",
+    "Débutante",
+    "Week-end",
+    "Confiance en soi"
+   ],
+   "rating": "Collectif présent dans 5 villes ; programme vérifié le 10 déc. 2026",
+   "verification": "Vérifié le 10 déc. 2026 sur dykeswithdrills.com (dates, prix, lieu, ouverture à toutes)",
+   "sources": [
+    "https://www.dykeswithdrills.com"
+   ],
+   "url": "https://www.dykeswithdrills.com",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "seasons": [],
+   "toConfirm": false,
+   "_enrich": [
+    null,
+    "Bricolage & menuiserie",
+    null,
+    [
+     40.64486,
+     -74.0244
+    ]
+   ]
+  },
+  {
+   "id": "r585",
+   "name": "Makeville Studio : menuiserie pour femmes (Gowanus)",
+   "category": "Cours & Ateliers",
+   "zone": "Brooklyn",
+   "address": "125 8th St (Gowanus), Brooklyn, NY 11215",
+   "price": "$$$",
+   "priceFlags": {
+    "free": false,
+    "min": 3,
+    "max": 3
+   },
+   "priceNote": "595 $ les 5 séances (15 h), dont 100 $ de bois et d'équipement",
+   "format": "Session de 5 soirées de 3 h réservée aux femmes et personnes trans ou non binaires, grandes débutantes : physique du bois, sécurité, assemblages, machines. On fabrique une petite table d'appoint. Ensuite, on peut louer l'atelier pour ses propres projets.",
+   "trip": "≈ 55 min : ligne 6 jusqu'à 86 St, 4 jusqu'à Atlantic Av, R jusqu'à 9 St, puis 8 min à pied vers l'ouest",
+   "booking": "Sur CourseHorse ou makeville.com ; la dernière session était complète et les prochaines dates ne sont pas encore publiées (alerte possible sur CourseHorse).",
+   "hours": "Soirées 19h-22h, en sessions de 5 jours",
+   "about": "Le grand atelier de menuiserie de Brooklyn, qui tient à ouvrir le métier à celles qui n'y ont jamais eu leur place.",
+   "tags": [
+    "Cours",
+    "Bricolage",
+    "Femmes",
+    "Débutante"
+   ],
+   "rating": "4,7/5 sur CourseHorse (110 avis), relevé le 10 déc. 2026",
+   "verification": "Vérifié le 10 déc. 2026 sur coursehorse.com (prix, contenu, places)",
+   "sources": [
+    "https://coursehorse.com/nyc/classes/art/woodworking/woodworking-for-women-2",
+    "https://coursehorse.com/brooklyn/classes/art/woodworking/woodworking-for-women-boot-camp"
+   ],
+   "url": "https://coursehorse.com/nyc/classes/art/woodworking/woodworking-for-women-2",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "seasons": [],
+   "toConfirm": false,
+   "_enrich": [
+    null,
+    "Bricolage & menuiserie",
+    null,
+    [
+     40.6724,
+     -73.991
+    ]
+   ]
+  },
+  {
+   "id": "r586",
+   "name": "East Side Toastmasters : club de prise de parole au 92NY",
+   "category": "Cours & Ateliers",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "92NY, salle M3, 1395 Lexington Ave (entrée sur 91st St), New York, NY 10128",
+   "price": "🆓",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 1
+   },
+   "priceNote": "Visite gratuite en invitée ; pour devenir membre : 25 $ d'inscription puis 72 $ par semestre de cotisation internationale, plus la part du club",
+   "format": "Réunion chaque vendredi soir : discours préparés, improvisations d'une à deux minutes sur un sujet tiré au sort, et retours bienveillants et précis de chaque prestation. Les invitées peuvent seulement écouter tant qu'elles ne se sentent pas prêtes.",
+   "booking": "Venir le vendredi soir en invitée, sans réservation ; prévenir via la page du club sur toastmasters.org.",
+   "hours": "Vendredi 19h15 (participation en ligne possible)",
+   "about": "La méthode Toastmasters, à 10 minutes à pied : on apprend à parler en public en le faisant, chaque semaine.",
+   "tags": [
+    "Cours",
+    "Prise de parole",
+    "Confiance en soi",
+    "Gratuit",
+    "Débutante"
+   ],
+   "rating": "Club officiel Toastmasters International (n° 6138) ; fiche vérifiée le 10 déc. 2026",
+   "verification": "Vérifié le 10 déc. 2026 sur toastmasters.org (lieu, horaire, accueil des invitées, cotisations)",
+   "sources": [
+    "https://www.toastmasters.org/Find-a-Club/00006138-east-side-toastmasters",
+    "https://toastmasters.org/footer/faq/Membership-Dues"
+   ],
+   "url": "https://www.toastmasters.org/Find-a-Club/00006138-east-side-toastmasters",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "seasons": [],
+   "toConfirm": false,
+   "_enrich": [
+    null,
+    "Prise de parole & affirmation",
+    null,
+    [
+     40.78304,
+     -73.95277
+    ]
+   ]
+  },
+  {
+   "id": "r587",
+   "name": "She Was Here : visite guidée de l'histoire des femmes de Midtown",
+   "category": "Balades & Plages",
+   "zone": "Midtown",
+   "address": "Départ 51st St et 6th Ave (Radio City), arrivée au Women's Rights Pioneers Monument de Central Park",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "50 $ la visite publique ; privée à partir de 300 $",
+   "format": "Visite à pied de 2 h, moins de 3 km, 15 personnes maximum, avec des bancs en chemin. Aucun prérequis.",
+   "trip": "≈ 25 min : ligne 6 jusqu'à 51 St, puis 10 min à pied vers l'ouest",
+   "booking": "Réserver sur womenshistorynyc.com (visite publique) ; maintenue par tous les temps.",
+   "hours": "Samedi et dimanche, horaires sur le site de réservation",
+   "about": "Deux heures dans Midtown pour découvrir les femmes qui ont fait New York, et que les plaques oublient.",
+   "tags": [
+    "Balade",
+    "Histoire des femmes",
+    "Femmes",
+    "Week-end"
+   ],
+   "rating": "Témoignages très positifs (avril à novembre 2026) ; recommandée par Time Out (mars 2026)",
+   "verification": "Vérifié le 10 déc. 2026 sur shewashere.co (prix, durée, jours) et nyctourism.com",
+   "sources": [
+    "https://www.shewashere.co",
+    "https://nyctourism.com/attractions-tours/she-was-here/",
+    "https://www.timeout.com/newyork/news/a-new-nyc-walking-tour-is-telling-the-stories-of-the-citys-most-badass-women-031326"
+   ],
+   "url": "https://www.shewashere.co",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "seasons": [],
+   "toConfirm": false,
+   "_enrich": [
+    null,
+    "Histoire des femmes",
+    null,
+    [
+     40.75981,
+     -73.97928
+    ]
+   ]
   }
  ],
  "patches": {
@@ -11575,6 +12839,62 @@
    "verification": "Vérifié le 10 déc. 2026 sur Google (fiche du lieu) : ouvert",
    "rating": "4,3/5 sur Google (1 955 avis), relevé le 10 déc. 2026"
   },
+  "r086": {
+   "format": "Céramique pour débutantes « Handbuilding and Wheel (Beginner) » : 6 séances de 3 h pour 495 $ (mercredi soir dès le 13 janvier, jeudi soir dès le 14, samedi après-midi dès le 16), ou 5 lundis soir pour 425 $. Peinture acrylique pour grandes débutantes : 6 séances pour 350 $ (soir) ou 420 $ (journée).",
+   "priceNote": "Céramique 6 × 3 h : 495 $ ; acrylique débutante 6 séances : 350-420 $",
+   "sources": [
+    "https://www.92ny.org/class/handbuilding-and-wheel-basic",
+    "https://www.92ny.org/class/acrylic-painting-for-absolute-beginners"
+   ],
+   "tags_add": [
+    "Poterie",
+    "Peinture",
+    "Débutante"
+   ],
+   "hours": "Séances « Try it! » en semaine le matin (10h-13h) ou le soir (18h-21h ou 19h-22h) selon les dates (92ny.org)",
+   "gfNote": "Pas de café-restaurant indiqué pour les ateliers : prévoir son en-cas.",
+   "verification": "Vérifié le 10 déc. 2026 sur 92ny.org : tarif et créneaux de l'initiation céramique"
+  },
+  "r087": {
+   "placeType": "Poterie & céramique",
+   "tags_add": [
+    "Poterie",
+    "Sculpture"
+   ],
+   "rating": "4,4/5 sur Google (29 avis), relevé le 10 déc. 2026",
+   "verification": "Vérifié le 10 déc. 2026 sur greenwichhouse.org",
+   "toConfirm": false,
+   "priceNote": "Atelier ponctuel « Handmade Happy Hour » (2 h, tour ou modelage en alternance, le samedi 17h-19h) : 105 $ ; cours trimestriels de 12 séances de 3 h ; séances d'atelier en plus 10 $ (5 $ le vendredi soir) (greenwichhouse.org, 10 déc. 2026)",
+   "hours": "Atelier ponctuel le samedi 17h-19h ; cours trimestriels en semaine et le week-end (saison d'hiver 2027 en inscription) (greenwichhouse.org)"
+  },
+  "r088": {
+   "placeType": "Dessin & peinture",
+   "format": "Séances libres avec modèle vivant, sans inscription : du lundi au vendredi 17h05-18h35 pour 15 $, le vendredi 19h-22h15 pour 18 $ ; « Special Friday » (18-22 $) pour essayer un cours mensuel de dessin ou de peinture. Trois séances possibles sans payer l'inscription annuelle de 100 $. Cours mensuels de dessin, peinture et sculpture ensuite.",
+   "priceNote": "Séance libre avec modèle : 15-18 $ ; inscription annuelle de 100 $ après 3 séances",
+   "trip": "≈ 25 min : ligne 6 jusqu'à 59 St, puis N/R/W jusqu'à 57 St-7 Av",
+   "sources": [
+    "https://www.artstudentsleague.org/open-sessions"
+   ],
+   "tags_add": [
+    "Dessin",
+    "Peinture",
+    "Sculpture",
+    "Débutante"
+   ],
+   "hours": "Accueil : lun-ven 8h30-19h30, sam-dim 8h30-16h ; Open Sketch lun-ven 17h05-18h35, ven 19h-22h15, sam-dim 8h45-12h30 ou 13h-16h45 (artstudentsleague.org)",
+   "booking": "Ticket Open Sketch à acheter le jour même à l'accueil, non remboursable ; arriver 10 min avant.",
+   "verification": "Vérifié le 10 déc. 2026 sur artstudentsleague.org"
+  },
+  "r089": {
+   "placeType": "Poterie & céramique",
+   "tags_add": [
+    "Poterie"
+   ],
+   "address": "238 Grand St, Brooklyn, NY 11211 (Choplet Ceramic Studio)",
+   "priceNote": "Initiation au tour « One Day Wheel » : 97,99 $ par personne pour 2 h (CourseHorse, déc. 2026)",
+   "verification": "Vérifié le 10 déc. 2026 : adresse et tarif de l'initiation (CourseHorse)",
+   "hours": "Initiation de 2 h et créneaux d'atelier libre de 2 h sur réservation ; cuisson et émaillage compris, pièce à récupérer à l'atelier (Time Out, CourseHorse)"
+  },
   "r011": {
    "rating": "4,3/5 sur Google (544 avis), relevé le 9 déc. 2026",
    "hours": "Lun fermé ; mar-mer 9h-18h ; jeu-sam 10h-19h ; dim 10h-17h (Google Maps, 9 déc. 2026)",
@@ -11710,13 +13030,6 @@
    "hours": "Mar-dim 10h-18h (et certains lundis fériés) ; fermé le lundi (nybg.org, 10 déc. 2026)",
    "about": "Combiner le jardin botanique (gratuit le mercredi : toute la journée pour les résidents de NYC, de 10h à 11h pour tous) avec le vrai quartier italien d'Arthur Avenue, à 10 min à pied."
   },
-  "r087": {
-   "rating": "4,4/5 sur Google (29 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié le 10 déc. 2026 sur greenwichhouse.org",
-   "toConfirm": false,
-   "priceNote": "Atelier ponctuel « Handmade Happy Hour » (2 h, tour ou modelage en alternance, le samedi 17h-19h) : 105 $ ; cours trimestriels de 12 séances de 3 h ; séances d'atelier en plus 10 $ (5 $ le vendredi soir) (greenwichhouse.org, 10 déc. 2026)",
-   "hours": "Atelier ponctuel le samedi 17h-19h ; cours trimestriels en semaine et le week-end (saison d'hiver 2027 en inscription) (greenwichhouse.org)"
-  },
   "r073": {
    "name": "Riverdale Stables (Cours d'équitation dans le Bronx - accessible en métro !)",
    "priceNote": "Cours seulement (pas de balade en forêt libre) : demi-heure privée 75 $, heure privée 125 $, heure en groupe 75 $ ; offre découverte 3 demi-heures privées 200 $ ; carte bancaire +4 % (riverdalestables.com, 10 déc. 2026)",
@@ -11764,18 +13077,6 @@
    "verification": "Vérifié le 10 déc. 2026 : tarifs des cours (CourseTakers) ; horaires de la librairie sur Google Maps",
    "hours": "Horaires des boutiques non publiés sur idlewild.co ; pour les cours : classes@idlewild.co"
   },
-  "r088": {
-   "priceNote": "Croquis libre avec modèle sans professeur (Open Sketch) : 15 $ en semaine (17h05-18h35), 18 $ le vendredi soir, 22 $ le week-end ; cours au mois, tarif selon le cours (artstudentsleague.org, 10 déc. 2026)",
-   "hours": "Accueil : lun-ven 8h30-19h30, sam-dim 8h30-16h ; Open Sketch lun-ven 17h05-18h35, ven 19h-22h15, sam-dim 8h45-12h30 ou 13h-16h45 (artstudentsleague.org)",
-   "booking": "Ticket Open Sketch à acheter le jour même à l'accueil, non remboursable ; arriver 10 min avant.",
-   "verification": "Vérifié le 10 déc. 2026 sur artstudentsleague.org"
-  },
-  "r089": {
-   "address": "238 Grand St, Brooklyn, NY 11211 (Choplet Ceramic Studio)",
-   "priceNote": "Initiation au tour « One Day Wheel » : 97,99 $ par personne pour 2 h (CourseHorse, déc. 2026)",
-   "verification": "Vérifié le 10 déc. 2026 : adresse et tarif de l'initiation (CourseHorse)",
-   "hours": "Initiation de 2 h et créneaux d'atelier libre de 2 h sur réservation ; cuisson et émaillage compris, pièce à récupérer à l'atelier (Time Out, CourseHorse)"
-  },
   "r065": {
    "hours": "Times Square (Broadway et W 47th St) : lun, mar, ven 15h-20h ; mer, jeu, sam, dim 11h-20h. Lincoln Center (61 W 62nd St) : mar-sam 11h-18h, fermé dim-lun (tdf.org, 10 déc. 2026)",
    "priceNote": "Billets du jour jusqu'à -50 % ; frais TDF de 8 $ par billet ; cartes bancaires et espèces acceptées (tdf.org, 10 déc. 2026)",
@@ -11799,12 +13100,6 @@
    "booking": "Inscription sur Meetup (obligatoire pour Langroops à Manhattan ; le lieu peut changer le matin même).",
    "auditNote": "La page New York de Mundo Lingo n'annonce plus d'événement (déc. 2026) : alternatives actives indiquées.",
    "verification": "Vérifié le 10 déc. 2026 sur mundolingo.org et Meetup"
-  },
-  "r086": {
-   "priceNote": "Initiation « Try it! » tour et modelage : 90 $ la séance de 3 h ; cours trimestriels plus chers (92ny.org, 10 déc. 2026)",
-   "hours": "Séances « Try it! » en semaine le matin (10h-13h) ou le soir (18h-21h ou 19h-22h) selon les dates (92ny.org)",
-   "gfNote": "Pas de café-restaurant indiqué pour les ateliers : prévoir son en-cas.",
-   "verification": "Vérifié le 10 déc. 2026 sur 92ny.org : tarif et créneaux de l'initiation céramique"
   },
   "r091": {
    "address": "Clemente Cultural Center, salle 203, 107 Suffolk St, Lower East Side (cours du mercredi) ; l'été, en plein air (City Hall Park, Central Park, Washington Square)",

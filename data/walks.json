@@ -32,125 +32,13 @@
     }
    ],
    "gf": "r004",
+   "cafe": {
+    "name": "The Townhouse Cafe",
+    "address": "1669 Lexington Ave",
+    "rating": "4,9/5 (209 avis Google)"
+   },
    "walkMinutes": 4,
    "desc": "Trente minutes sur le Museum Mile, à deux pas de 103 St : on longe El Museo del Barrio et le Museum of the City of New York, puis on entre au Conservatory Garden par ses grilles de 1894. Idéal pour une pause entre deux rendez-vous, sans billet à acheter."
-  },
-  {
-   "id": "w02",
-   "zone": "Uptown",
-   "title": "East Harlem en couleurs",
-   "theme": "Art",
-   "duration": 60,
-   "area": "East Harlem",
-   "start": "103 St (ligne 6)",
-   "stops": [
-    {
-     "name": "Fresque « The Spirit of East Harlem »",
-     "lat": 40.7902,
-     "lng": -73.9464,
-     "note": "Lexington Ave et 104e rue : la grande fresque emblématique du quartier, portraits de ses habitants."
-    },
-    {
-     "name": "Julia de Burgos Latino Cultural Center",
-     "lat": 40.7919,
-     "lng": -73.9453,
-     "note": "Lexington Ave et 106e rue : centre culturel au nom de la poétesse portoricaine ; expos gratuites."
-    },
-    {
-     "name": "Graffiti Hall of Fame",
-     "lat": 40.7939,
-     "lng": -73.947,
-     "note": "Cour de l'école à Park Ave et 106e rue : un mur légendaire du graffiti depuis 1980 (visible depuis la rue)."
-    },
-    {
-     "name": "La Marqueta",
-     "lat": 40.7987,
-     "lng": -73.9451,
-     "note": "Sous les voies de Park Ave à la 115e : marché historique portoricain.",
-     "place": "r011"
-    }
-   ],
-   "gf": "r104",
-   "walkMinutes": 17,
-   "desc": "Une heure pour voir East Harlem en couleurs : grandes fresques murales, le centre culturel Julia de Burgos, le Graffiti Hall of Fame et La Marqueta. Street art, histoire portoricaine et vie de quartier, à faire de jour."
-  },
-  {
-   "id": "w03",
-   "zone": "Uptown",
-   "title": "Renaissance de Harlem",
-   "theme": "Histoire afro-américaine",
-   "duration": 60,
-   "area": "Harlem",
-   "start": "135 St (lignes 2 et 3), Malcolm X Blvd",
-   "stops": [
-    {
-     "name": "Schomburg Center",
-     "lat": 40.8143,
-     "lng": -73.9408,
-     "note": "Centre de recherche de la NYPL sur la culture noire ; expos gratuites et cosmogramme de Langston Hughes dans le hall."
-    },
-    {
-     "name": "Abyssinian Baptist Church",
-     "lat": 40.8164,
-     "lng": -73.9403,
-     "note": "Une des grandes églises noires de New York (1808, bâtiment de 1923)."
-    },
-    {
-     "name": "Strivers' Row",
-     "lat": 40.8183,
-     "lng": -73.9444,
-     "note": "Rangées de maisons de 1891 sur les 138e et 139e rues ; panneaux « Walk your horses » encore visibles."
-    },
-    {
-     "name": "Apollo Theater",
-     "lat": 40.81,
-     "lng": -73.95,
-     "note": "125e rue : la scène d'Ella Fitzgerald et de l'Amateur Night."
-    },
-    {
-     "name": "Studio Museum in Harlem",
-     "lat": 40.8086,
-     "lng": -73.9478,
-     "note": "Musée des artistes d'ascendance africaine, rouvert fin 2025 dans un nouveau bâtiment."
-    }
-   ],
-   "gf": "r037",
-   "walkMinutes": 31,
-   "desc": "Une heure sur les traces de la Harlem Renaissance : le Schomburg Center, l'Abyssinian Baptist Church, les maisons de Strivers' Row, l'Apollo Theater et le Studio Museum. Architecture, musique et histoire afro-américaine en un seul parcours."
-  },
-  {
-   "id": "w04",
-   "zone": "Brooklyn",
-   "title": "Bed-Stuy et Weeksville",
-   "theme": "Histoire afro-américaine",
-   "duration": 60,
-   "area": "Brooklyn",
-   "start": "Utica Av (lignes A et C)",
-   "stops": [
-    {
-     "name": "Weeksville Heritage Center",
-     "lat": 40.6747,
-     "lng": -73.9258,
-     "note": "Maisons de l'une des premières communautés noires libres d'Amérique (1838)."
-    },
-    {
-     "name": "Stuyvesant Heights (MacDonough St)",
-     "lat": 40.6824,
-     "lng": -73.9342,
-     "note": "Brownstones parmi les plus beaux de Brooklyn ; rues calmes et arborées."
-    },
-    {
-     "name": "Restoration Plaza",
-     "lat": 40.68,
-     "lng": -73.9478,
-     "note": "Fulton St : premier projet de développement communautaire du pays (1967), aujourd'hui siège de Cumbe.",
-     "place": "r090"
-    }
-   ],
-   "gf": "r129",
-   "gfNote": "Pâte sans gluten sur demande, mais four à bois commun : le signaler. À 2 rues de MacDonough St.",
-   "walkMinutes": 37,
-   "desc": "Une heure à Bed-Stuy, du Weeksville Heritage Center (l'une des premières communautés noires libres d'Amérique) aux rangées de brownstones de Stuyvesant Heights, jusqu'à Restoration Plaza. Pause pizza au feu de bois chez Saraghina."
   },
   {
    "id": "w05",
@@ -193,6 +81,17 @@
     }
    ],
    "gf": "r027",
+   "safety": {
+    "level": "soir",
+    "text": "Très fréquenté de jour comme le soir. La nuit, restez sur les rues passantes et éclairées."
+   },
+   "cafe": {
+    "place": "r330",
+    "name": "787 Coffee",
+    "address": "204 W 10th St",
+    "rating": "4,9/5 (5013 avis Google)",
+    "note": ""
+   },
    "walkMinutes": 24,
    "desc": "Deux heures dans Greenwich Village sur les pas des femmes qui l'ont marqué : l'incendie de la Triangle Shirtwaist, l'immeuble d'Eleanor Roosevelt sur Washington Square, Café Reggio, la maison étroite d'Edna St. Vincent Millay et celle de Jane Jacobs sur Hudson Street. Une balade d'histoire et d'engagement."
   },
@@ -231,6 +130,17 @@
     }
    ],
    "gf": "r030",
+   "safety": {
+    "level": "soir",
+    "text": "Très fréquenté de jour comme le soir. La nuit, restez sur les rues passantes et éclairées."
+   },
+   "cafe": {
+    "place": "r330",
+    "name": "787 Coffee",
+    "address": "204 W 10th St",
+    "rating": "4,9/5 (5013 avis Google)",
+    "note": ""
+   },
    "walkMinutes": 21,
    "desc": "Une heure dans les rues du Village vues au cinéma et à la télévision : l'immeuble de Friends, le perron de Carrie Bradshaw, Café Reggio et Washington Square Park. Ludique à faire avec des amis de passage."
   },
@@ -335,6 +245,13 @@
     }
    ],
    "gf": "r114",
+   "cafe": {
+    "place": "r114",
+    "name": "Sixteen Mill Bakeshop",
+    "address": "552 Union St, Gowanus, Brooklyn",
+    "rating": "4,9/5 (588 avis Google)",
+    "note": ""
+   },
    "walkMinutes": 39,
    "desc": "Deux heures gourmandes à Brooklyn, des deux boulangeries sans gluten de Gowanus (Sixteen Mill et Everybody Eats) au canal, puis Carroll Gardens et Smith Street, jusqu'à l'épicerie Sahadi's. Prévoir un sac pour les courses."
   },
@@ -374,6 +291,15 @@
     }
    ],
    "gf": "r109",
+   "safety": {
+    "level": "soir",
+    "text": "Très fréquenté de jour comme le soir. La nuit, restez sur les rues passantes et éclairées."
+   },
+   "cafe": {
+    "name": "BAZU! by Superwow Coffee",
+    "address": "41 Division St",
+    "rating": "4,8/5 (139 avis Google)"
+   },
    "walkMinutes": 15,
    "desc": "Trente minutes dans les recoins de Downtown : Cortlandt Alley, la ruelle des tournages, Columbus Park, la courbe de Doyers Street à Chinatown et le pied du Manhattan Bridge. Insolite et rapide."
   },
@@ -414,41 +340,17 @@
     }
    ],
    "gf": "r042",
+   "safety": {
+    "level": "soir",
+    "text": "Très fréquenté de jour comme le soir. La nuit, restez sur les rues passantes et éclairées."
+   },
+   "cafe": {
+    "name": "Isla & Co - Lower East Side",
+    "address": "139 Orchard St",
+    "rating": "4,9/5 (955 avis Google)"
+   },
    "walkMinutes": 13,
    "desc": "Une heure gourmande dans le Lower East Side : Russ & Daughters, le Tenement Museum, le lieu créatif LAAMS et le marché couvert Essex Market. On goûte, on chine, on comprend l'histoire des immigrés du quartier."
-  },
-  {
-   "id": "w11",
-   "zone": "Uptown",
-   "title": "Jazz et soul à Harlem",
-   "theme": "Culture",
-   "duration": 30,
-   "area": "Harlem",
-   "start": "125 St (lignes A, B, C, D)",
-   "stops": [
-    {
-     "name": "Apollo Theater",
-     "lat": 40.81,
-     "lng": -73.95,
-     "note": "La marquise rouge et le Walk of Fame sur le trottoir."
-    },
-    {
-     "name": "Sugar Monk",
-     "lat": 40.8088,
-     "lng": -73.9521,
-     "note": "Speakeasy artistique, jazz live le mardi.",
-     "place": "r036"
-    },
-    {
-     "name": "Hotel Theresa",
-     "lat": 40.8095,
-     "lng": -73.9499,
-     "note": "« Le Waldorf de Harlem », où Fidel Castro et Malcolm X se rencontrèrent en 1960."
-    }
-   ],
-   "gf": "r037",
-   "walkMinutes": 7,
-   "desc": "Trente minutes au cœur musical de Harlem : l'Apollo Theater, le speakeasy Sugar Monk et l'ancien Hotel Theresa. À faire en début de soirée, avant un concert ou un verre."
   },
   {
    "id": "w12",
@@ -497,6 +399,17 @@
     }
    ],
    "gf": "r031",
+   "safety": {
+    "level": "soir",
+    "text": "Très fréquenté de jour comme le soir. La nuit, restez sur les rues passantes et éclairées."
+   },
+   "cafe": {
+    "place": "r330",
+    "name": "787 Coffee",
+    "address": "204 W 10th St",
+    "rating": "4,9/5 (5013 avis Google)",
+    "note": ""
+   },
    "walkMinutes": 17,
    "desc": "Une heure de flânerie dans les plus jolies rues du West Village : Grove Court, la maison Twin Peaks, Commerce Street, St. Luke's Place, Bleecker Street et les rues Perry et Charles. Pour les photos et les cafés."
   },
@@ -542,6 +455,11 @@
    ],
    "gf": "r114",
    "gfNote": "100 % sans gluten, à ≈ 15 min à pied de la 7th Avenue en descendant Union Street vers Gowanus.",
+   "cafe": {
+    "name": "Poetica Coffee",
+    "address": "240 7th Ave",
+    "rating": "4,8/5 (348 avis Google)"
+   },
    "walkMinutes": 32,
    "desc": "Une heure dans Park Slope, de Grand Army Plaza aux brownstones de Montgomery Place et Carroll Street, puis la 7e Avenue et la grande pelouse de Prospect Park. Pause sans gluten possible chez Sixteen Mill, à 15 minutes à pied."
   },
@@ -599,6 +517,13 @@
    ],
    "gf": "r116",
    "gfNote": "100 % sans gluten, Columbus Ave entre 83e et 84e : un pâté de maisons à l'est entre Zabar's et Barney Greengrass.",
+   "cafe": {
+    "place": "r026",
+    "name": "TAP NYC",
+    "address": "267 Columbus Ave (72nd St), Upper West Side",
+    "rating": "4,7/5 (1778 avis Google)",
+    "note": ""
+   },
    "walkMinutes": 35,
    "desc": "Deux heures dans l'Upper West Side des comédies romantiques : le Café Luxembourg de « Quand Harry rencontre Sally », Verdi Square, Zabar's et Barney Greengrass de « Vous avez un message », l'immeuble d'« Only Murders in the Building », la maison de Kathleen Kelly et le jardin fleuri de Riverside Park de la scène finale. Pause pâtisserie sans gluten chez Posh Pop."
   },
@@ -656,6 +581,13 @@
    ],
    "gf": "r026",
    "gfNote": "100 % sans gluten, Columbus Ave et 72e rue : à 2 rues du départ, pour un café avant d'entrer dans le parc.",
+   "cafe": {
+    "place": "r026",
+    "name": "TAP NYC",
+    "address": "267 Columbus Ave (72nd St), Upper West Side",
+    "rating": "4,7/5 (1778 avis Google)",
+    "note": ""
+   },
    "walkMinutes": 34,
    "desc": "Une heure dans Central Park de décor en décor : le Dakota, Bethesda Terrace, Bow Bridge, le Loeb Boathouse de Sally et de Carrie, l'allée des ormes, la patinoire de « Serendipity » et le Gapstow Bridge. Café sans gluten chez TAP avant d'entrer dans le parc."
   },
@@ -695,6 +627,17 @@
     }
    ],
    "gf": "r118",
+   "safety": {
+    "level": "soir",
+    "text": "Très fréquenté de jour comme le soir. La nuit, restez sur les rues passantes et éclairées."
+   },
+   "cafe": {
+    "place": "r118",
+    "name": "Bub's Bakery",
+    "address": "325 Lafayette St, NoHo",
+    "rating": "4,5/5 (395 avis Google)",
+    "note": ""
+   },
    "walkMinutes": 25,
    "desc": "Une heure sur les pas de Harry et Sally à Downtown : l'arche de Washington Square, le Puck Building de la fête du Nouvel An, puis Katz's et sa table culte. Pâtisseries 100 % sans gluten chez Bub's, juste en face du Puck Building."
   },
@@ -741,6 +684,13 @@
    ],
    "gf": "r122",
    "gfNote": "100 % sans gluten, 535 Hudson St (angle Charles St) : à 3 rues de Perry Street.",
+   "cafe": {
+    "place": "r330",
+    "name": "787 Coffee",
+    "address": "204 W 10th St",
+    "rating": "4,9/5 (5013 avis Google)",
+    "note": ""
+   },
    "walkMinutes": 18,
    "desc": "Une heure dans le New York de Carrie : le jardin du mariage de Miranda, le perron de Perry Street, les cupcakes de Magnolia Bakery, puis les pavés du Meatpacking où s'installe Samantha et l'entrée de la High Line. Pause sans gluten chez Wild, sur Hudson Street."
   },
@@ -780,6 +730,11 @@
    ],
    "gf": "r025",
    "gfNote": "Options sans gluten, 785 Lexington Ave (61e rue) : à 2 rues du départ.",
+   "cafe": {
+    "name": "787 Coffee",
+    "address": "401 E 58th St",
+    "rating": "4,9/5 (3000 avis Google)"
+   },
    "walkMinutes": 14,
    "desc": "Une heure de comédie romantique côté East Side : Bloomingdale's (« Serendipity », « Manhattan »), le salon de thé Serendipity 3, le téléphérique de Roosevelt Island et la vue sur le Queensboro Bridge de l'affiche de « Manhattan » de Woody Allen. Pause sans gluten chez Lilli and Loo."
   },
@@ -819,6 +774,11 @@
    ],
    "gf": "r143",
    "gfNote": "Options sans gluten, 2 Renwick St (angle Canal St) : à 8 min à pied au nord de la caserne.",
+   "cafe": {
+    "name": "787 Coffee",
+    "address": "93 Worth St",
+    "rating": "4,9/5 (4000 avis Google)"
+   },
    "walkMinutes": 11,
    "desc": "Trente minutes dans les rues pavées de Tribeca : la caserne de « S.O.S. Fantômes », la ruelle de Staple Street et sa passerelle, les maisons fédérales de Harrison Street et le petit Duane Park. Calme, photogénique, parfait en fin d'après-midi."
   },
@@ -864,226 +824,13 @@
    ],
    "gf": "r123",
    "gfNote": "Options sans gluten, 12 E 22nd St : à 1 rue de Madison Square Park.",
+   "cafe": {
+    "name": "Devoción",
+    "address": "25 E 20th St",
+    "rating": "4,5/5 (1100 avis Google)"
+   },
    "walkMinutes": 16,
    "desc": "Une heure de vieux New York cosy : le marché fermier d'Union Square, Pete's Tavern (1864), les façades douces du Block Beautiful, les grilles de Gramercy Park, jusqu'au Flatiron Building. Pause sans gluten chez COQODAQ."
-  },
-  {
-   "id": "w21",
-   "zone": "Uptown",
-   "title": "Mount Morris Park, les brownstones de Harlem",
-   "theme": "Flânerie",
-   "duration": 60,
-   "area": "Harlem",
-   "start": "125 St (lignes 2 et 3)",
-   "stops": [
-    {
-     "name": "Lenox Avenue entre 122e et 123e",
-     "lat": 40.80226,
-     "lng": -73.94963,
-     "note": "La rangée de maisons 1880 à grands perrons, l'image même du brownstone de Harlem."
-    },
-    {
-     "name": "West 122nd Street",
-     "lat": 40.80555,
-     "lng": -73.94646,
-     "note": "Entre Lenox et Mount Morris Park West : façades néo-romanes, vitraux et grilles en fer forgé."
-    },
-    {
-     "name": "Mount Morris Park West",
-     "lat": 40.80407,
-     "lng": -73.94627,
-     "note": "Les hôtels particuliers face au parc, parmi les plus grands de Harlem."
-    },
-    {
-     "name": "Tour de guet de Marcus Garvey Park",
-     "lat": 40.80411,
-     "lng": -73.94359,
-     "note": "La dernière tour de guet des pompiers de New York (1856), restaurée et remise en place en 2019, visible depuis l'acropole rocheuse du parc."
-    },
-    {
-     "name": "West 120th Street",
-     "lat": 40.80392,
-     "lng": -73.94672,
-     "note": "Une des plus jolies rues du quartier historique ; Maya Angelou vivait au n° 58. Rue piétonne certains week-ends."
-    }
-   ],
-   "gf": "r018",
-   "gfNote": "Options sans gluten, Park Ave et 119e rue : à 3 rues à l'est du parc.",
-   "season": "Halloween : Lenox Avenue et les rues autour du parc sont parmi les plus décorées de Harlem.",
-   "walkMinutes": 18,
-   "desc": "Une heure de brownstones et de perrons autour de Marcus Garvey Park : Lenox Avenue entre 122e et 123e, West 122nd Street, Mount Morris Park West, Tour de guet de Marcus Garvey Park et West 120th Street. Pause avec options sans gluten chez The Good Good."
-  },
-  {
-   "id": "w22",
-   "zone": "Uptown",
-   "title": "Astor Row et les rues colorées de Central Harlem",
-   "theme": "Flânerie",
-   "duration": 30,
-   "area": "Harlem",
-   "start": "125 St (lignes 2 et 3)",
-   "stops": [
-    {
-     "name": "West 127th Street",
-     "lat": 40.8082,
-     "lng": -73.94302,
-     "note": "Entre la 5e Avenue et Lenox : rangée de maisons de brique rouge sous les arbres, très calme."
-    },
-    {
-     "name": "Astor Row (West 130th Street)",
-     "lat": 40.80966,
-     "lng": -73.94062,
-     "note": "Entre la 5e Avenue et Lenox : maisons de 1880-1883 avec vérandas en bois et jardins devant, un air de Sud des États-Unis unique à Manhattan."
-    },
-    {
-     "name": "West 131st Street",
-     "lat": 40.81199,
-     "lng": -73.94417,
-     "note": "Entre Lenox et Adam Clayton Powell : brownstones de toutes les couleurs, dans le quartier historique des 130e-132e rues."
-    },
-    {
-     "name": "Schomburg Center",
-     "lat": 40.81465,
-     "lng": -73.94099,
-     "note": "Pour finir : expositions gratuites sur la culture noire, et l'œuvre « Rivers » de Langston Hughes au sol du hall."
-    }
-   ],
-   "gfNote": "Pas de pause 100 % sans gluten vérifiée sur ce trajet ; la plus proche est The Good Good (options), Park Ave et 119e rue.",
-   "walkMinutes": 17,
-   "desc": "Trente minutes dans les rues les plus colorées de Central Harlem, jusqu'aux vérandas d'Astor Row : West 127th Street, Astor Row (West 130th Street), West 131st Street et Schomburg Center."
-  },
-  {
-   "id": "w23",
-   "zone": "Uptown",
-   "title": "Strivers' Row, rue par rue",
-   "theme": "Flânerie",
-   "duration": 60,
-   "area": "Harlem",
-   "start": "135 St (lignes 2 et 3)",
-   "stops": [
-    {
-     "name": "West 137th Street",
-     "lat": 40.8169,
-     "lng": -73.94395,
-     "note": "Entre Adam Clayton Powell et Frederick Douglass : façades Renaissance à bow-windows qui ondulent le long du trottoir (décor du film « Passing »)."
-    },
-    {
-     "name": "West 138th Street, côté sud",
-     "lat": 40.81727,
-     "lng": -73.94295,
-     "note": "Maisons de brique ocre de James Brown Lord (1891-1893)."
-    },
-    {
-     "name": "Ruelle de Strivers' Row",
-     "lat": 40.81772,
-     "lng": -73.94398,
-     "note": "Entre les deux rues : la ruelle de service et le panneau « Private road, walk your horses », relique de l'âge d'or."
-    },
-    {
-     "name": "West 139th Street, côté nord",
-     "lat": 40.81849,
-     "lng": -73.94387,
-     "note": "Les maisons de Stanford White, en brique sombre et terre cuite ; ici vécurent musiciens et médecins de la Harlem Renaissance."
-    },
-    {
-     "name": "St. Nicholas Park",
-     "lat": 40.81729,
-     "lng": -73.94904,
-     "note": "Montée par les escaliers boisés vers Hamilton Heights."
-    }
-   ],
-   "gfNote": "Pas de pause sans gluten vérifiée à proximité ; Mushtari Cafe (r037) est à confirmer.",
-   "season": "Halloween : Strivers' Row joue le jeu, perrons décorés et enfants costumés.",
-   "walkMinutes": 12,
-   "desc": "Une heure dans les trois rues de Strivers' Row, façade par façade : West 137th Street, West 138th Street, côté sud, Ruelle de Strivers' Row, West 139th Street, côté nord et St. Nicholas Park."
-  },
-  {
-   "id": "w24",
-   "zone": "Uptown",
-   "title": "Hamilton Heights et Sugar Hill",
-   "theme": "Flânerie",
-   "duration": 60,
-   "area": "Harlem",
-   "start": "137 St–City College (ligne 1)",
-   "stops": [
-    {
-     "name": "City College (Shepard Hall)",
-     "lat": 40.82,
-     "lng": -73.9497,
-     "note": "Le campus néogothique en schiste et terre cuite blanche, comme un Oxford de Harlem."
-    },
-    {
-     "name": "Hamilton Grange",
-     "lat": 40.82136,
-     "lng": -73.9473,
-     "note": "La maison de campagne d'Alexander Hamilton (1802), déplacée dans St. Nicholas Park ; visite gratuite."
-    },
-    {
-     "name": "Convent Avenue entre 141e et 145e",
-     "lat": 40.82381,
-     "lng": -73.94719,
-     "note": "L'une des plus belles avenues de Manhattan : maisons à pignons, tourelles et perrons ; le n° 339 a servi de décor à « La Famille Tenenbaum »."
-    },
-    {
-     "name": "Hamilton Terrace",
-     "lat": 40.82339,
-     "lng": -73.94633,
-     "note": "Une petite rue en courbe, très calme, bordée de maisons 1890."
-    },
-    {
-     "name": "West 147th Street (n° 401-409)",
-     "lat": 40.82562,
-     "lng": -73.94406,
-     "note": "Courte rangée brique et calcaire, grilles en fer forgé sur les murets."
-    },
-    {
-     "name": "409 Edgecombe Avenue",
-     "lat": 40.82935,
-     "lng": -73.94002,
-     "note": "Sur la crête de Sugar Hill : l'immeuble où vécurent W. E. B. Du Bois et Thurgood Marshall ; vue sur le Bronx depuis le parc en face."
-    }
-   ],
-   "gfNote": "Pas de pause sans gluten vérifiée dans le quartier : prévoir un en-cas.",
-   "season": "Halloween : Convent Avenue et la 144e rue vers Hamilton Terrace sont très décorées.",
-   "walkMinutes": 24,
-   "desc": "Une heure sur la colline de Sugar Hill, entre maisons à tourelles et campus gothique : City College (Shepard Hall), Hamilton Grange, Convent Avenue entre 141e et 145e, Hamilton Terrace, West 147th Street (n° 401-409) et 409 Edgecombe Avenue."
-  },
-  {
-   "id": "w25",
-   "zone": "Uptown",
-   "title": "Sylvan Terrace et le manoir Morris-Jumel",
-   "theme": "Histoire",
-   "duration": 30,
-   "area": "Washington Heights",
-   "start": "163 St–Amsterdam Av (ligne C)",
-   "stops": [
-    {
-     "name": "Sylvan Terrace",
-     "lat": 40.83468,
-     "lng": -73.93932,
-     "note": "Une ruelle pavée bordée de 20 maisons en bois identiques (1882), comme figées dans le temps."
-    },
-    {
-     "name": "Morris-Jumel Mansion",
-     "lat": 40.83443,
-     "lng": -73.93858,
-     "note": "La plus vieille maison de Manhattan (1765), QG de Washington en 1776 ; Lin-Manuel Miranda y a écrit deux chansons d'« Hamilton ». Le jardin est gratuit."
-    },
-    {
-     "name": "Jumel Terrace",
-     "lat": 40.83468,
-     "lng": -73.93886,
-     "note": "La petite rue de maisons en brique qui longe le parc du manoir."
-    },
-    {
-     "name": "Roger Morris Park",
-     "lat": 40.83466,
-     "lng": -73.93839,
-     "note": "Le jardin en terrasse du manoir, avec vue vers la Harlem River."
-    }
-   ],
-   "gfNote": "Pas de pause sans gluten vérifiée dans le quartier.",
-   "walkMinutes": 2,
-   "desc": "Trente minutes hors du temps à Washington Heights : Sylvan Terrace, Morris-Jumel Mansion, Jumel Terrace et Roger Morris Park."
   },
   {
    "id": "w26",
@@ -1121,6 +868,11 @@
    ],
    "gfNote": "Pas de pause sans gluten vérifiée : pique-nique conseillé.",
    "season": "Automne : les falaises des Palisades rougissent en octobre. Printemps : le Heather Garden en fleurs.",
+   "cafe": {
+    "name": "Buunni Coffee",
+    "address": "213 Pinehurst Ave",
+    "rating": "4,7/5 (423 avis Google)"
+   },
    "walkMinutes": 16,
    "desc": "Trente minutes de jardins et de vues sur l'Hudson tout au nord de Manhattan : Margaret Corbin Circle, Heather Garden, Linden Terrace et The Met Cloisters."
   },
@@ -1167,6 +919,13 @@
    "gf": "r026",
    "gfNote": "100 % sans gluten, Columbus Ave et 72e rue : à 3 rues du départ.",
    "season": "Halloween : West 69th Street est la rue la plus décorée de l'Upper West Side, foule le soir du 31.",
+   "cafe": {
+    "place": "r023",
+    "name": "Modern Bread & Bagel",
+    "address": "472 Columbus Ave",
+    "rating": "4,3/5 (1817 avis Google)",
+    "note": ""
+   },
    "walkMinutes": 13,
    "desc": "Une heure dans les rues à perrons entre Central Park et le Muséum : West 69th Street, West 71st Street, West 74th Street, West 76th Street et Theodore Roosevelt Park. Pause 100 % sans gluten chez TAP NYC."
   },
@@ -1212,6 +971,11 @@
    ],
    "gfNote": "Pas de pause sans gluten sur le trajet ; Polanco Social et Posh Pop (Columbus, 82e-84e) sont à 10 min en métro.",
    "season": "Printemps : les cerisiers de Riverside Park (Cherry Walk, à partir de la 100e) en avril.",
+   "cafe": {
+    "name": "Green Lane Coffee",
+    "address": "204 W 96th St",
+    "rating": "4,8/5 (121 avis Google)"
+   },
    "walkMinutes": 23,
    "desc": "Une heure entre un village anglais caché et les hôtels particuliers de Riverside Drive : Pomander Walk, Statue de Jeanne d'Arc, Riverside Drive vers la 100e, Riverside Drive et West 105th Street et Straus Park."
   },
@@ -1257,6 +1021,11 @@
    ],
    "gf": "r024",
    "gfNote": "100 % sans gluten, Lexington Ave et 84e rue : à 10 min à pied à l'ouest.",
+   "cafe": {
+    "name": "Green Lane Coffee",
+    "address": "1582 1st Ave",
+    "rating": "4,6/5 (194 avis Google)"
+   },
    "walkMinutes": 12,
    "desc": "Une heure au bord de l'East River, côté Yorkville : Henderson Place, Carl Schurz Park, John Finley Walk, Gracie Mansion et East End Avenue. Pause 100 % sans gluten chez By the Way Bakery."
   },
@@ -1303,6 +1072,11 @@
    "gf": "r142",
    "gfNote": "Options sans gluten, 2e Avenue entre 77e et 78e rues : à 10 min de East 78th Street.",
    "season": "Halloween : East 78th Street et les rues entre la 5e et Madison (67e-74e) sont très décorées.",
+   "cafe": {
+    "name": "787 Coffee",
+    "address": "228 E 80th St",
+    "rating": "4,9/5 (4100 avis Google)"
+   },
    "walkMinutes": 22,
    "desc": "Une heure dans les rues résidentielles les plus élégantes de l'Upper East Side : East 69th Street, Remises de East 73rd Street, East 78th Street, Madison Avenue et Rhinelander Mansion. Pause avec options sans gluten chez Uva."
   },
@@ -1348,6 +1122,11 @@
    ],
    "gf": "r138",
    "gfNote": "100 % sans gluten, 162 E 55th St : entre Sutton et Beekman.",
+   "cafe": {
+    "name": "787 Coffee",
+    "address": "401 E 58th St",
+    "rating": "4,9/5 (3000 avis Google)"
+   },
    "walkMinutes": 28,
    "desc": "Une heure dans les enclaves résidentielles cachées de Midtown East : Treadwell Farm (East 61st et 62nd), Sutton Square, Sutton Place Park, Beekman Place et Turtle Bay Gardens. Pause 100 % sans gluten chez Kati Shop."
   },
@@ -1388,6 +1167,11 @@
    "gf": "r138",
    "gfNote": "100 % sans gluten, 104 W 37th St (Kati Shop) : à 5 min à l'ouest de la Morgan Library.",
    "season": "Fin mai et mi-juillet : depuis le pont de Tudor City, le soleil couchant s'aligne dans la 42e rue (Manhattanhenge).",
+   "cafe": {
+    "name": "Gold Coffee",
+    "address": "491 3rd Ave",
+    "rating": "4,9/5 (2000 avis Google)"
+   },
    "walkMinutes": 18,
    "desc": "Trente minutes de recoins cachés à deux pas de Grand Central : Tudor City, Tudor City Greens, Sniffen Court et The Morgan Library & Museum. Pause 100 % sans gluten chez Kati Shop."
   },
@@ -1435,6 +1219,11 @@
    "gf": "r023",
    "gfNote": "100 % sans gluten, 139 W 14th St (Modern Bread & Bagel) : à 10 min au sud.",
    "season": "Halloween : West 21st et 22nd Streets entre la 8e et la 10e Avenue sont très décorées.",
+   "cafe": {
+    "name": "Citizen of Chelsea",
+    "address": "401 W 25th St",
+    "rating": "4,7/5 (6000 avis Google)"
+   },
    "walkMinutes": 14,
    "desc": "Une heure dans le Chelsea du XIXe siècle, avant la High Line : Cushman Row, General Theological Seminary (Chelsea Square), St. Peter's Chelsea, West 22nd Street et High Line, accès 23e rue. Pause 100 % sans gluten chez Modern Bread & Bagel."
   },
@@ -1487,6 +1276,13 @@
    "gf": "r144",
    "gfNote": "Options sans gluten, 18 Greenwich Ave : à 1 rue de la bibliothèque.",
    "season": "Halloween : West 10th et West 11th Streets entre la 5e et la 6e Avenue rivalisent de décorations, et la grande parade du Village remonte la 6e Avenue le soir du 31.",
+   "cafe": {
+    "place": "r330",
+    "name": "787 Coffee",
+    "address": "204 W 10th St",
+    "rating": "4,9/5 (5013 avis Google)",
+    "note": ""
+   },
    "walkMinutes": 14,
    "desc": "Une heure de ruelles pavées et d'impasses cachées autour de Washington Square : Washington Mews, MacDougal Alley, West 10th Street entre 5e et 6e, Patchin Place, Jefferson Market Library et West 11th Street entre 5e et 6e. Pause avec options sans gluten chez Rosemary's West Village."
   },
@@ -1538,6 +1334,13 @@
    ],
    "gf": "r139",
    "gfNote": "Options sans gluten, 681 Washington St (angle Charles St) : sur le trajet.",
+   "cafe": {
+    "place": "r040",
+    "name": "Hungry Llama",
+    "address": "679 Washington St, West Village",
+    "rating": "4,7/5 (412 avis Google)",
+    "note": ""
+   },
    "walkMinutes": 20,
    "desc": "Une heure dans le Village le plus calme, jusqu'au coucher de soleil sur l'Hudson : Abingdon Square, Bank Street, Jardin de St. Luke in the Fields, 121 Charles Street, Weehawken Street et Hudson River Park, Pier 45. Pause avec options sans gluten chez Ciccio Cincin."
   },
@@ -1583,6 +1386,13 @@
    ],
    "gf": "r118",
    "gfNote": "100 % sans gluten, 325 Lafayette St : à 3 rues au nord de Crosby Street.",
+   "cafe": {
+    "place": "r118",
+    "name": "Bub's Bakery",
+    "address": "325 Lafayette St, NoHo",
+    "rating": "4,5/5 (395 avis Google)",
+    "note": ""
+   },
    "walkMinutes": 21,
    "desc": "Une heure le nez en l'air dans SoHo : Greene Street, The New York Earth Room, Prince Street, Haughwout Building et Crosby Street. Pause 100 % sans gluten chez Bub's Bakery."
   },
@@ -1629,6 +1439,13 @@
    "gf": "r032",
    "gfNote": "Options sans gluten, 235 Mulberry St (Rubirosa) : pizza sans gluten réputée.",
    "season": "Septembre : la fête de San Gennaro sur Mulberry Street (11 jours). Décembre : guirlandes sur Mott et Elizabeth.",
+   "cafe": {
+    "place": "r118",
+    "name": "Bub's Bakery",
+    "address": "325 Lafayette St, NoHo",
+    "rating": "4,5/5 (395 avis Google)",
+    "note": ""
+   },
    "walkMinutes": 14,
    "desc": "Une heure dans les petites rues de Nolita et de Little Italy : Elizabeth Street Garden, Mott Street, Basilique Old St. Patrick's, Prince Street et Mulberry Street (Little Italy). Pause avec options sans gluten chez Rubirosa."
   },
@@ -1668,6 +1485,13 @@
    ],
    "gf": "r143",
    "gfNote": "Options sans gluten, 2 Renwick St (angle Canal St) : à 5 min au sud.",
+   "cafe": {
+    "place": "r028",
+    "name": "Senza Gluten Cafe & Bakery",
+    "address": "171 Sullivan St",
+    "rating": "4,6/5 (424 avis Google)",
+    "note": ""
+   },
    "walkMinutes": 9,
    "desc": "Trente minutes dans le plus bel ensemble de maisons fédérales de New York : Charlton Street, King Street, Vandam Street et Hudson Street vers Canal. Pause avec options sans gluten chez Lindens."
   },
@@ -1719,6 +1543,13 @@
    ],
    "gf": "r126",
    "gfNote": "Options sans gluten, 230 E 9th St (Cha-An) : salon de thé japonais, à 1 rue de St. Mark's.",
+   "cafe": {
+    "place": "r126",
+    "name": "Cha-An Teahouse",
+    "address": "230 E 9th St (1er étage), East Village",
+    "rating": "4,2/5 (1336 avis Google)",
+    "note": ""
+   },
    "walkMinutes": 17,
    "desc": "Une heure dans l'East Village historique, du vieux Stuyvesant au parc de quartier : Stuyvesant Street et Renwick Triangle, St. Mark's Church in-the-Bowery, Ottendorfer Library, East 10th Street face au parc, Tompkins Square Park et Maison de Charlie Parker. Pause avec options sans gluten chez Cha-An Teahouse."
   },
@@ -1765,6 +1596,13 @@
    "gf": "r110",
    "gfNote": "100 % sans gluten, 536 E 5th St (Odo) : entre l'avenue A et l'avenue B.",
    "season": "Les jardins ouvrent surtout le week-end, d'avril à octobre (horaires affichés à chaque grille).",
+   "cafe": {
+    "place": "r117",
+    "name": "Crepe Master & Align Coffee",
+    "address": "123 E 7th St",
+    "rating": "4,9/5 (827 avis Google)",
+    "note": ""
+   },
    "walkMinutes": 15,
    "desc": "Une heure de jardin partagé en jardin partagé dans le Loisaida : Le Petit Versailles, 6th Street and Avenue B Garden, 6BC Botanical Garden, La Plaza Cultural et Avenue C (Loisaida). Pause 100 % sans gluten chez Odo East Village."
   },
@@ -1804,6 +1642,15 @@
    ],
    "gf": "r109",
    "gfNote": "100 % sans gluten, 125 Canal St (KIMMI) : au départ.",
+   "safety": {
+    "level": "soir",
+    "text": "Très fréquenté de jour comme le soir. La nuit, restez sur les rues passantes et éclairées."
+   },
+   "cafe": {
+    "name": "Embriago Coffee",
+    "address": "5 Rivington St",
+    "rating": "4,8/5 (478 avis Google)"
+   },
    "walkMinutes": 20,
    "desc": "Une heure dans le Chinatown des habitants, idéalement avant 10 h : Sara D. Roosevelt Park, jardin aux oiseaux, Museum at Eldridge Street, Grand Street et Seward Park. Pause 100 % sans gluten chez KIMMI."
   },
@@ -1849,6 +1696,13 @@
    ],
    "gf": "r033",
    "gfNote": "100 % sans gluten, 100 Pearl St (Twenty One Grains) : à 2 rues de Hanover Square.",
+   "cafe": {
+    "place": "r332",
+    "name": "Conwell Coffee & Cocktail Hall",
+    "address": "6 Hanover St",
+    "rating": "4,3/5 (1022 avis Google)",
+    "note": ""
+   },
    "walkMinutes": 13,
    "desc": "Une heure dans le New York du XVIIIe siècle, au pied des tours : Elizabeth Seton Shrine, Bowling Green, Fraunces Tavern, Stone Street et Hanover Square. Pause 100 % sans gluten chez Twenty One Grains."
   },
@@ -1889,6 +1743,11 @@
    ],
    "gfNote": "Pas de pause sans gluten vérifiée sur l'île.",
    "season": "Printemps : les cerisiers de la promenade ouest fleurissent en avril, souvent plus tôt qu'à Central Park.",
+   "cafe": {
+    "name": "Cafe Aviva",
+    "address": "559 Main St",
+    "rating": "4,8/5 (154 avis Google)"
+   },
    "walkMinutes": 50,
    "desc": "Une heure sur l'île au milieu de l'East River, en téléphérique : Renwick Ruin, Four Freedoms Park, Blackwell House et Phare de Roosevelt Island."
   },
@@ -1928,6 +1787,11 @@
    ],
    "gfNote": "Pas de pause sans gluten vérifiée : chocolat chaud à emporter dans les stands du quartier.",
    "season": "De Thanksgiving au 1er janvier, de 17 h à 21 h environ ; éviter les samedis soir, très bondés.",
+   "cafe": {
+    "name": "Twist Coffee",
+    "address": "7824 13th Ave",
+    "rating": "4,6/5 (146 avis Google)"
+   },
    "walkMinutes": 7,
    "desc": "Trente minutes au milieu des maisons les plus illuminées de New York : 84th Street et 11th Avenue, 84th Street entre 11th et 12th Avenue, 83rd Street et 85th et 86th Street vers la 13th Avenue."
   },
@@ -1979,6 +1843,11 @@
    ],
    "gf": "r147",
    "gfNote": "Options sans gluten, 457 Court St (Frankies 457) : à 10 min au sud.",
+   "cafe": {
+    "name": "Bolo Bolo Café & Bakery",
+    "address": "196 Court St",
+    "rating": "4,8/5 (376 avis Google)"
+   },
    "walkMinutes": 17,
    "desc": "Une heure dans les allées secrètes de Cobble Hill : Warren Place Mews, Strong Place, Tompkins Place, Cobble Hill Park, Verandah Place et Clinton Street. Pause avec options sans gluten chez Frankies 457 Spuntino."
   },
@@ -2025,6 +1894,11 @@
    "gf": "r147",
    "gfNote": "Options sans gluten, 457 Court St (Frankies 457) : sur le trajet.",
    "season": "Halloween : Carroll Gardens est l'un des quartiers les plus décorés de Brooklyn. Décembre : crèches et guirlandes dans les jardins.",
+   "cafe": {
+    "name": "Still Life",
+    "address": "573 Sackett St",
+    "rating": "4,8/5 (162 avis Google)"
+   },
    "walkMinutes": 15,
    "desc": "Une heure dans le quartier italien des jardins de devant : Carroll Street, President Street, Carroll Park, Court Street et 1st Place et 2nd Place. Pause avec options sans gluten chez Frankies 457 Spuntino."
   },
@@ -2071,6 +1945,11 @@
    "gf": "r033",
    "gfNote": "100 % sans gluten, DeKalb Market Hall (Twenty One Grains) : à 15 min à pied vers Downtown Brooklyn.",
    "season": "Décembre : couronnes et guirlandes sur toutes les portes ; Halloween très fêté sur Willow et Pierrepont.",
+   "cafe": {
+    "name": "Nako",
+    "address": "18 Columbia Pl",
+    "rating": "4,7/5 (229 avis Google)"
+   },
    "walkMinutes": 16,
    "desc": "Une heure dans les plus vieilles rues de Brooklyn Heights : Middagh Street, Cranberry Street, Willow Street, Grace Court Alley et Remsen Street et Montague Terrace. Pause 100 % sans gluten chez Twenty One Grains."
   },
@@ -2121,6 +2000,11 @@
     }
    ],
    "gfNote": "Pas de pause sans gluten vérifiée dans le quartier.",
+   "cafe": {
+    "name": "Moka & Co",
+    "address": "725 Fulton St",
+    "rating": "4,7/5 (1600 avis Google)"
+   },
    "walkMinutes": 33,
    "desc": "Une heure sous les platanes de Fort Greene puis parmi les hôtels particuliers de Clinton Hill : South Portland Avenue, South Oxford Street, Fort Greene Park, Washington Park (DeKalb Ave), Clinton Avenue et Pratt Institute."
   },
@@ -2166,6 +2050,11 @@
    ],
    "gfNote": "Pas de pause sans gluten vérifiée dans le quartier.",
    "season": "Halloween : la maison à l'angle d'Argyle et Albemarle et tout le quartier entre Albemarle et Cortelyou sont spectaculaires.",
+   "cafe": {
+    "name": "Bad Therapy",
+    "address": "1008 Cortelyou Rd",
+    "rating": "4,7/5 (266 avis Google)"
+   },
    "walkMinutes": 39,
    "desc": "Une heure parmi les grandes maisons victoriennes en bois de Flatbush : Argyle Road, Albemarle Road, Marlborough Road, Ditmas Avenue et Cortelyou Road."
   },
@@ -2210,6 +2099,11 @@
     }
    ],
    "gfNote": "Pas de pause sans gluten vérifiée dans le quartier.",
+   "cafe": {
+    "name": "Coffee Break Cafe",
+    "address": "11 Winthrop St",
+    "rating": "4,9/5 (112 avis Google)"
+   },
    "walkMinutes": 19,
    "desc": "Une heure dans un quartier de maisons de famille au sud de Prospect Park : Lefferts Historic House, Midwood Street, Rutland Road, Fenimore Street et Maple Street."
   },
@@ -2255,47 +2149,13 @@
    ],
    "gf": "r151",
    "gfNote": "Options sans gluten, 849 Manhattan Ave (Fornino) : pizza sans gluten, en fin de balade. Uzuki (100 %) est à 10 min.",
+   "cafe": {
+    "name": "Pueblo Querido Coffee Roasters",
+    "address": "195 Greenpoint Ave",
+    "rating": "4,8/5 (317 avis Google)"
+   },
    "walkMinutes": 22,
    "desc": "Une heure dans le Greenpoint polonais, jusqu'au fleuve : Milton Street, Franklin Street, Kent Street, WNYC Transmitter Park et Manhattan Avenue. Pause avec options sans gluten chez Fornino."
-  },
-  {
-   "id": "w52",
-   "zone": "Brooklyn",
-   "title": "Bed-Stuy, Hancock Street et Jefferson Avenue",
-   "theme": "Architecture",
-   "duration": 60,
-   "area": "Bed-Stuy",
-   "start": "Nostrand Av (ligne A)",
-   "stops": [
-    {
-     "name": "Hancock Street",
-     "lat": 40.6828,
-     "lng": -73.94654,
-     "note": "L'hôtel particulier dessiné par Montrose Morris au coin de Marcy, et des brownstones splendides jusqu'à Nostrand."
-    },
-    {
-     "name": "Jefferson Avenue",
-     "lat": 40.68301,
-     "lng": -73.95169,
-     "note": "Façades en grès et perrons doubles, rue large et calme."
-    },
-    {
-     "name": "Herbert Von King Park",
-     "lat": 40.68978,
-     "lng": -73.94664,
-     "note": "Le parc du quartier, amphithéâtre et concerts l'été."
-    },
-    {
-     "name": "Halsey Street",
-     "lat": 40.68251,
-     "lng": -73.94193,
-     "note": "Encore des brownstones, jusqu'à Lewis Avenue."
-    }
-   ],
-   "gf": "r129",
-   "gfNote": "Options sans gluten, 350 Lewis Ave (Saraghina) : pâte sans gluten sur demande, four commun.",
-   "walkMinutes": 36,
-   "desc": "Une heure parmi les plus beaux brownstones de Bed-Stuy : Hancock Street, Jefferson Avenue, Herbert Von King Park et Halsey Street. Pause avec options sans gluten chez Pizzeria Saraghina."
   },
   {
    "id": "w53",
@@ -2332,53 +2192,13 @@
     }
    ],
    "gfNote": "Pas de pause sans gluten vérifiée dans le quartier.",
+   "cafe": {
+    "name": "The Black Flamingo",
+    "address": "281 Van Brunt St",
+    "rating": "4,6/5 (286 avis Google)"
+   },
    "walkMinutes": 12,
    "desc": "Trente minutes dans le port de Red Hook, face à la Statue de la Liberté : Van Brunt Street, Pioneer Works, Valentino Pier et Louis Valentino Jr. Park."
-  },
-  {
-   "id": "w54",
-   "zone": "Queens",
-   "title": "Jackson Heights, jardins cachés et Paseo Park",
-   "theme": "Flânerie",
-   "duration": 60,
-   "area": "Jackson Heights",
-   "start": "Jackson Hts–Roosevelt Av (lignes E, F, M, R, 7)",
-   "stops": [
-    {
-     "name": "Diversity Plaza",
-     "lat": 40.74722,
-     "lng": -73.89189,
-     "note": "La place piétonne de la 37e Road : saris, sucreries indiennes et népalaises, momos."
-    },
-    {
-     "name": "Hawthorne Court",
-     "lat": 40.75053,
-     "lng": -73.88844,
-     "note": "Les immeubles-jardins (« garden apartments ») des années 1920 : cours intérieures privées, visibles par les grilles."
-    },
-    {
-     "name": "Paseo Park (34th Avenue)",
-     "lat": 40.7547,
-     "lng": -73.8865,
-     "note": "34th Avenue transformée en rue-parc sur 26 rues : vélos, enfants, joueurs de dominos, l'âme du quartier."
-    },
-    {
-     "name": "The Towers",
-     "lat": 40.75475,
-     "lng": -73.88692,
-     "note": "Immeubles de 1924 à toits de tuiles et jardins communs, dans le quartier historique."
-    },
-    {
-     "name": "Travers Park",
-     "lat": 40.75398,
-     "lng": -73.88926,
-     "note": "Marché fermier le dimanche toute l'année."
-    }
-   ],
-   "gf": "r124",
-   "gfNote": "Options sans gluten, 77-17 37th Ave (Arepa Lady) : arepas de maïs, naturellement sans gluten.",
-   "walkMinutes": 20,
-   "desc": "Une heure dans l'un des quartiers les plus divers du monde : Diversity Plaza, Hawthorne Court, Paseo Park (34th Avenue), The Towers et Travers Park. Pause avec options sans gluten chez Arepa Lady."
   },
   {
    "id": "w55",
@@ -2412,44 +2232,6 @@
    "season": "Printemps et automne, quand les jardins et les haies sont au plus beau.",
    "walkMinutes": 11,
    "desc": "Trente minutes dans un village anglais du Queens : Station Square, Greenway Terrace et Austin Street."
-  },
-  {
-   "id": "w56",
-   "zone": "Queens",
-   "title": "Ridgewood et Stockholm Street",
-   "theme": "Architecture",
-   "duration": 60,
-   "area": "Ridgewood",
-   "start": "Seneca Av (ligne M)",
-   "stops": [
-    {
-     "name": "Stockholm Street",
-     "lat": 40.70866,
-     "lng": -73.9136,
-     "note": "Entre Onderdonk et Woodward : la seule rue pavée de brique du Queens, bordée de 36 maisons en brique jaune (1907-1910)."
-    },
-    {
-     "name": "Église St. Aloysius",
-     "lat": 40.70778,
-     "lng": -73.91417,
-     "note": "Ses deux campaniles de 50 m dominent le quartier."
-    },
-    {
-     "name": "Woodward Avenue et Linden Street",
-     "lat": 40.69936,
-     "lng": -73.91354,
-     "note": "D'autres rangées de « Mathews flats » en brique ocre, typiques de Ridgewood."
-    },
-    {
-     "name": "Myrtle Avenue",
-     "lat": 40.7006,
-     "lng": -73.9065,
-     "note": "La grande rue commerçante : boulangeries et épiceries polonaises."
-    }
-   ],
-   "gfNote": "Pas de pause sans gluten vérifiée dans le quartier.",
-   "walkMinutes": 27,
-   "desc": "Une heure dans le Ridgewood des maisons en brique jaune : Stockholm Street, Église St. Aloysius, Woodward Avenue et Linden Street et Myrtle Avenue."
   },
   {
    "id": "w57",
@@ -2628,8 +2410,829 @@
    "gf": "r119",
    "gfNote": "100 % sans gluten, 119 Christopher St (Sushi Counter) : sur le trajet entre Christopher et West 4th.",
    "season": "Halloween : Bank, Perry et West 11th Streets sont très décorées. Décembre : couronnes sur toutes les portes et sapins vendus sur les trottoirs.",
+   "cafe": {
+    "place": "r330",
+    "name": "787 Coffee",
+    "address": "204 W 10th St",
+    "rating": "4,9/5 (5013 avis Google)",
+    "note": ""
+   },
    "walkMinutes": 26,
    "desc": "Deux heures dans le West Village, de rue en rue : West 8th Street, Christopher Street, West 4th Street, West 12th Street, West 11th Street, Bank Street, Barrow Street et Commerce Street. Pause 100 % sans gluten chez Sushi Counter."
+  },
+  {
+   "id": "w61",
+   "zone": "Uptown",
+   "title": "Morningside Heights, entre cathédrale et pâtisserie hongroise",
+   "theme": "Flânerie",
+   "duration": 60,
+   "area": "Morningside Heights",
+   "start": "Cathedral Pkwy–110 St (ligne 1)",
+   "stops": [
+    {
+     "name": "Hungarian Pastry Shop",
+     "lat": 40.80356,
+     "lng": -73.96368,
+     "note": "Le café des étudiants de Columbia depuis 1961 : tables serrées, strudel et café, on y écrit des heures."
+    },
+    {
+     "name": "Cathédrale St. John the Divine",
+     "lat": 40.80377,
+     "lng": -73.96178,
+     "note": "Une des plus grandes cathédrales du monde, toujours inachevée ; des paons se promènent dans le jardin sud."
+    },
+    {
+     "name": "Campus de Columbia",
+     "lat": 40.80822,
+     "lng": -73.96184,
+     "note": "Les marches de Low Library et la statue Alma Mater, au cœur d'un campus ouvert aux promeneurs."
+    },
+    {
+     "name": "Riverside Church",
+     "lat": 40.81179,
+     "lng": -73.96314,
+     "note": "L'église néogothique et son grand carillon ; vue depuis le parvis sur Riverside Park."
+    },
+    {
+     "name": "Sakura Park et Grant's Tomb",
+     "lat": 40.81299,
+     "lng": -73.96215,
+     "note": "Le petit parc japonais (cerisiers en avril) face au mausolée du général Grant."
+    }
+   ],
+   "gf": null,
+   "gfNote": "Pas de pause sans gluten vérifiée dans le quartier.",
+   "season": "Avril : les cerisiers de Sakura Park et de Riverside Park. Décembre : le grand concert du Nouvel An à la cathédrale.",
+   "walkMinutes": 20,
+   "desc": "Une heure autour de Columbia, de la pâtisserie hongroise aux paons de la cathédrale : Hungarian Pastry Shop, Cathédrale St. John the Divine, Campus de Columbia, Riverside Church et Sakura Park et Grant's Tomb."
+  },
+  {
+   "id": "w62",
+   "zone": "Uptown",
+   "title": "Central Park nord, le côté sauvage",
+   "theme": "Nature",
+   "duration": 60,
+   "area": "Central Park",
+   "start": "96 St (lignes B et C), puis entrée de la 100e rue sur Central Park West",
+   "stops": [
+    {
+     "name": "The Pool",
+     "lat": 40.7942,
+     "lng": -73.9568,
+     "note": "Un étang bordé de saules et d'érables, le coin le plus paisible du parc."
+    },
+    {
+     "name": "Glen Span Arch",
+     "lat": 40.7953,
+     "lng": -73.9585,
+     "note": "L'arche de pierre rustique qui ouvre sur le ravin."
+    },
+    {
+     "name": "The Ravine et The Loch",
+     "lat": 40.796,
+     "lng": -73.956,
+     "note": "Un ruisseau, des cascades et une vraie forêt : on oublie la ville."
+    },
+    {
+     "name": "Huddlestone Arch",
+     "lat": 40.7966,
+     "lng": -73.9545,
+     "note": "Une arche faite de gros blocs posés sans mortier."
+    },
+    {
+     "name": "Harlem Meer",
+     "lat": 40.7967,
+     "lng": -73.951,
+     "note": "Le lac du nord du parc, ses canards et ses pêcheurs (pêche gratuite, on relâche le poisson)."
+    }
+   ],
+   "gf": null,
+   "gfNote": "Pas de pause sans gluten vérifiée sur le trajet ; prévoir un en-cas.",
+   "season": "Automne : les érables du Pool et du North Woods sont parmi les plus beaux du parc (fin octobre-début novembre).",
+   "cafe": {
+    "place": "r108",
+    "name": "CUP @ The Africa Center",
+    "address": "1280 5th Ave (110th St)",
+    "rating": "4,5/5 (137 avis Google)",
+    "note": ""
+   },
+   "walkMinutes": 14,
+   "desc": "Une heure dans le coin le plus sauvage de Central Park, ruisseau, cascades et forêt : The Pool, Glen Span Arch, The Ravine et The Loch, Huddlestone Arch et Harlem Meer."
+  },
+  {
+   "id": "w63",
+   "zone": "Uptown",
+   "title": "Carnegie Hill, maisons en bois et Madison Avenue",
+   "theme": "Flânerie",
+   "duration": 60,
+   "area": "Upper East Side",
+   "start": "96 St (ligne 6)",
+   "stops": [
+    {
+     "name": "120 et 122 East 92nd Street",
+     "lat": 40.78343,
+     "lng": -73.95356,
+     "note": "Deux des dernières maisons en bois de Manhattan (1859 et 1871), avec leurs vérandas."
+    },
+    {
+     "name": "East 93rd Street",
+     "lat": 40.78483,
+     "lng": -73.95421,
+     "note": "Les hôtels particuliers Beaux-Arts entre Park et Madison, dont l'ancienne maison Baker et sa cour à calèches."
+    },
+    {
+     "name": "Church of the Heavenly Rest",
+     "lat": 40.78368,
+     "lng": -73.95819,
+     "note": "5e Avenue et 90e : l'église Art déco gothique face au parc."
+    },
+    {
+     "name": "Cooper Hewitt et son jardin",
+     "lat": 40.7843,
+     "lng": -73.9578,
+     "note": "Le musée du design dans l'hôtel particulier d'Andrew Carnegie, avec son grand jardin.",
+     "place": "r047"
+    },
+    {
+     "name": "Madison Avenue vers la 90e",
+     "lat": 40.78358,
+     "lng": -73.95701,
+     "note": "Le Madison Avenue des habitants : librairies, fleuristes, boutiques pour enfants."
+    }
+   ],
+   "gf": "r141",
+   "gfNote": "100 % sans gluten, 1260 Madison Ave (Noglu).",
+   "season": "Décembre : les sapins illuminés des terre-pleins de Park Avenue.",
+   "cafe": {
+    "place": "r130",
+    "name": "Glace",
+    "address": "1266 Madison Ave (90th-91st St), Upper East Side",
+    "rating": "4,2/5 (851 avis Google)",
+    "note": ""
+   },
+   "walkMinutes": 11,
+   "desc": "Une heure dans Carnegie Hill, entre maisons en bois et hôtels particuliers : 120 et 122 East 92nd Street, East 93rd Street, Church of the Heavenly Rest, Cooper Hewitt et son jardin et Madison Avenue vers la 90e. Pause 100 % sans gluten chez Noglu."
+  },
+  {
+   "id": "w64",
+   "zone": "Midtown",
+   "title": "Hell's Kitchen côté jardins",
+   "theme": "Flânerie",
+   "duration": 30,
+   "area": "Hell's Kitchen",
+   "start": "50 St (lignes C et E)",
+   "stops": [
+    {
+     "name": "Clinton Community Garden",
+     "lat": 40.76254,
+     "lng": -73.9908,
+     "note": "Un jardin partagé caché entre deux immeubles ; la partie avant est publique et souvent ouverte."
+    },
+    {
+     "name": "Ninth Avenue",
+     "lat": 40.76209,
+     "lng": -73.98985,
+     "note": "La rue gourmande du quartier : épiceries, boulangeries, cuisines du monde."
+    },
+    {
+     "name": "Restaurant Row (West 46th Street)",
+     "lat": 40.75985,
+     "lng": -73.98833,
+     "note": "Entre la 8e et la 9e : les brownstones transformés en restaurants d'avant-théâtre."
+    },
+    {
+     "name": "Theatre Row (West 42nd Street)",
+     "lat": 40.75855,
+     "lng": -73.9934,
+     "note": "La rangée de petits théâtres off-Broadway, entre la 9e et la 10e."
+    }
+   ],
+   "gf": "r028",
+   "gfNote": "100 % sans gluten, 626 10th Ave (Senza Gluten by Jemiko), entre les 44e et 45e rues.",
+   "safety": {
+    "level": "soir",
+    "text": "Très fréquenté de jour comme le soir. La nuit, restez sur les rues passantes et éclairées."
+   },
+   "walkMinutes": 13,
+   "desc": "Une demi-heure dans le Hell's Kitchen des habitants, jardins partagés et rues gourmandes : Clinton Community Garden, Ninth Avenue, Restaurant Row (West 46th Street) et Theatre Row (West 42nd Street). Pause 100 % sans gluten chez Senza Gluten by Jemiko Cafe & Bakery."
+  },
+  {
+   "id": "w65",
+   "zone": "Downtown",
+   "title": "Automne au bord de l'Hudson : High Line, Little Island, Village",
+   "theme": "Nature",
+   "duration": 120,
+   "area": "Chelsea et West Village",
+   "start": "34 St–Hudson Yards (ligne 7) : levez les yeux sur la mosaïque du plafond",
+   "stops": [
+    {
+     "name": "High Line, entrée Hudson Yards",
+     "lat": 40.75521,
+     "lng": -74.00586,
+     "note": "On entre au nord et on descend la promenade plantée jusqu'à la 14e rue.",
+     "place": "r043"
+    },
+    {
+     "name": "Little Island",
+     "lat": 40.742,
+     "lng": -74.01061,
+     "note": "Le parc posé sur des pilotis en forme de tulipes, au-dessus de l'Hudson (13e rue)."
+    },
+    {
+     "name": "Hudson River Greenway",
+     "lat": 40.73418,
+     "lng": -74.0114,
+     "note": "On longe le fleuve vers le sud, face au New Jersey, sous les arbres colorés."
+    },
+    {
+     "name": "West 11th Street et Greenwich Street",
+     "lat": 40.73578,
+     "lng": -74.00576,
+     "note": "Maisons de brique couvertes de lierre, rouge vif en octobre."
+    },
+    {
+     "name": "Jefferson Market Garden",
+     "lat": 40.73445,
+     "lng": -73.99948,
+     "note": "Pour finir dans le jardin derrière la bibliothèque."
+    }
+   ],
+   "gf": "r122",
+   "gfNote": "100 % sans gluten, 535 Hudson St (Wild) : sur le trajet, entre Perry et Charles.",
+   "season": "Automne : le lierre de la 11e rue et les arbres de la Greenway, de mi-octobre à mi-novembre.",
+   "cafe": {
+    "place": "r330",
+    "name": "787 Coffee",
+    "address": "204 W 10th St",
+    "rating": "4,9/5 (5013 avis Google)",
+    "note": ""
+   },
+   "walkMinutes": 56,
+   "desc": "Deux heures le long de l'Hudson, de la High Line aux rues de lierre du Village : High Line, entrée Hudson Yards, Little Island, Hudson River Greenway, West 11th Street et Greenwich Street et Jefferson Market Garden. Pause 100 % sans gluten chez Wild."
+  },
+  {
+   "id": "w66",
+   "zone": "Downtown",
+   "title": "Bleecker l'italienne et les rues de Minetta",
+   "theme": "Cuisine",
+   "duration": 60,
+   "area": "Greenwich Village",
+   "start": "W 4 St–Washington Sq (lignes A, B, C, D, E, F, M)",
+   "stops": [
+    {
+     "name": "Minetta Street",
+     "lat": 40.72969,
+     "lng": -74.00174,
+     "note": "Une petite rue en courbe qui suit le lit d'un ancien ruisseau."
+    },
+    {
+     "name": "Minetta Lane",
+     "lat": 40.73028,
+     "lng": -74.00109,
+     "note": "Maisons basses et le petit théâtre du quartier."
+    },
+    {
+     "name": "Église Our Lady of Pompeii",
+     "lat": 40.7305,
+     "lng": -74.00282,
+     "note": "L'église de la communauté italienne du Village (1928) et Father Demo Square devant."
+    },
+    {
+     "name": "Bleecker Street italienne",
+     "lat": 40.731,
+     "lng": -74.00303,
+     "note": "Entre la 6e et la 7e Avenue : la fromagerie Murray's, la charcuterie Faicco's, la pâtisserie Rocco et la pizza au four à charbon de John's."
+    },
+    {
+     "name": "Carmine Street",
+     "lat": 40.73026,
+     "lng": -74.00329,
+     "note": "Petits restaurants et, au bout, la piscine municipale ornée d'une fresque de Keith Haring (1987)."
+    }
+   ],
+   "gf": "r030",
+   "gfNote": "100 % sans gluten, 33 Carmine St (Nami Nori).",
+   "safety": {
+    "level": "soir",
+    "text": "Très fréquenté de jour comme le soir. La nuit, restez sur les rues passantes et éclairées."
+   },
+   "cafe": {
+    "place": "r028",
+    "name": "Senza Gluten Cafe & Bakery",
+    "address": "171 Sullivan St",
+    "rating": "4,6/5 (424 avis Google)",
+    "note": ""
+   },
+   "walkMinutes": 6,
+   "desc": "Une heure dans le Village italien, de Minetta Street aux boutiques de Bleecker : Minetta Street, Minetta Lane, Église Our Lady of Pompeii, Bleecker Street italienne et Carmine Street. Pause 100 % sans gluten chez Nami Nori."
+  },
+  {
+   "id": "w67",
+   "zone": "Downtown",
+   "title": "Freeman Alley et le Lower East Side créatif",
+   "theme": "Art",
+   "duration": 60,
+   "area": "Lower East Side",
+   "start": "Bowery (lignes J et Z) ou 2 Av (ligne F)",
+   "stops": [
+    {
+     "name": "New Museum",
+     "lat": 40.72235,
+     "lng": -73.99284,
+     "note": "Le musée d'art contemporain en boîtes empilées sur le Bowery."
+    },
+    {
+     "name": "Freeman Alley",
+     "lat": 40.72167,
+     "lng": -73.99259,
+     "note": "Une impasse de 45 m couverte de graffitis et d'affiches, qui change chaque semaine."
+    },
+    {
+     "name": "Rivington Street",
+     "lat": 40.71943,
+     "lng": -73.98558,
+     "note": "Petites galeries, friperies et bars."
+    },
+    {
+     "name": "Ludlow Street",
+     "lat": 40.72076,
+     "lng": -73.9878,
+     "note": "Bars et petites salles de concert, ambiance musicale le soir."
+    },
+    {
+     "name": "Orchard Street",
+     "lat": 40.71937,
+     "lng": -73.98932,
+     "note": "Escaliers de secours, boutiques et galeries."
+    }
+   ],
+   "gf": "r042",
+   "gfNote": "Options sans gluten, 127 Orchard St (Russ & Daughters Cafe).",
+   "safety": {
+    "level": "soir",
+    "text": "Très fréquenté de jour comme le soir. La nuit, restez sur les rues passantes et éclairées."
+   },
+   "cafe": {
+    "name": "Embriago Coffee",
+    "address": "5 Rivington St",
+    "rating": "4,8/5 (478 avis Google)"
+   },
+   "walkMinutes": 19,
+   "desc": "Une heure dans le Lower East Side des graffitis, des galeries et des escaliers de secours : New Museum, Freeman Alley, Rivington Street, Ludlow Street et Orchard Street. Pause avec options sans gluten chez Russ & Daughters."
+  },
+  {
+   "id": "w68",
+   "zone": "Brooklyn",
+   "title": "Brooklyn Heights sud et Atlantic Avenue",
+   "theme": "Flânerie",
+   "duration": 60,
+   "area": "Brooklyn Heights",
+   "start": "Borough Hall (lignes 2, 3, 4, 5)",
+   "stops": [
+    {
+     "name": "Garden Place",
+     "lat": 40.69247,
+     "lng": -73.99633,
+     "note": "Une petite rue de maisons de brique et de remises, la plus calme du quartier."
+    },
+    {
+     "name": "Sidney Place",
+     "lat": 40.69209,
+     "lng": -73.99462,
+     "note": "Maisons des années 1840 et l'église St. Charles Borromeo."
+    },
+    {
+     "name": "Joralemon Street pavée",
+     "lat": 40.6927,
+     "lng": -73.999,
+     "note": "Le bas de la rue, entre Hicks et Furman, en pavés d'origine qui descendent vers le fleuve."
+    },
+    {
+     "name": "Brooklyn Bridge Park, Pier 6",
+     "lat": 40.69321,
+     "lng": -74.00266,
+     "note": "Jardins et vue sur la baie ; ferry pour Governors Island l'été."
+    },
+    {
+     "name": "Atlantic Avenue",
+     "lat": 40.6902,
+     "lng": -73.99337,
+     "note": "Les épiceries levantines historiques, dont Sahadi's (depuis 1948).",
+     "place": "r096"
+    }
+   ],
+   "gf": "r096",
+   "gfNote": "Options sans gluten : Sahadi's (olives, fromages, plats préparés) sur Atlantic Avenue.",
+   "cafe": {
+    "name": "Nako",
+    "address": "18 Columbia Pl",
+    "rating": "4,7/5 (229 avis Google)"
+   },
+   "walkMinutes": 27,
+   "desc": "Une heure dans le sud de Brooklyn Heights, ruelles calmes et rues pavées jusqu'au fleuve : Garden Place, Sidney Place, Joralemon Street pavée, Brooklyn Bridge Park, Pier 6 et Atlantic Avenue. Pause avec options sans gluten chez Kalustyan's."
+  },
+  {
+   "id": "w69",
+   "zone": "Brooklyn",
+   "title": "Boerum Hill, Bergen Street et Smith Street",
+   "theme": "Flânerie",
+   "duration": 60,
+   "area": "Boerum Hill",
+   "start": "Bergen St (lignes F et G)",
+   "stops": [
+    {
+     "name": "Bergen Street",
+     "lat": 40.68556,
+     "lng": -73.98793,
+     "note": "Entre Smith et Hoyt : brownstones et façades italianisantes sous les arbres."
+    },
+    {
+     "name": "Wyckoff Street",
+     "lat": 40.68554,
+     "lng": -73.98998,
+     "note": "Une rue de maisons de brique colorées, très calme."
+    },
+    {
+     "name": "State Street",
+     "lat": 40.69076,
+     "lng": -73.99396,
+     "note": "Le quartier historique de Boerum Hill : maisons des années 1840-1870."
+    },
+    {
+     "name": "Smith Street",
+     "lat": 40.68737,
+     "lng": -73.99027,
+     "note": "La rue des cafés : bistrot français Bar Tabac, et la librairie Books Are Magic un peu plus bas."
+    }
+   ],
+   "gf": "r147",
+   "gfNote": "Options sans gluten, 457 Court St (Frankies 457) : à 15 min au sud.",
+   "cafe": {
+    "name": "Bolo Bolo Café & Bakery",
+    "address": "196 Court St",
+    "rating": "4,8/5 (376 avis Google)"
+   },
+   "walkMinutes": 22,
+   "desc": "Une heure dans les rues de brownstones de Boerum Hill : Bergen Street, Wyckoff Street, State Street et Smith Street. Pause avec options sans gluten chez Frankies 457 Spuntino."
+  },
+  {
+   "id": "w70",
+   "zone": "Brooklyn",
+   "title": "Park Slope nord, Polhemus et Fiske",
+   "theme": "Flânerie",
+   "duration": 60,
+   "area": "Park Slope",
+   "start": "7 Av (lignes B et Q)",
+   "stops": [
+    {
+     "name": "Garfield Place",
+     "lat": 40.6735,
+     "lng": -73.976,
+     "note": "Brownstones à perron et jardinières, entre la 6e et la 7e Avenue."
+    },
+    {
+     "name": "Polhemus Place",
+     "lat": 40.6724,
+     "lng": -73.97588,
+     "note": "Une ruelle d'une seule rue, maisons en retrait et arbres."
+    },
+    {
+     "name": "Fiske Place",
+     "lat": 40.67206,
+     "lng": -73.97508,
+     "note": "Sa voisine, encore plus discrète."
+    },
+    {
+     "name": "Prospect Park West",
+     "lat": 40.6712,
+     "lng": -73.9707,
+     "note": "Les grandes demeures face au parc, de la 1re à la 3e rue."
+    },
+    {
+     "name": "Montauk Club",
+     "lat": 40.67483,
+     "lng": -73.97172,
+     "note": "8e Avenue et Lincoln Place : le palais vénitien de 1891 en terre cuite, frises d'Amérindiens."
+    }
+   ],
+   "gf": "r035",
+   "gfNote": "Options sans gluten, 341 5th Ave (Terre) : à 10 min au sud.",
+   "season": "Halloween : les perrons des rues entre la 7e Avenue et Prospect Park West se couvrent de citrouilles et de décors.",
+   "walkMinutes": 16,
+   "desc": "Une heure dans les ruelles cachées du nord de Park Slope : Garfield Place, Polhemus Place, Fiske Place, Prospect Park West et Montauk Club. Pause avec options sans gluten chez Terre."
+  },
+  {
+   "id": "w71",
+   "zone": "Brooklyn",
+   "title": "Green-Wood, le cimetière-jardin",
+   "theme": "Nature",
+   "duration": 60,
+   "area": "Sunset Park",
+   "start": "25 St (ligne R)",
+   "stops": [
+    {
+     "name": "Grande porte gothique",
+     "lat": 40.6585,
+     "lng": -73.9945,
+     "note": "5e Avenue et 25e rue : la porte de 1861, où nichent des perruches vertes sauvages."
+    },
+    {
+     "name": "Valley Water",
+     "lat": 40.657,
+     "lng": -73.9945,
+     "note": "Un des étangs du parc, saules et hérons."
+    },
+    {
+     "name": "Chapelle de Green-Wood",
+     "lat": 40.65636,
+     "lng": -73.99531,
+     "note": "La petite chapelle néogothique au bord de l'eau."
+    },
+    {
+     "name": "Battle Hill",
+     "lat": 40.6585,
+     "lng": -73.9902,
+     "note": "Le point le plus haut de Brooklyn : la statue de Minerve salue la Statue de la Liberté au loin."
+    }
+   ],
+   "gf": null,
+   "gfNote": "Pas de pause sans gluten vérifiée à proximité.",
+   "season": "Ouvert tous les jours, gratuit ; en hiver, de 8 h à 17 h (portes fermées pile à l'heure). Printemps : magnolias et cerisiers.",
+   "walkMinutes": 12,
+   "desc": "Une heure dans Green-Wood, cimetière-jardin du XIXe siècle et plus haut point de Brooklyn : Grande porte gothique, Valley Water, Chapelle de Green-Wood et Battle Hill."
+  },
+  {
+   "id": "w72",
+   "zone": "Brooklyn",
+   "title": "Williamsburg au bord de l'eau",
+   "theme": "Flânerie",
+   "duration": 60,
+   "area": "Williamsburg",
+   "start": "Bedford Av (ligne L)",
+   "stops": [
+    {
+     "name": "Domino Park",
+     "lat": 40.71411,
+     "lng": -73.96827,
+     "note": "Le parc de l'ancienne raffinerie Domino, face au Williamsburg Bridge ; l'enseigne jaune est restée."
+    },
+    {
+     "name": "Grand Ferry Park",
+     "lat": 40.71665,
+     "lng": -73.96693,
+     "note": "Une petite plage de galets et une ancienne cheminée d'usine, face à Manhattan."
+    },
+    {
+     "name": "Wythe Avenue",
+     "lat": 40.71973,
+     "lng": -73.95996,
+     "note": "Cafés, brunchs et hôtels dans les anciens entrepôts.",
+     "place": "r148"
+    },
+    {
+     "name": "Café Colette",
+     "lat": 40.71977,
+     "lng": -73.95763,
+     "note": "Le café-bistrot du quartier, en terrasse ou dans la salle lumineuse."
+    },
+    {
+     "name": "McCarren Park",
+     "lat": 40.72116,
+     "lng": -73.95288,
+     "note": "Le grand parc des habitants : joggeurs, chiens et marché fermier le samedi."
+    }
+   ],
+   "gf": "r148",
+   "gfNote": "Options sans gluten, 133 Wythe Ave (Cafe Mogador).",
+   "cafe": {
+    "place": "r350",
+    "name": "Café Colette",
+    "address": "79 Berry St, Brooklyn",
+    "rating": "4,4/5 (1235 avis Google)",
+    "note": ""
+   },
+   "walkMinutes": 26,
+   "desc": "Une heure à Williamsburg, des parcs au bord de l'eau aux cafés du quartier : Domino Park, Grand Ferry Park, Wythe Avenue, Café Colette et McCarren Park. Pause avec options sans gluten chez Cafe Mogador."
+  },
+  {
+   "id": "w74",
+   "zone": "Brooklyn",
+   "title": "Bay Ridge, Shore Road et la Gingerbread House",
+   "theme": "Flânerie",
+   "duration": 60,
+   "area": "Bay Ridge",
+   "start": "Bay Ridge Av (ligne R)",
+   "stops": [
+    {
+     "name": "American Veterans Memorial Pier",
+     "lat": 40.63938,
+     "lng": -74.03776,
+     "note": "La jetée face à la baie : Manhattan, la Statue de la Liberté et le pont Verrazzano."
+    },
+    {
+     "name": "Narrows Botanical Garden",
+     "lat": 40.6374,
+     "lng": -74.03664,
+     "note": "Un jardin de bénévoles le long de Shore Road : roseraie, bassin aux tortues."
+    },
+    {
+     "name": "Shore Road",
+     "lat": 40.633,
+     "lng": -74.0394,
+     "note": "La promenade au bord de l'eau et les grandes maisons face à la baie."
+    },
+    {
+     "name": "Gingerbread House",
+     "lat": 40.62797,
+     "lng": -74.03842,
+     "note": "La maison de conte de fées de 1917, toit imitant le chaume et pierres brutes ; propriété privée."
+    },
+    {
+     "name": "3rd Avenue",
+     "lat": 40.62337,
+     "lng": -74.03121,
+     "note": "La rue commerçante : épiceries italiennes et pâtisseries libanaises."
+    }
+   ],
+   "gf": null,
+   "gfNote": "Pas de pause sans gluten vérifiée dans le quartier.",
+   "walkMinutes": 35,
+   "desc": "Une heure à Bay Ridge, entre promenade face à la baie et maison de conte de fées : American Veterans Memorial Pier, Narrows Botanical Garden, Shore Road, Gingerbread House et 3rd Avenue."
+  },
+  {
+   "id": "w75",
+   "zone": "Queens",
+   "title": "Astoria côté art, Welling Court et Socrates",
+   "theme": "Art",
+   "duration": 30,
+   "area": "Astoria",
+   "start": "Astoria Blvd (lignes N et W), puis bus Q103 ou 20 min à pied",
+   "stops": [
+    {
+     "name": "Welling Court Mural Project",
+     "lat": 40.77142,
+     "lng": -73.93256,
+     "note": "Une petite rue couverte de fresques renouvelées chaque année par des artistes du monde entier."
+    },
+    {
+     "name": "Hallets Cove",
+     "lat": 40.77203,
+     "lng": -73.93424,
+     "note": "Une anse et un petit quai au bord de l'East River."
+    },
+    {
+     "name": "Socrates Sculpture Park",
+     "lat": 40.76825,
+     "lng": -73.93671,
+     "note": "Un ancien dépotoir devenu parc de sculptures géantes, gratuit, face à Roosevelt Island."
+    },
+    {
+     "name": "Noguchi Museum",
+     "lat": 40.76699,
+     "lng": -73.93761,
+     "note": "Le musée-jardin du sculpteur Isamu Noguchi, un des plus apaisants de New York."
+    }
+   ],
+   "gf": null,
+   "gfNote": "Pas de pause sans gluten vérifiée dans le quartier.",
+   "season": "Été : cinéma en plein air gratuit à Socrates Sculpture Park.",
+   "walkMinutes": 13,
+   "desc": "Une demi-heure dans l'Astoria des artistes, des fresques au jardin Noguchi : Welling Court Mural Project, Hallets Cove, Socrates Sculpture Park et Noguchi Museum."
+  },
+  {
+   "id": "w76",
+   "zone": "Bronx",
+   "title": "Riverdale, Wave Hill et les villas de l'Hudson",
+   "theme": "Nature",
+   "duration": 120,
+   "area": "Riverdale",
+   "start": "Metro-North Riverdale (depuis Grand Central), ou ligne 1 jusqu'à 231 St puis bus Bx7",
+   "stops": [
+    {
+     "name": "Wave Hill",
+     "lat": 40.89865,
+     "lng": -73.91226,
+     "note": "Jardins et serres sur une falaise au-dessus de l'Hudson ; Mark Twain et Toscanini y ont vécu. Du mardi au dimanche, gratuit le jeudi."
+    },
+    {
+     "name": "Independence Avenue",
+     "lat": 40.89967,
+     "lng": -73.91053,
+     "note": "Grandes maisons sous les arbres ; le n° 5040 fut la maison d'enfance de John F. Kennedy (1927-1929)."
+    },
+    {
+     "name": "Villas de Palisade Avenue",
+     "lat": 40.88071,
+     "lng": -73.92253,
+     "note": "Au n° 2501, un ensemble de villas à l'italienne de 1926, murs crépis et tuiles rouges, suspendues au-dessus du fleuve."
+    },
+    {
+     "name": "Henry Hudson Park",
+     "lat": 40.88098,
+     "lng": -73.92093,
+     "note": "La colonne et la statue de Henry Hudson, vue sur le Spuyten Duyvil."
+    }
+   ],
+   "gf": null,
+   "gfNote": "Pas de pause sans gluten vérifiée ; café sur place à Wave Hill.",
+   "season": "Printemps et automne pour les jardins ; en hiver, les serres de Wave Hill restent chaudes et fleuries.",
+   "walkMinutes": 43,
+   "desc": "Deux heures à Riverdale, dans les jardins et villas au-dessus de l'Hudson : Wave Hill, Independence Avenue, Villas de Palisade Avenue et Henry Hudson Park."
+  },
+  {
+   "id": "w78",
+   "zone": "Midtown",
+   "title": "Flower District au petit matin, puis Koreatown",
+   "theme": "NYC insolite",
+   "duration": 30,
+   "area": "Chelsea",
+   "start": "28 St (lignes 1, N, R, W)",
+   "stops": [
+    {
+     "name": "West 28th Street, marché aux fleurs",
+     "lat": 40.74653,
+     "lng": -73.9923,
+     "note": "Entre la 6e et la 7e Avenue : trottoirs transformés en jungle de plantes et de fleurs coupées, tôt le matin jusque vers midi en semaine."
+    },
+    {
+     "name": "Sixth Avenue",
+     "lat": 40.7456,
+     "lng": -73.99042,
+     "note": "Les grossistes de plantes vertes et de branches de saison."
+    },
+    {
+     "name": "Koreatown (West 32nd Street)",
+     "lat": 40.74733,
+     "lng": -73.98645,
+     "note": "La rue coréenne : boulangeries, cafés à étages et karaokés."
+    }
+   ],
+   "gf": "r138",
+   "gfNote": "100 % sans gluten, 104 W 37th St (Kati Shop) : à 5 min au nord de Koreatown.",
+   "season": "Décembre : couronnes, houx et sapins sur les trottoirs du Flower District.",
+   "safety": {
+    "level": "soir",
+    "text": "Très fréquenté de jour comme le soir. La nuit, restez sur les rues passantes et éclairées."
+   },
+   "cafe": {
+    "place": "r331",
+    "name": "Variety Coffee Roasters",
+    "address": "261 7th Ave",
+    "rating": "4,4/5 (976 avis Google)",
+    "note": ""
+   },
+   "walkMinutes": 9,
+   "desc": "Une demi-heure au marché aux fleurs du petit matin, puis à Koreatown : West 28th Street, marché aux fleurs, Sixth Avenue et Koreatown (West 32nd Street). Pause 100 % sans gluten chez Kati Shop."
+  },
+  {
+   "id": "w79",
+   "zone": "Downtown",
+   "title": "Battery Park City, l'esplanade tranquille",
+   "theme": "Nature",
+   "duration": 60,
+   "area": "Battery Park City",
+   "start": "Chambers St (lignes 1, 2, 3)",
+   "stops": [
+    {
+     "name": "Rockefeller Park",
+     "lat": 40.71685,
+     "lng": -74.01676,
+     "note": "Pelouses au bord de l'Hudson, les sculptures de Tom Otterness pour les enfants."
+    },
+    {
+     "name": "Teardrop Park",
+     "lat": 40.71677,
+     "lng": -74.01561,
+     "note": "Un petit parc de rochers et de fougères caché entre les tours."
+    },
+    {
+     "name": "Irish Hunger Memorial",
+     "lat": 40.71514,
+     "lng": -74.01651,
+     "note": "Une colline de tourbe et une chaumière irlandaise transportée pierre par pierre."
+    },
+    {
+     "name": "North Cove",
+     "lat": 40.71287,
+     "lng": -74.01717,
+     "note": "Le port de plaisance et le jardin d'hiver de Brookfield Place."
+    },
+    {
+     "name": "Esplanade vers Battery Park",
+     "lat": 40.707,
+     "lng": -74.0185,
+     "note": "La promenade face à la Statue de la Liberté, jusqu'au sud de Manhattan."
+    }
+   ],
+   "gf": "r033",
+   "gfNote": "100 % sans gluten, 100 Pearl St (Twenty One Grains) : à 10 min à l'est de Battery Park.",
+   "cafe": {
+    "name": "{petite} maman",
+    "address": "210 Murray St",
+    "rating": "4,8/5 (224 avis Google)"
+   },
+   "walkMinutes": 20,
+   "desc": "Une heure le long de l'Hudson à Battery Park City, parcs cachés et esplanade : Rockefeller Park, Teardrop Park, Irish Hunger Memorial, North Cove et Esplanade vers Battery Park. Pause 100 % sans gluten chez Twenty One Grains."
   }
  ]
 }
