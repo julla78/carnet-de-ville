@@ -33,11 +33,11 @@ function lyricsFallback(el, q, why) {
   const url = safeUrl(q.lyrics);
   el.innerHTML = url ? `<p class="boost__meta">${why} <a href="${esc(url)}" target="_blank" rel="noopener noreferrer">Voir les paroles sur Genius</a></p>` : "";
 }
-const LYRICS_PREF = "iloveny.lyrics"; // "off" = paroles cachées (préférence de cet appareil)
-const lyricsOn = () => { try { return localStorage.getItem(LYRICS_PREF) !== "off"; } catch { return true; } };
-function setLyricsOn(on) { try { localStorage.setItem(LYRICS_PREF, on ? "on" : "off"); } catch { /* stockage indisponible */ } }
+let lyricsOpen = false; // paroles fermées à chaque tirage : on les ouvre d'un clic
+const lyricsOn = () => lyricsOpen;
+function setLyricsOn(on) { lyricsOpen = on; }
 function lyricsToggle(on) {
-  return `<button class="linklike lyrics__toggle" data-action="toggle-lyrics" aria-expanded="${on}">${on ? "Masquer les paroles" : "Afficher les paroles"}</button>`;
+  return `<button class="btn btn--listen btn--small" data-action="toggle-lyrics" aria-expanded="${on}">${on ? "Masquer les paroles" : "♪ Voir les paroles"}</button>`;
 }
 function mountLyrics(root, q) {
   const el = root.querySelector("[data-lyrics]");
@@ -81,9 +81,11 @@ function quoteHtml(q) {
     return `
     <p class="boost__quote">♪ ${esc(q.text)}</p>
     <div class="boost__meta">${esc(q.author)}</div>
-    ${q.geniusId || q.lyrics ? `<p class="boost__meta">${lyricsToggle(lyricsOn())}</p>` : ""}
-    <div class="lyrics" data-lyrics></div>
-    ${listen ? `<p class="boost__listen"><a class="btn btn--listen btn--small" href="${esc(listen)}" target="_blank" rel="noopener noreferrer">▶ Écouter sur YouTube</a></p>` : ""}${del}`;
+    <div class="btn-row boost__listen">
+      ${q.geniusId || q.lyrics ? lyricsToggle(lyricsOn()) : ""}
+      ${listen ? `<a class="btn btn--listen btn--small" href="${esc(listen)}" target="_blank" rel="noopener noreferrer">▶ Écouter sur YouTube</a>` : ""}
+    </div>
+    <div class="lyrics" data-lyrics></div>${del}`;
   }
   const who = [q.author, q.source].filter(Boolean).join(" · ");
   const lang = q.lang ? ` lang="${esc(q.lang)}"` : "";
@@ -126,6 +128,7 @@ export function bindBoost(root) {
     body.classList.add("is-leaving");
     setTimeout(() => {
       shown = draw();
+      lyricsOpen = false;
       body.innerHTML = quoteHtml(shown);
       body.classList.toggle("is-empty", !shown);
       if (shown && shown.kind === "song") mountLyrics(body, shown);

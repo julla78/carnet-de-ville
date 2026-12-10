@@ -521,6 +521,6 @@ body::before{height:calc(6px + var(--safe-top));border-radius:0 0 12px 12px}
 /* Boost v2.6.1 : encadré compact avant le 1er tirage ; bouton d'écoute distinct du tirage. */
 .boost__body.is-empty { display: none; }
 .boost__listen { margin: 10px 0 4px; }
-.boost a.btn--listen, .btn--listen { background: #fff; color: #B3135F; border: 2px solid #fff; font-weight: 700; }
-.boost a.btn--listen:hover { background: transparent; color: #fff; }
+.boost a.btn--listen, .boost .btn--listen, .btn--listen { background: #fff; color: #B3135F; border: 2px solid #fff; font-weight: 700; }
+.boost .btn--listen:hover { background: transparent; color: #fff; }
 .boost .linklike { color: #FFD1B3; }
