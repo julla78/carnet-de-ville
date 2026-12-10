@@ -31,7 +31,7 @@ function energy(p) {
 function timeNeeded(p) {
   const far = p.walk103 == null && ["Queens & Îles", "Harlem & Bronx"].includes(p.zone) && p.category === "Balades & Plages";
   if (far || p.placeType === "Plage") return "journée";
-  if (["Musée & galerie", "Atelier & cours", "Parc & jardin", "Spa & piscine", "Danse & musique live", "Théâtre & scène", "Balade & itinéraire"].includes(p.placeType)) return "demi";
+  if (["Musée & galerie", "Atelier & cours", "Parc & jardin", "Spa & piscine", "Danse & musique live", "Théâtre & scène", "Théâtre immersif", "Cours de théâtre & impro", "Salle de sport & piscine", "Balade & itinéraire"].includes(p.placeType)) return "demi";
   return "court";
 }
 function minPrice(p) {
@@ -45,7 +45,7 @@ export function currentSeason(d = new Date()) {
   return m <= 1 || m === 11 ? "Hiver" : m <= 4 ? "Printemps" : m <= 7 ? "Été" : "Automne";
 }
 const SEASON_TYPES = {
-  Hiver: ["Musée & galerie", "Spa & piscine", "Café", "Librairie", "Théâtre & scène", "Boulangerie & pâtisserie", "Danse & musique live"],
+  Hiver: ["Musée & galerie", "Spa & piscine", "Café", "Librairie", "Théâtre & scène", "Théâtre immersif", "Boulangerie & pâtisserie", "Danse & musique live"],
   Printemps: ["Parc & jardin", "Balade & itinéraire", "Friperie & vintage", "Marché & épicerie"],
   Été: ["Plage", "Parc & jardin", "Balade & itinéraire", "Spa & piscine"],
   Automne: ["Parc & jardin", "Balade & itinéraire", "Musée & galerie", "Café"],

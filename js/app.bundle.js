@@ -10413,7 +10413,7 @@
   function timeNeeded(p) {
     const far = p.walk103 == null && ["Queens & \xCEles", "Harlem & Bronx"].includes(p.zone) && p.category === "Balades & Plages";
     if (far || p.placeType === "Plage") return "journ\xE9e";
-    if (["Mus\xE9e & galerie", "Atelier & cours", "Parc & jardin", "Spa & piscine", "Danse & musique live", "Th\xE9\xE2tre & sc\xE8ne", "Balade & itin\xE9raire"].includes(p.placeType)) return "demi";
+    if (["Mus\xE9e & galerie", "Atelier & cours", "Parc & jardin", "Spa & piscine", "Danse & musique live", "Th\xE9\xE2tre & sc\xE8ne", "Th\xE9\xE2tre immersif", "Cours de th\xE9\xE2tre & impro", "Salle de sport & piscine", "Balade & itin\xE9raire"].includes(p.placeType)) return "demi";
     return "court";
   }
   function minPrice(p) {
@@ -10425,7 +10425,7 @@
     return m <= 1 || m === 11 ? "Hiver" : m <= 4 ? "Printemps" : m <= 7 ? "\xC9t\xE9" : "Automne";
   }
   var SEASON_TYPES = {
-    Hiver: ["Mus\xE9e & galerie", "Spa & piscine", "Caf\xE9", "Librairie", "Th\xE9\xE2tre & sc\xE8ne", "Boulangerie & p\xE2tisserie", "Danse & musique live"],
+    Hiver: ["Mus\xE9e & galerie", "Spa & piscine", "Caf\xE9", "Librairie", "Th\xE9\xE2tre & sc\xE8ne", "Th\xE9\xE2tre immersif", "Boulangerie & p\xE2tisserie", "Danse & musique live"],
     Printemps: ["Parc & jardin", "Balade & itin\xE9raire", "Friperie & vintage", "March\xE9 & \xE9picerie"],
     \u00C9t\u00E9: ["Plage", "Parc & jardin", "Balade & itin\xE9raire", "Spa & piscine"],
     Automne: ["Parc & jardin", "Balade & itin\xE9raire", "Mus\xE9e & galerie", "Caf\xE9"]
