@@ -1,6 +1,6 @@
 {
  "source": "xlsx",
- "count": 390,
+ "count": 389,
  "places": [
   {
    "id": "r001",
@@ -22787,57 +22787,6 @@
    "walk103": null,
    "shelter": "abri",
    "desc": "Une guide raconte, devant les lieux où elles ont vécu ou travaillé, des destins comme ceux de Mabel Ping-Hua Lee (suffragette sino-américaine), Shirley Chisholm (première femme noire élue au Congrès), Antonia Pantoja (pionnière de l'éducation portoricaine), Barbara Gittings (militante des droits LGBT) ou Audrey Munson, le modèle des statues de la ville. La visite se termine devant le monument des pionnières des droits des femmes, premières femmes réelles statufiées dans Central Park (2020). Avis des visiteurs très élogieux (relevés jusqu'en novembre 2026)."
-  },
-  {
-   "id": "r588",
-   "name": "Lesbian Herstory Archives : archives féministes dans une maison de Park Slope",
-   "category": "Musées & Art",
-   "zone": "Brooklyn",
-   "address": "484 14th St (Park Slope), Brooklyn, NY 11215",
-   "price": "🆓",
-   "priceFlags": {
-    "free": true,
-    "min": 0,
-    "max": 0
-   },
-   "priceNote": "Aucun prix affiché ; les archives vivent de dons",
-   "format": "Portes ouvertes environ une fois par mois, sans rendez-vous ; ou créneaux de consultation libre (une réservation par mois et par personne). Possibilité de bénévolat sur place.",
-   "trip": "≈ 1 h : ligne 6 jusqu'à 86 St, 4 jusqu'à Atlantic Av, R jusqu'à 9 St, puis 15 min à pied vers l'est",
-   "booking": "Calendrier mis à jour chaque fin de mois sur lesbianherstoryarchives.org ; réserver les créneaux de consultation en ligne.",
-   "hours": "Portes ouvertes mensuelles et créneaux de consultation : voir le calendrier du site",
-   "about": "Les plus grandes archives au monde consacrées à l'histoire des femmes lesbiennes, fondées en 1974.",
-   "tags": [
-    "Musée",
-    "Histoire des femmes",
-    "Femmes",
-    "Gratuit"
-   ],
-   "rating": "Lieu historique reconnu (NYC Tourism, CBS, Hyperallergic) ; relevé le 10 déc. 2026",
-   "verification": "Vérifié le 10 déc. 2026 sur lesbianherstoryarchives.org (adresse, modes de visite)",
-   "sources": [
-    "https://lesbianherstoryarchives.org/calendar/",
-    "https://www.nyctourism.com/museums-galleries/lesbian-herstory-archives"
-   ],
-   "url": "https://lesbianherstoryarchives.org/calendar/",
-   "gf": "na",
-   "gfLabel": "Sans objet",
-   "gfNote": "Sans objet.",
-   "seasons": [],
-   "toConfirm": false,
-   "mapsQuery": "Lesbian Herstory Archives : archives féministes dans une maison de Park Slope, 484 14th St",
-   "auditNote": "",
-   "cuisine": null,
-   "placeType": "Histoire des femmes",
-   "country": null,
-   "pins": [
-    {
-     "lat": 40.66187,
-     "lng": -73.98036
-    }
-   ],
-   "walk103": null,
-   "shelter": "abri",
-   "desc": "Une maison de brique de Park Slope remplie du sol au plafond de livres, journaux militants, affiches, photos, lettres et enregistrements, tenue par des bénévoles. On feuillette librement les fanzines féministes des années 1970, les archives de collectifs et des milliers de témoignages. Lieu intime et unique, ouvert à toutes et à tous, loin de tout musée classique."
   }
  ]
 }

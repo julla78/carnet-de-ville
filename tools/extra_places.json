@@ -12412,52 +12412,6 @@
      -73.97928
     ]
    ]
-  },
-  {
-   "id": "r588",
-   "name": "Lesbian Herstory Archives : archives féministes dans une maison de Park Slope",
-   "category": "Musées & Art",
-   "zone": "Brooklyn",
-   "address": "484 14th St (Park Slope), Brooklyn, NY 11215",
-   "price": "🆓",
-   "priceFlags": {
-    "free": true,
-    "min": 0,
-    "max": 0
-   },
-   "priceNote": "Aucun prix affiché ; les archives vivent de dons",
-   "format": "Portes ouvertes environ une fois par mois, sans rendez-vous ; ou créneaux de consultation libre (une réservation par mois et par personne). Possibilité de bénévolat sur place.",
-   "trip": "≈ 1 h : ligne 6 jusqu'à 86 St, 4 jusqu'à Atlantic Av, R jusqu'à 9 St, puis 15 min à pied vers l'est",
-   "booking": "Calendrier mis à jour chaque fin de mois sur lesbianherstoryarchives.org ; réserver les créneaux de consultation en ligne.",
-   "hours": "Portes ouvertes mensuelles et créneaux de consultation : voir le calendrier du site",
-   "about": "Les plus grandes archives au monde consacrées à l'histoire des femmes lesbiennes, fondées en 1974.",
-   "tags": [
-    "Musée",
-    "Histoire des femmes",
-    "Femmes",
-    "Gratuit"
-   ],
-   "rating": "Lieu historique reconnu (NYC Tourism, CBS, Hyperallergic) ; relevé le 10 déc. 2026",
-   "verification": "Vérifié le 10 déc. 2026 sur lesbianherstoryarchives.org (adresse, modes de visite)",
-   "sources": [
-    "https://lesbianherstoryarchives.org/calendar/",
-    "https://www.nyctourism.com/museums-galleries/lesbian-herstory-archives"
-   ],
-   "url": "https://lesbianherstoryarchives.org/calendar/",
-   "gf": "na",
-   "gfLabel": "Sans objet",
-   "gfNote": "Sans objet.",
-   "seasons": [],
-   "toConfirm": false,
-   "_enrich": [
-    null,
-    "Histoire des femmes",
-    null,
-    [
-     40.66187,
-     -73.98036
-    ]
-   ]
   }
  ],
  "patches": {
