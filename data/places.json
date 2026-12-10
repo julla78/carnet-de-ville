@@ -12322,7 +12322,7 @@
    ],
    "seasons": [],
    "verification": "Vérifié le 10 déc. 2026 sur Meetup : rendez-vous hebdomadaires",
-   "toConfirm": true,
+   "toConfirm": false,
    "rating": "Groupe Meetup actif, rendez-vous hebdomadaires annoncés (vérifié le 10 déc. 2026)",
    "sources": [
     "https://www.meetup.com/new-york-langroops-language-exchange/events/315752599/"
@@ -12377,7 +12377,7 @@
    ],
    "seasons": [],
    "verification": "Vérifié le 10 déc. 2026 sur Meetup : groupe actif",
-   "toConfirm": true,
+   "toConfirm": false,
    "rating": "Groupe de 7 338 membres, rendez-vous à venir les 12 et 13 déc. 2026 (Meetup, relevé le 10 déc.)",
    "sources": [
     "https://www.meetup.com/silentbookclubnyc/",
@@ -12962,7 +12962,7 @@
    "gfLabel": "Sans objet",
    "gfNote": "Sans objet.",
    "booking": "Programme des tournois d'été sur les réseaux des organisateurs et nycgovparks.org",
-   "hours": "Tournois de juin à août, surtout le soir et le week-end",
+   "hours": "Événements gratuits de juin à août. En 2026 : « Let's Get Ready to Rucker » (fête du basket en juin, 11h-15h), Nike NYvsNY en juillet, SLAM Summer Classic le 17 août (meilleurs lycéens du pays). Le programme 2027 paraît au printemps.",
    "about": "Le terrain de streetball le plus célèbre du monde, où des stars de la NBA sont venues jouer l'été.",
    "tags": [
     "Basket",
@@ -12973,11 +12973,12 @@
    "seasons": [
     "Été"
    ],
-   "verification": "Vérifié le 10 déc. 2026 sur Google Maps ; calendrier d'été à confirmer",
-   "toConfirm": true,
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps, SLAM et nycgovparks.org",
+   "toConfirm": false,
    "rating": "4,5/5 sur Google (2 771 avis), relevé le 10 déc. 2026",
    "sources": [
-    "https://prd2.nycgovparks.org/highlights/festivals/lets-get-ready-to-rucker"
+    "https://prd2.nycgovparks.org/highlights/festivals/lets-get-ready-to-rucker",
+    "https://youthsportsbusinessreport.com/slam-summer-classic-vol-8-brings-class-of-2027-stars-to-rucker-park/"
    ],
    "category": "Sport",
    "url": "https://www.nycgovparks.org/parks/holcombe-rucker-park",
@@ -13063,7 +13064,7 @@
    "gfLabel": "Sans objet",
    "gfNote": "Sans objet.",
    "booking": "Calendrier publié chaque été par les organisateurs",
-   "hours": "Tournoi d'été (juin à août), le soir",
+   "hours": "Tournoi d'été de juillet à août, le soir (18h-22h). En 2026, les matchs Nike NYvsNY s'y sont joués les 28 et 29 juillet. Le programme 2027 paraît au début de l'été.",
    "about": "Le grand tournoi de rue de l'Uptown dominicain, avec DJ, foule et ambiance de fête.",
    "tags": [
     "Basket",
@@ -13073,8 +13074,8 @@
    "seasons": [
     "Été"
    ],
-   "verification": "Vérifié le 10 déc. 2026 sur Google Maps ; dates de l'été 2027 à confirmer",
-   "toConfirm": true,
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps et nike.com",
+   "toConfirm": false,
    "rating": "Dyckman Park : 4,6/5 sur Google (213 avis), relevé le 10 déc. 2026",
    "sources": [
     "https://en.wikipedia.org/wiki/Dyckman_Basketball_Tournament",
@@ -13451,9 +13452,9 @@
     "max": 2
    },
    "priceNote": "Billet + repas et boissons servis en salle",
-   "gf": "confirmer",
-   "gfLabel": "GF à confirmer",
-   "gfNote": "Carte servie en salle : demander les options sans gluten.",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "gfNote": "Options sans gluten peu nombreuses et non signalées sur la carte ; personnel formé mais risque de contamination (Atly, avis sans gluten). Le pop-corn reste le choix le plus sûr.",
    "booking": "Billets sur drafthouse.com, places numérotées",
    "hours": "Séances tous les jours",
    "about": "Cinéma où l'on commande à manger pendant les grandes sorties, avec une règle stricte : pas de téléphone, pas de bavardage.",
@@ -13468,7 +13469,8 @@
    "toConfirm": false,
    "rating": "4,4/5 sur Google (1 728 avis), relevé le 10 déc. 2026",
    "sources": [
-    "https://drafthouse.com"
+    "https://drafthouse.com",
+    "https://www.atly.com/gluten-free/location/AlamoDrafthouseCinemaLowerManhattan"
    ],
    "category": "Cinéma",
    "url": "https://drafthouse.com/nyc",
@@ -13541,12 +13543,12 @@
     "min": 2,
     "max": 3
    },
-   "priceNote": "Prix sur le site",
+   "priceNote": "Manucure 40 $ (35 min), manucure semi-permanente 65 $, pédicure 60 $ (carte du studio, déc. 2026)",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "Sans objet.",
    "booking": "Réservation en ligne sur dearsundays.com",
-   "hours": "Tous les jours (horaires sur le site)",
+   "hours": "Tous les jours 10h-20h",
    "about": "Studio de manucure aux vernis sans substances toxiques, au décor épuré, classé premier par Time Out.",
    "tags": [
     "Beauté",
@@ -13558,7 +13560,8 @@
    "toConfirm": false,
    "rating": "4,6/5 sur Google (369 avis), relevé le 10 déc. 2026",
    "sources": [
-    "https://www.timeout.com/newyork/health-and-beauty/sundays-soho"
+    "https://www.timeout.com/newyork/health-and-beauty/sundays-soho",
+    "https://dearsundays.com/pages/nycstudiomenu"
    ],
    "category": "Beauté",
    "url": "https://www.dearsundays.com",
@@ -13575,6 +13578,50 @@
    ],
    "walk103": null,
    "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      600,
+      1200
+     ]
+    ],
+    "1": [
+     [
+      600,
+      1200
+     ]
+    ],
+    "2": [
+     [
+      600,
+      1200
+     ]
+    ],
+    "3": [
+     [
+      600,
+      1200
+     ]
+    ],
+    "4": [
+     [
+      600,
+      1200
+     ]
+    ],
+    "5": [
+     [
+      600,
+      1200
+     ]
+    ],
+    "6": [
+     [
+      600,
+      1200
+     ]
+    ]
+   },
    "desc": "Une manucure calme et soignée dans un studio lumineux, avec des vernis de la marque maison formulés sans les substances les plus controversées. On y vient pour un moment pour soi, loin des salons bruyants."
   },
   {
@@ -13593,7 +13640,7 @@
    "gfLabel": "Sans objet",
    "gfNote": "Sans objet.",
    "booking": "Sans rendez-vous ou par téléphone",
-   "hours": "Horaires sur Google Maps",
+   "hours": "Lun-ven 10h30-19h30, sam 10h-19h, fermé le dimanche",
    "about": "Le salon de manucure de quartier, à une minute de la station 103 St.",
    "tags": [
     "Beauté",
@@ -13622,6 +13669,44 @@
    ],
    "walk103": 2,
    "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      630,
+      1170
+     ]
+    ],
+    "1": [
+     [
+      630,
+      1170
+     ]
+    ],
+    "2": [
+     [
+      630,
+      1170
+     ]
+    ],
+    "3": [
+     [
+      630,
+      1170
+     ]
+    ],
+    "4": [
+     [
+      630,
+      1170
+     ]
+    ],
+    "5": [
+     [
+      600,
+      1140
+     ]
+    ]
+   },
    "desc": "Le petit salon de manucure et pédicure du quartier, bien noté par les habitués, pour une mise en beauté rapide sans traverser la ville. Pratique avant une sortie."
   },
   {
@@ -13640,7 +13725,7 @@
    "gfLabel": "Sans objet",
    "gfNote": "Sans objet.",
    "booking": "Réservation conseillée",
-   "hours": "Horaires sur Google Maps",
+   "hours": "Lun-ven 10h-19h, fermé le week-end",
    "about": "Spécialiste des sourcils (épilation au fil, cire, teinture), parmi les mieux notés de Manhattan.",
    "tags": [
     "Beauté",
@@ -13681,12 +13766,12 @@
     "min": 2,
     "max": 3
    },
-   "priceNote": "Prix sur le site",
+   "priceNote": "Couleur simple dès 75 $ ; 10 % de réduction pour les étudiantes et les enseignantes",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "Sans objet.",
    "booking": "Réservation en ligne",
-   "hours": "Horaires sur le site",
+   "hours": "Lun-ven 11h-21h, sam 10h-20h, dim 10h-19h",
    "about": "Salon de coiffure de l'East Village, très bien noté, pour les coupes, couleurs et brushings.",
    "tags": [
     "Beauté",
@@ -13698,7 +13783,8 @@
    "toConfirm": false,
    "rating": "4,7/5 sur Google (1 395 avis), relevé le 10 déc. 2026",
    "sources": [
-    "Google Maps"
+    "Google Maps",
+    "https://shampooavenueb.com"
    ],
    "category": "Beauté",
    "url": "",
@@ -13715,6 +13801,50 @@
    ],
    "walk103": null,
    "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      660,
+      1260
+     ]
+    ],
+    "1": [
+     [
+      660,
+      1260
+     ]
+    ],
+    "2": [
+     [
+      660,
+      1260
+     ]
+    ],
+    "3": [
+     [
+      660,
+      1260
+     ]
+    ],
+    "4": [
+     [
+      660,
+      1260
+     ]
+    ],
+    "5": [
+     [
+      600,
+      1200
+     ]
+    ],
+    "6": [
+     [
+      600,
+      1140
+     ]
+    ]
+   },
    "desc": "Un salon de quartier à l'ambiance détendue, réputé pour ses coupes et ses couleurs, avec presque 1 400 avis très positifs. Une bonne adresse pour trouver « son » coiffeur à New York."
   },
   {
@@ -13728,12 +13858,12 @@
     "min": 2,
     "max": 3
    },
-   "priceNote": "Environ 95 $ shampooing, coupe et brushing (prix relevé en ligne, à confirmer)",
+   "priceNote": "Environ 95 $ shampooing, coupe et brushing (Atly)",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "Sans objet.",
    "booking": "Sur rendez-vous, réservation conseillée",
-   "hours": "Tous les jours (horaires à confirmer)",
+   "hours": "Lun-ven 10h-20h, sam 10h-19h, fermé le dimanche",
    "about": "Le salon le mieux noté de l'Upper East Side : coupes flatteuses, blond et balayage, brushing.",
    "tags": [
     "Beauté",
@@ -13742,7 +13872,7 @@
    ],
    "seasons": [],
    "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
-   "toConfirm": true,
+   "toConfirm": false,
    "rating": "4,9/5 sur Google (490 avis), relevé le 10 déc. 2026",
    "sources": [
     "Google Maps",
@@ -13763,6 +13893,44 @@
    ],
    "walk103": 21,
    "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      600,
+      1200
+     ]
+    ],
+    "1": [
+     [
+      600,
+      1200
+     ]
+    ],
+    "2": [
+     [
+      600,
+      1200
+     ]
+    ],
+    "3": [
+     [
+      600,
+      1200
+     ]
+    ],
+    "4": [
+     [
+      600,
+      1200
+     ]
+    ],
+    "5": [
+     [
+      600,
+      1140
+     ]
+    ]
+   },
    "desc": "Un salon moderne et lumineux où les clientes disent avoir été « sauvées » après une coupe ratée ailleurs. Très demandé pour le blond, le balayage et le brushing. Ligne 6 jusqu'à 86 St (deux arrêts depuis 103 St), puis trois rues à pied."
   },
   {
@@ -13776,12 +13944,12 @@
     "min": 2,
     "max": 3
    },
-   "priceNote": "Environ 120 $ coupe et couleur (relevé en ligne, à confirmer) ; pas de coupe seule",
+   "priceNote": "Brushing 55-75 $, couleur simple 105 $, balayage 360-395 $ (tarifs du salon, déc. 2026)",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "Sans objet.",
    "booking": "Sur rendez-vous ; prévoir environ 3 heures pour une couleur",
-   "hours": "Horaires sur muresalon.com",
+   "hours": "Lun-ven 10h-20h, sam-dim 9h-19h",
    "about": "Le salon de coloration préféré du quartier : balayage, mèches, brushing, avec un verre offert pendant la pose.",
    "tags": [
     "Beauté",
@@ -13790,11 +13958,12 @@
    ],
    "seasons": [],
    "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
-   "toConfirm": true,
+   "toConfirm": false,
    "rating": "4,9/5 sur Google (930 avis), relevé le 10 déc. 2026",
    "sources": [
     "Google Maps",
-    "https://www.atly.com/location/MureSalonNewYorkCity"
+    "https://www.atly.com/location/MureSalonNewYorkCity",
+    "https://muresalon.com/pricing/"
    ],
    "category": "Beauté",
    "url": "https://muresalon.com",
@@ -13811,7 +13980,51 @@
    ],
    "walk103": 27,
    "shelter": "abri",
-   "desc": "Plus de 900 avis et presque tous à 5 étoiles : on y vient surtout pour la couleur (balayage, mèches blondes), dans un salon calme où l'on se sent comme chez une amie. Les prix restent raisonnables pour Manhattan. Ligne 6 jusqu'à 86 St, puis 10 minutes à pied, ou ligne Q jusqu'à 86 St-2 Av."
+   "openHours": {
+    "0": [
+     [
+      600,
+      1200
+     ]
+    ],
+    "1": [
+     [
+      600,
+      1200
+     ]
+    ],
+    "2": [
+     [
+      600,
+      1200
+     ]
+    ],
+    "3": [
+     [
+      600,
+      1200
+     ]
+    ],
+    "4": [
+     [
+      600,
+      1200
+     ]
+    ],
+    "5": [
+     [
+      540,
+      1140
+     ]
+    ],
+    "6": [
+     [
+      540,
+      1140
+     ]
+    ]
+   },
+   "desc": "Plus de 900 avis et presque tous à 5 étoiles : on y vient surtout pour la couleur (balayage, mèches blondes), dans un salon calme où l'on se sent comme chez une amie. Le balayage coûte cher, mais un brushing ou une couleur simple restent abordables. Ligne 6 jusqu'à 86 St, puis 10 minutes à pied, ou ligne Q jusqu'à 86 St-2 Av."
   },
   {
    "id": "r443",
@@ -13824,12 +14037,12 @@
     "min": 2,
     "max": 3
    },
-   "priceNote": "Prix sur onursalon.com",
+   "priceNote": "Coupe et coiffage femme dès 65 $, couleur simple dès 90 $ (tarifs Fresha, déc. 2026)",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "Sans objet.",
    "booking": "Sur rendez-vous",
-   "hours": "Horaires sur le site",
+   "hours": "Tous les jours 8h-20h",
    "about": "Petit salon très bien noté pour les coupes, la couleur et les brushings, à l'aise avec tous les types de cheveux, y compris bouclés.",
    "tags": [
     "Beauté",
@@ -13842,7 +14055,8 @@
    "rating": "4,9/5 sur Google (278 avis), relevé le 10 déc. 2026",
    "sources": [
     "Google Maps",
-    "https://www.atly.com/location/OnurSalon"
+    "https://www.atly.com/location/OnurSalon",
+    "https://fresha.com/p/fatih-capraz-6337186"
    ],
    "category": "Beauté",
    "url": "https://onursalon.com",
@@ -13859,6 +14073,50 @@
    ],
    "walk103": null,
    "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      480,
+      1200
+     ]
+    ],
+    "1": [
+     [
+      480,
+      1200
+     ]
+    ],
+    "2": [
+     [
+      480,
+      1200
+     ]
+    ],
+    "3": [
+     [
+      480,
+      1200
+     ]
+    ],
+    "4": [
+     [
+      480,
+      1200
+     ]
+    ],
+    "5": [
+     [
+      480,
+      1200
+     ]
+    ],
+    "6": [
+     [
+      480,
+      1200
+     ]
+    ]
+   },
    "desc": "Les avis parlent d'une coupe et d'une couleur « brillantes », de brushings qui laissent les cheveux doux, et d'une équipe attentive dans un salon très propre. Bon choix pour les cheveux bouclés. Ligne 6 jusqu'à 68 St-Hunter College, puis 5 minutes à pied."
   },
   {
@@ -13877,7 +14135,7 @@
    "gfLabel": "Sans objet",
    "gfNote": "Sans objet.",
    "booking": "Sans rendez-vous ou par téléphone",
-   "hours": "Tous les jours (horaires à confirmer)",
+   "hours": "Ven-mer 10h-18h, fermé le jeudi",
    "about": "Massages, réflexologie et mini-soins du visage à des prix de Chinatown, dans un cadre simple et propre.",
    "tags": [
     "Massage",
@@ -13886,7 +14144,7 @@
    ],
    "seasons": [],
    "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
-   "toConfirm": true,
+   "toConfirm": false,
    "rating": "4,7/5 sur Google (226 avis), relevé le 10 déc. 2026",
    "sources": [
     "Google Maps",
@@ -13907,6 +14165,44 @@
    ],
    "walk103": null,
    "shelter": "abri",
+   "openHours": {
+    "4": [
+     [
+      600,
+      1080
+     ]
+    ],
+    "5": [
+     [
+      600,
+      1080
+     ]
+    ],
+    "6": [
+     [
+      600,
+      1080
+     ]
+    ],
+    "0": [
+     [
+      600,
+      1080
+     ]
+    ],
+    "1": [
+     [
+      600,
+      1080
+     ]
+    ],
+    "2": [
+     [
+      600,
+      1080
+     ]
+    ]
+   },
    "desc": "Le bon plan massage de Chinatown : un massage d'une heure pour environ la moitié du prix d'un spa de Midtown, et des formules courtes (dos, pieds) pour se faire du bien après une longue journée."
   },
   {
@@ -13925,7 +14221,7 @@
    "gfLabel": "Sans objet",
    "gfNote": "Sans objet.",
    "booking": "Sans rendez-vous ou par téléphone",
-   "hours": "Tous les jours (horaires à confirmer)",
+   "hours": "Tous les jours 11h-19h",
    "about": "Un des massages les moins chers et les mieux notés de Manhattan, réputé pour le massage profond.",
    "tags": [
     "Massage",
@@ -13934,7 +14230,7 @@
    ],
    "seasons": [],
    "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
-   "toConfirm": true,
+   "toConfirm": false,
    "rating": "4,7/5 sur Google (344 avis), relevé le 10 déc. 2026",
    "sources": [
     "Google Maps",
@@ -13955,6 +14251,50 @@
    ],
    "walk103": null,
    "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      660,
+      1140
+     ]
+    ],
+    "1": [
+     [
+      660,
+      1140
+     ]
+    ],
+    "2": [
+     [
+      660,
+      1140
+     ]
+    ],
+    "3": [
+     [
+      660,
+      1140
+     ]
+    ],
+    "4": [
+     [
+      660,
+      1140
+     ]
+    ],
+    "5": [
+     [
+      660,
+      1140
+     ]
+    ],
+    "6": [
+     [
+      660,
+      1140
+     ]
+    ]
+   },
    "desc": "Un salon sans décor, au premier étage d'un immeuble de Mott Street, où l'on vient pour l'efficacité : massage profond, pieds, dos et nuque, à un prix imbattable pour Manhattan. Idéal pour dénouer le dos après des heures d'ordinateur."
   },
   {
@@ -14020,12 +14360,12 @@
     "min": 2,
     "max": 2
    },
-   "priceNote": "Entrée à la journée, prix sur le site (à vérifier)",
+   "priceNote": "Entrée à la journée environ 55 $ ; peignoir 8 $ en plus (Atly)",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "Sans objet.",
    "booking": "Sans réservation pour l'entrée",
-   "hours": "Tous les jours (horaires sur le site)",
+   "hours": "Tous les jours 12h-22h30",
    "about": "Des bains russes à l'ancienne : sauna, hammam, salle russe, bassin froid, et bortsch au café du haut.",
    "tags": [
     "Bains",
@@ -14037,11 +14377,12 @@
     "Hiver"
    ],
    "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
-   "toConfirm": true,
+   "toConfirm": false,
    "rating": "4,2/5 sur Google (952 avis), relevé le 10 déc. 2026",
    "sources": [
     "Google Maps",
-    "https://downtownny.com/news/wall-street-bath-88-fulton-how-to-schvitz/"
+    "https://downtownny.com/news/wall-street-bath-88-fulton-how-to-schvitz/",
+    "https://www.atly.com/location/Wall-Street-Bath-Spa-88"
    ],
    "category": "Spas & Piscines",
    "url": "",
@@ -14058,6 +14399,50 @@
    ],
    "walk103": null,
    "shelter": "mixte",
+   "openHours": {
+    "0": [
+     [
+      720,
+      1350
+     ]
+    ],
+    "1": [
+     [
+      720,
+      1350
+     ]
+    ],
+    "2": [
+     [
+      720,
+      1350
+     ]
+    ],
+    "3": [
+     [
+      720,
+      1350
+     ]
+    ],
+    "4": [
+     [
+      720,
+      1350
+     ]
+    ],
+    "5": [
+     [
+      720,
+      1350
+     ]
+    ],
+    "6": [
+     [
+      720,
+      1350
+     ]
+    ]
+   },
    "desc": "Un « banya » à la new-yorkaise : on passe du sauna sec à la salle russe brûlante, puis au bain froid, et on finit sur un canapé avec un jus ou une soupe. Moins chic que les spas de Midtown, mais bien moins cher, et parfait pour se réchauffer en plein hiver."
   },
   {
