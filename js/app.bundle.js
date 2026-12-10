@@ -2396,6 +2396,41 @@
       boundingClientRect: rect
     };
   }
+  var DomUtil = {
+    __proto__: null,
+    TRANSFORM,
+    TRANSITION,
+    TRANSITION_END,
+    get,
+    getStyle,
+    create: create$1,
+    remove,
+    empty,
+    toFront,
+    toBack,
+    hasClass,
+    addClass,
+    removeClass,
+    setClass,
+    getClass,
+    setOpacity,
+    testProp,
+    setTransform,
+    setPosition,
+    getPosition,
+    get disableTextSelection() {
+      return disableTextSelection;
+    },
+    get enableTextSelection() {
+      return enableTextSelection;
+    },
+    disableImageDrag,
+    enableImageDrag,
+    preventOutline,
+    restoreOutline,
+    getSizedParentNode,
+    getScale
+  };
   function on(obj2, types, fn, context) {
     if (types && typeof types === "object") {
       for (var type2 in types) {
@@ -2593,6 +2628,22 @@
     }
     return related !== el;
   }
+  var DomEvent = {
+    __proto__: null,
+    on,
+    off,
+    stopPropagation,
+    disableScrollPropagation,
+    disableClickPropagation,
+    preventDefault,
+    stop,
+    getPropagationPath,
+    getMousePosition,
+    getWheelDelta,
+    isExternalTarget,
+    addListener: on,
+    removeListener: off
+  };
   var PosAnimation = Evented.extend({
     // @method run(el: HTMLElement, newPos: Point, duration?: Number, easeLinearity?: Number)
     // Run an animation of a given element to a new position, optionally setting
@@ -5331,6 +5382,9 @@
       return stamp(layer);
     }
   });
+  var layerGroup = function(layers2, options3) {
+    return new LayerGroup(layers2, options3);
+  };
   var FeatureGroup = LayerGroup.extend({
     addLayer: function(layer) {
       if (this.hasLayer(layer)) {
@@ -10279,35 +10333,105 @@
     }
   ];
   var HOME = [40.7906, -73.9475];
+  var CROWD_SVG = '<svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="7" cy="6" r="3" fill="#fff"/><circle cx="14" cy="7" r="2.5" fill="#fff"/><path d="M1.5 17c0-3.6 2.5-6 5.5-6s5.5 2.4 5.5 6z" fill="#fff"/><path d="M13 17c0-2.2-.6-4-1.8-5.3.6-.4 1.3-.7 2.3-.7 2.6 0 4.5 2.2 4.5 6z" fill="#fff"/></svg>';
   function pinIcon(p) {
     const c = country(p.country);
     const fill = c ? c.stripe.find((x) => x.toUpperCase() !== "#FFFFFF") : "#B3135F";
+    const crowd = p.crowd ? `<span class="pin__crowd" title="Lieu tr\xE8s fr\xE9quent\xE9">${CROWD_SVG}</span>` : "";
     return divIcon({
       className: "pin",
-      html: `<span class="pin__dot" style="background:${fill}"></span>`,
+      html: `<span class="pin__dot" style="background:${fill}"></span>${crowd}`,
       iconSize: [26, 34],
       iconAnchor: [13, 32],
       popupAnchor: [0, -28]
     });
   }
-  function baseMap(el, opts = {}) {
+  function baseMap(el, opts = {}, legend = {}) {
     const map = createMap(el, { zoomControl: true, attributionControl: true, scrollWheelZoom: false, ...opts });
     map.attributionControl.setPrefix('<a href="https://leafletjs.com" target="_blank" rel="noopener noreferrer">Leaflet</a>');
     addTiles(map, el, 0);
     if (!navigator.onLine) offline(el);
     drawZones(map);
+    addLegend(map, legend);
     return map;
   }
-  var ZONE_STYLE = { color: "#C0392B", weight: 1.5, dashArray: "4 4", fillColor: "#E74C3C", fillOpacity: 0.16, interactive: true };
+  var DANGER = "#B42318";
+  var ZONE_STYLE = { color: DANGER, weight: 2, opacity: 0.9, fillOpacity: 1, interactive: true };
+  var M_LAT2 = 111320;
+  var M_LNG2 = 84400;
+  var hatchSeq = 0;
+  function hatchRenderer(map) {
+    const r = svg({ padding: 0.5 }).addTo(map);
+    const id = `zone-hatch-${++hatchSeq}`;
+    const NS = "http://www.w3.org/2000/svg";
+    const defs = document.createElementNS(NS, "defs");
+    const pat = document.createElementNS(NS, "pattern");
+    pat.setAttribute("id", id);
+    pat.setAttribute("patternUnits", "userSpaceOnUse");
+    pat.setAttribute("width", "8");
+    pat.setAttribute("height", "8");
+    pat.setAttribute("patternTransform", "rotate(45)");
+    const bg = document.createElementNS(NS, "rect");
+    bg.setAttribute("width", "8");
+    bg.setAttribute("height", "8");
+    bg.setAttribute("fill", DANGER);
+    bg.setAttribute("fill-opacity", "0.10");
+    const ln = document.createElementNS(NS, "rect");
+    ln.setAttribute("width", "3");
+    ln.setAttribute("height", "8");
+    ln.setAttribute("fill", DANGER);
+    ln.setAttribute("fill-opacity", "0.55");
+    pat.append(bg, ln);
+    defs.appendChild(pat);
+    map.whenReady(() => r._container.insertBefore(defs, r._container.firstChild));
+    return { renderer: r, fill: `url(#${id})` };
+  }
+  function corridor(line, half = 25) {
+    const [[la1, ln1], [la2, ln2]] = [line[0], line[line.length - 1]];
+    const dx = (ln2 - ln1) * M_LNG2, dy = (la2 - la1) * M_LAT2, len = Math.hypot(dx, dy) || 1;
+    const ox = -dy / len * half / M_LNG2, oy = dx / len * half / M_LAT2;
+    return [[la1 + oy, ln1 + ox], [la2 + oy, ln2 + ox], [la2 - oy, ln2 - ox], [la1 - oy, ln1 - ox]];
+  }
+  var warnIcon = () => divIcon({ className: "zone-warn", html: "<span>!</span>", iconSize: [22, 20], iconAnchor: [11, 10] });
   function drawZones(map) {
-    const tip = (title, why) => `<strong>\u26A0\uFE0F ${esc(title)}</strong><br>\xC0 \xE9viter le soir et la nuit.<br><span class="hint">${esc(why)}</span>`;
+    const tip = (title, why) => `<strong class="zone-tip">\u26A0 \xC0 \xE9viter le soir et la nuit</strong><br><strong>${esc(title)}</strong><br><span class="hint">${esc(why)}</span>`;
+    const { renderer, fill } = hatchRenderer(map);
+    const style2 = { ...ZONE_STYLE, fillColor: fill, renderer };
+    const warns = layerGroup();
+    const add = (shape, center, html) => {
+      shape.addTo(map).bindPopup(html);
+      marker(center, { icon: warnIcon(), keyboard: false, title: "Zone \xE0 \xE9viter le soir" }).bindPopup(html).addTo(warns);
+    };
     for (const [lat, lng, r, n, where] of CIRCLES) {
-      circle([lat, lng], { ...ZONE_STYLE, radius: r }).addTo(map).bindPopup(tip(where, `${n} fusillades \xE0 moins de ${r} m (NYPD, ${ZONES_PERIOD}).`));
+      add(circle([lat, lng], { ...style2, radius: r }), [lat, lng], tip(where, `${n} fusillades \xE0 moins de ${r} m (NYPD, ${ZONES_PERIOD}).`));
     }
     for (const a of AREAS) {
-      const shape = a.poly ? polygon(a.poly, ZONE_STYLE) : polyline(a.line, { ...ZONE_STYLE, weight: 12, opacity: 0.45 });
-      shape.addTo(map).bindPopup(tip(a.name, a.why));
+      const poly = a.poly || corridor(a.line);
+      const shape = polygon(poly, style2);
+      add(shape, shape.getBounds().getCenter(), tip(a.name, a.why));
     }
+    const sync = () => {
+      if (map.getZoom() >= 13) warns.addTo(map);
+      else warns.remove();
+    };
+    map.on("zoomend", sync);
+    map.whenReady(sync);
+  }
+  function addLegend(map, { open = false, crowd = true } = {}) {
+    const ctl = control({ position: "bottomleft" });
+    ctl.onAdd = () => {
+      const box = DomUtil.create("details", "map-legend");
+      if (open) box.open = true;
+      box.innerHTML = `<summary>L\xE9gende</summary>
+      <ul>
+        <li><span class="map-legend__danger" aria-hidden="true"><b>!</b></span><span><strong>\xC0 \xE9viter le soir</strong> et la nuit</span></li>
+        ${crowd ? `<li><span class="map-legend__crowd" aria-hidden="true">${CROWD_SVG}</span><span><strong>Tr\xE8s fr\xE9quent\xE9</strong>, sans danger</span></li>` : ""}
+      </ul>`;
+      DomEvent.disableClickPropagation(box);
+      DomEvent.disableScrollPropagation(box);
+      return box;
+    };
+    ctl.addTo(map);
   }
   function addTiles(map, el, i) {
     const pr = PROVIDERS[i];
@@ -10347,7 +10471,7 @@
       mini.remove();
       mini = null;
     }
-    mini = baseMap(el, { dragging: !Browser.mobile, tap: false });
+    mini = baseMap(el, { dragging: !Browser.mobile, tap: false }, { crowd: !!p.crowd });
     const pts = p.pins.map((x) => [x.lat, x.lng]);
     p.pins.forEach((x) => {
       const m = marker([x.lat, x.lng], { icon: pinIcon(p), keyboard: false }).addTo(mini);
@@ -10365,7 +10489,7 @@
       big.remove();
       big = null;
     }
-    big = baseMap(el, { scrollWheelZoom: true });
+    big = baseMap(el, { scrollWheelZoom: true }, { open: true, crowd: list2.some((p) => p.crowd) });
     const pts = [];
     for (const p of list2) {
       for (const x of p.pins || []) {
@@ -10393,7 +10517,7 @@
       walkM.remove();
       walkM = null;
     }
-    walkM = baseMap(el, { dragging: !Browser.mobile, tap: false });
+    walkM = baseMap(el, { dragging: !Browser.mobile, tap: false }, { crowd: false });
     const pts = walk3.stops.map((s) => [s.lat, s.lng]);
     polyline(pts, { color: "#B3135F", weight: 4, dashArray: "2 8", lineCap: "round" }).addTo(walkM);
     walk3.stops.forEach((s, i) => {
@@ -11781,6 +11905,28 @@ Ce qui n'y figure pas sera perdu.`)) return;
     </details>
 
     <details class="help__block">
+      <summary>Lire les cartes : zones \xE0 \xE9viter et lieux fr\xE9quent\xE9s</summary>
+      <svg class="help__mapdemo" viewBox="0 0 300 110" role="img" aria-label="Exemple : \xE0 gauche une zone hachur\xE9e de rouge avec un triangle, \xE0 \xE9viter le soir ; \xE0 droite un pin avec un badge bleu, lieu tr\xE8s fr\xE9quent\xE9.">
+        <defs><pattern id="help-hatch" patternUnits="userSpaceOnUse" width="8" height="8" patternTransform="rotate(45)"><rect width="8" height="8" fill="#B42318" fill-opacity=".10"/><rect width="3" height="8" fill="#B42318" fill-opacity=".55"/></pattern></defs>
+        <rect width="300" height="110" rx="10" fill="#F4EFE6"/>
+        <path d="M0 78 H300 M120 0 V110 M230 0 V110" stroke="#fff" stroke-width="9"/>
+        <circle cx="62" cy="52" r="40" fill="url(#help-hatch)" stroke="#B42318" stroke-width="2"/>
+        <path d="M62 38 L74 60 H50 Z" fill="#B42318"/><text x="62" y="58" text-anchor="middle" font-size="12" font-weight="800" fill="#fff">!</text>
+        <g transform="translate(185 30)"><path d="M0 0 a11 11 0 0 1 11 11 c0 8 -11 22 -11 22 s-11 -14 -11 -22 a11 11 0 0 1 11 -11z" fill="#B3135F" stroke="#1B1B1B" stroke-width="2" transform="translate(-11 0) translate(11 0)"/>
+          <circle cx="12" cy="-2" r="9" fill="#1D5FD1" stroke="#fff" stroke-width="2"/><circle cx="9.5" cy="-5" r="2" fill="#fff"/><circle cx="14.5" cy="-4.5" r="1.7" fill="#fff"/><path d="M5.5 2.5c0-2.6 1.8-4.2 4-4.2s4 1.6 4 4.2zM13.5 2.5c0-1.6-.4-2.8-1.2-3.6.4-.3.9-.5 1.6-.5 1.8 0 3.1 1.6 3.1 4.1z" fill="#fff"/></g>
+        <text x="62" y="104" text-anchor="middle" font-size="10" font-weight="700" fill="#B42318">\xC0 \xE9viter le soir</text>
+        <text x="190" y="104" text-anchor="middle" font-size="10" font-weight="700" fill="#1D5FD1">Lieu tr\xE8s fr\xE9quent\xE9</text>
+      </svg>
+      <ul>
+        <li><strong>Hachures rouges avec un triangle \xAB ! \xBB</strong> : zone \xE0 \xE9viter le soir et la nuit (fusillades relev\xE9es par la police de New York). De jour, on peut y passer normalement. Touchez la zone pour savoir pourquoi.</li>
+        <li><strong>Badge bleu sur un pin</strong> : lieu tr\xE8s fr\xE9quent\xE9, sans aucun danger. La fiche indique les heures creuses (\xAB \xC9viter la foule \xBB).</li>
+        <li>Les deux ne se ressemblent jamais : le rouge hachur\xE9 est r\xE9serv\xE9 au danger.</li>
+        <li>Chaque carte a sa <strong>l\xE9gende</strong> en bas \xE0 gauche : touchez \xAB L\xE9gende \xBB pour l'ouvrir ou la fermer.</li>
+        <li>Les triangles \xAB ! \xBB apparaissent quand on zoome sur un quartier.</li>
+      </ul>
+    </details>
+
+    <details class="help__block">
       <summary>Cartes d'anglais</summary>
       <ul>
         <li>Touchez la carte pour la retourner : recto, l'expression en contexte ; verso, l'explication. On peut la retourner autant de fois qu'on veut.</li>
@@ -12930,3 +13076,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
     setupUpdates();
   })();
 })();
+/* @preserve
+ * Leaflet 1.9.4, a JS library for interactive maps. https://leafletjs.com
+ * (c) 2010-2023 Vladimir Agafonkin, (c) 2010-2011 CloudMade
+ */
