@@ -1,6 +1,6 @@
 {
  "source": "xlsx",
- "count": 469,
+ "count": 494,
  "places": [
   {
    "id": "r001",
@@ -31051,6 +31051,1935 @@
    "walk103": null,
    "shelter": "mixte",
    "desc": "Créé en 1899 dans le Bronx Park : la forêt des gorilles du Congo, la jungle tropicale couverte de JungleWorld (idéale l'hiver), Tiger Mountain, la maison des papillons en saison et les bâtiments Beaux-Arts de l'Astor Court. Le jardin botanique de New York est juste en face, de l'autre côté de Fordham Road."
+  },
+  {
+   "id": "r801",
+   "name": "Sugar Hill Creamery (East Harlem)",
+   "category": "Restaurants & Cafés",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "1642 Lexington Ave (entre 103rd et 104th St), East Harlem, NY 10029",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "",
+   "hours": "Tous les jours 15h-22h (TravelPal, relevé le 10 déc. 2026)",
+   "booking": "Sans réservation.",
+   "about": "Le glacier artisanal né à Harlem a une boutique sur Lexington, à une minute de 103 St : idéal pour une glace après le dîner.",
+   "tags": [
+    "Dans le quartier",
+    "Ligne 6",
+    "Glaces",
+    "Goûter",
+    "Été",
+    "Sélection gourmande"
+   ],
+   "rating": "4,7/5 (98 avis, TravelPal), relevé le 10 déc. 2026",
+   "verification": "Ouverte (Yelp, mis à jour août 2026) ; horaires TravelPal relevés le 10 déc. 2026",
+   "sources": [
+    "https://www.thecuriousuptowner.com/post/sugar-hill-creamery-to-open-in-east-harlem-with-new-soft-serve-in-flavors-like-guava-quesito",
+    "https://www.yelp.com/biz/sugar-hill-creamery-new-york-6",
+    "https://travelpal.ai/destinations/north-america/united-states/new-york/sugar-hill-creamery-1642-lexington-ave",
+    "https://www.timeout.com/newyork/restaurants/best-ice-cream-shops-in-nyc"
+   ],
+   "url": "https://sugarhillcreamery.com",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "gfNote": "Glaces au lait ; plusieurs parfums contiennent des morceaux de gâteau ou de biscuit, et les cornets sont au blé. Pas d'info sans gluten : pour toi, Glace (Madison Ave, 100 % GF) reste la valeur sûre.",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "Sugar Hill Creamery (East Harlem), 1642 Lexington Ave",
+   "auditNote": "",
+   "cuisine": "Glaces",
+   "placeType": "Café",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7905,
+     "lng": -73.9478
+    }
+   ],
+   "walk103": 1,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      900,
+      1320
+     ]
+    ],
+    "1": [
+     [
+      900,
+      1320
+     ]
+    ],
+    "2": [
+     [
+      900,
+      1320
+     ]
+    ],
+    "3": [
+     [
+      900,
+      1320
+     ]
+    ],
+    "4": [
+     [
+      900,
+      1320
+     ]
+    ],
+    "5": [
+     [
+      900,
+      1320
+     ]
+    ],
+    "6": [
+     [
+      900,
+      1320
+     ]
+    ]
+   },
+   "desc": "Glacier artisanal et familial né à Harlem, ouvert en 2023 sur Lexington. Parfums permanents (cheesecake aux myrtilles, peach cobbler, vanille), parfums de saison et soft serve du mois (goyave-quesito). Uniquement des glaces au lait : pas de sorbet annoncé.",
+   "services": [
+    "Café"
+   ]
+  },
+  {
+   "id": "r802",
+   "name": "Il Laboratorio del Gelato (sorbets)",
+   "category": "Restaurants & Cafés",
+   "zone": "Midtown",
+   "address": "1062 3rd Ave (63rd St), Upper East Side, NY 10065 ; et 188 Ludlow St (Houston St), Lower East Side, NY 10002",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "",
+   "hours": "Dim-jeu 10h30-22h ; ven-sam 10h30-minuit (les deux adresses, site officiel, relevé le 10 déc. 2026)",
+   "booking": "Sans réservation.",
+   "about": "Le labo de glaces de Jon Snyder : des sorbets aux fruits d'une pureté rare, à quatre arrêts de la ligne 6 (68th St).",
+   "tags": [
+    "Sorbets",
+    "Glaces",
+    "Goûter",
+    "Ligne 6",
+    "Sélection gourmande"
+   ],
+   "rating": "Gayot (prix des meilleurs glaciers de NYC) ; ouvert (Yelp, mis à jour juillet 2026)",
+   "verification": "Adresses et horaires vérifiés le 10 déc. 2026 sur laboratoriodelgelato.com ; l'ancienne adresse University Pl est fermée",
+   "sources": [
+    "https://www.laboratoriodelgelato.com/locations",
+    "https://www.yelp.com/biz/il-laboratorio-del-gelato-new-york-6",
+    "https://www.gayot.com/restaurants/awards/il-laboratorio-del-gelato-new-york-ny-10002_1ny101111.html"
+   ],
+   "url": "https://www.laboratoriodelgelato.com",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "gfNote": "Les sorbets aux fruits sont souvent sans gluten par nature, mais le glacier ne le garantit pas (cuillères et bacs partagés avec les parfums à biscuits). Prendre en pot, jamais en cornet, et demander.",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "Il Laboratorio del Gelato (sorbets), 1062 3rd Ave",
+   "auditNote": "",
+   "cuisine": "Glaces",
+   "placeType": "Café",
+   "country": "IT",
+   "pins": [
+    {
+     "lat": 40.7647,
+     "lng": -73.9654
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "6": [
+     [
+      630,
+      1320
+     ]
+    ],
+    "0": [
+     [
+      630,
+      1320
+     ]
+    ],
+    "1": [
+     [
+      630,
+      1320
+     ]
+    ],
+    "2": [
+     [
+      630,
+      1320
+     ]
+    ],
+    "3": [
+     [
+      630,
+      1320
+     ]
+    ],
+    "4": [
+     [
+      630,
+      1440
+     ]
+    ],
+    "5": [
+     [
+      630,
+      1440
+     ]
+    ]
+   },
+   "desc": "Glacier artisanal réputé pour ses sorbets aux fruits de saison et ses glaces aux parfums inattendus, qui tournent toute l'année. L'adresse de l'Upper East Side (63rd St) est à quelques arrêts de la ligne 6 ; celle du Lower East Side est la maison d'origine.",
+   "services": [
+    "Café"
+   ]
+  },
+  {
+   "id": "r803",
+   "name": "Caffè Panna (gelato à l'italienne)",
+   "category": "Restaurants & Cafés",
+   "zone": "Downtown",
+   "address": "77 Irving Pl (19th St), Gramercy, NY 10003",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "",
+   "hours": "Mar, ven, sam, dim 13h30-21h30 ; fermé lun, mer et jeu en hiver (Restaurantji, relevé le 10 déc. 2026)",
+   "booking": "Sans réservation.",
+   "crowd": "Longue file l'été et le week-end ; les parfums du jour partent vite. Venir en début d'après-midi.",
+   "about": "Le gelato le plus couru de Manhattan, crème fouettée maison (« panna ») sur tout, dans une rue calme de Gramercy.",
+   "tags": [
+    "Glaces",
+    "Goûter",
+    "Été",
+    "Week-end",
+    "Sélection gourmande"
+   ],
+   "rating": "4,3/5 sur Restaurantji (387 avis), relevé le 10 déc. 2026",
+   "verification": "Ouvert (Yelp, mis à jour déc. 2026) ; horaires Restaurantji relevés le 10 déc. 2026",
+   "sources": [
+    "https://www.timeout.com/newyork/restaurants/best-ice-cream-shops-in-nyc",
+    "https://www.restaurantji.com/ny/new-york/caff-panna-/",
+    "https://www.yelp.com/biz/caff%C3%A8-panna-new-york"
+   ],
+   "url": "",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "gfNote": "Gelato au lait, sundaes avec biscuits et gâteaux : aucune info sans gluten. Plutôt pour les amis.",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "Caffè Panna (gelato à l'italienne), 77 Irving Pl",
+   "auditNote": "",
+   "cuisine": "Glaces",
+   "placeType": "Café",
+   "country": "IT",
+   "pins": [
+    {
+     "lat": 40.7365,
+     "lng": -73.9868
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Gelato à l'italienne par Hallie Meyer : chocolat au sel, stracciatella caffè bianco, sundaes du jour (safran-passion-pistache) et affogato. Tout est servi avec une crème fouettée maison. Classé parmi les meilleurs glaciers de NYC par Time Out (juillet 2026).",
+   "services": [
+    "Café"
+   ]
+  },
+  {
+   "id": "r804",
+   "name": "Levain Bakery (Harlem)",
+   "category": "Restaurants & Cafés",
+   "zone": "Harlem & Bronx",
+   "address": "2167 Frederick Douglass Blvd (116th-117th St), Harlem, NY 10026",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "",
+   "hours": "Tous les jours 7h-21h (Restaurantji, relevé le 10 déc. 2026)",
+   "booking": "Sans réservation.",
+   "crowd": "La boutique de Harlem est bien plus calme que celle de la 74e rue, où la file fait le tour du pâté de maisons.",
+   "about": "Le cookie le plus célèbre de New York (épais, 170 g, coulant au centre), avec une version vegan et sans gluten.",
+   "tags": [
+    "Cookies",
+    "Institution",
+    "Amis de passage",
+    "Goûter",
+    "Harlem",
+    "Sélection gourmande"
+   ],
+   "rating": "4,5/5 sur Restaurantji (363 avis), relevé le 10 déc. 2026",
+   "verification": "Ouvert (Yelp, mis à jour sept. 2026) ; FAQ Levain sur le cookie sans gluten lue le 10 déc. 2026",
+   "sources": [
+    "https://levainbakery.com/pages/faq",
+    "https://www.tastingtable.com/1924279/best-gluten-free-cookies-nyc-local",
+    "https://www.restaurantji.com/ny/new-york/levain-bakery-2/",
+    "https://www.yelp.com/biz/levain-bakery-harlem-nyc-new-york"
+   ],
+   "url": "https://levainbakery.com",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "gfNote": "Un seul cookie sans gluten (chocolat-noix, vegan), non certifié : Levain le déconseille en cas de maladie cœliaque. Les cookies GF les plus sûrs restent chez By the Way, Posh Pop, Noglu, Bub's et Modern Bread & Bagel, déjà dans le guide.",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "Levain Bakery (Harlem), 2167 Frederick Douglass Blvd",
+   "auditNote": "",
+   "cuisine": "Pâtisserie",
+   "placeType": "Boulangerie & pâtisserie",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.804,
+     "lng": -73.955
+    }
+   ],
+   "walk103": 28,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      420,
+      1260
+     ]
+    ],
+    "1": [
+     [
+      420,
+      1260
+     ]
+    ],
+    "2": [
+     [
+      420,
+      1260
+     ]
+    ],
+    "3": [
+     [
+      420,
+      1260
+     ]
+    ],
+    "4": [
+     [
+      420,
+      1260
+     ]
+    ],
+    "5": [
+     [
+      420,
+      1260
+     ]
+    ],
+    "6": [
+     [
+      420,
+      1260
+     ]
+    ]
+   },
+   "desc": "Les cookies géants de Levain : chocolat-noix (le classique), chocolat noir, flocons d'avoine-raisins. Il existe un cookie chocolat-noix vegan et sans gluten, cuit sur le même matériel que les autres. Pour les amis : un passage obligé.",
+   "services": [
+    "Café"
+   ]
+  },
+  {
+   "id": "r805",
+   "name": "Lady M (gâteau mille crêpes)",
+   "category": "Restaurants & Cafés",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "41 E 78th St (entre Madison et Park Ave), Upper East Side, NY 10075",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "Gâteau entier de 9 pouces : 135 $ (site officiel, déc. 2026)",
+   "hours": "Lun-ven 8h30-19h ; sam 11h-19h ; dim 11h-18h. Fermé le 25 déc. (site officiel, relevé le 10 déc. 2026)",
+   "booking": "Sans réservation pour une part ; gâteau entier à commander en ligne.",
+   "about": "La boutique d'origine du gâteau mille crêpes à la japonaise : vingt fines crêpes et crème légère, à deux arrêts de la ligne 6 (77th St).",
+   "tags": [
+    "Pâtisserie japonaise",
+    "Goûter",
+    "Ligne 6",
+    "Cadeaux",
+    "Sélection gourmande"
+   ],
+   "rating": "Time Out et Indagare ; boutique d'origine (2004)",
+   "verification": "Adresse, horaires et prix vérifiés le 10 déc. 2026 sur ladym.com",
+   "sources": [
+    "https://www.ladym.com/boutiques/details/upper-east-side-ny",
+    "https://www.timeout.com/newyork/restaurants/lady-m-cake-boutique"
+   ],
+   "url": "https://www.ladym.com",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "gfNote": "Crêpes à la farine de blé : rien de sans gluten. Pour les amis.",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "Lady M (gâteau mille crêpes), 41 E 78th St",
+   "auditNote": "",
+   "cuisine": "Pâtisserie",
+   "placeType": "Boulangerie & pâtisserie",
+   "country": "JP",
+   "pins": [
+    {
+     "lat": 40.7757,
+     "lng": -73.9622
+    }
+   ],
+   "walk103": 29,
+   "shelter": "abri",
+   "desc": "Pâtisserie fondée à New York par un pâtissier formé au Japon. On y vient pour le mille crêpes : nature, thé vert matcha, Forêt-Noire ou noisette, et des macarons. Petite salle blanche pour une part et un thé.",
+   "services": [
+    "Café"
+   ]
+  },
+  {
+   "id": "r806",
+   "name": "Takahachi Bakery (Tribeca)",
+   "category": "Restaurants & Cafés",
+   "zone": "Downtown",
+   "address": "25 Murray St (entre Broadway et Church St), Tribeca, NY 10007",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "",
+   "hours": "Lun-ven 8h30-18h ; sam 9h-18h ; dim fermé (Restaurantji, relevé le 10 déc. 2026)",
+   "booking": "Sans réservation.",
+   "about": "Vraie boulangerie japonaise : crêpe roulée au matcha et haricot rouge, curry pan, gâteaux légers.",
+   "tags": [
+    "Pâtisserie japonaise",
+    "Goûter",
+    "Petit prix",
+    "Sélection gourmande"
+   ],
+   "rating": "4,6/5 sur Restaurantji (338 avis), relevé le 10 déc. 2026",
+   "verification": "Ouverte (Yelp, mis à jour nov. 2026) ; horaires Restaurantji relevés le 10 déc. 2026",
+   "sources": [
+    "https://theinfatuation.com/new-york/reviews/takahachi-bakery",
+    "https://www.restaurantji.com/ny/new-york/takahachi-bakery-/",
+    "https://www.yelp.com/biz/takahachi-bakery-new-york"
+   ],
+   "url": "",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "gfNote": "Boulangerie au blé : rien de sans gluten. Pour les amis.",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "Takahachi Bakery (Tribeca), 25 Murray St",
+   "auditNote": "",
+   "cuisine": "Pâtisserie",
+   "placeType": "Boulangerie & pâtisserie",
+   "country": "JP",
+   "pins": [
+    {
+     "lat": 40.7137,
+     "lng": -74.0081
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Boulangerie-pâtisserie japonaise de Tribeca. Les avis citent la crêpe au thé vert (crème légère et haricot rouge), la mousse matcha, le curry pan et les muffins à l'armoise (yomogi). Quelques tables pour un thé.",
+   "services": [
+    "Café"
+   ]
+  },
+  {
+   "id": "r807",
+   "name": "Thai Diner",
+   "category": "Restaurants & Cafés",
+   "zone": "Downtown",
+   "address": "186 Mott St (Kenmare St), Nolita, NY 10012",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "",
+   "hours": "Lun-mer 8h30-22h30 ; jeu-ven 8h30-23h30 ; sam 10h-23h30 ; dim 10h-22h30 (Restaurantji, relevé le 10 déc. 2026)",
+   "booking": "Réservation sur Resy conseillée le soir ; le matin et en milieu d'après-midi, on entre facilement.",
+   "about": "Le diner thaï-américain de l'équipe d'Uncle Boons : décor de bistrot kitsch, cuisine thaïe vive du matin au soir.",
+   "tags": [
+    "Thaï",
+    "Brunch",
+    "Entre amis",
+    "Sélection gourmande"
+   ],
+   "rating": "4,1/5 sur Restaurantji (486 avis) ; classé parmi les meilleurs thaïs par Time Out (janv. 2025)",
+   "verification": "Ouvert (Yelp, mis à jour nov. 2026) ; horaires Restaurantji relevés le 10 déc. 2026",
+   "sources": [
+    "https://www.timeout.com/newyork/restaurants/best-thai-food-in-new-york",
+    "https://www.theinfatuation.com/new-york/reviews/thai-diner",
+    "https://www.restaurantji.com/ny/new-york/thai-diner-/",
+    "https://www.yelp.com/biz/thai-diner-new-york"
+   ],
+   "url": "https://www.thaidiner.com",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "gfNote": "Aucune garantie sans gluten trouvée : sauces soja et huître, fritures partagées. Une adresse surtout pour les amis ; si tu y vas, demande un plat de riz sans sauce soja.",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "Thai Diner, 186 Mott St",
+   "auditNote": "",
+   "cuisine": "Thaïe",
+   "placeType": "Restaurant",
+   "country": "TH",
+   "pins": [
+    {
+     "lat": 40.7207,
+     "lng": -73.9959
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      510,
+      1350
+     ]
+    ],
+    "1": [
+     [
+      510,
+      1350
+     ]
+    ],
+    "2": [
+     [
+      510,
+      1350
+     ]
+    ],
+    "3": [
+     [
+      510,
+      1410
+     ]
+    ],
+    "4": [
+     [
+      510,
+      1410
+     ]
+    ],
+    "5": [
+     [
+      600,
+      1410
+     ]
+    ],
+    "6": [
+     [
+      600,
+      1350
+     ]
+    ]
+   },
+   "desc": "On y vient pour le sandwich œuf-saucisse sai oua dans un roti, le pain perdu au thé thaï, les currys massaman et vert, la som tum et le pad thaï. Ouvert dès le petit-déjeuner.",
+   "services": [
+    "Brunch",
+    "Resto"
+   ]
+  },
+  {
+   "id": "r808",
+   "name": "Wayla",
+   "category": "Restaurants & Cafés",
+   "zone": "Downtown",
+   "address": "100 Forsyth St (Broome St), Lower East Side, NY 10002",
+   "price": "$$$",
+   "priceFlags": {
+    "free": false,
+    "min": 3,
+    "max": 3
+   },
+   "priceNote": "",
+   "hours": "Lun-ven 17h-22h ; sam 12h-15h et 17h-23h ; dim 12h-15h et 17h-22h (Restaurantji, relevé le 10 déc. 2026)",
+   "booking": "Réservation sur Resy conseillée ; jardin à l'arrière aux beaux jours.",
+   "about": "Cuisine de rue de Bangkok en version soignée, n°1 du classement thaï de Time Out (janv. 2025).",
+   "tags": [
+    "Thaï",
+    "Dîner",
+    "Entre amis",
+    "Jardin",
+    "Sélection gourmande"
+   ],
+   "rating": "4,2/5 sur Restaurantji (313 avis) ; n°1 Time Out (janv. 2025)",
+   "verification": "Ouvert (Yelp, mis à jour déc. 2026) ; horaires Restaurantji relevés le 10 déc. 2026",
+   "sources": [
+    "https://www.timeout.com/newyork/restaurants/best-thai-food-in-new-york",
+    "https://www.restaurantji.com/ny/new-york/wayla-/",
+    "https://www.yelp.com/biz/wayla-new-york"
+   ],
+   "url": "https://www.waylanyc.com",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "gfNote": "Aucune garantie sans gluten trouvée : sauces soja et huître, fritures partagées. Une adresse surtout pour les amis ; si tu y vas, demande un plat de riz sans sauce soja.",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "Wayla, 100 Forsyth St",
+   "auditNote": "",
+   "cuisine": "Thaïe",
+   "placeType": "Restaurant",
+   "country": "TH",
+   "pins": [
+    {
+     "lat": 40.7186,
+     "lng": -73.9926
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Restaurant thaï du Lower East Side : boulettes enroulées de nouilles (moo sarong), saucisse sai oua, salade de riz croustillant, currys et riz au crabe, mangue au riz gluant en dessert.",
+   "services": [
+    "Resto"
+   ]
+  },
+  {
+   "id": "r809",
+   "name": "Soothr (soupes de nouilles thaïes)",
+   "category": "Restaurants & Cafés",
+   "zone": "Downtown",
+   "address": "204 E 13th St (entre 2nd et 3rd Ave), East Village, NY 10003",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "",
+   "hours": "Tous les jours 12h-16h et 17h-22h, jusqu'à 23h ven-sam (Restaurantji, relevé le 10 déc. 2026)",
+   "booking": "Réservation en ligne conseillée le soir ; le midi, on entre souvent sans attendre.",
+   "about": "Les soupes de nouilles de Sukhothai et le khao soi, dans une petite salle fleurie de l'East Village.",
+   "tags": [
+    "Thaï",
+    "Soupes",
+    "Déjeuner",
+    "Seule",
+    "Sélection gourmande"
+   ],
+   "rating": "4,7/5 sur Restaurantji (1121 avis), relevé le 10 déc. 2026",
+   "verification": "Ouvert (Yelp, mis à jour nov. 2026) ; horaires Restaurantji relevés le 10 déc. 2026",
+   "sources": [
+    "https://www.timeout.com/newyork/restaurants/best-thai-food-in-new-york",
+    "https://www.restaurantji.com/ny/new-york/soothr-/",
+    "https://www.yelp.com/biz/soothr-new-york-2"
+   ],
+   "url": "https://www.soothrnyc.com",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "gfNote": "Aucune garantie sans gluten trouvée : sauces soja et huître, fritures partagées. Une adresse surtout pour les amis ; si tu y vas, demande un plat de riz sans sauce soja.",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "Soothr (soupes de nouilles thaïes), 204 E 13th St",
+   "auditNote": "",
+   "cuisine": "Thaïe",
+   "placeType": "Restaurant",
+   "country": "TH",
+   "pins": [
+    {
+     "lat": 40.7323,
+     "lng": -73.9867
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Spécialiste des soupes de nouilles thaïes : tom yum de Sukhothai, khao soi, curry massaman, et le pad thaï aux crevettes. L'une des meilleures notes de New York pour un restaurant thaï.",
+   "services": [
+    "Resto"
+   ]
+  },
+  {
+   "id": "r810",
+   "name": "Zaab Zaab (cuisine de l'Isan, Elmhurst)",
+   "category": "Restaurants & Cafés",
+   "zone": "Queens & Îles",
+   "address": "76-04 Woodside Ave, Elmhurst, Queens, NY 11373 ; aussi 208 Grand St, Williamsburg, Brooklyn",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "",
+   "hours": "Elmhurst : lun-ven 11h30-15h30 et 16h30-23h ; sam 10h-23h ; dim 10h-21h (site officiel, relevé le 10 déc. 2026)",
+   "booking": "Sans réservation à Elmhurst ; Williamsburg sur réservation.",
+   "about": "La cuisine épicée du nord-est de la Thaïlande, étoile du « Little Thailand » d'Elmhurst, retenue par le guide Michelin.",
+   "tags": [
+    "Thaï",
+    "Entre amis",
+    "Queens",
+    "Sélection gourmande"
+   ],
+   "rating": "4/5 sur Restaurantji (90 avis) ; Michelin ; n°3 Time Out (janv. 2025)",
+   "verification": "Ouvert (Yelp, mis à jour sept. 2026) ; horaires du site officiel relevés le 10 déc. 2026",
+   "sources": [
+    "https://zaabzaabnyc.com/woodside",
+    "https://guide.michelin.com/en/new-york-state/queens/restaurant/zaab-zaab",
+    "https://www.timeout.com/newyork/restaurants/best-thai-food-in-new-york",
+    "https://www.yelp.com/biz/zaab-zaab-elmhurst"
+   ],
+   "url": "https://zaabzaabnyc.com",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "gfNote": "Aucune garantie sans gluten trouvée : sauces soja et huître, fritures partagées. Une adresse surtout pour les amis ; si tu y vas, demande un plat de riz sans sauce soja.",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "Zaab Zaab (cuisine de l'Isan, Elmhurst), 76-04 Woodside Ave, Elmhurst, Queens, NY 11373 ; aussi 208 Grand St, Williamsburg, Brooklyn",
+   "auditNote": "",
+   "cuisine": "Thaïe",
+   "placeType": "Restaurant",
+   "country": "TH",
+   "pins": [
+    {
+     "lat": 40.7425,
+     "lng": -73.887
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Larbs (canard, porc), som tum, ailes Zaab Zaab, khao soi au jarret de bœuf, tom yum aux crevettes et poisson entier frit. Très épicé sur demande. Un trajet qui vaut le coup avec des amis curieux (métro 7 ou M/R).",
+   "services": [
+    "Resto"
+   ]
+  },
+  {
+   "id": "r811",
+   "name": "LyLy Vietnam Cookhouse (phở)",
+   "category": "Restaurants & Cafés",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "306 E 81st St (entre 1st et 2nd Ave), Upper East Side, NY 10028",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "",
+   "hours": "Lun-jeu 12h-15h30 et 17h-21h30 ; ven-dim 12h-21h30 (guide Michelin, relevé le 10 déc. 2026)",
+   "booking": "Réservation possible ; souvent sans attente en semaine.",
+   "about": "Le meilleur phở de l'Upper East Side, selon The Infatuation : bouillon de 20 heures, à deux arrêts de la ligne 6 (77th ou 86th St).",
+   "tags": [
+    "Vietnamien",
+    "Soupes",
+    "Ligne 6",
+    "Seule",
+    "Sélection gourmande"
+   ],
+   "rating": "Guide Michelin (« Eat like a local ») ; The Infatuation, meilleurs vietnamiens (sept. 2026)",
+   "verification": "Ouvert (Yelp, mis à jour déc. 2026) ; horaires du guide Michelin relevés le 10 déc. 2026",
+   "sources": [
+    "https://guide.michelin.com/en/new-york-state/new-york/restaurant/ly-ly-vietnam-cookhouse",
+    "https://www.theinfatuation.com/new-york/guides/the-best-vietnamese-restaurants-in-nyc",
+    "https://www.yelp.com/biz/lyly-vietnam-cookhouse-new-york-2"
+   ],
+   "url": "",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "gfNote": "Nouilles de riz et bouillon souvent sans gluten par nature, mais sauces (hoisin, soja) et fritures partagées : aucune garantie. Demander un phở sans sauce hoisin.",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "LyLy Vietnam Cookhouse (phở), 306 E 81st St",
+   "auditNote": "",
+   "cuisine": "Vietnamienne",
+   "placeType": "Restaurant",
+   "country": "VN",
+   "pins": [
+    {
+     "lat": 40.774,
+     "lng": -73.9525
+    }
+   ],
+   "walk103": 29,
+   "shelter": "abri",
+   "desc": "Petit restaurant vietnamien de quartier. On y vient pour le phở « UES » (bouillon de 20 h et côte de bœuf fumée aux cinq épices), le phở classique, les rouleaux frits, la crêpe bánh xèo au porc et le bœuf « shaking beef ».",
+   "services": [
+    "Resto"
+   ]
+  },
+  {
+   "id": "r812",
+   "name": "Bánh Anh Em (bánh mì et cuisine du Nord)",
+   "category": "Restaurants & Cafés",
+   "zone": "Downtown",
+   "address": "99 3rd Ave (entre 12th et 13th St), East Village, NY 10003",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "",
+   "hours": "Mar-jeu 18h-22h ; ven-dim 12h-16h et 18h-22h ; fermé le lundi (Restaurantji, relevé le 10 déc. 2026). Le bánh mì se mange surtout au déjeuner du week-end.",
+   "booking": "Réservation conseillée le soir.",
+   "about": "Le meilleur sandwich de New York pour Time Out (août 2026) : le bánh mì « O.G. », pain cuit sur place.",
+   "tags": [
+    "Vietnamien",
+    "Banh mi",
+    "Dîner",
+    "Sélection gourmande"
+   ],
+   "rating": "4,4/5 sur Restaurantji (115 avis) ; Time Out (août 2026) et The Infatuation (sept. 2026)",
+   "verification": "Ouvert (fiches Yelp et Restaurantji actives, déc. 2026) ; horaires Restaurantji relevés le 10 déc. 2026",
+   "sources": [
+    "https://www.timeout.com/newyork/news/this-banging-banh-mi-is-officially-the-best-sandwich-in-nyc-according-to-time-out-080626",
+    "https://www.theinfatuation.com/new-york/guides/the-best-vietnamese-restaurants-in-nyc",
+    "https://www.restaurantji.com/ny/new-york/banh-anh-em-/"
+   ],
+   "url": "",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "gfNote": "Le bánh mì est au pain de blé. Les crêpes de riz (bánh cuốn, bánh ướt) sont à base de riz, mais sans garantie (sauces). Pour les amis surtout.",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "Bánh Anh Em (bánh mì et cuisine du Nord), 99 3rd Ave",
+   "auditNote": "",
+   "cuisine": "Vietnamienne",
+   "placeType": "Restaurant",
+   "country": "VN",
+   "pins": [
+    {
+     "lat": 40.7323,
+     "lng": -73.9886
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Cuisine vietnamienne de rue et de famille : bánh mì O.G. (charcuteries vietnamiennes, pâté, herbes, porc effiloché), chả cá lã vọng (poisson au curcuma et à l'aneth), bánh cuốn et bánh ướt (crêpes de riz vapeur). N°1 du classement vietnamien de The Infatuation (sept. 2026).",
+   "services": [
+    "Resto"
+   ]
+  },
+  {
+   "id": "r813",
+   "name": "Bánh Mì Saigon (Chinatown)",
+   "category": "Restaurants & Cafés",
+   "zone": "Downtown",
+   "address": "198 Grand St (entre Mott et Mulberry St), Chinatown, NY 10013",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "Sandwich à petit prix, parmi les moins chers de la ville ; prévoir des espèces (Time Out)",
+   "hours": "Tous les jours 8h-18h (Time Out, relevé le 10 déc. 2026) ; fermeture plus tôt si le pain est épuisé",
+   "booking": "Sans réservation, à emporter (quelques places au comptoir).",
+   "about": "La référence du bánh mì à Chinatown depuis des décennies : baguette maison craquante, porc grillé, pâté et pickles.",
+   "tags": [
+    "Banh mi",
+    "Sur le pouce",
+    "Petit prix",
+    "Amis de passage",
+    "Sélection gourmande"
+   ],
+   "rating": "4,7/5 sur Restaurantji (137 avis) ; The Infatuation, meilleurs vietnamiens (sept. 2026)",
+   "verification": "Ouvert (Yelp, mis à jour oct. 2026) ; horaires Time Out relevés le 10 déc. 2026",
+   "sources": [
+    "https://www.timeout.com/newyork/restaurants/banh-mi-saigon",
+    "https://www.theinfatuation.com/new-york/guides/the-best-vietnamese-restaurants-in-nyc",
+    "https://www.restaurantji.com/ny/new-york/vietnamese/",
+    "https://www.yelp.com/biz/banh-mi-saigon-new-york"
+   ],
+   "url": "",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "gfNote": "Sandwich au pain de blé : pas pour toi. Pour les amis.",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "Bánh Mì Saigon (Chinatown), 198 Grand St",
+   "auditNote": "",
+   "cuisine": "Vietnamienne",
+   "placeType": "Comptoir & street food",
+   "country": "VN",
+   "pins": [
+    {
+     "lat": 40.7191,
+     "lng": -73.997
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Comptoir vietnamien de Chinatown. Le n°1 (porc grillé façon barbecue) et le n°4 sont les favoris ; baguette cuite sur place, carottes et daïkon marinés, coriandre et piment. Idéal pour un pique-nique sur la balade Little Italy-Chinatown.",
+   "services": [
+    "Resto"
+   ]
+  },
+  {
+   "id": "r814",
+   "name": "Cho Dang Gol (tofu maison, Koreatown)",
+   "category": "Restaurants & Cafés",
+   "zone": "Midtown",
+   "address": "55 W 35th St (entre 5th et 6th Ave), Koreatown, NY 10001",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "",
+   "hours": "Lun-jeu 12h-14h30 et 17h-21h30 ; ven-dim 12h-21h30 (Restaurantji, relevé le 10 déc. 2026)",
+   "booking": "Réservation conseillée le soir.",
+   "about": "Le tofu fait maison chaque jour : soupes soondubu bouillonnantes et plats de campagne coréens, à deux pas de l'Empire State Building.",
+   "tags": [
+    "Coréen",
+    "Soupes",
+    "Dîner",
+    "Amis de passage",
+    "Sélection gourmande"
+   ],
+   "rating": "4,4/5 sur Restaurantji (618 avis) ; The Infatuation, meilleurs coréens (juin 2026)",
+   "verification": "Ouvert (Yelp, mis à jour nov. 2026) ; horaires Restaurantji relevés le 10 déc. 2026",
+   "sources": [
+    "https://www.theinfatuation.com/new-york/guides/best-korean-restaurants-nyc",
+    "https://www.restaurantji.com/ny/new-york/cho-dang-gol-/",
+    "https://www.yelp.com/biz/cho-dang-gol-new-york-3"
+   ],
+   "url": "",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "gfNote": "Sauce soja et pâtes de piment fermentées (souvent au blé) dans beaucoup de plats : pas de garantie. Pour les amis.",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "Cho Dang Gol (tofu maison, Koreatown), 55 W 35th St",
+   "auditNote": "",
+   "cuisine": "Coréenne",
+   "placeType": "Restaurant",
+   "country": "KR",
+   "pins": [
+    {
+     "lat": 40.7497,
+     "lng": -73.9868
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Restaurant coréen de cuisine paysanne, réputé pour son tofu maison. On y vient pour le soondubu jjigae (ragoût de tofu soyeux), le galbi-jjim (côtes braisées), le kongbiji (purée de soja) et le bulgogi, avec une ronde de banchan.",
+   "services": [
+    "Resto"
+   ]
+  },
+  {
+   "id": "r815",
+   "name": "Kisa (plateaux coréens de routiers)",
+   "category": "Restaurants & Cafés",
+   "zone": "Downtown",
+   "address": "205 Allen St (Houston St), Lower East Side, NY 10002",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "Plateau du soir 32 $ (riz, soupe et banchan compris) ; déjeuner jusqu'à 19 $ (Time Out, janv. 2025)",
+   "hours": "Dîner tous les jours 17h-22h30 ; déjeuner ven-dim 11h-14h30, sans réservation (Time Out, relevé le 10 déc. 2026)",
+   "booking": "Réservation sur Resy (environ un tiers des tables) ; le reste en direct : activer l'alerte Resy Notify.",
+   "crowd": "Très demandé : arriver à l'ouverture ou tenter le déjeuner du week-end.",
+   "about": "Les « repas de chauffeurs de taxi » coréens : un plateau par personne, riz, soupe et banchan à volonté.",
+   "tags": [
+    "Coréen",
+    "Dîner",
+    "Entre amis",
+    "Sélection gourmande"
+   ],
+   "rating": "Guide Michelin (juillet 2024) ; The Infatuation, meilleurs coréens (juin 2026)",
+   "verification": "Ouvert (Yelp, mis à jour nov. 2026) ; horaires et prix Time Out relevés le 10 déc. 2026",
+   "sources": [
+    "https://timeout.com/newyork/restaurants/kisa",
+    "https://guide.michelin.com/us/en/article/dining-out/kisa-korean-taxi-driver-meal-c-as-in-charlie-michelin-guide-new-york-city",
+    "https://www.theinfatuation.com/new-york/guides/best-korean-restaurants-nyc",
+    "https://www.yelp.com/biz/kisa-new-york"
+   ],
+   "url": "",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "gfNote": "Marinades à la sauce soja et banchan variés : pas de garantie sans gluten. Pour les amis.",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "Kisa (plateaux coréens de routiers), 205 Allen St",
+   "auditNote": "",
+   "cuisine": "Coréenne",
+   "placeType": "Restaurant",
+   "country": "KR",
+   "pins": [
+    {
+     "lat": 40.7222,
+     "lng": -73.9893
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Inspiré des cantines de bord de route en Corée. Au dîner : bulgogi, porc épicé, calamar épicé ou bibimbap aux herbes de montagne ; au déjeuner du week-end : gamjatang (soupe d'échine de porc) et donkatsu. Retenu par le guide Michelin.",
+   "services": [
+    "Resto"
+   ]
+  },
+  {
+   "id": "r816",
+   "name": "Raku (udon)",
+   "category": "Restaurants & Cafés",
+   "zone": "Downtown",
+   "address": "48 MacDougal St (King St), SoHo, NY 10012",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "",
+   "hours": "Lun 17h-22h ; mar-jeu 12h-22h ; ven-sam 12h-23h ; dim 12h-22h (Restaurantji, relevé le 10 déc. 2026)",
+   "booking": "Réservation en ligne conseillée ; file sans réservation le week-end.",
+   "about": "Les meilleurs udon de Manhattan pour The Infatuation : nouilles épaisses maison dans un bouillon dashi limpide, avec tempura.",
+   "tags": [
+    "Japonais",
+    "Soupes",
+    "Tempura",
+    "Dîner",
+    "Seule",
+    "Sélection gourmande"
+   ],
+   "rating": "4,5/5 sur Restaurantji (706 avis) ; The Infatuation, meilleurs japonais (juillet 2026)",
+   "verification": "Ouvert (Yelp, mis à jour déc. 2026) ; horaires Restaurantji relevés le 10 déc. 2026",
+   "sources": [
+    "https://www.theinfatuation.com/new-york/guides/best-japanese-restaurants-nyc",
+    "https://www.restaurantji.com/ny/new-york/raku-/",
+    "https://www.yelp.com/biz/raku-new-york-6"
+   ],
+   "url": "",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "gfNote": "Udon au blé et tempura en pâte de blé : rien pour toi. Pour les amis.",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "Raku (udon), 48 MacDougal St",
+   "auditNote": "",
+   "cuisine": "Japonaise",
+   "placeType": "Restaurant",
+   "country": "JP",
+   "pins": [
+    {
+     "lat": 40.7276,
+     "lng": -74.0027
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      1020,
+      1320
+     ]
+    ],
+    "1": [
+     [
+      720,
+      1320
+     ]
+    ],
+    "2": [
+     [
+      720,
+      1320
+     ]
+    ],
+    "3": [
+     [
+      720,
+      1320
+     ]
+    ],
+    "4": [
+     [
+      720,
+      1380
+     ]
+    ],
+    "5": [
+     [
+      720,
+      1380
+     ]
+    ],
+    "6": [
+     [
+      720,
+      1320
+     ]
+    ]
+   },
+   "desc": "Udon faits maison servis en bouillon chaud ou froids à tremper. Garnitures : crevettes en tempura, bœuf wagyu, huîtres. Les avis citent aussi les raviolis aux légumes et le poulet frit.",
+   "services": [
+    "Resto"
+   ]
+  },
+  {
+   "id": "r817",
+   "name": "Katsu-Hama (tonkatsu)",
+   "category": "Restaurants & Cafés",
+   "zone": "Midtown",
+   "address": "11 E 47th St (entre 5th et Madison Ave), Midtown, NY 10017",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "Environ 30-40 $ par personne",
+   "hours": "Tous les jours 11h30-21h (Restaurantji, relevé le 10 déc. 2026)",
+   "booking": "Sans réservation, ou via Yelp.",
+   "about": "Le tonkatsu à la japonaise : porc pané croustillant, chou râpé et riz à volonté, près de Grand Central.",
+   "tags": [
+    "Japonais",
+    "Friture",
+    "Déjeuner",
+    "Sélection gourmande"
+   ],
+   "rating": "4,4/5 sur Restaurantji (453 avis) ; The Infatuation, meilleurs japonais (juillet 2026)",
+   "verification": "Ouvert (Yelp, mis à jour nov. 2026) ; horaires Restaurantji relevés le 10 déc. 2026",
+   "sources": [
+    "https://www.theinfatuation.com/new-york/guides/best-japanese-restaurants-nyc",
+    "https://www.restaurantji.com/ny/new-york/katsu-hama-2/",
+    "https://www.yelp.com/biz/katsu-hama-new-york"
+   ],
+   "url": "https://www.katsuhama.com",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "gfNote": "Panure à la chapelure de blé : rien pour toi. Pour les amis.",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "Katsu-Hama (tonkatsu), 11 E 47th St",
+   "auditNote": "",
+   "cuisine": "Japonaise",
+   "placeType": "Restaurant",
+   "country": "JP",
+   "pins": [
+    {
+     "lat": 40.7568,
+     "lng": -73.9783
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      690,
+      1260
+     ]
+    ],
+    "1": [
+     [
+      690,
+      1260
+     ]
+    ],
+    "2": [
+     [
+      690,
+      1260
+     ]
+    ],
+    "3": [
+     [
+      690,
+      1260
+     ]
+    ],
+    "4": [
+     [
+      690,
+      1260
+     ]
+    ],
+    "5": [
+     [
+      690,
+      1260
+     ]
+    ],
+    "6": [
+     [
+      690,
+      1260
+     ]
+    ]
+   },
+   "desc": "Spécialiste du porc pané (filet ou échine, porc Berkshire), servi avec curry maison, chou râpé, soupe miso et sésame à moudre soi-même. Aussi crevettes et poulet karaage.",
+   "services": [
+    "Resto"
+   ]
+  },
+  {
+   "id": "r818",
+   "name": "Secchu Yokota (omakase de tempura)",
+   "category": "Restaurants & Cafés",
+   "zone": "Downtown",
+   "address": "199 E 3rd St (entre Avenue A et B), East Village, NY 10009",
+   "price": "$$$$",
+   "priceFlags": {
+    "free": false,
+    "min": 4,
+    "max": 4
+   },
+   "priceNote": "Menu unique autour de 145 $ par personne, avant boissons et pourboire (The Infatuation, juillet 2026)",
+   "hours": "Le soir seulement, sur réservation, en services fixes au comptoir (créneaux affichés sur TableCheck)",
+   "booking": "Réservation obligatoire en ligne (TableCheck), à faire quelques semaines avant ; ou par téléphone au 212-777-1124.",
+   "crowd": "Petit comptoir de quelques places : pas de passage sans réservation.",
+   "about": "Un dîner d'exception : le chef frit devant vous crevettes rouges, anguille de mer et légumes japonais, pièce par pièce.",
+   "tags": [
+    "Japonais",
+    "Tempura",
+    "Grande occasion",
+    "Dîner",
+    "Sélection gourmande"
+   ],
+   "rating": "Guide Michelin 2025 (coup de cœur des inspecteurs) ; The Infatuation (juillet 2026)",
+   "verification": "Guide Michelin et The Infatuation relus le 10 déc. 2026 ; réservation sur TableCheck",
+   "sources": [
+    "https://guide.michelin.com/en/new-york-state/new-york/restaurant/secchu-yokota",
+    "https://www.theinfatuation.com/new-york/guides/best-japanese-restaurants-nyc",
+    "https://www.enprimeurclub.com/restaurants/secchu-yokota-new-york-city-restaurant"
+   ],
+   "url": "https://www.secchuyokota.com",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "gfNote": "Pâte à tempura à la farine de blé : rien pour toi. Pour une grande occasion avec des amis.",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "Secchu Yokota (omakase de tempura), 199 E 3rd St",
+   "auditNote": "",
+   "cuisine": "Japonaise",
+   "placeType": "Restaurant",
+   "country": "JP",
+   "pins": [
+    {
+     "lat": 40.7225,
+     "lng": -73.9835
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Omakase de tempura au comptoir, par un chef formé à la cuisine française. Les beignets arrivent un à un (crevette rouge, aubergine japonaise, anago), avec citron, sel au wasabi et sel aux algues. Sélectionné par le guide Michelin, coup de cœur des inspecteurs.",
+   "services": [
+    "Resto"
+   ]
+  },
+  {
+   "id": "r819",
+   "name": "Sweetgreen (Upper East Side, 3rd Ave)",
+   "category": "Restaurants & Cafés",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "1500 3rd Ave (entre 84th et 85th St), Upper East Side, NY 10028",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "",
+   "hours": "Tous les jours 10h30-21h30 (commande en ligne, relevé le 10 déc. 2026)",
+   "booking": "Commande en ligne ou sur l'appli pour éviter la file.",
+   "about": "La chaîne de salades composées la plus aimée des New-Yorkais : on choisit sa base, ses légumes de saison et sa protéine, à la ligne 6 (86th St).",
+   "tags": [
+    "Salad bar",
+    "Déjeuner",
+    "Sur le pouce",
+    "Ligne 6",
+    "Dans le quartier",
+    "Sélection gourmande"
+   ],
+   "rating": "Chaîne bien notée sur Find Me Gluten Free (avis cœliaques partagés)",
+   "verification": "Adresse et horaires vérifiés le 10 déc. 2026 sur la page de commande en ligne",
+   "sources": [
+    "https://order.online/store/-52008/",
+    "https://www.findmeglutenfree.com/chains/sweetgreen"
+   ],
+   "url": "https://www.sweetgreen.com",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "gfNote": "La carte signale ce qui contient du gluten (pas ce qui en est exempt : bien lire). Beaucoup de bases et de légumes sans gluten ; éviter croûtons et pain, et demander un changement de gants. Risque de contact signalé par certains cœliaques.",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "Sweetgreen (Upper East Side, 3rd Ave), 1500 3rd Ave",
+   "auditNote": "",
+   "cuisine": "Bols & healthy",
+   "placeType": "Comptoir & street food",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7779,
+     "lng": -73.954
+    }
+   ],
+   "walk103": 21,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      630,
+      1290
+     ]
+    ],
+    "1": [
+     [
+      630,
+      1290
+     ]
+    ],
+    "2": [
+     [
+      630,
+      1290
+     ]
+    ],
+    "3": [
+     [
+      630,
+      1290
+     ]
+    ],
+    "4": [
+     [
+      630,
+      1290
+     ]
+    ],
+    "5": [
+     [
+      630,
+      1290
+     ]
+    ],
+    "6": [
+     [
+      630,
+      1290
+     ]
+    ]
+   },
+   "desc": "Salades et bols à composer ou de la carte (Harvest Bowl, Kale Caesar), légumes de producteurs, poulet ou saumon rôtis. Rapide pour un déjeuner sain près de chez toi.",
+   "services": [
+    "Resto"
+   ]
+  },
+  {
+   "id": "r820",
+   "name": "Veniero's (cheesecake new-yorkais)",
+   "category": "Restaurants & Cafés",
+   "zone": "Downtown",
+   "address": "342 E 11th St (entre 1st et 2nd Ave), East Village, NY 10003",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "",
+   "hours": "Lun-ven 8h-22h ; sam 8h-23h ; dim 8h-21h (Restaurantji, relevé le 10 déc. 2026)",
+   "booking": "Sans réservation ; salle de café à l'arrière.",
+   "about": "Pâtisserie italienne de 1894, n°1 du classement des cheesecakes new-yorkais de The Infatuation (oct. 2025).",
+   "tags": [
+    "Cheesecake",
+    "Institution",
+    "Amis de passage",
+    "Goûter",
+    "Sélection gourmande"
+   ],
+   "rating": "4,2/5 sur Restaurantji (609 avis) ; n°1 The Infatuation (oct. 2025)",
+   "verification": "Ouvert (Yelp, mis à jour déc. 2026) ; horaires Restaurantji relevés le 10 déc. 2026",
+   "sources": [
+    "https://www.theinfatuation.com/new-york/guides/best-cheesecake-nyc",
+    "https://www.restaurantji.com/ny/new-york/venieros-pastry-/",
+    "https://www.yelp.com/biz/venieros-new-york-2"
+   ],
+   "url": "https://www.venieros.com",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "gfNote": "Sans croûte, mais la garniture peut contenir de la farine et rien n'est garanti. Pour les amis.",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "Veniero's (cheesecake new-yorkais), 342 E 11th St",
+   "auditNote": "",
+   "cuisine": "Pâtisserie",
+   "placeType": "Boulangerie & pâtisserie",
+   "country": "IT",
+   "pins": [
+    {
+     "lat": 40.7295,
+     "lng": -73.9845
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      480,
+      1320
+     ]
+    ],
+    "1": [
+     [
+      480,
+      1320
+     ]
+    ],
+    "2": [
+     [
+      480,
+      1320
+     ]
+    ],
+    "3": [
+     [
+      480,
+      1320
+     ]
+    ],
+    "4": [
+     [
+      480,
+      1320
+     ]
+    ],
+    "5": [
+     [
+      480,
+      1380
+     ]
+    ],
+    "6": [
+     [
+      480,
+      1260
+     ]
+    ]
+   },
+   "desc": "Le cheesecake new-yorkais sans croûte, acidulé à la crème aigre (demander « New York-style » : il existe aussi une version italienne à la ricotta). Aussi cannoli, sfogliatelle et tiramisu, dans un décor d'époque.",
+   "services": [
+    "Café"
+   ]
+  },
+  {
+   "id": "r821",
+   "name": "Eileen's Special Cheesecake",
+   "category": "Restaurants & Cafés",
+   "zone": "Downtown",
+   "address": "17 Cleveland Pl (Kenmare St), Nolita, NY 10012",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "",
+   "hours": "Lun-jeu 11h-19h ; ven-sam 11h-20h ; dim 11h-19h (Restaurantji, relevé le 10 déc. 2026)",
+   "booking": "Sans réservation, à emporter.",
+   "about": "Le cheesecake léger et aérien de Nolita, en mini format, depuis 1975.",
+   "tags": [
+    "Cheesecake",
+    "Goûter",
+    "Amis de passage",
+    "Sélection gourmande"
+   ],
+   "rating": "4,6/5 sur Restaurantji (604 avis) ; The Infatuation (oct. 2025)",
+   "verification": "Ouvert (Yelp, mis à jour déc. 2026) ; horaires Restaurantji relevés le 10 déc. 2026",
+   "sources": [
+    "https://www.theinfatuation.com/new-york/guides/best-cheesecake-nyc",
+    "https://www.restaurantji.com/ny/new-york/eileens-special-cheesecake-/",
+    "https://www.yelp.com/biz/eileens-special-cheesecake-new-york"
+   ],
+   "url": "https://www.eileenscheesecake.com",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "gfNote": "Croûte de biscuit au blé : rien pour toi. Pour les amis.",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "Eileen's Special Cheesecake, 17 Cleveland Pl",
+   "auditNote": "",
+   "cuisine": "Pâtisserie",
+   "placeType": "Boulangerie & pâtisserie",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7215,
+     "lng": -73.9973
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      660,
+      1140
+     ]
+    ],
+    "1": [
+     [
+      660,
+      1140
+     ]
+    ],
+    "2": [
+     [
+      660,
+      1140
+     ]
+    ],
+    "3": [
+     [
+      660,
+      1140
+     ]
+    ],
+    "4": [
+     [
+      660,
+      1200
+     ]
+    ],
+    "5": [
+     [
+      660,
+      1200
+     ]
+    ],
+    "6": [
+     [
+      660,
+      1140
+     ]
+    ]
+   },
+   "desc": "Boutique de cheesecakes : nature, fraise, coco, ananas, Oreo, en version individuelle. Plus léger que le classique new-yorkais, sur une croûte de biscuit Graham. À manger sur un banc de Petrosino Square.",
+   "services": [
+    "Café"
+   ]
+  },
+  {
+   "id": "r822",
+   "name": "Petee's Pie Company (pecan pie)",
+   "category": "Restaurants & Cafés",
+   "zone": "Downtown",
+   "address": "61 Delancey St (entre Allen et Eldridge St), Lower East Side, NY 10002",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "Part de pecan pie au beurre noisette et miel 7,98 $ ; tarte entière 45 $ (commande en ligne, relevé le 10 déc. 2026)",
+   "hours": "Tous les jours 11h-23h (Restaurantji, relevé le 10 déc. 2026)",
+   "booking": "Sans réservation ; tarte entière à commander en ligne (Toast) avant Thanksgiving et Noël.",
+   "crowd": "Débordé la semaine de Thanksgiving : commander plusieurs jours avant.",
+   "about": "Les tartes américaines faites main du Lower East Side, dont une pecan pie au beurre noisette et au miel.",
+   "tags": [
+    "Pecan pie",
+    "Goûter",
+    "Fêtes de fin d'année",
+    "Amis de passage",
+    "Sélection gourmande"
+   ],
+   "rating": "Time Out (tartes des fêtes) ; fiche Yelp active (991 avis, nov. 2026)",
+   "verification": "Ouvert (Yelp, mis à jour nov. 2026) ; prix sur la page de commande Toast et horaires Restaurantji relevés le 10 déc. 2026",
+   "sources": [
+    "https://www.toasttab.com/peteespiecompanyles/v3/",
+    "https://www.restaurantji.com/ny/new-york/petees-pie-company-/",
+    "https://www.yelp.com/biz/petees-pie-company-new-york",
+    "https://www.timeout.com/newyork/restaurants/best-pies-for-the-holidays"
+   ],
+   "url": "https://www.peteespiecompany.com",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "gfNote": "Pâte au blé, aucune tarte sans gluten annoncée. Pour toi, By the Way Bakery (100 % GF, déjà dans le guide) fait des tartes, à demander pour les fêtes.",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "Petee's Pie Company (pecan pie), 61 Delancey St",
+   "auditNote": "",
+   "cuisine": "Pâtisserie",
+   "placeType": "Boulangerie & pâtisserie",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7191,
+     "lng": -73.9921
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      660,
+      1380
+     ]
+    ],
+    "1": [
+     [
+      660,
+      1380
+     ]
+    ],
+    "2": [
+     [
+      660,
+      1380
+     ]
+    ],
+    "3": [
+     [
+      660,
+      1380
+     ]
+    ],
+    "4": [
+     [
+      660,
+      1380
+     ]
+    ],
+    "5": [
+     [
+      660,
+      1380
+     ]
+    ],
+    "6": [
+     [
+      660,
+      1380
+     ]
+    ]
+   },
+   "desc": "Petite boutique de tartes : pecan pie au beurre noisette et miel (aussi en glace « pecan pie »), tartes aux pommes et aux myrtilles à crumble, tarte coco, banana cream. Ouvert tard, pour une part après un concert.",
+   "services": [
+    "Café"
+   ]
+  },
+  {
+   "id": "r823",
+   "name": "Juice Generation (3rd Ave, Upper East Side)",
+   "category": "Restaurants & Cafés",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "1486 3rd Ave (entre 83rd et 84th St), Upper East Side, NY 10028",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "",
+   "hours": "Lun-sam 7h-21h ; dim 8h-21h (Spinach Guide, relevé le 10 déc. 2026)",
+   "booking": "Sans réservation ; commande sur l'appli pour ne pas attendre.",
+   "about": "Le bar à jus et smoothies new-yorkais de référence, à deux pas de la ligne 6 (86th St).",
+   "tags": [
+    "Jus & smoothies",
+    "Sur le pouce",
+    "Ligne 6",
+    "Dans le quartier",
+    "Sélection gourmande"
+   ],
+   "rating": "4,5/5 (Spinach Guide), relevé le 10 déc. 2026 ; Time Out, meilleurs bars à jus",
+   "verification": "Ouvert (Yelp, mis à jour nov. 2026) ; horaires Spinach Guide relevés le 10 déc. 2026",
+   "sources": [
+    "https://spinach.guide/venues/juice-generation-3rd-ave-140629/",
+    "https://www.timeout.com/newyork/restaurants/best-juice-bars-in-nyc",
+    "https://www.yelp.com/biz/juice-generation-new-york-5"
+   ],
+   "url": "https://www.juicegeneration.com",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "gfNote": "Jus et smoothies aux fruits et légumes sans gluten par nature ; éviter le granola des bols (souvent à l'avoine non certifiée) et les pâtisseries.",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "Juice Generation (3rd Ave, Upper East Side), 1486 3rd Ave",
+   "auditNote": "",
+   "cuisine": "Jus & smoothies",
+   "placeType": "Café",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7772,
+     "lng": -73.9545
+    }
+   ],
+   "walk103": 22,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      420,
+      1260
+     ]
+    ],
+    "1": [
+     [
+      420,
+      1260
+     ]
+    ],
+    "2": [
+     [
+      420,
+      1260
+     ]
+    ],
+    "3": [
+     [
+      420,
+      1260
+     ]
+    ],
+    "4": [
+     [
+      420,
+      1260
+     ]
+    ],
+    "5": [
+     [
+      420,
+      1260
+     ]
+    ],
+    "6": [
+     [
+      480,
+      1260
+     ]
+    ]
+   },
+   "desc": "Jus pressés à froid, smoothies verts (açaï, protéines de chanvre, pollen) et bols d'açaï. Pratique avant un cours de yoga ou une balade à Carl Schurz Park.",
+   "services": [
+    "Café"
+   ]
+  },
+  {
+   "id": "r824",
+   "name": "T-Time Boba (96th St)",
+   "category": "Restaurants & Cafés",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "100 E 96th St (entre Park et Lexington Ave), Upper East Side, NY 10128",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "Bubble tea 5,75-8,50 $ (East Side Feed)",
+   "hours": "Tous les jours 7h-21h (East Side Feed)",
+   "booking": "Sans réservation ; bornes de commande.",
+   "about": "Le bubble tea le plus proche de chez toi, à la station 96th St de la ligne 6.",
+   "tags": [
+    "Bubble tea",
+    "Dans le quartier",
+    "Ligne 6",
+    "Goûter",
+    "Sélection gourmande"
+   ],
+   "rating": "Fiche Yelp active (juin 2026) ; East Side Feed (ouverture déc. 2023, 2e adresse janv. 2025)",
+   "verification": "Ouvert (Yelp, mis à jour juin 2026) ; adresse et horaires East Side Feed relus le 10 déc. 2026",
+   "sources": [
+    "https://eastsidefeed.com/food-and-drink/new-boba-place-on-e-96th-street/",
+    "https://eastsidefeed.com/food-and-drink/t-time-boba-opens-second-upper-east-side-location-plus-a-new-place-for-coffee-and-sandwiches",
+    "https://www.yelp.com/biz/t-time-boba-new-york"
+   ],
+   "url": "",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "gfNote": "Les perles de tapioca et les thés sont sans gluten par nature ; éviter les garnitures biscuitées, le malt et les crêpes. Pas de garantie écrite.",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "T-Time Boba (96th St), 100 E 96th St",
+   "auditNote": "",
+   "cuisine": "Bubble tea",
+   "placeType": "Café",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7867,
+     "lng": -73.9522
+    }
+   ],
+   "walk103": 9,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      420,
+      1260
+     ]
+    ],
+    "1": [
+     [
+      420,
+      1260
+     ]
+    ],
+    "2": [
+     [
+      420,
+      1260
+     ]
+    ],
+    "3": [
+     [
+      420,
+      1260
+     ]
+    ],
+    "4": [
+     [
+      420,
+      1260
+     ]
+    ],
+    "5": [
+     [
+      420,
+      1260
+     ]
+    ],
+    "6": [
+     [
+      420,
+      1260
+     ]
+    ]
+   },
+   "desc": "Thés au lait, thés aux fruits, taro et « tiger sugar » (sucre brun), slushs et matcha, plus crêpes et gaufres. Une deuxième boutique a ouvert sur 1st Ave (69th St).",
+   "services": [
+    "Café"
+   ]
+  },
+  {
+   "id": "r825",
+   "name": "Chicha San Chen (bubble tea taïwanais)",
+   "category": "Restaurants & Cafés",
+   "zone": "Downtown",
+   "address": "72-74 Bayard St (entre Mott et Elizabeth St), Chinatown, NY 10013",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "",
+   "hours": "Tous les jours 11h30-21h30 (Frankie, relevé le 10 déc. 2026)",
+   "booking": "Sans réservation ; dégustation gratuite possible avant de choisir.",
+   "about": "Le meilleur bubble tea de New York pour The Infatuation : thés taïwanais infusés à la minute.",
+   "tags": [
+    "Bubble tea",
+    "Goûter",
+    "Amis de passage",
+    "Sélection gourmande"
+   ],
+   "rating": "4,6/5 (Frankie) ; n°1 The Infatuation, meilleurs bubble teas (mai 2025)",
+   "verification": "Ouvert (Yelp, mis à jour nov. 2026) ; horaires Frankie relevés le 10 déc. 2026",
+   "sources": [
+    "https://theinfatuation.com/new-york/guides/nyc-best-boba-shops",
+    "https://frankiapp.com/business/chicha-san-chen-130788.md",
+    "https://www.yelp.com/biz/chicha-san-chen-new-york"
+   ],
+   "url": "",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "gfNote": "Thés et perles de tapioca sans gluten par nature ; éviter les garnitures au malt ou aux biscuits. Pas de garantie écrite.",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "Chicha San Chen (bubble tea taïwanais), 72-74 Bayard St",
+   "auditNote": "",
+   "cuisine": "Bubble tea",
+   "placeType": "Café",
+   "country": "TW",
+   "pins": [
+    {
+     "lat": 40.7155,
+     "lng": -73.9978
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      690,
+      1290
+     ]
+    ],
+    "1": [
+     [
+      690,
+      1290
+     ]
+    ],
+    "2": [
+     [
+      690,
+      1290
+     ]
+    ],
+    "3": [
+     [
+      690,
+      1290
+     ]
+    ],
+    "4": [
+     [
+      690,
+      1290
+     ]
+    ],
+    "5": [
+     [
+      690,
+      1290
+     ]
+    ],
+    "6": [
+     [
+      690,
+      1290
+     ]
+    ]
+   },
+   "desc": "Chaîne taïwanaise qui infuse chaque thé à la commande dans une machine « Teapresso ». À prendre : le bubble milk tea classique (thé noir intense, perles bien cuites), ou un oolong au lait peu sucré.",
+   "services": [
+    "Café"
+   ]
   }
  ]
 }

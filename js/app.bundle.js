@@ -11727,7 +11727,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
         <dt>Chercher</dt>
         <dd>Une seule recherche pour tout : adresses, rubriques, balades, \xE9v\xE9nements, f\xEAtes. Sous la recherche, trois boutons s'activent d'un geste : \xAB \u2602 Plan pluie \xBB (seulement les lieux \xE0 l'abri), \xAB Ouvert maintenant \xBB (\xE0 l'heure de New York, seulement pour les lieux dont les horaires sont pr\xE9cis) et \xAB Gratuit \xBB. Les autres filtres (sans gluten, cuisine, quartier, type de lieu\u2026) et la vue Carte se combinent avec eux.</dd>
         <dt>Manger &amp; boire</dt>
-        <dd>Le filtre \xAB Brunch, caf\xE9, resto, bar \xBB montre ce que sert chaque lieu : un m\xEAme endroit peut faire \xE0 la fois brunch, caf\xE9 et resto. Ces services s'affichent en badge sur chaque carte et dans la fiche (\xAB On y vient pour \xBB), et vous pouvez les corriger dans la fiche (avec \xAB Autre\u2026 \xBB pour le reste).</dd>
+        <dd>Le filtre \xAB Brunch, caf\xE9, resto, bar \xBB montre ce que sert chaque lieu : un m\xEAme endroit peut faire \xE0 la fois brunch, caf\xE9 et resto. Ces services s'affichent en badge sur chaque carte et dans la fiche (\xAB On y vient pour \xBB), et vous pouvez les corriger dans la fiche (avec \xAB Autre\u2026 \xBB pour le reste). Pour une envie pr\xE9cise, tapez-la dans Chercher (\xAB sorbet \xBB, \xAB cheesecake \xBB, \xAB bubble tea \xBB, \xAB banh mi \xBB, \xAB pecan pie \xBB\u2026) : chaque fiche dit si c'est sans gluten, et \xAB Peu d'options GF \xBB signale une adresse plut\xF4t pour les amis.</dd>
         <dt>Agenda</dt>
         <dd>Tous les \xE9v\xE9nements de l'ann\xE9e, mois par mois, avec des filtres (mes envies, gratuit, options sans gluten, type d'\xE9v\xE9nement).</dd>
         <dt>Yoga</dt>
