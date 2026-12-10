@@ -16,6 +16,12 @@ function nowInNewYork(date = new Date()) {
   }
 }
 
+/** Heure actuelle à New York, en clair (« 6 h 47 »), pour l'afficher à côté de « ouvert / fermé ». */
+export function nyClock(date = new Date()) {
+  const { min } = nowInNewYork(date);
+  return `${Math.floor(min / 60)} h ${String(min % 60).padStart(2, "0")}`;
+}
+
 /** true / false si les horaires sont connus, null sinon. */
 export function isOpenNow(p, date) {
   const oh = p.openHours;

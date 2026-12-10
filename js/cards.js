@@ -2,7 +2,7 @@
    Cartes de la liste et feuille de détail d'une fiche.
    ========================================================================== */
 import { GF, SHELTER, findPlace } from "./data.js";
-import { isOpenNow } from "./hours.js";
+import { isOpenNow, nyClock } from "./hours.js";
 import { carnet, peek, entry, save, photos, isSafeImage } from "./store.js";
 import { addPhoto, removePhoto } from "./photos.js";
 import { esc, safeUrl, mapsUrl, copyText, shareText, toast } from "./util.js";
@@ -86,7 +86,7 @@ export function frenchDate(iso) {
 }
 function openLine(p) {
   const o = isOpenNow(p);
-  return o == null ? "" : `<br><span class="hint">${o ? "Ouvert en ce moment (heure de New York)" : "Fermé en ce moment (heure de New York)"}</span>`;
+  return o == null ? "" : `<br><span class="hint">${o ? "Ouvert" : "Fermé"} en ce moment : il est ${nyClock()} à New York</span>`;
 }
 
 /* ---------- Feuille de détail ---------- */

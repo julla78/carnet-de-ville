@@ -444,6 +444,10 @@
       return { day: (date.getDay() + 6) % 7, min: date.getHours() * 60 + date.getMinutes() };
     }
   }
+  function nyClock(date = /* @__PURE__ */ new Date()) {
+    const { min } = nowInNewYork(date);
+    return `${Math.floor(min / 60)} h ${String(min % 60).padStart(2, "0")}`;
+  }
   function isOpenNow(p, date) {
     const oh = p.openHours;
     if (!oh || typeof oh !== "object") return null;
@@ -10792,7 +10796,7 @@
   }
   function openLine(p) {
     const o = isOpenNow(p);
-    return o == null ? "" : `<br><span class="hint">${o ? "Ouvert en ce moment (heure de New York)" : "Ferm\xE9 en ce moment (heure de New York)"}</span>`;
+    return o == null ? "" : `<br><span class="hint">${o ? "Ouvert" : "Ferm\xE9"} en ce moment : il est ${nyClock()} \xE0 New York</span>`;
   }
   var sheet3 = () => document.getElementById("sheet");
   function fact2(label, value, extra = "") {
