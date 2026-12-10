@@ -1,20 +1,6 @@
 {
  "_source": "Sécurité : agressions (vols avec violence, agressions graves, viols) signalées à la NYPD de janvier à septembre 2026 à moins de 200 m de chaque étape (NYC Open Data 5uac-w243), relevé le 10 déc. 2026. Cafés : note Google relevée le 10 déc. 2026 (ou fiche du guide).",
- "removed": [
-  "w02",
-  "w03",
-  "w04",
-  "w11",
-  "w21",
-  "w22",
-  "w23",
-  "w24",
-  "w25",
-  "w52",
-  "w54",
-  "w56",
-  "w73"
- ],
+ "removed": [],
  "safety": {
   "w02": "jour",
   "w03": "jour",
@@ -42,11 +28,11 @@
   "w78": "soir"
  },
  "safetyText": {
-  "jour": "À faire de jour. Le quartier compte plus d'agressions signalées que la plupart des balades du guide : le soir, restez sur les avenues animées et rentrez en taxi ou en métro.",
+  "jour": "Sûre de jour mais moins le soir : le quartier compte plus d'agressions signalées que la plupart des balades du guide. Le soir, restez sur les avenues animées et rentrez en taxi ou en métro.",
   "soir": "Très fréquenté de jour comme le soir. La nuit, restez sur les rues passantes et éclairées."
  },
  "safetyNote": {
-  "w11": "Le soir, pour le jazz : restez sur Lenox Avenue et Frederick Douglass Boulevard, animés, et rentrez en taxi. Le reste du quartier est plus calme de jour."
+  "w11": "Sûre de jour mais moins le soir. Pour le jazz après la nuit tombée : restez sur Lenox Avenue et Frederick Douglass Boulevard, animés, et rentrez en taxi."
  },
  "cafes": {
   "w01": {
@@ -325,6 +311,5 @@
    "address": "210 Murray St",
    "rating": "4,8/5 (224 avis Google)"
   }
- },
- "_removed": "Balades « plutôt de jour » masquées le 10 déc. 2026 en attendant la décision de Julie (critère : sûr de jour ET de nuit). Les garder dans walks.py ; les rétablir = vider cette liste."
+ }
 }
