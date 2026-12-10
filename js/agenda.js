@@ -10,7 +10,7 @@
    ========================================================================== */
 import { ref } from "./data.js";
 import { carnet, save } from "./store.js";
-import { esc, safeUrl, mapsUrl, toast } from "./util.js";
+import { esc, bullets, safeUrl, mapsUrl, toast } from "./util.js";
 
 const sheet = () => document.getElementById("sheet");
 const MONTHS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"];
@@ -180,11 +180,11 @@ export function openEvent(id, back) {
     <div class="badges">${e.free ? `<span class="badge badge--gfopt">Gratuit</span>` : ""}${gfBadge(e)}</div>
     <p class="sheet__desc">${esc(e.desc)}</p>
     <div class="facts">
-      ${fact("Quand", `<strong>${esc(whenLine(e, n))}</strong>${dates.filter((x) => x !== whenLine(e, n)).map((x) => `<br>${esc(x)}`).join("")}<br><span class="hint">${esc(e.pattern)}</span>`)}
-      ${fact("Où", esc(e.where))}
-      ${fact("Prix", esc(e.price))}
-      ${fact("Sans gluten", esc(e.gfNote))}
-      ${fact("Le bon plan", esc(e.tip))}
+      ${fact("Quand", `<strong>${esc(whenLine(e, n))}</strong>${dates.filter((x) => x !== whenLine(e, n)).map((x) => `<br>${esc(x)}`).join("")}<br><div class="hint">${bullets(e.pattern)}</div>`)}
+      ${fact("Où", bullets(e.where))}
+      ${fact("Prix", bullets(e.price))}
+      ${fact("Sans gluten", bullets(e.gfNote))}
+      ${fact("Le bon plan", bullets(e.tip))}
     </div>
     <div class="btn-row">
       <button class="btn ${wished(e.id) ? "btn--accent" : "btn--ghost"} btn--small" data-wish aria-pressed="${wished(e.id)}">${wished(e.id) ? "♥ J'ai envie d'y aller" : "♡ J'ai envie d'y aller"}</button>
