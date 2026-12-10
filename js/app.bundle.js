@@ -11441,7 +11441,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
             <span class="walk-card__body">
               <span class="kicker">${esc(w.theme)} \xB7 ${esc(w.area)}</span>
               <span class="walk-card__title">${esc(w.title)}</span>
-              <span class="walk-card__meta">${w.stops.length} \xE9tapes \xB7 \u2248 ${w.walkMinutes} min de marche${w.cafe ? " \xB7 caf\xE9" : ""}${w.gf ? " \xB7 pause GF" : ""}${w.safety && w.safety.level === "jour" ? " \xB7 plut\xF4t de jour" : ""}</span>
+              <span class="walk-card__meta">${w.stops.length} \xE9tapes \xB7 \u2248 ${w.walkMinutes} min de marche${w.cafe ? " \xB7 caf\xE9" : ""}${w.gf ? " \xB7 pause GF" : ""}${w.safety && w.safety.level === "jour" ? " \xB7 s\xFBre de jour mais moins le soir" : ""}</span>
               ${w.desc ? `<span class="walk-card__desc">${esc(w.desc)}</span>` : ""}
             </span>
           </button>`).join("") || `<p class="empty">Aucune balade pour cette combinaison.</p>`}
@@ -11475,7 +11475,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
       ${w.desc ? `<p class="sheet__desc">${esc(w.desc)}</p>` : ""}
       <p class="walk-start"><b>D\xE9part</b> ${esc(w.start)}</p>
       ${w.season ? `<p class="walk-season"><b>Au fil des saisons</b> ${esc(w.season)}</p>` : ""}
-      ${w.safety ? `<p class="walk-safety walk-safety--${esc(w.safety.level)}"><b>${w.safety.level === "jour" ? "Plut\xF4t de jour" : "Le soir"}</b> ${esc(w.safety.text)}</p>` : ""}
+      ${w.safety ? `<p class="walk-safety walk-safety--${esc(w.safety.level)}"><b>${w.safety.level === "jour" ? "De jour" : "Le soir"}</b> ${esc(w.safety.text)}</p>` : ""}
       <div class="minimap walkmap" id="walkmap" role="img" aria-label="Carte du parcours : ${w.stops.length} \xE9tapes num\xE9rot\xE9es"></div>
       <ol class="stops">
         ${w.stops.map((s, i) => `

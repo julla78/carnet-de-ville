@@ -44,6 +44,9 @@
    "walk103": 3,
    "rating": "4,8/5 sur Google (1837 avis), relevé le 9 déc. 2026",
    "desc": "Petite salle thaïe moderne au calme, à 5 minutes de la station. Les habitués viennent pour le khao soi au steak (nouilles au curry jaune), les drunken noodles et le canard. Côté sans gluten, le pad thaï est adaptable : le demander en précisant l'intolérance. Parfait pour un dîner en semaine, entre 20 et 30 $ par personne.",
+   "services": [
+    "Resto"
+   ],
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -116,10 +119,7 @@
       1290
      ]
     ]
-   },
-   "services": [
-    "Resto"
-   ]
+   }
   },
   {
    "id": "r002",
@@ -164,10 +164,10 @@
    "walk103": 4,
    "rating": "4,8/5 sur Google (336 avis), relevé le 9 déc. 2026",
    "desc": "Bar brésilien au décor soigné, dédié aux artistes brésiliennes. On y boit des caïpirinhas et le cocktail Pineapple da Goyana, et on y mange des petites assiettes, avec une feijoada (ragoût de haricots noirs) que les avis adorent le week-end. Rien n'est signalé sans gluten : à demander sur place. Réserver le vendredi et le samedi.",
-   "shelter": "abri",
    "services": [
     "Bar"
-   ]
+   ],
+   "shelter": "abri"
   },
   {
    "id": "r003",
@@ -211,10 +211,10 @@
    "walk103": 4,
    "rating": "4,9/5 sur Google (77 avis), relevé le 9 déc. 2026",
    "desc": "La trattoria voisine de Bar Goyana, tenue par le même couple, dans la même adresse. Rigatoni bolognaise, poulet à la française, arancini et quelques clins d'œil brésiliens comme les coxinhas ou la feijoada. Service à table posé, idéal pour un vrai dîner en semaine. Pâtes classiques : demander s'il existe des options sans gluten.",
-   "shelter": "abri",
    "services": [
     "Resto"
-   ]
+   ],
+   "shelter": "abri"
   },
   {
    "id": "r004",
@@ -261,6 +261,10 @@
    "walk103": 2,
    "rating": "4,4/5 sur Google (521 avis), relevé le 9 déc. 2026",
    "desc": "Café tenu par un couple de Haute-Savoie, à 2 minutes du métro 103 St. On y prend un cold brew, un matcha ou un croissant façon « everything bagel », avec un accueil très chaleureux. Parfait le matin avant de monter vers Central Park. Les options sans gluten ne sont pas détaillées : demander au comptoir.",
+   "services": [
+    "Brunch",
+    "Café"
+   ],
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -305,11 +309,7 @@
       960
      ]
     ]
-   },
-   "services": [
-    "Brunch",
-    "Café"
-   ]
+   }
   },
   {
    "id": "r005",
@@ -353,6 +353,9 @@
    "walk103": 2,
    "rating": "4,8/5 sur Google (672 avis), relevé le 9 déc. 2026",
    "desc": "Pâtisserie de quartier sans fruits à coque, réputée pour ses cupcakes, ses brownies et ses gâteaux sur commande décorés selon vos idées. Le cupcake banane existe en version sans gluten. Le bon réflexe pour un anniversaire ou un goûter à partager, avec des prix doux (cupcake autour de 4 $).",
+   "services": [
+    "Café"
+   ],
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -391,10 +394,7 @@
       1140
      ]
     ]
-   },
-   "services": [
-    "Café"
-   ]
+   }
   },
   {
    "id": "r006",
@@ -438,6 +438,9 @@
    "walk103": 7,
    "rating": "4,7/5 sur Google (325 avis), relevé le 9 déc. 2026",
    "desc": "Thaï de quartier sans chichis, en salle simple ou à emporter. Les avis citent la salade de papaye, les nouilles « morning market » et le poulet frit au tamarin. Pratique les soirs de fatigue. Côté sans gluten, rien n'est signalé.",
+   "services": [
+    "Resto"
+   ],
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -482,10 +485,7 @@
       1305
      ]
     ]
-   },
-   "services": [
-    "Resto"
-   ]
+   }
   },
   {
    "id": "r007",
@@ -529,6 +529,9 @@
    "walk103": 4,
    "rating": "4,7/5 sur Google (220 avis), relevé le 9 déc. 2026",
    "desc": "Bar à cocktails de 25 places, très feutré, avec un joli décor. On y vient pour les cocktails, les huîtres, les croquettes et le ceviche, idéalement dès 16-17 h pour l'happy hour. Options sans gluten signalées : demander au service. Réserver, la salle est minuscule.",
+   "services": [
+    "Bar"
+   ],
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -573,10 +576,7 @@
       1440
      ]
     ]
-   },
-   "services": [
-    "Bar"
-   ]
+   }
   },
   {
    "id": "r008",
@@ -624,6 +624,11 @@
    "sources": [
     "https://theinfatuation.com/new-york/guides/where-to-eat-outside-in-harlem"
    ],
+   "services": [
+    "Brunch",
+    "Resto",
+    "Bar"
+   ],
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -668,12 +673,7 @@
       1440
      ]
     ]
-   },
-   "services": [
-    "Brunch",
-    "Resto",
-    "Bar"
-   ]
+   }
   },
   {
    "id": "r009",
@@ -716,6 +716,10 @@
    "walk103": 11,
    "rating": "4,2/5 sur Google (535 avis), relevé le 9 déc. 2026",
    "desc": "Petit mexicain coloré et familial près de Thomas Jefferson Park. On y commande les cemitas (sandwichs de Puebla), les nachos maison, les quesatacos de birria et une margarita, ou l'horchata maison. Beaucoup de plats à base de maïs : préciser l'intolérance stricte.",
+   "services": [
+    "Brunch",
+    "Resto"
+   ],
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -760,11 +764,7 @@
       1290
      ]
     ]
-   },
-   "services": [
-    "Brunch",
-    "Resto"
-   ]
+   }
   },
   {
    "id": "r010",
@@ -808,6 +808,9 @@
    "walk103": 8,
    "rating": "4,8/5 sur Google (362 avis), relevé le 9 déc. 2026",
    "desc": "Café-boulangerie tenu par un frère et une sœur, calme et lumineux, parfait pour lire ou travailler. On y boit un café au lait ou un cortado avec du pandebono (petit pain au fromage, fait à base de fécule de manioc, sans blé par nature) ou une pâtisserie à la goyave. Accueil réputé bienveillant pour les personnes intolérantes.",
+   "services": [
+    "Café"
+   ],
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -852,10 +855,7 @@
       900
      ]
     ]
-   },
-   "services": [
-    "Café"
-   ]
+   }
   },
   {
    "id": "r011",
@@ -943,6 +943,9 @@
    "walk103": 16,
    "rating": "4,2/5 sur Google (1939 avis), relevé le 9 déc. 2026",
    "desc": "Le comptoir à tacos d'East Harlem, ouvert tard. On commande au comptoir des tacos al pastor coupés à la broche, de la birria, du suadero ou de la tinga, sur petites tortillas de maïs. Quelques dollars le taco, ambiance de quartier et pas de réservation.",
+   "services": [
+    "Resto"
+   ],
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -987,10 +990,7 @@
       1650
      ]
     ]
-   },
-   "services": [
-    "Resto"
-   ]
+   }
   },
   {
    "id": "r013",
@@ -1036,6 +1036,11 @@
    "walk103": 19,
    "rating": "4,5/5 sur Google (1625 avis), relevé le 9 déc. 2026",
    "desc": "Restaurant dominicain festif avec un patio-biergarten à l'arrière. Au menu : queue de bœuf, aubergines mijotées, empanadas au fromage, riz et plantains, mimosas au brunch et happy hour animé. Viandes grillées, riz et haricots conviennent souvent sans gluten : vérifier l'huile de friture.",
+   "services": [
+    "Brunch",
+    "Resto",
+    "Bar"
+   ],
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -1080,12 +1085,7 @@
       1380
      ]
     ]
-   },
-   "services": [
-    "Brunch",
-    "Resto",
-    "Bar"
-   ]
+   }
   },
   {
    "id": "r014",
@@ -1128,10 +1128,10 @@
    "walk103": 16,
    "rating": "4,5/5 sur Google (424 avis), relevé le 9 déc. 2026",
    "desc": "Italien rustique avec patio, à l'ambiance de trattoria familiale. Les avis citent les boulettes en sauce, le pesto, la carbonara, les gnocchis, les arancini et le tiramisu. Pâtes sans gluten disponibles sur demande. Réserver le vendredi et le samedi soir.",
-   "shelter": "abri",
    "services": [
     "Resto"
-   ]
+   ],
+   "shelter": "abri"
   },
   {
    "id": "r015",
@@ -1174,6 +1174,9 @@
    "walk103": 21,
    "rating": "4,4/5 sur Google (3759 avis), relevé le 9 déc. 2026",
    "desc": "La pizzeria historique d'East Harlem, ouverte en 1933, au four à charbon. On y mange une pizza new-yorkaise fine et croustillante (la « Patsy's Special »), des lasagnes, ou une part au comptoir à emporter. Pâte sans gluten non affichée : demander sur place.",
+   "services": [
+    "Resto"
+   ],
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -1218,10 +1221,7 @@
       1320
      ]
     ]
-   },
-   "services": [
-    "Resto"
-   ]
+   }
   },
   {
    "id": "r016",
@@ -1354,12 +1354,12 @@
    "walk103": 24,
    "rating": "4,7/5 sur Google (186 avis), relevé le 9 déc. 2026",
    "desc": "Mexicain chaleureux façon salon, avec un patio à l'arrière sur Pleasant Avenue. Tortillas de maïs maison, guacamole, tacos, le plat « surf & turf » et le poblano paisano, avec de bonnes margaritas. Le soir en semaine au bar, c'est calme et charmant. Éviter le poisson et les crevettes panés à la bière.",
-   "shelter": "abri",
    "services": [
     "Brunch",
     "Resto",
     "Bar"
-   ]
+   ],
+   "shelter": "abri"
   },
   {
    "id": "r018",
@@ -1403,6 +1403,10 @@
    "walk103": 17,
    "rating": "4,8/5 sur Google (484 avis), relevé le 9 déc. 2026",
    "desc": "Bistrot caribéen et haïtien chaleureux, avec de la musique et un grand bar. À goûter : champignons jerk, beignets de morue, choux de Bruxelles, bar poêlé et riz aux haricots rouges. Beaucoup de plats sont naturellement sans gluten : le signaler en commandant. Réserver le week-end et pour le brunch.",
+   "services": [
+    "Brunch",
+    "Resto"
+   ],
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -1447,11 +1451,7 @@
       1380
      ]
     ]
-   },
-   "services": [
-    "Brunch",
-    "Resto"
-   ]
+   }
   },
   {
    "id": "r019",
@@ -1495,6 +1495,9 @@
    "walk103": 7,
    "rating": "4,5/5 sur Google (421 avis), relevé le 9 déc. 2026",
    "desc": "Taqueria familiale généreuse, simple et authentique. On y va pour les tacos « con todo » au steak, les burritos, le pozole, les tamales et la salsa verde maison. Tortillas de maïs et tamales à la masa conviennent souvent sans gluten. Sans réservation.",
+   "services": [
+    "Resto"
+   ],
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -1539,10 +1542,7 @@
       1410
      ]
     ]
-   },
-   "services": [
-    "Resto"
-   ]
+   }
   },
   {
    "id": "r020",
@@ -1585,6 +1585,9 @@
    "walk103": 9,
    "rating": "4,6/5 sur Google (866 avis), relevé le 9 déc. 2026",
    "desc": "Minuscule bar de quartier dédié à la bière et au fromage, très serré au comptoir. Spécialités : le beer cheese, le mac and cheese, le grilled cheese au cheddar de l'État de New York. Presque tout est à base de pain : y aller pour un verre de vin ou un cidre et l'ambiance.",
+   "services": [
+    "Bar"
+   ],
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -1629,10 +1632,7 @@
       1320
      ]
     ]
-   },
-   "services": [
-    "Bar"
-   ]
+   }
   },
   {
    "id": "r021",
@@ -1736,12 +1736,12 @@
    "walk103": 25,
    "rating": "4,1/5 sur Google (287 avis), relevé le 9 déc. 2026",
    "desc": "Boulangerie 100 % sans gluten et casher : de vrais bagels new-yorkais, cuits comme il faut. On y prend un bagel au cream cheese ou au saumon, un énorme burrito du matin, la tourte au fromage et à l'ail, des donuts ou un cinnamon roll. Comptoir sans réservation, compter 8 à 20 $.",
-   "shelter": "abri",
    "services": [
     "Brunch",
     "Café",
     "Resto"
-   ]
+   ],
+   "shelter": "abri"
   },
   {
    "id": "r024",
@@ -1785,6 +1785,9 @@
    "walk103": 20,
    "rating": "4,5/5 sur Google (480 avis), relevé le 9 déc. 2026",
    "desc": "Pâtisserie 100 % sans gluten et sans produits laitiers, d'esprit fait maison. Les avis citent le whoopie pie, les cookies aux amandes, les brownies et les mini gâteaux, dont beaucoup sont véganes. Parfait pour acheter un gâteau d'anniversaire ou une boîte de biscuits à offrir.",
+   "services": [
+    "Café"
+   ],
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -1829,10 +1832,7 @@
       1080
      ]
     ]
-   },
-   "services": [
-    "Café"
-   ]
+   }
   },
   {
    "id": "r025",
@@ -1876,6 +1876,9 @@
    "walk103": null,
    "rating": "4,3/5 sur Google (957 avis), relevé le 9 déc. 2026",
    "desc": "Restaurant chinois et asiatique devenu une référence pour manger sans gluten en sécurité. On y commande le poulet du général Tao, le poulet au sésame, le bœuf mongol et les raviolis en version sans gluten, avec un guide des allergènes en ligne. Bento à 20-22 $ à midi.",
+   "services": [
+    "Resto"
+   ],
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -1920,10 +1923,7 @@
       1260
      ]
     ]
-   },
-   "services": [
-    "Resto"
-   ]
+   }
   },
   {
    "id": "r026",
@@ -1967,6 +1967,11 @@
    "walk103": null,
    "rating": "4,7/5 sur Google (1778 avis), relevé le 9 déc. 2026",
    "desc": "Café brésilien 100 % sans gluten, avec un protocole contre la contamination croisée. On y mange des sandwichs à la tapioca (le caprese est un classique), des pão de queijo, des bols d'açaï et des brigadeiros. Comptoir rapide, idéal pour un déjeuner sûr près de Central Park.",
+   "services": [
+    "Brunch",
+    "Café",
+    "Resto"
+   ],
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -2011,12 +2016,7 @@
       1200
      ]
     ]
-   },
-   "services": [
-    "Brunch",
-    "Café",
-    "Resto"
-   ]
+   }
   },
   {
    "id": "r027",
@@ -2060,6 +2060,10 @@
    "walk103": null,
    "rating": "4,4/5 sur Google (1631 avis), relevé le 9 déc. 2026",
    "desc": "Trattoria 100 % sans gluten sur une rue arborée de Greenwich Village, près de Washington Square. Les avis citent le poulet à la parmesane, les raviolis aux champignons et à la truffe et les lasagnes. Réserver sur Resy ; paiement en espèces ou American Express seulement.",
+   "services": [
+    "Brunch",
+    "Resto"
+   ],
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -2104,11 +2108,7 @@
       1380
      ]
     ]
-   },
-   "services": [
-    "Brunch",
-    "Resto"
-   ]
+   }
   },
   {
    "id": "r028",
@@ -2158,11 +2158,11 @@
    "walk103": null,
    "rating": "4,6/5 sur Google (424 avis), relevé le 9 déc. 2026",
    "desc": "Le café-boulangerie de Senza Gluten, 100 % sans gluten, en face du restaurant. Éclairs, cinnamon rolls, tiramisu, quiches, pain perdu brioché : de quoi bruncher ou goûter comme avant. Penser à prendre des espèces.",
-   "shelter": "abri",
    "services": [
     "Brunch",
     "Café"
-   ]
+   ],
+   "shelter": "abri"
   },
   {
    "id": "r029",
@@ -2206,6 +2206,10 @@
    "walk103": null,
    "rating": "4,7/5 sur Google (1027 avis), relevé le 9 déc. 2026",
    "desc": "Risotteria italienne 100 % sans gluten de l'East Village, chaleureuse et sans prétention. Spécialité : les risottos (citron et crevettes, entre autres), avec arancini en entrée, canard, et un fondant au chocolat avec glace. Parfait pour un dîner entre amis, réservation conseillée.",
+   "services": [
+    "Brunch",
+    "Resto"
+   ],
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -2250,11 +2254,7 @@
       1350
      ]
     ]
-   },
-   "services": [
-    "Brunch",
-    "Resto"
-   ]
+   }
   },
   {
    "id": "r030",
@@ -2304,10 +2304,10 @@
    "walk103": null,
    "rating": "4,4/5 sur Google (1941 avis), relevé le 9 déc. 2026",
    "desc": "Bar à temakis (cornets d'algue garnis) branché et lumineux. On choisit un set de 5 temakis, des chips de nori, des piments shishito, des noix de Saint-Jacques sauce XO, puis des churros. Presque toute la carte est sans gluten d'après les avis cœliaques. Réservation 2 semaines avant, créneau d'1 h le midi.",
-   "shelter": "abri",
    "services": [
     "Resto"
-   ]
+   ],
+   "shelter": "abri"
   },
   {
    "id": "r031",
@@ -2351,6 +2351,10 @@
    "walk103": null,
    "rating": "4,6/5 sur Google (1282 avis), relevé le 9 déc. 2026",
    "desc": "Restaurant italien fleuri et romantique sur Cornelia Street, avec un jardin caché à l'arrière. On y mange des pâtes fraîches sans gluten faites maison : fettuccine aux champignons et à la truffe, raviolis cacio e pepe, gnocchis, et un tiramisu sans gluten. Pour une occasion, 50 à 100 $ par personne.",
+   "services": [
+    "Brunch",
+    "Resto"
+   ],
    "shelter": "abri",
    "openHours": {
     "1": [
@@ -2413,11 +2417,7 @@
       1350
      ]
     ]
-   },
-   "services": [
-    "Brunch",
-    "Resto"
-   ]
+   }
   },
   {
    "id": "r032",
@@ -2461,6 +2461,9 @@
    "walk103": null,
    "rating": "4,7/5 sur Google (7949 avis), relevé le 9 déc. 2026",
    "desc": "Pizzeria italo-américaine culte de Nolita, toujours pleine. Il y a une carte sans gluten dédiée : la pizza « tie-dye » (sauce vodka et pesto), le ragù et les pâtes à la vodka existent en version sans gluten. Cuisine non dédiée : préciser l'intolérance. Réserver sur Resy ou arriver à l'ouverture.",
+   "services": [
+    "Resto"
+   ],
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -2505,10 +2508,7 @@
       1380
      ]
     ]
-   },
-   "services": [
-    "Resto"
-   ]
+   }
   },
   {
    "id": "r033",
@@ -2555,10 +2555,10 @@
    "walk103": null,
    "rating": "4,3/5 sur Google (55 avis), relevé le 9 déc. 2026",
    "desc": "Comptoir 100 % sans gluten de food hall, rapide et sain : bols, wraps, poulet ou saumon, gaufres et salades. Pratique pour déjeuner vite pendant une journée à Downtown, autour de 14 à 18 $.",
-   "shelter": "abri",
    "services": [
     "Resto"
-   ]
+   ],
+   "shelter": "abri"
   },
   {
    "id": "r034",
@@ -2595,11 +2595,11 @@
    "pins": [],
    "rating": "4,4/5 (4700 avis) et 4,8/5 (820 avis) selon l'adresse, sur Google, relevé le 7 déc. 2026",
    "desc": "Brasserie américaine conviviale (plusieurs adresses), parfaite avec des amis qui mangent de tout. Les avis citent le chicken and waffles (gaufre sans gluten), le burger, le pastrami et les œufs bénédicte au saumon. Pain, gaufres et pancakes sans gluten à la carte, cuisine non dédiée.",
-   "shelter": "abri",
    "services": [
     "Brunch",
     "Resto"
-   ]
+   ],
+   "shelter": "abri"
   },
   {
    "id": "r035",
@@ -2643,6 +2643,10 @@
    "walk103": null,
    "rating": "4,6/5 sur Google (786 avis), relevé le 9 déc. 2026",
    "desc": "Trattoria de Park Slope avec une grande carte de vins naturels, des vins orange et une cour à l'arrière. Pâtes fraîches maison (tagliolini au ragù de cerf, ragoût de sanglier) et burrata à la truffe. Pas de pâtes sans gluten affichées : viser burrata, viandes ou poissons.",
+   "services": [
+    "Resto",
+    "Bar"
+   ],
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -2687,11 +2691,7 @@
       1320
      ]
     ]
-   },
-   "services": [
-    "Resto",
-    "Bar"
-   ]
+   }
   },
   {
    "id": "r036",
@@ -2735,6 +2735,9 @@
    "walk103": null,
    "rating": "4,7/5 sur Google (534 avis), relevé le 9 déc. 2026",
    "desc": "Speakeasy feutré de Harlem aux cocktails créatifs (18 à 22 $), dans une lumière tamisée. Le mardi soir, jazz live (participation suggérée autour de 10 $). Réserver pour être sûre d'avoir une place.",
+   "services": [
+    "Bar"
+   ],
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -2779,10 +2782,7 @@
       1440
      ]
     ]
-   },
-   "services": [
-    "Bar"
-   ]
+   }
   },
   {
    "id": "r037",
@@ -2831,6 +2831,9 @@
    "walk103": null,
    "rating": "4,6/5 sur Google (238 avis), relevé le 9 déc. 2026",
    "desc": "Café de spécialité caché au milieu d'une boutique de plantes, dans un décor de jungle intérieure. On y boit un matcha latte ou un cortado avec une pâtisserie, entourée de verdure. Idéal pour une pause au calme à Harlem. Sans gluten à demander au comptoir.",
+   "services": [
+    "Café"
+   ],
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -2875,10 +2878,7 @@
       1020
      ]
     ]
-   },
-   "services": [
-    "Café"
-   ]
+   }
   },
   {
    "id": "r038",
@@ -2921,6 +2921,10 @@
    "walk103": null,
    "rating": "4,7/5 sur Google (273 avis), relevé le 9 déc. 2026",
    "desc": "Café le jour, bar à vins naturels le soir, à Harlem. On y goûte des vins au verre ou en dégustation avec un barman de bon conseil, et une crème brûlée aux myrtilles en dessert. Ambiance de quartier conviviale ; réserver le soir.",
+   "services": [
+    "Café",
+    "Bar"
+   ],
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -2993,11 +2997,7 @@
       1440
      ]
     ]
-   },
-   "services": [
-    "Café",
-    "Bar"
-   ]
+   }
   },
   {
    "id": "r039",
@@ -3041,6 +3041,11 @@
    "walk103": null,
    "rating": "4,4/5 sur Google (1260 avis), relevé le 9 déc. 2026",
    "desc": "Bistrot américain discret du West Village avec un patio arrière caché, plein de charme. Au brunch : hachis de canard, œufs bénédicte du Sud, pain perdu, huevos rancheros. Pour le sans gluten, en parler à l'équipe en réservant.",
+   "services": [
+    "Brunch",
+    "Café",
+    "Resto"
+   ],
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -3085,12 +3090,7 @@
       1560
      ]
     ]
-   },
-   "services": [
-    "Brunch",
-    "Café",
-    "Resto"
-   ]
+   }
   },
   {
    "id": "r040",
@@ -3134,6 +3134,10 @@
    "walk103": null,
    "rating": "4,7/5 sur Google (412 avis), relevé le 9 déc. 2026",
    "desc": "Petit café cosy des rues calmes du West Village, où l'on peut sortir son ordinateur. Les avis citent le petit-déjeuner complet « Full Llama », le club sandwich au poulet et le miel fouetté. Wifi disponible ; sans gluten à demander.",
+   "services": [
+    "Brunch",
+    "Café"
+   ],
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -3178,11 +3182,7 @@
       1080
      ]
     ]
-   },
-   "services": [
-    "Brunch",
-    "Café"
-   ]
+   }
   },
   {
    "id": "r041",
@@ -3226,10 +3226,10 @@
    "walk103": null,
    "rating": "4,7/5 sur Google (948 avis), relevé le 9 déc. 2026",
    "desc": "Torréfacteur rétro de Bleecker Street depuis plus d'un siècle, qui sent le café dès la porte. Des dizaines de cafés en grains, thés et épices en vrac à prix doux. Le bon endroit pour rapporter un cadeau gourmand.",
-   "shelter": "abri",
    "services": [
     "Café"
-   ]
+   ],
+   "shelter": "abri"
   },
   {
    "id": "r042",
@@ -3281,11 +3281,11 @@
    "walk103": null,
    "rating": "4,6/5 sur Google (3765 avis), relevé le 9 déc. 2026",
    "desc": "L'épicerie juive mythique du Lower East Side (1914) et son café sur Orchard Street. On y commande le bagel au saumon fumé (lox), des poissons fumés, des latkes et un egg cream. Bagel sans gluten parfois disponible au café, en supplément : le demander avant de s'asseoir.",
-   "shelter": "abri",
    "services": [
     "Brunch",
     "Resto"
-   ]
+   ],
+   "shelter": "abri"
   },
   {
    "id": "r043",
@@ -3727,6 +3727,9 @@
    "walk103": 23,
    "desc": "Petit musée d'art autrichien et allemand du début du XXe siècle, avec le célèbre portrait doré d'Adele Bloch-Bauer par Klimt et des œuvres de Schiele. Au rez-de-chaussée, le Café Sabarsky sert Sachertorte, strudel et café viennois sous les boiseries. Gratuit le 1er vendredi du mois de 17 h à 20 h ; prévoir la file.",
    "rating": "4,4/5 sur Google (3218 avis), relevé le 9 déc. 2026",
+   "services": [
+    "Café"
+   ],
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -3765,10 +3768,7 @@
       1200
      ]
     ]
-   },
-   "services": [
-    "Café"
-   ]
+   }
   },
   {
    "id": "r050",
