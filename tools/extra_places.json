@@ -6396,48 +6396,6 @@
    "url": ""
   },
   {
-   "id": "r438",
-   "name": "GS Blow Dry Bar (brushing, Midtown)",
-   "zone": "Midtown",
-   "address": "44 W 55th St, New York, NY 10019",
-   "price": "$$",
-   "priceFlags": {
-    "free": false,
-    "min": 2,
-    "max": 2
-   },
-   "priceNote": "Prix sur le site",
-   "gf": "na",
-   "gfLabel": "Sans objet",
-   "gfNote": "Sans objet.",
-   "booking": "Réservation en ligne",
-   "hours": "Tous les jours (horaires sur le site)",
-   "about": "Un « blow dry bar » : on vient seulement pour un brushing, avant une soirée ou un rendez-vous important.",
-   "tags": [
-    "Beauté",
-    "Cheveux",
-    "Occasion spéciale"
-   ],
-   "seasons": [],
-   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
-   "toConfirm": false,
-   "rating": "4,7/5 sur Google (1 556 avis), relevé le 10 déc. 2026",
-   "sources": [
-    "Google Maps"
-   ],
-   "_enrich": [
-    null,
-    "Coiffure & brushing",
-    null,
-    [
-     40.76231,
-     -73.97684
-    ]
-   ],
-   "category": "Beauté",
-   "url": ""
-  },
-  {
    "id": "r439",
    "name": "Shampoo Avenue B (salon de coiffure, East Village)",
    "zone": "Downtown",
@@ -6480,47 +6438,438 @@
    "url": ""
   },
   {
-   "id": "r440",
-   "name": "Mame Fatou African Hair Braiding (tresses, East Harlem)",
+   "id": "r441",
+   "name": "Honeybliss Salon (coiffure et blond, Upper East Side)",
    "zone": "East Harlem & UES (103 St)",
-   "address": "1627 Park Ave, New York, NY 10029",
+   "address": "1216 Lexington Ave, New York, NY 10028 (entre 82nd et 83rd St)",
    "price": "$$",
    "priceFlags": {
     "free": false,
     "min": 2,
     "max": 3
    },
-   "priceNote": "Prix selon la coiffure",
+   "priceNote": "Environ 95 $ shampooing, coupe et brushing (prix relevé en ligne, à confirmer)",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "Sans objet.",
-   "booking": "Sur rendez-vous",
-   "hours": "Horaires à confirmer par téléphone",
-   "about": "Salon de tresses africaines tout près de chez soi, noté 5/5.",
+   "booking": "Sur rendez-vous, réservation conseillée",
+   "hours": "Tous les jours (horaires à confirmer)",
+   "about": "Le salon le mieux noté de l'Upper East Side : coupes flatteuses, blond et balayage, brushing.",
    "tags": [
     "Beauté",
     "Cheveux",
-    "Dans le quartier",
-    "Afrique"
+    "Ligne 6"
    ],
    "seasons": [],
    "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
    "toConfirm": true,
-   "rating": "5,0/5 sur Google (28 avis), relevé le 10 déc. 2026",
+   "rating": "4,9/5 sur Google (490 avis), relevé le 10 déc. 2026",
    "sources": [
-    "Google Maps"
+    "Google Maps",
+    "https://www.atly.com/location/HoneyblissSalon"
    ],
    "_enrich": [
     null,
     "Coiffure & brushing",
     null,
     [
-     40.79867,
-     -73.94335
+     40.7772,
+     -73.95742
     ]
    ],
    "category": "Beauté",
    "url": ""
+  },
+  {
+   "id": "r442",
+   "name": "Mure Salon (couleur et balayage, Yorkville)",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "1566 2nd Ave, New York, NY 10028 (entre 81st et 82nd St)",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 3
+   },
+   "priceNote": "Environ 120 $ coupe et couleur (relevé en ligne, à confirmer) ; pas de coupe seule",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Sur rendez-vous ; prévoir environ 3 heures pour une couleur",
+   "hours": "Horaires sur muresalon.com",
+   "about": "Le salon de coloration préféré du quartier : balayage, mèches, brushing, avec un verre offert pendant la pose.",
+   "tags": [
+    "Beauté",
+    "Cheveux",
+    "Ligne 6"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": true,
+   "rating": "4,9/5 sur Google (930 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "Google Maps",
+    "https://www.atly.com/location/MureSalonNewYorkCity"
+   ],
+   "_enrich": [
+    null,
+    "Coiffure & brushing",
+    null,
+    [
+     40.77483,
+     -73.95378
+    ]
+   ],
+   "category": "Beauté",
+   "url": "https://muresalon.com"
+  },
+  {
+   "id": "r443",
+   "name": "Onur Salon (coupe et brushing, Lenox Hill)",
+   "zone": "Midtown",
+   "address": "1225 3rd Ave, New York, NY 10021 (entre 70th et 71st St)",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 3
+   },
+   "priceNote": "Prix sur onursalon.com",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Sur rendez-vous",
+   "hours": "Horaires sur le site",
+   "about": "Petit salon très bien noté pour les coupes, la couleur et les brushings, à l'aise avec tous les types de cheveux, y compris bouclés.",
+   "tags": [
+    "Beauté",
+    "Cheveux",
+    "Ligne 6"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,9/5 sur Google (278 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "Google Maps",
+    "https://www.atly.com/location/OnurSalon"
+   ],
+   "_enrich": [
+    null,
+    "Coiffure & brushing",
+    null,
+    [
+     40.76875,
+     -73.96104
+    ]
+   ],
+   "category": "Beauté",
+   "url": "https://onursalon.com"
+  },
+  {
+   "id": "r444",
+   "name": "Season Spa (massages à petit prix, Chinatown)",
+   "zone": "Downtown",
+   "address": "165 Hester St, New York, NY 10013",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 2
+   },
+   "priceNote": "Environ 38 $ les 30 min de massage du dos, 50 $ la réflexologie (40 min), 70 $ l'heure de massage suédois (Time Out, 2025)",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Sans rendez-vous ou par téléphone",
+   "hours": "Tous les jours (horaires à confirmer)",
+   "about": "Massages, réflexologie et mini-soins du visage à des prix de Chinatown, dans un cadre simple et propre.",
+   "tags": [
+    "Massage",
+    "Bon plan",
+    "Bien-être"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": true,
+   "rating": "4,7/5 sur Google (226 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "Google Maps",
+    "https://www.timeout.com/newyork/health-beauty/best-affordable-spa-treatments-in-nyc"
+   ],
+   "_enrich": [
+    null,
+    "Massage",
+    null,
+    [
+     40.71776,
+     -73.99657
+    ]
+   ],
+   "category": "Spas & Piscines",
+   "url": ""
+  },
+  {
+   "id": "r445",
+   "name": "Fishion Therapy Center (massage profond, Chinatown)",
+   "zone": "Downtown",
+   "address": "83 Mott St, 2e étage, New York, NY 10013",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 2
+   },
+   "priceNote": "Environ 53 $ l'heure de massage profond, 31 $ la demi-heure (Time Out, 2025)",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Sans rendez-vous ou par téléphone",
+   "hours": "Tous les jours (horaires à confirmer)",
+   "about": "Un des massages les moins chers et les mieux notés de Manhattan, réputé pour le massage profond.",
+   "tags": [
+    "Massage",
+    "Bon plan",
+    "Bien-être"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": true,
+   "rating": "4,7/5 sur Google (344 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "Google Maps",
+    "https://www.timeout.com/newyork/health-beauty/best-affordable-spa-treatments-in-nyc"
+   ],
+   "_enrich": [
+    null,
+    "Massage",
+    null,
+    [
+     40.71674,
+     -73.99805
+    ]
+   ],
+   "category": "Spas & Piscines",
+   "url": ""
+  },
+  {
+   "id": "r446",
+   "name": "Swedish Institute : massages par les étudiants (Chelsea)",
+   "zone": "Midtown",
+   "address": "151 W 26th St, New York, NY 10001",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "Série de 8 massages d'une heure pour 320 $, soit 40 $ la séance",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Inscription par e-mail ou au (917) 203-8604 ; places tirées au sort",
+   "hours": "Week-ends et lundis soir, par sessions (automne, hiver, printemps)",
+   "about": "La plus ancienne école de massage du pays propose des séries de massages faits par ses étudiants, encadrés par des professeurs.",
+   "tags": [
+    "Massage",
+    "Bon plan",
+    "Bien-être"
+   ],
+   "seasons": [
+    "Automne",
+    "Hiver",
+    "Printemps"
+   ],
+   "verification": "Vérifié le 10 déc. 2026 sur swedishinstitute.edu et Google Maps",
+   "toConfirm": false,
+   "rating": "École : 3,7/5 sur Google (179 avis, surtout sur les études), relevé le 10 déc. 2026",
+   "sources": [
+    "https://www.swedishinstitute.edu/massage-therapy-clinics/",
+    "Google Maps"
+   ],
+   "_enrich": [
+    null,
+    "Massage",
+    null,
+    [
+     40.74579,
+     -73.99315
+    ]
+   ],
+   "category": "Spas & Piscines",
+   "url": "https://www.swedishinstitute.edu/massage-therapy-clinics/"
+  },
+  {
+   "id": "r447",
+   "name": "Wall Street Bath & Spa 88 (bains russes, Financial District)",
+   "zone": "Downtown",
+   "address": "88 Fulton St, New York, NY 10038",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "Entrée à la journée, prix sur le site (à vérifier)",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Sans réservation pour l'entrée",
+   "hours": "Tous les jours (horaires sur le site)",
+   "about": "Des bains russes à l'ancienne : sauna, hammam, salle russe, bassin froid, et bortsch au café du haut.",
+   "tags": [
+    "Bains",
+    "Bien-être",
+    "Hiver"
+   ],
+   "seasons": [
+    "Automne",
+    "Hiver"
+   ],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": true,
+   "rating": "4,2/5 sur Google (952 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "Google Maps",
+    "https://downtownny.com/news/wall-street-bath-88-fulton-how-to-schvitz/"
+   ],
+   "_enrich": [
+    null,
+    "Spa & piscine",
+    null,
+    [
+     40.70911,
+     -74.00581
+    ]
+   ],
+   "category": "Spas & Piscines",
+   "url": ""
+  },
+  {
+   "id": "r448",
+   "name": "World Spa (grand spa thermal, Brooklyn)",
+   "zone": "Brooklyn",
+   "address": "1571 McDonald Ave, Brooklyn, NY 11230",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 3
+   },
+   "priceNote": "Entrée en semaine environ 95 $ pour la journée (Time Out, 2025) ; plus cher le week-end",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Billets sur worldspa.com ; peignoir et serviettes fournis",
+   "hours": "Dim-jeu 10h-22h, ven-sam 9h-23h",
+   "about": "Un immense spa de 4 600 m² : bains et saunas du monde entier (coréen, russe, turc, finlandais), à passer la journée.",
+   "tags": [
+    "Bains",
+    "Bien-être",
+    "Entre amies",
+    "Hiver"
+   ],
+   "seasons": [
+    "Automne",
+    "Hiver"
+   ],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,4/5 sur Google (5 551 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "Google Maps",
+    "https://worldspa.com/admission",
+    "https://www.timeout.com/newyork/health-beauty/best-affordable-spa-treatments-in-nyc"
+   ],
+   "_enrich": [
+    null,
+    "Spa & piscine",
+    null,
+    [
+     40.61532,
+     -73.97383
+    ]
+   ],
+   "category": "Spas & Piscines",
+   "url": "https://worldspa.com"
+  },
+  {
+   "id": "r449",
+   "name": "Groupon (massages et soins à prix cassés)",
+   "zone": "Downtown",
+   "address": "Appli et site groupon.com, dans toute la ville",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 2
+   },
+   "priceNote": "Souvent 40 à 60 % de réduction sur un premier massage, un soin du visage ou une manucure",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Acheter le bon sur l'appli, puis réserver directement auprès du lieu",
+   "hours": "Toute l'année",
+   "about": "Le réflexe new-yorkais pour essayer un massage, un spa ou un soin à moitié prix.",
+   "tags": [
+    "Bon plan",
+    "Massage",
+    "Appli"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "Offres new-yorkaises consultées le 10 déc. 2026",
+   "sources": [
+    "https://www.groupon.com/local/new-york-city/spa"
+   ],
+   "_enrich": [
+    null,
+    "Appli bon plan",
+    null,
+    null
+   ],
+   "category": "Beauté",
+   "url": "https://www.groupon.com/local/new-york-city/spa"
+  },
+  {
+   "id": "r450",
+   "name": "ClassPass (sport, massages et soins avec des crédits)",
+   "zone": "Downtown",
+   "address": "Appli ClassPass, dans toute la ville",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 2
+   },
+   "priceNote": "Abonnement à partir d'environ 19 $ par mois ; essai gratuit pour les nouveaux membres",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Réserver dans l'appli avec ses crédits",
+   "hours": "Toute l'année",
+   "about": "Une appli d'abonnement très utilisée à New York : des crédits à dépenser dans des salles de sport, des salons et des spas.",
+   "tags": [
+    "Bon plan",
+    "Appli",
+    "Bien-être"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "Conditions consultées sur classpass.com le 10 déc. 2026",
+   "sources": [
+    "https://classpass.com/new-york"
+   ],
+   "_enrich": [
+    null,
+    "Appli bon plan",
+    null,
+    null
+   ],
+   "category": "Beauté",
+   "url": "https://classpass.com/new-york"
   }
  ],
  "patches": {

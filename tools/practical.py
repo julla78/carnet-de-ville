@@ -21,7 +21,7 @@ SHELTER_BY_TYPE = {
     "Central Park": "dehors", "Pique-nique": "dehors",
     "Spa & piscine": "mixte", "Escapade en train": "mixte",
     "Activité en plein air": "dehors",
-    "Basket de rue": "dehors", "Match de baseball": "dehors", "Bon plan cinéma": None,
+    "Basket de rue": "dehors", "Match de baseball": "dehors", "Bon plan cinéma": None, "Appli bon plan": None,
     "Rencontres & amitiés": None, "Carte & bon plan": None,
 }
 SHELTER_BY_ID = {
