@@ -3,7 +3,7 @@
    ========================================================================== */
 import { carnet, peek } from "./store.js";
 
-export const ref = { places: [], quotes: [], moods: [], walks: [], events: [], rituals: [], english: [] };
+export const ref = { places: [], quotes: [], moods: [], walks: [], events: [], rituals: [], english: [], visite: null };
 
 /**
  * Les données sont chargées par des <script src="data/*.js"> classiques
@@ -17,7 +17,7 @@ export async function loadReference() {
       if (!r.ok) throw new Error(name);
       return r.json();
     });
-  const [places, quotes, moods, walks, events, rituals, english] = await Promise.all([get("places"), get("quotes"), get("moods"), get("walks").catch(() => ({ walks: [] })), get("events").catch(() => ({ events: [] })), get("rituals").catch(() => ({ rituals: [] })), get("english").catch(() => ({ english: [] }))]);
+  const [places, quotes, moods, walks, events, rituals, english, visite] = await Promise.all([get("places"), get("quotes"), get("moods"), get("walks").catch(() => ({ walks: [] })), get("events").catch(() => ({ events: [] })), get("rituals").catch(() => ({ rituals: [] })), get("english").catch(() => ({ english: [] })), get("visite").catch(() => null)]);
   ref.places = places.places;
   ref.quotes = quotes.quotes;
   ref.moods = moods.moods;
@@ -26,6 +26,7 @@ export async function loadReference() {
   ref.events = events.events;
   ref.rituals = rituals.rituals;
   ref.english = english.english;
+  ref.visite = visite;
 }
 
 /* Listes officielles des filtres (ordre d'affichage). */
@@ -33,7 +34,7 @@ export const ZONES = ["East Harlem & UES (103 St)", "Harlem & Bronx", "Midtown",
 export const CATEGORIES = [
   "Restaurants & Cafés", "Travailler", "Danse & Musique", "Musées & Art", "Théâtre & Spectacles",
   "Cours & Ateliers", "Balades & Plages", "Spas & Piscines", "Courses & Monde", "Librairies, Papeterie & Cadeaux", "Comme une New-Yorkaise",
-  "Cinéma", "Rencontres", "Escapades d'un jour", "Sport", "Beauté",
+  "Cinéma", "Rencontres", "Escapades d'un jour", "Sport", "Beauté", "Monuments & Visites",
 ];
 export const SEASONS = ["Printemps", "Été", "Automne", "Hiver"];
 /** Ce que sert un lieu (un même lieu peut tout faire : brunch, café et resto). */

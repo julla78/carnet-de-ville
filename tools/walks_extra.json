@@ -27,7 +27,12 @@
   "w67": "soir",
   "w78": "soir",
   "w62": "soir",
-  "w85": "soir"
+  "w85": "soir",
+  "w101": "soir",
+  "w105": "soir",
+  "w106": "soir",
+  "w108": "soir",
+  "w109": "jour"
  },
  "safetyText": {
   "jour": "Sûre de jour mais moins le soir : le quartier compte plus d'agressions signalées que la plupart des balades du guide. Le soir, restez sur les avenues animées et rentrez en taxi ou en métro.",
@@ -36,7 +41,9 @@
  "safetyNote": {
   "w11": "Sûre de jour mais moins le soir. Pour le jazz après la nuit tombée : restez sur Lenox Avenue et Frederick Douglass Boulevard, animés, et rentrez en taxi.",
   "w62": "Parc calme et fréquenté de jour. Après la nuit tombée, évitez les allées boisées et sortez par les grandes entrées.",
-  "w85": "Parc calme et fréquenté de jour. Après la nuit tombée, évitez les allées boisées et sortez par les grandes entrées."
+  "w85": "Parc calme et fréquenté de jour. Après la nuit tombée, évitez les allées boisées et sortez par les grandes entrées.",
+  "w106": "Très fréquenté jusque tard dans la nuit. Garder son sac fermé devant soi, refuser les personnages costumés qui réclament de l'argent après une photo, et rentrer par les avenues éclairées.",
+  "w109": "Sûre de jour mais moins le soir : hors saison et après la fermeture des manèges, le boardwalk se vide. Y aller de jour et rentrer avant la nuit."
  },
  "cafes": {
   "w01": {
@@ -434,6 +441,57 @@
    "address": "38-39 Bell Blvd, Bayside",
    "rating": "4,5/5 (2900 avis Google)",
    "note": "Boulangerie-café, à la fin de la balade."
+  },
+  "w101": {
+   "name": "Pura Vida (Bryant Park)",
+   "address": "11 W 42nd St",
+   "rating": "4,5/5 (571 avis Google)"
+  },
+  "w102": {
+   "name": "Seven Grams Caffe",
+   "address": "76 Madison Ave (angle de la 28e rue)",
+   "rating": "4,2/5 (530 avis Google)"
+  },
+  "w103": {
+   "name": "La Colombe Coffee",
+   "address": "67 Wall St",
+   "rating": "4,5/5 (610 avis Google)"
+  },
+  "w104": {
+   "name": "Butler",
+   "address": "40 Water St, Dumbo",
+   "rating": "4,5/5 (1 200 avis Google)"
+  },
+  "w105": {
+   "name": "Paper Sons Cafe",
+   "address": "10 Mott St",
+   "rating": "4,7/5 (274 avis Google)"
+  },
+  "w106": {
+   "name": "Bird Branch Coffee Roasters",
+   "address": "359 W 45th St",
+   "rating": "4,6/5 (989 avis Google)"
+  },
+  "w107": {
+   "name": "Cafe By The Girls",
+   "address": "537a W 23rd St",
+   "rating": "4,3/5 (229 avis Google)"
+  },
+  "w108": {
+   "name": "Coppola Cafe",
+   "address": "171 W 4th St",
+   "rating": "4,7/5 (614 avis Google)",
+   "note": "À 5 min à l'ouest de Washington Square."
+  },
+  "w109": {
+   "name": "Milk & Honey Cafe",
+   "address": "1515 Surf Ave",
+   "rating": "4,3/5 (406 avis Google)"
+  },
+  "w110": {
+   "name": "Ralph's Coffee",
+   "address": "888 Madison Ave (72nd St)",
+   "rating": "4,2/5 (1 800 avis Google)"
   }
  }
 }

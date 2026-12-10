@@ -1755,6 +1755,157 @@
    "sources": [
     "https://www.timeout.com/newyork/news/off-broadway-week-is-back-with-matchless-two-for-one-ticket-deals-100626"
    ]
+  },
+  {
+   "id": "e201",
+   "name": "Le sapin et la patinoire du Rockefeller Center",
+   "kind": "Lumières & saison",
+   "zone": "Midtown",
+   "where": "Rockefeller Plaza, entre la 49e et la 50e rue, 5e et 6e Avenue",
+   "address": "30 Rockefeller Plaza, New York, NY 10112",
+   "months": [
+    11,
+    12,
+    1
+   ],
+   "pattern": "Illumination fin novembre ou début décembre ; le sapin reste en place jusqu'au début de janvier.",
+   "dates": [
+    {
+     "start": "2026-12-02",
+     "end": "2026-12-02",
+     "label": "Illumination le 2 déc. 2026"
+    }
+   ],
+   "free": true,
+   "price": "Gratuit (patinoire payante)",
+   "gf": "na",
+   "gfNote": "",
+   "desc": "Un épicéa de plus de 20 mètres couvert de dizaines de milliers d'ampoules et coiffé d'une étoile en cristal, au-dessus de la patinoire et de la statue dorée de Prométhée. Avec les anges des Channel Gardens et les vitrines de la 5e Avenue, c'est la carte postale de Noël à New York.",
+   "tip": "Foule extrême le soir et le week-end : venir un matin de semaine, ou tard après 22 h. La cérémonie d'illumination est retransmise à la télévision, inutile de s'y presser.",
+   "url": "https://www.rockefellercenter.com/attractions/christmas-in-new-york-city/",
+   "sources": [
+    "https://www.timeout.com/newyork/news/the-2026-rockefeller-center-christmas-tree-lighting-has-officially-been-announced-and-its-happening-earlier-than-you-think-092926"
+   ]
+  },
+  {
+   "id": "e202",
+   "name": "Movie Nights de Bryant Park (cinéma gratuit en plein air)",
+   "kind": "Culture",
+   "zone": "Midtown",
+   "where": "Pelouse de Bryant Park, 6e Avenue entre la 40e et la 42e rue",
+   "address": "Bryant Park, New York, NY 10018",
+   "months": [
+    7,
+    8,
+    9
+   ],
+   "pattern": "Le lundi soir, de mi-juillet à mi-septembre.",
+   "dates": [
+    {
+     "start": "2026-07-13",
+     "end": "2026-09-14",
+     "label": "Les lundis, du 13 juil. au 14 sept. 2026"
+    }
+   ],
+   "free": true,
+   "price": "Gratuit",
+   "gf": "na",
+   "gfNote": "",
+   "desc": "Un grand classique de l'été new-yorkais : la pelouse ouvre à 17 h, on s'installe sur une couverture au milieu des gratte-ciel, et le film commence à 20 h, sous les étoiles et les fenêtres éclairées.",
+   "tip": "Arriver bien avant 17 h pour une bonne place. Chaises, tables, bâches et tapis de yoga interdits : une couverture et un pique-nique.",
+   "url": "https://bryantpark.org/programs/movie-nights",
+   "sources": [
+    "https://secretnyc.co/bryant-park-free-movie-nights-2026/"
+   ]
+  },
+  {
+   "id": "e203",
+   "name": "Festival du film de Central Park (Central Park Conservancy Film Festival)",
+   "kind": "Culture",
+   "zone": "Midtown",
+   "where": "La pelouse entre Cherry Hill et Sheep Meadow (entrée par la 69e rue Ouest)",
+   "address": "Central Park, W 69th St, New York, NY 10023",
+   "months": [
+    8,
+    9,
+    10
+   ],
+   "pattern": "Quatre soirs par an, à la fin de l'été ou au début de l'automne.",
+   "dates": [
+    {
+     "start": "2026-10-06",
+     "end": "2026-10-09",
+     "label": "Du 6 au 9 oct. 2026"
+    }
+   ],
+   "free": true,
+   "price": "Gratuit, sans réservation",
+   "gf": "na",
+   "gfNote": "",
+   "desc": "Des films projetés sur un écran géant au cœur de Central Park, avec la skyline de Central Park South en fond. Ouverture à 17h30 avec musique, film à la tombée de la nuit, vers 19 h.",
+   "tip": "Apporter sa couverture (chaises interdites) et son pique-nique, sans alcool. Annulation en cas de pluie annoncée avant 11 h le jour même.",
+   "url": "https://www.centralparknyc.org/programs/central-park-conservancy-film-festival",
+   "sources": [
+    "https://www.centralparknyc.org/programs/central-park-conservancy-film-festival"
+   ]
+  },
+  {
+   "id": "e204",
+   "name": "Le feu d'artifice Macy's du 4 Juillet",
+   "kind": "Fêtes, parades & street fairs",
+   "zone": "Partout",
+   "where": "Au-dessus de l'East River ou de l'Hudson selon les années (en 2026 : pont de Brooklyn, East River et Hudson)",
+   "address": "East River et Hudson River, New York, NY",
+   "months": [
+    7
+   ],
+   "pattern": "Chaque 4 juillet, vers 21h25.",
+   "dates": [
+    {
+     "start": "2026-07-04",
+     "end": "2026-07-04",
+     "label": "4 juil. 2026, 21h25"
+    }
+   ],
+   "free": true,
+   "price": "Gratuit",
+   "gf": "na",
+   "gfNote": "",
+   "desc": "Le plus grand feu d'artifice du pays pour la fête nationale, tiré depuis des barges sur les fleuves, avec la skyline en décor.",
+   "tip": "Les meilleurs points de vue publics ferment tôt : y être en fin d'après-midi. Certains espaces (Brooklyn Bridge Park, Seaport) demandent un billet gratuit tiré au sort par la ville.",
+   "url": "https://www.6sqft.com/where-to-watch-macys-july-4th-fireworks-for-free-2026/",
+   "sources": [
+    "https://www.6sqft.com/where-to-watch-macys-july-4th-fireworks-for-free-2026/"
+   ]
+  },
+  {
+   "id": "e205",
+   "name": "La descente de la boule de Times Square (Nouvel An)",
+   "kind": "Fêtes, parades & street fairs",
+   "zone": "Midtown",
+   "where": "Times Square, de la 43e à la 50e rue",
+   "address": "Times Square, New York, NY 10036",
+   "months": [
+    12
+   ],
+   "pattern": "Chaque 31 décembre, à minuit.",
+   "dates": [
+    {
+     "start": "2026-12-31",
+     "end": "2027-01-01",
+     "label": "31 déc. 2026, minuit"
+    }
+   ],
+   "free": true,
+   "price": "Gratuit",
+   "gf": "na",
+   "gfNote": "",
+   "desc": "La boule de cristal descend le mât du One Times Square pendant les dix dernières secondes de l'année, sous une pluie de confettis. Un rêve de touriste, mais une épreuve : enclos fermés des heures à l'avance, sans toilettes ni possibilité de ressortir.",
+   "tip": "Plutôt la regarder à la télévision et courir la Midnight Run de Central Park, ou viser un rooftop. Si on y va : arriver vers 15 h, couches de vêtements chauds, pas de sac.",
+   "url": "https://www.timessquarenyc.org",
+   "sources": [
+    "https://www.timessquarenyc.org"
+   ]
   }
  ]
 }

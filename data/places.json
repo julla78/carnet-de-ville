@@ -1,6 +1,6 @@
 {
  "source": "xlsx",
- "count": 388,
+ "count": 460,
  "places": [
   {
    "id": "r001",
@@ -880,7 +880,8 @@
    "tags": [
     "Marché",
     "Gratuit",
-    "Musique/Salsa"
+    "Musique/Salsa",
+    "Incontournable"
    ],
    "seasons": [],
    "url": "https://publicmarkets.nyc/la-marqueta",
@@ -1658,7 +1659,8 @@
     "Gratuit",
     "Balade",
     "Lecture",
-    "Dans le quartier"
+    "Dans le quartier",
+    "Incontournable"
    ],
    "seasons": [],
    "url": "https://www.centralparknyc.org/locations/conservatory-garden",
@@ -3310,7 +3312,8 @@
    "tags": [
     "Gratuit",
     "Balade",
-    "Amis en visite"
+    "Amis en visite",
+    "Incontournable"
    ],
    "seasons": [],
    "url": "https://www.thehighline.org",
@@ -3329,6 +3332,7 @@
    ],
    "walk103": null,
    "desc": "Ancienne voie ferrée aérienne transformée en jardin suspendu, sur environ 2 km entre le Meatpacking District et Hudson Yards. On y marche au milieu des herbes folles, des œuvres d'art et des vues sur l'Hudson et les rues en contrebas. Gratuit ; venir avant 11 h en semaine pour éviter la foule.",
+   "crowd": "Le matin en semaine, c'est une promenade ; le week-end de 11 h à 17 h, on avance au pas. Entrée la plus calme : Gansevoort Street, à l'ouverture.",
    "shelter": "dehors"
   },
   {
@@ -3487,7 +3491,8 @@
     "Musée",
     "Dans le quartier",
     "Gratuit mercredi",
-    "Amis en visite"
+    "Amis en visite",
+    "Incontournable"
    ],
    "seasons": [],
    "url": "https://www.mcny.org/visit",
@@ -3793,7 +3798,8 @@
    "tags": [
     "Musée",
     "Architecture",
-    "PWYW mar/dim"
+    "PWYW mar/dim",
+    "Incontournable"
    ],
    "seasons": [],
    "url": "https://www.guggenheim.org/plan-your-visit",
@@ -3812,6 +3818,7 @@
    "walk103": 21,
    "desc": "Le musée en spirale de Frank Lloyd Wright : on monte par la rampe en admirant l'expo du moment, puis on redescend vers la rotonde. La collection permanente compte Kandinsky, Picasso et des impressionnistes. Prix libre le mardi et le dimanche de 16 h à 17 h 30 ; réserver en ligne.",
    "rating": "4,3/5 sur Google (27172 avis), relevé le 9 déc. 2026",
+   "crowd": "Venir à l'ouverture : la rampe se remplit vite l'après-midi et le week-end.",
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -3885,7 +3892,8 @@
     "Nocturne ven/sam",
     "Printemps",
     "Été",
-    "Automne"
+    "Automne",
+    "Incontournable"
    ],
    "seasons": [
     "Printemps",
@@ -3908,6 +3916,7 @@
    "walk103": 29,
    "desc": "Le plus grand musée d'art des États-Unis : temple de Dendour, peintures européennes, Costume Institute, art africain et océanien. De mai à octobre, le Cantor Roof Garden offre une installation d'art et une vue sur Central Park et la skyline. Prix libre pour les résidents de l'État de New York, sans créneau horaire.",
    "rating": "4,8/5 sur Google (95908 avis), relevé le 9 déc. 2026",
+   "crowd": "Le moins de monde : en semaine à l'ouverture (10 h). Nocturnes le vendredi et le samedi jusqu'à 21 h, plus calmes en fin de soirée. Fermé le mercredi.",
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -4834,7 +4843,8 @@
    "tags": [
     "Théâtre",
     "Amis en visite",
-    "Réductions"
+    "Réductions",
+    "Incontournable"
    ],
    "seasons": [],
    "url": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/",
@@ -5274,7 +5284,8 @@
     "Plage",
     "Escapade métro",
     "Insolite",
-    "Gratuit"
+    "Gratuit",
+    "Incontournable"
    ],
    "seasons": [],
    "url": "https://www.nycgovparks.org/parks/coney-island-beach-and-boardwalk",
@@ -5298,6 +5309,7 @@
    ],
    "walk103": null,
    "desc": "La plage populaire de Brooklyn : boardwalk en bois, fête foraine de Luna Park, montagnes russes Cyclone de 1927 et hot-dogs. En marchant 10 minutes vers l'est, Brighton Beach, la « Little Odessa », avec ses épiceries russes et ukrainiennes et ses cafés face à l'océan. Belle même hors saison.",
+   "crowd": "Le week-end d'été, la plage est bondée et la ligne de métro aussi : y aller en semaine ou tôt. Manèges ouverts de fin mars à octobre.",
    "shelter": "dehors"
   },
   {
@@ -5324,7 +5336,8 @@
     "Insolite",
     "Pas cher",
     "Vue panoramique",
-    "Dans le quartier"
+    "Dans le quartier",
+    "Incontournable"
    ],
    "seasons": [],
    "url": "https://rioc.ny.gov/302/Tram",
@@ -5348,6 +5361,7 @@
    ],
    "walk103": null,
    "desc": "Le téléphérique rouge de la 59e rue survole l'East River en 3 minutes, pour le prix d'un trajet de métro. Au bout de Roosevelt Island, le Four Freedoms Park de Louis Kahn offre une pointe de granit très calme face à l'ONU et à Midtown. Superbe au coucher du soleil ; vérifier les horaires du parc.",
+   "crowd": "Éviter les heures de pointe (8h-9h30, 17h-19h) où les habitants rentrent chez eux.",
    "shelter": "mixte"
   },
   {
@@ -5461,7 +5475,8 @@
    "tags": [
     "Escapade train",
     "Gratuit mercredi",
-    "Gastronomie"
+    "Gastronomie",
+    "Incontournable"
    ],
    "seasons": [],
    "url": "https://www.nybg.org",
@@ -5486,6 +5501,7 @@
    "walk103": null,
    "desc": "Le jardin botanique de New York : forêt ancienne, roseraie, grande serre victorienne et expositions saisonnières. À 10 minutes à pied, Arthur Avenue, le vrai quartier italien du Bronx, avec son marché couvert, ses épiceries et des pâtes sans gluten chez Zero Otto Nove ou Roberto's. Billets et gratuités sur nybg.org.",
    "rating": "4,7/5 sur Google (13322 avis), relevé le 10 déc. 2026",
+   "crowd": "Le jardin est fermé le lundi ; Arthur Avenue est plus animée le samedi matin (marché couvert).",
    "shelter": "mixte",
    "openHours": {
     "1": [
@@ -6478,7 +6494,8 @@
    "tags": [
     "Plage",
     "Été",
-    "Escapade métro/ferry"
+    "Escapade métro/ferry",
+    "Incontournable"
    ],
    "seasons": [
     "Été"
@@ -12460,7 +12477,8 @@
     "Wifi",
     "Pique-nique",
     "Gratuit",
-    "Bon plan new-yorkais"
+    "Bon plan new-yorkais",
+    "Incontournable"
    ],
    "seasons": [],
    "verification": "Vérifié le 9 déc. 2026 (NYC Parks, Central Park Conservancy)",
@@ -12474,6 +12492,7 @@
    "url": "",
    "mapsQuery": "Central Park, mode d'emploi (les parties du parc et le wifi), Central Park, de la 59th à la 110th St, New York, NY",
    "auditNote": "",
+   "crowd": "Le parc se vide après le coucher du soleil : y entrer de jour, rester sur les grandes allées le soir.",
    "cuisine": null,
    "placeType": "Central Park",
    "country": null,
@@ -12611,7 +12630,8 @@
     "Pique-nique",
     "Concerts gratuits",
     "Wifi",
-    "Bon plan new-yorkais"
+    "Bon plan new-yorkais",
+    "Incontournable"
    ],
    "seasons": [],
    "verification": "Vérifié le 9 déc. 2026 (NYC Parks, Central Park Conservancy)",
@@ -12719,7 +12739,8 @@
     "Concerts gratuits",
     "Wifi",
     "Été",
-    "Bon plan new-yorkais"
+    "Bon plan new-yorkais",
+    "Incontournable"
    ],
    "seasons": [],
    "verification": "Vérifié le 9 déc. 2026 (centralpark.com, NYC Parks)",
@@ -12734,6 +12755,7 @@
    "url": "",
    "mapsQuery": "Central Park : Bethesda Terrace, le Mall et le cercle des patineurs, Bethesda Terrace, 72nd St Cross Dr, Central Park, New York, NY 10023",
    "auditNote": "",
+   "crowd": "Bethesda Terrace est le point le plus photographié du parc : tôt le matin pour les photos sans monde.",
    "cuisine": null,
    "placeType": "Central Park",
    "country": null,
@@ -12770,7 +12792,8 @@
     "Pique-nique",
     "Wifi",
     "Été",
-    "Bon plan new-yorkais"
+    "Bon plan new-yorkais",
+    "Incontournable"
    ],
    "seasons": [
     "Printemps",
@@ -12823,7 +12846,8 @@
     "Nature",
     "Patin à glace",
     "Hiver",
-    "Bon plan new-yorkais"
+    "Bon plan new-yorkais",
+    "Incontournable"
    ],
    "seasons": [],
    "verification": "Revérifié le 10 déc. 2026 : centralparknyc.org (Hallett Nature Sanctuary)",
@@ -12923,7 +12947,8 @@
     "Jardin",
     "Musée",
     "Automne",
-    "Bon plan new-yorkais"
+    "Bon plan new-yorkais",
+    "Incontournable"
    ],
    "seasons": [
     "Printemps",
@@ -12940,6 +12965,7 @@
    "url": "",
    "mapsQuery": "Fort Tryon Park, Heather Garden et The Met Cloisters, Fort Tryon Park, Margaret Corbin Dr, New York, NY 10040",
    "auditNote": "",
+   "crowd": "Calme en semaine ; l'automne (feuillages) et le week-end attirent plus de monde.",
    "cuisine": null,
    "placeType": "Pique-nique",
    "country": null,
@@ -12976,7 +13002,8 @@
     "Vue",
     "Coucher de soleil",
     "Gratuit",
-    "Bon plan new-yorkais"
+    "Bon plan new-yorkais",
+    "Incontournable"
    ],
    "seasons": [],
    "verification": "Vérifié le 9 déc. 2026 (Brooklyn Bridge Park)",
@@ -12989,6 +13016,7 @@
    "url": "",
    "mapsQuery": "Brooklyn Bridge Park (pelouses face à la skyline), Pier 1, 102 Furman St, Brooklyn, NY 11201",
    "auditNote": "",
+   "crowd": "Le coucher du soleil est le moment le plus couru (et le plus beau) ; le matin, presque vide.",
    "cuisine": null,
    "placeType": "Pique-nique",
    "country": null,
@@ -13124,7 +13152,8 @@
     "Vue",
     "Coucher de soleil",
     "Gratuit",
-    "Bon plan new-yorkais"
+    "Bon plan new-yorkais",
+    "Incontournable"
    ],
    "seasons": [],
    "verification": "Revérifié le 10 déc. 2026 : dominopark.com",
@@ -13137,6 +13166,7 @@
    "url": "",
    "mapsQuery": "Domino Park (Williamsburg, au bord de l'East River), 15 River St, Brooklyn, NY 11249",
    "auditNote": "",
+   "crowd": "Le week-end d'été, les pelouses sont prises d'assaut ; en semaine, c'est très calme.",
    "cuisine": null,
    "placeType": "Pique-nique",
    "country": null,
@@ -13173,7 +13203,8 @@
     "Dimanche",
     "Harlem",
     "Gratuit",
-    "Bon plan new-yorkais"
+    "Bon plan new-yorkais",
+    "Incontournable"
    ],
    "seasons": [],
    "verification": "Vérifié le 9 déc. 2026 sur Google Maps et mountnebohharlem.org",
@@ -13187,6 +13218,7 @@
    "url": "",
    "mapsQuery": "Mount Neboh Baptist Church (gospel à Harlem, sans groupes de touristes), 1883 Adam Clayton Powell Jr Blvd",
    "auditNote": "",
+   "crowd": "Arriver 30 min avant l'office, s'habiller correctement et rester jusqu'à la fin : c'est un culte, pas un spectacle.",
    "cuisine": null,
    "placeType": "Gospel (culte du dimanche)",
    "country": null,
@@ -14646,7 +14678,8 @@
     "Produits frais",
     "Fleurs",
     "Gratuit",
-    "Bon plan new-yorkais"
+    "Bon plan new-yorkais",
+    "Incontournable"
    ],
    "seasons": [],
    "verification": "Vérifié le 9 déc. 2026 (GrowNYC)",
@@ -14660,7 +14693,7 @@
    "mapsQuery": "Union Square Greenmarket (le marché fermier des New-Yorkais), E 17th St & Union Square W, New York, NY 10003",
    "auditNote": "",
    "cuisine": null,
-   "placeType": "Marché & épicerie",
+   "placeType": "Marché fermier",
    "country": null,
    "pins": [
     {
@@ -14825,7 +14858,8 @@
     "Pastrami",
     "Amis de passage",
     "Lower East Side",
-    "Bon plan new-yorkais"
+    "Bon plan new-yorkais",
+    "Incontournable"
    ],
    "seasons": [],
    "verification": "Vérifié le 9 déc. 2026 sur Google Maps : ouvert",
@@ -14838,6 +14872,7 @@
    "url": "",
    "mapsQuery": "Katz's Delicatessen (le pastrami), 205 E Houston St, New York, NY 10002",
    "auditNote": "",
+   "crowd": "File très longue le week-end à midi : venir en semaine en milieu d'après-midi, ou tard le soir.",
    "cuisine": "Deli juive new-yorkaise",
    "placeType": "Restaurant",
    "country": null,
@@ -15018,7 +15053,8 @@
     "Amis de passage",
     "Plage",
     "Été",
-    "Bon plan new-yorkais"
+    "Bon plan new-yorkais",
+    "Incontournable"
    ],
    "seasons": [
     "Été"
@@ -15033,6 +15069,7 @@
    "url": "",
    "mapsQuery": "Nathan's Famous (le hot-dog originel de Coney Island), 1310 Surf Ave, Brooklyn, NY 11224",
    "auditNote": "",
+   "crowd": "File longue les week-ends d'été ; le 4 juillet, concours de mangeurs de hot-dogs et foule énorme.",
    "cuisine": "Américaine",
    "placeType": "Comptoir & street food",
    "country": null,
@@ -15207,7 +15244,8 @@
     "Soul food",
     "Harlem",
     "Amis de passage",
-    "Bon plan new-yorkais"
+    "Bon plan new-yorkais",
+    "Incontournable"
    ],
    "seasons": [],
    "verification": "Revérifié le 10 déc. 2026 : sylviasrestaurant.com (horaires) ; Google Maps : ouvert",
@@ -15220,6 +15258,7 @@
    "url": "",
    "mapsQuery": "Sylvia's (la reine de la soul food, Harlem), 328 Malcolm X Blvd, New York, NY 10027",
    "auditNote": "",
+   "crowd": "Brunch gospel du dimanche très demandé : réserver.",
    "cuisine": "Soul food",
    "placeType": "Restaurant",
    "country": null,
@@ -18752,7 +18791,8 @@
     "Baseball",
     "Typique NY",
     "Été",
-    "Entre amies"
+    "Entre amies",
+    "Incontournable"
    ],
    "seasons": [
     "Printemps",
@@ -21644,7 +21684,8 @@
     "Marché aux puces",
     "Week-end",
     "Gratuit",
-    "Vintage"
+    "Vintage",
+    "Incontournable"
    ],
    "seasons": [],
    "verification": "Vérifié le 10 déc. 2026 (site officiel brooklynflea.com ; NYC Tourism, juil. 2024)",
@@ -21780,7 +21821,8 @@
     "Musées",
     "Vendredi soir",
     "Coucher de soleil",
-    "Bon plan new-yorkais"
+    "Bon plan new-yorkais",
+    "Incontournable"
    ],
    "seasons": [],
    "verification": "Vérifié le 10 déc. 2026 (Secret NYC, avril 2026)",
@@ -21793,6 +21835,7 @@
    "url": "",
    "mapsQuery": "Whitney Museum : gratuit le vendredi soir, 99 Gansevoort St, New York, NY 10014",
    "auditNote": "",
+   "crowd": "Vendredi soir gratuit = longue file : arriver avant 17 h ou venir un autre jour.",
    "cuisine": null,
    "placeType": "Musée & galerie",
    "country": null,
@@ -21828,7 +21871,8 @@
     "Gratuit",
     "Musées",
     "Vendredi soir",
-    "Bon plan new-yorkais"
+    "Bon plan new-yorkais",
+    "Incontournable"
    ],
    "seasons": [],
    "verification": "Revérifié le 10 déc. 2026 : moma.org (UNIQLO Friday Nights)",
@@ -21841,6 +21885,7 @@
    "url": "",
    "mapsQuery": "MoMA : gratuit le vendredi soir pour les résidents, 11 W 53rd St, New York, NY 10019",
    "auditNote": "",
+   "crowd": "Pour des amis de passage (non-résidents), le billet est payant ; la file est longue le week-end, acheter en ligne et venir à l'ouverture. Les vendredis gratuits sont réservés aux résidents.",
    "cuisine": null,
    "placeType": "Musée & galerie",
    "country": null,
@@ -21876,7 +21921,8 @@
     "Prix libre",
     "Musées",
     "Pluie",
-    "Bon plan new-yorkais"
+    "Bon plan new-yorkais",
+    "Incontournable"
    ],
    "seasons": [],
    "verification": "Revérifié le 10 déc. 2026 : amnh.org (Plan Your Visit)",
@@ -21889,6 +21935,7 @@
    "url": "",
    "mapsQuery": "American Museum of Natural History : prix libre pour les New-Yorkais, 200 Central Park West, New York, NY 10024",
    "auditNote": "",
+   "crowd": "Bondé de familles le week-end et pendant les vacances scolaires : en semaine dès l'ouverture. Pour des amis non-résidents, le billet est payant.",
    "cuisine": null,
    "placeType": "Musée & galerie",
    "country": null,
@@ -21925,7 +21972,8 @@
     "Prix libre",
     "Musées",
     "Vendredi soir",
-    "Bon plan new-yorkais"
+    "Bon plan new-yorkais",
+    "Incontournable"
    ],
    "seasons": [],
    "verification": "Revérifié le 10 déc. 2026 : frick.org (Discounted and Free Admission)",
@@ -21938,6 +21986,7 @@
    "url": "",
    "mapsQuery": "The Frick Collection : gratuit le premier vendredi du mois, 1 E 70th St, New York, NY 10021",
    "auditNote": "",
+   "crowd": "Petit musée, jauge limitée : réserver un créneau en ligne.",
    "cuisine": null,
    "placeType": "Musée & galerie",
    "country": null,
@@ -22428,7 +22477,8 @@
     "Bateau",
     "Vue",
     "Coucher de soleil",
-    "Bon plan new-yorkais"
+    "Bon plan new-yorkais",
+    "Incontournable"
    ],
    "seasons": [],
    "verification": "Vérifié le 10 déc. 2026 (NYC DOT)",
@@ -22441,6 +22491,7 @@
    "url": "",
    "mapsQuery": "Staten Island Ferry : la croisière gratuite des New-Yorkais, Whitehall Terminal, 4 South St, New York, NY 10004",
    "auditNote": "",
+   "crowd": "Bateaux bondés en fin de journée l'été : se placer à droite (tribord) à l'aller pour voir la statue, et revenir par le même bateau si l'on n'a rien à faire sur l'île.",
    "cuisine": null,
    "placeType": "Carte & bon plan",
    "country": null,
@@ -22981,7 +23032,8 @@
     "Patin à glace",
     "Hiver",
     "Noël",
-    "Bon plan new-yorkais"
+    "Bon plan new-yorkais",
+    "Incontournable"
    ],
    "seasons": [
     "Hiver"
@@ -26015,7 +26067,8 @@
     "Corps & féminisme",
     "Femmes",
     "Pluie",
-    "Week-end"
+    "Week-end",
+    "Incontournable"
    ],
    "rating": "4,5/5 sur Bing (1 700 avis), relevé le 10 déc. 2026",
    "verification": "Vérifié le 10 déc. 2026 sur brooklynmuseum.org (horaires, tarifs, First Saturdays)",
@@ -26392,6 +26445,4139 @@
    "walk103": null,
    "shelter": "abri",
    "desc": "Une guide raconte, devant les lieux où elles ont vécu ou travaillé, des destins comme ceux de Mabel Ping-Hua Lee (suffragette sino-américaine), Shirley Chisholm (première femme noire élue au Congrès), Antonia Pantoja (pionnière de l'éducation portoricaine), Barbara Gittings (militante des droits LGBT) ou Audrey Munson, le modèle des statues de la ville. La visite se termine devant le monument des pionnières des droits des femmes, premières femmes réelles statufiées dans Central Park (2020). Avis des visiteurs très élogieux (relevés jusqu'en novembre 2026)."
+  },
+  {
+   "id": "r701",
+   "name": "Statue de la Liberté et Ellis Island",
+   "category": "Monuments & Visites",
+   "zone": "Downtown",
+   "address": "Départ du ferry : Castle Clinton, Battery Park, New York, NY 10004 (ou Liberty State Park, New Jersey)",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "26 $ par adulte (ferry, île de la Liberté et Ellis Island) ; 26,30 $ avec le piédestal ou la couronne (NPS, déc. 2026)",
+   "hours": "Tous les jours (horaires des ferries sur le site de Statue City Cruises)",
+   "booking": "Billets uniquement sur le site de Statue City Cruises (cityexperiences.com), seul vendeur officiel : ignorer les revendeurs qui abordent les passants autour de Battery Park. La couronne (162 marches, sans ascenseur) a des quotas très limités : réserver plusieurs semaines à l'avance.",
+   "crowd": "Prendre l'un des premiers ferries du matin : le contrôle de sécurité (comme à l'aéroport) peut dépasser une heure l'été, le week-end et les jours fériés, et l'heure du billet est celle du début de la file, pas du départ. Compter une demi-journée pour les deux îles.",
+   "about": "La statue de Bartholdi et le musée de l'immigration d'Ellis Island, en ferry depuis la pointe de Manhattan.",
+   "tags": [
+    "Incontournable",
+    "Monument",
+    "Bateau",
+    "Histoire",
+    "Amis en visite"
+   ],
+   "rating": "",
+   "verification": "Vérifié le 10 déc. 2026 sur nps.gov (tarifs, contrôle de sécurité, couronne)",
+   "sources": [
+    "https://www.nps.gov/stli/planyourvisit/fees.htm",
+    "https://www.nps.gov/stli/planyourvisit"
+   ],
+   "url": "https://www.nps.gov/stli/",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "Statue de la Liberté et Ellis Island, Départ du ferry : Castle Clinton, Battery Park, New York, NY 10004",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Monument",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7035,
+     "lng": -74.0169
+    }
+   ],
+   "walk103": null,
+   "shelter": "mixte",
+   "desc": "Le ferry part de Battery Park, s'arrête à Liberty Island (la statue de Bartholdi, son musée, le piédestal ou la couronne si l'on a réservé), puis à Ellis Island, où le grand hall d'enregistrement raconte l'arrivée de 12 millions d'immigrants entre 1892 et 1954. Gratuit et sans file mais sans escale : le Staten Island Ferry passe devant la statue."
+  },
+  {
+   "id": "r702",
+   "name": "Mémorial et musée du 11 Septembre",
+   "category": "Monuments & Visites",
+   "zone": "Downtown",
+   "address": "180 Greenwich St, New York, NY 10007",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "Mémorial (les bassins) gratuit ; musée 24 à 36 $ selon le billet ; gratuit le lundi de 17h30 à 19h (billets mis en ligne le lundi à 7 h)",
+   "hours": "Mémorial : tous les jours 8h-20h. Musée : mer-lun 9h-19h (ouvert aussi les mardis de décembre 2026)",
+   "booking": "Musée : billet horodaté en ligne sur 911memorial.org. Mémorial en accès libre.",
+   "crowd": "Musée : en semaine à l'ouverture. Les billets gratuits du lundi partent en quelques minutes. Le mémorial est plus recueilli tôt le matin.",
+   "about": "Les deux bassins dans l'empreinte des tours jumelles et le musée souterrain, au pied du One World Trade Center.",
+   "tags": [
+    "Incontournable",
+    "Monument",
+    "Histoire",
+    "Gratuit",
+    "Amis en visite"
+   ],
+   "rating": "",
+   "verification": "Vérifié le 10 déc. 2026 sur 911memorial.org (horaires, tarifs, lundis gratuits)",
+   "sources": [
+    "https://911memorial.org/special-hours",
+    "https://www.911memorial.org/citypass"
+   ],
+   "url": "https://www.911memorial.org",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "Mémorial et musée du 11 Septembre, 180 Greenwich St, New York, NY 10007",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Monument",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.71153,
+     "lng": -74.01335
+    }
+   ],
+   "walk103": null,
+   "shelter": "mixte",
+   "desc": "Deux bassins carrés, chacun dans l'empreinte d'une tour, où l'eau tombe vers un vide central ; les noms des 2 983 victimes de 2001 et de 1993 sont gravés dans le bronze. Le musée, sous la place, garde la « Last Column », l'escalier des survivants et des objets du quotidien. Visite émouvante : prévoir 2 heures."
+  },
+  {
+   "id": "r703",
+   "name": "One World Observatory (One World Trade Center)",
+   "category": "Monuments & Visites",
+   "zone": "Downtown",
+   "address": "One World Trade Center, 285 Fulton St, New York, NY 10007",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "À partir de 44 $ (billet standard adulte, mai 2026)",
+   "hours": "Tous les jours, environ 9h-20h, dernière montée vers 18h30 (horaires saisonniers sur oneworldobservatory.com)",
+   "booking": "Billet daté en ligne : moins cher et sans file au guichet.",
+   "crowd": "Le plus calme des grands observatoires : en semaine en fin de matinée. Par temps couvert, la vue disparaît : regarder la météo avant d'acheter.",
+   "about": "Le sommet de la plus haute tour de l'hémisphère occidental (541 m), vue sur la baie et la statue.",
+   "tags": [
+    "Incontournable",
+    "Vue",
+    "Amis en visite"
+   ],
+   "rating": "",
+   "verification": "Vérifié le 10 déc. 2026 (thebettervacation.com, mis à jour le 21 mai 2026)",
+   "sources": [
+    "https://thebettervacation.com/one-world-observatory-tickets"
+   ],
+   "url": "https://www.oneworldobservatory.com",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "One World Observatory (One World Trade Center), One World Trade Center, 285 Fulton St, New York, NY 10007",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Point de vue",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.71299,
+     "lng": -74.01323
+    }
+   ],
+   "walk103": null,
+   "shelter": "mixte",
+   "desc": "L'ascenseur monte au 102e étage en moins d'une minute en projetant l'histoire de Manhattan sur ses parois. En haut, des baies vitrées du 100e au 102e étage regardent la Statue de la Liberté, les ponts de l'East River et tout Manhattan vers le nord."
+  },
+  {
+   "id": "r704",
+   "name": "Oculus, la gare de Santiago Calatrava",
+   "category": "Monuments & Visites",
+   "zone": "Downtown",
+   "address": "185 Greenwich St, New York, NY 10007",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "hours": "Ouvert tous les jours (gare et galerie marchande)",
+   "booking": "Accès libre.",
+   "crowd": "C'est une gare : aux heures de pointe (8h-9h30, 17h-19h) le flot des navetteurs l'emporte ; préférer le milieu de matinée pour les photos.",
+   "about": "Une gare toute blanche en forme d'oiseau aux ailes déployées, au cœur du World Trade Center.",
+   "tags": [
+    "Incontournable",
+    "Architecture",
+    "Gratuit",
+    "Pluie"
+   ],
+   "rating": "",
+   "verification": "Vérifié le 10 déc. 2026 (Routard, reportage Lower Manhattan)",
+   "sources": [
+    "https://www.routard.com/fr/mag/reportage/a/new-york-lower-manhattan-autour-du-one-world-trade-center"
+   ],
+   "url": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "Oculus, la gare de Santiago Calatrava, 185 Greenwich St, New York, NY 10007",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Monument",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.71137,
+     "lng": -74.01117
+    }
+   ],
+   "walk103": null,
+   "shelter": "mixte",
+   "desc": "Le hall de Santiago Calatrava (2016) dessert les trains PATH et une dizaine de lignes de métro : nervures d'acier blanc, sol de marbre et une longue verrière qui s'ouvre chaque 11 septembre. On le traverse en allant du mémorial vers Brookfield Place."
+  },
+  {
+   "id": "r705",
+   "name": "Wall Street, la Bourse et Federal Hall",
+   "category": "Monuments & Visites",
+   "zone": "Downtown",
+   "address": "Wall St et Broad St, New York, NY 10005",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "Federal Hall : entrée gratuite (National Park Service)",
+   "hours": "Rues accessibles à toute heure ; horaires de Federal Hall sur nps.gov/feha",
+   "booking": "La Bourse (New York Stock Exchange) ne se visite pas.",
+   "crowd": "Charging Bull à Bowling Green : avant 9 h ou après 19 h pour la photo sans file. En semaine vers midi, le quartier est plein d'employés ; le week-end, il est presque désert.",
+   "about": "Le quartier de la finance : la façade de la Bourse, le Charging Bull et la statue de George Washington.",
+   "tags": [
+    "Incontournable",
+    "Histoire",
+    "Gratuit",
+    "Amis en visite"
+   ],
+   "rating": "",
+   "verification": "Vérifié le 10 déc. 2026 (www.routard.com)",
+   "sources": [
+    "https://www.routard.com/guide_a_voir/new_york.htm",
+    "https://www.nps.gov/feha/planyourvisit/hours.htm"
+   ],
+   "url": "https://www.nps.gov/feha/",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "Wall Street, la Bourse et Federal Hall, Wall St et Broad St, New York, NY 10005",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Quartier & rue",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7069,
+     "lng": -74.0111,
+     "label": "Bourse et Fearless Girl"
+    },
+    {
+     "lat": 40.70737,
+     "lng": -74.01,
+     "label": "Federal Hall"
+    },
+    {
+     "lat": 40.70555,
+     "lng": -74.01344,
+     "label": "Charging Bull"
+    }
+   ],
+   "walk103": null,
+   "shelter": "dehors",
+   "desc": "Wall Street suit le tracé d'un mur hollandais du XVIIe siècle. On y voit la façade à colonnes du New York Stock Exchange (avec la Fearless Girl en face), Federal Hall où George Washington prêta serment en 1789, Trinity Church au bout de la rue, et le Charging Bull d'Arturo Di Modica à Bowling Green."
+  },
+  {
+   "id": "r706",
+   "name": "Le pont de Brooklyn à pied",
+   "category": "Monuments & Visites",
+   "zone": "Brooklyn",
+   "address": "Côté Manhattan : Centre St, face à City Hall Park ; côté Brooklyn : Washington St et Prospect St (Dumbo)",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "hours": "24 h/24",
+   "booking": "Accès libre ; environ 2 km, 30 à 40 min sans les photos. Restez sur la promenade piétonne : les vélos ont leur voie.",
+   "crowd": "Venir au lever du soleil ou tôt le matin en semaine : de 10 h au coucher du soleil, la promenade est bondée. Astuce : traverser de Brooklyn vers Manhattan (métro A ou C jusqu'à High St) pour avoir la skyline en face.",
+   "about": "Le pont suspendu de 1883 et sa promenade en bois au-dessus des voitures, entre Manhattan et Dumbo.",
+   "tags": [
+    "Incontournable",
+    "Monument",
+    "Gratuit",
+    "Vue",
+    "Amis en visite"
+   ],
+   "rating": "",
+   "verification": "Vérifié le 10 déc. 2026 (Routard, Lonely Planet)",
+   "sources": [
+    "https://www.routard.com/guide_a_voir/new_york.htm",
+    "https://www.lonelyplanet.com/news/best-things-to-do-nyc"
+   ],
+   "url": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "Le pont de Brooklyn à pied, Côté Manhattan : Centre St, face à City Hall Park ; côté Brooklyn : Washington St et Prospect St",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Monument",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7061,
+     "lng": -73.9969
+    }
+   ],
+   "walk103": null,
+   "shelter": "mixte",
+   "desc": "Le premier pont en acier suspendu du monde, achevé par Emily Warren Roebling après la maladie de son mari, l'ingénieur. On marche sur des planches entre les câbles, sous deux arches gothiques en granit, avec la Statue de la Liberté d'un côté et le Manhattan Bridge de l'autre. À l'arrivée : Dumbo et Brooklyn Bridge Park."
+  },
+  {
+   "id": "r708",
+   "name": "Times Square et Broadway",
+   "category": "Monuments & Visites",
+   "zone": "Midtown",
+   "address": "Broadway et 7e Avenue, de la 42e à la 47e rue, New York, NY 10036",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "hours": "24 h/24",
+   "booking": "Accès libre. Places de spectacle du jour à prix réduit au guichet TKTS, sous les marches rouges.",
+   "crowd": "Le soir, quand les écrans s'allument, l'effet est maximal mais la foule aussi ; tôt le matin, la place est presque vide. Refuser les personnages costumés qui réclament de l'argent après une photo, et garder son sac fermé devant soi.",
+   "about": "Les écrans géants, les marches rouges et les théâtres de Broadway tout autour.",
+   "tags": [
+    "Incontournable",
+    "Broadway",
+    "Gratuit",
+    "Le soir",
+    "Amis en visite"
+   ],
+   "rating": "",
+   "verification": "Vérifié le 10 déc. 2026 (Routard, Lonely Planet)",
+   "sources": [
+    "https://www.routard.com/guide_a_voir/new_york.htm",
+    "https://www.lonelyplanet.com/news/best-things-to-do-nyc"
+   ],
+   "url": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "Times Square et Broadway, Broadway et 7e Avenue, de la 42e à la 47e rue, New York, NY 10036",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Quartier & rue",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.75898,
+     "lng": -73.98513
+    }
+   ],
+   "walk103": null,
+   "shelter": "dehors",
+   "desc": "Le carrefour le plus lumineux du monde : on s'assoit sur les marches rouges du TKTS pour regarder les écrans, puis on rejoint les rues des théâtres (44e à 52e rue) où se jouent les grandes comédies musicales. À voir une fois de nuit, puis à fuir pour dîner dans Hell's Kitchen, une avenue plus à l'ouest."
+  },
+  {
+   "id": "r710",
+   "name": "Little Italy (Mulberry Street)",
+   "category": "Monuments & Visites",
+   "zone": "Downtown",
+   "address": "Mulberry St, entre Canal St et Broome St, New York, NY 10013",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "hours": "Rue accessible à toute heure ; restaurants surtout midi et soir",
+   "booking": "Accès libre.",
+   "crowd": "La rue est devenue un décor pour touristes et les rabatteurs des terrasses insistent : y flâner, mais manger plutôt à Arthur Avenue dans le Bronx, « la vraie Little Italy ». Fin septembre, la fête de San Gennaro attire des foules.",
+   "about": "Ce qui reste du quartier italien : quelques rues de nappes à carreaux, de cannoli et de guirlandes.",
+   "tags": [
+    "Incontournable",
+    "Amis en visite"
+   ],
+   "rating": "",
+   "verification": "Vérifié le 10 déc. 2026 (Routard)",
+   "sources": [
+    "https://www.routard.com/guide_a_voir/new_york.htm"
+   ],
+   "url": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "Little Italy (Mulberry Street), Mulberry St, entre Canal St et Broome St, New York, NY 10013",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Quartier & rue",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.719,
+     "lng": -73.9974
+    }
+   ],
+   "walk103": null,
+   "shelter": "dehors",
+   "desc": "Au début du XXe siècle, des dizaines de milliers d'Italiens vivaient ici ; il en reste quelques pâtés de maisons sur Mulberry Street, coincés entre Chinatown et Nolita, avec leurs cafés, pâtisseries et enseignes d'époque. On y passe en allant de Chinatown à Nolita, idéalement à la tombée du jour quand les guirlandes s'allument."
+  },
+  {
+   "id": "r711",
+   "name": "Chinatown (Mott Street et Doyers Street)",
+   "category": "Monuments & Visites",
+   "zone": "Downtown",
+   "address": "Mott St, Doyers St et Canal St, New York, NY 10013",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "hours": "Rues accessibles à toute heure ; dim sum surtout le matin et le midi",
+   "booking": "Accès libre. Prévoir du liquide : beaucoup de petites adresses refusent la carte.",
+   "crowd": "Le dim sum se prend le matin, dès 9-10 h, avant la cohue du week-end. Canal Street est très dense l'après-midi.",
+   "about": "L'un des plus grands quartiers chinois d'Amérique : dim sum, épiceries, temples et ruelles.",
+   "tags": [
+    "Incontournable",
+    "Amis en visite",
+    "Petit budget"
+   ],
+   "rating": "",
+   "verification": "Vérifié le 10 déc. 2026 (Lonely Planet, Routard)",
+   "sources": [
+    "https://www.lonelyplanet.fr/destinations/amerique/usa/new-york/quartiers",
+    "https://www.routard.com/guide_a_voir/new_york.htm"
+   ],
+   "url": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "Chinatown (Mott Street et Doyers Street), Mott St, Doyers St et Canal St, New York, NY 10013",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Quartier & rue",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7155,
+     "lng": -73.9987
+    }
+   ],
+   "walk103": null,
+   "shelter": "dehors",
+   "desc": "Mott Street et ses épiceries de champignons séchés et de canards laqués, Doyers Street en coude avec ses salons de dim sum, Columbus Park où l'on joue aux cartes et au xiangqi. Pour manger à petit prix, c'est le meilleur quartier de Manhattan."
+  },
+  {
+   "id": "r712",
+   "name": "Tenement Museum (Lower East Side)",
+   "category": "Musées & Art",
+   "zone": "Downtown",
+   "address": "103 Orchard St, New York, NY 10002",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "30 $ la visite guidée (appartements ou quartier)",
+   "hours": "Visites guidées seulement, horaires sur tenement.org",
+   "booking": "Billet horodaté obligatoire, à réserver en ligne sur tenement.org.",
+   "crowd": "Réserver plusieurs jours avant pour le week-end ; en semaine, c'est plus facile.",
+   "about": "Les appartements reconstitués d'un immeuble d'immigrants du Lower East Side.",
+   "tags": [
+    "Incontournable",
+    "Musée",
+    "Histoire",
+    "Pluie",
+    "Amis en visite"
+   ],
+   "rating": "",
+   "verification": "Vérifié le 10 déc. 2026 sur nps.gov/loea (tarifs et billets horodatés)",
+   "sources": [
+    "https://www.nps.gov/loea/planyourvisit/fees.htm",
+    "https://www.lonelyplanet.com/articles/best-neighborhoods-in-nyc"
+   ],
+   "url": "https://www.tenement.org",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "Tenement Museum (Lower East Side), 103 Orchard St, New York, NY 10002",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Musée & galerie",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7188,
+     "lng": -73.99
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Un immeuble de 1863 où ont vécu près de 7 000 personnes de vingt pays : la visite fait entrer dans les deux-pièces reconstitués de familles allemandes, juives, italiennes, irlandaises ou chinoises, avec leurs objets et leurs histoires. Le meilleur musée pour comprendre le New York des immigrants."
+  },
+  {
+   "id": "r713",
+   "name": "Washington Square Park et le campus de NYU",
+   "category": "Monuments & Visites",
+   "zone": "Downtown",
+   "address": "Washington Square, 5th Ave et Waverly Pl, New York, NY 10012",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "hours": "Tous les jours 6h-minuit",
+   "booking": "Accès libre ; les bâtiments de NYU sont réservés aux étudiants.",
+   "crowd": "Le week-end après-midi : musiciens, acrobates, foule joyeuse. Pour le calme, tôt le matin.",
+   "about": "L'arche de marbre, la fontaine et les musiciens au cœur de Greenwich Village et de NYU.",
+   "tags": [
+    "Incontournable",
+    "Université",
+    "Gratuit",
+    "Amis en visite"
+   ],
+   "rating": "",
+   "verification": "Vérifié le 10 déc. 2026 (Lonely Planet, Routard)",
+   "sources": [
+    "https://www.lonelyplanet.com/articles/best-neighborhoods-in-nyc",
+    "https://www.routard.com/guide_voyage_lieu/1524-manhattan.htm"
+   ],
+   "url": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "Washington Square Park et le campus de NYU, Washington Square, 5th Ave et Waverly Pl, New York, NY 10012",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Parc & jardin",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7308,
+     "lng": -73.9973
+    }
+   ],
+   "walk103": null,
+   "shelter": "dehors",
+   "openHours": {
+    "0": [
+     [
+      360,
+      1440
+     ]
+    ],
+    "1": [
+     [
+      360,
+      1440
+     ]
+    ],
+    "2": [
+     [
+      360,
+      1440
+     ]
+    ],
+    "3": [
+     [
+      360,
+      1440
+     ]
+    ],
+    "4": [
+     [
+      360,
+      1440
+     ]
+    ],
+    "5": [
+     [
+      360,
+      1440
+     ]
+    ],
+    "6": [
+     [
+      360,
+      1440
+     ]
+    ]
+   },
+   "desc": "L'arche de Stanford White (1892) ouvre la 5e Avenue ; autour de la fontaine jouent des pianistes, des jazzmen et des joueurs d'échecs. Les bâtiments aux drapeaux violets autour du parc sont ceux de New York University, la grande université privée du Village, avec la bibliothèque Bobst de Philip Johnson au sud."
+  },
+  {
+   "id": "r714",
+   "name": "Université Columbia (campus de Morningside)",
+   "category": "Monuments & Visites",
+   "zone": "Harlem & Bronx",
+   "address": "College Walk, 116th St et Broadway, New York, NY 10027",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "Visites guidées gratuites",
+   "hours": "Espaces extérieurs ouverts ; centre des visiteurs (213 Low Library) lun-ven 9h-17h, fermé les jours fériés de l'université",
+   "booking": "Visite guidée gratuite en anglais : réserver au moins deux semaines avant (212-854-4900). Le week-end, une carte de l'université est exigée pour entrer dans les bâtiments, sauf la chapelle St. Paul's.",
+   "crowd": "Calme pendant les vacances universitaires. L'université peut restreindre l'accès au campus selon l'actualité : vérifier sur publicsafety.columbia.edu avant d'y aller.",
+   "about": "Le campus Beaux-Arts de l'université de l'Ivy League : Low Library, Alma Mater et College Walk.",
+   "tags": [
+    "Incontournable",
+    "Université",
+    "Gratuit",
+    "Amis en visite"
+   ],
+   "rating": "",
+   "verification": "Vérifié le 10 déc. 2026 sur visit.columbia.edu (visites, centre des visiteurs)",
+   "sources": [
+    "https://visit.columbia.edu/node/18",
+    "https://publicsafety.columbia.edu/node/1069"
+   ],
+   "url": "https://visit.columbia.edu",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "Université Columbia (campus de Morningside), College Walk, 116th St et Broadway, New York, NY 10027",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Université",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.8079,
+     "lng": -73.9622
+    }
+   ],
+   "walk103": null,
+   "shelter": "mixte",
+   "desc": "Dessiné par McKim, Mead & White dans les années 1890 : la coupole de Low Library, la statue Alma Mater sur les marches où les étudiants se retrouvent, la bibliothèque Butler en face et College Walk qui traverse le campus. À coupler avec la cathédrale Saint-Jean-le-Divin, deux rues plus bas."
+  },
+  {
+   "id": "r715",
+   "name": "City College of New York (CUNY), le campus gothique",
+   "category": "Monuments & Visites",
+   "zone": "Harlem & Bronx",
+   "address": "160 Convent Ave, New York, NY 10031",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "hours": "Campus ouvert en semaine ; Shepard Hall se voit depuis Convent Avenue",
+   "booking": "Pas de visite publique régulière ; les bâtiments s'ouvrent pendant l'Open House New York, en octobre.",
+   "crowd": "Toujours calme. Y aller de jour : Hamilton Heights est « sûr de jour mais moins le soir » d'après les données NYPD 2026.",
+   "about": "Le premier collège public gratuit des États-Unis (1847) et son campus néo-gothique de schiste noir.",
+   "tags": [
+    "Incontournable",
+    "Université",
+    "Gratuit"
+   ],
+   "rating": "",
+   "verification": "Vérifié le 10 déc. 2026 sur ccny.cuny.edu (architecture, Open House New York)",
+   "sources": [
+    "https://www.ccny.cuny.edu/news/academic-architecture-ccny-post-legacy",
+    "https://ccny.cuny.edu/calendar/open-house-new-york-weekend-city-college"
+   ],
+   "url": "https://www.ccny.cuny.edu",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "City College of New York (CUNY), le campus gothique, 160 Convent Ave, New York, NY 10031",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Université",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.8199,
+     "lng": -73.9499
+    }
+   ],
+   "walk103": null,
+   "shelter": "mixte",
+   "desc": "CUNY est l'université publique de la ville ; City College en est le vaisseau amiral. Shepard Hall (1907, architecte George B. Post) est en schiste de Manhattan tiré du creusement du métro, avec des gargouilles de terre cuite blanche. On le voit en remontant Convent Avenue, entre les brownstones de Hamilton Heights."
+  },
+  {
+   "id": "r716",
+   "name": "Little Island",
+   "category": "Monuments & Visites",
+   "zone": "Downtown",
+   "address": "Pier 55, Hudson River Park, W 13th St, New York, NY 10014",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "Spectacles de l'amphithéâtre payants",
+   "hours": "Tous les jours dès 6h ; fermeture entre 23h et minuit selon la saison (site officiel)",
+   "booking": "Entrée libre, sans billet.",
+   "crowd": "Les week-ends d'été, file d'attente sur la passerelle sud aux heures de pointe : venir le matin ou en semaine. Coucher de soleil sur l'Hudson très prisé.",
+   "about": "Un jardin suspendu sur des piliers en forme de tulipes, au-dessus de l'Hudson.",
+   "tags": [
+    "Incontournable",
+    "Gratuit",
+    "Vue",
+    "Coucher de soleil",
+    "Amis en visite"
+   ],
+   "rating": "",
+   "verification": "Vérifié le 10 déc. 2026 sur littleisland.org (accès, horaires)",
+   "sources": [
+    "https://littleisland.org/ticketing-faqs"
+   ],
+   "url": "https://littleisland.org",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "Little Island, Pier 55, Hudson River Park, W 13th St, New York, NY 10014",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Parc & jardin",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.74202,
+     "lng": -74.0102
+    }
+   ],
+   "walk103": null,
+   "shelter": "dehors",
+   "desc": "Ouvert en 2021 : 132 piliers de béton en forme de corolles portent un parc vallonné, avec belvédères, prairies, un amphithéâtre et des concerts gratuits l'été. À deux pas de la High Line et du Whitney."
+  },
+  {
+   "id": "r717",
+   "name": "Hudson Yards : Vessel et Edge",
+   "category": "Monuments & Visites",
+   "zone": "Midtown",
+   "address": "20 Hudson Yards (Vessel) et 30 Hudson Yards (Edge), New York, NY 10001",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "Edge : à partir de 41 $ (adulte) ; City Climb (montée à l'extérieur de la tour) 202 $. Vessel : billet en ligne, gratuit le jeudi pour les New-Yorkais sur réservation",
+   "hours": "Edge : tous les jours 8h-23h (dernière montée 22h10). Vessel : tous les jours 11h-19h",
+   "booking": "Vessel : billets sur vesselnyc.com, mis en ligne le dernier vendredi du mois pour le mois suivant. Edge : billet daté en ligne.",
+   "crowd": "Edge : le coucher du soleil est le créneau le plus demandé ; en matinée c'est fluide. Vessel : 2 500 marches, prévoir de bonnes chaussures.",
+   "about": "La sculpture-escalier de Thomas Heatherwick et la terrasse vitrée suspendue au 100e étage.",
+   "tags": [
+    "Incontournable",
+    "Vue",
+    "Architecture",
+    "Amis en visite"
+   ],
+   "rating": "",
+   "verification": "Vérifié le 10 déc. 2026 (Edge : thebettervacation.com, 21 mai 2026 ; Vessel : Secret NYC, 25 févr. 2026)",
+   "sources": [
+    "https://thebettervacation.com/new-york/edge-hudson-yards/",
+    "https://secretnyc.co/vessel-hudson-yards-reopens-march-2026/"
+   ],
+   "url": "https://www.edgenyc.com",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "Hudson Yards : Vessel et Edge, 20 Hudson Yards",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Point de vue",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7538,
+     "lng": -74.0022,
+     "label": "Vessel"
+    },
+    {
+     "lat": 40.7539,
+     "lng": -74.0009,
+     "label": "Edge"
+    }
+   ],
+   "walk103": null,
+   "shelter": "mixte",
+   "desc": "Au bout de la High Line : le Vessel, ruche de 154 volées d'escaliers en cuivre (rouvert en mars 2026, filets de sécurité), et Edge, la plus haute terrasse extérieure de l'hémisphère occidental, avec un sol vitré au-dessus du vide."
+  },
+  {
+   "id": "r718",
+   "name": "Flatiron Building",
+   "category": "Monuments & Visites",
+   "zone": "Midtown",
+   "address": "175 5th Ave, New York, NY 10010",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "hours": "Extérieur à toute heure ; immeuble résidentiel, pas de visite",
+   "booking": "Pas d'accès intérieur : 36 appartements depuis la rénovation de 2026 ; un restaurant (Bar Pisellino) doit ouvrir au rez-de-chaussée en 2027.",
+   "crowd": "Photo depuis la place piétonne au nord (Broadway et 23e rue) tôt le matin, avant les groupes.",
+   "about": "L'immeuble en « fer à repasser » de 1902, à la pointe de Broadway et de la 5e Avenue.",
+   "tags": [
+    "Incontournable",
+    "Architecture",
+    "Gratuit",
+    "Amis en visite"
+   ],
+   "rating": "",
+   "verification": "Vérifié le 10 déc. 2026 (New York YIMBY, nov. 2026)",
+   "sources": [
+    "https://newyorkyimby.com/2026/11/flatiron-building-finishes-residential-conversion-at-175-fifth-avenue-in-flatiron-manhattan.html"
+   ],
+   "url": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "Flatiron Building, 175 5th Ave, New York, NY 10010",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Monument",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.74106,
+     "lng": -73.98965
+    }
+   ],
+   "walk103": null,
+   "shelter": "mixte",
+   "desc": "Daniel Burnham a dessiné ce triangle de 22 étages, à peine 2 m de large à la pointe, sur un terrain coincé entre deux avenues. Restauré de 2023 à 2026, ses façades en terre cuite ont retrouvé leur couleur crème. Juste en face : Madison Square Park et Eataly."
+  },
+  {
+   "id": "r719",
+   "name": "Eataly Flatiron",
+   "category": "Restaurants & Cafés",
+   "zone": "Midtown",
+   "address": "200 5th Ave, New York, NY 10010",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "",
+   "hours": "Tous les jours ; horaires de chaque comptoir sur eataly.com",
+   "booking": "Marché en accès libre ; réserver une table (OpenTable) pour les restaurants le week-end.",
+   "crowd": "Samedi et dimanche midi : très dense. En semaine vers 15 h, c'est calme.",
+   "about": "Le grand marché italien en face du Flatiron Building : comptoirs, épicerie et terrasse sur le toit.",
+   "tags": [
+    "Incontournable",
+    "Gourmand",
+    "Amis en visite"
+   ],
+   "rating": "",
+   "verification": "Vérifié le 10 déc. 2026 (NYC Tourism ; options sans gluten d'après Find Me Gluten Free)",
+   "sources": [
+    "https://www.nyctourism.com/places/eataly-nyc-flatiron",
+    "https://www.findmeglutenfree.com/biz/la-pizza-and-la-pasta/4687160348901376"
+   ],
+   "url": "https://www.eataly.com/us_en/stores/nyc-flatiron",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "gfNote": "Pâtes sans gluten (Garofalo) et pizza sans gluten à La Pizza & La Pasta ; la pizza cuit dans le même four que les autres : déconseillée en cas de maladie cœliaque (avis Find Me Gluten Free).",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "Eataly Flatiron, 200 5th Ave, New York, NY 10010",
+   "auditNote": "",
+   "cuisine": "Italienne",
+   "placeType": "Épicerie fine",
+   "country": "IT",
+   "pins": [
+    {
+     "lat": 40.74215,
+     "lng": -73.98993
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Sous un même toit : pâtes fraîches, charcuteries, fromages, huiles d'olive, et sept comptoirs pour manger (pizza napolitaine, pâtes, viande, poisson, panini, gelato, pâtisseries et café), plus une brasserie sur le toit selon la saison. On y passe forcément entre le Flatiron et Madison Square Park."
+  },
+  {
+   "id": "r721",
+   "name": "Empire State Building",
+   "category": "Monuments & Visites",
+   "zone": "Midtown",
+   "address": "20 W 34th St, New York, NY 10001",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "86e étage à partir de 46 $ ; 86e et 102e étages à partir de 81 $ (esbnyc.com, déc. 2026)",
+   "hours": "Tous les jours, ouverture 9h ou 10h selon les jours, fermeture 22h en décembre 2026 (horaires du jour sur esbnyc.com)",
+   "booking": "Billet daté en ligne sur esbnyc.com ; l'option « Express » évite les files les jours d'affluence.",
+   "crowd": "Files les plus longues de 16 h à 21 h (coucher du soleil) et le week-end : venir à l'ouverture ou après 21 h. La terrasse du 86e est en plein air, magique de nuit.",
+   "about": "Le gratte-ciel Art déco de 1931 et ses terrasses des 86e et 102e étages.",
+   "tags": [
+    "Incontournable",
+    "Vue",
+    "Architecture",
+    "Amis en visite"
+   ],
+   "rating": "",
+   "verification": "Vérifié le 10 déc. 2026 sur esbnyc.com (horaires de décembre et prix)",
+   "sources": [
+    "https://www.esbnyc.com/visit/hours-of-operation",
+    "https://www.esbnyc.com/buy-tickets/86th-floor-observatory"
+   ],
+   "url": "https://www.esbnyc.com",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "Empire State Building, 20 W 34th St, New York, NY 10001",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Point de vue",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.74844,
+     "lng": -73.98566
+    }
+   ],
+   "walk103": null,
+   "shelter": "mixte",
+   "desc": "Construit en un peu plus d'un an, il fut le plus haut immeuble du monde pendant quarante ans. Hall Art déco doré, petit musée sur sa construction et King Kong, puis la terrasse extérieure du 86e étage qui fait le tour de la flèche, et la salle vitrée du 102e."
+  },
+  {
+   "id": "r722",
+   "name": "Top of the Rock et le Rockefeller Center",
+   "category": "Monuments & Visites",
+   "zone": "Midtown",
+   "address": "30 Rockefeller Plaza, entrée 50 W 50th St, New York, NY 10112",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "À partir de 42 $ (billet horodaté) ; forfait avec The Beam et Skylift à partir de 82 $",
+   "hours": "Tous les jours 8h-minuit, dernière entrée 23h10",
+   "booking": "Billet horodaté en ligne sur rockefellercenter.com.",
+   "crowd": "Le créneau du coucher du soleil part vite : réserver quelques jours avant. En décembre, le sapin et la patinoire attirent une foule énorme : venir en semaine tôt le matin ou tard le soir.",
+   "about": "La terrasse du 70e étage, d'où l'on voit l'Empire State Building et tout Central Park.",
+   "tags": [
+    "Incontournable",
+    "Vue",
+    "Architecture",
+    "Noël",
+    "Amis en visite"
+   ],
+   "rating": "",
+   "verification": "Vérifié le 10 déc. 2026 sur rockefellercenter.com (prix, horaires)",
+   "sources": [
+    "https://www.rockefellercenter.com/tickets/top-of-the-rock-observation-deck/"
+   ],
+   "url": "https://www.rockefellercenter.com",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "Top of the Rock et le Rockefeller Center, 30 Rockefeller Plaza, entrée 50 W 50th St, New York, NY 10112",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Point de vue",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7593,
+     "lng": -73.9795
+    }
+   ],
+   "walk103": null,
+   "shelter": "mixte",
+   "desc": "La plus belle vue de la ville selon beaucoup de New-Yorkais, justement parce que l'Empire State Building est dans le cadre, et Central Park de l'autre côté. En bas : les Channel Gardens, la statue dorée de Prométhée, la patinoire et le grand sapin de Noël."
+  },
+  {
+   "id": "r723",
+   "name": "Summit One Vanderbilt",
+   "category": "Monuments & Visites",
+   "zone": "Midtown",
+   "address": "45 E 42nd St (entrée par Grand Central), New York, NY 10017",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "43 $ du lundi au jeudi, 49 $ du vendredi au dimanche (adulte) ; 10 $ de plus pour le créneau du coucher du soleil",
+   "hours": "Tous les jours 9h-minuit, dernière entrée 22h30",
+   "booking": "Billet horodaté en ligne sur summitov.com.",
+   "crowd": "Les salles de miroirs se remplissent au coucher du soleil ; en semaine le matin c'est fluide. Les sols sont en miroir : un pantalon est plus confortable qu'une jupe.",
+   "about": "L'observatoire tout en miroirs au-dessus de Grand Central, avec vue sur le Chrysler Building.",
+   "tags": [
+    "Incontournable",
+    "Vue",
+    "Amis en visite"
+   ],
+   "rating": "",
+   "verification": "Vérifié le 10 déc. 2026 (thebettervacation.com, mis à jour le 3 juin 2026)",
+   "sources": [
+    "https://thebettervacation.com/new-york/summit-one-vanderbilt/"
+   ],
+   "url": "https://summitov.com",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "Summit One Vanderbilt, 45 E 42nd St",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Point de vue",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7531,
+     "lng": -73.9787
+    }
+   ],
+   "walk103": null,
+   "shelter": "mixte",
+   "desc": "Des salles aux murs et aux sols en miroir, des ballons argentés, une corniche vitrée au-dessus de Madison Avenue et une vue rapprochée sur la flèche du Chrysler Building. Le plus « expérience » des quatre observatoires."
+  },
+  {
+   "id": "r724",
+   "name": "Grand Central Terminal",
+   "category": "Monuments & Visites",
+   "zone": "Midtown",
+   "address": "89 E 42nd St, New York, NY 10017",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "Visite guidée officielle (1 h 30) à partir de 35 $",
+   "hours": "Tous les jours 5h15-2h",
+   "booking": "Hall en accès libre ; visite guidée à réserver sur grandcentralterminal.com.",
+   "crowd": "Heures de pointe (8h-9h30, 17h-19h) : des milliers de navetteurs traversent le hall, un spectacle en soi. Pour les photos, venir en milieu de matinée.",
+   "about": "La gare Beaux-Arts de 1913, son plafond étoilé et sa galerie des murmures.",
+   "tags": [
+    "Incontournable",
+    "Architecture",
+    "Gratuit",
+    "Pluie",
+    "Amis en visite"
+   ],
+   "rating": "",
+   "verification": "Vérifié le 10 déc. 2026 sur grandcentralterminal.com (horaires, visite guidée)",
+   "sources": [
+    "https://grandcentralterminal.com/guided-tour/"
+   ],
+   "url": "https://grandcentralterminal.com",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "Grand Central Terminal, 89 E 42nd St, New York, NY 10017",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Monument",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.75273,
+     "lng": -73.97723
+    }
+   ],
+   "walk103": null,
+   "shelter": "mixte",
+   "openHours": {
+    "0": [
+     [
+      315,
+      1560
+     ]
+    ],
+    "1": [
+     [
+      315,
+      1560
+     ]
+    ],
+    "2": [
+     [
+      315,
+      1560
+     ]
+    ],
+    "3": [
+     [
+      315,
+      1560
+     ]
+    ],
+    "4": [
+     [
+      315,
+      1560
+     ]
+    ],
+    "5": [
+     [
+      315,
+      1560
+     ]
+    ],
+    "6": [
+     [
+      315,
+      1560
+     ]
+    ]
+   },
+   "desc": "Le hall principal et son plafond vert d'eau semé de constellations, l'horloge à quatre faces en opale au-dessus du kiosque d'information, la galerie des murmures devant l'Oyster Bar (chuchoter dans un coin, on vous entend dans l'autre) et les halles gourmandes en sous-sol."
+  },
+  {
+   "id": "r725",
+   "name": "Chrysler Building",
+   "category": "Monuments & Visites",
+   "zone": "Midtown",
+   "address": "405 Lexington Ave, New York, NY 10174",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "hours": "Façade à toute heure ; hall Art déco ouvert en semaine aux heures de bureau (guide Free Tours by Foot, janv. 2025)",
+   "booking": "Pas de visite des étages. Le nouveau propriétaire a annoncé en octobre 2026 une grande rénovation : l'accès au hall peut changer.",
+   "crowd": "Le hall est petit : y passer quelques minutes en semaine. La plus belle vue sur la flèche est depuis l'angle de Lexington Avenue et de la 42e rue, ou d'en haut, au Summit.",
+   "about": "La flèche Art déco en acier inoxydable, la plus élégante de la skyline.",
+   "tags": [
+    "Incontournable",
+    "Architecture",
+    "Gratuit"
+   ],
+   "rating": "",
+   "verification": "Vérifié le 10 déc. 2026 (Free Tours by Foot, janv. 2025 ; New York YIMBY, oct. 2026)",
+   "sources": [
+    "https://freetoursbyfoot.com/visit-the-chrysler-building/",
+    "https://newyorkyimby.com/2026/10/renderings-revealed-for-chrysler-building-renovations-in-midtown-east-manhattan.html"
+   ],
+   "url": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "Chrysler Building, 405 Lexington Ave, New York, NY 10174",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Monument",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.75162,
+     "lng": -73.97545
+    }
+   ],
+   "walk103": null,
+   "shelter": "mixte",
+   "desc": "Achevé en 1930 pour le constructeur automobile, il porte des gargouilles en forme de bouchons de radiateur et d'aigles. La flèche en arcs superposés brille au soleil couchant ; dans le hall, marbre rouge, chrome et plafond peint."
+  },
+  {
+   "id": "r726",
+   "name": "New York Public Library et Bryant Park",
+   "category": "Monuments & Visites",
+   "zone": "Midtown",
+   "address": "476 5th Ave (5th Ave et 42nd St), New York, NY 10018",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "Visites guidées gratuites",
+   "hours": "Salle de lecture Rose : visite libre lun-sam 10h-11h (dernière entrée 10h50)",
+   "booking": "Visites guidées gratuites du lundi au samedi : le bâtiment à 11h et 14h (1 h, 20 places, réservation en ligne ouverte le dimanche pour la semaine) ; la salle Rose à 11h20, 13h30 et 15h (15 min, inscription sur place au 3e étage 30 min avant).",
+   "crowd": "La salle Rose ne se visite librement qu'une heure par jour : être là avant 10 h. L'hiver, le Winter Village de Bryant Park est bondé le soir.",
+   "about": "La bibliothèque Beaux-Arts des lions Patience et Fortitude, et le jardin qui l'entoure.",
+   "tags": [
+    "Incontournable",
+    "Architecture",
+    "Gratuit",
+    "Pluie",
+    "Amis en visite"
+   ],
+   "rating": "",
+   "verification": "Vérifié le 10 déc. 2026 sur nypl.org (visites et salle Rose)",
+   "sources": [
+    "https://gopher.nypl.org/events/tours/schwarzman"
+   ],
+   "url": "https://www.nypl.org/locations/schwarzman",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "New York Public Library et Bryant Park, 476 5th Ave",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Monument",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.75318,
+     "lng": -73.98225
+    }
+   ],
+   "walk103": null,
+   "shelter": "mixte",
+   "desc": "Le bâtiment de marbre de 1911, gardé par deux lions de pierre, abrite la salle de lecture Rose, longue comme un terrain de football, sous un plafond de nuages peints. Derrière, Bryant Park : chaises vertes, carrousel, patinoire gratuite l'hiver et cinéma en plein air l'été."
+  },
+  {
+   "id": "r727",
+   "name": "Cathédrale Saint-Patrick",
+   "category": "Monuments & Visites",
+   "zone": "Midtown",
+   "address": "5th Ave et 50th St, New York, NY 10022",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "Audioguide officiel payant",
+   "hours": "Tous les jours 6h45-20h45",
+   "booking": "Entrée libre ; respecter les offices (trois à huit messes par jour, horaires sur le site de la cathédrale).",
+   "crowd": "En semaine en début d'après-midi, entre deux messes, c'est le plus paisible.",
+   "about": "La cathédrale néo-gothique de la 5e Avenue, face au Rockefeller Center.",
+   "tags": [
+    "Incontournable",
+    "Architecture",
+    "Gratuit",
+    "Pluie",
+    "Amis en visite"
+   ],
+   "rating": "",
+   "verification": "Vérifié le 10 déc. 2026 (NYC Tourism)",
+   "sources": [
+    "https://www.nyctourism.com/articles/guide-to-st-patricks-cathedral/"
+   ],
+   "url": "https://saintpatrickscathedral.org",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "Cathédrale Saint-Patrick, 5th Ave et 50th St, New York, NY 10022",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Lieu de culte",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.75846,
+     "lng": -73.976
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      405,
+      1245
+     ]
+    ],
+    "1": [
+     [
+      405,
+      1245
+     ]
+    ],
+    "2": [
+     [
+      405,
+      1245
+     ]
+    ],
+    "3": [
+     [
+      405,
+      1245
+     ]
+    ],
+    "4": [
+     [
+      405,
+      1245
+     ]
+    ],
+    "5": [
+     [
+      405,
+      1245
+     ]
+    ],
+    "6": [
+     [
+      405,
+      1245
+     ]
+    ]
+   },
+   "desc": "Construite de 1858 à 1879 en marbre blanc, avec deux flèches de 100 m, des vitraux venus de Chartres et de Nantes et un orgue monumental. Elle fait face à la statue d'Atlas du Rockefeller Center."
+  },
+  {
+   "id": "r728",
+   "name": "Cathédrale Saint-Jean-le-Divin (St. John the Divine)",
+   "category": "Monuments & Visites",
+   "zone": "Harlem & Bronx",
+   "address": "1047 Amsterdam Ave, New York, NY 10025",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "15 $ (adulte, visite touristique), 10 $ pour les étudiants ; gratuit pour prier",
+   "hours": "Lun-sam 9h30-17h, dim 12h-17h",
+   "booking": "Billets horodatés conseillés en ligne sur stjohndivine.org.",
+   "crowd": "Rarement bondée : un havre de calme après Columbia, à deux rues.",
+   "about": "Une des plus grandes cathédrales du monde, toujours inachevée depuis 1892.",
+   "tags": [
+    "Incontournable",
+    "Architecture",
+    "Pluie"
+   ],
+   "rating": "",
+   "verification": "Vérifié le 10 déc. 2026 sur stjohndivine.org (horaires, tarifs)",
+   "sources": [
+    "https://www.stjohndivine.org/visit/hours-information/"
+   ],
+   "url": "https://www.stjohndivine.org",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "Cathédrale Saint-Jean-le-Divin (St. John the Divine), 1047 Amsterdam Ave, New York, NY 10025",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Lieu de culte",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.8038,
+     "lng": -73.9619
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      570,
+      1020
+     ]
+    ],
+    "1": [
+     [
+      570,
+      1020
+     ]
+    ],
+    "2": [
+     [
+      570,
+      1020
+     ]
+    ],
+    "3": [
+     [
+      570,
+      1020
+     ]
+    ],
+    "4": [
+     [
+      570,
+      1020
+     ]
+    ],
+    "5": [
+     [
+      570,
+      1020
+     ]
+    ],
+    "6": [
+     [
+      720,
+      1020
+     ]
+    ]
+   },
+   "desc": "Nef immense mêlant roman et gothique, vitrail de la rose, chapelles des sept langues, et les paons qui se promènent dans le jardin. Concerts et bénédiction des animaux en octobre."
+  },
+  {
+   "id": "r729",
+   "name": "Chelsea Market",
+   "category": "Restaurants & Cafés",
+   "zone": "Downtown",
+   "address": "75 9th Ave (entre 15th et 16th St), New York, NY 10011",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "",
+   "hours": "Tous les jours 7h-22h (fermé le 25 décembre)",
+   "booking": "Accès libre.",
+   "crowd": "Le week-end de 11 h à 15 h, c'est très dense ; en semaine avant 11 h ou après 20 h, c'est agréable.",
+   "about": "La halle gourmande dans l'ancienne biscuiterie Nabisco, au pied de la High Line.",
+   "tags": [
+    "Incontournable",
+    "Gourmand",
+    "Pluie",
+    "Amis en visite"
+   ],
+   "rating": "",
+   "verification": "Vérifié le 10 déc. 2026 sur chelseamarket.com (horaires)",
+   "sources": [
+    "https://chelseamarket.com/visit"
+   ],
+   "url": "https://chelseamarket.com",
+   "gf": "na",
+   "gfLabel": "Selon le comptoir",
+   "gfNote": "Halle de nombreux comptoirs : demander à chacun.",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "Chelsea Market, 75 9th Ave",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Marché couvert",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7423,
+     "lng": -74.0062
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      420,
+      1320
+     ]
+    ],
+    "1": [
+     [
+      420,
+      1320
+     ]
+    ],
+    "2": [
+     [
+      420,
+      1320
+     ]
+    ],
+    "3": [
+     [
+      420,
+      1320
+     ]
+    ],
+    "4": [
+     [
+      420,
+      1320
+     ]
+    ],
+    "5": [
+     [
+      420,
+      1320
+     ]
+    ],
+    "6": [
+     [
+      420,
+      1320
+     ]
+    ]
+   },
+   "desc": "Dans l'usine où fut inventé l'Oreo : briques, tuyaux et une cascade intérieure, avec des comptoirs de tacos, de homard, de ramen, de donuts, une poissonnerie, une fromagerie et des boutiques. On en ressort directement vers la High Line."
+  },
+  {
+   "id": "r730",
+   "name": "Essex Market (Lower East Side)",
+   "category": "Courses & Monde",
+   "zone": "Downtown",
+   "address": "88 Essex St, New York, NY 10002",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "",
+   "hours": "Lun-mer 8h-20h, jeu-sam 8h-21h, dim 10h-18h",
+   "booking": "Accès libre.",
+   "crowd": "Le samedi midi, les comptoirs sont pris d'assaut ; en semaine le matin, on fait ses courses tranquillement.",
+   "about": "Le marché couvert du Lower East Side depuis 1940 : primeurs, boucheries, fromages et cantines.",
+   "tags": [
+    "Incontournable",
+    "Marché",
+    "Produits frais",
+    "Pluie"
+   ],
+   "rating": "",
+   "verification": "Vérifié le 10 déc. 2026 sur essexmarket.nyc (horaires)",
+   "sources": [
+    "https://essexmarket.nyc/"
+   ],
+   "url": "https://essexmarket.nyc",
+   "gf": "na",
+   "gfLabel": "Selon le comptoir",
+   "gfNote": "Produits bruts sans souci ; pour les cantines, demander à chacune.",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "Essex Market (Lower East Side), 88 Essex St, New York, NY 10002",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Marché couvert",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7183,
+     "lng": -73.988
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      480,
+      1200
+     ]
+    ],
+    "1": [
+     [
+      480,
+      1200
+     ]
+    ],
+    "2": [
+     [
+      480,
+      1200
+     ]
+    ],
+    "3": [
+     [
+      480,
+      1260
+     ]
+    ],
+    "4": [
+     [
+      480,
+      1260
+     ]
+    ],
+    "5": [
+     [
+      480,
+      1260
+     ]
+    ],
+    "6": [
+     [
+      600,
+      1080
+     ]
+    ]
+   },
+   "desc": "Plus de 30 commerçants sous une grande halle vitrée : fruits et légumes, viande, poisson, fromages, café, épiceries du monde et petites cantines, plus une galerie d'art. Le marché des New-Yorkais du quartier, à deux rues du Tenement Museum et de Katz's."
+  },
+  {
+   "id": "r741",
+   "name": "Chicago (Ambassador Theatre)",
+   "category": "Théâtre & Spectacles",
+   "zone": "Midtown",
+   "address": "Ambassador Theatre, 219 W 49th St, New York, NY 10019",
+   "price": "$$$",
+   "priceFlags": {
+    "free": false,
+    "min": 3,
+    "max": 3
+   },
+   "priceNote": "Prix variables selon la date et la place ; moins cher par loterie, TKTS ou TodayTix",
+   "hours": "Mar-dim, en soirée et en matinée le week-end (horaires sur le site du spectacle)",
+   "booking": "Loterie quotidienne ou places « rush » pour la plupart des grands spectacles : voir les fiches TodayTix et Broadway Direct. Places du jour à prix réduit au TKTS de Times Square.",
+   "crowd": "Places souvent disponibles au dernier moment : TKTS ou loterie.",
+   "about": "La comédie musicale de Kander et Ebb, jazz et cabarets des années 1920, à l'affiche depuis 1996.",
+   "tags": [
+    "Incontournable",
+    "Broadway",
+    "Comédie musicale",
+    "Amis en visite"
+   ],
+   "rating": "",
+   "verification": "Vérifié le 10 déc. 2026 : à l'affiche d'après Broadway Direct (1er déc. 2026)",
+   "sources": [
+    "https://broadwaydirect.com/your-broadway-show-guide-whats-on-stage-right-now/",
+    "https://www.newyorktheatreguide.com/whats-on/broadway-musicals/dec"
+   ],
+   "url": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "Chicago (Ambassador Theatre), Ambassador Theatre, 219 W 49th St, New York, NY 10019",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Comédie musicale",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.76098,
+     "lng": -73.9858
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Roxie Hart et Velma Kelly, meurtrières devenues vedettes : chorégraphies de Bob Fosse, orchestre sur scène, costumes noirs et humour grinçant. Le plus ancien revival de Broadway, et l'un des plus faciles à voir : on trouve souvent des places au TKTS le jour même."
+  },
+  {
+   "id": "r742",
+   "name": "Le Roi Lion (Minskoff Theatre)",
+   "category": "Théâtre & Spectacles",
+   "zone": "Midtown",
+   "address": "Minskoff Theatre, 200 W 45th St, New York, NY 10036",
+   "price": "$$$",
+   "priceFlags": {
+    "free": false,
+    "min": 3,
+    "max": 3
+   },
+   "priceNote": "Prix variables selon la date et la place ; moins cher par loterie, TKTS ou TodayTix",
+   "hours": "Mar-dim, en soirée et en matinée le week-end (horaires sur le site du spectacle)",
+   "booking": "Réserver des semaines à l'avance, surtout pendant les vacances scolaires. Loterie quotidienne ou places « rush » pour la plupart des grands spectacles : voir les fiches TodayTix et Broadway Direct. Places du jour à prix réduit au TKTS de Times Square.",
+   "crowd": "Salle pleine presque tous les soirs ; les fêtes de fin d'année sont prises d'assaut.",
+   "about": "Le spectacle de Julie Taymor, masques et marionnettes géantes, à l'affiche depuis 1997.",
+   "tags": [
+    "Incontournable",
+    "Broadway",
+    "Comédie musicale",
+    "Amis en visite"
+   ],
+   "rating": "",
+   "verification": "Vérifié le 10 déc. 2026 : à l'affiche d'après Broadway Direct (1er déc. 2026)",
+   "sources": [
+    "https://broadwaydirect.com/your-broadway-show-guide-whats-on-stage-right-now/",
+    "https://www.newyorktheatreguide.com/whats-on/broadway-musicals/dec"
+   ],
+   "url": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "Le Roi Lion (Minskoff Theatre), Minskoff Theatre, 200 W 45th St, New York, NY 10036",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Comédie musicale",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7577,
+     "lng": -73.9853
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "L'ouverture avec la parade des animaux dans la salle reste l'un des plus beaux moments de Broadway : girafes sur échasses, oiseaux-cerfs-volants, chants zoulous. Très visuel, facile à suivre même avec un anglais moyen."
+  },
+  {
+   "id": "r743",
+   "name": "Wicked (Gershwin Theatre)",
+   "category": "Théâtre & Spectacles",
+   "zone": "Midtown",
+   "address": "Gershwin Theatre, 222 W 51st St, New York, NY 10019",
+   "price": "$$$",
+   "priceFlags": {
+    "free": false,
+    "min": 3,
+    "max": 3
+   },
+   "priceNote": "Prix variables selon la date et la place ; moins cher par loterie, TKTS ou TodayTix",
+   "hours": "Mar-dim, en soirée et en matinée le week-end (horaires sur le site du spectacle)",
+   "booking": "Réserver tôt. Loterie quotidienne ou places « rush » pour la plupart des grands spectacles : voir les fiches TodayTix et Broadway Direct. Places du jour à prix réduit au TKTS de Times Square.",
+   "crowd": "Très demandé depuis les films : réserver plusieurs semaines avant.",
+   "about": "L'histoire des sorcières du Magicien d'Oz racontée de leur point de vue, à l'affiche depuis 2003.",
+   "tags": [
+    "Incontournable",
+    "Broadway",
+    "Comédie musicale",
+    "Amis en visite"
+   ],
+   "rating": "",
+   "verification": "Vérifié le 10 déc. 2026 : à l'affiche d'après Broadway Direct (1er déc. 2026)",
+   "sources": [
+    "https://broadwaydirect.com/your-broadway-show-guide-whats-on-stage-right-now/",
+    "https://www.newyorktheatreguide.com/whats-on/broadway-musicals/dec"
+   ],
+   "url": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "Wicked (Gershwin Theatre), Gershwin Theatre, 222 W 51st St, New York, NY 10019",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Comédie musicale",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7625,
+     "lng": -73.9851
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Elphaba la sorcière verte et Glinda la blonde, avant Dorothy : amitié, chansons qui portent (« Defying Gravity ») et décors d'horlogerie géants. Gros succès renforcé par les films de 2024 et 2025."
+  },
+  {
+   "id": "r744",
+   "name": "Hamilton (Richard Rodgers Theatre)",
+   "category": "Théâtre & Spectacles",
+   "zone": "Midtown",
+   "address": "Richard Rodgers Theatre, 226 W 46th St, New York, NY 10036",
+   "price": "$$$",
+   "priceFlags": {
+    "free": false,
+    "min": 3,
+    "max": 3
+   },
+   "priceNote": "Prix variables selon la date et la place ; moins cher par loterie, TKTS ou TodayTix",
+   "hours": "Mar-dim, en soirée et en matinée le week-end (horaires sur le site du spectacle)",
+   "booking": "Loterie à 10 $ sur l'appli officielle Hamilton. Loterie quotidienne ou places « rush » pour la plupart des grands spectacles : voir les fiches TodayTix et Broadway Direct. Places du jour à prix réduit au TKTS de Times Square.",
+   "crowd": "Le plus difficile à obtenir : réserver des semaines à l'avance, ou tenter la loterie chaque jour.",
+   "about": "La comédie musicale hip-hop de Lin-Manuel Miranda sur un père fondateur des États-Unis.",
+   "tags": [
+    "Incontournable",
+    "Broadway",
+    "Comédie musicale",
+    "Amis en visite"
+   ],
+   "rating": "",
+   "verification": "Vérifié le 10 déc. 2026 : à l'affiche d'après Broadway Direct (1er déc. 2026)",
+   "sources": [
+    "https://broadwaydirect.com/your-broadway-show-guide-whats-on-stage-right-now/",
+    "https://www.newyorktheatreguide.com/whats-on/broadway-musicals/dec"
+   ],
+   "url": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "Hamilton (Richard Rodgers Theatre), Richard Rodgers Theatre, 226 W 46th St, New York, NY 10036",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Comédie musicale",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.759,
+     "lng": -73.987
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "La vie d'Alexander Hamilton, orphelin des Caraïbes devenu ministre, racontée en rap, R'n'B et jazz par une troupe métissée. Le texte est très dense : écouter l'album avant aide beaucoup."
+  },
+  {
+   "id": "r745",
+   "name": "Aladdin (New Amsterdam Theatre)",
+   "category": "Théâtre & Spectacles",
+   "zone": "Midtown",
+   "address": "New Amsterdam Theatre, 214 W 42nd St, New York, NY 10036",
+   "price": "$$$",
+   "priceFlags": {
+    "free": false,
+    "min": 3,
+    "max": 3
+   },
+   "priceNote": "Prix variables selon la date et la place ; moins cher par loterie, TKTS ou TodayTix",
+   "hours": "Mar-dim, en soirée et en matinée le week-end (horaires sur le site du spectacle)",
+   "booking": "Loterie quotidienne ou places « rush » pour la plupart des grands spectacles : voir les fiches TodayTix et Broadway Direct. Places du jour à prix réduit au TKTS de Times Square.",
+   "crowd": "Matinées du week-end pleines de familles ; plus facile en semaine.",
+   "about": "Le Disney des mille et une nuits dans le plus beau théâtre Art nouveau de Broadway.",
+   "tags": [
+    "Incontournable",
+    "Broadway",
+    "Comédie musicale",
+    "Amis en visite"
+   ],
+   "rating": "",
+   "verification": "Vérifié le 10 déc. 2026 : à l'affiche d'après Broadway Direct (1er déc. 2026)",
+   "sources": [
+    "https://broadwaydirect.com/your-broadway-show-guide-whats-on-stage-right-now/",
+    "https://www.newyorktheatreguide.com/whats-on/broadway-musicals/dec"
+   ],
+   "url": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "Aladdin (New Amsterdam Theatre), New Amsterdam Theatre, 214 W 42nd St, New York, NY 10036",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Comédie musicale",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7561,
+     "lng": -73.988
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Le génie fait le show, le tapis vole vraiment et la caverne aux merveilles brille de mille feux. Le théâtre lui-même, restauré par Disney, vaut la visite."
+  },
+  {
+   "id": "r746",
+   "name": "The Book of Mormon (Eugene O'Neill Theatre)",
+   "category": "Théâtre & Spectacles",
+   "zone": "Midtown",
+   "address": "Eugene O'Neill Theatre, 230 W 49th St, New York, NY 10019",
+   "price": "$$$",
+   "priceFlags": {
+    "free": false,
+    "min": 3,
+    "max": 3
+   },
+   "priceNote": "Prix variables selon la date et la place ; moins cher par loterie, TKTS ou TodayTix",
+   "hours": "Mar-dim, en soirée et en matinée le week-end (horaires sur le site du spectacle)",
+   "booking": "Loterie quotidienne ou places « rush » pour la plupart des grands spectacles : voir les fiches TodayTix et Broadway Direct. Places du jour à prix réduit au TKTS de Times Square.",
+   "crowd": "Moins couru que Hamilton : places à trouver à une ou deux semaines.",
+   "about": "La satire déjantée des créateurs de South Park, à l'affiche depuis 2011.",
+   "tags": [
+    "Incontournable",
+    "Broadway",
+    "Comédie musicale",
+    "Amis en visite"
+   ],
+   "rating": "",
+   "verification": "Vérifié le 10 déc. 2026 : à l'affiche d'après Broadway Direct (1er déc. 2026)",
+   "sources": [
+    "https://broadwaydirect.com/your-broadway-show-guide-whats-on-stage-right-now/",
+    "https://www.newyorktheatreguide.com/whats-on/broadway-musicals/dec"
+   ],
+   "url": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "The Book of Mormon (Eugene O'Neill Theatre), Eugene O'Neill Theatre, 230 W 49th St, New York, NY 10019",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Comédie musicale",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7604,
+     "lng": -73.9866
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Deux jeunes missionnaires mormons envoyés en Ouganda : humour très cru et irrévérencieux, chansons irrésistibles. À réserver à des amis qui aiment l'humour noir et comprennent bien l'anglais."
+  },
+  {
+   "id": "r747",
+   "name": "MJ, la comédie musicale Michael Jackson (Neil Simon Theatre)",
+   "category": "Théâtre & Spectacles",
+   "zone": "Midtown",
+   "address": "Neil Simon Theatre, 250 W 52nd St, New York, NY 10019",
+   "price": "$$$",
+   "priceFlags": {
+    "free": false,
+    "min": 3,
+    "max": 3
+   },
+   "priceNote": "Prix variables selon la date et la place ; moins cher par loterie, TKTS ou TodayTix",
+   "hours": "Mar-dim, en soirée et en matinée le week-end (horaires sur le site du spectacle)",
+   "booking": "Loterie quotidienne ou places « rush » pour la plupart des grands spectacles : voir les fiches TodayTix et Broadway Direct. Places du jour à prix réduit au TKTS de Times Square.",
+   "crowd": "Week-ends très demandés.",
+   "about": "Les répétitions d'une tournée de 1992 et tous les tubes de Michael Jackson.",
+   "tags": [
+    "Incontournable",
+    "Broadway",
+    "Comédie musicale",
+    "Amis en visite"
+   ],
+   "rating": "",
+   "verification": "Vérifié le 10 déc. 2026 : à l'affiche d'après Broadway Direct (1er déc. 2026)",
+   "sources": [
+    "https://broadwaydirect.com/your-broadway-show-guide-whats-on-stage-right-now/",
+    "https://www.newyorktheatreguide.com/whats-on/broadway-musicals/dec"
+   ],
+   "url": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "MJ, la comédie musicale Michael Jackson (Neil Simon Theatre), Neil Simon Theatre, 250 W 52nd St, New York, NY 10019",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Comédie musicale",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7633,
+     "lng": -73.9838
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Danse spectaculaire (le moonwalk, « Smooth Criminal », « Thriller »), chansons connues de tous : facile à suivre même sans parler anglais."
+  },
+  {
+   "id": "r748",
+   "name": "Hadestown (Walter Kerr Theatre)",
+   "category": "Théâtre & Spectacles",
+   "zone": "Midtown",
+   "address": "Walter Kerr Theatre, 219 W 48th St, New York, NY 10036",
+   "price": "$$$",
+   "priceFlags": {
+    "free": false,
+    "min": 3,
+    "max": 3
+   },
+   "priceNote": "Prix variables selon la date et la place ; moins cher par loterie, TKTS ou TodayTix",
+   "hours": "Mar-dim, en soirée et en matinée le week-end (horaires sur le site du spectacle)",
+   "booking": "Loterie quotidienne ou places « rush » pour la plupart des grands spectacles : voir les fiches TodayTix et Broadway Direct. Places du jour à prix réduit au TKTS de Times Square.",
+   "crowd": "Places plus faciles à trouver en semaine.",
+   "about": "Le mythe d'Orphée et Eurydice version folk et jazz de La Nouvelle-Orléans, Tony du meilleur musical 2019.",
+   "tags": [
+    "Incontournable",
+    "Broadway",
+    "Comédie musicale",
+    "Amis en visite"
+   ],
+   "rating": "",
+   "verification": "Vérifié le 10 déc. 2026 : à l'affiche d'après Broadway Direct (1er déc. 2026)",
+   "sources": [
+    "https://broadwaydirect.com/your-broadway-show-guide-whats-on-stage-right-now/",
+    "https://www.newyorktheatreguide.com/whats-on/broadway-musicals/dec"
+   ],
+   "url": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "Hadestown (Walter Kerr Theatre), Walter Kerr Theatre, 219 W 48th St, New York, NY 10036",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Comédie musicale",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7602,
+     "lng": -73.9859
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Un orchestre sur scène, une ambiance de club de jazz enfumé et un récit très poétique. Salle plus intime que les grands Disney."
+  },
+  {
+   "id": "r749",
+   "name": "SIX (Lena Horne Theatre)",
+   "category": "Théâtre & Spectacles",
+   "zone": "Midtown",
+   "address": "Lena Horne Theatre, 256 W 47th St, New York, NY 10036",
+   "price": "$$$",
+   "priceFlags": {
+    "free": false,
+    "min": 3,
+    "max": 3
+   },
+   "priceNote": "Prix variables selon la date et la place ; moins cher par loterie, TKTS ou TodayTix",
+   "hours": "Mar-dim, en soirée et en matinée le week-end (horaires sur le site du spectacle)",
+   "booking": "Loterie quotidienne ou places « rush » pour la plupart des grands spectacles : voir les fiches TodayTix et Broadway Direct. Places du jour à prix réduit au TKTS de Times Square.",
+   "crowd": "Souvent disponible au TKTS ou en loterie.",
+   "about": "Les six épouses d'Henri VIII en concert pop, en 80 minutes chrono.",
+   "tags": [
+    "Incontournable",
+    "Broadway",
+    "Comédie musicale",
+    "Amis en visite",
+    "Femmes"
+   ],
+   "rating": "",
+   "verification": "Vérifié le 10 déc. 2026 : à l'affiche d'après Broadway Direct (1er déc. 2026)",
+   "sources": [
+    "https://broadwaydirect.com/your-broadway-show-guide-whats-on-stage-right-now/",
+    "https://www.newyorktheatreguide.com/whats-on/broadway-musicals/dec"
+   ],
+   "url": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "SIX (Lena Horne Theatre), Lena Horne Theatre, 256 W 47th St, New York, NY 10036",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Comédie musicale",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7599,
+     "lng": -73.9864
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Comme un concert de girls band : chacune des reines raconte sa version de l'histoire en chanson. Court, drôle, féministe, parfait avant un dîner tardif."
+  },
+  {
+   "id": "r750",
+   "name": "Harry Potter et l'Enfant maudit (Lyric Theatre)",
+   "category": "Théâtre & Spectacles",
+   "zone": "Midtown",
+   "address": "Lyric Theatre, 214 W 43rd St, New York, NY 10036",
+   "price": "$$$",
+   "priceFlags": {
+    "free": false,
+    "min": 3,
+    "max": 3
+   },
+   "priceNote": "Prix variables selon la date et la place ; moins cher par loterie, TKTS ou TodayTix",
+   "hours": "Mar-dim, en soirée et en matinée le week-end (horaires sur le site du spectacle)",
+   "booking": "Loterie quotidienne ou places « rush » pour la plupart des grands spectacles : voir les fiches TodayTix et Broadway Direct. Places du jour à prix réduit au TKTS de Times Square.",
+   "crowd": "Week-ends pleins pendant les vacances scolaires.",
+   "about": "La pièce (pas une comédie musicale) qui se passe dix-neuf ans après le dernier livre.",
+   "tags": [
+    "Incontournable",
+    "Broadway",
+    "Comédie musicale",
+    "Amis en visite"
+   ],
+   "rating": "",
+   "verification": "Vérifié le 10 déc. 2026 : à l'affiche d'après Broadway Direct (1er déc. 2026)",
+   "sources": [
+    "https://broadwaydirect.com/your-broadway-show-guide-whats-on-stage-right-now/",
+    "https://www.newyorktheatreguide.com/whats-on/broadway-musicals/dec"
+   ],
+   "url": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "Harry Potter et l'Enfant maudit (Lyric Theatre), Lyric Theatre, 214 W 43rd St, New York, NY 10036",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Comédie musicale",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7566,
+     "lng": -73.9876
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Effets de magie à couper le souffle, en une seule partie depuis 2021. Pour les amis fans de la saga ; c'est du théâtre, sans chansons."
+  },
+  {
+   "id": "r751",
+   "name": "The Great Gatsby (Broadway Theatre)",
+   "category": "Théâtre & Spectacles",
+   "zone": "Midtown",
+   "address": "Broadway Theatre, 1681 Broadway, New York, NY 10019",
+   "price": "$$$",
+   "priceFlags": {
+    "free": false,
+    "min": 3,
+    "max": 3
+   },
+   "priceNote": "Prix variables selon la date et la place ; moins cher par loterie, TKTS ou TodayTix",
+   "hours": "Mar-dim, en soirée et en matinée le week-end (horaires sur le site du spectacle)",
+   "booking": "Loterie quotidienne ou places « rush » pour la plupart des grands spectacles : voir les fiches TodayTix et Broadway Direct. Places du jour à prix réduit au TKTS de Times Square.",
+   "crowd": "Places assez faciles à trouver en semaine.",
+   "about": "Les fêtes des Années folles de Gatsby en comédie musicale, costumes et décors somptueux.",
+   "tags": [
+    "Incontournable",
+    "Broadway",
+    "Comédie musicale",
+    "Amis en visite"
+   ],
+   "rating": "",
+   "verification": "Vérifié le 10 déc. 2026 : à l'affiche d'après Broadway Direct (1er déc. 2026)",
+   "sources": [
+    "https://broadwaydirect.com/your-broadway-show-guide-whats-on-stage-right-now/",
+    "https://www.newyorktheatreguide.com/whats-on/broadway-musicals/dec"
+   ],
+   "url": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "The Great Gatsby (Broadway Theatre), Broadway Theatre, 1681 Broadway, New York, NY 10019",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Comédie musicale",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7633,
+     "lng": -73.9828
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Le roman de Fitzgerald version grand spectacle : paillettes, charleston et grandes ballades. Visuellement l'un des plus luxueux de Broadway."
+  },
+  {
+   "id": "r752",
+   "name": "Maybe Happy Ending (Belasco Theatre)",
+   "category": "Théâtre & Spectacles",
+   "zone": "Midtown",
+   "address": "Belasco Theatre, 111 W 44th St, New York, NY 10036",
+   "price": "$$$",
+   "priceFlags": {
+    "free": false,
+    "min": 3,
+    "max": 3
+   },
+   "priceNote": "Prix variables selon la date et la place ; moins cher par loterie, TKTS ou TodayTix",
+   "hours": "Mar-dim, en soirée et en matinée le week-end (horaires sur le site du spectacle)",
+   "booking": "Loterie quotidienne ou places « rush » pour la plupart des grands spectacles : voir les fiches TodayTix et Broadway Direct. Places du jour à prix réduit au TKTS de Times Square.",
+   "crowd": "Très demandé depuis son Tony : réserver à l'avance.",
+   "about": "Deux robots qui tombent amoureux à Séoul, Tony du meilleur musical 2025.",
+   "tags": [
+    "Incontournable",
+    "Broadway",
+    "Comédie musicale",
+    "Amis en visite"
+   ],
+   "rating": "",
+   "verification": "Vérifié le 10 déc. 2026 : à l'affiche d'après Broadway Direct (1er déc. 2026)",
+   "sources": [
+    "https://broadwaydirect.com/your-broadway-show-guide-whats-on-stage-right-now/",
+    "https://www.newyorktheatreguide.com/whats-on/broadway-musicals/dec"
+   ],
+   "url": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "Maybe Happy Ending (Belasco Theatre), Belasco Theatre, 111 W 44th St, New York, NY 10036",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Comédie musicale",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7565,
+     "lng": -73.9838
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Une histoire tendre et drôle, une musique douce de jazz et de pop, une scénographie ingénieuse. Le coup de cœur récent des New-Yorkais."
+  },
+  {
+   "id": "r753",
+   "name": "& Juliet (Stephen Sondheim Theatre)",
+   "category": "Théâtre & Spectacles",
+   "zone": "Midtown",
+   "address": "Stephen Sondheim Theatre, 124 W 43rd St, New York, NY 10036",
+   "price": "$$$",
+   "priceFlags": {
+    "free": false,
+    "min": 3,
+    "max": 3
+   },
+   "priceNote": "Prix variables selon la date et la place ; moins cher par loterie, TKTS ou TodayTix",
+   "hours": "Mar-dim, en soirée et en matinée le week-end (horaires sur le site du spectacle)",
+   "booking": "Loterie quotidienne ou places « rush » pour la plupart des grands spectacles : voir les fiches TodayTix et Broadway Direct. Places du jour à prix réduit au TKTS de Times Square.",
+   "crowd": "Souvent au TKTS.",
+   "about": "Et si Juliette ne mourait pas ? Une comédie musicale pop sur les tubes de Max Martin.",
+   "tags": [
+    "Incontournable",
+    "Broadway",
+    "Comédie musicale",
+    "Amis en visite",
+    "Femmes"
+   ],
+   "rating": "",
+   "verification": "Vérifié le 10 déc. 2026 : à l'affiche d'après Broadway Direct (1er déc. 2026)",
+   "sources": [
+    "https://broadwaydirect.com/your-broadway-show-guide-whats-on-stage-right-now/",
+    "https://www.newyorktheatreguide.com/whats-on/broadway-musicals/dec"
+   ],
+   "url": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "& Juliet (Stephen Sondheim Theatre), Stephen Sondheim Theatre, 124 W 43rd St, New York, NY 10036",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Comédie musicale",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.756,
+     "lng": -73.9849
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Britney Spears, Katy Perry, Backstreet Boys : on connaît toutes les chansons. Joyeux, coloré et féministe."
+  },
+  {
+   "id": "r754",
+   "name": "The Outsiders (Bernard B. Jacobs Theatre)",
+   "category": "Théâtre & Spectacles",
+   "zone": "Midtown",
+   "address": "Bernard B. Jacobs Theatre, 242 W 45th St, New York, NY 10036",
+   "price": "$$$",
+   "priceFlags": {
+    "free": false,
+    "min": 3,
+    "max": 3
+   },
+   "priceNote": "Prix variables selon la date et la place ; moins cher par loterie, TKTS ou TodayTix",
+   "hours": "Mar-dim, en soirée et en matinée le week-end (horaires sur le site du spectacle)",
+   "booking": "Loterie quotidienne ou places « rush » pour la plupart des grands spectacles : voir les fiches TodayTix et Broadway Direct. Places du jour à prix réduit au TKTS de Times Square.",
+   "crowd": "Places plus faciles en semaine.",
+   "about": "Le roman culte de S.E. Hinton en comédie musicale folk, Tony du meilleur musical 2024.",
+   "tags": [
+    "Incontournable",
+    "Broadway",
+    "Comédie musicale",
+    "Amis en visite"
+   ],
+   "rating": "",
+   "verification": "Vérifié le 10 déc. 2026 : à l'affiche d'après Broadway Direct (1er déc. 2026)",
+   "sources": [
+    "https://broadwaydirect.com/your-broadway-show-guide-whats-on-stage-right-now/",
+    "https://www.newyorktheatreguide.com/whats-on/broadway-musicals/dec"
+   ],
+   "url": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "The Outsiders (Bernard B. Jacobs Theatre), Bernard B. Jacobs Theatre, 242 W 45th St, New York, NY 10036",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Comédie musicale",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7585,
+     "lng": -73.9876
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Bandes rivales dans l'Oklahoma des années 1960, combat sous la pluie sur scène, musique folk et americana."
+  },
+  {
+   "id": "r761",
+   "name": "Greenmarket de la 79e rue (Upper West Side)",
+   "category": "Courses & Monde",
+   "zone": "Midtown",
+   "address": "Columbus Ave, entre W 77th et W 81st St, New York, NY 10024",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "hours": "Dimanche 9h-16h",
+   "booking": "Accès libre ; la plupart des producteurs acceptent la carte, certains seulement le liquide.",
+   "crowd": "Venir à l'ouverture pour le meilleur choix ; les dernières heures, on trouve parfois des prix cassés.",
+   "about": "Marché de producteurs GrowNYC. Toute l'année.",
+   "tags": [
+    "Marché",
+    "Marché fermier",
+    "Produits frais",
+    "Gratuit"
+   ],
+   "rating": "",
+   "verification": "Vérifié le 10 déc. 2026 sur la carte GrowNYC (jours, horaires, saison)",
+   "sources": [
+    "https://grownyc.org/locations/ (carte des Greenmarkets, relevée le 10 déc. 2026)",
+    "https://www.nyctourism.com/articles/best-farmers-markets-new-york-city/"
+   ],
+   "url": "https://www.grownyc.org/greenmarkets",
+   "gf": "100",
+   "gfLabel": "100 % GF",
+   "gfNote": "Produits bruts de la ferme : fruits, légumes, œufs, fromages, viandes (pains et pâtisseries contiennent du gluten).",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "Greenmarket de la 79e rue (Upper West Side), Columbus Ave, entre W 77th et W 81st St, New York, NY 10024",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Marché fermier",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7813,
+     "lng": -73.976
+    }
+   ],
+   "walk103": null,
+   "shelter": "dehors",
+   "openHours": {
+    "6": [
+     [
+      540,
+      960
+     ]
+    ]
+   },
+   "desc": "Fruits et légumes de saison, œufs, fromages, viandes, pains et fleurs des fermes de la région (New York, New Jersey, Pennsylvanie), vendus par ceux qui les produisent. Le long du Muséum d'histoire naturelle : marché puis musée."
+  },
+  {
+   "id": "r762",
+   "name": "Greenmarket de Tucker Square (Lincoln Center)",
+   "category": "Courses & Monde",
+   "zone": "Midtown",
+   "address": "W 66th St et Columbus Ave, New York, NY 10023",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "hours": "Jeudi et samedi 8h-16h",
+   "booking": "Accès libre ; la plupart des producteurs acceptent la carte, certains seulement le liquide.",
+   "crowd": "Venir à l'ouverture pour le meilleur choix ; les dernières heures, on trouve parfois des prix cassés.",
+   "about": "Marché de producteurs GrowNYC. Toute l'année.",
+   "tags": [
+    "Marché",
+    "Marché fermier",
+    "Produits frais",
+    "Gratuit"
+   ],
+   "rating": "",
+   "verification": "Vérifié le 10 déc. 2026 sur la carte GrowNYC (jours, horaires, saison)",
+   "sources": [
+    "https://grownyc.org/locations/ (carte des Greenmarkets, relevée le 10 déc. 2026)",
+    "https://www.nyctourism.com/articles/best-farmers-markets-new-york-city/"
+   ],
+   "url": "https://www.grownyc.org/greenmarkets",
+   "gf": "100",
+   "gfLabel": "100 % GF",
+   "gfNote": "Produits bruts de la ferme : fruits, légumes, œufs, fromages, viandes (pains et pâtisseries contiennent du gluten).",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "Greenmarket de Tucker Square (Lincoln Center), W 66th St et Columbus Ave, New York, NY 10023",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Marché fermier",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7737,
+     "lng": -73.982
+    }
+   ],
+   "walk103": null,
+   "shelter": "dehors",
+   "openHours": {
+    "3": [
+     [
+      480,
+      960
+     ]
+    ],
+    "5": [
+     [
+      480,
+      960
+     ]
+    ]
+   },
+   "desc": "Fruits et légumes de saison, œufs, fromages, viandes, pains et fleurs des fermes de la région (New York, New Jersey, Pennsylvanie), vendus par ceux qui les produisent. À côté du Lincoln Center."
+  },
+  {
+   "id": "r763",
+   "name": "Greenmarket de la 97e rue",
+   "category": "Courses & Monde",
+   "zone": "Midtown",
+   "address": "W 97th St, entre Columbus et Amsterdam Ave, New York, NY 10025",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "hours": "Vendredi 8h-14h",
+   "booking": "Accès libre ; la plupart des producteurs acceptent la carte, certains seulement le liquide.",
+   "crowd": "Venir à l'ouverture pour le meilleur choix ; les dernières heures, on trouve parfois des prix cassés.",
+   "about": "Marché de producteurs GrowNYC. Toute l'année.",
+   "tags": [
+    "Marché",
+    "Marché fermier",
+    "Produits frais",
+    "Gratuit"
+   ],
+   "rating": "",
+   "verification": "Vérifié le 10 déc. 2026 sur la carte GrowNYC (jours, horaires, saison)",
+   "sources": [
+    "https://grownyc.org/locations/ (carte des Greenmarkets, relevée le 10 déc. 2026)",
+    "https://www.nyctourism.com/articles/best-farmers-markets-new-york-city/"
+   ],
+   "url": "https://www.grownyc.org/greenmarkets",
+   "gf": "100",
+   "gfLabel": "100 % GF",
+   "gfNote": "Produits bruts de la ferme : fruits, légumes, œufs, fromages, viandes (pains et pâtisseries contiennent du gluten).",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "Greenmarket de la 97e rue, W 97th St, entre Columbus et Amsterdam Ave, New York, NY 10025",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Marché fermier",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7938,
+     "lng": -73.9686
+    }
+   ],
+   "walk103": 29,
+   "shelter": "dehors",
+   "openHours": {
+    "4": [
+     [
+      480,
+      840
+     ]
+    ]
+   },
+   "desc": "Fruits et légumes de saison, œufs, fromages, viandes, pains et fleurs des fermes de la région (New York, New Jersey, Pennsylvanie), vendus par ceux qui les produisent."
+  },
+  {
+   "id": "r764",
+   "name": "Greenmarket de Columbia",
+   "category": "Courses & Monde",
+   "zone": "Harlem & Bronx",
+   "address": "Broadway, entre W 114th et W 116th St, New York, NY 10025",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "hours": "Jeudi et dimanche 8h-16h",
+   "booking": "Accès libre ; la plupart des producteurs acceptent la carte, certains seulement le liquide.",
+   "crowd": "Venir à l'ouverture pour le meilleur choix ; les dernières heures, on trouve parfois des prix cassés.",
+   "about": "Marché de producteurs GrowNYC. Toute l'année.",
+   "tags": [
+    "Marché",
+    "Marché fermier",
+    "Produits frais",
+    "Gratuit"
+   ],
+   "rating": "",
+   "verification": "Vérifié le 10 déc. 2026 sur la carte GrowNYC (jours, horaires, saison)",
+   "sources": [
+    "https://grownyc.org/locations/ (carte des Greenmarkets, relevée le 10 déc. 2026)",
+    "https://www.nyctourism.com/articles/best-farmers-markets-new-york-city/"
+   ],
+   "url": "https://www.grownyc.org/greenmarkets",
+   "gf": "100",
+   "gfLabel": "100 % GF",
+   "gfNote": "Produits bruts de la ferme : fruits, légumes, œufs, fromages, viandes (pains et pâtisseries contiennent du gluten).",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "Greenmarket de Columbia, Broadway, entre W 114th et W 116th St, New York, NY 10025",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Marché fermier",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.8065,
+     "lng": -73.9649
+    }
+   ],
+   "walk103": null,
+   "shelter": "dehors",
+   "openHours": {
+    "3": [
+     [
+      480,
+      960
+     ]
+    ],
+    "6": [
+     [
+      480,
+      960
+     ]
+    ]
+   },
+   "desc": "Fruits et légumes de saison, œufs, fromages, viandes, pains et fleurs des fermes de la région (New York, New Jersey, Pennsylvanie), vendus par ceux qui les produisent. Devant les grilles de l'université Columbia."
+  },
+  {
+   "id": "r765",
+   "name": "Greenmarket de la 82e rue (St. Stephen's)",
+   "category": "Courses & Monde",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "E 82nd St, entre 1st et York Ave, New York, NY 10028",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "hours": "Samedi 9h-14h30",
+   "booking": "Accès libre ; la plupart des producteurs acceptent la carte, certains seulement le liquide.",
+   "crowd": "Venir à l'ouverture pour le meilleur choix ; les dernières heures, on trouve parfois des prix cassés.",
+   "about": "Marché de producteurs GrowNYC. Toute l'année.",
+   "tags": [
+    "Marché",
+    "Marché fermier",
+    "Produits frais",
+    "Gratuit"
+   ],
+   "rating": "",
+   "verification": "Vérifié le 10 déc. 2026 sur la carte GrowNYC (jours, horaires, saison)",
+   "sources": [
+    "https://grownyc.org/locations/ (carte des Greenmarkets, relevée le 10 déc. 2026)",
+    "https://www.nyctourism.com/articles/best-farmers-markets-new-york-city/"
+   ],
+   "url": "https://www.grownyc.org/greenmarkets",
+   "gf": "100",
+   "gfLabel": "100 % GF",
+   "gfNote": "Produits bruts de la ferme : fruits, légumes, œufs, fromages, viandes (pains et pâtisseries contiennent du gluten).",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "Greenmarket de la 82e rue (St. Stephen's), E 82nd St, entre 1st et York Ave, New York, NY 10028",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Marché fermier",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7738,
+     "lng": -73.9495
+    }
+   ],
+   "walk103": null,
+   "shelter": "dehors",
+   "openHours": {
+    "5": [
+     [
+      540,
+      870
+     ]
+    ]
+   },
+   "desc": "Fruits et légumes de saison, œufs, fromages, viandes, pains et fleurs des fermes de la région (New York, New Jersey, Pennsylvanie), vendus par ceux qui les produisent."
+  },
+  {
+   "id": "r766",
+   "name": "Greenmarket de Ruppert Park",
+   "category": "Courses & Monde",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "Ruppert Park, 2nd Ave et E 90th St, New York, NY 10128",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "hours": "Dimanche 9h-15h",
+   "booking": "Accès libre ; la plupart des producteurs acceptent la carte, certains seulement le liquide.",
+   "crowd": "Venir à l'ouverture pour le meilleur choix ; les dernières heures, on trouve parfois des prix cassés.",
+   "about": "Marché de producteurs GrowNYC. Saisonnier : du début juin à la mi-décembre (13 déc. en 2026). Le plus proche de 103 St.",
+   "tags": [
+    "Marché",
+    "Marché fermier",
+    "Produits frais",
+    "Gratuit"
+   ],
+   "rating": "",
+   "verification": "Vérifié le 10 déc. 2026 sur la carte GrowNYC (jours, horaires, saison)",
+   "sources": [
+    "https://grownyc.org/locations/ (carte des Greenmarkets, relevée le 10 déc. 2026)",
+    "https://www.nyctourism.com/articles/best-farmers-markets-new-york-city/"
+   ],
+   "url": "https://www.grownyc.org/greenmarkets",
+   "gf": "100",
+   "gfLabel": "100 % GF",
+   "gfNote": "Produits bruts de la ferme : fruits, légumes, œufs, fromages, viandes (pains et pâtisseries contiennent du gluten).",
+   "seasons": [
+    "Printemps",
+    "Été",
+    "Automne"
+   ],
+   "toConfirm": false,
+   "mapsQuery": "Greenmarket de Ruppert Park, Ruppert Park, 2nd Ave et E 90th St, New York, NY 10128",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Marché fermier",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7801,
+     "lng": -73.948
+    }
+   ],
+   "walk103": 20,
+   "shelter": "dehors",
+   "openHours": {
+    "6": [
+     [
+      540,
+      900
+     ]
+    ]
+   },
+   "desc": "Fruits et légumes de saison, œufs, fromages, viandes, pains et fleurs des fermes de la région (New York, New Jersey, Pennsylvanie), vendus par ceux qui les produisent."
+  },
+  {
+   "id": "r767",
+   "name": "Greenmarket d'Inwood",
+   "category": "Courses & Monde",
+   "zone": "Harlem & Bronx",
+   "address": "Isham St, entre Seaman Ave et Cooper St, New York, NY 10034",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "hours": "Samedi 8h-15h",
+   "booking": "Accès libre ; la plupart des producteurs acceptent la carte, certains seulement le liquide.",
+   "crowd": "Venir à l'ouverture pour le meilleur choix ; les dernières heures, on trouve parfois des prix cassés.",
+   "about": "Marché de producteurs GrowNYC. Toute l'année.",
+   "tags": [
+    "Marché",
+    "Marché fermier",
+    "Produits frais",
+    "Gratuit"
+   ],
+   "rating": "",
+   "verification": "Vérifié le 10 déc. 2026 sur la carte GrowNYC (jours, horaires, saison)",
+   "sources": [
+    "https://grownyc.org/locations/ (carte des Greenmarkets, relevée le 10 déc. 2026)",
+    "https://www.nyctourism.com/articles/best-farmers-markets-new-york-city/"
+   ],
+   "url": "https://www.grownyc.org/greenmarkets",
+   "gf": "100",
+   "gfLabel": "100 % GF",
+   "gfNote": "Produits bruts de la ferme : fruits, légumes, œufs, fromages, viandes (pains et pâtisseries contiennent du gluten).",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "Greenmarket d'Inwood, Isham St, entre Seaman Ave et Cooper St, New York, NY 10034",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Marché fermier",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.8686,
+     "lng": -73.9205
+    }
+   ],
+   "walk103": null,
+   "shelter": "dehors",
+   "openHours": {
+    "5": [
+     [
+      480,
+      900
+     ]
+    ]
+   },
+   "desc": "Fruits et légumes de saison, œufs, fromages, viandes, pains et fleurs des fermes de la région (New York, New Jersey, Pennsylvanie), vendus par ceux qui les produisent. À la pointe nord de Manhattan, près d'Inwood Hill Park."
+  },
+  {
+   "id": "r768",
+   "name": "Greenmarket de Fort Washington",
+   "category": "Courses & Monde",
+   "zone": "Harlem & Bronx",
+   "address": "W 168th St et Fort Washington Ave, New York, NY 10032",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "hours": "Mardi 8h-16h",
+   "booking": "Accès libre ; la plupart des producteurs acceptent la carte, certains seulement le liquide.",
+   "crowd": "Venir à l'ouverture pour le meilleur choix ; les dernières heures, on trouve parfois des prix cassés.",
+   "about": "Marché de producteurs GrowNYC. Saisonnier : de juin à la mi-décembre (15 déc. en 2026).",
+   "tags": [
+    "Marché",
+    "Marché fermier",
+    "Produits frais",
+    "Gratuit"
+   ],
+   "rating": "",
+   "verification": "Vérifié le 10 déc. 2026 sur la carte GrowNYC (jours, horaires, saison)",
+   "sources": [
+    "https://grownyc.org/locations/ (carte des Greenmarkets, relevée le 10 déc. 2026)",
+    "https://www.nyctourism.com/articles/best-farmers-markets-new-york-city/"
+   ],
+   "url": "https://www.grownyc.org/greenmarkets",
+   "gf": "100",
+   "gfLabel": "100 % GF",
+   "gfNote": "Produits bruts de la ferme : fruits, légumes, œufs, fromages, viandes (pains et pâtisseries contiennent du gluten).",
+   "seasons": [
+    "Printemps",
+    "Été",
+    "Automne"
+   ],
+   "toConfirm": false,
+   "mapsQuery": "Greenmarket de Fort Washington, W 168th St et Fort Washington Ave, New York, NY 10032",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Marché fermier",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.8414,
+     "lng": -73.9415
+    }
+   ],
+   "walk103": null,
+   "shelter": "dehors",
+   "openHours": {
+    "1": [
+     [
+      480,
+      960
+     ]
+    ]
+   },
+   "desc": "Fruits et légumes de saison, œufs, fromages, viandes, pains et fleurs des fermes de la région (New York, New Jersey, Pennsylvanie), vendus par ceux qui les produisent."
+  },
+  {
+   "id": "r769",
+   "name": "Greenmarket d'Abingdon Square (West Village)",
+   "category": "Courses & Monde",
+   "zone": "Downtown",
+   "address": "Hudson St et W 12th St, New York, NY 10014",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "hours": "Samedi 8h-14h",
+   "booking": "Accès libre ; la plupart des producteurs acceptent la carte, certains seulement le liquide.",
+   "crowd": "Venir à l'ouverture pour le meilleur choix ; les dernières heures, on trouve parfois des prix cassés.",
+   "about": "Marché de producteurs GrowNYC. Toute l'année.",
+   "tags": [
+    "Marché",
+    "Marché fermier",
+    "Produits frais",
+    "Gratuit"
+   ],
+   "rating": "",
+   "verification": "Vérifié le 10 déc. 2026 sur la carte GrowNYC (jours, horaires, saison)",
+   "sources": [
+    "https://grownyc.org/locations/ (carte des Greenmarkets, relevée le 10 déc. 2026)",
+    "https://www.nyctourism.com/articles/best-farmers-markets-new-york-city/"
+   ],
+   "url": "https://www.grownyc.org/greenmarkets",
+   "gf": "100",
+   "gfLabel": "100 % GF",
+   "gfNote": "Produits bruts de la ferme : fruits, légumes, œufs, fromages, viandes (pains et pâtisseries contiennent du gluten).",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "Greenmarket d'Abingdon Square (West Village), Hudson St et W 12th St, New York, NY 10014",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Marché fermier",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7372,
+     "lng": -74.0053
+    }
+   ],
+   "walk103": null,
+   "shelter": "dehors",
+   "openHours": {
+    "5": [
+     [
+      480,
+      840
+     ]
+    ]
+   },
+   "desc": "Fruits et légumes de saison, œufs, fromages, viandes, pains et fleurs des fermes de la région (New York, New Jersey, Pennsylvanie), vendus par ceux qui les produisent. Petit marché de quartier du West Village."
+  },
+  {
+   "id": "r770",
+   "name": "Greenmarket de Tompkins Square (East Village)",
+   "category": "Courses & Monde",
+   "zone": "Downtown",
+   "address": "Avenue A et E 7th St, New York, NY 10009",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "hours": "Dimanche 9h-16h",
+   "booking": "Accès libre ; la plupart des producteurs acceptent la carte, certains seulement le liquide.",
+   "crowd": "Venir à l'ouverture pour le meilleur choix ; les dernières heures, on trouve parfois des prix cassés.",
+   "about": "Marché de producteurs GrowNYC. Toute l'année.",
+   "tags": [
+    "Marché",
+    "Marché fermier",
+    "Produits frais",
+    "Gratuit"
+   ],
+   "rating": "",
+   "verification": "Vérifié le 10 déc. 2026 sur la carte GrowNYC (jours, horaires, saison)",
+   "sources": [
+    "https://grownyc.org/locations/ (carte des Greenmarkets, relevée le 10 déc. 2026)",
+    "https://www.nyctourism.com/articles/best-farmers-markets-new-york-city/"
+   ],
+   "url": "https://www.grownyc.org/greenmarkets",
+   "gf": "100",
+   "gfLabel": "100 % GF",
+   "gfNote": "Produits bruts de la ferme : fruits, légumes, œufs, fromages, viandes (pains et pâtisseries contiennent du gluten).",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "Greenmarket de Tompkins Square (East Village), Avenue A et E 7th St, New York, NY 10009",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Marché fermier",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7262,
+     "lng": -73.9838
+    }
+   ],
+   "walk103": null,
+   "shelter": "dehors",
+   "openHours": {
+    "6": [
+     [
+      540,
+      960
+     ]
+    ]
+   },
+   "desc": "Fruits et légumes de saison, œufs, fromages, viandes, pains et fleurs des fermes de la région (New York, New Jersey, Pennsylvanie), vendus par ceux qui les produisent."
+  },
+  {
+   "id": "r771",
+   "name": "Greenmarket de Tribeca",
+   "category": "Courses & Monde",
+   "zone": "Downtown",
+   "address": "Greenwich St, entre Chambers et Duane St, New York, NY 10013",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "hours": "Samedi 8h-14h",
+   "booking": "Accès libre ; la plupart des producteurs acceptent la carte, certains seulement le liquide.",
+   "crowd": "Venir à l'ouverture pour le meilleur choix ; les dernières heures, on trouve parfois des prix cassés.",
+   "about": "Marché de producteurs GrowNYC. Toute l'année.",
+   "tags": [
+    "Marché",
+    "Marché fermier",
+    "Produits frais",
+    "Gratuit"
+   ],
+   "rating": "",
+   "verification": "Vérifié le 10 déc. 2026 sur la carte GrowNYC (jours, horaires, saison)",
+   "sources": [
+    "https://grownyc.org/locations/ (carte des Greenmarkets, relevée le 10 déc. 2026)",
+    "https://www.nyctourism.com/articles/best-farmers-markets-new-york-city/"
+   ],
+   "url": "https://www.grownyc.org/greenmarkets",
+   "gf": "100",
+   "gfLabel": "100 % GF",
+   "gfNote": "Produits bruts de la ferme : fruits, légumes, œufs, fromages, viandes (pains et pâtisseries contiennent du gluten).",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "Greenmarket de Tribeca, Greenwich St, entre Chambers et Duane St, New York, NY 10013",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Marché fermier",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7162,
+     "lng": -74.0107
+    }
+   ],
+   "walk103": null,
+   "shelter": "dehors",
+   "openHours": {
+    "5": [
+     [
+      480,
+      840
+     ]
+    ]
+   },
+   "desc": "Fruits et légumes de saison, œufs, fromages, viandes, pains et fleurs des fermes de la région (New York, New Jersey, Pennsylvanie), vendus par ceux qui les produisent."
+  },
+  {
+   "id": "r772",
+   "name": "Greenmarket de Stuyvesant Town",
+   "category": "Courses & Monde",
+   "zone": "Downtown",
+   "address": "Stuyvesant Oval, au centre de Stuyvesant Town (entre 14th et 20th St, 1st Ave et Ave C), New York, NY 10009",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "hours": "Dimanche 9h30-16h",
+   "booking": "Accès libre ; la plupart des producteurs acceptent la carte, certains seulement le liquide.",
+   "crowd": "Venir à l'ouverture pour le meilleur choix ; les dernières heures, on trouve parfois des prix cassés.",
+   "about": "Marché de producteurs GrowNYC. Saisonnier : de mai à la mi-décembre (13 déc. en 2026).",
+   "tags": [
+    "Marché",
+    "Marché fermier",
+    "Produits frais",
+    "Gratuit"
+   ],
+   "rating": "",
+   "verification": "Vérifié le 10 déc. 2026 sur la carte GrowNYC (jours, horaires, saison)",
+   "sources": [
+    "https://grownyc.org/locations/ (carte des Greenmarkets, relevée le 10 déc. 2026)",
+    "https://www.nyctourism.com/articles/best-farmers-markets-new-york-city/"
+   ],
+   "url": "https://www.grownyc.org/greenmarkets",
+   "gf": "100",
+   "gfLabel": "100 % GF",
+   "gfNote": "Produits bruts de la ferme : fruits, légumes, œufs, fromages, viandes (pains et pâtisseries contiennent du gluten).",
+   "seasons": [
+    "Printemps",
+    "Été",
+    "Automne"
+   ],
+   "toConfirm": false,
+   "mapsQuery": "Greenmarket de Stuyvesant Town, Stuyvesant Oval, au centre de Stuyvesant Town",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Marché fermier",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7318,
+     "lng": -73.9783
+    }
+   ],
+   "walk103": null,
+   "shelter": "dehors",
+   "openHours": {
+    "6": [
+     [
+      570,
+      960
+     ]
+    ]
+   },
+   "desc": "Fruits et légumes de saison, œufs, fromages, viandes, pains et fleurs des fermes de la région (New York, New Jersey, Pennsylvanie), vendus par ceux qui les produisent."
+  },
+  {
+   "id": "r773",
+   "name": "Greenmarket de Dag Hammarskjold Plaza (près de l'ONU)",
+   "category": "Courses & Monde",
+   "zone": "Midtown",
+   "address": "E 47th St, entre 1st et 2nd Ave, New York, NY 10017",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "hours": "Mercredi 8h-15h",
+   "booking": "Accès libre ; la plupart des producteurs acceptent la carte, certains seulement le liquide.",
+   "crowd": "Venir à l'ouverture pour le meilleur choix ; les dernières heures, on trouve parfois des prix cassés.",
+   "about": "Marché de producteurs GrowNYC. Toute l'année.",
+   "tags": [
+    "Marché",
+    "Marché fermier",
+    "Produits frais",
+    "Gratuit"
+   ],
+   "rating": "",
+   "verification": "Vérifié le 10 déc. 2026 sur la carte GrowNYC (jours, horaires, saison)",
+   "sources": [
+    "https://grownyc.org/locations/ (carte des Greenmarkets, relevée le 10 déc. 2026)",
+    "https://www.nyctourism.com/articles/best-farmers-markets-new-york-city/"
+   ],
+   "url": "https://www.grownyc.org/greenmarkets",
+   "gf": "100",
+   "gfLabel": "100 % GF",
+   "gfNote": "Produits bruts de la ferme : fruits, légumes, œufs, fromages, viandes (pains et pâtisseries contiennent du gluten).",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "Greenmarket de Dag Hammarskjold Plaza (près de l'ONU), E 47th St, entre 1st et 2nd Ave, New York, NY 10017",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Marché fermier",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7527,
+     "lng": -73.9693
+    }
+   ],
+   "walk103": null,
+   "shelter": "dehors",
+   "openHours": {
+    "2": [
+     [
+      480,
+      900
+     ]
+    ]
+   },
+   "desc": "Fruits et légumes de saison, œufs, fromages, viandes, pains et fleurs des fermes de la région (New York, New Jersey, Pennsylvanie), vendus par ceux qui les produisent."
+  },
+  {
+   "id": "r774",
+   "name": "Greenmarket de Grand Army Plaza (Prospect Park)",
+   "category": "Courses & Monde",
+   "zone": "Brooklyn",
+   "address": "Grand Army Plaza, entre Prospect Park West et Flatbush Ave, Brooklyn, NY 11238",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "hours": "Samedi 8h-16h",
+   "booking": "Accès libre ; la plupart des producteurs acceptent la carte, certains seulement le liquide.",
+   "crowd": "Venir à l'ouverture pour le meilleur choix ; les dernières heures, on trouve parfois des prix cassés.",
+   "about": "Marché de producteurs GrowNYC. Toute l'année.",
+   "tags": [
+    "Marché",
+    "Marché fermier",
+    "Produits frais",
+    "Gratuit"
+   ],
+   "rating": "",
+   "verification": "Vérifié le 10 déc. 2026 sur la carte GrowNYC (jours, horaires, saison)",
+   "sources": [
+    "https://grownyc.org/locations/ (carte des Greenmarkets, relevée le 10 déc. 2026)",
+    "https://www.nyctourism.com/articles/best-farmers-markets-new-york-city/"
+   ],
+   "url": "https://www.grownyc.org/greenmarkets",
+   "gf": "100",
+   "gfLabel": "100 % GF",
+   "gfNote": "Produits bruts de la ferme : fruits, légumes, œufs, fromages, viandes (pains et pâtisseries contiennent du gluten).",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "Greenmarket de Grand Army Plaza (Prospect Park), Grand Army Plaza, entre Prospect Park West et Flatbush Ave, Brooklyn, NY 11238",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Marché fermier",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.6725,
+     "lng": -73.9702
+    }
+   ],
+   "walk103": null,
+   "shelter": "dehors",
+   "openHours": {
+    "5": [
+     [
+      480,
+      960
+     ]
+    ]
+   },
+   "desc": "Fruits et légumes de saison, œufs, fromages, viandes, pains et fleurs des fermes de la région (New York, New Jersey, Pennsylvanie), vendus par ceux qui les produisent. Le grand marché de Brooklyn, à l'entrée de Prospect Park."
+  },
+  {
+   "id": "r775",
+   "name": "Greenmarket de Brooklyn Borough Hall",
+   "category": "Courses & Monde",
+   "zone": "Brooklyn",
+   "address": "Court St et Montague St, Brooklyn, NY 11201",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "hours": "Mardi et samedi 8h-15h",
+   "booking": "Accès libre ; la plupart des producteurs acceptent la carte, certains seulement le liquide.",
+   "crowd": "Venir à l'ouverture pour le meilleur choix ; les dernières heures, on trouve parfois des prix cassés.",
+   "about": "Marché de producteurs GrowNYC. Toute l'année.",
+   "tags": [
+    "Marché",
+    "Marché fermier",
+    "Produits frais",
+    "Gratuit"
+   ],
+   "rating": "",
+   "verification": "Vérifié le 10 déc. 2026 sur la carte GrowNYC (jours, horaires, saison)",
+   "sources": [
+    "https://grownyc.org/locations/ (carte des Greenmarkets, relevée le 10 déc. 2026)",
+    "https://www.nyctourism.com/articles/best-farmers-markets-new-york-city/"
+   ],
+   "url": "https://www.grownyc.org/greenmarkets",
+   "gf": "100",
+   "gfLabel": "100 % GF",
+   "gfNote": "Produits bruts de la ferme : fruits, légumes, œufs, fromages, viandes (pains et pâtisseries contiennent du gluten).",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "Greenmarket de Brooklyn Borough Hall, Court St et Montague St, Brooklyn, NY 11201",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Marché fermier",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.6929,
+     "lng": -73.9904
+    }
+   ],
+   "walk103": null,
+   "shelter": "dehors",
+   "openHours": {
+    "1": [
+     [
+      480,
+      900
+     ]
+    ],
+    "5": [
+     [
+      480,
+      900
+     ]
+    ]
+   },
+   "desc": "Fruits et légumes de saison, œufs, fromages, viandes, pains et fleurs des fermes de la région (New York, New Jersey, Pennsylvanie), vendus par ceux qui les produisent. Au départ de la balade de Brooklyn Heights."
+  },
+  {
+   "id": "r776",
+   "name": "Greenmarket de Fort Greene Park",
+   "category": "Courses & Monde",
+   "zone": "Brooklyn",
+   "address": "Washington Park et DeKalb Ave, Brooklyn, NY 11205",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "hours": "Samedi 8h-15h",
+   "booking": "Accès libre ; la plupart des producteurs acceptent la carte, certains seulement le liquide.",
+   "crowd": "Venir à l'ouverture pour le meilleur choix ; les dernières heures, on trouve parfois des prix cassés.",
+   "about": "Marché de producteurs GrowNYC. Toute l'année.",
+   "tags": [
+    "Marché",
+    "Marché fermier",
+    "Produits frais",
+    "Gratuit"
+   ],
+   "rating": "",
+   "verification": "Vérifié le 10 déc. 2026 sur la carte GrowNYC (jours, horaires, saison)",
+   "sources": [
+    "https://grownyc.org/locations/ (carte des Greenmarkets, relevée le 10 déc. 2026)",
+    "https://www.nyctourism.com/articles/best-farmers-markets-new-york-city/"
+   ],
+   "url": "https://www.grownyc.org/greenmarkets",
+   "gf": "100",
+   "gfLabel": "100 % GF",
+   "gfNote": "Produits bruts de la ferme : fruits, légumes, œufs, fromages, viandes (pains et pâtisseries contiennent du gluten).",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "Greenmarket de Fort Greene Park, Washington Park et DeKalb Ave, Brooklyn, NY 11205",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Marché fermier",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.6894,
+     "lng": -73.9731
+    }
+   ],
+   "walk103": null,
+   "shelter": "dehors",
+   "openHours": {
+    "5": [
+     [
+      480,
+      900
+     ]
+    ]
+   },
+   "desc": "Fruits et légumes de saison, œufs, fromages, viandes, pains et fleurs des fermes de la région (New York, New Jersey, Pennsylvanie), vendus par ceux qui les produisent."
+  },
+  {
+   "id": "r777",
+   "name": "Greenmarket de McCarren Park (Williamsburg-Greenpoint)",
+   "category": "Courses & Monde",
+   "zone": "Brooklyn",
+   "address": "Union Ave et N 12th St, Brooklyn, NY 11211",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "hours": "Samedi 8h-15h",
+   "booking": "Accès libre ; la plupart des producteurs acceptent la carte, certains seulement le liquide.",
+   "crowd": "Venir à l'ouverture pour le meilleur choix ; les dernières heures, on trouve parfois des prix cassés.",
+   "about": "Marché de producteurs GrowNYC. Toute l'année.",
+   "tags": [
+    "Marché",
+    "Marché fermier",
+    "Produits frais",
+    "Gratuit"
+   ],
+   "rating": "",
+   "verification": "Vérifié le 10 déc. 2026 sur la carte GrowNYC (jours, horaires, saison)",
+   "sources": [
+    "https://grownyc.org/locations/ (carte des Greenmarkets, relevée le 10 déc. 2026)",
+    "https://www.nyctourism.com/articles/best-farmers-markets-new-york-city/"
+   ],
+   "url": "https://www.grownyc.org/greenmarkets",
+   "gf": "100",
+   "gfLabel": "100 % GF",
+   "gfNote": "Produits bruts de la ferme : fruits, légumes, œufs, fromages, viandes (pains et pâtisseries contiennent du gluten).",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "Greenmarket de McCarren Park (Williamsburg-Greenpoint), Union Ave et N 12th St, Brooklyn, NY 11211",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Marché fermier",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.72,
+     "lng": -73.9517
+    }
+   ],
+   "walk103": null,
+   "shelter": "dehors",
+   "openHours": {
+    "5": [
+     [
+      480,
+      900
+     ]
+    ]
+   },
+   "desc": "Fruits et légumes de saison, œufs, fromages, viandes, pains et fleurs des fermes de la région (New York, New Jersey, Pennsylvanie), vendus par ceux qui les produisent."
+  },
+  {
+   "id": "r778",
+   "name": "Greenmarket de Carroll Gardens",
+   "category": "Courses & Monde",
+   "zone": "Brooklyn",
+   "address": "Carroll St, entre Smith et Court St, Brooklyn, NY 11231",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "hours": "Dimanche 8h-14h",
+   "booking": "Accès libre ; la plupart des producteurs acceptent la carte, certains seulement le liquide.",
+   "crowd": "Venir à l'ouverture pour le meilleur choix ; les dernières heures, on trouve parfois des prix cassés.",
+   "about": "Marché de producteurs GrowNYC. Toute l'année.",
+   "tags": [
+    "Marché",
+    "Marché fermier",
+    "Produits frais",
+    "Gratuit"
+   ],
+   "rating": "",
+   "verification": "Vérifié le 10 déc. 2026 sur la carte GrowNYC (jours, horaires, saison)",
+   "sources": [
+    "https://grownyc.org/locations/ (carte des Greenmarkets, relevée le 10 déc. 2026)",
+    "https://www.nyctourism.com/articles/best-farmers-markets-new-york-city/"
+   ],
+   "url": "https://www.grownyc.org/greenmarkets",
+   "gf": "100",
+   "gfLabel": "100 % GF",
+   "gfNote": "Produits bruts de la ferme : fruits, légumes, œufs, fromages, viandes (pains et pâtisseries contiennent du gluten).",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "Greenmarket de Carroll Gardens, Carroll St, entre Smith et Court St, Brooklyn, NY 11231",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Marché fermier",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.68,
+     "lng": -73.9945
+    }
+   ],
+   "walk103": null,
+   "shelter": "dehors",
+   "openHours": {
+    "6": [
+     [
+      480,
+      840
+     ]
+    ]
+   },
+   "desc": "Fruits et légumes de saison, œufs, fromages, viandes, pains et fleurs des fermes de la région (New York, New Jersey, Pennsylvanie), vendus par ceux qui les produisent."
+  },
+  {
+   "id": "r779",
+   "name": "Greenmarket de Bartel-Pritchard Square (Park Slope)",
+   "category": "Courses & Monde",
+   "zone": "Brooklyn",
+   "address": "Prospect Park West et 15th St, Brooklyn, NY 11215",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "hours": "Mercredi 8h-14h (toute l'année) ; dimanche 9h-14h de mai à décembre",
+   "booking": "Accès libre ; la plupart des producteurs acceptent la carte, certains seulement le liquide.",
+   "crowd": "Venir à l'ouverture pour le meilleur choix ; les dernières heures, on trouve parfois des prix cassés.",
+   "about": "Marché de producteurs GrowNYC. Toute l'année.",
+   "tags": [
+    "Marché",
+    "Marché fermier",
+    "Produits frais",
+    "Gratuit"
+   ],
+   "rating": "",
+   "verification": "Vérifié le 10 déc. 2026 sur la carte GrowNYC (jours, horaires, saison)",
+   "sources": [
+    "https://grownyc.org/locations/ (carte des Greenmarkets, relevée le 10 déc. 2026)",
+    "https://www.nyctourism.com/articles/best-farmers-markets-new-york-city/"
+   ],
+   "url": "https://www.grownyc.org/greenmarkets",
+   "gf": "100",
+   "gfLabel": "100 % GF",
+   "gfNote": "Produits bruts de la ferme : fruits, légumes, œufs, fromages, viandes (pains et pâtisseries contiennent du gluten).",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "Greenmarket de Bartel-Pritchard Square (Park Slope), Prospect Park West et 15th St, Brooklyn, NY 11215",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Marché fermier",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.6614,
+     "lng": -73.9796
+    }
+   ],
+   "walk103": null,
+   "shelter": "dehors",
+   "desc": "Fruits et légumes de saison, œufs, fromages, viandes, pains et fleurs des fermes de la région (New York, New Jersey, Pennsylvanie), vendus par ceux qui les produisent."
+  },
+  {
+   "id": "r780",
+   "name": "Greenmarket de Cortelyou (Ditmas Park)",
+   "category": "Courses & Monde",
+   "zone": "Brooklyn",
+   "address": "Cortelyou Rd, entre Argyle et Rugby Rd, Brooklyn, NY 11226",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "hours": "Dimanche 8h-14h",
+   "booking": "Accès libre ; la plupart des producteurs acceptent la carte, certains seulement le liquide.",
+   "crowd": "Venir à l'ouverture pour le meilleur choix ; les dernières heures, on trouve parfois des prix cassés.",
+   "about": "Marché de producteurs GrowNYC. Toute l'année.",
+   "tags": [
+    "Marché",
+    "Marché fermier",
+    "Produits frais",
+    "Gratuit"
+   ],
+   "rating": "",
+   "verification": "Vérifié le 10 déc. 2026 sur la carte GrowNYC (jours, horaires, saison)",
+   "sources": [
+    "https://grownyc.org/locations/ (carte des Greenmarkets, relevée le 10 déc. 2026)",
+    "https://www.nyctourism.com/articles/best-farmers-markets-new-york-city/"
+   ],
+   "url": "https://www.grownyc.org/greenmarkets",
+   "gf": "100",
+   "gfLabel": "100 % GF",
+   "gfNote": "Produits bruts de la ferme : fruits, légumes, œufs, fromages, viandes (pains et pâtisseries contiennent du gluten).",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "Greenmarket de Cortelyou (Ditmas Park), Cortelyou Rd, entre Argyle et Rugby Rd, Brooklyn, NY 11226",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Marché fermier",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.6405,
+     "lng": -73.9648
+    }
+   ],
+   "walk103": null,
+   "shelter": "dehors",
+   "openHours": {
+    "6": [
+     [
+      480,
+      840
+     ]
+    ]
+   },
+   "desc": "Fruits et légumes de saison, œufs, fromages, viandes, pains et fleurs des fermes de la région (New York, New Jersey, Pennsylvanie), vendus par ceux qui les produisent."
+  },
+  {
+   "id": "r781",
+   "name": "Greenmarket de Sunset Park (7e Avenue)",
+   "category": "Courses & Monde",
+   "zone": "Brooklyn",
+   "address": "7th Ave et 44th St, Brooklyn, NY 11220",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "hours": "Samedi 8h-15h",
+   "booking": "Accès libre ; la plupart des producteurs acceptent la carte, certains seulement le liquide.",
+   "crowd": "Venir à l'ouverture pour le meilleur choix ; les dernières heures, on trouve parfois des prix cassés.",
+   "about": "Marché de producteurs GrowNYC. Toute l'année.",
+   "tags": [
+    "Marché",
+    "Marché fermier",
+    "Produits frais",
+    "Gratuit"
+   ],
+   "rating": "",
+   "verification": "Vérifié le 10 déc. 2026 sur la carte GrowNYC (jours, horaires, saison)",
+   "sources": [
+    "https://grownyc.org/locations/ (carte des Greenmarkets, relevée le 10 déc. 2026)",
+    "https://www.nyctourism.com/articles/best-farmers-markets-new-york-city/"
+   ],
+   "url": "https://www.grownyc.org/greenmarkets",
+   "gf": "100",
+   "gfLabel": "100 % GF",
+   "gfNote": "Produits bruts de la ferme : fruits, légumes, œufs, fromages, viandes (pains et pâtisseries contiennent du gluten).",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "Greenmarket de Sunset Park (7e Avenue), 7th Ave et 44th St, Brooklyn, NY 11220",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Marché fermier",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.646,
+     "lng": -74.0056
+    }
+   ],
+   "walk103": null,
+   "shelter": "dehors",
+   "openHours": {
+    "5": [
+     [
+      480,
+      900
+     ]
+    ]
+   },
+   "desc": "Fruits et légumes de saison, œufs, fromages, viandes, pains et fleurs des fermes de la région (New York, New Jersey, Pennsylvanie), vendus par ceux qui les produisent."
+  },
+  {
+   "id": "r782",
+   "name": "Greenmarket de Bay Ridge",
+   "category": "Courses & Monde",
+   "zone": "Brooklyn",
+   "address": "3rd Ave et 95th St, Brooklyn, NY 11209",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "hours": "Samedi 8h-14h",
+   "booking": "Accès libre ; la plupart des producteurs acceptent la carte, certains seulement le liquide.",
+   "crowd": "Venir à l'ouverture pour le meilleur choix ; les dernières heures, on trouve parfois des prix cassés.",
+   "about": "Marché de producteurs GrowNYC. Saisonnier : de mai au 19 décembre.",
+   "tags": [
+    "Marché",
+    "Marché fermier",
+    "Produits frais",
+    "Gratuit"
+   ],
+   "rating": "",
+   "verification": "Vérifié le 10 déc. 2026 sur la carte GrowNYC (jours, horaires, saison)",
+   "sources": [
+    "https://grownyc.org/locations/ (carte des Greenmarkets, relevée le 10 déc. 2026)",
+    "https://www.nyctourism.com/articles/best-farmers-markets-new-york-city/"
+   ],
+   "url": "https://www.grownyc.org/greenmarkets",
+   "gf": "100",
+   "gfLabel": "100 % GF",
+   "gfNote": "Produits bruts de la ferme : fruits, légumes, œufs, fromages, viandes (pains et pâtisseries contiennent du gluten).",
+   "seasons": [
+    "Printemps",
+    "Été",
+    "Automne"
+   ],
+   "toConfirm": false,
+   "mapsQuery": "Greenmarket de Bay Ridge, 3rd Ave et 95th St, Brooklyn, NY 11209",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Marché fermier",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.6177,
+     "lng": -74.0342
+    }
+   ],
+   "walk103": null,
+   "shelter": "dehors",
+   "openHours": {
+    "5": [
+     [
+      480,
+      840
+     ]
+    ]
+   },
+   "desc": "Fruits et légumes de saison, œufs, fromages, viandes, pains et fleurs des fermes de la région (New York, New Jersey, Pennsylvanie), vendus par ceux qui les produisent."
+  },
+  {
+   "id": "r783",
+   "name": "Greenmarket de Jackson Heights",
+   "category": "Courses & Monde",
+   "zone": "Queens & Îles",
+   "address": "34th Ave, entre 79th et 80th St, Queens, NY 11372",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "hours": "Dimanche 8h-15h",
+   "booking": "Accès libre ; la plupart des producteurs acceptent la carte, certains seulement le liquide.",
+   "crowd": "Venir à l'ouverture pour le meilleur choix ; les dernières heures, on trouve parfois des prix cassés.",
+   "about": "Marché de producteurs GrowNYC. Toute l'année.",
+   "tags": [
+    "Marché",
+    "Marché fermier",
+    "Produits frais",
+    "Gratuit"
+   ],
+   "rating": "",
+   "verification": "Vérifié le 10 déc. 2026 sur la carte GrowNYC (jours, horaires, saison)",
+   "sources": [
+    "https://grownyc.org/locations/ (carte des Greenmarkets, relevée le 10 déc. 2026)",
+    "https://www.nyctourism.com/articles/best-farmers-markets-new-york-city/"
+   ],
+   "url": "https://www.grownyc.org/greenmarkets",
+   "gf": "100",
+   "gfLabel": "100 % GF",
+   "gfNote": "Produits bruts de la ferme : fruits, légumes, œufs, fromages, viandes (pains et pâtisseries contiennent du gluten).",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "Greenmarket de Jackson Heights, 34th Ave, entre 79th et 80th St, Queens, NY 11372",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Marché fermier",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7548,
+     "lng": -73.8867
+    }
+   ],
+   "walk103": null,
+   "shelter": "dehors",
+   "openHours": {
+    "6": [
+     [
+      480,
+      900
+     ]
+    ]
+   },
+   "desc": "Fruits et légumes de saison, œufs, fromages, viandes, pains et fleurs des fermes de la région (New York, New Jersey, Pennsylvanie), vendus par ceux qui les produisent."
+  },
+  {
+   "id": "r784",
+   "name": "Greenmarket de Forest Hills",
+   "category": "Courses & Monde",
+   "zone": "Queens & Îles",
+   "address": "Queens Blvd et 70th Ave, Queens, NY 11375",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "hours": "Dimanche 8h-14h",
+   "booking": "Accès libre ; la plupart des producteurs acceptent la carte, certains seulement le liquide.",
+   "crowd": "Venir à l'ouverture pour le meilleur choix ; les dernières heures, on trouve parfois des prix cassés.",
+   "about": "Marché de producteurs GrowNYC. Toute l'année.",
+   "tags": [
+    "Marché",
+    "Marché fermier",
+    "Produits frais",
+    "Gratuit"
+   ],
+   "rating": "",
+   "verification": "Vérifié le 10 déc. 2026 sur la carte GrowNYC (jours, horaires, saison)",
+   "sources": [
+    "https://grownyc.org/locations/ (carte des Greenmarkets, relevée le 10 déc. 2026)",
+    "https://www.nyctourism.com/articles/best-farmers-markets-new-york-city/"
+   ],
+   "url": "https://www.grownyc.org/greenmarkets",
+   "gf": "100",
+   "gfLabel": "100 % GF",
+   "gfNote": "Produits bruts de la ferme : fruits, légumes, œufs, fromages, viandes (pains et pâtisseries contiennent du gluten).",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "Greenmarket de Forest Hills, Queens Blvd et 70th Ave, Queens, NY 11375",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Marché fermier",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.721,
+     "lng": -73.8452
+    }
+   ],
+   "walk103": null,
+   "shelter": "dehors",
+   "openHours": {
+    "6": [
+     [
+      480,
+      840
+     ]
+    ]
+   },
+   "desc": "Fruits et légumes de saison, œufs, fromages, viandes, pains et fleurs des fermes de la région (New York, New Jersey, Pennsylvanie), vendus par ceux qui les produisent."
+  },
+  {
+   "id": "r785",
+   "name": "Greenmarket de Sunnyside",
+   "category": "Courses & Monde",
+   "zone": "Queens & Îles",
+   "address": "Skillman Ave, entre 42nd et 43rd St, Queens, NY 11104",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "hours": "Samedi 8h-15h",
+   "booking": "Accès libre ; la plupart des producteurs acceptent la carte, certains seulement le liquide.",
+   "crowd": "Venir à l'ouverture pour le meilleur choix ; les dernières heures, on trouve parfois des prix cassés.",
+   "about": "Marché de producteurs GrowNYC. Toute l'année.",
+   "tags": [
+    "Marché",
+    "Marché fermier",
+    "Produits frais",
+    "Gratuit"
+   ],
+   "rating": "",
+   "verification": "Vérifié le 10 déc. 2026 sur la carte GrowNYC (jours, horaires, saison)",
+   "sources": [
+    "https://grownyc.org/locations/ (carte des Greenmarkets, relevée le 10 déc. 2026)",
+    "https://www.nyctourism.com/articles/best-farmers-markets-new-york-city/"
+   ],
+   "url": "https://www.grownyc.org/greenmarkets",
+   "gf": "100",
+   "gfLabel": "100 % GF",
+   "gfNote": "Produits bruts de la ferme : fruits, légumes, œufs, fromages, viandes (pains et pâtisseries contiennent du gluten).",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "Greenmarket de Sunnyside, Skillman Ave, entre 42nd et 43rd St, Queens, NY 11104",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Marché fermier",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7467,
+     "lng": -73.9207
+    }
+   ],
+   "walk103": null,
+   "shelter": "dehors",
+   "openHours": {
+    "5": [
+     [
+      480,
+      900
+     ]
+    ]
+   },
+   "desc": "Fruits et légumes de saison, œufs, fromages, viandes, pains et fleurs des fermes de la région (New York, New Jersey, Pennsylvanie), vendus par ceux qui les produisent."
+  },
+  {
+   "id": "r786",
+   "name": "Greenmarket du MoMA PS1 (Long Island City)",
+   "category": "Courses & Monde",
+   "zone": "Queens & Îles",
+   "address": "22-25 Jackson Ave, Long Island City, NY 11101",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "hours": "Samedi 8h-15h",
+   "booking": "Accès libre ; la plupart des producteurs acceptent la carte, certains seulement le liquide.",
+   "crowd": "Venir à l'ouverture pour le meilleur choix ; les dernières heures, on trouve parfois des prix cassés.",
+   "about": "Marché de producteurs GrowNYC. Saisonnier : de mi-septembre au 19 décembre.",
+   "tags": [
+    "Marché",
+    "Marché fermier",
+    "Produits frais",
+    "Gratuit"
+   ],
+   "rating": "",
+   "verification": "Vérifié le 10 déc. 2026 sur la carte GrowNYC (jours, horaires, saison)",
+   "sources": [
+    "https://grownyc.org/locations/ (carte des Greenmarkets, relevée le 10 déc. 2026)",
+    "https://www.nyctourism.com/articles/best-farmers-markets-new-york-city/"
+   ],
+   "url": "https://www.grownyc.org/greenmarkets",
+   "gf": "100",
+   "gfLabel": "100 % GF",
+   "gfNote": "Produits bruts de la ferme : fruits, légumes, œufs, fromages, viandes (pains et pâtisseries contiennent du gluten).",
+   "seasons": [
+    "Printemps",
+    "Été",
+    "Automne"
+   ],
+   "toConfirm": false,
+   "mapsQuery": "Greenmarket du MoMA PS1 (Long Island City), 22-25 Jackson Ave, Long Island City, NY 11101",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Marché fermier",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7456,
+     "lng": -73.9476
+    }
+   ],
+   "walk103": null,
+   "shelter": "dehors",
+   "openHours": {
+    "5": [
+     [
+      480,
+      900
+     ]
+    ]
+   },
+   "desc": "Fruits et légumes de saison, œufs, fromages, viandes, pains et fleurs des fermes de la région (New York, New Jersey, Pennsylvanie), vendus par ceux qui les produisent."
+  },
+  {
+   "id": "r787",
+   "name": "Greenmarket de St. George (Staten Island)",
+   "category": "Courses & Monde",
+   "zone": "Queens & Îles",
+   "address": "St. Mark's Pl et Hyatt St, Staten Island, NY 10301",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "hours": "Samedi 8h-13h",
+   "booking": "Accès libre ; la plupart des producteurs acceptent la carte, certains seulement le liquide.",
+   "crowd": "Venir à l'ouverture pour le meilleur choix ; les dernières heures, on trouve parfois des prix cassés.",
+   "about": "Marché de producteurs GrowNYC. Toute l'année.",
+   "tags": [
+    "Marché",
+    "Marché fermier",
+    "Produits frais",
+    "Gratuit"
+   ],
+   "rating": "",
+   "verification": "Vérifié le 10 déc. 2026 sur la carte GrowNYC (jours, horaires, saison)",
+   "sources": [
+    "https://grownyc.org/locations/ (carte des Greenmarkets, relevée le 10 déc. 2026)",
+    "https://www.nyctourism.com/articles/best-farmers-markets-new-york-city/"
+   ],
+   "url": "https://www.grownyc.org/greenmarkets",
+   "gf": "100",
+   "gfLabel": "100 % GF",
+   "gfNote": "Produits bruts de la ferme : fruits, légumes, œufs, fromages, viandes (pains et pâtisseries contiennent du gluten).",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "Greenmarket de St. George (Staten Island), St. Mark's Pl et Hyatt St, Staten Island, NY 10301",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Marché fermier",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.6428,
+     "lng": -74.0774
+    }
+   ],
+   "walk103": null,
+   "shelter": "dehors",
+   "openHours": {
+    "5": [
+     [
+      480,
+      780
+     ]
+    ]
+   },
+   "desc": "Fruits et légumes de saison, œufs, fromages, viandes, pains et fleurs des fermes de la région (New York, New Jersey, Pennsylvanie), vendus par ceux qui les produisent. À 5 minutes du terminal du Staten Island Ferry : un aller gratuit en bateau, un marché, un retour."
+  },
+  {
+   "id": "r788",
+   "name": "Greenmarket du Rockefeller Center",
+   "category": "Courses & Monde",
+   "zone": "Midtown",
+   "address": "Rockefeller Plaza, W 50th St, New York, NY 10020",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "hours": "Mercredi (saison 2026 : du 12 août au 4 novembre)",
+   "booking": "Accès libre ; la plupart des producteurs acceptent la carte, certains seulement le liquide.",
+   "crowd": "Venir à l'ouverture pour le meilleur choix ; les dernières heures, on trouve parfois des prix cassés.",
+   "about": "Marché de producteurs GrowNYC. Saisonnier : d'août à début novembre.",
+   "tags": [
+    "Marché",
+    "Marché fermier",
+    "Produits frais",
+    "Gratuit"
+   ],
+   "rating": "",
+   "verification": "Vérifié le 10 déc. 2026 sur la carte GrowNYC (jours, horaires, saison)",
+   "sources": [
+    "https://grownyc.org/locations/ (carte des Greenmarkets, relevée le 10 déc. 2026)",
+    "https://www.nyctourism.com/articles/best-farmers-markets-new-york-city/"
+   ],
+   "url": "https://www.grownyc.org/greenmarkets",
+   "gf": "100",
+   "gfLabel": "100 % GF",
+   "gfNote": "Produits bruts de la ferme : fruits, légumes, œufs, fromages, viandes (pains et pâtisseries contiennent du gluten).",
+   "seasons": [
+    "Printemps",
+    "Été",
+    "Automne"
+   ],
+   "toConfirm": false,
+   "mapsQuery": "Greenmarket du Rockefeller Center, Rockefeller Plaza, W 50th St, New York, NY 10020",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Marché fermier",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7588,
+     "lng": -73.9789
+    }
+   ],
+   "walk103": null,
+   "shelter": "dehors",
+   "desc": "Fruits et légumes de saison, œufs, fromages, viandes, pains et fleurs des fermes de la région (New York, New Jersey, Pennsylvanie), vendus par ceux qui les produisent."
+  },
+  {
+   "id": "r789",
+   "name": "Greenmarket de City Hall",
+   "category": "Courses & Monde",
+   "zone": "Downtown",
+   "address": "Centre St et Chambers St, New York, NY 10007",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "hours": "Mardi (saison 2026 : du 5 mai au 24 novembre)",
+   "booking": "Accès libre ; la plupart des producteurs acceptent la carte, certains seulement le liquide.",
+   "crowd": "Venir à l'ouverture pour le meilleur choix ; les dernières heures, on trouve parfois des prix cassés.",
+   "about": "Marché de producteurs GrowNYC. Saisonnier : de mai à fin novembre.",
+   "tags": [
+    "Marché",
+    "Marché fermier",
+    "Produits frais",
+    "Gratuit"
+   ],
+   "rating": "",
+   "verification": "Vérifié le 10 déc. 2026 sur la carte GrowNYC (jours, horaires, saison)",
+   "sources": [
+    "https://grownyc.org/locations/ (carte des Greenmarkets, relevée le 10 déc. 2026)",
+    "https://www.nyctourism.com/articles/best-farmers-markets-new-york-city/"
+   ],
+   "url": "https://www.grownyc.org/greenmarkets",
+   "gf": "100",
+   "gfLabel": "100 % GF",
+   "gfNote": "Produits bruts de la ferme : fruits, légumes, œufs, fromages, viandes (pains et pâtisseries contiennent du gluten).",
+   "seasons": [
+    "Printemps",
+    "Été",
+    "Automne"
+   ],
+   "toConfirm": false,
+   "mapsQuery": "Greenmarket de City Hall, Centre St et Chambers St, New York, NY 10007",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Marché fermier",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7133,
+     "lng": -74.0038
+    }
+   ],
+   "walk103": null,
+   "shelter": "dehors",
+   "desc": "Fruits et légumes de saison, œufs, fromages, viandes, pains et fleurs des fermes de la région (New York, New Jersey, Pennsylvanie), vendus par ceux qui les produisent."
+  },
+  {
+   "id": "r790",
+   "name": "Greenmarket de Bowling Green",
+   "category": "Courses & Monde",
+   "zone": "Downtown",
+   "address": "Broadway et Battery Pl, New York, NY 10004",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "hours": "Mardi (saison 2026 : du 5 mai au 24 novembre)",
+   "booking": "Accès libre ; la plupart des producteurs acceptent la carte, certains seulement le liquide.",
+   "crowd": "Venir à l'ouverture pour le meilleur choix ; les dernières heures, on trouve parfois des prix cassés.",
+   "about": "Marché de producteurs GrowNYC. Saisonnier : de mai à fin novembre.",
+   "tags": [
+    "Marché",
+    "Marché fermier",
+    "Produits frais",
+    "Gratuit"
+   ],
+   "rating": "",
+   "verification": "Vérifié le 10 déc. 2026 sur la carte GrowNYC (jours, horaires, saison)",
+   "sources": [
+    "https://grownyc.org/locations/ (carte des Greenmarkets, relevée le 10 déc. 2026)",
+    "https://www.nyctourism.com/articles/best-farmers-markets-new-york-city/"
+   ],
+   "url": "https://www.grownyc.org/greenmarkets",
+   "gf": "100",
+   "gfLabel": "100 % GF",
+   "gfNote": "Produits bruts de la ferme : fruits, légumes, œufs, fromages, viandes (pains et pâtisseries contiennent du gluten).",
+   "seasons": [
+    "Printemps",
+    "Été",
+    "Automne"
+   ],
+   "toConfirm": false,
+   "mapsQuery": "Greenmarket de Bowling Green, Broadway et Battery Pl, New York, NY 10004",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Marché fermier",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7048,
+     "lng": -74.014
+    }
+   ],
+   "walk103": null,
+   "shelter": "dehors",
+   "desc": "Fruits et légumes de saison, œufs, fromages, viandes, pains et fleurs des fermes de la région (New York, New Jersey, Pennsylvanie), vendus par ceux qui les produisent."
+  },
+  {
+   "id": "r791",
+   "name": "Greenmarket de Domino Park (Williamsburg)",
+   "category": "Courses & Monde",
+   "zone": "Brooklyn",
+   "address": "River St, entre S 2nd et S 3rd St, Brooklyn, NY 11249",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "hours": "Dimanche (saison 2026 : du 14 juin au 22 novembre)",
+   "booking": "Accès libre ; la plupart des producteurs acceptent la carte, certains seulement le liquide.",
+   "crowd": "Venir à l'ouverture pour le meilleur choix ; les dernières heures, on trouve parfois des prix cassés.",
+   "about": "Marché de producteurs GrowNYC. Saisonnier : de mi-juin à fin novembre.",
+   "tags": [
+    "Marché",
+    "Marché fermier",
+    "Produits frais",
+    "Gratuit"
+   ],
+   "rating": "",
+   "verification": "Vérifié le 10 déc. 2026 sur la carte GrowNYC (jours, horaires, saison)",
+   "sources": [
+    "https://grownyc.org/locations/ (carte des Greenmarkets, relevée le 10 déc. 2026)",
+    "https://www.nyctourism.com/articles/best-farmers-markets-new-york-city/"
+   ],
+   "url": "https://www.grownyc.org/greenmarkets",
+   "gf": "100",
+   "gfLabel": "100 % GF",
+   "gfNote": "Produits bruts de la ferme : fruits, légumes, œufs, fromages, viandes (pains et pâtisseries contiennent du gluten).",
+   "seasons": [
+    "Printemps",
+    "Été",
+    "Automne"
+   ],
+   "toConfirm": false,
+   "mapsQuery": "Greenmarket de Domino Park (Williamsburg), River St, entre S 2nd et S 3rd St, Brooklyn, NY 11249",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Marché fermier",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7138,
+     "lng": -73.9684
+    }
+   ],
+   "walk103": null,
+   "shelter": "dehors",
+   "desc": "Fruits et légumes de saison, œufs, fromages, viandes, pains et fleurs des fermes de la région (New York, New Jersey, Pennsylvanie), vendus par ceux qui les produisent."
   }
  ]
 }

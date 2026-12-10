@@ -158,6 +158,7 @@ export async function openDetail(id, onChange) {
         ${fact("Horaires", esc(p.hours) + openLine(p))}
         ${fact("Par temps de pluie", esc(SHELTER[p.shelter] || ""))}
         ${fact("Réserver", esc(p.booking))}
+        ${fact("Éviter la foule", esc(p.crowd || ""))}
         ${fact("Budget", esc([p.price, p.priceNote].filter(Boolean).join(" · ")))}
         ${fact("Sans gluten", gfText)}
         ${fact("Occasions", esc((p.tags || []).join(" · ")))}
