@@ -3240,14 +3240,14 @@
     // view in its entirety. If `inside` (optional) is set to `true`, the method
     // instead returns the minimum zoom level on which the map view fits into
     // the given bounds in its entirety.
-    getBoundsZoom: function(bounds, inside, padding) {
+    getBoundsZoom: function(bounds, inside2, padding) {
       bounds = toLatLngBounds(bounds);
       padding = toPoint(padding || [0, 0]);
-      var zoom2 = this.getZoom() || 0, min = this.getMinZoom(), max = this.getMaxZoom(), nw = bounds.getNorthWest(), se = bounds.getSouthEast(), size = this.getSize().subtract(padding), boundsSize = toBounds(this.project(se, zoom2), this.project(nw, zoom2)).getSize(), snap = Browser.any3d ? this.options.zoomSnap : 1, scalex = size.x / boundsSize.x, scaley = size.y / boundsSize.y, scale2 = inside ? Math.max(scalex, scaley) : Math.min(scalex, scaley);
+      var zoom2 = this.getZoom() || 0, min = this.getMinZoom(), max = this.getMaxZoom(), nw = bounds.getNorthWest(), se = bounds.getSouthEast(), size = this.getSize().subtract(padding), boundsSize = toBounds(this.project(se, zoom2), this.project(nw, zoom2)).getSize(), snap = Browser.any3d ? this.options.zoomSnap : 1, scalex = size.x / boundsSize.x, scaley = size.y / boundsSize.y, scale2 = inside2 ? Math.max(scalex, scaley) : Math.min(scalex, scaley);
       zoom2 = this.getScaleZoom(scale2, zoom2);
       if (snap) {
         zoom2 = Math.round(zoom2 / (snap / 100)) * (snap / 100);
-        zoom2 = inside ? Math.ceil(zoom2 / snap) * snap : Math.floor(zoom2 / snap) * snap;
+        zoom2 = inside2 ? Math.ceil(zoom2 / snap) * snap : Math.floor(zoom2 / snap) * snap;
       }
       return Math.max(min, Math.min(max, zoom2));
     },
@@ -4930,7 +4930,7 @@
     return isFlat(latlngs);
   }
   function polylineCenter(latlngs, crs) {
-    var i, halfDist, segDist, dist, p1, p2, ratio, center;
+    var i, halfDist, segDist2, dist, p1, p2, ratio, center;
     if (!latlngs || latlngs.length === 0) {
       throw new Error("latlngs not passed");
     }
@@ -4959,10 +4959,10 @@
       for (i = 0, dist = 0; i < len - 1; i++) {
         p1 = points[i];
         p2 = points[i + 1];
-        segDist = p1.distanceTo(p2);
-        dist += segDist;
+        segDist2 = p1.distanceTo(p2);
+        dist += segDist2;
         if (dist > halfDist) {
-          ratio = (dist - halfDist) / segDist;
+          ratio = (dist - halfDist) / segDist2;
           center = [
             p2.x - ratio * (p2.x - p1.x),
             p2.y - ratio * (p2.y - p1.y)
@@ -6107,6 +6107,9 @@
       this._updateBounds();
     }
   });
+  function circle(latlng, options3, legacyOptions) {
+    return new Circle(latlng, options3, legacyOptions);
+  }
   var Polyline = Path.extend({
     // @section
     // @aka Polyline options
@@ -6363,7 +6366,7 @@
     },
     // Needed by the `Canvas` renderer for interactivity
     _containsPoint: function(p) {
-      var inside = false, part, p1, p2, i, j, k, len, len2;
+      var inside2 = false, part, p1, p2, i, j, k, len, len2;
       if (!this._pxBounds || !this._pxBounds.contains(p)) {
         return false;
       }
@@ -6373,13 +6376,16 @@
           p1 = part[j];
           p2 = part[k];
           if (p1.y > p.y !== p2.y > p.y && p.x < (p2.x - p1.x) * (p.y - p1.y) / (p2.y - p1.y) + p1.x) {
-            inside = !inside;
+            inside2 = !inside2;
           }
         }
       }
-      return inside || Polyline.prototype._containsPoint.call(this, p, true);
+      return inside2 || Polyline.prototype._containsPoint.call(this, p, true);
     }
   });
+  function polygon(latlngs, options3) {
+    return new Polygon(latlngs, options3);
+  }
   var GeoJSON = FeatureGroup.extend({
     /* @section
      * @aka GeoJSON options
@@ -10082,6 +10088,163 @@
   Map2.TapHold = TapHold;
   Map2.TouchZoom = TouchZoom;
 
+  // js/zones.js
+  var ZONES_PERIOD = "janv. 2025 \xE0 sept. 2026";
+  var CIRCLES = [
+    [40.85844, -73.89394, 527, 13],
+    [40.65842, -73.91539, 424, 13],
+    [40.84572, -73.88591, 381, 12],
+    [40.81893, -73.94142, 600, 12],
+    [40.81306, -73.92324, 260, 11],
+    [40.67127, -73.91393, 270, 9],
+    [40.88735, -73.84719, 206, 8],
+    [40.80932, -73.91995, 425, 8],
+    [40.67788, -73.92552, 494, 8],
+    [40.86619, -73.89647, 426, 7],
+    [40.66983, -73.90732, 406, 7],
+    [40.85261, -73.88397, 350, 7],
+    [40.82959, -73.87496, 265, 6],
+    [40.65207, -73.92992, 305, 6],
+    [40.66538, -73.90432, 190, 6],
+    [40.79969, -73.94963, 257, 6],
+    [40.57413, -73.99585, 317, 6],
+    [40.6952, -73.9753, 200, 5],
+    [40.67332, -73.87271, 255, 5],
+    [40.67136, -73.88181, 150, 5],
+    [40.67502, -73.93833, 245, 5],
+    [40.65584, -73.88815, 343, 5],
+    [40.82217, -73.91176, 150, 5],
+    [40.67847, -73.9117, 211, 5],
+    [40.81371, -73.91643, 186, 5],
+    [40.83321, -73.8628, 264, 5],
+    [40.84416, -73.90061, 150, 5],
+    [40.85349, -73.90021, 206, 5],
+    [40.81669, -73.86602, 242, 5],
+    [40.81663, -73.88796, 274, 5],
+    [40.78894, -73.94562, 334, 5],
+    [40.82334, -73.92576, 281, 5],
+    [40.8672, -73.92157, 312, 5],
+    [40.67915, -73.88566, 273, 4],
+    [40.84603, -73.90959, 231, 4],
+    [40.71314, -73.98158, 150, 4],
+    [40.83145, -73.89713, 248, 4],
+    [40.81615, -73.94544, 182, 4],
+    [40.73806, -73.86368, 208, 4],
+    [40.79523, -73.94833, 195, 4],
+    [40.66228, -73.91078, 162, 4],
+    [40.69621, -73.94864, 178, 4],
+    [40.85344, -73.90412, 171, 4],
+    [40.87536, -73.85011, 223, 4],
+    [40.82291, -73.87004, 150, 4],
+    [40.82456, -73.9043, 294, 4],
+    [40.84857, -73.90327, 253, 4],
+    [40.84693, -73.92227, 208, 4],
+    [40.69912, -73.94192, 357, 4],
+    [40.69842, -73.8065, 150, 4],
+    [40.83784, -73.91963, 150, 3],
+    [40.80265, -73.95162, 161, 3],
+    [40.57711, -74.00128, 196, 3],
+    [40.81038, -73.93691, 160, 3],
+    [40.66227, -73.92715, 150, 3],
+    [40.70694, -73.94971, 150, 3],
+    [40.88284, -73.83256, 201, 3],
+    [40.66615, -73.89906, 195, 3],
+    [40.64885, -73.95102, 150, 3],
+    [40.69579, -73.91843, 173, 3],
+    [40.84034, -73.89886, 150, 3],
+    [40.82922, -73.9381, 150, 3],
+    [40.65365, -73.96278, 169, 3],
+    [40.64861, -73.90526, 150, 3],
+    [40.83375, -73.92743, 187, 3],
+    [40.6765, -73.89175, 259, 3],
+    [40.85435, -73.89195, 181, 3],
+    [40.86913, -73.9015, 185, 3],
+    [40.81601, -73.90821, 150, 3],
+    [40.82548, -73.95115, 240, 3],
+    [40.68848, -73.9459, 169, 3],
+    [40.83985, -73.88061, 204, 3],
+    [40.81667, -73.90423, 218, 3],
+    [40.8283, -73.90012, 208, 3],
+    [40.80854, -73.95238, 157, 3],
+    [40.8342, -73.90528, 150, 3],
+    [40.64078, -73.94866, 177, 3],
+    [40.65993, -73.90696, 247, 3],
+    [40.84812, -73.913, 238, 3],
+    [40.69045, -73.95907, 180, 3],
+    [40.83856, -73.91437, 156, 3],
+    [40.83525, -73.9083, 150, 3],
+    [40.58785, -73.80881, 225, 3],
+    [40.84174, -73.88512, 166, 3],
+    [40.60225, -73.75258, 257, 3],
+    [40.59712, -73.94125, 150, 3],
+    [40.66932, -73.92968, 208, 3],
+    [40.66876, -73.93298, 233, 3],
+    [40.6768, -73.93408, 153, 3],
+    [40.83013, -73.91442, 154, 3],
+    [40.67109, -73.92627, 227, 3],
+    [40.85276, -73.91005, 194, 3],
+    [40.8246, -73.89256, 208, 3],
+    [40.78983, -73.97346, 248, 3],
+    [40.65539, -73.90968, 155, 3],
+    [40.82427, -73.91371, 184, 3],
+    [40.81771, -73.92397, 150, 3],
+    [40.68548, -73.87237, 239, 3],
+    [40.63763, -73.89692, 222, 3],
+    [40.62352, -74.08257, 175, 3],
+    [40.86615, -73.91849, 211, 3],
+    [40.79485, -73.93704, 208, 3]
+  ];
+  var AREAS = [
+    {
+      name: "Washington Houses (E 97th \xE0 E 104th St, entre 2nd et 3rd Ave)",
+      why: "Agressions et vols avec violence r\xE9p\xE9t\xE9s, fusillades en 2024 et 2025, rivalit\xE9 de bandes document\xE9e.",
+      poly: [[40.785888, -73.948828], [40.784945, -73.946592], [40.789317, -73.943398], [40.790252, -73.945638]]
+    },
+    {
+      name: "East 102nd Street, de Lexington \xE0 1st Ave",
+      why: "Rue la plus touch\xE9e du secteur par les agressions (plaintes NYPD 2025-2026), le long des Washington et East River Houses.",
+      line: [[40.78969, -73.948155], [40.78706, -73.941936]]
+    },
+    {
+      name: "Carver Houses (E 99th \xE0 E 106th St, entre Madison et Park Ave)",
+      why: "Agressions r\xE9p\xE9t\xE9es dans la cit\xE9 et ses abords (plaintes NYPD 2025-2026).",
+      poly: [[40.789182, -73.952742], [40.788496, -73.95113], [40.792928, -73.9479], [40.793616, -73.949506]]
+    }
+  ];
+  var M_LAT = 111320;
+  var M_LNG = 84300;
+  var xy = (p, o) => [(p[1] - o[1]) * M_LNG, (p[0] - o[0]) * M_LAT];
+  function segDist(p, a, b) {
+    const [px, py] = xy(p, a), [bx, by] = xy(b, a);
+    const t = Math.max(0, Math.min(1, (px * bx + py * by) / (bx * bx + by * by || 1)));
+    return Math.hypot(px - t * bx, py - t * by);
+  }
+  function inside(p, poly) {
+    let ok = false;
+    for (let i = 0, j = poly.length - 1; i < poly.length; j = i++) {
+      const [yi, xi] = poly[i], [yj, xj] = poly[j];
+      if (yi > p[0] !== yj > p[0] && p[1] < (xj - xi) * (p[0] - yi) / (yj - yi) + xi) ok = !ok;
+    }
+    return ok;
+  }
+  function zoneAt(lat, lng, margin = 50) {
+    const p = [lat, lng];
+    for (const a of AREAS) {
+      const pts = a.poly || a.line;
+      const edges = pts.slice(1).map((b, i) => segDist(p, pts[i], b));
+      if (a.poly) edges.push(segDist(p, pts[pts.length - 1], pts[0]));
+      if (a.poly && inside(p, a.poly) || Math.min(...edges) <= (a.line ? 30 : 0) + margin) return { name: a.name, why: a.why };
+    }
+    for (const [la, ln, r, n] of CIRCLES) {
+      if (Math.hypot((lng - ln) * M_LNG, (lat - la) * M_LAT) <= r + margin)
+        return { name: null, why: `${n} fusillades \xE0 moins de ${r} m (NYPD, ${ZONES_PERIOD}).` };
+    }
+    return null;
+  }
+  function zoneWarning(z) {
+    return `Secteur \xE0 \xE9viter le soir et la nuit${z.name ? ` : ${z.name}` : ""}. ${z.why} De jour, rester sur les grandes avenues.`;
+  }
+
   // js/map.js
   var PROVIDERS = [
     {
@@ -10113,7 +10276,19 @@
     map.attributionControl.setPrefix('<a href="https://leafletjs.com" target="_blank" rel="noopener noreferrer">Leaflet</a>');
     addTiles(map, el, 0);
     if (!navigator.onLine) offline(el);
+    drawZones(map);
     return map;
+  }
+  var ZONE_STYLE = { color: "#C0392B", weight: 1.5, dashArray: "4 4", fillColor: "#E74C3C", fillOpacity: 0.16, interactive: true };
+  function drawZones(map) {
+    const tip = (title, why) => `<strong>\u26A0\uFE0F ${esc(title)}</strong><br>\xC0 \xE9viter le soir et la nuit.<br><span class="hint">${esc(why)}</span>`;
+    for (const [lat, lng, r, n] of CIRCLES) {
+      circle([lat, lng], { ...ZONE_STYLE, radius: r }).addTo(map).bindPopup(tip("Zone \xE0 \xE9viter", `${n} fusillades \xE0 moins de ${r} m (NYPD, ${ZONES_PERIOD}).`));
+    }
+    for (const a of AREAS) {
+      const shape = a.poly ? polygon(a.poly, ZONE_STYLE) : polyline(a.line, { ...ZONE_STYLE, weight: 12, opacity: 0.45 });
+      shape.addTo(map).bindPopup(tip(a.name, a.why));
+    }
   }
   function addTiles(map, el, i) {
     const pr = PROVIDERS[i];
@@ -10867,6 +11042,7 @@
         ${url ? fact2("Site", `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(url.replace(/^https?:\/\//, ""))}</a>`) : ""}
         ${fact2("V\xE9rification", esc(p.verification))}
         ${fact2("Point de vigilance", esc(p.auditNote), "fact--audit")}
+        ${fact2("Le soir dans le quartier", esc(placeZoneWarning(p)), "fact--audit")}
       </div>
 
       <div class="btn-row">
@@ -10879,6 +11055,13 @@
     bindDetail(p, mine, onChange2);
     if (!sheet3().open) sheet3().showModal();
     if (p.pins?.length) miniMap(document.getElementById("minimap"), p);
+  }
+  function placeZoneWarning(p) {
+    for (const x of p.pins || []) {
+      const z = zoneAt(x.lat, x.lng);
+      if (z) return zoneWarning(z);
+    }
+    return "";
   }
   async function renderPhotos(placeId) {
     const box = document.getElementById("photos");
@@ -11476,6 +11659,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
       <p class="walk-start"><b>D\xE9part</b> ${esc(w.start)}</p>
       ${w.season ? `<p class="walk-season"><b>Au fil des saisons</b> ${esc(w.season)}</p>` : ""}
       ${w.safety ? `<p class="walk-safety walk-safety--${esc(w.safety.level)}"><b>${w.safety.level === "jour" ? "De jour" : "Le soir"}</b> ${esc(w.safety.text)}</p>` : ""}
+      ${walkZoneNote(w)}
       <div class="minimap walkmap" id="walkmap" role="img" aria-label="Carte du parcours : ${w.stops.length} \xE9tapes num\xE9rot\xE9es"></div>
       <ol class="stops">
         ${w.stops.map((s, i) => `
@@ -11516,6 +11700,11 @@ Ce qui n'y figure pas sera perdu.`)) return;
       return true;
     }
     return false;
+  }
+  function walkZoneNote(w) {
+    const hit = w.stops.map((s, i) => zoneAt(s.lat, s.lng) ? i + 1 : 0).filter(Boolean);
+    if (!hit.length) return "";
+    return `<p class="walk-safety walk-safety--jour"><b>Le soir</b> ${hit.length > 1 ? "Les \xE9tapes" : "L'\xE9tape"} ${hit.join(", ")} ${hit.length > 1 ? "sont" : "est"} dans un secteur \xE0 \xE9viter le soir et la nuit (en rouge sur la carte) : faire cette balade de jour.</p>`;
   }
 
   // js/help.js
