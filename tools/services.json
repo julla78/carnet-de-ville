@@ -214,7 +214,6 @@
    "Café"
   ],
   "r127": [
-   "Brunch",
    "Resto"
   ],
   "r128": [
@@ -304,6 +303,52 @@
   ],
   "r151": [
    "Resto"
+  ],
+  "r201": [
+   "Resto",
+   "Bar"
+  ],
+  "r203": [
+   "Resto",
+   "Bar"
+  ],
+  "r205": [
+   "Resto",
+   "Bar"
+  ],
+  "r206": [
+   "Resto",
+   "Bar"
+  ],
+  "r332": [
+   "Café",
+   "Bar"
+  ],
+  "r334": [
+   "Café",
+   "Bar"
+  ],
+  "r343": [
+   "Brunch",
+   "Resto"
+  ],
+  "r344": [
+   "Brunch",
+   "Resto"
+  ],
+  "r348": [
+   "Brunch",
+   "Café",
+   "Resto"
+  ],
+  "r349": [
+   "Brunch",
+   "Resto"
+  ],
+  "r350": [
+   "Brunch",
+   "Resto",
+   "Bar"
   ]
  }
 }
