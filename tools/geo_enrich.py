@@ -158,7 +158,9 @@ E = {
 }
 
 # Boîte englobante de contrôle (NYC + Hudson Valley) : toute erreur grossière saute.
-def in_bounds(p):
+def in_bounds(p, far=False):
+    if far:  # escapades « Hors de New York » : de Washington à Boston
+        return 38.8 <= p["lat"] <= 42.5 and -77.1 <= p["lng"] <= -71.0
     return 40.49 <= p["lat"] <= 41.55 and -74.27 <= p["lng"] <= -73.70
 
 import math
@@ -220,7 +222,7 @@ def main():
         cuisine, ptype, country, pins = E[pl["id"]]
         pl["cuisine"], pl["placeType"], pl["country"], pl["pins"] = cuisine, ptype, country, pins
         for p in pins:
-            assert in_bounds(p), (pl["id"], p)
+            assert in_bounds(p, pl.get("zone") == "Hors de New York"), (pl["id"], p)
         if not pins: missing.append(pl["id"])
         if pins:
             m = min(walk_minutes(p) for p in pins)
