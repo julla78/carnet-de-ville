@@ -231,7 +231,7 @@
    "gfLabel": "100 % GF",
    "gfNote": "Carte entièrement sans gluten, centrée sur le riz.",
    "booking": "Réservation conseillée (Resy).",
-   "hours": "Dîner ; horaires à vérifier sur Resy",
+   "hours": "Mer-lun dès 17h (dernière table à 21h30), fermé le mardi",
    "about": "L'izakaya kaiseki de l'équipe d'Odo (deux étoiles Michelin), version décontractée : petites assiettes à partager, ambiance animée tard le soir. Ouvert en février 2026.",
    "tags": [
     "100% GF",
@@ -245,7 +245,8 @@
    "sources": [
     "https://www.timeout.com/newyork/news/the-team-behind-two-michelin-starred-odo-opened-an-accessible-kaiseki-izakaya-in-the-east-village-021926",
     "https://blog.resy.com/2026/02/odo-east-village-nyc/",
-    "https://glutenfreeglobetrotter.com/glutenfreenyc/dedicatedglutenfreenyc/"
+    "https://glutenfreeglobetrotter.com/glutenfreenyc/dedicatedglutenfreenyc/",
+    "https://www.timeout.com/newyork/restaurants/odo-east-village"
    ],
    "_enrich": [
     "Japonaise",

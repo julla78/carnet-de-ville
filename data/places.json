@@ -20,7 +20,7 @@
    "gfLabel": "À confirmer",
    "gfNote": "Options sans gluten signalées sur la carte ; la plupart des plats adaptables sur demande, dont le Pad Thai (Atly, « Accommodating »). Cuisine partagée : préciser l'intolérance stricte.",
    "booking": "Téléphone 929-635-2456 ; walk-in et commande en ligne à confirmer.",
-   "hours": "Déjeuner 11h30-15h30, dîner 16h45-21h30 (site officiel ; jours de fermeture non indiqués)",
+   "hours": "Tous les jours 11h30-15h30 et 16h45-21h30 (Google Maps, déc. 2026)",
    "about": "Thaï contemporain soigné, idéal en semaine ou à emporter.",
    "tags": [
     "Semaine",
@@ -44,7 +44,79 @@
    "walk103": 3,
    "rating": "4,8/5 sur Google (1835 avis), relevé le 7 déc. 2026",
    "desc": "Petite salle thaïe moderne au calme, à 5 minutes de la station. Les habitués viennent pour le khao soi au steak (nouilles au curry jaune), les drunken noodles et le canard. Côté sans gluten, le pad thaï est adaptable : le demander en précisant l'intolérance. Parfait pour un dîner en semaine, entre 20 et 30 $ par personne.",
-   "shelter": "abri"
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      690,
+      930
+     ],
+     [
+      1005,
+      1290
+     ]
+    ],
+    "1": [
+     [
+      690,
+      930
+     ],
+     [
+      1005,
+      1290
+     ]
+    ],
+    "2": [
+     [
+      690,
+      930
+     ],
+     [
+      1005,
+      1290
+     ]
+    ],
+    "3": [
+     [
+      690,
+      930
+     ],
+     [
+      1005,
+      1290
+     ]
+    ],
+    "4": [
+     [
+      690,
+      930
+     ],
+     [
+      1005,
+      1290
+     ]
+    ],
+    "5": [
+     [
+      690,
+      930
+     ],
+     [
+      1005,
+      1290
+     ]
+    ],
+    "6": [
+     [
+      690,
+      930
+     ],
+     [
+      1005,
+      1290
+     ]
+    ]
+   }
   },
   {
    "id": "r002",
@@ -320,7 +392,7 @@
    "gfLabel": "Options GF sûres",
    "gfNote": "Cupcake à la banane sans gluten confirmé sur le site et établissement 100 % sans fruits à coque (autres parfums GF à confirmer).",
    "booking": "Walk-in ou commande en ligne sur bakedcravings.com ; tél. 646-590-3324.",
-   "hours": "Horaires non affichés sur la page consultée (à confirmer)",
+   "hours": "Lun-sam 11h-19h, fermé dim (Google Maps, déc. 2026)",
    "about": "Pâtisserie 100 % sans fruits à coque (nut-free) : idéale pour un petit cadeau gourmand à partager en groupe.",
    "tags": [
     "Goûter",
@@ -344,7 +416,45 @@
    "walk103": 2,
    "rating": "4,8/5 sur Google (672 avis), relevé le 7 déc. 2026",
    "desc": "Pâtisserie de quartier sans fruits à coque, réputée pour ses cupcakes, ses brownies et ses gâteaux sur commande décorés selon vos idées. Le cupcake banane existe en version sans gluten. Le bon réflexe pour un anniversaire ou un goûter à partager, avec des prix doux (cupcake autour de 4 $).",
-   "shelter": "abri"
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      660,
+      1140
+     ]
+    ],
+    "1": [
+     [
+      660,
+      1140
+     ]
+    ],
+    "2": [
+     [
+      660,
+      1140
+     ]
+    ],
+    "3": [
+     [
+      660,
+      1140
+     ]
+    ],
+    "4": [
+     [
+      660,
+      1140
+     ]
+    ],
+    "5": [
+     [
+      660,
+      1140
+     ]
+    ]
+   }
   },
   {
    "id": "r006",
@@ -632,7 +742,7 @@
    "gfLabel": "À confirmer",
    "gfNote": "Options sans gluten, végétariennes et vegan signalées (NYC Tourism) ; cuisine mexicaine à base de maïs. Préciser l'intolérance stricte.",
    "booking": "Contacter directement au (212) 828-3644 (horaires de service variables selon sources).",
-   "hours": "Horaires variables selon sources (env. 8h/9h-21h30/22h) ; à confirmer",
+   "hours": "Lun-ven 9h-21h30, sam et dim 11h-21h30 (Google Maps, déc. 2026)",
    "about": "Petit mexicain coloré et familial, réputé pour son horchata maison.",
    "tags": [
     "Semaine",
@@ -655,7 +765,51 @@
    "walk103": 11,
    "rating": "4,2/5 sur Google (534 avis), relevé le 7 déc. 2026",
    "desc": "Petit mexicain coloré et familial près de Thomas Jefferson Park. On y commande les cemitas (sandwichs de Puebla), les nachos maison, les quesatacos de birria et une margarita, ou l'horchata maison. Beaucoup de plats à base de maïs : préciser l'intolérance stricte.",
-   "shelter": "abri"
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      540,
+      1290
+     ]
+    ],
+    "1": [
+     [
+      540,
+      1290
+     ]
+    ],
+    "2": [
+     [
+      540,
+      1290
+     ]
+    ],
+    "3": [
+     [
+      540,
+      1290
+     ]
+    ],
+    "4": [
+     [
+      540,
+      1290
+     ]
+    ],
+    "5": [
+     [
+      660,
+      1290
+     ]
+    ],
+    "6": [
+     [
+      660,
+      1290
+     ]
+    ]
+   }
   },
   {
    "id": "r010",
@@ -1977,7 +2131,7 @@
    "gfLabel": "100 % GF",
    "gfNote": "Restaurant italien 100 % sans gluten (aucun blé, seigle, orge ni avoine sur place).",
    "booking": "Réservation recommandée sur Resy ou tél. (212) 475-7775. Paiement : American Express ou espèces uniquement.",
-   "hours": "Tous les jours 12h-23h (cuisine jusqu'à 21h45, 21h15 le dimanche) ; brunch week-end 12h-15h45",
+   "hours": "Tous les jours 12h-23h ; cuisine jusqu'à 21h45 (21h15 le dimanche), brunch le week-end (Google Maps, déc. 2026)",
    "about": "Sur une jolie rue arborée de Greenwich Village près de Washington Square Park.",
    "tags": [
     "100% GF",
@@ -2001,7 +2155,51 @@
    "walk103": null,
    "rating": "4,4/5 sur Google (1629 avis), relevé le 7 déc. 2026",
    "desc": "Trattoria 100 % sans gluten sur une rue arborée de Greenwich Village, près de Washington Square. Les avis citent le poulet à la parmesane, les raviolis aux champignons et à la truffe et les lasagnes. Réserver sur Resy ; paiement en espèces ou American Express seulement.",
-   "shelter": "abri"
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      720,
+      1380
+     ]
+    ],
+    "1": [
+     [
+      720,
+      1380
+     ]
+    ],
+    "2": [
+     [
+      720,
+      1380
+     ]
+    ],
+    "3": [
+     [
+      720,
+      1380
+     ]
+    ],
+    "4": [
+     [
+      720,
+      1380
+     ]
+    ],
+    "5": [
+     [
+      720,
+      1380
+     ]
+    ],
+    "6": [
+     [
+      720,
+      1380
+     ]
+    ]
+   }
   },
   {
    "id": "r028",
@@ -2209,7 +2407,7 @@
    "gfLabel": "Options GF sûres",
    "gfNote": "Pâtes fraîches sans gluten faites maison (fettuccine truffe, gnocchi) et tiramisu GF.",
    "booking": "Réservation recommandée sur palmanyc.com / OpenTable ou tél. (212) 691-2223.",
-   "hours": "Déjeuner mar-ven 11h30-14h30 ; brunch sam-dim 11h30-14h30 ; dîner mar, mer, dim 17h-22h, jeu-sam 17h-22h30 ; lundi non indiqué (site officiel)",
+   "hours": "Mar, mer et dim 11h30-14h30 et 17h-22h, jeu-sam 11h30-14h30 et 17h-22h30, fermé lun ; brunch sam-dim 11h30-14h30 (Google Maps, déc. 2026)",
    "about": "Cadre fleuri et romantique sur Cornelia Street, recommandé par @nycbutglutenfree pour une occasion spéciale.",
    "tags": [
     "Occasion spéciale",
@@ -2233,7 +2431,69 @@
    "walk103": null,
    "rating": "4,6/5 sur Google (1280 avis), relevé le 7 déc. 2026",
    "desc": "Restaurant italien fleuri et romantique sur Cornelia Street, avec un jardin caché à l'arrière. On y mange des pâtes fraîches sans gluten faites maison : fettuccine aux champignons et à la truffe, raviolis cacio e pepe, gnocchis, et un tiramisu sans gluten. Pour une occasion, 50 à 100 $ par personne.",
-   "shelter": "abri"
+   "shelter": "abri",
+   "openHours": {
+    "1": [
+     [
+      690,
+      870
+     ],
+     [
+      1020,
+      1320
+     ]
+    ],
+    "2": [
+     [
+      690,
+      870
+     ],
+     [
+      1020,
+      1320
+     ]
+    ],
+    "6": [
+     [
+      690,
+      870
+     ],
+     [
+      1020,
+      1320
+     ]
+    ],
+    "3": [
+     [
+      690,
+      870
+     ],
+     [
+      1020,
+      1350
+     ]
+    ],
+    "4": [
+     [
+      690,
+      870
+     ],
+     [
+      1020,
+      1350
+     ]
+    ],
+    "5": [
+     [
+      690,
+      870
+     ],
+     [
+      1020,
+      1350
+     ]
+    ]
+   }
   },
   {
    "id": "r032",
@@ -2425,7 +2685,7 @@
    "gfLabel": "Options GF sûres",
    "gfNote": "Pâtes fraîches maison ; le site ne mentionne pas de pâtes sans gluten. Demander s'il existe des plats GF (viandes, poissons, légumes).",
    "booking": "Réservation conseillée via terrebk.com ou tél. (718) 788-2285.",
-   "hours": "Dîner : lun-jeu 17h-22h, ven-sam 17h-23h, dim 17h-22h (site officiel)",
+   "hours": "Lun-jeu et dim 17h-22h, ven et sam 17h-23h (Google Maps, déc. 2026)",
    "about": "Trattoria de quartier chaleureuse et vins naturels à Park Slope.",
    "tags": [
     "Brooklyn",
@@ -2449,7 +2709,51 @@
    "walk103": null,
    "rating": "4,6/5 sur Google (786 avis), relevé le 7 déc. 2026",
    "desc": "Trattoria de Park Slope avec une grande carte de vins naturels, des vins orange et une cour à l'arrière. Pâtes fraîches maison (tagliolini au ragù de cerf, ragoût de sanglier) et burrata à la truffe. Pas de pâtes sans gluten affichées : viser burrata, viandes ou poissons.",
-   "shelter": "abri"
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      1020,
+      1320
+     ]
+    ],
+    "1": [
+     [
+      1020,
+      1320
+     ]
+    ],
+    "2": [
+     [
+      1020,
+      1320
+     ]
+    ],
+    "3": [
+     [
+      1020,
+      1320
+     ]
+    ],
+    "6": [
+     [
+      1020,
+      1320
+     ]
+    ],
+    "4": [
+     [
+      1020,
+      1380
+     ]
+    ],
+    "5": [
+     [
+      1020,
+      1380
+     ]
+    ]
+   }
   },
   {
    "id": "r036",
@@ -2469,7 +2773,7 @@
    "gfLabel": "À confirmer",
    "gfNote": "Bar à cocktails / lounge (petite restauration ou snacks à confirmer sur place).",
    "booking": "Réservation conseillée sur sugarmonklounge.com ou tél. (917) 409-0028.",
-   "hours": "Dès 17h en semaine (fermeture 00h ou 1h/1h30 selon jours et pages) ; à confirmer sur sugarmonklounge.com",
+   "hours": "Lun, mar et dim 17h-minuit, mer et jeu 17h-1h, ven et sam 17h-1h30 (Google Maps, déc. 2026)",
    "about": "Speakeasy artistique feutré à Harlem. Jazz live le mardi soir.",
    "tags": [
     "Jazz",
@@ -2493,7 +2797,51 @@
    "walk103": null,
    "rating": "4,7/5 sur Google (534 avis), relevé le 7 déc. 2026",
    "desc": "Speakeasy feutré de Harlem aux cocktails créatifs (18 à 22 $), dans une lumière tamisée. Le mardi soir, jazz live (participation suggérée autour de 10 $). Réserver pour être sûre d'avoir une place.",
-   "shelter": "abri"
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      1020,
+      1440
+     ]
+    ],
+    "1": [
+     [
+      1020,
+      1440
+     ]
+    ],
+    "6": [
+     [
+      1020,
+      1440
+     ]
+    ],
+    "2": [
+     [
+      1020,
+      1500
+     ]
+    ],
+    "3": [
+     [
+      1020,
+      1500
+     ]
+    ],
+    "4": [
+     [
+      1020,
+      1530
+     ]
+    ],
+    "5": [
+     [
+      1020,
+      1530
+     ]
+    ]
+   }
   },
   {
    "id": "r037",
@@ -6102,7 +6450,7 @@
    "gfLabel": "Sans objet",
    "gfNote": "Installée dans le Payne Whitney Mansion (Services culturels de l'Ambassade de France), avec un superbe rayon jeunesse.",
    "booking": "Accès libre à la librairie (contrôle de sécurité et réservation éventuelle pour événements sur albertine.com).",
-   "hours": "Mar, jeu, ven, sam 10h-18h ; fermé mercredi ; dimanche et lundi non indiqués (site officiel)",
+   "hours": "Lun, mar et jeu-dim 10h-18h, fermé mer (Google Maps, déc. 2026)",
    "about": "Un plafond étoilé époustouflant, des débats d'idées et de magnifiques livres pour enfants.",
    "tags": [
     "Librairie",
@@ -6126,7 +6474,45 @@
    ],
    "walk103": null,
    "desc": "Librairie française installée dans un hôtel particulier de la 5e Avenue, celui des Services culturels de l'Ambassade de France. On monte l'escalier pour découvrir un plafond peint d'étoiles et de constellations, des romans, des essais et un beau rayon jeunesse. Débats et rencontres réguliers, souvent gratuits.",
-   "shelter": "abri"
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      600,
+      1080
+     ]
+    ],
+    "1": [
+     [
+      600,
+      1080
+     ]
+    ],
+    "3": [
+     [
+      600,
+      1080
+     ]
+    ],
+    "4": [
+     [
+      600,
+      1080
+     ]
+    ],
+    "5": [
+     [
+      600,
+      1080
+     ]
+    ],
+    "6": [
+     [
+      600,
+      1080
+     ]
+    ]
+   }
   },
   {
    "id": "r101",
@@ -6470,7 +6856,7 @@
    "gfLabel": "À confirmer",
    "gfNote": "Sandwichs, salades et pâtisseries ; sans gluten à demander.",
    "booking": "Sans réservation.",
-   "hours": "Horaires non publiés : à vérifier avant d'y aller",
+   "hours": "Lun 7h30-18h, mar-ven 7h30-20h, sam 8h30-20h, dim 8h30-18h (Google Maps, déc. 2026)",
    "about": "Café calme avec beaucoup de prises ; happy hour le soir et scène ouverte chaque semaine.",
    "tags": [
     "Travailler",
@@ -6505,6 +6891,50 @@
    ],
    "walk103": 18,
    "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      450,
+      1080
+     ]
+    ],
+    "1": [
+     [
+      450,
+      1200
+     ]
+    ],
+    "2": [
+     [
+      450,
+      1200
+     ]
+    ],
+    "3": [
+     [
+      450,
+      1200
+     ]
+    ],
+    "4": [
+     [
+      450,
+      1200
+     ]
+    ],
+    "5": [
+     [
+      510,
+      1200
+     ]
+    ],
+    "6": [
+     [
+      510,
+      1080
+     ]
+    ]
+   },
    "desc": "Café calme dans la journée, avec beaucoup de prises, des avocado toasts, des bagels et des sandwichs. Le soir, happy hour, musique et parfois un DJ, avec une scène ouverte chaque semaine. Sans gluten à demander."
   },
   {
@@ -6683,7 +7113,7 @@
    "gfLabel": "100 % GF",
    "gfNote": "Restaurant entièrement sans gluten, approvisionné auprès de fournisseurs certifiés sans gluten.",
    "booking": "Réservation conseillée (Resy) ; 47 couverts.",
-   "hours": "Dîner tous les soirs ; le week-end à partir de 14h (à confirmer)",
+   "hours": "Mar 17h-22h, mer et jeu 17h-23h, ven 17h-minuit, sam 11h30-minuit, dim 11h30-22h, fermé lun (Google Maps, déc. 2026)",
    "about": "Cuisine d'inspiration asiatique au pied du Manhattan Bridge : grandes baies vitrées, banquettes en bois, bar en terre cuite et sol vert matcha. Ouvert fin 2025.",
    "tags": [
     "100% GF",
@@ -6720,6 +7150,44 @@
    ],
    "walk103": null,
    "shelter": "abri",
+   "openHours": {
+    "1": [
+     [
+      1020,
+      1320
+     ]
+    ],
+    "2": [
+     [
+      1020,
+      1380
+     ]
+    ],
+    "3": [
+     [
+      1020,
+      1380
+     ]
+    ],
+    "4": [
+     [
+      1020,
+      1440
+     ]
+    ],
+    "5": [
+     [
+      690,
+      1440
+     ]
+    ],
+    "6": [
+     [
+      690,
+      1320
+     ]
+    ]
+   },
    "desc": "Restaurant 100 % sans gluten d'inspiration asiatique, ouvert fin 2025 au pied du Manhattan Bridge : grandes baies vitrées, banquettes en bois et sol vert matcha. Les avis citent le tartare et le tataki de thon, le short rib et la salade de papaye. 47 couverts : réserver sur Resy."
   },
   {
@@ -6733,7 +7201,7 @@
    "gfLabel": "100 % GF",
    "gfNote": "Carte entièrement sans gluten, centrée sur le riz.",
    "booking": "Réservation conseillée (Resy).",
-   "hours": "Dîner ; horaires à vérifier sur Resy",
+   "hours": "Mer-lun dès 17h (dernière table à 21h30), fermé le mardi",
    "about": "L'izakaya kaiseki de l'équipe d'Odo (deux étoiles Michelin), version décontractée : petites assiettes à partager, ambiance animée tard le soir. Ouvert en février 2026.",
    "tags": [
     "100% GF",
@@ -6747,7 +7215,8 @@
    "sources": [
     "https://www.timeout.com/newyork/news/the-team-behind-two-michelin-starred-odo-opened-an-accessible-kaiseki-izakaya-in-the-east-village-021926",
     "https://blog.resy.com/2026/02/odo-east-village-nyc/",
-    "https://glutenfreeglobetrotter.com/glutenfreenyc/dedicatedglutenfreenyc/"
+    "https://glutenfreeglobetrotter.com/glutenfreenyc/dedicatedglutenfreenyc/",
+    "https://www.timeout.com/newyork/restaurants/odo-east-village"
    ],
    "rating": "4,6/5 sur Google (50 avis), relevé le 7 déc. 2026",
    "mapsQuery": "Odo East Village, 536 E 5th St",
@@ -6938,7 +7407,7 @@
    "gfLabel": "100 % GF",
    "gfNote": "Cuisine listée comme sans gluten ; le bar sert de la bière classique : préciser l'intolérance.",
    "booking": "Réservation possible.",
-   "hours": "Dîner et brunch le dimanche (à confirmer)",
+   "hours": "Lun 16h30-22h, mar-jeu 16h30-23h, sam 19h-minuit, dim 11h-22h, fermé ven ; restaurant casher : fermé le vendredi, rouvre le samedi soir (Google Maps, déc. 2026)",
    "about": "Mexicain de quartier sur Columbus Ave, avec brunch le dimanche.",
    "tags": [
     "100% GF",
@@ -6973,6 +7442,44 @@
    ],
    "walk103": null,
    "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      990,
+      1320
+     ]
+    ],
+    "1": [
+     [
+      990,
+      1380
+     ]
+    ],
+    "2": [
+     [
+      990,
+      1380
+     ]
+    ],
+    "3": [
+     [
+      990,
+      1380
+     ]
+    ],
+    "5": [
+     [
+      1140,
+      1440
+     ]
+    ],
+    "6": [
+     [
+      660,
+      1320
+     ]
+    ]
+   },
    "desc": "Mexicain de quartier sur Columbus Avenue, casher, apprécié pour les anniversaires et le brunch du dimanche. Guacamole et plats mexicains, avec une cuisine indiquée sans gluten. Le bar sert des bières classiques : préciser l'intolérance. Réservation possible."
   },
   {
@@ -7406,7 +7913,7 @@
    "gfLabel": "Options GF",
    "gfNote": "Pizzas sans gluten préparées dans une cuisine séparée, avec un four dédié ; bières sans gluten.",
    "booking": "Réservation en ligne possible.",
-   "hours": "Horaires à vérifier",
+   "hours": "Lun-jeu 11h-21h30, ven et sam 11h-22h30, dim 11h-21h (Google Maps, déc. 2026)",
    "about": "Pizza napolitaine au feu de bois parmi les plus réputées de la ville, et la version sans gluten tient la comparaison.",
    "tags": [
     "Dîner",
@@ -7442,6 +7949,50 @@
    ],
    "walk103": null,
    "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      660,
+      1290
+     ]
+    ],
+    "1": [
+     [
+      660,
+      1290
+     ]
+    ],
+    "2": [
+     [
+      660,
+      1290
+     ]
+    ],
+    "3": [
+     [
+      660,
+      1290
+     ]
+    ],
+    "4": [
+     [
+      660,
+      1350
+     ]
+    ],
+    "5": [
+     [
+      660,
+      1350
+     ]
+    ],
+    "6": [
+     [
+      660,
+      1260
+     ]
+    ]
+   },
    "desc": "Pizzeria napolitaine au feu de bois parmi les plus réputées de New York, dans le quartier de Wall Street. La pâte sans gluten est préparée dans une cuisine séparée et cuite dans un four dédié ; il y a même une pizza frite et des bières sans gluten. À goûter : la burrata maison à la truffe."
   },
   {
@@ -7455,7 +8006,7 @@
    "gfLabel": "Options GF",
    "gfNote": "Une trentaine de pizzas déclinables en pâte sans gluten (supplément), préparation et friteuse séparées.",
    "booking": "Sans réservation.",
-   "hours": "Horaires à vérifier",
+   "hours": "Tous les jours 11h30-22h (Google Maps, déc. 2026)",
    "about": "Pizzeria napolitaine à deux pas des théâtres : parfaite avant un spectacle, la pizza fritte en version sans gluten incluse.",
    "tags": [
     "Avant le théâtre",
@@ -7492,6 +8043,50 @@
    ],
    "walk103": null,
    "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      690,
+      1320
+     ]
+    ],
+    "1": [
+     [
+      690,
+      1320
+     ]
+    ],
+    "2": [
+     [
+      690,
+      1320
+     ]
+    ],
+    "3": [
+     [
+      690,
+      1320
+     ]
+    ],
+    "4": [
+     [
+      690,
+      1320
+     ]
+    ],
+    "5": [
+     [
+      690,
+      1320
+     ]
+    ],
+    "6": [
+     [
+      690,
+      1320
+     ]
+    ]
+   },
    "desc": "Pizzeria napolitaine à deux pas des théâtres de Broadway, parfaite avant un spectacle. Une trentaine de pizzas se déclinent en pâte sans gluten (avec supplément), préparées à part, avec friteuse séparée : on peut donc goûter la pizza frite et le calzone frit. Pas de réservation : arriver tôt les soirs de spectacle."
   },
   {
@@ -7505,7 +8100,7 @@
    "gfLabel": "100 % GF",
    "gfNote": "Restaurant entièrement sans gluten (et sans avoine) : pizzas, pâtes, plats.",
    "booking": "Réservation en ligne possible.",
-   "hours": "Ferme vers 22h30 (Google Maps)",
+   "hours": "Tous les jours 10h-22h30 (Google Maps, déc. 2026)",
    "about": "Pizzas, pâtes fraîches et plats réconfortants dans une salle de quartier détendue, sans aucun risque.",
    "tags": [
     "100% GF",
@@ -7542,6 +8137,50 @@
    ],
    "walk103": null,
    "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      600,
+      1350
+     ]
+    ],
+    "1": [
+     [
+      600,
+      1350
+     ]
+    ],
+    "2": [
+     [
+      600,
+      1350
+     ]
+    ],
+    "3": [
+     [
+      600,
+      1350
+     ]
+    ],
+    "4": [
+     [
+      600,
+      1350
+     ]
+    ],
+    "5": [
+     [
+      600,
+      1350
+     ]
+    ],
+    "6": [
+     [
+      600,
+      1350
+     ]
+    ]
+   },
    "desc": "Restaurant italien 100 % sans gluten et sans avoine dans le West Village, à l'ambiance de quartier détendue. On y mange pizzas, raviolis à la courge butternut ou au homard, poulet à la parmesane et même des bâtonnets de mozzarella. Réservation en ligne possible."
   },
   {
@@ -7555,7 +8194,7 @@
    "gfLabel": "Options GF",
    "gfNote": "Poulet frit coréen enrobé de farine de riz, friteuse dédiée ; certains accompagnements contiennent du gluten.",
    "booking": "Réservation conseillée.",
-   "hours": "Horaires à vérifier",
+   "hours": "Lun-ven 12h-15h et 17h-23h, sam et dim 11h30-15h et 17h-23h (Google Maps, déc. 2026)",
    "about": "Le temple du poulet frit coréen, en grande salle élégante, avec une impressionnante carte de champagnes : une adresse de fête.",
    "tags": [
     "Grande occasion",
@@ -7590,6 +8229,78 @@
    ],
    "walk103": null,
    "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      720,
+      900
+     ],
+     [
+      1020,
+      1380
+     ]
+    ],
+    "1": [
+     [
+      720,
+      900
+     ],
+     [
+      1020,
+      1380
+     ]
+    ],
+    "2": [
+     [
+      720,
+      900
+     ],
+     [
+      1020,
+      1380
+     ]
+    ],
+    "3": [
+     [
+      720,
+      900
+     ],
+     [
+      1020,
+      1380
+     ]
+    ],
+    "4": [
+     [
+      720,
+      900
+     ],
+     [
+      1020,
+      1380
+     ]
+    ],
+    "5": [
+     [
+      690,
+      900
+     ],
+     [
+      1020,
+      1380
+     ]
+    ],
+    "6": [
+     [
+      690,
+      900
+     ],
+     [
+      1020,
+      1380
+     ]
+    ]
+   },
    "desc": "Grande salle élégante et festive à Flatiron, dédiée au poulet frit coréen, avec une carte de champagnes impressionnante et du caviar. Le poulet est enrobé de farine de riz et cuit dans une friteuse dédiée , mais certains accompagnements contiennent du gluten : demander. Banchan, tteokbokki épicés et frozen yogurt complètent le repas. Réserver."
   },
   {
@@ -7956,7 +8667,7 @@
    "gfLabel": "Options GF",
    "gfNote": "Deux friteuses réservées au sans gluten ; plusieurs plats colombiens naturellement sans gluten.",
    "booking": "Réservation en ligne possible.",
-   "hours": "Horaires à vérifier",
+   "hours": "Lun-jeu 11h-minuit, ven 11h-1h, sam 10h-1h, dim 10h-minuit (Google Maps, déc. 2026)",
    "about": "Bistro colombien festif et coloré : patacones, arepas, cocktails, et un brunch très animé le week-end.",
    "tags": [
     "Brunch",
@@ -7991,6 +8702,50 @@
    ],
    "walk103": null,
    "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      660,
+      1440
+     ]
+    ],
+    "1": [
+     [
+      660,
+      1440
+     ]
+    ],
+    "2": [
+     [
+      660,
+      1440
+     ]
+    ],
+    "3": [
+     [
+      660,
+      1440
+     ]
+    ],
+    "4": [
+     [
+      660,
+      1500
+     ]
+    ],
+    "5": [
+     [
+      600,
+      1500
+     ]
+    ],
+    "6": [
+     [
+      600,
+      1440
+     ]
+    ]
+   },
    "desc": "Bistro colombien festif et coloré de Park Slope. Au menu : bandeja paisa à la bavette, assortiment d'empanadas, patacones, arepas, ajiaco (soupe au poulet) et cocktails, avec un happy hour et un brunch très animés. Deux friteuses sont réservées au sans gluten. Réservation en ligne."
   },
   {
@@ -8004,7 +8759,7 @@
    "gfLabel": "Options GF",
    "gfNote": "Toutes les pizzas existent en pâte sans gluten ; four à bois commun, à signaler.",
    "booking": "Sans réservation.",
-   "hours": "Horaires à vérifier",
+   "hours": "Lun-ven 17h-22h, sam et dim 10h-22h (Google Maps, déc. 2026)",
    "about": "Pizzeria au feu de bois dans un décor de brocante chaleureux, au cœur des plus belles rues de Bed-Stuy.",
    "tags": [
     "Dîner",
@@ -8039,6 +8794,50 @@
    ],
    "walk103": null,
    "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      1020,
+      1320
+     ]
+    ],
+    "1": [
+     [
+      1020,
+      1320
+     ]
+    ],
+    "2": [
+     [
+      1020,
+      1320
+     ]
+    ],
+    "3": [
+     [
+      1020,
+      1320
+     ]
+    ],
+    "4": [
+     [
+      1020,
+      1320
+     ]
+    ],
+    "5": [
+     [
+      600,
+      1320
+     ]
+    ],
+    "6": [
+     [
+      600,
+      1320
+     ]
+    ]
+   },
    "desc": "Pizzeria au feu de bois dans un décor de brocante chaleureux, avec un jardin, au cœur des plus belles rues de Bed-Stuy. À goûter : caponata et burrata, choux de Bruxelles, citronnade maison. Toutes les pizzas existent en pâte sans gluten, mais le four est commun : le signaler. Sans réservation."
   },
   {
@@ -8145,7 +8944,7 @@
    "gfLabel": "100 % GF",
    "gfNote": "Tout ce qui est préparé sur place est sans gluten (pizza, pâtes fraîches, pâtisseries) ; l'épicerie vend aussi des produits sans gluten étiquetés. Attention : le grand magasin d'en face (1505) n'est pas sans gluten.",
    "booking": "Sans réservation.",
-   "hours": "Ferme vers 21h (Google Maps)",
+   "hours": "Tous les jours 8h-21h (Google Maps, déc. 2026)",
    "about": "L'épicerie fine italienne version sans gluten : focaccia, pizzette, plats chauds et cappuccino au comptoir.",
    "tags": [
     "100% GF",
@@ -8182,6 +8981,50 @@
    ],
    "walk103": null,
    "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      480,
+      1260
+     ]
+    ],
+    "1": [
+     [
+      480,
+      1260
+     ]
+    ],
+    "2": [
+     [
+      480,
+      1260
+     ]
+    ],
+    "3": [
+     [
+      480,
+      1260
+     ]
+    ],
+    "4": [
+     [
+      480,
+      1260
+     ]
+    ],
+    "5": [
+     [
+      480,
+      1260
+     ]
+    ],
+    "6": [
+     [
+      480,
+      1260
+     ]
+    ]
+   },
    "desc": "Épicerie fine italienne entièrement sans gluten, distincte du grand magasin Agata & Valentina d'en face, qui lui ne l'est pas. Tout ce qui est préparé sur place est sans gluten : focaccia, pizzette, pâtes fraîches, plats chauds et pâtisseries, plus un rayon de produits sans gluten. On peut prendre un cappuccino au comptoir. Prix assez élevés."
   },
   {
@@ -8195,7 +9038,7 @@
    "gfLabel": "Options GF",
    "gfNote": "Carte sans gluten séparée apportée sur demande : pizzas, pâtes, socca.",
    "booking": "Réservation en ligne possible.",
-   "hours": "Horaires à vérifier",
+   "hours": "Lun et mar 12h-22h, mer 11h30-23h, jeu et ven 12h-23h, sam 11h-23h, dim 11h-22h (Google Maps, déc. 2026)",
    "about": "Cuisine niçoise et ligure à deux rues des théâtres de Broadway, idéale avant ou après un spectacle.",
    "tags": [
     "Avant le théâtre",
@@ -8230,6 +9073,50 @@
    ],
    "walk103": null,
    "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      720,
+      1320
+     ]
+    ],
+    "1": [
+     [
+      720,
+      1320
+     ]
+    ],
+    "2": [
+     [
+      690,
+      1380
+     ]
+    ],
+    "3": [
+     [
+      720,
+      1380
+     ]
+    ],
+    "4": [
+     [
+      720,
+      1380
+     ]
+    ],
+    "5": [
+     [
+      660,
+      1380
+     ]
+    ],
+    "6": [
+     [
+      660,
+      1320
+     ]
+    ]
+   },
    "desc": "Cuisine niçoise et ligure à deux rues des théâtres de Broadway. Sur demande, une carte sans gluten séparée : pizzas, pâtes (cacio e pepe), socca (farinata, la galette de pois chiche) et pain sans gluten, puis tiramisu. Idéal avant ou après un spectacle ; réservation en ligne."
   },
   {
@@ -8243,7 +9130,7 @@
    "gfLabel": "Options GF",
    "gfNote": "Tortillas 100 % maïs ancien nixtamalisé sur place ; presque toute la carte est sans gluten, le confirmer en commandant.",
    "booking": "Sans réservation.",
-   "hours": "Le soir à partir de 18h (Google Maps)",
+   "hours": "Mar-jeu 18h-22h, ven et sam 18h-23h, dim 13h-20h, fermé lun (Google Maps, déc. 2026)",
    "about": "Tortilleria et restaurant salué par le guide Michelin : maïs mexicain ancestral, tacos et cocktails au mezcal.",
    "tags": [
     "Original",
@@ -8279,6 +9166,44 @@
    ],
    "walk103": null,
    "shelter": "abri",
+   "openHours": {
+    "1": [
+     [
+      1080,
+      1320
+     ]
+    ],
+    "2": [
+     [
+      1080,
+      1320
+     ]
+    ],
+    "3": [
+     [
+      1080,
+      1320
+     ]
+    ],
+    "4": [
+     [
+      1080,
+      1380
+     ]
+    ],
+    "5": [
+     [
+      1080,
+      1380
+     ]
+    ],
+    "6": [
+     [
+      780,
+      1200
+     ]
+    ]
+   },
    "desc": "Tortilleria et restaurant de Bushwick salué par le guide Michelin, qui nixtamalise sur place des maïs mexicains anciens. On y mange tacos, ceviche, mole, guacamole et flan, avec des cocktails au mezcal. Presque toute la carte est sans gluten : le confirmer en commandant. Sans réservation."
   },
   {
@@ -8292,7 +9217,7 @@
    "gfLabel": "GF à confirmer",
    "gfNote": "Nombreuses options sans gluten (dont le pain au fromage brésilien) ; un avis signale un risque de contamination croisée.",
    "booking": "Réservation en ligne possible.",
-   "hours": "Horaires à vérifier",
+   "hours": "Lun 17h-22h, mar-jeu 12h-16h et 17h-22h, ven 12h-16h et 17h-23h, sam 10h-15h et 17h-23h, dim 10h-15h et 17h-22h (Google Maps, déc. 2026)",
    "about": "Cuisine latino-américaine au feu de bois et une verrière-jardin à l'arrière, superbe pour un brunch ou un dîner.",
    "tags": [
     "Brunch",
@@ -8327,6 +9252,74 @@
    ],
    "walk103": null,
    "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      1020,
+      1320
+     ]
+    ],
+    "1": [
+     [
+      720,
+      960
+     ],
+     [
+      1020,
+      1320
+     ]
+    ],
+    "2": [
+     [
+      720,
+      960
+     ],
+     [
+      1020,
+      1320
+     ]
+    ],
+    "3": [
+     [
+      720,
+      960
+     ],
+     [
+      1020,
+      1320
+     ]
+    ],
+    "4": [
+     [
+      720,
+      960
+     ],
+     [
+      1020,
+      1380
+     ]
+    ],
+    "5": [
+     [
+      600,
+      900
+     ],
+     [
+      1020,
+      1380
+     ]
+    ],
+    "6": [
+     [
+      600,
+      900
+     ],
+     [
+      1020,
+      1320
+     ]
+    ]
+   },
    "desc": "Restaurant latino-américain au feu de bois de Fort Greene, avec une verrière-jardin à l'arrière, superbe au brunch. Les avis citent les tacos de canard, les arepas, le pain au fromage brésilien et les churros, avec des cocktails au mezcal. Nombreuses options sans gluten ; un avis signale un risque de contamination croisée."
   },
   {
@@ -8974,7 +9967,7 @@
    "gfLabel": "Options GF",
    "gfNote": "Pâtes sans gluten sur demande et quelques plats adaptables. Attention : un avis signale que les pâtes GF cuisent dans la même eau que les autres, donc pas sûr en cas de maladie cœliaque.",
    "booking": "Réservation sur OpenTable conseillée le week-end ; préciser « garden ».",
-   "hours": "Brunch sam-dim 11h30-15h ; dîner tous les jours dès 15h-16h (OpenTable, à confirmer)",
+   "hours": "Lun 15h-minuit, mar-ven 15h-1h, sam 11h-1h, dim 11h-minuit ; brunch sam-dim 11h30-15h (Google Maps, déc. 2026)",
    "about": "Trattoria de quartier avec un grand jardin couvert à l'arrière, ouvert toute l'année : brunch italien le week-end à 15 min de la maison.",
    "tags": [
     "Brunch",
@@ -9009,6 +10002,50 @@
    ],
    "walk103": null,
    "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      900,
+      1440
+     ]
+    ],
+    "1": [
+     [
+      900,
+      1500
+     ]
+    ],
+    "2": [
+     [
+      900,
+      1500
+     ]
+    ],
+    "3": [
+     [
+      900,
+      1500
+     ]
+    ],
+    "4": [
+     [
+      900,
+      1500
+     ]
+    ],
+    "5": [
+     [
+      660,
+      1500
+     ]
+    ],
+    "6": [
+     [
+      660,
+      1440
+     ]
+    ]
+   },
    "desc": "Trattoria chaleureuse dont le jardin à l'arrière, couvert et ouvert toute l'année, accueille une quarantaine de personnes. Les avis reviennent sur les gnocchis à la ricotta et à la truffe noire, les cavatelli à la saucisse, la salade d'artichauts et roquette et la planche de fromages et charcuterie. Brunch du week-end à prix doux (plat, accompagnement et boisson). Sans gluten : pâtes GF sur demande, cuisson partagée."
   },
   {
@@ -9026,7 +10063,7 @@
    "gfLabel": "Options GF sûres",
    "gfNote": "Pain, pizza et pâtes sans gluten ; plats GF signalés sur la carte et l'équipe demande s'il s'agit de maladie cœliaque pour prendre des précautions.",
    "booking": "Réservation sur OpenTable ou Resy.",
-   "hours": "Petit-déjeuner en semaine, brunch sam-dim dès 10h, puis carte après-midi et dîner (horaires exacts sur lindensnyc.com)",
+   "hours": "Tous les jours 7h-22h ; brunch sam-dim dès 10h (Google Maps, déc. 2026)",
    "about": "Restaurant de l'hôtel Arlo SoHo avec une cour-jardin éclairée de guirlandes : brunch lumineux et calme, loin de la foule de SoHo.",
    "tags": [
     "Brunch",
@@ -9060,6 +10097,50 @@
    ],
    "walk103": null,
    "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      420,
+      1320
+     ]
+    ],
+    "1": [
+     [
+      420,
+      1320
+     ]
+    ],
+    "2": [
+     [
+      420,
+      1320
+     ]
+    ],
+    "3": [
+     [
+      420,
+      1320
+     ]
+    ],
+    "4": [
+     [
+      420,
+      1320
+     ]
+    ],
+    "5": [
+     [
+      420,
+      1320
+     ]
+    ],
+    "6": [
+     [
+      420,
+      1320
+     ]
+    ]
+   },
    "desc": "Brasserie américaine de saison au rez-de-chaussée de l'hôtel Arlo SoHo, avec une cour plantée et éclairée de guirlandes. Au brunch : pancakes au babeurre, omelettes, petits pains au thym, frites fines ; plus tard, bar à fruits de mer, pizzas et pâtes. Sans gluten : la majorité de la carte existe en version GF (pain, pizza, pâtes), avec des avis cœliaques positifs."
   },
   {
@@ -9077,7 +10158,7 @@
    "gfLabel": "Options GF",
    "gfNote": "Pâtes sans gluten (nouilles GF) pour la plupart des sauces ; badge « Accommodating » sur Atly (risque de contamination croisée).",
    "booking": "Réservation en ligne ; sans réservation possible en début de brunch.",
-   "hours": "Déjeuner lun-ven 11h30-15h30, brunch sam-dim 10h-15h30 (site officiel)",
+   "hours": "Lun-mer 11h30-22h, jeu et ven 11h30-23h, sam 10h-23h, dim 10h-22h ; brunch sam-dim 10h-15h30 (Google Maps, déc. 2026)",
    "about": "Italien lumineux du West Village avec terrasse et potager sur le toit, face à la tour de la Jefferson Market Library.",
    "tags": [
     "Brunch",
@@ -9112,6 +10193,50 @@
    ],
    "walk103": null,
    "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      690,
+      1320
+     ]
+    ],
+    "1": [
+     [
+      690,
+      1320
+     ]
+    ],
+    "2": [
+     [
+      690,
+      1320
+     ]
+    ],
+    "3": [
+     [
+      690,
+      1380
+     ]
+    ],
+    "4": [
+     [
+      690,
+      1380
+     ]
+    ],
+    "5": [
+     [
+      600,
+      1380
+     ]
+    ],
+    "6": [
+     [
+      600,
+      1320
+     ]
+    ]
+   },
    "desc": "Grande trattoria aux baies vitrées dont le jardin sur le toit fournit herbes et légumes, avec une terrasse chauffée côté rue et vue sur la tour de l'horloge de Jefferson Market. Les avis citent la focaccia maison, les spaghetti aglio e olio, les pâtes fraîches du jour et le gâteau à l'huile d'olive. Sans gluten : nouilles GF pour la plupart des pâtes, avis très positifs."
   },
   {
@@ -9129,7 +10254,7 @@
    "gfLabel": "Peu d'options GF",
    "gfNote": "Cuisine géorgienne très centrée sur le pain (khachapuri, khinkali) ; quelques plats sans gluten (brochettes, salades, aubergines aux noix) à confirmer avec l'équipe.",
    "booking": "Réservation en ligne conseillée.",
-   "hours": "Tous les jours dès midi ; brunch le week-end (à confirmer)",
+   "hours": "Lun-jeu 12h-22h, ven 12h-23h, sam 10h-23h, dim 10h-22h (Google Maps, déc. 2026)",
    "about": "Cuisine géorgienne généreuse avec une cour à l'arrière : le khachapuri adjarouli (pain bateau au fromage et œuf) est l'incontournable du brunch.",
    "tags": [
     "Brunch",
@@ -9161,6 +10286,50 @@
    ],
    "walk103": null,
    "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      720,
+      1320
+     ]
+    ],
+    "1": [
+     [
+      720,
+      1320
+     ]
+    ],
+    "2": [
+     [
+      720,
+      1320
+     ]
+    ],
+    "3": [
+     [
+      720,
+      1320
+     ]
+    ],
+    "4": [
+     [
+      720,
+      1380
+     ]
+    ],
+    "5": [
+     [
+      600,
+      1380
+     ]
+    ],
+    "6": [
+     [
+      600,
+      1320
+     ]
+    ]
+   },
    "desc": "Restaurant géorgien chaleureux avec une cour à l'arrière, un vrai voyage dans une cuisine peu connue. Au brunch, The Infatuation conseille le khachapuri adjarouli (pain en forme de bateau garni de fromage fondu et d'un œuf), l'omelette au kebab et le machkati (pain perdu géorgien). Le soir : khinkali (raviolis), brochettes, vins orange géorgiens. Sans gluten : brochettes et salades seulement, à valider sur place."
   },
   {
@@ -9178,7 +10347,7 @@
    "gfLabel": "À confirmer",
    "gfNote": "Aucune mention de pâtes sans gluten trouvée : demander en réservant.",
    "booking": "Réservation sur Resy, très demandée le week-end.",
-   "hours": "Café mar-ven 8h-14h ; déjeuner ven 11h-14h30 ; brunch sam-dim 11h-14h30 ; dîner dès 17h ; fermé le lundi (à confirmer)",
+   "hours": "Mar et mer 17h-21h, jeu 17h-21h30, ven et sam 11h-14h30 et 17h-22h, dim 11h-14h30 et 17h-21h, fermé lun ; brunch sam-dim 11h-14h30 (Google Maps, déc. 2026)",
    "about": "Petite trattoria de Carroll Gardens avec une cour fermée pleine de lierre, parasols jaunes et Vespa : ambiance d'été italien, même en hiver (toit rétractable et chauffage).",
    "tags": [
     "Brunch",
@@ -9213,6 +10382,56 @@
    ],
    "walk103": null,
    "shelter": "abri",
+   "openHours": {
+    "1": [
+     [
+      1020,
+      1260
+     ]
+    ],
+    "2": [
+     [
+      1020,
+      1260
+     ]
+    ],
+    "3": [
+     [
+      1020,
+      1290
+     ]
+    ],
+    "4": [
+     [
+      660,
+      870
+     ],
+     [
+      1020,
+      1320
+     ]
+    ],
+    "5": [
+     [
+      660,
+      870
+     ],
+     [
+      1020,
+      1320
+     ]
+    ],
+    "6": [
+     [
+      660,
+      870
+     ],
+     [
+      1020,
+      1260
+     ]
+    ]
+   },
    "desc": "Trattoria rétro avec une cour fermée, lierre, parasols jaunes et une Vespa au milieu ; toit rétractable et chauffage pour l'hiver. Au brunch : œufs cuits au pomodoro, pancakes à la ricotta et au miel d'orange, et les pâtes de la maison (spaghetti pomodoro, alle vongole), crostini à la ricotta, spumoni en dessert. Sans gluten : non signalé, à demander."
   },
   {
@@ -9420,7 +10639,7 @@
    "gfLabel": "Options GF",
    "gfNote": "Pain sans gluten en substitution (+2 $) pour les plats et sandwichs ; allergènes indiqués sur la carte ; pancakes non GF. Badge « Accommodating » sur Atly.",
    "booking": "Réservation conseillée (longue attente le week-end).",
-   "hours": "Tous les jours, brunch en journée (horaires sur sundayinbrooklyn.com)",
+   "hours": "Tous les jours 8h-22h ; brunch en journée (Google Maps, déc. 2026)",
    "about": "Le brunch star de Williamsburg, avec une serre chauffée et un étage couvert : lumineux et animé.",
    "tags": [
     "Brunch",
@@ -9453,6 +10672,50 @@
    ],
    "walk103": null,
    "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      480,
+      1320
+     ]
+    ],
+    "1": [
+     [
+      480,
+      1320
+     ]
+    ],
+    "2": [
+     [
+      480,
+      1320
+     ]
+    ],
+    "3": [
+     [
+      480,
+      1320
+     ]
+    ],
+    "4": [
+     [
+      480,
+      1320
+     ]
+    ],
+    "5": [
+     [
+      480,
+      1320
+     ]
+    ],
+    "6": [
+     [
+      480,
+      1320
+     ]
+    ]
+   },
    "desc": "Brunch très couru avec une serre chauffée et une salle couverte à l'étage. La star : les pancakes au malt, beurre noisette et sirop praliné noisette-érable. Aussi : pain à la carotte, toast à la poire rôtie, shakshuka, burrito du matin, croque-madame en pita, biscuits sauce gravy, soupe à l'oignon. Sans gluten : pain GF en substitution, pommes de terre maison appréciées."
   },
   {
@@ -9662,7 +10925,7 @@
    "gfLabel": "À confirmer",
    "gfNote": "Cuisine mexicaine (tacos, quesadillas, paella) : rien n'est signalé sans gluten, à demander.",
    "booking": "Sans réservation pour danser ; réservation possible pour dîner.",
-   "hours": "Tous les jours jusqu'à minuit au moins ; soirées salsa jusqu'à 2h (à confirmer)",
+   "hours": "Mer, jeu et dim 16h-2h, ven et sam 16h-4h, fermé lun et mar (Google Maps, déc. 2026)",
    "about": "L'adresse la plus fiable de Manhattan pour danser la salsa sur un orchestre live, avec un petit cours débutant certains soirs.",
    "tags": [
     "Salsa",
@@ -9695,6 +10958,38 @@
    ],
    "walk103": null,
    "shelter": "abri",
+   "openHours": {
+    "2": [
+     [
+      960,
+      1560
+     ]
+    ],
+    "3": [
+     [
+      960,
+      1560
+     ]
+    ],
+    "6": [
+     [
+      960,
+      1560
+     ]
+    ],
+    "4": [
+     [
+      960,
+      1680
+     ]
+    ],
+    "5": [
+     [
+      960,
+      1680
+     ]
+    ]
+   },
    "desc": "Restaurant mexicain de SoHo qui se transforme en piste de salsa : orchestres live du jeudi au dimanche, musique vers 22h30, cours débutant vers 21h certains soirs. Le jeudi attire les danseurs du coin, le samedi une foule plus festive. La cuisine est correcte sans plus (4/5 sur Google) : on y va pour danser."
   },
   {
@@ -9713,7 +11008,7 @@
    "gfLabel": "Sans objet",
    "gfNote": "Bar sans cuisine.",
    "booking": "Sans réservation : payer à l'entrée.",
-   "hours": "Mercredi : cours 20h, soirée 21h-1h ; bar ouvert jusqu'à 2h",
+   "hours": "Lun 15h-1h, mar, mer et dim 16h-2h, jeu 15h-2h, ven et sam 15h-4h ; Baila Wednesdays : cours à 20h, soirée salsa 21h-1h (Google Maps, déc. 2026)",
    "about": "Petite soirée salsa du mercredi, intime et fidèle, avec un cours pour commencer : parfait pour se lancer sans partenaire.",
    "tags": [
     "Salsa",
@@ -9745,6 +11040,50 @@
    ],
    "walk103": null,
    "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      900,
+      1500
+     ]
+    ],
+    "1": [
+     [
+      960,
+      1560
+     ]
+    ],
+    "2": [
+     [
+      960,
+      1560
+     ]
+    ],
+    "6": [
+     [
+      960,
+      1560
+     ]
+    ],
+    "3": [
+     [
+      900,
+      1560
+     ]
+    ],
+    "4": [
+     [
+      900,
+      1680
+     ]
+    ],
+    "5": [
+     [
+      900,
+      1680
+     ]
+    ]
+   },
    "desc": "Bar de l'East Village dont l'étage, sombre et petit, accueille chaque mercredi « Baila Wednesdays » : cours à 20h puis danse de 21h à 1h sur de la salsa classique, du mambo, de la charanga et du cha-cha. 15 $ tout compris. La note Google du bar (3,9) concerne surtout les autres soirs."
   },
   {
@@ -9763,7 +11102,7 @@
    "gfLabel": "À confirmer",
    "gfNote": "Beaucoup de plats cubains sont naturellement sans gluten (riz, haricots noirs, yuca, plantains), mais rien n'est signalé : demander pour la friture et les sauces.",
    "booking": "Réservation conseillée le week-end (guantanamerany.com ou (212) 262-5354).",
-   "hours": "Tous les jours jusqu'à minuit (Google)",
+   "hours": "Lun et mar 16h-minuit, mer, jeu et dim 12h-minuit, ven et sam 12h-1h (Google Maps, déc. 2026)",
    "about": "Restaurant cubain festif à deux pas de Broadway : orchestre, mojitos et parfois danse entre les tables.",
    "tags": [
     "Cuba",
@@ -9794,6 +11133,50 @@
    ],
    "walk103": null,
    "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      960,
+      1440
+     ]
+    ],
+    "1": [
+     [
+      960,
+      1440
+     ]
+    ],
+    "2": [
+     [
+      720,
+      1440
+     ]
+    ],
+    "3": [
+     [
+      720,
+      1440
+     ]
+    ],
+    "6": [
+     [
+      720,
+      1440
+     ]
+    ],
+    "4": [
+     [
+      720,
+      1500
+     ]
+    ],
+    "5": [
+     [
+      720,
+      1500
+     ]
+    ]
+   },
    "desc": "Cuisine cubaine généreuse (ropa vieja, lechón asado, poulet Guantanamera, sandwich cubano, flan) et musique live, surtout le week-end, avec des clients qui se mettent à danser. Les avis Google parlent d'une ambiance très animée et d'un service chaleureux. Mojitos et cocktails réputés."
   },
   {
@@ -10146,7 +11529,7 @@
    "gfLabel": "À confirmer",
    "gfNote": "Petites assiettes : rien n'est signalé sans gluten.",
    "booking": "Sans réservation : arriver tôt, la salle est étroite.",
-   "hours": "Tous les jours jusqu'à 1h (Google)",
+   "hours": "Tous les jours 17h-1h (Google Maps, déc. 2026)",
    "about": "Bar de Bed-Stuy ouvert en 2014 avec une soirée forró, où des musiciens jouent chaque soir : brésilien, jazz manouche, folk.",
    "tags": [
     "Brésil",
@@ -10179,6 +11562,50 @@
    ],
    "walk103": null,
    "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      1020,
+      1500
+     ]
+    ],
+    "1": [
+     [
+      1020,
+      1500
+     ]
+    ],
+    "2": [
+     [
+      1020,
+      1500
+     ]
+    ],
+    "3": [
+     [
+      1020,
+      1500
+     ]
+    ],
+    "4": [
+     [
+      1020,
+      1500
+     ]
+    ],
+    "5": [
+     [
+      1020,
+      1500
+     ]
+    ],
+    "6": [
+     [
+      1020,
+      1500
+     ]
+    ]
+   },
    "desc": "Moitié bar à cocktails, moitié petit resto, avec de la musique live tous les soirs dans une salle tout en longueur : musique brésilienne (il a ouvert avec une soirée forró), jazz manouche, néo-folk. The Infatuation le classe parmi les bars les plus sympas de Bed-Stuy. Arriver tôt pour s'asseoir près des musiciens."
   },
   {
@@ -10571,7 +11998,7 @@
    "gfLabel": "Sans objet",
    "gfNote": "Bar : consommations seulement.",
    "booking": "Sans réservation.",
-   "hours": "Tous les jours jusqu'à 2h (Google)",
+   "hours": "Lun-ven 17h-2h, sam et dim 14h-3h (Google Maps, déc. 2026)",
    "about": "Bar tenu par deux musiciens français, avec une petite salle au fond où jouent chaque soir des groupes du monde.",
    "tags": [
     "Musique live",
@@ -10603,6 +12030,50 @@
    ],
    "walk103": null,
    "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      1020,
+      1560
+     ]
+    ],
+    "1": [
+     [
+      1020,
+      1560
+     ]
+    ],
+    "2": [
+     [
+      1020,
+      1560
+     ]
+    ],
+    "3": [
+     [
+      1020,
+      1560
+     ]
+    ],
+    "4": [
+     [
+      1020,
+      1560
+     ]
+    ],
+    "5": [
+     [
+      840,
+      1620
+     ]
+    ],
+    "6": [
+     [
+      840,
+      1620
+     ]
+    ]
+   },
    "desc": "Depuis 2002, de la musique tous les soirs dans la salle du fond : cumbia, fanfares balkaniques, musiques latines, jazz, chanson. Le programme est publié chaque mois en PDF sur barbesbrooklyn.com. Bar chaleureux, bon choix de bières et d'alcools, public d'habitués : une des salles les plus aimées de Brooklyn (4,7/5)."
   },
   {
@@ -12549,7 +14020,7 @@
    "gfLabel": "À confirmer",
    "gfNote": "Café le jour, bar le soir : demander pour la petite carte.",
    "booking": "Places réservables sur Resy (pratique pour une journée de travail).",
-   "hours": "Tous les jours (horaires sur Google)",
+   "hours": "Lun-jeu 7h30-22h, ven 7h30-17h, sam 10h-14h, dim 10h-21h (Google Maps, déc. 2026)",
    "about": "Un grand hall avec canapés, wifi et prises : le bureau rêvé, qui devient bar à cocktails le soir.",
    "tags": [
     "Travailler",
@@ -12580,6 +14051,50 @@
    ],
    "walk103": null,
    "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      450,
+      1320
+     ]
+    ],
+    "1": [
+     [
+      450,
+      1320
+     ]
+    ],
+    "2": [
+     [
+      450,
+      1320
+     ]
+    ],
+    "3": [
+     [
+      450,
+      1320
+     ]
+    ],
+    "4": [
+     [
+      450,
+      1020
+     ]
+    ],
+    "5": [
+     [
+      600,
+      840
+     ]
+    ],
+    "6": [
+     [
+      600,
+      1260
+     ]
+    ]
+   },
    "desc": "Un hall spacieux dans un immeuble ancien de Downtown : canapés, tables espacées, wifi, prises, et la possibilité de réserver sa place sur Resy, rare à New York. Le soir, il se transforme en bar : on peut enchaîner travail et apéro."
   },
   {
@@ -13212,7 +14727,7 @@
    "gfLabel": "Peu d'options GF",
    "gfNote": "Pas de pain sans gluten ; la saucisse seule est à demander (pas de garantie sur les ingrédients).",
    "booking": "Sans réservation, comptoir debout.",
-   "hours": "Ouvert 24 h/24",
+   "hours": "Tous les jours 8h-23h (Google Maps, déc. 2026)",
    "about": "Le hot-dog new-yorkais par excellence, ouvert jour et nuit depuis les années 1970.",
    "tags": [
     "Institution",
@@ -13243,6 +14758,50 @@
    ],
    "walk103": null,
    "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      480,
+      1380
+     ]
+    ],
+    "1": [
+     [
+      480,
+      1380
+     ]
+    ],
+    "2": [
+     [
+      480,
+      1380
+     ]
+    ],
+    "3": [
+     [
+      480,
+      1380
+     ]
+    ],
+    "4": [
+     [
+      480,
+      1380
+     ]
+    ],
+    "5": [
+     [
+      480,
+      1380
+     ]
+    ],
+    "6": [
+     [
+      480,
+      1380
+     ]
+    ]
+   },
    "desc": "Le « Recession Special » (deux hot-dogs et une boisson), le jus de papaye mousseux, le comptoir où l'on mange debout : un moment de film new-yorkais, à faire découvrir aux amis en visite. Pas pour une Française sans gluten côté pain, mais l'expérience vaut le jus de papaye."
   },
   {
@@ -13444,7 +15003,7 @@
    "gfLabel": "À confirmer",
    "gfNote": "Poulet frit et gaufres panés ; grillades, chou kale, patates douces et riz : à confirmer avec le serveur.",
    "booking": "Réservation conseillée le dimanche (gospel brunch).",
-   "hours": "Tous les jours (horaires sur Google)",
+   "hours": "Lun, mar et dim 11h-20h, mer-sam 11h-22h (Google Maps, déc. 2026)",
    "about": "Le restaurant emblématique de Harlem depuis 1962 : poulet frit, chou kale et ambiance de famille.",
    "tags": [
     "Institution",
@@ -13475,6 +15034,50 @@
    ],
    "walk103": null,
    "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      660,
+      1200
+     ]
+    ],
+    "1": [
+     [
+      660,
+      1200
+     ]
+    ],
+    "6": [
+     [
+      660,
+      1200
+     ]
+    ],
+    "2": [
+     [
+      660,
+      1320
+     ]
+    ],
+    "3": [
+     [
+      660,
+      1320
+     ]
+    ],
+    "4": [
+     [
+      660,
+      1320
+     ]
+    ],
+    "5": [
+     [
+      660,
+      1320
+     ]
+    ]
+   },
    "desc": "Une institution de Lenox Avenue où se croisent familles de Harlem, politiques et visiteurs : poulet frit, côtes BBQ, macaroni au fromage, chou kale, cornbread. Un peu touristique le dimanche midi : préférer un soir de semaine ou y aller après le culte gospel du matin."
   },
   {
@@ -13586,7 +15189,7 @@
    "gfLabel": "Peu d'options GF",
    "gfNote": "Cheesecake sur base de génoise : pas de version sans gluten confirmée ; plats salés à demander.",
    "booking": "Sans réservation.",
-   "hours": "Tous les jours (horaires sur Google)",
+   "hours": "Lun-jeu et dim 7h-23h, ven et sam 7h-minuit (Google Maps, déc. 2026)",
    "about": "Le cheesecake new-yorkais de référence, dans un diner de 1950 à Downtown Brooklyn.",
    "tags": [
     "Institution",
@@ -13617,6 +15220,50 @@
    ],
    "walk103": null,
    "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      420,
+      1380
+     ]
+    ],
+    "1": [
+     [
+      420,
+      1380
+     ]
+    ],
+    "2": [
+     [
+      420,
+      1380
+     ]
+    ],
+    "3": [
+     [
+      420,
+      1380
+     ]
+    ],
+    "6": [
+     [
+      420,
+      1380
+     ]
+    ],
+    "4": [
+     [
+      420,
+      1440
+     ]
+    ],
+    "5": [
+     [
+      420,
+      1440
+     ]
+    ]
+   },
    "desc": "Le diner orange et ses banquettes, le cheesecake crémeux nature ou aux fraises : un classique à offrir aux amis de passage. À combiner avec le pont de Brooklyn et Brooklyn Bridge Park."
   },
   {
@@ -13728,7 +15375,7 @@
    "gfLabel": "Options GF",
    "gfNote": "Cuisine non dédiée, mais une grande partie de la carte est naturellement sans gluten (bowls, œufs, carbonara de courgettes) et l'équipe fait attention à la contamination (Gluten Free Guidebook).",
    "booking": "Réservation conseillée le week-end (Resy/OpenTable).",
-   "hours": "Tous les jours, brunch le week-end",
+   "hours": "Tous les jours 8h-21h ; brunch le week-end (Google Maps, déc. 2026)",
    "about": "Le brunch « végétal et joli » de Nolita : bowls, jus pressés et lumière du matin.",
    "tags": [
     "Brunch",
@@ -13760,6 +15407,50 @@
    ],
    "walk103": null,
    "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      480,
+      1260
+     ]
+    ],
+    "1": [
+     [
+      480,
+      1260
+     ]
+    ],
+    "2": [
+     [
+      480,
+      1260
+     ]
+    ],
+    "3": [
+     [
+      480,
+      1260
+     ]
+    ],
+    "4": [
+     [
+      480,
+      1260
+     ]
+    ],
+    "5": [
+     [
+      480,
+      1260
+     ]
+    ],
+    "6": [
+     [
+      480,
+      1260
+     ]
+    ]
+   },
    "desc": "Une « boucherie de légumes » toute blanche à l'angle de Kenmare et Elizabeth : jus pressés, açaí bowls, avocado toast, œufs bénédicte végétaux, pancakes. Beaucoup d'options sans gluten signalées sur la carte. Aussi à Williamsburg (271 Metropolitan Ave). Une note Google de 4,0 : le cadre et l'ambiance comptent autant que l'assiette."
   },
   {
@@ -13778,7 +15469,7 @@
    "gfLabel": "À confirmer",
    "gfNote": "Poulet jerk, riz et pois, plantains : souvent sans gluten par nature ; demander pour les marinades.",
    "booking": "Réservation possible en ligne.",
-   "hours": "Tous les jours, brunch tous les jours",
+   "hours": "Mar-dim 11h-22h, fermé lun (Google Maps, déc. 2026)",
    "about": "Le petit resto de deux sœurs anglo-jamaïcaines : brunch tous les jours, comme chez des amies.",
    "tags": [
     "Brunch",
@@ -13810,6 +15501,44 @@
    ],
    "walk103": null,
    "shelter": "abri",
+   "openHours": {
+    "1": [
+     [
+      660,
+      1320
+     ]
+    ],
+    "2": [
+     [
+      660,
+      1320
+     ]
+    ],
+    "3": [
+     [
+      660,
+      1320
+     ]
+    ],
+    "4": [
+     [
+      660,
+      1320
+     ]
+    ],
+    "5": [
+     [
+      660,
+      1320
+     ]
+    ],
+    "6": [
+     [
+      660,
+      1320
+     ]
+    ]
+   },
    "desc": "Briques, plafond bas, quelques tables et l'impression de manger dans le salon de quelqu'un : The Edge mêle la cuisine jamaïcaine (jerk chicken, patties) et britannique (fish and chips, scones) avec un brunch servi tous les jours. Une adresse de quartier sur la colline de Sugar Hill."
   },
   {
@@ -13828,7 +15557,7 @@
    "gfLabel": "À confirmer",
    "gfNote": "Carte de saison : demander les plats sans gluten.",
    "booking": "Réservation conseillée le week-end.",
-   "hours": "Tous les jours, brunch le week-end",
+   "hours": "Lun-jeu 9h-22h, ven 9h-23h, sam 10h-23h, dim 10h-22h ; brunch le week-end (Google Maps, déc. 2026)",
    "about": "Un bistrot lumineux et décontracté de Williamsburg, adoré pour son brunch et son patio.",
    "tags": [
     "Brunch",
@@ -13859,6 +15588,50 @@
    ],
    "walk103": null,
    "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      540,
+      1320
+     ]
+    ],
+    "1": [
+     [
+      540,
+      1320
+     ]
+    ],
+    "2": [
+     [
+      540,
+      1320
+     ]
+    ],
+    "3": [
+     [
+      540,
+      1320
+     ]
+    ],
+    "4": [
+     [
+      540,
+      1380
+     ]
+    ],
+    "5": [
+     [
+      600,
+      1380
+     ]
+    ],
+    "6": [
+     [
+      600,
+      1320
+     ]
+    ]
+   },
    "desc": "Une petite maison de Berry Street avec salle claire et cour : cuisine américaine de saison, œufs du brunch, cocktails. Le genre d'adresse où l'on va entre amies après le marché ou une balade dans Williamsburg."
   },
   {
