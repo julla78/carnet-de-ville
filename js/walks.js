@@ -38,7 +38,7 @@ export function renderWalks() {
             <span class="walk-card__body">
               <span class="kicker">${esc(w.theme)} · ${esc(w.area)}</span>
               <span class="walk-card__title">${esc(w.title)}</span>
-              <span class="walk-card__meta">${w.stops.length} étapes · ≈ ${w.walkMinutes} min de marche${w.cafe ? " · café" : ""}${w.gf ? " · pause GF" : ""}${w.safety && w.safety.level === "jour" ? " · plutôt de jour" : ""}</span>
+              <span class="walk-card__meta">${w.stops.length} étapes · ≈ ${w.walkMinutes} min de marche${w.cafe ? " · café" : ""}${w.gf ? " · pause GF" : ""}${w.safety && w.safety.level === "jour" ? " · sûre de jour mais moins le soir" : ""}</span>
               ${w.desc ? `<span class="walk-card__desc">${esc(w.desc)}</span>` : ""}
             </span>
           </button>`).join("") || `<p class="empty">Aucune balade pour cette combinaison.</p>`}
@@ -76,7 +76,7 @@ export function openWalk(id, openPlace) {
       ${w.desc ? `<p class="sheet__desc">${esc(w.desc)}</p>` : ""}
       <p class="walk-start"><b>Départ</b> ${esc(w.start)}</p>
       ${w.season ? `<p class="walk-season"><b>Au fil des saisons</b> ${esc(w.season)}</p>` : ""}
-      ${w.safety ? `<p class="walk-safety walk-safety--${esc(w.safety.level)}"><b>${w.safety.level === "jour" ? "Plutôt de jour" : "Le soir"}</b> ${esc(w.safety.text)}</p>` : ""}
+      ${w.safety ? `<p class="walk-safety walk-safety--${esc(w.safety.level)}"><b>${w.safety.level === "jour" ? "De jour" : "Le soir"}</b> ${esc(w.safety.text)}</p>` : ""}
       <div class="minimap walkmap" id="walkmap" role="img" aria-label="Carte du parcours : ${w.stops.length} étapes numérotées"></div>
       <ol class="stops">
         ${w.stops.map((s, i) => `

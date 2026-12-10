@@ -41,6 +41,154 @@
    "desc": "Trente minutes sur le Museum Mile, à deux pas de 103 St : on longe El Museo del Barrio et le Museum of the City of New York, puis on entre au Conservatory Garden par ses grilles de 1894. Idéal pour une pause entre deux rendez-vous, sans billet à acheter."
   },
   {
+   "id": "w02",
+   "zone": "Uptown",
+   "title": "East Harlem en couleurs",
+   "theme": "Art",
+   "duration": 60,
+   "area": "East Harlem",
+   "start": "103 St (ligne 6)",
+   "stops": [
+    {
+     "name": "Fresque « The Spirit of East Harlem »",
+     "lat": 40.7902,
+     "lng": -73.9464,
+     "note": "Lexington Ave et 104e rue : la grande fresque emblématique du quartier, portraits de ses habitants."
+    },
+    {
+     "name": "Julia de Burgos Latino Cultural Center",
+     "lat": 40.7919,
+     "lng": -73.9453,
+     "note": "Lexington Ave et 106e rue : centre culturel au nom de la poétesse portoricaine ; expos gratuites."
+    },
+    {
+     "name": "Graffiti Hall of Fame",
+     "lat": 40.7939,
+     "lng": -73.947,
+     "note": "Cour de l'école à Park Ave et 106e rue : un mur légendaire du graffiti depuis 1980 (visible depuis la rue)."
+    },
+    {
+     "name": "La Marqueta",
+     "lat": 40.7987,
+     "lng": -73.9451,
+     "note": "Sous les voies de Park Ave à la 115e : marché historique portoricain.",
+     "place": "r011"
+    }
+   ],
+   "gf": "r104",
+   "safety": {
+    "level": "jour",
+    "text": "Sûre de jour mais moins le soir : le quartier compte plus d'agressions signalées que la plupart des balades du guide. Le soir, restez sur les avenues animées et rentrez en taxi ou en métro."
+   },
+   "cafe": {
+    "place": "r104",
+    "name": "The Townhouse Cafe",
+    "address": "1669 Lexington Ave (105th St)",
+    "rating": "4,9/5 (209 avis Google)",
+    "note": ""
+   },
+   "walkMinutes": 17,
+   "desc": "Une heure pour voir East Harlem en couleurs : grandes fresques murales, le centre culturel Julia de Burgos, le Graffiti Hall of Fame et La Marqueta. Street art, histoire portoricaine et vie de quartier, à faire de jour."
+  },
+  {
+   "id": "w03",
+   "zone": "Uptown",
+   "title": "Renaissance de Harlem",
+   "theme": "Histoire afro-américaine",
+   "duration": 60,
+   "area": "Harlem",
+   "start": "135 St (lignes 2 et 3), Malcolm X Blvd",
+   "stops": [
+    {
+     "name": "Schomburg Center",
+     "lat": 40.8143,
+     "lng": -73.9408,
+     "note": "Centre de recherche de la NYPL sur la culture noire ; expos gratuites et cosmogramme de Langston Hughes dans le hall."
+    },
+    {
+     "name": "Abyssinian Baptist Church",
+     "lat": 40.8164,
+     "lng": -73.9403,
+     "note": "Une des grandes églises noires de New York (1808, bâtiment de 1923)."
+    },
+    {
+     "name": "Strivers' Row",
+     "lat": 40.8183,
+     "lng": -73.9444,
+     "note": "Rangées de maisons de 1891 sur les 138e et 139e rues ; panneaux « Walk your horses » encore visibles."
+    },
+    {
+     "name": "Apollo Theater",
+     "lat": 40.81,
+     "lng": -73.95,
+     "note": "125e rue : la scène d'Ella Fitzgerald et de l'Amateur Night."
+    },
+    {
+     "name": "Studio Museum in Harlem",
+     "lat": 40.8086,
+     "lng": -73.9478,
+     "note": "Musée des artistes d'ascendance africaine, rouvert fin 2025 dans un nouveau bâtiment."
+    }
+   ],
+   "gf": "r037",
+   "safety": {
+    "level": "jour",
+    "text": "Sûre de jour mais moins le soir : le quartier compte plus d'agressions signalées que la plupart des balades du guide. Le soir, restez sur les avenues animées et rentrez en taxi ou en métro."
+   },
+   "cafe": {
+    "place": "r329",
+    "name": "NBHD Brûlée",
+    "address": "2620 Frederick Douglass Blvd",
+    "rating": "4,6/5 (514 avis Google)",
+    "note": ""
+   },
+   "walkMinutes": 31,
+   "desc": "Une heure sur les traces de la Harlem Renaissance : le Schomburg Center, l'Abyssinian Baptist Church, les maisons de Strivers' Row, l'Apollo Theater et le Studio Museum. Architecture, musique et histoire afro-américaine en un seul parcours."
+  },
+  {
+   "id": "w04",
+   "zone": "Brooklyn",
+   "title": "Bed-Stuy et Weeksville",
+   "theme": "Histoire afro-américaine",
+   "duration": 60,
+   "area": "Brooklyn",
+   "start": "Utica Av (lignes A et C)",
+   "stops": [
+    {
+     "name": "Weeksville Heritage Center",
+     "lat": 40.6747,
+     "lng": -73.9258,
+     "note": "Maisons de l'une des premières communautés noires libres d'Amérique (1838)."
+    },
+    {
+     "name": "Stuyvesant Heights (MacDonough St)",
+     "lat": 40.6824,
+     "lng": -73.9342,
+     "note": "Brownstones parmi les plus beaux de Brooklyn ; rues calmes et arborées."
+    },
+    {
+     "name": "Restoration Plaza",
+     "lat": 40.68,
+     "lng": -73.9478,
+     "note": "Fulton St : premier projet de développement communautaire du pays (1967), aujourd'hui siège de Cumbe.",
+     "place": "r090"
+    }
+   ],
+   "gf": "r129",
+   "gfNote": "Pâte sans gluten sur demande, mais four à bois commun : le signaler. À 2 rues de MacDonough St.",
+   "safety": {
+    "level": "jour",
+    "text": "Sûre de jour mais moins le soir : le quartier compte plus d'agressions signalées que la plupart des balades du guide. Le soir, restez sur les avenues animées et rentrez en taxi ou en métro."
+   },
+   "cafe": {
+    "name": "Cafe Bossa",
+    "address": "925 Marcy Ave",
+    "rating": "4,9/5 (207 avis Google)"
+   },
+   "walkMinutes": 37,
+   "desc": "Une heure à Bed-Stuy, du Weeksville Heritage Center (l'une des premières communautés noires libres d'Amérique) aux rangées de brownstones de Stuyvesant Heights, jusqu'à Restoration Plaza. Pause pizza au feu de bois chez Saraghina."
+  },
+  {
    "id": "w05",
    "zone": "Downtown",
    "title": "Femmes du Village",
@@ -351,6 +499,43 @@
    },
    "walkMinutes": 13,
    "desc": "Une heure gourmande dans le Lower East Side : Russ & Daughters, le Tenement Museum, le lieu créatif LAAMS et le marché couvert Essex Market. On goûte, on chine, on comprend l'histoire des immigrés du quartier."
+  },
+  {
+   "id": "w11",
+   "zone": "Uptown",
+   "title": "Jazz et soul à Harlem",
+   "theme": "Culture",
+   "duration": 30,
+   "area": "Harlem",
+   "start": "125 St (lignes A, B, C, D)",
+   "stops": [
+    {
+     "name": "Apollo Theater",
+     "lat": 40.81,
+     "lng": -73.95,
+     "note": "La marquise rouge et le Walk of Fame sur le trottoir."
+    },
+    {
+     "name": "Sugar Monk",
+     "lat": 40.8088,
+     "lng": -73.9521,
+     "note": "Speakeasy artistique, jazz live le mardi.",
+     "place": "r036"
+    },
+    {
+     "name": "Hotel Theresa",
+     "lat": 40.8095,
+     "lng": -73.9499,
+     "note": "« Le Waldorf de Harlem », où Fidel Castro et Malcolm X se rencontrèrent en 1960."
+    }
+   ],
+   "gf": "r037",
+   "safety": {
+    "level": "jour",
+    "text": "Sûre de jour mais moins le soir. Pour le jazz après la nuit tombée : restez sur Lenox Avenue et Frederick Douglass Boulevard, animés, et rentrez en taxi."
+   },
+   "walkMinutes": 7,
+   "desc": "Trente minutes au cœur musical de Harlem : l'Apollo Theater, le speakeasy Sugar Monk et l'ancien Hotel Theresa. À faire en début de soirée, avant un concert ou un verre."
   },
   {
    "id": "w12",
@@ -831,6 +1016,275 @@
    },
    "walkMinutes": 16,
    "desc": "Une heure de vieux New York cosy : le marché fermier d'Union Square, Pete's Tavern (1864), les façades douces du Block Beautiful, les grilles de Gramercy Park, jusqu'au Flatiron Building. Pause sans gluten chez COQODAQ."
+  },
+  {
+   "id": "w21",
+   "zone": "Uptown",
+   "title": "Mount Morris Park, les brownstones de Harlem",
+   "theme": "Flânerie",
+   "duration": 60,
+   "area": "Harlem",
+   "start": "125 St (lignes 2 et 3)",
+   "stops": [
+    {
+     "name": "Lenox Avenue entre 122e et 123e",
+     "lat": 40.80226,
+     "lng": -73.94963,
+     "note": "La rangée de maisons 1880 à grands perrons, l'image même du brownstone de Harlem."
+    },
+    {
+     "name": "West 122nd Street",
+     "lat": 40.80555,
+     "lng": -73.94646,
+     "note": "Entre Lenox et Mount Morris Park West : façades néo-romanes, vitraux et grilles en fer forgé."
+    },
+    {
+     "name": "Mount Morris Park West",
+     "lat": 40.80407,
+     "lng": -73.94627,
+     "note": "Les hôtels particuliers face au parc, parmi les plus grands de Harlem."
+    },
+    {
+     "name": "Tour de guet de Marcus Garvey Park",
+     "lat": 40.80411,
+     "lng": -73.94359,
+     "note": "La dernière tour de guet des pompiers de New York (1856), restaurée et remise en place en 2019, visible depuis l'acropole rocheuse du parc."
+    },
+    {
+     "name": "West 120th Street",
+     "lat": 40.80392,
+     "lng": -73.94672,
+     "note": "Une des plus jolies rues du quartier historique ; Maya Angelou vivait au n° 58. Rue piétonne certains week-ends."
+    }
+   ],
+   "gf": "r018",
+   "gfNote": "Options sans gluten, Park Ave et 119e rue : à 3 rues à l'est du parc.",
+   "season": "Halloween : Lenox Avenue et les rues autour du parc sont parmi les plus décorées de Harlem.",
+   "safety": {
+    "level": "jour",
+    "text": "Sûre de jour mais moins le soir : le quartier compte plus d'agressions signalées que la plupart des balades du guide. Le soir, restez sur les avenues animées et rentrez en taxi ou en métro."
+   },
+   "cafe": {
+    "place": "r328",
+    "name": "Kaafi",
+    "address": "171 Lenox Ave",
+    "rating": "4,4/5 (350 avis Google)",
+    "note": ""
+   },
+   "walkMinutes": 18,
+   "desc": "Une heure de brownstones et de perrons autour de Marcus Garvey Park : Lenox Avenue entre 122e et 123e, West 122nd Street, Mount Morris Park West, Tour de guet de Marcus Garvey Park et West 120th Street. Pause avec options sans gluten chez The Good Good."
+  },
+  {
+   "id": "w22",
+   "zone": "Uptown",
+   "title": "Astor Row et les rues colorées de Central Harlem",
+   "theme": "Flânerie",
+   "duration": 30,
+   "area": "Harlem",
+   "start": "125 St (lignes 2 et 3)",
+   "stops": [
+    {
+     "name": "West 127th Street",
+     "lat": 40.8082,
+     "lng": -73.94302,
+     "note": "Entre la 5e Avenue et Lenox : rangée de maisons de brique rouge sous les arbres, très calme."
+    },
+    {
+     "name": "Astor Row (West 130th Street)",
+     "lat": 40.80966,
+     "lng": -73.94062,
+     "note": "Entre la 5e Avenue et Lenox : maisons de 1880-1883 avec vérandas en bois et jardins devant, un air de Sud des États-Unis unique à Manhattan."
+    },
+    {
+     "name": "West 131st Street",
+     "lat": 40.81199,
+     "lng": -73.94417,
+     "note": "Entre Lenox et Adam Clayton Powell : brownstones de toutes les couleurs, dans le quartier historique des 130e-132e rues."
+    },
+    {
+     "name": "Schomburg Center",
+     "lat": 40.81465,
+     "lng": -73.94099,
+     "note": "Pour finir : expositions gratuites sur la culture noire, et l'œuvre « Rivers » de Langston Hughes au sol du hall."
+    }
+   ],
+   "gfNote": "Pas de pause 100 % sans gluten vérifiée sur ce trajet ; la plus proche est The Good Good (options), Park Ave et 119e rue.",
+   "safety": {
+    "level": "jour",
+    "text": "Sûre de jour mais moins le soir : le quartier compte plus d'agressions signalées que la plupart des balades du guide. Le soir, restez sur les avenues animées et rentrez en taxi ou en métro."
+   },
+   "cafe": {
+    "place": "r037",
+    "name": "Mushtari Cafe",
+    "address": "34 W 126th St, Harlem",
+    "rating": "4,6/5 (238 avis Google)",
+    "note": ""
+   },
+   "walkMinutes": 17,
+   "desc": "Trente minutes dans les rues les plus colorées de Central Harlem, jusqu'aux vérandas d'Astor Row : West 127th Street, Astor Row (West 130th Street), West 131st Street et Schomburg Center."
+  },
+  {
+   "id": "w23",
+   "zone": "Uptown",
+   "title": "Strivers' Row, rue par rue",
+   "theme": "Flânerie",
+   "duration": 60,
+   "area": "Harlem",
+   "start": "135 St (lignes 2 et 3)",
+   "stops": [
+    {
+     "name": "West 137th Street",
+     "lat": 40.8169,
+     "lng": -73.94395,
+     "note": "Entre Adam Clayton Powell et Frederick Douglass : façades Renaissance à bow-windows qui ondulent le long du trottoir (décor du film « Passing »)."
+    },
+    {
+     "name": "West 138th Street, côté sud",
+     "lat": 40.81727,
+     "lng": -73.94295,
+     "note": "Maisons de brique ocre de James Brown Lord (1891-1893)."
+    },
+    {
+     "name": "Ruelle de Strivers' Row",
+     "lat": 40.81772,
+     "lng": -73.94398,
+     "note": "Entre les deux rues : la ruelle de service et le panneau « Private road, walk your horses », relique de l'âge d'or."
+    },
+    {
+     "name": "West 139th Street, côté nord",
+     "lat": 40.81849,
+     "lng": -73.94387,
+     "note": "Les maisons de Stanford White, en brique sombre et terre cuite ; ici vécurent musiciens et médecins de la Harlem Renaissance."
+    },
+    {
+     "name": "St. Nicholas Park",
+     "lat": 40.81729,
+     "lng": -73.94904,
+     "note": "Montée par les escaliers boisés vers Hamilton Heights."
+    }
+   ],
+   "gfNote": "Pas de pause sans gluten vérifiée à proximité ; Mushtari Cafe (r037) est à confirmer.",
+   "season": "Halloween : Strivers' Row joue le jeu, perrons décorés et enfants costumés.",
+   "safety": {
+    "level": "jour",
+    "text": "Sûre de jour mais moins le soir : le quartier compte plus d'agressions signalées que la plupart des balades du guide. Le soir, restez sur les avenues animées et rentrez en taxi ou en métro."
+   },
+   "cafe": {
+    "place": "r329",
+    "name": "NBHD Brûlée",
+    "address": "2620 Frederick Douglass Blvd",
+    "rating": "4,6/5 (514 avis Google)",
+    "note": ""
+   },
+   "walkMinutes": 12,
+   "desc": "Une heure dans les trois rues de Strivers' Row, façade par façade : West 137th Street, West 138th Street, côté sud, Ruelle de Strivers' Row, West 139th Street, côté nord et St. Nicholas Park."
+  },
+  {
+   "id": "w24",
+   "zone": "Uptown",
+   "title": "Hamilton Heights et Sugar Hill",
+   "theme": "Flânerie",
+   "duration": 60,
+   "area": "Harlem",
+   "start": "137 St–City College (ligne 1)",
+   "stops": [
+    {
+     "name": "City College (Shepard Hall)",
+     "lat": 40.82,
+     "lng": -73.9497,
+     "note": "Le campus néogothique en schiste et terre cuite blanche, comme un Oxford de Harlem."
+    },
+    {
+     "name": "Hamilton Grange",
+     "lat": 40.82136,
+     "lng": -73.9473,
+     "note": "La maison de campagne d'Alexander Hamilton (1802), déplacée dans St. Nicholas Park ; visite gratuite."
+    },
+    {
+     "name": "Convent Avenue entre 141e et 145e",
+     "lat": 40.82381,
+     "lng": -73.94719,
+     "note": "L'une des plus belles avenues de Manhattan : maisons à pignons, tourelles et perrons ; le n° 339 a servi de décor à « La Famille Tenenbaum »."
+    },
+    {
+     "name": "Hamilton Terrace",
+     "lat": 40.82339,
+     "lng": -73.94633,
+     "note": "Une petite rue en courbe, très calme, bordée de maisons 1890."
+    },
+    {
+     "name": "West 147th Street (n° 401-409)",
+     "lat": 40.82562,
+     "lng": -73.94406,
+     "note": "Courte rangée brique et calcaire, grilles en fer forgé sur les murets."
+    },
+    {
+     "name": "409 Edgecombe Avenue",
+     "lat": 40.82935,
+     "lng": -73.94002,
+     "note": "Sur la crête de Sugar Hill : l'immeuble où vécurent W. E. B. Du Bois et Thurgood Marshall ; vue sur le Bronx depuis le parc en face."
+    }
+   ],
+   "gfNote": "Pas de pause sans gluten vérifiée dans le quartier : prévoir un en-cas.",
+   "season": "Halloween : Convent Avenue et la 144e rue vers Hamilton Terrace sont très décorées.",
+   "safety": {
+    "level": "jour",
+    "text": "Sûre de jour mais moins le soir : le quartier compte plus d'agressions signalées que la plupart des balades du guide. Le soir, restez sur les avenues animées et rentrez en taxi ou en métro."
+   },
+   "cafe": {
+    "name": "Red Kup",
+    "address": "701 St Nicholas Ave",
+    "rating": "4,8/5 (267 avis Google)"
+   },
+   "walkMinutes": 24,
+   "desc": "Une heure sur la colline de Sugar Hill, entre maisons à tourelles et campus gothique : City College (Shepard Hall), Hamilton Grange, Convent Avenue entre 141e et 145e, Hamilton Terrace, West 147th Street (n° 401-409) et 409 Edgecombe Avenue."
+  },
+  {
+   "id": "w25",
+   "zone": "Uptown",
+   "title": "Sylvan Terrace et le manoir Morris-Jumel",
+   "theme": "Histoire",
+   "duration": 30,
+   "area": "Washington Heights",
+   "start": "163 St–Amsterdam Av (ligne C)",
+   "stops": [
+    {
+     "name": "Sylvan Terrace",
+     "lat": 40.83468,
+     "lng": -73.93932,
+     "note": "Une ruelle pavée bordée de 20 maisons en bois identiques (1882), comme figées dans le temps."
+    },
+    {
+     "name": "Morris-Jumel Mansion",
+     "lat": 40.83443,
+     "lng": -73.93858,
+     "note": "La plus vieille maison de Manhattan (1765), QG de Washington en 1776 ; Lin-Manuel Miranda y a écrit deux chansons d'« Hamilton ». Le jardin est gratuit."
+    },
+    {
+     "name": "Jumel Terrace",
+     "lat": 40.83468,
+     "lng": -73.93886,
+     "note": "La petite rue de maisons en brique qui longe le parc du manoir."
+    },
+    {
+     "name": "Roger Morris Park",
+     "lat": 40.83466,
+     "lng": -73.93839,
+     "note": "Le jardin en terrasse du manoir, avec vue vers la Harlem River."
+    }
+   ],
+   "gfNote": "Pas de pause sans gluten vérifiée dans le quartier.",
+   "safety": {
+    "level": "jour",
+    "text": "Sûre de jour mais moins le soir : le quartier compte plus d'agressions signalées que la plupart des balades du guide. Le soir, restez sur les avenues animées et rentrez en taxi ou en métro."
+   },
+   "cafe": {
+    "name": "Duaa's Cafe",
+    "address": "500 W 162nd St",
+    "rating": "4,8/5 (222 avis Google)"
+   },
+   "walkMinutes": 2,
+   "desc": "Trente minutes hors du temps à Washington Heights : Sylvan Terrace, Morris-Jumel Mansion, Jumel Terrace et Roger Morris Park."
   },
   {
    "id": "w26",
@@ -2158,6 +2612,54 @@
    "desc": "Une heure dans le Greenpoint polonais, jusqu'au fleuve : Milton Street, Franklin Street, Kent Street, WNYC Transmitter Park et Manhattan Avenue. Pause avec options sans gluten chez Fornino."
   },
   {
+   "id": "w52",
+   "zone": "Brooklyn",
+   "title": "Bed-Stuy, Hancock Street et Jefferson Avenue",
+   "theme": "Architecture",
+   "duration": 60,
+   "area": "Bed-Stuy",
+   "start": "Nostrand Av (ligne A)",
+   "stops": [
+    {
+     "name": "Hancock Street",
+     "lat": 40.6828,
+     "lng": -73.94654,
+     "note": "L'hôtel particulier dessiné par Montrose Morris au coin de Marcy, et des brownstones splendides jusqu'à Nostrand."
+    },
+    {
+     "name": "Jefferson Avenue",
+     "lat": 40.68301,
+     "lng": -73.95169,
+     "note": "Façades en grès et perrons doubles, rue large et calme."
+    },
+    {
+     "name": "Herbert Von King Park",
+     "lat": 40.68978,
+     "lng": -73.94664,
+     "note": "Le parc du quartier, amphithéâtre et concerts l'été."
+    },
+    {
+     "name": "Halsey Street",
+     "lat": 40.68251,
+     "lng": -73.94193,
+     "note": "Encore des brownstones, jusqu'à Lewis Avenue."
+    }
+   ],
+   "gf": "r129",
+   "gfNote": "Options sans gluten, 350 Lewis Ave (Saraghina) : pâte sans gluten sur demande, four commun.",
+   "safety": {
+    "level": "jour",
+    "text": "Sûre de jour mais moins le soir : le quartier compte plus d'agressions signalées que la plupart des balades du guide. Le soir, restez sur les avenues animées et rentrez en taxi ou en métro."
+   },
+   "cafe": {
+    "name": "Cafe Bossa",
+    "address": "925 Marcy Ave",
+    "rating": "4,9/5 (207 avis Google)"
+   },
+   "walkMinutes": 36,
+   "desc": "Une heure parmi les plus beaux brownstones de Bed-Stuy : Hancock Street, Jefferson Avenue, Herbert Von King Park et Halsey Street. Pause avec options sans gluten chez Pizzeria Saraghina."
+  },
+  {
    "id": "w53",
    "zone": "Brooklyn",
    "title": "Red Hook au bord de l'eau",
@@ -2201,6 +2703,60 @@
    "desc": "Trente minutes dans le port de Red Hook, face à la Statue de la Liberté : Van Brunt Street, Pioneer Works, Valentino Pier et Louis Valentino Jr. Park."
   },
   {
+   "id": "w54",
+   "zone": "Queens",
+   "title": "Jackson Heights, jardins cachés et Paseo Park",
+   "theme": "Flânerie",
+   "duration": 60,
+   "area": "Jackson Heights",
+   "start": "Jackson Hts–Roosevelt Av (lignes E, F, M, R, 7)",
+   "stops": [
+    {
+     "name": "Diversity Plaza",
+     "lat": 40.74722,
+     "lng": -73.89189,
+     "note": "La place piétonne de la 37e Road : saris, sucreries indiennes et népalaises, momos."
+    },
+    {
+     "name": "Hawthorne Court",
+     "lat": 40.75053,
+     "lng": -73.88844,
+     "note": "Les immeubles-jardins (« garden apartments ») des années 1920 : cours intérieures privées, visibles par les grilles."
+    },
+    {
+     "name": "Paseo Park (34th Avenue)",
+     "lat": 40.7547,
+     "lng": -73.8865,
+     "note": "34th Avenue transformée en rue-parc sur 26 rues : vélos, enfants, joueurs de dominos, l'âme du quartier."
+    },
+    {
+     "name": "The Towers",
+     "lat": 40.75475,
+     "lng": -73.88692,
+     "note": "Immeubles de 1924 à toits de tuiles et jardins communs, dans le quartier historique."
+    },
+    {
+     "name": "Travers Park",
+     "lat": 40.75398,
+     "lng": -73.88926,
+     "note": "Marché fermier le dimanche toute l'année."
+    }
+   ],
+   "gf": "r124",
+   "gfNote": "Options sans gluten, 77-17 37th Ave (Arepa Lady) : arepas de maïs, naturellement sans gluten.",
+   "safety": {
+    "level": "jour",
+    "text": "Sûre de jour mais moins le soir : le quartier compte plus d'agressions signalées que la plupart des balades du guide. Le soir, restez sur les avenues animées et rentrez en taxi ou en métro."
+   },
+   "cafe": {
+    "name": "Santuario Café",
+    "address": "81-17 37th Ave",
+    "rating": "4,7/5 (89 avis Google)"
+   },
+   "walkMinutes": 20,
+   "desc": "Une heure dans l'un des quartiers les plus divers du monde : Diversity Plaza, Hawthorne Court, Paseo Park (34th Avenue), The Towers et Travers Park. Pause avec options sans gluten chez Arepa Lady."
+  },
+  {
    "id": "w55",
    "zone": "Queens",
    "title": "Forest Hills Gardens",
@@ -2232,6 +2788,48 @@
    "season": "Printemps et automne, quand les jardins et les haies sont au plus beau.",
    "walkMinutes": 11,
    "desc": "Trente minutes dans un village anglais du Queens : Station Square, Greenway Terrace et Austin Street."
+  },
+  {
+   "id": "w56",
+   "zone": "Queens",
+   "title": "Ridgewood et Stockholm Street",
+   "theme": "Architecture",
+   "duration": 60,
+   "area": "Ridgewood",
+   "start": "Seneca Av (ligne M)",
+   "stops": [
+    {
+     "name": "Stockholm Street",
+     "lat": 40.70866,
+     "lng": -73.9136,
+     "note": "Entre Onderdonk et Woodward : la seule rue pavée de brique du Queens, bordée de 36 maisons en brique jaune (1907-1910)."
+    },
+    {
+     "name": "Église St. Aloysius",
+     "lat": 40.70778,
+     "lng": -73.91417,
+     "note": "Ses deux campaniles de 50 m dominent le quartier."
+    },
+    {
+     "name": "Woodward Avenue et Linden Street",
+     "lat": 40.69936,
+     "lng": -73.91354,
+     "note": "D'autres rangées de « Mathews flats » en brique ocre, typiques de Ridgewood."
+    },
+    {
+     "name": "Myrtle Avenue",
+     "lat": 40.7006,
+     "lng": -73.9065,
+     "note": "La grande rue commerçante : boulangeries et épiceries polonaises."
+    }
+   ],
+   "gfNote": "Pas de pause sans gluten vérifiée dans le quartier.",
+   "safety": {
+    "level": "jour",
+    "text": "Sûre de jour mais moins le soir : le quartier compte plus d'agressions signalées que la plupart des balades du guide. Le soir, restez sur les avenues animées et rentrez en taxi ou en métro."
+   },
+   "walkMinutes": 27,
+   "desc": "Une heure dans le Ridgewood des maisons en brique jaune : Stockholm Street, Église St. Aloysius, Woodward Avenue et Linden Street et Myrtle Avenue."
   },
   {
    "id": "w57",
@@ -3013,6 +3611,56 @@
    },
    "walkMinutes": 26,
    "desc": "Une heure à Williamsburg, des parcs au bord de l'eau aux cafés du quartier : Domino Park, Grand Ferry Park, Wythe Avenue, Café Colette et McCarren Park. Pause avec options sans gluten chez Cafe Mogador."
+  },
+  {
+   "id": "w73",
+   "zone": "Brooklyn",
+   "title": "Bushwick Collective, les murs peints",
+   "theme": "Art",
+   "duration": 60,
+   "area": "Bushwick",
+   "start": "Jefferson St (ligne L)",
+   "stops": [
+    {
+     "name": "Troutman Street",
+     "lat": 40.7044,
+     "lng": -73.9196,
+     "note": "Le cœur du Bushwick Collective : des fresques géantes renouvelées chaque année."
+    },
+    {
+     "name": "St. Nicholas Avenue",
+     "lat": 40.70354,
+     "lng": -73.91506,
+     "note": "D'autres murs peints, entrepôts et ateliers."
+    },
+    {
+     "name": "Maria Hernandez Park",
+     "lat": 40.70317,
+     "lng": -73.92387,
+     "note": "Le parc du quartier, familles et matchs de handball."
+    },
+    {
+     "name": "Starr Street",
+     "lat": 40.70663,
+     "lng": -73.92198,
+     "note": "La tortillería Los Hermanos, où l'on achète des tortillas encore chaudes."
+    }
+   ],
+   "gf": "r133",
+   "gfNote": "Options sans gluten, 52 Harrison Pl (Sobre Masa) : maïs nixtamalisé, à 10 min.",
+   "safety": {
+    "level": "jour",
+    "text": "Sûre de jour mais moins le soir : le quartier compte plus d'agressions signalées que la plupart des balades du guide. Le soir, restez sur les avenues animées et rentrez en taxi ou en métro."
+   },
+   "cafe": {
+    "place": "r334",
+    "name": "Nook",
+    "address": "45 Irving Ave, Brooklyn",
+    "rating": "4,6/5 (721 avis Google)",
+    "note": ""
+   },
+   "walkMinutes": 25,
+   "desc": "Une heure au milieu des fresques géantes de Bushwick : Troutman Street, St. Nicholas Avenue, Maria Hernandez Park et Starr Street. Pause avec options sans gluten chez Sobre Masa."
   },
   {
    "id": "w74",
