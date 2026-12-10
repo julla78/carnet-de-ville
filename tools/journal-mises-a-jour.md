@@ -1,5 +1,11 @@
 # Journal des mises à jour
 
+## 10 décembre 2026 (v2.16.0 : épilation au fil, jambes et aisselles, massages des pieds)
+- Demande de Julie : des salons d'épilation des sourcils au fil (indiens éventuellement), des esthéticiennes pour les jambes et les aisselles, et de bons masseurs de pieds, à Chinatown et ailleurs.
+- Rubrique Beauté : r681 Waxing & Threading Spa (Lexington, 108th St), r682 Shobha Midtown East (fil, cire et sucre ; tarifs du site), r683 Gulzar Beauty Salon (Jackson Heights, fil à 5 $), r684 European Wax Center First Avenue (jambes 91 $, aisselles 30 $), r685 Uni K Wax (84th St, -50 % la première fois).
+- Rubrique Bien-être, nouveau type « Massage des pieds » : r686 Green Forest Foot & Body Work (93rd St), r687 Relax Health Spa 999 (62nd St), r688 Renew Day Spa (10 Bowery, 4,9/5 sur 6 443 avis Google), r689 Kimberly Spa (Elizabeth St, ouvert jusqu'à 1h), r690 Zhizu Reflexology (Bayard St).
+- Vérification sans Google Maps (navigateur non connecté) : sites officiels, Fresha, Atly, MapQuest, Groupon, Birdeye, NYC Tourism, Time Out. Écartés : Foot Heaven (fermé définitivement), Sugaring NYC UES (3,5/5 sur Yelp), Manat Threading et Nila's (avis anciens ou introuvables).
+
 ## 10 décembre 2026 (v2.12.0 : rubrique Anglais et « Word on the Street »)
 - Demande de Julie : des flashcards d'anglais B2 à C2 (phrasal verbs, idioms, proverbes, collocations à compléter, pas de prepositional verbs). Recto : l'expression et deux phrases en contexte ; verso : l'explication en anglais.
 - 254 cartes dans tools/english.txt (79 phrasal verbs, 103 idioms, 34 proverbes, 38 collocations à trou ; B2 83, C1 131, C2 40), converties en data/english.json par tools/english.py (contrôle du format, des trous et des doublons).

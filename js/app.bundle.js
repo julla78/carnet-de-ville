@@ -12456,7 +12456,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
       id: "bien-etre",
       fam: "soin",
       title: "Bien-\xEAtre",
-      lede: "Massages, spas, bains, saunas et piscines, avec les bons plans pour payer moins cher.",
+      lede: "Massages (dont massages des pieds), spas, bains, saunas et piscines, avec les bons plans pour payer moins cher.",
       groups: PLACES,
       match: (p) => cat(p, "Spas & Piscines") || type(p, "Appli bon plan")
     },
@@ -12464,7 +12464,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
       id: "beaute",
       fam: "soin",
       title: "Beaut\xE9",
-      lede: "Manucure, coiffure, sourcils, et les applis pour payer moins : des adresses fiables et bien not\xE9es.",
+      lede: "Manucure, coiffure, sourcils au fil, \xE9pilation des jambes et des aisselles, et les applis pour payer moins : des adresses fiables et bien not\xE9es.",
       groups: ["placeType", "zone", "status"],
       match: (p) => cat(p, "Beaut\xE9")
     },
