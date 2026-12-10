@@ -1,0 +1,331 @@
+#!/usr/bin/env python3
+"""
+Escapades d'un à trois jours (fiches r801-r812, 10 déc. 2026) et mise à niveau
+des escapades existantes (r080, r416-r418) : durée en type de lieu, trajet
+depuis 103 St et programme en puces (champ « plan »).
+
+Script lancé une fois ; il réécrit tools/extra_places.json et
+tools/descriptions.json. Relancer ne duplique rien (les fiches sont remplacées).
+Toutes les infos ont été vérifiées le 10 déc. 2026 sur les sources listées.
+"""
+import json, pathlib
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+DAY, TWO, THREE = "Escapade d'un jour", "Escapade de deux jours", "Escapade de trois jours"
+NA = {"gf": "na", "gfLabel": "Sans objet",
+      "gfNote": "Restaurants non vérifiés pour le sans gluten : repérer une adresse sur place avant de partir."}
+
+FROM_MN = "≈ 15 min : ligne 6 jusqu'à 125 St, puis 2 min à pied jusqu'à la gare Metro-North Harlem-125th St (Park Ave)"
+FROM_PENN = "≈ 35 min jusqu'à Penn Station / Moynihan : ligne 6 jusqu'à 33 St, puis 15 min à pied vers l'ouest"
+FROM_PA = "≈ 30 min jusqu'à Port Authority : ligne 6 jusqu'à Grand Central, navette S jusqu'à Times Sq, puis 5 min à pied (8th Ave & 42nd St)"
+
+V = "Vérifié le 10 déc. 2026 : "
+
+NEW = [
+ dict(id="r801", type=TWO, name="Philadelphie (cloche de la Liberté, Barnes et murs de mosaïque)",
+  address="Train jusqu'à 30th Street Station ou Jefferson Station ; Liberty Bell Center, 526 Market St, Philadelphia, PA 19106",
+  ll=[[39.9496, -75.1503, "Liberty Bell"], [39.9557, -75.1820, "Gare 30th Street"]],
+  price="$$", pf=(False, 2, 3),
+  priceNote="Train le moins cher : NJ Transit + SEPTA, 28,55 $ l'aller (prix fixe) ; Amtrak 1 h 25, de 10 $ à 100 $ selon la date ; Barnes 30 $, Magic Gardens 15 $",
+  booking="Trains : appli NJ Transit (jusqu'à Trenton) puis billet SEPTA aux machines de Trenton, ou Amtrak à réserver tôt. Magic Gardens : billet en ligne conseillé, souvent complet.",
+  hours="Liberty Bell tous les jours 9h-17h ; Barnes jeu-lun 11h-17h ; Magic Gardens mer-lun 11h-18h (fermé le mardi)",
+  about="La ville de l'indépendance américaine à 1 h 30 de train : histoire, grands musées et marché couvert.",
+  tags=["Escapade train", "Ville", "Musée", "Histoire", "Pluie"], seasons=[],
+  trip=FROM_PENN + " ; puis 2 h 30 à 3 h (NJ Transit + SEPTA, changement à Trenton) ou 1 h 25 (Amtrak)",
+  plan=["Cloche de la Liberté et Independence Hall (gratuits ; visites guidées d'Independence Hall sur billet jusqu'au 26 déc. 2026, ensuite entrée libre)",
+        "Barnes Foundation : Renoir, Cézanne, Matisse accrochés comme chez un collectionneur (billet valable deux jours de suite)",
+        "Philadelphia's Magic Gardens : un dédale de mosaïques en miroirs et vaisselle cassée sur South Street",
+        "Les marches du musée d'art (celles du film Rocky) et la Benjamin Franklin Parkway",
+        "Faisable en une journée ; un week-end permet de voir les musées sans courir"],
+  verification=V + "nps.gov (horaires Liberty Bell et Independence Hall), barnesfoundation.org, phillymagicgardens.org, njtransit.com (trajet), comparatif des tarifs nov. 2025",
+  sources=["https://www.nps.gov/inde/planyourvisit/hours.htm", "https://barnesfoundation.org/plan-your-visit",
+           "https://www.phillymagicgardens.org/hours-and-admission/", "https://www.njtransit.com/philadelphia",
+           "https://davidwilliamrosales.com/2025/11/07/new-york-to-philadelphia-transit/"],
+  url="https://www.nps.gov/inde/planyourvisit/hours.htm",
+  desc="Philadelphie se visite à pied : la vieille ville autour de la cloche de la Liberté, puis les grands musées le long de la Parkway. Le train combiné NJ Transit + SEPTA coûte le même prix à toute heure, sans réservation. Une journée suffit pour l'essentiel ; deux jours pour la Barnes et les quartiers."),
+
+ dict(id="r802", type=THREE, name="Washington DC (musées gratuits, monuments, cerisiers au printemps)",
+  address="Amtrak jusqu'à Union Station (50 Massachusetts Ave NE, Washington, DC 20002) ; le National Mall est à 15 min à pied",
+  ll=[[38.8893, -77.0230, "National Mall"], [38.8973, -77.0063, "Union Station"]],
+  price="$$", pf=(False, 2, 3),
+  priceNote="Musées du Smithsonian et zoo gratuits ; train Amtrak dès 22 $ l'aller en réservant tôt (3 h 30 en moyenne, Acela 2 h 54) ; bus dès 18 $ (environ 5 h)",
+  booking="Amtrak à réserver tôt (prix qui montent vite). Pass gratuit à horaire obligatoire pour le musée afro-américain (NMAAHC) et le bâtiment Jefferson de la bibliothèque du Congrès.",
+  hours="Smithsonian 10h-17h30, jours d'ouverture variables selon le musée (la plupart mer-dim) ; bibliothèque du Congrès mar-sam 10h-17h",
+  about="Deux ou trois jours de musées gratuits et de monuments, à 3 h 30 de train.",
+  tags=["Escapade train", "Ville", "Musée", "Gratuit", "Pluie"], seasons=["Printemps"],
+  trip=FROM_PENN + " ; puis 3 h 30 en Amtrak Northeast Regional (2 h 54 en Acela)",
+  plan=["Le National Mall à pied : Lincoln Memorial, Washington Monument, Capitole",
+        "Les musées du Smithsonian, tous gratuits : histoire naturelle, art américain, air et espace, Hirshhorn (art contemporain)",
+        "Musée national de l'histoire et de la culture afro-américaines : réserver le pass gratuit",
+        "Bibliothèque du Congrès : la salle de lecture et ses plafonds peints (pass gratuit)",
+        "Festival des cerisiers du 20 mars au 11 avril 2027, centenaire des arbres : réserver train et hôtel très tôt",
+        "Vérifier les jours d'ouverture de chaque musée : ils ne sont pas tous ouverts les mêmes jours"],
+  verification=V + "si.edu (horaires et gratuité), nmaahc.si.edu (pass), loc.gov (horaires et pass), wanderu.com (durées et prix), WJLA (dates du festival 2027)",
+  sources=["https://www.si.edu/visit/hours", "https://nmaahc.si.edu/visit/passes", "https://www.loc.gov/visit/",
+           "https://www.wanderu.com/en-us/train/us-ny/new-york/us-dc/washington",
+           "https://wjla.com/features/cherry-blossom/century-bloom-dc-unveils-big-plans-for-2027-cherry-blossom-festival-yoshino-trees-centennial-celebration-art-work-announcement"],
+  url="https://www.si.edu/visit/hours",
+  desc="La capitale offre une vingtaine de musées nationaux gratuits, presque tous autour du National Mall, qu'on parcourt à pied entre les monuments. Au printemps 2027, le festival des cerisiers fête le centenaire des arbres : la ville est magnifique mais très fréquentée. Hors festival, un week-end prolongé suffit."),
+
+ dict(id="r803", type=THREE, name="Boston et Cambridge (Freedom Trail, Harvard, musée Gardner)",
+  address="Amtrak jusqu'à South Station (700 Atlantic Ave, Boston, MA 02110)",
+  ll=[[42.3523, -71.0552, "South Station"]],
+  price="$$", pf=(False, 2, 3),
+  priceNote="Amtrak Northeast Regional 50 à 130 $ l'aller (4 h 05 à 4 h 30), Acela 3 h 40 plus cher ; bus 15 à 55 $ (4 h 15 à 5 h 30) ; Freedom Trail gratuit ; musée Gardner 25 $, gratuit le jeudi 17h-21h",
+  booking="Train ou bus à réserver 3 à 6 semaines avant (les prix montent le vendredi soir et le dimanche soir). Musée Gardner : créneaux horaires réservés en ligne ; billets du jeudi soir gratuit mis en ligne deux jours avant.",
+  hours="Freedom Trail en accès libre ; musée Gardner 11h-17h la plupart des jours, nocturne gratuite le jeudi 17h-21h",
+  about="La plus européenne des villes américaines : vieilles rues en brique, port, universités et un musée palais.",
+  tags=["Escapade train", "Ville", "Musée", "Histoire", "Pluie"], seasons=[],
+  trip=FROM_PENN + " ; puis 4 h 05 à 4 h 30 en Amtrak (3 h 40 en Acela), ou bus depuis Midtown",
+  plan=["Freedom Trail : 4 km de ligne rouge au sol qui relie les lieux de la Révolution (audioguide gratuit dans l'appli NPS)",
+        "North End, le quartier italien, pour un cannoli (pas sans gluten) ou un café",
+        "Musée Isabella Stewart Gardner : un palais vénitien et son jardin intérieur ; entrée gratuite à vie pour les prénommées Isabella",
+        "Cambridge en métro : le campus de Harvard, Harvard Square et ses librairies",
+        "Beacon Hill et le Public Garden au coucher du soleil"],
+  verification=V + "nps.gov (Freedom Trail), gardnermuseum.org (prix, jeudis gratuits), comparatif des transports NYC-Boston 2026",
+  sources=["https://www.nps.gov/thingstodo/walk-the-freedom-trail.htm", "https://gardnermuseum.org/visit",
+           "https://www.shopback.com/blog/travel/nyc-to-boston-cheapest-way-2026"],
+  url="https://www.nps.gov/thingstodo/walk-the-freedom-trail.htm",
+  desc="Boston se découvre à pied en suivant la ligne rouge de la Freedom Trail, du parc Boston Common jusqu'aux quais de Charlestown. De l'autre côté de la rivière, Cambridge et Harvard ont une ambiance d'université à l'anglaise. Le jeudi soir, le musée Gardner est gratuit : un bon programme pour le premier soir."),
+
+ dict(id="r804", type=TWO, name="Hudson et Olana (antiquaires de Warren Street et maison-tableau)",
+  address="Gare Amtrak de Hudson, 69 S Front St, Hudson, NY 12534 ; Olana, 5720 Route 9G, Hudson, NY 12534",
+  ll=[[42.2531, -73.7985, "Gare de Hudson"], [42.2171, -73.8302, "Olana"]],
+  price="$$", pf=(False, 2, 3),
+  priceNote="Train Amtrak environ 2 h (prix variables, moins cher en réservant tôt) ; parc d'Olana gratuit, visite de la maison payante",
+  booking="Amtrak (ligne Empire Service) depuis Moynihan Train Hall. Olana : visite de la maison seulement en visite guidée, à réserver sur olana.org ; taxi à réserver (peu de Uber et Lyft sur place).",
+  hours="Parc d'Olana tous les jours 8h-coucher du soleil ; visites de la maison ven-dim 11h-15h30",
+  about="Petite ville de brique au bord de l'Hudson, rue d'antiquaires et de cafés, à deux heures de train.",
+  tags=["Escapade train", "Vintage/Antiquaires", "Art", "Nature"], seasons=["Printemps", "Été", "Automne"],
+  trip=FROM_PENN + " ; puis environ 2 h en Amtrak jusqu'à Hudson",
+  plan=["Warren Street : un kilomètre d'antiquaires, galeries, friperies et cafés, à 5 min à pied de la gare",
+        "Promenade Hill Park, au bout de Warren Street, pour la vue sur l'Hudson et les Catskills",
+        "Olana (10 min de taxi) : la maison persane du peintre Frederic Church, sur une colline face aux montagnes",
+        "Basilica Hudson : concerts et marchés dans une ancienne usine au bord de l'eau (programme sur leur site)",
+        "Faisable en un jour ; avec une nuit sur place, on profite du coucher de soleil sur la rivière"],
+  verification=V + "olana.org (horaires, taxis), iloveny.com (trajet et adresses), wanderu.com (durée du train)",
+  sources=["https://olana.org/hours-directions", "https://www.iloveny.com/blog/post/car-free-weekend-getaways-from-nyc",
+           "https://www.wanderu.com/en-us/train/us-ny/new-york/us-ny/hudson/"],
+  url="https://olana.org/hours-directions",
+  desc="Hudson est une ville du XIXe siècle où tout se fait à pied depuis la gare : la longue Warren Street aligne antiquaires, galeries et bons cafés jusqu'à un belvédère sur le fleuve. Un court taxi mène à Olana, la maison orientaliste du peintre Frederic Church, dont le parc est gratuit."),
+
+ dict(id="r805", type=TWO, name="New Paltz, Mohonk et Minnewaska (falaises, lacs et randonnées)",
+  address="Arrêt Trailways de New Paltz, 139 Main St, New Paltz, NY 12561 ; Mohonk Preserve Visitor Center, Route 44/55, Gardiner, NY",
+  ll=[[41.7476, -74.0860, "New Paltz"], [41.7378, -74.1590, "Mohonk Preserve"]],
+  price="$$", pf=(False, 2, 2),
+  priceNote="Bus Trailways depuis Port Authority ; Mohonk Preserve 15 $ (lun-jeu) ou 20 $ (ven-dim) la journée de randonnée ; bus Nature Bus et parcs gratuits le samedi en saison",
+  booking="Bus Trailways (appli ou trailwaysny.com). Ou Metro-North jusqu'à Poughkeepsie puis 25 min de taxi. Le Nature Bus du comté (gratuit) part de l'arrêt Trailways de New Paltz certains samedis de juin à septembre : vérifier les dates sur ulstercountyny.gov/nature-bus.",
+  hours="Sentiers de Mohonk du lever au coucher du soleil ; Visitor Center 9h-17h toute l'année",
+  about="Village étudiant au pied des falaises des Shawangunk : randonnées, lacs de montagne et vergers.",
+  tags=["Escapade bus", "Nature", "Randonnée", "Week-end"], seasons=["Printemps", "Été", "Automne"],
+  trip=FROM_PA + " ; puis environ 1 h 30 à 2 h en bus Trailways",
+  plan=["Mohonk Preserve : sentiers en balcon sur les falaises, accès à la journée payant",
+        "Minnewaska State Park : lac bleu entouré de rochers blancs, accessible avec le Nature Bus",
+        "Huguenot Street : les maisons de pierre des premiers colons, à pied depuis le village",
+        "Vergers et cueillette en saison (Dressel Farms) ; cidre au Brooklyn Cider House",
+        "Le Mohonk Mountain House, château victorien au bord d'un lac, se voit depuis les sentiers"],
+  verification=V + "mohonkpreserve.org (tarifs, horaires, Nature Bus), ulstercountyny.gov (Nature Bus 2026), iloveny.com (trajet)",
+  sources=["https://www.mohonkpreserve.org/plan-your-visit/",
+           "https://www.ulstercountyny.gov/Government/News/Newsroom/2026/06/2026-06-02-Ulster-County%E2%80%99s-Free-%E2%80%98Nature-Bus%E2%80%99-Returns-This-Saturday-for-2026-Season",
+           "https://www.iloveny.com/blog/post/car-free-weekend-getaways-from-nyc"],
+  url="https://www.mohonkpreserve.org/plan-your-visit/",
+  desc="Le bus dépose au centre de New Paltz, petit village universitaire plein de cafés. Au-dessus se dressent les falaises des Shawangunk, avec les sentiers de la réserve de Mohonk et le lac de Minnewaska. Le samedi en été, un bus gratuit du comté relie le village aux départs de randonnée."),
+
+ dict(id="r806", type=DAY, name="Poughkeepsie et la Walkway Over the Hudson (le plus long pont piéton)",
+  address="Gare Metro-North de Poughkeepsie ; entrée par l'escalier de Washington Street, 131 Washington St, Poughkeepsie, NY 12601 (1,1 km de la gare)",
+  ll=[[41.7113, -73.9446, "Walkway, porte est"], [41.7066, -73.9378, "Gare de Poughkeepsie"]],
+  price="🆓 / $", pf=(True, 0, 1),
+  priceNote="Pont gratuit ; train Metro-North",
+  booking="Metro-North ligne Hudson jusqu'au terminus de Poughkeepsie (environ 2 h) ; billets sur l'appli TrainTime.",
+  hours="Tous les jours 7h-coucher du soleil (fermeture à 17h en novembre-décembre, 20h30 en été) ; ascenseur fermé l'hiver",
+  about="Une ancienne voie ferrée de 2 km transformée en promenade à 65 m au-dessus de l'Hudson.",
+  tags=["Escapade train", "Nature", "Gratuit", "Vue"], seasons=["Printemps", "Été", "Automne"],
+  trip=FROM_MN + " ; puis environ 2 h de Metro-North jusqu'au terminus",
+  plan=["Traverser la Walkway (2 km d'une rive à l'autre) et revenir : vue sur le fleuve et les montagnes",
+        "En saison, descendre par l'ascenseur vitré de 21 étages jusqu'aux quais",
+        "Locust Grove, la propriété de Samuel Morse, et le musée d'art de Vassar (Frances Lehman Loeb)",
+        "À éviter par grand vent ou orage : le pont ferme si la météo est mauvaise"],
+  verification=V + "walkway.org (horaires, distance depuis la gare, ascenseur), iloveny.com (trajet et visites)",
+  sources=["https://walkway.org/visit/", "https://www.iloveny.com/blog/post/car-free-weekend-getaways-from-nyc"],
+  url="https://walkway.org/visit/",
+  desc="Au bout de la ligne Hudson de Metro-North, une ancienne voie ferrée de 1889 traverse le fleuve à la hauteur d'un immeuble de vingt étages. On y marche gratuitement d'une rive à l'autre, avec une vue immense sur la vallée. Une sortie simple, sans réservation, idéale à l'automne."),
+
+ dict(id="r807", type=TWO, name="Greenport et la North Fork (port, vignobles et plages de Long Island)",
+  address="Gare LIRR de Greenport, 3rd St, Greenport, NY 11944 (le village est à 2 min à pied)",
+  ll=[[41.1004, -72.3617, "Greenport"]],
+  price="$$", pf=(False, 2, 3),
+  priceNote="Train LIRR (prix d'un billet longue distance) ; dégustations dans les vignobles payantes",
+  booking="LIRR depuis Penn Station ou Grand Central Madison, changement à Ronkonkoma : seulement trois trains par jour vers Greenport, vérifier les horaires sur TrainTime avant de partir. Dormir sur place en été : réserver tôt.",
+  hours="Village en accès libre ; vignobles et restaurants surtout ouverts de mai à octobre",
+  about="Un port de pêche au bout de Long Island, entouré de vignobles et de fermes, à 3 h 30 de train.",
+  tags=["Escapade train", "Mer", "Vin", "Week-end"], seasons=["Été", "Automne"],
+  trip=FROM_PENN + " ; puis 3 h 30 à 4 h en LIRR (changement à Ronkonkoma)",
+  plan=["Le port de Greenport : quais, carrousel, restaurants de fruits de mer et librairie Burton's",
+        "Ferry de quelques minutes pour Shelter Island, île calme à parcourir à vélo",
+        "Vignobles de la North Fork : dégustations en terrasse (taxi ou vélo de location)",
+        "67 Steps Beach, une plage de galets au pied d'un escalier dans les dunes",
+        "Brasserie Greenport Harbor et cocktails au Brix & Rye le soir"],
+  verification=V + "iloveny.com (trajet, adresses), horaires LIRR Ronkonkoma-Greenport sur longisland.com",
+  sources=["https://www.iloveny.com/blog/post/car-free-weekend-getaways-from-nyc", "https://longisland.com/lirr/greenport"],
+  url="https://www.mta.info/schedules/lirr/ronkonkoma",
+  desc="La gare de Greenport donne directement sur le port : bateaux de pêche, quais en bois et restaurants de fruits de mer. Autour, la North Fork aligne vignobles, fermes et plages tranquilles. Les trains sont rares : une nuit sur place évite de courir après le dernier."),
+
+ dict(id="r808", type=TWO, name="Montauk (phare, plages de surf et falaises au bout de Long Island)",
+  address="Gare LIRR de Montauk, Edgemere St, Montauk, NY 11954 ; phare de Montauk Point, 2000 Montauk Hwy",
+  ll=[[41.0472, -71.9539, "Gare de Montauk"], [41.0711, -71.8571, "Phare de Montauk Point"]],
+  price="$$", pf=(False, 2, 3),
+  priceNote="Train LIRR environ 30 à 33 $ l'aller ; Cannonball d'été 33 $ ; montée au phare payante",
+  booking="LIRR direct depuis Penn Station (train de 17h13 en semaine toute l'année depuis sept. 2026). L'été, le Cannonball express part jeudi et vendredi de Penn Station, retour le dimanche soir : acheter le billet à l'avance sur TrainTime. Hébergements à réserver des semaines avant en juillet-août.",
+  hours="Plages et parcs en accès libre ; saison animée de fin mai à septembre",
+  about="Le bout du monde new-yorkais : un phare de 1796, des plages de surf et des falaises, à 3 h de train.",
+  tags=["Escapade train", "Mer", "Plage", "Nature"], seasons=["Été", "Automne"],
+  trip=FROM_PENN + " ; puis environ 3 h en LIRR direct (2 h 40 en Cannonball l'été)",
+  plan=["Le phare de Montauk Point, commandé par George Washington : petit musée et montée à la tour (payante)",
+        "Camp Hero : sentiers dans une ancienne base militaire de la guerre froide, au bord des falaises",
+        "Ditch Plains pour regarder les surfeurs ; Hither Hills pour une eau plus calme",
+        "Balade à cheval jusqu'à la plage de sable violet d'Oyster Pond (Deep Hollow Ranch, sur réservation)",
+        "Fruits de mer au port (Gosman's Dock)"],
+  verification=V + "governor.ny.gov (train direct toute l'année), secretnyc.co (Cannonball 2026), thedigestonline.com (durée, prix, activités, mai 2026)",
+  sources=["https://governor.ny.gov/news/governor-hochul-announces-service-and-infrastructure-upgrades-long-island-rail-roads-montauk",
+           "https://secretnyc.co/lirr-cannonball-express-train-nyc-to-hamptons-summer-2026/",
+           "https://thedigestonline.com/travel/30-train-ride-nyc-montauk/"],
+  url="https://www.mta.info/schedules/lirr/montauk",
+  desc="Le train de la LIRR file jusqu'à la pointe est de Long Island, à Montauk, village de surfeurs et de pêcheurs. On y vient pour le phare historique, les falaises de Camp Hero et les longues plages de l'Atlantique. Plus calme et moins cher hors juillet-août, superbe en septembre."),
+
+ dict(id="r809", type=DAY, name="Princeton (campus gothique et nouveau musée d'art gratuit)",
+  address="Gare NJ Transit de Princeton (le « Dinky »), University Pl, Princeton, NJ 08540 ; musée sur le campus",
+  ll=[[40.3478, -74.6577, "Princeton University Art Museum"], [40.3434, -74.6599, "Gare de Princeton"]],
+  price="🆓 / $", pf=(True, 0, 1),
+  priceNote="Musée gratuit ; train NJ Transit + navette ferroviaire Dinky",
+  booking="NJ Transit ligne Northeast Corridor jusqu'à Princeton Junction, puis le Dinky (5 min) jusqu'au campus ; billets sur l'appli NJ Transit (5 $ de supplément si achat à bord).",
+  hours="Musée lun-mer 10h-17h, jeu-ven 10h-20h, sam 10h-17h, dim 12h-17h",
+  about="Une journée sur l'un des plus beaux campus du pays, avec un musée d'art neuf et gratuit.",
+  tags=["Escapade train", "Musée", "Gratuit", "Architecture", "Pluie"], seasons=[],
+  trip=FROM_PENN + " ; puis environ 1 h 15 (NJ Transit jusqu'à Princeton Junction, puis le Dinky)",
+  plan=["Princeton University Art Museum, rouvert dans un nouveau bâtiment en octobre 2025 : antiquités, art européen, asiatique et américain, gratuit",
+        "Le campus à pied : Nassau Hall, la chapelle gothique, les cours en pierre",
+        "Nassau Street : librairies, cafés et glaciers",
+        "Le soir, le musée reste ouvert jusqu'à 20h le jeudi et le vendredi"],
+  verification=V + "artmuseum.princeton.edu (horaires, gratuité), njtransit.com (Dinky), princeton.edu (réouverture oct. 2025)",
+  sources=["https://artmuseum.princeton.edu/visit", "https://www.njtransit.com/dinky",
+           "https://www.princeton.edu/news/2025/10/09/town-square-arts-and-humanities-new-princeton-university-art-museum-shares-opening"],
+  url="https://artmuseum.princeton.edu/visit",
+  desc="Un petit train de deux voitures, le Dinky, dépose au bord du campus de Princeton, tout en pierre et en arcades gothiques. Au centre, le musée d'art de l'université a rouvert fin 2025 dans un bâtiment neuf : entrée gratuite, collections de l'Antiquité à aujourd'hui. Une sortie facile, même sous la pluie."),
+
+ dict(id="r810", type=DAY, name="New Haven et Yale (deux musées gratuits et la pizza locale)",
+  address="Gare de New Haven Union Station ; Yale University Art Gallery, 1111 Chapel St ; Yale Center for British Art, 1080 Chapel St, New Haven, CT 06510",
+  ll=[[41.3083, -72.9310, "Musées de Yale"], [41.2975, -72.9266, "Union Station"]],
+  price="🆓 / $", pf=(True, 0, 1),
+  priceNote="Musées gratuits ; train Metro-North (moins cher hors heures de pointe)",
+  booking="Metro-North ligne New Haven depuis Harlem-125th St ou Grand Central, environ 2 h ; billets sur TrainTime. Puis 20 min à pied ou bus jusqu'au campus.",
+  hours="Yale University Art Gallery mar-ven 10h-17h (jeu jusqu'à 20h de sept. à juin), sam-dim 11h-17h ; Yale Center for British Art mar-sam 10h-17h (mer jusqu'à 19h), dim 11h-17h ; fermés le lundi",
+  about="Une journée de musées gratuits sur le campus de Yale, à deux heures de train.",
+  tags=["Escapade train", "Musée", "Gratuit", "Pluie"], seasons=[],
+  trip=FROM_MN + " ; puis environ 2 h de Metro-North (ligne New Haven)",
+  plan=["Yale University Art Gallery : de l'Égypte ancienne à Van Gogh et Rothko, gratuit",
+        "Yale Center for British Art, en face : Turner, Constable, dans un bâtiment de Louis Kahn, gratuit",
+        "Le campus et la bibliothèque Beinecke, aux murs de marbre translucide",
+        "Pour les amis : la pizza « apizza » de Wooster Street (Frank Pepe, Sally's), pas sans gluten",
+        "Venir du mardi au dimanche : les musées sont fermés le lundi"],
+  verification=V + "artgallery.yale.edu et britishart.yale.edu (horaires, gratuité, adresse)",
+  sources=["https://artgallery.yale.edu/visit", "https://britishart.yale.edu/hours-and-visitor-information"],
+  url="https://artgallery.yale.edu/visit",
+  desc="Deux grands musées gratuits se font face sur Chapel Street : la galerie d'art de Yale, le plus ancien musée universitaire du continent, et le centre d'art britannique dessiné par Louis Kahn. On complète par une promenade sur le campus. Le train part de 125th St, tout près de chez soi."),
+
+ dict(id="r811", type=THREE, name="Providence et Newport (feux sur la rivière, falaises et palais d'été)",
+  address="Gare Amtrak de Providence, 100 Gaspee St, Providence, RI 02903 ; Newport à 1 h de ferry ou de bus",
+  ll=[[41.8292, -71.4134, "Providence"], [41.4699, -71.2985, "Newport, The Breakers"]],
+  price="$$", pf=(False, 2, 3),
+  priceNote="Amtrak dès 17 $ l'aller en réservant tôt (3 h 25 en moyenne) ; ferry Providence-Newport 12 $ l'aller ; Cliff Walk gratuit, palais de Newport payants",
+  booking="Amtrak à réserver tôt. Ferry Seastreak Providence-Newport en saison (à partir de juin) sur seastreak.com ; le reste de l'année, bus RIPTA 64 depuis la gare de Kingston (pas le dimanche). The Breakers : billet sur newportmansions.org.",
+  hours="The Breakers ouvert même en décembre (9h-15h, dernière entrée 14h) ; ferry à partir de juin",
+  about="Une ville universitaire vivante, puis la côte des palais de l'âge d'or et un sentier sur les falaises.",
+  tags=["Escapade train", "Mer", "Ville", "Architecture"], seasons=["Été", "Automne"],
+  trip=FROM_PENN + " ; puis 3 h 25 en Amtrak jusqu'à Providence (3 h en Acela)",
+  plan=["Providence : College Hill, l'université Brown et le musée de la RISD",
+        "WaterFire : des braseros allumés sur la rivière certains soirs d'été, avec musique (dates sur waterfire.org)",
+        "Ferry d'une heure jusqu'à Newport",
+        "Cliff Walk : 5 km de sentier entre l'océan et les jardins des palais",
+        "The Breakers, le palais d'été des Vanderbilt, et les autres demeures de Bellevue Avenue"],
+  verification=V + "wanderu.com (train), whatsupnewp.com (ferry 2026, prix), discovernewport.org (bus, ferry), newportmansions.org (horaires)",
+  sources=["https://www.wanderu.com/en-us/train/us-ny/new-york/us-ri/providence",
+           "https://whatsupnewp.com/2026/06/providence-newport-ferry-service-returns-friday-with-weekend-stops-in-bristol/",
+           "https://www.discovernewport.org/about-newport/getting-here", "https://newportmansions.org/mansions-and-gardens/the-breakers"],
+  url="https://www.discovernewport.org/about-newport/getting-here",
+  desc="Providence est une ville universitaire à taille humaine, réputée pour sa cuisine et ses soirées WaterFire sur la rivière. De là, un ferry d'une heure rejoint Newport, où les familles les plus riches de l'âge d'or ont bâti leurs palais d'été face à l'océan. Le sentier Cliff Walk longe leurs jardins."),
+
+ dict(id="r812", type=TWO, name="Woodstock et les Catskills (village d'artistes et monastère)",
+  address="Arrêt Trailways de Woodstock, centre du village (Tinker St), Woodstock, NY 12498",
+  ll=[[42.0409, -74.1182, "Woodstock"]],
+  price="$$", pf=(False, 2, 2),
+  priceNote="Bus Adirondack Trailways environ 37 à 45 $ l'aller (2 h 30 à 3 h 15) ; village et sentiers gratuits",
+  booking="Bus Adirondack Trailways depuis Port Authority (environ 9 départs par jour, arrêt aussi à Hudson Yards). Taxi à réserver pour le départ du sentier d'Overlook Mountain.",
+  hours="Village en accès libre ; concerts au Bearsville Theater et au Woodstock Playhouse selon programme",
+  about="Village d'artistes au pied des Catskills : boutiques, concerts, randonnée et un monastère tibétain.",
+  tags=["Escapade bus", "Nature", "Randonnée", "Musique"], seasons=["Printemps", "Été", "Automne"],
+  trip=FROM_PA + " ; puis 2 h 30 à 3 h 15 en bus Adirondack Trailways",
+  plan=["Tinker Street : galeries, disquaires, friperies et cafés",
+        "Overlook Mountain : randonnée jusqu'à une tour de guet et un hôtel en ruine, vue sur l'Hudson (taxi jusqu'au départ)",
+        "Le monastère bouddhiste Karma Triyana Dharmachakra, sur les hauteurs du village",
+        "Le soir, concert au Bearsville Theater ou au Woodstock Playhouse",
+        "Automne : les couleurs des Catskills, à réserver tôt"],
+  verification=V + "wanderu.com (bus, durée, prix), iloveny.com (adresses et accès)",
+  sources=["https://www.wanderu.com/en-us/bus/us-ny/new-york/us-ny/woodstock/",
+           "https://www.iloveny.com/blog/post/car-free-weekend-getaways-from-nyc"],
+  url="https://www.iloveny.com/blog/post/car-free-weekend-getaways-from-nyc",
+  desc="Le bus dépose au cœur de Woodstock, village d'artistes et de musiciens au pied des Catskills (le festival de 1969 porte son nom mais s'est tenu à Bethel, plus loin). On flâne dans les boutiques de Tinker Street, on monte à pied jusqu'au monastère tibétain ou au sommet d'Overlook, et on finit par un concert."),
+]
+
+# Escapades existantes : durée, trajet depuis 103 St, programme en puces.
+PATCH = {
+ "r080": dict(placeType=DAY, trip=FROM_MN + " ; puis environ 1 h 10 de Metro-North (ligne Hudson) jusqu'à Cold Spring",
+   plan=["Main Street : antiquaires, cafés et boutiques, à 2 min de la gare",
+         "Dockside Park pour la vue sur l'Hudson et les montagnes",
+         "Randonnée depuis le village (Bull Hill) : Breakneck Ridge est fermé jusqu'à mi-2027",
+         "Magazzino Italian Art, musée d'art italien moderne (navette depuis la gare)"]),
+ "r416": dict(placeType=DAY, trip=FROM_MN + " ; puis environ 1 h 20 de Metro-North (ligne Hudson) jusqu'à Beacon",
+   plan=["Dia Beacon : sculptures géantes de Richard Serra et Louise Bourgeois (ven-lun)",
+         "Main Street de Beacon : cafés, friperies et galeries",
+         "Long Dock Park au bord de l'Hudson",
+         "Les jours de pluie, le musée suffit à remplir la journée"]),
+ "r417": dict(placeType=DAY, trip=FROM_PA + " ; puis bus Coach USA (forfait bus + entrée), ou train jusqu'à Salisbury Mills-Cornwall puis 10 min de taxi",
+   plan=["Sculptures monumentales dans les prés et les collines, à pied ou à vélo de location",
+         "Pique-nique sur l'herbe",
+         "Printemps et automne pour les couleurs ; fermé l'hiver, réouverture le 31 mars 2027"]),
+ "r418": dict(placeType=DAY, trip=FROM_MN + " ; puis 35 min à 1 h de Metro-North (ligne Hudson, selon le train) jusqu'à Tarrytown",
+   plan=["Le cimetière de Sleepy Hollow et la Old Dutch Church de 1699",
+         "Le moulin de Philipsburg Manor et le château de Lyndhurst",
+         "Les vitraux de Matisse et Chagall à l'église de Pocantico Hills",
+         "En octobre, tout le village fête Halloween"]),
+}
+
+def main():
+    xp = ROOT / "tools" / "extra_places.json"
+    ds = ROOT / "tools" / "descriptions.json"
+    extra = json.loads(xp.read_text(encoding="utf-8"))
+    desc = json.loads(ds.read_text(encoding="utf-8"))
+    ids = {n["id"] for n in NEW}
+    extra["places"] = [p for p in extra["places"] if p["id"] not in ids]
+    for n in NEW:
+        free, lo, hi = n["pf"]
+        p = {"id": n["id"], "name": n["name"], "zone": "Hors de New York", "address": n["address"],
+             "price": n["price"], "priceFlags": {"free": free, "min": lo, "max": hi}, "priceNote": n["priceNote"],
+             **NA, "booking": n["booking"], "hours": n["hours"], "about": n["about"], "tags": n["tags"],
+             "seasons": n["seasons"], "trip": n["trip"], "plan": n["plan"],
+             "verification": n["verification"], "toConfirm": False, "sources": n["sources"],
+             "_enrich": [None, n["type"], None, n["ll"]], "category": "Escapades d'un jour", "url": n["url"]}
+        extra["places"].append(p)
+        desc["places"][n["id"]] = n["desc"]
+    for pid, patch in PATCH.items():
+        x = next((p for p in extra["places"] if p["id"] == pid), None)
+        if x is not None:   # fiche ajoutée : on modifie la fiche elle-même
+            x["_enrich"][1] = patch["placeType"]
+            x.update({k: v for k, v in patch.items() if k != "placeType"})
+        else:               # fiche du classeur : patch
+            extra["patches"].setdefault(pid, {}).update(patch)
+    xp.write_text(json.dumps(extra, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    ds.write_text(json.dumps(desc, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    print(f"{len(NEW)} escapades ajoutées, {len(PATCH)} mises à jour")
+
+if __name__ == "__main__":
+    main()
