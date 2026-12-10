@@ -1312,6 +1312,33 @@
    "listen": "https://www.youtube.com/watch?v=ayxOeCJdfII",
    "lyrics": "https://genius.com/Ayo-and-its-supposed-to-be-love-lyrics",
    "geniusId": 852683
+  },
+  {
+   "kind": "song",
+   "text": "Wake Me Up Before You Go-Go",
+   "author": "Wham!",
+   "category": "Chanson",
+   "listen": "https://www.youtube.com/watch?v=pIgZ7gMze7A",
+   "lyrics": "https://genius.com/Wham-wake-me-up-before-you-go-go-lyrics",
+   "geniusId": 118907
+  },
+  {
+   "kind": "song",
+   "text": "You're the One That I Want",
+   "author": "John Travolta & Olivia Newton-John",
+   "category": "Chanson",
+   "listen": "https://www.youtube.com/watch?v=RYk0_U7kf3g",
+   "lyrics": "https://genius.com/John-travolta-and-olivia-newton-john-youre-the-one-that-i-want-lyrics",
+   "geniusId": 710426
+  },
+  {
+   "kind": "song",
+   "text": "Hey! Baby",
+   "author": "Bruce Channel",
+   "category": "Chanson",
+   "listen": "https://www.youtube.com/watch?v=knwhV_uUNb0",
+   "lyrics": "https://genius.com/Bruce-channel-hey-baby-lyrics",
+   "geniusId": 957781
   }
  ]
 }

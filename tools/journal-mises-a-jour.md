@@ -1,5 +1,9 @@
 # Journal des mises à jour
 
+## 9 décembre 2026 (v2.6.1)
+- Playlist : ajout de Wham! « Wake Me Up Before You Go-Go » (WhamVEVO, paroles Genius 118907), demande de Julie. Ajout de « You're the One That I Want » (Grease, extrait du film choisi par Julie, paroles Genius 710426) et de Bruce Channel « Hey! Baby » (Topic, paroles Genius 957781). 89 morceaux.
+- Boost (retours de Julie) : liste « La playlist » retirée, encadré compact avant le 1er tirage, bouton « Écouter sur YouTube » blanc (distinct de « Tirer au sort »), bouton « Voir les paroles » (paroles fermées par défaut, même style que « Écouter sur YouTube »), lien « Retirer du tirage » de nouveau lisible.
+
 ## 9 décembre 2026 (v2.3.0)
 - Playlist (demande de Julie) : 86 morceaux. Retiré Be My Baby ; Empire State of Mind remplacé par la version JAY-Z ft. Alicia Keys ; 40 titres ajoutés (déjà présents : Take the "A" Train, Family Affair, Crazy in Love, The Boy Is Mine, At Last, Like a Prayer, Faith). Vidéos vérifiées par oEmbed (VEVO, chaîne de l'artiste ou « Topic »).
 - Chaque morceau a un lien « Voir les paroles » vers Genius (pages vérifiées le 9 déc.) ; les paroles ne sont jamais recopiées dans le dépôt. Playlist complète repliée sous le Boost.
