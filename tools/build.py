@@ -102,6 +102,9 @@ build_visite()
 import english
 english.main()  # cartes de la rubrique « Anglais » (tools/english.txt)
 
+import guide
+guide.main()  # guide pratique bilingue pour les amis de passage (guide.html, tools/guide.json)
+
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 for name in ("places", "quotes", "moods", "walks", "events", "rituals", "english", "visite"):
     data = json.loads((ROOT / "data" / f"{name}.json").read_text(encoding="utf-8"))
