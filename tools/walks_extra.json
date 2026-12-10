@@ -57,6 +57,11 @@
   "w06": {
    "place": "r330"
   },
+  "w07": {
+   "name": "Butler",
+   "address": "40 Water St, Brooklyn",
+   "rating": "4,5/5 (1200 avis Google)"
+  },
   "w08": {
    "place": "r114"
   },
@@ -69,6 +74,9 @@
    "name": "Isla & Co - Lower East Side",
    "address": "139 Orchard St",
    "rating": "4,9/5 (955 avis Google)"
+  },
+  "w11": {
+   "place": "r037"
   },
   "w12": {
    "place": "r330"
@@ -260,8 +268,39 @@
    "address": "81-17 37th Ave",
    "rating": "4,7/5 (89 avis Google)"
   },
+  "w55": {
+   "name": "Forest Cafe",
+   "address": "68-04 Burns St, Forest Hills",
+   "rating": "4,7/5 (539 avis Google)"
+  },
+  "w56": {
+   "name": "Topos Bookstore Cafe",
+   "address": "788 Woodward Ave, Ridgewood",
+   "rating": "4,6/5 (464 avis Google)",
+   "note": "Café-librairie de livres d'occasion."
+  },
+  "w57": {
+   "name": "Deploy Coffee",
+   "address": "47-40 Center Blvd, Long Island City",
+   "rating": "4,8/5 (177 avis Google)"
+  },
+  "w58": {
+   "name": "Mighty Oak Roasters",
+   "address": "28-01 24th Ave, Astoria",
+   "rating": "4,6/5 (454 avis Google)"
+  },
+  "w59": {
+   "name": "Melting Cups",
+   "address": "43-45 40th St, Sunnyside",
+   "rating": "4,8/5 (190 avis Google)"
+  },
   "w60": {
    "place": "r330"
+  },
+  "w61": {
+   "name": "The Hungarian Pastry Shop",
+   "address": "1030 Amsterdam Ave",
+   "rating": "4,6/5 (2600 avis Google)"
   },
   "w62": {
    "place": "r108",
@@ -271,6 +310,12 @@
   },
   "w63": {
    "place": "r130"
+  },
+  "w64": {
+   "place": "r028",
+   "name": "Senza Gluten by Jemiko (café-restaurant)",
+   "address": "626 10th Ave",
+   "rating": "4,8/5 (940 avis Google)"
   },
   "w65": {
    "place": "r330"
@@ -296,12 +341,41 @@
    "address": "196 Court St",
    "rating": "4,8/5 (376 avis Google)"
   },
+  "w70": {
+   "name": "Poetica Coffee",
+   "address": "240 7th Ave, Brooklyn",
+   "rating": "4,8/5 (348 avis Google)",
+   "note": "Sur la 7e Avenue, à 8 min au sud de Garfield Place."
+  },
+  "w71": {
+   "name": "Roots Cafe",
+   "address": "639 5th Ave, Brooklyn",
+   "rating": "4,7/5 (426 avis Google)",
+   "note": "À 10 min à pied au nord de la grande porte, sur la 5e Avenue."
+  },
   "w72": {
    "place": "r350",
    "name": "Café Colette"
   },
   "w73": {
    "place": "r334"
+  },
+  "w74": {
+   "name": "Healing Bean Cafe",
+   "address": "7904 3rd Ave, Brooklyn",
+   "rating": "4,9/5 (746 avis Google)"
+  },
+  "w75": {
+   "name": "Cafe 9",
+   "address": "9-02 34th Ave, Astoria",
+   "rating": "4,8/5 (277 avis Google)",
+   "note": "Entre Socrates Sculpture Park et le musée Noguchi."
+  },
+  "w76": {
+   "name": "Moss Café",
+   "address": "3260 Johnson Ave, Bronx",
+   "rating": "4,4/5 (671 avis Google)",
+   "note": "Près de la station 231 St et du bus Bx7, avant ou après Wave Hill."
   },
   "w78": {
    "place": "r331"
