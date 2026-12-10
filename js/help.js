@@ -25,6 +25,8 @@ const HELP = `
         <dd>Après une mise à jour, un encart « Quoi de neuf » liste d'abord les nouveautés depuis votre dernière visite (touchez « Vu » pour le fermer). Puis la citation du jour et toutes les rubriques en grille, rangées en quatre familles : Sortir, Découvrir, Vivre ici, Prendre soin de moi. Touchez une case pour ouvrir la rubrique ; en haut de chaque rubrique, une rangée de boutons permet de passer directement à une autre. En bas de l'accueil, « Envie de quoi ? » propose des idées en 3 questions, une carte surprise et des lieux proches de 103 St.</dd>
         <dt>Chercher</dt>
         <dd>Une seule recherche pour tout : adresses, rubriques, balades, événements, fêtes. Sous la recherche, trois boutons s'activent d'un geste : « ☂ Plan pluie » (seulement les lieux à l'abri), « Ouvert maintenant » (à l'heure de New York, seulement pour les lieux dont les horaires sont précis) et « Gratuit ». Les autres filtres (sans gluten, cuisine, quartier, type de lieu…) et la vue Carte se combinent avec eux.</dd>
+        <dt>Manger &amp; boire</dt>
+        <dd>Le filtre « Brunch, café, resto, bar » montre ce que sert chaque lieu : un même endroit peut faire à la fois brunch, café et resto. Ces services s'affichent en badge sur chaque carte et dans la fiche (« On y vient pour »), et vous pouvez les corriger dans la fiche (avec « Autre… » pour le reste).</dd>
         <dt>Agenda</dt>
         <dd>Tous les événements de l'année, mois par mois, avec des filtres (mes envies, gratuit, options sans gluten, type d'événement).</dd>
         <dt>Yoga</dt>
@@ -59,7 +61,7 @@ const HELP = `
 
     <details class="help__block">
       <summary>Corriger une fiche, ajouter une adresse</summary>
-      <p><strong>Toutes les fiches se corrigent</strong>, y compris celles fournies avec l'appli : ouvrez la fiche, puis « Corriger une info » tout en bas. Nom, ce qu'on y trouve, quartier, type, cuisine, budget, sans gluten, horaires, adresse, site, appréciation : tout est modifiable.</p>
+      <p><strong>Toutes les fiches se corrigent</strong>, y compris celles fournies avec l'appli : ouvrez la fiche, puis « Corriger une info » tout en bas. Nom, ce qu'on y trouve, quartier, type, cuisine, budget, brunch / café / resto / bar, sans gluten, horaires, adresse, site, appréciation : tout est modifiable.</p>
       <p>Vos corrections restent sur ce téléphone et passent devant les infos d'origine sans les effacer. Le bouton « Revenir aux infos d'origine » annule toutes vos corrections de la fiche. Elles sont incluses dans la sauvegarde.</p>
       <p><strong>Option « Autre… »</strong> : dans chaque liste de choix (quartier, catégorie, type de lieu, cuisine, budget, sans gluten), « Autre… » ouvre un champ libre si rien ne correspond. Pour la saison, le champ « Autre période » accepte par exemple « Fêtes de fin d'année ».</p>
       <p><strong>Ajouter une adresse :</strong> Mon Carnet › « + Ajouter une adresse ». Elle apparaît ensuite dans tous les onglets, avec le badge « Ajoutée par moi ».</p>

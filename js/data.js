@@ -36,6 +36,8 @@ export const CATEGORIES = [
   "Cinéma", "Rencontres", "Escapades d'un jour", "Sport", "Beauté",
 ];
 export const SEASONS = ["Printemps", "Été", "Automne", "Hiver"];
+/** Ce que sert un lieu (un même lieu peut tout faire : brunch, café et resto). */
+export const SERVICES = ["Brunch", "Café", "Resto", "Bar"];
 /** À l'abri de la pluie ou non (champ « shelter » calculé par tools/practical.py). */
 export const SHELTER = { abri: "À l'abri", dehors: "En plein air", mixte: "Dedans et dehors" };
 export const GF = {
@@ -46,7 +48,7 @@ export const GF = {
   na: "",
 };
 /** Champs qu'on peut corriger localement sur une fiche de référence. */
-export const EDITABLE = ["name", "desc", "zone", "category", "placeType", "cuisine", "country", "price", "gf", "gfNote", "seasons", "tags", "shelter", "booking", "hours", "format", "trip", "address", "url", "about"];
+export const EDITABLE = ["name", "desc", "zone", "category", "placeType", "cuisine", "country", "price", "gf", "gfNote", "seasons", "services", "tags", "shelter", "booking", "hours", "format", "trip", "address", "url", "about"];
 
 /** Fiche affichée = référence + corrections locales éventuelles. */
 export function view(place) {

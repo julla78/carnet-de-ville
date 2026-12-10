@@ -19,8 +19,11 @@ function gfBadge(p) {
   return "";
 }
 
+const servicesLine = (p) => (p.services?.length ? `<span class="badge badge--service">${esc(p.services.join(" · "))}</span>` : "");
+
 function badges(p, mine) {
   return [
+    servicesLine(p),
     gfBadge(p),
     p.price ? `<span class="badge">${esc(p.price)}</span>` : "",
     p.seasons?.length ? `<span class="badge">${esc(p.seasons.join(" · "))}</span>` : "",
@@ -151,6 +154,7 @@ export async function openDetail(id, onChange) {
         ${fact("Format et niveau", esc(p.format || ""))}
         ${fact("Adresse", esc(p.address) + (minutes(p) != null ? `<br><span class="hint">≈ ${minutes(p)} min à pied de la station 103 St (ligne 6)</span>` : "")
           + (p.trip && !(minutes(p) != null && /^≈?\s*\d+ min à pied$/.test(p.trip)) ? `<br><span class="hint">Depuis 103 St : ${esc(p.trip)}</span>` : ""), p.isEdited ? "fact--edited" : "")}
+        ${fact("On y vient pour", esc((p.services || []).join(" · ")))}
         ${fact("Horaires", esc(p.hours) + openLine(p))}
         ${fact("Par temps de pluie", esc(SHELTER[p.shelter] || ""))}
         ${fact("Réserver", esc(p.booking))}

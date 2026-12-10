@@ -12,7 +12,7 @@ const type = (p, ...list) => list.includes(p.placeType);
 const cat = (p, ...list) => list.includes(p.category);
 
 /** Groupes de filtres proposés selon le type de rubrique. */
-const FOOD = ["gf", "cuisine", "placeType", "zone", "walk", "season", "status"];
+const FOOD = ["service", "gf", "cuisine", "placeType", "zone", "walk", "season", "status"];
 const PLACES = ["placeType", "zone", "season", "status"];
 
 export const FAMILIES = [

@@ -281,6 +281,7 @@
     "Beaut\xE9"
   ];
   var SEASONS = ["Printemps", "\xC9t\xE9", "Automne", "Hiver"];
+  var SERVICES = ["Brunch", "Caf\xE9", "Resto", "Bar"];
   var SHELTER = { abri: "\xC0 l'abri", dehors: "En plein air", mixte: "Dedans et dehors" };
   var GF = {
     "100": "100 % GF",
@@ -455,6 +456,7 @@
 
   // js/filters.js
   var GROUPS = {
+    service: { label: "Brunch, caf\xE9, resto, bar", options: [["all", "Tous"], ...SERVICES.map((s) => [s, s])] },
     gf: { label: "Sans gluten", options: [["all", "Tous"], ["100", "100 % GF"], ["options", "Options GF s\xFBres"]] },
     zone: { label: "Quartier", options: [["all", "Tous"], ...ZONES.map((z) => [z, z])] },
     category: { label: "Cat\xE9gorie / Occasion", options: [["all", "Tous"], ...CATEGORIES.map((c) => [c, c])] },
@@ -483,13 +485,14 @@
     return [["all", "Tous"], ...sorted.map(([v]) => [v, v, def.dynamic === "cuisine" ? flagOf.get(v) : null])];
   }
   function initialFilters() {
-    return { q: "", gf: "all", zone: "all", category: "all", cuisine: "all", placeType: "all", walk: "all", season: "all", status: "all", rain: false, openNow: false, free: false, open: false, view: "list" };
+    return { q: "", service: "all", gf: "all", zone: "all", category: "all", cuisine: "all", placeType: "all", walk: "all", season: "all", status: "all", rain: false, openNow: false, free: false, open: false, view: "list" };
   }
   var norm = (s) => String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
   function applyFilters(places, f) {
     const q = norm(f.q);
     return places.filter((p) => {
       const mine = peek(p.id);
+      if (f.service && f.service !== "all" && !(p.services || []).includes(f.service)) return false;
       if (f.gf !== "all" && p.gf !== f.gf) return false;
       if (f.zone !== "all" && p.zone !== f.zone) return false;
       if (f.category !== "all" && p.category !== f.category) return false;
@@ -518,7 +521,7 @@
           break;
       }
       if (q) {
-        const hay = norm([p.name, p.zone, p.category, p.cuisine, p.placeType, p.address, p.about, p.desc, (p.tags || []).join(" "), mine?.note].join(" "));
+        const hay = norm([p.name, p.zone, p.category, (p.services || []).join(" "), p.cuisine, p.placeType, p.address, p.about, p.desc, (p.tags || []).join(" "), mine?.note].join(" "));
         if (!q.split(/\s+/).every((w) => hay.includes(w))) return false;
       }
       return true;
@@ -659,6 +662,12 @@
           <label>Autre p\xE9riode <input type="text" name="seasonOther" maxlength="60" value="${esc((p.seasons || []).filter((x) => !SEASONS.includes(x)).join(", "))}" placeholder="F\xEAtes de fin d'ann\xE9e, Fashion Week\u2026"></label>
           <span class="hint">Aucune case coch\xE9e = toute l'ann\xE9e.</span>
         </fieldset>
+        <fieldset><legend>On y vient pour</legend>
+          <div class="inline-options">${SERVICES.map((s) => `
+            <label><input type="checkbox" name="services" value="${esc(s)}" ${p.services?.includes(s) ? "checked" : ""}> ${esc(s)}</label>`).join("")}
+          </div>
+          <label>Autre <input type="text" name="serviceOther" maxlength="60" value="${esc((p.services || []).filter((x) => !SERVICES.includes(x)).join(", "))}" placeholder="Go\xFBter, Ap\xE9ro, Petit-d\xE9jeuner\u2026"></label>
+        </fieldset>
         <label>Tags / occasions <input type="text" name="tags" maxlength="300" value="${esc((p.tags || []).filter((t) => !(p.seasons || []).includes(t)).join(", "))}" placeholder="Brunch, Entre amies, Pluie\u2026"></label>
         <label>R\xE9servation <input type="text" name="booking" maxlength="300" value="${esc(p.booking)}"></label>
         <label>Horaires / infos pratiques <input type="text" name="hours" maxlength="300" value="${esc(p.hours)}"></label>
@@ -707,6 +716,7 @@
         gf: readOther(fd, "gf"),
         gfNote: fd.get("gfNote").trim(),
         seasons: [...fd.getAll("seasons"), ...extraSeasons],
+        services: [...fd.getAll("services"), ...(fd.get("serviceOther") || "").split(",").map((t) => t.trim()).filter(Boolean)],
         tags: fd.get("tags").split(",").map((t) => t.trim()).filter(Boolean),
         booking: fd.get("booking").trim(),
         hours: fd.get("hours").trim(),
@@ -10722,8 +10732,10 @@
     if (p.gf === "confirmer" && p.category === "Restaurants & Caf\xE9s") return `<span class="badge">GF \xE0 confirmer</span>`;
     return "";
   }
+  var servicesLine = (p) => p.services?.length ? `<span class="badge badge--service">${esc(p.services.join(" \xB7 "))}</span>` : "";
   function badges(p, mine) {
     return [
+      servicesLine(p),
       gfBadge2(p),
       p.price ? `<span class="badge">${esc(p.price)}</span>` : "",
       p.seasons?.length ? `<span class="badge">${esc(p.seasons.join(" \xB7 "))}</span>` : "",
@@ -10841,6 +10853,7 @@
         ${fact2("En bref", [p.desc ? esc(p.about) : "", brief].filter(Boolean).join("<br>"))}
         ${fact2("Format et niveau", esc(p.format || ""))}
         ${fact2("Adresse", esc(p.address) + (minutes(p) != null ? `<br><span class="hint">\u2248 ${minutes(p)} min \xE0 pied de la station 103 St (ligne 6)</span>` : "") + (p.trip && !(minutes(p) != null && /^≈?\s*\d+ min à pied$/.test(p.trip)) ? `<br><span class="hint">Depuis 103 St : ${esc(p.trip)}</span>` : ""), p.isEdited ? "fact--edited" : "")}
+        ${fact2("On y vient pour", esc((p.services || []).join(" \xB7 ")))}
         ${fact2("Horaires", esc(p.hours) + openLine(p))}
         ${fact2("Par temps de pluie", esc(SHELTER[p.shelter] || ""))}
         ${fact2("R\xE9server", esc(p.booking))}
@@ -11517,6 +11530,8 @@ Ce qui n'y figure pas sera perdu.`)) return;
         <dd>Apr\xE8s une mise \xE0 jour, un encart \xAB Quoi de neuf \xBB liste d'abord les nouveaut\xE9s depuis votre derni\xE8re visite (touchez \xAB Vu \xBB pour le fermer). Puis la citation du jour et toutes les rubriques en grille, rang\xE9es en quatre familles : Sortir, D\xE9couvrir, Vivre ici, Prendre soin de moi. Touchez une case pour ouvrir la rubrique ; en haut de chaque rubrique, une rang\xE9e de boutons permet de passer directement \xE0 une autre. En bas de l'accueil, \xAB Envie de quoi ? \xBB propose des id\xE9es en 3 questions, une carte surprise et des lieux proches de 103 St.</dd>
         <dt>Chercher</dt>
         <dd>Une seule recherche pour tout : adresses, rubriques, balades, \xE9v\xE9nements, f\xEAtes. Sous la recherche, trois boutons s'activent d'un geste : \xAB \u2602 Plan pluie \xBB (seulement les lieux \xE0 l'abri), \xAB Ouvert maintenant \xBB (\xE0 l'heure de New York, seulement pour les lieux dont les horaires sont pr\xE9cis) et \xAB Gratuit \xBB. Les autres filtres (sans gluten, cuisine, quartier, type de lieu\u2026) et la vue Carte se combinent avec eux.</dd>
+        <dt>Manger &amp; boire</dt>
+        <dd>Le filtre \xAB Brunch, caf\xE9, resto, bar \xBB montre ce que sert chaque lieu : un m\xEAme endroit peut faire \xE0 la fois brunch, caf\xE9 et resto. Ces services s'affichent en badge sur chaque carte et dans la fiche (\xAB On y vient pour \xBB), et vous pouvez les corriger dans la fiche (avec \xAB Autre\u2026 \xBB pour le reste).</dd>
         <dt>Agenda</dt>
         <dd>Tous les \xE9v\xE9nements de l'ann\xE9e, mois par mois, avec des filtres (mes envies, gratuit, options sans gluten, type d'\xE9v\xE9nement).</dd>
         <dt>Yoga</dt>
@@ -11551,7 +11566,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
 
     <details class="help__block">
       <summary>Corriger une fiche, ajouter une adresse</summary>
-      <p><strong>Toutes les fiches se corrigent</strong>, y compris celles fournies avec l'appli : ouvrez la fiche, puis \xAB Corriger une info \xBB tout en bas. Nom, ce qu'on y trouve, quartier, type, cuisine, budget, sans gluten, horaires, adresse, site, appr\xE9ciation : tout est modifiable.</p>
+      <p><strong>Toutes les fiches se corrigent</strong>, y compris celles fournies avec l'appli : ouvrez la fiche, puis \xAB Corriger une info \xBB tout en bas. Nom, ce qu'on y trouve, quartier, type, cuisine, budget, brunch / caf\xE9 / resto / bar, sans gluten, horaires, adresse, site, appr\xE9ciation : tout est modifiable.</p>
       <p>Vos corrections restent sur ce t\xE9l\xE9phone et passent devant les infos d'origine sans les effacer. Le bouton \xAB Revenir aux infos d'origine \xBB annule toutes vos corrections de la fiche. Elles sont incluses dans la sauvegarde.</p>
       <p><strong>Option \xAB Autre\u2026 \xBB</strong> : dans chaque liste de choix (quartier, cat\xE9gorie, type de lieu, cuisine, budget, sans gluten), \xAB Autre\u2026 \xBB ouvre un champ libre si rien ne correspond. Pour la saison, le champ \xAB Autre p\xE9riode \xBB accepte par exemple \xAB F\xEAtes de fin d'ann\xE9e \xBB.</p>
       <p><strong>Ajouter une adresse :</strong> Mon Carnet \u203A \xAB + Ajouter une adresse \xBB. Elle appara\xEEt ensuite dans tous les onglets, avec le badge \xAB Ajout\xE9e par moi \xBB.</p>
@@ -12054,7 +12069,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
   var has = (p, t) => (p.tags || []).includes(t);
   var type = (p, ...list2) => list2.includes(p.placeType);
   var cat = (p, ...list2) => list2.includes(p.category);
-  var FOOD = ["gf", "cuisine", "placeType", "zone", "walk", "season", "status"];
+  var FOOD = ["service", "gf", "cuisine", "placeType", "zone", "walk", "season", "status"];
   var PLACES = ["placeType", "zone", "season", "status"];
   var FAMILIES = [
     { id: "sortir", title: "Sortir", color: "hibiscus" },
@@ -12266,7 +12281,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
   }
 
   // js/app.js
-  var ALL_GROUPS = ["gf", "cuisine", "placeType", "walk", "zone", "category", "season", "status"];
+  var ALL_GROUPS = ["service", "gf", "cuisine", "placeType", "walk", "zone", "category", "season", "status"];
   var SEARCH = { title: "Chercher", lede: "Toutes les adresses, balades et \xE9v\xE9nements, \xE0 combiner avec les filtres.", groups: ALL_GROUPS, match: () => true };
   var TABS = ["accueil", "chercher", "agenda", "yoga", "carnet"];
   var OLD = { explorer: "accueil", theatre: "r-spectacles", balades: "r-balades", local: "r-quartier" };

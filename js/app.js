@@ -23,7 +23,7 @@ import { isOpenNow } from "./hours.js";
 import { renderEnglish, bindEnglish, renderDayCard, searchCards, focusCard } from "./anglais.js";
 import { RUBRIQUES, rubrique, renderGrid, renderRubStrip, revealCurrent, renderRituals, ritualSheet } from "./rubriques.js";
 
-const ALL_GROUPS = ["gf", "cuisine", "placeType", "walk", "zone", "category", "season", "status"];
+const ALL_GROUPS = ["service", "gf", "cuisine", "placeType", "walk", "zone", "category", "season", "status"];
 const SEARCH = { title: "Chercher", lede: "Toutes les adresses, balades et événements, à combiner avec les filtres.", groups: ALL_GROUPS, match: () => true };
 const TABS = ["accueil", "chercher", "agenda", "yoga", "carnet"];
 /** Anciennes adresses (#explorer, #theatre…) : on les redirige. */

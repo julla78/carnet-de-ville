@@ -2,13 +2,14 @@
    Filtres combinables en temps réel.
    Chaque onglet garde son propre état de filtres pendant la session.
    ========================================================================== */
-import { ZONES, CATEGORIES, SEASONS, ref } from "./data.js";
+import { ZONES, CATEGORIES, SEASONS, SERVICES, ref } from "./data.js";
 import { flagSvg } from "./flags.js";
 import { peek } from "./store.js";
 import { isOpenNow } from "./hours.js";
 import { esc } from "./util.js";
 
 export const GROUPS = {
+  service: { label: "Brunch, café, resto, bar", options: [["all", "Tous"], ...SERVICES.map((s) => [s, s])] },
   gf: { label: "Sans gluten", options: [["all", "Tous"], ["100", "100 % GF"], ["options", "Options GF sûres"]] },
   zone: { label: "Quartier", options: [["all", "Tous"], ...ZONES.map((z) => [z, z])] },
   category: { label: "Catégorie / Occasion", options: [["all", "Tous"], ...CATEGORIES.map((c) => [c, c])] },
@@ -44,7 +45,7 @@ function options(g, places) {
 }
 
 export function initialFilters() {
-  return { q: "", gf: "all", zone: "all", category: "all", cuisine: "all", placeType: "all", walk: "all", season: "all", status: "all", rain: false, openNow: false, free: false, open: false, view: "list" };
+  return { q: "", service: "all", gf: "all", zone: "all", category: "all", cuisine: "all", placeType: "all", walk: "all", season: "all", status: "all", rain: false, openNow: false, free: false, open: false, view: "list" };
 }
 
 const norm = (s) => String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
@@ -54,6 +55,7 @@ export function applyFilters(places, f) {
   const q = norm(f.q);
   return places.filter((p) => {
     const mine = peek(p.id);
+    if (f.service && f.service !== "all" && !(p.services || []).includes(f.service)) return false;
     if (f.gf !== "all" && p.gf !== f.gf) return false;
     if (f.zone !== "all" && p.zone !== f.zone) return false;
     if (f.category !== "all" && p.category !== f.category) return false;
@@ -73,7 +75,7 @@ export function applyFilters(places, f) {
       case "photo": if (!mine?.photos?.length) return false; break;
     }
     if (q) {
-      const hay = norm([p.name, p.zone, p.category, p.cuisine, p.placeType, p.address, p.about, p.desc, (p.tags || []).join(" "), mine?.note].join(" "));
+      const hay = norm([p.name, p.zone, p.category, (p.services || []).join(" "), p.cuisine, p.placeType, p.address, p.about, p.desc, (p.tags || []).join(" "), mine?.note].join(" "));
       if (!q.split(/\s+/).every((w) => hay.includes(w))) return false;
     }
     return true;
