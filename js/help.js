@@ -24,6 +24,7 @@ const HELP = `
         <li><strong>Accueil</strong> : la citation du jour, les cartes d'anglais, puis toutes les rubriques en grille. Touchez une case pour ouvrir une rubrique.</li>
         <li><strong>Dans une rubrique</strong> : la rangée de boutons en haut mène aux autres rubriques ; « ← Accueil » ramène à l'accueil.</li>
         <li><strong>Chercher</strong> : une seule recherche pour tout (adresses, balades, événements, cartes d'anglais), avec des filtres « Plan pluie », « Ouvert maintenant », « Gratuit ».</li>
+        <li><strong>Balades</strong> : départ en métro, étapes dans l'ordre, une pause sans gluten et un café sur le trajet. Quand c'est le même endroit, il n'apparaît qu'une fois.</li>
         <li><strong>Agenda</strong> : les événements de l'année, mois par mois.</li>
         <li><strong>Yoga</strong> : des séances classées par style.</li>
         <li><strong>Mon Carnet</strong> : vos lieux faits, notes, photos, souvenirs et la sauvegarde.</li>

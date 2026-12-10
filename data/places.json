@@ -1,6 +1,6 @@
 {
  "source": "xlsx",
- "count": 469,
+ "count": 467,
  "places": [
   {
    "id": "r001",
@@ -314,7 +314,7 @@
   {
    "id": "r005",
    "name": "Baked Cravings",
-   "category": "Librairies, Papeterie & Cadeaux",
+   "category": "Restaurants & Cafés",
    "zone": "East Harlem & UES (103 St)",
    "address": "1673 Lexington Ave (105th St), New York, NY 10029",
    "mapsQuery": "Baked Cravings, 1673 Lexington Ave, New York, NY 10029",
@@ -1748,7 +1748,7 @@
   {
    "id": "r024",
    "name": "By the Way Bakery (UES)",
-   "category": "Librairies, Papeterie & Cadeaux",
+   "category": "Restaurants & Cafés",
    "zone": "East Harlem & UES (103 St)",
    "address": "1236 Lexington Ave (84th St), Upper East Side, NY 10028 (tél. 212-988-3300)",
    "mapsQuery": "By the Way Bakery, 1236 Lexington Ave, Upper East Side, NY 10028",
@@ -5995,7 +5995,7 @@
   {
    "id": "r090",
    "name": "Cumbe: Center for African and Diaspora Dance (Brooklyn)",
-   "category": "Danse & Musique",
+   "category": "Cours & Ateliers",
    "zone": "Brooklyn",
    "address": "1368 Fulton St, Brooklyn, NY 11216",
    "mapsQuery": "Cumbe: Center for African and Diaspora Dance, 1368 Fulton St, Brooklyn, NY 11216",
@@ -6024,7 +6024,7 @@
    "toConfirm": true,
    "auditNote": "",
    "cuisine": null,
-   "placeType": "Danse & musique live",
+   "placeType": "Cours de danse",
    "country": null,
    "pins": [
     {
@@ -6121,7 +6121,7 @@
   {
    "id": "r092",
    "name": "Alvin Ailey Extension (Midtown - Cours de danse tous niveaux)",
-   "category": "Danse & Musique",
+   "category": "Cours & Ateliers",
    "zone": "Midtown",
    "address": "405 W 55th St, New York, NY 10019",
    "mapsQuery": "Alvin Ailey Extension, 405 W 55th St, New York, NY 10019",
@@ -6150,7 +6150,7 @@
    "toConfirm": true,
    "auditNote": "",
    "cuisine": null,
-   "placeType": "Danse & musique live",
+   "placeType": "Cours de danse",
    "country": null,
    "pins": [
     {
@@ -13525,7 +13525,7 @@
    ],
    "walk103": null,
    "shelter": "abri",
-   "desc": "« Nerdy, funny art and cheap drinks » : des soirées comédie, conférences drôles, lectures, spectacles d'improvisation et quiz, comme Immigrant Jam (humoristes immigrés racontant New York, idéal pour une Française) ou Vocabaret. Petite salle chaleureuse, public d'habitués, peu de touristes."
+   "desc": "« Nerdy, funny art and cheap drinks » : des soirées comédie, conférences drôles, lectures, spectacles d'improvisation et quiz, comme Immigrant Jam (humoristes immigrés racontant New York) ou Vocabaret. Petite salle chaleureuse, public d'habitués, peu de touristes."
   },
   {
    "id": "r322",
@@ -15024,7 +15024,7 @@
      ]
     ]
    },
-   "desc": "Le « Recession Special » (deux hot-dogs et une boisson), le jus de papaye mousseux, le comptoir où l'on mange debout : un moment de film new-yorkais, à faire découvrir aux amis en visite. Pas pour une Française sans gluten côté pain, mais l'expérience vaut le jus de papaye.",
+   "desc": "Le « Recession Special » (deux hot-dogs et une boisson), le jus de papaye mousseux, le comptoir où l'on mange debout : un moment de film new-yorkais, à faire découvrir aux amis en visite. Pas d'option sans gluten côté pain, mais l'expérience vaut le jus de papaye.",
    "services": [
     "Resto"
    ]
@@ -16431,7 +16431,7 @@
    "country": null,
    "pins": [],
    "shelter": "abri",
-   "desc": "Le club de lecture des introvertis : chacune apporte le livre qu'elle veut (papier, liseuse ou audio), on se présente en deux mots, puis on lit en silence une heure dans un café ou une bibliothèque. On discute ensuite si on en a envie. À Manhattan, un rendez-vous a lieu au Buunni Coffee d'Inwood, le dimanche matin."
+   "desc": "Le club de lecture où l'on lit en silence : chacune apporte le livre qu'elle veut (papier, liseuse ou audio), on se présente en deux mots, puis on lit en silence une heure dans un café ou une bibliothèque. On discute ensuite si on en a envie. À Manhattan, un rendez-vous a lieu au Buunni Coffee d'Inwood, le dimanche matin."
   },
   {
    "id": "r412",
@@ -17676,7 +17676,7 @@
    "gfNote": "Sans objet.",
    "booking": "Spectacles et ateliers annoncés sur ateliertheatreny.com et Instagram (@ateliertheatreny).",
    "hours": "Ateliers pendant l'année scolaire ; spectacles en fin de saison et ponctuellement",
-   "about": "Une troupe de Français de New York qui joue en français (surtitré) et propose des ateliers de théâtre pour adultes.",
+   "about": "Une troupe new-yorkaise qui joue en français (surtitré) et propose des ateliers de théâtre pour adultes.",
    "tags": [
     "Théâtre",
     "En français",
@@ -17701,7 +17701,7 @@
    "country": null,
    "pins": [],
    "shelter": "abri",
-   "desc": "Une troupe de Français de New York qui monte chaque saison une ou deux pièces en français surtitrées en anglais (7 minutes de Stefano Massini en juin 2026, au Chain Theatre). Elle propose aussi des ateliers de théâtre en français pour adultes : un bon moyen de jouer dans sa langue et de rencontrer du monde."
+   "desc": "Une troupe new-yorkaise qui monte chaque saison une ou deux pièces en français surtitrées en anglais (7 minutes de Stefano Massini en juin 2026, au Chain Theatre). Elle propose aussi des ateliers de théâtre en français pour adultes : un bon moyen de jouer en français et de rencontrer du monde."
   },
   {
    "id": "r519",
@@ -17771,7 +17771,8 @@
     "Théâtre",
     "Bon plan",
     "Broadway",
-    "Off-Broadway"
+    "Off-Broadway",
+    "Bon plan new-yorkais"
    ],
    "seasons": [],
    "verification": "Vérifié le 10 déc. 2026 sur tdf.org",
@@ -17813,7 +17814,8 @@
     "Théâtre",
     "Bon plan",
     "Broadway",
-    "Off-Broadway"
+    "Off-Broadway",
+    "Bon plan new-yorkais"
    ],
    "seasons": [],
    "verification": "Vérifié le 10 déc. 2026 sur les sites des théâtres",
@@ -22048,96 +22050,6 @@
    "walk103": null,
    "shelter": "abri",
    "desc": "La bibliothèque privée du banquier J.P. Morgan : trois étages de livres anciens sous un plafond peint, des manuscrits de Dickens, de Mozart et des Bibles de Gutenberg, plus des expositions de dessins et de littérature. Une parenthèse silencieuse en plein Murray Hill, gratuite le vendredi de 17h à 19h."
-  },
-  {
-   "id": "r477",
-   "name": "TDF : la carte des billets de théâtre à prix réduit",
-   "zone": "Midtown",
-   "address": "TDF, en ligne (tdf.org)",
-   "price": "$",
-   "priceFlags": {
-    "free": false,
-    "min": 1,
-    "max": 1
-   },
-   "priceNote": "",
-   "gf": "na",
-   "gfLabel": "Sans objet",
-   "gfNote": "",
-   "booking": "Adhésion en ligne avec justificatif d'éligibilité ; billets ensuite sur le site.",
-   "hours": "En ligne",
-   "about": "L'association qui vend aux New-Yorkais éligibles des places de Broadway jusqu'à -70 %.",
-   "tags": [
-    "Théâtre",
-    "Billets",
-    "Petit prix",
-    "Astuce",
-    "Bon plan new-yorkais"
-   ],
-   "seasons": [],
-   "verification": "Vérifié le 10 déc. 2026 (tdf.org)",
-   "toConfirm": false,
-   "rating": "",
-   "sources": [
-    "https://www.tdf.org/discount-ticket-programs/tdf-membership/tdf-membership-qualifications/"
-   ],
-   "category": "Théâtre & Spectacles",
-   "url": "",
-   "mapsQuery": "TDF : la carte des billets de théâtre à prix réduit, TDF, en ligne",
-   "auditNote": "",
-   "cuisine": null,
-   "placeType": "Carte & bon plan",
-   "country": null,
-   "pins": [],
-   "desc": "TDF (l'association qui gère aussi TKTS) propose à ses membres des places de Broadway, d'Off-Broadway, de danse et de concerts à prix très réduit (Broadway autour de 50-60 $). Sont éligibles notamment : étudiants, personnel enseignant, jeunes jusqu'à l'âge de 30, artistes et professionnels des arts, salariés d'associations, indépendants et freelances, fonctionnaires, syndiqués, retraités. On s'inscrit en ligne avec un justificatif."
-  },
-  {
-   "id": "r478",
-   "name": "LincTix : Lincoln Center Theater à 35 $ (18-35)",
-   "zone": "Midtown",
-   "address": "Lincoln Center Theater, 150 W 65th St, New York, NY 10023",
-   "price": "$",
-   "priceFlags": {
-    "free": false,
-    "min": 1,
-    "max": 1
-   },
-   "priceNote": "",
-   "gf": "na",
-   "gfLabel": "Sans objet",
-   "gfNote": "",
-   "booking": "Inscription gratuite en ligne pour les 18-35 ; billets environ 32-35 $ frais compris pour chaque nouvelle production.",
-   "hours": "En ligne",
-   "about": "Une adhésion gratuite qui donne des places à 35 $ pour chaque pièce du Lincoln Center Theater.",
-   "tags": [
-    "Théâtre",
-    "Billets",
-    "Petit prix",
-    "Lincoln Center",
-    "Bon plan new-yorkais"
-   ],
-   "seasons": [],
-   "verification": "Vérifié le 10 déc. 2026 (BroadwayWorld, mai 2026)",
-   "toConfirm": false,
-   "rating": "",
-   "sources": [
-    "https://www.broadwayworld.com/article/Where-to-Find-Free-Discounted-Cheap-Tickets-in-2026-20260505"
-   ],
-   "category": "Théâtre & Spectacles",
-   "url": "",
-   "mapsQuery": "LincTix : Lincoln Center Theater à 35 $ (18-35), Lincoln Center Theater, 150 W 65th St, New York, NY 10023",
-   "auditNote": "",
-   "cuisine": null,
-   "placeType": "Carte & bon plan",
-   "country": null,
-   "pins": [
-    {
-     "lat": 40.7737,
-     "lng": -73.9838
-    }
-   ],
-   "walk103": null,
-   "desc": "Lincoln Center Theater produit des pièces et comédies musicales primées (au Vivian Beaumont, au Mitzi Newhouse, au Claire Tow et parfois à Broadway). Le programme LincTix, gratuit pour les 18-35, donne accès à des billets à 32-35 $ frais compris pour chaque nouvelle production."
   },
   {
    "id": "r479",

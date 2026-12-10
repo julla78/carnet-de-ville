@@ -11644,7 +11644,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
             <span class="walk-card__body">
               <span class="kicker">${esc(w.theme)} \xB7 ${esc(w.area)}</span>
               <span class="walk-card__title">${esc(w.title)}</span>
-              <span class="walk-card__meta">${w.stops.length} \xE9tapes \xB7 \u2248 ${w.walkMinutes} min de marche${w.cafe ? " \xB7 caf\xE9" : ""}${w.gf ? " \xB7 pause GF" : ""}${w.safety && w.safety.level === "jour" ? " \xB7 s\xFBre de jour mais moins le soir" : ""}</span>
+              <span class="walk-card__meta">${w.stops.length} \xE9tapes \xB7 \u2248 ${w.walkMinutes} min de marche${w.gf && w.cafe && walkPauses(w).cafeIsGf ? " \xB7 caf\xE9 sans gluten" : `${w.cafe ? " \xB7 caf\xE9" : ""}${w.gf ? " \xB7 pause GF" : ""}`}${w.safety && w.safety.level === "jour" ? " \xB7 s\xFBre de jour mais moins le soir" : ""}</span>
               ${w.desc ? `<span class="walk-card__desc">${esc(w.desc)}</span>` : ""}
             </span>
           </button>`).join("") || `<p class="empty">Aucune balade pour cette combinaison.</p>`}
@@ -11658,9 +11658,24 @@ Ce qui n'y figure pas sera perdu.`)) return;
     if (pts.length > 2) q.set("waypoints", pts.slice(1, -1).join("|"));
     return `https://www.google.com/maps/dir/?${q}`;
   }
+  var norm2 = (s) => String(s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/\(.*?\)/g, "").replace(/[^a-z0-9]/g, "");
+  var sameName = (a, b) => {
+    const x = norm2(a), y = norm2(b);
+    return !!x && !!y && (x === y || Math.min(x.length, y.length) >= 6 && (x.startsWith(y) || y.startsWith(x)));
+  };
+  function walkPauses(w) {
+    const gf = w.gf ? findPlace(w.gf) : null;
+    const c = w.cafe || null;
+    const isStop = (id, name) => w.stops.findIndex((s) => id && s.place === id || sameName(s.name, name));
+    const gfStop = gf ? isStop(gf.id, gf.name) : -1;
+    const cafeIsGf = !!(gf && c && (c.place === gf.id || sameName(c.name, gf.name)));
+    const cafeStop = c && !cafeIsGf ? isStop(c.place, c.name) : -1;
+    return { gf, gfStop, cafeIsGf, cafeStop };
+  }
   function cafeBlock(w) {
     const c = w.cafe;
-    if (!c) return "";
+    const d = walkPauses(w);
+    if (!c || d.cafeIsGf || d.cafeStop >= 0) return "";
     const p = c.place ? findPlace(c.place) : null;
     const name = p ? `<button class="stop__name stop__name--link" data-open="${esc(p.id)}">${esc(c.name)}</button>` : `<span class="stop__name">${esc(c.name)}</span>`;
     const line = [c.address, c.rating].filter(Boolean).join(" \xB7 ");
@@ -11669,7 +11684,9 @@ Ce qui n'y figure pas sera perdu.`)) return;
   function openWalk(id, openPlace2) {
     const w = ref.walks.find((x) => x.id === id);
     if (!w) return;
-    const gf = w.gf ? findPlace(w.gf) : null;
+    const { gf, gfStop, cafeIsGf, cafeStop } = walkPauses(w);
+    const c = w.cafe;
+    const stopBadge = (i) => [i === gfStop ? cafeIsGf ? "Pause caf\xE9, sans gluten" : "Pause sans gluten" : "", i === cafeStop ? "Caf\xE9 en route" : ""].filter(Boolean).join(" \xB7 ");
     sheet4().innerHTML = `
     <div class="sheet__inner">
       <button class="sheet__close" data-close aria-label="Fermer">\xD7</button>
@@ -11686,15 +11703,18 @@ Ce qui n'y figure pas sera perdu.`)) return;
           <li class="stop">
             <span class="stop__n" aria-hidden="true">${i + 1}</span>
             <span class="stop__body">
+              ${stopBadge(i) ? `<span class="kicker">${esc(stopBadge(i))}</span>` : ""}
               ${s.place ? `<button class="stop__name stop__name--link" data-open="${esc(s.place)}">${esc(s.name)}</button>` : `<span class="stop__name">${esc(s.name)}</span>`}
               <span class="stop__note">${esc(s.note)}</span>
+              ${i === gfStop && w.gfNote ? `<div class="stop__note">${bullets(w.gfNote)}</div>` : ""}
             </span>
           </li>`).join("")}
       </ol>
-      ${gf ? `<div class="walk-gf"><span class="kicker">Pause sans gluten</span>
+      ${gf && gfStop >= 0 ? "" : gf ? `<div class="walk-gf${cafeIsGf ? " walk-cafe" : ""}"><span class="kicker">${cafeIsGf ? "Pause caf\xE9, sans gluten" : "Pause sans gluten"}</span>
         <button class="stop__name stop__name--link" data-open="${esc(gf.id)}">${esc(gf.name)}</button>
-        <span class="stop__note">${esc([gf.cuisine || gf.placeType, gf.address].filter(Boolean).join(" \xB7 "))}</span>
-        ${w.gfNote ? `<div class="stop__note">${bullets(w.gfNote)}</div>` : ""}</div>` : w.gfNote ? `<div class="walk-gf"><span class="kicker">Pause sans gluten</span><div class="stop__note">${bullets(w.gfNote)}</div></div>` : ""}
+        <span class="stop__note">${esc([gf.cuisine || gf.placeType, gf.address].filter(Boolean).join(" \xB7 "))}${cafeIsGf && c.rating ? ` \xB7 ${esc(c.rating)}` : ""}</span>
+        ${w.gfNote ? `<div class="stop__note">${bullets(w.gfNote)}</div>` : ""}
+        ${cafeIsGf && c.note ? `<span class="stop__note">${esc(c.note)}</span>` : ""}</div>` : w.gfNote ? `<div class="walk-gf"><span class="kicker">Pause sans gluten</span><div class="stop__note">${bullets(w.gfNote)}</div></div>` : ""}
       ${cafeBlock(w)}
       <p class="hint">Marche effective \u2248 ${w.walkMinutes} min ; le reste du temps est pour regarder. Trac\xE9 indicatif : Google Maps donne le chemin exact.</p>
       <div class="btn-row">
@@ -11742,6 +11762,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
         <li><strong>Accueil</strong> : la citation du jour, les cartes d'anglais, puis toutes les rubriques en grille. Touchez une case pour ouvrir une rubrique.</li>
         <li><strong>Dans une rubrique</strong> : la rang\xE9e de boutons en haut m\xE8ne aux autres rubriques ; \xAB \u2190 Accueil \xBB ram\xE8ne \xE0 l'accueil.</li>
         <li><strong>Chercher</strong> : une seule recherche pour tout (adresses, balades, \xE9v\xE9nements, cartes d'anglais), avec des filtres \xAB Plan pluie \xBB, \xAB Ouvert maintenant \xBB, \xAB Gratuit \xBB.</li>
+        <li><strong>Balades</strong> : d\xE9part en m\xE9tro, \xE9tapes dans l'ordre, une pause sans gluten et un caf\xE9 sur le trajet. Quand c'est le m\xEAme endroit, il n'appara\xEEt qu'une fois.</li>
         <li><strong>Agenda</strong> : les \xE9v\xE9nements de l'ann\xE9e, mois par mois.</li>
         <li><strong>Yoga</strong> : des s\xE9ances class\xE9es par style.</li>
         <li><strong>Mon Carnet</strong> : vos lieux faits, notes, photos, souvenirs et la sauvegarde.</li>
@@ -12270,10 +12291,10 @@ Ce qui n'y figure pas sera perdu.`)) return;
     </div>
     <label class="en-rev"><input type="checkbox" data-en="rev" ${st().rev ? "checked" : ""}> Sens inverse \xE0 partir de la bo\xEEte 3 : voir l'explication, retrouver l'expression</label>`;
   }
-  var norm2 = (s) => String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+  var norm3 = (s) => String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
   var searchCards = (q) => {
-    const w = norm2(q).split(/\s+/).filter(Boolean).map((x) => new RegExp(`\\b${x.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}`));
-    return w.length ? cards().filter((c) => w.every((x) => x.test(norm2([c.expr, c.answer, c.back, ...c.front.map(plain)].join(" "))))) : [];
+    const w = norm3(q).split(/\s+/).filter(Boolean).map((x) => new RegExp(`\\b${x.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}`));
+    return w.length ? cards().filter((c) => w.every((x) => x.test(norm3([c.expr, c.answer, c.back, ...c.front.map(plain)].join(" "))))) : [];
   };
   function browseBlock() {
     let list2 = cards().filter(matches2);
@@ -12466,7 +12487,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
       title: "Manger & boire",
       lede: "Restaurants, caf\xE9s, boulangeries, brunchs : on filtre par cuisine, sans gluten ou quartier.",
       groups: FOOD,
-      match: (p) => cat(p, "Restaurants & Caf\xE9s")
+      match: (p) => cat(p, "Restaurants & Caf\xE9s") || type(p, "Caf\xE9", "Boulangerie & p\xE2tisserie")
     },
     {
       id: "soir",
@@ -12474,15 +12495,15 @@ Ce qui n'y figure pas sera perdu.`)) return;
       title: "Sortir le soir",
       lede: "Bars musicaux, salsa, jazz, stand-up et sc\xE8nes ouvertes.",
       groups: ["placeType", "zone", "status"],
-      match: (p) => cat(p, "Danse & Musique") || type(p, "Bar musical", "Bar \xE0 cocktails", "Bar", "Bar \xE0 vin", "Stand-up & com\xE9die", "Sc\xE8ne ouverte & r\xE9cits")
+      match: (p) => cat(p, "Danse & Musique") && !type(p, "Gospel (culte du dimanche)") || type(p, "Bar musical", "Bar \xE0 cocktails", "Bar", "Bar \xE0 vin", "Stand-up & com\xE9die", "Sc\xE8ne ouverte & r\xE9cits")
     },
     {
       id: "spectacles",
       fam: "sortir",
       title: "Spectacles",
-      lede: "Loteries, places \xAB rush \xBB et cours : la routine qui marche, cocher les loteries le matin avec un caf\xE9, tenter TKTS l'apr\xE8s-midi.",
+      lede: "Th\xE9\xE2tre, stand-up, op\xE9ra, com\xE9dies musicales, et les loteries et places \xAB rush \xBB pour payer moins : cocher les loteries le matin, tenter TKTS l'apr\xE8s-midi.",
       groups: ["placeType", "zone", "status"],
-      match: (p) => cat(p, "Th\xE9\xE2tre & Spectacles") || (p.tags || []).some((t) => /th[ée]âtre|opéra/i.test(t))
+      match: (p) => cat(p, "Th\xE9\xE2tre & Spectacles")
     },
     {
       id: "cinema",
@@ -12548,7 +12569,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
       title: "Courses & march\xE9s",
       lede: "Supermarch\xE9s (classiques, pas chers, bio), pharmacies, \xE9piceries du monde et march\xE9s.",
       groups: ["placeType", "zone", "status"],
-      match: (p) => cat(p, "Courses & Monde") || type(p, "March\xE9 & \xE9picerie", "\xC9picerie fine", "Supermarch\xE9", "March\xE9 fermier", "March\xE9 couvert")
+      match: (p) => cat(p, "Courses & Monde") && !type(p, "Grand magasin", "D\xE9co & maison", "Ustensiles de cuisine") || type(p, "March\xE9 & \xE9picerie", "\xC9picerie fine", "Supermarch\xE9", "March\xE9 fermier", "March\xE9 couvert")
     },
     { id: "anglais", fam: "vivre", title: "Anglais", lede: "Flashcards B2 \xE0 C2 : phrasal verbs, idioms, proverbes et collocations, en situation \xE0 New York.", english: true },
     {
@@ -12587,7 +12608,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
       id: "cours",
       fam: "soin",
       title: "Cours & ateliers",
-      lede: "Poterie, dessin, peinture, sculpture, boxe, self-d\xE9fense, burlesque, th\xE9\xE2tre et langues, bricolage, prise de parole, plus des lieux insolites autour du f\xE9minisme et de l'histoire des femmes : prix, format et niveau d\xE9butant pour chaque cours.",
+      lede: "Poterie, dessin, peinture, sculpture, danse, boxe, self-d\xE9fense, burlesque, th\xE9\xE2tre et langues, bricolage, prise de parole, plus des lieux insolites autour du f\xE9minisme et de l'histoire des femmes : prix, format et niveau d\xE9butant pour chaque cours.",
       groups: PLACES,
       match: (p) => cat(p, "Cours & Ateliers") || type(p, "Corps & f\xE9minisme", "Histoire des femmes")
     },
@@ -12607,7 +12628,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
       title: "Monuments & visites",
       lede: "Gratte-ciel, observatoires, ponts, mus\xE9es, cath\xE9drales et universit\xE9s : prix, r\xE9servations et heures creuses.",
       groups: ["placeType", "zone", "status"],
-      match: (p) => has(p, "Incontournable") && !type(p, "Com\xE9die musicale", "March\xE9 fermier", "March\xE9 couvert", "March\xE9 & \xE9picerie")
+      match: (p) => has(p, "Incontournable") && !cat(p, "Restaurants & Caf\xE9s", "Sport") && !type(p, "Com\xE9die musicale", "March\xE9 fermier", "March\xE9 couvert", "March\xE9 & \xE9picerie", "March\xE9 aux puces", "Billets & loteries", "\xC9picerie fine")
     },
     { id: "quartiers", fam: "visite", title: "Quartiers \xE0 voir", lede: "Tous les quartiers \xE0 montrer en dix jours, d'apr\xE8s Lonely Planet et le Routard, avec les balades et les adresses du guide.", visite: "quartiers" },
     { id: "balades-archi", fam: "visite", title: "Balades architecturales", lede: "", visite: "archi" },
@@ -12778,16 +12799,16 @@ Ce qui n'y figure pas sera perdu.`)) return;
     results.innerHTML = renderCards(list2);
     hydrateThumbs(results);
   }
-  var norm3 = (s) => String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+  var norm4 = (s) => String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
   function renderExtra(q) {
     const box = document.getElementById("extra");
     if (!box) return;
-    const words = norm3(q).split(/\s+/).filter(Boolean);
+    const words = norm4(q).split(/\s+/).filter(Boolean);
     if (current !== "chercher" || !words.length) {
       box.innerHTML = "";
       return;
     }
-    const hit = (txt) => words.every((w) => norm3(txt).includes(w));
+    const hit = (txt) => words.every((w) => norm4(txt).includes(w));
     const walks = (ref.walks || []).filter((w) => hit([w.title, w.theme, w.area, w.zone, w.desc].join(" "))).slice(0, 6);
     const evs = (ref.events || []).filter((e) => hit([e.name, e.kind, e.zone, e.desc].join(" "))).slice(0, 6);
     const rits = (ref.rituals || []).filter((r) => hit([r.name, r.desc].join(" "))).slice(0, 4);
