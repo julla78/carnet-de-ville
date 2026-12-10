@@ -519,6 +519,9 @@ body::before{height:calc(6px + var(--safe-top));border-radius:0 0 12px 12px}
 .lyrics.is-ready .lyrics__wait { display: none; }
 .boost a.btn { color: var(--ink); text-decoration: none; }
 
+/* Balades : conseil de saison */
+.walk-season { margin: 8px 0; font-size: .92rem; line-height: 1.45; }
+.walk-season b { display: inline-block; background: #FFE1EC; color: #B5175E; border-radius: 999px; padding: 3px 10px; margin-right: 6px; font-size: .74rem; text-transform: uppercase; letter-spacing: .08em; }
 /* Boost v2.6.1 : encadré compact avant le 1er tirage ; bouton d'écoute distinct du tirage. */
 .boost__body.is-empty { display: none; }
 .boost__listen { margin: 10px 0 4px; }
