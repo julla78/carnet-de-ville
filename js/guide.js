@@ -4,6 +4,7 @@
    script ; il n'enregistre rien d'autre que la langue choisie.
    ========================================================================== */
 import * as L from "./vendor/leaflet.js";
+import { drawZones, addLegend } from "./zone-layer.js";
 
 /* ---- Langue : ?lang=en, sinon le choix précédent, sinon la langue du téléphone. */
 const root = document.documentElement;
@@ -42,6 +43,9 @@ function draw(el) {
   const map = L.map(el, { scrollWheelZoom: false, dragging: !L.Browser.mobile, tap: false });
   map.attributionControl.setPrefix(false);
   tiles(map, el, 0);
+  // Zones à éviter le soir (hachures rouges), comme dans l'appli, textes FR et EN.
+  drawZones(map, "both");
+  addLegend(map, { crowd: false, lang: "both" });
   pins.forEach((p) => L.marker([p.lat, p.lng], {
     keyboard: false,
     icon: L.divIcon({ className: "", html: `<span class="gpin${p.n ? "" : " gpin--opt"}">${p.n || "+"}</span>`, iconSize: [24, 24], iconAnchor: [12, 12] }),
