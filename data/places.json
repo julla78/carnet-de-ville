@@ -1,6 +1,6 @@
 {
  "source": "xlsx",
- "count": 323,
+ "count": 342,
  "places": [
   {
    "id": "r001",
@@ -16608,6 +16608,1466 @@
    "country": null,
    "pins": [],
    "desc": "Le principe : un forfait de crédits par mois, à utiliser où l'on veut, en cours de sport ou en soins (massage, manucure, brushing) dans les salons et spas partenaires. Pratique pour tester plusieurs adresses sans s'engager. L'essai gratuit vaut surtout pour les cours de sport ; penser à résilier avant la fin si l'on ne veut pas continuer."
+  },
+  {
+   "id": "r621",
+   "name": "Goodwill (Union Square et Yorkville)",
+   "zone": "Downtown",
+   "address": "Union Square : 17 W 14th St, NY 10011 | Yorkville (petite boutique) : 1496 1st Ave (78th St), NY 10075",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "Friperie solidaire parmi les moins chères de la ville ; programme de fidélité gratuit Goodwill Insider",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Accès libre en boutique.",
+   "hours": "Union Square : tous les jours 11h-19h | 1st Ave : tous les jours 10h-18h",
+   "about": "Depuis 103 St : ligne 6 jusqu'à 14 St-Union Sq, puis 4 min à pied. La petite boutique de la 1st Ave est à 8 min de la station 77 St (ligne 6).",
+   "tags": [
+    "Friperie",
+    "Pas cher",
+    "Solidaire",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (horaires Bing/Yelp ; boutiques sur goodwillnynj.org ; nouvelle grande boutique de la 14e rue : amNY, janv. 2026)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://www.goodwillnynj.org/locations",
+    "https://www.goodwillnynj.org/insider/",
+    "https://www.amny.com/lifestyle/tax-benefits-tariffs-trends-and-inflation-fuel-thrift-shop-boom"
+   ],
+   "category": "Librairies, Papeterie & Cadeaux",
+   "url": "https://www.goodwillnynj.org",
+   "mapsQuery": "Goodwill (Union Square et Yorkville), Union Square : 17 W 14th St, NY 10011 | Yorkville",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Friperie & vintage",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7363,
+     "lng": -73.9947,
+     "label": "Union Square"
+    },
+    {
+     "lat": 40.7713,
+     "lng": -73.9522,
+     "label": "Yorkville"
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "La grande friperie solidaire de Goodwill, à deux pas d'Union Square : vêtements femme rangés par taille et par couleur, chaussures, sacs, linge de maison et petits objets, à prix très bas. Le programme gratuit Goodwill Insider (numéro de téléphone à la caisse) offre un bon de 5 $ dès l'inscription, puis 5 $ tous les 200 $ dépensés. La petite boutique de la 1st Ave, à Yorkville, sert aussi de point de dépôt pour les dons."
+  },
+  {
+   "id": "r622",
+   "name": "Vintage Thrift Shop (Gramercy et West Village)",
+   "zone": "Midtown",
+   "address": "Gramercy : 286 3rd Ave (entre 22nd & 23rd St), NY 10010 | West Village : 242 W 10th St, NY 10014",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "Prix de friperie pour des pièces de marque et de créateurs triées sur le volet",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Accès libre en boutique.",
+   "hours": "Gramercy : dim-jeu 10h30-19h, ven 10h30 jusqu'au coucher du soleil, fermé le samedi",
+   "about": "Depuis 103 St : ligne 6 jusqu'à 23 St, puis 3 min à pied. Fermé le samedi (shabbat).",
+   "tags": [
+    "Friperie",
+    "Pas cher",
+    "Créateurs",
+    "Solidaire"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (site officiel vintagethriftshop.org ; Time Out, avr. 2025 ; Bing/Yelp 4/5)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://www.vintagethriftshop.org/",
+    "https://www.timeout.com/newyork/shopping/the-best-thrift-stores-in-new-york"
+   ],
+   "category": "Librairies, Papeterie & Cadeaux",
+   "url": "https://www.vintagethriftshop.org",
+   "mapsQuery": "Vintage Thrift Shop (Gramercy et West Village), Gramercy : 286 3rd Ave",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Friperie & vintage",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7387,
+     "lng": -73.9838,
+     "label": "Gramercy"
+    },
+    {
+     "lat": 40.734,
+     "lng": -74.005,
+     "label": "West Village"
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Friperie associative de Gramercy dont tout le stock vient de dons et change chaque jour : vêtements femme et homme de marque, pièces vintage, chaussures, bijoux, sacs, mais aussi lampes, vaisselle et petits meubles. Les bénéfices vont au United Jewish Council of the East Side. Boutique sœur dans le West Village."
+  },
+  {
+   "id": "r623",
+   "name": "City Opera Thrift Shop (Chelsea)",
+   "zone": "Midtown",
+   "address": "513 W 26th St (entre 10th & 11th Ave), New York, NY 10001",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "Friperie de créateurs à petits prix (Time Out : 1 sur 4)",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Accès libre en boutique.",
+   "hours": "Lun-mer 11h-18h, jeu 11h-19h, ven-sam 11h-18h, dim 12h-18h",
+   "about": "Depuis 103 St : ligne 6 jusqu'à 23 St, puis bus M23-SBS vers l'ouest jusqu'à 11th Ave (40 min environ). À combiner avec la High Line ou les galeries de Chelsea.",
+   "tags": [
+    "Friperie",
+    "Créateurs",
+    "Qualité",
+    "Solidaire"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (Bing/Yelp 4/5, adresse et horaires actuels ; Time Out pour le style)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://nycopera.com/thrift-shop",
+    "https://timeout.com/newyork/shopping/city-opera-thrift-shop"
+   ],
+   "category": "Librairies, Papeterie & Cadeaux",
+   "url": "https://nycopera.com/thrift-shop",
+   "mapsQuery": "City Opera Thrift Shop (Chelsea), 513 W 26th St",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Friperie & vintage",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7505,
+     "lng": -74.004
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      660,
+      1080
+     ]
+    ],
+    "1": [
+     [
+      660,
+      1080
+     ]
+    ],
+    "2": [
+     [
+      660,
+      1080
+     ]
+    ],
+    "3": [
+     [
+      660,
+      1140
+     ]
+    ],
+    "4": [
+     [
+      660,
+      1080
+     ]
+    ],
+    "5": [
+     [
+      660,
+      1080
+     ]
+    ],
+    "6": [
+     [
+      720,
+      1080
+     ]
+    ]
+   },
+   "desc": "La friperie du New York City Opera, au cœur des galeries de Chelsea : une sélection exigeante de vêtements de marque et de créateurs, de manteaux, de sacs et d'accessoires, plus des meubles et de la déco. Les bénéfices financent les costumes des productions de l'opéra."
+  },
+  {
+   "id": "r624",
+   "name": "Buffalo Exchange (NoHo et Williamsburg)",
+   "zone": "Downtown",
+   "address": "NoHo : 714 Broadway (Washington Pl), NY 10003 | Williamsburg : 504 Driggs Ave, Brooklyn, NY 11211",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "Dépôt-vente au comptoir : bien en dessous des prix neufs ; on peut aussi vendre ses vêtements",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Accès libre en boutique.",
+   "hours": "Lun-sam 11h-20h, dim 11h-19h",
+   "about": "Depuis 103 St : ligne 6 jusqu'à Astor Pl, puis 3 min à pied. Williamsburg : ligne 6 jusqu'à 14 St-Union Sq, puis L jusqu'à Bedford Av.",
+   "tags": [
+    "Dépôt-vente",
+    "Pas cher",
+    "Vendre ses vêtements",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (site officiel buffaloexchange.com ; Bing/Yelp ; vente à 1 $ du Jour de la Terre : Time Out, avr. 2025)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://buffaloexchange.com/location/noho-new-york/",
+    "https://buffaloexchange.com/location/williamsburg-new-york/",
+    "https://www.timeout.com/newyork/shopping/the-best-thrift-stores-in-new-york"
+   ],
+   "category": "Librairies, Papeterie & Cadeaux",
+   "url": "https://buffaloexchange.com",
+   "mapsQuery": "Buffalo Exchange (NoHo et Williamsburg), NoHo : 714 Broadway",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Friperie & vintage",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.729,
+     "lng": -73.9937,
+     "label": "NoHo"
+    },
+    {
+     "lat": 40.7203,
+     "lng": -73.956,
+     "label": "Williamsburg"
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      660,
+      1200
+     ]
+    ],
+    "1": [
+     [
+      660,
+      1200
+     ]
+    ],
+    "2": [
+     [
+      660,
+      1200
+     ]
+    ],
+    "3": [
+     [
+      660,
+      1200
+     ]
+    ],
+    "4": [
+     [
+      660,
+      1200
+     ]
+    ],
+    "5": [
+     [
+      660,
+      1200
+     ]
+    ],
+    "6": [
+     [
+      660,
+      1140
+     ]
+    ]
+   },
+   "desc": "La chaîne américaine d'achat-vente : jeans, robes, vestes, bottes et sacs de marque ou vintage, triés et en bon état, à une fraction du prix neuf. On peut apporter ses propres vêtements et repartir avec de l'argent ou un avoir sur place. Chaque année, autour du Jour de la Terre (avril), une sélection est vendue 1 $ dans les boutiques new-yorkaises."
+  },
+  {
+   "id": "r625",
+   "name": "Crossroads Trading (Flatiron, East Village, West Village)",
+   "zone": "Midtown",
+   "address": "Flatiron : 24 W 26th St, NY 10010 | East Village : 122 2nd Ave | West Village : W 13th St",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "Dépôt-vente de pièces récentes et tendance ; on peut vendre contre argent ou avoir",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Accès libre en boutique.",
+   "hours": "Flatiron : lun-mer 11h-20h, ven-sam 11h-20h, dim 11h-19h, fermé jeu",
+   "about": "Depuis 103 St : ligne 6 jusqu'à 28 St, puis 6 min à pied. East Village : ligne 6 jusqu'à Astor Pl.",
+   "tags": [
+    "Dépôt-vente",
+    "Tendance",
+    "Vendre ses vêtements"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (Bing/Yelp pour le Flatiron ; adresses sur crossroadstrading.com ; Time Out, avr. 2025)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://crossroadstrading.com/pages/locations",
+    "https://www.timeout.com/newyork/shopping/the-best-thrift-stores-in-new-york"
+   ],
+   "category": "Librairies, Papeterie & Cadeaux",
+   "url": "https://crossroadstrading.com",
+   "mapsQuery": "Crossroads Trading (Flatiron, East Village, West Village), Flatiron : 24 W 26th St, NY 10010 | East Village : 122 2nd Ave | West Village : W 13th St",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Friperie & vintage",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7444,
+     "lng": -73.9894,
+     "label": "Flatiron"
+    },
+    {
+     "lat": 40.729,
+     "lng": -73.9875,
+     "label": "East Village"
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Dépôt-vente californien qui achète et revend des vêtements récents et de marque : jeans, robes, blazers, manteaux, chaussures et sacs, plus tendance que vintage. Le stock tourne vite : mieux vaut passer souvent. On peut vendre ses propres pièces contre de l'argent ou un avoir."
+  },
+  {
+   "id": "r626",
+   "name": "Beacon's Closet (West Village, Greenpoint, Bushwick, Park Slope)",
+   "zone": "Downtown",
+   "address": "West Village : 10 W 13th St, NY 10011 | Greenpoint : 74 Guernsey St, Brooklyn | Bushwick : 23 Bogart St, Brooklyn | Park Slope : 92 5th Ave, Brooklyn",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "Grandes marques et créateurs souvent sous 100 $ ; on peut vendre contre argent ou avoir",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Accès libre en boutique.",
+   "hours": "Tous les jours 11h-20h",
+   "about": "Depuis 103 St : ligne 6 jusqu'à 14 St-Union Sq, puis 5 min à pied jusqu'à la boutique de la 13e rue. Greenpoint, la plus grande : ligne 6 jusqu'à 14 St-Union Sq, L jusqu'à Bedford Av, puis 15 min à pied.",
+   "tags": [
+    "Dépôt-vente",
+    "Pas cher",
+    "Chaussures",
+    "Vendre ses vêtements",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (Bing/Yelp pour la 13e rue et Bushwick ; NYC Tourism, juil. 2024 ; PureWow)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://www.beaconscloset.com/pages/greenpoint",
+    "https://nyctourism.com/articles/vintage-stores-thrift-shops-flea-markets-nyc",
+    "https://www.purewow.com/fashion/best-thrift-stores-in-nyc"
+   ],
+   "category": "Librairies, Papeterie & Cadeaux",
+   "url": "https://www.beaconscloset.com",
+   "mapsQuery": "Beacon's Closet (West Village, Greenpoint, Bushwick, Park Slope), West Village : 10 W 13th St, NY 10011 | Greenpoint : 74 Guernsey St, Brooklyn | Bushwick : 23 Bogart St, Brooklyn | Park Slope : 92 5th Ave, Brooklyn",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Friperie & vintage",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7355,
+     "lng": -73.9951,
+     "label": "West Village"
+    },
+    {
+     "lat": 40.723,
+     "lng": -73.952,
+     "label": "Greenpoint"
+    },
+    {
+     "lat": 40.7055,
+     "lng": -73.9336,
+     "label": "Bushwick"
+    },
+    {
+     "lat": 40.6807,
+     "lng": -73.9775,
+     "label": "Park Slope"
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      660,
+      1200
+     ]
+    ],
+    "1": [
+     [
+      660,
+      1200
+     ]
+    ],
+    "2": [
+     [
+      660,
+      1200
+     ]
+    ],
+    "3": [
+     [
+      660,
+      1200
+     ]
+    ],
+    "4": [
+     [
+      660,
+      1200
+     ]
+    ],
+    "5": [
+     [
+      660,
+      1200
+     ]
+    ],
+    "6": [
+     [
+      660,
+      1200
+     ]
+    ]
+   },
+   "desc": "L'institution new-yorkaise de l'achat-vente : vêtements de saison, vintage et grandes marques, rangés par type et par couleur, avec un rayon chaussures réputé (bottes, sandales, baskets presque neuves). Le stock change tous les jours. La boutique de Greenpoint, immense, est la plus fournie ; celle de la 13e rue est la plus simple d'accès."
+  },
+  {
+   "id": "r627",
+   "name": "Flamingos Vintage Pound (vintage au poids, East Village et Chelsea)",
+   "zone": "Downtown",
+   "address": "East Village : 4 St Marks Pl (sous-sol), NY 10003 | Chelsea : 110 W 26th St et 150 W 26th St, NY 10001",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "Au poids : 17,99 $ la livre (environ 450 g) et 30 % de remise au-delà de 2,5 livres",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Accès libre en boutique.",
+   "hours": "St Marks Pl : tous les jours 12h-20h",
+   "about": "Depuis 103 St : ligne 6 jusqu'à Astor Pl, puis 2 min à pied. Chelsea : ligne 6 jusqu'à 28 St, puis 8 min à pied.",
+   "tags": [
+    "Friperie au poids",
+    "Pas cher",
+    "Denim vintage",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (Bing/Yelp ; adresses sur vintagepound.com ; prix au poids : EV Grieve, mai 2025)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://vintagepound.com/tiendas",
+    "https://evgrieve.com/2025/05/flock-this-way-flamingos-vintage-pound.html"
+   ],
+   "category": "Librairies, Papeterie & Cadeaux",
+   "url": "https://vintagepound.com",
+   "mapsQuery": "Flamingos Vintage Pound (vintage au poids, East Village et Chelsea), East Village : 4 St Marks Pl",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Friperie & vintage",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.729,
+     "lng": -73.989,
+     "label": "East Village"
+    },
+    {
+     "lat": 40.7453,
+     "lng": -73.9915,
+     "label": "Chelsea"
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "La friperie au poids venue de Barcelone : des milliers de pièces américaines sans étiquette de prix, on choisit, on pèse, on paie. Jeans, chemises en jean et en flanelle, vestes, pièces western et workwear, t-shirts. Idéal pour les basiques légers : un chemisier ou un débardeur coûte quelques dollars."
+  },
+  {
+   "id": "r628",
+   "name": "AuH2O Thriftique (East Village)",
+   "zone": "Downtown",
+   "address": "84 E 7th St (entre 1st & 2nd Ave), New York, NY 10003",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "Bacs permanents à 5 $ et 10 $ ; presque tout à moins de 30 $",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Accès libre en boutique.",
+   "hours": "Mer-dim 12h-19h, fermé lun-mar",
+   "about": "Depuis 103 St : ligne 6 jusqu'à Astor Pl, puis 7 min à pied.",
+   "tags": [
+    "Friperie",
+    "Pas cher",
+    "Bijoux vintage"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (Bing/Yelp 4,5/5 ; StuyTown guide ; Time Out)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://www.stuytown.com/community/guides/stuytown/best-thrift-vintage-stores-in-the-east-village/",
+    "https://www.timeout.com/newyork/shopping/auh20-thriftique"
+   ],
+   "category": "Librairies, Papeterie & Cadeaux",
+   "url": "",
+   "mapsQuery": "AuH2O Thriftique (East Village), 84 E 7th St",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Friperie & vintage",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.727,
+     "lng": -73.9862
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "2": [
+     [
+      720,
+      1140
+     ]
+    ],
+    "3": [
+     [
+      720,
+      1140
+     ]
+    ],
+    "4": [
+     [
+      720,
+      1140
+     ]
+    ],
+    "5": [
+     [
+      720,
+      1140
+     ]
+    ],
+    "6": [
+     [
+      720,
+      1140
+     ]
+    ]
+   },
+   "desc": "Mi-friperie, mi-boutique : des portants triés avec soin, des robes, blouses et jeans des années 70 à 90 et un très beau choix de bijoux vintage. Les bacs à 5 $ et 10 $ réservent de vraies trouvailles."
+  },
+  {
+   "id": "r629",
+   "name": "Screaming Mimis (West Village)",
+   "zone": "Downtown",
+   "address": "240 W 14th St (entre 7th & 8th Ave), New York, NY 10011",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "Vintage sélectionné : plus cher qu'une friperie, mais pièces en très bon état",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Accès libre en boutique.",
+   "hours": "Lun-sam 12h-20h, dim 13h-19h",
+   "about": "Depuis 103 St : ligne 6 jusqu'à 14 St-Union Sq, puis L jusqu'à 8 Av, 2 min à pied.",
+   "tags": [
+    "Vintage",
+    "Robes",
+    "Institution"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (Bing/Yelp ; NYC Tourism, juil. 2024)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://nyctourism.com/articles/vintage-stores-thrift-shops-flea-markets-nyc"
+   ],
+   "category": "Librairies, Papeterie & Cadeaux",
+   "url": "",
+   "mapsQuery": "Screaming Mimis (West Village), 240 W 14th St",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Friperie & vintage",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7392,
+     "lng": -74.0013
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      720,
+      1200
+     ]
+    ],
+    "1": [
+     [
+      720,
+      1200
+     ]
+    ],
+    "2": [
+     [
+      720,
+      1200
+     ]
+    ],
+    "3": [
+     [
+      720,
+      1200
+     ]
+    ],
+    "4": [
+     [
+      720,
+      1200
+     ]
+    ],
+    "5": [
+     [
+      720,
+      1200
+     ]
+    ],
+    "6": [
+     [
+      780,
+      1140
+     ]
+    ]
+   },
+   "desc": "Boutique vintage ouverte depuis 1978 et fournisseuse des costumiers de cinéma et de théâtre : des robes de toutes les décennies, des blouses fleuries des années 70, des accessoires et des bijoux fantaisie."
+  },
+  {
+   "id": "r630",
+   "name": "Monk Vintage (Williamsburg)",
+   "zone": "Brooklyn",
+   "address": "500 Driggs Ave (N 9th St), Brooklyn, NY 11211 (+ 197 N 9th St)",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "Bottes en velours à 25 $, sac Michael Kors à 50 $ (Time Out) ; 25 % de remise contre un don",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Accès libre en boutique.",
+   "hours": "Lun-jeu 11h30-19h30, ven-sam 11h30-20h, dim 12h-19h30",
+   "about": "Depuis 103 St : ligne 6 jusqu'à 14 St-Union Sq, puis L jusqu'à Bedford Av, 5 min à pied (40 min environ).",
+   "tags": [
+    "Friperie",
+    "Pas cher",
+    "Années 60-90",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (Bing/Yelp ; Time Out, avr. 2025)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://www.timeout.com/newyork/shopping/the-best-thrift-stores-in-new-york"
+   ],
+   "category": "Librairies, Papeterie & Cadeaux",
+   "url": "",
+   "mapsQuery": "Monk Vintage (Williamsburg), 500 Driggs Ave",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Friperie & vintage",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7206,
+     "lng": -73.9558
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      690,
+      1170
+     ]
+    ],
+    "1": [
+     [
+      690,
+      1170
+     ]
+    ],
+    "2": [
+     [
+      690,
+      1170
+     ]
+    ],
+    "3": [
+     [
+      690,
+      1170
+     ]
+    ],
+    "4": [
+     [
+      690,
+      1200
+     ]
+    ],
+    "5": [
+     [
+      690,
+      1200
+     ]
+    ],
+    "6": [
+     [
+      720,
+      1170
+     ]
+    ]
+   },
+   "desc": "Deux étages de vintage des années 60 à 90 : robes, chemisiers, jeans, bottes, sacs et bijoux fantaisie, plus un peu de vaisselle. Apporter un sac de vêtements à donner donne 25 % de remise sur l'achat suivant."
+  },
+  {
+   "id": "r631",
+   "name": "Awoke Vintage (Williamsburg et Greenpoint)",
+   "zone": "Brooklyn",
+   "address": "Williamsburg : 132 N 5th St, Brooklyn, NY 11249 | Greenpoint : 16 Bedford Ave et 107 Franklin St, Brooklyn",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "Bacs à 5 $ et 10 $ ; la plupart des pièces sous 100 $",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Accès libre en boutique.",
+   "hours": "Tous les jours 10h-21h",
+   "about": "Depuis 103 St : ligne 6 jusqu'à 14 St-Union Sq, puis L jusqu'à Bedford Av, 4 min à pied. Venir en semaine : le week-end est bondé.",
+   "tags": [
+    "Friperie",
+    "Pas cher",
+    "Denim vintage"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (Bing/Yelp 5/5 ; Time Out, avr. 2025 ; NYC Tourism)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://www.timeout.com/newyork/shopping/the-best-thrift-stores-in-new-york",
+    "https://nyctourism.com/articles/vintage-stores-thrift-shops-flea-markets-nyc"
+   ],
+   "category": "Librairies, Papeterie & Cadeaux",
+   "url": "https://awokevintage.com",
+   "mapsQuery": "Awoke Vintage (Williamsburg et Greenpoint), Williamsburg : 132 N 5th St, Brooklyn, NY 11249 | Greenpoint : 16 Bedford Ave et 107 Franklin St, Brooklyn",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Friperie & vintage",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7183,
+     "lng": -73.959,
+     "label": "Williamsburg"
+    },
+    {
+     "lat": 40.7222,
+     "lng": -73.9555,
+     "label": "Greenpoint (Bedford Ave)"
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      600,
+      1260
+     ]
+    ],
+    "1": [
+     [
+      600,
+      1260
+     ]
+    ],
+    "2": [
+     [
+      600,
+      1260
+     ]
+    ],
+    "3": [
+     [
+      600,
+      1260
+     ]
+    ],
+    "4": [
+     [
+      600,
+      1260
+     ]
+    ],
+    "5": [
+     [
+      600,
+      1260
+     ]
+    ],
+    "6": [
+     [
+      600,
+      1260
+     ]
+    ]
+   },
+   "desc": "Friperie australienne réputée pour son denim vintage : jeans, salopettes, vestes en jean, avec aussi des combinaisons, sweats, blouses, chapeaux et bijoux. Les bacs à 5 $ et 10 $ sont à fouiller en premier."
+  },
+  {
+   "id": "r632",
+   "name": "10 Ft Single by Stella Dallas (Williamsburg)",
+   "zone": "Brooklyn",
+   "address": "285 N 6th St (Meeker Ave), Brooklyn, NY 11211",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "Grande surface de vintage à prix moyens (Time Out : 2 sur 4)",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Accès libre en boutique.",
+   "hours": "Tous les jours 12h-19h15",
+   "about": "Depuis 103 St : ligne 6 jusqu'à 14 St-Union Sq, puis L jusqu'à Bedford Av, 8 min à pied.",
+   "tags": [
+    "Vintage",
+    "Manteaux",
+    "Robes"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (Bing/Yelp 4/5 ; NYC Tourism, juil. 2024 ; Time Out, mars 2024)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://nyctourism.com/articles/vintage-stores-thrift-shops-flea-markets-nyc",
+    "https://www.timeout.com/newyork/shopping/the-best-vintage-clothes-shops-in-new-york"
+   ],
+   "category": "Librairies, Papeterie & Cadeaux",
+   "url": "",
+   "mapsQuery": "10 Ft Single by Stella Dallas (Williamsburg), 285 N 6th St",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Friperie & vintage",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7161,
+     "lng": -73.9533
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      720,
+      1155
+     ]
+    ],
+    "1": [
+     [
+      720,
+      1155
+     ]
+    ],
+    "2": [
+     [
+      720,
+      1155
+     ]
+    ],
+    "3": [
+     [
+      720,
+      1155
+     ]
+    ],
+    "4": [
+     [
+      720,
+      1155
+     ]
+    ],
+    "5": [
+     [
+      720,
+      1155
+     ]
+    ],
+    "6": [
+     [
+      720,
+      1155
+     ]
+    ]
+   },
+   "desc": "Un immense entrepôt de vintage : manteaux et vestes d'hiver, Dr. Martens, chemises en flanelle, jeans, robes et pièces jamais portées (deadstock). La boutique sœur Stella Dallas Living, juste à côté, vend du linge et des tissus anciens."
+  },
+  {
+   "id": "r633",
+   "name": "Antoinette Vintage (Williamsburg)",
+   "zone": "Brooklyn",
+   "address": "119 Grand St (entre Berry St & Wythe Ave), Brooklyn, NY 11249",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "Vintage abordable (Time Out : 1 sur 4), quasiment tout sous 100 $",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Accès libre en boutique.",
+   "hours": "Lun-sam 12h-19h, dim 12h-18h",
+   "about": "Depuis 103 St : ligne 6 jusqu'à 14 St-Union Sq, puis L jusqu'à Bedford Av, 10 min à pied.",
+   "tags": [
+    "Vintage",
+    "Pas cher",
+    "Années 70-90"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (Bing/Yelp 4,5/5 ; Time Out, mars 2024)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://www.timeout.com/newyork/shopping/the-best-vintage-clothes-shops-in-new-york"
+   ],
+   "category": "Librairies, Papeterie & Cadeaux",
+   "url": "",
+   "mapsQuery": "Antoinette Vintage (Williamsburg), 119 Grand St",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Friperie & vintage",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7148,
+     "lng": -73.9654
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      720,
+      1140
+     ]
+    ],
+    "1": [
+     [
+      720,
+      1140
+     ]
+    ],
+    "2": [
+     [
+      720,
+      1140
+     ]
+    ],
+    "3": [
+     [
+      720,
+      1140
+     ]
+    ],
+    "4": [
+     [
+      720,
+      1140
+     ]
+    ],
+    "5": [
+     [
+      720,
+      1140
+     ]
+    ],
+    "6": [
+     [
+      720,
+      1080
+     ]
+    ]
+   },
+   "desc": "Petite boutique de vintage féminin des années 40 à 90, chinée dans les greniers et les brocantes du nord de l'État : jeans Lee de la fin des années 70, blazers, robes imprimées, foulards et accessoires."
+  },
+  {
+   "id": "r634",
+   "name": "Mirth Vintage (Greenpoint)",
+   "zone": "Brooklyn",
+   "address": "606 Manhattan Ave, Brooklyn, NY 11222",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "Basiques à prix moyens ; robes en soie et Levi's classiques plus chers",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Accès libre en boutique.",
+   "hours": "Lun-sam 11h-19h, dim 12h-18h",
+   "about": "Depuis 103 St : ligne 6 jusqu'à 51 St, E jusqu'à Court Sq, puis G jusqu'à Greenpoint Av, 4 min à pied (45 min environ). Le plus calme : mercredi ou jeudi après le déjeuner.",
+   "tags": [
+    "Vintage",
+    "Matières naturelles",
+    "Qualité"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (Bing/Yelp ; Help New York, 2026 ; Time Out, mars 2024)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://helpnewyork.com/mirth-vintage-greenpoint-606-manhattan-avenue/",
+    "https://www.timeout.com/newyork/shopping/the-best-vintage-clothes-shops-in-new-york"
+   ],
+   "category": "Librairies, Papeterie & Cadeaux",
+   "url": "",
+   "mapsQuery": "Mirth Vintage (Greenpoint), 606 Manhattan Ave, Brooklyn, NY 11222",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Friperie & vintage",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.723,
+     "lng": -73.9505
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      660,
+      1140
+     ]
+    ],
+    "1": [
+     [
+      660,
+      1140
+     ]
+    ],
+    "2": [
+     [
+      660,
+      1140
+     ]
+    ],
+    "3": [
+     [
+      660,
+      1140
+     ]
+    ],
+    "4": [
+     [
+      660,
+      1140
+     ]
+    ],
+    "5": [
+     [
+      660,
+      1140
+     ]
+    ],
+    "6": [
+     [
+      720,
+      1080
+     ]
+    ]
+   },
+   "desc": "Vintage féminin très sélectionné, rangé par couleur, en matières naturelles (soie, laine, lin, coton) et tons terre : ocre, sauge, écru, noir. On y trouve des robes en soie, des pulls, des jeans Levi's du XXS au L, des chaussures et des boucles d'oreilles. Dire à la caisse ce qu'on cherche : l'équipe sort parfois des pièces de la réserve."
+  },
+  {
+   "id": "r635",
+   "name": "Urban Jungle (Bushwick)",
+   "zone": "Brooklyn",
+   "address": "118 Knickerbocker Ave, Brooklyn, NY 11237",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "Friperie géante à petits prix (Time Out : 1 sur 4)",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Accès libre en boutique.",
+   "hours": "Tous les jours 12h-19h",
+   "about": "Depuis 103 St : ligne 6 jusqu'à 14 St-Union Sq, puis L jusqu'à Morgan Av, 8 min à pied (45 min environ).",
+   "tags": [
+    "Friperie",
+    "Pas cher",
+    "Grand choix"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (Bing/Yelp ; Time Out, avr. 2025 ; PureWow)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://www.timeout.com/newyork/shopping/the-best-thrift-stores-in-new-york",
+    "https://www.purewow.com/fashion/best-thrift-stores-in-nyc"
+   ],
+   "category": "Librairies, Papeterie & Cadeaux",
+   "url": "https://www.ltrainvintagenyc.com",
+   "mapsQuery": "Urban Jungle (Bushwick), 118 Knickerbocker Ave, Brooklyn, NY 11237",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Friperie & vintage",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7056,
+     "lng": -73.9262
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      720,
+      1140
+     ]
+    ],
+    "1": [
+     [
+      720,
+      1140
+     ]
+    ],
+    "2": [
+     [
+      720,
+      1140
+     ]
+    ],
+    "3": [
+     [
+      720,
+      1140
+     ]
+    ],
+    "4": [
+     [
+      720,
+      1140
+     ]
+    ],
+    "5": [
+     [
+      720,
+      1140
+     ]
+    ],
+    "6": [
+     [
+      720,
+      1140
+     ]
+    ]
+   },
+   "desc": "L'une des plus grandes friperies de la ville, du même groupe que L Train Vintage : des rangées de portants de jeans, chemises, robes, vestes en cuir et en jean, bottes et accessoires de toutes les époques. Prévoir du temps pour fouiller."
+  },
+  {
+   "id": "r636",
+   "name": "Artists & Fleas (Chelsea Market et Williamsburg)",
+   "zone": "Downtown",
+   "address": "Chelsea Market : 88 10th Ave, NY 10011 | Williamsburg : 70 N 7th St, Brooklyn, NY 11249",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "Stands de créateurs et de vintage : prix variables selon les vendeurs",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Entrée libre.",
+   "hours": "Chelsea Market : tous les jours 11h-19h | Williamsburg : sam-dim 11h-19h",
+   "about": "Depuis 103 St : ligne 6 jusqu'à 14 St-Union Sq, puis L jusqu'à 8 Av, 6 min à pied. À combiner avec la High Line.",
+   "tags": [
+    "Marché vintage",
+    "Créateurs",
+    "Bijoux"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (Bing/Yelp 4/5 ; NYC Tourism, juil. 2024)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://nyctourism.com/articles/vintage-stores-thrift-shops-flea-markets-nyc"
+   ],
+   "category": "Librairies, Papeterie & Cadeaux",
+   "url": "https://www.artistsandfleas.com",
+   "mapsQuery": "Artists & Fleas (Chelsea Market et Williamsburg), Chelsea Market : 88 10th Ave, NY 10011 | Williamsburg : 70 N 7th St, Brooklyn, NY 11249",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Marché aux puces",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7424,
+     "lng": -74.0061,
+     "label": "Chelsea Market"
+    },
+    {
+     "lat": 40.7213,
+     "lng": -73.959,
+     "label": "Williamsburg"
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Marché couvert de créateurs et de vendeurs de vintage : vêtements de seconde main, bijoux faits main, sacs, céramiques, affiches et bougies. Celui de Chelsea Market est ouvert tous les jours ; celui de Williamsburg, plus grand et plus vintage, le week-end."
+  },
+  {
+   "id": "r637",
+   "name": "Chelsea Flea (marché aux puces du week-end)",
+   "zone": "Midtown",
+   "address": "29 W 25th St (entre 5th & 6th Ave), New York, NY 10010",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": false,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "Entrée libre ; bijoux fantaisie et vintage à négocier",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Entrée libre.",
+   "hours": "Sam-dim 8h-16h",
+   "about": "Depuis 103 St : ligne 6 jusqu'à 28 St, puis 6 min à pied. Venir tôt pour le meilleur choix, ou en fin de journée pour négocier.",
+   "tags": [
+    "Marché aux puces",
+    "Week-end",
+    "Gratuit",
+    "Bijoux"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (horaires officiels brooklynflea.com ; Bing/Yelp ; NYC Tourism, juil. 2024)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://www.brooklynflea.com/",
+    "https://nyctourism.com/articles/vintage-stores-thrift-shops-flea-markets-nyc"
+   ],
+   "category": "Librairies, Papeterie & Cadeaux",
+   "url": "https://www.brooklynflea.com",
+   "mapsQuery": "Chelsea Flea (marché aux puces du week-end), 29 W 25th St",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Marché aux puces",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7438,
+     "lng": -73.99
+    }
+   ],
+   "walk103": null,
+   "shelter": "dehors",
+   "openHours": {
+    "5": [
+     [
+      480,
+      960
+     ]
+    ],
+    "6": [
+     [
+      480,
+      960
+     ]
+    ]
+   },
+   "desc": "Le marché aux puces historique de Manhattan : 50 à 60 exposants chaque week-end sur un parking de Chelsea. Bijoux fantaisie, sacs, foulards, vêtements vintage, objets et petit mobilier."
+  },
+  {
+   "id": "r638",
+   "name": "Brooklyn Flea (Dumbo, sous le pont de Manhattan)",
+   "zone": "Brooklyn",
+   "address": "Dumbo Archway, 80 Pearl St, Brooklyn, NY 11201",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": false,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "Entrée libre",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Entrée libre.",
+   "hours": "Sam-dim 10h-17h, d'avril à fin décembre (dernier marché 2026 : 20 déc.)",
+   "about": "Depuis 103 St : ligne 6 jusqu'à Bleecker St, F jusqu'à York St, puis 3 min à pied (40 min environ).",
+   "tags": [
+    "Marché aux puces",
+    "Week-end",
+    "Gratuit",
+    "Vintage"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (site officiel brooklynflea.com ; NYC Tourism, juil. 2024)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://www.brooklynflea.com/",
+    "https://nyctourism.com/articles/vintage-stores-thrift-shops-flea-markets-nyc"
+   ],
+   "category": "Librairies, Papeterie & Cadeaux",
+   "url": "https://www.brooklynflea.com",
+   "mapsQuery": "Brooklyn Flea (Dumbo, sous le pont de Manhattan), Dumbo Archway, 80 Pearl St, Brooklyn, NY 11201",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Marché aux puces",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7033,
+     "lng": -73.9876
+    }
+   ],
+   "walk103": null,
+   "shelter": "mixte",
+   "desc": "Le grand marché aux puces de Brooklyn, sous l'arche du pont de Manhattan : vêtements vintage, bijoux, meubles, objets anciens et créations d'artistes. La saison 2026 se termine le 20 décembre ; il revient au printemps."
+  },
+  {
+   "id": "r639",
+   "name": "Calendrier des bonnes affaires de la seconde main",
+   "zone": "Downtown",
+   "address": "Plusieurs friperies de Manhattan et Brooklyn",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": false,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "Remises, ventes à 1 $ et soirées de collection : les dates à noter",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Sans réservation.",
+   "hours": "",
+   "about": "Le calendrier de l'année. Mars : Best of Spring chez Housing Works (une soirée par boutique, dont Yorkville au 1730 2nd Ave). Avril : vente à 1 $ de Buffalo Exchange pour le Jour de la Terre. Mi-août : National Thrift Shop Day (remises croisées entre Housing Works et les boutiques du quartier). Mi-novembre : Fashion for Action chez Housing Works Chelsea (vêtements neufs de marque à -50 à -80 %). Toute l'année : 25 % chez Monk Vintage contre un don, 30 % au-delà de 2,5 livres chez Flamingos, 5 $ offerts à l'inscription Goodwill Insider.",
+   "tags": [
+    "Soldes",
+    "Bon plan new-yorkais",
+    "Friperie"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (housingworks.org : Best of Spring 2026, Fashion for Action 2026, National Thrift Shop Day 2025 ; Time Out, avr. 2025 ; goodwillnynj.org ; EV Grieve, mai 2025)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://www.housingworks.org/events/best-of-spring-2026",
+    "https://housingworks.org/events/fashion-for-action",
+    "https://www.housingworks.org/events/national-thrift-shop-day-2025",
+    "https://www.goodwillnynj.org/insider/"
+   ],
+   "category": "Librairies, Papeterie & Cadeaux",
+   "url": "https://www.housingworks.org/events",
+   "mapsQuery": "Calendrier des bonnes affaires de la seconde main, Plusieurs friperies de Manhattan et Brooklyn",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Carte & bon plan",
+   "country": null,
+   "pins": [],
+   "desc": "Les dates qui font baisser les prix dans les friperies new-yorkaises. En mars, chaque boutique Housing Works dévoile sa collection de printemps lors d'une soirée (Yorkville, 1730 2nd Ave, ouvre le bal). En avril, Buffalo Exchange vend une sélection à 1 $ pour le Jour de la Terre. Mi-août, le National Thrift Shop Day multiplie les remises. Mi-novembre, Fashion for Action chez Housing Works Chelsea propose des vêtements neufs de marque à -50 à -80 %. Toute l'année : 25 % de remise chez Monk Vintage contre un sac de dons, 30 % chez Flamingos au-delà de 2,5 livres, et 5 $ offerts dès l'inscription au programme Goodwill Insider."
   },
   {
    "id": "r471",

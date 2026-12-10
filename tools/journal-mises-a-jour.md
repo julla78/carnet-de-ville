@@ -1,5 +1,11 @@
 # Journal des mises à jour
 
+## 10 décembre 2026 (v2.9.1 : friperies et seconde main)
+- Demande de Julie : toutes les friperies adaptées à un style moderne et bohème, seconde main pas chère mais de qualité, portable au quotidien.
+- 19 fiches r621-r639 dans la rubrique Shopping : Goodwill, Vintage Thrift Shop, City Opera Thrift, Buffalo Exchange, Crossroads, Beacon's Closet, Flamingos (au poids), AuH2O, Screaming Mimis, Monk, Awoke, 10 Ft Single, Antoinette, Mirth, Urban Jungle ; marchés Artists & Fleas, Chelsea Flea, Brooklyn Flea ; calendrier des bonnes affaires (r639).
+- Chaque fiche : style, gamme de prix, astuces (remises, jours calmes) et trajet depuis 103 St (ligne 6). Vérifié le 10 déc. via Bing/Yelp dans Chrome (Google en CAPTCHA) et sites officiels.
+- Écartés car fermés : Miss Master's Closet, Fox & Fawn, Angel Street Thrift. Dobbin St Co-op (devenu surtout meubles) non retenu.
+
 ## 10 décembre 2026 (v2.9.0 : navigation par rubriques)
 - Demandes de Julie : voir toutes les rubriques sans passer par Explorer (disposition A+B validée), contenu pour « vivre comme une Américaine » : match (surtout basket), beauté, fêtes et rituels américains ; cinémas grand public avec bons plans ; type de chaque cinéma.
 - Nouvelle barre : Accueil · Chercher · Agenda · Yoga · Carnet. Accueil = grille de 19 rubriques en 4 familles ; rangée de rubriques collée en haut de chaque rubrique. Anciens liens (#explorer, #theatre, #balades, #local) redirigés. Rubriques configurées dans js/rubriques.js.
