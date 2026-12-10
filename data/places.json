@@ -1,6 +1,6 @@
 {
  "source": "xlsx",
- "count": 467,
+ "count": 477,
  "places": [
   {
    "id": "r001",
@@ -30963,6 +30963,755 @@
    "walk103": null,
    "shelter": "mixte",
    "desc": "Créé en 1899 dans le Bronx Park : la forêt des gorilles du Congo, la jungle tropicale couverte de JungleWorld (idéale l'hiver), Tiger Mountain, la maison des papillons en saison et les bâtiments Beaux-Arts de l'Astor Court. Le jardin botanique de New York est juste en face, de l'autre côté de Fordham Road."
+  },
+  {
+   "id": "r681",
+   "name": "Waxing & Threading Spa (sourcils au fil, 108th St)",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "1719 Lexington Ave, New York, NY 10029 (entre 108th et 109th St)",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "Prix de quartier, donnés au téléphone : (646) 476-5221",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Sans rendez-vous ; réservation conseillée aux heures de pointe",
+   "hours": "Lun, mar, jeu, ven, sam 10h-19h30 ; fermé le mercredi et le dimanche",
+   "about": "Le salon d'épilation au fil le plus proche, sur Lexington : sourcils, lèvre, visage, plus cire et soins du visage.",
+   "tags": [
+    "Beauté",
+    "Sourcils",
+    "Épilation",
+    "Dans le quartier"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 : adresse et horaires sur Fresha, avis sur Atly",
+   "toConfirm": false,
+   "rating": "9,9/10 sur Atly (synthèse des avis Google et Yelp), relevé le 10 déc. 2026",
+   "sources": [
+    "https://www.fresha.com/lvp/waxing-threading-spa-lexington-avenue-new-york-a22673",
+    "https://www.atly.com/location/Waxing-Threading-Spa"
+   ],
+   "category": "Beauté",
+   "url": "",
+   "mapsQuery": "Waxing & Threading Spa (sourcils au fil, 108th St), 1719 Lexington Ave, New York, NY 10029",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Sourcils",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7937,
+     "lng": -73.9437
+    }
+   ],
+   "walk103": 7,
+   "shelter": "abri",
+   "desc": "Petit salon propre et calme, à cinq minutes à pied de la station 110 St. On y vient pour des sourcils au fil nets et rapides ; les avis citent aussi les soins du visage et l'accueil chaleureux."
+  },
+  {
+   "id": "r682",
+   "name": "Shobha Midtown East (fil, cire et sucre)",
+   "zone": "Midtown",
+   "address": "962 3rd Ave, New York, NY 10022 (entre 57th et 58th St)",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "Sourcils au fil 25 $ ; aisselles 29 $ ; jambes entières 95 $ (cire ou sucre). Forfaits de 3 ou 6 séances moins chers (tarifs du site, déc. 2026)",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Réservation en ligne (myshobha.com) ou sans rendez-vous",
+   "hours": "Lun-jeu 11h-19h, ven 10h-19h, sam 10h-18h, fermé le dimanche",
+   "about": "La référence new-yorkaise de l'épilation au fil, fondée par une spécialiste formée en Inde ; aussi l'épilation au sucre (jambes, aisselles), plus douce pour la peau.",
+   "tags": [
+    "Beauté",
+    "Sourcils",
+    "Épilation",
+    "Jambes & aisselles"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur myshobha.com (adresse, horaires, tarifs)",
+   "toConfirm": false,
+   "rating": "Recommandé par Time Out (fil et épilation)",
+   "sources": [
+    "https://myshobha.com/locations/shobha-midtown-east/",
+    "https://myshobha.com/pricing/",
+    "https://www.timeout.com/newyork/shopping/best-eyebrow-threading-salons-in-nyc"
+   ],
+   "category": "Beauté",
+   "url": "https://myshobha.com/locations/shobha-midtown-east/",
+   "mapsQuery": "Shobha Midtown East (fil, cire et sucre), 962 3rd Ave, New York, NY 10022",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Épilation",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.76,
+     "lng": -73.9665
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      660,
+      1140
+     ]
+    ],
+    "1": [
+     [
+      660,
+      1140
+     ]
+    ],
+    "2": [
+     [
+      660,
+      1140
+     ]
+    ],
+    "3": [
+     [
+      660,
+      1140
+     ]
+    ],
+    "4": [
+     [
+      600,
+      1140
+     ]
+    ],
+    "5": [
+     [
+      600,
+      1080
+     ]
+    ]
+   },
+   "desc": "À deux rues de la station 59 St (ligne 6). Sourcils au fil, mais aussi épilation au sucre ou à la cire des jambes et des aisselles, dans un salon net et rapide. Les forfaits de 3 ou 6 séances font baisser le prix."
+  },
+  {
+   "id": "r683",
+   "name": "Gulzar Beauty Salon (fil à petit prix, Jackson Heights)",
+   "zone": "Queens & Îles",
+   "address": "74-01 Roosevelt Ave, Jackson Heights, NY 11372",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "Sourcils au fil autour de 5 $ plus pourboire (NYC Tourism)",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Sans rendez-vous",
+   "hours": "Horaires non publiés : appeler le (718) 779-2800",
+   "about": "Le salon de quartier du « Little India » de Queens : sourcils et lèvre au fil pour quelques dollars, à la sortie du métro 74 St.",
+   "tags": [
+    "Beauté",
+    "Sourcils",
+    "Bon plan",
+    "Indien"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur la fiche NYC Tourism (adresse, téléphone, prix)",
+   "toConfirm": false,
+   "rating": "6,3/10 sur Atly : avis plus partagés que les salons de Manhattan",
+   "sources": [
+    "https://www.nyctourism.com/places/gulzar-beauty-salon",
+    "https://www.atly.com/location/GulzarBeautySalon"
+   ],
+   "category": "Beauté",
+   "url": "",
+   "mapsQuery": "Gulzar Beauty Salon (fil à petit prix, Jackson Heights), 74-01 Roosevelt Ave, Jackson Heights, NY 11372",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Sourcils",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7468,
+     "lng": -73.8916
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Pour combiner avec une sortie à Jackson Heights (épiceries, saris, cuisine indienne et népalaise) : ligne 6 jusqu'à Grand Central, puis ligne 7 jusqu'à 74 St-Broadway. Simple et sans chichis, prix imbattables ; les avis sont plus inégaux qu'à Manhattan."
+  },
+  {
+   "id": "r684",
+   "name": "European Wax Center First Avenue (jambes et aisselles, 82nd St)",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "1577 1st Ave, New York, NY 10028 (entre 82nd et 83rd St)",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "Jambes entières 91 $, aisselles 30 $ (22,50 $ avec la Wax Pass) ; tarifs du site, déc. 2026",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Réservation en ligne ou au (212) 288-8088",
+   "hours": "Lun-ven 8h-21h, sam 8h-18h, dim 9h-18h",
+   "about": "La chaîne d'épilation à la cire la plus pratique : cabines privées, cire d'abeille, ouvert tôt et tard, même le dimanche.",
+   "tags": [
+    "Beauté",
+    "Épilation",
+    "Jambes & aisselles"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur waxcenter.com (adresse, horaires, tarifs)",
+   "toConfirm": false,
+   "rating": "Recommandé par Time Out (épilation à petit prix)",
+   "sources": [
+    "https://locations.waxcenter.com/ny/newyork/new-york-first-avenue-0160.html",
+    "https://www.timeout.com/newyork/shopping/best-waxing-spas-and-salons-in-nyc-for-men-and-women"
+   ],
+   "category": "Beauté",
+   "url": "https://locations.waxcenter.com/ny/newyork/new-york-first-avenue-0160.html",
+   "mapsQuery": "European Wax Center First Avenue (jambes et aisselles, 82nd St), 1577 1st Ave, New York, NY 10028",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Épilation",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7746,
+     "lng": -73.9498
+    }
+   ],
+   "walk103": 29,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      480,
+      1260
+     ]
+    ],
+    "1": [
+     [
+      480,
+      1260
+     ]
+    ],
+    "2": [
+     [
+      480,
+      1260
+     ]
+    ],
+    "3": [
+     [
+      480,
+      1260
+     ]
+    ],
+    "4": [
+     [
+      480,
+      1260
+     ]
+    ],
+    "5": [
+     [
+      480,
+      1080
+     ]
+    ],
+    "6": [
+     [
+      540,
+      1080
+     ]
+    ]
+   },
+   "desc": "Jambes, aisselles, maillot : des esthéticiennes qui ne font que ça, en cabine privée, avec une cire qui tire peu. Ouvert jusqu'à 21h en semaine. Autre centre plus bas : 1191 3rd Ave (69th St)."
+  },
+  {
+   "id": "r685",
+   "name": "Uni K Wax (cire sans bandes, 84th St)",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "1482 3rd Ave, New York, NY 10028 (à l'angle de 84th St)",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "Jambes entières 55 à 90 $, demi-jambes 45 à 55 $ ; -50 % sur la première épilation (site, déc. 2026)",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Réservation en ligne (unikwax.com) ou au (212) 369-6888",
+   "hours": "Lun-mar 9h-20h, mer-ven 9h-21h, sam 9h-20h, dim 10h-19h",
+   "about": "Spécialiste de l'épilation à la cire élastique sans bandes, à base de pin, chauffée à la température du corps : moins douloureux.",
+   "tags": [
+    "Beauté",
+    "Épilation",
+    "Jambes & aisselles",
+    "Bon plan"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur unikwax.com (adresse, horaires, tarifs, offre de bienvenue)",
+   "toConfirm": false,
+   "rating": "9,6/10 sur Atly ; recommandé par Time Out",
+   "sources": [
+    "https://www.unikwax.com/locations/upper-east-side/",
+    "https://www.unikwax.com/leg-waxing/",
+    "https://www.atly.com/location/Uni-K-Wax-Studio-Upper-East-Side"
+   ],
+   "category": "Beauté",
+   "url": "https://www.unikwax.com/locations/upper-east-side/",
+   "mapsQuery": "Uni K Wax (cire sans bandes, 84th St), 1482 3rd Ave, New York, NY 10028",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Épilation",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.777,
+     "lng": -73.9537
+    }
+   ],
+   "walk103": 23,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      540,
+      1200
+     ]
+    ],
+    "1": [
+     [
+      540,
+      1200
+     ]
+    ],
+    "2": [
+     [
+      540,
+      1260
+     ]
+    ],
+    "3": [
+     [
+      540,
+      1260
+     ]
+    ],
+    "4": [
+     [
+      540,
+      1260
+     ]
+    ],
+    "5": [
+     [
+      540,
+      1200
+     ]
+    ],
+    "6": [
+     [
+      600,
+      1140
+     ]
+    ]
+   },
+   "desc": "Cabines privées, pot de cire neuf pour chaque cliente et instruments jetés après usage. La cire s'enlève sans bandes, ce qui fait moins mal sur les aisselles. La première séance est à moitié prix."
+  },
+  {
+   "id": "r686",
+   "name": "Green Forest Foot & Body Work (pieds et réflexologie, 93rd St)",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "312 E 93rd St, New York, NY 10128 (entre 1st et 2nd Ave)",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 2
+   },
+   "priceNote": "Prix raisonnables, donnés au téléphone ; pourboire d'usage 20 % (au moins 25 $ de l'heure selon les habitués)",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Réservation conseillée au (212) 369-8682",
+   "hours": "Tous les jours, jusqu'à 22h (ouverture à confirmer au téléphone)",
+   "about": "Petit spa calme du quartier, spécialisé dans le massage des pieds et des mollets (réflexologie, pierres chaudes), à 10 minutes de la station 96 St.",
+   "tags": [
+    "Massage",
+    "Massage des pieds",
+    "Dans le quartier",
+    "Bien-être"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 : adresse sur MapQuest et Groupon, avis sur Atly",
+   "toConfirm": false,
+   "rating": "4/5 sur Yelp (84 avis) ; n° 1 des spas de Yorkville sur Atly (9,8/10)",
+   "sources": [
+    "https://www.atly.com/location/Green-Forest-Foot-Body-Work",
+    "https://www.groupon.com/biz/new-york-city/green-forest-foot-body-work"
+   ],
+   "category": "Spas & Piscines",
+   "url": "",
+   "mapsQuery": "Green Forest Foot & Body Work (pieds et réflexologie, 93rd St), 312 E 93rd St, New York, NY 10128",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Massage des pieds",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7814,
+     "lng": -73.9468
+    }
+   ],
+   "walk103": 18,
+   "shelter": "abri",
+   "desc": "Le massage des pieds le plus proche : pièces propres et calmes, musique douce, huiles essentielles. Réflexologie des pieds et des mollets, avec étirements et pierres chaudes ; aussi massage du corps."
+  },
+  {
+   "id": "r687",
+   "name": "Relax Health Spa 999 (foot rub à 25 $, 62nd St)",
+   "zone": "Midtown",
+   "address": "1134 1st Ave, 2e étage, New York, NY 10065 (entre 61st et 62nd St)",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "Massage des pieds annoncé à partir de 25 $ ; carte de fidélité (le 11e massage offert)",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Sans rendez-vous ou au (332) 600-5011",
+   "hours": "Tous les jours 10h-21h30",
+   "about": "Un petit spa propre et feutré qui fait surtout des massages des pieds et des combinés pieds-épaules-nuque à petit prix.",
+   "tags": [
+    "Massage",
+    "Massage des pieds",
+    "Bon plan",
+    "Bien-être"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur le site du spa (adresse, horaires) et Atly (avis)",
+   "toConfirm": false,
+   "rating": "9,1/10 sur Atly",
+   "sources": [
+    "https://relaxhealthspa999.wixsite.com/10065",
+    "https://www.atly.com/location/Relax-Health-Spa-999-foot-rub-25-nearby-massage-nearby-spa-best-therapy"
+   ],
+   "category": "Spas & Piscines",
+   "url": "https://relaxhealthspa999.wixsite.com/10065",
+   "mapsQuery": "Relax Health Spa 999 (foot rub à 25 $, 62nd St), 1134 1st Ave, 2e étage, New York, NY 10065",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Massage des pieds",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7612,
+     "lng": -73.959
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      600,
+      1290
+     ]
+    ],
+    "1": [
+     [
+      600,
+      1290
+     ]
+    ],
+    "2": [
+     [
+      600,
+      1290
+     ]
+    ],
+    "3": [
+     [
+      600,
+      1290
+     ]
+    ],
+    "4": [
+     [
+      600,
+      1290
+     ]
+    ],
+    "5": [
+     [
+      600,
+      1290
+     ]
+    ],
+    "6": [
+     [
+      600,
+      1290
+     ]
+    ]
+   },
+   "desc": "Lumière douce, odeurs de plantes, cabines bien tenues. On y vient pour le massage des pieds et la réflexologie, après une journée debout. À 5 minutes de la station Lexington Av/59 St."
+  },
+  {
+   "id": "r688",
+   "name": "Renew Day Spa (massage des pieds, Chinatown)",
+   "zone": "Downtown",
+   "address": "10 Bowery, 2e étage, New York, NY 10013",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 2
+   },
+   "priceNote": "Pieds + fauteuil 1 h : 50 $ ; corps + pieds 1 h 30 : 80 $ ; corps, pieds et tête 1 h 15 : 65 $ (site, déc. 2026) ; pourboire en plus",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Réservation en ligne ou sans rendez-vous ; (212) 227-9488",
+   "hours": "Tous les jours 9h30-minuit",
+   "about": "Le spa le mieux noté de Chinatown, avec plus de 6 000 avis : massages des pieds, du corps et de la tête, ouvert jusqu'à minuit.",
+   "tags": [
+    "Massage",
+    "Massage des pieds",
+    "Bon plan",
+    "Bien-être"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur renewdayspa.net (adresse, horaires, tarifs)",
+   "toConfirm": false,
+   "rating": "4,9/5 sur Google (6 443 avis)",
+   "sources": [
+    "https://renewdayspa.net",
+    "https://wanderlog.com/place/details/1130953"
+   ],
+   "category": "Spas & Piscines",
+   "url": "https://renewdayspa.net",
+   "mapsQuery": "Renew Day Spa (massage des pieds, Chinatown), 10 Bowery, 2e étage, New York, NY 10013",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Massage des pieds",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7142,
+     "lng": -73.9975
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      570,
+      1440
+     ]
+    ],
+    "1": [
+     [
+      570,
+      1440
+     ]
+    ],
+    "2": [
+     [
+      570,
+      1440
+     ]
+    ],
+    "3": [
+     [
+      570,
+      1440
+     ]
+    ],
+    "4": [
+     [
+      570,
+      1440
+     ]
+    ],
+    "5": [
+     [
+      570,
+      1440
+     ]
+    ],
+    "6": [
+     [
+      570,
+      1440
+     ]
+    ]
+   },
+   "desc": "Masseurs efficaces qui trouvent les nœuds, lieu propre et paisible. Les formules combinées (pieds + dos, pieds + tête) sont les plus demandées. Certaines cabines sont séparées par des rideaux."
+  },
+  {
+   "id": "r689",
+   "name": "Kimberly Spa (pieds et réflexologie, ouvert tard)",
+   "zone": "Downtown",
+   "address": "28 Elizabeth St, New York, NY 10013 (près de Canal St)",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 2
+   },
+   "priceNote": "Prix de Chinatown, donnés au (646) 620-2322 ; pourboire en plus",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Sans rendez-vous ou réservation en ligne",
+   "hours": "Tous les jours 10h-1h du matin",
+   "about": "Massage des pieds et réflexologie dans un cadre calme et accueillant, ouvert jusqu'à 1h du matin.",
+   "tags": [
+    "Massage",
+    "Massage des pieds",
+    "Bien-être"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur le site du spa (adresse, horaires) et Atly (avis)",
+   "toConfirm": false,
+   "rating": "9,8/10 sur Atly ; plus de 3 600 recommandations sur Smiley",
+   "sources": [
+    "https://kimberlyspa.wixsite.com/10013",
+    "https://www.atly.com/location/KimberlySpa",
+    "https://business.joinsmiley.com/New-York-Kimberly-Spa-jK7yD"
+   ],
+   "category": "Spas & Piscines",
+   "url": "https://kimberlyspa.wixsite.com/10013",
+   "mapsQuery": "Kimberly Spa (pieds et réflexologie, ouvert tard), 28 Elizabeth St, New York, NY 10013",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Massage des pieds",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.716,
+     "lng": -73.9977
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Massages précis, réflexologie plantaire et ventouses. Calme la plupart du temps, parfois un peu de bruit. Pratique après un dîner à Chinatown."
+  },
+  {
+   "id": "r690",
+   "name": "Zhizu Reflexology (réflexologie chinoise, Chinatown)",
+   "zone": "Downtown",
+   "address": "79 Bayard St, New York, NY 10013 (entre Mott et Mulberry St)",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "Combiné de 40 min autour de 35 $ ; pourboire en plus",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Réservation conseillée aux heures de pointe",
+   "hours": "Tous les jours 10h-23h",
+   "about": "Réflexologie plantaire à la chinoise, avec ventouses et gua sha si on le souhaite, à petit prix.",
+   "tags": [
+    "Massage",
+    "Massage des pieds",
+    "Bon plan",
+    "Bien-être"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Birdeye (adresse, horaires, note Google) et Atly (prix)",
+   "toConfirm": false,
+   "rating": "4,9/5 sur Google (148 avis)",
+   "sources": [
+    "https://reviews.birdeye.com/zhizu-reflexology-171171160650797",
+    "https://www.atly.com/location/ZhizuReflexology"
+   ],
+   "category": "Spas & Piscines",
+   "url": "",
+   "mapsQuery": "Zhizu Reflexology (réflexologie chinoise, Chinatown), 79 Bayard St, New York, NY 10013",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Massage des pieds",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7155,
+     "lng": -73.9986
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      600,
+      1380
+     ]
+    ],
+    "1": [
+     [
+      600,
+      1380
+     ]
+    ],
+    "2": [
+     [
+      600,
+      1380
+     ]
+    ],
+    "3": [
+     [
+      600,
+      1380
+     ]
+    ],
+    "4": [
+     [
+      600,
+      1380
+     ]
+    ],
+    "5": [
+     [
+      600,
+      1380
+     ]
+    ],
+    "6": [
+     [
+      600,
+      1380
+     ]
+    ]
+   },
+   "desc": "Lieu paisible et propre, techniques chinoises traditionnelles. N° 1 de la réflexologie à petit prix à Chinatown sur Atly. Les ventouses et le gua sha peuvent laisser des marques quelques jours."
   }
  ]
 }

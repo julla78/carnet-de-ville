@@ -1,5 +1,11 @@
 # Journal des mises à jour
 
+## 10 décembre 2026 (v2.16.2 : épilation au fil, jambes et aisselles, massages des pieds)
+- Demande de Julie : des salons d'épilation des sourcils au fil (indiens éventuellement), des esthéticiennes pour les jambes et les aisselles, et de bons masseurs de pieds, à Chinatown et ailleurs.
+- Rubrique Beauté : r681 Waxing & Threading Spa (Lexington, 108th St), r682 Shobha Midtown East (fil, cire et sucre ; tarifs du site), r683 Gulzar Beauty Salon (Jackson Heights, fil à 5 $), r684 European Wax Center First Avenue (jambes 91 $, aisselles 30 $), r685 Uni K Wax (84th St, -50 % la première fois).
+- Rubrique Bien-être, nouveau type « Massage des pieds » : r686 Green Forest Foot & Body Work (93rd St), r687 Relax Health Spa 999 (62nd St), r688 Renew Day Spa (10 Bowery, 4,9/5 sur 6 443 avis Google), r689 Kimberly Spa (Elizabeth St, ouvert jusqu'à 1h), r690 Zhizu Reflexology (Bayard St).
+- Vérification sans Google Maps (navigateur non connecté) : sites officiels, Fresha, Atly, MapQuest, Groupon, Birdeye, NYC Tourism, Time Out. Écartés : Foot Heaven (fermé définitivement), Sugaring NYC UES (3,5/5 sur Yelp), Manat Threading et Nila's (avis anciens ou introuvables).
+
 ## 10 décembre 2026 (v2.16.1 : chaque fiche dans la bonne rubrique, plus de doublons)
 - Demande de Julie : des restaurants apparaissaient dans Spectacles ; revoir chaque rubrique, supprimer les doublons (pauses café en double dans les balades), retirer des textes toute allusion à la nationalité ou à la personnalité.
 - Rubriques (js/rubriques.js) : Spectacles ne prend plus que les spectacles (les restaurants « Avant le théâtre » Don Antonio, Nizza, Guantanamera et un cours de théâtre y entraient par leurs mots-clés) ; Sortir le soir sans les cultes gospel du dimanche ni les cours de danse ; Courses & marchés sans les grands magasins, la déco et les ustensiles (restés dans Shopping) ; Monuments & visites sans restaurants, stade, billetterie, marché aux puces ni épicerie (toujours dans le programme et les quartiers) ; Manger & boire reprend tous les cafés et boulangeries.
