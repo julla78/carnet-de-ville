@@ -1,6 +1,6 @@
 {
  "source": "xlsx",
- "count": 460,
+ "count": 469,
  "places": [
   {
    "id": "r001",
@@ -27316,7 +27316,7 @@
     "max": 2
    },
    "priceNote": "",
-   "hours": "Tous les jours ; horaires de chaque comptoir sur eataly.com",
+   "hours": "Marché : tous les jours 7h-23h ; restaurants environ 11h-22h30 (eataly.com) ; le patio est fermé l'hiver",
    "booking": "Marché en accès libre ; réserver une table (OpenTable) pour les restaurants le week-end.",
    "crowd": "Samedi et dimanche midi : très dense. En semaine vers 15 h, c'est calme.",
    "about": "Le grand marché italien en face du Flatiron Building : comptoirs, épicerie et terrasse sur le toit.",
@@ -27326,7 +27326,7 @@
     "Amis en visite"
    ],
    "rating": "",
-   "verification": "Vérifié le 10 déc. 2026 (NYC Tourism ; options sans gluten d'après Find Me Gluten Free)",
+   "verification": "Vérifié le 10 déc. 2026 (eataly.com pour les horaires ; options sans gluten d'après Find Me Gluten Free)",
    "sources": [
     "https://www.nyctourism.com/places/eataly-nyc-flatiron",
     "https://www.findmeglutenfree.com/biz/la-pizza-and-la-pasta/4687160348901376"
@@ -27607,7 +27607,7 @@
     "max": 0
    },
    "priceNote": "",
-   "hours": "Façade à toute heure ; hall Art déco ouvert en semaine aux heures de bureau (guide Free Tours by Foot, janv. 2025)",
+   "hours": "Façade à toute heure ; hall Art déco ouvert en semaine, 8h-18h (Time Out) ; visiteurs toujours admis fin novembre 2026 d'après les avis Google",
    "booking": "Pas de visite des étages. Le nouveau propriétaire a annoncé en octobre 2026 une grande rénovation : l'accès au hall peut changer.",
    "crowd": "Le hall est petit : y passer quelques minutes en semaine. La plus belle vue sur la flèche est depuis l'angle de Lexington Avenue et de la 42e rue, ou d'en haut, au Summit.",
    "about": "La flèche Art déco en acier inoxydable, la plus élégante de la skyline.",
@@ -27617,8 +27617,9 @@
     "Gratuit"
    ],
    "rating": "",
-   "verification": "Vérifié le 10 déc. 2026 (Free Tours by Foot, janv. 2025 ; New York YIMBY, oct. 2026)",
+   "verification": "Vérifié le 10 déc. 2026 (Time Out ; avis Google Maps de novembre 2026 ; New York YIMBY, oct. 2026)",
    "sources": [
+    "https://www.timeout.com/newyork/attractions/chrysler-building",
     "https://freetoursbyfoot.com/visit-the-chrysler-building/",
     "https://newyorkyimby.com/2026/10/renderings-revealed-for-chrysler-building-renovations-in-midtown-east-manhattan.html"
    ],
@@ -30578,6 +30579,478 @@
    "walk103": null,
    "shelter": "dehors",
    "desc": "Fruits et légumes de saison, œufs, fromages, viandes, pains et fleurs des fermes de la région (New York, New Jersey, Pennsylvanie), vendus par ceux qui les produisent."
+  },
+  {
+   "id": "r731",
+   "name": "Siège des Nations unies (ONU)",
+   "category": "Monuments & Visites",
+   "zone": "Midtown",
+   "address": "Entrée des visiteurs : 1st Ave et E 46th St, New York, NY 10017",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "Visite guidée : 29 $ adulte, 21 $ étudiant (13 ans et plus, avec carte) et senior (60+), 18 $ de 5 à 12 ans ; 6 % de frais de réservation, carte bancaire seulement (un.org, déc. 2026)",
+   "hours": "Visites guidées en semaine selon le calendrier de un.org ; fermé les jours de sessions spéciales",
+   "booking": "Réserver la visite en ligne sur un.org (créneaux limités, ventes non remboursables). Passeport obligatoire pour les étrangers, à présenter au contrôle. Interdit aux moins de 5 ans.",
+   "crowd": "Arriver au moins 45 min avant l'heure de visite : le contrôle de sécurité est celui d'un aéroport. En septembre (Assemblée générale), visites très réduites et quartier bouclé : éviter.",
+   "about": "La visite guidée d'une heure du siège de l'ONU : salle de l'Assemblée générale, Conseil de sécurité et œuvres offertes par les pays membres.",
+   "tags": [
+    "Incontournable",
+    "Monument",
+    "Architecture",
+    "Histoire",
+    "Amis en visite"
+   ],
+   "rating": "",
+   "verification": "Vérifié le 10 déc. 2026 sur un.org (tarifs, âge minimum, réservation)",
+   "sources": [
+    "https://www.un.org/en/visit/tour",
+    "https://www.un.org/en/visit/faq"
+   ],
+   "url": "https://www.un.org/en/visit",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "Siège des Nations unies (ONU), Entrée des visiteurs : 1st Ave et E 46th St, New York, NY 10017",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Monument",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7518,
+     "lng": -73.9681
+    }
+   ],
+   "walk103": null,
+   "shelter": "mixte",
+   "desc": "Une visite guidée d'une heure, en anglais ou dans d'autres langues selon les créneaux, dans le bâtiment de Le Corbusier et Niemeyer au bord de l'East River : la salle de l'Assemblée générale, les salles des Conseils (sécurité, tutelle, économique et social) quand elles sont libres, et les cadeaux des pays membres. Visites thématiques certains jours : architecture, art, femmes."
+  },
+  {
+   "id": "r732",
+   "name": "Radio City Music Hall et les Rockettes",
+   "category": "Théâtre & Spectacles",
+   "zone": "Midtown",
+   "address": "1260 6th Ave, New York, NY 10020",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "Christmas Spectacular : à partir de 50 $ au guichet, 55 $ en ligne (amNY, 2026). Visite guidée : 44 à 46 $ adulte, 39 à 41 $ enfant et senior, plus 5 $ de frais en ligne (msg.com)",
+   "hours": "Christmas Spectacular du 4 nov. 2026 au 4 janv. 2027 (230 représentations) ; visites guidées d'environ 1 h selon le calendrier de msg.com",
+   "booking": "Billets du spectacle sur rockettes.com ou au guichet (6th Ave et 50th St) ; prendre une séance en semaine de novembre ou de début décembre, moins chère. Visite : billets en ligne (Ticketmaster), aucune visite au calendrier en décembre 2026.",
+   "crowd": "Les séances des deux week-ends avant Noël sont les plus chères et les plus pleines. Sur le trottoir de la 6e Avenue, la foule du sapin du Rockefeller Center s'ajoute en décembre.",
+   "about": "La grande salle Art déco de 1932 et le spectacle de Noël des Rockettes, une tradition new-yorkaise depuis 1933.",
+   "tags": [
+    "Incontournable",
+    "Architecture",
+    "Noël",
+    "Amis en visite"
+   ],
+   "rating": "",
+   "verification": "Vérifié le 10 déc. 2026 (Playbill et amNY pour le spectacle 2026, msg.com pour la visite)",
+   "sources": [
+    "https://playbill.com/article/radio-city-christmas-spectacular-sets-2026-return-featuring-230-performances-starring-the-rockettes",
+    "https://www.amny.com/entertainment/radio-city-rockettes-2026-christmas-spectacular-more-numbers-performances/",
+    "https://www.msg.com/venue-tours/radio-city-music-hall"
+   ],
+   "url": "https://www.msg.com/radio-city-music-hall",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "seasons": [
+    "Hiver"
+   ],
+   "toConfirm": false,
+   "mapsQuery": "Radio City Music Hall et les Rockettes, 1260 6th Ave, New York, NY 10020",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Monument",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.75996,
+     "lng": -73.97997
+    }
+   ],
+   "walk103": null,
+   "shelter": "mixte",
+   "desc": "La plus grande salle de spectacle Art déco du monde (près de 6 000 places), son rideau doré et son foyer aux lustres immenses. En fin d'année, le Christmas Spectacular : 90 minutes de numéros réglés au millimètre, avec la célèbre ligne des Rockettes et la parade des soldats de bois. Le reste de l'année, concerts et visite guidée des coulisses, avec la rencontre d'une Rockette."
+  },
+  {
+   "id": "r733",
+   "name": "Intrepid Museum (porte-avions, navette spatiale, sous-marin)",
+   "category": "Musées & Art",
+   "zone": "Midtown",
+   "address": "Pier 86, W 46th St et 12th Ave, New York, NY 10036",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "38 $ adulte, 36 $ senior et étudiant, 28 $ de 5 à 12 ans ; Concorde en visite guidée payante en plus (intrepidmuseum.org)",
+   "hours": "Oct.-mars : tous les jours 10h-17h (dernière entrée 16h). Avril-sept. : 10h-17h en semaine, 10h-18h le week-end. Fermé à Thanksgiving et à Noël",
+   "booking": "Billet horodaté en ligne (créneau de 30 min). Sur place, la file du guichet peut être longue le week-end.",
+   "crowd": "Le samedi et le dimanche et pendant les vacances scolaires, beaucoup de familles : en semaine à l'ouverture. La file du sous-marin Growler ferme parfois avant l'heure : le visiter en premier.",
+   "about": "Un vrai porte-avions amarré sur l'Hudson, avec ses avions, la navette spatiale Enterprise et un sous-marin.",
+   "tags": [
+    "Incontournable",
+    "Musée",
+    "Histoire",
+    "Amis en visite"
+   ],
+   "rating": "",
+   "verification": "Vérifié le 10 déc. 2026 sur intrepidmuseum.org (tarifs, horaires d'hiver et d'été)",
+   "sources": [
+    "https://intrepidmuseum.org/ticket-information",
+    "https://www.intrepidmuseum.org/plan-your-visit/visitor-information"
+   ],
+   "url": "https://www.intrepidmuseum.org",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "Intrepid Museum (porte-avions, navette spatiale, sous-marin), Pier 86, W 46th St et 12th Ave, New York, NY 10036",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Musée & galerie",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7645,
+     "lng": -73.9996
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "L'USS Intrepid, porte-avions de la Seconde Guerre mondiale devenu musée : le pont d'envol couvert d'avions de chasse, la navette spatiale Enterprise sous son pavillon, le sous-marin Growler où l'on se faufile entre les couchettes, et un Concorde sur le quai. Vue sur l'Hudson et le New Jersey."
+  },
+  {
+   "id": "r734",
+   "name": "South Street Seaport et son musée maritime",
+   "category": "Monuments & Visites",
+   "zone": "Downtown",
+   "address": "Musée : 12 Fulton St, New York, NY 10038 ; Pier 17 : 89 South St",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "Quartier et quais gratuits. Musée et voiliers : 18 $ adulte, 15 $ senior et étudiant, 5 $ enfant (southstreetseaportmuseum.org)",
+   "hours": "Musée : mer-jeu sur créneaux 13h-15h et 15h-17h (réservation obligatoire, close 3 jours avant) ; ven-dim 11h-17h sans réservation. Fermé le 25 déc. et le 1er janv.",
+   "booking": "Réserver le mercredi et le jeudi ; le vendredi, samedi et dimanche, on peut venir sans réserver. La patinoire d'hiver et les concerts d'été du toit du Pier 17 sont payants (site du Seaport).",
+   "crowd": "Le week-end d'été, le Pier 17 et Fulton Street sont très animés ; le matin en semaine, les rues pavées sont calmes.",
+   "about": "Le vieux port de Manhattan : rues pavées, entrepôts du XIXe siècle, le trois-mâts Wavertree et la vue sur le pont de Brooklyn.",
+   "tags": [
+    "Incontournable",
+    "Histoire",
+    "Bateau",
+    "Vue",
+    "Amis en visite"
+   ],
+   "rating": "",
+   "verification": "Vérifié le 10 déc. 2026 sur southstreetseaportmuseum.org (tarifs, jours, fermetures des fêtes)",
+   "sources": [
+    "https://southstreetseaportmuseum.org/admission/",
+    "https://southstreetseaportmuseum.org/visit/"
+   ],
+   "url": "https://southstreetseaportmuseum.org",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "South Street Seaport et son musée maritime, Musée : 12 Fulton St, New York, NY 10038 ; Pier 17 : 89 South St",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Quartier & rue",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7066,
+     "lng": -74.0036
+    }
+   ],
+   "walk103": null,
+   "shelter": "mixte",
+   "desc": "Le quartier du port d'avant les gratte-ciel : Schermerhorn Row et ses entrepôts de brique, Fulton Street pavée, l'imprimerie Bowne & Co. (1775, entrée libre) et, sur le quai 16, le trois-mâts Wavertree de 1885 et le bateau-phare Ambrose. Au bout, le Pier 17 et son toit : vue sur le pont de Brooklyn, patinoire l'hiver, concerts l'été."
+  },
+  {
+   "id": "r735",
+   "name": "Brooklyn Botanic Garden (jardin botanique de Brooklyn)",
+   "category": "Balades & Plages",
+   "zone": "Brooklyn",
+   "address": "150 Eastern Pkwy, Brooklyn, NY 11225",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "22 $ adulte au guichet (23,67 $ en ligne), 16 $ étudiant et senior, gratuit avant 12 ans ; prix libre en semaine l'hiver (nov.-févr., mar-ven) et en journée jusqu'au 15 janv. 2027 (bbg.org)",
+   "hours": "Mar-dim ; jusqu'au 15 janv. 2027 : 10h-15h30 (dernière entrée 15h). Fermé le lundi, le 25 déc. et le 1er janv.",
+   "booking": "Billet en ligne conseillé au printemps. Lightscape (parcours lumineux du soir, en hiver) : billets horodatés à réserver.",
+   "crowd": "Pendant la floraison des cerisiers (avril, fin avril pour les plus spectaculaires) et le festival Sakura Matsuri, foule le week-end : venir un matin de semaine. Fermé le lundi.",
+   "about": "Un jardin de 21 hectares près de Prospect Park : allée des cerisiers, jardin japonais, roseraie et serres.",
+   "tags": [
+    "Incontournable",
+    "Nature",
+    "Fleurs",
+    "Amis en visite"
+   ],
+   "rating": "",
+   "verification": "Vérifié le 10 déc. 2026 sur bbg.org (horaires d'hiver, tarifs, prix libre)",
+   "sources": [
+    "https://bbg.org/visit/hours",
+    "https://www.bbg.org/visit/spring_at_brooklyn_botanic_garden"
+   ],
+   "url": "https://www.bbg.org",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "seasons": [
+    "Printemps",
+    "Été",
+    "Automne",
+    "Hiver"
+   ],
+   "toConfirm": false,
+   "mapsQuery": "Brooklyn Botanic Garden (jardin botanique de Brooklyn), 150 Eastern Pkwy, Brooklyn, NY 11225",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Parc & jardin",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.6694,
+     "lng": -73.9624
+    }
+   ],
+   "walk103": null,
+   "shelter": "dehors",
+   "desc": "La Cherry Esplanade et ses cerisiers en fleur au printemps, le jardin japonais avec son étang et son torii, la roseraie Cranford en juin, le jardin des plantes indigènes et les serres tropicales du Steinhardt Conservatory, accueillantes l'hiver. Juste à côté : le Brooklyn Museum et Prospect Park."
+  },
+  {
+   "id": "r736",
+   "name": "Vitrines de Noël et spectacle lumineux de Saks Fifth Avenue",
+   "category": "Monuments & Visites",
+   "zone": "Midtown",
+   "address": "611 5th Ave (entre E 49th et E 50th St), New York, NY 10022",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "Gratuit, depuis le trottoir",
+   "hours": "Spectacle lumineux sur la façade tous les soirs depuis le 23 nov. 2026, jusqu'au début de janvier 2027 ; horaires des passages non publiés (Time Out, Secret NYC)",
+   "booking": "Rien à réserver.",
+   "crowd": "Le soir, la foule du sapin du Rockefeller Center (en face) déborde sur la 5e Avenue : les vitrines se regardent mieux tôt le matin en semaine, le spectacle lumineux en début de soirée en semaine. Éviter les deux week-ends avant Noël.",
+   "about": "La façade de Saks illuminée en musique et ses vitrines animées, face au sapin du Rockefeller Center.",
+   "tags": [
+    "Incontournable",
+    "Noël",
+    "Gratuit",
+    "Amis en visite"
+   ],
+   "rating": "",
+   "verification": "Vérifié le 10 déc. 2026 (Time Out et Secret NYC, saison 2026)",
+   "sources": [
+    "https://www.timeout.com/newyork/news/saks-famous-fifth-avenue-holiday-light-show-is-officially-returning-next-monthheres-everything-to-know-102026",
+    "https://secretnyc.co/saks-fifth-avenue-holiday-light-show-2026/"
+   ],
+   "url": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "seasons": [
+    "Hiver"
+   ],
+   "toConfirm": false,
+   "mapsQuery": "Vitrines de Noël et spectacle lumineux de Saks Fifth Avenue, 611 5th Ave",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Quartier & rue",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7581,
+     "lng": -73.9772
+    }
+   ],
+   "walk103": null,
+   "shelter": "dehors",
+   "desc": "Chaque soir de la saison des fêtes, la façade du grand magasin s'anime de lumières en musique, juste en face du sapin du Rockefeller Center. En 2026, les six vitrines centrales racontent une virée de copines dans New York (« Main Character Energy »). On enchaîne à pied avec les vitrines des autres grands magasins de la 5e Avenue."
+  },
+  {
+   "id": "r737",
+   "name": "Smorgasburg (le grand marché gourmand du week-end)",
+   "category": "Restaurants & Cafés",
+   "zone": "Brooklyn",
+   "address": "Samedi : Marsha P. Johnson State Park, 90 Kent Ave, Brooklyn ; dimanche : Breeze Hill, Prospect Park",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "Entrée libre ; on paie chaque stand (compter 10 à 20 $ le plat)",
+   "hours": "D'avril à octobre, 11h-18h : le samedi à Williamsburg, le dimanche à Prospect Park (saison 2026 du 4 avril à fin octobre). Fermé l'hiver",
+   "booking": "Rien à réserver.",
+   "crowd": "Entre 12h30 et 15h, files longues aux stands vedettes : arriver à 11 h. Par grosse chaleur, peu d'ombre à Williamsburg.",
+   "about": "Plus de 70 stands de cuisine de rue chaque week-end d'avril à octobre, face à la skyline ou à Prospect Park.",
+   "tags": [
+    "Incontournable",
+    "Gourmand",
+    "Amis en visite",
+    "Plein air"
+   ],
+   "rating": "",
+   "verification": "Vérifié le 10 déc. 2026 (6sqft, mars 2026 ; smorgasburg.com indique « fermé pour la saison » en décembre)",
+   "sources": [
+    "https://www.6sqft.com/smorgasburg-returns-for-16th-year-this-april-with-new-vendors/",
+    "https://smorgasburg.com/new-york"
+   ],
+   "url": "https://smorgasburg.com/new-york",
+   "gf": "na",
+   "gfLabel": "Selon le comptoir",
+   "gfNote": "",
+   "seasons": [
+    "Printemps",
+    "Été",
+    "Automne"
+   ],
+   "toConfirm": false,
+   "mapsQuery": "Smorgasburg (le grand marché gourmand du week-end), Samedi : Marsha P. Johnson State Park, 90 Kent Ave, Brooklyn ; dimanche : Breeze Hill, Prospect Park",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Comptoir & street food",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7219,
+     "lng": -73.9617
+    }
+   ],
+   "walk103": null,
+   "shelter": "dehors",
+   "desc": "Le plus grand marché de cuisine de rue des États-Unis : des dizaines de stands (ramen, tacos, dumplings, desserts) le samedi sur les quais de Williamsburg avec vue sur Manhattan, le dimanche sur la colline de Breeze Hill à Prospect Park. On grappille, on s'installe sur la pelouse.",
+   "services": [
+    "Resto"
+   ]
+  },
+  {
+   "id": "r738",
+   "name": "Carnegie Hall (concert ou visite guidée)",
+   "category": "Théâtre & Spectacles",
+   "zone": "Midtown",
+   "address": "881 7th Ave (W 57th St), New York, NY 10019",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "Visite guidée : 20 $ adulte, 17 $ senior (62+) et étudiant, plus 4 $ de frais en ligne ou par téléphone (carnegiehall.org)",
+   "hours": "Visites d'1 h pendant la saison des concerts, du lundi au samedi selon la disponibilité de la salle ; créneaux de la semaine suivante publiés le jeudi après-midi ou le vendredi matin",
+   "booking": "Visite : en ligne, au 212-247-7800 ou au guichet (57th St et 7th Ave), 8 billets maximum par créneau. Concerts : billets sur carnegiehall.org, places en hauteur (Balcony) bon marché.",
+   "crowd": "Les créneaux de visite sont petits : réserver dès leur publication le jeudi. Pas de foule hors des soirs de concert.",
+   "about": "La salle de concert la plus célèbre d'Amérique (1891), son acoustique légendaire et ses archives.",
+   "tags": [
+    "Incontournable",
+    "Musique",
+    "Architecture",
+    "Amis en visite"
+   ],
+   "rating": "",
+   "verification": "Vérifié le 10 déc. 2026 sur carnegiehall.org (tarifs, jours et créneaux des visites)",
+   "sources": [
+    "https://carnegiehall.org/Visit/Tour/Tours"
+   ],
+   "url": "https://www.carnegiehall.org",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "Carnegie Hall (concert ou visite guidée), 881 7th Ave",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Monument",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7651,
+     "lng": -73.9799
+    }
+   ],
+   "walk103": null,
+   "shelter": "mixte",
+   "desc": "Construite par Andrew Carnegie en 1891, la salle où ont joué Tchaïkovski (au concert d'ouverture), Gershwin, Billie Holiday et les Beatles. La visite guidée raconte son histoire et entre dans le grand auditorium Stern quand il est libre ; un concert, même depuis le dernier balcon, est encore mieux."
+  },
+  {
+   "id": "r739",
+   "name": "Bronx Zoo",
+   "category": "Balades & Plages",
+   "zone": "Harlem & Bronx",
+   "address": "2300 Southern Blvd, Bronx, NY 10460",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "Hiver : 28,95 $ adulte, 26,95 $ senior, 20,95 $ de 3 à 12 ans ; entrée gratuite le mercredi, sur réservation (bronxzoo.com)",
+   "hours": "Du 1er nov. 2026 au 25 mars 2027 : tous les jours 10h-16h30 (animaux visibles jusqu'à 16h). Ensuite 10h-17h en semaine, 10h-17h30 le week-end. Fermé à Thanksgiving, Noël, le 1er janv. et le jour de Martin Luther King",
+   "booking": "Billet en ligne ; le mercredi gratuit se réserve sur bronxzoo.com/wednesday-tickets. Holiday Lights (soirées illuminées, 21 nov. 2026-3 janv. 2027, certains soirs) : billets horodatés obligatoires.",
+   "crowd": "Le mercredi gratuit et le week-end attirent les familles : venir à l'ouverture un jour de semaine. Le zoo est immense : choisir 3 ou 4 secteurs (Congo Gorilla Forest, JungleWorld, Wild Asia).",
+   "about": "L'un des plus grands zoos urbains du monde (107 hectares), avec gorilles, tigres et la forêt tropicale couverte JungleWorld.",
+   "tags": [
+    "Incontournable",
+    "Nature",
+    "Amis en visite"
+   ],
+   "rating": "",
+   "verification": "Vérifié le 10 déc. 2026 sur bronxzoo.com (horaires d'hiver, tarifs, mercredi gratuit) et WCS (Holiday Lights 2026-27)",
+   "sources": [
+    "https://bronxzoo.com/plan-your-visit/hours",
+    "https://newsroom.wcs.org/News-Releases/articleType/ArticleView/articleId/26540/Bronx-Zoo-Expands-2026-27-Holiday-Lights-Festival-with-New-Nighttime-Access-to-Childrens-Zoo-and-Select-Animal-Exhibits.aspx"
+   ],
+   "url": "https://bronxzoo.com",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "seasons": [
+    "Printemps",
+    "Été",
+    "Automne",
+    "Hiver"
+   ],
+   "toConfirm": false,
+   "mapsQuery": "Bronx Zoo, 2300 Southern Blvd, Bronx, NY 10460",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Parc & jardin",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.8506,
+     "lng": -73.877
+    }
+   ],
+   "walk103": null,
+   "shelter": "mixte",
+   "desc": "Créé en 1899 dans le Bronx Park : la forêt des gorilles du Congo, la jungle tropicale couverte de JungleWorld (idéale l'hiver), Tiger Mountain, la maison des papillons en saison et les bâtiments Beaux-Arts de l'Astor Court. Le jardin botanique de New York est juste en face, de l'autre côté de Fordham Road."
   }
  ]
 }

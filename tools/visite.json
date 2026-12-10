@@ -39,7 +39,9 @@
     "r726",
     "r727",
     "r722",
-    "r708"
+    "r708",
+    "r736",
+    "r732"
    ],
    "events": [],
    "tip": "À réserver : Empire State Building (billet daté) et Top of the Rock au coucher du soleil, quelques jours avant."
@@ -49,7 +51,7 @@
    "title": "Statue de la Liberté et Lower Manhattan",
    "morning": "Un des premiers ferries pour la Statue de la Liberté et Ellis Island (prévoir la matinée).",
    "afternoon": "Wall Street, Trinity Church, le mémorial du 11 Septembre, l'Oculus et One World Trade Center.",
-   "evening": "Le Staten Island Ferry au coucher du soleil, ou un verre à Stone Street.",
+   "evening": "Le Staten Island Ferry au coucher du soleil, ou un verre à Stone Street ou sur les quais du South Street Seaport.",
    "walks": [
     "w103",
     "w42"
@@ -60,7 +62,8 @@
     "r702",
     "r704",
     "r703",
-    "r486"
+    "r486",
+    "r734"
    ],
    "events": [],
    "tip": "À réserver : ferry de la statue (couronne : plusieurs semaines avant) et musée du 11 Septembre (billet horodaté)."
@@ -212,7 +215,7 @@
    "day": 10,
    "title": "Au choix, selon les envies",
    "morning": "Les Cloîtres et Fort Tryon Park, ou le Muséum d'histoire naturelle.",
-   "afternoon": "Le téléphérique de Roosevelt Island, le Bronx (jardin botanique, Arthur Avenue) ou un match.",
+   "afternoon": "Le téléphérique de Roosevelt Island, le Bronx (jardin botanique, Arthur Avenue) ou un match. Autres idées : la visite guidée de l'ONU, le porte-avions Intrepid ou le Bronx Zoo.",
    "evening": "Le dernier soir : une vue depuis Brooklyn Bridge Park ou le One World Observatory.",
    "walks": [
     "w26",
@@ -223,7 +226,10 @@
     "r474",
     "r076",
     "r079",
-    "r426"
+    "r426",
+    "r731",
+    "r733",
+    "r739"
    ],
    "events": [],
    "tip": "Regarder l'agenda du guide : un marché, une fête ou un concert gratuit tombe peut-être pendant le séjour."
@@ -241,7 +247,8 @@
     "Mémorial du 11 Septembre et One World Trade Center",
     "L'Oculus",
     "Stone Street et ses pavés",
-    "Le Staten Island Ferry, gratuit"
+    "Le Staten Island Ferry, gratuit",
+    "South Street Seaport"
    ],
    "walks": [
     "w103",
@@ -254,7 +261,8 @@
     "r703",
     "r704",
     "r705",
-    "r486"
+    "r486",
+    "r734"
    ],
    "src": [
     "RT",
@@ -450,7 +458,8 @@
     "Little Island",
     "Le Whitney Museum",
     "Les galeries de la 20e à la 27e rue",
-    "Vessel et Edge"
+    "Vessel et Edge",
+    "Le porte-avions Intrepid"
    ],
    "walks": [
     "w107",
@@ -463,7 +472,8 @@
     "r729",
     "r716",
     "r717",
-    "r472"
+    "r472",
+    "r733"
    ],
    "src": [
     "LP",
@@ -514,7 +524,10 @@
     "New York Public Library et Bryant Park",
     "Cathédrale Saint-Patrick",
     "Le MoMA",
-    "Tudor City"
+    "Tudor City",
+    "Le siège de l'ONU",
+    "Radio City Music Hall",
+    "Carnegie Hall"
    ],
    "walks": [
     "w101",
@@ -530,7 +543,11 @@
     "r725",
     "r726",
     "r727",
-    "r473"
+    "r473",
+    "r731",
+    "r732",
+    "r736",
+    "r738"
    ],
    "src": [
     "RT",
@@ -767,7 +784,8 @@
     "Domino Park",
     "Wythe Avenue et Bedford Avenue",
     "Smorgasburg (d'avril à octobre)",
-    "Le Bushwick Collective"
+    "Le Bushwick Collective",
+    "Smorgasburg (samedi, d'avril à octobre)"
    ],
    "walks": [
     "w72",
@@ -775,7 +793,8 @@
     "w51"
    ],
    "places": [
-    "r314"
+    "r314",
+    "r737"
    ],
    "src": [
     "LP",
@@ -793,7 +812,8 @@
     "Prospect Park et le Long Meadow",
     "Brooklyn Museum",
     "Grand Army Plaza et son marché du samedi",
-    "Green-Wood"
+    "Green-Wood",
+    "Le jardin botanique de Brooklyn"
    ],
    "walks": [
     "w13",
@@ -803,7 +823,8 @@
    "places": [
     "r312",
     "r581",
-    "r774"
+    "r774",
+    "r735"
    ],
    "src": [
     "LPtodo"
@@ -869,14 +890,16 @@
     "Arthur Avenue et son marché couvert",
     "Le New York Botanical Garden",
     "Un match des Yankees",
-    "Wave Hill"
+    "Wave Hill",
+    "Le Bronx Zoo"
    ],
    "walks": [
     "w76"
    ],
    "places": [
     "r079",
-    "r426"
+    "r426",
+    "r739"
    ],
    "src": [
     "LPtodo",
@@ -933,7 +956,9 @@
     {
      "text": "Les vitrines de Noël de la 5e Avenue et de Macy's, à voir tôt le matin en semaine",
      "events": [],
-     "places": [],
+     "places": [
+      "r736"
+     ],
      "walks": []
     },
     {
@@ -962,7 +987,9 @@
       "e004",
       "e003"
      ],
-     "places": [],
+     "places": [
+      "r735"
+     ],
      "walks": []
     },
     {
@@ -990,6 +1017,22 @@
      ],
      "places": [],
      "walks": []
+    },
+    {
+     "text": "Le Christmas Spectacular des Rockettes à Radio City (jusqu'au 4 janvier)",
+     "events": [],
+     "places": [
+      "r732"
+     ],
+     "walks": []
+    },
+    {
+     "text": "Holiday Lights, les soirées illuminées du Bronx Zoo (certains soirs, sur réservation)",
+     "events": [],
+     "places": [
+      "r739"
+     ],
+     "walks": []
     }
    ]
   },
@@ -1008,7 +1051,9 @@
      "events": [
       "e014"
      ],
-     "places": [],
+     "places": [
+      "r735"
+     ],
      "walks": []
     },
     {
@@ -1051,7 +1096,9 @@
      "events": [
       "e017"
      ],
-     "places": [],
+     "places": [
+      "r737"
+     ],
      "walks": []
     },
     {
@@ -1150,6 +1197,14 @@
       "e018"
      ],
      "places": [],
+     "walks": []
+    },
+    {
+     "text": "Smorgasburg, le samedi sur les quais de Williamsburg et le dimanche à Prospect Park",
+     "events": [],
+     "places": [
+      "r737"
+     ],
      "walks": []
     }
    ]

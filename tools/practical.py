@@ -29,6 +29,7 @@ SHELTER_BY_TYPE = {
     "Marché fermier": "dehors", "Marché couvert": "abri", "Comédie musicale": "abri", "Lieu de culte": "abri",
 }
 SHELTER_BY_ID = {
+    "r737": "dehors", "r734": "mixte", "r739": "mixte",
     "r065": "mixte",   # TKTS : guichet en plein air à Times Square
     "r066": "dehors",  # Shakespeare in the Park
     "r076": "mixte", "r077": "mixte", "r078": "mixte", "r079": "mixte",
