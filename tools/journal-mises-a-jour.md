@@ -1,5 +1,11 @@
 # Journal des mises à jour
 
+## 10 décembre 2026 (v2.11.0 : corps, plaisir et féminisme)
+- Demande de Julie : des ateliers insolites pour femmes qui s'assument, intéressants intellectuellement et bons pour la confiance en soi.
+- 4 fiches de type « Corps & féminisme », visibles dans la rubrique Cours & ateliers : r580 Museum of Sex, r581 « The Dinner Party » de Judy Chicago au Brooklyn Museum, r582 ateliers gratuits PleasurEd de The Pleasure Chest (UES), r583 séance photo boudoir chez Le Studio NYC (prix publiés ; Boudoir by Nomi en option moins chère).
+- r577 Compleat Sculptor : ajout de l'atelier de moulage sur le vif (Life Casting, 295 $).
+- Écartés : ateliers de moulage intime (aucun à New York : Vulvarium en Suisse, Janelle Kinsey en Arizona, The Great Wall of Vulva au Royaume-Uni), Vulva Gala (Californie), Boudoir Studios New York (Fairport, près de Rochester), Bluestockings (librairie fermée en décembre 2025), conférences du Barnard Center for Research on Women (souvent réservées aux étudiantes), cours de Morbid Anatomy (presque tous en ligne), atelier d'anatomie de la New York Academy of Medicine (dernière édition en 2017).
+
 ## 10 décembre 2026 (v2.10.0 : cours d'art, boxe, self-défense, ateliers femmes)
 - Demande de Julie : tous les cours de peinture, sculpture, dessin, poterie et céramique, boxe et self-défense pour femmes, et ateliers pour femmes qui s'assument, avec prix, format, niveau débutant et distance depuis 103 St.
 - 19 fiches r561-r579 dans « Cours & ateliers » : self-défense r561-r566 (FIT HIT, SMASH gratuit, Active Studios, Prepare/IMPACT, CAE gratuit, FEAR LESS GRRL) ; boxe r567-r570 (G.A.N.G. UP cours femmes, Mendez Harlem, Church Street, Gleason's) ; poterie r571-r573 (Mila's à 5 min, Earthworks, Pottery Studio 1 UWS) ; dessin r574-r575 (Sketch Night Society of Illustrators, Drop-in Drawing du Met Cloisters) ; sculpture r576-r577 (NY School of the Arts, Compleat Sculptor) ; ateliers femmes r578-r579 (NY School of Burlesque, Body & Pole).

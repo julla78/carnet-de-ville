@@ -1,6 +1,6 @@
 {
  "source": "xlsx",
- "count": 381,
+ "count": 385,
  "places": [
   {
    "id": "r001",
@@ -22146,7 +22146,7 @@
     "max": 3
    },
    "priceNote": "4 séances de 3 h : 375 $ (pierre ou bois), heures d'atelier libre comprises",
-   "format": "Atelier de 4 matinées, tous niveaux : on apprend à tailler, affiner et polir la pierre (ou le bois) avec les outils traditionnels, puis on avance à son rythme pendant les heures d'atelier libre.",
+   "format": "Atelier de 4 matinées, tous niveaux : on apprend à tailler, affiner et polir la pierre (ou le bois) avec les outils traditionnels, puis on avance à son rythme pendant les heures d'atelier libre. Aussi : atelier de moulage sur le vif « Life Casting » (alginate et silicone, 5 h, 295 $), où l'on moule sa propre main ; complet le 10 déc. 2026, nouvelles dates à guetter sur CourseHorse.",
    "trip": "≈ 30 min : ligne 6 jusqu'à 23 St, puis 10 min à pied vers le sud-ouest",
    "booking": "Réserver sur CourseHorse (« Stone Carving with Alex Khalifa ») ; 5 à 10 places par session.",
    "hours": "Samedi 10h-13h, sessions à partir du 9 janvier et du 6 février 2027",
@@ -22155,12 +22155,14 @@
     "Cours",
     "Sculpture",
     "Débutante",
-    "Week-end"
+    "Week-end",
+    "Moulage"
    ],
    "rating": "61 avis sur CourseHorse, relevé le 10 déc. 2026",
    "verification": "Vérifié le 10 déc. 2026 sur coursehorse.com (dates, prix)",
    "sources": [
-    "https://coursehorse.com/nyc/classes/art/sculpture"
+    "https://coursehorse.com/nyc/classes/art/sculpture",
+    "https://coursehorse.com/nyc/classes/art/sculpture/life-casting-molding-the-head"
    ],
    "url": "https://coursehorse.com/nyc/classes/art/sculpture",
    "gf": "na",
@@ -22286,6 +22288,299 @@
    "walk103": null,
    "shelter": "abri",
    "desc": "Cinq salles sur près de 1 000 m2 : barre de pole, cerceau aérien, hamac et tissu. Les cours d'initiation apprennent les premières figures en sécurité, en se musclant sans s'en rendre compte. Beaucoup d'avis (Yelp 4,1/5, 317 avis), surtout pour l'accueil des débutantes."
+  },
+  {
+   "id": "r580",
+   "name": "Museum of Sex : histoire et culture de la sexualité (NoMad)",
+   "category": "Musées & Art",
+   "zone": "Midtown",
+   "address": "233 5th Ave (angle 27th St), New York, NY 10016",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "À partir de 33 $ en semaine (billet Fever), plus cher le week-end ; 18+ uniquement, pièce d'identité demandée",
+   "format": "Visite libre d'environ 1 h 30 : expositions temporaires d'art et d'histoire, plus les étages ludiques de « Super Funland ». Aucun niveau requis.",
+   "trip": "≈ 25 min : ligne 6 jusqu'à 28 St, puis 5 min à pied vers l'ouest",
+   "booking": "Billets horodatés sur museumofsex.com ou Fever ; venir en semaine pour payer moins et éviter la foule.",
+   "hours": "Lundi-jeudi 13h-22h, vendredi 13h-minuit, samedi 12h-minuit, dimanche 12h-22h (dernière entrée 2 h avant la fermeture)",
+   "about": "Un vrai musée sur l'histoire, la science et l'art de la sexualité humaine, sérieux et plein d'humour.",
+   "tags": [
+    "Musée",
+    "Corps & féminisme",
+    "Femmes",
+    "Confiance en soi",
+    "Soirée",
+    "Pluie"
+   ],
+   "rating": "4,6/5 sur Bing (1 200 avis) ; 4,6/5 sur Fever (753 avis), relevé le 10 déc. 2026",
+   "verification": "Vérifié le 10 déc. 2026 sur museumofsex.com (horaires, expositions, règle 18+) et Fever (prix)",
+   "sources": [
+    "https://museumofsex.com/",
+    "https://www.museumofsex.com/faqs",
+    "https://feverup.com/m/93300"
+   ],
+   "url": "https://museumofsex.com/",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "Museum of Sex : histoire et culture de la sexualité (NoMad), 233 5th Ave",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Corps & féminisme",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.74404,
+     "lng": -73.98736
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      780,
+      1320
+     ]
+    ],
+    "1": [
+     [
+      780,
+      1320
+     ]
+    ],
+    "2": [
+     [
+      780,
+      1320
+     ]
+    ],
+    "3": [
+     [
+      780,
+      1320
+     ]
+    ],
+    "4": [
+     [
+      780,
+      1440
+     ]
+    ],
+    "5": [
+     [
+      720,
+      1440
+     ]
+    ],
+    "6": [
+     [
+      720,
+      1320
+     ]
+    ]
+   },
+   "desc": "Les expositions changent plusieurs fois par an : en ce moment, « Hard Art », une sélection d'art contemporain de la collection Beth Rudin DeWoody, et « Artifact XXX », des objets tirés des réserves. On y apprend autant sur l'histoire des corps, de la censure et des luttes féministes que sur l'art. Les étages « Super Funland » (jeux de foire revisités) sont plus légers. Bar et boutique sur place. Très bien noté (4,6/5, 1 200 avis sur Bing)."
+  },
+  {
+   "id": "r581",
+   "name": "Brooklyn Museum : « The Dinner Party » de Judy Chicago et le centre d'art féministe",
+   "category": "Musées & Art",
+   "zone": "Brooklyn",
+   "address": "200 Eastern Pkwy, 4e étage (Elizabeth A. Sackler Center for Feminist Art), Brooklyn, NY 11238",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "Prix suggéré 20 $ (prix libre au guichet) ; gratuit lors des First Saturdays, sur inscription",
+   "format": "Visite libre, sans niveau requis. Les First Saturdays (premier samedi de certains mois, en soirée) ajoutent visites guidées, conférences flash, ateliers d'art et concerts, gratuits.",
+   "trip": "≈ 50 min : ligne 6 jusqu'à 86 St, express 4 jusqu'à Nevins St, puis ligne 3 jusqu'à Eastern Pkwy-Brooklyn Museum",
+   "booking": "Billet sur brooklynmuseum.org, ou prix libre au guichet ; pour les First Saturdays, inscription gratuite en ligne (places ouvertes en janvier).",
+   "hours": "Mercredi-dimanche 11h-18h ; fermé lundi et mardi",
+   "about": "Le seul centre d'un grand musée américain consacré à l'art féministe, autour d'une œuvre culte.",
+   "tags": [
+    "Musée",
+    "Corps & féminisme",
+    "Femmes",
+    "Pluie",
+    "Week-end"
+   ],
+   "rating": "4,5/5 sur Bing (1 700 avis), relevé le 10 déc. 2026",
+   "verification": "Vérifié le 10 déc. 2026 sur brooklynmuseum.org (horaires, tarifs, First Saturdays)",
+   "sources": [
+    "https://www.brooklynmuseum.org/eascfa",
+    "https://www.brooklynmuseum.org/visit",
+    "https://brooklynmuseum.org/visit/tickets",
+    "https://brooklynmuseum.org/press/first-saturdays-2026"
+   ],
+   "url": "https://www.brooklynmuseum.org/eascfa",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "Brooklyn Museum : « The Dinner Party » de Judy Chicago et le centre d'art féministe, 200 Eastern Pkwy, 4e étage",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Corps & féminisme",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.67095,
+     "lng": -73.96329
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "2": [
+     [
+      660,
+      1080
+     ]
+    ],
+    "3": [
+     [
+      660,
+      1080
+     ]
+    ],
+    "4": [
+     [
+      660,
+      1080
+     ]
+    ],
+    "5": [
+     [
+      660,
+      1080
+     ]
+    ],
+    "6": [
+     [
+      660,
+      1080
+     ]
+    ]
+   },
+   "desc": "« The Dinner Party » (1974-1979) est une immense table triangulaire dressée pour 39 femmes de l'histoire, de la déesse primordiale à Georgia O'Keeffe, chacune avec une assiette sculptée et un chemin de table brodé ; 999 autres noms sont inscrits au sol. On y passe longtemps à lire les noms et à découvrir des destins oubliés. Les galeries voisines du centre Sackler accueillent des expositions d'artistes femmes. Musée très bien noté (4,5/5, 1 700 avis sur Bing)."
+  },
+  {
+   "id": "r582",
+   "name": "The Pleasure Chest : ateliers gratuits d'éducation au plaisir (Upper East Side)",
+   "category": "Cours & Ateliers",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "1150 2nd Ave (entre 60th et 61st St, entrée sur 2nd Ave), New York, NY 10065",
+   "price": "🆓",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "Ateliers gratuits ; quelques soirées payantes (spectacle d'humour à partir de 10 $)",
+   "format": "Ateliers d'environ 1 h 30 en soirée, animés par des sexologues et éducatrices, adultes uniquement, tous niveaux. Contenu franc et pratique (plaisir, corps, communication, nouvelles technologies), plus concret qu'intellectuel.",
+   "trip": "≈ 20 min : ligne 6 jusqu'à 59 St, puis 7 min à pied vers l'est",
+   "booking": "Inscription gratuite sur la page Eventbrite de The Pleasure Chest (programme publié quelques semaines à l'avance).",
+   "hours": "Boutique ouverte tous les jours 12h-22h ; ateliers surtout le vendredi ou le samedi vers 19h",
+   "about": "Boutique pionnière (depuis 1971) qui propose chaque semaine des ateliers gratuits d'éducation sexuelle.",
+   "tags": [
+    "Cours",
+    "Corps & féminisme",
+    "Femmes",
+    "Gratuit",
+    "Confiance en soi",
+    "Soirée"
+   ],
+   "rating": "4,3/5 sur Bing (80 avis), relevé le 10 déc. 2026",
+   "verification": "Vérifié le 10 déc. 2026 sur Eventbrite (programme et gratuité des ateliers) et Yelp (adresse, horaires relevés via Bing)",
+   "sources": [
+    "https://www.eventbrite.com/o/the-pleasure-chest-65136776923"
+   ],
+   "url": "https://www.eventbrite.com/o/the-pleasure-chest-65136776923",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "The Pleasure Chest : ateliers gratuits d'éducation au plaisir (Upper East Side), 1150 2nd Ave",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Corps & féminisme",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.76144,
+     "lng": -73.96334
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Le programme « PleasurEd » invite des éducatrices reconnues à parler sans tabou du plaisir, de l'anatomie, du consentement, de la douleur ou des nouvelles technologies, dans une boutique claire et accueillante (pas une ambiance de sex-shop glauque). Thèmes récents : passer de la douleur au plaisir, l'art de l'oral, la tech intime. On peut écouter sans participer. Bien noté (4,3/5, 80 avis sur Bing)."
+  },
+  {
+   "id": "r583",
+   "name": "Le Studio NYC : séance photo boudoir (Brooklyn et Union Square)",
+   "category": "Cours & Ateliers",
+   "zone": "Brooklyn",
+   "address": "74 Verona St, Carroll Gardens, Brooklyn, NY 11231 ; ou 873 Broadway (Union Square), New York, NY 10003",
+   "price": "$$$",
+   "priceFlags": {
+    "free": false,
+    "min": 3,
+    "max": 3
+   },
+   "priceNote": "Séance de 45 min : 550 $ (10 photos haute définition, 2 retouchées) ; 2 h : 850 $ ; coiffure et maquillage 200 $ chacun ; +250 $ au studio de Manhattan",
+   "format": "Séance privée en studio, sans expérience : la photographe guide les poses, on apporte 2 à 4 tenues. Pas un cours, mais une expérience pour se voir autrement.",
+   "trip": "Union Square : ≈ 25 min, ligne 6 jusqu'à 23 St puis 7 min à pied ; Carroll Gardens : ≈ 55 min, ligne 6 jusqu'à Bleecker St, puis F de Broadway-Lafayette jusqu'à Carroll St et 10 min à pied",
+   "booking": "Appel découverte ou formulaire sur lestudionyc.com ; réserver quelques semaines à l'avance.",
+   "hours": "Sur rendez-vous",
+   "about": "Un studio réputé pour des photos boudoir élégantes, pensées pour prendre confiance en son corps.",
+   "tags": [
+    "Corps & féminisme",
+    "Femmes",
+    "Confiance en soi"
+   ],
+   "rating": "4,9/5 sur Google (130+ avis, affiché par le studio), relevé le 10 déc. 2026",
+   "verification": "Vérifié le 10 déc. 2026 sur lestudionyc.com (tarifs, adresses) et boudoirbynomi.com (tarifs)",
+   "sources": [
+    "https://www.lestudionyc.com/investment/boudoir-photography",
+    "https://www.lestudionyc.com",
+    "https://boudoirbynomi.com/contact"
+   ],
+   "url": "https://www.lestudionyc.com/investment/boudoir-photography",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "seasons": [],
+   "toConfirm": false,
+   "mapsQuery": "Le Studio NYC : séance photo boudoir (Brooklyn et Union Square), 74 Verona St, Carroll Gardens, Brooklyn, NY 11231 ; ou 873 Broadway",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Corps & féminisme",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.67928,
+     "lng": -74.00855,
+     "label": "Carroll Gardens"
+    },
+    {
+     "lat": 40.73798,
+     "lng": -73.99023,
+     "label": "Union Square"
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Ambiance « séance de mode privée » : lumière travaillée, robe ou lingerie au choix, photographe qui met à l'aise et montre les images au fur et à mesure. Les prix sont publiés et clairs, ce qui est rare dans ce domaine ; le studio de Brooklyn évite le supplément de Manhattan. Très bien noté (4,9/5 sur Google, plus de 130 avis, selon le studio). Option moins chère : Boudoir by Nomi à Prospect Heights, séance à 299 $ plus les photos choisies (à partir de 149 $)."
   }
  ]
 }
