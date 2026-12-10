@@ -46,7 +46,7 @@ export const RUBRIQUES = [
   { id: "fetes", fam: "decouvrir", title: "Fêtes & rituels", lede: "Les fêtes que vivent les Américains, et comment les New-Yorkais les célèbrent.", rituals: true },
   { id: "quartier", fam: "vivre", title: "Près de chez moi", lede: "Le quotidien autour de 103 St.",
     groups: FOOD, match: (p) => p.zone === "East Harlem & UES (103 St)" },
-  { id: "courses", fam: "vivre", title: "Courses & marchés", lede: "Épiceries du monde, marchés et supermarchés.",
+  { id: "courses", fam: "vivre", title: "Courses & marchés", lede: "Supermarchés (classiques, pas chers, bio), pharmacies, épiceries du monde et marchés.",
     groups: ["placeType", "zone", "status"], match: (p) => cat(p, "Courses & Monde") || type(p, "Marché & épicerie", "Épicerie fine", "Supermarché") },
   { id: "travailler", fam: "vivre", title: "Travailler dehors", lede: "Cafés et bibliothèques où poser l'ordinateur : wifi, prises, calme.",
     groups: ["placeType", "zone", "status"], match: (p) => cat(p, "Travailler") || has(p, "Travailler") },
@@ -58,8 +58,8 @@ export const RUBRIQUES = [
     groups: ["placeType", "zone", "status"], match: (p) => cat(p, "Rencontres") || has(p, "Rencontres") },
   { id: "cours", fam: "soin", title: "Cours & ateliers", lede: "Poterie, danse, langues, dessin.",
     groups: PLACES, match: (p) => cat(p, "Cours & Ateliers") },
-  { id: "shopping", fam: "soin", title: "Shopping", lede: "Friperies, librairies, papeteries et cadeaux.",
-    groups: PLACES, match: (p) => cat(p, "Librairies, Papeterie & Cadeaux") || type(p, "Friperie & vintage", "Déguisements", "Marché aux puces") },
+  { id: "shopping", fam: "soin", title: "Shopping", lede: "Friperies, librairies, papeteries, cadeaux, grands magasins, déco et cuisine à petits prix.",
+    groups: PLACES, match: (p) => cat(p, "Librairies, Papeterie & Cadeaux") || type(p, "Friperie & vintage", "Déguisements", "Marché aux puces", "Grand magasin", "Déco & maison", "Ustensiles de cuisine") },
 ];
 
 export const rubrique = (id) => RUBRIQUES.find((r) => r.id === id);

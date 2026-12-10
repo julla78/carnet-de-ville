@@ -10426,7 +10426,7 @@
 
   // js/envies.js
   var sheet2 = () => document.getElementById("sheet");
-  var SKIP = /* @__PURE__ */ new Set(["Billets & loteries", "Supermarch\xE9"]);
+  var SKIP = /* @__PURE__ */ new Set(["Billets & loteries", "Supermarch\xE9", "Supermarch\xE9 pas cher", "Supermarch\xE9 bio", "Pharmacie & droguerie", "Grand magasin", "D\xE9co & maison", "Ustensiles de cuisine"]);
   var shuffle = (a) => a.map((x) => [Math.random(), x]).sort((p, q) => p[0] - q[0]).map((x) => x[1]);
   var done = (p) => Boolean(peek(p.id)?.done);
   var LOW = ["Caf\xE9", "Restaurant", "Bar", "Bar \xE0 vin", "Bar \xE0 cocktails", "Librairie", "Biblioth\xE8que", "Spa & piscine", "Boulangerie & p\xE2tisserie", "Comptoir & street food", "\xC9picerie fine", "Papeterie & cadeaux"];
@@ -11856,7 +11856,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
       id: "courses",
       fam: "vivre",
       title: "Courses & march\xE9s",
-      lede: "\xC9piceries du monde, march\xE9s et supermarch\xE9s.",
+      lede: "Supermarch\xE9s (classiques, pas chers, bio), pharmacies, \xE9piceries du monde et march\xE9s.",
       groups: ["placeType", "zone", "status"],
       match: (p) => cat(p, "Courses & Monde") || type(p, "March\xE9 & \xE9picerie", "\xC9picerie fine", "Supermarch\xE9")
     },
@@ -11904,9 +11904,9 @@ Ce qui n'y figure pas sera perdu.`)) return;
       id: "shopping",
       fam: "soin",
       title: "Shopping",
-      lede: "Friperies, librairies, papeteries et cadeaux.",
+      lede: "Friperies, librairies, papeteries, cadeaux, grands magasins, d\xE9co et cuisine \xE0 petits prix.",
       groups: PLACES,
-      match: (p) => cat(p, "Librairies, Papeterie & Cadeaux") || type(p, "Friperie & vintage", "D\xE9guisements", "March\xE9 aux puces")
+      match: (p) => cat(p, "Librairies, Papeterie & Cadeaux") || type(p, "Friperie & vintage", "D\xE9guisements", "March\xE9 aux puces", "Grand magasin", "D\xE9co & maison", "Ustensiles de cuisine")
     }
   ];
   var rubrique = (id) => RUBRIQUES.find((r) => r.id === id);
