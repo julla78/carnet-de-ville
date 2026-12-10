@@ -25,14 +25,18 @@
   "w64": "soir",
   "w66": "soir",
   "w67": "soir",
-  "w78": "soir"
+  "w78": "soir",
+  "w62": "soir",
+  "w85": "soir"
  },
  "safetyText": {
   "jour": "Sûre de jour mais moins le soir : le quartier compte plus d'agressions signalées que la plupart des balades du guide. Le soir, restez sur les avenues animées et rentrez en taxi ou en métro.",
   "soir": "Très fréquenté de jour comme le soir. La nuit, restez sur les rues passantes et éclairées."
  },
  "safetyNote": {
-  "w11": "Sûre de jour mais moins le soir. Pour le jazz après la nuit tombée : restez sur Lenox Avenue et Frederick Douglass Boulevard, animés, et rentrez en taxi."
+  "w11": "Sûre de jour mais moins le soir. Pour le jazz après la nuit tombée : restez sur Lenox Avenue et Frederick Douglass Boulevard, animés, et rentrez en taxi.",
+  "w62": "Parc calme et fréquenté de jour. Après la nuit tombée, évitez les allées boisées et sortez par les grandes entrées.",
+  "w85": "Parc calme et fréquenté de jour. Après la nuit tombée, évitez les allées boisées et sortez par les grandes entrées."
  },
  "cafes": {
   "w01": {
@@ -384,6 +388,52 @@
    "name": "{petite} maman",
    "address": "210 Murray St",
    "rating": "4,8/5 (224 avis Google)"
+  },
+  "w80": {
+   "name": "Caffè De Martini",
+   "address": "609 Vanderbilt Ave, Brooklyn",
+   "rating": "4,8/5 (535 avis Google)"
+  },
+  "w81": {
+   "name": "Clipper Coffee",
+   "address": "274 City Island Ave, Bronx",
+   "rating": "4,8/5 (209 avis Google)"
+  },
+  "w82": {
+   "name": "Le Petit Paris",
+   "address": "81-45 Lefferts Blvd, Kew Gardens",
+   "rating": "4,7/5 (161 avis Google)",
+   "note": "Boulangerie-café française, sur le trajet."
+  },
+  "w83": {
+   "name": "Bean & Bean",
+   "address": "252-29 Northern Blvd, Little Neck",
+   "rating": "4,5/5 (1200 avis Google)",
+   "note": "À 10 min à l'est de l'église, sur Northern Boulevard."
+  },
+  "w84": {
+   "name": "Americano Cafe",
+   "address": "7 Navy Pier Ct, Staten Island",
+   "rating": "4,6/5 (390 avis Google)",
+   "note": "À deux pas du terminal du ferry."
+  },
+  "w85": {
+   "name": "Hibiscus Brew",
+   "address": "546 Flatbush Ave, Brooklyn",
+   "rating": "4,7/5 (467 avis Google)",
+   "note": "Près de l'entrée Lincoln Road, avant d'entrer dans le parc."
+  },
+  "w86": {
+   "name": "Makina Cafe",
+   "address": "Governors Island",
+   "rating": "4,6/5 (148 avis Google)",
+   "note": "Café éthiopien sur l'île ; horaires réduits hors saison : prévoir aussi un pique-nique."
+  },
+  "w87": {
+   "name": "The French Workshop",
+   "address": "38-39 Bell Blvd, Bayside",
+   "rating": "4,5/5 (2900 avis Google)",
+   "note": "Boulangerie-café, à la fin de la balade."
   }
  }
 }

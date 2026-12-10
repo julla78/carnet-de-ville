@@ -7,7 +7,7 @@ import { esc } from "./util.js";
 import { walkMap } from "./map.js";
 
 const state = { dur: "all", theme: "all", zone: "all" };
-const ZONES = ["Uptown", "Midtown", "Downtown", "Brooklyn", "Queens", "Bronx"];
+const ZONES = ["Uptown", "Midtown", "Downtown", "Brooklyn", "Queens", "Bronx", "Staten Island"];
 const sheet = () => document.getElementById("sheet");
 const DUR = [["all", "Toutes"], ["30", "30 min"], ["60", "1 h"], ["120", "2 h"]];
 const durLabel = (d) => (d >= 120 ? `${d / 60} h` : d === 60 ? "1 h" : `${d} min`);

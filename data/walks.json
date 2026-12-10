@@ -3150,6 +3150,10 @@
    "gf": null,
    "gfNote": "Pas de pause sans gluten vérifiée sur le trajet ; prévoir un en-cas.",
    "season": "Automne : les érables du Pool et du North Woods sont parmi les plus beaux du parc (fin octobre-début novembre).",
+   "safety": {
+    "level": "soir",
+    "text": "Parc calme et fréquenté de jour. Après la nuit tombée, évitez les allées boisées et sortez par les grandes entrées."
+   },
    "cafe": {
     "place": "r108",
     "name": "CUP @ The Africa Center",
@@ -3960,6 +3964,388 @@
    },
    "walkMinutes": 20,
    "desc": "Une heure le long de l'Hudson à Battery Park City, parcs cachés et esplanade : Rockefeller Park, Teardrop Park, Irish Hunger Memorial, North Cove et Esplanade vers Battery Park. Pause 100 % sans gluten chez Twenty One Grains."
+  },
+  {
+   "id": "w80",
+   "zone": "Brooklyn",
+   "title": "Prospect Heights, Park Place et Vanderbilt Avenue",
+   "theme": "Flânerie",
+   "duration": 60,
+   "area": "Prospect Heights",
+   "start": "Grand Army Plaza (lignes 2 et 3)",
+   "stops": [
+    {
+     "name": "Grand Army Plaza",
+     "lat": 40.6749,
+     "lng": -73.97087,
+     "note": "L'arc de triomphe de Brooklyn et la fontaine Bailey ; marché fermier le samedi matin."
+    },
+    {
+     "name": "Park Place",
+     "lat": 40.67701,
+     "lng": -73.97135,
+     "note": "Entre Flatbush et Underhill : rangées de brownstones à perron du quartier historique de Prospect Heights."
+    },
+    {
+     "name": "Sterling Place",
+     "lat": 40.67673,
+     "lng": -73.97326,
+     "note": "La rue voisine, aussi bordée d'arbres et de maisons de la fin du XIXe siècle."
+    },
+    {
+     "name": "Vanderbilt Avenue",
+     "lat": 40.67842,
+     "lng": -73.96886,
+     "note": "La rue des cafés, boulangeries et petites tables du quartier."
+    },
+    {
+     "name": "Brooklyn Museum",
+     "lat": 40.67095,
+     "lng": -73.96329,
+     "note": "Le grand musée Beaux-Arts sur Eastern Parkway ; le Jardin botanique est juste à côté (cerisiers en avril)."
+    }
+   ],
+   "gf": null,
+   "gfNote": "Pas de pause sans gluten vérifiée sur le trajet.",
+   "season": "Avril : les cerisiers du Jardin botanique voisin. Décembre : grand sapin et illuminations sur Grand Army Plaza.",
+   "cafe": {
+    "name": "Caffè De Martini",
+    "address": "609 Vanderbilt Ave, Brooklyn",
+    "rating": "4,8/5 (535 avis Google)"
+   },
+   "walkMinutes": 29,
+   "desc": "Une heure dans les rues de brownstones de Prospect Heights, entre Grand Army Plaza et le Brooklyn Museum : Grand Army Plaza, Park Place, Sterling Place, Vanderbilt Avenue et Brooklyn Museum."
+  },
+  {
+   "id": "w81",
+   "zone": "Bronx",
+   "title": "City Island, un village de pêcheurs dans le Bronx",
+   "theme": "Flânerie",
+   "duration": 60,
+   "area": "City Island",
+   "start": "Pelham Bay Park (ligne 6), puis bus Bx29 jusqu'à City Island Avenue",
+   "stops": [
+    {
+     "name": "Pont de City Island",
+     "lat": 40.85627,
+     "lng": -73.7934,
+     "note": "On entre sur l'île par le pont au-dessus d'Eastchester Bay."
+    },
+    {
+     "name": "City Island Nautical Museum",
+     "lat": 40.8492,
+     "lng": -73.7858,
+     "note": "Le petit musée de l'île, dans une ancienne école, ouvert surtout le week-end."
+    },
+    {
+     "name": "City Island Avenue",
+     "lat": 40.8466,
+     "lng": -73.787,
+     "note": "La rue principale : maisons de bois, antiquaires, voiliers et chantiers navals entre les rues."
+    },
+    {
+     "name": "Belden Point",
+     "lat": 40.8367,
+     "lng": -73.78302,
+     "note": "La pointe sud de l'île, face au Long Island Sound, avec les restaurants de poisson."
+    }
+   ],
+   "gf": null,
+   "gfNote": "Pas de pause sans gluten vérifiée ; poissons grillés dans les restaurants de la pointe.",
+   "season": "Été : bateaux, terrasses et coucher de soleil sur l'eau. Hiver : l'île est calme, beaucoup de restaurants réduisent leurs horaires.",
+   "cafe": {
+    "name": "Clipper Coffee",
+    "address": "274 City Island Ave, Bronx",
+    "rating": "4,8/5 (209 avis Google)"
+   },
+   "walkMinutes": 40,
+   "desc": "Une heure sur City Island, village de bateaux et de maisons de bois au bout du Bronx : Pont de City Island, City Island Nautical Museum, City Island Avenue et Belden Point."
+  },
+  {
+   "id": "w82",
+   "zone": "Queens",
+   "title": "Kew Gardens, un village anglais dans le Queens",
+   "theme": "Flânerie",
+   "duration": 30,
+   "area": "Kew Gardens",
+   "start": "Kew Gardens–Union Tpke (lignes E et F) ou gare LIRR de Kew Gardens",
+   "stops": [
+    {
+     "name": "Lefferts Boulevard",
+     "lat": 40.7093,
+     "lng": -73.8306,
+     "note": "La petite rue commerçante au-dessus de la gare, cafés et boulangeries."
+    },
+    {
+     "name": "Kew Gardens Cinemas",
+     "lat": 40.70914,
+     "lng": -73.8298,
+     "note": "Le cinéma de quartier d'art et essai, au cœur du village."
+    },
+    {
+     "name": "Grosvenor Road et Abingdon Road",
+     "lat": 40.70703,
+     "lng": -73.83164,
+     "note": "Rues aux noms anglais, maisons à colombages et jardins de style Arts and Crafts."
+    },
+    {
+     "name": "Forest Park",
+     "lat": 40.7055,
+     "lng": -73.835,
+     "note": "La grande forêt du Queens, ses sentiers et son kiosque à musique."
+    }
+   ],
+   "gf": null,
+   "gfNote": "Pas de pause sans gluten vérifiée dans le quartier.",
+   "season": "Automne : les chênes de Forest Park changent de couleur fin octobre.",
+   "cafe": {
+    "name": "Le Petit Paris",
+    "address": "81-45 Lefferts Blvd, Kew Gardens",
+    "rating": "4,7/5 (161 avis Google)",
+    "note": "Boulangerie-café française, sur le trajet."
+   },
+   "walkMinutes": 11,
+   "desc": "Une demi-heure dans Kew Gardens, petit village anglais du Queens : Lefferts Boulevard, le cinéma Kew Gardens Cinemas, les maisons de Grosvenor Road et d'Abingdon Road, puis Forest Park."
+  },
+  {
+   "id": "w83",
+   "zone": "Queens",
+   "title": "Douglaston, le manoir au bord de la baie",
+   "theme": "Flânerie",
+   "duration": 60,
+   "area": "Douglaston",
+   "start": "Gare LIRR de Douglaston (ligne Port Washington, 25 min depuis Grand Central)",
+   "stops": [
+    {
+     "name": "Gare de Douglaston",
+     "lat": 40.76833,
+     "lng": -73.74926,
+     "note": "Une gare de village, comme en banlieue, à la limite de la ville."
+    },
+    {
+     "name": "Douglas Manor",
+     "lat": 40.77622,
+     "lng": -73.75073,
+     "note": "Le quartier historique : maisons coloniales et victoriennes sous de grands arbres."
+    },
+    {
+     "name": "Shore Road",
+     "lat": 40.7735,
+     "lng": -73.756,
+     "note": "La route qui longe Little Neck Bay : vues sur l'eau et petits pontons."
+    },
+    {
+     "name": "Zion Episcopal Church",
+     "lat": 40.76639,
+     "lng": -73.74361,
+     "note": "L'église blanche de 1830 et son petit cimetière, sur Northern Boulevard."
+    }
+   ],
+   "gf": null,
+   "gfNote": "Pas de pause sans gluten vérifiée dans le quartier.",
+   "season": "Fin d'après-midi : le coucher de soleil sur Little Neck Bay.",
+   "cafe": {
+    "name": "Bean & Bean",
+    "address": "252-29 Northern Blvd, Little Neck",
+    "rating": "4,5/5 (1200 avis Google)",
+    "note": "À 10 min à l'est de l'église, sur Northern Boulevard."
+   },
+   "walkMinutes": 44,
+   "desc": "Une heure dans Douglas Manor, quartier historique au bord de Little Neck Bay : Gare de Douglaston, Douglas Manor, Shore Road et Zion Episcopal Church."
+  },
+  {
+   "id": "w84",
+   "zone": "Staten Island",
+   "title": "Ferry gratuit et Snug Harbor, à Staten Island",
+   "theme": "Flânerie",
+   "duration": 60,
+   "area": "St. George",
+   "start": "Whitehall Terminal (South Ferry, ligne 1) : le ferry de Staten Island est gratuit, toutes les 15 à 30 min",
+   "stops": [
+    {
+     "name": "Ferry de Staten Island, arrivée à St. George",
+     "lat": 40.6437,
+     "lng": -74.0736,
+     "note": "25 minutes de traversée gratuite devant la Statue de la Liberté : se mettre à droite à l'aller."
+    },
+    {
+     "name": "St. George Theatre",
+     "lat": 40.64194,
+     "lng": -74.07741,
+     "note": "Un palais de cinéma de 1929 restauré, à deux rues du terminal."
+    },
+    {
+     "name": "Richmond Terrace",
+     "lat": 40.644,
+     "lng": -74.083,
+     "note": "La rue en bord d'eau vers l'ouest, vues sur le port et Manhattan."
+    },
+    {
+     "name": "Snug Harbor",
+     "lat": 40.6437,
+     "lng": -74.1027,
+     "note": "L'ancien hospice des marins (XIXe siècle) : bâtiments néo-grecs, jardins et pelouses en accès libre."
+    }
+   ],
+   "gf": null,
+   "gfNote": "Pas de pause sans gluten vérifiée sur le trajet.",
+   "season": "Été : concerts en plein air à Snug Harbor. Toute l'année : le coucher de soleil sur le ferry du retour.",
+   "cafe": {
+    "name": "Americano Cafe",
+    "address": "7 Navy Pier Ct, Staten Island",
+    "rating": "4,6/5 (390 avis Google)",
+    "note": "À deux pas du terminal du ferry."
+   },
+   "walkMinutes": 42,
+   "desc": "Une heure de l'autre côté du ferry gratuit, jusqu'aux jardins de Snug Harbor : arrivée à St. George, le St. George Theatre, Richmond Terrace au bord de l'eau et Snug Harbor."
+  },
+  {
+   "id": "w85",
+   "zone": "Brooklyn",
+   "title": "Prospect Park côté sauvage, du Boathouse au Long Meadow",
+   "theme": "Nature",
+   "duration": 60,
+   "area": "Prospect Park",
+   "start": "Prospect Park (lignes B, Q et S), entrée Lincoln Road",
+   "stops": [
+    {
+     "name": "Lefferts Historic House",
+     "lat": 40.6644,
+     "lng": -73.9638,
+     "note": "Une ferme hollandaise du XVIIIe siècle, déplacée dans le parc."
+    },
+    {
+     "name": "Boathouse et Lullwater",
+     "lat": 40.6608,
+     "lng": -73.965,
+     "note": "Le pavillon blanc de 1905 au bord du Lullwater, le coin le plus photogénique du parc."
+    },
+    {
+     "name": "The Ravine",
+     "lat": 40.665,
+     "lng": -73.969,
+     "note": "La seule forêt de Brooklyn : ruisseau, cascades et sentiers sous les arbres."
+    },
+    {
+     "name": "Long Meadow",
+     "lat": 40.668,
+     "lng": -73.9725,
+     "note": "L'immense prairie où pique-niquent les habitants ; chiens en liberté avant 9 h."
+    }
+   ],
+   "gf": null,
+   "gfNote": "Pas de pause sans gluten vérifiée dans le parc.",
+   "season": "Automne : le Ravine et le Lullwater en couleurs, fin octobre-début novembre.",
+   "safety": {
+    "level": "soir",
+    "text": "Parc calme et fréquenté de jour. Après la nuit tombée, évitez les allées boisées et sortez par les grandes entrées."
+   },
+   "cafe": {
+    "name": "Hibiscus Brew",
+    "address": "546 Flatbush Ave, Brooklyn",
+    "rating": "4,7/5 (467 avis Google)",
+    "note": "Près de l'entrée Lincoln Road, avant d'entrer dans le parc."
+   },
+   "walkMinutes": 23,
+   "desc": "Une heure dans la partie la plus sauvage de Prospect Park : Lefferts Historic House, Boathouse et Lullwater, The Ravine et Long Meadow."
+  },
+  {
+   "id": "w86",
+   "zone": "Downtown",
+   "title": "Governors Island, l'île des pique-niques",
+   "theme": "Nature",
+   "duration": 60,
+   "area": "Governors Island",
+   "start": "Ferry depuis le Battery Maritime Building (10 South Street) : 5 $ aller-retour, gratuit le samedi et le dimanche avant 11 h et avec la carte IDNYC",
+   "stops": [
+    {
+     "name": "Nolan Park",
+     "lat": 40.6905,
+     "lng": -74.0145,
+     "note": "Les maisons jaunes des officiers sous les arbres, comme un village."
+    },
+    {
+     "name": "Fort Jay",
+     "lat": 40.6895,
+     "lng": -74.016,
+     "note": "Le fort en étoile du début du XIXe siècle, au centre de l'île."
+    },
+    {
+     "name": "Colonels Row",
+     "lat": 40.6897,
+     "lng": -74.0185,
+     "note": "Une rangée de maisons de brique et ses grands arbres."
+    },
+    {
+     "name": "Hammock Grove",
+     "lat": 40.6855,
+     "lng": -74.02,
+     "note": "Un bosquet rempli de hamacs en libre accès."
+    },
+    {
+     "name": "Outlook Hill",
+     "lat": 40.6835,
+     "lng": -74.0225,
+     "note": "La colline artificielle : vue sur la Statue de la Liberté et la pointe de Manhattan."
+    }
+   ],
+   "gf": null,
+   "gfNote": "Pas de pause sans gluten vérifiée sur l'île ; prévoir un pique-nique.",
+   "season": "L'île est ouverte toute l'année ; d'avril à octobre, hamacs, vélos et food trucks.",
+   "cafe": {
+    "name": "Makina Cafe",
+    "address": "Governors Island",
+    "rating": "4,6/5 (148 avis Google)",
+    "note": "Café éthiopien sur l'île ; horaires réduits hors saison : prévoir aussi un pique-nique."
+   },
+   "walkMinutes": 19,
+   "desc": "Une heure sur Governors Island, entre maisons d'officiers, hamacs et vue sur la Statue de la Liberté : Nolan Park, Fort Jay, Colonels Row, Hammock Grove et Outlook Hill."
+  },
+  {
+   "id": "w87",
+   "zone": "Queens",
+   "title": "Fort Totten, un fort au bord de l'eau à Bayside",
+   "theme": "Nature",
+   "duration": 120,
+   "area": "Bayside",
+   "start": "Gare LIRR de Bayside (ligne Port Washington), puis bus Q13 ou Q28 jusqu'à Fort Totten ; retour à pied par la baie",
+   "stops": [
+    {
+     "name": "Fort Totten Park",
+     "lat": 40.79342,
+     "lng": -73.7788,
+     "note": "Le fort de la guerre de Sécession, ses tunnels et ses remparts en pierre au bord de l'East River."
+    },
+    {
+     "name": "Officers' Club",
+     "lat": 40.792,
+     "lng": -73.776,
+     "note": "Le bâtiment néogothique en forme de petit château, au cœur du parc."
+    },
+    {
+     "name": "Little Bay Park",
+     "lat": 40.78916,
+     "lng": -73.7907,
+     "note": "Une promenade au bord de l'eau sous le pont de Throgs Neck."
+    },
+    {
+     "name": "Bell Boulevard",
+     "lat": 40.7635,
+     "lng": -73.771,
+     "note": "Pour finir : la rue commerçante de Bayside, cafés et restaurants, à côté de la gare."
+    }
+   ],
+   "gf": null,
+   "gfNote": "Pas de pause sans gluten vérifiée sur le trajet.",
+   "season": "Été et automne : coucher de soleil sur la baie depuis les remparts.",
+   "cafe": {
+    "name": "The French Workshop",
+    "address": "38-39 Bell Blvd, Bayside",
+    "rating": "4,5/5 (2900 avis Google)",
+    "note": "Boulangerie-café, à la fin de la balade."
+   },
+   "walkMinutes": 79,
+   "desc": "Deux heures à Bayside, d'un fort au bord de l'eau à la rue commerçante : Fort Totten Park, Officers' Club, Little Bay Park et Bell Boulevard."
   }
  ]
 }

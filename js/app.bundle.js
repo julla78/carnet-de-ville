@@ -11413,7 +11413,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
 
   // js/walks.js
   var state = { dur: "all", theme: "all", zone: "all" };
-  var ZONES2 = ["Uptown", "Midtown", "Downtown", "Brooklyn", "Queens", "Bronx"];
+  var ZONES2 = ["Uptown", "Midtown", "Downtown", "Brooklyn", "Queens", "Bronx", "Staten Island"];
   var sheet4 = () => document.getElementById("sheet");
   var DUR = [["all", "Toutes"], ["30", "30 min"], ["60", "1 h"], ["120", "2 h"]];
   var durLabel = (d) => d >= 120 ? `${d / 60} h` : d === 60 ? "1 h" : `${d} min`;
