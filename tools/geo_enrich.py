@@ -63,7 +63,7 @@ E = {
  "r013": ("Dominicaine", "Restaurant", "DO", [pin(shift(lex(116), EAST2, 2.6))]),
  "r014": ("Italienne", "Restaurant", "IT", [pin(shift(lex(116), EAST2, 1.45))]),
  "r015": ("Pizza", "Restaurant", "IT", [pin(first(117.5))]),
- "r016": (None, "Supermarché", None, [pin((40.79650, -73.93270))]),
+ "r016": (None, "Supermarché pas cher", None, [pin((40.79650, -73.93270))]),
  "r017": ("Mexicaine", "Restaurant", "MX", [pin(shift(lex(118), EAST2, 3.9))]),
  "r018": ("Haïtienne", "Restaurant", "HT", [pin(park(119))]),
  "r019": ("Mexicaine", "Comptoir & street food", "MX", [pin(lex(97))]),

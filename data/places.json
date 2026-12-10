@@ -1,6 +1,6 @@
 {
  "source": "xlsx",
- "count": 215,
+ "count": 224,
  "places": [
   {
    "id": "r001",
@@ -667,23 +667,25 @@
     "max": 1
    },
    "priceNote": "Supermarché économique ($)",
-   "gf": "confirmer",
-   "gfLabel": "À confirmer",
-   "gfNote": "Disponibilité des produits sans gluten en rayon à confirmer sur place.",
+   "gf": "options",
+   "gfLabel": "Options GF sûres",
+   "gfNote": "Marque maison liveGfree (pains, pâtes, snacks sans gluten), choix plus limité qu'ailleurs.",
    "booking": "Accès libre (supermarché).",
-   "hours": "Tous les jours 8h30-21h ou 9h-21h selon sources (à confirmer sur le magasin)",
+   "hours": "Tous les jours 8h30-21h (Google)",
    "about": "Idéal pour les courses économiques du quotidien (bus M15 ou 15-18 min à pied).",
    "tags": [
     "Courses pas chères",
-    "Quotidien"
+    "Quotidien",
+    "Supermarché pas cher",
+    "Livraison"
    ],
    "seasons": [],
    "url": "https://stores.aldi.us",
-   "verification": "Vérifié déc. 2026 (horaire précis à confirmer)",
-   "toConfirm": true,
+   "verification": "Vérifié le 10 déc. 2026 sur Google (fiche du lieu) : ouvert",
+   "toConfirm": false,
    "auditNote": "Lien générique (portail Aldi) et non la page du magasin.",
    "cuisine": null,
-   "placeType": "Supermarché",
+   "placeType": "Supermarché pas cher",
    "country": null,
    "pins": [
     {
@@ -692,7 +694,8 @@
     }
    ],
    "walk103": 24,
-   "desc": "Supermarché discount au centre commercial East River Plaza : produits de base, fruits, conserves et surgelés à petits prix. Le rayon sans gluten varie selon les arrivages. Y aller en bus M15 ou en 15 à 18 minutes à pied."
+   "desc": "Supermarché discount au centre commercial East River Plaza, à côté du Costco : produits de base, fruits, viande, laitages, conserves et surgelés à petits prix ($), avec la marque maison sans gluten liveGfree (pains, pâtes, snacks), au choix plus limité qu'ailleurs. Ouvert tous les jours 8h30-21h. Livraison via Instacart. Y aller en bus M15 ou en 15 à 18 minutes à pied.",
+   "rating": "4,3/5 sur Google (1 955 avis), relevé le 10 déc. 2026"
   },
   {
    "id": "r017",
@@ -10006,6 +10009,435 @@
    ],
    "walk103": null,
    "desc": "Une petite maison de Berry Street avec salle claire et cour : cuisine américaine de saison, œufs du brunch, cocktails. Le genre d'adresse où l'on va entre amies après le marché ou une balade dans Williamsburg."
+  },
+  {
+   "id": "r152",
+   "name": "Ideal Food Basket (le supermarché du métro 103 St)",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "1635 Lexington Ave (entre 103rd et 104th St), New York, NY 10029",
+   "price": "$",
+   "gf": "peu",
+   "gfNote": "Supermarché de quartier : produits de base naturellement sans gluten (fruits, légumes, viandes, riz), peu de produits étiquetés sans gluten.",
+   "booking": "Accès libre.",
+   "hours": "Lun-sam 7h-22h, dim 8h-21h (site du magasin)",
+   "about": "Le supermarché le plus proche du métro 103 St, pratique pour les courses du quotidien.",
+   "tags": [
+    "Supermarché classique",
+    "Quotidien",
+    "Livraison"
+   ],
+   "url": "https://www.idealfoodbaskets.com",
+   "rating": "4,3/5 sur Google (662 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "Google, fiche du lieu (10 déc. 2026)",
+    "https://www.idealfoodbaskets.com/store-locations"
+   ],
+   "category": "Courses & Monde",
+   "gfLabel": "Peu d'options GF",
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google (fiche du lieu) : ouvert",
+   "toConfirm": false,
+   "priceNote": "",
+   "mapsQuery": "Ideal Food Basket (le supermarché du métro 103 St), 1635 Lexington Ave",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Supermarché",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.79092,
+     "lng": -73.94725
+    }
+   ],
+   "walk103": 1,
+   "desc": "Supermarché de quartier à une minute du métro 103 St : fruits et légumes, boucherie, produits laitiers, épicerie latino, grand choix de bières, plus un comptoir traiteur avec plats chauds à emporter. Prix moyens ($). Les avis saluent la fraîcheur des viandes et des légumes. Peu de produits étiquetés sans gluten : y aller pour le frais. Ouvert lun-sam 7h-22h, dim 8h-21h. Livraison via Instacart, Uber Eats ou DoorDash."
+  },
+  {
+   "id": "r153",
+   "name": "Fine Fare (supermarché de quartier, 3rd Ave)",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "1891 3rd Ave (entre 104th et 105th St), New York, NY 10029",
+   "price": "$",
+   "gf": "peu",
+   "gfNote": "Produits de base ; rayon sans gluten réduit, à vérifier en rayon.",
+   "booking": "Accès libre.",
+   "hours": "Tous les jours 7h-23h (Google)",
+   "about": "Supermarché de quartier aux petits prix, ouvert tard.",
+   "tags": [
+    "Supermarché classique",
+    "Courses pas chères",
+    "Quotidien",
+    "Livraison"
+   ],
+   "url": "https://www.finefaresupermarkets.com",
+   "rating": "4,2/5 sur Google (727 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "Google, fiche du lieu (10 déc. 2026)"
+   ],
+   "category": "Courses & Monde",
+   "gfLabel": "Peu d'options GF",
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google (fiche du lieu) : ouvert",
+   "toConfirm": false,
+   "priceNote": "",
+   "mapsQuery": "Fine Fare (supermarché de quartier, 3rd Ave), 1891 3rd Ave",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Supermarché",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.79075,
+     "lng": -73.94489
+    }
+   ],
+   "walk103": 4,
+   "desc": "Supermarché de quartier sur la 3e Avenue, à quelques minutes à pied du 103 St : boucherie, poissons, produits laitiers, pain et épicerie courante, avec un rayon latino. Les avis parlent de rayons bien remplis, de légumes frais et de prix bas ($). Rayon sans gluten réduit. Ouvert tous les jours 7h-23h, pratique pour les courses du soir. Livraison via Instacart ou DoorDash."
+  },
+  {
+   "id": "r154",
+   "name": "Fairway Market (86th St, deux étages)",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "240 E 86th St (entre 2nd et 3rd Ave), New York, NY 10028",
+   "price": "$$",
+   "gf": "options",
+   "gfNote": "Rayon et filtre « Gluten Free » sur le site de l'enseigne ; produits bio et casher nombreux.",
+   "booking": "Accès libre ; retrait au trottoir possible.",
+   "hours": "Tous les jours 6h-minuit (Google)",
+   "about": "Le grand supermarché gourmand de l'Upper East Side, ouvert jusqu'à minuit.",
+   "tags": [
+    "Supermarché classique",
+    "Bio",
+    "Sans gluten",
+    "Livraison"
+   ],
+   "url": "https://www.fairwaymarket.com",
+   "rating": "4,1/5 sur Google (2 433 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "Google, fiche du lieu (10 déc. 2026)",
+    "https://www.fairwaymarket.com"
+   ],
+   "category": "Courses & Monde",
+   "gfLabel": "Options GF sûres",
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google (fiche du lieu) : ouvert",
+   "toConfirm": false,
+   "priceNote": "",
+   "mapsQuery": "Fairway Market (86th St, deux étages), 240 E 86th St",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Supermarché",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.77829,
+     "lng": -73.95274
+    }
+   ],
+   "walk103": 21,
+   "desc": "Grand supermarché sur deux étages, une institution new-yorkaise née d'un étal de fruits en 1954 : montagnes de fruits et légumes, fromages, café moulu, viande à la coupe, poissonnerie, traiteur et beaucoup de bio. Il y a un vrai choix de produits sans gluten (filtre dédié sur le site). Prix moyens ($$). Ouvert tous les jours 6h-minuit. Livraison via Instacart, DoorDash ou Uber Eats, retrait au trottoir possible. Accès : métro 4-5-6 à 86 St."
+  },
+  {
+   "id": "r155",
+   "name": "Food Bazaar (grand supermarché du monde, 125th St)",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "201 E 125th St (angle 3rd Ave, 1er étage), New York, NY 10035",
+   "price": "$",
+   "gf": "confirmer",
+   "gfNote": "Grand choix international et bio ; rayon sans gluten à repérer sur place.",
+   "booking": "Accès libre.",
+   "hours": "Tous les jours 6h-22h30 (site de l'enseigne)",
+   "about": "Immense supermarché aux produits du monde entier, avec 5 % de remise IDNYC en semaine.",
+   "tags": [
+    "Supermarché classique",
+    "Courses pas chères",
+    "Cuisines du monde",
+    "Livraison"
+   ],
+   "url": "https://www.foodbazaar.com",
+   "rating": "4,7/5 sur Google (2 583 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "Google, fiche du lieu (10 déc. 2026)",
+    "https://thecuriousuptowner.com/post/a-food-bazaar-supermarket-is-opening-in-east-harlem-soon",
+    "https://www.foodbazaar.com/our-stores"
+   ],
+   "category": "Courses & Monde",
+   "gfLabel": "À confirmer",
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google (fiche du lieu) : ouvert",
+   "toConfirm": true,
+   "priceNote": "",
+   "mapsQuery": "Food Bazaar (grand supermarché du monde, 125th St), 201 E 125th St",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Supermarché",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.80334,
+     "lng": -73.93569
+    }
+   ],
+   "walk103": 24,
+   "desc": "Le plus grand supermarché d'East Harlem (4 200 m²) : énorme rayon fruits et légumes, produits américains et du monde entier (latino, caribéen, asiatique, africain), boucherie à la coupe, poissonnerie, boulangerie, coin café en grains et fromages avec dégustation. Prix bas à moyens ($). Remise de 5 % en semaine (7h-19h) sur présentation de la carte IDNYC. Sans gluten : à repérer en rayon. Ouvert tous les jours 6h-22h30. Livraison via Instacart, DoorDash ou Uber Eats. Accès : métro 4-5-6 à 125 St."
+  },
+  {
+   "id": "r156",
+   "name": "Target (86th St & Lexington, rayon courses)",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "150 E 86th St (angle Lexington Ave), New York, NY 10028",
+   "price": "$",
+   "gf": "options",
+   "gfNote": "Marque Good & Gather : nombreux produits étiquetés « gluten free ».",
+   "booking": "Accès libre ; retrait en magasin possible.",
+   "hours": "En général 8h-23h tous les jours, horaires élargis en période de fêtes (Google : 7h-minuit en déc.)",
+   "about": "Courses et maison au même endroit, à deux stations de métro.",
+   "tags": [
+    "Supermarché classique",
+    "Courses pas chères",
+    "Livraison"
+   ],
+   "url": "https://www.target.com",
+   "rating": "Fiche Google sans note globale affichée, relevé le 10 déc. 2026",
+   "sources": [
+    "Google, fiche du lieu (10 déc. 2026)",
+    "https://www.target.com (magasin Upper East Side 86th and Lex)"
+   ],
+   "category": "Courses & Monde",
+   "gfLabel": "Options GF sûres",
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google (fiche du lieu) : ouvert",
+   "toConfirm": false,
+   "priceNote": "",
+   "mapsQuery": "Target (86th St & Lexington, rayon courses), 150 E 86th St",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Supermarché",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.77909,
+     "lng": -73.95464
+    }
+   ],
+   "walk103": 19,
+   "desc": "Grand magasin Target sur plusieurs niveaux, avec l'alimentation au sous-sol : produits frais, surgelés, épicerie, snacks et marque maison Good & Gather (beaucoup de produits étiquetés sans gluten), plus tout pour la maison, la beauté et la pharmacie. Prix bas ($). Ouvert en général 8h-23h, plus tard en période de fêtes. Livraison le jour même (gratuite dès 35 $ selon le site), retrait en magasin. Accès : métro 4-5-6 à 86 St."
+  },
+  {
+   "id": "r157",
+   "name": "Trader Joe's (Harlem, 125th St)",
+   "zone": "Harlem & Bronx",
+   "address": "123 W 125th St (entre Lenox et 7th Ave), New York, NY 10027",
+   "price": "$",
+   "gf": "options",
+   "gfNote": "Nombreux produits maison étiquetés sans gluten (pains, pâtes, snacks, plats surgelés).",
+   "booking": "Accès libre ; pas de livraison chez Trader Joe's.",
+   "hours": "Tous les jours 8h-21h (site de l'enseigne)",
+   "about": "Le Trader Joe's de Harlem : produits maison originaux à petits prix.",
+   "tags": [
+    "Supermarché pas cher",
+    "Sans gluten",
+    "Quotidien"
+   ],
+   "url": "https://locations.traderjoes.com",
+   "rating": "4,5/5 sur Google (649 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "Google, fiche du lieu (10 déc. 2026)",
+    "https://www.audacy.com (ouverture juillet 2024)",
+    "https://www.cozymeal.com/magazine/trader-joes-gluten-free"
+   ],
+   "category": "Courses & Monde",
+   "gfLabel": "Options GF sûres",
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google (fiche du lieu) : ouvert",
+   "toConfirm": false,
+   "priceNote": "",
+   "mapsQuery": "Trader Joe's (Harlem, 125th St), 123 W 125th St",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Supermarché pas cher",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.8082,
+     "lng": -73.9468
+    }
+   ],
+   "walk103": null,
+   "desc": "Le premier Trader Joe's de Harlem, ouvert en 2024, plus spacieux que ceux du centre : produits de la marque maison à petits prix ($), fruits et légumes, fromages, surgelés très appréciés, fleurs pas chères et une large gamme étiquetée sans gluten (pains, pâtes, crackers, plats préparés). Ouvert tous les jours 8h-21h, file d'attente vers 17h. Pas de livraison. Accès : métro 2-3 à 125 St, ou bus M125 depuis Lexington."
+  },
+  {
+   "id": "r158",
+   "name": "Costco (East River Plaza, achats en gros)",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "517 E 117th St (East River Plaza), New York, NY 10035",
+   "price": "$",
+   "priceNote": "Carte de membre payante obligatoire (abonnement annuel).",
+   "gf": "confirmer",
+   "gfNote": "Quelques produits sans gluten en grand format, selon les arrivages.",
+   "booking": "Carte de membre obligatoire.",
+   "hours": "Lun-ven 10h-20h30, sam 9h30-19h, dim 10h-18h (site Costco)",
+   "about": "Le grand entrepôt pour les gros achats, juste à côté de l'Aldi.",
+   "tags": [
+    "Supermarché pas cher",
+    "Achats en gros",
+    "Livraison"
+   ],
+   "url": "https://www.costco.com",
+   "rating": "4,4/5 sur Google (5 832 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "Google, fiche du lieu (10 déc. 2026)",
+    "https://www.costco.com (Manhattan warehouse)"
+   ],
+   "category": "Courses & Monde",
+   "gfLabel": "À confirmer",
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google (fiche du lieu) : ouvert",
+   "toConfirm": true,
+   "mapsQuery": "Costco (East River Plaza, achats en gros), 517 E 117th St",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Supermarché pas cher",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7968,
+     "lng": -73.9322
+    }
+   ],
+   "walk103": 25,
+   "desc": "Entrepôt Costco réservé aux membres (abonnement annuel payant) : produits en grand format à prix cassés, fruits, viande, poisson, boulangerie, café, produits ménagers, plus pharmacie, opticien et food court. Intéressant pour remplir les placards ou partager une carte à deux. Sans gluten : quelques produits selon les arrivages. Ouvert lun-ven 10h-20h30, sam 9h30-19h, dim 10h-18h. Livraison via Instacart ou Uber Eats. Accès : bus M15 ou 15 à 18 minutes à pied depuis le 103 St, même centre que l'Aldi."
+  },
+  {
+   "id": "r159",
+   "name": "Whole Foods Market (Upper East Side, 3rd Ave)",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "1551 3rd Ave (entre 87th et 88th St), New York, NY 10128",
+   "price": "$$",
+   "gf": "options",
+   "gfNote": "Étiquetage clair des produits sans gluten, nombreux rayons régimes spéciaux.",
+   "booking": "Accès libre ; livraison Amazon pour les membres Prime.",
+   "hours": "Tous les jours 7h-22h (site de l'enseigne)",
+   "about": "Le supermarché bio de référence, le plus proche du 103 St.",
+   "tags": [
+    "Bio",
+    "Sans gluten",
+    "Livraison"
+   ],
+   "url": "https://www.wholefoodsmarket.com/stores/uppereastside",
+   "rating": "4,0/5 sur Google (3 133 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "Google, fiche du lieu (10 déc. 2026)",
+    "https://eastsidefeed.com/?p=31520"
+   ],
+   "category": "Courses & Monde",
+   "gfLabel": "Options GF sûres",
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google (fiche du lieu) : ouvert",
+   "toConfirm": false,
+   "priceNote": "",
+   "mapsQuery": "Whole Foods Market (Upper East Side, 3rd Ave), 1551 3rd Ave",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Supermarché bio",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.77962,
+     "lng": -73.95301
+    }
+   ],
+   "walk103": 18,
+   "desc": "Grand supermarché bio et naturel : fruits et légumes bio, viande et poisson à la coupe, boulangerie, buffet chaud et salades, café, cosmétiques naturels, et beaucoup de produits sans gluten, végans ou paléo, bien étiquetés. Prix plutôt élevés ($$), avec des promos pour les membres Amazon Prime. Les files d'attente peuvent être longues en fin d'après-midi. Ouvert tous les jours 7h-22h. Livraison et retrait via Amazon. Accès : métro 4-5-6 à 86 St."
+  },
+  {
+   "id": "r160",
+   "name": "Food For Health (épicerie bio de quartier)",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "1653 3rd Ave (entre 92nd et 93rd St), New York, NY 10128",
+   "price": "$$",
+   "gf": "options",
+   "gfNote": "Petite épicerie santé : pâtes, farines et snacks sans gluten, conseils du personnel.",
+   "booking": "Accès libre ; livraison possible.",
+   "hours": "Lun-sam 9h-19h, dim 10h-18h30 (horaires variables selon les sources, à reconfirmer)",
+   "about": "La petite épicerie bio indépendante adorée du quartier, prix raisonnables et conseils.",
+   "tags": [
+    "Bio",
+    "Sans gluten",
+    "Commerce indépendant",
+    "Livraison"
+   ],
+   "url": "",
+   "rating": "4,8/5 sur Google (98 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "Google, fiche du lieu (10 déc. 2026)",
+    "https://www.happycow.net (Food for Health)",
+    "https://www.timeout.com/newyork/shopping/food-for-health"
+   ],
+   "category": "Courses & Monde",
+   "gfLabel": "Options GF sûres",
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google (fiche du lieu) : ouvert",
+   "toConfirm": true,
+   "priceNote": "",
+   "mapsQuery": "Food For Health (épicerie bio de quartier), 1653 3rd Ave",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Supermarché bio",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.78271,
+     "lng": -73.95075
+    }
+   ],
+   "walk103": 14,
+   "desc": "Épicerie santé indépendante, installée depuis longtemps sur la 3e Avenue : fruits et légumes bio, vrac, produits sans gluten, cosmétiques naturels, grand choix de vitamines et compléments, smoothies. Les avis saluent des prix bas pour du bio et un personnel de bon conseil. Prix moyens ($$). Ouvert lun-sam 9h-19h, dim 10h-18h30 (à reconfirmer). Livraison possible (par téléphone ou Postmates). Accès : métro 6 à 96 St."
   }
  ]
 }
