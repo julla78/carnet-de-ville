@@ -1460,7 +1460,7 @@
    ],
    "seasons": [],
    "url": "https://earlsbeerandcheese.com",
-   "verification": "À vérifier ; source officielle non contrôlée",
+   "verification": "Vérifié sur Google Maps le 9 déc. 2026 : ouvert et note (4,6/5, 866 avis)",
    "toConfirm": true,
    "auditNote": "",
    "cuisine": "Américaine",
@@ -4021,7 +4021,7 @@
    "url": "https://www.ltrainvintagenyc.com",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, horaires et note",
    "toConfirm": false,
-   "auditNote": "Le site du groupe ne liste plus de boutique « L Train Vintage » dans l'East Village : celle du quartier porte désormais l'enseigne No Relation Vintage (même groupe). Adresse du 204 1st Ave à reconfirmer.",
+   "auditNote": "Google Maps (10 déc. 2026) affiche bien L Train Vintage ouvert au 204 1st Ave (East Village), 4,3/5 sur 1062 avis.",
    "cuisine": null,
    "placeType": "Friperie & vintage",
    "country": null,
@@ -4610,7 +4610,7 @@
    "gfLabel": "Sans objet",
    "gfNote": "Randonnées guidées, observation des oiseaux, balades nocturnes et histoire locale encadrées par les gardes forestiers de NYC.",
    "booking": "Consulter le calendrier et les éventuelles inscriptions sur nycgovparks.org/events/urban-park-rangers.",
-   "hours": "Selon calendrier des activités NYC Parks (souvent week-ends) ; à vérifier avant sortie",
+   "hours": "Programmes gratuits surtout le week-end, publiés au fil de la saison sur nycgovparks.org/events/urbanparkrangers ; certains sur tirage au sort (camping, canoë, visites de Hart Island), d'autres sans inscription (NYC Parks)",
    "about": "Super moyen de marcher en petit groupe local le week-end et de découvrir les coins sauvages de NY.",
    "tags": [
     "Balade groupe",
@@ -4619,7 +4619,7 @@
    ],
    "seasons": [],
    "url": "https://www.nycgovparks.org/events/urban-park-rangers",
-   "verification": "Vérifié web déc. 2026",
+   "verification": "Vérifié le 10 déc. 2026 sur nycgovparks.org",
    "toConfirm": true,
    "auditNote": "",
    "cuisine": null,
@@ -4642,12 +4642,12 @@
     "min": 1,
     "max": 1
    },
-   "priceNote": "Marches et sorties organisées (modalités d'inscription / adhésion variables selon association)",
+   "priceNote": "Adhésion Shorewalkers 2027 ouverte (tarifs sur shorewalkers.org) ; marches réservées aux membres via leur groupe Meetup",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "Shorewalkers organise le célèbre Great Saunter (tour de Manhattan à pied) et des marches régulières ; NYCC propose des sorties vélo encadrées tous niveaux.",
    "booking": "Consulter le calendrier et les conditions de participation sur shorewalkers.org ou nycc.org.",
-   "hours": "Selon calendrier des sorties ; à vérifier sur les sites officiels",
+   "hours": "Shorewalkers : plus de 200 marches par an, dont la marche du 1er janvier, la Great Saunter (1er samedi de mai, tour de Manhattan) et « Walk Off the Turkey » (samedi après Thanksgiving) ; inscription aux marches sur Meetup (shorewalkers.org)",
    "about": "Idéal pour marcher ou pédaler en groupe anglophone international et explorer des quartiers méconnus.",
    "tags": [
     "Rencontres",
@@ -4656,7 +4656,7 @@
    ],
    "seasons": [],
    "url": "https://shorewalkers.org",
-   "verification": "Vérifié web déc. 2026",
+   "verification": "Vérifié le 10 déc. 2026 sur shorewalkers.org",
    "toConfirm": true,
    "auditNote": "",
    "cuisine": null,
@@ -4684,7 +4684,7 @@
    "gfLabel": "Sans objet",
    "gfNote": "Pistes cyclables et piétonnes continues au bord de l'eau, sans voitures.",
    "booking": "Accès libre ; vérifier les éventuels tronçons en travaux ou fermetures temporaires sur nycgovparks.org.",
-   "hours": "Accès libre (vérifier les conditions d'éclairage/sécurité de nuit et les travaux éventuels)",
+   "hours": "Accès libre jour et nuit ; East River Esplanade : tronçon 70th-78th St fermé pour travaux depuis 2022, réouverture par phases annoncée à partir de mars 2026 (CBS New York, juil. 2025)",
    "about": "Côté est, l'Esplanade longe l'East River pour courir ou marcher ; côté ouest, la piste de l'Hudson au coucher du soleil.",
    "tags": [
     "Vélo",
@@ -4694,7 +4694,7 @@
    ],
    "seasons": [],
    "url": "https://www.nycgovparks.org",
-   "verification": "Vérifié web déc. 2026 (travaux/tronçons à confirmer)",
+   "verification": "Vérifié le 10 déc. 2026 : travaux de l'East River Esplanade (CBS New York)",
    "toConfirm": true,
    "auditNote": "",
    "cuisine": null,
@@ -4831,7 +4831,7 @@
    ],
    "seasons": [],
    "url": "https://www.prospectpark.org/visit-the-park/things-to-do/horseback-riding/",
-   "verification": "Vérifié le 10 déc. 2026 : l'écurie s'appelle désormais Prospect Park Stable (Be • Brooklyn Equine) ; tarifs des balades introuvables en ligne",
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert et note",
    "toConfirm": false,
    "auditNote": "L'ancien site kensingtonstables.com redirige vers un site sans rapport : lien remplacé par la page de Prospect Park Alliance.",
    "cuisine": null,
@@ -4866,7 +4866,7 @@
    "gfLabel": "Options GF sûres",
    "gfNote": "Plats grillés, poissons fumés et salades dans les cafés de Brighton Beach (à 10 min à pied sur le boardwalk).",
    "booking": "Accès libre à la plage et au boardwalk ; billets/manèges selon attractions.",
-   "hours": "Plage & boardwalk : accès variable selon saisons/conditions ; attractions saisonnières (printemps-automne)",
+   "hours": "Plage et boardwalk ouverts toute l'année ; baignade surveillée du 23 mai au 13 sept. (saison 2026) ; Luna Park et la Wonder Wheel rouvrent fin mars (28-29 mars en 2026), le week-end jusqu'à Memorial Day puis tous les jours l'été (Brooklyn Paper)",
    "about": "Incontournable hors des sentiers battus : marcher sur la promenade en bois jusqu'à Brighton Beach pour l'ambiance slave au bord de l'océan, même hors saison !",
    "tags": [
     "Plage",
@@ -4876,7 +4876,7 @@
    ],
    "seasons": [],
    "url": "https://www.nycgovparks.org/parks/coney-island-beach-and-boardwalk",
-   "verification": "Vérifié web déc. 2026 (horaires saisonniers à confirmer)",
+   "verification": "Vérifié le 10 déc. 2026 : saison 2026 des manèges et de la plage",
    "toConfirm": true,
    "auditNote": "Statut GF valable pour les adresses citées (restaurants du parcours), pas pour l'ensemble de la zone.",
    "cuisine": null,
@@ -4998,8 +4998,8 @@
    "name": "City Island (Le petit port de pêche caché du Bronx)",
    "category": "Balades & Plages",
    "zone": "Harlem & Bronx",
-   "address": "City Island Ave, Bronx, NY 10464 (accès transports en commun à vérifier sur mta.info)",
-   "mapsQuery": "City Island, New York",
+   "address": "City Island Ave, Bronx, NY 10464 : métro 6 jusqu'au terminus Pelham Bay Park, puis bus Bx29 jusqu'à City Island Ave et Kilroe St (NYC Tourism)",
+   "mapsQuery": "City Island (Le petit port de pêche caché du Bronx), City Island Ave, Bronx, NY 10464 : métro 6 jusqu'au terminus Pelham Bay Park, puis bus Bx29 jusqu'à City Island Ave et Kilroe St",
    "price": "🆓 / $$",
    "priceFlags": {
     "free": true,
@@ -5020,7 +5020,7 @@
    ],
    "seasons": [],
    "url": "https://www.nycgo.com",
-   "verification": "Vérifié déc. 2026 (horaires/accès à confirmer)",
+   "verification": "Vérifié le 10 déc. 2026 : accès en transports (NYC Tourism)",
    "toConfirm": true,
    "auditNote": "Statut GF valable pour les adresses citées (restaurants du parcours), pas pour l'ensemble de la zone.",
    "cuisine": null,
@@ -5063,7 +5063,7 @@
    ],
    "seasons": [],
    "url": "https://www.nybg.org",
-   "verification": "Vérifié le 10 déc. 2026 sur nybg.org : tarifs, gratuité et horaires",
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert et note",
    "toConfirm": false,
    "auditNote": "Statut GF valable pour les adresses citées (restaurants du parcours), pas pour l'ensemble de la zone.",
    "cuisine": "Italienne",
@@ -5129,20 +5129,20 @@
    "name": "Cold Spring & Breakneck Ridge (Escapade village & randonnée Hudson Valley en train)",
    "category": "Escapades d'un jour",
    "zone": "Hors de New York",
-   "address": "Cold Spring, NY (vallée de l'Hudson ; accès ferroviaire Metro-North à vérifier sur mta.info)",
-   "mapsQuery": "Cold Spring & Breakneck Ridge, New York",
+   "address": "Cold Spring, NY (vallée de l'Hudson) : Metro-North, ligne Hudson, depuis Grand Central, un peu plus d'une heure",
+   "mapsQuery": "Cold Spring & Breakneck Ridge (Escapade village & randonnée Hudson Valley en train), Cold Spring, NY",
    "price": "🆓 / $$",
    "priceFlags": {
     "free": true,
     "min": 2,
     "max": 2
    },
-   "priceNote": "Tarif de train variable selon origine, horaire et canal d'achat ; balade et sentiers à vérifier selon conditions locales",
+   "priceNote": "Train environ 30 $ aller-retour en heures creuses le week-end (Secret NYC, sept. 2026) ; village et sentiers gratuits",
    "gf": "options",
    "gfLabel": "Options GF sûres",
    "gfNote": "Cafés et bistrots de Main Street (Cold Spring Depot, Hudson Hil's) avec options sans gluten.",
    "booking": "Consulter les horaires et billets sur mta.info / TrainTime ; vérifier l'ouverture et la sécurité des sentiers avant départ.",
-   "hours": "Horaires variables selon trains et saisons ; sentiers soumis aux conditions météo et fermetures éventuelles",
+   "hours": "Gare de Breakneck Ridge fermée pour travaux (avril 2025-2027) et sentiers de Breakneck Ridge fermés jusqu'à mi-2027 : randonner depuis Cold Spring (Bull Hill, autres sentiers du parc Hudson Highlands)",
    "about": "L'escapade nature ultime sans voiture : monter dans le train à 125th St et descendre 1h10 plus tard dans un village historique au bord de l'Hudson avec antiquaires et sentiers.",
    "tags": [
     "Escapade train",
@@ -5151,9 +5151,9 @@
    ],
    "seasons": [],
    "url": "https://new.mta.info",
-   "verification": "Vérifié déc. 2026 (horaires/tarifs/sentiers à confirmer)",
+   "verification": "Vérifié le 10 déc. 2026 : tarif, durée et fermeture de Breakneck Ridge",
    "toConfirm": true,
-   "auditNote": "Statut GF valable pour les adresses citées (restaurants du parcours), pas pour l'ensemble de la zone.",
+   "auditNote": "Breakneck Ridge : gare et sentiers principaux fermés pour travaux jusqu'à mi-2027 (Wikipédia, Secret NYC sept. 2026).",
    "cuisine": null,
    "placeType": "Escapade en train",
    "country": null,
@@ -5304,20 +5304,20 @@
    "name": "SpeakItaly NYC & BrazilAhead (Italien & Portugais brésilien)",
    "category": "Cours & Ateliers",
    "zone": "Midtown",
-   "address": "150 W 28th St, New York, NY 10001 (SpeakItaly NYC ; à reconfirmer sur speakitalynyc.com)",
-   "mapsQuery": "SpeakItaly NYC & BrazilAhead, New York",
+   "address": "SpeakItaly NYC : 49 W 28th St, 2e-3e étage (sonnette 1), entre Broadway et 6th Ave, New York, NY 10001",
+   "mapsQuery": "SpeakItaly NYC & BrazilAhead (Italien & Portugais brésilien), SpeakItaly NYC : 49 W 28th St, 2e-3e étage",
    "price": "$$",
    "priceFlags": {
     "free": false,
     "min": 2,
     "max": 2
    },
-   "priceNote": "Tarifs des cours/ateliers variables selon formule et niveau (à vérifier sur speakitalynyc.com)",
+   "priceNote": "SpeakItaly : cours privés, en groupe et thématiques, sans session ouverte affichée en déc. 2026 ; à titre de comparaison, débutant total en italien chez ABC Languages (26 Broadway) : 480 $ les 8 séances de 1 h 30 (CourseHorse)",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "SpeakItaly NYC (fondé par des enseignantes italiennes) et BrazilAhead (spécialisé en portugais brésilien).",
    "booking": "Inscription et modalités d'évaluation de niveau via speakitalynyc.com.",
-   "hours": "Horaires variables selon sessions et cours ; à vérifier sur speakitalynyc.com",
+   "hours": "SpeakItaly : aucune session de groupe programmée en déc. 2026 (CourseHorse) ; ABC Languages : mardi 19h-20h30 dès le 19 janv. 2027 ou mercredi 17h30-19h dès le 10 févr. 2027",
    "about": "Deux écoles à taille humaine très chaleureuses, idéales pour progresser en italien ou portugais du Brésil.",
    "tags": [
     "Italien",
@@ -5327,7 +5327,7 @@
    ],
    "seasons": [],
    "url": "https://www.speakitalynyc.com",
-   "verification": "Vérifié déc. 2026 (horaires/tarifs variables à confirmer)",
+   "verification": "Vérifié le 10 déc. 2026 : adresse SpeakItaly (CourseHorse) et alternative ABC Languages",
    "toConfirm": true,
    "auditNote": "BrazilAhead fonctionne surtout en cours en ligne ; pas d'adresse publique trouvée.",
    "cuisine": null,
@@ -5457,7 +5457,7 @@
    ],
    "seasons": [],
    "url": "https://www.greenwichhouse.org/pottery/",
-   "verification": "Vérifié le 10 déc. 2026 sur greenwichhouse.org",
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert et note",
    "toConfirm": false,
    "auditNote": "",
    "cuisine": null,
@@ -5535,7 +5535,7 @@
    "gfLabel": "Sans objet",
    "gfNote": "Studios conviviaux offrant des séances uniques d'initiation au tour de potier (tout matériel compris).",
    "booking": "Réservation en ligne sur choplet.com selon créneaux ouverts.",
-   "hours": "Horaires variables selon ateliers et créneaux ; à vérifier sur choplet.com",
+   "hours": "Initiation de 2 h et créneaux d'atelier libre de 2 h sur réservation ; cuisson et émaillage compris, pièce à récupérer à l'atelier (Time Out, CourseHorse)",
    "about": "Parfait pour tester la poterie sur une seule séance sans pression et repartir avec sa pièce cuite.",
    "tags": [
     "Poterie",
@@ -5578,7 +5578,7 @@
    "gfLabel": "Sans objet",
    "gfNote": "Centre dédié aux danses africaines et afro-diasporiques : Afrobeat, danse guinéenne/sénégalaise, Samba, danses afro-caribéennes (avec percussions live !).",
    "booking": "Réservation/inscription via cumbedance.org selon programmation.",
-   "hours": "Horaires variables selon planning des cours ; à vérifier sur cumbedance.org",
+   "hours": "Cours chaque jour de la semaine en soirée et le week-end : planning complet sur cumbedance.org/full-schedule",
    "about": "Énergie incroyable, ambiance chaleureuse et inclusive, percussions live : l'Afrique et le Brésil en mouvement.",
    "tags": [
     "Afrobeat",
@@ -6075,7 +6075,7 @@
    "gfLabel": "Sans objet",
    "gfNote": "Sans objet.",
    "booking": "Accès libre en librairie ; vérifier les horaires et événements sur booksofwonder.com.",
-   "hours": "Books of Wonder : tous les jours 11h-19h (site officiel) ; The Corner Bookstore : à vérifier",
+   "hours": "Books of Wonder : tous les jours 11h-19h (site officiel) ; The Corner Bookstore (1313 Madison Ave) : 10h-18h (Shopkeepers)",
    "about": "Books of Wonder est la plus ancienne librairie indépendante pour enfants de NY ; The Corner Bookstore est une librairie de quartier de l'Upper East Side. Deux mines d'or pour des albums en anglais ou des cadeaux pour enfants.",
    "tags": [
     "Enfants 4-8 ans",
@@ -6593,7 +6593,7 @@
    "gfLabel": "100 % GF",
    "gfNote": "Restaurant entièrement sans gluten, approvisionné auprès de fournisseurs certifiés sans gluten.",
    "booking": "Réservation conseillée (Resy) ; 47 couverts.",
-   "hours": "Dîner tous les soirs ; le week-end à partir de 14h (à confirmer)",
+   "hours": "Dîner du mercredi au dimanche, 17h-23h (Time Out, déc. 2025) ; sans réservation ou sur Resy",
    "about": "Cuisine d'inspiration asiatique au pied du Manhattan Bridge : grandes baies vitrées, banquettes en bois, bar en terre cuite et sol vert matcha. Ouvert fin 2025.",
    "tags": [
     "100% GF",
@@ -6904,7 +6904,7 @@
    "gfLabel": "100 % GF",
    "gfNote": "Cuisine listée comme sans gluten ; le bar sert de la bière classique : préciser l'intolérance.",
    "booking": "Réservation possible.",
-   "hours": "Dîner et brunch le dimanche (à confirmer)",
+   "hours": "Le soir dès 16h30 (fermé le vendredi selon Google Maps) ; brunch mexicain le dimanche dès 11h, réservation sur Tock (Google Maps, Tock, 10 déc. 2026)",
    "about": "Mexicain de quartier sur Columbus Ave, avec brunch le dimanche.",
    "tags": [
     "100% GF",
@@ -7387,7 +7387,7 @@
    "gfLabel": "Options GF",
    "gfNote": "Pizzas sans gluten préparées dans une cuisine séparée, avec un four dédié ; bières sans gluten.",
    "booking": "Réservation en ligne possible.",
-   "hours": "Horaires à vérifier",
+   "hours": "Tous les jours 11h-22h (OpenTable, 10 déc. 2026)",
    "about": "Pizza napolitaine au feu de bois parmi les plus réputées de la ville, et la version sans gluten tient la comparaison.",
    "tags": [
     "Dîner",
@@ -7423,6 +7423,50 @@
    ],
    "walk103": null,
    "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      660,
+      1320
+     ]
+    ],
+    "1": [
+     [
+      660,
+      1320
+     ]
+    ],
+    "2": [
+     [
+      660,
+      1320
+     ]
+    ],
+    "3": [
+     [
+      660,
+      1320
+     ]
+    ],
+    "4": [
+     [
+      660,
+      1320
+     ]
+    ],
+    "5": [
+     [
+      660,
+      1320
+     ]
+    ],
+    "6": [
+     [
+      660,
+      1320
+     ]
+    ]
+   },
    "desc": "Pizzeria napolitaine au feu de bois parmi les plus réputées de New York, dans le quartier de Wall Street. La pâte sans gluten est préparée dans une cuisine séparée et cuite dans un four dédié ; il y a même une pizza frite et des bières sans gluten. À goûter : la burrata maison à la truffe.",
    "services": [
     "Resto"
@@ -7439,7 +7483,7 @@
    "gfLabel": "Options GF",
    "gfNote": "Une trentaine de pizzas déclinables en pâte sans gluten (supplément), préparation et friteuse séparées.",
    "booking": "Sans réservation.",
-   "hours": "Horaires à vérifier",
+   "hours": "Tous les jours 11h30-21h45 (Guide Michelin, nov. 2026)",
    "about": "Pizzeria napolitaine à deux pas des théâtres : parfaite avant un spectacle, la pizza fritte en version sans gluten incluse.",
    "tags": [
     "Avant le théâtre",
@@ -7476,6 +7520,50 @@
    ],
    "walk103": null,
    "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      690,
+      1305
+     ]
+    ],
+    "1": [
+     [
+      690,
+      1305
+     ]
+    ],
+    "2": [
+     [
+      690,
+      1305
+     ]
+    ],
+    "3": [
+     [
+      690,
+      1305
+     ]
+    ],
+    "4": [
+     [
+      690,
+      1305
+     ]
+    ],
+    "5": [
+     [
+      690,
+      1305
+     ]
+    ],
+    "6": [
+     [
+      690,
+      1305
+     ]
+    ]
+   },
    "desc": "Pizzeria napolitaine à deux pas des théâtres de Broadway, parfaite avant un spectacle. Une trentaine de pizzas se déclinent en pâte sans gluten (avec supplément), préparées à part, avec friteuse séparée : on peut donc goûter la pizza frite et le calzone frit. Pas de réservation : arriver tôt les soirs de spectacle.",
    "services": [
     "Resto"
@@ -7546,7 +7634,7 @@
    "gfLabel": "Options GF",
    "gfNote": "Poulet frit coréen enrobé de farine de riz, friteuse dédiée ; certains accompagnements contiennent du gluten.",
    "booking": "Réservation conseillée.",
-   "hours": "Horaires à vérifier",
+   "hours": "Lun-ven 12h-15h et 17h-23h ; sam-dim 11h30-15h et 17h-23h (Atly, déc. 2026)",
    "about": "Le temple du poulet frit coréen, en grande salle élégante, avec une impressionnante carte de champagnes : une adresse de fête.",
    "tags": [
     "Grande occasion",
@@ -7931,7 +8019,7 @@
    "gfLabel": "Options GF",
    "gfNote": "Deux friteuses réservées au sans gluten ; plusieurs plats colombiens naturellement sans gluten.",
    "booking": "Réservation en ligne possible.",
-   "hours": "Horaires à vérifier",
+   "hours": "Lun-jeu 11h-0h ; ven 11h-1h ; sam 10h-1h (brunch) ; dim 10h-0h (brunch) (OpenTable, 10 déc. 2026)",
    "about": "Bistro colombien festif et coloré : patacones, arepas, cocktails, et un brunch très animé le week-end.",
    "tags": [
     "Brunch",
@@ -7966,6 +8054,50 @@
    ],
    "walk103": null,
    "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      660,
+      1440
+     ]
+    ],
+    "1": [
+     [
+      660,
+      1440
+     ]
+    ],
+    "2": [
+     [
+      660,
+      1440
+     ]
+    ],
+    "3": [
+     [
+      660,
+      1440
+     ]
+    ],
+    "4": [
+     [
+      660,
+      1500
+     ]
+    ],
+    "5": [
+     [
+      600,
+      1500
+     ]
+    ],
+    "6": [
+     [
+      600,
+      1440
+     ]
+    ]
+   },
    "desc": "Bistro colombien festif et coloré de Park Slope. Au menu : bandeja paisa à la bavette, assortiment d'empanadas, patacones, arepas, ajiaco (soupe au poulet) et cocktails, avec un happy hour et un brunch très animés. Deux friteuses sont réservées au sans gluten. Réservation en ligne.",
    "services": [
     "Brunch",
@@ -8224,7 +8356,7 @@
    "gfLabel": "Options GF",
    "gfNote": "Carte sans gluten séparée apportée sur demande : pizzas, pâtes, socca.",
    "booking": "Réservation en ligne possible.",
-   "hours": "Horaires à vérifier",
+   "hours": "Lun-mar 12h-22h ; mer 11h30-23h ; jeu-ven 12h-23h ; sam 11h-23h ; dim 11h-22h ; brunch « Bottomless Spritz » le week-end jusqu'à 16h, 25 $ (OpenTable, 10 déc. 2026)",
    "about": "Cuisine niçoise et ligure à deux rues des théâtres de Broadway, idéale avant ou après un spectacle.",
    "tags": [
     "Avant le théâtre",
@@ -8328,7 +8460,7 @@
    "gfLabel": "Options GF sûres",
    "gfNote": "Presque toute la carte est sans gluten (sauf pâtes et tortillas de blé) : pain au fromage, buns au manioc, frites de patate douce en friteuse séparée ; équipe formée à la maladie cœliaque (Find Me Gluten Free).",
    "booking": "Réservation en ligne possible.",
-   "hours": "Horaires à vérifier",
+   "hours": "Mar-jeu 17h-1h ; ven-sam 17h-2h ; dim 17h-0h ; brunch sam-dim 11h-16h (OpenTable, 9 déc. 2026)",
    "about": "Cuisine latino-américaine au feu de bois et une verrière-jardin à l'arrière, superbe pour un brunch ou un dîner.",
    "tags": [
     "Brunch",
@@ -8841,7 +8973,7 @@
    "gfLabel": "Options GF",
    "gfNote": "Pâtes sans gluten sur demande et quelques plats adaptables. Attention : un avis signale que les pâtes GF cuisent dans la même eau que les autres, donc pas sûr en cas de maladie cœliaque.",
    "booking": "Réservation sur OpenTable conseillée le week-end ; préciser « garden ».",
-   "hours": "Brunch sam-dim 11h30-15h ; dîner tous les jours dès 15h-16h (OpenTable, à confirmer)",
+   "hours": "Lun-ven 16h-2h ; sam 12h-2h et dim 12h-1h, avec brunch 11h30-15h (OpenTable, 10 déc. 2026)",
    "about": "Trattoria de quartier avec un grand jardin couvert à l'arrière, ouvert toute l'année : brunch italien le week-end à 15 min de la maison.",
    "tags": [
     "Brunch",
@@ -9656,12 +9788,12 @@
     "min": 2,
     "max": 2
    },
-   "priceNote": "Entrée environ 10 $ le jeudi après 21h, gratuite le dimanche (selon Salsa Vida) ; plats 20-40 $",
+   "priceNote": "Entrée 10 $ après 21h le jeudi, gratuite le dimanche (Salsa Vida, déc. 2026) ; plats 20-40 $",
    "gf": "confirmer",
    "gfLabel": "À confirmer",
    "gfNote": "Cuisine mexicaine (tacos, quesadillas, paella) : rien n'est signalé sans gluten, à demander.",
    "booking": "Sans réservation pour danser ; réservation possible pour dîner.",
-   "hours": "Tous les jours jusqu'à minuit au moins ; soirées salsa jusqu'à 2h (à confirmer)",
+   "hours": "Tous les jours jusqu'à minuit au moins ; soirée salsa avec orchestre le jeudi et le dimanche de 21h à 2h (Salsa Vida, déc. 2026)",
    "about": "L'adresse la plus fiable de Manhattan pour danser la salsa sur un orchestre live, avec un petit cours débutant certains soirs.",
    "tags": [
     "Salsa",
@@ -9876,7 +10008,7 @@
    "gfLabel": "À confirmer",
    "gfNote": "Le pão de queijo est traditionnellement à base de tapioca (sans blé) : demander s'il est fait maison et la friture.",
    "booking": "Sans réservation.",
-   "hours": "Tous les jours jusqu'à 23h (Google ; à confirmer)",
+   "hours": "Tous les jours du petit-déjeuner au dîner ; musique live et percussions le week-end pendant le brunch (The Infatuation)",
    "about": "Petit bar brésilien bohème, comme un « boteco » de Rio : caïpirinhas, cuisine de comptoir et bossa nova.",
    "tags": [
     "Brésil",
@@ -9908,7 +10040,7 @@
    ],
    "walk103": null,
    "shelter": "abri",
-   "desc": "Bar-restaurant brésilien décontracté qui rappelle les bars de rue de São Paulo et Rio : caïpirinhas (celle au fruit de la passion est la plus citée), feijoada, pão de queijo, filet mignon à partager, terrasse. Bossa nova live certains soirs : jours non publiés, à vérifier avant d'y aller.",
+   "desc": "Bar-restaurant brésilien décontracté qui rappelle les bars de rue de São Paulo et Rio : caïpirinhas (celle au fruit de la passion est la plus citée), feijoada, pão de queijo, filet mignon à partager, terrasse. Musique live et percussions le week-end, pendant le brunch (The Infatuation).",
    "services": [
     "Resto",
     "Bar"
@@ -10189,7 +10321,7 @@
     "min": 1,
     "max": 2
    },
-   "priceNote": "Entrée gratuite la plupart des soirs, parfois payante pour un concert (à vérifier)",
+   "priceNote": "Entrée souvent gratuite, parfois payante pour un concert : le prix est indiqué sur le calendrier de shrinenyc.com ; entrée 21+ (pièce d'identité exigée) (shrinenyc.com)",
    "gf": "confirmer",
    "gfLabel": "À confirmer",
    "gfNote": "Cuisine de bar (steak, moules, shepherd's pie) : rien n'est signalé sans gluten.",
@@ -10339,7 +10471,7 @@
     "min": 1,
     "max": 1
    },
-   "priceNote": "Participation suggérée pour les musiciens dans la salle du fond (à vérifier sur barbesbrooklyn.com)",
+   "priceNote": "Participation suggérée de 15 à 20 $ par concert dans la salle du fond (ex. Mandingo Ambassadors le mercredi à 22h, 20 $) ; prévoir du liquide pour les musiciens (New York Latin Culture, 2026)",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "Bar : consommations seulement.",
