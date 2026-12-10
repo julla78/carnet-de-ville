@@ -7,6 +7,8 @@ Infos pratiques calculées à partir des fiches (lancé par build.py) :
 - openHours : horaires structurés, seulement quand le texte « hours » est
   sans ambiguïté (« Lun-ven 7h-17h, sam-dim 8h-16h »). Sinon le champ est
   absent et le filtre « Ouvert maintenant » ne montre pas la fiche.
+  Si le texte est imprécis, les horaires relevés sur Google Maps
+  (tools/maps_hours.json) le remplacent.
   Format : {"0": [[début, fin], …], …} en minutes, 0 = lundi ; une fin
   après minuit dépasse 1440 (ex. 16h-2h = [960, 1560]).
 
@@ -92,11 +94,53 @@ def parse_hours(text):
         return None
     return week
 
+JOURS = ["lun", "mar", "mer", "jeu", "ven", "sam", "dim"]
+
+
+def fmt_time(m):
+    m %= 1440
+    if m == 0:
+        return "minuit"
+    return f"{m // 60}h{m % 60:02d}" if m % 60 else f"{m // 60}h"
+
+
+def fmt_week(week):
+    """{"0": [[600, 1260]], …} -> « Lun-ven 10h-21h, sam-dim 11h-22h, fermé le mar »."""
+    def rng(rs):
+        return " et ".join("24 h/24" if a == 0 and b == 1440 else f"{fmt_time(a)}-{fmt_time(b)}" for a, b in rs)
+    days = [rng(week[str(d)]) if str(d) in week else None for d in range(7)]
+    if all(x == days[0] and x for x in days):
+        return f"Tous les jours {days[0]}"
+
+    def names(ds):  # [0, 1, 2, 4] -> « lun-mer et ven »
+        runs, i = [], 0
+        while i < len(ds):
+            j = i
+            while j + 1 < len(ds) and ds[j + 1] == ds[j] + 1:
+                j += 1
+            a, b = ds[i], ds[j]
+            runs += [JOURS[a]] if a == b else ([JOURS[a], JOURS[b]] if b == a + 1 else [f"{JOURS[a]}-{JOURS[b]}"])
+            i = j + 1
+        return runs[0] if len(runs) == 1 else ", ".join(runs[:-1]) + " et " + runs[-1]
+
+    order = []
+    for d, txt in enumerate(days):
+        if txt is not None and txt not in order:
+            order.append(txt)
+    parts = [f"{names([d for d in range(7) if days[d] == txt])} {txt}" for txt in order]
+    text = ", ".join(parts)
+    closed = [d for d in range(7) if days[d] is None]
+    if closed:
+        text += ", fermé " + names(closed)
+    return text[0].upper() + text[1:]
+
 
 def main():
     path = ROOT / "data" / "places.json"
     data = json.loads(path.read_text(encoding="utf-8"))
     n_open = 0
+    mh = ROOT / "tools" / "maps_hours.json"
+    maps = json.loads(mh.read_text(encoding="utf-8"))["places"] if mh.exists() else {}
     for p in data["places"]:
         shelter = SHELTER_BY_ID.get(p["id"], SHELTER_BY_TYPE.get(p.get("placeType"), "abri"))
         if p.get("placeType") is None and p["id"] not in SHELTER_BY_ID:
@@ -105,6 +149,10 @@ def main():
         if shelter:
             p["shelter"] = shelter
         oh = parse_hours(p.get("hours"))
+        if not oh and p["id"] in maps:
+            m = maps[p["id"]]
+            oh = m["openHours"]
+            p["hours"] = fmt_week(oh) + (f" ; {m['note']}" if m.get("note") else "") + " (Google Maps, déc. 2026)"
         if oh:
             p["openHours"] = oh
             n_open += 1
