@@ -1231,6 +1231,268 @@
    "desc": "La veille de la parade, on voit les ballons géants (Snoopy, Pikachu, Spider-Man) se gonfler, couchés sous des filets entre les immeubles de l'Upper West Side. Bien plus calme et étonnant que la parade elle-même, qu'on peut regarder le lendemain depuis Central Park West.",
    "tip": "Entrée par W 72nd St et Columbus Ave ; file ouverte dès midi.",
    "url": "https://www.6sqft.com/macys-thanksgiving-day-parade-2026/"
+  },
+  {
+   "id": "e101",
+   "name": "Danser Thriller à la parade de Halloween (inscription)",
+   "kind": "Fêtes, parades & street fairs",
+   "zone": "Downtown",
+   "where": "Village Halloween Parade, 6e Avenue (Greenwich Village) ; répétitions en salle puis dans Central Park",
+   "address": "6th Ave & Spring St, New York, NY 10013",
+   "months": [
+    10
+   ],
+   "pattern": "Inscriptions début octobre (à midi, les 100 premiers ont une place garantie), une répétition obligatoire en salle mi-octobre, une répétition en plein air dans Central Park, puis la parade le 31 octobre.",
+   "dates": [
+    {
+     "start": "2026-10-31",
+     "end": "2026-10-31",
+     "label": "31 oct. (inscriptions début oct.)"
+    }
+   ],
+   "free": false,
+   "price": "Billet « Zombie Dancer » payant (prix sur ti.to/thriller à l'ouverture), non remboursable",
+   "gf": "na",
+   "gfNote": "",
+   "desc": "Depuis 2005, des centaines de zombies dansent la chorégraphie de « Thriller » en plein milieu de la Village Halloween Parade. On s'inscrit comme « Zombie Dancer » (répétition en salle pour apprendre la danse, puis une répétition générale dans Central Park), « Float » (sur le char, sans répétition) ou « Zombie Bouncer » (bénévole). Costume de zombie obligatoire, 15 ans minimum.",
+   "tip": "Mettre une alarme fin septembre : les inscriptions ouvrent un jour à midi et partent en quelques heures. Le costume se trouve chez Abracadabra (fiche du guide).",
+   "url": "https://thrillernyc.com"
+  },
+  {
+   "id": "e102",
+   "name": "Thanksgiving à la new-yorkaise",
+   "kind": "Fêtes, parades & street fairs",
+   "zone": "Partout",
+   "where": "Parade Macy's (Central Park West, 61st-75th St), gonflage des ballons la veille, Turkey Trot, repas entre amis",
+   "address": "Central Park West & W 70th St, New York, NY 10023",
+   "months": [
+    11
+   ],
+   "pattern": "Le 4e jeudi de novembre.",
+   "dates": [
+    {
+     "start": "2026-11-26",
+     "end": "2026-11-26",
+     "label": "26 nov. 2026"
+    }
+   ],
+   "free": true,
+   "price": "Parade gratuite ; repas de Thanksgiving en restaurant souvent 80 à 150 $ (menu fixe, réserver)",
+   "gf": "options",
+   "gfNote": "La dinde, les patates douces et les haricots verts sont sans gluten par nature ; la farce (stuffing) et la sauce (gravy) en contiennent presque toujours : demander.",
+   "desc": "Le jour le plus new-yorkais de l'automne. Le matin, la parade Macy's : les New-Yorkais la regardent sur Central Park West dans les 60th et le bas des 70th St, moins bondés que la 6e Avenue (arriver vers 6h, pas de chaises ni de parapluies, toilettes du parc à la 67th et 69th St). La veille après-midi, le gonflage des ballons près du Musée d'histoire naturelle. Ensuite, le Turkey Trot de Prospect Park pour les courageuses, puis le repas : un « Friendsgiving » entre amis expatriés, un menu de Thanksgiving au restaurant (réserver dès octobre), ou du bénévolat le matin dans une soupe populaire (inscriptions très tôt).",
+   "tip": "Plan simple et local : parade sur Central Park West vers la 70th St, retour à pied par le parc, repas l'après-midi. Le lendemain, les marchés de Noël ouvrent leurs portes.",
+   "url": "https://www.macys.com/social/parade"
+  },
+  {
+   "id": "e103",
+   "name": "Turkey Trot de Prospect Park (5 miles le matin de Thanksgiving)",
+   "kind": "Insolite",
+   "zone": "Brooklyn",
+   "where": "Prospect Park, départ Center Drive, arrivée Harry's Wall",
+   "address": "Prospect Park, Brooklyn, NY 11215",
+   "months": [
+    11
+   ],
+   "pattern": "Le matin de Thanksgiving, départ à 8h15.",
+   "dates": [
+    {
+     "start": "2026-11-26",
+     "end": "2026-11-26",
+     "label": "26 nov. 2026, 8h15"
+    }
+   ],
+   "free": false,
+   "price": "42 à 47 $ (2026), au profit d'une association ; complet chaque année",
+   "gf": "na",
+   "gfNote": "",
+   "desc": "La course de Thanksgiving organisée par le Prospect Park Track Club : 8 km en boucle dans le parc, des milliers de coureurs, beaucoup déguisés en dinde. Les bénéfices vont à l'American Indian Community House. On court le matin pour « mériter » le repas de l'après-midi : un rituel américain par excellence.",
+   "tip": "Les dossards 2026 étaient complets : s'inscrire dès l'ouverture sur pptc.org à l'automne. Sinon, venir encourager.",
+   "url": "https://pptc.org/turkey"
+  },
+  {
+   "id": "e104",
+   "name": "Encourager le marathon de New York (1re Avenue et 5e Avenue)",
+   "kind": "Insolite",
+   "zone": "East Harlem & UES (103 St)",
+   "where": "1re Avenue (miles 16-20, Upper East Side et East Harlem) et 5e Avenue (miles 23-24, 90th-105th St)",
+   "address": "5th Ave & E 103rd St, New York, NY 10029",
+   "months": [
+    11
+   ],
+   "pattern": "Le premier dimanche de novembre.",
+   "dates": [
+    {
+     "start": "2026-11-01",
+     "end": "2026-11-01",
+     "label": "1er nov. 2026"
+    }
+   ],
+   "free": true,
+   "price": "Gratuit",
+   "gf": "na",
+   "gfNote": "",
+   "desc": "50 000 coureurs traversent les cinq boroughs et toute la ville sort les encourager : cloches, pancartes, musique à chaque coin de rue. Les deux meilleurs endroits sont à quelques minutes de la 103 St : la 1re Avenue (miles 16-20), la plus bruyante, et la 5e Avenue entre la 90th et la 105th St (miles 23-24), dans la montée où les coureurs ont le plus besoin de soutien.",
+   "tip": "Fabriquer une pancarte drôle, se placer sur la 5e Avenue vers la 103rd St, crier les prénoms écrits sur les maillots. Le réseau mobile sature : noter à l'avance les horaires de passage d'un ami avec l'appli NYRR.",
+   "url": "https://www.nyrr.org/tcsnycmarathon"
+  },
+  {
+   "id": "e105",
+   "name": "NYC Pride March et PrideFest",
+   "kind": "Fêtes, parades & street fairs",
+   "zone": "Downtown",
+   "where": "5e Avenue (26th St) jusqu'à la 7e Avenue (15th St) ; PrideFest sur la 4e Avenue",
+   "address": "5th Ave & W 26th St, New York, NY 10010",
+   "months": [
+    6
+   ],
+   "pattern": "Le dernier dimanche de juin.",
+   "dates": [
+    {
+     "start": "2026-06-28",
+     "end": "2026-06-28",
+     "label": "28 juin 2026"
+    }
+   ],
+   "free": true,
+   "price": "Gratuit (tribunes payantes)",
+   "gf": "na",
+   "gfNote": "",
+   "desc": "La marche des fiertés de la ville de Stonewall : des heures de défilés, d'associations et de musique, puis la fête qui déborde dans le West Village autour du Stonewall Inn. Le même jour, PrideFest, une foire de rue sur la 4e Avenue entre la 14th St et Astor Place.",
+   "tip": "Regarder le défilé vers la 7e Avenue, puis marcher vers Christopher Street en fin d'après-midi pour l'ambiance du Village.",
+   "url": "https://www.nycpride.org"
+  },
+  {
+   "id": "e106",
+   "name": "West Indian Day Parade et J'Ouvert (carnaval caribéen)",
+   "kind": "Fêtes, parades & street fairs",
+   "zone": "Brooklyn",
+   "where": "Eastern Parkway, Crown Heights",
+   "address": "Eastern Parkway & Utica Ave, Brooklyn, NY 11213",
+   "months": [
+    9
+   ],
+   "pattern": "Le lundi du Labor Day (premier lundi de septembre) ; J'Ouvert à l'aube.",
+   "dates": [
+    {
+     "start": "2026-09-07",
+     "end": "2026-09-07",
+     "label": "7 sept. 2026"
+    }
+   ],
+   "free": true,
+   "price": "Gratuit",
+   "gf": "options",
+   "gfNote": "Jerk chicken, riz et pois, poisson grillé, plantains, roti (au blé) : beaucoup de plats caribéens sont sans gluten par nature, à vérifier aux stands.",
+   "desc": "Le plus grand carnaval caribéen d'Amérique du Nord : costumes de plumes et de paillettes, sound systems de soca et de reggae, drapeaux de Trinité, de la Jamaïque, d'Haïti et de la Grenade sur toute Eastern Parkway, odeurs de jerk chicken. À l'aube, J'Ouvert, la fête de la peinture et de la poudre.",
+   "tip": "Y aller en début d'après-midi, plutôt côté Grand Army Plaza, avec des vêtements qui ne craignent rien. Le dimanche précédent, les concerts du Brooklyn Museum préparent le terrain.",
+   "url": "https://wiadcacarnival.org"
+  },
+  {
+   "id": "e107",
+   "name": "US Open Fan Week (tennis gratuit à Queens)",
+   "kind": "Insolite",
+   "zone": "Queens & Îles",
+   "where": "USTA Billie Jean King National Tennis Center, Flushing Meadows",
+   "address": "Flushing Meadows Corona Park, Queens, NY 11368",
+   "months": [
+    8
+   ],
+   "pattern": "La semaine qui précède le tournoi, fin août.",
+   "dates": [
+    {
+     "start": "2026-08-23",
+     "end": "2026-08-29",
+     "label": "23-29 août 2026"
+    }
+   ],
+   "free": true,
+   "price": "Gratuit avec le « Fan Access Pass » (inscription en ligne) ; quelques soirées payantes",
+   "gf": "na",
+   "gfNote": "",
+   "desc": "Pendant la semaine des qualifications, le site de l'US Open s'ouvre gratuitement : matchs de qualification au plus près des joueurs (on croise des têtes de série à l'entraînement), silent disco, block party, happy hours. La même ambiance que le tournoi, sans billet à 100 $.",
+   "tip": "Prendre le Fan Access Pass gratuit sur usopen.org dès sa sortie, y aller en semaine en fin de matinée, regarder les entraînements des stars sur les courts annexes.",
+   "url": "https://www.usopen.org"
+  },
+  {
+   "id": "e108",
+   "name": "Concerts gratuits du New York Philharmonic dans les parcs",
+   "kind": "Musique & danse",
+   "zone": "East Harlem & UES (103 St)",
+   "where": "Great Lawn de Central Park (et Prospect Park, Van Cortlandt Park, Cunningham Park)",
+   "address": "Great Lawn, Central Park, New York, NY 10024",
+   "months": [
+    6
+   ],
+   "pattern": "Une semaine en juin, à 20h, suivi d'un feu d'artifice.",
+   "dates": [
+    {
+     "start": "2026-06-10",
+     "end": "2026-06-10",
+     "label": "10 juin 2026 (Central Park) ; 12 juin (Prospect Park)"
+    }
+   ],
+   "free": true,
+   "price": "Gratuit",
+   "gf": "na",
+   "gfNote": "",
+   "desc": "Le Philharmonique joue gratuitement sur le Great Lawn, puis feu d'artifice au-dessus du parc. Des dizaines de milliers de New-Yorkais arrivent dès l'après-midi avec nappes, bougies et pique-nique : l'un des plus beaux soirs de l'année.",
+   "tip": "Arriver vers 17h avec un grand plaid et un pique-nique (verre et alcool interdits), entrée par la 81st ou la 85th St.",
+   "url": "https://nyphil.org/parks"
+  },
+  {
+   "id": "e109",
+   "name": "SummerStage : concerts gratuits dans Central Park et les parcs",
+   "kind": "Musique & danse",
+   "zone": "Partout",
+   "where": "Rumsey Playfield (Central Park, 72nd St) et des parcs des cinq boroughs",
+   "address": "Rumsey Playfield, Central Park, New York, NY 10021",
+   "months": [
+    6,
+    7,
+    8
+   ],
+   "pattern": "De juin à fin août.",
+   "dates": [
+    {
+     "start": "2026-06-10",
+     "end": "2026-08-30",
+     "label": "Saison 2026 : 10 juin – fin août"
+    }
+   ],
+   "free": true,
+   "price": "La plupart des concerts sont gratuits ; quelques soirées payantes",
+   "gf": "na",
+   "gfNote": "",
+   "desc": "Plus de 60 concerts chaque été, la plupart gratuits : soul, jazz, salsa, afrobeat, hip-hop, rock indé, danse. Le festival de jazz Charlie Parker clôt la saison fin août, entre Harlem et le Lower East Side. Les New-Yorkais consultent la programmation en mai et cochent leurs soirs.",
+   "tip": "Pour un concert gratuit très attendu, arriver une heure avant l'ouverture des portes : la capacité est limitée et la file part du 72nd St.",
+   "url": "https://cityparksfoundation.org/summerstage"
+  },
+  {
+   "id": "e110",
+   "name": "Halloween sur la West 69th Street (la rue la plus décorée)",
+   "kind": "Insolite",
+   "zone": "Midtown",
+   "where": "W 69th St, entre Central Park West et Broadway (Upper West Side)",
+   "address": "W 69th St & Central Park West, New York, NY 10023",
+   "months": [
+    10
+   ],
+   "pattern": "Le soir du 31 octobre, de 18h à 20h, rue fermée aux voitures.",
+   "dates": [
+    {
+     "start": "2026-10-31",
+     "end": "2026-10-31",
+     "label": "31 oct., 18h-20h"
+    }
+   ],
+   "free": true,
+   "price": "Gratuit",
+   "gf": "na",
+   "gfNote": "",
+   "desc": "Chaque Halloween, les immeubles de la W 69th St rivalisent de décors : toiles d'araignée géantes, maison hantée, un Spider-Man qui escalade une façade, prix de la plus belle décoration. 5 000 personnes déguisées, surtout des familles : l'Halloween des films, avant de filer à la parade du Village.",
+   "tip": "Y passer vers 18h, déguisée, puis prendre le métro 1 jusqu'à Christopher St pour la Village Halloween Parade.",
+   "url": "https://www.westsiderag.com"
   }
  ]
 }

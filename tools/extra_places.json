@@ -2520,6 +2520,2258 @@
    ],
    "category": "Danse & Musique",
    "url": "https://billsplaceharlem.com"
+  },
+  {
+   "id": "r301",
+   "name": "Central Park, mode d'emploi (les parties du parc et le wifi)",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "Central Park, de la 59th à la 110th St, New York, NY",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Accès libre, de 6h à 1h du matin.",
+   "hours": "Ouvert tous les jours de 6h à 1h",
+   "about": "Le parc se lit du sud au nord : plus on monte, plus il est calme, boisé et new-yorkais.",
+   "tags": [
+    "Central Park",
+    "Wifi",
+    "Pique-nique",
+    "Gratuit",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 9 déc. 2026 (NYC Parks, Central Park Conservancy)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://www.nycgovparks.org/parks/central-park/facilities/wifi",
+    "https://www.centralparknyc.org"
+   ],
+   "_enrich": [
+    null,
+    "Central Park",
+    null,
+    [
+     40.7812,
+     -73.9665
+    ]
+   ],
+   "category": "Balades & Plages",
+   "url": ""
+  },
+  {
+   "id": "r302",
+   "name": "Central Park nord : Harlem Meer, patinoire du Davis Center et North Woods",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "Davis Center, 106-51 East Drive (entrée 110th St & Malcolm X Blvd), New York, NY 10026",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Patinoire : billets sur daviscenter.centralparknyc.org ; location de patins 10 $.",
+   "hours": "Davis Center ouvert tous les jours ; patinoire en hiver (horaires sur le site)",
+   "about": "Le coin le plus sauvage et le moins touristique du parc, à 10 minutes à pied de la 103 St.",
+   "tags": [
+    "Central Park",
+    "Patin à glace",
+    "Nature",
+    "Cascades",
+    "Hiver",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 9 déc. 2026 : patinoire Gottesman ouverte depuis nov. 2025 (Central Park Conservancy)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://daviscenter.centralparknyc.org/faq",
+    "https://www.6sqft.com/ice-skating-opens-at-davis-center-central-park/"
+   ],
+   "_enrich": [
+    null,
+    "Central Park",
+    null,
+    [
+     40.7966,
+     -73.9518
+    ]
+   ],
+   "category": "Balades & Plages",
+   "url": ""
+  },
+  {
+   "id": "r303",
+   "name": "Central Park : le Réservoir et le North Meadow (courir, jouer, wifi)",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "Jacqueline Kennedy Onassis Reservoir (86th-96th St), Central Park, New York, NY",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Accès libre ; courts de tennis payants (Tennis Center, 96th St côté ouest).",
+   "hours": "Tous les jours, 6h-1h",
+   "about": "Le tour du Réservoir est LE jogging des New-Yorkais, avec la skyline qui se reflète dans l'eau.",
+   "tags": [
+    "Central Park",
+    "Sport",
+    "Course à pied",
+    "Wifi",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 9 déc. 2026 (NYC Parks)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://www.nycgovparks.org/parks/central-park/facilities/wifi",
+    "https://www.centralparknyc.org"
+   ],
+   "_enrich": [
+    null,
+    "Central Park",
+    null,
+    [
+     40.7856,
+     -73.9626
+    ]
+   ],
+   "category": "Balades & Plages",
+   "url": ""
+  },
+  {
+   "id": "r304",
+   "name": "Central Park : Great Lawn, Belvedere Castle et Shakespeare Garden",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "Great Lawn (79th-85th St), Central Park, New York, NY",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Accès libre ; pelouse parfois fermée pour repos (panneaux).",
+   "hours": "Tous les jours, 6h-1h",
+   "about": "Le cœur du parc : grande pelouse de pique-nique, petit château et jardin de Shakespeare.",
+   "tags": [
+    "Central Park",
+    "Pique-nique",
+    "Concerts gratuits",
+    "Wifi",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 9 déc. 2026 (NYC Parks, Central Park Conservancy)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://www.nycgovparks.org/parks/central-park/facilities/wifi",
+    "https://www.centralparknyc.org"
+   ],
+   "_enrich": [
+    null,
+    "Central Park",
+    null,
+    [
+     40.7794,
+     -73.9692
+    ]
+   ],
+   "category": "Balades & Plages",
+   "url": ""
+  },
+  {
+   "id": "r305",
+   "name": "Central Park : la Ramble, le Lac et les barques du Loeb Boathouse",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "Loeb Boathouse, E 72nd St & Park Dr North, Central Park, New York, NY 10021",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Barques sans réservation au Boathouse (25 $ l'heure en 2025, espèces ou carte).",
+   "hours": "Barques d'avril à novembre, 10h au coucher du soleil (selon la météo)",
+   "about": "Ramer sur le lac sous Bow Bridge, puis se perdre dans les sentiers de la Ramble.",
+   "tags": [
+    "Central Park",
+    "Barque",
+    "Nature",
+    "Oiseaux",
+    "Printemps",
+    "Automne",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [
+    "Printemps",
+    "Été",
+    "Automne"
+   ],
+   "verification": "Vérifié le 9 déc. 2026 (Patch, Central Park Conservancy)",
+   "toConfirm": true,
+   "rating": "",
+   "sources": [
+    "https://patch.com/new-york/central-park/heres-when-rowboat-rentals-return-central-park",
+    "https://www.centralparknyc.org"
+   ],
+   "_enrich": [
+    null,
+    "Central Park",
+    null,
+    [
+     40.7752,
+     -73.9689
+    ]
+   ],
+   "category": "Balades & Plages",
+   "url": ""
+  },
+  {
+   "id": "r306",
+   "name": "Central Park : Bethesda Terrace, le Mall et le cercle des patineurs",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "Bethesda Terrace, 72nd St Cross Dr, Central Park, New York, NY 10023",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Accès libre. SummerStage : la plupart des concerts sont gratuits, sans réservation.",
+   "hours": "Tous les jours, 6h-1h ; patineurs le week-end aux beaux jours",
+   "about": "Fontaine de Bethesda, allée des écrivains et roller disco gratuit : le Central Park des New-Yorkais du week-end.",
+   "tags": [
+    "Central Park",
+    "Roller",
+    "Danse",
+    "Concerts gratuits",
+    "Wifi",
+    "Été",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 9 déc. 2026 (centralpark.com, NYC Parks)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://centralpark.com/locations/central-park-skate-circle",
+    "https://www.nycgovparks.org/parks/central-park/facilities/wifi",
+    "https://www.centralpark.com/news/conservatory-water-to-close-for-multi-year-restoration/"
+   ],
+   "_enrich": [
+    null,
+    "Central Park",
+    null,
+    [
+     40.774,
+     -73.9708
+    ]
+   ],
+   "category": "Balades & Plages",
+   "url": ""
+  },
+  {
+   "id": "r307",
+   "name": "Central Park : Sheep Meadow et Strawberry Fields (pique-nique et bronzette)",
+   "zone": "Midtown",
+   "address": "Sheep Meadow (66th-69th St, côté ouest), Central Park, New York, NY",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Accès libre ; Sheep Meadow ouverte de mi-avril à mi-octobre environ.",
+   "hours": "Sheep Meadow : printemps-automne, jusqu'au crépuscule",
+   "about": "La grande pelouse « zone de calme » où les New-Yorkais bronzent le samedi, avec vue sur la skyline.",
+   "tags": [
+    "Central Park",
+    "Pique-nique",
+    "Wifi",
+    "Été",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [
+    "Printemps",
+    "Été"
+   ],
+   "verification": "Vérifié le 9 déc. 2026 (NYC Parks, centralpark.com)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://www.nycgovparks.org/parks/central-park/facilities/wifi",
+    "https://centralpark.com/blog/best-spot-work-central-park"
+   ],
+   "_enrich": [
+    null,
+    "Central Park",
+    null,
+    [
+     40.7716,
+     -73.975
+    ]
+   ],
+   "category": "Balades & Plages",
+   "url": ""
+  },
+  {
+   "id": "r308",
+   "name": "Central Park sud : The Pond, Hallett Nature Sanctuary et Wollman Rink",
+   "zone": "Midtown",
+   "address": "Hallett Nature Sanctuary, près de la 5th Ave & E 60th St, Central Park, New York, NY",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Sanctuaire en accès libre aux heures d'ouverture (variables selon la saison).",
+   "hours": "Hallett : ouvert tous les jours, horaires sur centralparknyc.org",
+   "about": "Un sanctuaire de nature caché à deux pas de la 5e Avenue, fermé au public de 1934 à 2016.",
+   "tags": [
+    "Central Park",
+    "Nature",
+    "Patin à glace",
+    "Hiver",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 9 déc. 2026 (Central Park Conservancy)",
+   "toConfirm": true,
+   "rating": "",
+   "sources": [
+    "https://www.centralparknyc.org/locations/hallett-nature-sanctuary",
+    "https://www.nycgovparks.org/parks/central-park/facilities/wifi"
+   ],
+   "_enrich": [
+    null,
+    "Central Park",
+    null,
+    [
+     40.7664,
+     -73.9744
+    ]
+   ],
+   "category": "Balades & Plages",
+   "url": ""
+  },
+  {
+   "id": "r309",
+   "name": "Carl Schurz Park et la promenade John Finley (pique-nique au bord de l'East River)",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "East End Ave & E 86th St, New York, NY 10028",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Accès libre.",
+   "hours": "Tous les jours, 6h-1h",
+   "about": "Le parc de quartier chéri de l'Upper East Side, au bord de l'eau, à 15 minutes de la 103 St.",
+   "tags": [
+    "Pique-nique",
+    "Bord de l'eau",
+    "Calme",
+    "Gratuit",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 9 déc. 2026 (NYC Parks)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "Google Maps, fiche du lieu (9 déc. 2026)"
+   ],
+   "_enrich": [
+    null,
+    "Pique-nique",
+    null,
+    [
+     40.7751,
+     -73.9437
+    ]
+   ],
+   "category": "Balades & Plages",
+   "url": ""
+  },
+  {
+   "id": "r310",
+   "name": "Fort Tryon Park, Heather Garden et The Met Cloisters",
+   "zone": "Harlem & Bronx",
+   "address": "Fort Tryon Park, Margaret Corbin Dr, New York, NY 10040",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Parc libre ; The Met Cloisters : tarif libre pour les résidents de l'État de New York (minimum 1 centime, justificatif d'adresse).",
+   "hours": "Parc 6h-1h ; Cloisters 10h-16h30, fermé le mercredi",
+   "about": "Le plus beau pique-nique de Manhattan : jardin de bruyères, falaises sur l'Hudson et cloître médiéval.",
+   "tags": [
+    "Pique-nique",
+    "Vue",
+    "Jardin",
+    "Musée",
+    "Automne",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [
+    "Printemps",
+    "Automne"
+   ],
+   "verification": "Vérifié le 9 déc. 2026 (Met Museum, Time Out)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://www.metmuseum.org/en/plan-your-visit/met-cloisters",
+    "https://www.timeout.com/newyork/things-to-do/the-best-picnic-spots-in-nyc"
+   ],
+   "_enrich": [
+    null,
+    "Pique-nique",
+    null,
+    [
+     40.862,
+     -73.932
+    ]
+   ],
+   "category": "Balades & Plages",
+   "url": ""
+  },
+  {
+   "id": "r311",
+   "name": "Brooklyn Bridge Park (pelouses face à la skyline)",
+   "zone": "Brooklyn",
+   "address": "Pier 1, 102 Furman St, Brooklyn, NY 11201",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Accès libre.",
+   "hours": "Tous les jours, 6h-1h",
+   "about": "Pique-niquer sur les pelouses du Pier 1 avec Manhattan et le pont de Brooklyn en face.",
+   "tags": [
+    "Pique-nique",
+    "Vue",
+    "Coucher de soleil",
+    "Gratuit",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 9 déc. 2026 (Brooklyn Bridge Park)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "Google Maps, fiche du lieu (9 déc. 2026)"
+   ],
+   "_enrich": [
+    null,
+    "Pique-nique",
+    null,
+    [
+     40.702,
+     -73.9965
+    ]
+   ],
+   "category": "Balades & Plages",
+   "url": ""
+  },
+  {
+   "id": "r312",
+   "name": "Prospect Park : le Long Meadow",
+   "zone": "Brooklyn",
+   "address": "Long Meadow, Prospect Park (entrée Grand Army Plaza), Brooklyn, NY 11215",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Accès libre.",
+   "hours": "Tous les jours, 5h-1h",
+   "about": "La plus longue prairie des parcs new-yorkais (1,5 km), le Central Park des Brooklynites, en moins bondé.",
+   "tags": [
+    "Pique-nique",
+    "Grand parc",
+    "Concerts gratuits",
+    "Gratuit",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 9 déc. 2026 (Prospect Park Alliance, Time Out)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "Google Maps, fiche du lieu (9 déc. 2026)",
+    "https://www.timeout.com/newyork/things-to-do/the-best-picnic-spots-in-nyc"
+   ],
+   "_enrich": [
+    null,
+    "Pique-nique",
+    null,
+    [
+     40.665,
+     -73.9715
+    ]
+   ],
+   "category": "Balades & Plages",
+   "url": ""
+  },
+  {
+   "id": "r313",
+   "name": "Wave Hill (jardins sur l'Hudson, Bronx)",
+   "zone": "Harlem & Bronx",
+   "address": "4900 Independence Ave, Bronx, NY 10471",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Billets à l'entrée ; gratuit le jeudi toute la journée.",
+   "hours": "Mar-dim 10h-16h30 (hiver), fermé le lundi",
+   "about": "Un domaine à jardins au-dessus de l'Hudson, avec chaises Adirondack face aux falaises des Palisades.",
+   "tags": [
+    "Pique-nique",
+    "Jardin",
+    "Vue",
+    "Calme",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 9 déc. 2026 (wavehill.org)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://www.wavehill.org/visit"
+   ],
+   "_enrich": [
+    null,
+    "Pique-nique",
+    null,
+    [
+     40.8986,
+     -73.9116
+    ]
+   ],
+   "category": "Balades & Plages",
+   "url": ""
+  },
+  {
+   "id": "r314",
+   "name": "Domino Park (Williamsburg, au bord de l'East River)",
+   "zone": "Brooklyn",
+   "address": "15 River St, Brooklyn, NY 11249",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Accès libre.",
+   "hours": "Tous les jours, 6h-23h environ",
+   "about": "Un parc aménagé dans l'ancienne raffinerie de sucre Domino, avec vue sur le pont de Williamsburg.",
+   "tags": [
+    "Pique-nique",
+    "Vue",
+    "Coucher de soleil",
+    "Gratuit",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 9 déc. 2026 (Domino Park)",
+   "toConfirm": true,
+   "rating": "",
+   "sources": [
+    "Google Maps, fiche du lieu (9 déc. 2026)"
+   ],
+   "_enrich": [
+    null,
+    "Pique-nique",
+    null,
+    [
+     40.7144,
+     -73.9686
+    ]
+   ],
+   "category": "Balades & Plages",
+   "url": ""
+  },
+  {
+   "id": "r315",
+   "name": "Mount Neboh Baptist Church (gospel à Harlem, sans groupes de touristes)",
+   "zone": "Harlem & Bronx",
+   "address": "1883 Adam Clayton Powell Jr Blvd (114th St), New York, NY 10026",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Sans réservation. Assister au culte en entier (souvent 2 h), tenue soignée (ni short ni casquette), pas de photos ni de vidéos, un petit don à la quête.",
+   "hours": "Culte le dimanche à 9h30 (école du dimanche 8h30)",
+   "about": "Une église de quartier, chorale Mount Neboh Mass Choir, recommandée par les locaux pour son accueil.",
+   "tags": [
+    "Gospel",
+    "Dimanche",
+    "Harlem",
+    "Gratuit",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 9 déc. 2026 sur Google Maps et mountnebohharlem.org",
+   "toConfirm": false,
+   "rating": "4,4/5 sur Google (212 avis), relevé le 9 déc. 2026",
+   "sources": [
+    "https://mountnebohharlem.org",
+    "https://www.spottedbylocals.com/newyork/gospel-music"
+   ],
+   "_enrich": [
+    null,
+    "Gospel (culte du dimanche)",
+    null,
+    [
+     40.80185,
+     -73.95301
+    ]
+   ],
+   "category": "Danse & Musique",
+   "url": ""
+  },
+  {
+   "id": "r316",
+   "name": "Canaan Baptist Church of Christ (gospel, 116th St)",
+   "zone": "Harlem & Bronx",
+   "address": "132 W 116th St, New York, NY 10026",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Sans réservation. Assister au culte en entier (souvent 2 h), tenue soignée (ni short ni casquette), pas de photos ni de vidéos, un petit don à la quête.",
+   "hours": "Culte le dimanche (horaires sur canaanbaptistcoc.org : 11h en général, 10h l'été)",
+   "about": "Une grande église historique de Harlem, moins connue des tour-opérateurs qu'Abyssinian.",
+   "tags": [
+    "Gospel",
+    "Dimanche",
+    "Harlem",
+    "Gratuit",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 9 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": true,
+   "rating": "4,4/5 sur Google (510 avis), relevé le 9 déc. 2026",
+   "sources": [
+    "https://freetoursbyfoot.com/where-to-hear-gospel-music-in-new-york-city/",
+    "https://www.spottedbylocals.com/newyork/gospel-music"
+   ],
+   "_enrich": [
+    null,
+    "Gospel (culte du dimanche)",
+    null,
+    [
+     40.80248,
+     -73.95156
+    ]
+   ],
+   "category": "Danse & Musique",
+   "url": ""
+  },
+  {
+   "id": "r317",
+   "name": "Greater Refuge Temple (gospel pentecôtiste, 124th St)",
+   "zone": "Harlem & Bronx",
+   "address": "2081 Adam Clayton Powell Jr Blvd (124th St), New York, NY 10027",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Sans réservation. Assister au culte en entier (souvent 2 h), tenue soignée (ni short ni casquette), pas de photos ni de vidéos, un petit don à la quête.",
+   "hours": "Culte le dimanche à 11h",
+   "about": "Un temple pentecôtiste à la louange très énergique, avec orchestre et chorale.",
+   "tags": [
+    "Gospel",
+    "Dimanche",
+    "Harlem",
+    "Gratuit",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 9 déc. 2026 sur Google Maps et greaterrefugetemple.org",
+   "toConfirm": false,
+   "rating": "4,4/5 sur Google (507 avis), relevé le 9 déc. 2026",
+   "sources": [
+    "https://greaterrefugetemple.org",
+    "https://freetoursbyfoot.com/where-to-hear-gospel-music-in-new-york-city/"
+   ],
+   "_enrich": [
+    null,
+    "Gospel (culte du dimanche)",
+    null,
+    [
+     40.80832,
+     -73.94848
+    ]
+   ],
+   "category": "Danse & Musique",
+   "url": ""
+  },
+  {
+   "id": "r318",
+   "name": "Bethel Gospel Assembly (East Harlem, 120th St)",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "2-26 E 120th St, New York, NY 10035",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Sans réservation. Assister au culte en entier (souvent 2 h), tenue soignée (ni short ni casquette), pas de photos ni de vidéos, un petit don à la quête.",
+   "hours": "Culte le dimanche matin (vers 10h15, à vérifier sur le site)",
+   "about": "L'église gospel la plus proche de la 103 St, connue pour sa chorale et son accueil multiculturel.",
+   "tags": [
+    "Gospel",
+    "Dimanche",
+    "East Harlem",
+    "Gratuit",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 9 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": true,
+   "rating": "4,5/5 sur Google (1436 avis), relevé le 9 déc. 2026",
+   "sources": [
+    "https://freetoursbyfoot.com/where-to-hear-gospel-music-in-new-york-city/"
+   ],
+   "_enrich": [
+    null,
+    "Gospel (culte du dimanche)",
+    null,
+    [
+     40.80256,
+     -73.94376
+    ]
+   ],
+   "category": "Danse & Musique",
+   "url": ""
+  },
+  {
+   "id": "r319",
+   "name": "Brooklyn Tabernacle (la chorale aux Grammy Awards)",
+   "zone": "Brooklyn",
+   "address": "17 Smith St, Brooklyn, NY 11201",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Sans réservation ; file d'attente possible aux cultes du matin. Assister au culte en entier (souvent 2 h), tenue soignée (ni short ni casquette), pas de photos ni de vidéos, un petit don à la quête.",
+   "hours": "Plusieurs cultes le dimanche (horaires sur brooklyntabernacle.org)",
+   "about": "Une immense église interconfessionnelle dont le chœur de plusieurs centaines de voix est primé aux Grammy Awards.",
+   "tags": [
+    "Gospel",
+    "Dimanche",
+    "Chorale",
+    "Gratuit",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 9 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": true,
+   "rating": "4,8/5 sur Google (2905 avis), relevé le 9 déc. 2026",
+   "sources": [
+    "https://www.brooklyntabernacle.org",
+    "https://freetoursbyfoot.com/where-to-hear-gospel-music-in-new-york-city/"
+   ],
+   "_enrich": [
+    null,
+    "Gospel (culte du dimanche)",
+    null,
+    [
+     40.69079,
+     -73.98741
+    ]
+   ],
+   "category": "Danse & Musique",
+   "url": ""
+  },
+  {
+   "id": "r320",
+   "name": "Comedy Cellar (le club de stand-up mythique)",
+   "zone": "Downtown",
+   "address": "117 MacDougal St, New York, NY 10012",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "gfNote": "Carte de bar (burgers, falafels) : peu d'options GF, manger avant.",
+   "booking": "Réserver en ligne sur comedycellar.com (les places partent vite) ; minimum de 2 consommations.",
+   "hours": "Plusieurs spectacles chaque soir",
+   "about": "La cave de MacDougal Street où les grands noms passent à l'improviste.",
+   "tags": [
+    "Stand-up",
+    "Soirée",
+    "Entre amies",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 9 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,8/5 sur Google (8545 avis), relevé le 9 déc. 2026",
+   "sources": [
+    "https://timeout.com/newyork/comedy/best-comedy-clubs-in-new-york"
+   ],
+   "_enrich": [
+    null,
+    "Stand-up & comédie",
+    null,
+    [
+     40.7302,
+     -74.00056
+    ]
+   ],
+   "category": "Théâtre & Spectacles",
+   "url": ""
+  },
+  {
+   "id": "r321",
+   "name": "Caveat (stand-up « nerd », Lower East Side)",
+   "zone": "Downtown",
+   "address": "21 A Clinton St, New York, NY 10002",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "",
+   "gf": "confirmer",
+   "gfLabel": "À confirmer",
+   "gfNote": "Bar avec petite carte : demander.",
+   "booking": "Billets en ligne (caveat.nyc), prix selon la soirée.",
+   "hours": "Spectacles presque tous les soirs",
+   "about": "Un sous-sol qui mélange comédie, science et quiz : drôle et intelligent, prix doux.",
+   "tags": [
+    "Stand-up",
+    "Soirée",
+    "Original",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 9 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,8/5 sur Google (533 avis), relevé le 9 déc. 2026",
+   "sources": [
+    "https://timeout.com/newyork/comedy/best-comedy-clubs-in-new-york"
+   ],
+   "_enrich": [
+    null,
+    "Stand-up & comédie",
+    null,
+    [
+     40.72074,
+     -73.98443
+    ]
+   ],
+   "category": "Théâtre & Spectacles",
+   "url": ""
+  },
+  {
+   "id": "r322",
+   "name": "The Stand (comédie et restaurant, Gramercy)",
+   "zone": "Downtown",
+   "address": "116 E 16th St, New York, NY 10003",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "",
+   "gf": "confirmer",
+   "gfLabel": "À confirmer",
+   "gfNote": "Restaurant italien au rez-de-chaussée : demander les options sans gluten.",
+   "booking": "Réserver en ligne (thestandnyc.com) ; minimum de consommation.",
+   "hours": "Spectacles chaque soir",
+   "about": "Dîner en haut, stand-up en bas : un club plus confortable que les caves de MacDougal.",
+   "tags": [
+    "Stand-up",
+    "Soirée",
+    "Dîner",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 9 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,4/5 sur Google (1801 avis), relevé le 9 déc. 2026",
+   "sources": [
+    "https://timeout.com/newyork/comedy/best-comedy-clubs-in-new-york"
+   ],
+   "_enrich": [
+    null,
+    "Stand-up & comédie",
+    null,
+    [
+     40.73534,
+     -73.98848
+    ]
+   ],
+   "category": "Théâtre & Spectacles",
+   "url": ""
+  },
+  {
+   "id": "r323",
+   "name": "Brooklyn Comedy Collective (East Williamsburg)",
+   "zone": "Brooklyn",
+   "address": "167 Graham Ave, Brooklyn, NY 11206",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Billets en ligne (brooklyncomedy.com), souvent 5-15 $ ; certains spectacles gratuits.",
+   "hours": "Spectacles presque tous les soirs",
+   "about": "Le repaire de la nouvelle scène comique de Brooklyn : stand-up, impro et sketchs à petit prix.",
+   "tags": [
+    "Stand-up",
+    "Impro",
+    "Petit prix",
+    "Brooklyn",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 9 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,8/5 sur Google (81 avis), relevé le 9 déc. 2026",
+   "sources": [
+    "Google Maps, fiche du lieu (9 déc. 2026)"
+   ],
+   "_enrich": [
+    null,
+    "Stand-up & comédie",
+    null,
+    [
+     40.70772,
+     -73.94362
+    ]
+   ],
+   "category": "Théâtre & Spectacles",
+   "url": ""
+  },
+  {
+   "id": "r324",
+   "name": "QED Astoria (comédie et récits, Queens)",
+   "zone": "Queens & Îles",
+   "address": "27-16 23rd Ave, Astoria, NY 11105",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Billets en ligne (qedastoria.com).",
+   "hours": "Spectacles et ateliers plusieurs soirs par semaine",
+   "about": "Un lieu indépendant tenu par une femme : stand-up, récits, ateliers, ambiance de quartier.",
+   "tags": [
+    "Stand-up",
+    "Récits",
+    "Ateliers",
+    "Queens",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 9 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,7/5 sur Google (263 avis), relevé le 9 déc. 2026",
+   "sources": [
+    "https://timeout.com/newyork/comedy/best-comedy-clubs-in-new-york",
+    "https://qedastoria.com"
+   ],
+   "_enrich": [
+    null,
+    "Stand-up & comédie",
+    null,
+    [
+     40.7756,
+     -73.9149
+    ]
+   ],
+   "category": "Théâtre & Spectacles",
+   "url": ""
+  },
+  {
+   "id": "r325",
+   "name": "The Moth StorySLAM (raconter ou écouter des histoires vraies)",
+   "zone": "Brooklyn",
+   "address": "The Bell House, 149 7th St, Brooklyn, NY 11215",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Billets en ligne sur themoth.org (environ 20 $), mis en vente une semaine avant ; ils partent vite. Entrée 21+ (pièce d'identité demandée).",
+   "hours": "Plusieurs soirées par mois (Brooklyn et Manhattan), portes 19h, début 20h",
+   "about": "Dix inconnus racontent en 5 minutes une histoire vraie sur un thème : l'institution new-yorkaise du récit.",
+   "tags": [
+    "Récits",
+    "Soirée",
+    "Anglais",
+    "Scène ouverte",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 9 déc. 2026 (DoNYC, themoth.org)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://donyc.com/events/2026/12/16/the-moth-storyslam-tickets",
+    "https://themoth.org"
+   ],
+   "_enrich": [
+    null,
+    "Scène ouverte & récits",
+    null,
+    [
+     40.6738,
+     -73.9914
+    ]
+   ],
+   "category": "Théâtre & Spectacles",
+   "url": ""
+  },
+  {
+   "id": "r326",
+   "name": "Slams de poésie du Nuyorican Poets Café",
+   "zone": "Downtown",
+   "address": "Bowery Poetry Club, 308 Bowery, New York, NY 10012",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Billets à l'entrée ou en ligne (nuyorican.org) ; inscription pour slamer via le formulaire du site.",
+   "hours": "Lundi soir (Bowery Slam) ; dernier vendredi du mois (Final Friday Slam, Loisaida Center)",
+   "about": "La maison de la poésie portoricaine de New York, berceau du slam, pendant les travaux de son café.",
+   "tags": [
+    "Poésie",
+    "Slam",
+    "Soirée",
+    "Culture latino",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 9 déc. 2026 (nuyorican.org)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://nuyorican.org/slam"
+   ],
+   "_enrich": [
+    null,
+    "Scène ouverte & récits",
+    null,
+    [
+     40.7254,
+     -73.9917
+    ]
+   ],
+   "category": "Théâtre & Spectacles",
+   "url": ""
+  },
+  {
+   "id": "r327",
+   "name": "Met Opera Rush : l'opéra à 25 $",
+   "zone": "Midtown",
+   "address": "Metropolitan Opera, 30 Lincoln Center Plaza, New York, NY 10023",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Billets « Rush » à 25 $ en ligne uniquement (metopera.org/rush) : à midi pour les soirs de semaine, 4 h avant les matinées, 14h le samedi pour le soir ; 2 billets max par semaine. Se connecter avant l'ouverture.",
+   "hours": "Saison de septembre à mai",
+   "about": "Des places d'orchestre à 25 $ le jour même : le secret des New-Yorkais pour aller au Met.",
+   "tags": [
+    "Opéra",
+    "Petit prix",
+    "Billets",
+    "Lincoln Center",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [
+    "Automne",
+    "Hiver",
+    "Printemps"
+   ],
+   "verification": "Vérifié le 9 déc. 2026 (metopera.org)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://www.metopera.org/Season/Tickets/Rush-Page"
+   ],
+   "_enrich": [
+    null,
+    "Billets & loteries",
+    null,
+    [
+     40.7726,
+     -73.9841
+    ]
+   ],
+   "category": "Théâtre & Spectacles",
+   "url": ""
+  },
+  {
+   "id": "r328",
+   "name": "Kaafi (café pour travailler, Harlem)",
+   "zone": "Harlem & Bronx",
+   "address": "171 Lenox Ave, New York, NY 10026",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "",
+   "gf": "confirmer",
+   "gfLabel": "À confirmer",
+   "gfNote": "Pâtisseries indiennes à base de blé ; boissons (chai, café) sans souci : demander pour le reste.",
+   "booking": "Sans réservation.",
+   "hours": "Tous les jours 7h-22h (Google)",
+   "about": "Chai et café dans un grand espace avec wifi et prises, ouvert jusqu'à 22h.",
+   "tags": [
+    "Travailler",
+    "Wifi",
+    "Prises",
+    "Chai",
+    "Ouvert tard",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 9 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,4/5 sur Google (350 avis), relevé le 9 déc. 2026",
+   "sources": [
+    "https://www.theinfatuation.com/new-york/guides/coffee-shops-nyc-for-doing-work"
+   ],
+   "_enrich": [
+    "Indienne",
+    "Café",
+    "IN",
+    [
+     40.80385,
+     -73.94869
+    ]
+   ],
+   "category": "Travailler",
+   "url": ""
+  },
+  {
+   "id": "r329",
+   "name": "NBHD Brûlée (café-porche pour travailler, Harlem)",
+   "zone": "Harlem & Bronx",
+   "address": "2620 Frederick Douglass Blvd, New York, NY 10030",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "",
+   "gf": "confirmer",
+   "gfLabel": "À confirmer",
+   "gfNote": "Café et thés ; en-cas sucrés et salés : demander.",
+   "booking": "Sans réservation.",
+   "hours": "Tous les jours (horaires sur Google)",
+   "about": "Un café rétro avec prises et une véranda vitrée tout autour : on y travaille au soleil.",
+   "tags": [
+    "Travailler",
+    "Prises",
+    "Véranda",
+    "Harlem",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 9 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,6/5 sur Google (514 avis), relevé le 9 déc. 2026",
+   "sources": [
+    "https://www.theinfatuation.com/new-york/guides/coffee-shops-nyc-for-doing-work"
+   ],
+   "_enrich": [
+    null,
+    "Café",
+    null,
+    [
+     40.81942,
+     -73.94411
+    ]
+   ],
+   "category": "Travailler",
+   "url": ""
+  },
+  {
+   "id": "r330",
+   "name": "787 Coffee (West Village, plein de prises)",
+   "zone": "Downtown",
+   "address": "204 W 10th St, New York, NY 10014",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "",
+   "gf": "confirmer",
+   "gfLabel": "À confirmer",
+   "gfNote": "Café portoricain ; petits gâteaux : demander.",
+   "booking": "Sans réservation.",
+   "hours": "Tous les jours 7h-18h environ",
+   "about": "Café portoricain cultivé par la marque elle-même, wifi fiable et beaucoup de prises.",
+   "tags": [
+    "Travailler",
+    "Wifi",
+    "Prises",
+    "West Village",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 9 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,9/5 sur Google (5013 avis), relevé le 9 déc. 2026",
+   "sources": [
+    "https://www.halfhalftravel.com/travel-guides/laptop-friendly-cafes-in-manhattan.html"
+   ],
+   "_enrich": [
+    "Portoricaine",
+    "Café",
+    null,
+    [
+     40.73395,
+     -74.00399
+    ]
+   ],
+   "category": "Travailler",
+   "url": ""
+  },
+  {
+   "id": "r331",
+   "name": "Variety Coffee Roasters (Chelsea)",
+   "zone": "Midtown",
+   "address": "261 7th Ave, New York, NY 10001",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "",
+   "gf": "confirmer",
+   "gfLabel": "À confirmer",
+   "gfNote": "Café ; viennoiseries non GF.",
+   "booking": "Sans réservation.",
+   "hours": "Tous les jours (horaires sur Google)",
+   "about": "Une institution du café de spécialité new-yorkais, prises et wifi gratuit.",
+   "tags": [
+    "Travailler",
+    "Wifi",
+    "Prises",
+    "Chelsea",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 9 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,4/5 sur Google (976 avis), relevé le 9 déc. 2026",
+   "sources": [
+    "https://www.halfhalftravel.com/travel-guides/laptop-friendly-cafes-in-manhattan.html"
+   ],
+   "_enrich": [
+    null,
+    "Café",
+    null,
+    [
+     40.74522,
+     -73.99453
+    ]
+   ],
+   "category": "Travailler",
+   "url": ""
+  },
+  {
+   "id": "r332",
+   "name": "Conwell Coffee & Cocktail Hall (Financial District)",
+   "zone": "Downtown",
+   "address": "6 Hanover St, New York, NY 10005",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "",
+   "gf": "confirmer",
+   "gfLabel": "À confirmer",
+   "gfNote": "Café le jour, bar le soir : demander pour la petite carte.",
+   "booking": "Places réservables sur Resy (pratique pour une journée de travail).",
+   "hours": "Tous les jours (horaires sur Google)",
+   "about": "Un grand hall avec canapés, wifi et prises : le bureau rêvé, qui devient bar à cocktails le soir.",
+   "tags": [
+    "Travailler",
+    "Wifi",
+    "Prises",
+    "Réservable",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 9 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,3/5 sur Google (1022 avis), relevé le 9 déc. 2026",
+   "sources": [
+    "https://www.theinfatuation.com/new-york/guides/coffee-shops-nyc-for-doing-work"
+   ],
+   "_enrich": [
+    null,
+    "Café",
+    null,
+    [
+     40.70544,
+     -74.00914
+    ]
+   ],
+   "category": "Travailler",
+   "url": ""
+  },
+  {
+   "id": "r333",
+   "name": "Stavros Niarchos Foundation Library (SNFL, la bibliothèque-bureau)",
+   "zone": "Midtown",
+   "address": "455 5th Ave (40th St), New York, NY 10016",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Accès libre et gratuit ; carte NYPL gratuite pour emprunter.",
+   "hours": "Lun-jeu 8h-21h, ven 8h-20h, sam 10h-18h, fermé le dimanche",
+   "about": "La grande bibliothèque moderne de Midtown : wifi, tables de travail et terrasse sur le toit gratuite.",
+   "tags": [
+    "Travailler",
+    "Wifi",
+    "Gratuit",
+    "Rooftop",
+    "Bibliothèque",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 9 déc. 2026 (nypl.org)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://www.nypl.org/snfl"
+   ],
+   "_enrich": [
+    null,
+    "Bibliothèque",
+    null,
+    [
+     40.752,
+     -73.9814
+    ]
+   ],
+   "category": "Travailler",
+   "url": ""
+  },
+  {
+   "id": "r334",
+   "name": "Nook (café-bar pour travailler, Bushwick)",
+   "zone": "Brooklyn",
+   "address": "45 Irving Ave, Brooklyn, NY 11237",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "",
+   "gf": "confirmer",
+   "gfLabel": "À confirmer",
+   "gfNote": "Tartines et sandwichs : demander une option sans gluten.",
+   "booking": "Sans réservation.",
+   "hours": "Tous les jours (horaires sur Google)",
+   "about": "Des recoins avec canapés, une grande table commune et des prises en nombre : le bureau des Brooklynites.",
+   "tags": [
+    "Travailler",
+    "Wifi",
+    "Prises",
+    "Brooklyn",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 9 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,6/5 sur Google (721 avis), relevé le 9 déc. 2026",
+   "sources": [
+    "https://wfhishnyc.substack.com/p/review-nook",
+    "https://www.bkmag.com/2024/01/01/the-best-brooklyn-cafes-for-working-remotely-in-2024/"
+   ],
+   "_enrich": [
+    null,
+    "Café",
+    null,
+    [
+     40.70502,
+     -73.9246
+    ]
+   ],
+   "category": "Travailler",
+   "url": ""
+  },
+  {
+   "id": "r335",
+   "name": "Russian & Turkish Baths (bains de l'East Village depuis 1892)",
+   "zone": "Downtown",
+   "address": "268 E 10th St, New York, NY 10009",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Sans réservation ; maillot obligatoire aux horaires mixtes. Horaires mixtes et non mixtes : vérifier sur russianturkishbaths.com.",
+   "hours": "Tous les jours (horaires variables selon les créneaux)",
+   "about": "Le bain de vapeur « Russian room », le bassin glacé et la soupe au bortsch : un rituel très new-yorkais.",
+   "tags": [
+    "Bains",
+    "Sauna",
+    "Hiver",
+    "Original",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [
+    "Hiver"
+   ],
+   "verification": "Vérifié le 9 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,2/5 sur Google (760 avis), relevé le 9 déc. 2026",
+   "sources": [
+    "https://www.timeout.com/newyork/spas/russian-turkish-baths",
+    "https://en.wikipedia.org/wiki/Russian_%26_Turkish_Baths"
+   ],
+   "_enrich": [
+    null,
+    "Spa & piscine",
+    null,
+    [
+     40.72823,
+     -73.98359
+    ]
+   ],
+   "category": "Spas & Piscines",
+   "url": ""
+  },
+  {
+   "id": "r336",
+   "name": "Grand Bazaar NYC (marché aux puces du dimanche, Upper West Side)",
+   "zone": "Midtown",
+   "address": "100 W 77th St (Columbus Ave), New York, NY 10024",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Entrée libre.",
+   "hours": "Dimanche 10h-17h, toute l'année",
+   "about": "Le plus ancien marché aux puces de la ville : 150 exposants de vintage, bijoux et déco, au profit des écoles.",
+   "tags": [
+    "Vintage",
+    "Marché aux puces",
+    "Dimanche",
+    "Gratuit",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 9 déc. 2026 (Time Out, nov. 2025)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://www.timeout.com/newyork/things-to-do/grand-bazaar-nyc",
+    "https://www.amny.com/lifestyle/grand-bazaar-nycs-oldest-flea-market-still-thrives"
+   ],
+   "_enrich": [
+    null,
+    "Marché aux puces",
+    null,
+    [
+     40.781,
+     -73.976
+    ]
+   ],
+   "category": "Comme une New-Yorkaise",
+   "url": ""
+  },
+  {
+   "id": "r337",
+   "name": "Union Square Greenmarket (le marché fermier des New-Yorkais)",
+   "zone": "Downtown",
+   "address": "E 17th St & Union Square W, New York, NY 10003",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "gf": "100",
+   "gfLabel": "100 % GF",
+   "gfNote": "Produits bruts de la ferme : légumes, fruits, fromages, œufs, fleurs (pain et pâtisseries contiennent du gluten).",
+   "booking": "Accès libre.",
+   "hours": "Lundi, mercredi, vendredi et samedi, 8h-18h",
+   "about": "Le grand marché de producteurs de la région, quatre jours par semaine, où les chefs font leurs courses.",
+   "tags": [
+    "Marché",
+    "Produits frais",
+    "Fleurs",
+    "Gratuit",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 9 déc. 2026 (GrowNYC)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "Google Maps, fiche du lieu (9 déc. 2026)"
+   ],
+   "_enrich": [
+    null,
+    "Marché & épicerie",
+    null,
+    [
+     40.737,
+     -73.9904
+    ]
+   ],
+   "category": "Comme une New-Yorkaise",
+   "url": ""
+  },
+  {
+   "id": "r338",
+   "name": "Downtown Boathouse : kayak gratuit sur l'Hudson",
+   "zone": "Downtown",
+   "address": "Pier 26, Hudson River Park (N Moore St), New York, NY 10013",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Sans réservation ; gilet et kayak fournis, 20 minutes sur l'eau. Saison suivante annoncée au printemps sur downtownboathouse.org.",
+   "hours": "Week-ends et certains soirs, de fin mai à début octobre",
+   "about": "Pagayer gratuitement sur l'Hudson face à la skyline, avec une association de bénévoles.",
+   "tags": [
+    "Kayak",
+    "Gratuit",
+    "Été",
+    "Sport",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [
+    "Été"
+   ],
+   "verification": "Vérifié le 9 déc. 2026 : fermé pour la saison, réouverture 2027 annoncée (Hudson River Park)",
+   "toConfirm": true,
+   "rating": "",
+   "sources": [
+    "https://hudsonriverpark.org/?p=860",
+    "https://www.timeout.com/newyork/things-to-do/free-kayaking-in-new-york-where-to-kayak-on-the-nyc-waterways"
+   ],
+   "_enrich": [
+    null,
+    "Activité en plein air",
+    null,
+    [
+     40.721,
+     -74.014
+    ]
+   ],
+   "category": "Comme une New-Yorkaise",
+   "url": ""
+  },
+  {
+   "id": "r339",
+   "name": "Abracadabra (déguisements pour Halloween et soirées)",
+   "zone": "Midtown",
+   "address": "19 W 21st St, New York, NY 10010",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Vente sur place ; location de costumes à demander (proposée historiquement, à vérifier par téléphone).",
+   "hours": "Tous les jours (horaires étendus en octobre)",
+   "about": "Le grand magasin de déguisements de Flatiron : costumes, masques, perruques et maquillage.",
+   "tags": [
+    "Déguisements",
+    "Halloween",
+    "Thriller",
+    "Automne",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [
+    "Automne"
+   ],
+   "verification": "Vérifié le 9 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": true,
+   "rating": "4,5/5 sur Google (1235 avis), relevé le 9 déc. 2026",
+   "sources": [
+    "https://www.timeout.com/newyork/shopping/best-halloween-costume-rental-stores",
+    "https://flatironnomad.nyc/history/abracadabra/"
+   ],
+   "_enrich": [
+    null,
+    "Déguisements",
+    null,
+    [
+     40.74093,
+     -73.99188
+    ]
+   ],
+   "category": "Comme une New-Yorkaise",
+   "url": ""
+  },
+  {
+   "id": "r340",
+   "name": "Katz's Delicatessen (le pastrami)",
+   "zone": "Downtown",
+   "address": "205 E Houston St, New York, NY 10002",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "gfNote": "Le pastrami et le corned-beef en assiette (sans pain) et les cornichons sont sans gluten par nature ; pas de pain sans gluten, cuisine non dédiée.",
+   "booking": "Sans réservation ; on garde le ticket remis à l'entrée (à rendre à la sortie).",
+   "hours": "Tous les jours (horaires sur katzsdelicatessen.com)",
+   "about": "La deli de 1888 et son sandwich au pastrami géant : LE passage obligé avec les amis de passage.",
+   "tags": [
+    "Institution",
+    "Pastrami",
+    "Amis de passage",
+    "Lower East Side",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 9 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,5/5 sur Google (57115 avis), relevé le 9 déc. 2026",
+   "sources": [
+    "Google Maps, fiche du lieu (9 déc. 2026)"
+   ],
+   "_enrich": [
+    "Deli juive new-yorkaise",
+    "Restaurant",
+    null,
+    [
+     40.72223,
+     -73.98743
+    ]
+   ],
+   "category": "Restaurants & Cafés",
+   "url": ""
+  },
+  {
+   "id": "r341",
+   "name": "Gray's Papaya (hot-dog et jus de papaye, Upper West Side)",
+   "zone": "Midtown",
+   "address": "2090 Broadway (72nd St), New York, NY 10023",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "gfNote": "Pas de pain sans gluten ; la saucisse seule est à demander (pas de garantie sur les ingrédients).",
+   "booking": "Sans réservation, comptoir debout.",
+   "hours": "Ouvert 24 h/24",
+   "about": "Le hot-dog new-yorkais par excellence, ouvert jour et nuit depuis les années 1970.",
+   "tags": [
+    "Institution",
+    "Hot-dog",
+    "Amis de passage",
+    "Petit prix",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 9 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,2/5 sur Google (6964 avis), relevé le 9 déc. 2026",
+   "sources": [
+    "Google Maps, fiche du lieu (9 déc. 2026)"
+   ],
+   "_enrich": [
+    "Américaine",
+    "Comptoir & street food",
+    null,
+    [
+     40.77839,
+     -73.98157
+    ]
+   ],
+   "category": "Restaurants & Cafés",
+   "url": ""
+  },
+  {
+   "id": "r342",
+   "name": "Nathan's Famous (le hot-dog originel de Coney Island)",
+   "zone": "Brooklyn",
+   "address": "1310 Surf Ave, Brooklyn, NY 11224",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "gfNote": "Pas de pain sans gluten ; frites à vérifier (friteuse partagée).",
+   "booking": "Sans réservation.",
+   "hours": "Tous les jours (horaires sur Google)",
+   "about": "Le stand de 1916 face à la plage, et le concours de hot-dogs du 4 juillet.",
+   "tags": [
+    "Institution",
+    "Hot-dog",
+    "Amis de passage",
+    "Plage",
+    "Été",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [
+    "Été"
+   ],
+   "verification": "Vérifié le 9 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,3/5 sur Google (15873 avis), relevé le 9 déc. 2026",
+   "sources": [
+    "Google Maps, fiche du lieu (9 déc. 2026)"
+   ],
+   "_enrich": [
+    "Américaine",
+    "Comptoir & street food",
+    null,
+    [
+     40.57527,
+     -73.98148
+    ]
+   ],
+   "category": "Restaurants & Cafés",
+   "url": ""
+  },
+  {
+   "id": "r343",
+   "name": "Barney Greengrass (« The Sturgeon King », Upper West Side)",
+   "zone": "Midtown",
+   "address": "541 Amsterdam Ave (86th St), New York, NY 10024",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "",
+   "gf": "confirmer",
+   "gfLabel": "À confirmer",
+   "gfNote": "Poissons fumés, œufs brouillés au saumon et salades : sans gluten par nature si l'on renonce au bagel ; demander.",
+   "booking": "Sans réservation ; espèces seulement selon Google (cartes non acceptées).",
+   "hours": "Mar-dim, petit-déjeuner et déjeuner",
+   "about": "La deli juive de 1908 pour un brunch de saumon fumé et d'esturgeon, décor inchangé.",
+   "tags": [
+    "Institution",
+    "Brunch",
+    "Saumon fumé",
+    "Amis de passage",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 9 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,4/5 sur Google (1721 avis), relevé le 9 déc. 2026",
+   "sources": [
+    "Google Maps, fiche du lieu (9 déc. 2026)"
+   ],
+   "_enrich": [
+    "Deli juive new-yorkaise",
+    "Restaurant",
+    null,
+    [
+     40.78797,
+     -73.97457
+    ]
+   ],
+   "category": "Restaurants & Cafés",
+   "url": ""
+  },
+  {
+   "id": "r344",
+   "name": "Sylvia's (la reine de la soul food, Harlem)",
+   "zone": "Harlem & Bronx",
+   "address": "328 Malcolm X Blvd, New York, NY 10027",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "",
+   "gf": "confirmer",
+   "gfLabel": "À confirmer",
+   "gfNote": "Poulet frit et gaufres panés ; grillades, chou kale, patates douces et riz : à confirmer avec le serveur.",
+   "booking": "Réservation conseillée le dimanche (gospel brunch).",
+   "hours": "Tous les jours (horaires sur Google)",
+   "about": "Le restaurant emblématique de Harlem depuis 1962 : poulet frit, chou kale et ambiance de famille.",
+   "tags": [
+    "Institution",
+    "Soul food",
+    "Harlem",
+    "Amis de passage",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 9 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": true,
+   "rating": "4,3/5 sur Google (9214 avis), relevé le 9 déc. 2026",
+   "sources": [
+    "Google Maps, fiche du lieu (9 déc. 2026)"
+   ],
+   "_enrich": [
+    "Soul food",
+    "Restaurant",
+    null,
+    [
+     40.80864,
+     -73.94448
+    ]
+   ],
+   "category": "Restaurants & Cafés",
+   "url": ""
+  },
+  {
+   "id": "r345",
+   "name": "Joe's Pizza (la part de pizza new-yorkaise, Carmine St)",
+   "zone": "Downtown",
+   "address": "7 Carmine St, New York, NY 10014",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "gfNote": "Pas de pâte sans gluten.",
+   "booking": "Sans réservation, au comptoir.",
+   "hours": "Tous les jours jusque tard",
+   "about": "La part de pizza « classique » depuis 1975, pliée en deux et mangée sur le trottoir.",
+   "tags": [
+    "Institution",
+    "Pizza",
+    "Amis de passage",
+    "Petit prix",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 9 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,4/5 sur Google (10852 avis), relevé le 9 déc. 2026",
+   "sources": [
+    "Google Maps, fiche du lieu (9 déc. 2026)"
+   ],
+   "_enrich": [
+    "Italo-américaine",
+    "Comptoir & street food",
+    null,
+    [
+     40.73066,
+     -74.00217
+    ]
+   ],
+   "category": "Restaurants & Cafés",
+   "url": ""
+  },
+  {
+   "id": "r346",
+   "name": "Junior's (le cheesecake de Brooklyn)",
+   "zone": "Brooklyn",
+   "address": "386 Flatbush Ave Ext, Brooklyn, NY 11201",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "gfNote": "Cheesecake sur base de génoise : pas de version sans gluten confirmée ; plats salés à demander.",
+   "booking": "Sans réservation.",
+   "hours": "Tous les jours (horaires sur Google)",
+   "about": "Le cheesecake new-yorkais de référence, dans un diner de 1950 à Downtown Brooklyn.",
+   "tags": [
+    "Institution",
+    "Cheesecake",
+    "Diner",
+    "Amis de passage",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 9 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,4/5 sur Google (13277 avis), relevé le 9 déc. 2026",
+   "sources": [
+    "Google Maps, fiche du lieu (9 déc. 2026)"
+   ],
+   "_enrich": [
+    "Américaine",
+    "Restaurant",
+    null,
+    [
+     40.69015,
+     -73.98187
+    ]
+   ],
+   "category": "Restaurants & Cafés",
+   "url": ""
+  },
+  {
+   "id": "r347",
+   "name": "Shu Jiao Fu Zhou (raviolis à petit prix, Eldridge St)",
+   "zone": "Downtown",
+   "address": "118 Eldridge St, New York, NY 10002",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "gfNote": "Raviolis et nouilles au blé : pas d'option sans gluten.",
+   "booking": "Sans réservation ; espèces conseillées.",
+   "hours": "Tous les jours (horaires sur Google)",
+   "about": "Raviolis faits main du Fujian pour quelques dollars, dans une salle de cantine de Chinatown.",
+   "tags": [
+    "Raviolis",
+    "Petit prix",
+    "Chinatown",
+    "Amis de passage",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 9 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,6/5 sur Google (3414 avis), relevé le 9 déc. 2026",
+   "sources": [
+    "Google Maps, fiche du lieu (9 déc. 2026)"
+   ],
+   "_enrich": [
+    "Chinoise",
+    "Restaurant",
+    "CN",
+    [
+     40.71741,
+     -73.99209
+    ]
+   ],
+   "category": "Restaurants & Cafés",
+   "url": ""
+  },
+  {
+   "id": "r348",
+   "name": "The Butcher's Daughter (brunch végétal, Nolita)",
+   "zone": "Downtown",
+   "address": "19 Kenmare St, New York, NY 10012",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "gfNote": "Cuisine non dédiée, mais une grande partie de la carte est naturellement sans gluten (bowls, œufs, carbonara de courgettes) et l'équipe fait attention à la contamination (Gluten Free Guidebook).",
+   "booking": "Réservation conseillée le week-end (Resy/OpenTable).",
+   "hours": "Tous les jours, brunch le week-end",
+   "about": "Le brunch « végétal et joli » de Nolita : bowls, jus pressés et lumière du matin.",
+   "tags": [
+    "Brunch",
+    "Végétarien",
+    "Jus",
+    "Nolita",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 9 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,0/5 sur Google (2231 avis), relevé le 9 déc. 2026",
+   "sources": [
+    "https://glutenfreeguidebook.substack.com/p/meeting-the-butchers-daughter",
+    "https://www.opentable.com/r/the-butchers-daughter-nolita-new-york"
+   ],
+   "_enrich": [
+    "Végétarienne",
+    "Restaurant",
+    null,
+    [
+     40.72067,
+     -73.99471
+    ]
+   ],
+   "category": "Restaurants & Cafés",
+   "url": ""
+  },
+  {
+   "id": "r349",
+   "name": "The Edge Harlem (brunch jamaïcain-britannique, Hamilton Heights)",
+   "zone": "Harlem & Bronx",
+   "address": "101 Edgecombe Ave, New York, NY 10030",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "",
+   "gf": "confirmer",
+   "gfLabel": "À confirmer",
+   "gfNote": "Poulet jerk, riz et pois, plantains : souvent sans gluten par nature ; demander pour les marinades.",
+   "booking": "Réservation possible en ligne.",
+   "hours": "Tous les jours, brunch tous les jours",
+   "about": "Le petit resto de deux sœurs anglo-jamaïcaines : brunch tous les jours, comme chez des amies.",
+   "tags": [
+    "Brunch",
+    "Jamaïque",
+    "Harlem",
+    "Cosy",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 9 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": true,
+   "rating": "4,5/5 sur Google (1590 avis), relevé le 9 déc. 2026",
+   "sources": [
+    "https://theinfatuation.com/new-york/reviews/the-edge",
+    "https://www.nyctourism.com/places/the-edge-harlem"
+   ],
+   "_enrich": [
+    "Jamaïcaine",
+    "Restaurant",
+    null,
+    [
+     40.81989,
+     -73.94611
+    ]
+   ],
+   "category": "Restaurants & Cafés",
+   "url": ""
+  },
+  {
+   "id": "r350",
+   "name": "Café Colette (bistrot de quartier, Williamsburg)",
+   "zone": "Brooklyn",
+   "address": "79 Berry St, Brooklyn, NY 11249",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "",
+   "gf": "confirmer",
+   "gfLabel": "À confirmer",
+   "gfNote": "Carte de saison : demander les plats sans gluten.",
+   "booking": "Réservation conseillée le week-end.",
+   "hours": "Tous les jours, brunch le week-end",
+   "about": "Un bistrot lumineux et décontracté de Williamsburg, adoré pour son brunch et son patio.",
+   "tags": [
+    "Brunch",
+    "Bistrot",
+    "Brooklyn",
+    "Patio",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 9 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": true,
+   "rating": "4,4/5 sur Google (1235 avis), relevé le 9 déc. 2026",
+   "sources": [
+    "Google Maps, fiche du lieu (9 déc. 2026)"
+   ],
+   "_enrich": [
+    "Américaine",
+    "Restaurant",
+    null,
+    [
+     40.71975,
+     -73.95761
+    ]
+   ],
+   "category": "Restaurants & Cafés",
+   "url": ""
   }
  ],
  "patches": {
@@ -2795,7 +5047,11 @@
    "rating": "4,6/5 sur Google (3765 avis), relevé le 9 déc. 2026",
    "hours": "Cafe (127 Orchard St) : Lun-jeu 8h30-15h30 ; ven-dim 8h30-16h30 ; autres adresses : voir Google Maps (Google Maps, 9 déc. 2026)",
    "verification": "Vérifié sur Google Maps le 9 déc. 2026 : ouvert, horaires et note",
-   "toConfirm": false
+   "toConfirm": false,
+   "tags_add": [
+    "Institution",
+    "Amis de passage"
+   ]
   },
   "r096": {
    "rating": "Kalustyan's 4,7/5 sur Google (1741 avis), relevé le 7 déc. 2026"

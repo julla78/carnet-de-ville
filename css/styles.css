@@ -512,16 +512,19 @@ body::before{height:calc(6px + var(--safe-top));border-radius:0 0 12px 12px}
 .news__name{font-weight:600}
 .news__detail{font-size:.85rem;color:var(--ink-soft)}
 
-/* Playlist repliée sous le Boost (v2.3.0) */
-.boost .playlist { margin: 14px 0 0; text-align: left; background: transparent; color: inherit; border-color: currentColor; padding: 10px 12px; }
-.playlist summary { cursor: pointer; font-weight: 700; }
-.playlist .link-list { max-height: 60vh; overflow-y: auto; gap: 10px; }
-.playlist .link-list span { white-space: normal; overflow: visible; }
-.playlist__links { margin: 2px 0 0; font-size: .82rem; }
-
 /* Paroles dans le Boost (v2.4.0) : cadre Genius sur fond blanc, lisible. */
 .lyrics { margin: 10px 0 4px; }
 .lyrics__frame { display: block; width: 100%; height: 0; border: 0; background: #fff; border-radius: 6px; }
 .lyrics.is-ready .lyrics__frame { max-height: 55vh; }
 .lyrics.is-ready .lyrics__wait { display: none; }
 .boost a.btn { color: var(--ink); text-decoration: none; }
+
+/* Balades : conseil de saison */
+.walk-season { margin: 8px 0; font-size: .92rem; line-height: 1.45; }
+.walk-season b { display: inline-block; background: #FFE1EC; color: #B5175E; border-radius: 999px; padding: 3px 10px; margin-right: 6px; font-size: .74rem; text-transform: uppercase; letter-spacing: .08em; }
+/* Boost v2.6.1 : encadré compact avant le 1er tirage ; bouton d'écoute distinct du tirage. */
+.boost__body.is-empty { display: none; }
+.boost__listen { margin: 10px 0 4px; }
+.boost a.btn--listen, .boost .btn--listen, .btn--listen { background: #fff; color: #B3135F; border: 2px solid #fff; font-weight: 700; }
+.boost .btn--listen:hover { background: transparent; color: #fff; }
+.boost .linklike { color: #FFD1B3; }

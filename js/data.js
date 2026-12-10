@@ -30,7 +30,7 @@ export async function loadReference() {
 export const ZONES = ["East Harlem & UES (103 St)", "Harlem & Bronx", "Midtown", "Downtown", "Brooklyn", "Queens & Îles"];
 export const CATEGORIES = [
   "Restaurants & Cafés", "Travailler", "Danse & Musique", "Musées & Art", "Théâtre & Spectacles",
-  "Cours & Ateliers", "Balades & Plages", "Spas & Piscines", "Courses & Monde", "Librairies, Papeterie & Cadeaux",
+  "Cours & Ateliers", "Balades & Plages", "Spas & Piscines", "Courses & Monde", "Librairies, Papeterie & Cadeaux", "Comme une New-Yorkaise",
 ];
 export const SEASONS = ["Printemps", "Été", "Automne", "Hiver"];
 /** Ce que sert un lieu (un même lieu peut tout faire : brunch, café et resto). */
