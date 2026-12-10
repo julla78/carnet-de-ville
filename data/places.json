@@ -1,6 +1,6 @@
 {
  "source": "xlsx",
- "count": 314,
+ "count": 362,
  "places": [
   {
    "id": "r001",
@@ -9351,7 +9351,7 @@
    "gfLabel": "Sans objet",
    "gfNote": "",
    "booking": "Patinoire : billets sur daviscenter.centralparknyc.org ; location de patins 10 $.",
-   "hours": "Davis Center ouvert tous les jours ; patinoire en hiver (horaires sur le site)",
+   "hours": "Davis Center ouvert tous les jours ; patinoire l'hiver, piscine gratuite l'été (retour à l'été 2027)",
    "about": "Le coin le plus sauvage et le moins touristique du parc, à 10 minutes à pied de la 103 St.",
    "tags": [
     "Central Park",
@@ -9384,7 +9384,7 @@
    ],
    "walk103": 13,
    "shelter": "dehors",
-   "desc": "Le Harlem Meer, un lac bordé de saules où l'on pêche (pêche « no kill », cannes prêtées au Davis Center en saison), et le nouveau Davis Center : en hiver, la patinoire Gottesman (adultes 10 $ en heures pleines, 5 $ en heures creuses), bien moins bondée que Wollman. Juste à l'ouest, les North Woods : le Loch, la Ravine et leurs petites cascades, un vrai sous-bois en pleine ville. Le Conservatory Garden (105th St) est à deux pas. Prévoir : la piscine estivale du Davis Center est annoncée fermée en 2026, à revérifier pour 2027."
+   "desc": "Le Harlem Meer, un lac bordé de saules où l'on pêche (pêche « no kill », cannes prêtées au Davis Center en saison), et le nouveau Davis Center : en hiver, la patinoire Gottesman (adultes 10 $ en heures pleines, 5 $ en heures creuses), bien moins bondée que Wollman. Juste à l'ouest, les North Woods : le Loch, la Ravine et leurs petites cascades, un vrai sous-bois en pleine ville. Le Conservatory Garden (105th St) est à deux pas. L'été, le Davis Center devient la piscine Gottesman, gratuite (NYC Parks) : fermée pour la saison, elle rouvre à l'été 2027."
   },
   {
    "id": "r303",
@@ -9501,8 +9501,8 @@
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "",
-   "booking": "Barques sans réservation au Boathouse (25 $ l'heure en 2025, espèces ou carte).",
-   "hours": "Barques d'avril à novembre, 10h au coucher du soleil (selon la météo)",
+   "booking": "Barques sans réservation au Boathouse : 25 $ l'heure du lundi au jeudi, 30 $ du vendredi au dimanche ; carte bancaire seulement, pas d'espèces.",
+   "hours": "Barques tous les jours d'avril à novembre, 10h-18h30 (selon la météo)",
    "about": "Ramer sur le lac sous Bow Bridge, puis se perdre dans les sentiers de la Ramble.",
    "tags": [
     "Central Park",
@@ -9518,8 +9518,8 @@
     "Été",
     "Automne"
    ],
-   "verification": "Vérifié le 9 déc. 2026 (Patch, Central Park Conservancy)",
-   "toConfirm": true,
+   "verification": "Revérifié le 10 déc. 2026 : tarifs 2026 (Nomad Lawyer, oct. 2026 ; Central Park Conservancy)",
+   "toConfirm": false,
    "rating": "",
    "sources": [
     "https://patch.com/new-york/central-park/heres-when-rowboat-rentals-return-central-park",
@@ -9540,7 +9540,7 @@
    ],
    "walk103": null,
    "shelter": "dehors",
-   "desc": "Le Lac et ses barques en bois (tarif 2025 : 25 $ l'heure, jusqu'à 4 personnes), avec vue sur Bow Bridge et les tours du Central Park West : la scène de film classique, que les New-Yorkais font aussi. La Ramble, juste au nord, est un labyrinthe boisé de 15 hectares : c'est l'un des meilleurs spots d'observation d'oiseaux migrateurs du pays (avril-mai et septembre-octobre ; balades avec la NYC Audubon). Prix de la saison 2026-2027 à revérifier."
+   "desc": "Le Lac et ses barques en bois (25 $ l'heure en semaine, 30 $ le week-end en 2026, jusqu'à 4 personnes), avec vue sur Bow Bridge et les tours du Central Park West : la scène de film classique, que les New-Yorkais font aussi. La Ramble, juste au nord, est un labyrinthe boisé de 15 hectares : c'est l'un des meilleurs spots d'observation d'oiseaux migrateurs du pays (avril-mai et septembre-octobre ; balades avec la NYC Audubon)."
   },
   {
    "id": "r306",
@@ -9663,8 +9663,8 @@
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "",
-   "booking": "Sanctuaire en accès libre aux heures d'ouverture (variables selon la saison).",
-   "hours": "Hallett : ouvert tous les jours, horaires sur centralparknyc.org",
+   "booking": "Sanctuaire en accès libre aux heures d'ouverture.",
+   "hours": "Hallett : tous les jours de 10h à 30 min avant le coucher du soleil",
    "about": "Un sanctuaire de nature caché à deux pas de la 5e Avenue, fermé au public de 1934 à 2016.",
    "tags": [
     "Central Park",
@@ -9674,8 +9674,8 @@
     "Bon plan new-yorkais"
    ],
    "seasons": [],
-   "verification": "Vérifié le 9 déc. 2026 (Central Park Conservancy)",
-   "toConfirm": true,
+   "verification": "Revérifié le 10 déc. 2026 : centralparknyc.org (Hallett Nature Sanctuary)",
+   "toConfirm": false,
    "rating": "",
    "sources": [
     "https://www.centralparknyc.org/locations/hallett-nature-sanctuary",
@@ -9916,7 +9916,7 @@
    "gfLabel": "Sans objet",
    "gfNote": "",
    "booking": "Billets à l'entrée ; gratuit le jeudi toute la journée.",
-   "hours": "Mar-dim 10h-16h30 (hiver), fermé le lundi",
+   "hours": "Mar-dim 10h-16h30 l'hiver (17h30 le reste de l'année), fermé le lundi",
    "about": "Un domaine à jardins au-dessus de l'Hudson, avec chaises Adirondack face aux falaises des Palisades.",
    "tags": [
     "Pique-nique",
@@ -9926,7 +9926,7 @@
     "Bon plan new-yorkais"
    ],
    "seasons": [],
-   "verification": "Vérifié le 9 déc. 2026 (wavehill.org)",
+   "verification": "Revérifié le 10 déc. 2026 : wavehill.org (Know Before You Go)",
    "toConfirm": false,
    "rating": "",
    "sources": [
@@ -9947,45 +9947,7 @@
    ],
    "walk103": null,
    "shelter": "dehors",
-   "openHours": {
-    "1": [
-     [
-      600,
-      990
-     ]
-    ],
-    "2": [
-     [
-      600,
-      990
-     ]
-    ],
-    "3": [
-     [
-      600,
-      990
-     ]
-    ],
-    "4": [
-     [
-      600,
-      990
-     ]
-    ],
-    "5": [
-     [
-      600,
-      990
-     ]
-    ],
-    "6": [
-     [
-      600,
-      990
-     ]
-    ]
-   },
-   "desc": "Une ancienne propriété privée (Mark Twain et Toscanini y ont vécu) devenue jardin public : jardins de fleurs, serre, galerie d'art, café, et surtout des pelouses avec vue sur l'Hudson. Entrée 10 $ (adultes), gratuite le jeudi. On y va en Metro-North (gare de Riverdale) ou en métro 1 jusqu'à 242 St puis navette. Le pique-nique se fait dans la zone prévue (vérifier les règles sur place)."
+   "desc": "Une ancienne propriété privée (Mark Twain et Toscanini y ont vécu) devenue jardin public : jardins de fleurs, serre, galerie d'art, café, et surtout des pelouses avec vue sur l'Hudson. Entrée 10 $ (adultes), gratuite le jeudi. On y va en Metro-North (gare de Riverdale) ou en métro 1 jusqu'à 242 St puis navette. Pique-nique autorisé dans deux zones : à côté de la Glyndor Gallery et en bordure du Lower Lawn (premier arrivé, premier servi) ; couvertures et chaises pliantes sont interdites."
   },
   {
    "id": "r314",
@@ -10003,7 +9965,7 @@
    "gfLabel": "Sans objet",
    "gfNote": "",
    "booking": "Accès libre.",
-   "hours": "Tous les jours, 6h-23h environ",
+   "hours": "Tous les jours, 6h-23h",
    "about": "Un parc aménagé dans l'ancienne raffinerie de sucre Domino, avec vue sur le pont de Williamsburg.",
    "tags": [
     "Pique-nique",
@@ -10013,8 +9975,8 @@
     "Bon plan new-yorkais"
    ],
    "seasons": [],
-   "verification": "Vérifié le 9 déc. 2026 (Domino Park)",
-   "toConfirm": true,
+   "verification": "Revérifié le 10 déc. 2026 : dominopark.com",
+   "toConfirm": false,
    "rating": "",
    "sources": [
     "Google Maps, fiche du lieu (9 déc. 2026)"
@@ -10102,7 +10064,7 @@
    "gfLabel": "Sans objet",
    "gfNote": "",
    "booking": "Sans réservation. Assister au culte en entier (souvent 2 h), tenue soignée (ni short ni casquette), pas de photos ni de vidéos, un petit don à la quête.",
-   "hours": "Culte le dimanche (horaires sur canaanbaptistcoc.org : 11h en général, 10h l'été)",
+   "hours": "Dimanche 8h et 11h ; un seul culte à 10h l'été",
    "about": "Une grande église historique de Harlem, moins connue des tour-opérateurs qu'Abyssinian.",
    "tags": [
     "Gospel",
@@ -10112,8 +10074,8 @@
     "Bon plan new-yorkais"
    ],
    "seasons": [],
-   "verification": "Vérifié le 9 déc. 2026 sur Google Maps : ouvert",
-   "toConfirm": true,
+   "verification": "Revérifié le 10 déc. 2026 : Free Tours by Foot (mis à jour le 19 nov. 2026), Google Maps",
+   "toConfirm": false,
    "rating": "4,4/5 sur Google (510 avis), relevé le 9 déc. 2026",
    "sources": [
     "https://freetoursbyfoot.com/where-to-hear-gospel-music-in-new-york-city/",
@@ -10134,7 +10096,7 @@
    ],
    "walk103": 24,
    "shelter": "abri",
-   "desc": "Église baptiste où prêcha Wyatt Tee Walker, compagnon de Martin Luther King. Chorale et orgue puissants, sermon vivant, congrégation chaleureuse. Les horaires varient selon la saison : les vérifier la veille sur le site de l'église."
+   "desc": "Église baptiste où prêcha Wyatt Tee Walker, compagnon de Martin Luther King. Chorale et orgue puissants, sermon vivant, congrégation chaleureuse. Cultes le dimanche à 8h et 11h, et à 10h l'été (Free Tours by Foot, nov. 2026) ; le site de l'église n'affiche pas les horaires, le secrétariat les donne au 212 866 0301."
   },
   {
    "id": "r317",
@@ -10202,7 +10164,7 @@
    "gfLabel": "Sans objet",
    "gfNote": "",
    "booking": "Sans réservation. Assister au culte en entier (souvent 2 h), tenue soignée (ni short ni casquette), pas de photos ni de vidéos, un petit don à la quête.",
-   "hours": "Culte le dimanche matin (vers 10h15, à vérifier sur le site)",
+   "hours": "Dimanche 10h15 ; mercredi 19h",
    "about": "L'église gospel la plus proche de la 103 St, connue pour sa chorale et son accueil multiculturel.",
    "tags": [
     "Gospel",
@@ -10212,8 +10174,8 @@
     "Bon plan new-yorkais"
    ],
    "seasons": [],
-   "verification": "Vérifié le 9 déc. 2026 sur Google Maps : ouvert",
-   "toConfirm": true,
+   "verification": "Revérifié le 10 déc. 2026 : guias-viajar.com (mis à jour le 21 oct. 2026)",
+   "toConfirm": false,
    "rating": "4,5/5 sur Google (1436 avis), relevé le 9 déc. 2026",
    "sources": [
     "https://freetoursbyfoot.com/where-to-hear-gospel-music-in-new-york-city/"
@@ -10233,7 +10195,7 @@
    ],
    "walk103": 21,
    "shelter": "abri",
-   "desc": "Une église évangélique de Harlem, entre la 5e Avenue et Madison, avec une congrégation très diverse et une chorale réputée. Facile d'accès depuis la 103 St (métro 6 jusqu'à 116 St ou 125 St). Horaire exact à vérifier la veille."
+   "desc": "Une église évangélique de Harlem, entre la 5e Avenue et Madison, avec une congrégation très diverse et une chorale réputée. Facile d'accès depuis la 103 St (métro 6 jusqu'à 116 St ou 125 St). Culte le dimanche à 10h15, aussi diffusé sur Facebook et YouTube."
   },
   {
    "id": "r319",
@@ -10251,7 +10213,7 @@
    "gfLabel": "Sans objet",
    "gfNote": "",
    "booking": "Sans réservation ; file d'attente possible aux cultes du matin. Assister au culte en entier (souvent 2 h), tenue soignée (ni short ni casquette), pas de photos ni de vidéos, un petit don à la quête.",
-   "hours": "Plusieurs cultes le dimanche (horaires sur brooklyntabernacle.org)",
+   "hours": "Dimanche 9h et 12h (en anglais), 15h (en espagnol) ; portes ouvertes une heure avant",
    "about": "Une immense église interconfessionnelle dont le chœur de plusieurs centaines de voix est primé aux Grammy Awards.",
    "tags": [
     "Gospel",
@@ -10261,8 +10223,8 @@
     "Bon plan new-yorkais"
    ],
    "seasons": [],
-   "verification": "Vérifié le 9 déc. 2026 sur Google Maps : ouvert",
-   "toConfirm": true,
+   "verification": "Revérifié le 10 déc. 2026 : brooklyntabernacle.org (Join Us, nov. 2026)",
+   "toConfirm": false,
    "rating": "4,8/5 sur Google (2905 avis), relevé le 9 déc. 2026",
    "sources": [
     "https://www.brooklyntabernacle.org",
@@ -10283,7 +10245,7 @@
    ],
    "walk103": null,
    "shelter": "abri",
-   "desc": "Dans un ancien théâtre du centre de Brooklyn, une congrégation très multiculturelle et un chœur légendaire. Plus grand et moins intime que les églises de Harlem, mais très accueillant pour les visiteurs, sans tourisme organisé. Vérifier sur le calendrier du site quels cultes ont la chorale."
+   "desc": "Dans un ancien théâtre du centre de Brooklyn, une congrégation très multiculturelle et un chœur légendaire. Plus grand et moins intime que les églises de Harlem, mais très accueillant pour les visiteurs, sans tourisme organisé. Le chœur chante aux cultes de 9h et de 12h ; places au premier arrivé, portes ouvertes une heure avant."
   },
   {
    "id": "r320",
@@ -10345,9 +10307,9 @@
     "max": 1
    },
    "priceNote": "",
-   "gf": "confirmer",
-   "gfLabel": "À confirmer",
-   "gfNote": "Bar avec petite carte : demander.",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "gfNote": "Carte de bar : empanadas, samosas vegan, popcorn et bonbons ; aucun plat signalé sans gluten sur la carte en ligne. Le popcorn est le seul choix sans gluten par nature.",
    "booking": "Billets en ligne (caveat.nyc), prix selon la soirée.",
    "hours": "Spectacles presque tous les soirs",
    "about": "Un sous-sol qui mélange comédie, science et quiz : drôle et intelligent, prix doux.",
@@ -10393,9 +10355,9 @@
     "max": 2
    },
    "priceNote": "",
-   "gf": "confirmer",
-   "gfLabel": "À confirmer",
-   "gfNote": "Restaurant italien au rez-de-chaussée : demander les options sans gluten.",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "gfNote": "Cuisine italienne au four à bois, grill et bar à huîtres ; aucun plat signalé sans gluten sur la carte : huîtres, viandes grillées et salades sont les choix sans gluten par nature, à signaler au serveur.",
    "booking": "Réserver en ligne (thestandnyc.com) ; minimum de consommation.",
    "hours": "Spectacles chaque soir",
    "about": "Dîner en haut, stand-up en bas : un club plus confortable que les caves de MacDougal.",
@@ -10693,9 +10655,9 @@
     "max": 1
    },
    "priceNote": "",
-   "gf": "confirmer",
-   "gfLabel": "À confirmer",
-   "gfNote": "Pâtisseries indiennes à base de blé ; boissons (chai, café) sans souci : demander pour le reste.",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "gfNote": "Chai, café et lassi sans souci ; en-cas (sandwich au naan, pâtisseries indiennes) à base de blé, aucun signalé sans gluten.",
    "booking": "Sans réservation.",
    "hours": "Tous les jours 7h-22h (Google)",
    "about": "Chai et café dans un grand espace avec wifi et prises, ouvert jusqu'à 22h.",
@@ -10787,11 +10749,11 @@
     "max": 1
    },
    "priceNote": "",
-   "gf": "confirmer",
-   "gfLabel": "À confirmer",
-   "gfNote": "Café et thés ; en-cas sucrés et salés : demander.",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "gfNote": "Carte brunch (biscuits, pancakes, pain perdu, po' boy) à base de blé, aucun plat signalé sans gluten ; les grits aux crevettes (maïs) sont le plat le plus proche, à signaler.",
    "booking": "Sans réservation.",
-   "hours": "Tous les jours (horaires sur Google)",
+   "hours": "Tous les jours 8h-18h",
    "about": "Un café rétro avec prises et une véranda vitrée tout autour : on y travaille au soleil.",
    "tags": [
     "Travailler",
@@ -10822,6 +10784,50 @@
    ],
    "walk103": null,
    "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      480,
+      1080
+     ]
+    ],
+    "1": [
+     [
+      480,
+      1080
+     ]
+    ],
+    "2": [
+     [
+      480,
+      1080
+     ]
+    ],
+    "3": [
+     [
+      480,
+      1080
+     ]
+    ],
+    "4": [
+     [
+      480,
+      1080
+     ]
+    ],
+    "5": [
+     [
+      480,
+      1080
+     ]
+    ],
+    "6": [
+     [
+      480,
+      1080
+     ]
+    ]
+   },
    "desc": "Un café de quartier de style rétro ouvert toute la journée, avec des prises et un porche vitré qui fait le tour du bâtiment : lumineux même en hiver. Carte de vins le soir. Clientèle d'habitués de Harlem."
   },
   {
@@ -10836,11 +10842,11 @@
     "max": 1
    },
    "priceNote": "",
-   "gf": "confirmer",
-   "gfLabel": "À confirmer",
-   "gfNote": "Café portoricain ; petits gâteaux : demander.",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "gfNote": "Deux cakes maison sans gluten, au citron et au potiron épicé (annoncés par le café).",
    "booking": "Sans réservation.",
-   "hours": "Tous les jours 7h-18h environ",
+   "hours": "Lun-sam 7h-18h, dim 8h-18h",
    "about": "Café portoricain cultivé par la marque elle-même, wifi fiable et beaucoup de prises.",
    "tags": [
     "Travailler",
@@ -10850,7 +10856,7 @@
     "Bon plan new-yorkais"
    ],
    "seasons": [],
-   "verification": "Vérifié le 9 déc. 2026 sur Google Maps : ouvert",
+   "verification": "Revérifié le 10 déc. 2026 : Google Maps (horaires) ; blog de 787 Coffee (cakes sans gluten)",
    "toConfirm": false,
    "rating": "4,9/5 sur Google (5013 avis), relevé le 9 déc. 2026",
    "sources": [
@@ -10871,6 +10877,50 @@
    ],
    "walk103": null,
    "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      420,
+      1080
+     ]
+    ],
+    "1": [
+     [
+      420,
+      1080
+     ]
+    ],
+    "2": [
+     [
+      420,
+      1080
+     ]
+    ],
+    "3": [
+     [
+      420,
+      1080
+     ]
+    ],
+    "4": [
+     [
+      420,
+      1080
+     ]
+    ],
+    "5": [
+     [
+      420,
+      1080
+     ]
+    ],
+    "6": [
+     [
+      480,
+      1080
+     ]
+    ]
+   },
    "desc": "787 cultive son café sur sa propre ferme à Porto Rico : boissons excellentes, prix doux. Le café du West Village est l'un des rares du quartier à accueillir les ordinateurs avec prises en nombre et wifi fiable (selon Half Half Travel, mis à jour en sept. 2026). Ferme vers 18h : y aller le matin. Une autre adresse au 159 2nd Ave (East Village)."
   },
   {
@@ -10885,11 +10935,11 @@
     "max": 1
    },
    "priceNote": "",
-   "gf": "confirmer",
-   "gfLabel": "À confirmer",
-   "gfNote": "Café ; viennoiseries non GF.",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "gfNote": "Café sans cuisine : boissons sans souci, viennoiseries au blé, pas de pâtisserie sans gluten signalée.",
    "booking": "Sans réservation.",
-   "hours": "Tous les jours (horaires sur Google)",
+   "hours": "Tous les jours 7h-21h",
    "about": "Une institution du café de spécialité new-yorkais, prises et wifi gratuit.",
    "tags": [
     "Travailler",
@@ -10920,6 +10970,50 @@
    ],
    "walk103": null,
    "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      420,
+      1260
+     ]
+    ],
+    "1": [
+     [
+      420,
+      1260
+     ]
+    ],
+    "2": [
+     [
+      420,
+      1260
+     ]
+    ],
+    "3": [
+     [
+      420,
+      1260
+     ]
+    ],
+    "4": [
+     [
+      420,
+      1260
+     ]
+    ],
+    "5": [
+     [
+      420,
+      1260
+     ]
+    ],
+    "6": [
+     [
+      420,
+      1260
+     ]
+    ]
+   },
    "desc": "Torréfacteur de Brooklyn devenu un classique : grandes tables, prises, wifi gratuit. Toujours animé, donc arriver tôt pour avoir une place. Le Variety de Park Slope (312 7th Ave, Brooklyn) est grand et lumineux, à deux pas de Prospect Park."
   },
   {
@@ -10934,11 +11028,11 @@
     "max": 2
    },
    "priceNote": "",
-   "gf": "confirmer",
-   "gfLabel": "À confirmer",
-   "gfNote": "Café le jour, bar le soir : demander pour la petite carte.",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "gfNote": "Café le jour, bar à cocktails le soir ; aucun plat signalé sans gluten sur le site.",
    "booking": "Places réservables sur Resy (pratique pour une journée de travail).",
-   "hours": "Tous les jours (horaires sur Google)",
+   "hours": "Lun-ven 7h30-22h, sam 10h-22h, dim 10h-21h ; brunch le week-end 10h-15h",
    "about": "Un grand hall avec canapés, wifi et prises : le bureau rêvé, qui devient bar à cocktails le soir.",
    "tags": [
     "Travailler",
@@ -10948,7 +11042,7 @@
     "Bon plan new-yorkais"
    ],
    "seasons": [],
-   "verification": "Vérifié le 9 déc. 2026 sur Google Maps : ouvert",
+   "verification": "Revérifié le 10 déc. 2026 : conwellhall.com (horaires) ; Google Maps : ouvert",
    "toConfirm": false,
    "rating": "4,3/5 sur Google (1022 avis), relevé le 9 déc. 2026",
    "sources": [
@@ -11071,11 +11165,11 @@
     "max": 1
    },
    "priceNote": "",
-   "gf": "confirmer",
-   "gfLabel": "À confirmer",
-   "gfNote": "Tartines et sandwichs : demander une option sans gluten.",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "gfNote": "Tartine d'avocat, yaourt-granola et sandwichs : aucune option sans gluten signalée.",
    "booking": "Sans réservation.",
-   "hours": "Tous les jours (horaires sur Google)",
+   "hours": "Lun, mer, jeu 7h30-22h ; mar 7h30-23h ; ven 7h30-minuit ; sam 8h30-minuit ; dim 8h30-18h",
    "about": "Des recoins avec canapés, une grande table commune et des prises en nombre : le bureau des Brooklynites.",
    "tags": [
     "Travailler",
@@ -11107,6 +11201,50 @@
    ],
    "walk103": null,
    "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      450,
+      1320
+     ]
+    ],
+    "2": [
+     [
+      450,
+      1320
+     ]
+    ],
+    "3": [
+     [
+      450,
+      1320
+     ]
+    ],
+    "1": [
+     [
+      450,
+      1380
+     ]
+    ],
+    "4": [
+     [
+      450,
+      1440
+     ]
+    ],
+    "5": [
+     [
+      510,
+      1440
+     ]
+    ],
+    "6": [
+     [
+      510,
+      1080
+     ]
+    ]
+   },
    "desc": "Au coin de Troutman et Irving : grande table commune, petites tables, bar en vitrine, alcôves avec canapés et une terrasse couverte. Prises nombreuses, wifi rapide (parfois instable), musique pas trop forte. Le soir, bar et événements."
   },
   {
@@ -11124,8 +11262,8 @@
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "",
-   "booking": "Sans réservation ; maillot obligatoire aux horaires mixtes. Horaires mixtes et non mixtes : vérifier sur russianturkishbaths.com.",
-   "hours": "Tous les jours (horaires variables selon les créneaux)",
+   "booking": "Sans réservation (ni pour les bains ni pour les massages) ; maillot ou short obligatoire aux heures mixtes.",
+   "hours": "Lun-mer et ven 12h-22h ; jeu 12h-17h hommes seulement, puis 17h-22h mixte ; sam 10h-22h ; dim 9h-14h hommes seulement, puis 14h-22h mixte",
    "about": "Le bain de vapeur « Russian room », le bassin glacé et la soupe au bortsch : un rituel très new-yorkais.",
    "tags": [
     "Bains",
@@ -11137,7 +11275,7 @@
    "seasons": [
     "Hiver"
    ],
-   "verification": "Vérifié le 9 déc. 2026 sur Google Maps : ouvert",
+   "verification": "Revérifié le 10 déc. 2026 : russianturkishbaths.com (horaires et tarif)",
    "toConfirm": false,
    "rating": "4,2/5 sur Google (760 avis), relevé le 9 déc. 2026",
    "sources": [
@@ -11159,7 +11297,7 @@
    ],
    "walk103": null,
    "shelter": "abri",
-   "desc": "Une institution sans chichis : étuve russe chauffée par des pierres, hammam turc, sauna, bassin d'eau glacée, massages au platza (feuilles de chêne), et un petit café avec bortsch et jus frais. Entrée autour de 55 € affichés via Google (prix en dollars à vérifier sur place). On y passe l'après-midi un dimanche d'hiver, comme les habitués."
+   "desc": "Une institution sans chichis : étuve russe chauffée par des pierres, hammam turc, sauna, bassin d'eau glacée, massages au platza (feuilles de chêne), et un petit café avec bortsch et jus frais. Entrée 60 $ (hors taxes), valable pendant le service du gérant qui l'a vendue. On y passe l'après-midi un dimanche d'hiver, comme les habitués : à partir de 14h (le dimanche matin est réservé aux hommes)."
   },
   {
    "id": "r336",
@@ -11289,7 +11427,7 @@
     "Été"
    ],
    "verification": "Vérifié le 9 déc. 2026 : fermé pour la saison, réouverture 2027 annoncée (Hudson River Park)",
-   "toConfirm": true,
+   "toConfirm": false,
    "rating": "",
    "sources": [
     "https://hudsonriverpark.org/?p=860",
@@ -11310,7 +11448,7 @@
    ],
    "walk103": null,
    "shelter": "dehors",
-   "desc": "Une association de bénévoles prête kayaks et gilets à qui veut, gratuitement, pour une vingtaine de minutes dans une zone protégée de l'Hudson, face au One World Trade Center. On arrive, on fait la queue, on pagaie. Prévoir des vêtements qui peuvent être mouillés. Les dates de la saison 2027 sont à guetter au printemps."
+   "desc": "Une association de bénévoles prête kayaks et gilets à qui veut, gratuitement, pour une vingtaine de minutes dans une zone protégée de l'Hudson, face au One World Trade Center. On arrive, on fait la queue, on pagaie. Prévoir des vêtements qui peuvent être mouillés. Fermé pour la saison : réouverture annoncée en 2027, dates publiées au printemps sur downtownboathouse.org."
   },
   {
    "id": "r339",
@@ -11327,7 +11465,7 @@
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "",
-   "booking": "Vente sur place ; location de costumes à demander (proposée historiquement, à vérifier par téléphone).",
+   "booking": "Vente et location de costumes sur place (toutes tailles, retouches rapides, un costume loué peut être acheté).",
    "hours": "Tous les jours (horaires étendus en octobre)",
    "about": "Le grand magasin de déguisements de Flatiron : costumes, masques, perruques et maquillage.",
    "tags": [
@@ -11340,8 +11478,8 @@
    "seasons": [
     "Automne"
    ],
-   "verification": "Vérifié le 9 déc. 2026 sur Google Maps : ouvert",
-   "toConfirm": true,
+   "verification": "Revérifié le 10 déc. 2026 : Google Maps : ouvert ; Peerspace (nov. 2025) et Time Out (location)",
+   "toConfirm": false,
    "rating": "4,5/5 sur Google (1235 avis), relevé le 9 déc. 2026",
    "sources": [
     "https://www.timeout.com/newyork/shopping/best-halloween-costume-rental-stores",
@@ -11362,7 +11500,7 @@
    ],
    "walk103": null,
    "shelter": "abri",
-   "desc": "Une caverne de costumes, accessoires, maquillage de cinéma et articles de magie. Time Out signalait des locations de trois jours à partir de 100 $ avec caution (information ancienne, à confirmer). Pour le costume de zombie de Thriller ou la parade de Halloween : y aller début octobre, avant la cohue. Alternative économique : les friperies Housing Works et L Train Vintage du guide."
+   "desc": "Une caverne de costumes, accessoires, maquillage de cinéma et articles de magie. La location existe bien : trois jours à partir de 100 $ avec caution selon Time Out, retouches rapides et costumes loués rachetables selon Peerspace (nov. 2025). Autres loueurs : Halloween Adventure (Union Square, location le jour même selon le stock) et Frankie Steinz (Tribeca, sur rendez-vous, costumes vintage). Pour le costume de zombie de Thriller ou la parade de Halloween : y aller début octobre, avant la cohue. Alternative économique : les friperies Housing Works et L Train Vintage du guide."
   },
   {
    "id": "r340",
@@ -11476,9 +11614,9 @@
    "priceNote": "",
    "gf": "peu",
    "gfLabel": "Peu d'options GF",
-   "gfNote": "Pas de pain sans gluten ; frites à vérifier (friteuse partagée).",
+   "gfNote": "Pas de pain sans gluten ; la saucisse seule est à demander, et rien n'est indiqué sur la friteuse des frites.",
    "booking": "Sans réservation.",
-   "hours": "Tous les jours (horaires sur Google)",
+   "hours": "Dim-jeu 10h-23h, ven-sam 10h-minuit",
    "about": "Le stand de 1916 face à la plage, et le concours de hot-dogs du 4 juillet.",
    "tags": [
     "Institution",
@@ -11512,6 +11650,50 @@
    ],
    "walk103": null,
    "shelter": "abri",
+   "openHours": {
+    "6": [
+     [
+      600,
+      1380
+     ]
+    ],
+    "0": [
+     [
+      600,
+      1380
+     ]
+    ],
+    "1": [
+     [
+      600,
+      1380
+     ]
+    ],
+    "2": [
+     [
+      600,
+      1380
+     ]
+    ],
+    "3": [
+     [
+      600,
+      1380
+     ]
+    ],
+    "4": [
+     [
+      600,
+      1440
+     ]
+    ],
+    "5": [
+     [
+      600,
+      1440
+     ]
+    ]
+   },
    "desc": "Le comptoir d'origine, à la sortie du métro de Coney Island : hot-dog et frites ondulées avant la promenade sur le Boardwalk. Le 4 juillet, le célèbre concours de mangeurs de hot-dogs attire toute la ville. À combiner avec la plage et le Cyclone (fiche Coney Island du guide)."
   },
   {
@@ -11526,11 +11708,11 @@
     "max": 2
    },
    "priceNote": "",
-   "gf": "confirmer",
-   "gfLabel": "À confirmer",
-   "gfNote": "Poissons fumés, œufs brouillés au saumon et salades : sans gluten par nature si l'on renonce au bagel ; demander.",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "gfNote": "Pas de bagel sans gluten ; poissons fumés, œufs brouillés au saumon et salades sont sans gluten par nature si l'on renonce au bagel.",
    "booking": "Sans réservation ; espèces seulement selon Google (cartes non acceptées).",
-   "hours": "Mar-dim, petit-déjeuner et déjeuner",
+   "hours": "Mar-ven 8h30-16h, sam-dim 8h30-17h, fermé le lundi",
    "about": "La deli juive de 1908 pour un brunch de saumon fumé et d'esturgeon, décor inchangé.",
    "tags": [
     "Institution",
@@ -11561,6 +11743,44 @@
    ],
    "walk103": null,
    "shelter": "abri",
+   "openHours": {
+    "1": [
+     [
+      510,
+      960
+     ]
+    ],
+    "2": [
+     [
+      510,
+      960
+     ]
+    ],
+    "3": [
+     [
+      510,
+      960
+     ]
+    ],
+    "4": [
+     [
+      510,
+      960
+     ]
+    ],
+    "5": [
+     [
+      510,
+      1020
+     ]
+    ],
+    "6": [
+     [
+      510,
+      1020
+     ]
+    ]
+   },
    "desc": "Esturgeon, saumon nova, œufs brouillés aux oignons et au saumon, bagels : un brunch new-yorkais dans une salle restée dans son jus. Penser aux espèces. Version sans gluten : œufs et poissons fumés sans le bagel."
   },
   {
@@ -11575,11 +11795,11 @@
     "max": 2
    },
    "priceNote": "",
-   "gf": "confirmer",
-   "gfLabel": "À confirmer",
-   "gfNote": "Poulet frit et gaufres panés ; grillades, chou kale, patates douces et riz : à confirmer avec le serveur.",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "gfNote": "Aucun plat signalé sans gluten sur la carte : poulet frit, gaufres et mac & cheese contiennent du blé ; côtes au barbecue, chou kale, patates douces et riz sont les choix à signaler au serveur.",
    "booking": "Réservation conseillée le dimanche (gospel brunch).",
-   "hours": "Tous les jours (horaires sur Google)",
+   "hours": "Dim-mar 11h-20h, mer-sam 11h-22h",
    "about": "Le restaurant emblématique de Harlem depuis 1962 : poulet frit, chou kale et ambiance de famille.",
    "tags": [
     "Institution",
@@ -11589,8 +11809,8 @@
     "Bon plan new-yorkais"
    ],
    "seasons": [],
-   "verification": "Vérifié le 9 déc. 2026 sur Google Maps : ouvert",
-   "toConfirm": true,
+   "verification": "Revérifié le 10 déc. 2026 : sylviasrestaurant.com (horaires) ; Google Maps : ouvert",
+   "toConfirm": false,
    "rating": "4,3/5 sur Google (9214 avis), relevé le 9 déc. 2026",
    "sources": [
     "Google Maps, fiche du lieu (9 déc. 2026)"
@@ -11610,6 +11830,50 @@
    ],
    "walk103": null,
    "shelter": "abri",
+   "openHours": {
+    "6": [
+     [
+      660,
+      1200
+     ]
+    ],
+    "0": [
+     [
+      660,
+      1200
+     ]
+    ],
+    "1": [
+     [
+      660,
+      1200
+     ]
+    ],
+    "2": [
+     [
+      660,
+      1320
+     ]
+    ],
+    "3": [
+     [
+      660,
+      1320
+     ]
+    ],
+    "4": [
+     [
+      660,
+      1320
+     ]
+    ],
+    "5": [
+     [
+      660,
+      1320
+     ]
+    ]
+   },
    "desc": "Une institution de Lenox Avenue où se croisent familles de Harlem, politiques et visiteurs : poulet frit, côtes BBQ, macaroni au fromage, chou kale, cornbread. Un peu touristique le dimanche midi : préférer un soir de semaine ou y aller après le culte gospel du matin."
   },
   {
@@ -11677,7 +11941,7 @@
    "gfLabel": "Peu d'options GF",
    "gfNote": "Cheesecake sur base de génoise : pas de version sans gluten confirmée ; plats salés à demander.",
    "booking": "Sans réservation.",
-   "hours": "Tous les jours (horaires sur Google)",
+   "hours": "Dim-jeu 7h-23h, ven-sam 7h-minuit (minuit aussi les soirs de concert au Brooklyn Paramount)",
    "about": "Le cheesecake new-yorkais de référence, dans un diner de 1950 à Downtown Brooklyn.",
    "tags": [
     "Institution",
@@ -11708,6 +11972,50 @@
    ],
    "walk103": null,
    "shelter": "abri",
+   "openHours": {
+    "6": [
+     [
+      420,
+      1380
+     ]
+    ],
+    "0": [
+     [
+      420,
+      1380
+     ]
+    ],
+    "1": [
+     [
+      420,
+      1380
+     ]
+    ],
+    "2": [
+     [
+      420,
+      1380
+     ]
+    ],
+    "3": [
+     [
+      420,
+      1380
+     ]
+    ],
+    "4": [
+     [
+      420,
+      1440
+     ]
+    ],
+    "5": [
+     [
+      420,
+      1440
+     ]
+    ]
+   },
    "desc": "Le diner orange et ses banquettes, le cheesecake crémeux nature ou aux fraises : un classique à offrir aux amis de passage. À combiner avec le pont de Brooklyn et Brooklyn Bridge Park."
   },
   {
@@ -11726,7 +12034,7 @@
    "gfLabel": "Peu d'options GF",
    "gfNote": "Raviolis et nouilles au blé : pas d'option sans gluten.",
    "booking": "Sans réservation ; espèces conseillées.",
-   "hours": "Tous les jours (horaires sur Google)",
+   "hours": "Tous les jours 8h-20h",
    "about": "Raviolis faits main du Fujian pour quelques dollars, dans une salle de cantine de Chinatown.",
    "tags": [
     "Raviolis",
@@ -11757,6 +12065,50 @@
    ],
    "walk103": null,
    "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      480,
+      1200
+     ]
+    ],
+    "1": [
+     [
+      480,
+      1200
+     ]
+    ],
+    "2": [
+     [
+      480,
+      1200
+     ]
+    ],
+    "3": [
+     [
+      480,
+      1200
+     ]
+    ],
+    "4": [
+     [
+      480,
+      1200
+     ]
+    ],
+    "5": [
+     [
+      480,
+      1200
+     ]
+    ],
+    "6": [
+     [
+      480,
+      1200
+     ]
+    ]
+   },
    "desc": "Une cantine simple avec cuisine ouverte : raviolis porc-ciboulette bouillis ou poêlés, nouilles à la sauce cacahuète, soupes de boulettes de poisson, pour moins de 10 $. L'adresse que les New-Yorkais gardent pour eux. Pas de sans-gluten : à réserver aux amis."
   },
   {
@@ -11821,9 +12173,9 @@
     "max": 2
    },
    "priceNote": "",
-   "gf": "confirmer",
-   "gfLabel": "À confirmer",
-   "gfNote": "Poulet jerk, riz et pois, plantains : souvent sans gluten par nature ; demander pour les marinades.",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "gfNote": "Aucun plat étiqueté sans gluten, mais plusieurs le sont par nature : saumon jerk, curry de poulet au riz coco et plantains, crevettes, salade de kale. Signaler l'intolérance pour les marinades.",
    "booking": "Réservation possible en ligne.",
    "hours": "Tous les jours, brunch tous les jours",
    "about": "Le petit resto de deux sœurs anglo-jamaïcaines : brunch tous les jours, comme chez des amies.",
@@ -11835,8 +12187,8 @@
     "Bon plan new-yorkais"
    ],
    "seasons": [],
-   "verification": "Vérifié le 9 déc. 2026 sur Google Maps : ouvert",
-   "toConfirm": true,
+   "verification": "Revérifié le 10 déc. 2026 : carte (allmenus) ; Google Maps : ouvert",
+   "toConfirm": false,
    "rating": "4,5/5 sur Google (1590 avis), relevé le 9 déc. 2026",
    "sources": [
     "https://theinfatuation.com/new-york/reviews/the-edge",
@@ -11871,11 +12223,11 @@
     "max": 2
    },
    "priceNote": "",
-   "gf": "confirmer",
-   "gfLabel": "À confirmer",
-   "gfNote": "Carte de saison : demander les plats sans gluten.",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "gfNote": "Aucun plat signalé sans gluten : daurade entière, salade de kale, poulpe grillé et choux de Bruxelles sont les choix sans gluten par nature.",
    "booking": "Réservation conseillée le week-end.",
-   "hours": "Tous les jours, brunch le week-end",
+   "hours": "Déjeuner lun-ven 11h-16h, brunch sam-dim 10h-16h ; dîner tous les soirs dès 18h",
    "about": "Un bistrot lumineux et décontracté de Williamsburg, adoré pour son brunch et son patio.",
    "tags": [
     "Brunch",
@@ -11885,8 +12237,8 @@
     "Bon plan new-yorkais"
    ],
    "seasons": [],
-   "verification": "Vérifié le 9 déc. 2026 sur Google Maps : ouvert",
-   "toConfirm": true,
+   "verification": "Revérifié le 10 déc. 2026 : OpenTable (horaires, carte) ; Google Maps : ouvert",
+   "toConfirm": false,
    "rating": "4,4/5 sur Google (1235 avis), relevé le 9 déc. 2026",
    "sources": [
     "Google Maps, fiche du lieu (9 déc. 2026)"
@@ -16303,6 +16655,2873 @@
    "country": null,
    "pins": [],
    "desc": "Le principe : un forfait de crédits par mois, à utiliser où l'on veut, en cours de sport ou en soins (massage, manucure, brushing) dans les salons et spas partenaires. Pratique pour tester plusieurs adresses sans s'engager. L'essai gratuit vaut surtout pour les cours de sport ; penser à résilier avant la fin si l'on ne veut pas continuer."
+  },
+  {
+   "id": "r621",
+   "name": "Goodwill (Union Square et Yorkville)",
+   "zone": "Downtown",
+   "address": "Union Square : 17 W 14th St, NY 10011 | Yorkville (petite boutique) : 1496 1st Ave (78th St), NY 10075",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "Friperie solidaire parmi les moins chères de la ville ; programme de fidélité gratuit Goodwill Insider",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Accès libre en boutique.",
+   "hours": "Union Square : tous les jours 11h-19h | 1st Ave : tous les jours 10h-18h",
+   "about": "Depuis 103 St : ligne 6 jusqu'à 14 St-Union Sq, puis 4 min à pied. La petite boutique de la 1st Ave est à 8 min de la station 77 St (ligne 6).",
+   "tags": [
+    "Friperie",
+    "Pas cher",
+    "Solidaire",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (horaires Bing/Yelp ; boutiques sur goodwillnynj.org ; nouvelle grande boutique de la 14e rue : amNY, janv. 2026)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://www.goodwillnynj.org/locations",
+    "https://www.goodwillnynj.org/insider/",
+    "https://www.amny.com/lifestyle/tax-benefits-tariffs-trends-and-inflation-fuel-thrift-shop-boom"
+   ],
+   "category": "Librairies, Papeterie & Cadeaux",
+   "url": "https://www.goodwillnynj.org",
+   "mapsQuery": "Goodwill (Union Square et Yorkville), Union Square : 17 W 14th St, NY 10011 | Yorkville",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Friperie & vintage",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7363,
+     "lng": -73.9947,
+     "label": "Union Square"
+    },
+    {
+     "lat": 40.7713,
+     "lng": -73.9522,
+     "label": "Yorkville"
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "La grande friperie solidaire de Goodwill, à deux pas d'Union Square : vêtements femme rangés par taille et par couleur, chaussures, sacs, linge de maison et petits objets, à prix très bas. Le programme gratuit Goodwill Insider (numéro de téléphone à la caisse) offre un bon de 5 $ dès l'inscription, puis 5 $ tous les 200 $ dépensés. La petite boutique de la 1st Ave, à Yorkville, sert aussi de point de dépôt pour les dons."
+  },
+  {
+   "id": "r622",
+   "name": "Vintage Thrift Shop (Gramercy et West Village)",
+   "zone": "Midtown",
+   "address": "Gramercy : 286 3rd Ave (entre 22nd & 23rd St), NY 10010 | West Village : 242 W 10th St, NY 10014",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "Prix de friperie pour des pièces de marque et de créateurs triées sur le volet",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Accès libre en boutique.",
+   "hours": "Gramercy : dim-jeu 10h30-19h, ven 10h30 jusqu'au coucher du soleil, fermé le samedi",
+   "about": "Depuis 103 St : ligne 6 jusqu'à 23 St, puis 3 min à pied. Fermé le samedi (shabbat).",
+   "tags": [
+    "Friperie",
+    "Pas cher",
+    "Créateurs",
+    "Solidaire"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (site officiel vintagethriftshop.org ; Time Out, avr. 2025 ; Bing/Yelp 4/5)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://www.vintagethriftshop.org/",
+    "https://www.timeout.com/newyork/shopping/the-best-thrift-stores-in-new-york"
+   ],
+   "category": "Librairies, Papeterie & Cadeaux",
+   "url": "https://www.vintagethriftshop.org",
+   "mapsQuery": "Vintage Thrift Shop (Gramercy et West Village), Gramercy : 286 3rd Ave",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Friperie & vintage",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7387,
+     "lng": -73.9838,
+     "label": "Gramercy"
+    },
+    {
+     "lat": 40.734,
+     "lng": -74.005,
+     "label": "West Village"
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Friperie associative de Gramercy dont tout le stock vient de dons et change chaque jour : vêtements femme et homme de marque, pièces vintage, chaussures, bijoux, sacs, mais aussi lampes, vaisselle et petits meubles. Les bénéfices vont au United Jewish Council of the East Side. Boutique sœur dans le West Village."
+  },
+  {
+   "id": "r623",
+   "name": "City Opera Thrift Shop (Chelsea)",
+   "zone": "Midtown",
+   "address": "513 W 26th St (entre 10th & 11th Ave), New York, NY 10001",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "Friperie de créateurs à petits prix (Time Out : 1 sur 4)",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Accès libre en boutique.",
+   "hours": "Lun-mer 11h-18h, jeu 11h-19h, ven-sam 11h-18h, dim 12h-18h",
+   "about": "Depuis 103 St : ligne 6 jusqu'à 23 St, puis bus M23-SBS vers l'ouest jusqu'à 11th Ave (40 min environ). À combiner avec la High Line ou les galeries de Chelsea.",
+   "tags": [
+    "Friperie",
+    "Créateurs",
+    "Qualité",
+    "Solidaire"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (Bing/Yelp 4/5, adresse et horaires actuels ; Time Out pour le style)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://nycopera.com/thrift-shop",
+    "https://timeout.com/newyork/shopping/city-opera-thrift-shop"
+   ],
+   "category": "Librairies, Papeterie & Cadeaux",
+   "url": "https://nycopera.com/thrift-shop",
+   "mapsQuery": "City Opera Thrift Shop (Chelsea), 513 W 26th St",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Friperie & vintage",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7505,
+     "lng": -74.004
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      660,
+      1080
+     ]
+    ],
+    "1": [
+     [
+      660,
+      1080
+     ]
+    ],
+    "2": [
+     [
+      660,
+      1080
+     ]
+    ],
+    "3": [
+     [
+      660,
+      1140
+     ]
+    ],
+    "4": [
+     [
+      660,
+      1080
+     ]
+    ],
+    "5": [
+     [
+      660,
+      1080
+     ]
+    ],
+    "6": [
+     [
+      720,
+      1080
+     ]
+    ]
+   },
+   "desc": "La friperie du New York City Opera, au cœur des galeries de Chelsea : une sélection exigeante de vêtements de marque et de créateurs, de manteaux, de sacs et d'accessoires, plus des meubles et de la déco. Les bénéfices financent les costumes des productions de l'opéra."
+  },
+  {
+   "id": "r624",
+   "name": "Buffalo Exchange (NoHo et Williamsburg)",
+   "zone": "Downtown",
+   "address": "NoHo : 714 Broadway (Washington Pl), NY 10003 | Williamsburg : 504 Driggs Ave, Brooklyn, NY 11211",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "Dépôt-vente au comptoir : bien en dessous des prix neufs ; on peut aussi vendre ses vêtements",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Accès libre en boutique.",
+   "hours": "Lun-sam 11h-20h, dim 11h-19h",
+   "about": "Depuis 103 St : ligne 6 jusqu'à Astor Pl, puis 3 min à pied. Williamsburg : ligne 6 jusqu'à 14 St-Union Sq, puis L jusqu'à Bedford Av.",
+   "tags": [
+    "Dépôt-vente",
+    "Pas cher",
+    "Vendre ses vêtements",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (site officiel buffaloexchange.com ; Bing/Yelp ; vente à 1 $ du Jour de la Terre : Time Out, avr. 2025)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://buffaloexchange.com/location/noho-new-york/",
+    "https://buffaloexchange.com/location/williamsburg-new-york/",
+    "https://www.timeout.com/newyork/shopping/the-best-thrift-stores-in-new-york"
+   ],
+   "category": "Librairies, Papeterie & Cadeaux",
+   "url": "https://buffaloexchange.com",
+   "mapsQuery": "Buffalo Exchange (NoHo et Williamsburg), NoHo : 714 Broadway",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Friperie & vintage",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.729,
+     "lng": -73.9937,
+     "label": "NoHo"
+    },
+    {
+     "lat": 40.7203,
+     "lng": -73.956,
+     "label": "Williamsburg"
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      660,
+      1200
+     ]
+    ],
+    "1": [
+     [
+      660,
+      1200
+     ]
+    ],
+    "2": [
+     [
+      660,
+      1200
+     ]
+    ],
+    "3": [
+     [
+      660,
+      1200
+     ]
+    ],
+    "4": [
+     [
+      660,
+      1200
+     ]
+    ],
+    "5": [
+     [
+      660,
+      1200
+     ]
+    ],
+    "6": [
+     [
+      660,
+      1140
+     ]
+    ]
+   },
+   "desc": "La chaîne américaine d'achat-vente : jeans, robes, vestes, bottes et sacs de marque ou vintage, triés et en bon état, à une fraction du prix neuf. On peut apporter ses propres vêtements et repartir avec de l'argent ou un avoir sur place. Chaque année, autour du Jour de la Terre (avril), une sélection est vendue 1 $ dans les boutiques new-yorkaises."
+  },
+  {
+   "id": "r625",
+   "name": "Crossroads Trading (Flatiron, East Village, West Village)",
+   "zone": "Midtown",
+   "address": "Flatiron : 24 W 26th St, NY 10010 | East Village : 122 2nd Ave | West Village : W 13th St",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "Dépôt-vente de pièces récentes et tendance ; on peut vendre contre argent ou avoir",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Accès libre en boutique.",
+   "hours": "Flatiron : lun-mer 11h-20h, ven-sam 11h-20h, dim 11h-19h, fermé jeu",
+   "about": "Depuis 103 St : ligne 6 jusqu'à 28 St, puis 6 min à pied. East Village : ligne 6 jusqu'à Astor Pl.",
+   "tags": [
+    "Dépôt-vente",
+    "Tendance",
+    "Vendre ses vêtements"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (Bing/Yelp pour le Flatiron ; adresses sur crossroadstrading.com ; Time Out, avr. 2025)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://crossroadstrading.com/pages/locations",
+    "https://www.timeout.com/newyork/shopping/the-best-thrift-stores-in-new-york"
+   ],
+   "category": "Librairies, Papeterie & Cadeaux",
+   "url": "https://crossroadstrading.com",
+   "mapsQuery": "Crossroads Trading (Flatiron, East Village, West Village), Flatiron : 24 W 26th St, NY 10010 | East Village : 122 2nd Ave | West Village : W 13th St",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Friperie & vintage",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7444,
+     "lng": -73.9894,
+     "label": "Flatiron"
+    },
+    {
+     "lat": 40.729,
+     "lng": -73.9875,
+     "label": "East Village"
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Dépôt-vente californien qui achète et revend des vêtements récents et de marque : jeans, robes, blazers, manteaux, chaussures et sacs, plus tendance que vintage. Le stock tourne vite : mieux vaut passer souvent. On peut vendre ses propres pièces contre de l'argent ou un avoir."
+  },
+  {
+   "id": "r626",
+   "name": "Beacon's Closet (West Village, Greenpoint, Bushwick, Park Slope)",
+   "zone": "Downtown",
+   "address": "West Village : 10 W 13th St, NY 10011 | Greenpoint : 74 Guernsey St, Brooklyn | Bushwick : 23 Bogart St, Brooklyn | Park Slope : 92 5th Ave, Brooklyn",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "Grandes marques et créateurs souvent sous 100 $ ; on peut vendre contre argent ou avoir",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Accès libre en boutique.",
+   "hours": "Tous les jours 11h-20h",
+   "about": "Depuis 103 St : ligne 6 jusqu'à 14 St-Union Sq, puis 5 min à pied jusqu'à la boutique de la 13e rue. Greenpoint, la plus grande : ligne 6 jusqu'à 14 St-Union Sq, L jusqu'à Bedford Av, puis 15 min à pied.",
+   "tags": [
+    "Dépôt-vente",
+    "Pas cher",
+    "Chaussures",
+    "Vendre ses vêtements",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (Bing/Yelp pour la 13e rue et Bushwick ; NYC Tourism, juil. 2024 ; PureWow)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://www.beaconscloset.com/pages/greenpoint",
+    "https://nyctourism.com/articles/vintage-stores-thrift-shops-flea-markets-nyc",
+    "https://www.purewow.com/fashion/best-thrift-stores-in-nyc"
+   ],
+   "category": "Librairies, Papeterie & Cadeaux",
+   "url": "https://www.beaconscloset.com",
+   "mapsQuery": "Beacon's Closet (West Village, Greenpoint, Bushwick, Park Slope), West Village : 10 W 13th St, NY 10011 | Greenpoint : 74 Guernsey St, Brooklyn | Bushwick : 23 Bogart St, Brooklyn | Park Slope : 92 5th Ave, Brooklyn",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Friperie & vintage",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7355,
+     "lng": -73.9951,
+     "label": "West Village"
+    },
+    {
+     "lat": 40.723,
+     "lng": -73.952,
+     "label": "Greenpoint"
+    },
+    {
+     "lat": 40.7055,
+     "lng": -73.9336,
+     "label": "Bushwick"
+    },
+    {
+     "lat": 40.6807,
+     "lng": -73.9775,
+     "label": "Park Slope"
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      660,
+      1200
+     ]
+    ],
+    "1": [
+     [
+      660,
+      1200
+     ]
+    ],
+    "2": [
+     [
+      660,
+      1200
+     ]
+    ],
+    "3": [
+     [
+      660,
+      1200
+     ]
+    ],
+    "4": [
+     [
+      660,
+      1200
+     ]
+    ],
+    "5": [
+     [
+      660,
+      1200
+     ]
+    ],
+    "6": [
+     [
+      660,
+      1200
+     ]
+    ]
+   },
+   "desc": "L'institution new-yorkaise de l'achat-vente : vêtements de saison, vintage et grandes marques, rangés par type et par couleur, avec un rayon chaussures réputé (bottes, sandales, baskets presque neuves). Le stock change tous les jours. La boutique de Greenpoint, immense, est la plus fournie ; celle de la 13e rue est la plus simple d'accès."
+  },
+  {
+   "id": "r627",
+   "name": "Flamingos Vintage Pound (vintage au poids, East Village et Chelsea)",
+   "zone": "Downtown",
+   "address": "East Village : 4 St Marks Pl (sous-sol), NY 10003 | Chelsea : 110 W 26th St et 150 W 26th St, NY 10001",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "Au poids : 17,99 $ la livre (environ 450 g) et 30 % de remise au-delà de 2,5 livres",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Accès libre en boutique.",
+   "hours": "St Marks Pl : tous les jours 12h-20h",
+   "about": "Depuis 103 St : ligne 6 jusqu'à Astor Pl, puis 2 min à pied. Chelsea : ligne 6 jusqu'à 28 St, puis 8 min à pied.",
+   "tags": [
+    "Friperie au poids",
+    "Pas cher",
+    "Denim vintage",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (Bing/Yelp ; adresses sur vintagepound.com ; prix au poids : EV Grieve, mai 2025)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://vintagepound.com/tiendas",
+    "https://evgrieve.com/2025/05/flock-this-way-flamingos-vintage-pound.html"
+   ],
+   "category": "Librairies, Papeterie & Cadeaux",
+   "url": "https://vintagepound.com",
+   "mapsQuery": "Flamingos Vintage Pound (vintage au poids, East Village et Chelsea), East Village : 4 St Marks Pl",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Friperie & vintage",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.729,
+     "lng": -73.989,
+     "label": "East Village"
+    },
+    {
+     "lat": 40.7453,
+     "lng": -73.9915,
+     "label": "Chelsea"
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "La friperie au poids venue de Barcelone : des milliers de pièces américaines sans étiquette de prix, on choisit, on pèse, on paie. Jeans, chemises en jean et en flanelle, vestes, pièces western et workwear, t-shirts. Idéal pour les basiques légers : un chemisier ou un débardeur coûte quelques dollars."
+  },
+  {
+   "id": "r628",
+   "name": "AuH2O Thriftique (East Village)",
+   "zone": "Downtown",
+   "address": "84 E 7th St (entre 1st & 2nd Ave), New York, NY 10003",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "Bacs permanents à 5 $ et 10 $ ; presque tout à moins de 30 $",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Accès libre en boutique.",
+   "hours": "Mer-dim 12h-19h, fermé lun-mar",
+   "about": "Depuis 103 St : ligne 6 jusqu'à Astor Pl, puis 7 min à pied.",
+   "tags": [
+    "Friperie",
+    "Pas cher",
+    "Bijoux vintage"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (Bing/Yelp 4,5/5 ; StuyTown guide ; Time Out)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://www.stuytown.com/community/guides/stuytown/best-thrift-vintage-stores-in-the-east-village/",
+    "https://www.timeout.com/newyork/shopping/auh20-thriftique"
+   ],
+   "category": "Librairies, Papeterie & Cadeaux",
+   "url": "",
+   "mapsQuery": "AuH2O Thriftique (East Village), 84 E 7th St",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Friperie & vintage",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.727,
+     "lng": -73.9862
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "2": [
+     [
+      720,
+      1140
+     ]
+    ],
+    "3": [
+     [
+      720,
+      1140
+     ]
+    ],
+    "4": [
+     [
+      720,
+      1140
+     ]
+    ],
+    "5": [
+     [
+      720,
+      1140
+     ]
+    ],
+    "6": [
+     [
+      720,
+      1140
+     ]
+    ]
+   },
+   "desc": "Mi-friperie, mi-boutique : des portants triés avec soin, des robes, blouses et jeans des années 70 à 90 et un très beau choix de bijoux vintage. Les bacs à 5 $ et 10 $ réservent de vraies trouvailles."
+  },
+  {
+   "id": "r629",
+   "name": "Screaming Mimis (West Village)",
+   "zone": "Downtown",
+   "address": "240 W 14th St (entre 7th & 8th Ave), New York, NY 10011",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "Vintage sélectionné : plus cher qu'une friperie, mais pièces en très bon état",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Accès libre en boutique.",
+   "hours": "Lun-sam 12h-20h, dim 13h-19h",
+   "about": "Depuis 103 St : ligne 6 jusqu'à 14 St-Union Sq, puis L jusqu'à 8 Av, 2 min à pied.",
+   "tags": [
+    "Vintage",
+    "Robes",
+    "Institution"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (Bing/Yelp ; NYC Tourism, juil. 2024)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://nyctourism.com/articles/vintage-stores-thrift-shops-flea-markets-nyc"
+   ],
+   "category": "Librairies, Papeterie & Cadeaux",
+   "url": "",
+   "mapsQuery": "Screaming Mimis (West Village), 240 W 14th St",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Friperie & vintage",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7392,
+     "lng": -74.0013
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      720,
+      1200
+     ]
+    ],
+    "1": [
+     [
+      720,
+      1200
+     ]
+    ],
+    "2": [
+     [
+      720,
+      1200
+     ]
+    ],
+    "3": [
+     [
+      720,
+      1200
+     ]
+    ],
+    "4": [
+     [
+      720,
+      1200
+     ]
+    ],
+    "5": [
+     [
+      720,
+      1200
+     ]
+    ],
+    "6": [
+     [
+      780,
+      1140
+     ]
+    ]
+   },
+   "desc": "Boutique vintage ouverte depuis 1978 et fournisseuse des costumiers de cinéma et de théâtre : des robes de toutes les décennies, des blouses fleuries des années 70, des accessoires et des bijoux fantaisie."
+  },
+  {
+   "id": "r630",
+   "name": "Monk Vintage (Williamsburg)",
+   "zone": "Brooklyn",
+   "address": "500 Driggs Ave (N 9th St), Brooklyn, NY 11211 (+ 197 N 9th St)",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "Bottes en velours à 25 $, sac Michael Kors à 50 $ (Time Out) ; 25 % de remise contre un don",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Accès libre en boutique.",
+   "hours": "Lun-jeu 11h30-19h30, ven-sam 11h30-20h, dim 12h-19h30",
+   "about": "Depuis 103 St : ligne 6 jusqu'à 14 St-Union Sq, puis L jusqu'à Bedford Av, 5 min à pied (40 min environ).",
+   "tags": [
+    "Friperie",
+    "Pas cher",
+    "Années 60-90",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (Bing/Yelp ; Time Out, avr. 2025)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://www.timeout.com/newyork/shopping/the-best-thrift-stores-in-new-york"
+   ],
+   "category": "Librairies, Papeterie & Cadeaux",
+   "url": "",
+   "mapsQuery": "Monk Vintage (Williamsburg), 500 Driggs Ave",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Friperie & vintage",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7206,
+     "lng": -73.9558
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      690,
+      1170
+     ]
+    ],
+    "1": [
+     [
+      690,
+      1170
+     ]
+    ],
+    "2": [
+     [
+      690,
+      1170
+     ]
+    ],
+    "3": [
+     [
+      690,
+      1170
+     ]
+    ],
+    "4": [
+     [
+      690,
+      1200
+     ]
+    ],
+    "5": [
+     [
+      690,
+      1200
+     ]
+    ],
+    "6": [
+     [
+      720,
+      1170
+     ]
+    ]
+   },
+   "desc": "Deux étages de vintage des années 60 à 90 : robes, chemisiers, jeans, bottes, sacs et bijoux fantaisie, plus un peu de vaisselle. Apporter un sac de vêtements à donner donne 25 % de remise sur l'achat suivant."
+  },
+  {
+   "id": "r631",
+   "name": "Awoke Vintage (Williamsburg et Greenpoint)",
+   "zone": "Brooklyn",
+   "address": "Williamsburg : 132 N 5th St, Brooklyn, NY 11249 | Greenpoint : 16 Bedford Ave et 107 Franklin St, Brooklyn",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "Bacs à 5 $ et 10 $ ; la plupart des pièces sous 100 $",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Accès libre en boutique.",
+   "hours": "Tous les jours 10h-21h",
+   "about": "Depuis 103 St : ligne 6 jusqu'à 14 St-Union Sq, puis L jusqu'à Bedford Av, 4 min à pied. Venir en semaine : le week-end est bondé.",
+   "tags": [
+    "Friperie",
+    "Pas cher",
+    "Denim vintage"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (Bing/Yelp 5/5 ; Time Out, avr. 2025 ; NYC Tourism)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://www.timeout.com/newyork/shopping/the-best-thrift-stores-in-new-york",
+    "https://nyctourism.com/articles/vintage-stores-thrift-shops-flea-markets-nyc"
+   ],
+   "category": "Librairies, Papeterie & Cadeaux",
+   "url": "https://awokevintage.com",
+   "mapsQuery": "Awoke Vintage (Williamsburg et Greenpoint), Williamsburg : 132 N 5th St, Brooklyn, NY 11249 | Greenpoint : 16 Bedford Ave et 107 Franklin St, Brooklyn",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Friperie & vintage",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7183,
+     "lng": -73.959,
+     "label": "Williamsburg"
+    },
+    {
+     "lat": 40.7222,
+     "lng": -73.9555,
+     "label": "Greenpoint (Bedford Ave)"
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      600,
+      1260
+     ]
+    ],
+    "1": [
+     [
+      600,
+      1260
+     ]
+    ],
+    "2": [
+     [
+      600,
+      1260
+     ]
+    ],
+    "3": [
+     [
+      600,
+      1260
+     ]
+    ],
+    "4": [
+     [
+      600,
+      1260
+     ]
+    ],
+    "5": [
+     [
+      600,
+      1260
+     ]
+    ],
+    "6": [
+     [
+      600,
+      1260
+     ]
+    ]
+   },
+   "desc": "Friperie australienne réputée pour son denim vintage : jeans, salopettes, vestes en jean, avec aussi des combinaisons, sweats, blouses, chapeaux et bijoux. Les bacs à 5 $ et 10 $ sont à fouiller en premier."
+  },
+  {
+   "id": "r632",
+   "name": "10 Ft Single by Stella Dallas (Williamsburg)",
+   "zone": "Brooklyn",
+   "address": "285 N 6th St (Meeker Ave), Brooklyn, NY 11211",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "Grande surface de vintage à prix moyens (Time Out : 2 sur 4)",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Accès libre en boutique.",
+   "hours": "Tous les jours 12h-19h15",
+   "about": "Depuis 103 St : ligne 6 jusqu'à 14 St-Union Sq, puis L jusqu'à Bedford Av, 8 min à pied.",
+   "tags": [
+    "Vintage",
+    "Manteaux",
+    "Robes"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (Bing/Yelp 4/5 ; NYC Tourism, juil. 2024 ; Time Out, mars 2024)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://nyctourism.com/articles/vintage-stores-thrift-shops-flea-markets-nyc",
+    "https://www.timeout.com/newyork/shopping/the-best-vintage-clothes-shops-in-new-york"
+   ],
+   "category": "Librairies, Papeterie & Cadeaux",
+   "url": "",
+   "mapsQuery": "10 Ft Single by Stella Dallas (Williamsburg), 285 N 6th St",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Friperie & vintage",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7161,
+     "lng": -73.9533
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      720,
+      1155
+     ]
+    ],
+    "1": [
+     [
+      720,
+      1155
+     ]
+    ],
+    "2": [
+     [
+      720,
+      1155
+     ]
+    ],
+    "3": [
+     [
+      720,
+      1155
+     ]
+    ],
+    "4": [
+     [
+      720,
+      1155
+     ]
+    ],
+    "5": [
+     [
+      720,
+      1155
+     ]
+    ],
+    "6": [
+     [
+      720,
+      1155
+     ]
+    ]
+   },
+   "desc": "Un immense entrepôt de vintage : manteaux et vestes d'hiver, Dr. Martens, chemises en flanelle, jeans, robes et pièces jamais portées (deadstock). La boutique sœur Stella Dallas Living, juste à côté, vend du linge et des tissus anciens."
+  },
+  {
+   "id": "r633",
+   "name": "Antoinette Vintage (Williamsburg)",
+   "zone": "Brooklyn",
+   "address": "119 Grand St (entre Berry St & Wythe Ave), Brooklyn, NY 11249",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "Vintage abordable (Time Out : 1 sur 4), quasiment tout sous 100 $",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Accès libre en boutique.",
+   "hours": "Lun-sam 12h-19h, dim 12h-18h",
+   "about": "Depuis 103 St : ligne 6 jusqu'à 14 St-Union Sq, puis L jusqu'à Bedford Av, 10 min à pied.",
+   "tags": [
+    "Vintage",
+    "Pas cher",
+    "Années 70-90"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (Bing/Yelp 4,5/5 ; Time Out, mars 2024)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://www.timeout.com/newyork/shopping/the-best-vintage-clothes-shops-in-new-york"
+   ],
+   "category": "Librairies, Papeterie & Cadeaux",
+   "url": "",
+   "mapsQuery": "Antoinette Vintage (Williamsburg), 119 Grand St",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Friperie & vintage",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7148,
+     "lng": -73.9654
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      720,
+      1140
+     ]
+    ],
+    "1": [
+     [
+      720,
+      1140
+     ]
+    ],
+    "2": [
+     [
+      720,
+      1140
+     ]
+    ],
+    "3": [
+     [
+      720,
+      1140
+     ]
+    ],
+    "4": [
+     [
+      720,
+      1140
+     ]
+    ],
+    "5": [
+     [
+      720,
+      1140
+     ]
+    ],
+    "6": [
+     [
+      720,
+      1080
+     ]
+    ]
+   },
+   "desc": "Petite boutique de vintage féminin des années 40 à 90, chinée dans les greniers et les brocantes du nord de l'État : jeans Lee de la fin des années 70, blazers, robes imprimées, foulards et accessoires."
+  },
+  {
+   "id": "r634",
+   "name": "Mirth Vintage (Greenpoint)",
+   "zone": "Brooklyn",
+   "address": "606 Manhattan Ave, Brooklyn, NY 11222",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "Basiques à prix moyens ; robes en soie et Levi's classiques plus chers",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Accès libre en boutique.",
+   "hours": "Lun-sam 11h-19h, dim 12h-18h",
+   "about": "Depuis 103 St : ligne 6 jusqu'à 51 St, E jusqu'à Court Sq, puis G jusqu'à Greenpoint Av, 4 min à pied (45 min environ). Le plus calme : mercredi ou jeudi après le déjeuner.",
+   "tags": [
+    "Vintage",
+    "Matières naturelles",
+    "Qualité"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (Bing/Yelp ; Help New York, 2026 ; Time Out, mars 2024)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://helpnewyork.com/mirth-vintage-greenpoint-606-manhattan-avenue/",
+    "https://www.timeout.com/newyork/shopping/the-best-vintage-clothes-shops-in-new-york"
+   ],
+   "category": "Librairies, Papeterie & Cadeaux",
+   "url": "",
+   "mapsQuery": "Mirth Vintage (Greenpoint), 606 Manhattan Ave, Brooklyn, NY 11222",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Friperie & vintage",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.723,
+     "lng": -73.9505
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      660,
+      1140
+     ]
+    ],
+    "1": [
+     [
+      660,
+      1140
+     ]
+    ],
+    "2": [
+     [
+      660,
+      1140
+     ]
+    ],
+    "3": [
+     [
+      660,
+      1140
+     ]
+    ],
+    "4": [
+     [
+      660,
+      1140
+     ]
+    ],
+    "5": [
+     [
+      660,
+      1140
+     ]
+    ],
+    "6": [
+     [
+      720,
+      1080
+     ]
+    ]
+   },
+   "desc": "Vintage féminin très sélectionné, rangé par couleur, en matières naturelles (soie, laine, lin, coton) et tons terre : ocre, sauge, écru, noir. On y trouve des robes en soie, des pulls, des jeans Levi's du XXS au L, des chaussures et des boucles d'oreilles. Dire à la caisse ce qu'on cherche : l'équipe sort parfois des pièces de la réserve."
+  },
+  {
+   "id": "r635",
+   "name": "Urban Jungle (Bushwick)",
+   "zone": "Brooklyn",
+   "address": "118 Knickerbocker Ave, Brooklyn, NY 11237",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "Friperie géante à petits prix (Time Out : 1 sur 4)",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Accès libre en boutique.",
+   "hours": "Tous les jours 12h-19h",
+   "about": "Depuis 103 St : ligne 6 jusqu'à 14 St-Union Sq, puis L jusqu'à Morgan Av, 8 min à pied (45 min environ).",
+   "tags": [
+    "Friperie",
+    "Pas cher",
+    "Grand choix"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (Bing/Yelp ; Time Out, avr. 2025 ; PureWow)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://www.timeout.com/newyork/shopping/the-best-thrift-stores-in-new-york",
+    "https://www.purewow.com/fashion/best-thrift-stores-in-nyc"
+   ],
+   "category": "Librairies, Papeterie & Cadeaux",
+   "url": "https://www.ltrainvintagenyc.com",
+   "mapsQuery": "Urban Jungle (Bushwick), 118 Knickerbocker Ave, Brooklyn, NY 11237",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Friperie & vintage",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7056,
+     "lng": -73.9262
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      720,
+      1140
+     ]
+    ],
+    "1": [
+     [
+      720,
+      1140
+     ]
+    ],
+    "2": [
+     [
+      720,
+      1140
+     ]
+    ],
+    "3": [
+     [
+      720,
+      1140
+     ]
+    ],
+    "4": [
+     [
+      720,
+      1140
+     ]
+    ],
+    "5": [
+     [
+      720,
+      1140
+     ]
+    ],
+    "6": [
+     [
+      720,
+      1140
+     ]
+    ]
+   },
+   "desc": "L'une des plus grandes friperies de la ville, du même groupe que L Train Vintage : des rangées de portants de jeans, chemises, robes, vestes en cuir et en jean, bottes et accessoires de toutes les époques. Prévoir du temps pour fouiller."
+  },
+  {
+   "id": "r636",
+   "name": "Artists & Fleas (Chelsea Market et Williamsburg)",
+   "zone": "Downtown",
+   "address": "Chelsea Market : 88 10th Ave, NY 10011 | Williamsburg : 70 N 7th St, Brooklyn, NY 11249",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "Stands de créateurs et de vintage : prix variables selon les vendeurs",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Entrée libre.",
+   "hours": "Chelsea Market : tous les jours 11h-19h | Williamsburg : sam-dim 11h-19h",
+   "about": "Depuis 103 St : ligne 6 jusqu'à 14 St-Union Sq, puis L jusqu'à 8 Av, 6 min à pied. À combiner avec la High Line.",
+   "tags": [
+    "Marché vintage",
+    "Créateurs",
+    "Bijoux"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (Bing/Yelp 4/5 ; NYC Tourism, juil. 2024)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://nyctourism.com/articles/vintage-stores-thrift-shops-flea-markets-nyc"
+   ],
+   "category": "Librairies, Papeterie & Cadeaux",
+   "url": "https://www.artistsandfleas.com",
+   "mapsQuery": "Artists & Fleas (Chelsea Market et Williamsburg), Chelsea Market : 88 10th Ave, NY 10011 | Williamsburg : 70 N 7th St, Brooklyn, NY 11249",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Marché aux puces",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7424,
+     "lng": -74.0061,
+     "label": "Chelsea Market"
+    },
+    {
+     "lat": 40.7213,
+     "lng": -73.959,
+     "label": "Williamsburg"
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Marché couvert de créateurs et de vendeurs de vintage : vêtements de seconde main, bijoux faits main, sacs, céramiques, affiches et bougies. Celui de Chelsea Market est ouvert tous les jours ; celui de Williamsburg, plus grand et plus vintage, le week-end."
+  },
+  {
+   "id": "r637",
+   "name": "Chelsea Flea (marché aux puces du week-end)",
+   "zone": "Midtown",
+   "address": "29 W 25th St (entre 5th & 6th Ave), New York, NY 10010",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": false,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "Entrée libre ; bijoux fantaisie et vintage à négocier",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Entrée libre.",
+   "hours": "Sam-dim 8h-16h",
+   "about": "Depuis 103 St : ligne 6 jusqu'à 28 St, puis 6 min à pied. Venir tôt pour le meilleur choix, ou en fin de journée pour négocier.",
+   "tags": [
+    "Marché aux puces",
+    "Week-end",
+    "Gratuit",
+    "Bijoux"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (horaires officiels brooklynflea.com ; Bing/Yelp ; NYC Tourism, juil. 2024)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://www.brooklynflea.com/",
+    "https://nyctourism.com/articles/vintage-stores-thrift-shops-flea-markets-nyc"
+   ],
+   "category": "Librairies, Papeterie & Cadeaux",
+   "url": "https://www.brooklynflea.com",
+   "mapsQuery": "Chelsea Flea (marché aux puces du week-end), 29 W 25th St",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Marché aux puces",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7438,
+     "lng": -73.99
+    }
+   ],
+   "walk103": null,
+   "shelter": "dehors",
+   "openHours": {
+    "5": [
+     [
+      480,
+      960
+     ]
+    ],
+    "6": [
+     [
+      480,
+      960
+     ]
+    ]
+   },
+   "desc": "Le marché aux puces historique de Manhattan : 50 à 60 exposants chaque week-end sur un parking de Chelsea. Bijoux fantaisie, sacs, foulards, vêtements vintage, objets et petit mobilier."
+  },
+  {
+   "id": "r638",
+   "name": "Brooklyn Flea (Dumbo, sous le pont de Manhattan)",
+   "zone": "Brooklyn",
+   "address": "Dumbo Archway, 80 Pearl St, Brooklyn, NY 11201",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": false,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "Entrée libre",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Entrée libre.",
+   "hours": "Sam-dim 10h-17h, d'avril à fin décembre (dernier marché 2026 : 20 déc.)",
+   "about": "Depuis 103 St : ligne 6 jusqu'à Bleecker St, F jusqu'à York St, puis 3 min à pied (40 min environ).",
+   "tags": [
+    "Marché aux puces",
+    "Week-end",
+    "Gratuit",
+    "Vintage"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (site officiel brooklynflea.com ; NYC Tourism, juil. 2024)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://www.brooklynflea.com/",
+    "https://nyctourism.com/articles/vintage-stores-thrift-shops-flea-markets-nyc"
+   ],
+   "category": "Librairies, Papeterie & Cadeaux",
+   "url": "https://www.brooklynflea.com",
+   "mapsQuery": "Brooklyn Flea (Dumbo, sous le pont de Manhattan), Dumbo Archway, 80 Pearl St, Brooklyn, NY 11201",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Marché aux puces",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7033,
+     "lng": -73.9876
+    }
+   ],
+   "walk103": null,
+   "shelter": "mixte",
+   "desc": "Le grand marché aux puces de Brooklyn, sous l'arche du pont de Manhattan : vêtements vintage, bijoux, meubles, objets anciens et créations d'artistes. La saison 2026 se termine le 20 décembre ; il revient au printemps."
+  },
+  {
+   "id": "r639",
+   "name": "Calendrier des bonnes affaires de la seconde main",
+   "zone": "Downtown",
+   "address": "Plusieurs friperies de Manhattan et Brooklyn",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": false,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "Remises, ventes à 1 $ et soirées de collection : les dates à noter",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Sans réservation.",
+   "hours": "",
+   "about": "Le calendrier de l'année. Mars : Best of Spring chez Housing Works (une soirée par boutique, dont Yorkville au 1730 2nd Ave). Avril : vente à 1 $ de Buffalo Exchange pour le Jour de la Terre. Mi-août : National Thrift Shop Day (remises croisées entre Housing Works et les boutiques du quartier). Mi-novembre : Fashion for Action chez Housing Works Chelsea (vêtements neufs de marque à -50 à -80 %). Toute l'année : 25 % chez Monk Vintage contre un don, 30 % au-delà de 2,5 livres chez Flamingos, 5 $ offerts à l'inscription Goodwill Insider.",
+   "tags": [
+    "Soldes",
+    "Bon plan new-yorkais",
+    "Friperie"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (housingworks.org : Best of Spring 2026, Fashion for Action 2026, National Thrift Shop Day 2025 ; Time Out, avr. 2025 ; goodwillnynj.org ; EV Grieve, mai 2025)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://www.housingworks.org/events/best-of-spring-2026",
+    "https://housingworks.org/events/fashion-for-action",
+    "https://www.housingworks.org/events/national-thrift-shop-day-2025",
+    "https://www.goodwillnynj.org/insider/"
+   ],
+   "category": "Librairies, Papeterie & Cadeaux",
+   "url": "https://www.housingworks.org/events",
+   "mapsQuery": "Calendrier des bonnes affaires de la seconde main, Plusieurs friperies de Manhattan et Brooklyn",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Carte & bon plan",
+   "country": null,
+   "pins": [],
+   "desc": "Les dates qui font baisser les prix dans les friperies new-yorkaises. En mars, chaque boutique Housing Works dévoile sa collection de printemps lors d'une soirée (Yorkville, 1730 2nd Ave, ouvre le bal). En avril, Buffalo Exchange vend une sélection à 1 $ pour le Jour de la Terre. Mi-août, le National Thrift Shop Day multiplie les remises. Mi-novembre, Fashion for Action chez Housing Works Chelsea propose des vêtements neufs de marque à -50 à -80 %. Toute l'année : 25 % de remise chez Monk Vintage contre un sac de dons, 30 % chez Flamingos au-delà de 2,5 livres, et 5 $ offerts dès l'inscription au programme Goodwill Insider."
+  },
+  {
+   "id": "r471",
+   "name": "Musées gratuits ou à prix libre : le calendrier de la semaine",
+   "zone": "Midtown",
+   "address": "Plusieurs musées de New York",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Réservation en ligne souvent demandée pour les créneaux gratuits ; justificatif de résidence pour les tarifs « résidents ».",
+   "hours": "Selon les musées (détail ci-dessous)",
+   "about": "Le planning des New-Yorkais pour ne jamais payer plein tarif au musée.",
+   "tags": [
+    "Gratuit",
+    "Prix libre",
+    "Musées",
+    "Astuce",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (Secret NYC, avril 2026 ; sites des musées)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://secretnyc.co/free-museum-days-nyc-2026-schedule/",
+    "https://www.nyc.gov/site/dcla/resources/free-and-suggested-admission.page"
+   ],
+   "category": "Comme une New-Yorkaise",
+   "url": "",
+   "mapsQuery": "Musées gratuits ou à prix libre : le calendrier de la semaine, Plusieurs musées de New York",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Carte & bon plan",
+   "country": null,
+   "pins": [],
+   "desc": "Lundi : Museum at Eldridge Street gratuit. Mardi et dimanche : Guggenheim à prix libre de 16h à 17h30. Mercredi : MCNY gratuit toute la journée, Frick à prix libre 13h30-17h30, Bronx Zoo gratuit (réserver). Jeudi : Wave Hill gratuit, Museum of the Moving Image 14h-18h, Museum of Jewish Heritage 16h-20h. Vendredi : Whitney 17h-22h, MoMA 17h30-20h30 (résidents de l'État), Morgan Library 17h-19h ; premier vendredi du mois : Frick, Noguchi, Japan Society, Poster House. Samedi : Jewish Museum gratuit. Toujours à prix libre pour les résidents : le Met, l'American Museum of Natural History, El Museo del Barrio. Toujours gratuits : MoMA PS1 (depuis janvier 2026), Bronx Museum, Queens Museum, Museum at FIT, National Museum of the American Indian. Avec une carte Bank of America, « Museums on Us » ouvre des dizaines de musées le premier week-end complet du mois. Et la carte IDNYC et le Culture Pass de la bibliothèque (fiches du guide) donnent des entrées gratuites."
+  },
+  {
+   "id": "r472",
+   "name": "Whitney Museum : gratuit le vendredi soir",
+   "zone": "Downtown",
+   "address": "99 Gansevoort St, New York, NY 10014",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Billets gratuits à réserver en ligne pour le vendredi 17h-22h et le deuxième dimanche du mois ; gratuit tous les jours jusqu'à 24 inclus.",
+   "hours": "Vendredi 17h-22h gratuit ; 2e dimanche du mois gratuit",
+   "about": "Art américain contemporain et terrasses sur l'Hudson, gratuit chaque vendredi soir.",
+   "tags": [
+    "Gratuit",
+    "Musées",
+    "Vendredi soir",
+    "Coucher de soleil",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (Secret NYC, avril 2026)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://secretnyc.co/free-museum-days-nyc-2026-schedule/"
+   ],
+   "category": "Musées & Art",
+   "url": "",
+   "mapsQuery": "Whitney Museum : gratuit le vendredi soir, 99 Gansevoort St, New York, NY 10014",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Musée & galerie",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7396,
+     "lng": -74.0089
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Le musée d'art américain du Meatpacking District, au pied de la High Line : Hopper, O'Keeffe, artistes vivants, et surtout ses terrasses en escalier avec vue sur l'Hudson au coucher du soleil. Le vendredi de 17h à 22h, l'entrée est gratuite pour tout le monde : réserver un créneau en ligne et finir par un verre dans le quartier."
+  },
+  {
+   "id": "r473",
+   "name": "MoMA : gratuit le vendredi soir pour les résidents",
+   "zone": "Midtown",
+   "address": "11 W 53rd St, New York, NY 10019",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Vendredi 17h30-20h30, gratuit pour les résidents de l'État de New York : billets à réserver en ligne, mis en ligne une semaine avant ; justificatif d'adresse possible au contrôle.",
+   "hours": "Vendredi 17h30-20h30 gratuit (résidents)",
+   "about": "Monet, Van Gogh, Frida Kahlo et le jardin de sculptures, gratuitement le vendredi soir.",
+   "tags": [
+    "Gratuit",
+    "Musées",
+    "Vendredi soir",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Revérifié le 10 déc. 2026 : moma.org (UNIQLO Friday Nights)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://secretnyc.co/free-museum-days-nyc-2026-schedule/"
+   ],
+   "category": "Musées & Art",
+   "url": "",
+   "mapsQuery": "MoMA : gratuit le vendredi soir pour les résidents, 11 W 53rd St, New York, NY 10019",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Musée & galerie",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7614,
+     "lng": -73.9776
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Le musée d'art moderne : Les Nymphéas, La Nuit étoilée, Les Demoiselles d'Avignon, le design et le jardin de sculptures Abby Aldrich Rockefeller. Gratuit le vendredi soir pour les résidents de l'État de New York, sur réservation : y aller vers 19h, quand la première vague repart. Le MoMA PS1, son antenne de Long Island City, est désormais gratuit pour tous."
+  },
+  {
+   "id": "r474",
+   "name": "American Museum of Natural History : prix libre pour les New-Yorkais",
+   "zone": "Midtown",
+   "address": "200 Central Park West, New York, NY 10024",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Prix libre pour l'entrée générale sur présentation d'une pièce d'identité de l'État de New York (IDNYC, facture ou carte d'étudiant acceptées) ; expositions temporaires payantes.",
+   "hours": "Tous les jours 10h-17h30 ; nocturnes jusqu'à 20h certains jours de décembre et janvier",
+   "about": "Le musée des dinosaures et de la baleine bleue, au prix que l'on veut quand on habite New York.",
+   "tags": [
+    "Prix libre",
+    "Musées",
+    "Pluie",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Revérifié le 10 déc. 2026 : amnh.org (Plan Your Visit)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://secretnyc.co/free-museum-days-nyc-2026-schedule/"
+   ],
+   "category": "Musées & Art",
+   "url": "",
+   "mapsQuery": "American Museum of Natural History : prix libre pour les New-Yorkais, 200 Central Park West, New York, NY 10024",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Musée & galerie",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7813,
+     "lng": -73.974
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Dinosaures, baleine bleue suspendue, dioramas des années 1930 et l'architecture organique du Gilder Center, avec son insectarium et son vivarium de papillons. Les résidents de New York paient ce qu'ils veulent pour l'entrée générale : idéal pour y venir une heure, souvent, plutôt qu'une journée épuisante."
+  },
+  {
+   "id": "r475",
+   "name": "The Frick Collection : gratuit le premier vendredi du mois",
+   "zone": "Midtown",
+   "address": "1 E 70th St, New York, NY 10021",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Premier vendredi du mois, gratuit en nocturne (sauf janvier et septembre) ; mercredi 13h30-17h30 à prix libre (5 $ minimum en ligne pour garantir l'entrée, moins sur place selon les places).",
+   "hours": "Premier vendredi 17h30-21h ; mercredi après-midi à prix libre",
+   "about": "Vermeer, Rembrandt et Fragonard dans un hôtel particulier de la 5e Avenue, rouvert en 2025.",
+   "tags": [
+    "Gratuit",
+    "Prix libre",
+    "Musées",
+    "Vendredi soir",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Revérifié le 10 déc. 2026 : frick.org (Discounted and Free Admission)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://secretnyc.co/free-museum-days-nyc-2026-schedule/"
+   ],
+   "category": "Musées & Art",
+   "url": "",
+   "mapsQuery": "The Frick Collection : gratuit le premier vendredi du mois, 1 E 70th St, New York, NY 10021",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Musée & galerie",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7712,
+     "lng": -73.9673
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "La demeure d'Henry Clay Frick, rénovée et rouverte en 2025 : trois Vermeer, des Rembrandt, la salle Fragonard, une cour intérieure avec fontaine, et désormais des salles à l'étage. Une collection de chefs-d'œuvre à taille humaine. Les soirs gratuits partent vite : réserver dès l'ouverture des billets."
+  },
+  {
+   "id": "r476",
+   "name": "Morgan Library & Museum : gratuit le vendredi 17h-19h",
+   "zone": "Midtown",
+   "address": "225 Madison Ave, New York, NY 10016",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Vendredi 17h-19h gratuit : réserver en ligne.",
+   "hours": "Vendredi 17h-19h gratuit",
+   "about": "La bibliothèque de J.P. Morgan, ses boiseries et ses manuscrits rares, gratuite le vendredi soir.",
+   "tags": [
+    "Gratuit",
+    "Musées",
+    "Livres",
+    "Vendredi soir",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (Secret NYC, avril 2026)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://secretnyc.co/free-museum-days-nyc-2026-schedule/"
+   ],
+   "category": "Musées & Art",
+   "url": "",
+   "mapsQuery": "Morgan Library & Museum : gratuit le vendredi 17h-19h, 225 Madison Ave, New York, NY 10016",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Musée & galerie",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7492,
+     "lng": -73.9814
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "La bibliothèque privée du banquier J.P. Morgan : trois étages de livres anciens sous un plafond peint, des manuscrits de Dickens, de Mozart et des Bibles de Gutenberg, plus des expositions de dessins et de littérature. Une parenthèse silencieuse en plein Murray Hill, gratuite le vendredi de 17h à 19h."
+  },
+  {
+   "id": "r477",
+   "name": "TDF : la carte des billets de théâtre à prix réduit",
+   "zone": "Midtown",
+   "address": "TDF, en ligne (tdf.org)",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Adhésion en ligne avec justificatif d'éligibilité ; billets ensuite sur le site.",
+   "hours": "En ligne",
+   "about": "L'association qui vend aux New-Yorkais éligibles des places de Broadway jusqu'à -70 %.",
+   "tags": [
+    "Théâtre",
+    "Billets",
+    "Petit prix",
+    "Astuce",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (tdf.org)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://www.tdf.org/discount-ticket-programs/tdf-membership/tdf-membership-qualifications/"
+   ],
+   "category": "Théâtre & Spectacles",
+   "url": "",
+   "mapsQuery": "TDF : la carte des billets de théâtre à prix réduit, TDF, en ligne",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Carte & bon plan",
+   "country": null,
+   "pins": [],
+   "desc": "TDF (l'association qui gère aussi TKTS) propose à ses membres des places de Broadway, d'Off-Broadway, de danse et de concerts à prix très réduit (Broadway autour de 50-60 $). Sont éligibles notamment : étudiants, personnel enseignant, jeunes jusqu'à l'âge de 30, artistes et professionnels des arts, salariés d'associations, indépendants et freelances, fonctionnaires, syndiqués, retraités. On s'inscrit en ligne avec un justificatif."
+  },
+  {
+   "id": "r478",
+   "name": "LincTix : Lincoln Center Theater à 35 $ (18-35)",
+   "zone": "Midtown",
+   "address": "Lincoln Center Theater, 150 W 65th St, New York, NY 10023",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Inscription gratuite en ligne pour les 18-35 ; billets environ 32-35 $ frais compris pour chaque nouvelle production.",
+   "hours": "En ligne",
+   "about": "Une adhésion gratuite qui donne des places à 35 $ pour chaque pièce du Lincoln Center Theater.",
+   "tags": [
+    "Théâtre",
+    "Billets",
+    "Petit prix",
+    "Lincoln Center",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (BroadwayWorld, mai 2026)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://www.broadwayworld.com/article/Where-to-Find-Free-Discounted-Cheap-Tickets-in-2026-20260505"
+   ],
+   "category": "Théâtre & Spectacles",
+   "url": "",
+   "mapsQuery": "LincTix : Lincoln Center Theater à 35 $ (18-35), Lincoln Center Theater, 150 W 65th St, New York, NY 10023",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Carte & bon plan",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7737,
+     "lng": -73.9838
+    }
+   ],
+   "walk103": null,
+   "desc": "Lincoln Center Theater produit des pièces et comédies musicales primées (au Vivian Beaumont, au Mitzi Newhouse, au Claire Tow et parfois à Broadway). Le programme LincTix, gratuit pour les 18-35, donne accès à des billets à 32-35 $ frais compris pour chaque nouvelle production."
+  },
+  {
+   "id": "r479",
+   "name": "Jazz et cabaret à 10-15 $ : Hot Seats et 54 Below",
+   "zone": "Midtown",
+   "address": "Jazz at Lincoln Center, 10 Columbus Circle, New York, NY 10019",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Hot Seats de Jazz at Lincoln Center : 10 $, en personne au guichet, mis en vente le mercredi précédant le concert (2 max). 54 Below : billets subventionnés à 15 $ (18 $ avec frais), nouveaux chaque lundi, sans minimum de consommation.",
+   "hours": "Selon les programmations",
+   "about": "Des concerts de jazz avec vue sur Central Park pour 10 $, et le cabaret de Broadway pour 15 $.",
+   "tags": [
+    "Jazz",
+    "Cabaret",
+    "Petit prix",
+    "Billets",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (BroadwayWorld, mai 2026)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://www.broadwayworld.com/article/Where-to-Find-Free-Discounted-Cheap-Tickets-in-2026-20260505"
+   ],
+   "category": "Théâtre & Spectacles",
+   "url": "",
+   "mapsQuery": "Jazz et cabaret à 10-15 $ : Hot Seats et 54 Below, Jazz at Lincoln Center, 10 Columbus Circle, New York, NY 10019",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Carte & bon plan",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7686,
+     "lng": -73.9829
+    }
+   ],
+   "walk103": null,
+   "desc": "Jazz at Lincoln Center (dirigé par Wynton Marsalis) vend des « Hot Seats » à 10 $ pour certains concerts au Rose Theater et à l'Appel Room, la salle avec baie vitrée sur Central Park : au guichet seulement, à partir du mercredi précédent. 54 Below, le cabaret des stars de Broadway (254 W 54th St), met en ligne chaque lundi des places subventionnées à 15 $ sans minimum de consommation."
+  },
+  {
+   "id": "r480",
+   "name": "Assister gratuitement à une émission de télé (Fallon, Seth Meyers, Daily Show)",
+   "zone": "Midtown",
+   "address": "Studios NBC, 30 Rockefeller Plaza, New York, NY 10112",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Réservation gratuite sur 1iota.com (places rares, à guetter) ; files « standby » le jour même ; 16 ou 18 ans minimum selon l'émission ; loterie d'août pour SNL.",
+   "hours": "Selon les tournages",
+   "about": "Être dans le public du Tonight Show ou de Saturday Night Live : gratuit, à condition d'être réactive.",
+   "tags": [
+    "Gratuit",
+    "Télé",
+    "Insolite",
+    "Anglais",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (NYC Tourism, mis à jour juillet 2026)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://nyctourism.com/articles/live-tv-show-tapings-and-tickets"
+   ],
+   "category": "Comme une New-Yorkaise",
+   "url": "",
+   "mapsQuery": "Assister gratuitement à une émission de télé (Fallon, Seth Meyers, Daily Show), Studios NBC, 30 Rockefeller Plaza, New York, NY 10112",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Carte & bon plan",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7587,
+     "lng": -73.9787
+    }
+   ],
+   "walk103": null,
+   "desc": "La plupart des talk-shows américains se tournent à New York, et le public est gratuit : The Tonight Show Starring Jimmy Fallon, Late Night with Seth Meyers, The Daily Show, The View, The Drew Barrymore Show… On réserve sur 1iota (les places sortent au compte-gouttes), ou on tente la file « standby » le matin du tournage. Pour Saturday Night Live : loterie par e-mail en août, ou réservation « standby » virtuelle. Le Today Show se regarde en direct depuis la place du Rockefeller Center, sans billet."
+  },
+  {
+   "id": "r481",
+   "name": "Juilliard : concerts, danse et théâtre gratuits ou à prix libre",
+   "zone": "Midtown",
+   "address": "The Juilliard School, 60 Lincoln Center Plaza, New York, NY 10023",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Calendrier sur juilliard.edu : certaines représentations sont gratuites sans billet, d'autres gratuites avec billet, d'autres à prix libre (à partir de 1 $). Guichet au 155 W 65th St.",
+   "hours": "Pendant l'année universitaire (septembre à mai)",
+   "about": "Les futurs grands musiciens, danseurs et acteurs, gratuitement ou presque, au Lincoln Center.",
+   "tags": [
+    "Gratuit",
+    "Musique classique",
+    "Danse",
+    "Lincoln Center",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (juilliard.edu)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://www.juilliard.edu/stage-beyond/performances/performance-tickets"
+   ],
+   "category": "Théâtre & Spectacles",
+   "url": "",
+   "mapsQuery": "Juilliard : concerts, danse et théâtre gratuits ou à prix libre, The Juilliard School, 60 Lincoln Center Plaza, New York, NY 10023",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Carte & bon plan",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7738,
+     "lng": -73.9829
+    }
+   ],
+   "walk103": null,
+   "desc": "La plus célèbre école d'arts du pays donne des centaines de représentations par an : récitals, orchestres, opéras, spectacles de danse et de théâtre. Beaucoup sont gratuites ou à prix libre : il suffit de consulter le calendrier et de réserver dès l'ouverture. Le niveau est souvent celui des grandes salles, pour le prix d'un café."
+  },
+  {
+   "id": "r482",
+   "name": "The Skint et les newsletters des New-Yorkais",
+   "zone": "Midtown",
+   "address": "En ligne (theskint.com)",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Inscription gratuite par e-mail.",
+   "hours": "Chaque jour",
+   "about": "La newsletter quotidienne des sorties gratuites ou à petit prix, la bible des New-Yorkais fauchés.",
+   "tags": [
+    "Gratuit",
+    "Petit prix",
+    "Astuce",
+    "Sorties",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (BroadwayWorld, mai 2026)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://www.broadwayworld.com/article/Where-to-Find-Free-Discounted-Cheap-Tickets-in-2026-20260505"
+   ],
+   "category": "Comme une New-Yorkaise",
+   "url": "",
+   "mapsQuery": "The Skint et les newsletters des New-Yorkais, En ligne",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Carte & bon plan",
+   "country": null,
+   "pins": [],
+   "desc": "The Skint liste chaque jour les concerts, lectures, comédie, vernissages et soirées gratuits ou presque, avec parfois des offres exclusives (places à 30 $ pour Carnegie Hall). À compléter avec Secret NYC et Time Out pour les nouveautés, et NY Art Beat pour les vernissages. Le réflexe des New-Yorkais : ouvrir The Skint le matin, choisir sa soirée."
+  },
+  {
+   "id": "r483",
+   "name": "OMNY : le plafond de 35 $ par semaine (métro et bus)",
+   "zone": "Midtown",
+   "address": "Métro et bus de New York (MTA)",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Payer toujours avec la même carte bancaire ou le même téléphone.",
+   "hours": "Tous les jours",
+   "about": "Plus besoin d'acheter de carte illimitée : au-delà de 35 $ sur 7 jours, les trajets deviennent gratuits.",
+   "tags": [
+    "Transports",
+    "Métro",
+    "Astuce",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (mta.info)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://mta.info/fares/omny/fare-capping"
+   ],
+   "category": "Comme une New-Yorkaise",
+   "url": "",
+   "mapsQuery": "OMNY : le plafond de 35 $ par semaine (métro et bus), Métro et bus de New York",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Carte & bon plan",
+   "country": null,
+   "pins": [],
+   "desc": "On paie le métro et le bus en tapant sa carte bancaire, son téléphone ou sa montre sur le lecteur OMNY. Dès que 35 $ ont été dépensés sur une période de 7 jours (comptée à partir du premier passage), tous les trajets suivants sont gratuits jusqu'à la fin de la période. Condition : toujours utiliser le même moyen de paiement (même carte, même téléphone). Les correspondances métro-bus dans les 2 h sont gratuites."
+  },
+  {
+   "id": "r484",
+   "name": "CityTicket : le train de banlieue au prix (presque) du métro",
+   "zone": "Harlem & Bronx",
+   "address": "Harlem-125th St (Metro-North), 125th St & Park Ave, New York, NY 10035",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Billet sur l'appli TrainTime ou aux distributeurs avant de monter (supplément à bord).",
+   "hours": "Tous les jours ; tarif heures creuses moins cher",
+   "about": "Le Metro-North relie Harlem-125th St à Grand Central en 10 minutes pour 5,25 $ en heures creuses.",
+   "tags": [
+    "Transports",
+    "Train",
+    "Astuce",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Revérifié le 10 déc. 2026 : mta.info (CityTicket : 5,25 $ creuses, 7,25 $ pointe, pass journée 14,50 $ en semaine et 10,50 $ le week-end)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://www.mta.info/fares-tolls/lirr-metro-north/cityticket"
+   ],
+   "category": "Comme une New-Yorkaise",
+   "url": "",
+   "mapsQuery": "CityTicket : le train de banlieue au prix (presque) du métro, Harlem-125th St",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Carte & bon plan",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.8053,
+     "lng": -73.9391
+    }
+   ],
+   "walk103": 24,
+   "desc": "À l'intérieur de New York, les trains Metro-North et LIRR coûtent 5,25 $ en heures creuses et 7,25 $ en pointe avec le CityTicket (pass journée 10,50 $ le week-end). Depuis la gare de Harlem-125th St, Grand Central est à 10 minutes, sans changement : pratique les jours de grosse pluie ou de métro perturbé. Côté Queens, la LIRR rejoint Jamaica (AirTrain de JFK) bien plus vite que la ligne E."
+  },
+  {
+   "id": "r485",
+   "name": "Citi Bike : l'abonnement annuel des New-Yorkais",
+   "zone": "Midtown",
+   "address": "Stations Citi Bike dans toute la ville",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Abonnement annuel (239 $ en 2026) dans l'appli Citi Bike ; trajets de 45 minutes inclus en vélo classique.",
+   "hours": "24 h/24",
+   "about": "L'abonnement qui transforme Manhattan en ville à vélo : 45 minutes incluses par trajet.",
+   "tags": [
+    "Transports",
+    "Vélo",
+    "Astuce",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Revérifié le 10 déc. 2026 : citibikenyc.com (tarifs 2026) ; NY1 et ABC7, 23 nov. 2026 (plafond de 3,65 $ et gel des tarifs)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://abc7ny.com/post/nyc-citi-bike-caps-member-fares-365-freezes-prices-2029/20070440/"
+   ],
+   "category": "Comme une New-Yorkaise",
+   "url": "",
+   "mapsQuery": "Citi Bike : l'abonnement annuel des New-Yorkais, Stations Citi Bike dans toute la ville",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Carte & bon plan",
+   "country": null,
+   "pins": [],
+   "desc": "Avec l'abonnement annuel, chaque trajet en vélo classique jusqu'à 45 minutes est inclus ; les vélos électriques sont facturés à la minute, avec un plafond de 3,65 $ par trajet (jusqu'à 45 min) à partir du 19 janvier 2027, et des tarifs gelés jusqu'en 2029. Le Hudson River Greenway et l'East River Esplanade (fiche du guide) deviennent le plus beau trajet domicile-travail de la ville."
+  },
+  {
+   "id": "r486",
+   "name": "Staten Island Ferry : la croisière gratuite des New-Yorkais",
+   "zone": "Downtown",
+   "address": "Whitehall Terminal, 4 South St, New York, NY 10004",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Gratuit, sans réservation ; départs toutes les 15 à 30 minutes.",
+   "hours": "24 h/24, 7 j/7",
+   "about": "25 minutes de traversée gratuite devant la Statue de la Liberté, idéale au coucher du soleil.",
+   "tags": [
+    "Gratuit",
+    "Bateau",
+    "Vue",
+    "Coucher de soleil",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (NYC DOT)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "NYC DOT, site officiel du Staten Island Ferry"
+   ],
+   "category": "Comme une New-Yorkaise",
+   "url": "",
+   "mapsQuery": "Staten Island Ferry : la croisière gratuite des New-Yorkais, Whitehall Terminal, 4 South St, New York, NY 10004",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Carte & bon plan",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7014,
+     "lng": -74.0132
+    }
+   ],
+   "walk103": null,
+   "desc": "Le ferry orange qui relie Manhattan à Staten Island est gratuit, jour et nuit. Se placer à droite (côté tribord) à l'aller pour passer devant la Statue de la Liberté, puis revenir avec la skyline de Downtown en face, idéalement au coucher du soleil. On doit débarquer à St. George puis reprendre le ferry suivant : compter 1 h aller-retour."
+  },
+  {
+   "id": "r487",
+   "name": "Too Good To Go : les invendus des boulangeries à -70 %",
+   "zone": "Midtown",
+   "address": "Appli Too Good To Go (partout à New York)",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "gfNote": "Sacs surprises : contenu inconnu à l'avance et aucune garantie sur les allergènes ; ne réserver que chez des boulangeries 100 % sans gluten.",
+   "booking": "Réserver le panier dans l'appli, le récupérer au créneau indiqué.",
+   "hours": "Créneaux de fin de journée",
+   "about": "Des « paniers surprise » d'invendus de boulangeries, cafés et restaurants pour quelques dollars.",
+   "tags": [
+    "Petit prix",
+    "Appli",
+    "Anti-gaspillage",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (Time Out)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://timeout.com/newyork/news/let-me-tell-youthis-app-is-the-key-to-finding-great-cheap-food-in-nyc-062723"
+   ],
+   "category": "Comme une New-Yorkaise",
+   "url": "",
+   "mapsQuery": "Too Good To Go : les invendus des boulangeries à -70 %, Appli Too Good To Go",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Carte & bon plan",
+   "country": null,
+   "pins": [],
+   "desc": "Les commerces mettent en vente leurs invendus du jour sous forme de « surprise bags » à environ un tiers du prix : viennoiseries, bagels, plats, fleurs parfois. On réserve dans l'appli et on passe à l'heure de fermeture. Mettre en favoris les adresses du guide (notamment sans gluten) pour être alertée."
+  },
+  {
+   "id": "r488",
+   "name": "Les ventes privées de créateurs (sample sales)",
+   "zone": "Midtown",
+   "address": "260 Sample Sale et autres lieux de Manhattan",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Calendrier sur Chicmi ou 260samplesale.com ; souvent sans cabine d'essayage ni retour, parfois espèces ou carte seulement.",
+   "hours": "Toute l'année ; pics d'avril à juin et d'octobre à décembre",
+   "about": "Les fins de séries des marques de mode, de 70 à 90 % moins cher, dans des showrooms de Manhattan.",
+   "tags": [
+    "Mode",
+    "Petit prix",
+    "Shopping",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (Chicmi)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://www.chicmi.com/new-york/sales/",
+    "https://260samplesale.com/pages/about-us"
+   ],
+   "category": "Comme une New-Yorkaise",
+   "url": "",
+   "mapsQuery": "Les ventes privées de créateurs (sample sales), 260 Sample Sale et autres lieux de Manhattan",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Carte & bon plan",
+   "country": null,
+   "pins": [],
+   "desc": "Les marques new-yorkaises et européennes écoulent collections passées, prototypes et invendus dans des ventes de quelques jours : 260 Sample Sale (plusieurs adresses à Manhattan), Metropolitan Pavilion, showrooms. Remises de 70 à 90 %. Les conseils des habituées : venir le premier jour tôt pour le choix ou le dernier jour pour les prix, porter une tenue facile à essayer par-dessus, vérifier chaque pièce (pas de retour)."
+  },
+  {
+   "id": "r489",
+   "name": "Vernissages de Chelsea le jeudi soir",
+   "zone": "Midtown",
+   "address": "Chelsea, entre la 10e et la 11e Avenue, de la 19th à la 26th St, New York, NY 10011",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Entrée libre ; listes des vernissages sur NY Art Beat ou Time Out.",
+   "hours": "Jeudi, en général 18h-20h",
+   "about": "Le jeudi soir, des dizaines de galeries inaugurent leurs expositions, verre de vin offert.",
+   "tags": [
+    "Gratuit",
+    "Art",
+    "Soirée",
+    "Vin",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (Spotted by Locals, avril 2025)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://spottedbylocals.com/new-york/art-gallery-hopping"
+   ],
+   "category": "Musées & Art",
+   "url": "",
+   "mapsQuery": "Vernissages de Chelsea le jeudi soir, Chelsea, entre la 10e et la 11e Avenue, de la 19th à la 26th St, New York, NY 10011",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Carte & bon plan",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.748,
+     "lng": -74.0054
+    }
+   ],
+   "walk103": null,
+   "desc": "Chelsea concentre plus de galeries que n'importe quel quartier du monde. Le jeudi est le soir des vernissages (souvent 18h-20h) : on passe d'une galerie à l'autre, on voit les artistes, on boit parfois un verre de vin offert. Choisir 5 ou 6 adresses sur NY Art Beat et rester dans le même quartier, puis finir sur la High Line toute proche."
+  },
+  {
+   "id": "r490",
+   "name": "The Ten Bells (huîtres à 1 $ jusqu'à 19h, Lower East Side)",
+   "zone": "Downtown",
+   "address": "247 Broome St, New York, NY 10002",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "",
+   "gf": "100",
+   "gfLabel": "100 % GF",
+   "gfNote": "Huîtres crues : sans gluten par nature (mignonette, citron, raifort) ; pour le reste de la carte, signaler l'intolérance au serveur.",
+   "booking": "Sans réservation pour le bar.",
+   "hours": "Tous les jours, happy hour jusqu'à 19h",
+   "about": "Bar à vins naturels aux bougies où les huîtres sont à 1 $ tous les jours jusqu'à 19h.",
+   "tags": [
+    "Happy hour",
+    "Huîtres",
+    "Vin naturel",
+    "Verre entre amies",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,4/5 sur Google (888 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://theinfatuation.com/new-york/guides/best-oyster-happy-hour-nyc-oyster-bar-nyc",
+    "Google Maps, fiche du lieu (10 déc. 2026)"
+   ],
+   "category": "Restaurants & Cafés",
+   "url": "",
+   "mapsQuery": "The Ten Bells (huîtres à 1 $ jusqu'à 19h, Lower East Side), 247 Broome St, New York, NY 10002",
+   "auditNote": "",
+   "cuisine": "Fruits de mer",
+   "placeType": "Bar à vin",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.71783,
+     "lng": -73.98985
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Une salle sombre éclairée aux bougies, l'ardoise des vins naturels et les huîtres à 1 $ pièce tous les jours jusqu'à 19h (selon The Infatuation, mai 2026). Une deuxième adresse à Bushwick avec la même offre. Arriver vers 17h30 pour avoir une place au comptoir."
+  },
+  {
+   "id": "r491",
+   "name": "The Mermaid Inn (huîtres à 1,50 $, Chelsea)",
+   "zone": "Downtown",
+   "address": "227 10th Ave, New York, NY 10011",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "gfNote": "Huîtres crues : sans gluten par nature (mignonette, citron, raifort) ; pour le reste de la carte, signaler l'intolérance au serveur. Restaurant de poisson : grillades et salades à demander sans gluten.",
+   "booking": "Réservation possible ; happy hour au bar.",
+   "hours": "Tous les jours, happy hour 16h30-18h",
+   "about": "Le restaurant de poisson façon Cap Cod, avec happy hour d'huîtres « choix du chef » à 1,50 $.",
+   "tags": [
+    "Happy hour",
+    "Huîtres",
+    "Fruits de mer",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,7/5 sur Google (652 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://theinfatuation.com/new-york/guides/best-oyster-happy-hour-nyc-oyster-bar-nyc",
+    "Google Maps, fiche du lieu (10 déc. 2026)"
+   ],
+   "category": "Restaurants & Cafés",
+   "url": "",
+   "mapsQuery": "The Mermaid Inn (huîtres à 1,50 $, Chelsea), 227 10th Ave, New York, NY 10011",
+   "auditNote": "",
+   "cuisine": "Fruits de mer",
+   "placeType": "Restaurant",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.74813,
+     "lng": -74.0042
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Une salle façon maison de pêcheurs de Nouvelle-Angleterre, à deux pas de la High Line. De 16h30 à 18h, les huîtres du jour sont à 1,50 $ : parfait avant un vernissage à Chelsea le jeudi."
+  },
+  {
+   "id": "r492",
+   "name": "Bar Belly (huîtres à 1 $, Lower East Side)",
+   "zone": "Downtown",
+   "address": "14 Orchard St, New York, NY 10002",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "",
+   "gf": "100",
+   "gfLabel": "100 % GF",
+   "gfNote": "Huîtres crues : sans gluten par nature (mignonette, citron, raifort) ; pour le reste de la carte, signaler l'intolérance au serveur. Limite de 12 huîtres par personne.",
+   "booking": "Sans réservation.",
+   "hours": "Tous les jours, happy hour 17h-19h",
+   "about": "Bar à cocktails avec terrasse, huîtres à 1 $ de 17h à 19h.",
+   "tags": [
+    "Happy hour",
+    "Huîtres",
+    "Cocktails",
+    "Terrasse",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,5/5 sur Google (828 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://theinfatuation.com/new-york/guides/best-oyster-happy-hour-nyc-oyster-bar-nyc",
+    "Google Maps, fiche du lieu (10 déc. 2026)"
+   ],
+   "category": "Restaurants & Cafés",
+   "url": "",
+   "mapsQuery": "Bar Belly (huîtres à 1 $, Lower East Side), 14 Orchard St, New York, NY 10002",
+   "auditNote": "",
+   "cuisine": "Fruits de mer",
+   "placeType": "Bar à cocktails",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.71514,
+     "lng": -73.99164
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Un petit bar de Orchard Street, terrasse aux beaux jours, huîtres à 1 $ (12 maximum par personne) chaque soir de 17h à 19h. On enchaîne facilement avec le Lower East Side."
+  },
+  {
+   "id": "r493",
+   "name": "Nobody Told Me (huîtres à 2 $, Upper West Side 106th St)",
+   "zone": "Harlem & Bronx",
+   "address": "951 Amsterdam Ave, New York, NY 10025",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "",
+   "gf": "100",
+   "gfLabel": "100 % GF",
+   "gfNote": "Huîtres crues : sans gluten par nature (mignonette, citron, raifort) ; pour le reste de la carte, signaler l'intolérance au serveur.",
+   "booking": "Sans réservation.",
+   "hours": "Tous les jours, happy hour 15h-18h",
+   "about": "Le bar à cocktails de quartier près de Columbia, huîtres à 2 $ de 15h à 18h.",
+   "tags": [
+    "Happy hour",
+    "Huîtres",
+    "Cocktails",
+    "Quartier",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,5/5 sur Google (558 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://theinfatuation.com/new-york/guides/best-oyster-happy-hour-nyc-oyster-bar-nyc",
+    "Google Maps, fiche du lieu (10 déc. 2026)"
+   ],
+   "category": "Restaurants & Cafés",
+   "url": "",
+   "mapsQuery": "Nobody Told Me (huîtres à 2 $, Upper West Side 106th St), 951 Amsterdam Ave, New York, NY 10025",
+   "auditNote": "",
+   "cuisine": "Fruits de mer",
+   "placeType": "Bar à cocktails",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.80081,
+     "lng": -73.96519
+    }
+   ],
+   "walk103": 27,
+   "shelter": "abri",
+   "desc": "Le happy hour d'huîtres le plus proche du nord de Central Park : 2 $ pièce tous les jours de 15h à 18h, cocktails soignés et mini-burgers. Une adresse de quartier, pas un spot à touristes."
+  },
+  {
+   "id": "r494",
+   "name": "Crave Fishbar (happy hour huîtres, Midtown East)",
+   "zone": "Midtown",
+   "address": "945 2nd Ave, New York, NY 10022",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "gfNote": "Huîtres crues : sans gluten par nature (mignonette, citron, raifort) ; pour le reste de la carte, signaler l'intolérance au serveur. Restaurant de poisson : plats grillés à demander sans gluten.",
+   "booking": "Réservation possible.",
+   "hours": "Tous les jours, happy hour 17h-18h30",
+   "about": "Huîtres de 2 à 3,50 $ selon la variété, plats et verres à prix réduit à l'apéritif.",
+   "tags": [
+    "Happy hour",
+    "Huîtres",
+    "Fruits de mer",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,6/5 sur Google (1249 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://theinfatuation.com/new-york/guides/best-oyster-happy-hour-nyc-oyster-bar-nyc",
+    "Google Maps, fiche du lieu (10 déc. 2026)"
+   ],
+   "category": "Restaurants & Cafés",
+   "url": "",
+   "mapsQuery": "Crave Fishbar (happy hour huîtres, Midtown East), 945 2nd Ave, New York, NY 10022",
+   "auditNote": "",
+   "cuisine": "Fruits de mer",
+   "placeType": "Restaurant",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.75513,
+     "lng": -73.96869
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Un restaurant de poisson engagé pour la pêche durable : de 17h à 18h30, huîtres entre 2 et 3,50 $ selon la variété, avec plats et boissons à prix doux. Pratique après le travail à Midtown."
+  },
+  {
+   "id": "r495",
+   "name": "Greenpoint Fish & Lobster (huîtres à 2 $ tout l'après-midi)",
+   "zone": "Brooklyn",
+   "address": "114 Nassau Ave, Brooklyn, NY 11222",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "gfNote": "Huîtres crues : sans gluten par nature (mignonette, citron, raifort) ; pour le reste de la carte, signaler l'intolérance au serveur. Poissonnerie-restaurant : poissons grillés et ceviche à demander sans gluten.",
+   "booking": "Sans réservation.",
+   "hours": "Tous les jours, happy hour 12h-18h",
+   "about": "Poissonnerie et comptoir de quartier : huîtres de la côte Est à 2 $ de midi à 18h.",
+   "tags": [
+    "Happy hour",
+    "Huîtres",
+    "Poissonnerie",
+    "Brooklyn",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,5/5 sur Google (1072 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://theinfatuation.com/new-york/guides/best-oyster-happy-hour-nyc-oyster-bar-nyc",
+    "Google Maps, fiche du lieu (10 déc. 2026)"
+   ],
+   "category": "Restaurants & Cafés",
+   "url": "",
+   "mapsQuery": "Greenpoint Fish & Lobster (huîtres à 2 $ tout l'après-midi), 114 Nassau Ave, Brooklyn, NY 11222",
+   "auditNote": "",
+   "cuisine": "Fruits de mer",
+   "placeType": "Restaurant",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.72415,
+     "lng": -73.94912
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Une poissonnerie avec un comptoir où l'on mange le poisson du jour, des palourdes, de l'oursin et des huîtres de la côte Est à 2 $ de midi à 18h, avec verres à prix réduit. Le meilleur plan pour un déjeuner tardif à Greenpoint."
+  },
+  {
+   "id": "r496",
+   "name": "Brooklyn Crab (huîtres à 1 $ et rooftop, Red Hook)",
+   "zone": "Brooklyn",
+   "address": "24 Reed St, Brooklyn, NY 11231",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "gfNote": "Huîtres crues : sans gluten par nature (mignonette, citron, raifort) ; pour le reste de la carte, signaler l'intolérance au serveur. Crabes et fruits de mer vapeur sans gluten par nature ; fritures à éviter.",
+   "booking": "Sans réservation le plus souvent.",
+   "hours": "En semaine, happy hour 15h-18h",
+   "about": "Trois étages face au port de Red Hook, huîtres à 1 $ en semaine et vue sur la Statue de la Liberté.",
+   "tags": [
+    "Happy hour",
+    "Huîtres",
+    "Rooftop",
+    "Été",
+    "Brooklyn",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [
+    "Printemps",
+    "Été",
+    "Automne"
+   ],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,2/5 sur Google (3095 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://theinfatuation.com/new-york/guides/best-oyster-happy-hour-nyc-oyster-bar-nyc",
+    "Google Maps, fiche du lieu (10 déc. 2026)"
+   ],
+   "category": "Restaurants & Cafés",
+   "url": "",
+   "mapsQuery": "Brooklyn Crab (huîtres à 1 $ et rooftop, Red Hook), 24 Reed St, Brooklyn, NY 11231",
+   "auditNote": "",
+   "cuisine": "Fruits de mer",
+   "placeType": "Restaurant",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.67522,
+     "lng": -74.01659
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Une cabane de crabes sur trois niveaux, avec mini-golf et jeux, et un toit-terrasse face au port. Huîtres à 1 $ en semaine de 15h à 18h. Red Hook se rejoint en NYC Ferry (arrêt Red Hook/Atlantic Basin) : une sortie d'été parfaite."
+  },
+  {
+   "id": "r497",
+   "name": "Bryant Park Winter Village : patiner gratuitement",
+   "zone": "Midtown",
+   "address": "Bryant Park, 6th Ave & W 42nd St, New York, NY 10018",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Gratuit avec ses propres patins, sur réservation d'un créneau (mis en ligne une semaine avant) ; location de patins environ 19 à 65 $.",
+   "hours": "Patinoire tous les jours 8h-22h jusqu'au 28 fév. 2027 ; marché de Noël jusqu'au 3 janv.",
+   "about": "La seule patinoire de Manhattan gratuite, au milieu des gratte-ciel et du marché de Noël.",
+   "tags": [
+    "Gratuit",
+    "Patin à glace",
+    "Hiver",
+    "Noël",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [
+    "Hiver"
+   ],
+   "verification": "Vérifié le 10 déc. 2026 (Fox 5, saison 2026-2027)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://www.fox5ny.com/news/bank-america-winter-village-bryant-park-2026-hours-free-admission-skating-holiday-shops"
+   ],
+   "category": "Comme une New-Yorkaise",
+   "url": "",
+   "mapsQuery": "Bryant Park Winter Village : patiner gratuitement, Bryant Park, 6th Ave & W 42nd St, New York, NY 10018",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Activité en plein air",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7536,
+     "lng": -73.9834
+    }
+   ],
+   "walk103": null,
+   "shelter": "dehors",
+   "desc": "D'octobre à fin février, Bryant Park devient un village d'hiver : patinoire, chalets de créateurs, igloos chauffés. L'entrée sur la glace est gratuite pour qui apporte ses patins (créneau à réserver en ligne une semaine avant, une session par jour). Astuce de New-Yorkaise : acheter une paire de patins d'occasion et patiner tôt le matin en semaine, avant le bureau."
+  },
+  {
+   "id": "r498",
+   "name": "Greenacre Park (la cascade secrète de Midtown)",
+   "zone": "Midtown",
+   "address": "217 E 51st St, New York, NY 10022",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Accès libre.",
+   "hours": "Tous les jours 8h-18h (peut fermer l'hiver par grand froid)",
+   "about": "Un « pocket park » avec une cascade de 7,5 m : le refuge des New-Yorkais à l'heure du déjeuner.",
+   "tags": [
+    "Gratuit",
+    "Calme",
+    "Pause",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Revérifié le 10 déc. 2026 : Google (horaires) ; Time Out",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://www.timeout.com/newyork/things-to-do/new-york-hacks-to-make-your-life-easier"
+   ],
+   "category": "Comme une New-Yorkaise",
+   "url": "",
+   "mapsQuery": "Greenacre Park (la cascade secrète de Midtown), 217 E 51st St, New York, NY 10022",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Parc & jardin",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.756,
+     "lng": -73.9691
+    }
+   ],
+   "walk103": null,
+   "shelter": "dehors",
+   "openHours": {
+    "0": [
+     [
+      480,
+      1080
+     ]
+    ],
+    "1": [
+     [
+      480,
+      1080
+     ]
+    ],
+    "2": [
+     [
+      480,
+      1080
+     ]
+    ],
+    "3": [
+     [
+      480,
+      1080
+     ]
+    ],
+    "4": [
+     [
+      480,
+      1080
+     ]
+    ],
+    "5": [
+     [
+      480,
+      1080
+     ]
+    ],
+    "6": [
+     [
+      480,
+      1080
+     ]
+    ]
+   },
+   "desc": "Entre deux immeubles de bureaux, une cascade de 7,5 mètres couvre le bruit de la ville. Chaises mobiles, arbres, petit kiosque à snacks : on y déjeune en semaine dans un calme irréel. Le Paley Park (E 53rd St) offre le même genre de pause, avec sa propre chute d'eau."
+  },
+  {
+   "id": "r499",
+   "name": "Les astuces de métro et de rue des New-Yorkais",
+   "zone": "Midtown",
+   "address": "Partout à New York",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "",
+   "hours": "Tous les jours",
+   "about": "Les petits codes qui font gagner du temps et passer pour une vraie New-Yorkaise.",
+   "tags": [
+    "Astuce",
+    "Transports",
+    "Vie quotidienne",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (Time Out)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://www.timeout.com/newyork/things-to-do/new-york-hacks-to-make-your-life-easier"
+   ],
+   "category": "Comme une New-Yorkaise",
+   "url": "",
+   "mapsQuery": "Les astuces de métro et de rue des New-Yorkais, Partout à New York",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Carte & bon plan",
+   "country": null,
+   "pins": [],
+   "desc": "Dans le métro, attendre là où le marquage jaune du quai est le plus usé : c'est là que s'ouvrent les portes. Les voitures près du panneau à rayures (celle du contrôleur) sont les plus pleines : marcher jusqu'au bout du quai. Dans Central Park, les 4 chiffres des lampadaires donnent la rue la plus proche (« 7702 » = 77th St). Les adresses impaires des rues numérotées sont côté nord. Pour éviter les foules de Midtown, emprunter la « 6 ½ Avenue », une enfilade de passages piétons entre la 51st et la 57th St. Le Trader Joe's de Union Square est calme en semaine avant midi. Et Housing Works met en rayon ses nouveautés le samedi matin."
   },
   {
    "id": "r152",
