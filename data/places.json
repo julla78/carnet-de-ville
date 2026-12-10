@@ -1,6 +1,6 @@
 {
  "source": "xlsx",
- "count": 263,
+ "count": 265,
  "places": [
   {
    "id": "r001",
@@ -4797,7 +4797,7 @@
     }
    ],
    "walk103": 12,
-   "desc": "Centre culturel historique de Lexington Avenue, avec un grand atelier de céramique et des cours de bijouterie, de peinture, de photographie et de danse pour adultes. Ambiance intergénérationnelle et cultivée, sans snobisme. Inscription en ligne, à la session. Le 92NY a aussi un centre sportif (May Center) avec piscine et cours collectifs : ce n'est pas un YMCA, mais c'est le « Y » le plus proche, à pied.",
+   "desc": "Centre culturel historique de Lexington Avenue, avec un grand atelier de céramique et des cours de bijouterie, de peinture, de photographie et de danse pour adultes. Ambiance intergénérationnelle et cultivée, sans snobisme. Inscription en ligne, à la session. Son centre sportif, avec piscine, a sa propre fiche (92NY May Center).",
    "shelter": "abri"
   },
   {
@@ -14236,7 +14236,196 @@
      ]
     ]
    },
-   "desc": "Le YMCA historique de Harlem, au 135e rue, où Langston Hughes a vécu. Piscine couverte (nage en couloirs), salle de cardio et de musculation, cours collectifs, Pilates, sauna et hammam. 84 $ par mois pour ce YMCA (avec 10 passes par an pour les autres), 124 $ pour tous les YMCA de la ville, sans frais d'inscription. Plus rapide en métro : le Vanderbilt YMCA (224 E 47th St), direct par la ligne 6 jusqu'à 51 St."
+   "desc": "Le YMCA historique de Harlem, au 135e rue, où Langston Hughes a vécu. Piscine couverte (nage en couloirs), salle de cardio et de musculation, cours collectifs, Pilates, sauna et hammam. 84 $ par mois pour ce YMCA (avec 10 passes par an pour les autres), 124 $ pour tous les YMCA de la ville, sans frais d'inscription."
+  },
+  {
+   "id": "r530",
+   "name": "Vanderbilt YMCA (deux piscines, direct par la ligne 6)",
+   "zone": "Midtown",
+   "address": "224 E 47th St, New York, NY 10017",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "129 $ par mois (Vanderbilt + 6 passes par an pour les autres YMCA)",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Adhésion sur ymcanyc.org (sans frais d'inscription) ; aide financière possible.",
+   "hours": "Lun-ven 6h-21h, sam-dim 8h-17h",
+   "about": "Le YMCA le plus rapide à rejoindre depuis la station 103 St : la ligne 6 y mène sans changement.",
+   "tags": [
+    "Sport",
+    "Piscine",
+    "Pluie",
+    "Seule",
+    "Ligne 6"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps et le site officiel : ouvert",
+   "toConfirm": false,
+   "rating": "3,4/5 sur Google (529 avis, fiche commune avec l'hôtel du YMCA), relevé le 10 déc. 2026",
+   "sources": [
+    "https://ymcanyc.org/locations/vanderbilt-ymca",
+    "https://ymcanyc.org/locations/vanderbilt-ymca/membership"
+   ],
+   "category": "Spas & Piscines",
+   "url": "https://ymcanyc.org/locations/vanderbilt-ymca",
+   "mapsQuery": "Vanderbilt YMCA (deux piscines, direct par la ligne 6), 224 E 47th St, New York, NY 10017",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Salle de sport & piscine",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.75328,
+     "lng": -73.97106
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      360,
+      1260
+     ]
+    ],
+    "1": [
+     [
+      360,
+      1260
+     ]
+    ],
+    "2": [
+     [
+      360,
+      1260
+     ]
+    ],
+    "3": [
+     [
+      360,
+      1260
+     ]
+    ],
+    "4": [
+     [
+      360,
+      1260
+     ]
+    ],
+    "5": [
+     [
+      480,
+      1020
+     ]
+    ],
+    "6": [
+     [
+      480,
+      1020
+     ]
+    ]
+   },
+   "desc": "Un grand YMCA de Midtown East, près de Grand Central : deux piscines couvertes (nage en couloirs et bassin familial), piste de course, salle de cardio et de musculation, cours collectifs, Pilates, pickleball, sauna et hammam. Depuis la station 103 St, la ligne 6 va directement à 51 St (6 stations, environ 12 minutes de métro), puis 5 minutes à pied : compter une vingtaine de minutes de porte à porte. 129 $ par mois, sans frais d'inscription."
+  },
+  {
+   "id": "r531",
+   "name": "92NY May Center (piscine, salle de sport et cours collectifs)",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "1395 Lexington Ave (at 92nd St), New York, NY 10128",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "Pass journée 35 $ ; abonnement mensuel sur rendez-vous",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Abonnement à choisir avec un conseiller du May Center (tarifs non affichés en ligne) ; pass journée à 35 $.",
+   "hours": "Lun-jeu 6h-22h, ven 6h-20h, sam-dim 8h-20h",
+   "about": "Le centre sportif du 92NY : pas un YMCA, mais le « Y » le plus proche, à pied ou à une station de la ligne 6.",
+   "tags": [
+    "Sport",
+    "Piscine",
+    "Pluie",
+    "Seule",
+    "Dans le quartier",
+    "Ligne 6"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (92ny.org, Google Maps)",
+   "toConfirm": true,
+   "rating": "4,1/5 sur Google pour le 92NY (290 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://92ny.org/maycenter/membership",
+    "https://92ny.org/maycenter/training-wellness/aquatic-services"
+   ],
+   "category": "Spas & Piscines",
+   "url": "https://92ny.org/maycenter/membership",
+   "mapsQuery": "92NY May Center (piscine, salle de sport et cours collectifs), 1395 Lexington Ave",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Salle de sport & piscine",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.78294,
+     "lng": -73.95253
+    }
+   ],
+   "walk103": 12,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      360,
+      1320
+     ]
+    ],
+    "1": [
+     [
+      360,
+      1320
+     ]
+    ],
+    "2": [
+     [
+      360,
+      1320
+     ]
+    ],
+    "3": [
+     [
+      360,
+      1320
+     ]
+    ],
+    "4": [
+     [
+      360,
+      1200
+     ]
+    ],
+    "5": [
+     [
+      480,
+      1200
+     ]
+    ],
+    "6": [
+     [
+      480,
+      1200
+     ]
+    ]
+   },
+   "desc": "Le centre sportif du 92NY, sur Lexington Avenue à la 92e rue : piscine couverte chauffée, salle de cardio et de musculation, terrains de basket, sauna et hammam, serviettes et produits fournis, et cours collectifs gratuits pour les membres (spinning, yoga, zumba). Ce n'est pas un YMCA, mais c'est le plus proche : environ 12 minutes à pied de la station 103 St, ou une station de ligne 6 (96 St). Pass journée à 35 $ ; l'abonnement se choisit avec un conseiller, les tarifs ne sont pas affichés en ligne."
   }
  ]
 }

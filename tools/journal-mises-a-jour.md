@@ -1,5 +1,10 @@
 # Journal des mises à jour
 
+## 10 décembre 2026 (v2.8.2)
+- Demande de Julie : un 2e YMCA direct en métro, et le 92NY avec piscine, salle et prix.
+- r530 Vanderbilt YMCA (224 E 47th St) : ligne 6 sans changement jusqu'à 51 St, environ 12 min de métro et une vingtaine de minutes de porte à porte (Google Maps, 10 déc.) ; 129 $ par mois. Aucun YMCA n'est à 10 minutes de porte à porte.
+- r531 92NY May Center : piscine, salle, cours collectifs ; pass journée 35 $, abonnement sur rendez-vous (tarifs non publiés).
+
 ## 10 décembre 2026 (v2.8.0)
 - Demandes de Julie : tout le théâtre, en anglais comme en français (classiques, immersif, exigeant), tous les cours de théâtre en anglais, et le YMCA le plus proche.
 - 29 fiches r501-r529. Salles : TFANA, Classic Stage Company, BAM, St. Ann's Warehouse, Park Avenue Armory, The Public, NYTW, La MaMa, Signature, Lincoln Center Theater, Irish Rep, Classical Theatre of Harlem (gratuit en juillet), Shakespeare Society. Immersif : Masquerade, Drunk Shakespeare (Sleep No More et Life and Trust sont fermés). En français : Florence Gould Theater (L'Alliance, Crossing the Line), Cultural Center du Lycée Français, L'Atelier Théâtre NY, festival Seuls en Scène (Princeton). Billets : TDF (42 $ par an), cartes jeunes (Hiptix, LincTix, MTC35, New Deal).
