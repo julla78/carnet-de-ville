@@ -8472,13 +8472,13 @@
     "min": 2,
     "max": 2
    },
-   "priceNote": "Entrée environ 10 $ le jeudi après 21h, gratuite le dimanche (selon Salsa Vida) ; plats 20-40 $",
+   "priceNote": "Entrée 10 $ le jeudi après 21h, gratuite le dimanche (Salsa Vida) ; plats 20-40 $",
    "gf": "confirmer",
    "gfLabel": "À confirmer",
-   "gfNote": "Cuisine mexicaine (tacos, quesadillas, paella) : rien n'est signalé sans gluten, à demander.",
+   "gfNote": "Aucun avis Google ni guide sans gluten ne mentionne ce restaurant : demander sur place.",
    "booking": "Sans réservation pour danser ; réservation possible pour dîner.",
-   "hours": "Tous les jours jusqu'à minuit au moins ; soirées salsa jusqu'à 2h (à confirmer)",
-   "about": "L'adresse la plus fiable de Manhattan pour danser la salsa sur un orchestre live, avec un petit cours débutant certains soirs.",
+   "hours": "Jeu et dim 16h-2h, ven-sam 16h-4h ; fermé lun-mar (Google Maps)",
+   "about": "L'adresse la plus fiable de Manhattan pour danser la salsa sur un orchestre live, avec un cours débutant avant le concert.",
    "tags": [
     "Salsa",
     "Musique live",
@@ -8487,8 +8487,8 @@
     "Soirée"
    ],
    "seasons": [],
-   "verification": "Vérifié le 9 déc. 2026 sur Google Maps : ouvert",
-   "toConfirm": true,
+   "verification": "Revérifié le 10 déc. 2026 (Google Maps : horaires et avis ; sites officiels)",
+   "toConfirm": false,
    "rating": "4,0/5 sur Google (2 161 avis), relevé le 9 déc. 2026",
    "sources": [
     "https://where-to-dance-salsa.com/guides/salsa-dancing-in-new-york/",
@@ -8510,7 +8510,33 @@
    ],
    "walk103": null,
    "shelter": "abri",
-   "desc": "Restaurant mexicain de SoHo qui se transforme en piste de salsa : orchestres live du jeudi au dimanche, musique vers 22h30, cours débutant vers 21h certains soirs. Le jeudi attire les danseurs du coin, le samedi une foule plus festive. La cuisine est correcte sans plus (4/5 sur Google) : on y va pour danser."
+   "openHours": {
+    "3": [
+     [
+      960,
+      1560
+     ]
+    ],
+    "6": [
+     [
+      960,
+      1560
+     ]
+    ],
+    "4": [
+     [
+      960,
+      1680
+     ]
+    ],
+    "5": [
+     [
+      960,
+      1680
+     ]
+    ]
+   },
+   "desc": "Restaurant mexicain de SoHo qui se transforme en piste de salsa : orchestres live du jeudi au dimanche (musique vers 22h30), précédés d'un cours débutant vers 20h45-21h que les avis récents citent comme un des meilleurs moments. Le jeudi attire les danseurs du coin, le samedi une foule plus festive. La cuisine est correcte sans plus (4/5 sur Google) : on y va pour danser."
   },
   {
    "id": "r202",
@@ -8538,8 +8564,8 @@
     "East Village"
    ],
    "seasons": [],
-   "verification": "Vérifié le 9 déc. 2026 sur Google Maps : ouvert",
-   "toConfirm": true,
+   "verification": "Revérifié le 10 déc. 2026 (Google Maps : horaires et avis ; sites officiels)",
+   "toConfirm": false,
    "rating": "3,9/5 sur Google (1 033 avis), relevé le 9 déc. 2026",
    "sources": [
     "https://where-to-dance-salsa.com/guides/salsa-dancing-in-new-york/",
@@ -8576,10 +8602,10 @@
    "priceNote": "Plats 20-40 $ ; 20-70 $ par personne selon Google",
    "gf": "confirmer",
    "gfLabel": "À confirmer",
-   "gfNote": "Beaucoup de plats cubains sont naturellement sans gluten (riz, haricots noirs, yuca, plantains), mais rien n'est signalé : demander pour la friture et les sauces.",
+   "gfNote": "Ni le menu, ni les avis Google, ni les guides sans gluten ne disent rien : à demander. Beaucoup de plats cubains sont naturellement sans gluten (riz, haricots noirs, yuca, plantains), attention à la friture.",
    "booking": "Réservation conseillée le week-end (guantanamerany.com ou (212) 262-5354).",
-   "hours": "Tous les jours jusqu'à minuit (Google)",
-   "about": "Restaurant cubain festif à deux pas de Broadway : orchestre, mojitos et parfois danse entre les tables.",
+   "hours": "Dîner dim-jeu 16h-minuit, ven-sam 16h-1h ; déjeuner mer-dim 12h-16h (site officiel)",
+   "about": "Restaurant cubain festif à deux pas de Broadway : orchestre cubain tous les soirs, mojitos et danse entre les tables.",
    "tags": [
     "Cuba",
     "Musique live",
@@ -8588,8 +8614,8 @@
     "Entre amies"
    ],
    "seasons": [],
-   "verification": "Vérifié le 9 déc. 2026 sur Google Maps : ouvert",
-   "toConfirm": true,
+   "verification": "Revérifié le 10 déc. 2026 (Google Maps : horaires et avis ; sites officiels) ; coordonnées relevées sur Google Maps",
+   "toConfirm": false,
    "rating": "4,5/5 sur Google (3 376 avis), relevé le 9 déc. 2026",
    "sources": [
     "https://www.nyctourism.com/places/guantanamera-midtown-west"
@@ -8603,13 +8629,13 @@
    "country": "CU",
    "pins": [
     {
-     "lat": 40.7655,
-     "lng": -73.9838
+     "lat": 40.7659,
+     "lng": -73.98382
     }
    ],
    "walk103": null,
    "shelter": "abri",
-   "desc": "Cuisine cubaine généreuse (ropa vieja, lechón asado, poulet Guantanamera, sandwich cubano, flan) et musique live, surtout le week-end, avec des clients qui se mettent à danser. Les avis Google parlent d'une ambiance très animée et d'un service chaleureux. Mojitos et cocktails réputés."
+   "desc": "Cuisine cubaine généreuse (ropa vieja, lechón asado, poulet Guantanamera, sandwich cubano, flan) et musique cubaine live tous les soirs : 20h30-minuit du dimanche au jeudi, 21h30-0h30 le vendredi et le samedi (site officiel). Les avis Google parlent d'une ambiance très animée où l'on finit par danser. Mojitos et cocktails réputés."
   },
   {
    "id": "r204",
@@ -8622,12 +8648,12 @@
     "min": 1,
     "max": 2
    },
-   "priceNote": "Entrée gratuite le mardi, environ 20 $ le samedi (Atly) ; boissons autour de 8-12 $",
+   "priceNote": "Entrée gratuite le mardi, 20 $ le samedi (Atly) ; espèces seulement (Time Out)",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "Bar sans cuisine.",
    "booking": "Sans réservation ; souvent plein après 23h le week-end.",
-   "hours": "Tous les soirs dès 21h environ, jusqu'à 4h",
+   "hours": "Mar-sam 21h-4h ; fermé dim-lun (Google Maps)",
    "about": "Petit lounge éclairé à la bougie où l'on danse sur des rythmes afro-latins, avec des percussionnistes live.",
    "tags": [
     "Salsa",
@@ -8637,8 +8663,8 @@
     "Brooklyn"
    ],
    "seasons": [],
-   "verification": "Vérifié le 9 déc. 2026 sur Google Maps : ouvert",
-   "toConfirm": true,
+   "verification": "Revérifié le 10 déc. 2026 (Google Maps : horaires et avis ; sites officiels) ; coordonnées relevées sur Google Maps",
+   "toConfirm": false,
    "rating": "4,3/5 sur Google (1 388 avis), relevé le 9 déc. 2026",
    "sources": [
     "https://www.timeout.com/newyork/bars/bembe",
@@ -8654,13 +8680,45 @@
    "country": null,
    "pins": [
     {
-     "lat": 40.7107,
-     "lng": -73.9654
+     "lat": 40.7111,
+     "lng": -73.96516
     }
    ],
    "walk103": null,
    "shelter": "abri",
-   "desc": "Bar sans enseigne sous le pont de Williamsburg : DJ de musiques afro-latines, reggae, salsa et bachata, souvent avec des batteurs live. Le mercredi est consacré à l'afrobeats. Petit, chaud et très dansant ; les avis trouvent la musique géniale mais l'espace serré. Cocktails tropicaux."
+   "openHours": {
+    "1": [
+     [
+      1260,
+      1680
+     ]
+    ],
+    "2": [
+     [
+      1260,
+      1680
+     ]
+    ],
+    "3": [
+     [
+      1260,
+      1680
+     ]
+    ],
+    "4": [
+     [
+      1260,
+      1680
+     ]
+    ],
+    "5": [
+     [
+      1260,
+      1680
+     ]
+    ]
+   },
+   "desc": "Bar sans enseigne sous le pont de Williamsburg, ouvert du mardi au samedi : DJ de musiques afro-latines, reggae, salsa et bachata, souvent avec des batteurs live. Le mercredi est consacré à l'afrobeats. Petit, chaud et très dansant, bondé après 23h le week-end. Entrée gratuite le mardi, 20 $ le samedi ; espèces seulement."
   },
   {
    "id": "r205",
@@ -8674,12 +8732,12 @@
     "max": 2
    },
    "priceNote": "Plats 15-30 $",
-   "gf": "confirmer",
-   "gfLabel": "À confirmer",
-   "gfNote": "Le pão de queijo est traditionnellement à base de tapioca (sans blé) : demander s'il est fait maison et la friture.",
-   "booking": "Sans réservation.",
-   "hours": "Tous les jours jusqu'à 23h (Google ; à confirmer)",
-   "about": "Petit bar brésilien bohème, comme un « boteco » de Rio : caïpirinhas, cuisine de comptoir et bossa nova.",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "gfNote": "Avis Google : « gluten-free friendly », « great gluten free options », pão de queijo sans gluten (à base de tapioca).",
+   "booking": "Sans réservation (groupes de six et plus : info@becobar.com).",
+   "hours": "Lun-ven 12h-23h, sam-dim 11h-23h (site officiel)",
+   "about": "Petit « botequim » brésilien de quartier depuis 2009 : caïpirinhas, cuisine de comptoir, musique brésilienne et concerts certains soirs.",
    "tags": [
     "Brésil",
     "Musique",
@@ -8688,8 +8746,8 @@
     "Brooklyn"
    ],
    "seasons": [],
-   "verification": "Vérifié le 9 déc. 2026 sur Google Maps : ouvert",
-   "toConfirm": true,
+   "verification": "Revérifié le 10 déc. 2026 (Google Maps : horaires et avis ; sites officiels)",
+   "toConfirm": false,
    "rating": "4,5/5 sur Google (912 avis), relevé le 9 déc. 2026",
    "sources": [
     "https://www.nyctourism.com/articles/where-to-experience-brazilian-culture-in-nyc",
@@ -8710,7 +8768,51 @@
    ],
    "walk103": null,
    "shelter": "abri",
-   "desc": "Bar-restaurant brésilien décontracté qui rappelle les bars de rue de São Paulo et Rio : caïpirinhas (celle au fruit de la passion est la plus citée), feijoada, pão de queijo, filet mignon à partager, terrasse. Bossa nova live certains soirs : jours non publiés, à vérifier avant d'y aller."
+   "openHours": {
+    "0": [
+     [
+      720,
+      1380
+     ]
+    ],
+    "1": [
+     [
+      720,
+      1380
+     ]
+    ],
+    "2": [
+     [
+      720,
+      1380
+     ]
+    ],
+    "3": [
+     [
+      720,
+      1380
+     ]
+    ],
+    "4": [
+     [
+      720,
+      1380
+     ]
+    ],
+    "5": [
+     [
+      660,
+      1380
+     ]
+    ],
+    "6": [
+     [
+      660,
+      1380
+     ]
+    ]
+   },
+   "desc": "Bar-restaurant brésilien décontracté, inspiré des bars de quartier de São Paulo : caïpirinhas (celle au fruit de la passion est la plus citée), feijoada, moqueca, pão de queijo sans gluten, sandwich au steak, terrasse et brunch le week-end. Musique brésilienne en fond tous les jours ; les concerts (bossa nova, choro) n'ont pas de jour fixe d'après les avis : ils sont annoncés sur Instagram @becobar."
   },
   {
    "id": "r206",
@@ -8726,10 +8828,10 @@
    "priceNote": "Déjeuner en semaine à 16 $ jusqu'à 17h (Atly) ; plats 20-35 $",
    "gf": "confirmer",
    "gfLabel": "À confirmer",
-   "gfNote": "Pão de queijo et feijoada souvent sans gluten par nature, mais rien n'est signalé : demander.",
+   "gfNote": "Aucun avis Google ni guide sans gluten ne mentionne ce restaurant : demander. Le pão de queijo est normalement à base de tapioca.",
    "booking": "Réservation possible sur OpenTable ; conseillée les soirs de samba.",
-   "hours": "Tous les jours jusqu'à 23h (Google)",
-   "about": "Restaurant brésilien fleuri et chaleureux où l'on danse le week-end sur de la samba et du pagode live.",
+   "hours": "Lun-jeu 11h-23h, ven-sam 11h-3h, dim 12h-minuit (Google Maps)",
+   "about": "Restaurant brésilien fleuri, point de ralliement de la communauté brésilienne : musique live le vendredi, samba et pagode le samedi, forró le dimanche.",
    "tags": [
     "Brésil",
     "Samba",
@@ -8738,8 +8840,8 @@
     "Week-end"
    ],
    "seasons": [],
-   "verification": "Vérifié le 9 déc. 2026 sur Google Maps : ouvert",
-   "toConfirm": true,
+   "verification": "Revérifié le 10 déc. 2026 (Google Maps : horaires et avis ; sites officiels)",
+   "toConfirm": false,
    "rating": "4,5/5 sur Google (1 214 avis), relevé le 9 déc. 2026",
    "sources": [
     "https://www.atly.com/location/BeijaFlor",
@@ -8760,7 +8862,51 @@
    ],
    "walk103": null,
    "shelter": "abri",
-   "desc": "Restaurant brésilien de Long Island City au décor rustique et fleuri : samba et pagode live le week-end à partir de 22h, on danse entre les tables. Caïpirinhas fortes et authentiques, feijoada, viandes grillées, lomo saltado. Aussi l'endroit où les Brésiliens regardent le foot."
+   "openHours": {
+    "0": [
+     [
+      660,
+      1380
+     ]
+    ],
+    "1": [
+     [
+      660,
+      1380
+     ]
+    ],
+    "2": [
+     [
+      660,
+      1380
+     ]
+    ],
+    "3": [
+     [
+      660,
+      1380
+     ]
+    ],
+    "4": [
+     [
+      660,
+      1620
+     ]
+    ],
+    "5": [
+     [
+      660,
+      1620
+     ]
+    ],
+    "6": [
+     [
+      720,
+      1440
+     ]
+    ]
+   },
+   "desc": "Restaurant brésilien de Long Island City au décor rustique et fleuri, tenu par Lucia. D'après un avis de novembre 2026 : musique brésilienne live le vendredi (ambiance calme), samba et pagode le samedi soir (bondé, on danse entre les tables), forró le dimanche en fin d'après-midi. Caïpirinhas fortes, feijoada, moqueca, risotto. Aussi l'endroit où les Brésiliens regardent le foot."
   },
   {
    "id": "r207",
@@ -8776,7 +8922,7 @@
    "priceNote": "Concerts 40 $ par personne (vendredi et samedi), consommations en plus",
    "gf": "confirmer",
    "gfLabel": "À confirmer",
-   "gfNote": "Restaurant italien : demander les options sans gluten à la réservation.",
+   "gfNote": "Aucun avis Google ni guide sans gluten ne le mentionne : demander à la réservation (cuisine italienne, risottos naturellement sans gluten).",
    "booking": "Réserver chaque concert sur Resy (liens sur fasanorestaurantny.com/baretto) ou au +1 646-869-5400.",
    "hours": "Concerts le vendredi et le samedi à 20h30",
    "about": "Le petit bar chic à l'étage du restaurant brésilien-italien Fasano : chanteuses de jazz et de bossa nova le week-end.",
@@ -8788,7 +8934,7 @@
     "Soirée"
    ],
    "seasons": [],
-   "verification": "Vérifié le 9 déc. 2026 : programme de décembre sur le site, restaurant ouvert selon Google Maps",
+   "verification": "Revérifié le 10 déc. 2026 (Google Maps : horaires et avis ; sites officiels)",
    "toConfirm": false,
    "rating": "4,6/5 sur Google (389 avis), relevé le 9 déc. 2026",
    "sources": [
@@ -8822,23 +8968,23 @@
     "min": 2,
     "max": 2
    },
-   "priceNote": "Petites assiettes 10-20 $ ; chapeau pour les musiciens",
-   "gf": "confirmer",
-   "gfLabel": "À confirmer",
-   "gfNote": "Petites assiettes : rien n'est signalé sans gluten.",
+   "priceNote": "Participation suggérée 10 $ par personne pour les musiciens, en espèces ; petites assiettes 6-15 $",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "gfNote": "Le menu signale les plats sans gluten (gf) et ceux adaptables (gfo) : olives, haricots gigantes, houmous sans pita…",
    "booking": "Sans réservation : arriver tôt, la salle est étroite.",
-   "hours": "Tous les jours jusqu'à 1h (Google)",
-   "about": "Bar de Bed-Stuy ouvert en 2014 avec une soirée forró, où des musiciens jouent chaque soir : brésilien, jazz manouche, folk.",
+   "hours": "Tous les soirs 17h-1h ; happy hour 17h-19h ; dîner 18h-23h ; musique dès 21h (site officiel)",
+   "about": "Bar-restaurant tenu par des artistes à Bed-Stuy : concert de jazz tous les soirs dès 21h, souvent teinté de musique brésilienne.",
    "tags": [
+    "Jazz",
     "Brésil",
     "Musique live",
     "Cocon",
-    "Verre entre amies",
     "Brooklyn"
    ],
    "seasons": [],
-   "verification": "Vérifié le 9 déc. 2026 sur Google Maps : ouvert",
-   "toConfirm": true,
+   "verification": "Revérifié le 10 déc. 2026 (Google Maps : horaires et avis ; sites officiels)",
+   "toConfirm": false,
    "rating": "4,7/5 sur Google (1 082 avis), relevé le 9 déc. 2026",
    "sources": [
     "https://www.theinfatuation.com/new-york/reviews/bar-lunatico",
@@ -8860,7 +9006,7 @@
    ],
    "walk103": null,
    "shelter": "abri",
-   "desc": "Moitié bar à cocktails, moitié petit resto, avec de la musique live tous les soirs dans une salle tout en longueur : musique brésilienne (il a ouvert avec une soirée forró), jazz manouche, néo-folk. The Infatuation le classe parmi les bars les plus sympas de Bed-Stuy. Arriver tôt pour s'asseoir près des musiciens."
+   "desc": "Bar à cocktails et petit resto tenu par des artistes, avec deux sets de musique live chaque soir (21h et 22h15) : surtout du jazz contemporain, avec régulièrement des musiciens brésiliens (il a ouvert en 2014 avec une soirée forró). Menu méditerranéen avec plats sans gluten signalés (gf). 10 $ suggérés pour les musiciens, en espèces. Salle étroite : venir tôt pour dîner."
   },
   {
    "id": "r209",
@@ -8873,13 +9019,13 @@
     "min": 2,
     "max": 2
    },
-   "priceNote": "Entrée variable selon le concert (à vérifier sur zincbar.com)",
+   "priceNote": "Concerts 35 $ à l'entrée ; bar sans droit d'entrée",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "Club de jazz : consommations seulement.",
-   "booking": "Billets ou entrée sur place selon les soirs (zincbar.com).",
-   "hours": "Tous les soirs jusqu'à 1h (Google)",
-   "about": "Club de jazz en sous-sol à Greenwich Village, spécialisé dans les rythmes latins, africains et brésiliens.",
+   "booking": "Sans réservation : arriver 20-30 min avant le concert (site officiel).",
+   "hours": "Lun-mer 17h-minuit, jeu 17h-1h, ven 17h-2h, sam 14h-2h, dim 17h-minuit (site officiel)",
+   "about": "Club de jazz en sous-sol, ancien Cinderella Club où chantait Billie Holiday : Cuban Jam le jeudi, musique brésilienne le dimanche.",
    "tags": [
     "Jazz",
     "Brésil",
@@ -8888,8 +9034,8 @@
     "Soirée"
    ],
    "seasons": [],
-   "verification": "Vérifié le 9 déc. 2026 sur Google Maps : ouvert",
-   "toConfirm": true,
+   "verification": "Revérifié le 10 déc. 2026 (Google Maps : horaires et avis ; sites officiels)",
+   "toConfirm": false,
    "rating": "4,4/5 sur Google (925 avis), relevé le 9 déc. 2026",
    "sources": [
     "https://www.jazznearyou.com/nyc/venue/zinc-bar"
@@ -8909,7 +9055,51 @@
    ],
    "walk103": null,
    "shelter": "abri",
-   "desc": "Petit club en sous-sol, tamisé et intime, où le jazz se mélange aux musiques afro-cubaines, africaines et brésiliennes. Selon JazzNearYou : jazz latin le jeudi, bossa nova chantée le samedi, samba-jazz le dimanche. Programme à vérifier sur zincbar.com, il change."
+   "openHours": {
+    "0": [
+     [
+      1020,
+      1440
+     ]
+    ],
+    "1": [
+     [
+      1020,
+      1440
+     ]
+    ],
+    "2": [
+     [
+      1020,
+      1440
+     ]
+    ],
+    "3": [
+     [
+      1020,
+      1500
+     ]
+    ],
+    "4": [
+     [
+      1020,
+      1560
+     ]
+    ],
+    "5": [
+     [
+      840,
+      1560
+     ]
+    ],
+    "6": [
+     [
+      1020,
+      1440
+     ]
+    ]
+   },
+   "desc": "Petit club Art déco en sous-sol, tamisé et intime. Chaque jeudi, « Cuban Jam » du pianiste cubain Axel Tosca avec la chanteuse Xiomara Laugart (20h et 22h) ; chaque dimanche, le percussionniste brésilien Valtinho Anastácio (19h30 et 21h30). Concerts 35 $ à l'entrée, sans réservation ; le bar seul est gratuit. Programme sur zincbar.com."
   },
   {
    "id": "r210",
@@ -8922,12 +9112,12 @@
     "min": 1,
     "max": 1
    },
-   "priceNote": "20-30 $ par personne (Google) ; sandwich sabich autour de 9 $",
-   "gf": "confirmer",
-   "gfLabel": "À confirmer",
-   "gfNote": "Falafels et shawarma : friture et pain pita à vérifier.",
+   "priceNote": "Concerts le plus souvent gratuits ; 10 $ certains soirs de week-end après 22h, 20 $ pour les spectacles d'humour (avis Google)",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "gfNote": "Avis Google : menu sans gluten et pita sans gluten ; un avis signale que les fritures sans gluten partagent la même friteuse.",
    "booking": "Sans réservation.",
-   "hours": "Tous les jours jusqu'à minuit (Google)",
+   "hours": "Lun-mer 9h-minuit, jeu-ven 9h-3h45, sam 10h-3h45, dim 10h-minuit (Google Maps)",
    "about": "Café-boutique moyen-oriental le jour, petite scène au sous-sol le soir : trois ou quatre groupes, puis un DJ et on danse.",
    "tags": [
     "Musique live",
@@ -8937,8 +9127,8 @@
     "Harlem"
    ],
    "seasons": [],
-   "verification": "Vérifié le 9 déc. 2026 sur Google Maps : ouvert",
-   "toConfirm": true,
+   "verification": "Revérifié le 10 déc. 2026 (Google Maps : horaires et avis ; sites officiels)",
+   "toConfirm": false,
    "rating": "4,4/5 sur Google (1 556 avis), relevé le 9 déc. 2026",
    "sources": [
     "https://spottedbylocals.com/newyork/silvana"
@@ -8958,7 +9148,51 @@
    ],
    "walk103": 30,
    "shelter": "abri",
-   "desc": "À 116th St, un café moyen-oriental (sabich, falafel, shawarma, chips de pommes de terre maison) avec, au sous-sol, de la musique live presque tous les soirs : jazz, conga cubaine, reggae, groupes du monde, puis un DJ. Bon plan proche du quartier, ambiance jeune et mélangée. Même équipe que Shrine."
+   "openHours": {
+    "0": [
+     [
+      540,
+      1440
+     ]
+    ],
+    "1": [
+     [
+      540,
+      1440
+     ]
+    ],
+    "2": [
+     [
+      540,
+      1440
+     ]
+    ],
+    "3": [
+     [
+      540,
+      1665
+     ]
+    ],
+    "4": [
+     [
+      540,
+      1665
+     ]
+    ],
+    "5": [
+     [
+      600,
+      1665
+     ]
+    ],
+    "6": [
+     [
+      600,
+      1440
+     ]
+    ]
+   },
+   "desc": "À 116th St, un café moyen-oriental (sabich, falafel, shawarma, chips maison, pita sans gluten) avec, au sous-sol, de la musique live presque tous les soirs : jazz, conga cubaine, reggae, groupes du monde, puis un DJ. Entrée souvent gratuite, parfois 10 $ tard le week-end. Ambiance jeune et mélangée, proche du quartier. Même équipe que Shrine."
   },
   {
    "id": "r211",
@@ -8971,12 +9205,12 @@
     "min": 1,
     "max": 2
    },
-   "priceNote": "Entrée gratuite la plupart des soirs, parfois payante pour un concert (à vérifier)",
+   "priceNote": "Entrée 10 $ certains soirs (avis Google 2025), sinon gratuite ; bières 6-9 $",
    "gf": "confirmer",
    "gfLabel": "À confirmer",
-   "gfNote": "Cuisine de bar (steak, moules, shepherd's pie) : rien n'est signalé sans gluten.",
+   "gfNote": "Cuisine de bar (steak, moules, shepherd's pie) : aucun avis ni guide ne parle du sans gluten, à demander.",
    "booking": "Sans réservation ; arriver tôt les soirs de concert.",
-   "hours": "Tous les soirs dès 18h30 environ (Google)",
+   "hours": "Tous les soirs 18h30-4h (Google Maps)",
    "about": "Bar-scène de Harlem nommé d'après le Shrine de Fela Kuti à Lagos : afrobeat, reggae, jazz, funk, tous les soirs.",
    "tags": [
     "Afrobeat",
@@ -8986,8 +9220,8 @@
     "Soirée"
    ],
    "seasons": [],
-   "verification": "Vérifié le 9 déc. 2026 sur Google Maps : ouvert",
-   "toConfirm": true,
+   "verification": "Revérifié le 10 déc. 2026 (Google Maps : horaires et avis ; sites officiels)",
+   "toConfirm": false,
    "rating": "4,5/5 sur Google (2 047 avis), relevé le 9 déc. 2026",
    "sources": [
     "https://theinfatuation.com/new-york/reviews/shrine",
@@ -9036,8 +9270,8 @@
     "Insolite"
    ],
    "seasons": [],
-   "verification": "Vérifié le 9 déc. 2026 sur Google Maps : ouvert",
-   "toConfirm": true,
+   "verification": "Revérifié le 10 déc. 2026 (Google Maps : horaires et avis ; sites officiels)",
+   "toConfirm": false,
    "rating": "4,5/5 sur Google (1 047 avis), relevé le 9 déc. 2026",
    "sources": [
     "https://www.newyorklatinculture.com/terraza-7-latin/",
@@ -9115,13 +9349,13 @@
     "min": 1,
     "max": 1
    },
-   "priceNote": "Participation suggérée pour les musiciens dans la salle du fond (à vérifier sur barbesbrooklyn.com)",
+   "priceNote": "Participation suggérée 15-20 $ par concert, plus un pourboire en espèces pour les musiciens (New York Latin Culture)",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "Bar : consommations seulement.",
    "booking": "Sans réservation.",
    "hours": "Tous les jours jusqu'à 2h (Google)",
-   "about": "Bar tenu par deux musiciens français, avec une petite salle au fond où jouent chaque soir des groupes du monde.",
+   "about": "Bar tenu par deux musiciens français, avec une petite salle au fond où jouent chaque soir deux ou trois groupes du monde.",
    "tags": [
     "Musique live",
     "Cumbia",
@@ -9130,8 +9364,8 @@
     "Original"
    ],
    "seasons": [],
-   "verification": "Vérifié le 9 déc. 2026 sur Google Maps : ouvert",
-   "toConfirm": true,
+   "verification": "Revérifié le 10 déc. 2026 (Google Maps : horaires et avis ; sites officiels)",
+   "toConfirm": false,
    "rating": "4,7/5 sur Google (920 avis), relevé le 9 déc. 2026",
    "sources": [
     "https://www.barbesbrooklyn.com",
@@ -9152,7 +9386,7 @@
    ],
    "walk103": null,
    "shelter": "abri",
-   "desc": "Depuis 2002, de la musique tous les soirs dans la salle du fond : cumbia, fanfares balkaniques, musiques latines, jazz, chanson. Le programme est publié chaque mois en PDF sur barbesbrooklyn.com. Bar chaleureux, bon choix de bières et d'alcools, public d'habitués : une des salles les plus aimées de Brooklyn (4,7/5)."
+   "desc": "Depuis 2002, deux ou trois groupes chaque soir dans la salle du fond : cumbia, joropo, fanfares, jazz, musette. Le mercredi à 22h, les Mandingo Ambassadors (guitare mandingue de Guinée) jouent depuis 2008 (20 $ suggérés). Programme mensuel en PDF sur barbesbrooklyn.com. Bar chaleureux, public d'habitués : une des salles les plus aimées de Brooklyn (4,7/5)."
   },
   {
    "id": "r214",
@@ -9259,12 +9493,12 @@
     "min": 2,
     "max": 2
    },
-   "priceNote": "Billet à prendre en ligne (prix sur billsplaceharlem.com) ; on apporte ses boissons",
+   "priceNote": "Billet 38 $ en ligne, non remboursable (site officiel) ; on apporte ses boissons",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "Pas de cuisine ; on peut apporter ses boissons.",
    "booking": "Réservation obligatoire sur billsplaceharlem.com.",
-   "hours": "Vendredi et samedi, deux sets à 19h et 21h30",
+   "hours": "Vendredi et samedi, deux sets (19h et 21h30 selon le site ; certaines dates à 18h)",
    "about": "Salon de jazz minuscule dans une maison de la « Swing Street » de Harlem, où l'on écoute en silence et où l'on apporte sa bouteille.",
    "tags": [
     "Jazz",
@@ -9274,8 +9508,8 @@
     "Amis en visite"
    ],
    "seasons": [],
-   "verification": "Vérifié le 9 déc. 2026 sur Google Maps : ouvert",
-   "toConfirm": true,
+   "verification": "Revérifié le 10 déc. 2026 (Google Maps : horaires et avis ; sites officiels)",
+   "toConfirm": false,
    "rating": "4,8/5 sur Google (422 avis), relevé le 9 déc. 2026",
    "sources": [
     "https://billsplaceharlem.com",
