@@ -1,0 +1,330 @@
+{
+ "_source": "Sécurité : agressions (vols avec violence, agressions graves, viols) signalées à la NYPD de janvier à septembre 2026 à moins de 200 m de chaque étape (NYC Open Data 5uac-w243), relevé le 10 déc. 2026. Cafés : note Google relevée le 10 déc. 2026 (ou fiche du guide).",
+ "removed": [
+  "w02",
+  "w03",
+  "w04",
+  "w11",
+  "w21",
+  "w22",
+  "w23",
+  "w24",
+  "w25",
+  "w52",
+  "w54",
+  "w56",
+  "w73"
+ ],
+ "safety": {
+  "w02": "jour",
+  "w03": "jour",
+  "w04": "jour",
+  "w11": "jour",
+  "w21": "jour",
+  "w22": "jour",
+  "w23": "jour",
+  "w24": "jour",
+  "w25": "jour",
+  "w52": "jour",
+  "w54": "jour",
+  "w56": "jour",
+  "w73": "jour",
+  "w05": "soir",
+  "w06": "soir",
+  "w09": "soir",
+  "w10": "soir",
+  "w12": "soir",
+  "w16": "soir",
+  "w41": "soir",
+  "w64": "soir",
+  "w66": "soir",
+  "w67": "soir",
+  "w78": "soir"
+ },
+ "safetyText": {
+  "jour": "À faire de jour. Le quartier compte plus d'agressions signalées que la plupart des balades du guide : le soir, restez sur les avenues animées et rentrez en taxi ou en métro.",
+  "soir": "Très fréquenté de jour comme le soir. La nuit, restez sur les rues passantes et éclairées."
+ },
+ "safetyNote": {
+  "w11": "Le soir, pour le jazz : restez sur Lenox Avenue et Frederick Douglass Boulevard, animés, et rentrez en taxi. Le reste du quartier est plus calme de jour."
+ },
+ "cafes": {
+  "w01": {
+   "name": "The Townhouse Cafe",
+   "address": "1669 Lexington Ave",
+   "rating": "4,9/5 (209 avis Google)"
+  },
+  "w02": {
+   "place": "r104"
+  },
+  "w03": {
+   "place": "r329"
+  },
+  "w04": {
+   "name": "Cafe Bossa",
+   "address": "925 Marcy Ave",
+   "rating": "4,9/5 (207 avis Google)"
+  },
+  "w05": {
+   "place": "r330"
+  },
+  "w06": {
+   "place": "r330"
+  },
+  "w08": {
+   "place": "r114"
+  },
+  "w09": {
+   "name": "BAZU! by Superwow Coffee",
+   "address": "41 Division St",
+   "rating": "4,8/5 (139 avis Google)"
+  },
+  "w10": {
+   "name": "Isla & Co - Lower East Side",
+   "address": "139 Orchard St",
+   "rating": "4,9/5 (955 avis Google)"
+  },
+  "w12": {
+   "place": "r330"
+  },
+  "w13": {
+   "name": "Poetica Coffee",
+   "address": "240 7th Ave",
+   "rating": "4,8/5 (348 avis Google)"
+  },
+  "w14": {
+   "place": "r026"
+  },
+  "w15": {
+   "place": "r026"
+  },
+  "w16": {
+   "place": "r118"
+  },
+  "w17": {
+   "place": "r330"
+  },
+  "w18": {
+   "name": "787 Coffee",
+   "address": "401 E 58th St",
+   "rating": "4,9/5 (3000 avis Google)"
+  },
+  "w19": {
+   "name": "787 Coffee",
+   "address": "93 Worth St",
+   "rating": "4,9/5 (4000 avis Google)"
+  },
+  "w20": {
+   "name": "Devoción",
+   "address": "25 E 20th St",
+   "rating": "4,5/5 (1100 avis Google)"
+  },
+  "w21": {
+   "place": "r328"
+  },
+  "w22": {
+   "place": "r037"
+  },
+  "w23": {
+   "place": "r329"
+  },
+  "w24": {
+   "name": "Red Kup",
+   "address": "701 St Nicholas Ave",
+   "rating": "4,8/5 (267 avis Google)"
+  },
+  "w25": {
+   "name": "Duaa's Cafe",
+   "address": "500 W 162nd St",
+   "rating": "4,8/5 (222 avis Google)"
+  },
+  "w26": {
+   "name": "Buunni Coffee",
+   "address": "213 Pinehurst Ave",
+   "rating": "4,7/5 (423 avis Google)"
+  },
+  "w27": {
+   "place": "r023",
+   "name": "Modern Bread & Bagel",
+   "address": "472 Columbus Ave",
+   "rating": "4,3/5 (1817 avis Google)"
+  },
+  "w28": {
+   "name": "Green Lane Coffee",
+   "address": "204 W 96th St",
+   "rating": "4,8/5 (121 avis Google)"
+  },
+  "w29": {
+   "name": "Green Lane Coffee",
+   "address": "1582 1st Ave",
+   "rating": "4,6/5 (194 avis Google)"
+  },
+  "w30": {
+   "name": "787 Coffee",
+   "address": "228 E 80th St",
+   "rating": "4,9/5 (4100 avis Google)"
+  },
+  "w31": {
+   "name": "787 Coffee",
+   "address": "401 E 58th St",
+   "rating": "4,9/5 (3000 avis Google)"
+  },
+  "w32": {
+   "name": "Gold Coffee",
+   "address": "491 3rd Ave",
+   "rating": "4,9/5 (2000 avis Google)"
+  },
+  "w33": {
+   "name": "Citizen of Chelsea",
+   "address": "401 W 25th St",
+   "rating": "4,7/5 (6000 avis Google)"
+  },
+  "w34": {
+   "place": "r330"
+  },
+  "w35": {
+   "place": "r040"
+  },
+  "w36": {
+   "place": "r118"
+  },
+  "w37": {
+   "place": "r118"
+  },
+  "w38": {
+   "place": "r028",
+   "name": "Senza Gluten Cafe & Bakery",
+   "address": "171 Sullivan St",
+   "rating": "4,6/5 (424 avis Google)"
+  },
+  "w39": {
+   "place": "r126"
+  },
+  "w40": {
+   "place": "r117",
+   "name": "Crepe Master & Align Coffee",
+   "address": "123 E 7th St",
+   "rating": "4,9/5 (827 avis Google)"
+  },
+  "w41": {
+   "name": "Embriago Coffee",
+   "address": "5 Rivington St",
+   "rating": "4,8/5 (478 avis Google)"
+  },
+  "w42": {
+   "place": "r332"
+  },
+  "w43": {
+   "name": "Cafe Aviva",
+   "address": "559 Main St",
+   "rating": "4,8/5 (154 avis Google)"
+  },
+  "w44": {
+   "name": "Twist Coffee",
+   "address": "7824 13th Ave",
+   "rating": "4,6/5 (146 avis Google)"
+  },
+  "w45": {
+   "name": "Bolo Bolo Café & Bakery",
+   "address": "196 Court St",
+   "rating": "4,8/5 (376 avis Google)"
+  },
+  "w46": {
+   "name": "Still Life",
+   "address": "573 Sackett St",
+   "rating": "4,8/5 (162 avis Google)"
+  },
+  "w47": {
+   "name": "Nako",
+   "address": "18 Columbia Pl",
+   "rating": "4,7/5 (229 avis Google)"
+  },
+  "w48": {
+   "name": "Moka & Co",
+   "address": "725 Fulton St",
+   "rating": "4,7/5 (1600 avis Google)"
+  },
+  "w49": {
+   "name": "Bad Therapy",
+   "address": "1008 Cortelyou Rd",
+   "rating": "4,7/5 (266 avis Google)"
+  },
+  "w50": {
+   "name": "Coffee Break Cafe",
+   "address": "11 Winthrop St",
+   "rating": "4,9/5 (112 avis Google)"
+  },
+  "w51": {
+   "name": "Pueblo Querido Coffee Roasters",
+   "address": "195 Greenpoint Ave",
+   "rating": "4,8/5 (317 avis Google)"
+  },
+  "w52": {
+   "name": "Cafe Bossa",
+   "address": "925 Marcy Ave",
+   "rating": "4,9/5 (207 avis Google)"
+  },
+  "w53": {
+   "name": "The Black Flamingo",
+   "address": "281 Van Brunt St",
+   "rating": "4,6/5 (286 avis Google)"
+  },
+  "w54": {
+   "name": "Santuario Café",
+   "address": "81-17 37th Ave",
+   "rating": "4,7/5 (89 avis Google)"
+  },
+  "w60": {
+   "place": "r330"
+  },
+  "w62": {
+   "place": "r108",
+   "name": "CUP @ The Africa Center",
+   "address": "1280 5th Ave (110th St)",
+   "rating": "4,5/5 (137 avis Google)"
+  },
+  "w63": {
+   "place": "r130"
+  },
+  "w65": {
+   "place": "r330"
+  },
+  "w66": {
+   "place": "r028",
+   "name": "Senza Gluten Cafe & Bakery",
+   "address": "171 Sullivan St",
+   "rating": "4,6/5 (424 avis Google)"
+  },
+  "w67": {
+   "name": "Embriago Coffee",
+   "address": "5 Rivington St",
+   "rating": "4,8/5 (478 avis Google)"
+  },
+  "w68": {
+   "name": "Nako",
+   "address": "18 Columbia Pl",
+   "rating": "4,7/5 (229 avis Google)"
+  },
+  "w69": {
+   "name": "Bolo Bolo Café & Bakery",
+   "address": "196 Court St",
+   "rating": "4,8/5 (376 avis Google)"
+  },
+  "w72": {
+   "place": "r350",
+   "name": "Café Colette"
+  },
+  "w73": {
+   "place": "r334"
+  },
+  "w78": {
+   "place": "r331"
+  },
+  "w79": {
+   "name": "{petite} maman",
+   "address": "210 Murray St",
+   "rating": "4,8/5 (224 avis Google)"
+  }
+ },
+ "_removed": "Balades « plutôt de jour » masquées le 10 déc. 2026 en attendant la décision de Julie (critère : sûr de jour ET de nuit). Les garder dans walks.py ; les rétablir = vider cette liste."
+}
