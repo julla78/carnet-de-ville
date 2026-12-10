@@ -2582,7 +2582,7 @@
    "gfLabel": "Sans objet",
    "gfNote": "",
    "booking": "Patinoire : billets sur daviscenter.centralparknyc.org ; location de patins 10 $.",
-   "hours": "Davis Center ouvert tous les jours ; patinoire en hiver (horaires sur le site)",
+   "hours": "Davis Center ouvert tous les jours ; patinoire l'hiver, piscine gratuite l'été (retour à l'été 2027)",
    "about": "Le coin le plus sauvage et le moins touristique du parc, à 10 minutes à pied de la 103 St.",
    "tags": [
     "Central Park",
@@ -2717,8 +2717,8 @@
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "",
-   "booking": "Barques sans réservation au Boathouse (25 $ l'heure en 2025, espèces ou carte).",
-   "hours": "Barques d'avril à novembre, 10h au coucher du soleil (selon la météo)",
+   "booking": "Barques sans réservation au Boathouse : 25 $ l'heure du lundi au jeudi, 30 $ du vendredi au dimanche ; carte bancaire seulement, pas d'espèces.",
+   "hours": "Barques tous les jours d'avril à novembre, 10h-18h30 (selon la météo)",
    "about": "Ramer sur le lac sous Bow Bridge, puis se perdre dans les sentiers de la Ramble.",
    "tags": [
     "Central Park",
@@ -2734,8 +2734,8 @@
     "Été",
     "Automne"
    ],
-   "verification": "Vérifié le 9 déc. 2026 (Patch, Central Park Conservancy)",
-   "toConfirm": true,
+   "verification": "Revérifié le 10 déc. 2026 : tarifs 2026 (Nomad Lawyer, oct. 2026 ; Central Park Conservancy)",
+   "toConfirm": false,
    "rating": "",
    "sources": [
     "https://patch.com/new-york/central-park/heres-when-rowboat-rentals-return-central-park",
@@ -2864,8 +2864,8 @@
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "",
-   "booking": "Sanctuaire en accès libre aux heures d'ouverture (variables selon la saison).",
-   "hours": "Hallett : ouvert tous les jours, horaires sur centralparknyc.org",
+   "booking": "Sanctuaire en accès libre aux heures d'ouverture.",
+   "hours": "Hallett : tous les jours de 10h à 30 min avant le coucher du soleil",
    "about": "Un sanctuaire de nature caché à deux pas de la 5e Avenue, fermé au public de 1934 à 2016.",
    "tags": [
     "Central Park",
@@ -2875,8 +2875,8 @@
     "Bon plan new-yorkais"
    ],
    "seasons": [],
-   "verification": "Vérifié le 9 déc. 2026 (Central Park Conservancy)",
-   "toConfirm": true,
+   "verification": "Revérifié le 10 déc. 2026 : centralparknyc.org (Hallett Nature Sanctuary)",
+   "toConfirm": false,
    "rating": "",
    "sources": [
     "https://www.centralparknyc.org/locations/hallett-nature-sanctuary",
@@ -3092,7 +3092,7 @@
    "gfLabel": "Sans objet",
    "gfNote": "",
    "booking": "Billets à l'entrée ; gratuit le jeudi toute la journée.",
-   "hours": "Mar-dim 10h-16h30 (hiver), fermé le lundi",
+   "hours": "Mar-dim 10h-16h30 l'hiver (17h30 le reste de l'année), fermé le lundi",
    "about": "Un domaine à jardins au-dessus de l'Hudson, avec chaises Adirondack face aux falaises des Palisades.",
    "tags": [
     "Pique-nique",
@@ -3102,7 +3102,7 @@
     "Bon plan new-yorkais"
    ],
    "seasons": [],
-   "verification": "Vérifié le 9 déc. 2026 (wavehill.org)",
+   "verification": "Revérifié le 10 déc. 2026 : wavehill.org (Know Before You Go)",
    "toConfirm": false,
    "rating": "",
    "sources": [
@@ -3136,7 +3136,7 @@
    "gfLabel": "Sans objet",
    "gfNote": "",
    "booking": "Accès libre.",
-   "hours": "Tous les jours, 6h-23h environ",
+   "hours": "Tous les jours, 6h-23h",
    "about": "Un parc aménagé dans l'ancienne raffinerie de sucre Domino, avec vue sur le pont de Williamsburg.",
    "tags": [
     "Pique-nique",
@@ -3146,8 +3146,8 @@
     "Bon plan new-yorkais"
    ],
    "seasons": [],
-   "verification": "Vérifié le 9 déc. 2026 (Domino Park)",
-   "toConfirm": true,
+   "verification": "Revérifié le 10 déc. 2026 : dominopark.com",
+   "toConfirm": false,
    "rating": "",
    "sources": [
     "Google Maps, fiche du lieu (9 déc. 2026)"
@@ -3225,7 +3225,7 @@
    "gfLabel": "Sans objet",
    "gfNote": "",
    "booking": "Sans réservation. Assister au culte en entier (souvent 2 h), tenue soignée (ni short ni casquette), pas de photos ni de vidéos, un petit don à la quête.",
-   "hours": "Culte le dimanche (horaires sur canaanbaptistcoc.org : 11h en général, 10h l'été)",
+   "hours": "Dimanche 8h et 11h ; un seul culte à 10h l'été",
    "about": "Une grande église historique de Harlem, moins connue des tour-opérateurs qu'Abyssinian.",
    "tags": [
     "Gospel",
@@ -3235,8 +3235,8 @@
     "Bon plan new-yorkais"
    ],
    "seasons": [],
-   "verification": "Vérifié le 9 déc. 2026 sur Google Maps : ouvert",
-   "toConfirm": true,
+   "verification": "Revérifié le 10 déc. 2026 : Free Tours by Foot (mis à jour le 19 nov. 2026), Google Maps",
+   "toConfirm": false,
    "rating": "4,4/5 sur Google (510 avis), relevé le 9 déc. 2026",
    "sources": [
     "https://freetoursbyfoot.com/where-to-hear-gospel-music-in-new-york-city/",
@@ -3315,7 +3315,7 @@
    "gfLabel": "Sans objet",
    "gfNote": "",
    "booking": "Sans réservation. Assister au culte en entier (souvent 2 h), tenue soignée (ni short ni casquette), pas de photos ni de vidéos, un petit don à la quête.",
-   "hours": "Culte le dimanche matin (vers 10h15, à vérifier sur le site)",
+   "hours": "Dimanche 10h15 ; mercredi 19h",
    "about": "L'église gospel la plus proche de la 103 St, connue pour sa chorale et son accueil multiculturel.",
    "tags": [
     "Gospel",
@@ -3325,8 +3325,8 @@
     "Bon plan new-yorkais"
    ],
    "seasons": [],
-   "verification": "Vérifié le 9 déc. 2026 sur Google Maps : ouvert",
-   "toConfirm": true,
+   "verification": "Revérifié le 10 déc. 2026 : guias-viajar.com (mis à jour le 21 oct. 2026)",
+   "toConfirm": false,
    "rating": "4,5/5 sur Google (1436 avis), relevé le 9 déc. 2026",
    "sources": [
     "https://freetoursbyfoot.com/where-to-hear-gospel-music-in-new-york-city/"
@@ -3359,7 +3359,7 @@
    "gfLabel": "Sans objet",
    "gfNote": "",
    "booking": "Sans réservation ; file d'attente possible aux cultes du matin. Assister au culte en entier (souvent 2 h), tenue soignée (ni short ni casquette), pas de photos ni de vidéos, un petit don à la quête.",
-   "hours": "Plusieurs cultes le dimanche (horaires sur brooklyntabernacle.org)",
+   "hours": "Dimanche 9h et 12h (en anglais), 15h (en espagnol) ; portes ouvertes une heure avant",
    "about": "Une immense église interconfessionnelle dont le chœur de plusieurs centaines de voix est primé aux Grammy Awards.",
    "tags": [
     "Gospel",
@@ -3369,8 +3369,8 @@
     "Bon plan new-yorkais"
    ],
    "seasons": [],
-   "verification": "Vérifié le 9 déc. 2026 sur Google Maps : ouvert",
-   "toConfirm": true,
+   "verification": "Revérifié le 10 déc. 2026 : brooklyntabernacle.org (Join Us, nov. 2026)",
+   "toConfirm": false,
    "rating": "4,8/5 sur Google (2905 avis), relevé le 9 déc. 2026",
    "sources": [
     "https://www.brooklyntabernacle.org",
@@ -3443,9 +3443,9 @@
     "max": 1
    },
    "priceNote": "",
-   "gf": "confirmer",
-   "gfLabel": "À confirmer",
-   "gfNote": "Bar avec petite carte : demander.",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "gfNote": "Carte de bar : empanadas, samosas vegan, popcorn et bonbons ; aucun plat signalé sans gluten sur la carte en ligne. Le popcorn est le seul choix sans gluten par nature.",
    "booking": "Billets en ligne (caveat.nyc), prix selon la soirée.",
    "hours": "Spectacles presque tous les soirs",
    "about": "Un sous-sol qui mélange comédie, science et quiz : drôle et intelligent, prix doux.",
@@ -3486,9 +3486,9 @@
     "max": 2
    },
    "priceNote": "",
-   "gf": "confirmer",
-   "gfLabel": "À confirmer",
-   "gfNote": "Restaurant italien au rez-de-chaussée : demander les options sans gluten.",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "gfNote": "Cuisine italienne au four à bois, grill et bar à huîtres ; aucun plat signalé sans gluten sur la carte : huîtres, viandes grillées et salades sont les choix sans gluten par nature, à signaler au serveur.",
    "booking": "Réserver en ligne (thestandnyc.com) ; minimum de consommation.",
    "hours": "Spectacles chaque soir",
    "about": "Dîner en haut, stand-up en bas : un club plus confortable que les caves de MacDougal.",
@@ -3755,9 +3755,9 @@
     "max": 1
    },
    "priceNote": "",
-   "gf": "confirmer",
-   "gfLabel": "À confirmer",
-   "gfNote": "Pâtisseries indiennes à base de blé ; boissons (chai, café) sans souci : demander pour le reste.",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "gfNote": "Chai, café et lassi sans souci ; en-cas (sandwich au naan, pâtisseries indiennes) à base de blé, aucun signalé sans gluten.",
    "booking": "Sans réservation.",
    "hours": "Tous les jours 7h-22h (Google)",
    "about": "Chai et café dans un grand espace avec wifi et prises, ouvert jusqu'à 22h.",
@@ -3800,11 +3800,11 @@
     "max": 1
    },
    "priceNote": "",
-   "gf": "confirmer",
-   "gfLabel": "À confirmer",
-   "gfNote": "Café et thés ; en-cas sucrés et salés : demander.",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "gfNote": "Carte brunch (biscuits, pancakes, pain perdu, po' boy) à base de blé, aucun plat signalé sans gluten ; les grits aux crevettes (maïs) sont le plat le plus proche, à signaler.",
    "booking": "Sans réservation.",
-   "hours": "Tous les jours (horaires sur Google)",
+   "hours": "Tous les jours 8h-18h",
    "about": "Un café rétro avec prises et une véranda vitrée tout autour : on y travaille au soleil.",
    "tags": [
     "Travailler",
@@ -3844,11 +3844,11 @@
     "max": 1
    },
    "priceNote": "",
-   "gf": "confirmer",
-   "gfLabel": "À confirmer",
-   "gfNote": "Café portoricain ; petits gâteaux : demander.",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "gfNote": "Deux cakes maison sans gluten, au citron et au potiron épicé (annoncés par le café).",
    "booking": "Sans réservation.",
-   "hours": "Tous les jours 7h-18h environ",
+   "hours": "Lun-sam 7h-18h, dim 8h-18h",
    "about": "Café portoricain cultivé par la marque elle-même, wifi fiable et beaucoup de prises.",
    "tags": [
     "Travailler",
@@ -3858,7 +3858,7 @@
     "Bon plan new-yorkais"
    ],
    "seasons": [],
-   "verification": "Vérifié le 9 déc. 2026 sur Google Maps : ouvert",
+   "verification": "Revérifié le 10 déc. 2026 : Google Maps (horaires) ; blog de 787 Coffee (cakes sans gluten)",
    "toConfirm": false,
    "rating": "4,9/5 sur Google (5013 avis), relevé le 9 déc. 2026",
    "sources": [
@@ -3888,11 +3888,11 @@
     "max": 1
    },
    "priceNote": "",
-   "gf": "confirmer",
-   "gfLabel": "À confirmer",
-   "gfNote": "Café ; viennoiseries non GF.",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "gfNote": "Café sans cuisine : boissons sans souci, viennoiseries au blé, pas de pâtisserie sans gluten signalée.",
    "booking": "Sans réservation.",
-   "hours": "Tous les jours (horaires sur Google)",
+   "hours": "Tous les jours 7h-21h",
    "about": "Une institution du café de spécialité new-yorkais, prises et wifi gratuit.",
    "tags": [
     "Travailler",
@@ -3932,11 +3932,11 @@
     "max": 2
    },
    "priceNote": "",
-   "gf": "confirmer",
-   "gfLabel": "À confirmer",
-   "gfNote": "Café le jour, bar le soir : demander pour la petite carte.",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "gfNote": "Café le jour, bar à cocktails le soir ; aucun plat signalé sans gluten sur le site.",
    "booking": "Places réservables sur Resy (pratique pour une journée de travail).",
-   "hours": "Tous les jours (horaires sur Google)",
+   "hours": "Lun-ven 7h30-22h, sam 10h-22h, dim 10h-21h ; brunch le week-end 10h-15h",
    "about": "Un grand hall avec canapés, wifi et prises : le bureau rêvé, qui devient bar à cocktails le soir.",
    "tags": [
     "Travailler",
@@ -3946,7 +3946,7 @@
     "Bon plan new-yorkais"
    ],
    "seasons": [],
-   "verification": "Vérifié le 9 déc. 2026 sur Google Maps : ouvert",
+   "verification": "Revérifié le 10 déc. 2026 : conwellhall.com (horaires) ; Google Maps : ouvert",
    "toConfirm": false,
    "rating": "4,3/5 sur Google (1022 avis), relevé le 9 déc. 2026",
    "sources": [
@@ -4021,11 +4021,11 @@
     "max": 1
    },
    "priceNote": "",
-   "gf": "confirmer",
-   "gfLabel": "À confirmer",
-   "gfNote": "Tartines et sandwichs : demander une option sans gluten.",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "gfNote": "Tartine d'avocat, yaourt-granola et sandwichs : aucune option sans gluten signalée.",
    "booking": "Sans réservation.",
-   "hours": "Tous les jours (horaires sur Google)",
+   "hours": "Lun, mer, jeu 7h30-22h ; mar 7h30-23h ; ven 7h30-minuit ; sam 8h30-minuit ; dim 8h30-18h",
    "about": "Des recoins avec canapés, une grande table commune et des prises en nombre : le bureau des Brooklynites.",
    "tags": [
     "Travailler",
@@ -4069,8 +4069,8 @@
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "",
-   "booking": "Sans réservation ; maillot obligatoire aux horaires mixtes. Horaires mixtes et non mixtes : vérifier sur russianturkishbaths.com.",
-   "hours": "Tous les jours (horaires variables selon les créneaux)",
+   "booking": "Sans réservation (ni pour les bains ni pour les massages) ; maillot ou short obligatoire aux heures mixtes.",
+   "hours": "Lun-mer et ven 12h-22h ; jeu 12h-17h hommes seulement, puis 17h-22h mixte ; sam 10h-22h ; dim 9h-14h hommes seulement, puis 14h-22h mixte",
    "about": "Le bain de vapeur « Russian room », le bassin glacé et la soupe au bortsch : un rituel très new-yorkais.",
    "tags": [
     "Bains",
@@ -4082,7 +4082,7 @@
    "seasons": [
     "Hiver"
    ],
-   "verification": "Vérifié le 9 déc. 2026 sur Google Maps : ouvert",
+   "verification": "Revérifié le 10 déc. 2026 : russianturkishbaths.com (horaires et tarif)",
    "toConfirm": false,
    "rating": "4,2/5 sur Google (760 avis), relevé le 9 déc. 2026",
    "sources": [
@@ -4219,7 +4219,7 @@
     "Été"
    ],
    "verification": "Vérifié le 9 déc. 2026 : fermé pour la saison, réouverture 2027 annoncée (Hudson River Park)",
-   "toConfirm": true,
+   "toConfirm": false,
    "rating": "",
    "sources": [
     "https://hudsonriverpark.org/?p=860",
@@ -4252,7 +4252,7 @@
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "",
-   "booking": "Vente sur place ; location de costumes à demander (proposée historiquement, à vérifier par téléphone).",
+   "booking": "Vente et location de costumes sur place (toutes tailles, retouches rapides, un costume loué peut être acheté).",
    "hours": "Tous les jours (horaires étendus en octobre)",
    "about": "Le grand magasin de déguisements de Flatiron : costumes, masques, perruques et maquillage.",
    "tags": [
@@ -4265,8 +4265,8 @@
    "seasons": [
     "Automne"
    ],
-   "verification": "Vérifié le 9 déc. 2026 sur Google Maps : ouvert",
-   "toConfirm": true,
+   "verification": "Revérifié le 10 déc. 2026 : Google Maps : ouvert ; Peerspace (nov. 2025) et Time Out (location)",
+   "toConfirm": false,
    "rating": "4,5/5 sur Google (1235 avis), relevé le 9 déc. 2026",
    "sources": [
     "https://www.timeout.com/newyork/shopping/best-halloween-costume-rental-stores",
@@ -4386,9 +4386,9 @@
    "priceNote": "",
    "gf": "peu",
    "gfLabel": "Peu d'options GF",
-   "gfNote": "Pas de pain sans gluten ; frites à vérifier (friteuse partagée).",
+   "gfNote": "Pas de pain sans gluten ; la saucisse seule est à demander, et rien n'est indiqué sur la friteuse des frites.",
    "booking": "Sans réservation.",
-   "hours": "Tous les jours (horaires sur Google)",
+   "hours": "Dim-jeu 10h-23h, ven-sam 10h-minuit",
    "about": "Le stand de 1916 face à la plage, et le concours de hot-dogs du 4 juillet.",
    "tags": [
     "Institution",
@@ -4431,11 +4431,11 @@
     "max": 2
    },
    "priceNote": "",
-   "gf": "confirmer",
-   "gfLabel": "À confirmer",
-   "gfNote": "Poissons fumés, œufs brouillés au saumon et salades : sans gluten par nature si l'on renonce au bagel ; demander.",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "gfNote": "Pas de bagel sans gluten ; poissons fumés, œufs brouillés au saumon et salades sont sans gluten par nature si l'on renonce au bagel.",
    "booking": "Sans réservation ; espèces seulement selon Google (cartes non acceptées).",
-   "hours": "Mar-dim, petit-déjeuner et déjeuner",
+   "hours": "Mar-ven 8h30-16h, sam-dim 8h30-17h, fermé le lundi",
    "about": "La deli juive de 1908 pour un brunch de saumon fumé et d'esturgeon, décor inchangé.",
    "tags": [
     "Institution",
@@ -4475,11 +4475,11 @@
     "max": 2
    },
    "priceNote": "",
-   "gf": "confirmer",
-   "gfLabel": "À confirmer",
-   "gfNote": "Poulet frit et gaufres panés ; grillades, chou kale, patates douces et riz : à confirmer avec le serveur.",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "gfNote": "Aucun plat signalé sans gluten sur la carte : poulet frit, gaufres et mac & cheese contiennent du blé ; côtes au barbecue, chou kale, patates douces et riz sont les choix à signaler au serveur.",
    "booking": "Réservation conseillée le dimanche (gospel brunch).",
-   "hours": "Tous les jours (horaires sur Google)",
+   "hours": "Dim-mar 11h-20h, mer-sam 11h-22h",
    "about": "Le restaurant emblématique de Harlem depuis 1962 : poulet frit, chou kale et ambiance de famille.",
    "tags": [
     "Institution",
@@ -4489,8 +4489,8 @@
     "Bon plan new-yorkais"
    ],
    "seasons": [],
-   "verification": "Vérifié le 9 déc. 2026 sur Google Maps : ouvert",
-   "toConfirm": true,
+   "verification": "Revérifié le 10 déc. 2026 : sylviasrestaurant.com (horaires) ; Google Maps : ouvert",
+   "toConfirm": false,
    "rating": "4,3/5 sur Google (9214 avis), relevé le 9 déc. 2026",
    "sources": [
     "Google Maps, fiche du lieu (9 déc. 2026)"
@@ -4567,7 +4567,7 @@
    "gfLabel": "Peu d'options GF",
    "gfNote": "Cheesecake sur base de génoise : pas de version sans gluten confirmée ; plats salés à demander.",
    "booking": "Sans réservation.",
-   "hours": "Tous les jours (horaires sur Google)",
+   "hours": "Dim-jeu 7h-23h, ven-sam 7h-minuit (minuit aussi les soirs de concert au Brooklyn Paramount)",
    "about": "Le cheesecake new-yorkais de référence, dans un diner de 1950 à Downtown Brooklyn.",
    "tags": [
     "Institution",
@@ -4611,7 +4611,7 @@
    "gfLabel": "Peu d'options GF",
    "gfNote": "Raviolis et nouilles au blé : pas d'option sans gluten.",
    "booking": "Sans réservation ; espèces conseillées.",
-   "hours": "Tous les jours (horaires sur Google)",
+   "hours": "Tous les jours 8h-20h",
    "about": "Raviolis faits main du Fujian pour quelques dollars, dans une salle de cantine de Chinatown.",
    "tags": [
     "Raviolis",
@@ -4696,9 +4696,9 @@
     "max": 2
    },
    "priceNote": "",
-   "gf": "confirmer",
-   "gfLabel": "À confirmer",
-   "gfNote": "Poulet jerk, riz et pois, plantains : souvent sans gluten par nature ; demander pour les marinades.",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "gfNote": "Aucun plat étiqueté sans gluten, mais plusieurs le sont par nature : saumon jerk, curry de poulet au riz coco et plantains, crevettes, salade de kale. Signaler l'intolérance pour les marinades.",
    "booking": "Réservation possible en ligne.",
    "hours": "Tous les jours, brunch tous les jours",
    "about": "Le petit resto de deux sœurs anglo-jamaïcaines : brunch tous les jours, comme chez des amies.",
@@ -4710,8 +4710,8 @@
     "Bon plan new-yorkais"
    ],
    "seasons": [],
-   "verification": "Vérifié le 9 déc. 2026 sur Google Maps : ouvert",
-   "toConfirm": true,
+   "verification": "Revérifié le 10 déc. 2026 : carte (allmenus) ; Google Maps : ouvert",
+   "toConfirm": false,
    "rating": "4,5/5 sur Google (1590 avis), relevé le 9 déc. 2026",
    "sources": [
     "https://theinfatuation.com/new-york/reviews/the-edge",
@@ -4741,11 +4741,11 @@
     "max": 2
    },
    "priceNote": "",
-   "gf": "confirmer",
-   "gfLabel": "À confirmer",
-   "gfNote": "Carte de saison : demander les plats sans gluten.",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "gfNote": "Aucun plat signalé sans gluten : daurade entière, salade de kale, poulpe grillé et choux de Bruxelles sont les choix sans gluten par nature.",
    "booking": "Réservation conseillée le week-end.",
-   "hours": "Tous les jours, brunch le week-end",
+   "hours": "Déjeuner lun-ven 11h-16h, brunch sam-dim 10h-16h ; dîner tous les soirs dès 18h",
    "about": "Un bistrot lumineux et décontracté de Williamsburg, adoré pour son brunch et son patio.",
    "tags": [
     "Brunch",
@@ -4755,8 +4755,8 @@
     "Bon plan new-yorkais"
    ],
    "seasons": [],
-   "verification": "Vérifié le 9 déc. 2026 sur Google Maps : ouvert",
-   "toConfirm": true,
+   "verification": "Revérifié le 10 déc. 2026 : OpenTable (horaires, carte) ; Google Maps : ouvert",
+   "toConfirm": false,
    "rating": "4,4/5 sur Google (1235 avis), relevé le 9 déc. 2026",
    "sources": [
     "Google Maps, fiche du lieu (9 déc. 2026)"
@@ -9126,6 +9126,1263 @@
    ],
    "category": "Librairies, Papeterie & Cadeaux",
    "url": "https://www.housingworks.org/events"
+  },
+  {
+   "id": "r471",
+   "name": "Musées gratuits ou à prix libre : le calendrier de la semaine",
+   "zone": "Midtown",
+   "address": "Plusieurs musées de New York",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Réservation en ligne souvent demandée pour les créneaux gratuits ; justificatif de résidence pour les tarifs « résidents ».",
+   "hours": "Selon les musées (détail ci-dessous)",
+   "about": "Le planning des New-Yorkais pour ne jamais payer plein tarif au musée.",
+   "tags": [
+    "Gratuit",
+    "Prix libre",
+    "Musées",
+    "Astuce",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (Secret NYC, avril 2026 ; sites des musées)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://secretnyc.co/free-museum-days-nyc-2026-schedule/",
+    "https://www.nyc.gov/site/dcla/resources/free-and-suggested-admission.page"
+   ],
+   "_enrich": [
+    null,
+    "Carte & bon plan",
+    null,
+    null
+   ],
+   "category": "Comme une New-Yorkaise",
+   "url": ""
+  },
+  {
+   "id": "r472",
+   "name": "Whitney Museum : gratuit le vendredi soir",
+   "zone": "Downtown",
+   "address": "99 Gansevoort St, New York, NY 10014",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Billets gratuits à réserver en ligne pour le vendredi 17h-22h et le deuxième dimanche du mois ; gratuit tous les jours jusqu'à 24 inclus.",
+   "hours": "Vendredi 17h-22h gratuit ; 2e dimanche du mois gratuit",
+   "about": "Art américain contemporain et terrasses sur l'Hudson, gratuit chaque vendredi soir.",
+   "tags": [
+    "Gratuit",
+    "Musées",
+    "Vendredi soir",
+    "Coucher de soleil",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (Secret NYC, avril 2026)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://secretnyc.co/free-museum-days-nyc-2026-schedule/"
+   ],
+   "_enrich": [
+    null,
+    "Musée & galerie",
+    null,
+    [
+     40.7396,
+     -74.0089
+    ]
+   ],
+   "category": "Musées & Art",
+   "url": ""
+  },
+  {
+   "id": "r473",
+   "name": "MoMA : gratuit le vendredi soir pour les résidents",
+   "zone": "Midtown",
+   "address": "11 W 53rd St, New York, NY 10019",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Vendredi 17h30-20h30, gratuit pour les résidents de l'État de New York : billets à réserver en ligne, mis en ligne une semaine avant ; justificatif d'adresse possible au contrôle.",
+   "hours": "Vendredi 17h30-20h30 gratuit (résidents)",
+   "about": "Monet, Van Gogh, Frida Kahlo et le jardin de sculptures, gratuitement le vendredi soir.",
+   "tags": [
+    "Gratuit",
+    "Musées",
+    "Vendredi soir",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Revérifié le 10 déc. 2026 : moma.org (UNIQLO Friday Nights)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://secretnyc.co/free-museum-days-nyc-2026-schedule/"
+   ],
+   "_enrich": [
+    null,
+    "Musée & galerie",
+    null,
+    [
+     40.7614,
+     -73.9776
+    ]
+   ],
+   "category": "Musées & Art",
+   "url": ""
+  },
+  {
+   "id": "r474",
+   "name": "American Museum of Natural History : prix libre pour les New-Yorkais",
+   "zone": "Midtown",
+   "address": "200 Central Park West, New York, NY 10024",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Prix libre pour l'entrée générale sur présentation d'une pièce d'identité de l'État de New York (IDNYC, facture ou carte d'étudiant acceptées) ; expositions temporaires payantes.",
+   "hours": "Tous les jours 10h-17h30 ; nocturnes jusqu'à 20h certains jours de décembre et janvier",
+   "about": "Le musée des dinosaures et de la baleine bleue, au prix que l'on veut quand on habite New York.",
+   "tags": [
+    "Prix libre",
+    "Musées",
+    "Pluie",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Revérifié le 10 déc. 2026 : amnh.org (Plan Your Visit)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://secretnyc.co/free-museum-days-nyc-2026-schedule/"
+   ],
+   "_enrich": [
+    null,
+    "Musée & galerie",
+    null,
+    [
+     40.7813,
+     -73.974
+    ]
+   ],
+   "category": "Musées & Art",
+   "url": ""
+  },
+  {
+   "id": "r475",
+   "name": "The Frick Collection : gratuit le premier vendredi du mois",
+   "zone": "Midtown",
+   "address": "1 E 70th St, New York, NY 10021",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Premier vendredi du mois, gratuit en nocturne (sauf janvier et septembre) ; mercredi 13h30-17h30 à prix libre (5 $ minimum en ligne pour garantir l'entrée, moins sur place selon les places).",
+   "hours": "Premier vendredi 17h30-21h ; mercredi après-midi à prix libre",
+   "about": "Vermeer, Rembrandt et Fragonard dans un hôtel particulier de la 5e Avenue, rouvert en 2025.",
+   "tags": [
+    "Gratuit",
+    "Prix libre",
+    "Musées",
+    "Vendredi soir",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Revérifié le 10 déc. 2026 : frick.org (Discounted and Free Admission)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://secretnyc.co/free-museum-days-nyc-2026-schedule/"
+   ],
+   "_enrich": [
+    null,
+    "Musée & galerie",
+    null,
+    [
+     40.7712,
+     -73.9673
+    ]
+   ],
+   "category": "Musées & Art",
+   "url": ""
+  },
+  {
+   "id": "r476",
+   "name": "Morgan Library & Museum : gratuit le vendredi 17h-19h",
+   "zone": "Midtown",
+   "address": "225 Madison Ave, New York, NY 10016",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Vendredi 17h-19h gratuit : réserver en ligne.",
+   "hours": "Vendredi 17h-19h gratuit",
+   "about": "La bibliothèque de J.P. Morgan, ses boiseries et ses manuscrits rares, gratuite le vendredi soir.",
+   "tags": [
+    "Gratuit",
+    "Musées",
+    "Livres",
+    "Vendredi soir",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (Secret NYC, avril 2026)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://secretnyc.co/free-museum-days-nyc-2026-schedule/"
+   ],
+   "_enrich": [
+    null,
+    "Musée & galerie",
+    null,
+    [
+     40.7492,
+     -73.9814
+    ]
+   ],
+   "category": "Musées & Art",
+   "url": ""
+  },
+  {
+   "id": "r477",
+   "name": "TDF : la carte des billets de théâtre à prix réduit",
+   "zone": "Midtown",
+   "address": "TDF, en ligne (tdf.org)",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Adhésion en ligne avec justificatif d'éligibilité ; billets ensuite sur le site.",
+   "hours": "En ligne",
+   "about": "L'association qui vend aux New-Yorkais éligibles des places de Broadway jusqu'à -70 %.",
+   "tags": [
+    "Théâtre",
+    "Billets",
+    "Petit prix",
+    "Astuce",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (tdf.org)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://www.tdf.org/discount-ticket-programs/tdf-membership/tdf-membership-qualifications/"
+   ],
+   "_enrich": [
+    null,
+    "Carte & bon plan",
+    null,
+    null
+   ],
+   "category": "Théâtre & Spectacles",
+   "url": ""
+  },
+  {
+   "id": "r478",
+   "name": "LincTix : Lincoln Center Theater à 35 $ (18-35)",
+   "zone": "Midtown",
+   "address": "Lincoln Center Theater, 150 W 65th St, New York, NY 10023",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Inscription gratuite en ligne pour les 18-35 ; billets environ 32-35 $ frais compris pour chaque nouvelle production.",
+   "hours": "En ligne",
+   "about": "Une adhésion gratuite qui donne des places à 35 $ pour chaque pièce du Lincoln Center Theater.",
+   "tags": [
+    "Théâtre",
+    "Billets",
+    "Petit prix",
+    "Lincoln Center",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (BroadwayWorld, mai 2026)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://www.broadwayworld.com/article/Where-to-Find-Free-Discounted-Cheap-Tickets-in-2026-20260505"
+   ],
+   "_enrich": [
+    null,
+    "Carte & bon plan",
+    null,
+    [
+     40.7737,
+     -73.9838
+    ]
+   ],
+   "category": "Théâtre & Spectacles",
+   "url": ""
+  },
+  {
+   "id": "r479",
+   "name": "Jazz et cabaret à 10-15 $ : Hot Seats et 54 Below",
+   "zone": "Midtown",
+   "address": "Jazz at Lincoln Center, 10 Columbus Circle, New York, NY 10019",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Hot Seats de Jazz at Lincoln Center : 10 $, en personne au guichet, mis en vente le mercredi précédant le concert (2 max). 54 Below : billets subventionnés à 15 $ (18 $ avec frais), nouveaux chaque lundi, sans minimum de consommation.",
+   "hours": "Selon les programmations",
+   "about": "Des concerts de jazz avec vue sur Central Park pour 10 $, et le cabaret de Broadway pour 15 $.",
+   "tags": [
+    "Jazz",
+    "Cabaret",
+    "Petit prix",
+    "Billets",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (BroadwayWorld, mai 2026)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://www.broadwayworld.com/article/Where-to-Find-Free-Discounted-Cheap-Tickets-in-2026-20260505"
+   ],
+   "_enrich": [
+    null,
+    "Carte & bon plan",
+    null,
+    [
+     40.7686,
+     -73.9829
+    ]
+   ],
+   "category": "Théâtre & Spectacles",
+   "url": ""
+  },
+  {
+   "id": "r480",
+   "name": "Assister gratuitement à une émission de télé (Fallon, Seth Meyers, Daily Show)",
+   "zone": "Midtown",
+   "address": "Studios NBC, 30 Rockefeller Plaza, New York, NY 10112",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Réservation gratuite sur 1iota.com (places rares, à guetter) ; files « standby » le jour même ; 16 ou 18 ans minimum selon l'émission ; loterie d'août pour SNL.",
+   "hours": "Selon les tournages",
+   "about": "Être dans le public du Tonight Show ou de Saturday Night Live : gratuit, à condition d'être réactive.",
+   "tags": [
+    "Gratuit",
+    "Télé",
+    "Insolite",
+    "Anglais",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (NYC Tourism, mis à jour juillet 2026)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://nyctourism.com/articles/live-tv-show-tapings-and-tickets"
+   ],
+   "_enrich": [
+    null,
+    "Carte & bon plan",
+    null,
+    [
+     40.7587,
+     -73.9787
+    ]
+   ],
+   "category": "Comme une New-Yorkaise",
+   "url": ""
+  },
+  {
+   "id": "r481",
+   "name": "Juilliard : concerts, danse et théâtre gratuits ou à prix libre",
+   "zone": "Midtown",
+   "address": "The Juilliard School, 60 Lincoln Center Plaza, New York, NY 10023",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Calendrier sur juilliard.edu : certaines représentations sont gratuites sans billet, d'autres gratuites avec billet, d'autres à prix libre (à partir de 1 $). Guichet au 155 W 65th St.",
+   "hours": "Pendant l'année universitaire (septembre à mai)",
+   "about": "Les futurs grands musiciens, danseurs et acteurs, gratuitement ou presque, au Lincoln Center.",
+   "tags": [
+    "Gratuit",
+    "Musique classique",
+    "Danse",
+    "Lincoln Center",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (juilliard.edu)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://www.juilliard.edu/stage-beyond/performances/performance-tickets"
+   ],
+   "_enrich": [
+    null,
+    "Carte & bon plan",
+    null,
+    [
+     40.7738,
+     -73.9829
+    ]
+   ],
+   "category": "Théâtre & Spectacles",
+   "url": ""
+  },
+  {
+   "id": "r482",
+   "name": "The Skint et les newsletters des New-Yorkais",
+   "zone": "Midtown",
+   "address": "En ligne (theskint.com)",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Inscription gratuite par e-mail.",
+   "hours": "Chaque jour",
+   "about": "La newsletter quotidienne des sorties gratuites ou à petit prix, la bible des New-Yorkais fauchés.",
+   "tags": [
+    "Gratuit",
+    "Petit prix",
+    "Astuce",
+    "Sorties",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (BroadwayWorld, mai 2026)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://www.broadwayworld.com/article/Where-to-Find-Free-Discounted-Cheap-Tickets-in-2026-20260505"
+   ],
+   "_enrich": [
+    null,
+    "Carte & bon plan",
+    null,
+    null
+   ],
+   "category": "Comme une New-Yorkaise",
+   "url": ""
+  },
+  {
+   "id": "r483",
+   "name": "OMNY : le plafond de 35 $ par semaine (métro et bus)",
+   "zone": "Midtown",
+   "address": "Métro et bus de New York (MTA)",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Payer toujours avec la même carte bancaire ou le même téléphone.",
+   "hours": "Tous les jours",
+   "about": "Plus besoin d'acheter de carte illimitée : au-delà de 35 $ sur 7 jours, les trajets deviennent gratuits.",
+   "tags": [
+    "Transports",
+    "Métro",
+    "Astuce",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (mta.info)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://mta.info/fares/omny/fare-capping"
+   ],
+   "_enrich": [
+    null,
+    "Carte & bon plan",
+    null,
+    null
+   ],
+   "category": "Comme une New-Yorkaise",
+   "url": ""
+  },
+  {
+   "id": "r484",
+   "name": "CityTicket : le train de banlieue au prix (presque) du métro",
+   "zone": "Harlem & Bronx",
+   "address": "Harlem-125th St (Metro-North), 125th St & Park Ave, New York, NY 10035",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Billet sur l'appli TrainTime ou aux distributeurs avant de monter (supplément à bord).",
+   "hours": "Tous les jours ; tarif heures creuses moins cher",
+   "about": "Le Metro-North relie Harlem-125th St à Grand Central en 10 minutes pour 5,25 $ en heures creuses.",
+   "tags": [
+    "Transports",
+    "Train",
+    "Astuce",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Revérifié le 10 déc. 2026 : mta.info (CityTicket : 5,25 $ creuses, 7,25 $ pointe, pass journée 14,50 $ en semaine et 10,50 $ le week-end)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://www.mta.info/fares-tolls/lirr-metro-north/cityticket"
+   ],
+   "_enrich": [
+    null,
+    "Carte & bon plan",
+    null,
+    [
+     40.8053,
+     -73.9391
+    ]
+   ],
+   "category": "Comme une New-Yorkaise",
+   "url": ""
+  },
+  {
+   "id": "r485",
+   "name": "Citi Bike : l'abonnement annuel des New-Yorkais",
+   "zone": "Midtown",
+   "address": "Stations Citi Bike dans toute la ville",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Abonnement annuel (239 $ en 2026) dans l'appli Citi Bike ; trajets de 45 minutes inclus en vélo classique.",
+   "hours": "24 h/24",
+   "about": "L'abonnement qui transforme Manhattan en ville à vélo : 45 minutes incluses par trajet.",
+   "tags": [
+    "Transports",
+    "Vélo",
+    "Astuce",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Revérifié le 10 déc. 2026 : citibikenyc.com (tarifs 2026) ; NY1 et ABC7, 23 nov. 2026 (plafond de 3,65 $ et gel des tarifs)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://abc7ny.com/post/nyc-citi-bike-caps-member-fares-365-freezes-prices-2029/20070440/"
+   ],
+   "_enrich": [
+    null,
+    "Carte & bon plan",
+    null,
+    null
+   ],
+   "category": "Comme une New-Yorkaise",
+   "url": ""
+  },
+  {
+   "id": "r486",
+   "name": "Staten Island Ferry : la croisière gratuite des New-Yorkais",
+   "zone": "Downtown",
+   "address": "Whitehall Terminal, 4 South St, New York, NY 10004",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Gratuit, sans réservation ; départs toutes les 15 à 30 minutes.",
+   "hours": "24 h/24, 7 j/7",
+   "about": "25 minutes de traversée gratuite devant la Statue de la Liberté, idéale au coucher du soleil.",
+   "tags": [
+    "Gratuit",
+    "Bateau",
+    "Vue",
+    "Coucher de soleil",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (NYC DOT)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "NYC DOT, site officiel du Staten Island Ferry"
+   ],
+   "_enrich": [
+    null,
+    "Carte & bon plan",
+    null,
+    [
+     40.7014,
+     -74.0132
+    ]
+   ],
+   "category": "Comme une New-Yorkaise",
+   "url": ""
+  },
+  {
+   "id": "r487",
+   "name": "Too Good To Go : les invendus des boulangeries à -70 %",
+   "zone": "Midtown",
+   "address": "Appli Too Good To Go (partout à New York)",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "gfNote": "Sacs surprises : contenu inconnu à l'avance et aucune garantie sur les allergènes ; ne réserver que chez des boulangeries 100 % sans gluten.",
+   "booking": "Réserver le panier dans l'appli, le récupérer au créneau indiqué.",
+   "hours": "Créneaux de fin de journée",
+   "about": "Des « paniers surprise » d'invendus de boulangeries, cafés et restaurants pour quelques dollars.",
+   "tags": [
+    "Petit prix",
+    "Appli",
+    "Anti-gaspillage",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (Time Out)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://timeout.com/newyork/news/let-me-tell-youthis-app-is-the-key-to-finding-great-cheap-food-in-nyc-062723"
+   ],
+   "_enrich": [
+    null,
+    "Carte & bon plan",
+    null,
+    null
+   ],
+   "category": "Comme une New-Yorkaise",
+   "url": ""
+  },
+  {
+   "id": "r488",
+   "name": "Les ventes privées de créateurs (sample sales)",
+   "zone": "Midtown",
+   "address": "260 Sample Sale et autres lieux de Manhattan",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Calendrier sur Chicmi ou 260samplesale.com ; souvent sans cabine d'essayage ni retour, parfois espèces ou carte seulement.",
+   "hours": "Toute l'année ; pics d'avril à juin et d'octobre à décembre",
+   "about": "Les fins de séries des marques de mode, de 70 à 90 % moins cher, dans des showrooms de Manhattan.",
+   "tags": [
+    "Mode",
+    "Petit prix",
+    "Shopping",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (Chicmi)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://www.chicmi.com/new-york/sales/",
+    "https://260samplesale.com/pages/about-us"
+   ],
+   "_enrich": [
+    null,
+    "Carte & bon plan",
+    null,
+    null
+   ],
+   "category": "Comme une New-Yorkaise",
+   "url": ""
+  },
+  {
+   "id": "r489",
+   "name": "Vernissages de Chelsea le jeudi soir",
+   "zone": "Midtown",
+   "address": "Chelsea, entre la 10e et la 11e Avenue, de la 19th à la 26th St, New York, NY 10011",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Entrée libre ; listes des vernissages sur NY Art Beat ou Time Out.",
+   "hours": "Jeudi, en général 18h-20h",
+   "about": "Le jeudi soir, des dizaines de galeries inaugurent leurs expositions, verre de vin offert.",
+   "tags": [
+    "Gratuit",
+    "Art",
+    "Soirée",
+    "Vin",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (Spotted by Locals, avril 2025)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://spottedbylocals.com/new-york/art-gallery-hopping"
+   ],
+   "_enrich": [
+    null,
+    "Carte & bon plan",
+    null,
+    [
+     40.748,
+     -74.0054
+    ]
+   ],
+   "category": "Musées & Art",
+   "url": ""
+  },
+  {
+   "id": "r490",
+   "name": "The Ten Bells (huîtres à 1 $ jusqu'à 19h, Lower East Side)",
+   "zone": "Downtown",
+   "address": "247 Broome St, New York, NY 10002",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "",
+   "gf": "100",
+   "gfLabel": "100 % GF",
+   "gfNote": "Huîtres crues : sans gluten par nature (mignonette, citron, raifort) ; pour le reste de la carte, signaler l'intolérance au serveur.",
+   "booking": "Sans réservation pour le bar.",
+   "hours": "Tous les jours, happy hour jusqu'à 19h",
+   "about": "Bar à vins naturels aux bougies où les huîtres sont à 1 $ tous les jours jusqu'à 19h.",
+   "tags": [
+    "Happy hour",
+    "Huîtres",
+    "Vin naturel",
+    "Verre entre amies",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,4/5 sur Google (888 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://theinfatuation.com/new-york/guides/best-oyster-happy-hour-nyc-oyster-bar-nyc",
+    "Google Maps, fiche du lieu (10 déc. 2026)"
+   ],
+   "_enrich": [
+    "Fruits de mer",
+    "Bar à vin",
+    null,
+    [
+     40.71783,
+     -73.98985
+    ]
+   ],
+   "category": "Restaurants & Cafés",
+   "url": ""
+  },
+  {
+   "id": "r491",
+   "name": "The Mermaid Inn (huîtres à 1,50 $, Chelsea)",
+   "zone": "Downtown",
+   "address": "227 10th Ave, New York, NY 10011",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "gfNote": "Huîtres crues : sans gluten par nature (mignonette, citron, raifort) ; pour le reste de la carte, signaler l'intolérance au serveur. Restaurant de poisson : grillades et salades à demander sans gluten.",
+   "booking": "Réservation possible ; happy hour au bar.",
+   "hours": "Tous les jours, happy hour 16h30-18h",
+   "about": "Le restaurant de poisson façon Cap Cod, avec happy hour d'huîtres « choix du chef » à 1,50 $.",
+   "tags": [
+    "Happy hour",
+    "Huîtres",
+    "Fruits de mer",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,7/5 sur Google (652 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://theinfatuation.com/new-york/guides/best-oyster-happy-hour-nyc-oyster-bar-nyc",
+    "Google Maps, fiche du lieu (10 déc. 2026)"
+   ],
+   "_enrich": [
+    "Fruits de mer",
+    "Restaurant",
+    null,
+    [
+     40.74813,
+     -74.0042
+    ]
+   ],
+   "category": "Restaurants & Cafés",
+   "url": ""
+  },
+  {
+   "id": "r492",
+   "name": "Bar Belly (huîtres à 1 $, Lower East Side)",
+   "zone": "Downtown",
+   "address": "14 Orchard St, New York, NY 10002",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "",
+   "gf": "100",
+   "gfLabel": "100 % GF",
+   "gfNote": "Huîtres crues : sans gluten par nature (mignonette, citron, raifort) ; pour le reste de la carte, signaler l'intolérance au serveur. Limite de 12 huîtres par personne.",
+   "booking": "Sans réservation.",
+   "hours": "Tous les jours, happy hour 17h-19h",
+   "about": "Bar à cocktails avec terrasse, huîtres à 1 $ de 17h à 19h.",
+   "tags": [
+    "Happy hour",
+    "Huîtres",
+    "Cocktails",
+    "Terrasse",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,5/5 sur Google (828 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://theinfatuation.com/new-york/guides/best-oyster-happy-hour-nyc-oyster-bar-nyc",
+    "Google Maps, fiche du lieu (10 déc. 2026)"
+   ],
+   "_enrich": [
+    "Fruits de mer",
+    "Bar à cocktails",
+    null,
+    [
+     40.71514,
+     -73.99164
+    ]
+   ],
+   "category": "Restaurants & Cafés",
+   "url": ""
+  },
+  {
+   "id": "r493",
+   "name": "Nobody Told Me (huîtres à 2 $, Upper West Side 106th St)",
+   "zone": "Harlem & Bronx",
+   "address": "951 Amsterdam Ave, New York, NY 10025",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "",
+   "gf": "100",
+   "gfLabel": "100 % GF",
+   "gfNote": "Huîtres crues : sans gluten par nature (mignonette, citron, raifort) ; pour le reste de la carte, signaler l'intolérance au serveur.",
+   "booking": "Sans réservation.",
+   "hours": "Tous les jours, happy hour 15h-18h",
+   "about": "Le bar à cocktails de quartier près de Columbia, huîtres à 2 $ de 15h à 18h.",
+   "tags": [
+    "Happy hour",
+    "Huîtres",
+    "Cocktails",
+    "Quartier",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,5/5 sur Google (558 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://theinfatuation.com/new-york/guides/best-oyster-happy-hour-nyc-oyster-bar-nyc",
+    "Google Maps, fiche du lieu (10 déc. 2026)"
+   ],
+   "_enrich": [
+    "Fruits de mer",
+    "Bar à cocktails",
+    null,
+    [
+     40.80081,
+     -73.96519
+    ]
+   ],
+   "category": "Restaurants & Cafés",
+   "url": ""
+  },
+  {
+   "id": "r494",
+   "name": "Crave Fishbar (happy hour huîtres, Midtown East)",
+   "zone": "Midtown",
+   "address": "945 2nd Ave, New York, NY 10022",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "gfNote": "Huîtres crues : sans gluten par nature (mignonette, citron, raifort) ; pour le reste de la carte, signaler l'intolérance au serveur. Restaurant de poisson : plats grillés à demander sans gluten.",
+   "booking": "Réservation possible.",
+   "hours": "Tous les jours, happy hour 17h-18h30",
+   "about": "Huîtres de 2 à 3,50 $ selon la variété, plats et verres à prix réduit à l'apéritif.",
+   "tags": [
+    "Happy hour",
+    "Huîtres",
+    "Fruits de mer",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,6/5 sur Google (1249 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://theinfatuation.com/new-york/guides/best-oyster-happy-hour-nyc-oyster-bar-nyc",
+    "Google Maps, fiche du lieu (10 déc. 2026)"
+   ],
+   "_enrich": [
+    "Fruits de mer",
+    "Restaurant",
+    null,
+    [
+     40.75513,
+     -73.96869
+    ]
+   ],
+   "category": "Restaurants & Cafés",
+   "url": ""
+  },
+  {
+   "id": "r495",
+   "name": "Greenpoint Fish & Lobster (huîtres à 2 $ tout l'après-midi)",
+   "zone": "Brooklyn",
+   "address": "114 Nassau Ave, Brooklyn, NY 11222",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "gfNote": "Huîtres crues : sans gluten par nature (mignonette, citron, raifort) ; pour le reste de la carte, signaler l'intolérance au serveur. Poissonnerie-restaurant : poissons grillés et ceviche à demander sans gluten.",
+   "booking": "Sans réservation.",
+   "hours": "Tous les jours, happy hour 12h-18h",
+   "about": "Poissonnerie et comptoir de quartier : huîtres de la côte Est à 2 $ de midi à 18h.",
+   "tags": [
+    "Happy hour",
+    "Huîtres",
+    "Poissonnerie",
+    "Brooklyn",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,5/5 sur Google (1072 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://theinfatuation.com/new-york/guides/best-oyster-happy-hour-nyc-oyster-bar-nyc",
+    "Google Maps, fiche du lieu (10 déc. 2026)"
+   ],
+   "_enrich": [
+    "Fruits de mer",
+    "Restaurant",
+    null,
+    [
+     40.72415,
+     -73.94912
+    ]
+   ],
+   "category": "Restaurants & Cafés",
+   "url": ""
+  },
+  {
+   "id": "r496",
+   "name": "Brooklyn Crab (huîtres à 1 $ et rooftop, Red Hook)",
+   "zone": "Brooklyn",
+   "address": "24 Reed St, Brooklyn, NY 11231",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "gfNote": "Huîtres crues : sans gluten par nature (mignonette, citron, raifort) ; pour le reste de la carte, signaler l'intolérance au serveur. Crabes et fruits de mer vapeur sans gluten par nature ; fritures à éviter.",
+   "booking": "Sans réservation le plus souvent.",
+   "hours": "En semaine, happy hour 15h-18h",
+   "about": "Trois étages face au port de Red Hook, huîtres à 1 $ en semaine et vue sur la Statue de la Liberté.",
+   "tags": [
+    "Happy hour",
+    "Huîtres",
+    "Rooftop",
+    "Été",
+    "Brooklyn",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [
+    "Printemps",
+    "Été",
+    "Automne"
+   ],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,2/5 sur Google (3095 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://theinfatuation.com/new-york/guides/best-oyster-happy-hour-nyc-oyster-bar-nyc",
+    "Google Maps, fiche du lieu (10 déc. 2026)"
+   ],
+   "_enrich": [
+    "Fruits de mer",
+    "Restaurant",
+    null,
+    [
+     40.67522,
+     -74.01659
+    ]
+   ],
+   "category": "Restaurants & Cafés",
+   "url": ""
+  },
+  {
+   "id": "r497",
+   "name": "Bryant Park Winter Village : patiner gratuitement",
+   "zone": "Midtown",
+   "address": "Bryant Park, 6th Ave & W 42nd St, New York, NY 10018",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Gratuit avec ses propres patins, sur réservation d'un créneau (mis en ligne une semaine avant) ; location de patins environ 19 à 65 $.",
+   "hours": "Patinoire tous les jours 8h-22h jusqu'au 28 fév. 2027 ; marché de Noël jusqu'au 3 janv.",
+   "about": "La seule patinoire de Manhattan gratuite, au milieu des gratte-ciel et du marché de Noël.",
+   "tags": [
+    "Gratuit",
+    "Patin à glace",
+    "Hiver",
+    "Noël",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [
+    "Hiver"
+   ],
+   "verification": "Vérifié le 10 déc. 2026 (Fox 5, saison 2026-2027)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://www.fox5ny.com/news/bank-america-winter-village-bryant-park-2026-hours-free-admission-skating-holiday-shops"
+   ],
+   "_enrich": [
+    null,
+    "Activité en plein air",
+    null,
+    [
+     40.7536,
+     -73.9834
+    ]
+   ],
+   "category": "Comme une New-Yorkaise",
+   "url": ""
+  },
+  {
+   "id": "r498",
+   "name": "Greenacre Park (la cascade secrète de Midtown)",
+   "zone": "Midtown",
+   "address": "217 E 51st St, New York, NY 10022",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "Accès libre.",
+   "hours": "Tous les jours 8h-18h (peut fermer l'hiver par grand froid)",
+   "about": "Un « pocket park » avec une cascade de 7,5 m : le refuge des New-Yorkais à l'heure du déjeuner.",
+   "tags": [
+    "Gratuit",
+    "Calme",
+    "Pause",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Revérifié le 10 déc. 2026 : Google (horaires) ; Time Out",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://www.timeout.com/newyork/things-to-do/new-york-hacks-to-make-your-life-easier"
+   ],
+   "_enrich": [
+    null,
+    "Parc & jardin",
+    null,
+    [
+     40.756,
+     -73.9691
+    ]
+   ],
+   "category": "Comme une New-Yorkaise",
+   "url": ""
+  },
+  {
+   "id": "r499",
+   "name": "Les astuces de métro et de rue des New-Yorkais",
+   "zone": "Midtown",
+   "address": "Partout à New York",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "booking": "",
+   "hours": "Tous les jours",
+   "about": "Les petits codes qui font gagner du temps et passer pour une vraie New-Yorkaise.",
+   "tags": [
+    "Astuce",
+    "Transports",
+    "Vie quotidienne",
+    "Bon plan new-yorkais"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (Time Out)",
+   "toConfirm": false,
+   "rating": "",
+   "sources": [
+    "https://www.timeout.com/newyork/things-to-do/new-york-hacks-to-make-your-life-easier"
+   ],
+   "_enrich": [
+    null,
+    "Carte & bon plan",
+    null,
+    null
+   ],
+   "category": "Comme une New-Yorkaise",
+   "url": ""
   }
  ],
  "patches": {
