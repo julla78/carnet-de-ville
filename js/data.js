@@ -30,7 +30,7 @@ export async function loadReference() {
 export const ZONES = ["East Harlem & UES (103 St)", "Harlem & Bronx", "Midtown", "Downtown", "Brooklyn", "Queens & Îles", "Hors de New York"];
 export const CATEGORIES = [
   "Restaurants & Cafés", "Travailler", "Danse & Musique", "Musées & Art", "Théâtre & Spectacles",
-  "Cours & Ateliers", "Balades & Plages", "Spas & Piscines", "Courses & Monde", "Librairies, Papeterie & Cadeaux",
+  "Cours & Ateliers", "Balades & Plages", "Spas & Piscines", "Courses & Monde", "Librairies, Papeterie & Cadeaux", "Comme une New-Yorkaise",
   "Cinéma", "Rencontres", "Escapades d'un jour",
 ];
 export const SEASONS = ["Printemps", "Été", "Automne", "Hiver"];

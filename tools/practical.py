@@ -20,6 +20,7 @@ SHELTER_BY_TYPE = {
     "Balade & itinéraire": "dehors", "Parc & jardin": "dehors", "Plage": "dehors",
     "Central Park": "dehors", "Pique-nique": "dehors",
     "Spa & piscine": "mixte", "Escapade en train": "mixte",
+    "Activité en plein air": "dehors",
     "Rencontres & amitiés": None, "Carte & bon plan": None,
 }
 SHELTER_BY_ID = {
