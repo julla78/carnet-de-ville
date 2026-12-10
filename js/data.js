@@ -3,7 +3,7 @@
    ========================================================================== */
 import { carnet, peek } from "./store.js";
 
-export const ref = { places: [], quotes: [], moods: [], walks: [], events: [] };
+export const ref = { places: [], quotes: [], moods: [], walks: [], events: [], rituals: [] };
 
 /**
  * Les données sont chargées par des <script src="data/*.js"> classiques
@@ -17,13 +17,14 @@ export async function loadReference() {
       if (!r.ok) throw new Error(name);
       return r.json();
     });
-  const [places, quotes, moods, walks, events] = await Promise.all([get("places"), get("quotes"), get("moods"), get("walks").catch(() => ({ walks: [] })), get("events").catch(() => ({ events: [] }))]);
+  const [places, quotes, moods, walks, events, rituals] = await Promise.all([get("places"), get("quotes"), get("moods"), get("walks").catch(() => ({ walks: [] })), get("events").catch(() => ({ events: [] })), get("rituals").catch(() => ({ rituals: [] }))]);
   ref.places = places.places;
   ref.quotes = quotes.quotes;
   ref.moods = moods.moods;
   ref.yoga = moods.yoga || null;
   ref.walks = walks.walks;
   ref.events = events.events;
+  ref.rituals = rituals.rituals;
 }
 
 /* Listes officielles des filtres (ordre d'affichage). */
@@ -31,7 +32,7 @@ export const ZONES = ["East Harlem & UES (103 St)", "Harlem & Bronx", "Midtown",
 export const CATEGORIES = [
   "Restaurants & Cafés", "Travailler", "Danse & Musique", "Musées & Art", "Théâtre & Spectacles",
   "Cours & Ateliers", "Balades & Plages", "Spas & Piscines", "Courses & Monde", "Librairies, Papeterie & Cadeaux", "Comme une New-Yorkaise",
-  "Cinéma", "Rencontres", "Escapades d'un jour",
+  "Cinéma", "Rencontres", "Escapades d'un jour", "Sport", "Beauté",
 ];
 export const SEASONS = ["Printemps", "Été", "Automne", "Hiver"];
 /** À l'abri de la pluie ou non (champ « shelter » calculé par tools/practical.py). */
