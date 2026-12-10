@@ -6861,6 +6861,97 @@
    ],
    "category": "Spas & Piscines",
    "url": "https://ymcanyc.org/locations/harlem-ymca"
+  },
+  {
+   "id": "r530",
+   "name": "Vanderbilt YMCA (deux piscines, direct par la ligne 6)",
+   "zone": "Midtown",
+   "address": "224 E 47th St, New York, NY 10017",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "129 $ par mois (Vanderbilt + 6 passes par an pour les autres YMCA)",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Adhésion sur ymcanyc.org (sans frais d'inscription) ; aide financière possible.",
+   "hours": "Lun-ven 6h-21h, sam-dim 8h-17h",
+   "about": "Le YMCA le plus rapide à rejoindre depuis la station 103 St : la ligne 6 y mène sans changement.",
+   "tags": [
+    "Sport",
+    "Piscine",
+    "Pluie",
+    "Seule",
+    "Ligne 6"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps et le site officiel : ouvert",
+   "toConfirm": false,
+   "rating": "3,4/5 sur Google (529 avis, fiche commune avec l'hôtel du YMCA), relevé le 10 déc. 2026",
+   "sources": [
+    "https://ymcanyc.org/locations/vanderbilt-ymca",
+    "https://ymcanyc.org/locations/vanderbilt-ymca/membership"
+   ],
+   "_enrich": [
+    null,
+    "Salle de sport & piscine",
+    null,
+    [
+     40.75328,
+     -73.97106
+    ]
+   ],
+   "category": "Spas & Piscines",
+   "url": "https://ymcanyc.org/locations/vanderbilt-ymca"
+  },
+  {
+   "id": "r531",
+   "name": "92NY May Center (piscine, salle de sport et cours collectifs)",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "1395 Lexington Ave (at 92nd St), New York, NY 10128",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "Pass journée 35 $ ; abonnement mensuel sur rendez-vous",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Abonnement à choisir avec un conseiller du May Center (tarifs non affichés en ligne) ; pass journée à 35 $.",
+   "hours": "Lun-jeu 6h-22h, ven 6h-20h, sam-dim 8h-20h",
+   "about": "Le centre sportif du 92NY : pas un YMCA, mais le « Y » le plus proche, à pied ou à une station de la ligne 6.",
+   "tags": [
+    "Sport",
+    "Piscine",
+    "Pluie",
+    "Seule",
+    "Dans le quartier",
+    "Ligne 6"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 (92ny.org, Google Maps)",
+   "toConfirm": true,
+   "rating": "4,1/5 sur Google pour le 92NY (290 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://92ny.org/maycenter/membership",
+    "https://92ny.org/maycenter/training-wellness/aquatic-services"
+   ],
+   "_enrich": [
+    null,
+    "Salle de sport & piscine",
+    null,
+    [
+     40.78294,
+     -73.95253
+    ]
+   ],
+   "category": "Spas & Piscines",
+   "url": "https://92ny.org/maycenter/membership"
   }
  ],
  "patches": {
