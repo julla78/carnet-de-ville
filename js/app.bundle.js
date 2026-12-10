@@ -12342,7 +12342,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
     { id: "decouvrir", title: "D\xE9couvrir", color: "jade" },
     { id: "vivre", title: "Vivre ici", color: "marigold" },
     { id: "soin", title: "Prendre soin de moi", color: "indigo" },
-    { id: "visite", title: "Faire visiter New York", color: "papaya", note: "Pour les amis de passage : les incontournables des touristes, \xE0 part de tes rubriques." }
+    { id: "visite", title: "Les incontournables", color: "papaya", note: "Pour les amis de passage : ce que font les touristes, \xE0 part de tes rubriques." }
   ];
   var RUBRIQUES = [
     {
@@ -12497,7 +12497,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
     {
       id: "monuments",
       fam: "visite",
-      title: "Monuments & incontournables",
+      title: "Monuments & visites",
       lede: "Gratte-ciel, observatoires, ponts, mus\xE9es, cath\xE9drales et universit\xE9s : prix, r\xE9servations et heures creuses.",
       groups: ["placeType", "zone", "status"],
       match: (p) => has(p, "Incontournable") && !type(p, "Com\xE9die musicale", "March\xE9 fermier", "March\xE9 couvert", "March\xE9 & \xE9picerie")
