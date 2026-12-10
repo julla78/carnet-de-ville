@@ -81,8 +81,20 @@ export function sanitizeCarnet(raw) {
   if ("hiddenQuotes" in c) out.hiddenQuotes = strList(c.hiddenQuotes);
   if ("myVideos" in c) out.myVideos = (Array.isArray(c.myVideos) ? c.myVideos : []).map(obj)
     .map((v) => ({ title: str(v.title, 300), url: str(v.url, 1000) })).filter((v) => v.url);
+  if ("english" in c) out.english = sanitizeEnglish(c.english);
   out.updatedAt = typeof c.updatedAt === "string" && !Number.isNaN(Date.parse(c.updatedAt)) ? c.updatedAt : null;
   return out;
+}
+
+/** Révisions d'anglais : { c: { id: [boîte 1-5, "AAAA-MM-JJ"] }, rev: booléen }. */
+function sanitizeEnglish(v) {
+  const x = obj(v), c = {};
+  for (const [id, s] of Object.entries(obj(x.c))) {
+    if (!SAFE_ID.test(id) || !Array.isArray(s)) continue;
+    const box = Math.round(Number(s[0]));
+    if (box >= 1 && box <= 5 && typeof s[1] === "string" && ISO_DAY.test(s[1])) c[id] = [box, s[1]];
+  }
+  return { c, rev: x.rev === true };
 }
 
 /** Souvenirs « J'y suis allée » : date AAAA-MM-JJ et un mot facultatif. */

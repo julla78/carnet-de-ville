@@ -48,6 +48,7 @@ export const RUBRIQUES = [
     groups: FOOD, match: (p) => p.zone === "East Harlem & UES (103 St)" },
   { id: "courses", fam: "vivre", title: "Courses & marchés", lede: "Supermarchés (classiques, pas chers, bio), pharmacies, épiceries du monde et marchés.",
     groups: ["placeType", "zone", "status"], match: (p) => cat(p, "Courses & Monde") || type(p, "Marché & épicerie", "Épicerie fine", "Supermarché") },
+  { id: "anglais", fam: "vivre", title: "Anglais", lede: "Flashcards B2 à C2 : phrasal verbs, idioms, proverbes et collocations, en situation à New York.", english: true },
   { id: "travailler", fam: "vivre", title: "Travailler dehors", lede: "Cafés et bibliothèques où poser l'ordinateur : wifi, prises, calme.",
     groups: ["placeType", "zone", "status"], match: (p) => cat(p, "Travailler") || has(p, "Travailler") },
   { id: "bien-etre", fam: "soin", title: "Bien-être", lede: "Massages, spas, bains, saunas et piscines, avec les bons plans pour payer moins cher.",
@@ -56,8 +57,8 @@ export const RUBRIQUES = [
     groups: ["placeType", "zone", "status"], match: (p) => cat(p, "Beauté") },
   { id: "rencontres", fam: "soin", title: "Rencontres", lede: "Échanges de langues, clubs de lecture, bénévolat, culture francophone : se faire des amies.",
     groups: ["placeType", "zone", "status"], match: (p) => cat(p, "Rencontres") || has(p, "Rencontres") },
-  { id: "cours", fam: "soin", title: "Cours & ateliers", lede: "Poterie, dessin, peinture, sculpture, boxe, self-défense, burlesque, théâtre et langues : prix, format et niveau débutant pour chaque cours.",
-    groups: PLACES, match: (p) => cat(p, "Cours & Ateliers") },
+  { id: "cours", fam: "soin", title: "Cours & ateliers", lede: "Poterie, dessin, peinture, sculpture, boxe, self-défense, burlesque, théâtre et langues, bricolage, prise de parole, plus des lieux insolites autour du féminisme et de l'histoire des femmes : prix, format et niveau débutant pour chaque cours.",
+    groups: PLACES, match: (p) => cat(p, "Cours & Ateliers") || type(p, "Corps & féminisme", "Histoire des femmes") },
   { id: "shopping", fam: "soin", title: "Shopping", lede: "Friperies, librairies, papeteries, cadeaux, grands magasins, déco et cuisine à petits prix.",
     groups: PLACES, match: (p) => cat(p, "Librairies, Papeterie & Cadeaux") || type(p, "Friperie & vintage", "Déguisements", "Marché aux puces", "Grand magasin", "Déco & maison", "Ustensiles de cuisine") },
 ];

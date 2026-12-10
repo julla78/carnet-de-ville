@@ -1,0 +1,1652 @@
+# Cartes de la rubrique « Anglais » (flashcards B2-C2), lues par tools/english.py.
+# Exemples et explications rédigés pour l'appli (aucun n'est recopié d'un ouvrage).
+# Format : « @ expression | type | niveau | thème », puis F: (2 phrases recto),
+# A: (réponse d'une collocation à compléter), B: (explication), O: (origine), N: (registre, usage).
+# Types : pv, idiom, proverb, col. Thèmes : metro, work, social, out, home, money, mood.
+# Balisage : **texte** = surligné ; {{forme complète|indice}} = trou.
+
+## ---------- Phrasal verbs ----------
+
+@ to fizzle out | pv | C1 | out
+F: The party on the rooftop started strong, but it **fizzled out** before eleven.
+F: Their summer romance **fizzled out** once she moved to Queens.
+B: To end slowly and disappointingly, especially after a promising start.
+O: A firework that hisses (fizzles) and dies instead of exploding.
+N: Informal · common in US and UK.
+
+@ to rope someone into (doing) something | pv | C1 | work
+F: My coworker **roped me into** organizing the office holiday party.
+F: How did you get **roped into** singing karaoke on a Tuesday?
+B: To persuade someone to take part in something they did not really want to do.
+O: Catching an animal with a rope, like a cowboy with a lasso.
+N: Informal · often passive: get roped into.
+
+@ to zone out | pv | B2 | metro
+F: I **zoned out** somewhere between 59th Street and Union Square and missed my stop.
+F: Sorry, I **zoned out** for a second. Could you say that again?
+B: To stop paying attention because your mind drifts, often when you are tired or bored.
+N: Informal · very American.
+
+@ to swing by | pv | B2 | work
+F: I'll **swing by** your desk after lunch. It'll only take five minutes.
+F: Can you **swing by** the bodega on your way home and grab some milk?
+B: To visit a place or person briefly and informally, usually on the way somewhere else.
+N: Informal · American · close to stop by and drop by.
+
+@ to hold up | pv | B2 | metro
+F: Sorry I'm late, my train got **held up** at 96th Street for twenty minutes.
+F: Rough week, huh? How are you **holding up**?
+B: 1. To delay someone or something. 2. In the continuous form: to cope with a difficult situation.
+N: Neutral · How are you holding up? is a kind, informal way to ask someone how they are coping.
+
+@ to pass out | pv | B2 | metro
+F: It was so hot on the subway platform that I thought I was going to **pass out**.
+F: I got home at midnight and **passed out** on the couch with my coat still on.
+B: 1. To faint. 2. Informally, to fall asleep suddenly because you are exhausted.
+N: Neutral · not the same as French « passer » : to pass by / come by.
+
+@ to bail on someone | pv | C1 | social
+F: She **bailed on** us again at the last minute. Third time this month.
+F: I hate to **bail on** you, but I'm exhausted. Can we do brunch next week instead?
+B: To cancel plans with someone or fail to show up, often at the last minute.
+O: To bail out: to jump out of an aircraft in trouble.
+N: Informal · American · also to bail (no object): "I'm going to bail."
+
+@ to flake out | pv | C1 | social
+F: He said he'd help me move, then **flaked out** on Saturday morning.
+F: Don't **flake out** on me, I already bought the tickets.
+B: To fail to do what you promised, especially at the last moment; to be unreliable.
+N: Informal · American · a flake = an unreliable person; flaky = unreliable.
+
+@ to chip in | pv | B2 | money
+F: Everyone **chipped in** twenty bucks for Maya's birthday present.
+F: If we all **chip in**, we can rent a car for the weekend upstate.
+B: To give some money or help as part of a shared effort.
+O: Chips were the tokens used to put money into the pot in card games.
+N: Informal · also used for comments: "Can I chip in here?"
+
+@ to splurge on something | pv | C1 | money
+F: I don't usually spend that much, but I **splurged on** good seats for the ballet.
+F: Once a month we **splurge on** a fancy dinner in the West Village.
+B: To spend more money than usual on something you enjoy, as a treat.
+N: Informal · also a noun: "That bag was a splurge."
+
+@ to shell out | pv | C1 | money
+F: We had to **shell out** three hundred dollars just for the broker's application fee.
+F: I'm not **shelling out** forty bucks for a cocktail, even on a rooftop.
+B: To pay money, especially a large amount and reluctantly.
+O: Removing peas from their shells, like taking coins out of a purse.
+N: Informal.
+
+@ to rack up | pv | C1 | money
+F: I **racked up** a huge Uber bill the month the L train was down.
+F: She's **racked up** so many miles on that card that her next flight to Paris is free.
+B: To accumulate a large amount of something, such as costs, points or wins.
+O: Racking up the balls before a game of pool, or adding points on a scoring rack.
+N: Informal · often about debts, bills, points or awards.
+
+@ to scrape by | pv | C1 | money
+F: My first year in the city, I was **scraping by** on a part-time salary.
+F: They're **scraping by**, but rent takes almost everything they earn.
+B: To manage to live with barely enough money.
+N: Neutral · close to get by, with more sense of difficulty.
+
+@ to cough up | pv | C1 | money
+F: My landlord finally **coughed up** the security deposit, two months late.
+F: If you lose the library book, you'll have to **cough up** the full price.
+B: To pay or hand over money unwillingly, often after a delay.
+N: Informal · humorous or irritated tone.
+
+@ to put off | pv | B2 | work
+F: I keep **putting off** my dentist appointment because I'm afraid of the bill.
+F: The strong smell in the hallway **put me off** the apartment immediately.
+B: 1. To delay doing something, often because you do not want to do it. 2. To make someone dislike something.
+N: Neutral · sense 2 is more common in British English; Americans also say turn off.
+
+@ to iron out | pv | C1 | work
+F: We still need to **iron out** a few details before we sign the contract.
+F: The new app has some bugs they haven't **ironed out** yet.
+B: To solve the remaining small problems or disagreements in something.
+O: Pressing creases out of clothes with an iron.
+N: Neutral · very common at work.
+
+@ to follow up | pv | B2 | work
+F: I'll **follow up** with an email summarizing what we decided.
+F: Did the recruiter ever **follow up** after your interview?
+B: To contact someone again or take further action after a first meeting, message or event.
+N: Neutral · also a noun: a follow-up email.
+
+@ to loop someone in | pv | C1 | work
+F: Can you **loop me in** on that thread? I didn't get the first emails.
+F: I'll **loop in** our designer so she can answer your questions directly.
+B: To include someone in a conversation or a group of people who are kept informed.
+N: Informal business English · American · the opposite: to be out of the loop.
+
+@ to weigh in | pv | C1 | work
+F: Before we decide, I'd like everyone on the team to **weigh in**.
+F: My mother always **weighs in** on my love life, whether I ask her or not.
+B: To give your opinion in a discussion, often with some authority or insistence.
+O: Boxers and jockeys are weighed before a contest.
+N: Neutral · weigh in on something.
+
+@ to wrap up | pv | B2 | work
+F: Let's **wrap up** the meeting. We're already ten minutes over.
+F: I'm **wrapping up** a project at work, so I'll be free after six.
+B: To finish something, such as a meeting, a task or an event.
+N: Neutral · also: Wrap up warm (= dress warmly).
+
+@ to step down | pv | C1 | work
+F: The CEO **stepped down** after the scandal hit the papers.
+F: She **stepped down** as president of the book club to have more time for herself.
+B: To leave an important job or position, usually voluntarily.
+N: Neutral · formal enough for the news.
+
+@ to burn out | pv | B2 | mood
+F: After three years of sixty-hour weeks, she completely **burned out**.
+F: Take a real vacation, or you're going to **burn out** before summer.
+B: To become physically and emotionally exhausted, usually because of too much work or stress.
+O: A fire or candle that burns until there is nothing left.
+N: Neutral · noun: burnout. American spelling burned; British often burnt.
+
+@ to bounce back | pv | B2 | mood
+F: The neighborhood **bounced back** quickly after the flood.
+F: She had a rough breakup, but she **bounced back** in a few months.
+B: To recover quickly after a difficulty, an illness or a failure.
+O: A ball that hits the ground and comes back up.
+N: Neutral · positive tone.
+
+@ to freak out | pv | B2 | mood
+F: I **freaked out** when I saw a rat run across the platform.
+F: Don't **freak out**, but I think I left the stove on.
+B: To become suddenly very scared, angry or upset; to make someone react like that.
+N: Informal · very common in spoken American English · also: That freaks me out.
+
+@ to chill out | pv | B2 | mood
+F: We just **chilled out** in Central Park all Sunday afternoon.
+F: **Chill out**, it's just a typo. Nobody's going to notice.
+B: 1. To relax and do nothing much. 2. As an order: to calm down.
+N: Informal · the order can sound rude to a stranger.
+
+@ to lash out | pv | C1 | mood
+F: When he's stressed, he **lashes out** at whoever is closest.
+F: I'm sorry I **lashed out** at you yesterday. It wasn't about you.
+B: To suddenly attack someone with words (or physically), often unfairly.
+O: Striking out with a whip (a lash).
+N: Neutral · lash out at someone.
+
+@ to perk up | pv | C1 | mood
+F: She **perked up** as soon as someone mentioned free tickets.
+F: A walk along the river always **perks me up** after a long day.
+B: To become, or make someone, more cheerful, lively or energetic.
+N: Informal · related to perky (lively).
+
+@ to mull over | pv | C1 | mood
+F: I'm still **mulling over** the job offer. It would mean moving to Brooklyn.
+F: Take the weekend to **mull it over**, there's no rush.
+B: To think carefully about something for a period of time before deciding.
+N: Neutral · object often between: mull it over.
+
+@ to brush off | pv | C1 | social
+F: I tried to bring up the raise, but my manager **brushed it off**.
+F: She **brushed off** the compliment and changed the subject.
+B: To refuse to listen to or take seriously what someone says; to dismiss.
+O: Brushing dust off your clothes.
+N: Neutral · noun: to give someone the brush-off (to reject them).
+
+@ to blurt out | pv | C1 | social
+F: Before I could stop myself, I **blurted out** that I'd forgotten her name.
+F: He **blurted out** the surprise in front of everyone.
+B: To say something suddenly and without thinking, often something you should have kept secret.
+N: Neutral.
+
+@ to chime in | pv | C1 | social
+F: Feel free to **chime in** if I forget something.
+F: Everyone at the table **chimed in** with their own subway horror story.
+B: To add a comment to a conversation, often without being asked.
+O: Bells joining in a chime.
+N: Informal · friendly, unlike interrupt.
+
+@ to open up | pv | B2 | social
+F: It took months before she really **opened up** about her family.
+F: People **open up** more easily over a drink than in the office.
+B: To start talking honestly about your feelings or private life.
+N: Neutral · open up to someone, about something.
+
+@ to hit it off | pv | B2 | social
+F: We met at a language exchange and **hit it off** right away.
+F: I knew you two would **hit it off**. You both love bad horror movies.
+B: To like each other and get along well from the first meeting.
+N: Informal · always with it: hit it off (with someone).
+
+@ to drift apart | pv | C1 | social
+F: We were inseparable in college, but we **drifted apart** after graduation.
+F: It's normal to **drift apart** from some friends when you move to a new city.
+B: To slowly become less close to someone, without any conflict.
+O: Two boats moved apart by the current.
+N: Neutral.
+
+@ to tag along | pv | B2 | out
+F: Mind if I **tag along**? I've never been to a jazz brunch.
+F: My roommate **tagged along** to the gallery opening and ended up buying a print.
+B: To go somewhere with someone, often without being specifically invited.
+N: Informal · friendly.
+
+@ to head out | pv | B2 | out
+F: It's getting late, I think I'm going to **head out**.
+F: We **headed out** to Coney Island early to beat the crowds.
+B: To leave a place; to set off somewhere.
+N: Informal · polite way to announce you are leaving a party.
+
+@ to sleep in | pv | B2 | home
+F: On Sundays I **sleep in** until ten, then walk to the farmers market.
+F: I **slept in** and missed the free yoga class in Bryant Park.
+B: To sleep later than usual in the morning, deliberately or by accident.
+N: Informal · not to be confused with oversleep (only by accident).
+
+@ to sleep on it | pv | B2 | mood
+F: It's a big decision. Why don't you **sleep on it** and call me tomorrow?
+F: I **slept on it**, and I'm still not sure I want to sign the lease.
+B: To wait until the next day before making an important decision.
+N: Informal · always with it.
+
+@ to clean up | pv | B2 | home
+F: The super finally **cleaned up** the trash in the courtyard.
+F: She **cleaned up** at the poker night and paid for everyone's pizza.
+B: 1. To make a place clean and tidy. 2. Informally: to win or earn a lot of money.
+N: Neutral (1), informal (2).
+
+@ to put up with | pv | B2 | home
+F: I don't know how you **put up with** the noise from the bar downstairs.
+F: She **puts up with** a long commute because she loves her apartment.
+B: To accept something or someone unpleasant without complaining.
+N: Neutral · three-part phrasal verb.
+
+@ to act up | pv | C1 | home
+F: The radiator's **acting up** again. It's banging all night.
+F: My knee always **acts up** when it's about to rain.
+B: (Of a machine, body part or child) to not work or behave as it should.
+N: Informal · American.
+
+@ to crank up | pv | C1 | home
+F: The neighbors **cranked up** the music at two in the morning.
+F: In January my building **cranks up** the heat so much I open the windows.
+B: To increase the volume, power or intensity of something.
+O: Old engines and gramophones were started with a crank (a handle).
+N: Informal.
+
+@ to pile up | pv | B2 | home
+F: The dishes **piled up** all week because neither of us had time.
+F: When emails **pile up** like this, I answer the easy ones first.
+B: To increase in quantity, especially in an unwanted way.
+N: Neutral.
+
+@ to cut back on | pv | B2 | money
+F: I'm trying to **cut back on** takeout. It adds up so fast.
+F: The museum **cut back on** free evenings after the budget crisis.
+B: To reduce the amount of something you use, eat or spend.
+N: Neutral · also cut down on (more for consumption).
+
+@ to stock up on | pv | B2 | home
+F: Before the snowstorm, everyone **stocked up on** bread and milk.
+F: I **stock up on** toilet paper when it's on sale at Costco.
+B: To buy a large quantity of something so you will have enough later.
+N: Neutral.
+
+@ to talk someone into | pv | B2 | social
+F: She **talked me into** signing up for the half marathon.
+F: Don't let the salesperson **talk you into** the extended warranty.
+B: To persuade someone to do something.
+N: Neutral · the opposite: talk someone out of (doing) something.
+
+@ to back out | pv | C1 | work
+F: The buyer **backed out** a week before closing.
+F: I said I'd give the toast, and I can't **back out** now.
+B: To decide not to do something you had agreed or promised to do.
+N: Neutral · back out of a deal, a commitment.
+
+@ to pull off | pv | C1 | work
+F: Nobody thought she could **pull off** the launch in two weeks, but she did.
+F: Not everyone can **pull off** a yellow raincoat. You totally can.
+B: 1. To succeed in doing something difficult. 2. To wear a style successfully.
+N: Informal.
+
+@ to run late | pv | B2 | metro
+F: Sorry, I'm **running** ten minutes **late**. The F train is crawling.
+F: The doctor is **running late**, so expect to wait.
+B: To be behind schedule, likely to arrive or happen later than planned.
+N: Neutral · text messages: "Running late, be there in 10."
+
+@ to squeeze in | pv | C1 | metro
+F: The car was packed, but I managed to **squeeze in** before the doors closed.
+F: Can you **squeeze me in** this week? Even fifteen minutes would help.
+B: 1. To get into a very full space. 2. To find time for someone or something in a busy schedule.
+N: Neutral.
+
+@ to cram into | pv | C1 | metro
+F: Eight of us **crammed into** a tiny bar in the East Village.
+F: Commuters **crammed into** the L train after the shuttle broke down.
+B: (Of many people) to push into a space that is too small.
+N: Informal · cram also means to study intensively before an exam.
+
+@ to get around | pv | B2 | metro
+F: The easiest way to **get around** Manhattan is on foot or by subway.
+F: News **gets around** fast in a small office.
+B: 1. To travel or move from place to place. 2. (Of news) to spread.
+N: Neutral · get around to something = finally find time to do it.
+
+@ to wind down | pv | C1 | mood
+F: I need an hour without screens to **wind down** after work.
+F: The party started **winding down** around one in the morning.
+B: 1. To relax after a period of stress or activity. 2. To gradually come to an end.
+O: A clock whose spring slowly loses tension.
+N: Neutral · wind rhymes with kind here.
+
+@ to tune out | pv | C1 | metro
+F: With noise-canceling headphones, I can **tune out** the whole subway car.
+F: He **tuned out** as soon as the conversation turned to cryptocurrency.
+B: To stop listening or paying attention, often on purpose.
+O: Turning a radio away from a station.
+N: Informal · American.
+
+@ to lighten up | pv | C1 | mood
+F: **Lighten up**, it's Friday night. Work can wait until Monday.
+F: The mood **lightened up** once the boss left the meeting.
+B: To become less serious, worried or strict; to become more relaxed or cheerful.
+N: Informal · the order can sound condescending.
+
+@ to own up | pv | C1 | work
+F: Someone ate my lunch from the office fridge, and nobody will **own up**.
+F: He finally **owned up to** missing the deadline.
+B: To admit that you have done something wrong.
+N: Informal · own up to something.
+
+@ to call out | pv | C1 | social
+F: She **called him out** for interrupting women in every meeting.
+F: The restaurant got **called out** online for its hidden fees.
+B: To criticize someone publicly for bad behavior.
+N: Informal · current American usage · also call-out (noun).
+
+@ to play down | pv | C1 | work
+F: The company **played down** the problem, but customers were furious.
+F: She always **plays down** her achievements, even when she did most of the work.
+B: To make something seem less important or serious than it is.
+N: Neutral · American also downplay · opposite: play up.
+
+@ to lay off | pv | C1 | work
+F: The startup **laid off** half its staff in one morning.
+F: **Lay off** the coffee, it's your fourth cup.
+B: 1. To dismiss workers because there is not enough work or money. 2. Informally: to stop doing or using something.
+N: Neutral (1), informal (2) · noun: layoffs.
+
+@ to buckle down | pv | C1 | work
+F: I need to **buckle down** and finish this report before the weekend.
+F: After the holidays, everyone **buckled down** again.
+B: To start working seriously and with determination.
+O: Fastening a buckle tight before hard physical work.
+N: Informal · American.
+
+@ to cave in | pv | C1 | mood
+F: I said no dessert, then **caved in** when they brought the cheesecake.
+F: The landlord finally **caved** and fixed the windows.
+B: To stop resisting and accept what someone wants, after refusing for a time.
+O: A roof or tunnel collapsing under pressure.
+N: Informal · often just cave.
+
+@ to fall through | pv | C1 | home
+F: The apartment **fell through** the day before we were supposed to sign.
+F: Our plans for the Hamptons **fell through**, so we went to Rockaway instead.
+B: (Of a plan or agreement) to fail to happen.
+N: Neutral.
+
+@ to knock off | pv | C1 | work
+F: Let's **knock off** early today. It's too nice to stay inside.
+F: Those "designer" bags on Canal Street are all **knockoffs**.
+B: 1. Informally: to stop working. 2. As a noun, a knockoff is a cheap copy of a brand product.
+N: Informal · knock it off! = stop it!
+
+@ to nod off | pv | B2 | metro
+F: I **nodded off** on the A train and woke up in Far Rockaway.
+F: Half the audience **nodded off** during the third hour of the opera.
+B: To fall asleep for a short time, usually without meaning to, while sitting.
+O: Your head nods forward as you fall asleep.
+N: Informal.
+
+@ to tip off | pv | C2 | work
+F: Someone **tipped off** the press before the official announcement.
+F: A friend **tipped me off** about a rent-stabilized apartment in Inwood.
+B: To give someone secret or advance information.
+N: Informal · noun: a tip-off.
+
+@ to rule out | pv | C1 | work
+F: The doctor **ruled out** anything serious, it's just stress.
+F: I wouldn't **rule out** moving back to Paris one day.
+B: To decide that something is not possible or not worth considering.
+N: Neutral.
+
+@ to stand out | pv | B2 | work
+F: Your cover letter really **stood out** among the hundred we received.
+F: In a black-clothed crowd, her red coat **stood out** immediately.
+B: To be easy to notice because of being better or different.
+N: Neutral · adjective: outstanding.
+
+@ to kick off | pv | B2 | out
+F: The festival **kicks off** on Friday with a free concert in the park.
+F: Let's **kick off** the meeting with a quick round of updates.
+B: To start, especially an event, a season or a meeting.
+O: The first kick of a football game.
+N: Informal · noun: kickoff.
+
+@ to ease up | pv | C1 | mood
+F: The rain **eased up** just in time for the outdoor movie.
+F: **Ease up** on your intern, she's only been here a week.
+B: 1. To become less strong or intense. 2. To treat someone less severely.
+N: Neutral.
+
+@ to stick around | pv | B2 | out
+F: Do you want to **stick around** for the second set? The band's great.
+F: Not many people **stick around** after midnight on a weeknight.
+B: To stay somewhere for longer than planned, or to wait.
+N: Informal.
+
+
+## ---------- Idioms ----------
+
+@ to be on the fence | idiom | C1 | social
+F: I'm still **on the fence** about the trip to Beacon. Can I tell you tomorrow?
+F: Half the team is **on the fence** about moving to the new office.
+B: To be unable or unwilling to decide between two options.
+O: Sitting on a fence between two fields, belonging to neither side.
+N: Neutral · sit on the fence (more British) can suggest you avoid taking sides.
+
+@ to cut corners | idiom | C1 | home
+F: The landlord **cut corners** on the renovation, and now the shower leaks.
+F: You can't **cut corners** when you're running a restaurant kitchen.
+B: To do something in the quickest or cheapest way, usually by lowering quality or ignoring rules.
+O: Taking a short cut across a corner instead of following the full road.
+N: Neutral · usually critical.
+
+@ in a New York minute | idiom | C2 | home
+F: A one-bedroom near the park at that price? I'd take it **in a New York minute**.
+F: If they offered her that job, she'd quit **in a New York minute**.
+B: Instantly, without a moment's hesitation.
+O: The idea that life in New York moves faster than anywhere else.
+N: Informal · American · almost always with would.
+
+@ to touch base | idiom | C1 | work
+F: Let's **touch base** on Thursday and see where we are with the budget.
+F: I just wanted to **touch base** before your trip. Anything you need from me?
+B: To make brief contact with someone to exchange news or check progress.
+O: Baseball: a runner has to touch each base.
+N: Business English · American · can sound like corporate jargon.
+
+@ to put someone on the spot | idiom | C1 | work
+F: Sorry to **put you on the spot**, but do you have a rough estimate?
+F: I hate being **put on the spot** in meetings when I haven't read the file.
+B: To force someone to answer a difficult question or make a decision immediately, in front of others.
+N: Neutral · on the spot alone = immediately, there and then.
+
+@ to bite off more than you can chew | idiom | C1 | mood
+F: Boxing, pottery and an improv class? I think I **bit off more than I could chew**.
+F: Don't **bite off more than you can chew** in your first month at the new job.
+B: To try to do more than you are able to manage.
+N: Neutral · often used about yourself, with humor.
+
+@ to be swamped | idiom | B2 | work
+F: Can we talk next week? I'm completely **swamped** right now.
+F: The restaurant was **swamped** after the review came out.
+B: To have far too much work or too many people to deal with.
+O: A boat flooded by water.
+N: Informal · very common answer to "How's work?"
+
+@ to call it a day | idiom | B2 | work
+F: It's almost eight. Let's **call it a day** and finish tomorrow.
+F: After twenty years on Broadway, she decided to **call it a day**.
+B: To stop working on something for the rest of the day, or to stop doing it permanently.
+N: Informal · call it a night (in the evening).
+
+@ to get the ball rolling | idiom | C1 | work
+F: I'll send a first draft to **get the ball rolling**.
+F: Who wants to **get the ball rolling** with introductions?
+B: To start an activity or process, so that others can continue.
+N: Informal · very common in meetings.
+
+@ to be on the same page | idiom | C1 | work
+F: Before the client call, let's make sure we're all **on the same page**.
+F: My roommate and I are finally **on the same page** about the cleaning schedule.
+B: To agree about something or have the same understanding of a situation.
+N: Neutral · American · very common at work.
+
+@ a ballpark figure | idiom | C1 | work
+F: I don't need an exact number, just a **ballpark figure**.
+F: Can you give me a **ballpark** for the renovation? Ten thousand? Twenty?
+B: An approximate number or estimate.
+O: Baseball again: a "ballpark" is a stadium, so something within its area is roughly right.
+N: Informal · American · also in the ballpark = roughly right.
+
+@ to think outside the box | idiom | B2 | work
+F: We need to **think outside the box** if we want young people to come to the museum.
+F: Her idea was clever, but not exactly **outside the box**.
+B: To think in an original, creative way, not limited by usual rules.
+O: A classic puzzle where you can only connect nine dots by drawing lines outside the square they form.
+N: Business English · overused, sometimes said ironically.
+
+@ to drop the ball | idiom | C1 | work
+F: Sorry, I **dropped the ball** on that email. I'll send it today.
+F: The agency **dropped the ball**, and the venue was never booked.
+B: To make a mistake by failing to do something you were responsible for.
+O: A player who drops the ball in a game.
+N: Informal · American · a fairly gentle way to admit a mistake.
+
+@ to go the extra mile | idiom | B2 | work
+F: Our super always **goes the extra mile**. He even waters my plants when I travel.
+F: Customers remember shops that **go the extra mile**.
+B: To make more effort than is expected of you.
+N: Neutral · positive.
+
+@ to be up in the air | idiom | C1 | home
+F: Our summer plans are still **up in the air**.
+F: Whether the lease will be renewed is **up in the air**.
+B: (Of a plan or decision) not yet decided; uncertain.
+N: Neutral.
+
+@ to have a lot on your plate | idiom | C1 | work
+F: I know you **have a lot on your plate**, so I'll keep this short.
+F: Between the move and the new job, she's **got a lot on her plate**.
+B: To have many problems or responsibilities to deal with.
+N: Informal · also too much on your plate.
+
+@ to be in the loop | idiom | C1 | work
+F: Keep me **in the loop** if anything changes.
+F: I felt completely **out of the loop** after two weeks of vacation.
+B: To be informed about what is happening (out of the loop = not informed).
+N: Informal business English.
+
+@ to call the shots | idiom | C1 | work
+F: She's the one who **calls the shots** around here, not the manager.
+F: When you freelance, you **call the shots** on your schedule.
+B: To be the person who makes the important decisions.
+O: In pool or shooting, announcing which shot you will make.
+N: Informal.
+
+@ the elephant in the room | idiom | C1 | work
+F: Let's address **the elephant in the room**: the budget is cut by half.
+F: Nobody mentioned the divorce. It was **the elephant in the room** all night.
+B: An obvious problem or difficult subject that everyone knows about but avoids discussing.
+N: Neutral · very common.
+
+@ to cut to the chase | idiom | C1 | work
+F: I'll **cut to the chase**: we can't afford a new hire this year.
+F: Can we **cut to the chase**? I have another meeting at three.
+B: To get to the most important point without wasting time.
+O: Old Hollywood: to skip the dialogue and go straight to the exciting chase scene.
+N: Informal · American.
+
+@ to get your foot in the door | idiom | C1 | work
+F: The internship didn't pay much, but it **got my foot in the door**.
+F: Volunteering at the festival is a good way to **get your foot in the door**.
+B: To get a first opportunity in an organization or field that may lead to more.
+O: A salesman stopping a door from closing with his foot.
+N: Neutral.
+
+@ to learn the ropes | idiom | B2 | work
+F: The first few weeks are about **learning the ropes**.
+F: Ask Dana. She'll **show you the ropes**.
+B: To learn how to do a job or how things work somewhere.
+O: Sailors had to learn which ropes controlled which sails.
+N: Neutral · show someone the ropes.
+
+@ to hit the ground running | idiom | C1 | work
+F: We need someone who can **hit the ground running** on Monday.
+F: She arrived from Paris on Sunday and **hit the ground running**.
+B: To start a new activity quickly and successfully, without needing time to adjust.
+N: Neutral · common in job ads.
+
+@ to be under the weather | idiom | B2 | mood
+F: I'm a bit **under the weather**, so I'll skip the party tonight.
+F: He's been **under the weather** since the trip.
+B: To feel slightly ill.
+O: Sailors feeling seasick went below deck, away from the weather.
+N: Informal · polite and vague.
+
+@ to blow off steam | idiom | C1 | mood
+F: After a long week, I go to boxing class to **blow off steam**.
+F: Kids need to **blow off some steam** after school.
+B: To do something that helps you get rid of strong emotions or energy.
+O: Steam engines released steam to avoid exploding.
+N: Informal · American · British: let off steam.
+
+@ to be at your wits' end | idiom | C2 | mood
+F: The neighbor's dog barks all night, and I'm **at my wits' end**.
+F: She was **at her wits' end** trying to get the insurance company to pay.
+B: To be so worried or frustrated that you do not know what to do next.
+N: Neutral.
+
+@ to keep your head above water | idiom | C1 | money
+F: With the rent going up again, we're just **keeping our heads above water**.
+F: I'm barely **keeping my head above water** at work this month.
+B: To manage to survive, especially financially, or to just manage a heavy workload.
+N: Neutral.
+
+@ to get cold feet | idiom | B2 | mood
+F: He **got cold feet** the night before the move and almost stayed in Ohio.
+F: I signed up for the open mic, then **got cold feet**.
+B: To suddenly become nervous about something you had planned or agreed to do.
+N: Informal · often about weddings.
+
+@ to have butterflies in your stomach | idiom | B2 | mood
+F: I always **have butterflies in my stomach** before I speak in public.
+F: First date in years, and I've **got butterflies**.
+B: To feel nervous or excited before something important.
+N: Informal · also simply have butterflies.
+
+@ to be on cloud nine | idiom | B2 | mood
+F: She got the apartment and the job in the same week. She's **on cloud nine**.
+F: I was **on cloud nine** after seeing Hamilton.
+B: To be extremely happy.
+N: Informal.
+
+@ to be over the moon | idiom | B2 | mood
+F: My parents were **over the moon** when I told them I was coming home for Christmas.
+F: He's **over the moon** about the promotion.
+B: To be extremely happy and delighted.
+N: Informal · more British, but understood in the US.
+
+@ to let the cat out of the bag | idiom | B2 | social
+F: Who **let the cat out of the bag**? The party was supposed to be a surprise!
+F: I almost **let the cat out of the bag** about her engagement.
+B: To reveal a secret by mistake.
+O: Probably a market trick: a cat was sold in a bag as if it were a piglet.
+N: Informal.
+
+@ to spill the tea | idiom | C1 | social
+F: Okay, **spill the tea**. What happened at the party after I left?
+F: She **spilled the tea** about the new manager over drinks.
+B: To share gossip or private information about other people.
+N: Slang · American · popular in pop culture and social media; tea = gossip.
+
+@ to break the ice | idiom | B2 | social
+F: A good question about someone's neighborhood is an easy way to **break the ice**.
+F: The host had a game to **break the ice** between the guests.
+B: To make people who do not know each other feel more relaxed.
+O: Ships broke the ice so that others could follow.
+N: Neutral · noun: an icebreaker.
+
+@ to take a rain check | idiom | C1 | social
+F: Can I take a **rain check** on dinner? I'm totally wiped out.
+F: No worries, we'll do a **rain check**. Next week?
+B: An offer or request to postpone an invitation to a later date.
+O: Baseball tickets for games canceled because of rain could be used another day.
+N: Informal · American · very polite way to say no for now.
+
+@ to hit the town | idiom | C1 | out
+F: My friends from Lyon are here, so we're **hitting the town** tonight.
+F: Let's **hit the town** after the exam. We deserve it.
+B: To go out to enjoy yourself in the bars, restaurants or clubs of a city.
+N: Informal.
+
+@ to paint the town red | idiom | C1 | out
+F: It's her birthday. We're going to **paint the town red**.
+F: They **painted the town red** after the final and got home at dawn.
+B: To go out and celebrate in a lively, noisy way.
+N: Informal · a bit old-fashioned and playful.
+
+@ to be a night owl | idiom | B2 | mood
+F: I'm a **night owl**, so the 24-hour diners are perfect for me.
+F: New York is a paradise for **night owls**.
+B: A person who prefers to stay up late and is most active at night.
+N: Informal · opposite: an early bird.
+
+@ to be the life of the party | idiom | C1 | out
+F: Her grandmother was **the life of the party** at the wedding.
+F: I'm not **the life of the party**, but I like one good conversation.
+B: A person who is lively and fun and makes a social event enjoyable.
+N: Informal · American · British: the life and soul of the party.
+
+@ It's my treat. / It's on me. | idiom | B2 | money
+F: Put your wallet away, this one's **my treat**.
+F: It's **on me** tonight. You paid last time.
+B: A way of saying that you will pay for someone else.
+N: Informal · also It's on me / I've got this.
+
+@ to go Dutch | idiom | C1 | money
+F: On a first date, a lot of people **go Dutch** now.
+F: Let's **go Dutch**, it's easier than arguing over the bill.
+B: To share the cost of a meal or activity, each person paying for themselves.
+N: Informal · Americans also say split the bill / split the check.
+
+@ to cost an arm and a leg | idiom | B2 | money
+F: A cocktail in that hotel bar **costs an arm and a leg**.
+F: Moving with a full-service company **cost us an arm and a leg**.
+B: To be very expensive.
+N: Informal.
+
+@ to be a rip-off | idiom | B2 | money
+F: Twenty-two dollars for avocado toast? What a **rip-off**.
+F: Those tourist carriage rides are a total **rip-off**.
+B: Something that costs far more than it is worth.
+N: Informal · verb: to rip someone off.
+
+@ to be strapped for cash | idiom | C1 | money
+F: I'm a bit **strapped for cash** until payday. Can we cook at home?
+F: Lots of artists in the city are permanently **strapped for cash**.
+B: To have very little money available.
+N: Informal · also cash-strapped (adj.).
+
+@ to make ends meet | idiom | B2 | money
+F: Plenty of New Yorkers work two jobs to **make ends meet**.
+F: It's hard to **make ends meet** on a junior salary in Manhattan.
+B: To have just enough money to pay for the things you need.
+N: Neutral.
+
+@ to break the bank | idiom | C1 | money
+F: Here's a weekend in the city that won't **break the bank**.
+F: One nice dinner won't **break the bank**.
+B: To cost too much; to use up all your money.
+O: Gambling: winning more than the casino's bank could pay.
+N: Informal · usually negative: won't break the bank.
+
+@ to be a steal | idiom | B2 | money
+F: Twelve dollars for this vintage coat? It's **a steal**.
+F: The lunch special is **a steal** for the neighborhood.
+B: Something that is surprisingly cheap for its quality.
+N: Informal · positive.
+
+@ to pay through the nose | idiom | C1 | money
+F: We **paid through the nose** for tickets on a resale site.
+F: If you need a plumber on Sunday, you'll **pay through the nose**.
+B: To pay much more than something is worth.
+N: Informal.
+
+@ a hole in the wall | idiom | C1 | out
+F: The best dumplings in Chinatown are in a tiny **hole in the wall** on Eldridge Street.
+F: It's a **hole in the wall**, but the pizza is incredible.
+B: A small, unimpressive-looking restaurant or shop, often with great food or charm.
+N: Informal · American · usually positive about food.
+
+@ to be packed like sardines | idiom | B2 | metro
+F: At rush hour, we're **packed like sardines** on the 6 train.
+F: The bar was **packed like sardines** for the World Series.
+B: To be pressed very tightly together in a crowded place.
+N: Informal.
+
+@ to be a stone's throw from | idiom | C1 | home
+F: My apartment is **a stone's throw from** the park.
+F: The hotel is **a stone's throw from** Times Square, which is not a compliment.
+B: To be very close to a place.
+N: Neutral · common in real-estate ads.
+
+@ off the beaten path | idiom | C1 | out
+F: City Island feels completely **off the beaten path**.
+F: We wanted restaurants **off the beaten path**, not the ones from every guidebook.
+B: (Of a place) far from where most people go; not well known.
+N: Neutral · American; British: off the beaten track.
+
+@ to get a kick out of | idiom | C1 | mood
+F: I **get a kick out of** people-watching in Washington Square Park.
+F: My dad **got a real kick out of** the subway performers.
+B: To enjoy something very much, especially something small or unexpected.
+N: Informal.
+
+@ to be up to your neck in | idiom | C1 | work
+F: I'm **up to my neck in** paperwork for my visa renewal.
+F: She's **up to her neck in** wedding plans.
+B: To be very busy with something, or deeply involved in a problem.
+N: Informal.
+
+@ to beat around the bush | idiom | B2 | social
+F: Stop **beating around the bush**. Do you want to break the lease or not?
+F: I'm not going to **beat around the bush**: the project is late.
+B: To avoid talking about the main point, especially because it is unpleasant.
+O: Hunters beat bushes to drive the birds out, instead of going straight for them.
+N: Neutral · American: around; British: about.
+
+@ to bend over backwards | idiom | C1 | work
+F: The staff **bent over backwards** to find us a table.
+F: I've **bent over backwards** for this client, and he still complains.
+B: To try very hard to help or please someone.
+N: Informal.
+
+@ to throw someone under the bus | idiom | C1 | work
+F: When the project failed, he **threw his assistant under the bus**.
+F: I'm not going to **throw you under the bus**, but you have to tell her yourself.
+B: To blame someone else or sacrifice them to protect yourself.
+N: Informal · American · very common at work.
+
+@ to give someone the benefit of the doubt | idiom | C1 | social
+F: She's usually on time, so I'll **give her the benefit of the doubt**.
+F: Let's **give the new restaurant the benefit of the doubt**. It just opened.
+B: To decide to believe someone or something even though you are not completely sure.
+N: Neutral.
+
+@ to read the room | idiom | C1 | social
+F: He told a dark joke at the memorial. He really can't **read the room**.
+F: Before you announce the bonus cuts, **read the room**.
+B: To understand the mood of a group of people and adapt what you say or do.
+N: Informal · very current in American English.
+
+@ to be a tough cookie | idiom | C1 | mood
+F: My grandmother survived two wars. She's a **tough cookie**.
+F: You have to be a **tough cookie** to run a restaurant in this city.
+B: A person who is strong and determined and not easily upset.
+N: Informal · American · affectionate.
+
+@ to have a chip on your shoulder | idiom | C2 | mood
+F: He's **had a chip on his shoulder** ever since he was passed over for promotion.
+F: Being the only one without a degree gave her **a chip on her shoulder**.
+B: To feel resentful or angry, often because you think you have been treated unfairly.
+O: In 19th-century America, a boy dared others to knock a wood chip off his shoulder to start a fight.
+N: Informal.
+
+@ to keep a low profile | idiom | C1 | social
+F: After the argument at work, I'm **keeping a low profile** for a while.
+F: Lots of celebrities in the West Village **keep a low profile**.
+B: To avoid attracting attention.
+N: Neutral.
+
+@ to take something with a grain of salt | idiom | C1 | social
+F: **Take** online restaurant reviews **with a grain of salt**.
+F: He exaggerates, so **take his stories with a grain of salt**.
+B: To not completely believe something; to be a little skeptical.
+O: An old remedy: a poison was easier to swallow with a little salt.
+N: Neutral · American; British: a pinch of salt.
+
+@ to have a lot of nerve | idiom | C1 | social
+F: He **has a lot of nerve** asking me for a favor after what he said.
+F: You've **got some nerve** cutting the line like that.
+B: To be rude or bold in a way that shocks people.
+N: Informal · often an exclamation: The nerve!
+
+@ to rub someone the wrong way | idiom | C1 | social
+F: Something about his tone **rubs me the wrong way**.
+F: She's nice, but her jokes **rub some people the wrong way**.
+B: To annoy or irritate someone, often without meaning to.
+O: Stroking a cat's fur in the wrong direction.
+N: Informal · American; British: rub someone up the wrong way.
+
+@ to bite your tongue | idiom | C1 | social
+F: I wanted to tell him his plan was ridiculous, but I **bit my tongue**.
+F: Sometimes it's smarter to **bite your tongue** in a meeting.
+B: To stop yourself from saying something you would like to say.
+N: Neutral.
+
+@ to talk shop | idiom | C1 | work
+F: No **talking shop** at dinner, please. We're off the clock.
+F: Two teachers can't be in a room for five minutes without **talking shop**.
+B: To talk about your work with people who do the same job, especially socially.
+N: Informal.
+
+@ to be off the clock | idiom | C1 | work
+F: Don't answer that email, you're **off the clock**.
+F: Once I'm **off the clock**, my phone goes on silent.
+B: Not working, outside your working hours.
+N: Informal · American · opposite: on the clock.
+
+@ to pull an all-nighter | idiom | C1 | work
+F: I **pulled an all-nighter** to finish the presentation.
+F: I'm too old to **pull all-nighters**.
+B: To stay awake all night to work or study.
+N: Informal · American.
+
+@ to get your act together | idiom | C1 | mood
+F: I need to **get my act together** and file my taxes.
+F: If the landlord doesn't **get his act together**, we'll call 311.
+B: To start organizing yourself and doing things properly.
+N: Informal.
+
+@ to hit the nail on the head | idiom | B2 | work
+F: You **hit the nail on the head**. The problem isn't money, it's time.
+F: Her review **hits the nail on the head** about the service.
+B: To describe exactly what is causing a situation or problem.
+N: Neutral.
+
+@ the last straw | idiom | B2 | mood
+F: The mice were bad, but the broken boiler was **the last straw**. We moved.
+F: When he forgot her birthday, it was **the last straw**.
+B: The final problem in a series that makes you lose patience completely.
+O: The straw that broke the camel's back: one more straw was too much.
+N: Neutral.
+
+@ to be a piece of cake | idiom | B2 | work
+F: The citizenship test was **a piece of cake** for her.
+F: Setting up the Wi-Fi was **a piece of cake**.
+B: Something very easy to do.
+N: Informal.
+
+@ to be a long shot | idiom | C1 | work
+F: Getting tickets to the show tonight is **a long shot**, but let's try the lottery.
+F: It's **a long shot**, but maybe the apartment is still available.
+B: Something that has only a small chance of success.
+O: In shooting, a target far away is hard to hit.
+N: Neutral.
+
+@ to go out on a limb | idiom | C1 | work
+F: I'll **go out on a limb** and say this is the best bagel in the city.
+F: My manager **went out on a limb** to get me that raise.
+B: To say or do something risky, which others may not support.
+O: A climber on the end of a tree branch (limb), which may break.
+N: Neutral.
+
+@ to have your heart set on | idiom | C1 | mood
+F: She **has her heart set on** a brownstone in Brooklyn.
+F: I **had my heart set on** the window seat.
+B: To want something very much.
+N: Neutral.
+
+@ to play it by ear | idiom | B2 | social
+F: I don't know when I'll finish work. Let's **play it by ear**.
+F: We didn't book anything, we're just **playing it by ear**.
+B: To decide what to do as things happen, without making plans.
+O: Playing music without reading the notes.
+N: Informal.
+
+@ to be a stickler for | idiom | C2 | work
+F: Our building manager is a **stickler for** the recycling rules.
+F: My editor is a **stickler for** commas.
+B: A person who insists on rules, details or a particular kind of behavior.
+N: Neutral.
+
+@ to be second nature | idiom | C1 | metro
+F: After a year, switching trains at Times Square is **second nature**.
+F: Tipping twenty percent becomes **second nature** here.
+B: Something you do so often that you do it automatically.
+N: Neutral.
+
+@ to get the hang of | idiom | B2 | metro
+F: The subway map looks crazy at first, but you'll **get the hang of** it.
+F: I'm finally **getting the hang of** American small talk.
+B: To learn how to do something, after a period of practice.
+N: Informal · very common.
+
+@ to keep tabs on | idiom | C1 | money
+F: I use an app to **keep tabs on** my spending.
+F: The super **keeps tabs on** everyone who comes in and out.
+B: To watch someone or something carefully so you always know what is happening.
+O: A tab is a small label or an account of money owed.
+N: Informal.
+
+@ to sleep like a log | idiom | B2 | home
+F: After a day at the beach, I **slept like a log**.
+F: With the new curtains, I **sleep like a log** even on 2nd Avenue.
+B: To sleep very deeply.
+N: Informal · also sleep like a baby.
+
+@ to be a creature of habit | idiom | C1 | mood
+F: I'm **a creature of habit**: same café, same table, same order.
+F: New Yorkers are **creatures of habit** about their bagel shops.
+B: A person who likes to do the same things in the same way every day.
+N: Neutral.
+
+@ to have a sweet tooth | idiom | B2 | out
+F: If you **have a sweet tooth**, try the cannoli on Arthur Avenue.
+F: I **don't have much of a sweet tooth**, but I can't resist a black-and-white cookie.
+B: To love sweet food.
+N: Neutral.
+
+@ to wing it | idiom | C1 | work
+F: I didn't prepare the toast, I just **winged it**.
+F: Never **wing it** in a job interview.
+B: To do something without preparing or planning, improvising.
+O: Theater: actors who had not learned their lines read them in the wings.
+N: Informal.
+
+@ to save face | idiom | C1 | work
+F: He blamed the weather to **save face**.
+F: Let her **save face**. Talk to her privately, not in the meeting.
+B: To avoid losing your dignity or the respect of others.
+N: Neutral · opposite: lose face.
+
+## ---------- Proverbs ----------
+
+@ The squeaky wheel gets the grease. | proverb | C2 | home
+F: Call the management company again. **The squeaky wheel gets the grease.**
+F: She emailed IT every morning, and **the squeaky wheel** got the new laptop first.
+B: The people who complain loudly or insistently are the ones who get attention or help.
+O: A noisy cart wheel is the one that gets oiled.
+N: Informal · very American · often shortened: be the squeaky wheel.
+
+@ Don't count your chickens before they hatch. | proverb | C1 | home
+F: I got a second interview, but I'm **not counting my chickens** yet.
+F: The apartment isn't ours until we sign. **Don't count your chickens before they hatch.**
+B: Do not rely on a good result before it has actually happened.
+O: Not every egg becomes a chick.
+N: Neutral · often shortened: don't count your chickens.
+
+@ Better late than never. | proverb | B2 | social
+F: You finally watched The Wire? **Better late than never.**
+F: She started learning the piano at fifty. **Better late than never.**
+B: It is better to do something late than not to do it at all.
+N: Neutral · often said with a smile.
+
+@ The early bird catches the worm. | proverb | B2 | out
+F: The bakery sells out by nine. **The early bird catches the worm.**
+F: Shakespeare in the Park tickets go fast. **The early bird gets the worm.**
+B: People who act first or arrive early are the ones who succeed or get the best things.
+N: Neutral · American often: the early bird gets the worm.
+
+@ When in Rome, do as the Romans do. | proverb | B2 | social
+F: Everyone tips twenty percent here, so **when in Rome**...
+F: I eat pizza folded in half now. **When in Rome, do as the Romans do.**
+B: When you are in another place, follow the customs of the people there.
+N: Neutral · usually shortened: When in Rome...
+
+@ You can't have your cake and eat it too. | proverb | C1 | money
+F: You want a big apartment, a short commute and a low rent? **You can't have your cake and eat it too.**
+F: He wants the freedom of freelancing and a steady salary, but **you can't have your cake and eat it too**.
+B: You cannot have two good things at the same time when they are incompatible.
+N: Neutral · American adds too · similar: you can't have it both ways.
+
+@ Don't put all your eggs in one basket. | proverb | B2 | money
+F: Apply to several apartments. **Don't put all your eggs in one basket.**
+F: Freelancers learn **not to put all their eggs in one basket** with one big client.
+B: Do not risk everything on a single plan or opportunity.
+N: Neutral.
+
+@ Every cloud has a silver lining. | proverb | C1 | mood
+F: I lost my job, but now I have time to travel. **Every cloud has a silver lining.**
+F: The power outage was a pain, but the **silver lining** was seeing the stars over Manhattan.
+B: Every bad situation has some positive aspect.
+O: The sun shining behind a dark cloud makes its edge look silver.
+N: Neutral · the silver lining is very common on its own.
+
+@ Too many cooks spoil the broth. | proverb | C1 | work
+F: Eight people editing one document? **Too many cooks spoil the broth.**
+F: The project stalled because of **too many cooks in the kitchen**.
+B: When too many people try to manage or work on something, the result is bad.
+N: Neutral · American often: too many cooks in the kitchen.
+
+@ Actions speak louder than words. | proverb | B2 | social
+F: He says he's sorry, but **actions speak louder than words**.
+F: Don't tell me you support the team. **Actions speak louder than words.**
+B: What people do shows their real intentions better than what they say.
+N: Neutral.
+
+@ Don't judge a book by its cover. | proverb | B2 | out
+F: The place looks sketchy, but **don't judge a book by its cover**. The tacos are amazing.
+F: He looks intimidating, but **don't judge a book by its cover**.
+B: Do not form an opinion based only on appearance.
+N: Neutral.
+
+@ Rome wasn't built in a day. | proverb | B2 | mood
+F: Your English is improving every week. **Rome wasn't built in a day.**
+F: Building a social life in a new city takes time. **Rome wasn't built in a day.**
+B: Important things take time and patience to achieve.
+N: Neutral · encouraging.
+
+@ Where there's smoke, there's fire. | proverb | C1 | social
+F: Three people quit in a month? **Where there's smoke, there's fire.**
+F: I don't trust those reviews about bedbugs. Then again, **where there's smoke, there's fire**.
+B: If there are signs or rumors of a problem, there is probably some truth in them.
+N: Neutral.
+
+@ You get what you pay for. | proverb | B2 | money
+F: I bought the cheapest umbrella in the bodega and it broke in a day. **You get what you pay for.**
+F: The movers were cheap, but **you get what you pay for**.
+B: Cheap things are usually low quality.
+N: Neutral · very common.
+
+@ There's no such thing as a free lunch. | proverb | C1 | money
+F: The "free" gym trial needs your credit card. **There's no such thing as a free lunch.**
+F: Remember, **there's no free lunch**. The app is selling your data.
+B: Nothing is really free; someone always pays in some way.
+O: 19th-century American bars offered free lunch to customers who bought drinks.
+N: Neutral · American.
+
+@ Two heads are better than one. | proverb | B2 | work
+F: Can you look at this spreadsheet with me? **Two heads are better than one.**
+F: We solved the crossword together. **Two heads are better than one.**
+B: Two people working together can solve a problem more easily than one alone.
+N: Neutral.
+
+@ Necessity is the mother of invention. | proverb | C1 | home
+F: No counter space, so I built a shelf over the sink. **Necessity is the mother of invention.**
+F: New Yorkers are great at tiny-apartment hacks. **Necessity is the mother of invention.**
+B: Difficult situations make people find creative solutions.
+N: Neutral, slightly formal.
+
+@ Beggars can't be choosers. | proverb | C1 | money
+F: It's a fourth-floor walk-up, but **beggars can't be choosers**.
+F: The only free seat was next to the bathroom. **Beggars can't be choosers.**
+B: When you need something badly, you have to accept what is offered.
+N: Informal · humorous about yourself, rude about others.
+
+@ Out of sight, out of mind. | proverb | B2 | social
+F: I put the cookies in the top cupboard. **Out of sight, out of mind.**
+F: Long-distance friendships are hard: **out of sight, out of mind**.
+B: People forget about things or people they do not see regularly.
+N: Neutral.
+
+@ The grass is always greener on the other side. | proverb | C1 | home
+F: Everyone in Manhattan dreams of Brooklyn and vice versa. **The grass is always greener.**
+F: Before you quit, remember **the grass is always greener on the other side of the fence**.
+B: Other people's situations always seem better than yours, even when they are not.
+N: Neutral · often shortened.
+
+@ Let sleeping dogs lie. | proverb | C1 | social
+F: The landlord forgot to raise the rent. **Let sleeping dogs lie.**
+F: I wanted to ask about the old argument, but decided to **let sleeping dogs lie**.
+B: Avoid bringing up an old problem that could cause trouble again.
+N: Neutral.
+
+@ It takes two to tango. | proverb | C1 | social
+F: Don't blame only him for the fight. **It takes two to tango.**
+F: A negotiation needs both sides. **It takes two to tango.**
+B: Both people involved are responsible for a situation, especially a conflict.
+O: A 1952 American popular song.
+N: Informal.
+
+@ Easy come, easy go. | proverb | B2 | money
+F: I won fifty bucks at trivia and spent it all on drinks. **Easy come, easy go.**
+F: He made a fortune in crypto and lost it. **Easy come, easy go.**
+B: Money or things that you get easily are often lost or spent easily.
+N: Informal · light-hearted.
+
+@ Don't bite the hand that feeds you. | proverb | C1 | work
+F: Criticizing your biggest client online? **Don't bite the hand that feeds you.**
+F: She complains about her parents but lives on their money. **Don't bite the hand that feeds you.**
+B: Do not hurt or criticize someone who helps or supports you.
+N: Neutral.
+
+@ If it ain't broke, don't fix it. | proverb | C1 | work
+F: The old system works fine. **If it ain't broke, don't fix it.**
+F: They redesigned the menu and lost half their regulars. **If it ain't broke, don't fix it.**
+B: Do not try to change something that already works well.
+N: Informal · American · ain't is deliberate here.
+
+@ Absence makes the heart grow fonder. | proverb | C1 | social
+F: Three months in Paris and I miss the city. **Absence makes the heart grow fonder.**
+F: They say **absence makes the heart grow fonder**, but long-distance is hard.
+B: You love someone or something more when you are away from them.
+N: Neutral · the opposite proverb also exists: out of sight, out of mind.
+
+@ Practice makes perfect. | proverb | B2 | mood
+F: My first sourdough was a brick, but **practice makes perfect**.
+F: Small talk with strangers gets easier. **Practice makes perfect.**
+B: Doing something regularly is how you become good at it.
+N: Neutral · American practice (noun and verb); British: practise (verb).
+
+@ Curiosity killed the cat. | proverb | C1 | social
+F: Don't open your roommate's mail. **Curiosity killed the cat.**
+F: "What's in the box?" "**Curiosity killed the cat.**"
+B: Being too curious can get you into trouble.
+N: Informal · often a teasing answer to a question.
+
+@ Laughter is the best medicine. | proverb | B2 | mood
+F: After that week, a night at the Comedy Cellar was exactly what I needed. **Laughter is the best medicine.**
+F: Her grandmother always said **laughter is the best medicine**.
+B: Laughing helps you feel better when you are sad or stressed.
+N: Neutral.
+
+@ You can lead a horse to water, but you can't make it drink. | proverb | C2 | work
+F: I sent him the job listings, but he never applied. **You can lead a horse to water...**
+F: The training was available to everyone. **You can lead a horse to water, but you can't make it drink.**
+B: You can give someone an opportunity, but you cannot force them to use it.
+N: Neutral · often shortened.
+
+## ---------- Collocations à compléter ----------
+
+@ to s_____ up a conversation | col | C1 | social
+A: strike up a conversation
+F: At the dog run, it's easy to **{{strike up|s_____ up}} a conversation** with total strangers.
+F: He **{{struck up|s_____ up}} a conversation** with the woman next to him at the bar.
+B: To start a conversation with someone, usually informally and by chance.
+N: Neutral · also strike up a friendship.
+
+@ a g_______ schedule | col | C1 | work
+A: a grueling schedule
+F: A full-time job and night classes: it's a **{{grueling|g_______}} schedule**.
+F: After a **{{grueling|g_______}} week** of deadlines, she spent Sunday doing nothing in Prospect Park.
+B: grueling: extremely tiring and demanding, physically or mentally.
+N: Neutral · British spelling gruelling · also a grueling workout, a grueling trip.
+
+@ to m___ a deadline | col | B2 | work
+A: meet a deadline
+F: We worked all weekend to **{{meet|m___}} the deadline**.
+F: If you can't **{{meet|m___}} a deadline**, say so early.
+B: To finish something by the time it was due. The opposite is miss a deadline.
+N: Neutral · a tight deadline = very little time.
+
+@ a t____ deadline | col | C1 | work
+A: a tight deadline
+F: We're on a **{{tight|t____}} deadline**, so lunch will be at our desks.
+F: Designers here are used to **{{tight|t____}} deadlines**.
+B: A deadline that leaves very little time to do the work.
+N: Neutral · also a tight budget, a tight schedule.
+
+@ to r____ a question | col | C1 | work
+A: raise a question
+F: Her report **{{raises|r_____}} a question** nobody wants to answer.
+F: Can I **{{raise|r____}} a question** about the budget before we move on?
+B: To mention a question or issue so that people discuss it.
+N: Neutral · formal enough for meetings · also raise a concern, an issue.
+
+@ to t___ a toll | col | C1 | mood
+A: take a toll (on)
+F: The long winters **{{take|t___}} a toll** on my mood.
+F: Years of night shifts have **{{taken|t____}} their toll** on his health.
+B: To have a bad effect on something or someone over time.
+N: Neutral · take a toll on / take its toll.
+
+@ to b____ a habit | col | B2 | mood
+A: break a habit
+F: I'm trying to **{{break|b____}} the habit** of checking my phone in bed.
+F: It took me months to **{{break|b____}} the habit** of greeting with two kisses.
+B: To stop doing something you do regularly.
+N: Neutral · opposite: get into the habit of, form a habit.
+
+@ a h____ downpour | col | C1 | metro
+A: a heavy downpour
+F: I got caught in a **{{heavy|h____}} downpour** on the way to the subway.
+F: The forecast says **{{heavy|h____}} rain** all afternoon, so bring boots.
+B: heavy: strong, in large amounts (rain, traffic, snow).
+N: Neutral · not strong rain · also heavy traffic.
+
+@ b_____-to-b_____ traffic | col | B2 | metro
+A: bumper-to-bumper traffic
+F: The FDR was **{{bumper-to-bumper|b_____-to-b_____}} traffic** all the way downtown.
+F: We sat in **{{bumper-to-bumper|b_____-to-b_____}} traffic** for an hour on the way to JFK.
+B: Traffic so dense that cars are almost touching and barely moving.
+N: Informal · also heavy traffic, gridlock.
+
+@ to r__ an errand | col | B2 | home
+A: run an errand
+F: I have to **{{run|r__}} a few errands** before the stores close.
+F: Saturday morning is for **{{running|r______}} errands**: laundry, dry cleaner, pharmacy.
+B: To make a short trip to do a task, such as shopping or going to the post office.
+N: Neutral · almost always plural: run errands.
+
+@ to s____ the bill | col | B2 | money
+A: split the bill
+F: Do you want to **{{split|s____}} the bill** or should I get this one?
+F: Venmo makes it easy to **{{split|s____}} the check**.
+B: To divide the cost of a meal or service between people.
+N: Informal · American usually the check in restaurants.
+
+@ to f___ the bill | col | C1 | money
+A: foot the bill
+F: The company **{{footed|f_____}} the bill** for the holiday party.
+F: Who's going to **{{foot|f___}} the bill** for the repairs, you or the landlord?
+B: To pay for something, often something expensive.
+N: Informal.
+
+@ a f___ price | col | B2 | money
+A: a fair price
+F: Twelve dollars for a lobster roll in the city is a **{{fair|f___}} price**.
+F: The vintage shop sells good coats at **{{fair|f___}} prices**.
+B: fair: reasonable, not too high and not too low.
+N: Neutral · also a steep price (very high).
+
+@ a s____ price | col | C1 | money
+A: a steep price
+F: The view is amazing, but it comes at a **{{steep|s____}} price**.
+F: Rents in Williamsburg have gotten **{{steep|s____}}**.
+B: steep: (of a price) very high, often unreasonably.
+O: A steep slope is hard to climb.
+N: Informal.
+
+@ to m___ a living | col | B2 | money
+A: make a living
+F: It's hard to **{{make|m___}} a living** as an actor in New York.
+F: She **{{makes|m____}} a living** teaching yoga and translating.
+B: To earn the money you need to live.
+N: Neutral · not win a living.
+
+@ to e___ a reputation | col | C1 | work
+A: earn a reputation
+F: The bakery has **{{earned|e_____}} a reputation** for the best croissants uptown.
+F: She **{{earned|e_____}} a reputation** as someone who always delivers.
+B: To get a reputation through your own actions over time.
+N: Neutral · also build a reputation.
+
+@ to l___ a hand | col | B2 | social
+A: lend a hand
+F: Can you **{{lend|l___}} me a hand** with this couch? It won't fit up the stairs.
+F: Neighbors **{{lent|l___}} a hand** after the storm.
+B: To help someone, especially with a physical task.
+N: Informal · friendly.
+
+@ to h___ a grudge | col | C1 | mood
+A: hold a grudge
+F: She still **{{holds|h____}} a grudge** about the time I forgot her birthday.
+F: Life's too short to **{{hold|h___}} grudges**.
+B: To continue to feel angry with someone because of something they did in the past.
+N: Neutral.
+
+@ to l___ your temper | col | B2 | mood
+A: lose your temper
+F: I almost **{{lost|l___}} my temper** when the cable company put me on hold for the third time.
+F: He never **{{loses|l____}} his temper**, even with rude customers.
+B: To suddenly become very angry.
+N: Neutral · opposite: keep your temper / keep your cool.
+
+@ to b___ the rules | col | B2 | work
+A: bend the rules
+F: The bouncer **{{bent|b___}} the rules** and let us in after midnight.
+F: Sometimes you have to **{{bend|b___}} the rules** a little to get things done.
+B: To allow something not normally permitted, without completely breaking the rules.
+N: Neutral.
+
+@ to t___ the plunge | col | C1 | home
+A: take the plunge
+F: After years of renting, they finally **{{took|t___}} the plunge** and bought a co-op.
+F: I **{{took|t___}} the plunge** and signed up for a stand-up class.
+B: To decide to do something important or risky after thinking about it for a long time.
+O: Diving into cold water.
+N: Informal.
+
+@ a b___ decision | col | C1 | work
+A: a bold decision
+F: Leaving a law firm to open a bakery was a **{{bold|b___}} decision**.
+F: The new director made the **{{bold|b___}} decision** to make the museum free on Fridays.
+B: bold: brave and confident, taking risks.
+N: Neutral · also a tough decision, a snap decision (made very quickly).
+
+@ a s___ decision | col | C1 | work
+A: a snap decision
+F: I made a **{{snap|s___}} decision** and booked the flight that night.
+F: Don't make **{{snap|s___}} decisions** about the lease. Read the whole thing.
+B: A decision made very quickly, without much thought.
+N: Informal.
+
+@ to j___ to conclusions | col | B2 | social
+A: jump to conclusions
+F: Don't **{{jump|j___}} to conclusions**. Maybe his phone just died.
+F: I **{{jumped|j_____}} to conclusions** when I saw the eviction notice, but it was for another unit.
+B: To decide something too quickly, before you know all the facts.
+N: Neutral.
+
+@ a f_______ chance | col | C1 | work
+A: a fighting chance
+F: With the new coach, the team has a **{{fighting|f_______}} chance** this season.
+F: If you apply early, you'll have a **{{fighting|f_______}} chance** of getting a spot.
+B: A real but small possibility of success, if you make a big effort.
+N: Neutral.
+
+@ to s_____ a chord | col | C2 | social
+A: strike a chord
+F: Her speech about loneliness in big cities **{{struck|s_____}} a chord** with a lot of people.
+F: The song **{{strikes|s______}} a chord** with anyone who has ever moved far from home.
+B: To make people feel sympathy or recognize something from their own experience.
+O: Playing a chord that resonates with another instrument.
+N: Neutral.
+
+@ a h_____ argument | col | C1 | social
+A: a heated argument
+F: The co-op board meeting ended in a **{{heated|h_____}} argument**.
+F: We had a **{{heated|h_____}} debate** about the best pizza in Brooklyn.
+B: heated: full of strong feelings and anger.
+N: Neutral · also a heated discussion.
+
+@ to o__ someone an apology | col | C2 | social
+A: owe someone an apology
+F: I think you **{{owe|o__}} her an apology** for what you said.
+F: The airline **{{owes|o___}} us an apology**, and a refund.
+B: To be morally obliged to apologize to someone.
+N: Neutral.
+
+@ a f___ commitment | col | C1 | work
+A: a firm commitment
+F: We need a **{{firm|f___}} commitment** from the venue before we send the invitations.
+F: He likes the job, but he won't make a **{{firm|f___}} commitment**.
+B: firm: definite, not likely to change.
+N: Neutral · also a firm offer, a firm date.
+
+@ to g__ the impression | col | B2 | social
+A: get the impression
+F: I **{{get|g__}} the impression** that she's not happy at work.
+F: Did you **{{get|g__}} the impression** he was lying?
+B: To form an idea or feeling about something, often without clear proof.
+N: Neutral · also give the impression.
+
+@ to m___ a scene | col | C1 | out
+A: make a scene
+F: He **{{made|m___}} a scene** when the waiter brought the wrong order.
+F: Please don't **{{make|m___}} a scene**. Let's just talk outside.
+B: To have a loud, emotional argument in public.
+N: Neutral.
+
+@ to c___ a fortune | col | B2 | money
+A: cost a fortune
+F: Parking in Midtown **{{costs|c____}} a fortune**.
+F: That bag must have **{{cost|c___}} a fortune**.
+B: To be extremely expensive.
+N: Informal · also make a fortune, spend a fortune.
+
+@ to o_______ your welcome | col | C2 | social
+A: overstay your welcome
+F: They slept on our couch for three weeks and really **{{overstayed|o_________}} their welcome**.
+F: I don't want to **{{overstay|o_______}} my welcome**, so I'll leave after dinner.
+B: To stay somewhere so long that you are no longer wanted.
+N: Neutral · the most common form in American English; also wear out your welcome; British also outstay your welcome.
+
+@ a s____ reminder | col | C1 | mood
+A: a stark reminder
+F: The blackout was a **{{stark|s____}} reminder** of how fragile the city can be.
+F: The memorial is a **{{stark|s____}} reminder** of September 11.
+B: stark: unpleasant and very clear, impossible to ignore.
+N: Neutral, slightly formal · also a stark contrast.
+
+@ a s____ contrast | col | C1 | out
+A: a stark contrast
+F: The quiet of the Cloisters is in **{{stark|s____}} contrast** to Midtown.
+F: Her calm was in **{{stark|s____}} contrast** to the panic around her.
+B: A very clear and striking difference.
+N: Neutral · in stark contrast to.
+
+@ to h__ the road | col | C1 | out
+A: hit the road
+F: We should **{{hit|h__}} the road** before traffic gets bad.
+F: It's late, I'd better **{{hit|h__}} the road**.
+B: To leave, especially to start a journey.
+N: Informal.
+
+@ to c____ a deal | col | C1 | work
+A: close a deal
+F: She **{{closed|c_____}} the deal** on her first apartment last week.
+F: We're very close to **{{closing|c______}} the deal** with the new client.
+B: To complete a business agreement successfully.
+N: Neutral · also seal a deal, strike a deal.
+
+@ to d___ the line | col | C1 | social
+A: draw the line
+F: I'll help you move, but I **{{draw|d___}} the line** at carrying a piano up five floors.
+F: Where do you **{{draw|d___}} the line** between work and private life?
+B: To set a limit to what you are willing to do or accept.
+N: Neutral · draw the line at something.
+
+## ---------- Niveau C2 (ajouts) ----------
+
+@ to hedge your bets | idiom | C2 | money
+F: I applied to three apartments to **hedge my bets**.
+F: She's **hedging her bets** by keeping her freelance clients while she tries the new job.
+B: To reduce your risk by supporting more than one option at the same time.
+O: Betting on more than one horse so you do not lose everything.
+N: Neutral.
+
+@ to pass the buck | idiom | C2 | work
+F: Every department kept **passing the buck**, and nobody fixed my account.
+F: Don't **pass the buck**. It was your team's decision.
+B: To make someone else responsible for a problem or decision that you should deal with.
+O: Poker: a marker (a buck) showed whose turn it was to deal.
+N: Informal · American · President Truman's desk sign said "The buck stops here."
+
+@ to jump the gun | idiom | C2 | work
+F: I **jumped the gun** and told my friends before the offer was official.
+F: Let's not **jump the gun**. Wait until the landlord confirms in writing.
+B: To do something too early, before the right moment.
+O: A runner who starts before the starting pistol is fired.
+N: Informal.
+
+@ to have an ax to grind | idiom | C2 | work
+F: Ignore that review. The writer clearly **has an ax to grind** with the owner.
+F: I **have no ax to grind** here, I just want the facts.
+B: To have a personal reason, often a grievance, for saying or doing something.
+N: Neutral · American spelling ax; British axe.
+
+@ to throw shade | idiom | C2 | social
+F: Was she **throwing shade** at my outfit, or am I imagining it?
+F: The mayor **threw shade** at his rival in the debate.
+B: To criticize or insult someone in a subtle, indirect way.
+O: Popularized by New York's drag ball culture of the 1980s.
+N: Slang · American · very current.
+
+@ to move the goalposts | idiom | C2 | work
+F: Every time we meet the target, management **moves the goalposts**.
+F: The landlord keeps **moving the goalposts**: first a guarantor, now six months' deposit.
+B: To unfairly change the rules or conditions after something has started.
+N: Neutral.
+
+@ to be par for the course | idiom | C2 | metro
+F: Weekend delays on the G train? That's **par for the course**.
+F: Waiting an hour for brunch is **par for the course** in Williamsburg.
+B: To be normal and expected, usually about something unpleasant.
+O: Golf: par is the expected number of strokes.
+N: Neutral.
+
+@ to fly off the handle | idiom | C2 | mood
+F: He **flew off the handle** when the delivery came wrong a second time.
+F: I try not to **fly off the handle** with customer service. It never helps.
+B: To suddenly lose your temper.
+O: An ax head flying off its loose handle.
+N: Informal.
+
+@ to be skating on thin ice | idiom | C2 | work
+F: After missing two deadlines, you're **skating on thin ice**.
+F: Subletting without permission? You're **on thin ice** with the co-op board.
+B: To be in a risky situation where you could soon get into trouble.
+N: Informal · also simply be on thin ice.
+
+@ a tall order | idiom | C2 | work
+F: Finding a two-bedroom under three thousand in Manhattan is **a tall order**.
+F: Finishing the whole report by Friday is **a tall order**, but I'll try.
+B: A task or request that is very difficult to achieve.
+N: Neutral.
+
+@ to get the short end of the stick | idiom | C2 | work
+F: The new hires always **get the short end of the stick**: worst shifts, smallest desks.
+F: When we split the chores, I **got the short end of the stick**.
+B: To be treated unfairly or get the worst part of a deal.
+N: Informal · American.
+
+@ to bury the hatchet | idiom | C2 | social
+F: They hadn't spoken in years, but they **buried the hatchet** at the wedding.
+F: Life's too short. It's time to **bury the hatchet**.
+B: To end a quarrel and become friends again.
+O: A Native American peace custom described by early colonists.
+N: Neutral.
+
+@ to have skin in the game | idiom | C2 | money
+F: Investors trust founders who **have skin in the game**.
+F: I'll listen to his advice once he **has some skin in the game**.
+B: To have invested your own money or effort, so you risk losing something if it fails.
+N: Business English · American.
+
+@ to be a hard sell | idiom | C2 | work
+F: A 7 a.m. team meeting is going to be **a hard sell**.
+F: Moving to Staten Island was **a hard sell** for my partner.
+B: Something that is difficult to persuade people to accept.
+N: Neutral · opposite: an easy sell.
+
+@ to punch above your weight | idiom | C2 | work
+F: For such a small theater, they really **punch above their weight**.
+F: Our tiny startup is **punching above its weight** against the big agencies.
+B: To perform better or achieve more than would be expected from your size or resources.
+O: A boxer fighting someone in a heavier category.
+N: Informal.
+
+@ to drink the Kool-Aid | idiom | C2 | work
+F: After a week at the company retreat, he's totally **drunk the Kool-Aid**.
+F: I like the product, but I haven't **drunk the Kool-Aid**.
+B: To accept an idea or belief completely and without questioning it.
+O: Refers to the 1978 Jonestown tragedy; some people find the expression insensitive.
+N: Informal · American · use with care.
+
+@ to put a damper on | idiom | C2 | out
+F: The rain **put a damper on** the street fair.
+F: I don't want to **put a damper on** the evening, but I have to leave early.
+B: To make something less enjoyable or less lively.
+O: A damper reduces the vibration of piano strings or the air in a fire.
+N: Neutral.
+
+@ to egg someone on | pv | C2 | out
+F: His friends **egged him on** until he got up and sang at the karaoke bar.
+F: Stop **egging her on**. She's already had too much to drink.
+B: To encourage someone to do something, usually something foolish or risky.
+N: Informal · not related to eggs (from an Old Norse word meaning to urge).
+
+@ to peter out | pv | C2 | out
+F: The conversation **petered out** after we'd covered the weather.
+F: The trail **peters out** near the north end of the park.
+B: To gradually become smaller or weaker and then stop.
+N: Neutral · close to fizzle out.
+
+@ to gloss over | pv | C2 | work
+F: The report **glosses over** the budget problems.
+F: He **glossed over** why he left his last job.
+B: To deal with a problem quickly and superficially so that people do not notice it.
+O: Gloss is a shiny surface that hides what is underneath.
+N: Neutral.
+
+@ to rattle off | pv | C2 | work
+F: The waiter **rattled off** ten specials, and I didn't catch any of them.
+F: She can **rattle off** every stop on the 7 line.
+B: To say a list or something learned quickly and easily.
+N: Informal.
+
+@ to hunker down | pv | C2 | home
+F: Everyone **hunkered down** at home during the blizzard.
+F: I need to **hunker down** and finish my thesis this month.
+B: 1. To stay in a safe place for a period of time. 2. To concentrate hard on a task.
+N: Informal · American.
+
+@ to dial back | pv | C2 | mood
+F: You might want to **dial back** the sarcasm in front of the boss.
+F: I've **dialed back** my hours to have more time for myself.
+B: To reduce the intensity or amount of something.
+O: Turning a dial to a lower setting.
+N: Informal · American.
+
+@ to rein in | pv | C2 | money
+F: I need to **rein in** my spending after the holidays.
+F: The city wants to **rein in** short-term rentals.
+B: To control or limit something more strictly.
+O: Pulling on a horse's reins to slow it down.
+N: Neutral.
+
+@ to whittle down | pv | C2 | work
+F: We **whittled** the list **down** to three apartments.
+F: She **whittled down** two hundred applications to ten interviews.
+B: To gradually reduce the size or number of something.
+O: Carving a piece of wood by cutting off small pieces.
+N: Neutral.
+
+@ to bank on | pv | C2 | money
+F: Don't **bank on** getting a cab in the rain at rush hour.
+F: I'm **banking on** a tax refund to pay for the trip.
+B: To rely on something happening.
+N: Informal.
+
+@ The proof is in the pudding. | proverb | C2 | out
+F: The reviews are great, but **the proof is in the pudding**. Let's try it.
+F: They promise faster trains. **The proof is in the pudding.**
+B: You can only judge something by trying it or seeing its results.
+O: Shortened from "the proof of the pudding is in the eating".
+N: Neutral.
+
+@ Don't look a gift horse in the mouth. | proverb | C2 | money
+F: Free tickets to the Met Opera? **Don't look a gift horse in the mouth.**
+F: I know it's an old laptop, but **don't look a gift horse in the mouth**.
+B: Do not criticize or be ungrateful for something you receive for free.
+O: You check a horse's age by looking at its teeth; doing so with a gift would be rude.
+N: Neutral.
+
+@ A bird in the hand is worth two in the bush. | proverb | C2 | home
+F: Take the apartment you've been offered. **A bird in the hand is worth two in the bush.**
+F: She accepted the first job offer. **A bird in the hand**, as they say.
+B: Something you already have is worth more than something better you might get.
+N: Neutral · often shortened.
+
+@ Still waters run deep. | proverb | C2 | mood
+F: She hardly says a word in meetings, but **still waters run deep**.
+F: He seems shy, but **still waters run deep**.
+B: A quiet or calm person can have deep thoughts, feelings or knowledge.
+N: Neutral, slightly literary.

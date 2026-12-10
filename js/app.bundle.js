@@ -122,8 +122,18 @@
     if ("eventWishes" in c) out.eventWishes = strList(c.eventWishes);
     if ("hiddenQuotes" in c) out.hiddenQuotes = strList(c.hiddenQuotes);
     if ("myVideos" in c) out.myVideos = (Array.isArray(c.myVideos) ? c.myVideos : []).map(obj).map((v) => ({ title: str(v.title, 300), url: str(v.url, 1e3) })).filter((v) => v.url);
+    if ("english" in c) out.english = sanitizeEnglish(c.english);
     out.updatedAt = typeof c.updatedAt === "string" && !Number.isNaN(Date.parse(c.updatedAt)) ? c.updatedAt : null;
     return out;
+  }
+  function sanitizeEnglish(v) {
+    const x = obj(v), c = {};
+    for (const [id, s] of Object.entries(obj(x.c))) {
+      if (!SAFE_ID.test(id) || !Array.isArray(s)) continue;
+      const box = Math.round(Number(s[0]));
+      if (box >= 1 && box <= 5 && typeof s[1] === "string" && ISO_DAY.test(s[1])) c[id] = [box, s[1]];
+    }
+    return { c, rev: x.rev === true };
   }
   var ISO_DAY = /^\d{4}-\d{2}-\d{2}$/;
   function sanitizeVisits(v) {
@@ -235,13 +245,13 @@
   }
 
   // js/data.js
-  var ref = { places: [], quotes: [], moods: [], walks: [], events: [], rituals: [] };
+  var ref = { places: [], quotes: [], moods: [], walks: [], events: [], rituals: [], english: [] };
   async function loadReference() {
     const get2 = (name) => window.ILNY_DATA?.[name] ? Promise.resolve(window.ILNY_DATA[name]) : fetch(`data/${name}.json`, { cache: "no-cache" }).then((r) => {
       if (!r.ok) throw new Error(name);
       return r.json();
     });
-    const [places, quotes, moods, walks, events2, rituals2] = await Promise.all([get2("places"), get2("quotes"), get2("moods"), get2("walks").catch(() => ({ walks: [] })), get2("events").catch(() => ({ events: [] })), get2("rituals").catch(() => ({ rituals: [] }))]);
+    const [places, quotes, moods, walks, events2, rituals2, english] = await Promise.all([get2("places"), get2("quotes"), get2("moods"), get2("walks").catch(() => ({ walks: [] })), get2("events").catch(() => ({ events: [] })), get2("rituals").catch(() => ({ rituals: [] })), get2("english").catch(() => ({ english: [] }))]);
     ref.places = places.places;
     ref.quotes = quotes.quotes;
     ref.moods = moods.moods;
@@ -249,6 +259,7 @@
     ref.walks = walks.walks;
     ref.events = events2.events;
     ref.rituals = rituals2.rituals;
+    ref.english = english.english;
   }
   var ZONES = ["East Harlem & UES (103 St)", "Harlem & Bronx", "Midtown", "Downtown", "Brooklyn", "Queens & \xCEles", "Hors de New York"];
   var CATEGORIES = [
@@ -10339,7 +10350,7 @@
   </button></li>`;
   }
   var fact = (label, html) => html ? `<div class="fact"><div class="fact__label">${label}</div>${html}</div>` : "";
-  function openEvent(id, back) {
+  function openEvent(id, back2) {
     const e = events().find((x) => x.id === id);
     if (!e) return;
     const n = nextEdition(e);
@@ -10365,15 +10376,15 @@
       ${url ? `<a class="btn btn--ghost btn--small" href="${esc(url)}" target="_blank" rel="noopener noreferrer">Site et programme</a>` : ""}
     </div>
     ${n.confirmed ? "" : `<p class="hint">Les dates de la prochaine \xE9dition sont publi\xE9es en g\xE9n\xE9ral quelques semaines avant : le lien ci-dessus les donne d\xE8s qu'elles sortent.</p>`}
-    ${back ? `<button class="btn btn--ghost btn--small" data-back>\u2190 Retour \xE0 l'agenda</button>` : ""}`,
+    ${back2 ? `<button class="btn btn--ghost btn--small" data-back>\u2190 Retour \xE0 l'agenda</button>` : ""}`,
       (ev) => {
-        if (ev.target.closest("[data-back]")) return back();
+        if (ev.target.closest("[data-back]")) return back2();
         if (ev.target.closest("[data-wish]")) {
           carnet.eventWishes ||= [];
           carnet.eventWishes = wished(e.id) ? carnet.eventWishes.filter((x) => x !== e.id) : [...carnet.eventWishes, e.id];
           save();
           onWishChange?.();
-          return openEvent(id, back);
+          return openEvent(id, back2);
         }
         if (ev.target.closest("[data-ics]")) return downloadIcs(e, n.date);
       }
@@ -11764,6 +11775,281 @@ Ce qui n'y figure pas sera perdu.`)) return;
     box.querySelectorAll("[data-event]").forEach((b) => b.onclick = () => openEvent2(b.dataset.event));
   }
 
+  // js/anglais.js
+  var DAY_TITLE = "Word on the Street";
+  var INTERVALS = [0, 1, 3, 7, 16, 35];
+  var NEW_PER_SESSION = 10;
+  var TYPES = { pv: "Phrasal verbs", idiom: "Idioms", proverb: "Proverbs", col: "Collocations \xE0 compl\xE9ter" };
+  var TYPE_ONE = { pv: "phrasal verb", idiom: "idiom", proverb: "proverb", col: "collocation \xE0 compl\xE9ter" };
+  var THEMES = {
+    metro: "M\xE9tro & rue",
+    work: "Bureau",
+    social: "Small talk & amiti\xE9",
+    out: "Sorties",
+    home: "Logement & quotidien",
+    money: "Argent & achats",
+    mood: "Humeur & caract\xE8re"
+  };
+  var LEVELS = ["B2", "C1", "C2"];
+  var st = () => {
+    const e = carnet.english ||= { c: {}, rev: false };
+    e.c ||= {};
+    return e;
+  };
+  var pad = (n) => String(n).padStart(2, "0");
+  var dayStr = (d = /* @__PURE__ */ new Date()) => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
+  var addDays = (n) => {
+    const d = /* @__PURE__ */ new Date();
+    d.setDate(d.getDate() + n);
+    return dayStr(d);
+  };
+  var cards = () => ref.english || [];
+  var stateOf = (id) => st().c[id] || null;
+  var ui = { view: "review", level: "all", type: "all", theme: "all", q: "", focus: null, session: null };
+  var matches2 = (c) => (ui.level === "all" || c.level === ui.level) && (ui.type === "all" || c.type === ui.type) && (ui.theme === "all" || c.theme === ui.theme);
+  function sentence(s, mode) {
+    let t = esc(s).replace(/\{\{([^|}]+)\|([^}]+)\}\}/g, (_, full, cue) => mode === "front" ? cue : full);
+    t = t.replace(/\*\*(.+?)\*\*/g, (_, x) => mode === "mask" ? `<mark class="en-gap">_____</mark>` : `<mark>${x}</mark>`);
+    return t;
+  }
+  var plain = (s) => String(s).replace(/\{\{([^|}]+)\|[^}]+\}\}/g, "$1").replace(/\*\*/g, "");
+  var voice = null;
+  function pickVoice() {
+    const vs = window.speechSynthesis?.getVoices() || [];
+    voice = vs.find((v) => v.lang === "en-US" && /samantha|google us|aria|jenny/i.test(v.name)) || vs.find((v) => v.lang === "en-US") || vs.find((v) => v.lang?.startsWith("en")) || null;
+  }
+  if (window.speechSynthesis) {
+    pickVoice();
+    speechSynthesis.onvoiceschanged = pickVoice;
+  }
+  function say(text) {
+    if (!window.speechSynthesis) return;
+    speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang = "en-US";
+    u.rate = 0.95;
+    if (voice) u.voice = voice;
+    speechSynthesis.speak(u);
+  }
+  var sayBtn = (c) => window.speechSynthesis ? `<button class="btn btn--ghost btn--small en-say" data-say="${esc(c.id)}" aria-label="\xC9couter les deux phrases">\u25B6 \xC9couter</button>` : "";
+  var meta = (c) => `<span class="badge">${esc(c.level)}</span> <span class="badge">${esc(TYPE_ONE[c.type])}</span> <span class="badge">${esc(THEMES[c.theme] || "")}</span>`;
+  function front(c, reversed) {
+    if (reversed) {
+      return `
+      <p class="en-card__expl">${esc(c.back)}</p>
+      <ul class="en-card__ex">${c.front.map((s) => `<li>${sentence(s, "mask")}</li>`).join("")}</ul>
+      <p class="hint">Retrouvez l'expression.</p>`;
+    }
+    return `
+    <p class="en-card__expr">${esc(c.expr)}</p>
+    <ul class="en-card__ex">${c.front.map((s) => `<li>${sentence(s, "front")}</li>`).join("")}</ul>
+    ${c.type === "col" ? `<p class="hint">Compl\xE9tez, puis retournez la carte.</p>` : sayBtn(c)}`;
+  }
+  function back(c, reversed) {
+    return `
+    ${c.type === "col" || reversed ? `<p class="en-card__answer">${esc(c.answer || c.expr)}</p>` : ""}
+    ${c.type === "col" || reversed ? `<ul class="en-card__ex">${c.front.map((s) => `<li>${sentence(s, "back")}</li>`).join("")}</ul>` : ""}
+    ${reversed ? "" : `<p class="en-card__expl">${esc(c.back)}</p>`}
+    ${c.origin ? `<p class="en-card__origin"><em>Origin</em> : ${esc(c.origin)}</p>` : ""}
+    ${c.note ? `<p class="en-card__note">${esc(c.note)}</p>` : ""}
+    ${c.type === "col" || reversed ? sayBtn(c) : ""}`;
+  }
+  function foldCard(c, open = false) {
+    const s = stateOf(c.id);
+    const where = s ? `Bo\xEEte ${s[0]} sur 5 \xB7 revient le ${(/* @__PURE__ */ new Date(s[1] + "T12:00")).toLocaleDateString("fr-FR", { day: "numeric", month: "long" })}` : "Pas encore r\xE9vis\xE9e";
+    return `
+    <details class="en-fold" ${open ? "open" : ""} id="en-${esc(c.id)}">
+      <summary><span class="en-fold__expr">${esc(c.expr)}</span><span class="en-fold__meta">${esc(c.level)} \xB7 ${esc(TYPE_ONE[c.type])}</span></summary>
+      <div class="en-fold__body">
+        <ul class="en-card__ex">${c.front.map((s2) => `<li>${sentence(s2, "back")}</li>`).join("")}</ul>
+        ${c.type === "col" ? `<p class="en-card__answer">${esc(c.answer)}</p>` : ""}
+        <p class="en-card__expl">${esc(c.back)}</p>
+        ${c.origin ? `<p class="en-card__origin"><em>Origin</em> : ${esc(c.origin)}</p>` : ""}
+        ${c.note ? `<p class="en-card__note">${esc(c.note)}</p>` : ""}
+        <p class="en-card__tags">${meta(c)}</p>
+        <div class="en-fold__foot">${sayBtn(c)}<span class="hint">${esc(where)}</span></div>
+      </div>
+    </details>`;
+  }
+  function renderDayCard() {
+    const list2 = cards();
+    if (!list2.length) return "";
+    const d = /* @__PURE__ */ new Date();
+    const n = Math.floor(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 864e5);
+    const c = list2[n * 97 % list2.length];
+    return `
+    <section class="en-day" aria-labelledby="en-day-title">
+      <p class="kicker" id="en-day-title">${esc(DAY_TITLE)}</p>
+      <p class="en-card__expr">${esc(c.expr)}</p>
+      <ul class="en-card__ex">${c.front.map((s) => `<li>${sentence(s, "front")}</li>`).join("")}</ul>
+      <details class="en-day__more"><summary>Voir le verso</summary>
+        ${back(c, false)}
+      </details>
+      <div class="en-day__foot">${c.type === "col" ? "" : sayBtn(c)}<a href="#r-anglais">Toutes les cartes \u2192</a></div>
+    </section>`;
+  }
+  function chips2(name, options3, value) {
+    return `<div class="chips" role="group" aria-label="${esc(name)}">
+    ${options3.map(([v, label]) => `<button class="chip" data-en-filter="${esc(name)}" data-value="${esc(v)}" aria-pressed="${value === v}">${esc(label)}</button>`).join("")}
+  </div>`;
+  }
+  function filtersBlock() {
+    return `
+    <div class="en-filters">
+      <div class="filter-group"><div class="filter-group__label">Niveau</div>${chips2("level", [["all", "Tous"], ...LEVELS.map((l) => [l, l])], ui.level)}</div>
+      <div class="filter-group"><div class="filter-group__label">Type</div>${chips2("type", [["all", "Tous"], ...Object.entries(TYPES)], ui.type)}</div>
+      <div class="filter-group"><div class="filter-group__label">Th\xE8me</div>${chips2("theme", [["all", "Tous"], ...Object.entries(THEMES)], ui.theme)}</div>
+    </div>`;
+  }
+  function dueCards() {
+    const today3 = dayStr();
+    const pool2 = cards().filter(matches2);
+    const due = pool2.filter((c) => {
+      const s = stateOf(c.id);
+      return s && s[1] <= today3;
+    });
+    const fresh = pool2.filter((c) => !stateOf(c.id));
+    return { due, fresh, pool: pool2 };
+  }
+  function reviewBlock() {
+    const s = ui.session;
+    if (s && s.i < s.queue.length) {
+      const c = cards().find((x) => x.id === s.queue[s.i]);
+      const box = stateOf(c.id)?.[0] || 0;
+      const reversed = st().rev && c.type !== "col" && box >= 3;
+      return `
+      <div class="en-card ${s.flipped ? "is-flipped" : ""}">
+        <p class="kicker">Carte ${s.i + 1} sur ${s.queue.length} \xB7 ${esc(c.level)} \xB7 ${esc(TYPE_ONE[c.type])}</p>
+        ${front(c, reversed)}
+        ${s.flipped ? `<div class="en-card__back">${back(c, reversed)}</div>
+          <div class="en-card__actions">
+            <button class="btn btn--ghost" data-en="again">Not yet</button>
+            <button class="btn btn--primary" data-en="got">Got it</button>
+          </div>` : `<div class="en-card__actions"><button class="btn btn--accent" data-en="flip">Retourner la carte</button></div>`}
+      </div>
+      <p class="hint"><button class="linkish" data-en="stop">Arr\xEAter l\xE0</button> \xB7 rien n'est perdu, les cartes reviendront.</p>`;
+    }
+    const { due, fresh } = dueCards();
+    const next = Object.values(st().c).map((x) => x[1]).filter((d) => d > dayStr()).sort()[0];
+    const n = due.length + Math.min(fresh.length, NEW_PER_SESSION);
+    const done2 = s ? `<p class="en-done">C'est tout pour cette fois. Les cartes reviendront d'elles-m\xEAmes, au bon moment.</p>` : "";
+    return `
+    ${done2}
+    <div class="en-start">
+      <p>${due.length ? `${due.length} carte${due.length > 1 ? "s" : ""} \xE0 revoir aujourd'hui` : "Aucune carte \xE0 revoir aujourd'hui"}${fresh.length ? ` \xB7 ${fresh.length} jamais vue${fresh.length > 1 ? "s" : ""} (${Math.min(fresh.length, NEW_PER_SESSION)} par s\xE9ance)` : ""}.</p>
+      ${n ? `<button class="btn btn--primary" data-en="start">R\xE9viser ${n} carte${n > 1 ? "s" : ""}</button>` : `<p class="hint">${next ? `Prochaines cartes le ${(/* @__PURE__ */ new Date(next + "T12:00")).toLocaleDateString("fr-FR", { day: "numeric", month: "long" })}.` : "Changez les filtres pour voir d'autres cartes."}</p>`}
+    </div>
+    <label class="en-rev"><input type="checkbox" data-en="rev" ${st().rev ? "checked" : ""}> Sens inverse \xE0 partir de la bo\xEEte 3 : voir l'explication, retrouver l'expression</label>`;
+  }
+  var norm2 = (s) => String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+  var searchCards = (q) => {
+    const w = norm2(q).split(/\s+/).filter(Boolean).map((x) => new RegExp(`\\b${x.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}`));
+    return w.length ? cards().filter((c) => w.every((x) => x.test(norm2([c.expr, c.answer, c.back, ...c.front.map(plain)].join(" "))))) : [];
+  };
+  function browseBlock() {
+    let list2 = cards().filter(matches2);
+    if (ui.q.trim()) {
+      const hits = new Set(searchCards(ui.q).map((c) => c.id));
+      list2 = list2.filter((c) => hits.has(c.id));
+    }
+    if (ui.focus) list2 = [...list2.filter((c) => c.id === ui.focus), ...list2.filter((c) => c.id !== ui.focus)];
+    return `
+    <p class="result-count">${list2.length} carte${list2.length > 1 ? "s" : ""}</p>
+    <div class="en-list">${list2.map((c) => foldCard(c, c.id === ui.focus)).join("")}</div>`;
+  }
+  function renderEnglish() {
+    return `
+    <h2 class="section-title">Anglais</h2>
+    <p class="lede">Phrasal verbs, idioms, proverbes et collocations de niveau B2 \xE0 C2, en situation \xE0 New York. Recto : l'expression en contexte. Verso : l'explication en anglais.</p>
+    <div class="en-tabs" role="group" aria-label="Mode">
+      <button class="chip" data-en="view-review" aria-pressed="${ui.view === "review"}">R\xE9viser</button>
+      <button class="chip" data-en="view-browse" aria-pressed="${ui.view === "browse"}">Toutes les cartes</button>
+    </div>
+    ${ui.view === "browse" ? `<input class="search" type="search" id="en-search" placeholder="Chercher une expression, un mot\u2026" value="${esc(ui.q)}" aria-label="Chercher une carte">` : ""}
+    ${ui.session && ui.session.i < ui.session.queue.length ? "" : filtersBlock()}
+    <div id="en-zone">${ui.view === "browse" ? browseBlock() : reviewBlock()}</div>`;
+  }
+  function focusCard(id) {
+    Object.assign(ui, { view: "browse", focus: id, q: "", level: "all", type: "all", theme: "all", session: null });
+  }
+  function shuffle2(a) {
+    for (let i = a.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [a[i], a[j]] = [a[j], a[i]];
+    }
+    return a;
+  }
+  function bindEnglish(root, rerender) {
+    root.onchange = (e) => {
+      if (e.target.dataset.en === "rev") {
+        st().rev = e.target.checked;
+        save();
+      }
+    };
+    root.oninput = (e) => {
+      if (e.target.id !== "en-search") return;
+      ui.q = e.target.value;
+      ui.focus = null;
+      root.querySelector("#en-zone").innerHTML = browseBlock();
+    };
+    root.onclick = (e) => {
+      const t = e.target.closest("button");
+      if (!t) return;
+      if (t.dataset.enFilter) {
+        ui[t.dataset.enFilter] = t.dataset.value;
+        ui.focus = null;
+        return rerender();
+      }
+      const s = ui.session;
+      switch (t.dataset.en) {
+        case "view-review":
+          ui.view = "review";
+          return rerender();
+        case "view-browse":
+          ui.view = "browse";
+          return rerender();
+        case "start": {
+          const { due, fresh } = dueCards();
+          ui.session = { queue: [...shuffle2(due.map((c) => c.id)), ...shuffle2(fresh.map((c) => c.id)).slice(0, NEW_PER_SESSION)], i: 0, flipped: false, retried: /* @__PURE__ */ new Set() };
+          return rerender();
+        }
+        case "flip":
+          s.flipped = true;
+          return rerender();
+        case "got":
+        case "again": {
+          const id = s.queue[s.i];
+          const box = stateOf(id)?.[0] || 0;
+          if (t.dataset.en === "got") {
+            const nb = Math.min(5, box + 1);
+            st().c[id] = [nb, addDays(INTERVALS[nb])];
+          } else {
+            st().c[id] = [1, addDays(1)];
+            if (!s.retried.has(id)) {
+              s.retried.add(id);
+              s.queue.push(id);
+            }
+          }
+          save();
+          s.i += 1;
+          s.flipped = false;
+          rerender();
+          root.querySelector(".en-card, .en-start")?.scrollIntoView({ block: "nearest" });
+          return;
+        }
+        case "stop":
+          s.i = s.queue.length;
+          return rerender();
+      }
+    };
+  }
+  document.addEventListener("click", (e) => {
+    const b = e.target.closest("[data-say]");
+    if (!b) return;
+    const c = cards().find((x) => x.id === b.dataset.say);
+    if (c) say(c.front.map(plain).join(" ... "));
+  });
+
   // js/rubriques.js
   var has = (p, t) => (p.tags || []).includes(t);
   var type = (p, ...list2) => list2.includes(p.placeType);
@@ -11875,6 +12161,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
       groups: ["placeType", "zone", "status"],
       match: (p) => cat(p, "Courses & Monde") || type(p, "March\xE9 & \xE9picerie", "\xC9picerie fine", "Supermarch\xE9")
     },
+    { id: "anglais", fam: "vivre", title: "Anglais", lede: "Flashcards B2 \xE0 C2 : phrasal verbs, idioms, proverbes et collocations, en situation \xE0 New York.", english: true },
     {
       id: "travailler",
       fam: "vivre",
@@ -11911,9 +12198,9 @@ Ce qui n'y figure pas sera perdu.`)) return;
       id: "cours",
       fam: "soin",
       title: "Cours & ateliers",
-      lede: "Poterie, dessin, peinture, sculpture, boxe, self-d\xE9fense, burlesque, th\xE9\xE2tre et langues : prix, format et niveau d\xE9butant pour chaque cours.",
+      lede: "Poterie, dessin, peinture, sculpture, boxe, self-d\xE9fense, burlesque, th\xE9\xE2tre et langues, bricolage, prise de parole, plus des lieux insolites autour du f\xE9minisme et de l'histoire des femmes : prix, format et niveau d\xE9butant pour chaque cours.",
       groups: PLACES,
-      match: (p) => cat(p, "Cours & Ateliers")
+      match: (p) => cat(p, "Cours & Ateliers") || type(p, "Corps & f\xE9minisme", "Histoire des femmes")
     },
     {
       id: "shopping",
@@ -11999,6 +12286,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
       else b.removeAttribute("aria-current");
     });
     cfg = null;
+    main.onclick = main.oninput = main.onchange = null;
     if (route === "yoga") {
       main.innerHTML = renderYoga();
       bindYoga(main, () => render("yoga"));
@@ -12016,7 +12304,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
       return;
     }
     if (route === "accueil") {
-      main.innerHTML = `${renderNews()}${renderBoost()}${renderGrid()}${renderEnvies()}`;
+      main.innerHTML = `${renderNews()}${renderBoost()}${renderDayCard()}${renderGrid()}${renderEnvies()}`;
       bindBoost(main);
       bindEnvies(main, (id) => openDetail(id, onChange));
       bindNews(main, openEvent);
@@ -12024,6 +12312,15 @@ Ce qui n'y figure pas sera perdu.`)) return;
     }
     cfg = route === "chercher" ? SEARCH : rubrique(route.slice(2));
     const isRub = route.startsWith("r-");
+    if (cfg.english) {
+      const draw2 = () => {
+        main.innerHTML = `${renderRubStrip(cfg.id)}${renderEnglish()}`;
+        revealCurrent(main);
+      };
+      draw2();
+      bindEnglish(main, draw2);
+      return;
+    }
     main.innerHTML = `
     ${isRub ? renderRubStrip(cfg.id) : ""}
     ${cfg.walks ? `<div id="walks-zone">${renderWalks()}</div>` : `<h2 class="section-title">${esc(cfg.title)}</h2><p class="lede">${esc(cfg.lede)}</p>`}
@@ -12058,22 +12355,23 @@ Ce qui n'y figure pas sera perdu.`)) return;
     results.innerHTML = renderCards(list2);
     hydrateThumbs(results);
   }
-  var norm2 = (s) => String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+  var norm3 = (s) => String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
   function renderExtra(q) {
     const box = document.getElementById("extra");
     if (!box) return;
-    const words = norm2(q).split(/\s+/).filter(Boolean);
+    const words = norm3(q).split(/\s+/).filter(Boolean);
     if (current !== "chercher" || !words.length) {
       box.innerHTML = "";
       return;
     }
-    const hit = (txt) => words.every((w) => norm2(txt).includes(w));
+    const hit = (txt) => words.every((w) => norm3(txt).includes(w));
     const walks = (ref.walks || []).filter((w) => hit([w.title, w.theme, w.area, w.zone, w.desc].join(" "))).slice(0, 6);
     const evs = (ref.events || []).filter((e) => hit([e.name, e.kind, e.zone, e.desc].join(" "))).slice(0, 6);
     const rits = (ref.rituals || []).filter((r) => hit([r.name, r.desc].join(" "))).slice(0, 4);
     const rubs = RUBRIQUES.filter((r) => hit(r.title));
+    const cards2 = searchCards(q).slice(0, 6);
     const block = (title, items) => items ? `<div class="extra__block"><div class="filter-group__label">${title}</div>${items}</div>` : "";
-    box.innerHTML = block("Rubriques", rubs.map((r) => `<a class="chip" href="#r-${r.id}">${esc(r.title)}</a>`).join(" ")) + block("Balades", walks.map((w) => `<button class="pick" data-walk-open="${esc(w.id)}"><span class="pick__name">${esc(w.title)}</span><span class="pick__meta">${esc(w.area)}</span></button>`).join("")) + block("\xC9v\xE9nements", evs.map((e) => `<button class="pick" data-event="${esc(e.id)}"><span class="pick__name">${esc(e.name)}</span><span class="pick__meta">${esc(e.kind)}</span></button>`).join("")) + block("F\xEAtes & rituels", rits.map((r) => `<button class="pick" data-ritual="${esc(r.id)}"><span class="pick__name">${esc(r.name)}</span><span class="pick__meta">${esc(r.when)}</span></button>`).join(""));
+    box.innerHTML = block("Rubriques", rubs.map((r) => `<a class="chip" href="#r-${r.id}">${esc(r.title)}</a>`).join(" ")) + block("Balades", walks.map((w) => `<button class="pick" data-walk-open="${esc(w.id)}"><span class="pick__name">${esc(w.title)}</span><span class="pick__meta">${esc(w.area)}</span></button>`).join("")) + block("\xC9v\xE9nements", evs.map((e) => `<button class="pick" data-event="${esc(e.id)}"><span class="pick__name">${esc(e.name)}</span><span class="pick__meta">${esc(e.kind)}</span></button>`).join("")) + block("Anglais", cards2.map((c) => `<button class="pick" data-en-open="${esc(c.id)}"><span class="pick__name">${esc(c.expr)}</span><span class="pick__meta">${esc(c.level)}</span></button>`).join("")) + block("F\xEAtes & rituels", rits.map((r) => `<button class="pick" data-ritual="${esc(r.id)}"><span class="pick__name">${esc(r.name)}</span><span class="pick__meta">${esc(r.when)}</span></button>`).join(""));
   }
   function refreshFilters() {
     document.getElementById("filter-zone").innerHTML = renderFilters(filtersOf(current), cfg.groups, tabPlaces(cfg));
@@ -12114,6 +12412,10 @@ Ce qui n'y figure pas sera perdu.`)) return;
     if (!t) return;
     if (t.dataset.open) return openDetail(t.dataset.open, onChange);
     if (t.dataset.ritual) return openRitual(t.dataset.ritual);
+    if (t.dataset.enOpen) {
+      focusCard(t.dataset.enOpen);
+      return go("r-anglais");
+    }
     if (t.dataset.walkOpen) return openWalk(t.dataset.walkOpen, (id) => openDetail(id, onChange));
     if (t.dataset.event && current === "chercher") return openEvent(t.dataset.event);
     if (t.dataset.action === "add-place") return openForm(null, (id) => {
