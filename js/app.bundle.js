@@ -10318,6 +10318,90 @@
     return `Secteur \xE0 \xE9viter le soir et la nuit${z.name ? ` : ${z.name}` : ""}. ${z.why} De jour, rester sur les grandes avenues.`;
   }
 
+  // js/zone-layer.js
+  var esc2 = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+  var tr = (lang, fr, en) => lang === "both" ? `<span lang="fr">${fr}</span><span lang="en">${en}</span>` : fr;
+  var PERIOD_EN = "Jan 2025 to Sept 2026";
+  var CROWD_SVG = '<svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="7" cy="6" r="3" fill="#fff"/><circle cx="14" cy="7" r="2.5" fill="#fff"/><path d="M1.5 17c0-3.6 2.5-6 5.5-6s5.5 2.4 5.5 6z" fill="#fff"/><path d="M13 17c0-2.2-.6-4-1.8-5.3.6-.4 1.3-.7 2.3-.7 2.6 0 4.5 2.2 4.5 6z" fill="#fff"/></svg>';
+  var DANGER = "#B42318";
+  var ZONE_STYLE = { color: DANGER, weight: 2, opacity: 0.9, fillOpacity: 1, interactive: true };
+  var M_LAT2 = 111320;
+  var M_LNG2 = 84400;
+  var hatchSeq = 0;
+  function hatchRenderer(map) {
+    const r = svg({ padding: 0.5 }).addTo(map);
+    const id = `zone-hatch-${++hatchSeq}`;
+    const NS = "http://www.w3.org/2000/svg";
+    const mk = (tag, attrs) => {
+      const e = document.createElementNS(NS, tag);
+      for (const k in attrs) e.setAttribute(k, attrs[k]);
+      return e;
+    };
+    const pat = mk("pattern", { id, patternUnits: "userSpaceOnUse", width: 8, height: 8, patternTransform: "rotate(45)" });
+    pat.append(
+      mk("rect", { width: 8, height: 8, fill: DANGER, "fill-opacity": 0.1 }),
+      mk("rect", { width: 3, height: 8, fill: DANGER, "fill-opacity": 0.55 })
+    );
+    const defs = mk("defs", {});
+    defs.appendChild(pat);
+    map.whenReady(() => r._container.insertBefore(defs, r._container.firstChild));
+    return { renderer: r, fill: `url(#${id})` };
+  }
+  function corridor(line, half = 25) {
+    const [[la1, ln1], [la2, ln2]] = [line[0], line[line.length - 1]];
+    const dx = (ln2 - ln1) * M_LNG2, dy = (la2 - la1) * M_LAT2, len = Math.hypot(dx, dy) || 1;
+    const ox = -dy / len * half / M_LNG2, oy = dx / len * half / M_LAT2;
+    return [[la1 + oy, ln1 + ox], [la2 + oy, ln2 + ox], [la2 - oy, ln2 - ox], [la1 - oy, ln1 - ox]];
+  }
+  var warnIcon = () => divIcon({ className: "zone-warn", html: "<span>!</span>", iconSize: [22, 20], iconAnchor: [11, 10] });
+  function drawZones(map, lang = "fr") {
+    const head = `<strong class="zone-tip">\u26A0 ${tr(lang, "\xC0 \xE9viter le soir et la nuit", "Avoid in the evening and at night")}</strong>`;
+    const tip = (title, why) => `${head}<br><strong>${title}</strong><br><span class="hint">${why}</span>`;
+    const { renderer, fill } = hatchRenderer(map);
+    const style2 = { ...ZONE_STYLE, fillColor: fill, renderer };
+    const warns = layerGroup();
+    const add = (shape, center, html) => {
+      shape.addTo(map).bindPopup(html);
+      marker(center, { icon: warnIcon(), keyboard: false, title: lang === "both" ? "\u26A0" : "Zone \xE0 \xE9viter le soir" }).bindPopup(html).addTo(warns);
+    };
+    for (const [lat, lng, r, n, where] of CIRCLES) {
+      const whereEn = where.replace(/\(autour d(?:e |')/, "(around ");
+      add(circle([lat, lng], { ...style2, radius: r }), [lat, lng], tip(
+        tr(lang, esc2(where), esc2(whereEn)),
+        tr(lang, `${n} fusillades \xE0 moins de ${r} m (NYPD, ${ZONES_PERIOD}).`, `${n} shootings within ${r} m (NYPD, ${PERIOD_EN}).`)
+      ));
+    }
+    for (const a of AREAS) {
+      const shape = polygon(a.poly || corridor(a.line), style2);
+      add(shape, shape.getBounds().getCenter(), tip(
+        esc2(a.name),
+        tr(lang, esc2(a.why), "Repeated assaults and robberies (NYPD complaints, 2025-2026).")
+      ));
+    }
+    const sync = () => {
+      if (map.getZoom() >= 13) warns.addTo(map);
+      else warns.remove();
+    };
+    map.on("zoomend", sync);
+    map.whenReady(sync);
+  }
+  function addLegend(map, { open = false, crowd = true, lang = "fr" } = {}) {
+    const ctl = control({ position: "bottomleft" });
+    ctl.onAdd = () => {
+      const box = DomUtil.create("details", "map-legend");
+      if (open) box.open = true;
+      box.innerHTML = `<summary>${tr(lang, "L\xE9gende", "Key")}</summary>
+      <ul>
+        <li><span class="map-legend__danger" aria-hidden="true"><b>!</b></span><span>${tr(lang, "<strong>\xC0 \xE9viter le soir</strong> et la nuit", "<strong>Avoid in the evening</strong> and at night")}</span></li>
+        ${crowd ? `<li><span class="map-legend__crowd" aria-hidden="true">${CROWD_SVG}</span><span>${tr(lang, "<strong>Tr\xE8s fr\xE9quent\xE9</strong>, sans danger", "<strong>Very busy</strong>, not dangerous")}</span></li>` : ""}
+      </ul>`;
+      DomEvent.disableClickPropagation(box);
+      DomEvent.disableScrollPropagation(box);
+      return box;
+    };
+    ctl.addTo(map);
+  }
+
   // js/map.js
   var PROVIDERS = [
     {
@@ -10333,7 +10417,6 @@
     }
   ];
   var HOME = [40.7906, -73.9475];
-  var CROWD_SVG = '<svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="7" cy="6" r="3" fill="#fff"/><circle cx="14" cy="7" r="2.5" fill="#fff"/><path d="M1.5 17c0-3.6 2.5-6 5.5-6s5.5 2.4 5.5 6z" fill="#fff"/><path d="M13 17c0-2.2-.6-4-1.8-5.3.6-.4 1.3-.7 2.3-.7 2.6 0 4.5 2.2 4.5 6z" fill="#fff"/></svg>';
   function pinIcon(p) {
     const c = country(p.country);
     const fill = c ? c.stripe.find((x) => x.toUpperCase() !== "#FFFFFF") : "#B3135F";
@@ -10354,84 +10437,6 @@
     drawZones(map);
     addLegend(map, legend);
     return map;
-  }
-  var DANGER = "#B42318";
-  var ZONE_STYLE = { color: DANGER, weight: 2, opacity: 0.9, fillOpacity: 1, interactive: true };
-  var M_LAT2 = 111320;
-  var M_LNG2 = 84400;
-  var hatchSeq = 0;
-  function hatchRenderer(map) {
-    const r = svg({ padding: 0.5 }).addTo(map);
-    const id = `zone-hatch-${++hatchSeq}`;
-    const NS = "http://www.w3.org/2000/svg";
-    const defs = document.createElementNS(NS, "defs");
-    const pat = document.createElementNS(NS, "pattern");
-    pat.setAttribute("id", id);
-    pat.setAttribute("patternUnits", "userSpaceOnUse");
-    pat.setAttribute("width", "8");
-    pat.setAttribute("height", "8");
-    pat.setAttribute("patternTransform", "rotate(45)");
-    const bg = document.createElementNS(NS, "rect");
-    bg.setAttribute("width", "8");
-    bg.setAttribute("height", "8");
-    bg.setAttribute("fill", DANGER);
-    bg.setAttribute("fill-opacity", "0.10");
-    const ln = document.createElementNS(NS, "rect");
-    ln.setAttribute("width", "3");
-    ln.setAttribute("height", "8");
-    ln.setAttribute("fill", DANGER);
-    ln.setAttribute("fill-opacity", "0.55");
-    pat.append(bg, ln);
-    defs.appendChild(pat);
-    map.whenReady(() => r._container.insertBefore(defs, r._container.firstChild));
-    return { renderer: r, fill: `url(#${id})` };
-  }
-  function corridor(line, half = 25) {
-    const [[la1, ln1], [la2, ln2]] = [line[0], line[line.length - 1]];
-    const dx = (ln2 - ln1) * M_LNG2, dy = (la2 - la1) * M_LAT2, len = Math.hypot(dx, dy) || 1;
-    const ox = -dy / len * half / M_LNG2, oy = dx / len * half / M_LAT2;
-    return [[la1 + oy, ln1 + ox], [la2 + oy, ln2 + ox], [la2 - oy, ln2 - ox], [la1 - oy, ln1 - ox]];
-  }
-  var warnIcon = () => divIcon({ className: "zone-warn", html: "<span>!</span>", iconSize: [22, 20], iconAnchor: [11, 10] });
-  function drawZones(map) {
-    const tip = (title, why) => `<strong class="zone-tip">\u26A0 \xC0 \xE9viter le soir et la nuit</strong><br><strong>${esc(title)}</strong><br><span class="hint">${esc(why)}</span>`;
-    const { renderer, fill } = hatchRenderer(map);
-    const style2 = { ...ZONE_STYLE, fillColor: fill, renderer };
-    const warns = layerGroup();
-    const add = (shape, center, html) => {
-      shape.addTo(map).bindPopup(html);
-      marker(center, { icon: warnIcon(), keyboard: false, title: "Zone \xE0 \xE9viter le soir" }).bindPopup(html).addTo(warns);
-    };
-    for (const [lat, lng, r, n, where] of CIRCLES) {
-      add(circle([lat, lng], { ...style2, radius: r }), [lat, lng], tip(where, `${n} fusillades \xE0 moins de ${r} m (NYPD, ${ZONES_PERIOD}).`));
-    }
-    for (const a of AREAS) {
-      const poly = a.poly || corridor(a.line);
-      const shape = polygon(poly, style2);
-      add(shape, shape.getBounds().getCenter(), tip(a.name, a.why));
-    }
-    const sync = () => {
-      if (map.getZoom() >= 13) warns.addTo(map);
-      else warns.remove();
-    };
-    map.on("zoomend", sync);
-    map.whenReady(sync);
-  }
-  function addLegend(map, { open = false, crowd = true } = {}) {
-    const ctl = control({ position: "bottomleft" });
-    ctl.onAdd = () => {
-      const box = DomUtil.create("details", "map-legend");
-      if (open) box.open = true;
-      box.innerHTML = `<summary>L\xE9gende</summary>
-      <ul>
-        <li><span class="map-legend__danger" aria-hidden="true"><b>!</b></span><span><strong>\xC0 \xE9viter le soir</strong> et la nuit</span></li>
-        ${crowd ? `<li><span class="map-legend__crowd" aria-hidden="true">${CROWD_SVG}</span><span><strong>Tr\xE8s fr\xE9quent\xE9</strong>, sans danger</span></li>` : ""}
-      </ul>`;
-      DomEvent.disableClickPropagation(box);
-      DomEvent.disableScrollPropagation(box);
-      return box;
-    };
-    ctl.addTo(map);
   }
   function addTiles(map, el, i) {
     const pr = PROVIDERS[i];
