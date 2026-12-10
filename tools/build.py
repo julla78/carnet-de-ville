@@ -17,6 +17,8 @@ import geo_enrich
 geo_enrich.main()  # cuisine, type de lieu, pays et pins de carte
 import walks
 walks.main()  # balades à thème
+import practical
+practical.main()  # à l'abri ou dehors, horaires structurés (filtres pluie et ouvert maintenant)
 
 # Descriptifs concrets (tools/descriptions.json) ajoutés en champ « desc ».
 def add_descriptions():

@@ -1,5 +1,12 @@
 # Journal des mises à jour
 
+## 10 décembre 2026 (v2.8.0)
+- Demandes de Julie : cinémas de quartier, rencontres, escapades d'un jour, carte IDNYC, filtres « pluie », « ouvert maintenant », « gratuit », et une façon de noter « j'y suis allée ».
+- 19 fiches : cinémas r401-r409 (Film Forum, Metrograph, IFC Center, Paris Theater, Film at Lincoln Center, Nitehawk Williamsburg, Maysles, Museum of the Moving Image, Roxy Cinema) ; rencontres r410-r415 (Langroops, Silent Book Club NYC, New York Cares, L'Alliance New York, Magnet Theater, Timeleft) ; escapades r416-r418 (Dia Beacon, Storm King, Sleepy Hollow) ; r419 carte IDNYC. Cold Spring (r080) passe dans « Escapades d'un jour ». Lieux vérifiés ouverts et notés 4,2 à 4,7/5 sur Google Maps le 10 déc.
+- Nouvelles catégories « Cinéma », « Rencontres », « Escapades d'un jour » ; nouveau quartier « Hors de New York ».
+- tools/practical.py : champ shelter (à l'abri / plein air / mixte, d'après le type de lieu) et openHours (horaires lus seulement quand le texte est sans ambiguïté : 39 fiches sur 184).
+- Filtres rapides Plan pluie, Ouvert maintenant, Gratuit ; bouton « J'y suis allée » (date + mot) et section « Mes souvenirs » dans le carnet (inclus dans la sauvegarde).
+
 ## 9 décembre 2026 (v2.3.0)
 - Playlist (demande de Julie) : 86 morceaux. Retiré Be My Baby ; Empire State of Mind remplacé par la version JAY-Z ft. Alicia Keys ; 40 titres ajoutés (déjà présents : Take the "A" Train, Family Affair, Crazy in Love, The Boy Is Mine, At Last, Like a Prayer, Faith). Vidéos vérifiées par oEmbed (VEVO, chaîne de l'artiste ou « Topic »).
 - Chaque morceau a un lien « Voir les paroles » vers Genius (pages vérifiées le 9 déc.) ; les paroles ne sont jamais recopiées dans le dépôt. Playlist complète repliée sous le Boost.

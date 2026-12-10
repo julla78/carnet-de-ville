@@ -27,12 +27,15 @@ export async function loadReference() {
 }
 
 /* Listes officielles des filtres (ordre d'affichage). */
-export const ZONES = ["East Harlem & UES (103 St)", "Harlem & Bronx", "Midtown", "Downtown", "Brooklyn", "Queens & Îles"];
+export const ZONES = ["East Harlem & UES (103 St)", "Harlem & Bronx", "Midtown", "Downtown", "Brooklyn", "Queens & Îles", "Hors de New York"];
 export const CATEGORIES = [
   "Restaurants & Cafés", "Travailler", "Danse & Musique", "Musées & Art", "Théâtre & Spectacles",
   "Cours & Ateliers", "Balades & Plages", "Spas & Piscines", "Courses & Monde", "Librairies, Papeterie & Cadeaux",
+  "Cinéma", "Rencontres", "Escapades d'un jour",
 ];
 export const SEASONS = ["Printemps", "Été", "Automne", "Hiver"];
+/** À l'abri de la pluie ou non (champ « shelter » calculé par tools/practical.py). */
+export const SHELTER = { abri: "À l'abri", dehors: "En plein air", mixte: "Dedans et dehors" };
 export const GF = {
   "100": "100 % GF",
   options: "Options GF sûres",
@@ -41,7 +44,7 @@ export const GF = {
   na: "",
 };
 /** Champs qu'on peut corriger localement sur une fiche de référence. */
-export const EDITABLE = ["name", "desc", "zone", "category", "placeType", "cuisine", "country", "price", "gf", "gfNote", "seasons", "tags", "booking", "hours", "address", "url", "about"];
+export const EDITABLE = ["name", "desc", "zone", "category", "placeType", "cuisine", "country", "price", "gf", "gfNote", "seasons", "tags", "shelter", "booking", "hours", "address", "url", "about"];
 
 /** Fiche affichée = référence + corrections locales éventuelles. */
 export function view(place) {
@@ -49,6 +52,8 @@ export function view(place) {
   const edits = mine?.edits || {};
   const merged = { ...place, ...edits };
   if (edits.address) merged.mapsQuery = `${merged.name}, ${edits.address}`;
+  // Horaires corrigés à la main : les horaires structurés d'origine ne valent plus.
+  if (edits.hours != null && edits.hours !== place.hours) delete merged.openHours;
   merged.isEdited = Object.keys(edits).length > 0;
   return merged;
 }

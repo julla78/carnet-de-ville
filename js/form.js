@@ -4,7 +4,7 @@
    - Fiche de référence : seules les différences sont stockées dans
      carnet.places[id].edits (la référence reste intacte).
    ========================================================================== */
-import { ZONES, CATEGORIES, SEASONS, ref } from "./data.js";
+import { ZONES, CATEGORIES, SEASONS, SHELTER, ref } from "./data.js";
 import { carnet, entry, peek, save } from "./store.js";
 import { addPhoto } from "./photos.js";
 import { esc, toast } from "./util.js";
@@ -67,6 +67,7 @@ export function openForm(place, onChange) {
         ${selectOther("placeType", "Type de lieu", [["", "Non précisé"], ...distinct("placeType")], p.placeType || "")}
         ${selectOther("cuisine", "Cuisine", [["", "Non précisée"], ...distinct("cuisine")], p.cuisine || "")}
         ${selectOther("price", "Budget", priceChoices(p.price), p.price || "")}
+        ${selectOther("shelter", "Par temps de pluie", [["", "Non précisé"], ...Object.entries(SHELTER)], p.shelter || "")}
         ${selectOther("gf", "Sans gluten", GF_CHOICES, p.gf || "na")}
         <label>Précisions sans gluten <input type="text" name="gfNote" maxlength="300" value="${esc(p.gfNote)}"></label>
         <fieldset><legend>Saison</legend>
@@ -115,6 +116,7 @@ export function openForm(place, onChange) {
       // Drapeau : celui d'une cuisine connue, sinon aucun.
       country: cuisine === (p.cuisine || "") ? (p.country || "") : (ref.places.find((r) => r.cuisine === cuisine && r.country)?.country || ""),
       price: readOther(fd, "price"),
+      shelter: readOther(fd, "shelter"),
       gf: readOther(fd, "gf"),
       gfNote: fd.get("gfNote").trim(),
       seasons: [...fd.getAll("seasons"), ...extraSeasons],
@@ -150,6 +152,7 @@ export function openForm(place, onChange) {
         if (JSON.stringify(v) !== JSON.stringify(original[k] ?? (Array.isArray(v) ? [] : ""))) edits[k] = v;
       }
       if (!values.price) delete edits.price; // « Non précisé » ne remplace pas le budget d'origine
+      if (!values.shelter) delete edits.shelter;
       entry(id).edits = edits;
     }
     entry(id).note = (fd.get("note") || "").trim();

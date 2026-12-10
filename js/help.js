@@ -22,7 +22,7 @@ const HELP = `
       <summary>Les onglets, en un coup d'œil</summary>
       <dl class="help__tabs">
         <dt>Explorer</dt>
-        <dd>Toutes les adresses. Après une mise à jour du guide, un petit encart « Quoi de neuf » liste en tout premier les nouvelles adresses, les nouveaux événements et les dates annoncées depuis votre dernière visite : touchez un nom pour l'ouvrir, puis « Vu » pour le fermer. En dessous, « Envie de quoi ? » propose des idées en 3 questions, une carte surprise, des lieux proches de 103 St et une sélection à partager avec des amis de passage. Puis la citation du jour, les événements qui arrivent bientôt et les adresses de saison. Les filtres (sans gluten, cuisine, quartier…) et la vue Carte se combinent.</dd>
+        <dd>Toutes les adresses. Après une mise à jour du guide, un petit encart « Quoi de neuf » liste en tout premier les nouvelles adresses, les nouveaux événements et les dates annoncées depuis votre dernière visite : touchez un nom pour l'ouvrir, puis « Vu » pour le fermer. En dessous, « Envie de quoi ? » propose des idées en 3 questions, une carte surprise, des lieux proches de 103 St et une sélection à partager avec des amis de passage. Puis la citation du jour, les événements qui arrivent bientôt et les adresses de saison. Sous la recherche, trois boutons s'activent d'un geste : « ☂ Plan pluie » (seulement les lieux à l'abri), « Ouvert maintenant » (à l'heure de New York, seulement pour les lieux dont les horaires sont précis) et « Gratuit ». Les autres filtres (sans gluten, cuisine, quartier, cinéma, rencontres, escapades d'un jour…) et la vue Carte se combinent avec eux.</dd>
         <dt>Théâtre</dt>
         <dd>Loteries, places « rush » et cours : la routine pour voir Broadway sans payer le prix fort.</dd>
         <dt>Balades</dt>
@@ -32,7 +32,7 @@ const HELP = `
         <dt>Yoga</dt>
         <dd>Des chaînes et séances classées par style (somatique, doux, yin, vinyasa, visage, à la maison). Vous pouvez ajouter vos propres vidéos.</dd>
         <dt>Mon Carnet</dt>
-        <dd>Tout ce qui est à vous : lieux faits, notes en étoiles, appréciations, photos, adresses ajoutées, citations, envies d'événements, passeport des quartiers. C'est aussi là que se font les sauvegardes.</dd>
+        <dd>Tout ce qui est à vous : lieux faits, notes en étoiles, appréciations, photos, adresses ajoutées, citations, envies d'événements, passeport des quartiers, et « Mes souvenirs » : chaque fois que vous touchez « J'y suis allée » sur une fiche, la date et un petit mot s'y ajoutent, mois par mois. C'est aussi là que se font les sauvegardes.</dd>
       </dl>
     </details>
 

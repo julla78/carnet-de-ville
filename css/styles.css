@@ -102,6 +102,16 @@ main:focus { outline: none; }
 .chip { flex: 0 0 auto; min-height: 38px; padding: 6px 14px; border-radius: 999px; border: 2px solid var(--ink); background: transparent; font-size: .88rem; font-weight: 600; white-space: nowrap; }
 .chip[aria-pressed="true"] { background: var(--marigold); color: var(--ink); }
 .filters__toggle { margin-bottom: 6px; }
+.quick { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0 10px; }
+.visits { list-style: none; padding: 0; margin: 8px 0; }
+.visits li { display: flex; gap: 8px; align-items: baseline; padding: 6px 0; border-bottom: 1px solid rgba(0,0,0,.08); }
+.visits time { font-weight: 700; white-space: nowrap; }
+.visits button.link { margin-left: auto; }
+.visit-form { display: grid; gap: 8px; margin: 8px 0; }
+.visit-form[hidden] { display: none; }
+.souvenirs h4 { margin: 14px 0 4px; font-size: .95rem; }
+.souvenir { display: block; width: 100%; text-align: left; background: none; border: 0; border-bottom: 1px solid rgba(0,0,0,.08); padding: 8px 0; font: inherit; color: inherit; cursor: pointer; }
+.souvenir strong { display: block; }
 .result-count { font-size: .85rem; color: var(--ink-soft); margin: 6px 0 10px; }
 
 /* ---------- Cartes de lieux ---------- */

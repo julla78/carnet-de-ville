@@ -2520,6 +2520,836 @@
    ],
    "category": "Danse & Musique",
    "url": "https://billsplaceharlem.com"
+  },
+  {
+   "id": "r401",
+   "name": "Film Forum (cinéma d'art et d'essai, South Village)",
+   "zone": "Downtown",
+   "address": "209 W Houston St, New York, NY 10014",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "Billets en ligne ou au guichet ; tarif réduit pour les membres",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Billets en ligne sur filmforum.org, conseillés pour les avant-premières.",
+   "hours": "Séances tous les jours (programme et horaires sur le site)",
+   "about": "Le cinéma indépendant de référence à New York, à but non lucratif, fondé en 1970.",
+   "tags": [
+    "Cinéma",
+    "Pluie",
+    "Entre amies",
+    "Seule"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,7/5 sur Google (1 282 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://filmforum.org",
+    "https://www.nyc.gov/site/idnyc/benefits/museums-and-cultural-institutions.page"
+   ],
+   "_enrich": [
+    null,
+    "Cinéma indépendant",
+    null,
+    [
+     40.72841,
+     -74.00433
+    ]
+   ],
+   "category": "Cinéma",
+   "url": "https://filmforum.org"
+  },
+  {
+   "id": "r402",
+   "name": "Metrograph (cinéma, bar et restaurant, Lower East Side)",
+   "zone": "Downtown",
+   "address": "7 Ludlow St, New York, NY 10002",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "Billets en ligne ; adhésion payante pour les réservations prioritaires",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Billets en ligne sur metrograph.com ; les séances spéciales partent vite.",
+   "hours": "Séances tous les jours (programme et horaires sur le site)",
+   "about": "Deux salles qui projettent beaucoup de pellicule 35 mm, avec un bar-restaurant à l'étage.",
+   "tags": [
+    "Cinéma",
+    "Pluie",
+    "Soirée",
+    "Rendez-vous"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,6/5 sur Google (1 568 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://metrograph.com",
+    "https://www.screenslate.com"
+   ],
+   "_enrich": [
+    null,
+    "Cinéma indépendant",
+    null,
+    [
+     40.71514,
+     -73.99115
+    ]
+   ],
+   "category": "Cinéma",
+   "url": "https://metrograph.com"
+  },
+  {
+   "id": "r403",
+   "name": "IFC Center (films indépendants et documentaires, West Village)",
+   "zone": "Downtown",
+   "address": "323 6th Ave, New York, NY 10014",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "Billets en ligne ou au guichet",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Billets en ligne sur ifccenter.com.",
+   "hours": "Séances tous les jours (programme et horaires sur le site)",
+   "about": "Cinq salles dédiées au cinéma indépendant, aux documentaires et aux films cultes en séance de minuit.",
+   "tags": [
+    "Cinéma",
+    "Pluie",
+    "Seule",
+    "West Village"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,5/5 sur Google (1 789 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://www.ifccenter.com"
+   ],
+   "_enrich": [
+    null,
+    "Cinéma indépendant",
+    null,
+    [
+     40.73121,
+     -74.00167
+    ]
+   ],
+   "category": "Cinéma",
+   "url": "https://www.ifccenter.com"
+  },
+  {
+   "id": "r404",
+   "name": "The Paris Theater (le dernier cinéma à écran unique de Manhattan)",
+   "zone": "Midtown",
+   "address": "4 W 58th St, New York, NY 10019",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "Billets en ligne",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Billets en ligne sur paristheaternyc.com.",
+   "hours": "Séances tous les jours (programme et horaires sur le site)",
+   "about": "Salle unique ouverte en 1948 près de Central Park, sauvée et rouverte par Netflix en 2019.",
+   "tags": [
+    "Cinéma",
+    "Pluie",
+    "Rendez-vous",
+    "Typique NY"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,4/5 sur Google (663 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://www.paristheaternyc.com"
+   ],
+   "_enrich": [
+    null,
+    "Cinéma indépendant",
+    null,
+    [
+     40.76376,
+     -73.97429
+    ]
+   ],
+   "category": "Cinéma",
+   "url": "https://www.paristheaternyc.com"
+  },
+  {
+   "id": "r405",
+   "name": "Film at Lincoln Center (festival et rétrospectives, Upper West Side)",
+   "zone": "Midtown",
+   "address": "144 W 65th St, New York, NY 10023 (Elinor Bunin Munroe Film Center) et Walter Reade Theater",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "Billets en ligne ; tarifs réduits pour les membres",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Billets en ligne sur filmlinc.org, à prendre tôt pendant le New York Film Festival.",
+   "hours": "Séances tous les jours (programme et horaires sur le site)",
+   "about": "La maison du New York Film Festival (fin septembre-octobre) et du festival Rendez-Vous with French Cinema.",
+   "tags": [
+    "Cinéma",
+    "Pluie",
+    "Festival",
+    "France"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,7/5 sur Google (266 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://www.filmlinc.org"
+   ],
+   "_enrich": [
+    null,
+    "Cinéma indépendant",
+    null,
+    [
+     40.77338,
+     -73.9836
+    ]
+   ],
+   "category": "Cinéma",
+   "url": "https://www.filmlinc.org"
+  },
+  {
+   "id": "r406",
+   "name": "Nitehawk Cinema Williamsburg (dîner pendant le film)",
+   "zone": "Brooklyn",
+   "address": "136 Metropolitan Ave, Brooklyn, NY 11249",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "Billet + repas et boissons commandés à la place",
+   "gf": "confirmer",
+   "gfLabel": "GF à confirmer",
+   "gfNote": "Carte servie en salle : demander les options sans gluten à la commande.",
+   "booking": "Billets en ligne sur nitehawkcinema.com, places numérotées.",
+   "hours": "Séances tous les jours (programme et horaires sur le site)",
+   "about": "Cinéma où l'on commande à manger et à boire depuis son siège pendant la séance.",
+   "tags": [
+    "Cinéma",
+    "Pluie",
+    "Entre amies",
+    "Brunch",
+    "Brooklyn"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,6/5 sur Google (2 032 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://nitehawkcinema.com"
+   ],
+   "_enrich": [
+    null,
+    "Cinéma indépendant",
+    null,
+    [
+     40.71597,
+     -73.96258
+    ]
+   ],
+   "category": "Cinéma",
+   "url": "https://nitehawkcinema.com"
+  },
+  {
+   "id": "r407",
+   "name": "Maysles Documentary Center (documentaires, Harlem)",
+   "zone": "Harlem & Bronx",
+   "address": "343 Malcolm X Blvd (Lenox Ave), New York, NY 10027",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "Billets à petit prix sur maysles.org",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Billets sur maysles.org ; petite salle.",
+   "hours": "Séances plusieurs soirs par semaine (programme sur maysles.org)",
+   "about": "Petit cinéma associatif consacré au documentaire, avec débats après les projections.",
+   "tags": [
+    "Cinéma",
+    "Pluie",
+    "Harlem",
+    "Rencontres",
+    "Dans le quartier"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,6/5 sur Google (56 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://maysles.org",
+    "https://www.timeout.com/newyork/movie-theaters/maysles-cinema"
+   ],
+   "_enrich": [
+    null,
+    "Cinéma indépendant",
+    null,
+    [
+     40.80943,
+     -73.9447
+    ]
+   ],
+   "category": "Cinéma",
+   "url": "https://maysles.org"
+  },
+  {
+   "id": "r408",
+   "name": "Museum of the Moving Image (musée du cinéma, Astoria)",
+   "zone": "Queens & Îles",
+   "address": "36-01 35th Ave, Astoria, Queens, NY 11106",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "Entrée gratuite le jeudi de 14h à 18h ; séances payantes à part",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Sans réservation pour le jeudi gratuit ; billets de séance en ligne.",
+   "hours": "Entrée gratuite le jeudi 14h-18h ; jours et heures d'ouverture sur movingimage.org",
+   "about": "Musée du cinéma, de la télévision et du jeu vidéo, avec deux salles de projection.",
+   "tags": [
+    "Cinéma",
+    "Musée",
+    "Pluie",
+    "Gratuit"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,6/5 sur Google (4 506 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://movingimage.org/visit/offers-discounts/"
+   ],
+   "_enrich": [
+    null,
+    "Musée & galerie",
+    null,
+    [
+     40.75635,
+     -73.92395
+    ]
+   ],
+   "category": "Cinéma",
+   "url": "https://movingimage.org"
+  },
+  {
+   "id": "r409",
+   "name": "Roxy Cinema (salle 35 mm sous le Roxy Hotel, Tribeca)",
+   "zone": "Downtown",
+   "address": "2 6th Ave (niveau inférieur du Roxy Hotel), New York, NY 10013",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "Billets en ligne",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Billets en ligne sur roxycinemanewyork.com.",
+   "hours": "Séances tous les jours (programme et horaires sur le site)",
+   "about": "Petite salle feutrée en sous-sol qui passe des classiques en 35 mm.",
+   "tags": [
+    "Cinéma",
+    "Pluie",
+    "Rendez-vous",
+    "Cocon"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,5/5 sur Google (252 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://www.roxycinemanewyork.com"
+   ],
+   "_enrich": [
+    null,
+    "Cinéma indépendant",
+    null,
+    [
+     40.71944,
+     -74.00492
+    ]
+   ],
+   "category": "Cinéma",
+   "url": "https://www.roxycinemanewyork.com"
+  },
+  {
+   "id": "r410",
+   "name": "Langroops (échange de langues gratuit chaque week-end)",
+   "zone": "Midtown",
+   "address": "Hiver : atrium du 590 Madison Ave (57th St) ; été : marches de la New York Public Library, Bryant Park",
+   "price": "🆓",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "Gratuit, participation suggérée de 1 $",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Inscription sur Meetup (groupe « New York Langroops Language Exchange »).",
+   "hours": "Chaque week-end (horaires et lieu de la saison sur Meetup)",
+   "about": "Grand échange de langues : une table par langue, la moitié du temps on pratique, l'autre on aide.",
+   "tags": [
+    "Rencontres",
+    "Gratuit",
+    "Langues",
+    "Seule",
+    "Week-end"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Meetup : rendez-vous hebdomadaires",
+   "toConfirm": true,
+   "rating": "Groupe Meetup actif, rendez-vous hebdomadaires annoncés (vérifié le 10 déc. 2026)",
+   "sources": [
+    "https://www.meetup.com/new-york-langroops-language-exchange/events/315752599/"
+   ],
+   "_enrich": [
+    null,
+    "Rencontres & amitiés",
+    null,
+    [
+     [
+      40.76214,
+      -73.97296,
+      "590 Madison (hiver)"
+     ],
+     [
+      40.75318,
+      -73.98222,
+      "NYPL, Bryant Park (été)"
+     ]
+    ]
+   ],
+   "category": "Rencontres",
+   "url": "https://www.meetup.com/new-york-langroops-language-exchange/"
+  },
+  {
+   "id": "r411",
+   "name": "Silent Book Club NYC (lire ensemble, en silence)",
+   "zone": "Harlem & Bronx",
+   "address": "Cafés et bibliothèques qui changent (Inwood, Brooklyn Public Library, Queens, Bronx)",
+   "price": "🆓",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "Gratuit ; on prend un café ou une pâtisserie sur place",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Inscription sur Meetup (groupe Silent Book Club NYC).",
+   "hours": "Plusieurs rendez-vous par semaine, surtout le week-end (calendrier sur Meetup)",
+   "about": "Club de lecture sans livre imposé : on présente son livre, puis on lit ensemble en silence.",
+   "tags": [
+    "Rencontres",
+    "Gratuit",
+    "Lecture",
+    "Cocon",
+    "Seule"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Meetup : groupe actif",
+   "toConfirm": true,
+   "rating": "Groupe de 7 338 membres, rendez-vous à venir les 12 et 13 déc. 2026 (Meetup, relevé le 10 déc.)",
+   "sources": [
+    "https://www.meetup.com/silentbookclubnyc/",
+    "https://silentbook.club"
+   ],
+   "_enrich": [
+    null,
+    "Rencontres & amitiés",
+    null,
+    null
+   ],
+   "category": "Rencontres",
+   "url": "https://www.meetup.com/silentbookclubnyc/"
+  },
+  {
+   "id": "r412",
+   "name": "New York Cares (bénévolat ponctuel, sans engagement)",
+   "zone": "Downtown",
+   "address": "Projets dans les cinq arrondissements (et en ligne)",
+   "price": "🆓",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "Gratuit",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Créer un compte sur newyorkcares.org, suivre l'orientation en ligne, puis choisir un projet.",
+   "hours": "Projets en semaine, le soir et le week-end (calendrier en ligne)",
+   "about": "La grande association de bénévolat de New York : on choisit un créneau, une fois, et on y va.",
+   "tags": [
+    "Rencontres",
+    "Gratuit",
+    "Bénévolat",
+    "Seule"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur le site officiel",
+   "toConfirm": false,
+   "rating": "Site consulté le 10 déc. 2026 : inscriptions ouvertes",
+   "sources": [
+    "https://newyorkcares.org/projects"
+   ],
+   "_enrich": [
+    null,
+    "Rencontres & amitiés",
+    null,
+    null
+   ],
+   "category": "Rencontres",
+   "url": "https://www.newyorkcares.org"
+  },
+  {
+   "id": "r413",
+   "name": "L'Alliance New York (ex-FIAF, culture francophone)",
+   "zone": "Midtown",
+   "address": "22 E 60th St, New York, NY 10022",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 2
+   },
+   "priceNote": "Beaucoup d'événements payants, certains gratuits ; tarifs réduits pour les membres",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Billets et inscriptions sur fiaf.org.",
+   "hours": "Programme d'événements en semaine et le week-end (site officiel)",
+   "about": "Le centre culturel francophone de New York : films, conférences, concerts, cours et bibliothèque.",
+   "tags": [
+    "Rencontres",
+    "France",
+    "Pluie",
+    "Cinéma"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,2/5 sur Google (111 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://fiaf.org"
+   ],
+   "_enrich": [
+    null,
+    "Rencontres & amitiés",
+    null,
+    [
+     40.76384,
+     -73.9703
+    ]
+   ],
+   "category": "Rencontres",
+   "url": "https://fiaf.org"
+  },
+  {
+   "id": "r414",
+   "name": "Magnet Theater (cours d'impro pour débutants)",
+   "zone": "Midtown",
+   "address": "254 W 29th St, New York, NY 10001",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 3
+   },
+   "priceNote": "Spectacles à petit prix ; cours d'initiation payants (prix sur le site)",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Inscription aux cours et billets sur magnettheater.com.",
+   "hours": "Spectacles tous les soirs ; cours en semaine et le week-end",
+   "about": "Théâtre d'improvisation de Chelsea, réputé pour ses cours de débutants où l'on se fait des amis.",
+   "tags": [
+    "Rencontres",
+    "Cours",
+    "Rire",
+    "Soirée"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,7/5 sur Google (424 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://magnettheater.com",
+    "https://timeleft.com/blog/how-to-make-friends-in-nyc/"
+   ],
+   "_enrich": [
+    null,
+    "Rencontres & amitiés",
+    null,
+    [
+     40.74873,
+     -73.99542
+    ]
+   ],
+   "category": "Rencontres",
+   "url": "https://magnettheater.com"
+  },
+  {
+   "id": "r415",
+   "name": "Timeleft (dîners entre inconnus, dont dîners entre femmes)",
+   "zone": "Downtown",
+   "address": "Restaurants différents chaque semaine (adresse révélée la veille)",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "Abonnement à l'appli + repas à sa charge",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "S'inscrire sur l'appli Timeleft, répondre au questionnaire de personnalité, choisir une date.",
+   "hours": "Dîners le mercredi soir surtout ; cafés, verres et balades certains jours",
+   "about": "Appli qui réunit 4 à 6 inconnus selon leur personnalité autour d'un dîner, avec des dîners réservés aux femmes.",
+   "tags": [
+    "Rencontres",
+    "Dîner",
+    "Seule",
+    "Entre amies"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur le site officiel",
+   "toConfirm": false,
+   "rating": "Service actif à New York (site officiel consulté le 10 déc. 2026)",
+   "sources": [
+    "https://timeleft.com/blog/how-to-make-friends-in-nyc/"
+   ],
+   "_enrich": [
+    null,
+    "Rencontres & amitiés",
+    null,
+    null
+   ],
+   "category": "Rencontres",
+   "url": "https://timeleft.com",
+   "auditNote": "Service commercial (source : son propre blog) : vérifier le prix de l'abonnement avant de s'inscrire."
+  },
+  {
+   "id": "r416",
+   "name": "Dia Beacon et le village de Beacon (art contemporain sur l'Hudson)",
+   "zone": "Hors de New York",
+   "address": "3 Beekman St, Beacon, NY 12508 (8 à 10 min à pied de la gare de Beacon)",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "Musée 25 $ (étudiants 12 $) + train Metro-North",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Train Metro-North ligne Hudson depuis Grand Central ou Harlem-125th St ; billets sur l'appli TrainTime.",
+   "hours": "Ven-lun 10h-16h (dernière entrée 15h30) ; fermé mar-jeu",
+   "about": "Immense musée d'art contemporain dans une ancienne imprimerie, à 1 h 30 de train, puis la Main Street de Beacon.",
+   "tags": [
+    "Escapade train",
+    "Musée",
+    "Pluie",
+    "Week-end"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,5/5 sur Google (3 407 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://www.diaart.org/visit/visit-our-locations-sites/dia-beacon-beacon-united-states/page/1"
+   ],
+   "_enrich": [
+    null,
+    "Escapade en train",
+    null,
+    [
+     41.50008,
+     -73.98257
+    ]
+   ],
+   "category": "Escapades d'un jour",
+   "url": "https://www.diaart.org/visit/visit-our-locations-sites/dia-beacon-beacon-united-states"
+  },
+  {
+   "id": "r417",
+   "name": "Storm King Art Center (sculptures géantes dans la nature)",
+   "zone": "Hors de New York",
+   "address": "1 Museum Rd, New Windsor, NY 12553",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 3
+   },
+   "priceNote": "Billet d'entrée ; formule bus + entrée vendue par Coach USA",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Billets horodatés sur stormking.org ; ou forfait bus + entrée Coach USA depuis Port Authority.",
+   "hours": "Saisonnier : fermé l'hiver, réouverture le 31 mars 2027 (site officiel)",
+   "about": "Parc de sculptures monumentales sur 200 hectares de collines, à une heure et demie de Manhattan.",
+   "tags": [
+    "Escapade train",
+    "Nature",
+    "Art",
+    "Pique-nique"
+   ],
+   "seasons": [
+    "Printemps",
+    "Été",
+    "Automne"
+   ],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps et stormking.org : fermé pour la saison",
+   "toConfirm": false,
+   "rating": "4,7/5 sur Google (5 281 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://stormking.org/plan-your-visit"
+   ],
+   "_enrich": [
+    null,
+    "Escapade en train",
+    null,
+    [
+     41.42339,
+     -74.06228
+    ]
+   ],
+   "category": "Escapades d'un jour",
+   "url": "https://stormking.org"
+  },
+  {
+   "id": "r418",
+   "name": "Sleepy Hollow et Tarrytown (légende, manoirs et Hudson)",
+   "zone": "Hors de New York",
+   "address": "Gare Metro-North de Tarrytown, puis Philipsburg Manor, 381 N Broadway, Sleepy Hollow, NY 10591",
+   "price": "🆓 / $$",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 2
+   },
+   "priceNote": "Village et cimetière gratuits ; manoirs payants ; train Metro-North",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Train Metro-North ligne Hudson jusqu'à Tarrytown (environ 1 h) ; manoirs sur réservation (hudsonvalley.org).",
+   "hours": "Manoirs selon saison ; village et cimetière accessibles en journée",
+   "about": "Le village de la légende du Cavalier sans tête : cimetière, vieille église hollandaise de 1699 et manoirs sur l'Hudson.",
+   "tags": [
+    "Escapade train",
+    "Halloween",
+    "Nature",
+    "Histoire"
+   ],
+   "seasons": [
+    "Automne"
+   ],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "Philipsburg Manor : 4,4/5 sur Google (478 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://away.mta.info/articles/have-you-been-tarrytown-sleepy-hollow-visitor-guide-metro-north-westchester-hudson-valley"
+   ],
+   "_enrich": [
+    null,
+    "Escapade en train",
+    null,
+    [
+     41.08791,
+     -73.86272
+    ]
+   ],
+   "category": "Escapades d'un jour",
+   "url": "https://www.hudsonvalley.org"
+  },
+  {
+   "id": "r419",
+   "name": "Carte IDNYC (gratuite : adhésions offertes aux musées)",
+   "zone": "Downtown",
+   "address": "Centres d'inscription dans les cinq arrondissements (sur rendez-vous ou certains jours sans rendez-vous)",
+   "price": "🆓",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "Carte gratuite ; adhésions d'un an offertes",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Rendez-vous sur nyc.gov/idnyc ou au 311 ; prévoir les justificatifs d'identité et de domicile.",
+   "hours": "Sans rendez-vous : mardi East New York, mercredi Bronx, jeudi Union Square, vendredi Queens Central Library",
+   "about": "La carte d'identité municipale gratuite qui ouvre des adhésions d'un an à plus de 30 institutions culturelles.",
+   "tags": [
+    "Gratuit",
+    "Bon plan",
+    "Musée",
+    "Typique NY"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur nyc.gov",
+   "toConfirm": false,
+   "rating": "Conditions relevées sur nyc.gov le 10 déc. 2026",
+   "sources": [
+    "https://www.nyc.gov/site/idnyc/benefits/museums-and-cultural-institutions.page",
+    "https://documentedny.com/2026/06/26/idnyc-card-what-is-how-to-apply-and-its-benefits/"
+   ],
+   "_enrich": [
+    null,
+    "Carte & bon plan",
+    null,
+    null
+   ],
+   "category": "Musées & Art",
+   "url": "https://www.nyc.gov/site/idnyc/index.page"
   }
  ],
  "patches": {
@@ -2703,6 +3533,11 @@
   },
   "r104": {
    "tags_add": []
+  },
+  "r080": {
+   "category": "Escapades d'un jour",
+   "zone": "Hors de New York",
+   "placeType": "Escapade en train"
   }
  }
 }
