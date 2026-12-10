@@ -8,7 +8,7 @@
    Le carnet personnel (localStorage / IndexedDB) n'est jamais touché ici.
    Incrémenter VERSION à chaque publication.
    ========================================================================== */
-const VERSION = "v2.16.3";
+const VERSION = "v2.18.1";
 const CACHE = `iloveny-${VERSION}`;
 const NETWORK_TIMEOUT_MS = 3500;
 
@@ -18,6 +18,7 @@ const SHELL = [
   "css/fonts.css", "css/leaflet.css",
   "icons/icon-192.png", "icons/icon-512.png", "icons/apple-touch-icon.png",
   "paroles.html", "js/paroles-frame.js",
+  "guide.html", "css/guide.css", "js/guide.js", "js/vendor/leaflet.js",
   "data/places.js", "data/quotes.js", "data/moods.js", "data/walks.js", "data/events.js", "data/rituals.js", "data/english.js", "data/visite.js",
   "img/yoga/yoga-somatique.webp", "img/yoga/yoga-doux.webp", "img/yoga/yoga-yin.webp",
   "img/yoga/yoga-maison.webp", "img/yoga/yoga-vinyasa.webp", "img/yoga/yoga-visage.webp",

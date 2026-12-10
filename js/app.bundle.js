@@ -544,7 +544,7 @@
           break;
       }
       if (q) {
-        const hay = norm([p.name, p.zone, p.category, (p.services || []).join(" "), p.cuisine, p.placeType, p.address, p.about, p.desc, (p.tags || []).join(" "), mine?.note].join(" "));
+        const hay = norm([p.name, p.zone, p.category, (p.services || []).join(" "), p.cuisine, p.placeType, p.address, p.about, p.desc, (p.tags || []).join(" "), (p.plan || []).join(" "), mine?.note].join(" "));
         if (!q.split(/\s+/).every((w) => hay.includes(w))) return false;
       }
       return true;
@@ -10505,7 +10505,10 @@
     });
     requestAnimationFrame(() => {
       big.invalidateSize();
-      if (pts.length) big.fitBounds(pts, { padding: [28, 28], maxZoom: 16 });
+      const onlyTrips = list2.every((p) => p.zone === "Hors de New York");
+      const near2 = pts.filter(([lat, lng]) => lat >= 40.49 && lat <= 41.55 && lng >= -74.27 && lng <= -73.7);
+      const fit = onlyTrips || !near2.length ? pts : near2;
+      if (fit.length) big.fitBounds(fit, { padding: [28, 28], maxZoom: 16 });
       else big.setView(HOME, 14);
     });
     return pts.length;
@@ -11174,6 +11177,7 @@
       <div class="facts">
         ${fact2("En bref", [p.desc ? esc(p.about) : "", brief].filter(Boolean).join("<br>"))}
         ${fact2("Format et niveau", esc(p.format || ""))}
+        ${Array.isArray(p.plan) && p.plan.length ? fact2("Au programme", `<ul class="fact__list">${p.plan.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>`) : ""}
         ${fact2("Adresse", esc(p.address) + (minutes(p) != null ? `<br><span class="hint">\u2248 ${minutes(p)} min \xE0 pied de la station 103 St (ligne 6)</span>` : "") + (p.trip && !(minutes(p) != null && /^≈?\s*\d+ min à pied$/.test(p.trip)) ? `<div class="hint">Depuis 103 St : ${bullets(p.trip)}</div>` : ""), p.isEdited ? "fact--edited" : "")}
         ${fact2("On y vient pour", esc((p.services || []).join(" \xB7 ")))}
         ${fact2("Horaires", bullets(p.hours) + openLine(p))}
@@ -11887,7 +11891,9 @@ Ce qui n'y figure pas sera perdu.`)) return;
         <li><strong>Dans une rubrique</strong> : la rang\xE9e de boutons en haut m\xE8ne aux autres rubriques ; \xAB \u2190 Accueil \xBB ram\xE8ne \xE0 l'accueil.</li>
         <li><strong>Chercher</strong> : une seule recherche pour tout (adresses, balades, \xE9v\xE9nements, cartes d'anglais), avec des filtres \xAB Plan pluie \xBB, \xAB Ouvert maintenant \xBB, \xAB Gratuit \xBB.</li>
         <li><strong>Balades</strong> : d\xE9part en m\xE9tro, \xE9tapes dans l'ordre, une pause sans gluten et un caf\xE9 sur le trajet. Quand c'est le m\xEAme endroit, il n'appara\xEEt qu'une fois.</li>
+        <li><strong>Escapades d'un \xE0 trois jours</strong> : le filtre \xAB Type de lieu \xBB trie par dur\xE9e ; chaque fiche donne le trajet depuis 103 St, le budget, quoi r\xE9server et la liste \xAB Au programme \xBB.</li>
         <li><strong>Agenda</strong> : les \xE9v\xE9nements de l'ann\xE9e, mois par mois.</li>
+        <li><strong>Amis de passage</strong> : rubrique \xAB Dix jours \xE0 New York \xBB \u203A \xAB Envoyer le guide \xBB. Ils re\xE7oivent un lien vers une page en fran\xE7ais et en anglais (adresses, horaires, r\xE9servations, cartes), sans rien \xE0 installer.</li>
         <li><strong>Yoga</strong> : des s\xE9ances class\xE9es par style.</li>
         <li><strong>Mon Carnet</strong> : vos lieux faits, notes, photos, souvenirs et la sauvegarde.</li>
       </ul>
@@ -12552,8 +12558,28 @@ Ce qui n'y figure pas sera perdu.`)) return;
     return e ? `<button class="pick" data-event="${esc(e.id)}"><span class="pick__name">${esc(e.name)}</span><span class="pick__meta">Agenda \xB7 ${esc(e.kind)}</span></button>` : "";
   };
   var picks = (it) => [...(it.walks || []).map(walkPick), ...(it.places || []).map(placePick), ...(it.events || []).map(eventPick)].join("");
+  var GUIDE_URL = () => new URL("guide.html", location.href).href;
+  var guideBox = () => `
+    <div class="visit-card visit-guide">
+      <h3 class="visit-card__title">Le guide \xE0 envoyer aux amis</h3>
+      <p>Une page en fran\xE7ais et en anglais, \xE0 ouvrir sur n'importe quel t\xE9l\xE9phone, sans rien installer :</p>
+      <ul>
+        <li>chaque jour, les \xE9tapes dans l'ordre avec une heure conseill\xE9e ;</li>
+        <li>pour chaque lieu : adresse, horaires, prix, r\xE9servation, heures \xE0 \xE9viter ;</li>
+        <li>un bouton \xAB Itin\xE9raire \xBB vers Google Maps et une carte par jour ;</li>
+        <li>en t\xEAte, tout ce qu'il faut r\xE9server avant de partir.</li>
+      </ul>
+      <div class="btn-row">
+        <button class="btn btn--primary btn--small" data-guide-share>Envoyer le guide</button>
+        <a class="btn btn--ghost btn--small" href="guide.html" target="_blank" rel="noopener">Ouvrir le guide</a>
+      </div>
+    </div>`;
+  document.addEventListener("click", (e) => {
+    if (!e.target.closest("[data-guide-share]")) return;
+    shareText({ title: "New York en 10 jours \xB7 New York in 10 days", text: "Le guide pratique pour votre s\xE9jour (fran\xE7ais / English) :", url: GUIDE_URL() });
+  });
   function programme(v) {
-    return `<ol class="visit-days">${v.programme.map((d) => `
+    return `${guideBox()}<ol class="visit-days">${v.programme.map((d) => `
     <li class="visit-card">
       <span class="kicker">Jour ${d.day}</span>
       <h3 class="visit-card__title">${esc(d.title)}</h3>
@@ -12695,9 +12721,9 @@ Ce qui n'y figure pas sera perdu.`)) return;
     {
       id: "escapades",
       fam: "decouvrir",
-      title: "Escapades d'un jour",
-      lede: "Un train le matin, la vall\xE9e de l'Hudson ou l'art en pleine nature, retour le soir.",
-      groups: ["season", "status"],
+      title: "Escapades d'un \xE0 trois jours",
+      lede: "Sans voiture, en train ou en bus : la vall\xE9e de l'Hudson pour une journ\xE9e, la mer ou la montagne pour un week-end, Philadelphie, Washington ou Boston en trois jours. Chaque fiche donne le trajet depuis 103 St, le budget, quoi faire et quoi r\xE9server.",
+      groups: ["placeType", "season", "status"],
       match: (p) => cat(p, "Escapades d'un jour")
     },
     { id: "fetes", fam: "decouvrir", title: "F\xEAtes & rituels", lede: "Les f\xEAtes que vivent les Am\xE9ricains, et comment les New-Yorkais les c\xE9l\xE8brent.", rituals: true },

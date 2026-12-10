@@ -22,6 +22,7 @@ SHELTER_BY_TYPE = {
     "Balade & itinéraire": "dehors", "Parc & jardin": "dehors", "Plage": "dehors",
     "Central Park": "dehors", "Pique-nique": "dehors",
     "Spa & piscine": "mixte", "Escapade en train": "mixte",
+    "Escapade d'un jour": "mixte", "Escapade de deux jours": "mixte", "Escapade de trois jours": "mixte",
     "Activité en plein air": "dehors",
     "Basket de rue": "dehors", "Match de baseball": "dehors", "Bon plan cinéma": None, "Appli bon plan": None,
     "Rencontres & amitiés": None, "Carte & bon plan": None,

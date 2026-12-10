@@ -209,7 +209,12 @@ export function renderMapView(el, list, onOpen) {
   });
   requestAnimationFrame(() => {
     big.invalidateSize();
-    if (pts.length) big.fitBounds(pts, { padding: [28, 28], maxZoom: 16 }); else big.setView(HOME, 14);
+    // Les escapades lointaines (Washington, Boston…) ne doivent pas dézoomer toute la carte :
+    // on cadre sur New York et la vallée de l'Hudson, sauf si la liste ne contient que des escapades.
+    const onlyTrips = list.every((p) => p.zone === "Hors de New York");
+    const near = pts.filter(([lat, lng]) => lat >= 40.49 && lat <= 41.55 && lng >= -74.27 && lng <= -73.70);
+    const fit = onlyTrips || !near.length ? pts : near;
+    if (fit.length) big.fitBounds(fit, { padding: [28, 28], maxZoom: 16 }); else big.setView(HOME, 14);
   });
   return pts.length;
 }
