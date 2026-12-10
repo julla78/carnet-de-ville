@@ -53,9 +53,9 @@ function baseMap(el, opts = {}) {
 const ZONE_STYLE = { color: "#C0392B", weight: 1.5, dashArray: "4 4", fillColor: "#E74C3C", fillOpacity: 0.16, interactive: true };
 function drawZones(map) {
   const tip = (title, why) => `<strong>⚠️ ${esc(title)}</strong><br>À éviter le soir et la nuit.<br><span class="hint">${esc(why)}</span>`;
-  for (const [lat, lng, r, n] of CIRCLES) {
+  for (const [lat, lng, r, n, where] of CIRCLES) {
     L.circle([lat, lng], { ...ZONE_STYLE, radius: r })
-      .addTo(map).bindPopup(tip("Zone à éviter", `${n} fusillades à moins de ${r} m (NYPD, ${ZONES_PERIOD}).`));
+      .addTo(map).bindPopup(tip(where, `${n} fusillades à moins de ${r} m (NYPD, ${ZONES_PERIOD}).`));
   }
   for (const a of AREAS) {
     const shape = a.poly ? L.polygon(a.poly, ZONE_STYLE) : L.polyline(a.line, { ...ZONE_STYLE, weight: 12, opacity: 0.45 });
