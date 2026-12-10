@@ -25,6 +25,8 @@ SHELTER_BY_TYPE = {
     "Activité en plein air": "dehors",
     "Basket de rue": "dehors", "Match de baseball": "dehors", "Bon plan cinéma": None, "Appli bon plan": None,
     "Rencontres & amitiés": None, "Carte & bon plan": None,
+    "Point de vue": "mixte", "Quartier & rue": "dehors", "Monument": "mixte", "Université": "mixte",
+    "Marché fermier": "dehors", "Marché couvert": "abri", "Comédie musicale": "abri", "Lieu de culte": "abri",
 }
 SHELTER_BY_ID = {
     "r065": "mixte",   # TKTS : guichet en plein air à Times Square

@@ -20,6 +20,7 @@ export const FAMILIES = [
   { id: "decouvrir", title: "Découvrir", color: "jade" },
   { id: "vivre", title: "Vivre ici", color: "marigold" },
   { id: "soin", title: "Prendre soin de moi", color: "indigo" },
+  { id: "visite", title: "Faire visiter New York", color: "papaya", note: "Pour les amis de passage : les incontournables des touristes, à part de tes rubriques." },
 ];
 
 export const RUBRIQUES = [
@@ -47,7 +48,7 @@ export const RUBRIQUES = [
   { id: "quartier", fam: "vivre", title: "Près de chez moi", lede: "Le quotidien autour de 103 St.",
     groups: FOOD, match: (p) => p.zone === "East Harlem & UES (103 St)" },
   { id: "courses", fam: "vivre", title: "Courses & marchés", lede: "Supermarchés (classiques, pas chers, bio), pharmacies, épiceries du monde et marchés.",
-    groups: ["placeType", "zone", "status"], match: (p) => cat(p, "Courses & Monde") || type(p, "Marché & épicerie", "Épicerie fine", "Supermarché") },
+    groups: ["placeType", "zone", "status"], match: (p) => cat(p, "Courses & Monde") || type(p, "Marché & épicerie", "Épicerie fine", "Supermarché", "Marché fermier", "Marché couvert") },
   { id: "anglais", fam: "vivre", title: "Anglais", lede: "Flashcards B2 à C2 : phrasal verbs, idioms, proverbes et collocations, en situation à New York.", english: true },
   { id: "travailler", fam: "vivre", title: "Travailler dehors", lede: "Cafés et bibliothèques où poser l'ordinateur : wifi, prises, calme.",
     groups: ["placeType", "zone", "status"], match: (p) => cat(p, "Travailler") || has(p, "Travailler") },
@@ -61,6 +62,17 @@ export const RUBRIQUES = [
     groups: PLACES, match: (p) => cat(p, "Cours & Ateliers") || type(p, "Corps & féminisme", "Histoire des femmes") },
   { id: "shopping", fam: "soin", title: "Shopping", lede: "Friperies, librairies, papeteries, cadeaux, grands magasins, déco et cuisine à petits prix.",
     groups: PLACES, match: (p) => cat(p, "Librairies, Papeterie & Cadeaux") || type(p, "Friperie & vintage", "Déguisements", "Marché aux puces", "Grand magasin", "Déco & maison", "Ustensiles de cuisine") },
+  /* ---- Faire visiter New York : pour les amis de passage (tools/visite.json) ---- */
+  { id: "dix-jours", fam: "visite", title: "Dix jours à New York", lede: "Un programme type pour des amis qui découvrent la ville : un quartier par jour, ce qu'il faut réserver et quand éviter la foule.", visite: "programme" },
+  { id: "monuments", fam: "visite", title: "Monuments & incontournables", lede: "Gratte-ciel, observatoires, ponts, musées, cathédrales et universités : prix, réservations et heures creuses.",
+    groups: ["placeType", "zone", "status"], match: (p) => has(p, "Incontournable") && !type(p, "Comédie musicale", "Marché fermier", "Marché couvert", "Marché & épicerie") },
+  { id: "quartiers", fam: "visite", title: "Quartiers à voir", lede: "Tous les quartiers à montrer en dix jours, d'après Lonely Planet et le Routard, avec les balades et les adresses du guide.", visite: "quartiers" },
+  { id: "balades-archi", fam: "visite", title: "Balades architecturales", lede: "", visite: "archi" },
+  { id: "comedies-musicales", fam: "visite", title: "Comédies musicales", lede: "Les grands classiques de Broadway à l'affiche (décembre 2026) : lesquelles réserver longtemps avant, lesquelles tenter au TKTS ou en loterie.",
+    groups: ["status"], match: (p) => type(p, "Comédie musicale") },
+  { id: "saisons", fam: "visite", title: "Au fil des saisons", lede: "Ce qu'on fait à New York selon la saison du séjour : cinéma en plein air l'été, sapins l'hiver, feuillages l'automne, cerisiers au printemps.", visite: "saisons" },
+  { id: "marches", fam: "visite", title: "Marchés fermiers", lede: "Les Greenmarkets de GrowNYC (fruits, légumes, fromages des fermes de la région) et les marchés couverts, jour par jour.",
+    groups: ["zone", "season", "status"], match: (p) => type(p, "Marché fermier", "Marché couvert") || p.id === "r011" },
 ];
 
 export const rubrique = (id) => RUBRIQUES.find((r) => r.id === id);
@@ -72,7 +84,7 @@ export function renderGrid() {
       <h2 class="visually-hidden" id="rubgrid-title">Rubriques</h2>
       ${FAMILIES.map((f) => `
         <div class="rubgrid__fam rubgrid__fam--${f.color}">
-          <h3 class="rubgrid__title">${esc(f.title)}</h3>
+          <h3 class="rubgrid__title">${esc(f.title)}</h3>${f.note ? `<p class="rubgrid__note">${esc(f.note)}</p>` : ""}
           <div class="rubgrid__tiles">
             ${RUBRIQUES.filter((r) => r.fam === f.id).map((r) => `<a class="rubtile" href="#r-${r.id}" data-rub="${r.id}">${esc(r.title)}</a>`).join("")}
           </div>

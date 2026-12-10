@@ -602,3 +602,23 @@ body::before{height:calc(6px + var(--safe-top));border-radius:0 0 12px 12px}
 .en-day__more summary{cursor:pointer;font-weight:600;color:var(--jade);margin:4px 0 8px}
 .en-day__foot{display:flex;gap:12px;align-items:center;justify-content:space-between;margin-top:6px}
 .en-day__foot a{color:var(--jade);font-weight:600}
+
+/* ---------- Faire visiter New York (v2.14) : famille à part, pour les amis de passage ---------- */
+.rubgrid__fam--papaya{--c:#0B5C8C;margin-top:10px;padding-top:14px;border-top:2px dashed rgba(11,92,140,.35)}
+.rubgrid__note{margin:-2px 0 8px;font:500 .8rem/1.35 var(--sans);color:var(--ink-soft)}
+.visit-days{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.visit-card{background:var(--surface);border-radius:18px;padding:14px 16px;box-shadow:0 2px 8px rgba(0,0,0,.06);border-left:6px solid #0B5C8C;margin:0 0 12px}
+.visit-card__title{font:700 1.02rem/1.25 var(--sans);margin:2px 0 8px}
+.visit-card p{margin:0 0 8px}
+.visit-day{display:grid;grid-template-columns:auto 1fr;gap:4px 10px;margin:0 0 8px}
+.visit-day dt{font-weight:700;color:#0B5C8C}
+.visit-day dd{margin:0}
+.visit-tip{background:#E6F1F8;border-radius:12px;padding:8px 10px;font-size:.9rem}
+.visit-tip::before{content:"Conseil · ";font-weight:700}
+.visit-more summary{cursor:pointer;font-weight:700;color:#0B5C8C;padding:4px 0}
+.visit-more .pick,.visit-season .pick,.visit-list .pick{margin:6px 0 0;width:100%}
+.visit-see{margin:0 0 8px;padding-left:20px}
+.visit-season{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.visit-season>li>span{display:block;font-weight:600}
+.visit-borough{font:700 .8rem/1.2 var(--sans);text-transform:uppercase;letter-spacing:.04em;color:#0B5C8C;margin:18px 0 8px}
+.visit-list{display:grid;gap:6px}

@@ -21,6 +21,7 @@ import { renderNews, bindNews } from "./news.js";
 import { openEvent, renderAgendaPage, bindAgendaPage } from "./agenda.js";
 import { isOpenNow } from "./hours.js";
 import { renderEnglish, bindEnglish, renderDayCard, searchCards, focusCard } from "./anglais.js";
+import { renderVisite } from "./visite.js";
 import { RUBRIQUES, rubrique, renderGrid, renderRubStrip, revealCurrent, renderRituals, ritualSheet } from "./rubriques.js";
 
 const ALL_GROUPS = ["service", "gf", "cuisine", "placeType", "walk", "zone", "category", "season", "status"];
@@ -66,6 +67,11 @@ function render(route = current) {
     const draw = () => { main.innerHTML = `${renderRubStrip(cfg.id)}${renderEnglish()}`; revealCurrent(main); };
     draw();
     bindEnglish(main, draw);
+    return;
+  }
+  if (cfg.visite) {
+    main.innerHTML = `${renderRubStrip(cfg.id)}<h2 class="section-title">${esc(cfg.title)}</h2>${cfg.lede ? `<p class="lede">${esc(cfg.lede)}</p>` : ""}${renderVisite(cfg.visite)}`;
+    revealCurrent(main);
     return;
   }
   main.innerHTML = `
@@ -169,7 +175,7 @@ main.addEventListener("click", (e) => {
   if (t.dataset.ritual) return openRitual(t.dataset.ritual);
   if (t.dataset.enOpen) { focusCard(t.dataset.enOpen); return go("r-anglais"); }
   if (t.dataset.walkOpen) return openWalk(t.dataset.walkOpen, (id) => openDetail(id, onChange));
-  if (t.dataset.event && current === "chercher") return openEvent(t.dataset.event);
+  if (t.dataset.event && (current === "chercher" || cfg?.visite)) return openEvent(t.dataset.event);
   if (t.dataset.action === "add-place") return openForm(null, (id) => { onChange(); if (id) openDetail(id, onChange); });
   if (handleWalkClick(t, () => { document.getElementById("walks-zone").innerHTML = renderWalks(); }, (id) => openDetail(id, onChange))) return;
   if (!cfg?.match) return;

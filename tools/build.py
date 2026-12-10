@@ -79,11 +79,31 @@ def build_rituals():
     print(f"data/rituals.json : {len(out)} fêtes et rituels")
 build_rituals()
 
+# Rubriques « Faire visiter New York » (tools/visite.json) -> data/visite.json, références vérifiées.
+def build_visite():
+    root = pathlib.Path(__file__).resolve().parent.parent
+    v = json.loads((root / "tools" / "visite.json").read_text(encoding="utf-8"))
+    ev = {e["id"] for e in json.loads((root / "data" / "events.json").read_text(encoding="utf-8"))["events"]}
+    pl = {p["id"] for p in json.loads((root / "data" / "places.json").read_text(encoding="utf-8"))["places"]}
+    wk = {w["id"] for w in json.loads((root / "data" / "walks.json").read_text(encoding="utf-8"))["walks"]}
+    items = v["programme"] + v["quartiers"] + [i for s in v["saisons"] for i in s["items"]]
+    for it in items:
+        for x in it.get("places", []): assert x in pl, ("visite", x)
+        for x in it.get("walks", []): assert x in wk, ("visite", x)
+        for x in it.get("events", []): assert x in ev, ("visite", x)
+    for q in v["quartiers"]:
+        for s in q["src"]: assert s in v["sources"], ("visite", s)
+    for x in v["archi"]: assert x in wk, ("visite archi", x)
+    out = {k: val for k, val in v.items() if k != "_doc"}
+    (root / "data" / "visite.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"data/visite.json : {len(v['quartiers'])} quartiers, {len(v['programme'])} jours")
+build_visite()
+
 import english
 english.main()  # cartes de la rubrique « Anglais » (tools/english.txt)
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-for name in ("places", "quotes", "moods", "walks", "events", "rituals", "english"):
+for name in ("places", "quotes", "moods", "walks", "events", "rituals", "english", "visite"):
     data = json.loads((ROOT / "data" / f"{name}.json").read_text(encoding="utf-8"))
     js = ("/* Fichier généré par tools/build.py à partir de data/%s.json : ne pas modifier à la main. */\n"
           "window.ILNY_DATA = window.ILNY_DATA || {};\nwindow.ILNY_DATA.%s = %s;\n"

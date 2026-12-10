@@ -245,13 +245,13 @@
   }
 
   // js/data.js
-  var ref = { places: [], quotes: [], moods: [], walks: [], events: [], rituals: [], english: [] };
+  var ref = { places: [], quotes: [], moods: [], walks: [], events: [], rituals: [], english: [], visite: null };
   async function loadReference() {
     const get2 = (name) => window.ILNY_DATA?.[name] ? Promise.resolve(window.ILNY_DATA[name]) : fetch(`data/${name}.json`, { cache: "no-cache" }).then((r) => {
       if (!r.ok) throw new Error(name);
       return r.json();
     });
-    const [places, quotes, moods, walks, events2, rituals2, english] = await Promise.all([get2("places"), get2("quotes"), get2("moods"), get2("walks").catch(() => ({ walks: [] })), get2("events").catch(() => ({ events: [] })), get2("rituals").catch(() => ({ rituals: [] })), get2("english").catch(() => ({ english: [] }))]);
+    const [places, quotes, moods, walks, events2, rituals2, english, visite] = await Promise.all([get2("places"), get2("quotes"), get2("moods"), get2("walks").catch(() => ({ walks: [] })), get2("events").catch(() => ({ events: [] })), get2("rituals").catch(() => ({ rituals: [] })), get2("english").catch(() => ({ english: [] })), get2("visite").catch(() => null)]);
     ref.places = places.places;
     ref.quotes = quotes.quotes;
     ref.moods = moods.moods;
@@ -260,6 +260,7 @@
     ref.events = events2.events;
     ref.rituals = rituals2.rituals;
     ref.english = english.english;
+    ref.visite = visite;
   }
   var ZONES = ["East Harlem & UES (103 St)", "Harlem & Bronx", "Midtown", "Downtown", "Brooklyn", "Queens & \xCEles", "Hors de New York"];
   var CATEGORIES = [
@@ -278,7 +279,8 @@
     "Rencontres",
     "Escapades d'un jour",
     "Sport",
-    "Beaut\xE9"
+    "Beaut\xE9",
+    "Monuments & Visites"
   ];
   var SEASONS = ["Printemps", "\xC9t\xE9", "Automne", "Hiver"];
   var SERVICES = ["Brunch", "Caf\xE9", "Resto", "Bar"];
@@ -1104,7 +1106,7 @@
       if (!this.listens(type2, propagate)) {
         return this;
       }
-      var event = extend({}, data, {
+      var event2 = extend({}, data, {
         type: type2,
         target: this,
         sourceTarget: data && data.sourceTarget || this
@@ -1119,13 +1121,13 @@
             if (l.once) {
               this.off(type2, fn, l.ctx);
             }
-            fn.call(l.ctx || this, event);
+            fn.call(l.ctx || this, event2);
           }
           this._firingCount--;
         }
       }
       if (propagate) {
-        this._propagateEvent(event);
+        this._propagateEvent(event2);
       }
       return this;
     },
@@ -2114,13 +2116,13 @@
     }
     _handlePointer(handler, e);
   }
-  function makeDblclick(event) {
+  function makeDblclick(event2) {
     var newEvent = {}, prop, i;
-    for (i in event) {
-      prop = event[i];
-      newEvent[i] = prop && prop.bind ? prop.bind(event) : prop;
+    for (i in event2) {
+      prop = event2[i];
+      newEvent[i] = prop && prop.bind ? prop.bind(event2) : prop;
     }
-    event = newEvent;
+    event2 = newEvent;
     newEvent.type = "dblclick";
     newEvent.detail = 2;
     newEvent.isTrusted = false;
@@ -10368,16 +10370,16 @@
     return pts.length;
   }
   var walkM;
-  function walkMap(el, walk2) {
+  function walkMap(el, walk3) {
     if (!el) return;
     if (walkM) {
       walkM.remove();
       walkM = null;
     }
     walkM = baseMap(el, { dragging: !Browser.mobile, tap: false });
-    const pts = walk2.stops.map((s) => [s.lat, s.lng]);
+    const pts = walk3.stops.map((s) => [s.lat, s.lng]);
     polyline(pts, { color: "#B3135F", weight: 4, dashArray: "2 8", lineCap: "round" }).addTo(walkM);
-    walk2.stops.forEach((s, i) => {
+    walk3.stops.forEach((s, i) => {
       marker([s.lat, s.lng], {
         icon: divIcon({ className: "pin", html: `<span class="pin__num">${i + 1}</span>`, iconSize: [28, 28], iconAnchor: [14, 14] }),
         keyboard: false
@@ -10730,19 +10732,19 @@
     const wide = pool2.length >= 3 ? pool2 : allPlaces().filter((p) => !SKIP.has(p.placeType) && p.pins?.length && minPrice(p) <= Number(answers.budget) && order[timeNeeded(p)] <= order[answers.time]);
     const fresh = shuffle(wide.filter((p) => !done(p)));
     const seen = shuffle(wide.filter(done));
-    const picks = [];
+    const picks2 = [];
     const types = /* @__PURE__ */ new Set();
     for (const p of [...fresh, ...seen]) {
-      if (picks.length === 3) break;
-      if (types.has(p.placeType) && picks.length < 2) continue;
-      picks.push(p);
+      if (picks2.length === 3) break;
+      if (types.has(p.placeType) && picks2.length < 2) continue;
+      picks2.push(p);
       types.add(p.placeType);
     }
     openSheet2(
       `
     <span class="kicker">Trois id\xE9es</span>
     <h2 id="sheet-title">Et pourquoi pas\u2026</h2>
-    <div class="picks">${picks.map(miniCard).join("") || `<p class="empty">Rien ne colle exactement : un autre tirage changera la donne.</p>`}</div>
+    <div class="picks">${picks2.map(miniCard).join("") || `<p class="empty">Rien ne colle exactement : un autre tirage changera la donne.</p>`}</div>
     <div class="btn-row">
       <button class="btn btn--accent btn--small" data-again>Trois autres id\xE9es</button>
       <button class="btn btn--ghost btn--small" data-restart>Changer les r\xE9ponses</button>
@@ -11036,6 +11038,7 @@
         ${fact2("Horaires", esc(p.hours) + openLine(p))}
         ${fact2("Par temps de pluie", esc(SHELTER[p.shelter] || ""))}
         ${fact2("R\xE9server", esc(p.booking))}
+        ${fact2("\xC9viter la foule", esc(p.crowd || ""))}
         ${fact2("Budget", esc([p.price, p.priceNote].filter(Boolean).join(" \xB7 ")))}
         ${fact2("Sans gluten", gfText)}
         ${fact2("Occasions", esc((p.tags || []).join(" \xB7 ")))}
@@ -12258,6 +12261,76 @@ Ce qui n'y figure pas sera perdu.`)) return;
     if (c) say(c.front.map(plain).join(" ... "));
   });
 
+  // js/visite.js
+  var walk2 = (id) => (ref.walks || []).find((w) => w.id === id);
+  var event = (id) => (ref.events || []).find((e) => e.id === id);
+  var durLabel2 = (d) => d >= 120 ? `${d / 60} h` : d === 60 ? "1 h" : `${d} min`;
+  var walkPick = (id) => {
+    const w = walk2(id);
+    return w ? `<button class="pick" data-walk-open="${esc(w.id)}"><span class="pick__name">${esc(w.title)}</span><span class="pick__meta">Balade \xB7 ${esc(durLabel2(w.duration))} \xB7 ${esc(w.area)}</span></button>` : "";
+  };
+  var placePick = (id) => {
+    const p = findPlace(id);
+    return p ? `<button class="pick" data-open="${esc(p.id)}"><span class="pick__name">${esc(p.name)}</span><span class="pick__meta">${esc(p.placeType || p.category)}${p.crowd ? " \xB7 heures creuses" : ""}</span></button>` : "";
+  };
+  var eventPick = (id) => {
+    const e = event(id);
+    return e ? `<button class="pick" data-event="${esc(e.id)}"><span class="pick__name">${esc(e.name)}</span><span class="pick__meta">Agenda \xB7 ${esc(e.kind)}</span></button>` : "";
+  };
+  var picks = (it) => [...(it.walks || []).map(walkPick), ...(it.places || []).map(placePick), ...(it.events || []).map(eventPick)].join("");
+  function programme(v) {
+    return `<ol class="visit-days">${v.programme.map((d) => `
+    <li class="visit-card">
+      <span class="kicker">Jour ${d.day}</span>
+      <h3 class="visit-card__title">${esc(d.title)}</h3>
+      <dl class="visit-day">
+        <dt>Matin</dt><dd>${esc(d.morning)}</dd>
+        <dt>Apr\xE8s-midi</dt><dd>${esc(d.afternoon)}</dd>
+        <dt>Soir</dt><dd>${esc(d.evening)}</dd>
+      </dl>
+      ${d.tip ? `<p class="visit-tip">${esc(d.tip)}</p>` : ""}
+      <details class="visit-more"><summary>Balades et adresses du jour</summary>${picks(d)}</details>
+    </li>`).join("")}</ol>
+    <p class="hint">Le jour 7 tombe id\xE9alement un dimanche (gospel). Pour la saison du s\xE9jour, voir \xAB Au fil des saisons \xBB.</p>`;
+  }
+  function quartiers(v) {
+    const src = (keys) => keys.map((k) => v.sources[k]).filter(Boolean).map((s) => `<a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.label)}</a>`).join(", ");
+    let last = "";
+    return v.quartiers.map((q) => {
+      const head = q.borough !== last ? `<h3 class="visit-borough">${esc(q.borough)}</h3>` : "";
+      last = q.borough;
+      return `${head}
+    <article class="visit-card">
+      <h4 class="visit-card__title">${esc(q.name)}</h4>
+      <p>${esc(q.why)}</p>
+      <ul class="visit-see">${q.see.map((s) => `<li>${esc(s)}</li>`).join("")}</ul>
+      ${q.tip ? `<p class="visit-tip">${esc(q.tip)}</p>` : ""}
+      <details class="visit-more"><summary>Balades et adresses</summary>${picks(q)}</details>
+      ${q.src.length ? `<p class="hint">Recommand\xE9 par : ${src(q.src)}</p>` : ""}
+    </article>`;
+    }).join("");
+  }
+  function archi(v) {
+    return `<p class="lede">${esc(v.archiLede)}</p><div class="visit-list">${v.archi.map(walkPick).join("")}</div>
+    <p class="hint">Toutes les balades du guide sont dans la rubrique <a href="#r-balades">Balades</a>.</p>`;
+  }
+  function saisons(v) {
+    const m = (/* @__PURE__ */ new Date()).getMonth() + 1;
+    const order = [...v.saisons].sort((a, b) => (b.months.includes(m) ? 1 : 0) - (a.months.includes(m) ? 1 : 0));
+    return order.map((s) => `
+    <section class="visit-card">
+      <span class="kicker">${s.months.includes(m) ? "En ce moment" : ""}</span>
+      <h3 class="visit-card__title">${esc(s.name)}</h3>
+      <p>${esc(s.lede)}</p>
+      <ul class="visit-season">${s.items.map((it) => `<li><span>${esc(it.text)}</span>${picks(it)}</li>`).join("")}</ul>
+    </section>`).join("");
+  }
+  function renderVisite(kind) {
+    const v = ref.visite;
+    if (!v) return `<p class="empty">Contenu indisponible : recharger la page.</p>`;
+    return { programme, quartiers, archi, saisons }[kind]?.(v) || "";
+  }
+
   // js/rubriques.js
   var has = (p, t) => (p.tags || []).includes(t);
   var type = (p, ...list2) => list2.includes(p.placeType);
@@ -12268,7 +12341,8 @@ Ce qui n'y figure pas sera perdu.`)) return;
     { id: "sortir", title: "Sortir", color: "hibiscus" },
     { id: "decouvrir", title: "D\xE9couvrir", color: "jade" },
     { id: "vivre", title: "Vivre ici", color: "marigold" },
-    { id: "soin", title: "Prendre soin de moi", color: "indigo" }
+    { id: "soin", title: "Prendre soin de moi", color: "indigo" },
+    { id: "visite", title: "Faire visiter New York", color: "papaya", note: "Pour les amis de passage : les incontournables des touristes, \xE0 part de tes rubriques." }
   ];
   var RUBRIQUES = [
     {
@@ -12367,7 +12441,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
       title: "Courses & march\xE9s",
       lede: "Supermarch\xE9s (classiques, pas chers, bio), pharmacies, \xE9piceries du monde et march\xE9s.",
       groups: ["placeType", "zone", "status"],
-      match: (p) => cat(p, "Courses & Monde") || type(p, "March\xE9 & \xE9picerie", "\xC9picerie fine", "Supermarch\xE9")
+      match: (p) => cat(p, "Courses & Monde") || type(p, "March\xE9 & \xE9picerie", "\xC9picerie fine", "Supermarch\xE9", "March\xE9 fermier", "March\xE9 couvert")
     },
     { id: "anglais", fam: "vivre", title: "Anglais", lede: "Flashcards B2 \xE0 C2 : phrasal verbs, idioms, proverbes et collocations, en situation \xE0 New York.", english: true },
     {
@@ -12417,6 +12491,35 @@ Ce qui n'y figure pas sera perdu.`)) return;
       lede: "Friperies, librairies, papeteries, cadeaux, grands magasins, d\xE9co et cuisine \xE0 petits prix.",
       groups: PLACES,
       match: (p) => cat(p, "Librairies, Papeterie & Cadeaux") || type(p, "Friperie & vintage", "D\xE9guisements", "March\xE9 aux puces", "Grand magasin", "D\xE9co & maison", "Ustensiles de cuisine")
+    },
+    /* ---- Faire visiter New York : pour les amis de passage (tools/visite.json) ---- */
+    { id: "dix-jours", fam: "visite", title: "Dix jours \xE0 New York", lede: "Un programme type pour des amis qui d\xE9couvrent la ville : un quartier par jour, ce qu'il faut r\xE9server et quand \xE9viter la foule.", visite: "programme" },
+    {
+      id: "monuments",
+      fam: "visite",
+      title: "Monuments & incontournables",
+      lede: "Gratte-ciel, observatoires, ponts, mus\xE9es, cath\xE9drales et universit\xE9s : prix, r\xE9servations et heures creuses.",
+      groups: ["placeType", "zone", "status"],
+      match: (p) => has(p, "Incontournable") && !type(p, "Com\xE9die musicale", "March\xE9 fermier", "March\xE9 couvert", "March\xE9 & \xE9picerie")
+    },
+    { id: "quartiers", fam: "visite", title: "Quartiers \xE0 voir", lede: "Tous les quartiers \xE0 montrer en dix jours, d'apr\xE8s Lonely Planet et le Routard, avec les balades et les adresses du guide.", visite: "quartiers" },
+    { id: "balades-archi", fam: "visite", title: "Balades architecturales", lede: "", visite: "archi" },
+    {
+      id: "comedies-musicales",
+      fam: "visite",
+      title: "Com\xE9dies musicales",
+      lede: "Les grands classiques de Broadway \xE0 l'affiche (d\xE9cembre 2026) : lesquelles r\xE9server longtemps avant, lesquelles tenter au TKTS ou en loterie.",
+      groups: ["status"],
+      match: (p) => type(p, "Com\xE9die musicale")
+    },
+    { id: "saisons", fam: "visite", title: "Au fil des saisons", lede: "Ce qu'on fait \xE0 New York selon la saison du s\xE9jour : cin\xE9ma en plein air l'\xE9t\xE9, sapins l'hiver, feuillages l'automne, cerisiers au printemps.", visite: "saisons" },
+    {
+      id: "marches",
+      fam: "visite",
+      title: "March\xE9s fermiers",
+      lede: "Les Greenmarkets de GrowNYC (fruits, l\xE9gumes, fromages des fermes de la r\xE9gion) et les march\xE9s couverts, jour par jour.",
+      groups: ["zone", "season", "status"],
+      match: (p) => type(p, "March\xE9 fermier", "March\xE9 couvert") || p.id === "r011"
     }
   ];
   var rubrique = (id) => RUBRIQUES.find((r) => r.id === id);
@@ -12426,7 +12529,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
       <h2 class="visually-hidden" id="rubgrid-title">Rubriques</h2>
       ${FAMILIES.map((f) => `
         <div class="rubgrid__fam rubgrid__fam--${f.color}">
-          <h3 class="rubgrid__title">${esc(f.title)}</h3>
+          <h3 class="rubgrid__title">${esc(f.title)}</h3>${f.note ? `<p class="rubgrid__note">${esc(f.note)}</p>` : ""}
           <div class="rubgrid__tiles">
             ${RUBRIQUES.filter((r) => r.fam === f.id).map((r) => `<a class="rubtile" href="#r-${r.id}" data-rub="${r.id}">${esc(r.title)}</a>`).join("")}
           </div>
@@ -12529,6 +12632,11 @@ Ce qui n'y figure pas sera perdu.`)) return;
       bindEnglish(main, draw2);
       return;
     }
+    if (cfg.visite) {
+      main.innerHTML = `${renderRubStrip(cfg.id)}<h2 class="section-title">${esc(cfg.title)}</h2>${cfg.lede ? `<p class="lede">${esc(cfg.lede)}</p>` : ""}${renderVisite(cfg.visite)}`;
+      revealCurrent(main);
+      return;
+    }
     main.innerHTML = `
     ${isRub ? renderRubStrip(cfg.id) : ""}
     ${cfg.walks ? `<div id="walks-zone">${renderWalks()}</div>` : `<h2 class="section-title">${esc(cfg.title)}</h2><p class="lede">${esc(cfg.lede)}</p>`}
@@ -12625,7 +12733,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
       return go("r-anglais");
     }
     if (t.dataset.walkOpen) return openWalk(t.dataset.walkOpen, (id) => openDetail(id, onChange));
-    if (t.dataset.event && current === "chercher") return openEvent(t.dataset.event);
+    if (t.dataset.event && (current === "chercher" || cfg?.visite)) return openEvent(t.dataset.event);
     if (t.dataset.action === "add-place") return openForm(null, (id) => {
       onChange();
       if (id) openDetail(id, onChange);

@@ -4346,6 +4346,587 @@
    },
    "walkMinutes": 79,
    "desc": "Deux heures à Bayside, d'un fort au bord de l'eau à la rue commerçante : Fort Totten Park, Officers' Club, Little Bay Park et Bell Boulevard."
+  },
+  {
+   "id": "w101",
+   "zone": "Midtown",
+   "title": "Midtown Art déco, de l'Empire State au Rockefeller Center",
+   "theme": "Architecture",
+   "duration": 120,
+   "area": "Midtown",
+   "start": "34 St–Herald Sq (lignes B, D, F, M, N, Q, R, W)",
+   "stops": [
+    {
+     "name": "Empire State Building",
+     "lat": 40.74844,
+     "lng": -73.98566,
+     "note": "Le gratte-ciel Art déco de 1931 : levez les yeux depuis la 5e Avenue, puis entrez dans le hall doré (entrée de l'observatoire au 20 W 34th St).",
+     "place": "r721"
+    },
+    {
+     "name": "New York Public Library et Bryant Park",
+     "lat": 40.75318,
+     "lng": -73.98225,
+     "note": "Les lions Patience et Fortitude, la salle de lecture Rose (visite libre de 10 h à 11 h, du lundi au samedi), puis la pelouse de Bryant Park derrière.",
+     "place": "r726"
+    },
+    {
+     "name": "Grand Central Terminal",
+     "lat": 40.75273,
+     "lng": -73.97723,
+     "note": "Le plafond étoilé du hall principal, l'horloge en opale et la galerie des murmures devant l'Oyster Bar.",
+     "place": "r724"
+    },
+    {
+     "name": "Chrysler Building",
+     "lat": 40.75162,
+     "lng": -73.97545,
+     "note": "La flèche Art déco en acier inoxydable, la plus belle de la ville : à admirer depuis l'angle de Lexington Avenue et de la 42e rue.",
+     "place": "r725"
+    },
+    {
+     "name": "Cathédrale Saint-Patrick",
+     "lat": 40.75846,
+     "lng": -73.976,
+     "note": "La cathédrale néo-gothique de la 5e Avenue (1879), entrée libre ; en face, l'Atlas en bronze du Rockefeller Center.",
+     "place": "r727"
+    },
+    {
+     "name": "Rockefeller Center (Channel Gardens et patinoire)",
+     "lat": 40.75874,
+     "lng": -73.9787,
+     "note": "Les jardins, la statue dorée de Prométhée, la patinoire l'hiver ; l'entrée du Top of the Rock est au 50 W 50th St.",
+     "place": "r722"
+    }
+   ],
+   "gf": "r138",
+   "gfNote": "100 % sans gluten, 104 W 37th St (Kati Shop) : à 5 min de l'Empire State Building.",
+   "safety": {
+    "level": "soir",
+    "text": "Très fréquenté de jour comme le soir. La nuit, restez sur les rues passantes et éclairées."
+   },
+   "cafe": {
+    "name": "Pura Vida (Bryant Park)",
+    "address": "11 W 42nd St",
+    "rating": "4,5/5 (571 avis Google)"
+   },
+   "walkMinutes": 36,
+   "desc": "Deux heures pour les grands classiques de Midtown : l'Empire State Building, la bibliothèque aux lions, le plafond étoilé de Grand Central, la flèche du Chrysler Building, la cathédrale Saint-Patrick et le Rockefeller Center. À finir au Top of the Rock au coucher du soleil."
+  },
+  {
+   "id": "w102",
+   "zone": "Midtown",
+   "title": "Flatiron, Madison Square et Eataly",
+   "theme": "Architecture",
+   "duration": 60,
+   "area": "Flatiron",
+   "start": "23 St (lignes R et W)",
+   "stops": [
+    {
+     "name": "Flatiron Building",
+     "lat": 40.74106,
+     "lng": -73.98965,
+     "note": "L'immeuble en « fer à repasser » de 1902, restauré et transformé en appartements : la meilleure vue est depuis la place piétonne au nord, au croisement de Broadway et de la 5e Avenue.",
+     "place": "r718"
+    },
+    {
+     "name": "Eataly Flatiron",
+     "lat": 40.74215,
+     "lng": -73.98993,
+     "note": "Le grand marché italien : pâtes fraîches, fromages, comptoirs de pizza et de pâtes, café et gelato, terrasse sur le toit selon la saison.",
+     "place": "r719"
+    },
+    {
+     "name": "Madison Square Park",
+     "lat": 40.74196,
+     "lng": -73.98818,
+     "note": "Le kiosque Shake Shack d'origine (2004) et une œuvre d'art contemporain installée chaque saison."
+    },
+    {
+     "name": "Metropolitan Life Tower",
+     "lat": 40.74136,
+     "lng": -73.9872,
+     "note": "La tour-horloge de 1909 inspirée du campanile de Saint-Marc à Venise, un temps la plus haute du monde."
+    },
+    {
+     "name": "Maison natale de Theodore Roosevelt",
+     "lat": 40.73878,
+     "lng": -73.9885,
+     "note": "28 E 20th St : la maison du président reconstituée, gérée par le National Park Service ; façade en brownstone typique du vieux New York."
+    },
+    {
+     "name": "Union Square",
+     "lat": 40.73705,
+     "lng": -73.99032,
+     "note": "Le marché fermier (lundi, mercredi, vendredi et samedi, de 8 h à 18 h) et les joueurs d'échecs.",
+     "place": "r337"
+    }
+   ],
+   "gf": "r719",
+   "gfNote": "Pâtes sans gluten proposées dans les restaurants d'Eataly (le demander) : 200 5th Ave.",
+   "cafe": {
+    "name": "Seven Grams Caffe",
+    "address": "76 Madison Ave (angle de la 28e rue)",
+    "rating": "4,2/5 (530 avis Google)"
+   },
+   "walkMinutes": 15,
+   "desc": "Une heure autour du Flatiron Building : Eataly en face, Madison Square Park et le premier Shake Shack, la tour-horloge de MetLife, la maison natale de Theodore Roosevelt et le marché d'Union Square."
+  },
+  {
+   "id": "w103",
+   "zone": "Downtown",
+   "title": "Lower Manhattan, de Battery Park au One World Trade Center",
+   "theme": "Architecture",
+   "duration": 120,
+   "area": "Financial District",
+   "start": "Bowling Green (lignes 4 et 5) ou South Ferry (ligne 1)",
+   "stops": [
+    {
+     "name": "Battery Park et Castle Clinton",
+     "lat": 40.7035,
+     "lng": -74.0169,
+     "note": "Le fort de 1811 où l'on achète les billets officiels pour la Statue de la Liberté ; vue sur la baie.",
+     "place": "r701"
+    },
+    {
+     "name": "Charging Bull (Bowling Green)",
+     "lat": 40.70555,
+     "lng": -74.01344,
+     "note": "Le taureau de bronze d'Arturo Di Modica ; venir avant 9 h pour la photo sans la file d'attente."
+    },
+    {
+     "name": "Bourse de New York et Fearless Girl",
+     "lat": 40.7069,
+     "lng": -74.0111,
+     "note": "La façade à colonnes du New York Stock Exchange sur Broad Street et la petite fille en bronze qui lui fait face.",
+     "place": "r705"
+    },
+    {
+     "name": "Federal Hall",
+     "lat": 40.70737,
+     "lng": -74.01,
+     "note": "26 Wall St : la statue de George Washington, sur les marches où il prêta serment en 1789 ; entrée gratuite en semaine.",
+     "place": "r705"
+    },
+    {
+     "name": "Trinity Church",
+     "lat": 40.70805,
+     "lng": -74.01207,
+     "note": "L'église néo-gothique (1846) au bout de Wall Street et son cimetière, où repose Alexander Hamilton."
+    },
+    {
+     "name": "St. Paul's Chapel",
+     "lat": 40.71116,
+     "lng": -74.0095,
+     "note": "La plus vieille église de Manhattan encore debout (1766), refuge des secouristes en septembre 2001."
+    },
+    {
+     "name": "Oculus",
+     "lat": 40.71137,
+     "lng": -74.01117,
+     "note": "La gare blanche de Santiago Calatrava, comme une colombe aux ailes déployées ; on la traverse librement.",
+     "place": "r704"
+    },
+    {
+     "name": "Mémorial du 11 Septembre et One World Trade Center",
+     "lat": 40.71153,
+     "lng": -74.01335,
+     "note": "Les deux bassins dans l'empreinte des tours, les noms gravés, puis la tour de 541 m (1 776 pieds) et son observatoire.",
+     "place": "r702"
+    }
+   ],
+   "gf": "r033",
+   "gfNote": "100 % sans gluten, 100 Pearl St (Twenty One Grains) : à 5 min de Bowling Green.",
+   "cafe": {
+    "name": "La Colombe Coffee",
+    "address": "67 Wall St",
+    "rating": "4,5/5 (610 avis Google)"
+   },
+   "walkMinutes": 27,
+   "desc": "De la pointe de Manhattan au One World Trade Center : Battery Park et les ferries de la statue, le Charging Bull, la Bourse, Federal Hall, Trinity Church, St. Paul's Chapel, l'Oculus et les bassins du mémorial."
+  },
+  {
+   "id": "w104",
+   "zone": "Brooklyn",
+   "title": "Le pont de Brooklyn à pied, jusqu'à Dumbo",
+   "theme": "Architecture",
+   "duration": 60,
+   "area": "Dumbo",
+   "start": "Brooklyn Bridge–City Hall (lignes 4, 5, 6)",
+   "stops": [
+    {
+     "name": "City Hall Park",
+     "lat": 40.71277,
+     "lng": -74.00602,
+     "note": "Le parc de la mairie (1812) et la fontaine ; l'entrée piétonne du pont est juste à l'est, côté Centre Street."
+    },
+    {
+     "name": "Le pont de Brooklyn, au milieu",
+     "lat": 40.7061,
+     "lng": -73.9969,
+     "note": "Le pont de 1883 et ses arches gothiques : la promenade en bois est au-dessus des voitures, restez du côté piéton (les vélos ont leur voie en bas).",
+     "place": "r706"
+    },
+    {
+     "name": "Washington Street (Dumbo)",
+     "lat": 40.7033,
+     "lng": -73.9897,
+     "note": "Le cadrage célèbre du Manhattan Bridge entre deux entrepôts de brique, angle de Water Street."
+    },
+    {
+     "name": "Pebble Beach et Main Street Park",
+     "lat": 40.7038,
+     "lng": -73.9883,
+     "note": "La petite plage de galets sous le pont de Manhattan, face à la skyline."
+    },
+    {
+     "name": "Brooklyn Bridge Park, Pier 1",
+     "lat": 40.702,
+     "lng": -73.9965,
+     "note": "Les pelouses au bord de l'eau, la vue sur le pont et sur Lower Manhattan au coucher du soleil.",
+     "place": "r311"
+    }
+   ],
+   "gf": null,
+   "gfNote": "Pas de pause sans gluten vérifiée dans Dumbo.",
+   "cafe": {
+    "name": "Butler",
+    "address": "40 Water St, Dumbo",
+    "rating": "4,5/5 (1 200 avis Google)"
+   },
+   "walkMinutes": 42,
+   "desc": "La traversée à pied du pont de Brooklyn depuis City Hall, puis Dumbo : le cadrage du Manhattan Bridge sur Washington Street, la plage de galets et les pelouses de Pier 1 face à la skyline."
+  },
+  {
+   "id": "w105",
+   "zone": "Downtown",
+   "title": "Chinatown et Little Italy, de Columbus Park à Mulberry Street",
+   "theme": "Cuisine",
+   "duration": 60,
+   "area": "Chinatown",
+   "start": "Canal St (lignes 6, J, N, Q, R, W, Z)",
+   "stops": [
+    {
+     "name": "Columbus Park",
+     "lat": 40.7155,
+     "lng": -73.9997,
+     "note": "Joueurs de cartes et de xiangqi, gymnastique douce le matin."
+    },
+    {
+     "name": "Doyers Street",
+     "lat": 40.7145,
+     "lng": -73.9981,
+     "note": "La rue en coude de Chinatown, salons de thé et dim sum dans des décors d'époque."
+    },
+    {
+     "name": "Mott Street",
+     "lat": 40.7161,
+     "lng": -73.9979,
+     "note": "La rue principale de Chinatown : épiceries, poissonneries, pâtisseries et boutiques de thé."
+    },
+    {
+     "name": "Mulberry Street (Little Italy)",
+     "lat": 40.719,
+     "lng": -73.9974,
+     "note": "Ce qui reste de Little Italy : nappes à carreaux, cannoli et la fête de San Gennaro en septembre.",
+     "place": "r710"
+    },
+    {
+     "name": "Mulberry Street, côté Nolita",
+     "lat": 40.7233,
+     "lng": -73.9955,
+     "note": "Plus au nord, les boutiques et les cafés de Nolita, et la basilique Old St. Patrick's sur Mott Street."
+    }
+   ],
+   "gf": "r109",
+   "gfNote": "Options sans gluten : KIMMI (cuisine thaïe), à 10 min.",
+   "safety": {
+    "level": "soir",
+    "text": "Très fréquenté de jour comme le soir. La nuit, restez sur les rues passantes et éclairées."
+   },
+   "cafe": {
+    "name": "Paper Sons Cafe",
+    "address": "10 Mott St",
+    "rating": "4,7/5 (274 avis Google)"
+   },
+   "walkMinutes": 19,
+   "desc": "De Columbus Park à Nolita : les ruelles de Chinatown, Doyers Street et Mott Street, puis Mulberry Street et ce qui reste de Little Italy, jusqu'aux boutiques de Nolita."
+  },
+  {
+   "id": "w106",
+   "zone": "Midtown",
+   "title": "Times Square et Broadway, le soir",
+   "theme": "Spectacles",
+   "duration": 30,
+   "area": "Theater District",
+   "start": "Times Sq–42 St (lignes 1, 2, 3, 7, N, Q, R, S, W)",
+   "stops": [
+    {
+     "name": "Times Square (marches rouges du TKTS)",
+     "lat": 40.75898,
+     "lng": -73.98513,
+     "note": "S'asseoir sur les marches rouges, sous les écrans géants ; le guichet TKTS vend les places du jour à prix réduit.",
+     "place": "r708"
+    },
+    {
+     "name": "Shubert Alley",
+     "lat": 40.758,
+     "lng": -73.9868,
+     "note": "La ruelle des affiches de Broadway, entre les théâtres Shubert et Booth."
+    },
+    {
+     "name": "Restaurant Row (W 46th St)",
+     "lat": 40.7599,
+     "lng": -73.9884,
+     "note": "La rue des dîners avant le spectacle, entre la 8e et la 9e Avenue."
+    },
+    {
+     "name": "Ambassador Theatre (Chicago)",
+     "lat": 40.76098,
+     "lng": -73.9858,
+     "note": "219 W 49th St : la comédie musicale « Chicago », à l'affiche depuis 1996.",
+     "place": "r741"
+    }
+   ],
+   "gf": null,
+   "gfNote": "Pas de pause sans gluten vérifiée sur ce trajet.",
+   "safety": {
+    "level": "soir",
+    "text": "Très fréquenté jusque tard dans la nuit. Garder son sac fermé devant soi, refuser les personnages costumés qui réclament de l'argent après une photo, et rentrer par les avenues éclairées."
+   },
+   "cafe": {
+    "name": "Bird Branch Coffee Roasters",
+    "address": "359 W 45th St",
+    "rating": "4,6/5 (989 avis Google)"
+   },
+   "walkMinutes": 11,
+   "desc": "Une demi-heure à la nuit tombée : les marches rouges de Times Square, Shubert Alley, Restaurant Row pour dîner avant le spectacle, et le théâtre de Chicago."
+  },
+  {
+   "id": "w107",
+   "zone": "Downtown",
+   "title": "Little Island, High Line et Hudson Yards",
+   "theme": "Architecture",
+   "duration": 120,
+   "area": "Chelsea",
+   "start": "14 St / 8 Av (lignes A, C, E, L)",
+   "stops": [
+    {
+     "name": "Little Island",
+     "lat": 40.74202,
+     "lng": -74.0102,
+     "note": "L'île-jardin sur pilotis en forme de tulipes (2021), entrée gratuite par la 13e rue.",
+     "place": "r716"
+    },
+    {
+     "name": "Whitney Museum",
+     "lat": 40.7396,
+     "lng": -74.0089,
+     "note": "Le musée de Renzo Piano au pied de la High Line ; ses terrasses donnent sur l'Hudson.",
+     "place": "r472"
+    },
+    {
+     "name": "Chelsea Market",
+     "lat": 40.7423,
+     "lng": -74.0062,
+     "note": "L'ancienne usine de biscuits Nabisco (où est né l'Oreo), devenue halle gourmande.",
+     "place": "r715"
+    },
+    {
+     "name": "High Line (escalier de la 16e rue)",
+     "lat": 40.7429,
+     "lng": -74.008,
+     "note": "La voie ferrée suspendue devenue jardin : on la suit vers le nord sur 2 km.",
+     "place": "r043"
+    },
+    {
+     "name": "High Line, à la hauteur de la 26e rue",
+     "lat": 40.7499,
+     "lng": -74.0042,
+     "note": "Les herbes folles, les bancs en bois et les fenêtres sur les rues de Chelsea."
+    },
+    {
+     "name": "Vessel et Edge (Hudson Yards)",
+     "lat": 40.7538,
+     "lng": -74.0022,
+     "note": "La sculpture-escalier de Thomas Heatherwick et la plateforme d'observation Edge, suspendue au 100e étage.",
+     "place": "r717"
+    }
+   ],
+   "gf": null,
+   "gfNote": "Pas de pause sans gluten vérifiée sur ce trajet ; Chelsea Market a plusieurs comptoirs à interroger.",
+   "cafe": {
+    "name": "Cafe By The Girls",
+    "address": "537a W 23rd St",
+    "rating": "4,3/5 (229 avis Google)"
+   },
+   "walkMinutes": 35,
+   "desc": "Little Island, le Whitney, Chelsea Market, puis la High Line vers le nord jusqu'au Vessel et à la plateforme Edge de Hudson Yards : deux heures entre jardins suspendus et architecture contemporaine."
+  },
+  {
+   "id": "w108",
+   "zone": "Downtown",
+   "title": "Washington Square, NYU et Cooper Union",
+   "theme": "Universités",
+   "duration": 60,
+   "area": "Greenwich Village",
+   "start": "W 4 St–Washington Sq (lignes A, B, C, D, E, F, M)",
+   "stops": [
+    {
+     "name": "Arche de Washington Square",
+     "lat": 40.73116,
+     "lng": -73.9971,
+     "note": "L'arche de marbre de Stanford White (1892), la fontaine, les musiciens et les joueurs d'échecs : le cœur du campus de NYU.",
+     "place": "r713"
+    },
+    {
+     "name": "Judson Memorial Church",
+     "lat": 40.7299,
+     "lng": -73.9987,
+     "note": "L'église néo-romane de Stanford White (1893), vitraux de John La Farge."
+    },
+    {
+     "name": "Bibliothèque Bobst (NYU)",
+     "lat": 40.7295,
+     "lng": -73.9972,
+     "note": "La bibliothèque de grès rouge de Philip Johnson ; les bâtiments violets de NYU entourent le parc."
+    },
+    {
+     "name": "Washington Mews",
+     "lat": 40.732,
+     "lng": -73.9961,
+     "note": "Une ruelle pavée d'anciennes écuries, aujourd'hui maisons de NYU (accès piéton libre de jour)."
+    },
+    {
+     "name": "Grace Church",
+     "lat": 40.7323,
+     "lng": -73.9913,
+     "note": "L'église néo-gothique de James Renwick (1846) au coude de Broadway."
+    },
+    {
+     "name": "Cooper Union et Astor Place",
+     "lat": 40.7293,
+     "lng": -73.9907,
+     "note": "Le Foundation Building de 1859, où Abraham Lincoln prononça un discours célèbre, et le cube noir tournant d'Astor Place."
+    }
+   ],
+   "gf": "r027",
+   "gfNote": "Senza Gluten, 206 Sullivan St : à 3 min au sud de Washington Square.",
+   "safety": {
+    "level": "soir",
+    "text": "Très fréquenté de jour comme le soir. La nuit, restez sur les rues passantes et éclairées."
+   },
+   "cafe": {
+    "name": "Coppola Cafe",
+    "address": "171 W 4th St",
+    "rating": "4,7/5 (614 avis Google)",
+    "note": "À 5 min à l'ouest de Washington Square."
+   },
+   "walkMinutes": 22,
+   "desc": "Le quartier de NYU : l'arche de Washington Square, Judson Memorial Church, la bibliothèque Bobst, la ruelle de Washington Mews, Grace Church et le Foundation Building de Cooper Union à Astor Place."
+  },
+  {
+   "id": "w109",
+   "zone": "Brooklyn",
+   "title": "Coney Island, le boardwalk et Brighton Beach",
+   "theme": "Plage",
+   "duration": 60,
+   "area": "Coney Island",
+   "start": "Coney Island–Stillwell Av (lignes D, F, N, Q), terminus",
+   "stops": [
+    {
+     "name": "Nathan's Famous",
+     "lat": 40.5754,
+     "lng": -73.9815,
+     "note": "Le hot-dog d'origine (1916), au coin de Surf et Stillwell Avenue.",
+     "place": "r342"
+    },
+    {
+     "name": "Le Cyclone",
+     "lat": 40.5754,
+     "lng": -73.9775,
+     "note": "Les montagnes russes en bois de 1927, classées monument historique (ouvertes au printemps et en été)."
+    },
+    {
+     "name": "Deno's Wonder Wheel",
+     "lat": 40.5739,
+     "lng": -73.9787,
+     "note": "La grande roue de 1920 et ses nacelles qui glissent sur des rails."
+    },
+    {
+     "name": "Riegelmann Boardwalk",
+     "lat": 40.5727,
+     "lng": -73.979,
+     "note": "La promenade en planches le long de la plage, de Coney Island à Brighton Beach.",
+     "place": "r075"
+    },
+    {
+     "name": "Brighton Beach Avenue",
+     "lat": 40.5777,
+     "lng": -73.961,
+     "note": "« Little Odessa » : épiceries russes et ukrainiennes sous le métro aérien."
+    }
+   ],
+   "gf": null,
+   "gfNote": "Pas de pause sans gluten vérifiée sur ce trajet.",
+   "season": "Été : manèges, plage, parade des sirènes fin juin, feux d'artifice le vendredi soir. Hiver : les manèges ferment mais la plage et le boardwalk restent superbes.",
+   "safety": {
+    "level": "jour",
+    "text": "Sûre de jour mais moins le soir : hors saison et après la fermeture des manèges, le boardwalk se vide. Y aller de jour et rentrer avant la nuit."
+   },
+   "cafe": {
+    "name": "Milk & Honey Cafe",
+    "address": "1515 Surf Ave",
+    "rating": "4,3/5 (406 avis Google)"
+   },
+   "walkMinutes": 37,
+   "desc": "Coney Island à pied : le hot-dog de Nathan's, le Cyclone de 1927, la Wonder Wheel, le boardwalk jusqu'à Brighton Beach et ses épiceries russes."
+  },
+  {
+   "id": "w110",
+   "zone": "Uptown",
+   "title": "La 5e Avenue, de la Plaza au Met",
+   "theme": "Architecture",
+   "duration": 60,
+   "area": "Upper East Side",
+   "start": "5 Av/59 St (lignes N, R, W)",
+   "stops": [
+    {
+     "name": "Grand Army Plaza et hôtel Plaza",
+     "lat": 40.7644,
+     "lng": -73.9741,
+     "note": "La fontaine dorée et l'hôtel Plaza de 1907, à l'angle sud-est de Central Park."
+    },
+    {
+     "name": "Temple Emanu-El",
+     "lat": 40.7696,
+     "lng": -73.9713,
+     "note": "L'une des plus grandes synagogues du monde (1929), style roman et Art déco."
+    },
+    {
+     "name": "The Frick Collection",
+     "lat": 40.7712,
+     "lng": -73.9672,
+     "note": "L'hôtel particulier d'Henry Clay Frick et ses Vermeer, rouvert en 2025 après rénovation.",
+     "place": "r475"
+    },
+    {
+     "name": "Metropolitan Museum of Art",
+     "lat": 40.7794,
+     "lng": -73.9632,
+     "note": "Les grandes marches du Met et sa façade Beaux-Arts ; le toit-terrasse est ouvert d'avril à octobre.",
+     "place": "r051"
+    }
+   ],
+   "gf": null,
+   "gfNote": "Pas de pause sans gluten vérifiée sur ce trajet.",
+   "cafe": {
+    "name": "Ralph's Coffee",
+    "address": "888 Madison Ave (72nd St)",
+    "rating": "4,2/5 (1 800 avis Google)"
+   },
+   "walkMinutes": 32,
+   "desc": "La 5e Avenue des grandes fortunes, de l'hôtel Plaza au Met : le Temple Emanu-El, la Frick Collection et ses Vermeer, puis les marches du Metropolitan Museum."
   }
  ]
 }
