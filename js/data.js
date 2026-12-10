@@ -3,7 +3,7 @@
    ========================================================================== */
 import { carnet, peek } from "./store.js";
 
-export const ref = { places: [], quotes: [], moods: [], walks: [], events: [] };
+export const ref = { places: [], quotes: [], moods: [], walks: [], events: [], rituals: [] };
 
 /**
  * Les données sont chargées par des <script src="data/*.js"> classiques
@@ -17,24 +17,28 @@ export async function loadReference() {
       if (!r.ok) throw new Error(name);
       return r.json();
     });
-  const [places, quotes, moods, walks, events] = await Promise.all([get("places"), get("quotes"), get("moods"), get("walks").catch(() => ({ walks: [] })), get("events").catch(() => ({ events: [] }))]);
+  const [places, quotes, moods, walks, events, rituals] = await Promise.all([get("places"), get("quotes"), get("moods"), get("walks").catch(() => ({ walks: [] })), get("events").catch(() => ({ events: [] })), get("rituals").catch(() => ({ rituals: [] }))]);
   ref.places = places.places;
   ref.quotes = quotes.quotes;
   ref.moods = moods.moods;
   ref.yoga = moods.yoga || null;
   ref.walks = walks.walks;
   ref.events = events.events;
+  ref.rituals = rituals.rituals;
 }
 
 /* Listes officielles des filtres (ordre d'affichage). */
-export const ZONES = ["East Harlem & UES (103 St)", "Harlem & Bronx", "Midtown", "Downtown", "Brooklyn", "Queens & Îles"];
+export const ZONES = ["East Harlem & UES (103 St)", "Harlem & Bronx", "Midtown", "Downtown", "Brooklyn", "Queens & Îles", "Hors de New York"];
 export const CATEGORIES = [
   "Restaurants & Cafés", "Travailler", "Danse & Musique", "Musées & Art", "Théâtre & Spectacles",
   "Cours & Ateliers", "Balades & Plages", "Spas & Piscines", "Courses & Monde", "Librairies, Papeterie & Cadeaux", "Comme une New-Yorkaise",
+  "Cinéma", "Rencontres", "Escapades d'un jour", "Sport", "Beauté",
 ];
 export const SEASONS = ["Printemps", "Été", "Automne", "Hiver"];
 /** Ce que sert un lieu (un même lieu peut tout faire : brunch, café et resto). */
 export const SERVICES = ["Brunch", "Café", "Resto", "Bar"];
+/** À l'abri de la pluie ou non (champ « shelter » calculé par tools/practical.py). */
+export const SHELTER = { abri: "À l'abri", dehors: "En plein air", mixte: "Dedans et dehors" };
 export const GF = {
   "100": "100 % GF",
   options: "Options GF sûres",
@@ -43,7 +47,7 @@ export const GF = {
   na: "",
 };
 /** Champs qu'on peut corriger localement sur une fiche de référence. */
-export const EDITABLE = ["name", "desc", "zone", "category", "placeType", "cuisine", "country", "price", "gf", "gfNote", "seasons", "services", "tags", "booking", "hours", "address", "url", "about"];
+export const EDITABLE = ["name", "desc", "zone", "category", "placeType", "cuisine", "country", "price", "gf", "gfNote", "seasons", "services", "tags", "shelter", "booking", "hours", "address", "url", "about"];
 
 /** Fiche affichée = référence + corrections locales éventuelles. */
 export function view(place) {
@@ -51,6 +55,8 @@ export function view(place) {
   const edits = mine?.edits || {};
   const merged = { ...place, ...edits };
   if (edits.address) merged.mapsQuery = `${merged.name}, ${edits.address}`;
+  // Horaires corrigés à la main : les horaires structurés d'origine ne valent plus.
+  if (edits.hours != null && edits.hours !== place.hours) delete merged.openHours;
   merged.isEdited = Object.keys(edits).length > 0;
   return merged;
 }

@@ -63,7 +63,7 @@ E = {
  "r013": ("Dominicaine", "Restaurant", "DO", [pin(shift(lex(116), EAST2, 2.6))]),
  "r014": ("Italienne", "Restaurant", "IT", [pin(shift(lex(116), EAST2, 1.45))]),
  "r015": ("Pizza", "Restaurant", "IT", [pin(first(117.5))]),
- "r016": (None, "Supermarché", None, [pin((40.79650, -73.93270))]),
+ "r016": (None, "Supermarché pas cher", None, [pin((40.79650, -73.93270))]),
  "r017": ("Mexicaine", "Restaurant", "MX", [pin(shift(lex(118), EAST2, 3.9))]),
  "r018": ("Haïtienne", "Restaurant", "HT", [pin(park(119))]),
  "r019": ("Mexicaine", "Comptoir & street food", "MX", [pin(lex(97))]),
@@ -159,7 +159,7 @@ E = {
 
 # Boîte englobante de contrôle (NYC + Hudson Valley) : toute erreur grossière saute.
 def in_bounds(p):
-    return 40.49 <= p["lat"] <= 41.45 and -74.27 <= p["lng"] <= -73.70
+    return 40.49 <= p["lat"] <= 41.55 and -74.27 <= p["lng"] <= -73.70
 
 import math
 STATION_103 = (40.790600, -73.947478)
@@ -185,13 +185,17 @@ def main():
         x = dict(x)
         cu, ty, co, ll = x.pop("_enrich")
         MULTI = {
+            "r161": [pin((40.78602, -73.95081), "Lexington & 96th"), pin((40.78209, -73.95120), "3rd Ave & 92nd"), pin((40.80195, -73.94995), "Lenox & 116th"), pin((40.80810, -73.94640), "125th St")],
+            "r165": [pin((40.79680, -73.93250), "East River Plaza"), pin((40.80830, -73.94720), "125th St")],
             "r112": [pin((40.74690, -73.88880), "Jackson Heights"), pin((40.71430, -73.95500), "Williamsburg"), pin((40.72450, -73.99240), "E Houston St & Bowery")],
             "r116": [pin((40.78540, -73.97450), "Upper West Side"), pin((40.75620, -73.99250), "Midtown")],
             "r117": [pin((40.70860, -73.95520), "Williamsburg"), pin((40.72640, -73.98380), "East Village")],
             "r138": [pin((40.75960, -73.96920), "E 55th St"), pin((40.75190, -73.98680), "W 37th St"), pin((40.75100, -73.97880), "100 Park Ave")],
             "r119": [pin((40.73339, -74.00562), "West Village"), pin((40.72890, -73.98000), "East Village"), pin((40.75860, -73.97610), "Midtown"), pin((40.76740, -73.95660), "Upper East Side")],
         }
-        E[x["id"]] = (cu, ty, co, MULTI.get(x["id"]) or [pin(ll)])
+        # ll : [lat, lng], liste de [lat, lng, label] (plusieurs lieux) ou None (en ligne / lieux variables).
+        pins = [pin(q[:2], q[2] if len(q) > 2 else None) for q in ll] if ll and isinstance(ll[0], list) else ([pin(ll)] if ll else [])
+        E[x["id"]] = (cu, ty, co, MULTI.get(x["id"]) or pins)
         x.setdefault("mapsQuery", maps_query(x["name"], x["address"]))
         x.setdefault("priceFlags", {"free": x.get("price") == "Gratuit", "min": 1, "max": 1})
         x.setdefault("priceNote", ""); x.setdefault("seasons", []); x.setdefault("auditNote", "")
@@ -204,6 +208,8 @@ def main():
         patch = dict(patch)
         for t in patch.pop("tags_add", []):
             if t not in pl["tags"]: pl["tags"].append(t)
+        if "placeType" in patch:
+            cu, _, co, pn = E[pid]; E[pid] = (cu, patch.pop("placeType"), co, pn)
         if "pins" in patch:
             cu, ty, co, _ = E[pid]; E[pid] = (cu, ty, co, [pin(ll) for ll in patch.pop("pins")])
         if "address" in patch: pl["mapsQuery"] = maps_query(patch.get("name", pl["name"]), patch["address"])

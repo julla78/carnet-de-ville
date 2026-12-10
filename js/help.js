@@ -21,18 +21,18 @@ const HELP = `
     <details class="help__block" open>
       <summary>Les onglets, en un coup d'œil</summary>
       <dl class="help__tabs">
-        <dt>Explorer</dt>
-        <dd>Toutes les adresses. Après une mise à jour du guide, un petit encart « Quoi de neuf » liste en tout premier les nouvelles adresses, les nouveaux événements et les dates annoncées depuis votre dernière visite : touchez un nom pour l'ouvrir, puis « Vu » pour le fermer. En dessous, « Envie de quoi ? » propose des idées en 3 questions, une carte surprise, des lieux proches de 103 St et une sélection à partager avec des amis de passage. Puis la citation du jour, les événements qui arrivent bientôt et les adresses de saison. Les filtres (brunch, café, resto ou bar, sans gluten, cuisine, quartier…) et la vue Carte se combinent. Chaque fiche indique en tête ce qu'on peut y faire : « Brunch · Café · Resto » veut dire que le lieu sert les trois.</dd>
-        <dt>Théâtre</dt>
-        <dd>Loteries, places « rush » et cours : la routine pour voir Broadway sans payer le prix fort.</dd>
-        <dt>Balades</dt>
-        <dd>Des balades à thème de 30 min, 1 h ou 2 h, avec carte numérotée, étapes dans l'ordre et lien d'itinéraire.</dd>
-        <dt>Vie Locale</dt>
-        <dd>Le quotidien autour de 103 St et les épiceries du monde entier.</dd>
+        <dt>Accueil</dt>
+        <dd>Après une mise à jour, un encart « Quoi de neuf » liste d'abord les nouveautés depuis votre dernière visite (touchez « Vu » pour le fermer). Puis la citation du jour et toutes les rubriques en grille, rangées en quatre familles : Sortir, Découvrir, Vivre ici, Prendre soin de moi. Touchez une case pour ouvrir la rubrique ; en haut de chaque rubrique, une rangée de boutons permet de passer directement à une autre. En bas de l'accueil, « Envie de quoi ? » propose des idées en 3 questions, une carte surprise et des lieux proches de 103 St.</dd>
+        <dt>Chercher</dt>
+        <dd>Une seule recherche pour tout : adresses, rubriques, balades, événements, fêtes. Sous la recherche, trois boutons s'activent d'un geste : « ☂ Plan pluie » (seulement les lieux à l'abri), « Ouvert maintenant » (à l'heure de New York, seulement pour les lieux dont les horaires sont précis) et « Gratuit ». Les autres filtres (sans gluten, cuisine, quartier, type de lieu…) et la vue Carte se combinent avec eux.</dd>
+        <dt>Manger &amp; boire</dt>
+        <dd>Le filtre « Brunch, café, resto, bar » montre ce que sert chaque lieu : un même endroit peut faire à la fois brunch, café et resto. Ces services s'affichent en badge sur chaque carte et dans la fiche (« On y vient pour »), et vous pouvez les corriger dans la fiche (avec « Autre… » pour le reste).</dd>
+        <dt>Agenda</dt>
+        <dd>Tous les événements de l'année, mois par mois, avec des filtres (mes envies, gratuit, options sans gluten, type d'événement).</dd>
         <dt>Yoga</dt>
         <dd>Des chaînes et séances classées par style (somatique, doux, yin, vinyasa, visage, à la maison). Vous pouvez ajouter vos propres vidéos.</dd>
         <dt>Mon Carnet</dt>
-        <dd>Tout ce qui est à vous : lieux faits, notes en étoiles, appréciations, photos, adresses ajoutées, citations, envies d'événements, passeport des quartiers. C'est aussi là que se font les sauvegardes.</dd>
+        <dd>Tout ce qui est à vous : lieux faits, notes en étoiles, appréciations, photos, adresses ajoutées, citations, envies d'événements, passeport des quartiers, et « Mes souvenirs » : chaque fois que vous touchez « J'y suis allée » sur une fiche, la date et un petit mot s'y ajoutent, mois par mois. C'est aussi là que se font les sauvegardes.</dd>
       </dl>
     </details>
 

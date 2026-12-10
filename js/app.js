@@ -1,151 +1,180 @@
 /* ==========================================================================
-   Point d'entrée : configuration des onglets, rendu et navigation.
-   Pour changer le contenu d'un onglet, modifier uniquement TABS ci-dessous.
+   Point d'entrée : onglets, rubriques, rendu et navigation.
+   - Barre du bas : Accueil · Chercher · Agenda · Yoga · Mon Carnet.
+   - Accueil : Quoi de neuf, Boost, grille des rubriques, Envie de quoi ?
+   - Rubrique (#r-<id>) : rangée des rubriques collée en haut, puis la liste.
+   Les rubriques se règlent dans js/rubriques.js.
    ========================================================================== */
-import { loadReference, allPlaces } from "./data.js";
+import { loadReference, allPlaces, ref } from "./data.js";
 import { initialFilters, applyFilters, renderFilters } from "./filters.js";
 import { renderCards, openDetail, hydrateThumbs } from "./cards.js";
 import { openForm } from "./form.js";
 import { renderBoost, bindBoost } from "./quotes.js";
 import { renderCarnet, bindCarnet, checkQuota } from "./carnet.js";
 import { renderYoga, bindYoga } from "./moods.js";
-import { esc, toast } from "./util.js";
+import { esc } from "./util.js";
 import { renderMapView } from "./map.js";
 import { renderEnvies, bindEnvies } from "./envies.js";
-import { renderWalks, handleWalkClick } from "./walks.js";
+import { renderWalks, handleWalkClick, openWalk } from "./walks.js";
 import { mountHelpButton, setupUpdates } from "./help.js";
 import { renderNews, bindNews } from "./news.js";
-import { openEvent } from "./agenda.js";
+import { openEvent, renderAgendaPage, bindAgendaPage } from "./agenda.js";
+import { isOpenNow } from "./hours.js";
+import { RUBRIQUES, rubrique, renderGrid, renderRubStrip, revealCurrent, renderRituals, ritualSheet } from "./rubriques.js";
 
-const TABS = {
-  explorer: {
-    title: "Explorer",
-    lede: "Toutes les adresses, à combiner selon l'envie du moment.",
-    boost: true,
-    envies: true,
-    groups: ["service", "gf", "cuisine", "placeType", "walk", "zone", "category", "season", "status"],
-    match: () => true,
-  },
-  theatre: {
-    title: "Théâtre",
-    lede: "Loteries, rush et cours en anglais. La routine qui marche : cocher les loteries le matin avec un café, tenter TKTS au Lincoln Center l'après-midi.",
-    groups: ["zone", "status"],
-    match: (p) => p.category === "Théâtre & Spectacles" || (p.tags || []).some((t) => /th[ée]âtre/i.test(t)),
-  },
-  balades: {
-    title: "Balades",
-    lede: "À pied, à vélo, en ferry ou en train : New York sans voiture.",
-    walks: true,
-    groups: ["zone", "placeType", "season", "status"],
-    match: (p) => p.category === "Balades & Plages",
-  },
-  local: {
-    title: "Vie Locale",
-    lede: "Le quotidien autour de 103 St et les courses du monde entier.",
-    groups: ["service", "gf", "cuisine", "placeType", "walk", "category", "season", "status"],
-    match: (p) => p.zone === "East Harlem & UES (103 St)" || p.category === "Courses & Monde",
-  },
-  yoga: { title: "Yoga" },
-  carnet: { title: "Mon Carnet" },
-};
+const ALL_GROUPS = ["service", "gf", "cuisine", "placeType", "walk", "zone", "category", "season", "status"];
+const SEARCH = { title: "Chercher", lede: "Toutes les adresses, balades et événements, à combiner avec les filtres.", groups: ALL_GROUPS, match: () => true };
+const TABS = ["accueil", "chercher", "agenda", "yoga", "carnet"];
+/** Anciennes adresses (#explorer, #theatre…) : on les redirige. */
+const OLD = { explorer: "accueil", theatre: "r-spectacles", balades: "r-balades", local: "r-quartier" };
 
-const filters = Object.fromEntries(Object.keys(TABS).map((k) => [k, initialFilters()]));
-let current = "explorer";
+const filters = {};
+let current = "accueil";
+let cfg = null; // configuration de la liste affichée (rubrique ou recherche)
 const main = document.getElementById("main");
 
+const filtersOf = (route) => (filters[route] ||= initialFilters());
+const tabPlaces = (c) => allPlaces().filter(c.match);
+
 /* ---------- Rendu ---------- */
-function render(tab = current) {
-  current = tab;
-  document.querySelectorAll(".tabbar__item").forEach((b) => b.toggleAttribute("aria-current", b.dataset.tab === tab));
-  document.querySelectorAll(".tabbar__item[aria-current]").forEach((b) => b.setAttribute("aria-current", "page"));
+function render(route = current) {
+  if (OLD[route]) route = OLD[route];
+  if (!TABS.includes(route) && !(route.startsWith("r-") && rubrique(route.slice(2)))) route = "accueil";
+  current = route;
+  const tab = route.startsWith("r-") ? "accueil" : route;
+  document.querySelectorAll(".tabbar__item").forEach((b) => {
+    if (b.dataset.tab === tab) b.setAttribute("aria-current", "page"); else b.removeAttribute("aria-current");
+  });
+  cfg = null;
 
-  if (tab === "yoga") {
-    main.innerHTML = renderYoga();
-    bindYoga(main, () => render("yoga"));
+  if (route === "yoga") { main.innerHTML = renderYoga(); bindYoga(main, () => render("yoga")); return; }
+  if (route === "carnet") { main.innerHTML = renderCarnet(); bindCarnet(main, () => render("carnet")); hydrateThumbs(main); return; }
+  if (route === "agenda") { main.innerHTML = renderAgendaPage(); bindAgendaPage(main); return; }
+  if (route === "accueil") {
+    main.innerHTML = `${renderNews()}${renderBoost()}${renderGrid()}${renderEnvies()}`;
+    bindBoost(main);
+    bindEnvies(main, (id) => openDetail(id, onChange));
+    bindNews(main, openEvent);
     return;
   }
-  if (tab === "carnet") {
-    main.innerHTML = renderCarnet();
-    bindCarnet(main, () => render("carnet"));
-    hydrateThumbs(main);
-    return;
-  }
-  const cfg = TABS[tab];
+
+  cfg = route === "chercher" ? SEARCH : rubrique(route.slice(2));
+  const isRub = route.startsWith("r-");
   main.innerHTML = `
-    ${cfg.envies ? renderNews() : ""}
-    ${cfg.envies ? renderEnvies() : ""}
-    ${cfg.boost ? renderBoost() : ""}
-    ${cfg.walks ? `<div id="walks-zone">${renderWalks()}</div>` : `<h2 class="section-title">${esc(cfg.title)}</h2>`}
-    <p class="lede">${esc(cfg.lede)}</p>
-    <div id="filter-zone">${renderFilters(filters[tab], cfg.groups, tabPlaces(cfg))}</div>
-    <p class="result-count" id="count" aria-live="polite"></p>
-    <div id="results"></div>`;
-  if (cfg.boost) bindBoost(main);
-  if (cfg.envies) bindEnvies(main, (id) => openDetail(id, onChange));
-  if (cfg.envies) bindNews(main, openEvent);
-  renderResults();
+    ${isRub ? renderRubStrip(cfg.id) : ""}
+    ${cfg.walks ? `<div id="walks-zone">${renderWalks()}</div>` : `<h2 class="section-title">${esc(cfg.title)}</h2><p class="lede">${esc(cfg.lede)}</p>`}
+    ${cfg.rituals ? renderRituals() : ""}
+    ${cfg.match ? `
+      <div id="filter-zone">${renderFilters(filtersOf(route), cfg.groups, tabPlaces(cfg))}</div>
+      <div id="extra"></div>
+      <p class="result-count" id="count" aria-live="polite"></p>
+      <div id="results"></div>` : ""}`;
+  if (isRub) revealCurrent(main);
+  if (cfg.match) renderResults();
 }
-
-const tabPlaces = (cfg) => allPlaces().filter(cfg.match);
 
 /** Met à jour seulement la liste (garde le focus dans la recherche). */
 function renderResults() {
-  const cfg = TABS[current];
-  if (!cfg.match) return;
-  const f = filters[current];
+  if (!cfg?.match) return;
+  const f = filtersOf(current);
   const list = applyFilters(tabPlaces(cfg), f);
   const count = document.getElementById("count");
   count.textContent = `${list.length} adresse${list.length > 1 ? "s" : ""}`;
+  if (f.openNow) {
+    // Sans horaires précis, on ne peut pas savoir : ces lieux sont mis de côté, et on le dit.
+    const unknown = applyFilters(tabPlaces(cfg), { ...f, openNow: false }).filter((p) => isOpenNow(p) === null).length;
+    if (unknown) count.textContent += ` ouverte${list.length > 1 ? "s" : ""} maintenant · ${unknown} autre${unknown > 1 ? "s" : ""} sans horaires précis, non affichée${unknown > 1 ? "s" : ""}`;
+  }
+  renderExtra(f.q);
   const results = document.getElementById("results");
   if (f.view === "map") {
     results.innerHTML = `<div class="bigmap" id="bigmap"></div>`;
-    const n = renderMapView(document.getElementById("bigmap"), list, (id) => openDetail(id, onChange));
+    renderMapView(document.getElementById("bigmap"), list, (id) => openDetail(id, onChange));
     const off = list.length - list.filter((p) => p.pins?.length).length;
     if (off) count.textContent += ` · ${off} sans adresse fixe (en ligne ou lieu variable), visible${off > 1 ? "s" : ""} en mode Liste`;
-    return n;
+    return;
   }
   results.innerHTML = renderCards(list);
   hydrateThumbs(results);
 }
 
+/** Dans « Chercher », la recherche trouve aussi les balades et les événements. */
+const norm = (s) => String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+function renderExtra(q) {
+  const box = document.getElementById("extra");
+  if (!box) return;
+  const words = norm(q).split(/\s+/).filter(Boolean);
+  if (current !== "chercher" || !words.length) { box.innerHTML = ""; return; }
+  const hit = (txt) => words.every((w) => norm(txt).includes(w));
+  const walks = (ref.walks || []).filter((w) => hit([w.title, w.theme, w.area, w.zone, w.desc].join(" "))).slice(0, 6);
+  const evs = (ref.events || []).filter((e) => hit([e.name, e.kind, e.zone, e.desc].join(" "))).slice(0, 6);
+  const rits = (ref.rituals || []).filter((r) => hit([r.name, r.desc].join(" "))).slice(0, 4);
+  const rubs = RUBRIQUES.filter((r) => hit(r.title));
+  const block = (title, items) => items ? `<div class="extra__block"><div class="filter-group__label">${title}</div>${items}</div>` : "";
+  box.innerHTML =
+    block("Rubriques", rubs.map((r) => `<a class="chip" href="#r-${r.id}">${esc(r.title)}</a>`).join(" ")) +
+    block("Balades", walks.map((w) => `<button class="pick" data-walk-open="${esc(w.id)}"><span class="pick__name">${esc(w.title)}</span><span class="pick__meta">${esc(w.area)}</span></button>`).join("")) +
+    block("Événements", evs.map((e) => `<button class="pick" data-event="${esc(e.id)}"><span class="pick__name">${esc(e.name)}</span><span class="pick__meta">${esc(e.kind)}</span></button>`).join("")) +
+    block("Fêtes & rituels", rits.map((r) => `<button class="pick" data-ritual="${esc(r.id)}"><span class="pick__name">${esc(r.name)}</span><span class="pick__meta">${esc(r.when)}</span></button>`).join(""));
+}
+
 function refreshFilters() {
-  const cfg = TABS[current];
-  document.getElementById("filter-zone").innerHTML = renderFilters(filters[current], cfg.groups, tabPlaces(cfg));
+  document.getElementById("filter-zone").innerHTML = renderFilters(filtersOf(current), cfg.groups, tabPlaces(cfg));
   renderResults();
 }
 
 /** Après une modification du carnet : on rafraîchit la vue courante. */
 function onChange() {
-  if (current === "carnet") render("carnet"); else renderResults();
+  if (current === "carnet") render("carnet"); else if (cfg?.match) renderResults();
 }
 
-/* ---------- Événements (délégation) ---------- */
+/** Fiche d'un rituel, dans la feuille de détail. */
+function openRitual(id) {
+  const sheet = document.getElementById("sheet");
+  sheet.innerHTML = `<div class="sheet__inner"><button class="sheet__close" data-close aria-label="Fermer">×</button>${ritualSheet(id)}</div>`;
+  sheet.onclick = (e) => {
+    if (e.target === sheet || e.target.closest("[data-close]")) return sheet.close();
+    const ev = e.target.closest("[data-event]"); if (ev) return openEvent(ev.dataset.event, () => openRitual(id));
+    const pl = e.target.closest("[data-open]"); if (pl) return openDetail(pl.dataset.open, onChange);
+  };
+  if (!sheet.open) sheet.showModal();
+}
+
+/* ---------- Navigation : l'adresse (#…) décide de la page ---------- */
+function go(route) {
+  if (location.hash.slice(1) === route) { render(route); window.scrollTo({ top: 0 }); }
+  else location.hash = route; // déclenche hashchange (le bouton Retour fonctionne)
+}
+window.addEventListener("hashchange", () => { render(location.hash.slice(1) || "accueil"); window.scrollTo({ top: 0 }); });
+
 document.querySelector(".tabbar").addEventListener("click", (e) => {
   const b = e.target.closest("[data-tab]");
-  if (!b) return;
-  render(b.dataset.tab);
-  window.scrollTo({ top: 0 });
-  history.replaceState(null, "", "#" + b.dataset.tab);
+  if (b) go(b.dataset.tab);
 });
 
 main.addEventListener("click", (e) => {
   const t = e.target.closest("button");
   if (!t) return;
-  const f = filters[current];
   if (t.dataset.open) return openDetail(t.dataset.open, onChange);
+  if (t.dataset.ritual) return openRitual(t.dataset.ritual);
+  if (t.dataset.walkOpen) return openWalk(t.dataset.walkOpen, (id) => openDetail(id, onChange));
+  if (t.dataset.event && current === "chercher") return openEvent(t.dataset.event);
+  if (t.dataset.action === "add-place") return openForm(null, (id) => { onChange(); if (id) openDetail(id, onChange); });
   if (handleWalkClick(t, () => { document.getElementById("walks-zone").innerHTML = renderWalks(); }, (id) => openDetail(id, onChange))) return;
+  if (!cfg?.match) return;
+  const f = filtersOf(current);
   if (t.dataset.filter) { f[t.dataset.filter] = t.dataset.value; return refreshFilters(); }
+  if (t.dataset.quick) { f[t.dataset.quick] = !f[t.dataset.quick]; return refreshFilters(); }
   switch (t.dataset.action) {
     case "view-list": f.view = "list"; return refreshFilters();
     case "view-map": f.view = "map"; return refreshFilters();
     case "toggle-filters": f.open = !f.open; return refreshFilters();
     case "reset-filters": Object.assign(f, initialFilters(), { open: f.open, view: f.view }); return refreshFilters();
-    case "add-place": return openForm(null, (id) => { onChange(); if (id) openDetail(id, onChange); });
   }
 });
 
 main.addEventListener("input", (e) => {
-  if (e.target.id === "search") { filters[current].q = e.target.value; renderResults(); }
+  if (e.target.id === "search" && cfg?.match) { filtersOf(current).q = e.target.value; renderResults(); }
 });
 
 /* ---------- Démarrage ---------- */
@@ -157,8 +186,7 @@ main.addEventListener("input", (e) => {
     main.innerHTML = `<p class="empty">Impossible de charger le guide. Vérifiez la connexion pour le premier lancement.</p>`;
     return;
   }
-  const fromHash = location.hash.slice(1);
-  render(Object.hasOwn(TABS, fromHash) ? fromHash : "explorer");
+  render(location.hash.slice(1) || "accueil");
   checkQuota();
   // Le service worker n'existe qu'en http(s) : ignoré quand on ouvre le fichier en local.
   setupUpdates();

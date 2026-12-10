@@ -17,6 +17,8 @@ import geo_enrich
 geo_enrich.main()  # cuisine, type de lieu, pays et pins de carte
 import walks
 walks.main()  # balades à thème
+import practical
+practical.main()  # à l'abri ou dehors, horaires structurés (filtres pluie et ouvert maintenant)
 
 # Descriptifs concrets (tools/descriptions.json) ajoutés en champ « desc ».
 def add_descriptions():
@@ -61,8 +63,24 @@ def build_events():
     print(f"data/events.json : {len(out)} événements")
 build_events()
 
+# Fêtes et rituels (tools/rituals.json) -> data/rituals.json, sans le champ interne « sources ».
+def build_rituals():
+    root = pathlib.Path(__file__).resolve().parent.parent
+    src = json.loads((root / "tools" / "rituals.json").read_text(encoding="utf-8"))
+    ev = {e["id"] for e in json.loads((root / "data" / "events.json").read_text(encoding="utf-8"))["events"]}
+    pl = {p["id"] for p in json.loads((root / "data" / "places.json").read_text(encoding="utf-8"))["places"]}
+    out = []
+    for r in src["rituals"]:
+        assert r.get("desc") and r.get("months"), r["id"]
+        for x in r["events"]: assert x in ev, (r["id"], x)
+        for x in r["places"]: assert x in pl, (r["id"], x)
+        out.append({k: v for k, v in r.items() if k != "sources"})
+    (root / "data" / "rituals.json").write_text(json.dumps({"rituals": out}, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"data/rituals.json : {len(out)} fêtes et rituels")
+build_rituals()
+
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-for name in ("places", "quotes", "moods", "walks", "events"):
+for name in ("places", "quotes", "moods", "walks", "events", "rituals"):
     data = json.loads((ROOT / "data" / f"{name}.json").read_text(encoding="utf-8"))
     js = ("/* Fichier généré par tools/build.py à partir de data/%s.json : ne pas modifier à la main. */\n"
           "window.ILNY_DATA = window.ILNY_DATA || {};\nwindow.ILNY_DATA.%s = %s;\n"

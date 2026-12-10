@@ -1,7 +1,8 @@
 /* ==========================================================================
    Cartes de la liste et feuille de détail d'une fiche.
    ========================================================================== */
-import { GF, findPlace } from "./data.js";
+import { GF, SHELTER, findPlace } from "./data.js";
+import { isOpenNow } from "./hours.js";
 import { carnet, peek, entry, save, photos, isSafeImage } from "./store.js";
 import { addPhoto, removePhoto } from "./photos.js";
 import { esc, safeUrl, mapsUrl, copyText, shareText, toast } from "./util.js";
@@ -72,6 +73,22 @@ export function renderCards(list) {
   }).join("")}</ul>`;
 }
 
+/* ---------- Dates et horaires ---------- */
+/** Date du jour (heure locale du téléphone) au format AAAA-MM-JJ. */
+export function today() {
+  const d = new Date();
+  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+}
+/** « 2026-12-10 » -> « 10 déc. 2026 » (sans passer par UTC). */
+export function frenchDate(iso) {
+  const [y, m, d] = iso.split("-").map(Number);
+  return new Date(y, m - 1, d).toLocaleDateString("fr-FR", { day: "numeric", month: "short", year: "numeric" });
+}
+function openLine(p) {
+  const o = isOpenNow(p);
+  return o == null ? "" : `<br><span class="hint">${o ? "Ouvert en ce moment (heure de New York)" : "Fermé en ce moment (heure de New York)"}</span>`;
+}
+
 /* ---------- Feuille de détail ---------- */
 const sheet = () => document.getElementById("sheet");
 
@@ -108,6 +125,18 @@ export async function openDetail(id, onChange) {
 
       <section class="mine" aria-label="Mon carnet pour ce lieu">
         <label class="check"><input type="checkbox" data-act="done" ${mine.done ? "checked" : ""}> Déjà fait</label>
+        <div class="visit">
+          <button class="btn btn--primary btn--small" data-act="visit-open">✓ J'y suis allée</button>
+          <form class="visit-form" hidden>
+            <label>Quand <input type="date" name="date" value="${today()}" max="${today()}" required></label>
+            <label>Un mot pour m'en souvenir (facultatif) <input type="text" name="note" maxlength="300" placeholder="Avec qui, ce que j'ai pris, l'ambiance…"></label>
+            <div class="btn-row"><button type="submit" class="btn btn--primary btn--small">Enregistrer</button>
+              <button type="button" class="btn btn--ghost btn--small" data-act="visit-cancel">Annuler</button></div>
+          </form>
+          ${mine.visits.length ? `<ul class="visits" aria-label="Mes passages">${[...mine.visits].map((v, i) => [v, i]).sort((a, b) => b[0].date.localeCompare(a[0].date)).map(([v, i]) => `
+            <li><time datetime="${esc(v.date)}">${esc(frenchDate(v.date))}</time><span>${esc(v.note)}</span>
+              <button class="btn btn--ghost btn--small link" data-del-visit="${i}" aria-label="Effacer ce passage du ${esc(frenchDate(v.date))}">×</button></li>`).join("")}</ul>` : ""}
+        </div>
         <div class="stars" role="group" aria-label="Ma note">
           ${[1, 2, 3, 4, 5].map((n) => `<button class="star" data-star="${n}" aria-pressed="${n <= mine.rating}" aria-label="${n} étoile${n > 1 ? "s" : ""}">★</button>`).join("")}
         </div>
@@ -124,7 +153,8 @@ export async function openDetail(id, onChange) {
         ${fact("En bref", [p.desc ? esc(p.about) : "", brief].filter(Boolean).join("<br>"))}
         ${fact("Adresse", esc(p.address) + (minutes(p) != null ? `<br><span class="hint">≈ ${minutes(p)} min à pied de la station 103 St (ligne 6)</span>` : ""), p.isEdited ? "fact--edited" : "")}
         ${fact("On y vient pour", esc((p.services || []).join(" · ")))}
-        ${fact("Horaires", esc(p.hours))}
+        ${fact("Horaires", esc(p.hours) + openLine(p))}
+        ${fact("Par temps de pluie", esc(SHELTER[p.shelter] || ""))}
         ${fact("Réserver", esc(p.booking))}
         ${fact("Budget", esc([p.price, p.priceNote].filter(Boolean).join(" · ")))}
         ${fact("Sans gluten", gfText)}
@@ -166,11 +196,21 @@ function bindDetail(p, mine, onChange) {
       mine.rating = mine.rating === n ? 0 : n; // re-cliquer la même étoile efface la note
       save(); onChange(); return openDetail(p.id, onChange);
     }
+    if (t.dataset.delVisit != null) {
+      mine.visits.splice(Number(t.dataset.delVisit), 1);
+      save(); onChange(); return openDetail(p.id, onChange);
+    }
     if (t.dataset.delPhoto) {
       await removePhoto(p.id, t.dataset.delPhoto);
       onChange(); return renderPhotos(p.id);
     }
     switch (t.dataset.act) {
+      case "visit-open": {
+        const form = root.querySelector(".visit-form");
+        form.hidden = false; t.hidden = true; form.querySelector('[name="note"]').focus();
+        return;
+      }
+      case "visit-cancel": return openDetail(p.id, onChange);
       case "friend":
         toggleFriendPick(p.id); toast(isFriendPick(p.id) ? "Ajouté à la sélection amis" : "Retiré de la sélection amis");
         return openDetail(p.id, onChange);
@@ -189,6 +229,16 @@ function bindDetail(p, mine, onChange) {
     }
   };
   root.querySelector('[data-act="done"]').onchange = (e) => { mine.done = e.target.checked; save(); onChange(); };
+  root.querySelector(".visit-form").onsubmit = (e) => {
+    e.preventDefault();
+    const fd = new FormData(e.target);
+    const date = String(fd.get("date") || "");
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) { toast("Choisissez une date"); return; }
+    mine.visits.push({ date, note: String(fd.get("note") || "").trim().slice(0, 300) });
+    mine.done = true;
+    save(); onChange(); toast("Souvenir ajouté au carnet");
+    openDetail(p.id, onChange);
+  };
   root.querySelector("#note").oninput = (e) => { mine.note = e.target.value; save(); };
   root.querySelector('[data-act="photo"]').onchange = async (e) => {
     const file = e.target.files[0];

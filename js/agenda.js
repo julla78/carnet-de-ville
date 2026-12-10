@@ -98,8 +98,8 @@ function matches(e, f) {
   return e.kind === f;
 }
 
-/** Agenda des 12 prochains mois, groupé par mois. */
-export function openAgenda(filter = "all") {
+/** Mois de l'agenda (12 mois à partir du mois en cours), pour la feuille et pour l'onglet. */
+function agendaBlocks(filter) {
   const now = today();
   const list = events().filter((e) => matches(e, filter));
   const start = now.getMonth();
@@ -118,16 +118,38 @@ export function openAgenda(filter = "all") {
         ${season.length ? `<p class="hint agenda-season">Toute la saison : ${season.map((e) => `<button class="linklike" data-event="${esc(e.id)}">${esc(e.name)}</button>`).join(", ")}</p>` : ""}
       </section>`);
   }
+  return `
+    <div class="chips agenda-chips">${FILTERS.map(([v, l]) => `<button class="chip" data-afilter="${esc(v)}" aria-pressed="${v === filter}">${esc(l)}</button>`).join("")}</div>
+    ${blocks.join("") || `<p class="empty">${filter === "wish" ? "Aucune envie notée : touchez « J'ai envie d'y aller » sur un événement." : "Aucun événement ne correspond."}</p>`}`;
+}
+
+/** Agenda des 12 prochains mois, dans une feuille. */
+export function openAgenda(filter = "all") {
   openSheet(`
     <span class="kicker">Agenda de New York</span>
     <h2 id="sheet-title">Les rendez-vous de l'année</h2>
     <p class="hint">Festivals, fêtes de rue et traditions insolites qui reviennent chaque année. Quand la date n'est pas encore annoncée, c'est la dernière édition qui est indiquée.</p>
-    <div class="chips agenda-chips">${FILTERS.map(([v, l]) => `<button class="chip" data-afilter="${esc(v)}" aria-pressed="${v === filter}">${esc(l)}</button>`).join("")}</div>
-    ${blocks.join("") || `<p class="empty">${filter === "wish" ? "Aucune envie notée : touchez « J'ai envie d'y aller » sur un événement." : "Aucun événement ne correspond."}</p>`}`,
+    ${agendaBlocks(filter)}`,
   (ev) => {
     const f = ev.target.closest("[data-afilter]"); if (f) return openAgenda(f.dataset.afilter);
     const o = ev.target.closest("[data-event]"); if (o) return openEvent(o.dataset.event, () => openAgenda(filter));
   });
+}
+
+/** Onglet Agenda : les mêmes 12 mois, dans la page. */
+let pageFilter = "all";
+export function renderAgendaPage() {
+  return `
+    <h2 class="section-title">Agenda</h2>
+    <p class="lede">Festivals, fêtes de rue et traditions qui reviennent chaque année, mois par mois. Quand la date n'est pas encore annoncée, c'est la dernière édition qui est indiquée.</p>
+    <div id="agenda-page">${agendaBlocks(pageFilter)}</div>`;
+}
+export function bindAgendaPage(root) {
+  root.querySelector("#agenda-page").onclick = (ev) => {
+    const f = ev.target.closest("[data-afilter]");
+    if (f) { pageFilter = f.dataset.afilter; root.querySelector("#agenda-page").innerHTML = agendaBlocks(pageFilter); return; }
+    const o = ev.target.closest("[data-event]"); if (o) return openEvent(o.dataset.event);
+  };
 }
 
 function row(e, m, year, now) {

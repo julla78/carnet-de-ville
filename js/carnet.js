@@ -2,9 +2,9 @@
    Onglet « Mon Carnet » : bilan, adresses ajoutées, citations,
    sauvegarde / restauration JSON et espace local utilisé.
    ========================================================================== */
-import { ref } from "./data.js";
+import { ref, findPlace } from "./data.js";
 import { carnet, save, replaceAll, photos, localStorageBytes, askPersistence, sanitizePhoto, lastBackup, markBackup } from "./store.js";
-import { renderCards } from "./cards.js";
+import { renderCards, frenchDate } from "./cards.js";
 import { renderMyQuotes, bindMyQuotes } from "./quotes.js";
 import { esc, toast, formatBytes } from "./util.js";
 import { renderPassport } from "./envies.js";
@@ -27,6 +27,8 @@ export function renderCarnet() {
       <div><div class="stat__n">${five}</div><div class="stat__l">coups de cœur ★★★★★</div></div>
       <div><div class="stat__n">${carnet.custom.length}</div><div class="stat__l">adresses ajoutées</div></div>
     </section>
+
+    ${renderSouvenirs()}
 
     ${renderPassport()}
 
@@ -53,6 +55,32 @@ export function renderCarnet() {
       <div class="filter-group__label">Espace local utilisé</div>
       <div class="meter" id="meter"><span style="width:0%"></span></div>
       <p class="hint" id="meter-text">Calcul en cours…</p>
+    </section>`;
+}
+
+/** « Mes souvenirs » : tous les passages notés (« J'y suis allée »), du plus récent au plus ancien, par mois. */
+function renderSouvenirs() {
+  const all = [];
+  for (const [id, e] of Object.entries(carnet.places)) {
+    const p = (e.visits || []).length ? findPlace(id) : null;
+    if (p) for (const v of e.visits) all.push({ ...v, id, name: p.name, zone: p.zone });
+  }
+  all.sort((a, b) => b.date.localeCompare(a.date));
+  const months = new Map();
+  for (const v of all) {
+    const [y, m] = v.date.split("-").map(Number);
+    const key = new Date(y, m - 1, 1).toLocaleDateString("fr-FR", { month: "long", year: "numeric" });
+    if (!months.has(key)) months.set(key, []);
+    months.get(key).push(v);
+  }
+  return `
+    <section class="panel souvenirs" aria-labelledby="souvenirs-title">
+      <h3 id="souvenirs-title">Mes souvenirs</h3>
+      ${all.length ? [...months].map(([month, list]) => `
+        <h4>${esc(month.charAt(0).toUpperCase() + month.slice(1))}</h4>
+        ${list.map((v) => `<button class="souvenir" data-open="${esc(v.id)}"><strong>${esc(v.name)}</strong>
+          <span class="hint">${esc(frenchDate(v.date))} · ${esc(v.zone || "")}${v.note ? ` · ${esc(v.note)}` : ""}</span></button>`).join("")}`).join("")
+      : `<p class="hint">Sur la fiche d'un lieu, touchez « J'y suis allée » : la date et un petit mot s'ajoutent ici, pour garder une trace de votre année à New York.</p>`}
     </section>`;
 }
 

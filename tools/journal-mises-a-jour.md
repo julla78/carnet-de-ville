@@ -1,5 +1,39 @@
 # Journal des mises à jour
 
+## 10 décembre 2026 (v2.9.1 : friperies et seconde main)
+- Demande de Julie : toutes les friperies adaptées à un style moderne et bohème, seconde main pas chère mais de qualité, portable au quotidien.
+- 19 fiches r621-r639 dans la rubrique Shopping : Goodwill, Vintage Thrift Shop, City Opera Thrift, Buffalo Exchange, Crossroads, Beacon's Closet, Flamingos (au poids), AuH2O, Screaming Mimis, Monk, Awoke, 10 Ft Single, Antoinette, Mirth, Urban Jungle ; marchés Artists & Fleas, Chelsea Flea, Brooklyn Flea ; calendrier des bonnes affaires (r639).
+- Chaque fiche : style, gamme de prix, astuces (remises, jours calmes) et trajet depuis 103 St (ligne 6). Vérifié le 10 déc. via Bing/Yelp dans Chrome (Google en CAPTCHA) et sites officiels.
+- Écartés car fermés : Miss Master's Closet, Fox & Fawn, Angel Street Thrift. Dobbin St Co-op (devenu surtout meubles) non retenu.
+
+## 10 décembre 2026 (v2.9.0 : navigation par rubriques)
+- Demandes de Julie : voir toutes les rubriques sans passer par Explorer (disposition A+B validée), contenu pour « vivre comme une Américaine » : match (surtout basket), beauté, fêtes et rituels américains ; cinémas grand public avec bons plans ; type de chaque cinéma.
+- Nouvelle barre : Accueil · Chercher · Agenda · Yoga · Carnet. Accueil = grille de 19 rubriques en 4 familles ; rangée de rubriques collée en haut de chaque rubrique. Anciens liens (#explorer, #theatre, #balades, #local) redirigés. Rubriques configurées dans js/rubriques.js.
+- Fêtes & rituels : tools/rituals.json (f01-f12), reliés aux événements et adresses existants, dans la recherche.
+- 21 fiches r420-r440 : sport r420-r428 (Liberty, Nets, Knicks/St. John's au Garden, Rucker Park, The Cage, Dyckman, Yankees, Mets, Cyclones) ; cinémas grand public r429-r434 (AMC Lincoln Square, AMC Harlem, Regal Union Square, Regal Essex, Alamo Drafthouse, NYC Cinema Week) ; beauté r435-r437 et r439. Notes vérifiées sur Google Maps le 10 déc.
+- Retours de Julie : retrait des tresses africaines (r440) et du bar à brushing r438 (signalé sans licence). Ajouts : coiffeurs sur la ligne 6 r441-r443 (Honeybliss, Mure, Onur) ; massages et spas à petit prix r444-r448 (Season Spa, Fishion, Swedish Institute, Spa 88, World Spa) ; applis Groupon r449 et ClassPass r450.
+- Type de chaque cinéma (art et essai, répertoire, grand public, ciné-dîner…) dans placeType.
+
+## 10 décembre 2026 (v2.8.2)
+- Demande de Julie : un 2e YMCA direct en métro, et le 92NY avec piscine, salle et prix.
+- r530 Vanderbilt YMCA (224 E 47th St) : ligne 6 sans changement jusqu'à 51 St, environ 12 min de métro et une vingtaine de minutes de porte à porte (Google Maps, 10 déc.) ; 129 $ par mois. Aucun YMCA n'est à 10 minutes de porte à porte.
+- r531 92NY May Center : piscine, salle, cours collectifs ; pass journée 35 $, abonnement sur rendez-vous (tarifs non publiés).
+
+## 10 décembre 2026 (v2.8.0)
+- Demandes de Julie : tout le théâtre, en anglais comme en français (classiques, immersif, exigeant), tous les cours de théâtre en anglais, et le YMCA le plus proche.
+- 29 fiches r501-r529. Salles : TFANA, Classic Stage Company, BAM, St. Ann's Warehouse, Park Avenue Armory, The Public, NYTW, La MaMa, Signature, Lincoln Center Theater, Irish Rep, Classical Theatre of Harlem (gratuit en juillet), Shakespeare Society. Immersif : Masquerade, Drunk Shakespeare (Sleep No More et Life and Trust sont fermés). En français : Florence Gould Theater (L'Alliance, Crossing the Line), Cultural Center du Lycée Français, L'Atelier Théâtre NY, festival Seuls en Scène (Princeton). Billets : TDF (42 $ par an), cartes jeunes (Hiptix, LincTix, MTC35, New Deal).
+- Cours : UCB Improv 101, The PIT (à la séance), Shakespeare Forum (atelier ouvert du mardi, 99e rue), Stella Adler, Atlantic, T. Schreiber, Lee Strasberg ; prix ajoutés à Barrow Group et HB Studio (r067), Magnet (r414) et Brooklyn Comedy Collective (r323).
+- r529 Harlem YMCA (le plus proche de la station 103 St) ; le 92NY (r086, pas un YMCA) signale son centre sportif.
+- Nouveaux types de lieu : « Théâtre immersif », « Cours de théâtre & impro » (r067 y passe), « Salle de sport & piscine ». Lieux vérifiés sur Google Maps le 10 déc. (ouverts, 3,8 à 4,8/5).
+- Non ajoutés : le Théâtre du Rond-Point n'a pas d'antenne à New York ; le nouveau bâtiment du National Black Theatre (Fifth Ave) n'apparaît pas encore comme ouvert.
+
+## 10 décembre 2026 (v2.7.0)
+- Demandes de Julie : cinémas de quartier, rencontres, escapades d'un jour, carte IDNYC, filtres « pluie », « ouvert maintenant », « gratuit », et une façon de noter « j'y suis allée ».
+- 19 fiches : cinémas r401-r409 (Film Forum, Metrograph, IFC Center, Paris Theater, Film at Lincoln Center, Nitehawk Williamsburg, Maysles, Museum of the Moving Image, Roxy Cinema) ; rencontres r410-r415 (Langroops, Silent Book Club NYC, New York Cares, L'Alliance New York, Magnet Theater, Timeleft) ; escapades r416-r418 (Dia Beacon, Storm King, Sleepy Hollow) ; r419 carte IDNYC. Cold Spring (r080) passe dans « Escapades d'un jour ». Lieux vérifiés ouverts et notés 4,2 à 4,7/5 sur Google Maps le 10 déc.
+- Nouvelles catégories « Cinéma », « Rencontres », « Escapades d'un jour » ; nouveau quartier « Hors de New York ».
+- tools/practical.py : champ shelter (à l'abri / plein air / mixte, d'après le type de lieu) et openHours (horaires lus seulement quand le texte est sans ambiguïté : 42 fiches sur 234).
+- Filtres rapides Plan pluie, Ouvert maintenant, Gratuit ; bouton « J'y suis allée » (date + mot) et section « Mes souvenirs » dans le carnet (inclus dans la sauvegarde).
+
 ## 9 décembre 2026 (v2.6.1)
 - Playlist : ajout de Wham! « Wake Me Up Before You Go-Go » (WhamVEVO, paroles Genius 118907), demande de Julie. Ajout de « You're the One That I Want » (Grease, extrait du film choisi par Julie, paroles Genius 710426) et de Bruce Channel « Hey! Baby » (Topic, paroles Genius 957781). 89 morceaux.
 - Boost (retours de Julie) : liste « La playlist » retirée, encadré compact avant le 1er tirage, bouton « Écouter sur YouTube » blanc (distinct de « Tirer au sort »), bouton « Voir les paroles » (paroles fermées par défaut, même style que « Écouter sur YouTube »), lien « Retirer du tirage » de nouveau lisible.

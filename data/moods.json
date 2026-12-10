@@ -1,50 +1,62 @@
 {
- "_doc": "Onglet Yoga : chaînes YouTube vérifiées actives le 8 déc. 2026. Les liens ajoutés dans l'application restent sur l'appareil.",
+ "_doc": "Onglet Yoga : chaînes YouTube vérifiées actives le 8 déc. 2026 ; abonnés relevés le 10 déc. 2026. Les liens ajoutés dans l'application restent sur l'appareil.",
  "moods": [],
  "yoga": {
   "groups": [
    {
     "id": "somatique",
     "title": "Yoga somatique",
-    "intro": "Lent, au sol, à l’écoute des sensations.",
+    "intro": "Dos noué, stress, fatigue : mouvements lents, presque tout au sol.",
     "color": "#B3135F",
     "channels": [
+     {
+      "name": "Caitlin K'eli Yoga",
+      "url": "https://www.youtube.com/@caitlinkeliyoga",
+      "lang": "EN",
+      "style": "Somatique et anti-stress",
+      "subs": "242 k d’abonnés",
+      "desc": "Séances douces de 10 à 30 minutes pour calmer le système nerveux et relâcher les hanches. Ses vidéos somatiques dépassent souvent le million de vues."
+     },
      {
       "name": "Megan MacCarthy",
       "url": "https://www.youtube.com/playlist?list=PLOmVAMK7Vs-XKmf_qaBF9I7GC5_D0EcMf",
       "lang": "EN",
-      "style": "Playlist « Somatic Yoga »",
-      "desc": "Mouvements lents et conscients, souvent allongée au sol, pour relâcher dos, hanches, nuque et mâchoire. Aucune performance : on suit ses sensations."
+      "style": "Playlist 100 % somatique",
+      "desc": "La plus complète : 183 séances lentes, allongée ou assise, pour relâcher dos, hanches, nuque et mâchoire. Chaîne plus confidentielle, mais entièrement consacrée au somatique.",
+      "subs": "33 k d’abonnés"
      }
     ],
     "img": "img/yoga/yoga-somatique.webp"
    },
    {
     "id": "doux",
-    "title": "Hatha et yoga doux",
-    "intro": "Les postures de base, à un rythme tranquille.",
+    "title": "Yoga doux (hatha)",
+    "intro": "Pour débuter ou reprendre : les postures de base, bien expliquées.",
     "color": "#0B6E4F",
     "channels": [
      {
       "name": "Yoga With Adriene",
       "url": "https://www.youtube.com/@yogawithadriene",
       "lang": "EN",
-      "style": "Hatha doux",
-      "desc": "Séances de 10 à 40 minutes, très bien expliquées. Un programme de 30 jours sort chaque janvier."
+      "style": "Pour débuter",
+      "desc": "Séances de 10 à 40 minutes, très bien expliquées. Un programme de 30 jours sort chaque janvier.",
+      "subs": "13,7 M d’abonnés"
      },
      {
       "name": "Yoga With Bird",
       "url": "https://www.youtube.com/@YogaWithBird",
       "lang": "EN",
-      "style": "Par besoin",
-      "desc": "Courtes séances classées par zone (dos, hanches, épaules) ou par envie (stress, énergie, sommeil)."
+      "style": "Par zone ou par envie",
+      "desc": "Courtes séances classées par zone (dos, hanches, épaules) ou par envie (stress, énergie, sommeil).",
+      "subs": "1,1 M d’abonnés"
      },
      {
       "name": "Xuan Lan Yoga",
       "url": "https://www.youtube.com/@XuanLanYoga",
       "lang": "FR",
-      "style": "Du doux au dynamique",
-      "desc": "Séances guidées en français, du réveil en douceur au flow tonique, avec relaxations."
+      "style": "En français, tous niveaux",
+      "desc": "Séances guidées en français, du réveil en douceur au flow tonique, avec relaxations.",
+      "subs": "2,1 M d’abonnés"
      }
     ],
     "img": "img/yoga/yoga-doux.webp"
@@ -52,45 +64,49 @@
    {
     "id": "yin",
     "title": "Yin et yoga du soir",
-    "intro": "Postures tenues longtemps pour relâcher et mieux dormir.",
+    "intro": "Pour décompresser et mieux dormir : postures tenues longtemps.",
     "color": "#4B3F9E",
     "channels": [
      {
       "name": "Yoga with Kassandra",
       "url": "https://www.youtube.com/@yogawithkassandra",
       "lang": "EN",
-      "style": "Yin yoga",
-      "desc": "Postures tenues plusieurs minutes pour étirer en profondeur. Séances du matin, du soir et yoga nidra."
+      "style": "Yin yoga, matin et soir",
+      "desc": "Postures tenues plusieurs minutes pour étirer en profondeur. Séances du matin, du soir et yoga nidra.",
+      "subs": "3,4 M d’abonnés"
      },
      {
       "name": "SarahBethYoga",
       "url": "https://www.youtube.com/@sarahbethyoga",
       "lang": "EN",
-      "style": "Courtes séances",
-      "desc": "Formats de 10 à 30 minutes, dont beaucoup d’étirements du soir et de séances au lit."
+      "style": "Étirements du soir",
+      "desc": "Formats de 10 à 30 minutes, dont beaucoup d’étirements du soir et de séances au lit.",
+      "subs": "1,8 M d’abonnés"
      }
     ],
     "img": "img/yoga/yoga-yin.webp"
    },
    {
     "id": "vinyasa",
-    "title": "Vinyasa, yoga dynamique",
-    "intro": "Enchaînements rythmés sur la respiration : on transpire.",
+    "title": "Vinyasa (yoga dynamique)",
+    "intro": "Pour se dépenser : des enchaînements rythmés sur le souffle.",
     "color": "#B33E0C",
     "channels": [
      {
       "name": "Breathe and Flow",
       "url": "https://www.youtube.com/@BreatheAndFlow",
       "lang": "EN",
-      "style": "Vinyasa",
-      "desc": "Flows rythmés en musique, du niveau débutant aux séances plus sportives."
+      "style": "Vinyasa en musique",
+      "desc": "Flows rythmés en musique, du niveau débutant aux séances plus sportives.",
+      "subs": "4,2 M d’abonnés"
      },
      {
       "name": "Boho Beautiful Yoga",
       "url": "https://www.youtube.com/@bohobeautiful",
       "lang": "EN",
-      "style": "Vinyasa et yoga-pilates",
-      "desc": "Séances tournées en pleine nature, plus méditations guidées."
+      "style": "Vinyasa en pleine nature",
+      "desc": "Séances tournées en pleine nature, plus méditations guidées.",
+      "subs": "3,3 M d’abonnés"
      }
     ],
     "img": "img/yoga/yoga-vinyasa.webp"
@@ -98,22 +114,24 @@
    {
     "id": "visage",
     "title": "Yoga du visage",
-    "intro": "Exercices ciblés du visage et du cou.",
+    "intro": "5 à 10 minutes d’exercices pour le visage et le cou.",
     "color": "#C2186B",
     "channels": [
      {
-      "name": "Face Yoga Expert (Danielle Collins)",
+      "name": "Danielle Collins (Face Yoga Expert)",
       "url": "https://www.youtube.com/@FaceYogaExpert",
       "lang": "EN",
-      "style": "Visage",
-      "desc": "Routines de 5 à 10 minutes par zone : front, regard, joues, cou. Nouvelles vidéos chaque semaine."
+      "style": "Routines express",
+      "desc": "Routines de 5 à 10 minutes par zone : front, regard, joues, cou. Nouvelles vidéos chaque semaine.",
+      "subs": "475 k d’abonnés"
      },
      {
-      "name": "Face Yoga Method (Fumiko Takatsu)",
+      "name": "Fumiko Takatsu (Face Yoga Method)",
       "url": "https://www.youtube.com/@faceyogamethod",
       "lang": "EN",
-      "style": "Visage",
-      "desc": "La méthode de sa fondatrice, avec des exercices ciblés contre les rides. Publie moins souvent."
+      "style": "Exercices anti-rides",
+      "desc": "La méthode de sa fondatrice, avec des exercices ciblés contre les rides. Publie moins souvent.",
+      "subs": "800 k d’abonnés"
      }
     ],
     "img": "img/yoga/yoga-visage.webp",
@@ -122,7 +140,7 @@
    {
     "id": "maison",
     "title": "Bouger à la maison",
-    "intro": "Cardio dansé, marche et renfo sans matériel.",
+    "intro": "Pas du yoga : danse, marche et pilates, sans matériel.",
     "color": "#1F6FB2",
     "channels": [
      {
@@ -130,28 +148,32 @@
       "url": "https://www.youtube.com/@TheFitnessMarshall",
       "lang": "EN",
       "style": "Cardio dansé",
-      "desc": "Chorégraphies simples sur des tubes pop et hip-hop, une chanson à la fois."
+      "desc": "Chorégraphies simples sur des tubes pop et hip-hop, une chanson à la fois.",
+      "subs": "7,3 M d’abonnés"
      },
      {
       "name": "growwithjo",
       "url": "https://www.youtube.com/@growwithjo",
       "lang": "EN",
-      "style": "Marche à la maison",
-      "desc": "Marche rapide dans le salon, de 10 à 45 minutes, sans saut ni matériel."
+      "style": "Marche dans le salon",
+      "desc": "Marche rapide dans le salon, de 10 à 45 minutes, sans saut ni matériel.",
+      "subs": "9,4 M d’abonnés"
      },
      {
       "name": "Move With Nicole",
       "url": "https://www.youtube.com/@MoveWithNicole",
       "lang": "EN",
-      "style": "Pilates",
-      "desc": "Pilates au sol à faible impact, séances de 10 à 30 minutes."
+      "style": "Pilates au sol",
+      "desc": "Pilates au sol à faible impact, séances de 10 à 30 minutes.",
+      "subs": "6,3 M d’abonnés"
      },
      {
       "name": "Lucile Woodward",
       "url": "https://www.youtube.com/@Lucilewoodward",
       "lang": "FR",
-      "style": "Renfo et cardio",
-      "desc": "Coach française : renforcement, cardio et pilates, le plus souvent sans matériel."
+      "style": "En français : renfo et cardio",
+      "desc": "Coach française : renforcement, cardio et pilates, le plus souvent sans matériel.",
+      "subs": "800 k d’abonnés"
      }
     ],
     "img": "img/yoga/yoga-maison.webp"

@@ -5,6 +5,7 @@
 import { ZONES, CATEGORIES, SEASONS, SERVICES, ref } from "./data.js";
 import { flagSvg } from "./flags.js";
 import { peek } from "./store.js";
+import { isOpenNow } from "./hours.js";
 import { esc } from "./util.js";
 
 export const GROUPS = {
@@ -22,6 +23,16 @@ export const GROUPS = {
   },
 };
 
+/** Filtres pratiques toujours visibles, à côté de la recherche (on les active d'un geste). */
+export const QUICK = [
+  ["rain", "☂ Plan pluie", "Seulement les lieux où l'on est à l'abri"],
+  ["openNow", "Ouvert maintenant", "Seulement les lieux dont les horaires sont connus et qui sont ouverts à cette heure-ci (heure de New York)"],
+  ["free", "Gratuit", "Gratuit, au moins en partie (entrée libre, accès gratuit)"],
+];
+
+/** Gratuit au moins en partie : prix 🆓 ou « Gratuit », ou tag « Gratuit ». */
+export const isFree = (p) => Boolean(p.priceFlags?.free) || /🆓|gratuit/i.test(p.price || "") || (p.tags || []).includes("Gratuit");
+
 /** Options tirées des données (les plus fréquentes d'abord). */
 function options(g, places) {
   const def = GROUPS[g];
@@ -34,7 +45,7 @@ function options(g, places) {
 }
 
 export function initialFilters() {
-  return { q: "", service: "all", gf: "all", zone: "all", category: "all", cuisine: "all", placeType: "all", walk: "all", season: "all", status: "all", open: false, view: "list" };
+  return { q: "", service: "all", gf: "all", zone: "all", category: "all", cuisine: "all", placeType: "all", walk: "all", season: "all", status: "all", rain: false, openNow: false, free: false, open: false, view: "list" };
 }
 
 const norm = (s) => String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
@@ -53,6 +64,9 @@ export function applyFilters(places, f) {
     if (f.walk !== "all" && !(p.walk103 != null && p.walk103 <= Number(f.walk))) return false;
     // Une fiche sans saison précisée est valable toute l'année.
     if (f.season !== "all" && p.seasons?.length && !p.seasons.includes(f.season)) return false;
+    if (f.rain && p.shelter !== "abri") return false;
+    if (f.free && !isFree(p)) return false;
+    if (f.openNow && isOpenNow(p) !== true) return false;
     switch (f.status) {
       case "todo": if (mine?.done) return false; break;
       case "done": if (!mine?.done) return false; break;
@@ -70,7 +84,7 @@ export function applyFilters(places, f) {
 
 /** Nombre de filtres actifs (hors recherche texte). */
 export function activeCount(f, groups) {
-  return groups.filter((g) => f[g] !== "all").length;
+  return groups.filter((g) => f[g] !== "all").length + QUICK.filter(([k]) => f[k]).length;
 }
 
 export function renderFilters(f, groups, places = []) {
@@ -78,6 +92,9 @@ export function renderFilters(f, groups, places = []) {
   return `
     <label class="visually-hidden" for="search">Rechercher</label>
     <input id="search" class="search" type="search" placeholder="Rechercher un lieu, un quartier, une envie…" value="${esc(f.q)}" autocomplete="off">
+    <div class="quick" role="group" aria-label="Filtres rapides">
+      ${QUICK.map(([k, label, title]) => `<button class="chip quick__chip" data-quick="${k}" aria-pressed="${f[k]}" title="${esc(title)}">${esc(label)}</button>`).join("")}
+    </div>
     <div class="btn-row filters__toggle">
       <button class="btn btn--ghost btn--small" data-action="toggle-filters" aria-expanded="${f.open}">
         Filtres${n ? ` (${n})` : ""}
