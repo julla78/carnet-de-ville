@@ -67,6 +67,7 @@ export function sanitizeCarnet(raw) {
       note: str(x.note),
       photos: strList(x.photos).filter((p) => SAFE_ID.test(p)),
       edits: sanitizePlace(obj(x.edits)),
+      visits: sanitizeVisits(x.visits),
     };
   }
   out.custom = (Array.isArray(c.custom) ? c.custom : [])
@@ -82,6 +83,15 @@ export function sanitizeCarnet(raw) {
     .map((v) => ({ title: str(v.title, 300), url: str(v.url, 1000) })).filter((v) => v.url);
   out.updatedAt = typeof c.updatedAt === "string" && !Number.isNaN(Date.parse(c.updatedAt)) ? c.updatedAt : null;
   return out;
+}
+
+/** Souvenirs « J'y suis allée » : date AAAA-MM-JJ et un mot facultatif. */
+const ISO_DAY = /^\d{4}-\d{2}-\d{2}$/;
+function sanitizeVisits(v) {
+  return (Array.isArray(v) ? v : []).map(obj)
+    .filter((x) => typeof x.date === "string" && ISO_DAY.test(x.date))
+    .map((x) => ({ date: x.date, note: str(x.note, 300) }))
+    .slice(0, 500);
 }
 
 /** Champs d'une fiche (ajoutée ou corrigée) : textes, listes de textes, coordonnées numériques. */
@@ -134,9 +144,9 @@ export function save() {
 
 /** Entrée personnelle d'un lieu (créée à la volée). */
 export function entry(placeId) {
-  if (!carnet.places[placeId]) carnet.places[placeId] = { done: false, rating: 0, note: "", photos: [], edits: {} };
+  if (!carnet.places[placeId]) carnet.places[placeId] = { done: false, rating: 0, note: "", photos: [], edits: {}, visits: [] };
   const e = carnet.places[placeId];
-  e.photos ||= []; e.edits ||= {};
+  e.photos ||= []; e.edits ||= {}; e.visits ||= [];
   return e;
 }
 

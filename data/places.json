@@ -1,6 +1,6 @@
 {
  "source": "xlsx",
- "count": 224,
+ "count": 243,
  "places": [
   {
    "id": "r001",
@@ -43,7 +43,8 @@
    ],
    "walk103": 3,
    "rating": "4,8/5 sur Google (1835 avis), relevé le 7 déc. 2026",
-   "desc": "Petite salle thaïe moderne au calme, à 5 minutes de la station. Les habitués viennent pour le khao soi au steak (nouilles au curry jaune), les drunken noodles et le canard. Côté sans gluten, le pad thaï est adaptable : le demander en précisant l'intolérance. Parfait pour un dîner en semaine, entre 20 et 30 $ par personne."
+   "desc": "Petite salle thaïe moderne au calme, à 5 minutes de la station. Les habitués viennent pour le khao soi au steak (nouilles au curry jaune), les drunken noodles et le canard. Côté sans gluten, le pad thaï est adaptable : le demander en précisant l'intolérance. Parfait pour un dîner en semaine, entre 20 et 30 $ par personne.",
+   "shelter": "abri"
   },
   {
    "id": "r002",
@@ -87,7 +88,46 @@
    ],
    "walk103": 4,
    "rating": "4,8/5 sur Google (336 avis), relevé le 7 déc. 2026",
-   "desc": "Bar brésilien au décor soigné, dédié aux artistes brésiliennes. On y boit des caïpirinhas et le cocktail Pineapple da Goyana, et on y mange des petites assiettes, avec une feijoada (ragoût de haricots noirs) que les avis adorent le week-end. Rien n'est signalé sans gluten : à demander sur place. Réserver le vendredi et le samedi."
+   "desc": "Bar brésilien au décor soigné, dédié aux artistes brésiliennes. On y boit des caïpirinhas et le cocktail Pineapple da Goyana, et on y mange des petites assiettes, avec une feijoada (ragoût de haricots noirs) que les avis adorent le week-end. Rien n'est signalé sans gluten : à demander sur place. Réserver le vendredi et le samedi.",
+   "shelter": "abri",
+   "openHours": {
+    "1": [
+     [
+      900,
+      1290
+     ]
+    ],
+    "2": [
+     [
+      900,
+      1290
+     ]
+    ],
+    "3": [
+     [
+      900,
+      1290
+     ]
+    ],
+    "4": [
+     [
+      900,
+      1320
+     ]
+    ],
+    "5": [
+     [
+      780,
+      1320
+     ]
+    ],
+    "6": [
+     [
+      780,
+      1290
+     ]
+    ]
+   }
   },
   {
    "id": "r003",
@@ -130,7 +170,46 @@
    ],
    "walk103": 4,
    "rating": "4,9/5 sur Google (77 avis), relevé le 7 déc. 2026",
-   "desc": "La trattoria voisine de Bar Goyana, tenue par le même couple, dans la même adresse. Rigatoni bolognaise, poulet à la française, arancini et quelques clins d'œil brésiliens comme les coxinhas ou la feijoada. Service à table posé, idéal pour un vrai dîner en semaine. Pâtes classiques : demander s'il existe des options sans gluten."
+   "desc": "La trattoria voisine de Bar Goyana, tenue par le même couple, dans la même adresse. Rigatoni bolognaise, poulet à la française, arancini et quelques clins d'œil brésiliens comme les coxinhas ou la feijoada. Service à table posé, idéal pour un vrai dîner en semaine. Pâtes classiques : demander s'il existe des options sans gluten.",
+   "shelter": "abri",
+   "openHours": {
+    "1": [
+     [
+      900,
+      1290
+     ]
+    ],
+    "2": [
+     [
+      900,
+      1290
+     ]
+    ],
+    "3": [
+     [
+      900,
+      1290
+     ]
+    ],
+    "4": [
+     [
+      900,
+      1320
+     ]
+    ],
+    "5": [
+     [
+      780,
+      1320
+     ]
+    ],
+    "6": [
+     [
+      780,
+      1290
+     ]
+    ]
+   }
   },
   {
    "id": "r004",
@@ -176,7 +255,52 @@
    ],
    "walk103": 2,
    "rating": "4,4/5 sur Google (521 avis), relevé le 7 déc. 2026",
-   "desc": "Café tenu par un couple de Haute-Savoie, à 2 minutes du métro 103 St. On y prend un cold brew, un matcha ou un croissant façon « everything bagel », avec un accueil très chaleureux. Parfait le matin avant de monter vers Central Park. Les options sans gluten ne sont pas détaillées : demander au comptoir."
+   "desc": "Café tenu par un couple de Haute-Savoie, à 2 minutes du métro 103 St. On y prend un cold brew, un matcha ou un croissant façon « everything bagel », avec un accueil très chaleureux. Parfait le matin avant de monter vers Central Park. Les options sans gluten ne sont pas détaillées : demander au comptoir.",
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      420,
+      1020
+     ]
+    ],
+    "1": [
+     [
+      420,
+      1020
+     ]
+    ],
+    "2": [
+     [
+      420,
+      1020
+     ]
+    ],
+    "3": [
+     [
+      420,
+      1020
+     ]
+    ],
+    "4": [
+     [
+      420,
+      1020
+     ]
+    ],
+    "5": [
+     [
+      480,
+      960
+     ]
+    ],
+    "6": [
+     [
+      480,
+      960
+     ]
+    ]
+   }
   },
   {
    "id": "r005",
@@ -219,7 +343,8 @@
    ],
    "walk103": 2,
    "rating": "4,8/5 sur Google (672 avis), relevé le 7 déc. 2026",
-   "desc": "Pâtisserie de quartier sans fruits à coque, réputée pour ses cupcakes, ses brownies et ses gâteaux sur commande décorés selon vos idées. Le cupcake banane existe en version sans gluten. Le bon réflexe pour un anniversaire ou un goûter à partager, avec des prix doux (cupcake autour de 4 $)."
+   "desc": "Pâtisserie de quartier sans fruits à coque, réputée pour ses cupcakes, ses brownies et ses gâteaux sur commande décorés selon vos idées. Le cupcake banane existe en version sans gluten. Le bon réflexe pour un anniversaire ou un goûter à partager, avec des prix doux (cupcake autour de 4 $).",
+   "shelter": "abri"
   },
   {
    "id": "r006",
@@ -262,7 +387,8 @@
    ],
    "walk103": 7,
    "rating": "4,7/5 sur Google (324 avis), relevé le 7 déc. 2026",
-   "desc": "Thaï de quartier sans chichis, en salle simple ou à emporter. Les avis citent la salade de papaye, les nouilles « morning market » et le poulet frit au tamarin. Pratique les soirs de fatigue. Sans gluten à confirmer sur place."
+   "desc": "Thaï de quartier sans chichis, en salle simple ou à emporter. Les avis citent la salade de papaye, les nouilles « morning market » et le poulet frit au tamarin. Pratique les soirs de fatigue. Sans gluten à confirmer sur place.",
+   "shelter": "abri"
   },
   {
    "id": "r007",
@@ -305,7 +431,52 @@
    ],
    "walk103": 4,
    "rating": "4,7/5 sur Google (219 avis), relevé le 7 déc. 2026",
-   "desc": "Bar à cocktails de 25 places, très feutré, avec un joli décor. On y vient pour les cocktails, les huîtres, les croquettes et le ceviche, idéalement dès 16-17 h pour l'happy hour. Options sans gluten signalées : demander au service. Réserver, la salle est minuscule."
+   "desc": "Bar à cocktails de 25 places, très feutré, avec un joli décor. On y vient pour les cocktails, les huîtres, les croquettes et le ceviche, idéalement dès 16-17 h pour l'happy hour. Options sans gluten signalées : demander au service. Réserver, la salle est minuscule.",
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      1020,
+      1440
+     ]
+    ],
+    "1": [
+     [
+      1020,
+      1440
+     ]
+    ],
+    "2": [
+     [
+      1020,
+      1440
+     ]
+    ],
+    "3": [
+     [
+      960,
+      1440
+     ]
+    ],
+    "4": [
+     [
+      960,
+      1500
+     ]
+    ],
+    "5": [
+     [
+      960,
+      1500
+     ]
+    ],
+    "6": [
+     [
+      900,
+      1440
+     ]
+    ]
+   }
   },
   {
    "id": "r008",
@@ -352,7 +523,52 @@
    "desc": "Bistrot en briques où l'on se sent bien seule au comptoir. Carte de bar américaine : jambalaya, fromage en grains, cornichons frits, et un stout float en dessert. Pour le sans gluten, viser un cidre ou une salade, la friteuse est partagée. Resy conseillé le soir.",
    "sources": [
     "https://theinfatuation.com/new-york/guides/where-to-eat-outside-in-harlem"
-   ]
+   ],
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      690,
+      1440
+     ]
+    ],
+    "1": [
+     [
+      690,
+      1440
+     ]
+    ],
+    "2": [
+     [
+      690,
+      1440
+     ]
+    ],
+    "3": [
+     [
+      690,
+      1440
+     ]
+    ],
+    "4": [
+     [
+      690,
+      1440
+     ]
+    ],
+    "5": [
+     [
+      660,
+      1440
+     ]
+    ],
+    "6": [
+     [
+      660,
+      1440
+     ]
+    ]
+   }
   },
   {
    "id": "r009",
@@ -394,7 +610,8 @@
    ],
    "walk103": 11,
    "rating": "4,2/5 sur Google (534 avis), relevé le 7 déc. 2026",
-   "desc": "Petit mexicain coloré et familial près de Thomas Jefferson Park. On y commande les cemitas (sandwichs de Puebla), les nachos maison, les quesatacos de birria et une margarita, ou l'horchata maison. Beaucoup de plats à base de maïs : préciser l'intolérance stricte."
+   "desc": "Petit mexicain coloré et familial près de Thomas Jefferson Park. On y commande les cemitas (sandwichs de Puebla), les nachos maison, les quesatacos de birria et une margarita, ou l'horchata maison. Beaucoup de plats à base de maïs : préciser l'intolérance stricte.",
+   "shelter": "abri"
   },
   {
    "id": "r010",
@@ -437,7 +654,52 @@
    ],
    "walk103": 8,
    "rating": "4,8/5 sur Google (361 avis), relevé le 7 déc. 2026",
-   "desc": "Café-boulangerie tenu par un frère et une sœur, calme et lumineux, parfait pour lire ou travailler. On y boit un café au lait ou un cortado avec du pandebono (petit pain au fromage, souvent sans gluten, à confirmer) ou une pâtisserie à la goyave. Accueil réputé bienveillant pour les personnes intolérantes."
+   "desc": "Café-boulangerie tenu par un frère et une sœur, calme et lumineux, parfait pour lire ou travailler. On y boit un café au lait ou un cortado avec du pandebono (petit pain au fromage, souvent sans gluten, à confirmer) ou une pâtisserie à la goyave. Accueil réputé bienveillant pour les personnes intolérantes.",
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      390,
+      1020
+     ]
+    ],
+    "1": [
+     [
+      390,
+      1020
+     ]
+    ],
+    "2": [
+     [
+      390,
+      1020
+     ]
+    ],
+    "3": [
+     [
+      390,
+      1020
+     ]
+    ],
+    "4": [
+     [
+      390,
+      1020
+     ]
+    ],
+    "5": [
+     [
+      480,
+      900
+     ]
+    ],
+    "6": [
+     [
+      480,
+      900
+     ]
+    ]
+   }
   },
   {
    "id": "r011",
@@ -479,7 +741,46 @@
     }
    ],
    "walk103": 14,
-   "desc": "Marché couvert historique d'East Harlem, sous les voies du train de banlieue sur Park Avenue. On y trouve des stands latino-caribéens, des produits locaux et, aux beaux jours, des après-midi salsa et de la musique live sur la place. Entrée libre ; le sans gluten dépend des stands."
+   "desc": "Marché couvert historique d'East Harlem, sous les voies du train de banlieue sur Park Avenue. On y trouve des stands latino-caribéens, des produits locaux et, aux beaux jours, des après-midi salsa et de la musique live sur la place. Entrée libre ; le sans gluten dépend des stands.",
+   "shelter": "abri",
+   "openHours": {
+    "1": [
+     [
+      600,
+      1080
+     ]
+    ],
+    "2": [
+     [
+      600,
+      1140
+     ]
+    ],
+    "3": [
+     [
+      600,
+      1140
+     ]
+    ],
+    "4": [
+     [
+      600,
+      1140
+     ]
+    ],
+    "5": [
+     [
+      600,
+      1140
+     ]
+    ],
+    "6": [
+     [
+      600,
+      1020
+     ]
+    ]
+   }
   },
   {
    "id": "r012",
@@ -522,7 +823,52 @@
    ],
    "walk103": 16,
    "rating": "4,2/5 sur Google (1939 avis), relevé le 7 déc. 2026",
-   "desc": "Le comptoir à tacos d'East Harlem, ouvert tard. On commande au comptoir des tacos al pastor coupés à la broche, de la birria, du suadero ou de la tinga, sur petites tortillas de maïs. Quelques dollars le taco, ambiance de quartier et pas de réservation."
+   "desc": "Le comptoir à tacos d'East Harlem, ouvert tard. On commande au comptoir des tacos al pastor coupés à la broche, de la birria, du suadero ou de la tinga, sur petites tortillas de maïs. Quelques dollars le taco, ambiance de quartier et pas de réservation.",
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      660,
+      1560
+     ]
+    ],
+    "1": [
+     [
+      660,
+      1560
+     ]
+    ],
+    "2": [
+     [
+      660,
+      1560
+     ]
+    ],
+    "3": [
+     [
+      660,
+      1560
+     ]
+    ],
+    "4": [
+     [
+      600,
+      1740
+     ]
+    ],
+    "5": [
+     [
+      600,
+      1740
+     ]
+    ],
+    "6": [
+     [
+      660,
+      1650
+     ]
+    ]
+   }
   },
   {
    "id": "r013",
@@ -567,7 +913,52 @@
    ],
    "walk103": 19,
    "rating": "4,5/5 sur Google (1625 avis), relevé le 7 déc. 2026",
-   "desc": "Restaurant dominicain festif avec un patio-biergarten à l'arrière. Au menu : queue de bœuf, aubergines mijotées, empanadas au fromage, riz et plantains, mimosas au brunch et happy hour animé. Viandes grillées, riz et haricots conviennent souvent sans gluten : vérifier l'huile de friture."
+   "desc": "Restaurant dominicain festif avec un patio-biergarten à l'arrière. Au menu : queue de bœuf, aubergines mijotées, empanadas au fromage, riz et plantains, mimosas au brunch et happy hour animé. Viandes grillées, riz et haricots conviennent souvent sans gluten : vérifier l'huile de friture.",
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      900,
+      1380
+     ]
+    ],
+    "1": [
+     [
+      900,
+      1380
+     ]
+    ],
+    "2": [
+     [
+      900,
+      1380
+     ]
+    ],
+    "3": [
+     [
+      900,
+      1380
+     ]
+    ],
+    "4": [
+     [
+      900,
+      1560
+     ]
+    ],
+    "5": [
+     [
+      780,
+      1560
+     ]
+    ],
+    "6": [
+     [
+      780,
+      1380
+     ]
+    ]
+   }
   },
   {
    "id": "r014",
@@ -609,7 +1000,40 @@
    ],
    "walk103": 16,
    "rating": "4,5/5 sur Google (424 avis), relevé le 7 déc. 2026",
-   "desc": "Italien rustique avec patio, à l'ambiance de trattoria familiale. Les avis citent les boulettes en sauce, le pesto, la carbonara, les gnocchis, les arancini et le tiramisu. Pâtes sans gluten disponibles sur demande. Réserver le vendredi et le samedi soir."
+   "desc": "Italien rustique avec patio, à l'ambiance de trattoria familiale. Les avis citent les boulettes en sauce, le pesto, la carbonara, les gnocchis, les arancini et le tiramisu. Pâtes sans gluten disponibles sur demande. Réserver le vendredi et le samedi soir.",
+   "shelter": "abri",
+   "openHours": {
+    "1": [
+     [
+      900,
+      1320
+     ]
+    ],
+    "2": [
+     [
+      900,
+      1320
+     ]
+    ],
+    "3": [
+     [
+      900,
+      1320
+     ]
+    ],
+    "4": [
+     [
+      900,
+      1320
+     ]
+    ],
+    "5": [
+     [
+      900,
+      1380
+     ]
+    ]
+   }
   },
   {
    "id": "r015",
@@ -651,7 +1075,52 @@
    ],
    "walk103": 21,
    "rating": "4,4/5 sur Google (3760 avis), relevé le 7 déc. 2026",
-   "desc": "La pizzeria historique d'East Harlem, ouverte en 1933, au four à charbon. On y mange une pizza new-yorkaise fine et croustillante (la « Patsy's Special »), des lasagnes, ou une part au comptoir à emporter. Pâte sans gluten non affichée : demander sur place."
+   "desc": "La pizzeria historique d'East Harlem, ouverte en 1933, au four à charbon. On y mange une pizza new-yorkaise fine et croustillante (la « Patsy's Special »), des lasagnes, ou une part au comptoir à emporter. Pâte sans gluten non affichée : demander sur place.",
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      660,
+      1320
+     ]
+    ],
+    "1": [
+     [
+      660,
+      1320
+     ]
+    ],
+    "2": [
+     [
+      660,
+      1320
+     ]
+    ],
+    "3": [
+     [
+      660,
+      1380
+     ]
+    ],
+    "4": [
+     [
+      660,
+      1380
+     ]
+    ],
+    "5": [
+     [
+      660,
+      1320
+     ]
+    ],
+    "6": [
+     [
+      720,
+      1320
+     ]
+    ]
+   }
   },
   {
    "id": "r016",
@@ -695,7 +1164,52 @@
    ],
    "walk103": 24,
    "desc": "Supermarché discount au centre commercial East River Plaza, à côté du Costco : produits de base, fruits, viande, laitages, conserves et surgelés à petits prix ($), avec la marque maison sans gluten liveGfree (pains, pâtes, snacks), au choix plus limité qu'ailleurs. Ouvert tous les jours 8h30-21h. Livraison via Instacart. Y aller en bus M15 ou en 15 à 18 minutes à pied.",
-   "rating": "4,3/5 sur Google (1 955 avis), relevé le 10 déc. 2026"
+   "rating": "4,3/5 sur Google (1 955 avis), relevé le 10 déc. 2026",
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      510,
+      1260
+     ]
+    ],
+    "1": [
+     [
+      510,
+      1260
+     ]
+    ],
+    "2": [
+     [
+      510,
+      1260
+     ]
+    ],
+    "3": [
+     [
+      510,
+      1260
+     ]
+    ],
+    "4": [
+     [
+      510,
+      1260
+     ]
+    ],
+    "5": [
+     [
+      510,
+      1260
+     ]
+    ],
+    "6": [
+     [
+      510,
+      1260
+     ]
+    ]
+   }
   },
   {
    "id": "r017",
@@ -738,7 +1252,40 @@
    ],
    "walk103": 24,
    "rating": "4,7/5 sur Google (186 avis), relevé le 7 déc. 2026",
-   "desc": "Mexicain chaleureux façon salon, avec un patio à l'arrière sur Pleasant Avenue. Tortillas de maïs maison, guacamole, tacos, le plat « surf & turf » et le poblano paisano, avec de bonnes margaritas. Le soir en semaine au bar, c'est calme et charmant. Éviter le poisson et les crevettes panés à la bière."
+   "desc": "Mexicain chaleureux façon salon, avec un patio à l'arrière sur Pleasant Avenue. Tortillas de maïs maison, guacamole, tacos, le plat « surf & turf » et le poblano paisano, avec de bonnes margaritas. Le soir en semaine au bar, c'est calme et charmant. Éviter le poisson et les crevettes panés à la bière.",
+   "shelter": "abri",
+   "openHours": {
+    "2": [
+     [
+      840,
+      1320
+     ]
+    ],
+    "3": [
+     [
+      840,
+      1320
+     ]
+    ],
+    "4": [
+     [
+      840,
+      1380
+     ]
+    ],
+    "5": [
+     [
+      720,
+      1380
+     ]
+    ],
+    "6": [
+     [
+      720,
+      1320
+     ]
+    ]
+   }
   },
   {
    "id": "r018",
@@ -781,7 +1328,52 @@
    ],
    "walk103": 17,
    "rating": "4,8/5 sur Google (484 avis), relevé le 7 déc. 2026",
-   "desc": "Bistrot caribéen et haïtien chaleureux, avec de la musique et un grand bar. À goûter : champignons jerk, beignets de morue, choux de Bruxelles, bar poêlé et riz aux haricots rouges. Beaucoup de plats sont naturellement sans gluten, à confirmer en commandant. Réserver le week-end et pour le brunch."
+   "desc": "Bistrot caribéen et haïtien chaleureux, avec de la musique et un grand bar. À goûter : champignons jerk, beignets de morue, choux de Bruxelles, bar poêlé et riz aux haricots rouges. Beaucoup de plats sont naturellement sans gluten, à confirmer en commandant. Réserver le week-end et pour le brunch.",
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      1020,
+      1440
+     ]
+    ],
+    "1": [
+     [
+      1020,
+      1440
+     ]
+    ],
+    "2": [
+     [
+      1020,
+      1440
+     ]
+    ],
+    "3": [
+     [
+      1020,
+      1440
+     ]
+    ],
+    "4": [
+     [
+      1020,
+      1500
+     ]
+    ],
+    "5": [
+     [
+      660,
+      1500
+     ]
+    ],
+    "6": [
+     [
+      660,
+      1380
+     ]
+    ]
+   }
   },
   {
    "id": "r019",
@@ -824,7 +1416,52 @@
    ],
    "walk103": 7,
    "rating": "4,5/5 sur Google (421 avis), relevé le 7 déc. 2026",
-   "desc": "Taqueria familiale généreuse, simple et authentique. On y va pour les tacos « con todo » au steak, les burritos, le pozole, les tamales et la salsa verde maison. Tortillas de maïs et tamales à la masa conviennent souvent sans gluten. Sans réservation."
+   "desc": "Taqueria familiale généreuse, simple et authentique. On y va pour les tacos « con todo » au steak, les burritos, le pozole, les tamales et la salsa verde maison. Tortillas de maïs et tamales à la masa conviennent souvent sans gluten. Sans réservation.",
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      480,
+      1410
+     ]
+    ],
+    "1": [
+     [
+      480,
+      1410
+     ]
+    ],
+    "2": [
+     [
+      480,
+      1410
+     ]
+    ],
+    "3": [
+     [
+      480,
+      1410
+     ]
+    ],
+    "4": [
+     [
+      480,
+      1410
+     ]
+    ],
+    "5": [
+     [
+      480,
+      1410
+     ]
+    ],
+    "6": [
+     [
+      480,
+      1410
+     ]
+    ]
+   }
   },
   {
    "id": "r020",
@@ -866,7 +1503,52 @@
    ],
    "walk103": 9,
    "rating": "4,6/5 sur Google (866 avis), relevé le 7 déc. 2026",
-   "desc": "Minuscule bar de quartier dédié à la bière et au fromage, très serré au comptoir. Spécialités : le beer cheese, le mac and cheese, le grilled cheese au cheddar de l'État de New York. Presque tout est à base de pain : y aller pour un verre de vin ou un cidre et l'ambiance."
+   "desc": "Minuscule bar de quartier dédié à la bière et au fromage, très serré au comptoir. Spécialités : le beer cheese, le mac and cheese, le grilled cheese au cheddar de l'État de New York. Presque tout est à base de pain : y aller pour un verre de vin ou un cidre et l'ambiance.",
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      960,
+      1440
+     ]
+    ],
+    "1": [
+     [
+      960,
+      1440
+     ]
+    ],
+    "2": [
+     [
+      960,
+      1440
+     ]
+    ],
+    "3": [
+     [
+      960,
+      1440
+     ]
+    ],
+    "4": [
+     [
+      960,
+      1500
+     ]
+    ],
+    "5": [
+     [
+      660,
+      1500
+     ]
+    ],
+    "6": [
+     [
+      660,
+      1320
+     ]
+    ]
+   }
   },
   {
    "id": "r021",
@@ -909,7 +1591,8 @@
     }
    ],
    "walk103": 8,
-   "desc": "Le seul jardin classique de Central Park, caché derrière les grilles de la 105e rue sur la 5e Avenue. Trois jardins (italien, français, anglais), des tulipes au printemps et des chrysanthèmes à l'automne, des bancs à l'ombre et très peu de monde. Gratuit, idéal pour lire au calme."
+   "desc": "Le seul jardin classique de Central Park, caché derrière les grilles de la 105e rue sur la 5e Avenue. Trois jardins (italien, français, anglais), des tulipes au printemps et des chrysanthèmes à l'automne, des bancs à l'ombre et très peu de monde. Gratuit, idéal pour lire au calme.",
+   "shelter": "dehors"
   },
   {
    "id": "r023",
@@ -968,7 +1651,8 @@
    ],
    "walk103": 25,
    "rating": "UES 4,1/5 (287 avis), Chelsea 4,4/5 (978 avis), UWS 4,3/5 (1817 avis) sur Google, relevé le 7 déc. 2026",
-   "desc": "Boulangerie 100 % sans gluten et casher : de vrais bagels new-yorkais, cuits comme il faut. On y prend un bagel au cream cheese ou au saumon, un énorme burrito du matin, la tourte au fromage et à l'ail, des donuts ou un cinnamon roll. Comptoir sans réservation, compter 8 à 20 $."
+   "desc": "Boulangerie 100 % sans gluten et casher : de vrais bagels new-yorkais, cuits comme il faut. On y prend un bagel au cream cheese ou au saumon, un énorme burrito du matin, la tourte au fromage et à l'ail, des donuts ou un cinnamon roll. Comptoir sans réservation, compter 8 à 20 $.",
+   "shelter": "abri"
   },
   {
    "id": "r024",
@@ -1011,7 +1695,52 @@
    ],
    "walk103": 20,
    "rating": "4,5/5 sur Google (479 avis), relevé le 7 déc. 2026",
-   "desc": "Pâtisserie 100 % sans gluten et sans produits laitiers, d'esprit fait maison. Les avis citent le whoopie pie, les cookies aux amandes, les brownies et les mini gâteaux, dont beaucoup sont véganes. Parfait pour acheter un gâteau d'anniversaire ou une boîte de biscuits à offrir."
+   "desc": "Pâtisserie 100 % sans gluten et sans produits laitiers, d'esprit fait maison. Les avis citent le whoopie pie, les cookies aux amandes, les brownies et les mini gâteaux, dont beaucoup sont véganes. Parfait pour acheter un gâteau d'anniversaire ou une boîte de biscuits à offrir.",
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      480,
+      1080
+     ]
+    ],
+    "1": [
+     [
+      480,
+      1080
+     ]
+    ],
+    "2": [
+     [
+      480,
+      1080
+     ]
+    ],
+    "3": [
+     [
+      480,
+      1080
+     ]
+    ],
+    "4": [
+     [
+      480,
+      1080
+     ]
+    ],
+    "5": [
+     [
+      480,
+      1080
+     ]
+    ],
+    "6": [
+     [
+      480,
+      1080
+     ]
+    ]
+   }
   },
   {
    "id": "r025",
@@ -1054,7 +1783,52 @@
    ],
    "walk103": null,
    "rating": "4,3/5 sur Google (957 avis), relevé le 7 déc. 2026",
-   "desc": "Restaurant chinois et asiatique devenu une référence pour manger sans gluten en sécurité. On y commande le poulet du général Tao, le poulet au sésame, le bœuf mongol et les raviolis en version sans gluten, avec un guide des allergènes en ligne. Bento à 20-22 $ à midi."
+   "desc": "Restaurant chinois et asiatique devenu une référence pour manger sans gluten en sécurité. On y commande le poulet du général Tao, le poulet au sésame, le bœuf mongol et les raviolis en version sans gluten, avec un guide des allergènes en ligne. Bento à 20-22 $ à midi.",
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      720,
+      1260
+     ]
+    ],
+    "1": [
+     [
+      720,
+      1260
+     ]
+    ],
+    "2": [
+     [
+      720,
+      1260
+     ]
+    ],
+    "3": [
+     [
+      720,
+      1260
+     ]
+    ],
+    "4": [
+     [
+      720,
+      1260
+     ]
+    ],
+    "5": [
+     [
+      720,
+      1260
+     ]
+    ],
+    "6": [
+     [
+      720,
+      1260
+     ]
+    ]
+   }
   },
   {
    "id": "r026",
@@ -1097,7 +1871,52 @@
    ],
    "walk103": null,
    "rating": "4,7/5 sur Google (1778 avis), relevé le 7 déc. 2026",
-   "desc": "Café brésilien 100 % sans gluten, avec un protocole contre la contamination croisée. On y mange des sandwichs à la tapioca (le caprese est un classique), des pão de queijo, des bols d'açaï et des brigadeiros. Comptoir rapide, idéal pour un déjeuner sûr près de Central Park."
+   "desc": "Café brésilien 100 % sans gluten, avec un protocole contre la contamination croisée. On y mange des sandwichs à la tapioca (le caprese est un classique), des pão de queijo, des bols d'açaï et des brigadeiros. Comptoir rapide, idéal pour un déjeuner sûr près de Central Park.",
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      420,
+      1200
+     ]
+    ],
+    "1": [
+     [
+      420,
+      1200
+     ]
+    ],
+    "2": [
+     [
+      420,
+      1200
+     ]
+    ],
+    "3": [
+     [
+      420,
+      1200
+     ]
+    ],
+    "4": [
+     [
+      420,
+      1200
+     ]
+    ],
+    "5": [
+     [
+      420,
+      1200
+     ]
+    ],
+    "6": [
+     [
+      420,
+      1200
+     ]
+    ]
+   }
   },
   {
    "id": "r027",
@@ -1140,7 +1959,8 @@
    ],
    "walk103": null,
    "rating": "4,4/5 sur Google (1629 avis), relevé le 7 déc. 2026",
-   "desc": "Trattoria 100 % sans gluten sur une rue arborée de Greenwich Village, près de Washington Square. Les avis citent le poulet à la parmesane, les raviolis aux champignons et à la truffe et les lasagnes. Réserver sur Resy ; paiement en espèces ou American Express seulement."
+   "desc": "Trattoria 100 % sans gluten sur une rue arborée de Greenwich Village, près de Washington Square. Les avis citent le poulet à la parmesane, les raviolis aux champignons et à la truffe et les lasagnes. Réserver sur Resy ; paiement en espèces ou American Express seulement.",
+   "shelter": "abri"
   },
   {
    "id": "r028",
@@ -1189,7 +2009,8 @@
    ],
    "walk103": null,
    "rating": "Café-boulangerie 4,6/5 (424 avis), restaurant Hell's Kitchen 4,8/5 (940 avis) sur Google, relevé le 7 déc. 2026",
-   "desc": "Le café-boulangerie de Senza Gluten, 100 % sans gluten, en face du restaurant. Éclairs, cinnamon rolls, tiramisu, quiches, pain perdu brioché : de quoi bruncher ou goûter comme avant. Penser à prendre des espèces."
+   "desc": "Le café-boulangerie de Senza Gluten, 100 % sans gluten, en face du restaurant. Éclairs, cinnamon rolls, tiramisu, quiches, pain perdu brioché : de quoi bruncher ou goûter comme avant. Penser à prendre des espèces.",
+   "shelter": "abri"
   },
   {
    "id": "r029",
@@ -1232,7 +2053,8 @@
    ],
    "walk103": null,
    "rating": "4,7/5 sur Google (1026 avis), relevé le 7 déc. 2026",
-   "desc": "Risotteria italienne 100 % sans gluten de l'East Village, chaleureuse et sans prétention. Spécialité : les risottos (citron et crevettes, entre autres), avec arancini en entrée, canard, et un fondant au chocolat avec glace. Parfait pour un dîner entre amis, réservation conseillée."
+   "desc": "Risotteria italienne 100 % sans gluten de l'East Village, chaleureuse et sans prétention. Spécialité : les risottos (citron et crevettes, entre autres), avec arancini en entrée, canard, et un fondant au chocolat avec glace. Parfait pour un dîner entre amis, réservation conseillée.",
+   "shelter": "abri"
   },
   {
    "id": "r030",
@@ -1281,7 +2103,8 @@
    ],
    "walk103": null,
    "rating": "West Village 4,4/5 sur Google (1940 avis), relevé le 7 déc. 2026",
-   "desc": "Bar à temakis (cornets d'algue garnis) branché et lumineux. On choisit un set de 5 temakis, des chips de nori, des piments shishito, des noix de Saint-Jacques sauce XO, puis des churros. Presque toute la carte est sans gluten d'après les avis cœliaques. Réservation 2 semaines avant, créneau d'1 h le midi."
+   "desc": "Bar à temakis (cornets d'algue garnis) branché et lumineux. On choisit un set de 5 temakis, des chips de nori, des piments shishito, des noix de Saint-Jacques sauce XO, puis des churros. Presque toute la carte est sans gluten d'après les avis cœliaques. Réservation 2 semaines avant, créneau d'1 h le midi.",
+   "shelter": "abri"
   },
   {
    "id": "r031",
@@ -1324,7 +2147,8 @@
    ],
    "walk103": null,
    "rating": "4,6/5 sur Google (1280 avis), relevé le 7 déc. 2026",
-   "desc": "Restaurant italien fleuri et romantique sur Cornelia Street, avec un jardin caché à l'arrière. On y mange des pâtes fraîches sans gluten faites maison : fettuccine aux champignons et à la truffe, raviolis cacio e pepe, gnocchis, et un tiramisu sans gluten. Pour une occasion, 50 à 100 $ par personne."
+   "desc": "Restaurant italien fleuri et romantique sur Cornelia Street, avec un jardin caché à l'arrière. On y mange des pâtes fraîches sans gluten faites maison : fettuccine aux champignons et à la truffe, raviolis cacio e pepe, gnocchis, et un tiramisu sans gluten. Pour une occasion, 50 à 100 $ par personne.",
+   "shelter": "abri"
   },
   {
    "id": "r032",
@@ -1367,7 +2191,52 @@
    ],
    "walk103": null,
    "rating": "4,7/5 sur Google (7936 avis), relevé le 7 déc. 2026",
-   "desc": "Pizzeria italo-américaine culte de Nolita, toujours pleine. Il y a une carte sans gluten dédiée : la pizza « tie-dye » (sauce vodka et pesto), le ragù et les pâtes à la vodka existent en version sans gluten. Cuisine non dédiée : préciser l'intolérance. Réserver sur Resy ou arriver à l'ouverture."
+   "desc": "Pizzeria italo-américaine culte de Nolita, toujours pleine. Il y a une carte sans gluten dédiée : la pizza « tie-dye » (sauce vodka et pesto), le ragù et les pâtes à la vodka existent en version sans gluten. Cuisine non dédiée : préciser l'intolérance. Réserver sur Resy ou arriver à l'ouverture.",
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      690,
+      1380
+     ]
+    ],
+    "1": [
+     [
+      690,
+      1380
+     ]
+    ],
+    "2": [
+     [
+      690,
+      1380
+     ]
+    ],
+    "3": [
+     [
+      690,
+      1380
+     ]
+    ],
+    "4": [
+     [
+      690,
+      1380
+     ]
+    ],
+    "5": [
+     [
+      690,
+      1380
+     ]
+    ],
+    "6": [
+     [
+      690,
+      1380
+     ]
+    ]
+   }
   },
   {
    "id": "r033",
@@ -1413,7 +2282,8 @@
    ],
    "walk103": null,
    "rating": "FiDi 4,3/5 (55 avis) ; Midtown 3,8/5 (118 avis) SOUS LE SEUIL, à valider, relevé le 7 déc. 2026 ; adresse de Midtown retirée le 7 déc. 2026 sur décision de Julie",
-   "desc": "Comptoir 100 % sans gluten de food hall, rapide et sain : bols, wraps, poulet ou saumon, gaufres et salades. Pratique pour déjeuner vite pendant une journée à Downtown, autour de 14 à 18 $."
+   "desc": "Comptoir 100 % sans gluten de food hall, rapide et sain : bols, wraps, poulet ou saumon, gaufres et salades. Pratique pour déjeuner vite pendant une journée à Downtown, autour de 14 à 18 $.",
+   "shelter": "abri"
   },
   {
    "id": "r034",
@@ -1449,7 +2319,8 @@
    "country": null,
    "pins": [],
    "rating": "4,4/5 (4700 avis) et 4,8/5 (820 avis) selon l'adresse, sur Google, relevé le 7 déc. 2026",
-   "desc": "Brasserie américaine conviviale (plusieurs adresses), parfaite avec des amis qui mangent de tout. Les avis citent le chicken and waffles (gaufre sans gluten), le burger, le pastrami et les œufs bénédicte au saumon. Pain, gaufres et pancakes sans gluten à la carte, cuisine non dédiée."
+   "desc": "Brasserie américaine conviviale (plusieurs adresses), parfaite avec des amis qui mangent de tout. Les avis citent le chicken and waffles (gaufre sans gluten), le burger, le pastrami et les œufs bénédicte au saumon. Pain, gaufres et pancakes sans gluten à la carte, cuisine non dédiée.",
+   "shelter": "abri"
   },
   {
    "id": "r035",
@@ -1492,7 +2363,8 @@
    ],
    "walk103": null,
    "rating": "4,6/5 sur Google (786 avis), relevé le 7 déc. 2026",
-   "desc": "Trattoria de Park Slope avec une grande carte de vins naturels, des vins orange et une cour à l'arrière. Pâtes fraîches maison (tagliolini au ragù de cerf, ragoût de sanglier) et burrata à la truffe. Pas de pâtes sans gluten affichées : viser burrata, viandes ou poissons."
+   "desc": "Trattoria de Park Slope avec une grande carte de vins naturels, des vins orange et une cour à l'arrière. Pâtes fraîches maison (tagliolini au ragù de cerf, ragoût de sanglier) et burrata à la truffe. Pas de pâtes sans gluten affichées : viser burrata, viandes ou poissons.",
+   "shelter": "abri"
   },
   {
    "id": "r036",
@@ -1535,7 +2407,8 @@
    ],
    "walk103": null,
    "rating": "4,7/5 sur Google (534 avis), relevé le 7 déc. 2026",
-   "desc": "Speakeasy feutré de Harlem aux cocktails créatifs (18 à 22 $), dans une lumière tamisée. Le mardi soir, jazz live (participation suggérée autour de 10 $). Réserver pour être sûre d'avoir une place."
+   "desc": "Speakeasy feutré de Harlem aux cocktails créatifs (18 à 22 $), dans une lumière tamisée. Le mardi soir, jazz live (participation suggérée autour de 10 $). Réserver pour être sûre d'avoir une place.",
+   "shelter": "abri"
   },
   {
    "id": "r037",
@@ -1583,7 +2456,46 @@
    ],
    "walk103": null,
    "rating": "4,6/5 sur Google (238 avis), relevé le 7 déc. 2026",
-   "desc": "Café de spécialité caché au milieu d'une boutique de plantes, dans un décor de jungle intérieure. On y boit un matcha latte ou un cortado avec une pâtisserie, entourée de verdure. Idéal pour une pause au calme à Harlem. Sans gluten à demander au comptoir."
+   "desc": "Café de spécialité caché au milieu d'une boutique de plantes, dans un décor de jungle intérieure. On y boit un matcha latte ou un cortado avec une pâtisserie, entourée de verdure. Idéal pour une pause au calme à Harlem. Sans gluten à demander au comptoir.",
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      480,
+      1020
+     ]
+    ],
+    "1": [
+     [
+      480,
+      1020
+     ]
+    ],
+    "2": [
+     [
+      480,
+      1020
+     ]
+    ],
+    "3": [
+     [
+      480,
+      1020
+     ]
+    ],
+    "4": [
+     [
+      480,
+      1020
+     ]
+    ],
+    "5": [
+     [
+      480,
+      1020
+     ]
+    ]
+   }
   },
   {
    "id": "r038",
@@ -1625,7 +2537,8 @@
    ],
    "walk103": null,
    "rating": "4,7/5 sur Google (273 avis), relevé le 7 déc. 2026",
-   "desc": "Café le jour, bar à vins naturels le soir, à Harlem. On y goûte des vins au verre ou en dégustation avec un barman de bon conseil, et une crème brûlée aux myrtilles en dessert. Ambiance de quartier conviviale ; réserver le soir."
+   "desc": "Café le jour, bar à vins naturels le soir, à Harlem. On y goûte des vins au verre ou en dégustation avec un barman de bon conseil, et une crème brûlée aux myrtilles en dessert. Ambiance de quartier conviviale ; réserver le soir.",
+   "shelter": "abri"
   },
   {
    "id": "r039",
@@ -1668,7 +2581,8 @@
    ],
    "walk103": null,
    "rating": "4,4/5 sur Google (1259 avis), relevé le 7 déc. 2026",
-   "desc": "Bistrot américain discret du West Village avec un patio arrière caché, plein de charme. Au brunch : hachis de canard, œufs bénédicte du Sud, pain perdu, huevos rancheros. Pour le sans gluten, en parler à l'équipe en réservant."
+   "desc": "Bistrot américain discret du West Village avec un patio arrière caché, plein de charme. Au brunch : hachis de canard, œufs bénédicte du Sud, pain perdu, huevos rancheros. Pour le sans gluten, en parler à l'équipe en réservant.",
+   "shelter": "abri"
   },
   {
    "id": "r040",
@@ -1711,7 +2625,52 @@
    ],
    "walk103": null,
    "rating": "4,7/5 sur Google (412 avis), relevé le 7 déc. 2026",
-   "desc": "Petit café cosy des rues calmes du West Village, où l'on peut sortir son ordinateur. Les avis citent le petit-déjeuner complet « Full Llama », le club sandwich au poulet et le miel fouetté. Wifi disponible ; sans gluten à demander."
+   "desc": "Petit café cosy des rues calmes du West Village, où l'on peut sortir son ordinateur. Les avis citent le petit-déjeuner complet « Full Llama », le club sandwich au poulet et le miel fouetté. Wifi disponible ; sans gluten à demander.",
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      480,
+      1080
+     ]
+    ],
+    "1": [
+     [
+      480,
+      1080
+     ]
+    ],
+    "2": [
+     [
+      480,
+      1080
+     ]
+    ],
+    "3": [
+     [
+      480,
+      1080
+     ]
+    ],
+    "4": [
+     [
+      480,
+      1080
+     ]
+    ],
+    "5": [
+     [
+      480,
+      1080
+     ]
+    ],
+    "6": [
+     [
+      480,
+      1080
+     ]
+    ]
+   }
   },
   {
    "id": "r041",
@@ -1754,7 +2713,8 @@
    ],
    "walk103": null,
    "rating": "4,7/5 sur Google (948 avis), relevé le 7 déc. 2026",
-   "desc": "Torréfacteur rétro de Bleecker Street depuis plus d'un siècle, qui sent le café dès la porte. Des dizaines de cafés en grains, thés et épices en vrac à prix doux. Le bon endroit pour rapporter un cadeau gourmand."
+   "desc": "Torréfacteur rétro de Bleecker Street depuis plus d'un siècle, qui sent le café dès la porte. Des dizaines de cafés en grains, thés et épices en vrac à prix doux. Le bon endroit pour rapporter un cadeau gourmand.",
+   "shelter": "abri"
   },
   {
    "id": "r042",
@@ -1805,7 +2765,8 @@
    ],
    "walk103": null,
    "rating": "Café 4,6/5 sur Google (3764 avis), relevé le 7 déc. 2026",
-   "desc": "L'épicerie juive mythique du Lower East Side (1914) et son café sur Orchard Street. On y commande le bagel au saumon fumé (lox), des poissons fumés, des latkes et un egg cream. Bagel sans gluten parfois disponible au café, en supplément : le demander avant de s'asseoir."
+   "desc": "L'épicerie juive mythique du Lower East Side (1914) et son café sur Orchard Street. On y commande le bagel au saumon fumé (lox), des poissons fumés, des latkes et un egg cream. Bagel sans gluten parfois disponible au café, en supplément : le demander avant de s'asseoir.",
+   "shelter": "abri"
   },
   {
    "id": "r043",
@@ -1848,7 +2809,8 @@
     }
    ],
    "walk103": null,
-   "desc": "Ancienne voie ferrée aérienne transformée en jardin suspendu, sur environ 2 km entre le Meatpacking District et Hudson Yards. On y marche au milieu des herbes folles, des œuvres d'art et des vues sur l'Hudson et les rues en contrebas. Gratuit ; venir avant 11 h en semaine pour éviter la foule."
+   "desc": "Ancienne voie ferrée aérienne transformée en jardin suspendu, sur environ 2 km entre le Meatpacking District et Hudson Yards. On y marche au milieu des herbes folles, des œuvres d'art et des vues sur l'Hudson et les rues en contrebas. Gratuit ; venir avant 11 h en semaine pour éviter la foule.",
+   "shelter": "dehors"
   },
   {
    "id": "r044",
@@ -1890,7 +2852,8 @@
     }
    ],
    "walk103": null,
-   "desc": "Spa thermal sur Governors Island, avec des bassins chauds en plein air face à la skyline de Manhattan et à la Statue de la Liberté. On y passe la journée entre bassins, saunas, hammams et un bistrot avec apéritif. Réservation obligatoire ; offre anniversaire gratuite en semaine si la personne qui vous accompagne paie plein tarif (accès 21+)."
+   "desc": "Spa thermal sur Governors Island, avec des bassins chauds en plein air face à la skyline de Manhattan et à la Statue de la Liberté. On y passe la journée entre bassins, saunas, hammams et un bistrot avec apéritif. Réservation obligatoire ; offre anniversaire gratuite en semaine si la personne qui vous accompagne paie plein tarif (accès 21+).",
+   "shelter": "mixte"
   },
   {
    "id": "r045",
@@ -1933,7 +2896,34 @@
     }
    ],
    "walk103": 6,
-   "desc": "Le musée de l'art latino-américain et caribéen, fondé en 1969 par des artistes portoricains d'East Harlem. Expositions vivantes et engagées, une collection de santos et d'objets taïnos, une boutique et une cour. Entrée au prix que l'on veut (9 $ suggérés), qui donne aussi accès au MCNY voisin."
+   "desc": "Le musée de l'art latino-américain et caribéen, fondé en 1969 par des artistes portoricains d'East Harlem. Expositions vivantes et engagées, une collection de santos et d'objets taïnos, une boutique et une cour. Entrée au prix que l'on veut (9 $ suggérés), qui donne aussi accès au MCNY voisin.",
+   "shelter": "abri",
+   "openHours": {
+    "3": [
+     [
+      660,
+      1020
+     ]
+    ],
+    "4": [
+     [
+      660,
+      1020
+     ]
+    ],
+    "5": [
+     [
+      660,
+      1020
+     ]
+    ],
+    "6": [
+     [
+      660,
+      1020
+     ]
+    ]
+   }
   },
   {
    "id": "r046",
@@ -1976,7 +2966,8 @@
     }
    ],
    "walk103": 6,
-   "desc": "Le musée de l'histoire de New York, à l'angle de la 103e rue et de la 5e Avenue. L'exposition permanente « New York at Its Core » raconte la ville en 400 ans, et les expositions temporaires parlent de mode, de hip-hop ou d'activisme. Gratuit le mercredi en nocturne jusqu'à 21 h."
+   "desc": "Le musée de l'histoire de New York, à l'angle de la 103e rue et de la 5e Avenue. L'exposition permanente « New York at Its Core » raconte la ville en 400 ans, et les expositions temporaires parlent de mode, de hip-hop ou d'activisme. Gratuit le mercredi en nocturne jusqu'à 21 h.",
+   "shelter": "abri"
   },
   {
    "id": "r047",
@@ -2019,7 +3010,8 @@
     }
    ],
    "walk103": 18,
-   "desc": "Le musée national du design, installé dans l'hôtel particulier d'Andrew Carnegie. Avec le stylo interactif remis à l'entrée, on collectionne les objets et on dessine ses propres motifs sur les tables numériques. Le jardin est un havre de calme. Prix libre tous les jours de 17 h à 18 h."
+   "desc": "Le musée national du design, installé dans l'hôtel particulier d'Andrew Carnegie. Avec le stylo interactif remis à l'entrée, on collectionne les objets et on dessine ses propres motifs sur les tables numériques. Le jardin est un havre de calme. Prix libre tous les jours de 17 h à 18 h.",
+   "shelter": "abri"
   },
   {
    "id": "r048",
@@ -2061,7 +3053,40 @@
     }
    ],
    "walk103": 17,
-   "desc": "Musée de l'art et de la culture juive dans un manoir néogothique de la 5e Avenue. Expositions d'art moderne et contemporain, objets rituels sur 4 000 ans d'histoire, avec un audioguide excellent. Gratuit le samedi toute la journée et le 3e jeudi du mois en soirée."
+   "desc": "Musée de l'art et de la culture juive dans un manoir néogothique de la 5e Avenue. Expositions d'art moderne et contemporain, objets rituels sur 4 000 ans d'histoire, avec un audioguide excellent. Gratuit le samedi toute la journée et le 3e jeudi du mois en soirée.",
+   "shelter": "abri",
+   "openHours": {
+    "6": [
+     [
+      660,
+      1080
+     ]
+    ],
+    "0": [
+     [
+      660,
+      1080
+     ]
+    ],
+    "5": [
+     [
+      660,
+      1080
+     ]
+    ],
+    "3": [
+     [
+      660,
+      1200
+     ]
+    ],
+    "4": [
+     [
+      660,
+      960
+     ]
+    ]
+   }
   },
   {
    "id": "r049",
@@ -2103,7 +3128,8 @@
     }
    ],
    "walk103": 23,
-   "desc": "Petit musée d'art autrichien et allemand du début du XXe siècle, avec le célèbre portrait doré d'Adele Bloch-Bauer par Klimt et des œuvres de Schiele. Au rez-de-chaussée, le Café Sabarsky sert Sachertorte, strudel et café viennois sous les boiseries. Gratuit le 1er vendredi du mois de 17 h à 20 h ; prévoir la file."
+   "desc": "Petit musée d'art autrichien et allemand du début du XXe siècle, avec le célèbre portrait doré d'Adele Bloch-Bauer par Klimt et des œuvres de Schiele. Au rez-de-chaussée, le Café Sabarsky sert Sachertorte, strudel et café viennois sous les boiseries. Gratuit le 1er vendredi du mois de 17 h à 20 h ; prévoir la file.",
+   "shelter": "abri"
   },
   {
    "id": "r050",
@@ -2145,7 +3171,52 @@
     }
    ],
    "walk103": 21,
-   "desc": "Le musée en spirale de Frank Lloyd Wright : on monte par la rampe en admirant l'expo du moment, puis on redescend vers la rotonde. La collection permanente compte Kandinsky, Picasso et des impressionnistes. Prix libre le mardi et le dimanche de 16 h à 17 h 30 ; réserver en ligne."
+   "desc": "Le musée en spirale de Frank Lloyd Wright : on monte par la rampe en admirant l'expo du moment, puis on redescend vers la rotonde. La collection permanente compte Kandinsky, Picasso et des impressionnistes. Prix libre le mardi et le dimanche de 16 h à 17 h 30 ; réserver en ligne.",
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      630,
+      1050
+     ]
+    ],
+    "1": [
+     [
+      630,
+      1050
+     ]
+    ],
+    "2": [
+     [
+      630,
+      1050
+     ]
+    ],
+    "3": [
+     [
+      630,
+      1050
+     ]
+    ],
+    "4": [
+     [
+      630,
+      1050
+     ]
+    ],
+    "5": [
+     [
+      630,
+      1050
+     ]
+    ],
+    "6": [
+     [
+      630,
+      1050
+     ]
+    ]
+   }
   },
   {
    "id": "r051",
@@ -2195,7 +3266,8 @@
     }
    ],
    "walk103": 29,
-   "desc": "Le plus grand musée d'art des États-Unis : temple de Dendour, peintures européennes, Costume Institute, art africain et océanien. De mai à octobre, le Cantor Roof Garden offre une installation d'art et une vue sur Central Park et la skyline. Prix libre pour les résidents de l'État de New York, sans créneau horaire."
+   "desc": "Le plus grand musée d'art des États-Unis : temple de Dendour, peintures européennes, Costume Institute, art africain et océanien. De mai à octobre, le Cantor Roof Garden offre une installation d'art et une vue sur Central Park et la skyline. Prix libre pour les résidents de l'État de New York, sans créneau horaire.",
+   "shelter": "abri"
   },
   {
    "id": "r052",
@@ -2238,7 +3310,8 @@
     }
    ],
    "walk103": 8,
-   "desc": "Avec une carte complète de bibliothèque new-yorkaise (NYPL, BPL ou QPL), Culture Pass donne des entrées gratuites pour plus de 100 musées et jardins, souvent avec des accompagnants. On obtient la carte en bibliothèque avec un justificatif d'adresse, puis on réserve sur culturepass.nyc. La bibliothèque Aguilar est la plus proche d'East Harlem."
+   "desc": "Avec une carte complète de bibliothèque new-yorkaise (NYPL, BPL ou QPL), Culture Pass donne des entrées gratuites pour plus de 100 musées et jardins, souvent avec des accompagnants. On obtient la carte en bibliothèque avec un justificatif d'adresse, puis on réserve sur culturepass.nyc. La bibliothèque Aguilar est la plus proche d'East Harlem.",
+   "shelter": "abri"
   },
   {
    "id": "r053",
@@ -2286,7 +3359,8 @@
     }
    ],
    "walk103": null,
-   "desc": "Deux lieux d'art contemporain toujours gratuits : le Drawing Center (SoHo), seul musée de New York consacré au dessin, et Artists Space (Tribeca), pionnier de l'art expérimental. Visites courtes, expos exigeantes, parfaites pendant une balade downtown."
+   "desc": "Deux lieux d'art contemporain toujours gratuits : le Drawing Center (SoHo), seul musée de New York consacré au dessin, et Artists Space (Tribeca), pionnier de l'art expérimental. Visites courtes, expos exigeantes, parfaites pendant une balade downtown.",
+   "shelter": "abri"
   },
   {
    "id": "r054",
@@ -2335,7 +3409,8 @@
     }
    ],
    "walk103": 18,
-   "desc": "Friperie solidaire dont les bénéfices soutiennent la lutte contre le VIH et le sans-abrisme. Sur 2nd Avenue, on trouve des pièces de créateurs, des manteaux, de la vaisselle et des livres à petits prix ; l'adresse du West Village est une autre pépite. Les arrivages changent tous les jours."
+   "desc": "Friperie solidaire dont les bénéfices soutiennent la lutte contre le VIH et le sans-abrisme. Sur 2nd Avenue, on trouve des pièces de créateurs, des manteaux, de la vaisselle et des livres à petits prix ; l'adresse du West Village est une autre pépite. Les arrivages changent tous les jours.",
+   "shelter": "abri"
   },
   {
    "id": "r055",
@@ -2377,7 +3452,52 @@
     }
    ],
    "walk103": 29,
-   "desc": "Boutique indépendante de l'Upper East Side, tenue par des femmes, qui mêle vintage choisi et petits créateurs. On y chine des bijoux, des accessoires et des vêtements originaux, sans ambiance guindée. Bonne adresse pour un cadeau."
+   "desc": "Boutique indépendante de l'Upper East Side, tenue par des femmes, qui mêle vintage choisi et petits créateurs. On y chine des bijoux, des accessoires et des vêtements originaux, sans ambiance guindée. Bonne adresse pour un cadeau.",
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      720,
+      1140
+     ]
+    ],
+    "1": [
+     [
+      720,
+      1140
+     ]
+    ],
+    "2": [
+     [
+      720,
+      1140
+     ]
+    ],
+    "3": [
+     [
+      720,
+      1140
+     ]
+    ],
+    "4": [
+     [
+      720,
+      1140
+     ]
+    ],
+    "5": [
+     [
+      720,
+      1080
+     ]
+    ],
+    "6": [
+     [
+      720,
+      1080
+     ]
+    ]
+   }
   },
   {
    "id": "r056",
@@ -2419,7 +3539,8 @@
     }
    ],
    "walk103": null,
-   "desc": "Dépôt-vente japonais très bien rangé, par couleur et par taille. Des basiques à 15 $ aux pièces de créateurs, tout est vérifié et étiqueté : idéal quand on n'a pas envie de fouiller. Adresses à l'Upper East Side et au Lower East Side."
+   "desc": "Dépôt-vente japonais très bien rangé, par couleur et par taille. Des basiques à 15 $ aux pièces de créateurs, tout est vérifié et étiqueté : idéal quand on n'a pas envie de fouiller. Adresses à l'Upper East Side et au Lower East Side.",
+   "shelter": "abri"
   },
   {
    "id": "r057",
@@ -2461,7 +3582,8 @@
     }
    ],
    "walk103": null,
-   "desc": "Friperie associative de l'East Village au profit de la recherche sur le diabète de type 1. Vêtements vintage, bijoux, meubles et objets rétro s'empilent façon caverne d'Ali Baba, avec de vraies trouvailles. Classée parmi les meilleures friperies de la ville par Time Out en 2026."
+   "desc": "Friperie associative de l'East Village au profit de la recherche sur le diabète de type 1. Vêtements vintage, bijoux, meubles et objets rétro s'empilent façon caverne d'Ali Baba, avec de vraies trouvailles. Classée parmi les meilleures friperies de la ville par Time Out en 2026.",
+   "shelter": "abri"
   },
   {
    "id": "r058",
@@ -2503,7 +3625,8 @@
     }
    ],
    "walk103": null,
-   "desc": "Le temple du vintage abordable : jeans Levi's, vestes en jean, chemises et sweats des années 80-90, rangés par taille, à prix très doux. Adresses dans l'East Village et à Williamsburg."
+   "desc": "Le temple du vintage abordable : jeans Levi's, vestes en jean, chemises et sweats des années 80-90, rangés par taille, à prix très doux. Adresses dans l'East Village et à Williamsburg.",
+   "shelter": "abri"
   },
   {
    "id": "r059",
@@ -2544,7 +3667,8 @@
     }
    ],
    "walk103": null,
-   "desc": "Dépôt-vente de mode japonaise et avant-garde, discret de l'extérieur. On y trouve Issey Miyake, Comme des Garçons ou Sacai à prix de seconde main, et des coupes qu'on ne voit nulle part ailleurs. Classé dans le top 10 des friperies de NYC par Time Out en 2026."
+   "desc": "Dépôt-vente de mode japonaise et avant-garde, discret de l'extérieur. On y trouve Issey Miyake, Comme des Garçons ou Sacai à prix de seconde main, et des coupes qu'on ne voit nulle part ailleurs. Classé dans le top 10 des friperies de NYC par Time Out en 2026.",
+   "shelter": "abri"
   },
   {
    "id": "r060",
@@ -2587,7 +3711,8 @@
     }
    ],
    "walk103": null,
-   "desc": "Lieu hybride du Lower East Side sur plusieurs étages : galerie d'art, livres, disques, et une friperie pointue au 3e étage. On y passe une heure à fouiner. Parfait sur le chemin entre le Lower East Side et SoHo."
+   "desc": "Lieu hybride du Lower East Side sur plusieurs étages : galerie d'art, livres, disques, et une friperie pointue au 3e étage. On y passe une heure à fouiner. Parfait sur le chemin entre le Lower East Side et SoHo.",
+   "shelter": "abri"
   },
   {
    "id": "r061",
@@ -2628,7 +3753,8 @@
     }
    ],
    "walk103": null,
-   "desc": "Deux boutiques voisines de Cobble Hill et Boerum Hill, sur Smith Street et Court Street. Sélection vintage féminine douce, bien coupée et à prix raisonnables, avec des dépôts-ventes de marques. Étape idéale d'une balade dans Brooklyn Heights et Carroll Gardens."
+   "desc": "Deux boutiques voisines de Cobble Hill et Boerum Hill, sur Smith Street et Court Street. Sélection vintage féminine douce, bien coupée et à prix raisonnables, avec des dépôts-ventes de marques. Étape idéale d'une balade dans Brooklyn Heights et Carroll Gardens.",
+   "shelter": "abri"
   },
   {
    "id": "r062",
@@ -2664,7 +3790,8 @@
    "placeType": "Billets & loteries",
    "country": null,
    "pins": [],
-   "desc": "L'application de billetterie la plus utilisée pour voir Broadway sans se ruiner. On s'inscrit aux loteries du jour depuis son téléphone et on achète des places « Rush » à prix réduit quand elles sont ouvertes, le matin. Le Off-Broadway y est souvent encore plus accessible. Les règles changent selon chaque spectacle."
+   "desc": "L'application de billetterie la plus utilisée pour voir Broadway sans se ruiner. On s'inscrit aux loteries du jour depuis son téléphone et on achète des places « Rush » à prix réduit quand elles sont ouvertes, le matin. Le Off-Broadway y est souvent encore plus accessible. Les règles changent selon chaque spectacle.",
+   "shelter": "abri"
   },
   {
    "id": "r063",
@@ -2700,7 +3827,8 @@
    "placeType": "Billets & loteries",
    "country": null,
    "pins": [],
-   "desc": "Le site officiel de Telecharge pour les places Rush et les loteries de nombreux théâtres de Broadway et Off-Broadway, sans frais de revente. À consulter en complément de TodayTix, car chaque spectacle n'est que sur l'un des deux. Les horaires d'ouverture varient selon les productions."
+   "desc": "Le site officiel de Telecharge pour les places Rush et les loteries de nombreux théâtres de Broadway et Off-Broadway, sans frais de revente. À consulter en complément de TodayTix, car chaque spectacle n'est que sur l'un des deux. Les horaires d'ouverture varient selon les productions.",
+   "shelter": "abri"
   },
   {
    "id": "r064",
@@ -2735,7 +3863,8 @@
    "placeType": "Billets & loteries",
    "country": null,
    "pins": [],
-   "desc": "Les loteries officielles des grands producteurs : Broadway Direct (Disney, Nederlander : Wicked, Moulin Rouge, Hadestown...) et Lucky Seat. On s'inscrit gratuitement en ligne la veille, puis on reçoit un e-mail si l'on est tirée au sort. Astuce : une alarme vers 9 h 30 pour tout cocher en 2 minutes."
+   "desc": "Les loteries officielles des grands producteurs : Broadway Direct (Disney, Nederlander : Wicked, Moulin Rouge, Hadestown...) et Lucky Seat. On s'inscrit gratuitement en ligne la veille, puis on reçoit un e-mail si l'on est tirée au sort. Astuce : une alarme vers 9 h 30 pour tout cocher en 2 minutes.",
+   "shelter": "abri"
   },
   {
    "id": "r065",
@@ -2783,7 +3912,8 @@
     }
    ],
    "walk103": null,
-   "desc": "Les guichets TKTS vendent des billets du jour à prix réduit, souvent jusqu'à -50 %. Celui du Lincoln Center (David Rubenstein Atrium, 62e rue) est couvert et beaucoup moins pris d'assaut que celui de Times Square. Achat sur place uniquement ; vérifier les horaires et les spectacles disponibles du jour sur tdf.org."
+   "desc": "Les guichets TKTS vendent des billets du jour à prix réduit, souvent jusqu'à -50 %. Celui du Lincoln Center (David Rubenstein Atrium, 62e rue) est couvert et beaucoup moins pris d'assaut que celui de Times Square. Achat sur place uniquement ; vérifier les horaires et les spectacles disponibles du jour sur tdf.org.",
+   "shelter": "mixte"
   },
   {
    "id": "r066",
@@ -2828,7 +3958,8 @@
     }
    ],
    "walk103": null,
-   "desc": "Chaque été, le Public Theater joue Shakespeare gratuitement en plein air au Delacorte Theater, dans Central Park, souvent avec des stars. Les billets sont gratuits mais rares : file d'attente le jour même ou tirage au sort, selon les modalités de la saison. Pique-niquer sur la pelouse avant le spectacle fait partie du plaisir."
+   "desc": "Chaque été, le Public Theater joue Shakespeare gratuitement en plein air au Delacorte Theater, dans Central Park, souvent avec des stars. Les billets sont gratuits mais rares : file d'attente le jour même ou tirage au sort, selon les modalités de la saison. Pique-niquer sur la pelouse avant le spectacle fait partie du plaisir.",
+   "shelter": "dehors"
   },
   {
    "id": "r067",
@@ -2876,7 +4007,8 @@
     }
    ],
    "walk103": null,
-   "desc": "Deux écoles de théâtre en anglais ouvertes aux amatrices : The Barrow Group, en Midtown, et HB Studio, l'école fondée par Uta Hagen et Herbert Berghof. On peut suivre un atelier court ou un cours sur une session, dans une ambiance bienveillante et internationale. Inscription en ligne ; tarifs selon le cours."
+   "desc": "Deux écoles de théâtre en anglais ouvertes aux amatrices : The Barrow Group, en Midtown, et HB Studio, l'école fondée par Uta Hagen et Herbert Berghof. On peut suivre un atelier court ou un cours sur une session, dans une ambiance bienveillante et internationale. Inscription en ligne ; tarifs selon le cours.",
+   "shelter": "abri"
   },
   {
    "id": "r068",
@@ -2912,7 +4044,8 @@
    "placeType": "Balade & itinéraire",
    "country": null,
    "pins": [],
-   "desc": "Deux façons de visiter avec des habitants. Big Apple Greeter jumelle gratuitement un visiteur ou un petit groupe avec un bénévole passionné, à demander plusieurs semaines à l'avance. Free Tours by Foot propose des balades thématiques en groupe, payées au pourboire."
+   "desc": "Deux façons de visiter avec des habitants. Big Apple Greeter jumelle gratuitement un visiteur ou un petit groupe avec un bénévole passionné, à demander plusieurs semaines à l'avance. Free Tours by Foot propose des balades thématiques en groupe, payées au pourboire.",
+   "shelter": "dehors"
   },
   {
    "id": "r069",
@@ -2948,7 +4081,8 @@
    "placeType": "Balade & itinéraire",
    "country": null,
    "pins": [],
-   "desc": "Les gardes forestiers de NYC Parks animent gratuitement des randonnées, des sorties d'observation des oiseaux, des balades nocturnes et des visites d'histoire locale dans les grands parcs. Petits groupes, souvent le week-end. Programme et inscriptions sur le site de NYC Parks."
+   "desc": "Les gardes forestiers de NYC Parks animent gratuitement des randonnées, des sorties d'observation des oiseaux, des balades nocturnes et des visites d'histoire locale dans les grands parcs. Petits groupes, souvent le week-end. Programme et inscriptions sur le site de NYC Parks.",
+   "shelter": "dehors"
   },
   {
    "id": "r070",
@@ -2984,7 +4118,8 @@
    "placeType": "Balade & itinéraire",
    "country": null,
    "pins": [],
-   "desc": "Deux associations pour explorer la ville en groupe anglophone. Shorewalkers organise des marches régulières et le Great Saunter, le tour de Manhattan à pied par les berges. Le New York Cycle Club propose des sorties vélo encadrées, classées par niveau. Calendrier et conditions d'adhésion sur leurs sites."
+   "desc": "Deux associations pour explorer la ville en groupe anglophone. Shorewalkers organise des marches régulières et le Great Saunter, le tour de Manhattan à pied par les berges. Le New York Cycle Club propose des sorties vélo encadrées, classées par niveau. Calendrier et conditions d'adhésion sur leurs sites.",
+   "shelter": "dehors"
   },
   {
    "id": "r071",
@@ -3033,7 +4168,8 @@
     }
    ],
    "walk103": null,
-   "desc": "Deux promenades au bord de l'eau, sans voitures. À l'est, l'East River Esplanade, à quelques rues du quartier, pour marcher ou courir face aux îles de l'East River. À l'ouest, la Hudson River Greenway pour pédaler (Citi Bike) jusqu'au sud de Manhattan au coucher du soleil."
+   "desc": "Deux promenades au bord de l'eau, sans voitures. À l'est, l'East River Esplanade, à quelques rues du quartier, pour marcher ou courir face aux îles de l'East River. À l'ouest, la Hudson River Greenway pour pédaler (Citi Bike) jusqu'au sud de Manhattan au coucher du soleil.",
+   "shelter": "dehors"
   },
   {
    "id": "r072",
@@ -3076,7 +4212,8 @@
     }
    ],
    "walk103": null,
-   "desc": "La balade coup de cœur à pied : Little Italy et ses enseignes, les immeubles en fonte de SoHo, les boutiques indépendantes de Nolita, puis les rues arborées de Greenwich Village. Pauses possibles chez Rubirosa, Porto Rico Importing Co. ou Hudson Clearwater. Compter une demi-journée tranquille."
+   "desc": "La balade coup de cœur à pied : Little Italy et ses enseignes, les immeubles en fonte de SoHo, les boutiques indépendantes de Nolita, puis les rues arborées de Greenwich Village. Pauses possibles chez Rubirosa, Porto Rico Importing Co. ou Hudson Clearwater. Compter une demi-journée tranquille.",
+   "shelter": "dehors"
   },
   {
    "id": "r073",
@@ -3119,7 +4256,8 @@
     }
    ],
    "walk103": null,
-   "desc": "Balade à cheval sous les arbres de Van Cortlandt Park, dans le Bronx, au terminus de la ligne 1 du métro. Promenades encadrées, adaptées aux débutantes. Réserver à l'avance et vérifier les conditions (poids, tenue, météo)."
+   "desc": "Balade à cheval sous les arbres de Van Cortlandt Park, dans le Bronx, au terminus de la ligne 1 du métro. Promenades encadrées, adaptées aux débutantes. Réserver à l'avance et vérifier les conditions (poids, tenue, météo).",
+   "shelter": "dehors"
   },
   {
    "id": "r074",
@@ -3161,7 +4299,8 @@
     }
    ],
    "walk103": null,
-   "desc": "Écurie historique au bord de Prospect Park, à Brooklyn, qui propose des promenades encadrées sur les sentiers cavaliers du parc. À combiner avec une balade à Park Slope. Réservation préalable."
+   "desc": "Écurie historique au bord de Prospect Park, à Brooklyn, qui propose des promenades encadrées sur les sentiers cavaliers du parc. À combiner avec une balade à Park Slope. Réservation préalable.",
+   "shelter": "dehors"
   },
   {
    "id": "r075",
@@ -3210,7 +4349,8 @@
     }
    ],
    "walk103": null,
-   "desc": "La plage populaire de Brooklyn : boardwalk en bois, fête foraine de Luna Park, montagnes russes Cyclone de 1927 et hot-dogs. En marchant 10 minutes vers l'est, Brighton Beach, la « Little Odessa », avec ses épiceries russes et ukrainiennes et ses cafés face à l'océan. Belle même hors saison."
+   "desc": "La plage populaire de Brooklyn : boardwalk en bois, fête foraine de Luna Park, montagnes russes Cyclone de 1927 et hot-dogs. En marchant 10 minutes vers l'est, Brighton Beach, la « Little Odessa », avec ses épiceries russes et ukrainiennes et ses cafés face à l'océan. Belle même hors saison.",
+   "shelter": "dehors"
   },
   {
    "id": "r076",
@@ -3259,7 +4399,8 @@
     }
    ],
    "walk103": null,
-   "desc": "Le téléphérique rouge de la 59e rue survole l'East River en 3 minutes, pour le prix d'un trajet de métro. Au bout de Roosevelt Island, le Four Freedoms Park de Louis Kahn offre une pointe de granit très calme face à l'ONU et à Midtown. Superbe au coucher du soleil ; vérifier les horaires du parc."
+   "desc": "Le téléphérique rouge de la 59e rue survole l'East River en 3 minutes, pour le prix d'un trajet de métro. Au bout de Roosevelt Island, le Four Freedoms Park de Louis Kahn offre une pointe de granit très calme face à l'ONU et à Midtown. Superbe au coucher du soleil ; vérifier les horaires du parc.",
+   "shelter": "mixte"
   },
   {
    "id": "r077",
@@ -3303,7 +4444,8 @@
     }
    ],
    "walk103": 26,
-   "desc": "Les ferries de la ville longent Manhattan, Brooklyn et le Queens, avec un pont supérieur en plein air. Depuis l'embarcadère de la 90e rue Est, on descend vers Wall Street ou Dumbo au coucher du soleil, pour le prix d'un ticket de transport. En été, la ligne de Rockaway mène à la plage."
+   "desc": "Les ferries de la ville longent Manhattan, Brooklyn et le Queens, avec un pont supérieur en plein air. Depuis l'embarcadère de la 90e rue Est, on descend vers Wall Street ou Dumbo au coucher du soleil, pour le prix d'un ticket de transport. En été, la ligne de Rockaway mène à la plage.",
+   "shelter": "mixte"
   },
   {
    "id": "r078",
@@ -3345,7 +4487,8 @@
     }
    ],
    "walk103": null,
-   "desc": "Petit port de pêche du Bronx, au bout du métro 6 (Pelham Bay Park) puis du bus Bx29. Une seule rue principale, des maisons en bois, des voiliers, des galeries et des restaurants de poisson : huîtres, crevettes et homard. On se croirait en Nouvelle-Angleterre."
+   "desc": "Petit port de pêche du Bronx, au bout du métro 6 (Pelham Bay Park) puis du bus Bx29. Une seule rue principale, des maisons en bois, des voiliers, des galeries et des restaurants de poisson : huîtres, crevettes et homard. On se croirait en Nouvelle-Angleterre.",
+   "shelter": "mixte"
   },
   {
    "id": "r079",
@@ -3393,13 +4536,14 @@
     }
    ],
    "walk103": null,
-   "desc": "Le jardin botanique de New York : forêt ancienne, roseraie, grande serre victorienne et expositions saisonnières. À 10 minutes à pied, Arthur Avenue, le vrai quartier italien du Bronx, avec son marché couvert, ses épiceries et des pâtes sans gluten chez Zero Otto Nove ou Roberto's. Billets et gratuités sur nybg.org."
+   "desc": "Le jardin botanique de New York : forêt ancienne, roseraie, grande serre victorienne et expositions saisonnières. À 10 minutes à pied, Arthur Avenue, le vrai quartier italien du Bronx, avec son marché couvert, ses épiceries et des pâtes sans gluten chez Zero Otto Nove ou Roberto's. Billets et gratuités sur nybg.org.",
+   "shelter": "mixte"
   },
   {
    "id": "r080",
    "name": "Cold Spring & Breakneck Ridge (Escapade village & randonnée Hudson Valley en train)",
-   "category": "Balades & Plages",
-   "zone": "Harlem & Bronx",
+   "category": "Escapades d'un jour",
+   "zone": "Hors de New York",
    "address": "Cold Spring, NY (vallée de l'Hudson ; accès ferroviaire Metro-North à vérifier sur mta.info)",
    "mapsQuery": "Cold Spring & Breakneck Ridge, New York",
    "price": "🆓 / $$",
@@ -3426,7 +4570,7 @@
    "toConfirm": true,
    "auditNote": "Statut GF valable pour les adresses citées (restaurants du parcours), pas pour l'ensemble de la zone.",
    "cuisine": null,
-   "placeType": "Balade & itinéraire",
+   "placeType": "Escapade en train",
    "country": null,
    "pins": [
     {
@@ -3436,7 +4580,8 @@
     }
    ],
    "walk103": null,
-   "desc": "Escapade d'une journée en train depuis Harlem-125th St : en 1 h 10 environ, on arrive dans un village du XIXe siècle au bord de l'Hudson, avec antiquaires, cafés et vue sur les montagnes. Les plus sportives grimpent Breakneck Ridge, une randonnée raide avec passages d'escalade. Vérifier horaires et état des sentiers."
+   "desc": "Escapade d'une journée en train depuis Harlem-125th St : en 1 h 10 environ, on arrive dans un village du XIXe siècle au bord de l'Hudson, avec antiquaires, cafés et vue sur les montagnes. Les plus sportives grimpent Breakneck Ridge, une randonnée raide avec passages d'escalade. Vérifier horaires et état des sentiers.",
+   "shelter": "mixte"
   },
   {
    "id": "r081",
@@ -3478,7 +4623,8 @@
     }
    ],
    "walk103": null,
-   "desc": "Île sans voitures à 7 minutes de ferry de la pointe de Manhattan. On y loue un vélo, on s'allonge dans les hamacs de Hammock Grove, on grimpe sur les collines pour la vue sur la Statue de la Liberté, et on pique-nique. Food trucks en saison ; QC Spa est sur l'île."
+   "desc": "Île sans voitures à 7 minutes de ferry de la pointe de Manhattan. On y loue un vélo, on s'allonge dans les hamacs de Hammock Grove, on grimpe sur les collines pour la vue sur la Statue de la Liberté, et on pique-nique. Food trucks en saison ; QC Spa est sur l'île.",
+   "shelter": "dehors"
   },
   {
    "id": "r082",
@@ -3515,7 +4661,8 @@
    "placeType": "Atelier & cours",
    "country": null,
    "pins": [],
-   "desc": "Soirées d'échange linguistique hebdomadaires dans un bar : chacun porte des petits drapeaux des langues qu'il parle et de celles qu'il apprend, et l'on passe d'une conversation à l'autre. On y pratique l'anglais, l'espagnol, le portugais ou l'italien avec des gens du monde entier. Ambiance détendue, consommations à sa charge."
+   "desc": "Soirées d'échange linguistique hebdomadaires dans un bar : chacun porte des petits drapeaux des langues qu'il parle et de celles qu'il apprend, et l'on passe d'une conversation à l'autre. On y pratique l'anglais, l'espagnol, le portugais ou l'italien avec des gens du monde entier. Ambiance détendue, consommations à sa charge.",
+   "shelter": "abri"
   },
   {
    "id": "r083",
@@ -3564,7 +4711,8 @@
     }
    ],
    "walk103": null,
-   "desc": "Librairie de voyage du West Village, rangée par pays, avec des guides, des romans et des livres en langue originale. Elle propose aussi des cours d'espagnol, de français et d'italien en petits groupes, sur place ou en ligne. Inscription sur idlewildbooks.com."
+   "desc": "Librairie de voyage du West Village, rangée par pays, avec des guides, des romans et des livres en langue originale. Elle propose aussi des cours d'espagnol, de français et d'italien en petits groupes, sur place ou en ligne. Inscription sur idlewildbooks.com.",
+   "shelter": "abri"
   },
   {
    "id": "r084",
@@ -3607,7 +4755,8 @@
     }
    ],
    "walk103": null,
-   "desc": "Deux petites écoles de langue : SpeakItaly NYC, fondée par des enseignantes italiennes, et BrazilAhead, spécialisée dans le portugais du Brésil. Cours en petits groupes après un test de niveau, dans une ambiance chaleureuse. Tarifs selon la formule."
+   "desc": "Deux petites écoles de langue : SpeakItaly NYC, fondée par des enseignantes italiennes, et BrazilAhead, spécialisée dans le portugais du Brésil. Cours en petits groupes après un test de niveau, dans une ambiance chaleureuse. Tarifs selon la formule.",
+   "shelter": "abri"
   },
   {
    "id": "r085",
@@ -3649,7 +4798,8 @@
     }
    ],
    "walk103": 8,
-   "desc": "La bibliothèque publique de New York organise des groupes de conversation gratuits, dont We Speak NYC pour pratiquer l'anglais, ainsi que des clubs de lecture. Une option de proximité, gratuite et calme, pour rencontrer des habitants. Programme et inscriptions sur nypl.org/events."
+   "desc": "La bibliothèque publique de New York organise des groupes de conversation gratuits, dont We Speak NYC pour pratiquer l'anglais, ainsi que des clubs de lecture. Une option de proximité, gratuite et calme, pour rencontrer des habitants. Programme et inscriptions sur nypl.org/events.",
+   "shelter": "abri"
   },
   {
    "id": "r086",
@@ -3692,7 +4842,8 @@
     }
    ],
    "walk103": 12,
-   "desc": "Centre culturel historique de Lexington Avenue, avec un grand atelier de céramique et des cours de bijouterie, de peinture, de photographie et de danse pour adultes. Ambiance intergénérationnelle et cultivée, sans snobisme. Inscription en ligne, à la session."
+   "desc": "Centre culturel historique de Lexington Avenue, avec un grand atelier de céramique et des cours de bijouterie, de peinture, de photographie et de danse pour adultes. Ambiance intergénérationnelle et cultivée, sans snobisme. Inscription en ligne, à la session.",
+   "shelter": "abri"
   },
   {
    "id": "r087",
@@ -3734,7 +4885,8 @@
     }
    ],
    "walk103": null,
-   "desc": "Le plus ancien atelier communautaire de céramique de New York, dans une rue tranquille du West Village. On y prend des cours de tour et de modelage, en session ou en atelier court, entourée de potiers passionnés. Inscription sur greenwichhouse.org/pottery."
+   "desc": "Le plus ancien atelier communautaire de céramique de New York, dans une rue tranquille du West Village. On y prend des cours de tour et de modelage, en session ou en atelier court, entourée de potiers passionnés. Inscription sur greenwichhouse.org/pottery.",
+   "shelter": "abri"
   },
   {
    "id": "r088",
@@ -3776,7 +4928,8 @@
     }
    ],
    "walk103": null,
-   "desc": "École d'art mythique de la 57e rue, fondée en 1875, où ont étudié Georgia O'Keeffe, Calder et Pollock. Sans concours ni notes : on s'inscrit au mois dans un atelier de peinture, de dessin ou de sculpture, avec modèle vivant. Idéal pour tester sans s'engager à l'année."
+   "desc": "École d'art mythique de la 57e rue, fondée en 1875, où ont étudié Georgia O'Keeffe, Calder et Pollock. Sans concours ni notes : on s'inscrit au mois dans un atelier de peinture, de dessin ou de sculpture, avec modèle vivant. Idéal pour tester sans s'engager à l'année.",
+   "shelter": "abri"
   },
   {
    "id": "r089",
@@ -3818,7 +4971,8 @@
     }
    ],
    "walk103": null,
-   "desc": "Deux studios de poterie conviviaux (Long Island City et Williamsburg) pour une initiation au tour en une séance, tout matériel compris. On repart avec sa pièce cuite et émaillée quelques semaines plus tard. Réservation en ligne."
+   "desc": "Deux studios de poterie conviviaux (Long Island City et Williamsburg) pour une initiation au tour en une séance, tout matériel compris. On repart avec sa pièce cuite et émaillée quelques semaines plus tard. Réservation en ligne.",
+   "shelter": "abri"
   },
   {
    "id": "r090",
@@ -3861,7 +5015,8 @@
     }
    ],
    "walk103": null,
-   "desc": "Centre de danse africaine et afro-diasporique à Brooklyn : afrobeat, danses guinéennes et sénégalaises, samba, danses afro-caribéennes, toujours avec des percussions live. Ambiance chaleureuse et inclusive, débutantes bienvenues. Cours à l'unité ou en carte."
+   "desc": "Centre de danse africaine et afro-diasporique à Brooklyn : afrobeat, danses guinéennes et sénégalaises, samba, danses afro-caribéennes, toujours avec des percussions live. Ambiance chaleureuse et inclusive, débutantes bienvenues. Cours à l'unité ou en carte.",
+   "shelter": "abri"
   },
   {
    "id": "r091",
@@ -3898,7 +5053,8 @@
    "placeType": "Danse & musique live",
    "country": "BR",
    "pins": [],
-   "desc": "Forró New York propose un cours débutant suivi d'un bal de forró, la danse de couple du Nordeste brésilien, où tout le monde invite tout le monde : parfait en venant seule. Samba New York! donne des cours de samba et de percussions. Calendrier sur forronewyork.com."
+   "desc": "Forró New York propose un cours débutant suivi d'un bal de forró, la danse de couple du Nordeste brésilien, où tout le monde invite tout le monde : parfait en venant seule. Samba New York! donne des cours de samba et de percussions. Calendrier sur forronewyork.com.",
+   "shelter": "abri"
   },
   {
    "id": "r092",
@@ -3941,7 +5097,8 @@
     }
    ],
    "walk103": null,
-   "desc": "L'école ouverte au public de la compagnie Alvin Ailey : samba, danse ouest-africaine, afrobeat, salsa, technique Horton, étirements. On réserve un cours à l'unité quand on veut, sans abonnement, dans des studios de professionnels. Débutantes bienvenues."
+   "desc": "L'école ouverte au public de la compagnie Alvin Ailey : samba, danse ouest-africaine, afrobeat, salsa, technique Horton, étirements. On réserve un cours à l'unité quand on veut, sans abonnement, dans des studios de professionnels. Débutantes bienvenues.",
+   "shelter": "abri"
   },
   {
    "id": "r093",
@@ -3985,7 +5142,8 @@
     }
    ],
    "walk103": null,
-   "desc": "Deux scènes pour danser en musique live. S.O.B.'s (Sounds of Brazil), à SoHo, est la salle historique des musiques brésiliennes, latines et afro. Nublu, dans l'East Village, est un petit club culte de forró, jazz et afrobeat. Billets et âge minimum selon les soirées."
+   "desc": "Deux scènes pour danser en musique live. S.O.B.'s (Sounds of Brazil), à SoHo, est la salle historique des musiques brésiliennes, latines et afro. Nublu, dans l'East Village, est un petit club culte de forró, jazz et afrobeat. Billets et âge minimum selon les soirées.",
+   "shelter": "abri"
   },
   {
    "id": "r094",
@@ -4029,7 +5187,8 @@
     }
    ],
    "walk103": null,
-   "desc": "En saison, Bryant Park propose des séances de yoga en plein air sur la pelouse, ouvertes à toutes, au pied de la grande bibliothèque. Ambiance bienveillante, idéale pour une toute première fois. Programme et inscription sur bryantpark.org."
+   "desc": "En saison, Bryant Park propose des séances de yoga en plein air sur la pelouse, ouvertes à toutes, au pied de la grande bibliothèque. Ambiance bienveillante, idéale pour une toute première fois. Programme et inscription sur bryantpark.org.",
+   "shelter": "dehors"
   },
   {
    "id": "r095",
@@ -4073,7 +5232,8 @@
    ],
    "walk103": 25,
    "rating": "Ponty Bistro 4,4/5 sur Google (1237 avis) ; Pikine fermé définitivement, relevé le 7 déc. 2026",
-   "desc": "Sur la 116e rue Ouest, le Petit Sénégal rassemble épiceries, tailleurs et restaurants d'Afrique de l'Ouest. On y achète fonio, attiéké, ignames, bissap ou gingembre, et l'on déjeune d'un thiéboudienne ou d'un yassa chez Ponty Bistro. Accessible en bus M116."
+   "desc": "Sur la 116e rue Ouest, le Petit Sénégal rassemble épiceries, tailleurs et restaurants d'Afrique de l'Ouest. On y achète fonio, attiéké, ignames, bissap ou gingembre, et l'on déjeune d'un thiéboudienne ou d'un yassa chez Ponty Bistro. Accessible en bus M116.",
+   "shelter": "abri"
   },
   {
    "id": "r096",
@@ -4123,7 +5283,8 @@
    ],
    "walk103": null,
    "rating": "Kalustyan's 4,7/5 sur Google (1741 avis), relevé le 7 déc. 2026",
-   "desc": "Deux épiceries cavernes d'Ali Baba. Kalustyan's (Murray Hill) vend des milliers d'épices, piments, herbes et farines sans gluten (pois chiche, teff, sorgho, manioc). Sahadi's (Atlantic Avenue, Brooklyn) est l'épicerie levantine historique : fruits secs, olives, houmous et épices au poids."
+   "desc": "Deux épiceries cavernes d'Ali Baba. Kalustyan's (Murray Hill) vend des milliers d'épices, piments, herbes et farines sans gluten (pois chiche, teff, sorgho, manioc). Sahadi's (Atlantic Avenue, Brooklyn) est l'épicerie levantine historique : fruits secs, olives, houmous et épices au poids.",
+   "shelter": "abri"
   },
   {
    "id": "r097",
@@ -4169,7 +5330,8 @@
     }
    ],
    "walk103": 18,
-   "desc": "Les piscines municipales extérieures sont gratuites en été. Thomas Jefferson Pool, à East Harlem, permet de nager en plein air près de chez soi ; Astoria Pool, dans le Queens, est l'une des plus grandes, avec vue sur les ponts. Venir avec un cadenas et vérifier le règlement (tenue, horaires) sur le site de NYC Parks."
+   "desc": "Les piscines municipales extérieures sont gratuites en été. Thomas Jefferson Pool, à East Harlem, permet de nager en plein air près de chez soi ; Astoria Pool, dans le Queens, est l'une des plus grandes, avec vue sur les ponts. Venir avec un cadenas et vérifier le règlement (tenue, horaires) sur le site de NYC Parks.",
+   "shelter": "dehors"
   },
   {
    "id": "r098",
@@ -4213,7 +5375,8 @@
     }
    ],
    "walk103": null,
-   "desc": "La plage de l'océan au bout du métro A ou du ferry de Rockaway. Kilomètres de sable et de boardwalk, spots de surf, tacos chez Tacoway Beach et apéros au coucher du soleil ; Jacob Riis Park, un peu plus loin, est plus calme. Baignade surveillée en été seulement."
+   "desc": "La plage de l'océan au bout du métro A ou du ferry de Rockaway. Kilomètres de sable et de boardwalk, spots de surf, tacos chez Tacoway Beach et apéros au coucher du soleil ; Jacob Riis Park, un peu plus loin, est plus calme. Baignade surveillée en été seulement.",
+   "shelter": "dehors"
   },
   {
    "id": "r099",
@@ -4261,7 +5424,8 @@
     }
    ],
    "walk103": null,
-   "desc": "Bathhouse (Williamsburg et Flatiron) propose 3 heures de bains chauds et froids, saunas et hammams dans un décor industriel, avec un restaurant, pour bien moins cher que QC Spa en semaine. AIRE Ancient Baths, à Tribeca, offre des bains à la bougie façon thermes antiques, plus luxueux. Réservation en ligne."
+   "desc": "Bathhouse (Williamsburg et Flatiron) propose 3 heures de bains chauds et froids, saunas et hammams dans un décor industriel, avec un restaurant, pour bien moins cher que QC Spa en semaine. AIRE Ancient Baths, à Tribeca, offre des bains à la bougie façon thermes antiques, plus luxueux. Réservation en ligne.",
+   "shelter": "abri"
   },
   {
    "id": "r100",
@@ -4304,7 +5468,8 @@
     }
    ],
    "walk103": null,
-   "desc": "Librairie française installée dans un hôtel particulier de la 5e Avenue, celui des Services culturels de l'Ambassade de France. On monte l'escalier pour découvrir un plafond peint d'étoiles et de constellations, des romans, des essais et un beau rayon jeunesse. Débats et rencontres réguliers, souvent gratuits."
+   "desc": "Librairie française installée dans un hôtel particulier de la 5e Avenue, celui des Services culturels de l'Ambassade de France. On monte l'escalier pour découvrir un plafond peint d'étoiles et de constellations, des romans, des essais et un beau rayon jeunesse. Débats et rencontres réguliers, souvent gratuits.",
+   "shelter": "abri"
   },
   {
    "id": "r101",
@@ -4351,7 +5516,8 @@
     }
    ],
    "walk103": 15,
-   "desc": "Books of Wonder, près d'Union Square, est la plus ancienne librairie indépendante pour enfants de New York, avec des éditions illustrées et des dédicaces d'auteurs. The Corner Bookstore, sur Madison Avenue, est une librairie de quartier chaleureuse de l'Upper East Side. Deux mines pour des albums en anglais."
+   "desc": "Books of Wonder, près d'Union Square, est la plus ancienne librairie indépendante pour enfants de New York, avec des éditions illustrées et des dédicaces d'auteurs. The Corner Bookstore, sur Madison Avenue, est une librairie de quartier chaleureuse de l'Upper East Side. Deux mines pour des albums en anglais.",
+   "shelter": "abri"
   },
   {
    "id": "r102",
@@ -4398,7 +5564,8 @@
     }
    ],
    "walk103": null,
-   "desc": "Kinokuniya, face à Bryant Park, est la grande librairie japonaise de New York, avec une papeterie japonaise au sous-sol : stylos, carnets, tampons et washi tapes. Goods for the Study, à Nolita, est dédié aux carnets, stylos et accessoires de bureau. Parfait pour de petits cadeaux légers."
+   "desc": "Kinokuniya, face à Bryant Park, est la grande librairie japonaise de New York, avec une papeterie japonaise au sous-sol : stylos, carnets, tampons et washi tapes. Goods for the Study, à Nolita, est dédié aux carnets, stylos et accessoires de bureau. Parfait pour de petits cadeaux légers.",
+   "shelter": "abri"
   },
   {
    "id": "r103",
@@ -4446,7 +5613,8 @@
     }
    ],
    "walk103": null,
-   "desc": "Fishs Eddy vend de la vaisselle pleine d'humour sur New York (assiettes, mugs, torchons) et des pièces de restaurant d'époque. Lockwood est une boutique de quartier remplie de cadeaux, de papeterie et d'objets malins. De quoi rapporter des souvenirs qui ne font pas « boutique de touristes »."
+   "desc": "Fishs Eddy vend de la vaisselle pleine d'humour sur New York (assiettes, mugs, torchons) et des pièces de restaurant d'époque. Lockwood est une boutique de quartier remplie de cadeaux, de papeterie et d'objets malins. De quoi rapporter des souvenirs qui ne font pas « boutique de touristes ».",
+   "shelter": "abri"
   },
   {
    "id": "r104",
@@ -4494,6 +5662,51 @@
     }
    ],
    "walk103": 3,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      420,
+      1080
+     ]
+    ],
+    "1": [
+     [
+      420,
+      1080
+     ]
+    ],
+    "2": [
+     [
+      420,
+      1080
+     ]
+    ],
+    "3": [
+     [
+      420,
+      1080
+     ]
+    ],
+    "4": [
+     [
+      420,
+      1080
+     ]
+    ],
+    "5": [
+     [
+      450,
+      1080
+     ]
+    ],
+    "6": [
+     [
+      450,
+      1020
+     ]
+    ]
+   },
    "desc": "Café de quartier à 5 minutes de la station, avec wifi, prises et un patio arrière chauffé. On y boit un matcha latte ou un thé glacé avec une pâtisserie, ordinateur ouvert. Pas de réservation ; sans gluten à demander."
   },
   {
@@ -4542,6 +5755,51 @@
     }
    ],
    "walk103": 13,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      420,
+      1020
+     ]
+    ],
+    "1": [
+     [
+      420,
+      1020
+     ]
+    ],
+    "2": [
+     [
+      420,
+      1020
+     ]
+    ],
+    "3": [
+     [
+      420,
+      1020
+     ]
+    ],
+    "4": [
+     [
+      420,
+      1020
+     ]
+    ],
+    "5": [
+     [
+      540,
+      1020
+     ]
+    ],
+    "6": [
+     [
+      540,
+      1020
+     ]
+    ]
+   },
    "desc": "Torréfacteur italien installé à East Harlem : espresso et cappuccino à l'italienne, et une grande salle calme avec wifi. Les avis saluent l'espace et la qualité du café, idéal pour travailler. Quelques douceurs ; sans gluten à demander."
   },
   {
@@ -4589,6 +5847,7 @@
     }
    ],
    "walk103": 18,
+   "shelter": "abri",
    "desc": "Café calme dans la journée, avec beaucoup de prises, des avocado toasts, des bagels et des sandwichs. Le soir, happy hour, musique et parfois un DJ, avec une scène ouverte chaque semaine. Sans gluten à demander."
   },
   {
@@ -4635,6 +5894,45 @@
     }
    ],
    "walk103": 9,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      600,
+      1140
+     ]
+    ],
+    "1": [
+     [
+      600,
+      1140
+     ]
+    ],
+    "2": [
+     [
+      600,
+      1140
+     ]
+    ],
+    "3": [
+     [
+      600,
+      1140
+     ]
+    ],
+    "4": [
+     [
+      600,
+      1020
+     ]
+    ],
+    "5": [
+     [
+      600,
+      1020
+     ]
+    ]
+   },
    "desc": "Bibliothèque de quartier gratuite sur la 96e rue, avec wifi, tables de travail et ordinateurs. L'option la plus calme quand les cafés sont pleins. Entrée libre, horaires sur nypl.org."
   },
   {
@@ -4682,6 +5980,39 @@
     }
    ],
    "walk103": 13,
+   "shelter": "abri",
+   "openHours": {
+    "2": [
+     [
+      420,
+      900
+     ]
+    ],
+    "3": [
+     [
+      420,
+      900
+     ]
+    ],
+    "4": [
+     [
+      420,
+      900
+     ]
+    ],
+    "5": [
+     [
+      480,
+      960
+     ]
+    ],
+    "6": [
+     [
+      480,
+      960
+     ]
+    ]
+   },
    "desc": "Café ouvert en 2026 au rez-de-chaussée de The Africa Center, sur la 5e Avenue, face à Central Park. Café de Coffee Uplifts People (Bed-Stuy), thés, bissap, ginger beer et petites bouchées, avec les expositions du centre à côté. Sans gluten à demander."
   },
   {
@@ -4731,6 +6062,7 @@
     }
    ],
    "walk103": null,
+   "shelter": "abri",
    "desc": "Restaurant 100 % sans gluten d'inspiration asiatique, ouvert fin 2025 au pied du Manhattan Bridge : grandes baies vitrées, banquettes en bois et sol vert matcha. Les avis citent le tartare et le tataki de thon, le short rib et la salade de papaye. 47 couverts : réserver sur Resy."
   },
   {
@@ -4780,6 +6112,7 @@
     }
    ],
    "walk103": null,
+   "shelter": "abri",
    "desc": "La version izakaya, plus décontractée, du chef d'Odo (deux étoiles Michelin), ouverte en février 2026. Petites assiettes japonaises à partager, comme le poisson cru au gingembre, le poisson grillé à la patate douce, le tofu ou le poulet frit, sur une carte entièrement sans gluten, à base de riz. Ambiance animée tard le soir ; réserver."
   },
   {
@@ -4829,6 +6162,7 @@
     }
    ],
    "walk103": null,
+   "shelter": "abri",
    "desc": "Restaurant de soba du chef Shuichi Kotani, qui coupe ses nouilles de sarrasin à la main et façonne lui-même les bols, dans un ancien entrepôt de Greenpoint. On y commande la soba au canard ou au saumon et œufs de saumon ; il propose aussi des cours de soba et de poterie. Carte de soba sans gluten à reconfirmer en réservant. Cher, pour une occasion."
   },
   {
@@ -4889,6 +6223,7 @@
     }
    ],
    "walk103": null,
+   "shelter": "dehors",
    "desc": "Le camion à tacos de birria le plus célèbre de New York, sous le métro aérien de Jackson Heights. On commande des tacos ou des mulitas de bœuf birria, des tostadas, et un bol de consommé pour tremper. Tortillas de maïs ; demander pour la friture. Espèces conseillées, pas de réservation."
   },
   {
@@ -4936,6 +6271,7 @@
     }
    ],
    "walk103": null,
+   "shelter": "abri",
    "desc": "Mexicain de quartier sur Columbus Avenue, casher, apprécié pour les anniversaires et le brunch du dimanche. Guacamole et plats mexicains, avec une cuisine indiquée sans gluten. Le bar sert des bières classiques : préciser l'intolérance. Réservation possible."
   },
   {
@@ -4985,6 +6321,33 @@
     }
    ],
    "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "3": [
+     [
+      600,
+      1020
+     ]
+    ],
+    "4": [
+     [
+      600,
+      1020
+     ]
+    ],
+    "5": [
+     [
+      540,
+      1020
+     ]
+    ],
+    "6": [
+     [
+      540,
+      1020
+     ]
+    ]
+   },
    "desc": "Boulangerie 100 % sans gluten et végétale de Gowanus, sucrée au sirop d'érable, sans sucre raffiné. Les stars : les scones au levain, le cookie au beurre d'amande et pépites de chocolat, la focaccia au romarin, la babka et les croissants. Venir tôt le week-end, certaines fournées partent vite."
   },
   {
@@ -5033,6 +6396,45 @@
     }
    ],
    "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      540,
+      1020
+     ]
+    ],
+    "1": [
+     [
+      540,
+      1020
+     ]
+    ],
+    "2": [
+     [
+      540,
+      1020
+     ]
+    ],
+    "3": [
+     [
+      540,
+      1020
+     ]
+    ],
+    "4": [
+     [
+      540,
+      1020
+     ]
+    ],
+    "5": [
+     [
+      600,
+      1020
+     ]
+    ]
+   },
    "desc": "Boulangerie 100 % sans gluten, sans fruits à coque ni sésame, à deux rues de Sixteen Mill. On y achète de vraies baguettes croustillantes, du pain au levain, de la challah, des pains à panini, des cinnamon rolls et des cookies. L'adresse pour faire le plein de pain de la semaine."
   },
   {
@@ -5086,6 +6488,7 @@
     }
    ],
    "walk103": null,
+   "shelter": "abri",
    "desc": "Pâtisserie 100 % sans gluten au comptoir rose, à l'Upper West Side. Donuts, cake pops, tres leches, brownie s'mores, et les Oreos frits du week-end que tout le monde commande en boîte. Contient œufs, lait et fruits à coque selon les produits."
   },
   {
@@ -5140,6 +6543,7 @@
     }
    ],
    "walk103": null,
+   "shelter": "abri",
    "desc": "Crêperie à cuisine dédiée sans gluten (sarrasin et farine sans gluten), associée au café Align Coffee. On compose sa crêpe salée ou sucrée, ou l'on prend celle au saumon fumé, avec un latte ou un matcha. Un brunch simple et sûr à Williamsburg, avec une seconde adresse dans l'East Village."
   },
   {
@@ -5190,6 +6594,39 @@
     }
    ],
    "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "2": [
+     [
+      420,
+      1140
+     ]
+    ],
+    "3": [
+     [
+      420,
+      1140
+     ]
+    ],
+    "4": [
+     [
+      420,
+      1140
+     ]
+    ],
+    "5": [
+     [
+      420,
+      1140
+     ]
+    ],
+    "6": [
+     [
+      420,
+      1140
+     ]
+    ]
+   },
    "desc": "La pâtisserie de l'équipe du restaurant thaï Fish Cheeks, sans gluten et sans les 9 grands allergènes (ni lait, ni œufs, ni fruits à coque). Au comptoir : kouign-amann, énorme cinnamon roll, banana bread, croissants et biscuits « egg & cheese », avec le café Devoción. Parfait pour un petit-déjeuner à NoHo."
   },
   {
@@ -5254,6 +6691,7 @@
     }
    ],
    "walk103": null,
+   "shelter": "abri",
    "desc": "Comptoir de sushis 100 % sans gluten, le tamari remplaçant la sauce soja. On prend des makis et des bols à emporter, la soupe miso, le spicy tuna, le saumon et le shrimp tempura. Frais, rapide et pas cher, avec plusieurs adresses (West Village, East Village, Midtown, Upper East Side)."
   },
   {
@@ -5302,6 +6740,7 @@
     }
    ],
    "walk103": null,
+   "shelter": "abri",
    "desc": "Pizzeria napolitaine au feu de bois parmi les plus réputées de New York, dans le quartier de Wall Street. La pâte sans gluten est préparée dans une cuisine séparée et cuite dans un four dédié ; il y a même une pizza frite et des bières sans gluten. À goûter : la burrata maison à la truffe."
   },
   {
@@ -5351,6 +6790,7 @@
     }
    ],
    "walk103": null,
+   "shelter": "abri",
    "desc": "Pizzeria napolitaine à deux pas des théâtres de Broadway, parfaite avant un spectacle. Une trentaine de pizzas se déclinent en pâte sans gluten (avec supplément), préparées à part, avec friteuse séparée : on peut donc goûter la pizza frite et le calzone frit. Pas de réservation : arriver tôt les soirs de spectacle."
   },
   {
@@ -5400,6 +6840,7 @@
     }
    ],
    "walk103": null,
+   "shelter": "abri",
    "desc": "Restaurant italien 100 % sans gluten et sans avoine dans le West Village, à l'ambiance de quartier détendue. On y mange pizzas, raviolis à la courge butternut ou au homard, poulet à la parmesane et même des bâtonnets de mozzarella. Réservation en ligne possible."
   },
   {
@@ -5447,6 +6888,7 @@
     }
    ],
    "walk103": null,
+   "shelter": "abri",
    "desc": "Grande salle élégante et festive à Flatiron, dédiée au poulet frit coréen, avec une carte de champagnes impressionnante et du caviar. Le poulet est enrobé de farine de riz et cuit dans une friteuse dédiée , mais certains accompagnements contiennent du gluten : demander. Banchan, tteokbokki épicés et frozen yogurt complètent le repas. Réserver."
   },
   {
@@ -5493,6 +6935,7 @@
     }
    ],
    "walk103": null,
+   "shelter": "abri",
    "desc": "L'institution colombienne de Jackson Heights, partie d'un chariot de rue devenu restaurant. On y commande l'arepa de choclo (galette de maïs sucrée au fromage fondu), la picada à partager et des jus de fruits frais. La plupart des arepas sont sans gluten ; demander pour la friture. Espèces bienvenues."
   },
   {
@@ -5539,6 +6982,7 @@
     }
    ],
    "walk103": null,
+   "shelter": "abri",
    "desc": "Cantine au sous-sol du temple hindou Ganesh de Flushing, en self-service. On y mange des dosas géants et croustillants (dont le rava dosa), des idlis et un lassi à la mangue pour une dizaine de dollars. Cuisine végétarienne du sud de l'Inde, souvent sans gluten (mais le rava dosa contient de la semoule de blé)."
   },
   {
@@ -5585,6 +7029,7 @@
     }
    ],
    "walk103": null,
+   "shelter": "abri",
    "desc": "Salon de thé japonais caché à l'étage, dans l'East Village. On y vient pour des thés rares, la cérémonie du thé et des desserts délicats : crème brûlée au sésame noir, parfait au matcha, mochis. Plusieurs desserts sont adaptables sans gluten, le signaler en commandant. Très calme, idéal en fin d'après-midi."
   },
   {
@@ -5632,6 +7077,7 @@
     }
    ],
    "walk103": null,
+   "shelter": "abri",
    "desc": "La table new-yorkaise d'Enrique Olvera, qui a figuré au classement des 50 meilleurs restaurants du monde, dans une salle sombre et chic de Flatiron. Plats signatures : les carnitas de canard à partager (86 $) et la meringue en feuille de maïs. Cuisine mexicaine en grande partie sans gluten grâce au maïs nixtamalisé. Réserver ; salle assez bruyante."
   },
   {
@@ -5679,6 +7125,7 @@
     }
    ],
    "walk103": null,
+   "shelter": "abri",
    "desc": "Bistro colombien festif et coloré de Park Slope. Au menu : bandeja paisa à la bavette, assortiment d'empanadas, patacones, arepas, ajiaco (soupe au poulet) et cocktails, avec un happy hour et un brunch très animés. Deux friteuses sont réservées au sans gluten. Réservation en ligne."
   },
   {
@@ -5726,6 +7173,7 @@
     }
    ],
    "walk103": null,
+   "shelter": "abri",
    "desc": "Pizzeria au feu de bois dans un décor de brocante chaleureux, avec un jardin, au cœur des plus belles rues de Bed-Stuy. À goûter : caponata et burrata, choux de Bruxelles, citronnade maison. Toutes les pizzas existent en pâte sans gluten, mais le four est commun : le signaler. Sans réservation."
   },
   {
@@ -5774,6 +7222,7 @@
     }
    ],
    "walk103": 17,
+   "shelter": "abri",
    "desc": "Glacier 100 % sans gluten de Madison Avenue, cornets et garnitures compris, à un quart d'heure à pied de 103 St. Glaces et sorbets maison (pistache de Sicile, yuzu, banoffee), soft serve, eton mess, milkshakes et chocolat chaud façon s'mores en hiver."
   },
   {
@@ -5823,6 +7272,7 @@
     }
    ],
    "walk103": null,
+   "shelter": "abri",
    "desc": "Épicerie fine italienne entièrement sans gluten, distincte du grand magasin Agata & Valentina d'en face, qui lui ne l'est pas. Tout ce qui est préparé sur place est sans gluten : focaccia, pizzette, pâtes fraîches, plats chauds et pâtisseries, plus un rayon de produits sans gluten. On peut prendre un cappuccino au comptoir. Prix assez élevés."
   },
   {
@@ -5870,6 +7320,7 @@
     }
    ],
    "walk103": null,
+   "shelter": "abri",
    "desc": "Cuisine niçoise et ligure à deux rues des théâtres de Broadway. Sur demande, une carte sans gluten séparée : pizzas, pâtes (cacio e pepe), socca (farinata, la galette de pois chiche) et pain sans gluten, puis tiramisu. Idéal avant ou après un spectacle ; réservation en ligne."
   },
   {
@@ -5918,6 +7369,7 @@
     }
    ],
    "walk103": null,
+   "shelter": "abri",
    "desc": "Tortilleria et restaurant de Bushwick salué par le guide Michelin, qui nixtamalise sur place des maïs mexicains anciens. On y mange tacos, ceviche, mole, guacamole et flan, avec des cocktails au mezcal. Presque toute la carte est sans gluten : le confirmer en commandant. Sans réservation."
   },
   {
@@ -5965,6 +7417,7 @@
     }
    ],
    "walk103": null,
+   "shelter": "abri",
    "desc": "Restaurant latino-américain au feu de bois de Fort Greene, avec une verrière-jardin à l'arrière, superbe au brunch. Les avis citent les tacos de canard, les arepas, le pain au fromage brésilien et les churros, avec des cocktails au mezcal. Nombreuses options sans gluten ; un avis signale un risque de contamination croisée."
   },
   {
@@ -6010,6 +7463,7 @@
     }
    ],
    "walk103": null,
+   "shelter": "abri",
    "desc": "Mexicain étoilé au feu de bois de Greenpoint, lumineux et végétal. On y commande les tostadas au thon, les tacos d'agneau, la salade César version mexicaine et la salsa macha, avec des cocktails de haute volée. Friteuse dédiée et nombreux plats sans gluten selon Atly. Réserver."
   },
   {
@@ -6057,6 +7511,7 @@
     }
    ],
    "walk103": null,
+   "shelter": "abri",
    "desc": "Trattoria classique de Midtown Est à l'accueil attentif, où toute la carte peut être servie sans gluten, avec un espace de préparation et un grille-pain dédiés. On commence par le pain sans gluten et l'on poursuit avec les pappardelle au safran, jusqu'au dessert. Un refuge pour un vrai dîner italien ; réservation en ligne."
   },
   {
@@ -6107,6 +7562,7 @@
     }
    ],
    "walk103": null,
+   "shelter": "abri",
    "desc": "Boulangerie certifiée 100 % sans gluten, avec un petit comptoir dans le Falchi Building de Long Island City. On y trouve des donuts glacés (cannelle-sucre, framboise, cidre), du banana bread, du pain à la courgette, des brownies classiques ou végétaux, des barres à la framboise et des lamingtons. Les avis Google citent surtout les brownies et le muffin au chocolat ; tout se commande aussi en ligne."
   },
   {
@@ -6168,6 +7624,39 @@
     }
    ],
    "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      660,
+      1230
+     ]
+    ],
+    "1": [
+     [
+      660,
+      1230
+     ]
+    ],
+    "2": [
+     [
+      660,
+      1230
+     ]
+    ],
+    "3": [
+     [
+      660,
+      1230
+     ]
+    ],
+    "4": [
+     [
+      660,
+      1230
+     ]
+    ]
+   },
    "desc": "Petite cantine thaïe 100 % sans gluten, pensée pour le déjeuner des bureaux de Midtown. Les avis citent le poulet à la citronnelle, les currys massaman, panang et vert, le saumon et le riz noir ou jasmin. Service rapide, ouvert seulement en semaine."
   },
   {
@@ -6219,6 +7708,45 @@
     }
    ],
    "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "1": [
+     [
+      1005,
+      1305
+     ]
+    ],
+    "2": [
+     [
+      1005,
+      1305
+     ]
+    ],
+    "3": [
+     [
+      1005,
+      1305
+     ]
+    ],
+    "4": [
+     [
+      1005,
+      1335
+     ]
+    ],
+    "5": [
+     [
+      1005,
+      1335
+     ]
+    ],
+    "6": [
+     [
+      1005,
+      1290
+     ]
+    ]
+   },
    "desc": "Restaurant italien aux touches asiatiques, éclairé à la bougie, juste à côté du Hungry Llama. The Infatuation conseille les mafalde au ragù de canard, la chitarra à l'oursin et au nori, les jiaozi au sanglier et les gnudi ricotta-épinards ; la carte propose aussi polpettine, burrata, carbonara et tiramisu. Côté sans gluten : les gnocchis maison aux Saint-Jacques et l'aubergine cuite."
   },
   {
@@ -6269,6 +7797,45 @@
     }
    ],
    "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "1": [
+     [
+      480,
+      1140
+     ]
+    ],
+    "2": [
+     [
+      480,
+      1140
+     ]
+    ],
+    "3": [
+     [
+      480,
+      1140
+     ]
+    ],
+    "4": [
+     [
+      480,
+      1140
+     ]
+    ],
+    "5": [
+     [
+      480,
+      1140
+     ]
+    ],
+    "6": [
+     [
+      480,
+      1140
+     ]
+    ]
+   },
    "desc": "Boulangerie et salon de thé japonais 100 % sans gluten, ouverts par l'équipe de Nami Nori juste à côté. Les avis citent le katsu sando au poulet, l'egg sando, les sandos aux fraises ou au raisin, le cheesecake basque, les donuts mochi au matcha et les cookies au miso. Peu de places assises, et certaines pièces partent vite."
   },
   {
@@ -6320,6 +7887,51 @@
     }
    ],
    "walk103": 16,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      450,
+      1140
+     ]
+    ],
+    "1": [
+     [
+      450,
+      1140
+     ]
+    ],
+    "2": [
+     [
+      450,
+      1140
+     ]
+    ],
+    "3": [
+     [
+      450,
+      1140
+     ]
+    ],
+    "4": [
+     [
+      450,
+      1140
+     ]
+    ],
+    "5": [
+     [
+      450,
+      1140
+     ]
+    ],
+    "6": [
+     [
+      540,
+      1020
+     ]
+    ]
+   },
    "desc": "Pâtisserie-boulangerie française 100 % sans gluten de Madison Avenue, avec une carte qui change au fil des saisons. Les best-sellers : tarte au citron, éclairs, choux à la crème, muffins, donuts et scones à la myrtille, mais aussi brioches, pains, salades et brunch. Le glacier Glace, voisin, appartient à la même maison."
   },
   {
@@ -6371,6 +7983,7 @@
     }
    ],
    "walk103": null,
+   "shelter": "abri",
    "desc": "Trattoria chaleureuse dont le jardin à l'arrière, couvert et ouvert toute l'année, accueille une quarantaine de personnes. Les avis reviennent sur les gnocchis à la ricotta et à la truffe noire, les cavatelli à la saucisse, la salade d'artichauts et roquette et la planche de fromages et charcuterie. Brunch du week-end à prix doux (plat, accompagnement et boisson). Sans gluten : pâtes GF sur demande, cuisson partagée."
   },
   {
@@ -6421,6 +8034,7 @@
     }
    ],
    "walk103": null,
+   "shelter": "abri",
    "desc": "Brasserie américaine de saison au rez-de-chaussée de l'hôtel Arlo SoHo, avec une cour plantée et éclairée de guirlandes. Au brunch : pancakes au babeurre, omelettes, petits pains au thym, frites fines ; plus tard, bar à fruits de mer, pizzas et pâtes. Sans gluten : la majorité de la carte existe en version GF (pain, pizza, pâtes), avec des avis cœliaques positifs."
   },
   {
@@ -6472,6 +8086,7 @@
     }
    ],
    "walk103": null,
+   "shelter": "abri",
    "desc": "Grande trattoria aux baies vitrées dont le jardin sur le toit fournit herbes et légumes, avec une terrasse chauffée côté rue et vue sur la tour de l'horloge de Jefferson Market. Les avis citent la focaccia maison, les spaghetti aglio e olio, les pâtes fraîches du jour et le gâteau à l'huile d'olive. Sans gluten : nouilles GF pour la plupart des pâtes, avis très positifs."
   },
   {
@@ -6520,6 +8135,7 @@
     }
    ],
    "walk103": null,
+   "shelter": "abri",
    "desc": "Restaurant géorgien chaleureux avec une cour à l'arrière, un vrai voyage dans une cuisine peu connue. Au brunch, The Infatuation conseille le khachapuri adjarouli (pain en forme de bateau garni de fromage fondu et d'un œuf), l'omelette au kebab et le machkati (pain perdu géorgien). Le soir : khinkali (raviolis), brochettes, vins orange géorgiens. Sans gluten : brochettes et salades seulement, à valider sur place."
   },
   {
@@ -6571,6 +8187,7 @@
     }
    ],
    "walk103": null,
+   "shelter": "abri",
    "desc": "Trattoria rétro avec une cour fermée, lierre, parasols jaunes et une Vespa au milieu ; toit rétractable et chauffage pour l'hiver. Au brunch : œufs cuits au pomodoro, pancakes à la ricotta et au miel d'orange, et les pâtes de la maison (spaghetti pomodoro, alle vongole), crostini à la ricotta, spumoni en dessert. Sans gluten : non signalé, à demander."
   },
   {
@@ -6621,6 +8238,7 @@
     }
    ],
    "walk103": null,
+   "shelter": "abri",
    "desc": "Ancienne forge devenue trattoria culte, avec un jardin clos de murs, plantes et lumière douce (fermé et chauffé l'hiver). Au déjeuner : sandwich saucisse-brocoli rabe sur pizza bianca, boulettes aux pignons et raisins, cavatelli, ragù d'agneau, aubergines parmigiana, salade de légumes rôtis, mozzarella à partager. Sans gluten : pâtes GF à demander, desserts GF appréciés."
   },
   {
@@ -6671,6 +8289,7 @@
     }
    ],
    "walk103": null,
+   "shelter": "abri",
    "desc": "Café marocain avec un jardin à l'arrière fermé et chauffé, plus une terrasse côté rue. Au brunch : œufs à la marocaine (sauce tomate épicée, pois chiches), « Middle Eastern eggs » avec taboulé, houmous et salade, labneh, malawach, sabich, plateaux de mezze ; tajines aux abricots, pruneaux et citron confit. Sans gluten : beaucoup de plats le sont naturellement sans la pita."
   },
   {
@@ -6720,6 +8339,7 @@
     }
    ],
    "walk103": null,
+   "shelter": "abri",
    "desc": "Brunch très couru avec une serre chauffée et une salle couverte à l'étage. La star : les pancakes au malt, beurre noisette et sirop praliné noisette-érable. Aussi : pain à la carotte, toast à la poire rôtie, shakshuka, burrito du matin, croque-madame en pita, biscuits sauce gravy, soupe à l'oignon. Sans gluten : pain GF en substitution, pommes de terre maison appréciées."
   },
   {
@@ -6771,6 +8391,7 @@
     }
    ],
    "walk103": null,
+   "shelter": "abri",
    "desc": "Bar à huîtres et à absinthe au décor Nouvelle-Orléans, avec un jardin luxuriant à l'arrière ouvert de juin à septembre. Plus de 30 variétés d'huîtres chaque jour, hamachi, Saint-Jacques au beurre noisette, lobster roll ; au brunch, pain perdu brioché et crevettes et gruau (shrimp and grits). Cocktails réputés. Sans gluten : huîtres et fruits de mer crus, le reste à demander."
   },
   {
@@ -6821,6 +8442,7 @@
     }
    ],
    "walk103": null,
+   "shelter": "abri",
    "desc": "Pizzeria napolitaine au four à bois, avec un jardin-patio à l'arrière et une serre où poussent herbes et légumes. Pizzas à la roquette, aubergine et bresaola, aux figues, prosciutto et gorgonzola, ou margherita simple ; un avis récent salue la pizza sans gluten truffe et soppressata. Sans gluten : pâte GF disponible pour toutes les pizzas."
   },
   {
@@ -6871,6 +8493,7 @@
     }
    ],
    "walk103": null,
+   "shelter": "abri",
    "desc": "Restaurant mexicain de SoHo qui se transforme en piste de salsa : orchestres live du jeudi au dimanche, musique vers 22h30, cours débutant vers 21h certains soirs. Le jeudi attire les danseurs du coin, le samedi une foule plus festive. La cuisine est correcte sans plus (4/5 sur Google) : on y va pour danser."
   },
   {
@@ -6920,6 +8543,7 @@
     }
    ],
    "walk103": null,
+   "shelter": "abri",
    "desc": "Bar de l'East Village dont l'étage, sombre et petit, accueille chaque mercredi « Baila Wednesdays » : cours à 20h puis danse de 21h à 1h sur de la salsa classique, du mambo, de la charanga et du cha-cha. 15 $ tout compris. La note Google du bar (3,9) concerne surtout les autres soirs."
   },
   {
@@ -6968,6 +8592,7 @@
     }
    ],
    "walk103": null,
+   "shelter": "abri",
    "desc": "Cuisine cubaine généreuse (ropa vieja, lechón asado, poulet Guantanamera, sandwich cubano, flan) et musique live, surtout le week-end, avec des clients qui se mettent à danser. Les avis Google parlent d'une ambiance très animée et d'un service chaleureux. Mojitos et cocktails réputés."
   },
   {
@@ -7018,6 +8643,7 @@
     }
    ],
    "walk103": null,
+   "shelter": "abri",
    "desc": "Bar sans enseigne sous le pont de Williamsburg : DJ de musiques afro-latines, reggae, salsa et bachata, souvent avec des batteurs live. Le mercredi est consacré à l'afrobeats. Petit, chaud et très dansant ; les avis trouvent la musique géniale mais l'espace serré. Cocktails tropicaux."
   },
   {
@@ -7067,6 +8693,7 @@
     }
    ],
    "walk103": null,
+   "shelter": "abri",
    "desc": "Bar-restaurant brésilien décontracté qui rappelle les bars de rue de São Paulo et Rio : caïpirinhas (celle au fruit de la passion est la plus citée), feijoada, pão de queijo, filet mignon à partager, terrasse. Bossa nova live certains soirs : jours non publiés, à vérifier avant d'y aller."
   },
   {
@@ -7116,6 +8743,7 @@
     }
    ],
    "walk103": null,
+   "shelter": "abri",
    "desc": "Restaurant brésilien de Long Island City au décor rustique et fleuri : samba et pagode live le week-end à partir de 22h, on danse entre les tables. Caïpirinhas fortes et authentiques, feijoada, viandes grillées, lomo saltado. Aussi l'endroit où les Brésiliens regardent le foot."
   },
   {
@@ -7164,6 +8792,7 @@
     }
    ],
    "walk103": null,
+   "shelter": "abri",
    "desc": "Version new-yorkaise du célèbre Baretto de São Paulo, à l'étage du restaurant Fasano : salon feutré, concerts de jazz et de bossa nova le vendredi et le samedi à 20h30 (40 $). Les avis parlent d'un bar à jazz « vraiment cool » au-dessus d'un restaurant excellent. Pour une soirée habillée."
   },
   {
@@ -7214,6 +8843,7 @@
     }
    ],
    "walk103": null,
+   "shelter": "abri",
    "desc": "Moitié bar à cocktails, moitié petit resto, avec de la musique live tous les soirs dans une salle tout en longueur : musique brésilienne (il a ouvert avec une soirée forró), jazz manouche, néo-folk. The Infatuation le classe parmi les bars les plus sympas de Bed-Stuy. Arriver tôt pour s'asseoir près des musiciens."
   },
   {
@@ -7262,6 +8892,7 @@
     }
    ],
    "walk103": null,
+   "shelter": "abri",
    "desc": "Petit club en sous-sol, tamisé et intime, où le jazz se mélange aux musiques afro-cubaines, africaines et brésiliennes. Selon JazzNearYou : jazz latin le jeudi, bossa nova chantée le samedi, samba-jazz le dimanche. Programme à vérifier sur zincbar.com, il change."
   },
   {
@@ -7310,6 +8941,7 @@
     }
    ],
    "walk103": 30,
+   "shelter": "abri",
    "desc": "À 116th St, un café moyen-oriental (sabich, falafel, shawarma, chips de pommes de terre maison) avec, au sous-sol, de la musique live presque tous les soirs : jazz, conga cubaine, reggae, groupes du monde, puis un DJ. Bon plan proche du quartier, ambiance jeune et mélangée. Même équipe que Shrine."
   },
   {
@@ -7359,6 +8991,7 @@
     }
    ],
    "walk103": null,
+   "shelter": "abri",
    "desc": "Depuis 2007, une salle aux murs et plafond couverts de vinyles où se suivent chaque soir cinq ou six groupes (afrobeat, reggae, jazz, funk, soul, R&B), puis un DJ jusqu'après minuit. Happy hour tous les jours, cuisine de bar copieuse. Ambiance jeune et détendue, bonne pour un premier rendez-vous."
   },
   {
@@ -7408,6 +9041,51 @@
     }
    ],
    "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      960,
+      1680
+     ]
+    ],
+    "1": [
+     [
+      960,
+      1680
+     ]
+    ],
+    "2": [
+     [
+      960,
+      1680
+     ]
+    ],
+    "3": [
+     [
+      960,
+      1680
+     ]
+    ],
+    "4": [
+     [
+      960,
+      1680
+     ]
+    ],
+    "5": [
+     [
+      960,
+      1680
+     ]
+    ],
+    "6": [
+     [
+      960,
+      1680
+     ]
+    ]
+   },
    "desc": "Petit bar tenu par un Colombien, où les musiciens jouent sur une passerelle au-dessus du comptoir. Rumba cubaine le lundi, jazz cubain et jam le mercredi, salsa et jazz latin les autres soirs (programme sur terraza7.com). Gratuit au bar, 20 $ pour une place assise en mezzanine. Une vraie sortie de quartier latino, loin des touristes."
   },
   {
@@ -7457,6 +9135,7 @@
     }
    ],
    "walk103": null,
+   "shelter": "abri",
    "desc": "Depuis 2002, de la musique tous les soirs dans la salle du fond : cumbia, fanfares balkaniques, musiques latines, jazz, chanson. Le programme est publié chaque mois en PDF sur barbesbrooklyn.com. Bar chaleureux, bon choix de bières et d'alcools, public d'habitués : une des salles les plus aimées de Brooklyn (4,7/5)."
   },
   {
@@ -7506,6 +9185,51 @@
     }
    ],
    "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "6": [
+     [
+      840,
+      1560
+     ]
+    ],
+    "0": [
+     [
+      1020,
+      1440
+     ]
+    ],
+    "1": [
+     [
+      1020,
+      1440
+     ]
+    ],
+    "2": [
+     [
+      1020,
+      1560
+     ]
+    ],
+    "3": [
+     [
+      1020,
+      1560
+     ]
+    ],
+    "4": [
+     [
+      1020,
+      1680
+     ]
+    ],
+    "5": [
+     [
+      1020,
+      1680
+     ]
+    ]
+   },
    "desc": "Petit saloon du West Village, monument classé, avec de la musique live tous les soirs et « No cover. Ever. ». Les Grove Street Stompers jouent le lundi depuis 1962, le Creole Cookin' Jazz Band le dimanche depuis 1986. Une ambiance de vieux New York, comme dans les films."
   },
   {
@@ -7556,6 +9280,7 @@
     }
    ],
    "walk103": null,
+   "shelter": "abri",
    "desc": "Sur l'ancienne « Swing Street » où Billie Holiday a débuté, le saxophoniste Bill Saxton joue dans le rez-de-chaussée de sa maison, pour une vingtaine de personnes. Pas d'alcool vendu : on apporte le sien. Deux sets le vendredi et le samedi, réservation en ligne obligatoire. Une expérience unique, la mieux notée de la liste (4,8/5)."
   },
   {
@@ -7605,6 +9330,7 @@
     }
    ],
    "walk103": null,
+   "shelter": "dehors",
    "desc": "Le parc fait 4 km de long : le sud (59th-72nd St) est le plus touristique, le centre (72nd-86th) concentre les classiques (Bethesda, le lac, le Great Lawn), le nord (86th-110th) est le jardin des New-Yorkais, avec le Réservoir, les bois du North Woods et le Harlem Meer, à quelques minutes à pied de la 103 St. Wifi gratuit (selon NYC Parks) : près de la Mineral Springs de Sheep Meadow, près du Rumsey Playfield et au sud du zoo (réseau AT&T), et en accès limité au Delacorte Theater, au North Meadow Recreation Center, au Tennis Center et côté est du Met (réseau Spectrum invité). Le signal reste capricieux : prévoir le partage de connexion du téléphone. Toilettes fiables : Bethesda, Loeb Boathouse, Delacorte, North Meadow, Dana/Davis Center. Pas de prises en plein air : charger avant."
   },
   {
@@ -7655,6 +9381,7 @@
     }
    ],
    "walk103": 13,
+   "shelter": "dehors",
    "desc": "Le Harlem Meer, un lac bordé de saules où l'on pêche (pêche « no kill », cannes prêtées au Davis Center en saison), et le nouveau Davis Center : en hiver, la patinoire Gottesman (adultes 10 $ en heures pleines, 5 $ en heures creuses), bien moins bondée que Wollman. Juste à l'ouest, les North Woods : le Loch, la Ravine et leurs petites cascades, un vrai sous-bois en pleine ville. Le Conservatory Garden (105th St) est à deux pas. Prévoir : la piscine estivale du Davis Center est annoncée fermée en 2026, à revérifier pour 2027."
   },
   {
@@ -7704,6 +9431,7 @@
     }
    ],
    "walk103": 24,
+   "shelter": "dehors",
    "desc": "La piste en terre autour du Réservoir fait 2,5 km (1,58 mile) : on tourne dans le sens inverse des aiguilles d'une montre, cerisiers en fleurs en avril. Juste au nord, le North Meadow et ses terrains (baseball, foot) et le North Meadow Recreation Center, avec un wifi en accès limité, comme au Tennis Center voisin. Un bon endroit pour lire sur la pelouse en semaine, loin de la foule du sud du parc."
   },
   {
@@ -7753,6 +9481,7 @@
     }
    ],
    "walk103": null,
+   "shelter": "dehors",
    "desc": "Le Great Lawn accueille le concert gratuit du New York Philharmonic en juin et des milliers de pique-niques le week-end. Au sud, Turtle Pond (on y voit des tortues) et le Belvedere Castle, un mini-château avec vue sur tout le parc ; à côté, le Delacorte Theater de Shakespeare in the Park (wifi en accès limité) et le Shakespeare Garden, un jardin de cottage plein de fleurs citées par Shakespeare, très calme. Le Met est juste à l'est (wifi côté parc)."
   },
   {
@@ -7808,6 +9537,7 @@
     }
    ],
    "walk103": null,
+   "shelter": "dehors",
    "desc": "Le Lac et ses barques en bois (tarif 2025 : 25 $ l'heure, jusqu'à 4 personnes), avec vue sur Bow Bridge et les tours du Central Park West : la scène de film classique, que les New-Yorkais font aussi. La Ramble, juste au nord, est un labyrinthe boisé de 15 hectares : c'est l'un des meilleurs spots d'observation d'oiseaux migrateurs du pays (avril-mai et septembre-octobre ; balades avec la NYC Audubon). Prix de la saison 2026-2027 à revérifier."
   },
   {
@@ -7860,6 +9590,7 @@
     }
    ],
    "walk103": null,
+   "shelter": "dehors",
    "desc": "Bethesda Terrace (son plafond de carreaux, ses musiciens, sa fontaine de l'Ange), puis le Mall et sa Literary Walk sous les ormes. Juste à l'ouest du Bandshell, le Skate Circle : la Central Park Dance Skaters Association y fait danser gratuitement les patineurs sur roulettes le week-end, de la soul au disco (on loue des patins au Skate Truck voisin, ou on regarde, c'est déjà un spectacle). Le Rumsey Playfield accueille SummerStage (concerts gratuits l'été) et a un wifi gratuit. À noter : le bassin des voiliers miniatures (Conservatory Water) est fermé pour travaux jusqu'au printemps 2028."
   },
   {
@@ -7912,6 +9643,7 @@
     }
    ],
    "walk103": null,
+   "shelter": "dehors",
    "desc": "Sheep Meadow est une pelouse « zone de calme » : pas de ballons ni de musique forte, on y lit, on bronze, on pique-nique face aux gratte-ciel de Central Park South. Le coin nord, près de la Mineral Springs, capte le wifi gratuit du parc (on peut y travailler sur une couverture). À l'ouest, Strawberry Fields et la mosaïque « Imagine » (plus touristique). Pour le pique-nique : verre et alcool interdits dans les parcs, prévoir un sac poubelle."
   },
   {
@@ -7961,6 +9693,7 @@
     }
    ],
    "walk103": null,
+   "shelter": "dehors",
    "desc": "Le coin le plus touristique, mais avec deux secrets : le Hallett Nature Sanctuary, une colline boisée rouverte en 2016 après des décennies de fermeture, et les rives du Pond avec le pont Gapstow et la vue la plus photographiée sur les tours de Midtown. Wollman Rink pour patiner sous les gratte-ciel en hiver (cher et bondé : préférer le Davis Center au nord). Wifi gratuit au sud du zoo."
   },
   {
@@ -8009,6 +9742,7 @@
     }
    ],
    "walk103": null,
+   "shelter": "dehors",
    "desc": "Un parc en terrasses, avec jardins fleuris et bancs face aux tourbillons de Hell Gate, juste à côté de Gracie Mansion (la résidence du maire). On pique-nique sur la pelouse ou on marche le long de la promenade John Finley qui longe l'East River. Ambiance très « vrais New-Yorkais » : familles, chiens, lecteurs, aucune foule touristique."
   },
   {
@@ -8062,6 +9796,7 @@
     }
    ],
    "walk103": null,
+   "shelter": "dehors",
    "desc": "Tout au nord de Manhattan (métro A jusqu'à 190 St) : le Heather Garden, long jardin de bruyères et de vivaces au-dessus de l'Hudson et des Palisades, des pelouses en pente et peu de touristes. Au bout du parc, The Met Cloisters, un monastère médiéval reconstitué avec ses jardins de plantes du Moyen Âge, en tarif libre pour les résidents new-yorkais. Superbe en octobre avec les couleurs d'automne."
   },
   {
@@ -8110,6 +9845,7 @@
     }
    ],
    "walk103": null,
+   "shelter": "dehors",
    "desc": "Une suite de jetées transformées en parc : pelouses vallonnées du Pier 1 face à Lower Manhattan, plages de galets, le carrousel de Jane, terrains de sport sur les autres piers. Les New-Yorkais y viennent au coucher du soleil avec un plaid. On peut finir par la promenade de Brooklyn Heights, juste au-dessus."
   },
   {
@@ -8159,6 +9895,7 @@
     }
    ],
    "walk103": null,
+   "shelter": "dehors",
    "desc": "Dessiné par les mêmes architectes que Central Park, mais plus sauvage. Le Long Meadow offre des pentes et de l'ombre même les jours de foule ; le samedi, le marché fermier de Grand Army Plaza (à l'entrée nord) permet de remplir le panier. L'été, concerts de Celebrate Brooklyn! au Bandshell, et le dimanche Smorgasburg à Breeze Hill."
   },
   {
@@ -8207,6 +9944,45 @@
     }
    ],
    "walk103": null,
+   "shelter": "dehors",
+   "openHours": {
+    "1": [
+     [
+      600,
+      990
+     ]
+    ],
+    "2": [
+     [
+      600,
+      990
+     ]
+    ],
+    "3": [
+     [
+      600,
+      990
+     ]
+    ],
+    "4": [
+     [
+      600,
+      990
+     ]
+    ],
+    "5": [
+     [
+      600,
+      990
+     ]
+    ],
+    "6": [
+     [
+      600,
+      990
+     ]
+    ]
+   },
    "desc": "Une ancienne propriété privée (Mark Twain et Toscanini y ont vécu) devenue jardin public : jardins de fleurs, serre, galerie d'art, café, et surtout des pelouses avec vue sur l'Hudson. Entrée 10 $ (adultes), gratuite le jeudi. On y va en Metro-North (gare de Riverdale) ou en métro 1 jusqu'à 242 St puis navette. Le pique-nique se fait dans la zone prévue (vérifier les règles sur place)."
   },
   {
@@ -8255,6 +10031,7 @@
     }
    ],
    "walk103": null,
+   "shelter": "dehors",
    "desc": "Une promenade de 400 m sur l'eau, des pelouses, des hamacs l'été, des vestiges industriels de la raffinerie et la vue sur Midtown et le pont de Williamsburg. Le comptoir de tacos du parc dépanne ; sinon, on remplit le panier dans les épiceries de Williamsburg. Idéal pour enchaîner avec un café ou un verre dans le quartier."
   },
   {
@@ -8304,6 +10081,7 @@
     }
    ],
    "walk103": 23,
+   "shelter": "abri",
    "desc": "Une congrégation baptiste de Harlem dont la chorale chante les grands classiques du gospel (« O Happy Day »). Ici, pas de bus de touristes : on vient prier avec la communauté, qui accueille volontiers les visiteurs respectueux (« Come as you are », dit l'église). Arriver 15 minutes avant, s'asseoir où l'on vous indique, rester jusqu'à la fin, prévoir un peu de monnaie : la quête peut passer deux fois."
   },
   {
@@ -8353,6 +10131,7 @@
     }
    ],
    "walk103": 24,
+   "shelter": "abri",
    "desc": "Église baptiste où prêcha Wyatt Tee Walker, compagnon de Martin Luther King. Chorale et orgue puissants, sermon vivant, congrégation chaleureuse. Les horaires varient selon la saison : les vérifier la veille sur le site de l'église."
   },
   {
@@ -8402,6 +10181,7 @@
     }
    ],
    "walk103": null,
+   "shelter": "abri",
    "desc": "Le style pentecôtiste : musiciens (orgue Hammond, batterie, cuivres), chœur qui fait se lever toute l'assemblée, ambiance très participative. Grand bâtiment Art déco sur le boulevard. Les nouveaux venus sont accueillis par l'équipe d'accueil (la page « Welcome to GRT! » du site explique le déroulé)."
   },
   {
@@ -8450,6 +10230,7 @@
     }
    ],
    "walk103": 21,
+   "shelter": "abri",
    "desc": "Une église évangélique de Harlem, entre la 5e Avenue et Madison, avec une congrégation très diverse et une chorale réputée. Facile d'accès depuis la 103 St (métro 6 jusqu'à 116 St ou 125 St). Horaire exact à vérifier la veille."
   },
   {
@@ -8499,6 +10280,7 @@
     }
    ],
    "walk103": null,
+   "shelter": "abri",
    "desc": "Dans un ancien théâtre du centre de Brooklyn, une congrégation très multiculturelle et un chœur légendaire. Plus grand et moins intime que les églises de Harlem, mais très accueillant pour les visiteurs, sans tourisme organisé. Vérifier sur le calendrier du site quels cultes ont la chorale."
   },
   {
@@ -8546,6 +10328,7 @@
     }
    ],
    "walk103": null,
+   "shelter": "abri",
    "desc": "Une salle en briques où se succèdent 5 à 7 humoristes par soirée, parfois des célébrités qui viennent roder leur spectacle. Billets à environ 20-30 $ plus deux consommations. Les New-Yorkais réservent en ligne une semaine avant et évitent le samedi soir. Accent rapide : les sets de semaine sont souvent les meilleurs."
   },
   {
@@ -8593,6 +10376,7 @@
     }
    ],
    "walk103": null,
+   "shelter": "abri",
    "desc": "« Nerdy, funny art and cheap drinks » : des soirées comédie, conférences drôles, lectures, spectacles d'improvisation et quiz, comme Immigrant Jam (humoristes immigrés racontant New York, idéal pour une Française) ou Vocabaret. Petite salle chaleureuse, public d'habitués, peu de touristes."
   },
   {
@@ -8640,6 +10424,7 @@
     }
    ],
    "walk103": null,
+   "shelter": "abri",
    "desc": "Un comedy club avec restaurant d'Italie du Nord : on dîne puis on descend voir le spectacle. Programmation solide d'humoristes du circuit new-yorkais, salle plus spacieuse et moins serrée que la moyenne."
   },
   {
@@ -8688,6 +10473,7 @@
     }
    ],
    "walk103": null,
+   "shelter": "abri",
    "desc": "Un collectif d'humoristes qui gère sa propre salle (dans le bar Eris) et son école : on y voit les comiques de demain, des soirées d'improvisation et des formats expérimentaux, pour le prix d'un cocktail. Public jeune et local."
   },
   {
@@ -8737,6 +10523,7 @@
     }
    ],
    "walk103": null,
+   "shelter": "abri",
    "desc": "Une petite salle d'Astoria pour la comédie, les soirées de récits et les cours (écriture comique, impro). Les scènes ouvertes et soirées « nouveau matériel » permettent de voir des humoristes tester leurs blagues. Combinable avec un dîner grec à Astoria."
   },
   {
@@ -8786,6 +10573,7 @@
     }
    ],
    "walk103": null,
+   "shelter": "abri",
    "desc": "Né à New York, The Moth est devenu un podcast mondial, mais la soirée en salle reste la meilleure façon de le vivre. Chaque StorySLAM a un thème (par exemple « Second Chances » le 16 déc. 2026 au Bell House) ; les volontaires mettent leur nom dans un chapeau, dix sont tirés au sort et racontent sans notes, le public note. Parfait pour pratiquer l'anglais à l'oreille, et un jour, oser."
   },
   {
@@ -8834,6 +10622,7 @@
     }
    ],
    "walk103": null,
+   "shelter": "abri",
    "desc": "Le Nuyorican Poets Café (East Village) est en travaux : ses slams ont lieu le lundi au Bowery Poetry Club et le dernier vendredi du mois au Loisaida Center (710 E 9th St). Joute de poèmes notée par le public, énergie folle, mélange d'anglais et d'espagnol. Une soirée que seule New York offre."
   },
   {
@@ -8886,6 +10675,7 @@
     }
    ],
    "walk103": null,
+   "shelter": "abri",
    "desc": "Chaque jour de représentation, le Met Opera met en vente en ligne des places « Rush » à 25 $, souvent très bien situées. Premier arrivé, premier servi : se connecter quelques minutes avant midi (semaine), 4 h avant une matinée ou à 14h le samedi pour la soirée. Robe ou jean, tout le monde est bienvenu. Même logique que les loteries de Broadway de l'onglet Théâtre."
   },
   {
@@ -8935,6 +10725,51 @@
     }
    ],
    "walk103": 25,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      420,
+      1320
+     ]
+    ],
+    "1": [
+     [
+      420,
+      1320
+     ]
+    ],
+    "2": [
+     [
+      420,
+      1320
+     ]
+    ],
+    "3": [
+     [
+      420,
+      1320
+     ]
+    ],
+    "4": [
+     [
+      420,
+      1320
+     ]
+    ],
+    "5": [
+     [
+      420,
+      1320
+     ]
+    ],
+    "6": [
+     [
+      420,
+      1320
+     ]
+    ]
+   },
    "desc": "Un café d'inspiration indienne sur Lenox : chai maison, café turc, beignet au gulab jamun. Wifi et prises (selon The Infatuation), beaucoup de tables, ouvert de 7h à 22h : idéal pour travailler en soirée. Plein à l'heure du déjeuner, plus calme le matin et après 15h."
   },
   {
@@ -8983,6 +10818,7 @@
     }
    ],
    "walk103": null,
+   "shelter": "abri",
    "desc": "Un café de quartier de style rétro ouvert toute la journée, avec des prises et un porche vitré qui fait le tour du bâtiment : lumineux même en hiver. Carte de vins le soir. Clientèle d'habitués de Harlem."
   },
   {
@@ -9031,6 +10867,7 @@
     }
    ],
    "walk103": null,
+   "shelter": "abri",
    "desc": "787 cultive son café sur sa propre ferme à Porto Rico : boissons excellentes, prix doux. Le café du West Village est l'un des rares du quartier à accueillir les ordinateurs avec prises en nombre et wifi fiable (selon Half Half Travel, mis à jour en sept. 2026). Ferme vers 18h : y aller le matin. Une autre adresse au 159 2nd Ave (East Village)."
   },
   {
@@ -9079,6 +10916,7 @@
     }
    ],
    "walk103": null,
+   "shelter": "abri",
    "desc": "Torréfacteur de Brooklyn devenu un classique : grandes tables, prises, wifi gratuit. Toujours animé, donc arriver tôt pour avoir une place. Le Variety de Park Slope (312 7th Ave, Brooklyn) est grand et lumineux, à deux pas de Prospect Park."
   },
   {
@@ -9127,6 +10965,7 @@
     }
    ],
    "walk103": null,
+   "shelter": "abri",
    "desc": "Un hall spacieux dans un immeuble ancien de Downtown : canapés, tables espacées, wifi, prises, et la possibilité de réserver sa place sur Resy, rare à New York. Le soir, il se transforme en bar : on peut enchaîner travail et apéro."
   },
   {
@@ -9176,6 +11015,45 @@
     }
    ],
    "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      480,
+      1260
+     ]
+    ],
+    "1": [
+     [
+      480,
+      1260
+     ]
+    ],
+    "2": [
+     [
+      480,
+      1260
+     ]
+    ],
+    "3": [
+     [
+      480,
+      1260
+     ]
+    ],
+    "4": [
+     [
+      480,
+      1200
+     ]
+    ],
+    "5": [
+     [
+      600,
+      1080
+     ]
+    ]
+   },
    "desc": "En face de la grande bibliothèque aux lions, la SNFL est la bibliothèque où les New-Yorkais travaillent vraiment : plusieurs étages de tables, wifi gratuit, café (Amy's Bread) et une terrasse sur le toit, gratuite, avec vue sur Midtown. Ouverte tôt (8h en semaine) et tard (21h du lundi au jeudi)."
   },
   {
@@ -9225,6 +11103,7 @@
     }
    ],
    "walk103": null,
+   "shelter": "abri",
    "desc": "Au coin de Troutman et Irving : grande table commune, petites tables, bar en vitrine, alcôves avec canapés et une terrasse couverte. Prises nombreuses, wifi rapide (parfois instable), musique pas trop forte. Le soir, bar et événements."
   },
   {
@@ -9276,6 +11155,7 @@
     }
    ],
    "walk103": null,
+   "shelter": "abri",
    "desc": "Une institution sans chichis : étuve russe chauffée par des pierres, hammam turc, sauna, bassin d'eau glacée, massages au platza (feuilles de chêne), et un petit café avec bortsch et jus frais. Entrée autour de 55 € affichés via Google (prix en dollars à vérifier sur place). On y passe l'après-midi un dimanche d'hiver, comme les habitués."
   },
   {
@@ -9325,6 +11205,7 @@
     }
    ],
    "walk103": null,
+   "shelter": "mixte",
    "desc": "Chaque dimanche, dans la cour et le gymnase d'une école de Columbus Avenue : vêtements vintage, bijoux d'artisans, photos, meubles, antiquités. Tous les bénéfices des stands financent quatre écoles publiques du quartier. Enchaîner avec un tour au Musée d'histoire naturelle juste en face ou Central Park."
   },
   {
@@ -9373,6 +11254,7 @@
     }
    ],
    "walk103": null,
+   "shelter": "dehors",
    "desc": "Plus de 100 fermes de l'État de New York et des environs : légumes de saison, cidre et pommes en automne, fromages fermiers, fleurs coupées, sirop d'érable. Le samedi matin est le plus vivant ; les chefs des restaurants du quartier y passent tôt. Parfait pour remplir un panier de pique-nique."
   },
   {
@@ -9424,6 +11306,7 @@
     }
    ],
    "walk103": null,
+   "shelter": "dehors",
    "desc": "Une association de bénévoles prête kayaks et gilets à qui veut, gratuitement, pour une vingtaine de minutes dans une zone protégée de l'Hudson, face au One World Trade Center. On arrive, on fait la queue, on pagaie. Prévoir des vêtements qui peuvent être mouillés. Les dates de la saison 2027 sont à guetter au printemps."
   },
   {
@@ -9475,6 +11358,7 @@
     }
    ],
    "walk103": null,
+   "shelter": "abri",
    "desc": "Une caverne de costumes, accessoires, maquillage de cinéma et articles de magie. Time Out signalait des locations de trois jours à partir de 100 $ avec caution (information ancienne, à confirmer). Pour le costume de zombie de Thriller ou la parade de Halloween : y aller début octobre, avant la cohue. Alternative économique : les friperies Housing Works et L Train Vintage du guide."
   },
   {
@@ -9523,6 +11407,7 @@
     }
    ],
    "walk103": null,
+   "shelter": "abri",
    "desc": "On prend un ticket à l'entrée, on commande au comptoir le pastrami sur pain de seigle (le découpeur offre souvent une tranche à goûter si on laisse un pourboire), cornichons à volonté. Version sans gluten : demander le pastrami en assiette, sans pain. Venir en semaine en milieu d'après-midi pour éviter la file."
   },
   {
@@ -9571,6 +11456,7 @@
     }
    ],
    "walk103": null,
+   "shelter": "abri",
    "desc": "Le « Recession Special » (deux hot-dogs et une boisson), le jus de papaye mousseux, le comptoir où l'on mange debout : un moment de film new-yorkais, à faire découvrir aux amis en visite. Pas pour une Française sans gluten côté pain, mais l'expérience vaut le jus de papaye."
   },
   {
@@ -9622,6 +11508,7 @@
     }
    ],
    "walk103": null,
+   "shelter": "abri",
    "desc": "Le comptoir d'origine, à la sortie du métro de Coney Island : hot-dog et frites ondulées avant la promenade sur le Boardwalk. Le 4 juillet, le célèbre concours de mangeurs de hot-dogs attire toute la ville. À combiner avec la plage et le Cyclone (fiche Coney Island du guide)."
   },
   {
@@ -9670,6 +11557,7 @@
     }
    ],
    "walk103": null,
+   "shelter": "abri",
    "desc": "Esturgeon, saumon nova, œufs brouillés aux oignons et au saumon, bagels : un brunch new-yorkais dans une salle restée dans son jus. Penser aux espèces. Version sans gluten : œufs et poissons fumés sans le bagel."
   },
   {
@@ -9718,6 +11606,7 @@
     }
    ],
    "walk103": null,
+   "shelter": "abri",
    "desc": "Une institution de Lenox Avenue où se croisent familles de Harlem, politiques et visiteurs : poulet frit, côtes BBQ, macaroni au fromage, chou kale, cornbread. Un peu touristique le dimanche midi : préférer un soir de semaine ou y aller après le culte gospel du matin."
   },
   {
@@ -9766,6 +11655,7 @@
     }
    ],
    "walk103": null,
+   "shelter": "abri",
    "desc": "La part fine et croustillante (« plain slice »), à plier en deux : le rite d'initiation des amis en visite, en plein Greenwich Village. Pour une version sans gluten, voir les adresses GF du guide."
   },
   {
@@ -9814,6 +11704,7 @@
     }
    ],
    "walk103": null,
+   "shelter": "abri",
    "desc": "Le diner orange et ses banquettes, le cheesecake crémeux nature ou aux fraises : un classique à offrir aux amis de passage. À combiner avec le pont de Brooklyn et Brooklyn Bridge Park."
   },
   {
@@ -9862,6 +11753,7 @@
     }
    ],
    "walk103": null,
+   "shelter": "abri",
    "desc": "Une cantine simple avec cuisine ouverte : raviolis porc-ciboulette bouillis ou poêlés, nouilles à la sauce cacahuète, soupes de boulettes de poisson, pour moins de 10 $. L'adresse que les New-Yorkais gardent pour eux. Pas de sans-gluten : à réserver aux amis."
   },
   {
@@ -9911,6 +11803,7 @@
     }
    ],
    "walk103": null,
+   "shelter": "abri",
    "desc": "Une « boucherie de légumes » toute blanche à l'angle de Kenmare et Elizabeth : jus pressés, açaí bowls, avocado toast, œufs bénédicte végétaux, pancakes. Beaucoup d'options sans gluten signalées sur la carte. Aussi à Williamsburg (271 Metropolitan Ave). Une note Google de 4,0 : le cadre et l'ambiance comptent autant que l'assiette."
   },
   {
@@ -9960,6 +11853,7 @@
     }
    ],
    "walk103": null,
+   "shelter": "abri",
    "desc": "Briques, plafond bas, quelques tables et l'impression de manger dans le salon de quelqu'un : The Edge mêle la cuisine jamaïcaine (jerk chicken, patties) et britannique (fish and chips, scones) avec un brunch servi tous les jours. Une adresse de quartier sur la colline de Sugar Hill."
   },
   {
@@ -10008,7 +11902,942 @@
     }
    ],
    "walk103": null,
+   "shelter": "abri",
    "desc": "Une petite maison de Berry Street avec salle claire et cour : cuisine américaine de saison, œufs du brunch, cocktails. Le genre d'adresse où l'on va entre amies après le marché ou une balade dans Williamsburg."
+  },
+  {
+   "id": "r401",
+   "name": "Film Forum (cinéma d'art et d'essai, South Village)",
+   "zone": "Downtown",
+   "address": "209 W Houston St, New York, NY 10014",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "Billets en ligne ou au guichet ; tarif réduit pour les membres",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Billets en ligne sur filmforum.org, conseillés pour les avant-premières.",
+   "hours": "Séances tous les jours (programme et horaires sur le site)",
+   "about": "Le cinéma indépendant de référence à New York, à but non lucratif, fondé en 1970.",
+   "tags": [
+    "Cinéma",
+    "Pluie",
+    "Entre amies",
+    "Seule"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,7/5 sur Google (1 282 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://filmforum.org",
+    "https://www.nyc.gov/site/idnyc/benefits/museums-and-cultural-institutions.page"
+   ],
+   "category": "Cinéma",
+   "url": "https://filmforum.org",
+   "mapsQuery": "Film Forum (cinéma d'art et d'essai, South Village), 209 W Houston St, New York, NY 10014",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Cinéma indépendant",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.72841,
+     "lng": -74.00433
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Trois salles qui passent à la fois les films indépendants du moment et les grands classiques restaurés, souvent en copie neuve. Le public est cinéphile et le lieu, à but non lucratif depuis 1970, fait partie des institutions du Village. La carte IDNYC y donne droit à une adhésion gratuite d'un an."
+  },
+  {
+   "id": "r402",
+   "name": "Metrograph (cinéma, bar et restaurant, Lower East Side)",
+   "zone": "Downtown",
+   "address": "7 Ludlow St, New York, NY 10002",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "Billets en ligne ; adhésion payante pour les réservations prioritaires",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Billets en ligne sur metrograph.com ; les séances spéciales partent vite.",
+   "hours": "Séances tous les jours (programme et horaires sur le site)",
+   "about": "Deux salles qui projettent beaucoup de pellicule 35 mm, avec un bar-restaurant à l'étage.",
+   "tags": [
+    "Cinéma",
+    "Pluie",
+    "Soirée",
+    "Rendez-vous"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,6/5 sur Google (1 568 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://metrograph.com",
+    "https://www.screenslate.com"
+   ],
+   "category": "Cinéma",
+   "url": "https://metrograph.com",
+   "mapsQuery": "Metrograph (cinéma, bar et restaurant, Lower East Side), 7 Ludlow St, New York, NY 10002",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Cinéma indépendant",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.71514,
+     "lng": -73.99115
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Le cinéma le plus élégant de Downtown : deux salles, une programmation de classiques et de raretés souvent projetés en 35 mm, et un bar-restaurant à l'étage pour prolonger la soirée. Idéal pour un rendez-vous ou une soirée seule avec un bon film."
+  },
+  {
+   "id": "r403",
+   "name": "IFC Center (films indépendants et documentaires, West Village)",
+   "zone": "Downtown",
+   "address": "323 6th Ave, New York, NY 10014",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "Billets en ligne ou au guichet",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Billets en ligne sur ifccenter.com.",
+   "hours": "Séances tous les jours (programme et horaires sur le site)",
+   "about": "Cinq salles dédiées au cinéma indépendant, aux documentaires et aux films cultes en séance de minuit.",
+   "tags": [
+    "Cinéma",
+    "Pluie",
+    "Seule",
+    "West Village"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,5/5 sur Google (1 789 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://www.ifccenter.com"
+   ],
+   "category": "Cinéma",
+   "url": "https://www.ifccenter.com",
+   "mapsQuery": "IFC Center (films indépendants et documentaires, West Village), 323 6th Ave, New York, NY 10014",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Cinéma indépendant",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.73121,
+     "lng": -74.00167
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Le rendez-vous des films indépendants et des documentaires, souvent avec le réalisateur en personne pour un échange après la séance. Le week-end, des films cultes passent à minuit. Facile à combiner avec une balade dans le West Village."
+  },
+  {
+   "id": "r404",
+   "name": "The Paris Theater (le dernier cinéma à écran unique de Manhattan)",
+   "zone": "Midtown",
+   "address": "4 W 58th St, New York, NY 10019",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "Billets en ligne",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Billets en ligne sur paristheaternyc.com.",
+   "hours": "Séances tous les jours (programme et horaires sur le site)",
+   "about": "Salle unique ouverte en 1948 près de Central Park, sauvée et rouverte par Netflix en 2019.",
+   "tags": [
+    "Cinéma",
+    "Pluie",
+    "Rendez-vous",
+    "Typique NY"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,4/5 sur Google (663 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://www.paristheaternyc.com"
+   ],
+   "category": "Cinéma",
+   "url": "https://www.paristheaternyc.com",
+   "mapsQuery": "The Paris Theater (le dernier cinéma à écran unique de Manhattan), 4 W 58th St, New York, NY 10019",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Cinéma indépendant",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.76376,
+     "lng": -73.97429
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Une seule grande salle à rideau, ouverte en 1948 à deux pas du Plaza, avec balcon et projection en 70 mm pour certains films. Netflix l'a reprise en 2019 : on y voit ses films en avant-première, mais aussi des rétrospectives et des classiques. Une vraie sortie de cinéma à l'ancienne."
+  },
+  {
+   "id": "r405",
+   "name": "Film at Lincoln Center (festival et rétrospectives, Upper West Side)",
+   "zone": "Midtown",
+   "address": "144 W 65th St, New York, NY 10023 (Elinor Bunin Munroe Film Center) et Walter Reade Theater",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "Billets en ligne ; tarifs réduits pour les membres",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Billets en ligne sur filmlinc.org, à prendre tôt pendant le New York Film Festival.",
+   "hours": "Séances tous les jours (programme et horaires sur le site)",
+   "about": "La maison du New York Film Festival (fin septembre-octobre) et du festival Rendez-Vous with French Cinema.",
+   "tags": [
+    "Cinéma",
+    "Pluie",
+    "Festival",
+    "France"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,7/5 sur Google (266 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://www.filmlinc.org"
+   ],
+   "category": "Cinéma",
+   "url": "https://www.filmlinc.org",
+   "mapsQuery": "Film at Lincoln Center (festival et rétrospectives, Upper West Side), 144 W 65th St, New York, NY 10023",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Cinéma indépendant",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.77338,
+     "lng": -73.9836
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Le cinéma du Lincoln Center : rétrospectives, avant-premières et surtout le New York Film Festival à l'automne. Chaque printemps, Rendez-Vous with French Cinema y montre les nouveaux films français, souvent en présence des équipes. Le Lincoln Center fait aussi partie des avantages IDNYC."
+  },
+  {
+   "id": "r406",
+   "name": "Nitehawk Cinema Williamsburg (dîner pendant le film)",
+   "zone": "Brooklyn",
+   "address": "136 Metropolitan Ave, Brooklyn, NY 11249",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "Billet + repas et boissons commandés à la place",
+   "gf": "confirmer",
+   "gfLabel": "GF à confirmer",
+   "gfNote": "Carte servie en salle : demander les options sans gluten à la commande.",
+   "booking": "Billets en ligne sur nitehawkcinema.com, places numérotées.",
+   "hours": "Séances tous les jours (programme et horaires sur le site)",
+   "about": "Cinéma où l'on commande à manger et à boire depuis son siège pendant la séance.",
+   "tags": [
+    "Cinéma",
+    "Pluie",
+    "Entre amies",
+    "Brunch",
+    "Brooklyn"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,6/5 sur Google (2 032 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://nitehawkcinema.com"
+   ],
+   "category": "Cinéma",
+   "url": "https://nitehawkcinema.com",
+   "mapsQuery": "Nitehawk Cinema Williamsburg (dîner pendant le film), 136 Metropolitan Ave, Brooklyn, NY 11249",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Cinéma indépendant",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.71597,
+     "lng": -73.96258
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "On s'installe, on note sa commande sur un petit papier et le repas arrive pendant le film, sans bruit. Programmation mêlant sorties du moment, films cultes et séances à thème le week-end en matinée. Une sortie parfaite entre amies à Williamsburg."
+  },
+  {
+   "id": "r407",
+   "name": "Maysles Documentary Center (documentaires, Harlem)",
+   "zone": "Harlem & Bronx",
+   "address": "343 Malcolm X Blvd (Lenox Ave), New York, NY 10027",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "Billets à petit prix sur maysles.org",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Billets sur maysles.org ; petite salle.",
+   "hours": "Séances plusieurs soirs par semaine (programme sur maysles.org)",
+   "about": "Petit cinéma associatif consacré au documentaire, avec débats après les projections.",
+   "tags": [
+    "Cinéma",
+    "Pluie",
+    "Harlem",
+    "Rencontres",
+    "Dans le quartier"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,6/5 sur Google (56 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://maysles.org",
+    "https://www.timeout.com/newyork/movie-theaters/maysles-cinema"
+   ],
+   "category": "Cinéma",
+   "url": "https://maysles.org",
+   "mapsQuery": "Maysles Documentary Center (documentaires, Harlem), 343 Malcolm X Blvd",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Cinéma indépendant",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.80943,
+     "lng": -73.9447
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Une petite salle de quartier fondée par le documentariste Albert Maysles, où chaque projection est suivie d'une discussion avec le public. Programmation engagée sur Harlem, la ville et le monde, avec parfois des cycles francophones. Tout près de chez soi, et une belle façon de rencontrer des gens du quartier."
+  },
+  {
+   "id": "r408",
+   "name": "Museum of the Moving Image (musée du cinéma, Astoria)",
+   "zone": "Queens & Îles",
+   "address": "36-01 35th Ave, Astoria, Queens, NY 11106",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "Entrée gratuite le jeudi de 14h à 18h ; séances payantes à part",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Sans réservation pour le jeudi gratuit ; billets de séance en ligne.",
+   "hours": "Entrée gratuite le jeudi 14h-18h ; jours et heures d'ouverture sur movingimage.org",
+   "about": "Musée du cinéma, de la télévision et du jeu vidéo, avec deux salles de projection.",
+   "tags": [
+    "Cinéma",
+    "Musée",
+    "Pluie",
+    "Gratuit"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,6/5 sur Google (4 506 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://movingimage.org/visit/offers-discounts/"
+   ],
+   "category": "Cinéma",
+   "url": "https://movingimage.org",
+   "mapsQuery": "Museum of the Moving Image (musée du cinéma, Astoria), 36-01 35th Ave, Astoria, Queens, NY 11106",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Musée & galerie",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.75635,
+     "lng": -73.92395
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Un musée interactif sur la fabrication des images : maquillages, marionnettes de Jim Henson, bruitages à essayer, jeux vidéo d'arcade. Deux salles projettent des classiques et des avant-premières. Entrée gratuite le jeudi de 14h à 18h, sans réservation."
+  },
+  {
+   "id": "r409",
+   "name": "Roxy Cinema (salle 35 mm sous le Roxy Hotel, Tribeca)",
+   "zone": "Downtown",
+   "address": "2 6th Ave (niveau inférieur du Roxy Hotel), New York, NY 10013",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "Billets en ligne",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Billets en ligne sur roxycinemanewyork.com.",
+   "hours": "Séances tous les jours (programme et horaires sur le site)",
+   "about": "Petite salle feutrée en sous-sol qui passe des classiques en 35 mm.",
+   "tags": [
+    "Cinéma",
+    "Pluie",
+    "Rendez-vous",
+    "Cocon"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,5/5 sur Google (252 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://www.roxycinemanewyork.com"
+   ],
+   "category": "Cinéma",
+   "url": "https://www.roxycinemanewyork.com",
+   "mapsQuery": "Roxy Cinema (salle 35 mm sous le Roxy Hotel, Tribeca), 2 6th Ave",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Cinéma indépendant",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.71944,
+     "lng": -74.00492
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Une salle intime au sous-sol d'un hôtel de Tribeca, fauteuils en velours et projections en pellicule 35 mm : classiques, films cultes et cycles thématiques. On peut prendre un verre au bar de l'hôtel avant ou après. Très cocon les soirs d'hiver."
+  },
+  {
+   "id": "r410",
+   "name": "Langroops (échange de langues gratuit chaque week-end)",
+   "zone": "Midtown",
+   "address": "Hiver : atrium du 590 Madison Ave (57th St) ; été : marches de la New York Public Library, Bryant Park",
+   "price": "🆓",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "Gratuit, participation suggérée de 1 $",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Inscription sur Meetup (groupe « New York Langroops Language Exchange »).",
+   "hours": "Chaque week-end (horaires et lieu de la saison sur Meetup)",
+   "about": "Grand échange de langues : une table par langue, la moitié du temps on pratique, l'autre on aide.",
+   "tags": [
+    "Rencontres",
+    "Gratuit",
+    "Langues",
+    "Seule",
+    "Week-end"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Meetup : rendez-vous hebdomadaires",
+   "toConfirm": true,
+   "rating": "Groupe Meetup actif, rendez-vous hebdomadaires annoncés (vérifié le 10 déc. 2026)",
+   "sources": [
+    "https://www.meetup.com/new-york-langroops-language-exchange/events/315752599/"
+   ],
+   "category": "Rencontres",
+   "url": "https://www.meetup.com/new-york-langroops-language-exchange/",
+   "mapsQuery": "Langroops (échange de langues gratuit chaque week-end), Hiver : atrium du 590 Madison Ave",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Rencontres & amitiés",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.76214,
+     "lng": -73.97296,
+     "label": "590 Madison (hiver)"
+    },
+    {
+     "lat": 40.75318,
+     "lng": -73.98222,
+     "label": "NYPL, Bryant Park (été)"
+    }
+   ],
+   "walk103": null,
+   "shelter": "mixte",
+   "desc": "Chaque week-end, des dizaines de personnes se retrouvent autour de tables par langue (espagnol, français, italien, japonais…), chacune associée à l'anglais. Les organisateurs placent les nouveaux venus et donnent un badge : on vient seule sans problème. La table de français permet de se rendre utile et de rencontrer des New-Yorkais francophiles."
+  },
+  {
+   "id": "r411",
+   "name": "Silent Book Club NYC (lire ensemble, en silence)",
+   "zone": "Harlem & Bronx",
+   "address": "Cafés et bibliothèques qui changent (Inwood, Brooklyn Public Library, Queens, Bronx)",
+   "price": "🆓",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "Gratuit ; on prend un café ou une pâtisserie sur place",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Inscription sur Meetup (groupe Silent Book Club NYC).",
+   "hours": "Plusieurs rendez-vous par semaine, surtout le week-end (calendrier sur Meetup)",
+   "about": "Club de lecture sans livre imposé : on présente son livre, puis on lit ensemble en silence.",
+   "tags": [
+    "Rencontres",
+    "Gratuit",
+    "Lecture",
+    "Cocon",
+    "Seule"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Meetup : groupe actif",
+   "toConfirm": true,
+   "rating": "Groupe de 7 338 membres, rendez-vous à venir les 12 et 13 déc. 2026 (Meetup, relevé le 10 déc.)",
+   "sources": [
+    "https://www.meetup.com/silentbookclubnyc/",
+    "https://silentbook.club"
+   ],
+   "category": "Rencontres",
+   "url": "https://www.meetup.com/silentbookclubnyc/",
+   "mapsQuery": "Silent Book Club NYC (lire ensemble, en silence), Cafés et bibliothèques qui changent",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Rencontres & amitiés",
+   "country": null,
+   "pins": [],
+   "shelter": "abri",
+   "desc": "Le club de lecture des introvertis : chacune apporte le livre qu'elle veut (papier, liseuse ou audio), on se présente en deux mots, puis on lit en silence une heure dans un café ou une bibliothèque. On discute ensuite si on en a envie. À Manhattan, un rendez-vous a lieu au Buunni Coffee d'Inwood, le dimanche matin."
+  },
+  {
+   "id": "r412",
+   "name": "New York Cares (bénévolat ponctuel, sans engagement)",
+   "zone": "Downtown",
+   "address": "Projets dans les cinq arrondissements (et en ligne)",
+   "price": "🆓",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "Gratuit",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Créer un compte sur newyorkcares.org, suivre l'orientation en ligne, puis choisir un projet.",
+   "hours": "Projets en semaine, le soir et le week-end (calendrier en ligne)",
+   "about": "La grande association de bénévolat de New York : on choisit un créneau, une fois, et on y va.",
+   "tags": [
+    "Rencontres",
+    "Gratuit",
+    "Bénévolat",
+    "Seule"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur le site officiel",
+   "toConfirm": false,
+   "rating": "Site consulté le 10 déc. 2026 : inscriptions ouvertes",
+   "sources": [
+    "https://newyorkcares.org/projects"
+   ],
+   "category": "Rencontres",
+   "url": "https://www.newyorkcares.org",
+   "mapsQuery": "New York Cares (bénévolat ponctuel, sans engagement), Projets dans les cinq arrondissements",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Rencontres & amitiés",
+   "country": null,
+   "pins": [],
+   "desc": "Après une courte orientation en ligne, on s'inscrit à des projets d'un jour : distribution de repas, récupération d'invendus, soutien scolaire, embellissement de parcs ou de jardins, soins aux animaux. On filtre par quartier, jour et horaire. On travaille en petite équipe, ce qui crée vite des liens."
+  },
+  {
+   "id": "r413",
+   "name": "L'Alliance New York (ex-FIAF, culture francophone)",
+   "zone": "Midtown",
+   "address": "22 E 60th St, New York, NY 10022",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 2
+   },
+   "priceNote": "Beaucoup d'événements payants, certains gratuits ; tarifs réduits pour les membres",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Billets et inscriptions sur fiaf.org.",
+   "hours": "Programme d'événements en semaine et le week-end (site officiel)",
+   "about": "Le centre culturel francophone de New York : films, conférences, concerts, cours et bibliothèque.",
+   "tags": [
+    "Rencontres",
+    "France",
+    "Pluie",
+    "Cinéma"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,2/5 sur Google (111 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://fiaf.org"
+   ],
+   "category": "Rencontres",
+   "url": "https://fiaf.org",
+   "mapsQuery": "L'Alliance New York (ex-FIAF, culture francophone), 22 E 60th St, New York, NY 10022",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Rencontres & amitiés",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.76384,
+     "lng": -73.9703
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Le lieu où se croisent Français de New York et New-Yorkais francophiles : projections de films français, conférences, spectacles, ateliers et une bibliothèque. Les soirées sont l'occasion de parler français et de rencontrer du monde, sans renoncer à la ville."
+  },
+  {
+   "id": "r414",
+   "name": "Magnet Theater (cours d'impro pour débutants)",
+   "zone": "Midtown",
+   "address": "254 W 29th St, New York, NY 10001",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 3
+   },
+   "priceNote": "Spectacles à petit prix ; cours d'initiation payants (prix sur le site)",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Inscription aux cours et billets sur magnettheater.com.",
+   "hours": "Spectacles tous les soirs ; cours en semaine et le week-end",
+   "about": "Théâtre d'improvisation de Chelsea, réputé pour ses cours de débutants où l'on se fait des amis.",
+   "tags": [
+    "Rencontres",
+    "Cours",
+    "Rire",
+    "Soirée"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,7/5 sur Google (424 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://magnettheater.com",
+    "https://timeleft.com/blog/how-to-make-friends-in-nyc/"
+   ],
+   "category": "Rencontres",
+   "url": "https://magnettheater.com",
+   "mapsQuery": "Magnet Theater (cours d'impro pour débutants), 254 W 29th St, New York, NY 10001",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Rencontres & amitiés",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.74873,
+     "lng": -73.99542
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Une salle d'impro où l'on vient d'abord voir des spectacles à petit prix, puis où beaucoup s'inscrivent au cours d'initiation. Les groupes restent ensemble plusieurs semaines : c'est l'une des façons les plus citées de se faire des amis à New York. Aucune expérience de scène n'est demandée."
+  },
+  {
+   "id": "r415",
+   "name": "Timeleft (dîners entre inconnus, dont dîners entre femmes)",
+   "zone": "Downtown",
+   "address": "Restaurants différents chaque semaine (adresse révélée la veille)",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "Abonnement à l'appli + repas à sa charge",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "S'inscrire sur l'appli Timeleft, répondre au questionnaire de personnalité, choisir une date.",
+   "hours": "Dîners le mercredi soir surtout ; cafés, verres et balades certains jours",
+   "about": "Appli qui réunit 4 à 6 inconnus selon leur personnalité autour d'un dîner, avec des dîners réservés aux femmes.",
+   "tags": [
+    "Rencontres",
+    "Dîner",
+    "Seule",
+    "Entre amies"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur le site officiel",
+   "toConfirm": false,
+   "rating": "Service actif à New York (site officiel consulté le 10 déc. 2026)",
+   "sources": [
+    "https://timeleft.com/blog/how-to-make-friends-in-nyc/"
+   ],
+   "category": "Rencontres",
+   "url": "https://timeleft.com",
+   "auditNote": "Service commercial (source : son propre blog) : vérifier le prix de l'abonnement avant de s'inscrire.",
+   "mapsQuery": "Timeleft (dîners entre inconnus, dont dîners entre femmes), Restaurants différents chaque semaine",
+   "cuisine": null,
+   "placeType": "Rencontres & amitiés",
+   "country": null,
+   "pins": [],
+   "shelter": "abri",
+   "desc": "On remplit un questionnaire, l'appli forme une table de 4 à 6 personnes compatibles et révèle le restaurant au dernier moment. Il existe des dîners entre femmes. Une option fonctionne aussi pour revoir les personnes avec qui le courant est passé."
+  },
+  {
+   "id": "r416",
+   "name": "Dia Beacon et le village de Beacon (art contemporain sur l'Hudson)",
+   "zone": "Hors de New York",
+   "address": "3 Beekman St, Beacon, NY 12508 (8 à 10 min à pied de la gare de Beacon)",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "Musée 25 $ (étudiants 12 $) + train Metro-North",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Train Metro-North ligne Hudson depuis Grand Central ou Harlem-125th St ; billets sur l'appli TrainTime.",
+   "hours": "Ven-lun 10h-16h (dernière entrée 15h30) ; fermé mar-jeu",
+   "about": "Immense musée d'art contemporain dans une ancienne imprimerie, à 1 h 30 de train, puis la Main Street de Beacon.",
+   "tags": [
+    "Escapade train",
+    "Musée",
+    "Pluie",
+    "Week-end"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,5/5 sur Google (3 407 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://www.diaart.org/visit/visit-our-locations-sites/dia-beacon-beacon-united-states/page/1"
+   ],
+   "category": "Escapades d'un jour",
+   "url": "https://www.diaart.org/visit/visit-our-locations-sites/dia-beacon-beacon-united-states",
+   "mapsQuery": "Dia Beacon et le village de Beacon (art contemporain sur l'Hudson), 3 Beekman St, Beacon, NY 12508",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Escapade en train",
+   "country": null,
+   "pins": [
+    {
+     "lat": 41.50008,
+     "lng": -73.98257
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "4": [
+     [
+      600,
+      960
+     ]
+    ],
+    "5": [
+     [
+      600,
+      960
+     ]
+    ],
+    "6": [
+     [
+      600,
+      960
+     ]
+    ],
+    "0": [
+     [
+      600,
+      960
+     ]
+    ]
+   },
+   "desc": "Le train longe l'Hudson jusqu'à Beacon, puis on marche dix minutes jusqu'à une ancienne imprimerie de biscuits transformée en musée lumineux : sculptures géantes de Richard Serra, Louise Bourgeois, Andy Warhol. L'après-midi, on remonte la Main Street de Beacon, ses cafés, friperies et galeries. Une sortie possible même sous la pluie."
+  },
+  {
+   "id": "r417",
+   "name": "Storm King Art Center (sculptures géantes dans la nature)",
+   "zone": "Hors de New York",
+   "address": "1 Museum Rd, New Windsor, NY 12553",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 3
+   },
+   "priceNote": "Billet d'entrée ; formule bus + entrée vendue par Coach USA",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Billets horodatés sur stormking.org ; ou forfait bus + entrée Coach USA depuis Port Authority.",
+   "hours": "Saisonnier : fermé l'hiver, réouverture le 31 mars 2027 (site officiel)",
+   "about": "Parc de sculptures monumentales sur 200 hectares de collines, à une heure et demie de Manhattan.",
+   "tags": [
+    "Escapade train",
+    "Nature",
+    "Art",
+    "Pique-nique"
+   ],
+   "seasons": [
+    "Printemps",
+    "Été",
+    "Automne"
+   ],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps et stormking.org : fermé pour la saison",
+   "toConfirm": false,
+   "rating": "4,7/5 sur Google (5 281 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://stormking.org/plan-your-visit"
+   ],
+   "category": "Escapades d'un jour",
+   "url": "https://stormking.org",
+   "mapsQuery": "Storm King Art Center (sculptures géantes dans la nature), 1 Museum Rd, New Windsor, NY 12553",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Escapade en train",
+   "country": null,
+   "pins": [
+    {
+     "lat": 41.42339,
+     "lng": -74.06228
+    }
+   ],
+   "walk103": null,
+   "shelter": "dehors",
+   "desc": "Des sculptures immenses posées dans les prés et les collines, qu'on parcourt à pied ou à vélo de location. Magnifique au printemps et à l'automne avec les couleurs. Sans voiture : bus Coach USA depuis Port Authority (forfait avec l'entrée), ou train jusqu'à Salisbury Mills-Cornwall puis dix minutes de taxi. Fermé l'hiver, réouverture le 31 mars 2027."
+  },
+  {
+   "id": "r418",
+   "name": "Sleepy Hollow et Tarrytown (légende, manoirs et Hudson)",
+   "zone": "Hors de New York",
+   "address": "Gare Metro-North de Tarrytown, puis Philipsburg Manor, 381 N Broadway, Sleepy Hollow, NY 10591",
+   "price": "🆓 / $$",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 2
+   },
+   "priceNote": "Village et cimetière gratuits ; manoirs payants ; train Metro-North",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Train Metro-North ligne Hudson jusqu'à Tarrytown (environ 1 h) ; manoirs sur réservation (hudsonvalley.org).",
+   "hours": "Manoirs selon saison ; village et cimetière accessibles en journée",
+   "about": "Le village de la légende du Cavalier sans tête : cimetière, vieille église hollandaise de 1699 et manoirs sur l'Hudson.",
+   "tags": [
+    "Escapade train",
+    "Halloween",
+    "Nature",
+    "Histoire"
+   ],
+   "seasons": [
+    "Automne"
+   ],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "Philipsburg Manor : 4,4/5 sur Google (478 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://away.mta.info/articles/have-you-been-tarrytown-sleepy-hollow-visitor-guide-metro-north-westchester-hudson-valley"
+   ],
+   "category": "Escapades d'un jour",
+   "url": "https://www.hudsonvalley.org",
+   "mapsQuery": "Sleepy Hollow et Tarrytown (légende, manoirs et Hudson), Gare Metro-North de Tarrytown, puis Philipsburg Manor, 381 N Broadway, Sleepy Hollow, NY 10591",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Escapade en train",
+   "country": null,
+   "pins": [
+    {
+     "lat": 41.08791,
+     "lng": -73.86272
+    }
+   ],
+   "walk103": null,
+   "shelter": "mixte",
+   "desc": "À une heure de train, le village de Washington Irving : le cimetière de Sleepy Hollow et la réplique du pont du Cavalier sans tête, la Old Dutch Church de 1699, le moulin de Philipsburg Manor, le château gothique de Lyndhurst et les vitraux de Matisse et Chagall à l'église de Pocantico Hills. Le sentier de l'Old Croton Aqueduct relie le tout. En octobre, tout le village fête Halloween."
+  },
+  {
+   "id": "r419",
+   "name": "Carte IDNYC (gratuite : adhésions offertes aux musées)",
+   "zone": "Downtown",
+   "address": "Centres d'inscription dans les cinq arrondissements (sur rendez-vous ou certains jours sans rendez-vous)",
+   "price": "🆓",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "Carte gratuite ; adhésions d'un an offertes",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Rendez-vous sur nyc.gov/idnyc ou au 311 ; prévoir les justificatifs d'identité et de domicile.",
+   "hours": "Sans rendez-vous : mardi East New York, mercredi Bronx, jeudi Union Square, vendredi Queens Central Library",
+   "about": "La carte d'identité municipale gratuite qui ouvre des adhésions d'un an à plus de 30 institutions culturelles.",
+   "tags": [
+    "Gratuit",
+    "Bon plan",
+    "Musée",
+    "Typique NY"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur nyc.gov",
+   "toConfirm": false,
+   "rating": "Conditions relevées sur nyc.gov le 10 déc. 2026",
+   "sources": [
+    "https://www.nyc.gov/site/idnyc/benefits/museums-and-cultural-institutions.page",
+    "https://documentedny.com/2026/06/26/idnyc-card-what-is-how-to-apply-and-its-benefits/"
+   ],
+   "category": "Musées & Art",
+   "url": "https://www.nyc.gov/site/idnyc/index.page",
+   "mapsQuery": "Carte IDNYC (gratuite : adhésions offertes aux musées), Centres d'inscription dans les cinq arrondissements",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Carte & bon plan",
+   "country": null,
+   "pins": [],
+   "desc": "Tout résident de New York peut l'obtenir, quel que soit son statut. En la montrant à l'accueil, on reçoit une adhésion gratuite d'un an au Met, au MoMA, au Muséum d'histoire naturelle, au Museum of the City of New York, à El Museo del Barrio, au Lincoln Center, à Film Forum, à The Shed, au zoo de Central Park et à une vingtaine d'autres lieux. Une seule adhésion gratuite par lieu tous les cinq ans."
   },
   {
    "id": "r152",
@@ -10055,6 +12884,51 @@
     }
    ],
    "walk103": 1,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      420,
+      1320
+     ]
+    ],
+    "1": [
+     [
+      420,
+      1320
+     ]
+    ],
+    "2": [
+     [
+      420,
+      1320
+     ]
+    ],
+    "3": [
+     [
+      420,
+      1320
+     ]
+    ],
+    "4": [
+     [
+      420,
+      1320
+     ]
+    ],
+    "5": [
+     [
+      420,
+      1320
+     ]
+    ],
+    "6": [
+     [
+      480,
+      1260
+     ]
+    ]
+   },
    "desc": "Supermarché de quartier à une minute du métro 103 St : fruits et légumes, boucherie, produits laitiers, épicerie latino, grand choix de bières, plus un comptoir traiteur avec plats chauds à emporter. Prix moyens ($). Les avis saluent la fraîcheur des viandes et des légumes. Peu de produits étiquetés sans gluten : y aller pour le frais. Ouvert lun-sam 7h-22h, dim 8h-21h. Livraison via Instacart, Uber Eats ou DoorDash."
   },
   {
@@ -10102,6 +12976,51 @@
     }
    ],
    "walk103": 4,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      420,
+      1380
+     ]
+    ],
+    "1": [
+     [
+      420,
+      1380
+     ]
+    ],
+    "2": [
+     [
+      420,
+      1380
+     ]
+    ],
+    "3": [
+     [
+      420,
+      1380
+     ]
+    ],
+    "4": [
+     [
+      420,
+      1380
+     ]
+    ],
+    "5": [
+     [
+      420,
+      1380
+     ]
+    ],
+    "6": [
+     [
+      420,
+      1380
+     ]
+    ]
+   },
    "desc": "Supermarché de quartier sur la 3e Avenue, à quelques minutes à pied du 103 St : boucherie, poissons, produits laitiers, pain et épicerie courante, avec un rayon latino. Les avis parlent de rayons bien remplis, de légumes frais et de prix bas ($). Rayon sans gluten réduit. Ouvert tous les jours 7h-23h, pratique pour les courses du soir. Livraison via Instacart ou DoorDash."
   },
   {
@@ -10150,6 +13069,51 @@
     }
    ],
    "walk103": 21,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      360,
+      1440
+     ]
+    ],
+    "1": [
+     [
+      360,
+      1440
+     ]
+    ],
+    "2": [
+     [
+      360,
+      1440
+     ]
+    ],
+    "3": [
+     [
+      360,
+      1440
+     ]
+    ],
+    "4": [
+     [
+      360,
+      1440
+     ]
+    ],
+    "5": [
+     [
+      360,
+      1440
+     ]
+    ],
+    "6": [
+     [
+      360,
+      1440
+     ]
+    ]
+   },
    "desc": "Grand supermarché sur deux étages, une institution new-yorkaise née d'un étal de fruits en 1954 : montagnes de fruits et légumes, fromages, café moulu, viande à la coupe, poissonnerie, traiteur et beaucoup de bio. Il y a un vrai choix de produits sans gluten (filtre dédié sur le site). Prix moyens ($$). Ouvert tous les jours 6h-minuit. Livraison via Instacart, DoorDash ou Uber Eats, retrait au trottoir possible. Accès : métro 4-5-6 à 86 St."
   },
   {
@@ -10199,6 +13163,51 @@
     }
    ],
    "walk103": 24,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      360,
+      1350
+     ]
+    ],
+    "1": [
+     [
+      360,
+      1350
+     ]
+    ],
+    "2": [
+     [
+      360,
+      1350
+     ]
+    ],
+    "3": [
+     [
+      360,
+      1350
+     ]
+    ],
+    "4": [
+     [
+      360,
+      1350
+     ]
+    ],
+    "5": [
+     [
+      360,
+      1350
+     ]
+    ],
+    "6": [
+     [
+      360,
+      1350
+     ]
+    ]
+   },
    "desc": "Le plus grand supermarché d'East Harlem (4 200 m²) : énorme rayon fruits et légumes, produits américains et du monde entier (latino, caribéen, asiatique, africain), boucherie à la coupe, poissonnerie, boulangerie, coin café en grains et fromages avec dégustation. Prix bas à moyens ($). Remise de 5 % en semaine (7h-19h) sur présentation de la carte IDNYC. Sans gluten : à repérer en rayon. Ouvert tous les jours 6h-22h30. Livraison via Instacart, DoorDash ou Uber Eats. Accès : métro 4-5-6 à 125 St."
   },
   {
@@ -10246,6 +13255,7 @@
     }
    ],
    "walk103": 19,
+   "shelter": "abri",
    "desc": "Grand magasin Target sur plusieurs niveaux, avec l'alimentation au sous-sol : produits frais, surgelés, épicerie, snacks et marque maison Good & Gather (beaucoup de produits étiquetés sans gluten), plus tout pour la maison, la beauté et la pharmacie. Prix bas ($). Ouvert en général 8h-23h, plus tard en période de fêtes. Livraison le jour même (gratuite dès 35 $ selon le site), retrait en magasin. Accès : métro 4-5-6 à 86 St."
   },
   {
@@ -10294,6 +13304,51 @@
     }
    ],
    "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      480,
+      1260
+     ]
+    ],
+    "1": [
+     [
+      480,
+      1260
+     ]
+    ],
+    "2": [
+     [
+      480,
+      1260
+     ]
+    ],
+    "3": [
+     [
+      480,
+      1260
+     ]
+    ],
+    "4": [
+     [
+      480,
+      1260
+     ]
+    ],
+    "5": [
+     [
+      480,
+      1260
+     ]
+    ],
+    "6": [
+     [
+      480,
+      1260
+     ]
+    ]
+   },
    "desc": "Le premier Trader Joe's de Harlem, ouvert en 2024, plus spacieux que ceux du centre : produits de la marque maison à petits prix ($), fruits et légumes, fromages, surgelés très appréciés, fleurs pas chères et une large gamme étiquetée sans gluten (pains, pâtes, crackers, plats préparés). Ouvert tous les jours 8h-21h, file d'attente vers 17h. Pas de livraison. Accès : métro 2-3 à 125 St, ou bus M125 depuis Lexington."
   },
   {
@@ -10341,6 +13396,51 @@
     }
    ],
    "walk103": 25,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      600,
+      1230
+     ]
+    ],
+    "1": [
+     [
+      600,
+      1230
+     ]
+    ],
+    "2": [
+     [
+      600,
+      1230
+     ]
+    ],
+    "3": [
+     [
+      600,
+      1230
+     ]
+    ],
+    "4": [
+     [
+      600,
+      1230
+     ]
+    ],
+    "5": [
+     [
+      570,
+      1140
+     ]
+    ],
+    "6": [
+     [
+      600,
+      1080
+     ]
+    ]
+   },
    "desc": "Entrepôt Costco réservé aux membres (abonnement annuel payant) : produits en grand format à prix cassés, fruits, viande, poisson, boulangerie, café, produits ménagers, plus pharmacie, opticien et food court. Intéressant pour remplir les placards ou partager une carte à deux. Sans gluten : quelques produits selon les arrivages. Ouvert lun-ven 10h-20h30, sam 9h30-19h, dim 10h-18h. Livraison via Instacart ou Uber Eats. Accès : bus M15 ou 15 à 18 minutes à pied depuis le 103 St, même centre que l'Aldi."
   },
   {
@@ -10388,6 +13488,51 @@
     }
    ],
    "walk103": 18,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      420,
+      1320
+     ]
+    ],
+    "1": [
+     [
+      420,
+      1320
+     ]
+    ],
+    "2": [
+     [
+      420,
+      1320
+     ]
+    ],
+    "3": [
+     [
+      420,
+      1320
+     ]
+    ],
+    "4": [
+     [
+      420,
+      1320
+     ]
+    ],
+    "5": [
+     [
+      420,
+      1320
+     ]
+    ],
+    "6": [
+     [
+      420,
+      1320
+     ]
+    ]
+   },
    "desc": "Grand supermarché bio et naturel : fruits et légumes bio, viande et poisson à la coupe, boulangerie, buffet chaud et salades, café, cosmétiques naturels, et beaucoup de produits sans gluten, végans ou paléo, bien étiquetés. Prix plutôt élevés ($$), avec des promos pour les membres Amazon Prime. Les files d'attente peuvent être longues en fin d'après-midi. Ouvert tous les jours 7h-22h. Livraison et retrait via Amazon. Accès : métro 4-5-6 à 86 St."
   },
   {
@@ -10437,6 +13582,51 @@
     }
    ],
    "walk103": 14,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      540,
+      1140
+     ]
+    ],
+    "1": [
+     [
+      540,
+      1140
+     ]
+    ],
+    "2": [
+     [
+      540,
+      1140
+     ]
+    ],
+    "3": [
+     [
+      540,
+      1140
+     ]
+    ],
+    "4": [
+     [
+      540,
+      1140
+     ]
+    ],
+    "5": [
+     [
+      540,
+      1140
+     ]
+    ],
+    "6": [
+     [
+      600,
+      1110
+     ]
+    ]
+   },
    "desc": "Épicerie santé indépendante, installée depuis longtemps sur la 3e Avenue : fruits et légumes bio, vrac, produits sans gluten, cosmétiques naturels, grand choix de vitamines et compléments, smoothies. Les avis saluent des prix bas pour du bio et un personnel de bon conseil. Prix moyens ($$). Ouvert lun-sam 9h-19h, dim 10h-18h30 (à reconfirmer). Livraison possible (par téléphone ou Postmates). Accès : métro 6 à 96 St."
   }
  ]
