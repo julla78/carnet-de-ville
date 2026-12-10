@@ -1,6 +1,6 @@
 {
  "source": "xlsx",
- "count": 234,
+ "count": 255,
  "places": [
   {
    "id": "r001",
@@ -11895,7 +11895,7 @@
    "mapsQuery": "Film Forum (cinéma d'art et d'essai, South Village), 209 W Houston St, New York, NY 10014",
    "auditNote": "",
    "cuisine": null,
-   "placeType": "Cinéma indépendant",
+   "placeType": "Cinéma art et essai",
    "country": null,
    "pins": [
     {
@@ -11944,7 +11944,7 @@
    "mapsQuery": "Metrograph (cinéma, bar et restaurant, Lower East Side), 7 Ludlow St, New York, NY 10002",
    "auditNote": "",
    "cuisine": null,
-   "placeType": "Cinéma indépendant",
+   "placeType": "Cinéma de répertoire",
    "country": null,
    "pins": [
     {
@@ -11992,7 +11992,7 @@
    "mapsQuery": "IFC Center (films indépendants et documentaires, West Village), 323 6th Ave, New York, NY 10014",
    "auditNote": "",
    "cuisine": null,
-   "placeType": "Cinéma indépendant",
+   "placeType": "Cinéma art et essai",
    "country": null,
    "pins": [
     {
@@ -12040,7 +12040,7 @@
    "mapsQuery": "The Paris Theater (le dernier cinéma à écran unique de Manhattan), 4 W 58th St, New York, NY 10019",
    "auditNote": "",
    "cuisine": null,
-   "placeType": "Cinéma indépendant",
+   "placeType": "Salle historique (écran unique)",
    "country": null,
    "pins": [
     {
@@ -12088,7 +12088,7 @@
    "mapsQuery": "Film at Lincoln Center (festival et rétrospectives, Upper West Side), 144 W 65th St, New York, NY 10023",
    "auditNote": "",
    "cuisine": null,
-   "placeType": "Cinéma indépendant",
+   "placeType": "Cinéma art et essai",
    "country": null,
    "pins": [
     {
@@ -12137,7 +12137,7 @@
    "mapsQuery": "Nitehawk Cinema Williamsburg (dîner pendant le film), 136 Metropolitan Ave, Brooklyn, NY 11249",
    "auditNote": "",
    "cuisine": null,
-   "placeType": "Cinéma indépendant",
+   "placeType": "Ciné-dîner",
    "country": null,
    "pins": [
     {
@@ -12187,7 +12187,7 @@
    "mapsQuery": "Maysles Documentary Center (documentaires, Harlem), 343 Malcolm X Blvd",
    "auditNote": "",
    "cuisine": null,
-   "placeType": "Cinéma indépendant",
+   "placeType": "Cinéma documentaire",
    "country": null,
    "pins": [
     {
@@ -12235,7 +12235,7 @@
    "mapsQuery": "Museum of the Moving Image (musée du cinéma, Astoria), 36-01 35th Ave, Astoria, Queens, NY 11106",
    "auditNote": "",
    "cuisine": null,
-   "placeType": "Musée & galerie",
+   "placeType": "Musée du cinéma",
    "country": null,
    "pins": [
     {
@@ -12283,7 +12283,7 @@
    "mapsQuery": "Roxy Cinema (salle 35 mm sous le Roxy Hotel, Tribeca), 2 6th Ave",
    "auditNote": "",
    "cuisine": null,
-   "placeType": "Cinéma indépendant",
+   "placeType": "Cinéma de répertoire",
    "country": null,
    "pins": [
     {
@@ -12791,6 +12791,1026 @@
    "country": null,
    "pins": [],
    "desc": "Tout résident de New York peut l'obtenir, quel que soit son statut. En la montrant à l'accueil, on reçoit une adhésion gratuite d'un an au Met, au MoMA, au Muséum d'histoire naturelle, au Museum of the City of New York, à El Museo del Barrio, au Lincoln Center, à Film Forum, à The Shed, au zoo de Central Park et à une vingtaine d'autres lieux. Une seule adhésion gratuite par lieu tous les cinq ans."
+  },
+  {
+   "id": "r420",
+   "name": "New York Liberty (basket féminin, WNBA)",
+   "zone": "Brooklyn",
+   "address": "Barclays Center, 620 Atlantic Ave, Brooklyn, NY 11217",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 3
+   },
+   "priceNote": "Places du haut à partir d'environ 45 à 75 $ selon les matchs",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Applis de revente (SeatGeek, StubHub, Ticketmaster) : les prix baissent souvent le jour du match",
+   "hours": "Saison de mai à septembre (play-offs ensuite)",
+   "about": "L'équipe de basket féminin de New York, championne WNBA en 2024, joue au Barclays Center dans une ambiance très familiale et très bruyante.",
+   "tags": [
+    "Basket",
+    "Bon plan",
+    "Entre amies",
+    "Été"
+   ],
+   "seasons": [
+    "Printemps",
+    "Été",
+    "Automne"
+   ],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "Barclays Center : 4,5/5 sur Google (23 943 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://www.tripster.com/travelguide/new-york-liberty-tickets/"
+   ],
+   "category": "Sport",
+   "url": "https://liberty.wnba.com",
+   "mapsQuery": "New York Liberty (basket féminin, WNBA), Barclays Center, 620 Atlantic Ave, Brooklyn, NY 11217",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Match de basket",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.68265,
+     "lng": -73.97542
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Le meilleur rapport qualité-prix du basket new-yorkais : une équipe championne, des tribunes pleines de familles et de groupes d'amies, et des places du haut bien moins chères que pour les Knicks. Bons plans : viser les matchs en semaine, comparer les applis de revente le jour même, et prendre le métro (2, 3, 4, 5, B, D, N, Q, R jusqu'à Atlantic Av-Barclays Ctr)."
+  },
+  {
+   "id": "r421",
+   "name": "Brooklyn Nets (NBA, Barclays Center)",
+   "zone": "Brooklyn",
+   "address": "Barclays Center, 620 Atlantic Ave, Brooklyn, NY 11217",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 3
+   },
+   "priceNote": "En général nettement moins cher que les Knicks pour voir un match NBA",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Applis de revente (SeatGeek, StubHub, Ticketmaster) : les prix baissent souvent le jour du match ; billets officiels sur l'appli des Nets",
+   "hours": "Saison d'octobre à avril",
+   "about": "La NBA à Brooklyn : souvent le moyen le moins cher de voir un vrai match NBA à New York.",
+   "tags": [
+    "Basket",
+    "Bon plan",
+    "Soirée"
+   ],
+   "seasons": [
+    "Automne",
+    "Hiver",
+    "Printemps"
+   ],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "Barclays Center : 4,5/5 sur Google (23 943 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://www.nba.com/nets/tickets"
+   ],
+   "category": "Sport",
+   "url": "https://www.nba.com/nets/tickets",
+   "mapsQuery": "Brooklyn Nets (NBA, Barclays Center), Barclays Center, 620 Atlantic Ave, Brooklyn, NY 11217",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Match de basket",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.68265,
+     "lng": -73.97542
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Le match NBA à petit prix : les Nets attirent moins de monde que les Knicks, donc les places du haut se trouvent souvent pour une fraction du prix, surtout en semaine et contre des équipes moins connues. L'arène est moderne, la vue correcte de partout, et le métro s'arrête dessous."
+  },
+  {
+   "id": "r422",
+   "name": "Madison Square Garden : Knicks et St. John's",
+   "zone": "Midtown",
+   "address": "4 Pennsylvania Plaza, New York, NY 10001 (au-dessus de Penn Station)",
+   "price": "$$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 4
+   },
+   "priceNote": "Knicks très chers ; St. John's (basket universitaire) bien moins cher pour vivre l'ambiance du Garden",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Applis de revente (SeatGeek, StubHub, Ticketmaster) : les prix baissent souvent le jour du match",
+   "hours": "Knicks : octobre à avril ; St. John's : novembre à mars (tournoi Big East en mars)",
+   "about": "« The World's Most Famous Arena » : les Knicks y jouent, et l'équipe universitaire de St. John's aussi, pour beaucoup moins cher.",
+   "tags": [
+    "Basket",
+    "Typique NY",
+    "Bon plan"
+   ],
+   "seasons": [
+    "Automne",
+    "Hiver",
+    "Printemps"
+   ],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,7/5 sur Google (35 164 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://redstormsports.com/news/2025/10/15/mens-basketball-single-game-tickets-on-sale-now-for-entire-2025-26-mens-basketball-season"
+   ],
+   "category": "Sport",
+   "url": "https://www.msg.com",
+   "mapsQuery": "Madison Square Garden : Knicks et St. John's, 4 Pennsylvania Plaza, New York, NY 10001",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Match de basket",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7505,
+     "lng": -73.99344
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Le temple du basket new-yorkais. Un match des Knicks coûte cher, mais il y a deux astuces : l'équipe universitaire de St. John's joue une douzaine de matchs au Garden dans une ambiance survoltée, pour beaucoup moins cher ; et un match des Knicks se vit aussi très bien dans un bar plein de supporters, gratuitement."
+  },
+  {
+   "id": "r423",
+   "name": "Rucker Park (le basket de rue légendaire de Harlem)",
+   "zone": "Harlem & Bronx",
+   "address": "280 W 155th St, New York, NY 10039 (Frederick Douglass Blvd)",
+   "price": "🆓",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "Gratuit, on regarde depuis les gradins",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Programme des tournois d'été sur les réseaux des organisateurs et nycgovparks.org",
+   "hours": "Tournois de juin à août, surtout le soir et le week-end",
+   "about": "Le terrain de streetball le plus célèbre du monde, où des stars de la NBA sont venues jouer l'été.",
+   "tags": [
+    "Basket",
+    "Gratuit",
+    "Harlem",
+    "Été"
+   ],
+   "seasons": [
+    "Été"
+   ],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps ; calendrier d'été à confirmer",
+   "toConfirm": true,
+   "rating": "4,5/5 sur Google (2 771 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://prd2.nycgovparks.org/highlights/festivals/lets-get-ready-to-rucker"
+   ],
+   "category": "Sport",
+   "url": "https://www.nycgovparks.org/parks/holcombe-rucker-park",
+   "mapsQuery": "Rucker Park (le basket de rue légendaire de Harlem), 280 W 155th St, New York, NY 10039",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Basket de rue",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.82917,
+     "lng": -73.93613
+    }
+   ],
+   "walk103": null,
+   "shelter": "dehors",
+   "desc": "L'été, les tournois de Rucker Park attirent les meilleurs joueurs de rue de New York, et parfois des pros. On s'assoit dans les gradins, un DJ ou un commentateur au micro anime le match, et l'ambiance est celle d'une fête de quartier. Gratuit, à 15 minutes de chez soi en métro."
+  },
+  {
+   "id": "r424",
+   "name": "West 4th Street Courts, « The Cage » (Greenwich Village)",
+   "zone": "Downtown",
+   "address": "272 6th Ave, New York, NY 10012 (au-dessus du métro West 4th St)",
+   "price": "🆓",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "Gratuit, on regarde à travers le grillage",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Rien à réserver",
+   "hours": "Ligue d'été de fin mai à fin août ; matchs improvisés toute l'année",
+   "about": "Un petit terrain grillagé au cœur du Village, où se joue chaque été l'une des ligues de rue les plus suivies.",
+   "tags": [
+    "Basket",
+    "Gratuit",
+    "West Village",
+    "Été"
+   ],
+   "seasons": [
+    "Printemps",
+    "Été"
+   ],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps",
+   "toConfirm": false,
+   "rating": "4,6/5 sur Google (443 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://en.wikipedia.org/wiki/West_Fourth_Street_Courts"
+   ],
+   "category": "Sport",
+   "url": "https://en.wikipedia.org/wiki/West_Fourth_Street_Courts",
+   "mapsQuery": "West 4th Street Courts, « The Cage » (Greenwich Village), 272 6th Ave, New York, NY 10012",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Basket de rue",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.73121,
+     "lng": -74.00086
+    }
+   ],
+   "walk103": null,
+   "shelter": "dehors",
+   "desc": "Surnommé « The Cage » parce qu'il est entouré de grillage, ce terrain minuscule accueille l'été la West 4th Street League : les spectateurs s'agglutinent contre la clôture sur la 6e Avenue, et on estime à plus de 100 000 le nombre de curieux chaque été. Gratuit, à combiner avec une balade dans le West Village."
+  },
+  {
+   "id": "r425",
+   "name": "Dyckman Basketball Tournament (Inwood)",
+   "zone": "Harlem & Bronx",
+   "address": "Dyckman Park, 4768 Nagle Ave, New York, NY 10034",
+   "price": "🆓",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "Gratuit",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Calendrier publié chaque été par les organisateurs",
+   "hours": "Tournoi d'été (juin à août), le soir",
+   "about": "Le grand tournoi de rue de l'Uptown dominicain, avec DJ, foule et ambiance de fête.",
+   "tags": [
+    "Basket",
+    "Gratuit",
+    "Été"
+   ],
+   "seasons": [
+    "Été"
+   ],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps ; dates de l'été 2027 à confirmer",
+   "toConfirm": true,
+   "rating": "Dyckman Park : 4,6/5 sur Google (213 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Dyckman_Basketball_Tournament",
+    "https://www.nike.com/experiences/events/details/78332"
+   ],
+   "category": "Sport",
+   "url": "https://en.wikipedia.org/wiki/Dyckman_Basketball_Tournament",
+   "mapsQuery": "Dyckman Basketball Tournament (Inwood), Dyckman Park, 4768 Nagle Ave, New York, NY 10034",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Basket de rue",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.86262,
+     "lng": -73.92092
+    }
+   ],
+   "walk103": null,
+   "shelter": "dehors",
+   "desc": "Chaque été depuis plus de trente ans, le quartier d'Inwood se rassemble autour de ce tournoi : de très bons joueurs, de la musique, des familles dans les gradins et des stands de nourriture dominicaine autour. Une vraie fête de quartier, gratuite, au bout de la ligne A."
+  },
+  {
+   "id": "r426",
+   "name": "Yankee Stadium (baseball, Bronx)",
+   "zone": "Harlem & Bronx",
+   "address": "1 E 161st St, Bronx, NY 10451",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 3
+   },
+   "priceNote": "Places du haut entre les bases et bleachers les soirs de semaine : les moins chères",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Applis de revente (SeatGeek, StubHub, Ticketmaster) : les prix baissent souvent le jour du match",
+   "hours": "Saison d'avril à septembre (play-offs en octobre)",
+   "about": "Le stade des Yankees, à deux arrêts de métro de Harlem : l'expérience baseball la plus new-yorkaise.",
+   "tags": [
+    "Baseball",
+    "Typique NY",
+    "Été",
+    "Entre amies"
+   ],
+   "seasons": [
+    "Printemps",
+    "Été",
+    "Automne"
+   ],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,7/5 sur Google (61 650 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://seatgeek.com/blog/yankee-stadium-guide-by-real-fans-best-seats-what-to-eat-and-other-yankees-game-tips"
+   ],
+   "category": "Sport",
+   "url": "https://www.mlb.com/yankees",
+   "mapsQuery": "Yankee Stadium (baseball, Bronx), 1 E 161st St, Bronx, NY 10451",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Match de baseball",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.82964,
+     "lng": -73.92617
+    }
+   ],
+   "walk103": null,
+   "shelter": "dehors",
+   "desc": "Un match de baseball, c'est trois heures de détente : on mange, on discute, on chante. Les plus fidèles s'assoient dans les bleachers de la section 203, où les « Bleacher Creatures » appellent chaque joueur par son nom au premier tour de batte. Entrer tôt par la porte 6 pour voir gratuitement Monument Park. Métro 4, B ou D jusqu'à 161 St-Yankee Stadium."
+  },
+  {
+   "id": "r427",
+   "name": "Citi Field (les Mets, Queens)",
+   "zone": "Queens & Îles",
+   "address": "41 Seaver Way, Flushing, Queens, NY 11368",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 3
+   },
+   "priceNote": "Places souvent moins chères qu'au Yankee Stadium",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Applis de revente (SeatGeek, StubHub, Ticketmaster) : les prix baissent souvent le jour du match",
+   "hours": "Saison d'avril à septembre",
+   "about": "Le stade des Mets, l'autre équipe de baseball de New York, réputé pour sa nourriture.",
+   "tags": [
+    "Baseball",
+    "Été",
+    "Entre amies"
+   ],
+   "seasons": [
+    "Printemps",
+    "Été",
+    "Automne"
+   ],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,6/5 sur Google (30 099 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://www.mlb.com/mets"
+   ],
+   "category": "Sport",
+   "url": "https://www.mlb.com/mets",
+   "mapsQuery": "Citi Field (les Mets, Queens), 41 Seaver Way, Flushing, Queens, NY 11368",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Match de baseball",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.757,
+     "lng": -73.84591
+    }
+   ],
+   "walk103": null,
+   "shelter": "dehors",
+   "desc": "L'équipe du « peuple » de New York, face aux Yankees plus chics. Le stade est connu pour ses stands de nourriture de toute la ville, et les places y sont souvent moins chères. Ligne 7 jusqu'à Mets-Willets Point, une belle traversée du Queens."
+  },
+  {
+   "id": "r428",
+   "name": "Brooklyn Cyclones (baseball à Coney Island)",
+   "zone": "Brooklyn",
+   "address": "Maimonides Park, 1904 Surf Ave, Brooklyn, NY 11224",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "Billets bon marché ; hot-dogs de Nathan's dans le stade",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Billets sur milb.com/brooklyn",
+   "hours": "Saison d'avril à septembre",
+   "about": "Une équipe de ligue mineure au bord de la plage, entre la grande roue et le Parachute Jump : le baseball le moins cher et le plus bon enfant.",
+   "tags": [
+    "Baseball",
+    "Pas cher",
+    "Plage",
+    "Été"
+   ],
+   "seasons": [
+    "Printemps",
+    "Été"
+   ],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,6/5 sur Google (2 196 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://www.mlb.com/milb/news/visit-maimonides-park-home-of-the-brooklyn-cyclones"
+   ],
+   "category": "Sport",
+   "url": "https://www.milb.com/brooklyn",
+   "mapsQuery": "Brooklyn Cyclones (baseball à Coney Island), Maimonides Park, 1904 Surf Ave, Brooklyn, NY 11224",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Match de baseball",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.57469,
+     "lng": -73.98442
+    }
+   ],
+   "walk103": null,
+   "shelter": "dehors",
+   "desc": "Un petit stade de 7 000 places face à l'océan, avec le Parachute Jump derrière le champ droit, une mascotte mouette et des soirées à thème. Les billets coûtent peu, et l'on combine avec la plage, Luna Park et un hot-dog de Nathan's. Métro D, F, N ou Q jusqu'à Coney Island. Prévoir une veste : le vent de mer fraîchit le soir."
+  },
+  {
+   "id": "r429",
+   "name": "AMC Lincoln Square 13 (IMAX, Upper West Side)",
+   "zone": "Midtown",
+   "address": "1998 Broadway, New York, NY 10023",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "AMC : -50 % sur les billets du soir le mardi et le mercredi avec la carte de fidélité AMC Stubs (gratuite), hors IMAX",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Billets sur l'appli AMC ; créer d'abord le compte Stubs gratuit",
+   "hours": "Séances tous les jours, du matin à tard le soir",
+   "about": "Le grand multiplexe de l'Upper West Side, avec l'un des plus grands écrans IMAX du pays.",
+   "tags": [
+    "Cinéma",
+    "Pluie",
+    "Bon plan"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,4/5 sur Google (9 229 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://www.yahoo.com/entertainment/movies/articles/case-forgot-amc-movie-tickets-145811756.html"
+   ],
+   "category": "Cinéma",
+   "url": "https://www.amctheatres.com",
+   "mapsQuery": "AMC Lincoln Square 13 (IMAX, Upper West Side), 1998 Broadway, New York, NY 10023",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Cinéma grand public (IMAX)",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.77517,
+     "lng": -73.98191
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Les grandes sorties américaines, en VO bien sûr, dans 13 salles dont un écran IMAX géant. Bon plan : le mardi et le mercredi, les billets du soir sont à moitié prix pour les membres AMC Stubs (inscription gratuite), soit autour de 9 $ ; le petit menu pop-corn est aussi à -50 % ces jours-là."
+  },
+  {
+   "id": "r430",
+   "name": "AMC Magic Johnson Harlem 9 (le multiplexe le plus proche)",
+   "zone": "Harlem & Bronx",
+   "address": "2309 Frederick Douglass Blvd (125th St), New York, NY 10027",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "AMC : -50 % sur les billets du soir le mardi et le mercredi avec la carte de fidélité AMC Stubs (gratuite), hors IMAX",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Billets sur l'appli AMC",
+   "hours": "Séances tous les jours",
+   "about": "Le multiplexe de Harlem, sur la 125th Street : les sorties grand public à deux pas de chez soi.",
+   "tags": [
+    "Cinéma",
+    "Pluie",
+    "Bon plan",
+    "Harlem",
+    "Dans le quartier"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "3,9/5 sur Google (6 355 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://www.yahoo.com/entertainment/movies/articles/case-forgot-amc-movie-tickets-145811756.html"
+   ],
+   "category": "Cinéma",
+   "url": "https://www.amctheatres.com",
+   "mapsQuery": "AMC Magic Johnson Harlem 9 (le multiplexe le plus proche), 2309 Frederick Douglass Blvd",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Cinéma grand public",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.80974,
+     "lng": -73.9518
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Un multiplexe de neuf salles pour les films grand public, le plus proche de 103 St. Le public réagit beaucoup pendant les films, ce qui fait partie de l'expérience. Même bon plan que tous les AMC : billets du soir à moitié prix le mardi et le mercredi avec la carte Stubs gratuite."
+  },
+  {
+   "id": "r431",
+   "name": "Regal Union Square (Broadway et 13th St)",
+   "zone": "Downtown",
+   "address": "850 Broadway, New York, NY 10003",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "Regal : carte de fidélité Crown Club gratuite (réductions sur le pop-corn certains mardis) ; abonnement Regal Unlimited, environ 18 à 24 $ par mois selon le cinéma",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Billets sur l'appli Regal",
+   "hours": "Séances tous les jours",
+   "about": "Le grand cinéma de Union Square, 14 salles de sorties grand public.",
+   "tags": [
+    "Cinéma",
+    "Pluie"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,1/5 sur Google (6 612 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://screenwiseapp.com/guides/regal-cinema"
+   ],
+   "category": "Cinéma",
+   "url": "https://www.regmovies.com",
+   "mapsQuery": "Regal Union Square (Broadway et 13th St), 850 Broadway, New York, NY 10003",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Cinéma grand public",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.73414,
+     "lng": -73.99075
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Toutes les grosses sorties, en plein centre, à combiner avec le marché d'Union Square ou une balade. Si l'on va souvent au cinéma, l'abonnement Regal Unlimited devient rentable dès deux ou trois films par mois."
+  },
+  {
+   "id": "r432",
+   "name": "Regal Essex Crossing (Lower East Side, RPX et 4DX)",
+   "zone": "Downtown",
+   "address": "129 Delancey St, New York, NY 10002",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "Regal : carte de fidélité Crown Club gratuite (réductions sur le pop-corn certains mardis) ; abonnement Regal Unlimited, environ 18 à 24 $ par mois selon le cinéma",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Billets sur l'appli Regal",
+   "hours": "Séances tous les jours",
+   "about": "Un multiplexe récent et confortable au-dessus du Market Line, avec grand écran RPX.",
+   "tags": [
+    "Cinéma",
+    "Pluie"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,5/5 sur Google (2 393 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://www.fandango.com/regal-essex-crossing-and-rpx-aayny/theater-page"
+   ],
+   "category": "Cinéma",
+   "url": "https://www.regmovies.com",
+   "mapsQuery": "Regal Essex Crossing (Lower East Side, RPX et 4DX), 129 Delancey St, New York, NY 10002",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Cinéma grand public",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.71816,
+     "lng": -73.98772
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Sièges inclinables, son puissant et grand écran RPX pour les films d'action. Juste en dessous, le Market Line, une grande halle de stands de nourriture, pour dîner avant la séance."
+  },
+  {
+   "id": "r433",
+   "name": "Alamo Drafthouse Lower Manhattan (ciné-dîner grand public)",
+   "zone": "Downtown",
+   "address": "28 Liberty St (niveau SC301), New York, NY 10005",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "Billet + repas et boissons servis en salle",
+   "gf": "confirmer",
+   "gfLabel": "GF à confirmer",
+   "gfNote": "Carte servie en salle : demander les options sans gluten.",
+   "booking": "Billets sur drafthouse.com, places numérotées",
+   "hours": "Séances tous les jours",
+   "about": "Cinéma où l'on commande à manger pendant les grandes sorties, avec une règle stricte : pas de téléphone, pas de bavardage.",
+   "tags": [
+    "Cinéma",
+    "Pluie",
+    "Dîner",
+    "Entre amies"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,4/5 sur Google (1 728 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://drafthouse.com"
+   ],
+   "category": "Cinéma",
+   "url": "https://drafthouse.com/nyc",
+   "mapsQuery": "Alamo Drafthouse Lower Manhattan (ciné-dîner grand public), 28 Liberty St",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Ciné-dîner",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.70776,
+     "lng": -74.00885
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Les films grand public, mais avec un repas servi à sa place et un public silencieux : chez Alamo, qui parle ou sort son téléphone est prié de partir. Aussi des soirées spéciales (films cultes, karaoké de film). Le Financial District est calme le soir : pratique pour trouver de la place."
+  },
+  {
+   "id": "r434",
+   "name": "NYC Cinema Week (une semaine de cinéma à prix réduit, en mars)",
+   "zone": "Downtown",
+   "address": "Une trentaine de cinémas de la ville (Film Forum, IFC, Metrograph, Nitehawk, Alamo, Angelika…)",
+   "price": "🆓 / $",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 1
+   },
+   "priceNote": "Billets à prix réduit, séances spéciales, quelques billets gratuits pour certains publics",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Programme sur nyc.gov (Mayor's Office of Media and Entertainment)",
+   "hours": "Une semaine en mars (2026 : 20-26 mars)",
+   "about": "Chaque printemps, la ville organise une semaine du cinéma : réductions et séances spéciales dans une trentaine de salles.",
+   "tags": [
+    "Cinéma",
+    "Bon plan",
+    "Gratuit",
+    "Printemps"
+   ],
+   "seasons": [
+    "Printemps"
+   ],
+   "verification": "Vérifié le 10 déc. 2026 sur nyc.gov",
+   "toConfirm": false,
+   "rating": "Édition 2026 relevée sur nyc.gov le 10 déc. 2026",
+   "sources": [
+    "https://www.nyc.gov/site/mome/news/03112026-cinema-week.page"
+   ],
+   "category": "Cinéma",
+   "url": "https://www.nyc.gov/site/mome/index.page",
+   "mapsQuery": "NYC Cinema Week (une semaine de cinéma à prix réduit, en mars), Une trentaine de cinémas de la ville",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Bon plan cinéma",
+   "country": null,
+   "pins": [],
+   "desc": "En 2026, du 20 au 26 mars : -50 % pour les membres Angelika, séances à 10 $ en 70 mm au Paris Theater, cycles spéciaux à IFC et au Firehouse Cinema, et 5 000 billets gratuits pour certains publics. Le programme 2027 sera annoncé début mars."
+  },
+  {
+   "id": "r435",
+   "name": "sundays (manucure non toxique, Soho)",
+   "zone": "Downtown",
+   "address": "70A Spring St, 2e étage, New York, NY 10012",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 3
+   },
+   "priceNote": "Prix sur le site",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Réservation en ligne sur dearsundays.com",
+   "hours": "Tous les jours (horaires sur le site)",
+   "about": "Studio de manucure aux vernis sans substances toxiques, au décor épuré, classé premier par Time Out.",
+   "tags": [
+    "Beauté",
+    "Manucure",
+    "Cocon"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,6/5 sur Google (369 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://www.timeout.com/newyork/health-and-beauty/sundays-soho"
+   ],
+   "category": "Beauté",
+   "url": "https://www.dearsundays.com",
+   "mapsQuery": "sundays (manucure non toxique, Soho), 70A Spring St, 2e étage, New York, NY 10012",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Manucure",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.72243,
+     "lng": -73.99763
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Une manucure calme et soignée dans un studio lumineux, avec des vernis de la marque maison formulés sans les substances les plus controversées. On y vient pour un moment pour soi, loin des salons bruyants."
+  },
+  {
+   "id": "r436",
+   "name": "Sathi Nails (manucure de quartier, 104th St)",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "180 E 104th St, New York, NY 10029",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 2
+   },
+   "priceNote": "Prix de quartier",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Sans rendez-vous ou par téléphone",
+   "hours": "Horaires sur Google Maps",
+   "about": "Le salon de manucure de quartier, à une minute de la station 103 St.",
+   "tags": [
+    "Beauté",
+    "Manucure",
+    "Dans le quartier"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,4/5 sur Google (93 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "Google Maps"
+   ],
+   "category": "Beauté",
+   "url": "",
+   "mapsQuery": "Sathi Nails (manucure de quartier, 104th St), 180 E 104th St, New York, NY 10029",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Manucure",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7904,
+     "lng": -73.9462
+    }
+   ],
+   "walk103": 2,
+   "shelter": "abri",
+   "desc": "Le petit salon de manucure et pédicure du quartier, bien noté par les habitués, pour une mise en beauté rapide sans traverser la ville. Pratique avant une sortie."
+  },
+  {
+   "id": "r437",
+   "name": "Sabria's Brows (sourcils, Upper East Side)",
+   "zone": "Midtown",
+   "address": "29 E 61st St, 2e étage, New York, NY 10065",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "Prix sur place",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Réservation conseillée",
+   "hours": "Horaires sur Google Maps",
+   "about": "Spécialiste des sourcils (épilation au fil, cire, teinture), parmi les mieux notés de Manhattan.",
+   "tags": [
+    "Beauté",
+    "Sourcils"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,9/5 sur Google (389 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "Google Maps"
+   ],
+   "category": "Beauté",
+   "url": "",
+   "mapsQuery": "Sabria's Brows (sourcils, Upper East Side), 29 E 61st St, 2e étage, New York, NY 10065",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Sourcils",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.76476,
+     "lng": -73.96984
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Une adresse discrète, au premier étage d'un immeuble près de Central Park, où l'on vient pour des sourcils dessinés avec précision. Presque 400 avis, quasiment tous à 5 étoiles."
+  },
+  {
+   "id": "r438",
+   "name": "GS Blow Dry Bar (brushing, Midtown)",
+   "zone": "Midtown",
+   "address": "44 W 55th St, New York, NY 10019",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "Prix sur le site",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Réservation en ligne",
+   "hours": "Tous les jours (horaires sur le site)",
+   "about": "Un « blow dry bar » : on vient seulement pour un brushing, avant une soirée ou un rendez-vous important.",
+   "tags": [
+    "Beauté",
+    "Cheveux",
+    "Occasion spéciale"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,7/5 sur Google (1 556 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "Google Maps"
+   ],
+   "category": "Beauté",
+   "url": "",
+   "mapsQuery": "GS Blow Dry Bar (brushing, Midtown), 44 W 55th St, New York, NY 10019",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Coiffure & brushing",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.76231,
+     "lng": -73.97684
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Le « blowout » est un rituel new-yorkais : un brushing professionnel de 30 à 45 minutes, sans coupe, avant un mariage, un entretien ou une sortie. Celui-ci est l'un des mieux notés de Midtown, avec plus de 1 500 avis."
+  },
+  {
+   "id": "r439",
+   "name": "Shampoo Avenue B (salon de coiffure, East Village)",
+   "zone": "Downtown",
+   "address": "14 Avenue B, New York, NY 10009",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 3
+   },
+   "priceNote": "Prix sur le site",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Réservation en ligne",
+   "hours": "Horaires sur le site",
+   "about": "Salon de coiffure de l'East Village, très bien noté, pour les coupes, couleurs et brushings.",
+   "tags": [
+    "Beauté",
+    "Cheveux",
+    "East Village"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": false,
+   "rating": "4,7/5 sur Google (1 395 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "Google Maps"
+   ],
+   "category": "Beauté",
+   "url": "",
+   "mapsQuery": "Shampoo Avenue B (salon de coiffure, East Village), 14 Avenue B, New York, NY 10009",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Coiffure & brushing",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.72173,
+     "lng": -73.98364
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Un salon de quartier à l'ambiance détendue, réputé pour ses coupes et ses couleurs, avec presque 1 400 avis très positifs. Une bonne adresse pour trouver « son » coiffeur à New York."
+  },
+  {
+   "id": "r440",
+   "name": "Mame Fatou African Hair Braiding (tresses, East Harlem)",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "1627 Park Ave, New York, NY 10029",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 3
+   },
+   "priceNote": "Prix selon la coiffure",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Sur rendez-vous",
+   "hours": "Horaires à confirmer par téléphone",
+   "about": "Salon de tresses africaines tout près de chez soi, noté 5/5.",
+   "tags": [
+    "Beauté",
+    "Cheveux",
+    "Dans le quartier",
+    "Afrique"
+   ],
+   "seasons": [],
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "toConfirm": true,
+   "rating": "5,0/5 sur Google (28 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "Google Maps"
+   ],
+   "category": "Beauté",
+   "url": "",
+   "mapsQuery": "Mame Fatou African Hair Braiding (tresses, East Harlem), 1627 Park Ave, New York, NY 10029",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Coiffure & brushing",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.79867,
+     "lng": -73.94335
+    }
+   ],
+   "walk103": 14,
+   "shelter": "abri",
+   "desc": "Un salon de tresses tenu par des coiffeuses ouest-africaines, à quelques rues de 103 St : nattes, box braids, twists. Prévoir plusieurs heures pour les coiffures longues."
   }
  ]
 }

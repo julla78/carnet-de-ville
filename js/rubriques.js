@@ -1,0 +1,130 @@
+/* ==========================================================================
+   Rubriques : la grille de l'accueil, la rangée collée en haut de chaque
+   rubrique, et la rubrique « Fêtes & rituels » (data/rituals.json).
+   Pour ajouter une rubrique : une ligne dans RUBRIQUES (match = quelles fiches).
+   ========================================================================== */
+import { ref } from "./data.js";
+import { esc } from "./util.js";
+import { nextEdition } from "./agenda.js";
+
+const has = (p, t) => (p.tags || []).includes(t);
+const type = (p, ...list) => list.includes(p.placeType);
+const cat = (p, ...list) => list.includes(p.category);
+
+/** Groupes de filtres proposés selon le type de rubrique. */
+const FOOD = ["gf", "cuisine", "placeType", "zone", "walk", "season", "status"];
+const PLACES = ["placeType", "zone", "season", "status"];
+
+export const FAMILIES = [
+  { id: "sortir", title: "Sortir", color: "hibiscus" },
+  { id: "decouvrir", title: "Découvrir", color: "jade" },
+  { id: "vivre", title: "Vivre ici", color: "marigold" },
+  { id: "soin", title: "Prendre soin de moi", color: "indigo" },
+];
+
+export const RUBRIQUES = [
+  { id: "bons-plans", fam: "sortir", title: "Bons plans new-yorkais", lede: "Ce que font les gens d'ici : gospel, stand-up, Central Park mode d'emploi, institutions et petits secrets.",
+    groups: PLACES, match: (p) => has(p, "Bon plan new-yorkais") || cat(p, "Comme une New-Yorkaise") },
+  { id: "manger", fam: "sortir", title: "Manger & boire", lede: "Restaurants, cafés, boulangeries, brunchs : on filtre par cuisine, sans gluten ou quartier.",
+    groups: FOOD, match: (p) => cat(p, "Restaurants & Cafés") },
+  { id: "soir", fam: "sortir", title: "Sortir le soir", lede: "Bars musicaux, salsa, jazz, stand-up et scènes ouvertes.",
+    groups: ["placeType", "zone", "status"], match: (p) => cat(p, "Danse & Musique") || type(p, "Bar musical", "Bar à cocktails", "Bar", "Bar à vin", "Stand-up & comédie", "Scène ouverte & récits") },
+  { id: "spectacles", fam: "sortir", title: "Spectacles", lede: "Loteries, places « rush » et cours : la routine qui marche, cocher les loteries le matin avec un café, tenter TKTS l'après-midi.",
+    groups: ["placeType", "zone", "status"], match: (p) => cat(p, "Théâtre & Spectacles") || (p.tags || []).some((t) => /th[ée]âtre|opéra/i.test(t)) },
+  { id: "cinema", fam: "sortir", title: "Cinéma", lede: "Salles de quartier, classiques en 35 mm, festivals et dîner pendant le film.",
+    groups: ["zone", "status"], match: (p) => cat(p, "Cinéma") },
+  { id: "sport", fam: "sortir", title: "Sport à l'américaine", lede: "Voir un match comme une New-Yorkaise : basket, baseball et les bons plans pour payer moins cher.",
+    groups: ["placeType", "zone", "season", "status"], match: (p) => cat(p, "Sport") },
+  { id: "musees", fam: "decouvrir", title: "Musées & art", lede: "Musées, galeries et la carte IDNYC qui en ouvre une trentaine gratuitement.",
+    groups: PLACES, match: (p) => cat(p, "Musées & Art") },
+  { id: "balades", fam: "decouvrir", title: "Balades", lede: "À pied, à vélo, en ferry ou en train : New York sans voiture.", walks: true,
+    groups: ["zone", "placeType", "season", "status"], match: (p) => cat(p, "Balades & Plages") },
+  { id: "parcs", fam: "decouvrir", title: "Parcs & plages", lede: "Central Park par zones, pique-niques, jardins et plages en métro.",
+    groups: PLACES, match: (p) => type(p, "Parc & jardin", "Plage", "Central Park", "Pique-nique", "Activité en plein air") },
+  { id: "escapades", fam: "decouvrir", title: "Escapades d'un jour", lede: "Un train le matin, la vallée de l'Hudson ou l'art en pleine nature, retour le soir.",
+    groups: ["season", "status"], match: (p) => cat(p, "Escapades d'un jour") },
+  { id: "fetes", fam: "decouvrir", title: "Fêtes & rituels", lede: "Les fêtes que vivent les Américains, et comment les New-Yorkais les célèbrent.", rituals: true },
+  { id: "quartier", fam: "vivre", title: "Près de chez moi", lede: "Le quotidien autour de 103 St.",
+    groups: FOOD, match: (p) => p.zone === "East Harlem & UES (103 St)" },
+  { id: "courses", fam: "vivre", title: "Courses & marchés", lede: "Épiceries du monde, marchés et supermarchés.",
+    groups: ["placeType", "zone", "status"], match: (p) => cat(p, "Courses & Monde") || type(p, "Marché & épicerie", "Épicerie fine", "Supermarché") },
+  { id: "travailler", fam: "vivre", title: "Travailler dehors", lede: "Cafés et bibliothèques où poser l'ordinateur : wifi, prises, calme.",
+    groups: ["placeType", "zone", "status"], match: (p) => cat(p, "Travailler") || has(p, "Travailler") },
+  { id: "bien-etre", fam: "soin", title: "Bien-être", lede: "Spas, bains, saunas et piscines.",
+    groups: PLACES, match: (p) => cat(p, "Spas & Piscines") },
+  { id: "beaute", fam: "soin", title: "Beauté", lede: "Manucure, coiffure, sourcils : des adresses fiables et bien notées.",
+    groups: ["placeType", "zone", "status"], match: (p) => cat(p, "Beauté") },
+  { id: "rencontres", fam: "soin", title: "Rencontres", lede: "Échanges de langues, clubs de lecture, bénévolat, culture francophone : se faire des amies.",
+    groups: ["placeType", "zone", "status"], match: (p) => cat(p, "Rencontres") || has(p, "Rencontres") },
+  { id: "cours", fam: "soin", title: "Cours & ateliers", lede: "Poterie, danse, langues, dessin.",
+    groups: PLACES, match: (p) => cat(p, "Cours & Ateliers") },
+  { id: "shopping", fam: "soin", title: "Shopping", lede: "Friperies, librairies, papeteries et cadeaux.",
+    groups: PLACES, match: (p) => cat(p, "Librairies, Papeterie & Cadeaux") || type(p, "Friperie & vintage", "Déguisements", "Marché aux puces") },
+];
+
+export const rubrique = (id) => RUBRIQUES.find((r) => r.id === id);
+
+/* ---------- Grille de l'accueil ---------- */
+export function renderGrid() {
+  return `
+    <section class="rubgrid" aria-labelledby="rubgrid-title">
+      <h2 class="visually-hidden" id="rubgrid-title">Rubriques</h2>
+      ${FAMILIES.map((f) => `
+        <div class="rubgrid__fam rubgrid__fam--${f.color}">
+          <h3 class="rubgrid__title">${esc(f.title)}</h3>
+          <div class="rubgrid__tiles">
+            ${RUBRIQUES.filter((r) => r.fam === f.id).map((r) => `<a class="rubtile" href="#r-${r.id}" data-rub="${r.id}">${esc(r.title)}</a>`).join("")}
+          </div>
+        </div>`).join("")}
+    </section>`;
+}
+
+/* ---------- Rangée collée en haut d'une rubrique ---------- */
+export function renderRubStrip(current) {
+  return `<nav class="rubstrip" aria-label="Rubriques">
+    <a class="rubstrip__home" href="#accueil" data-rub-home>← Accueil</a>
+    ${RUBRIQUES.map((r) => `<a class="chip rubstrip__chip" href="#r-${r.id}" data-rub="${r.id}" ${r.id === current ? 'aria-current="page"' : ""}>${esc(r.title)}</a>`).join("")}
+  </nav>`;
+}
+
+/** Fait apparaître la rubrique courante dans la rangée (sinon hors écran à droite). */
+export function revealCurrent(root) {
+  const cur = root.querySelector('.rubstrip [aria-current="page"]');
+  cur?.scrollIntoView({ block: "nearest", inline: "center" });
+}
+
+/* ---------- Fêtes & rituels ---------- */
+const MONTHS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"];
+
+/** Rituels triés à partir du mois en cours. */
+function rituals() {
+  const m = new Date().getMonth() + 1;
+  const dist = (r) => Math.min(...r.months.map((x) => (x - m + 12) % 12));
+  return [...(ref.rituals || [])].sort((a, b) => dist(a) - dist(b));
+}
+
+export function renderRituals() {
+  const m = new Date().getMonth() + 1;
+  return `<div class="rituals">${rituals().map((r) => `
+    <button class="ritual ${r.months.includes(m) ? "is-now" : ""}" data-ritual="${esc(r.id)}">
+      <span class="kicker">${r.months.includes(m) ? "En ce moment · " : ""}${esc(r.when)}</span>
+      <span class="ritual__name">${esc(r.name)}</span>
+      <span class="ritual__desc">${esc(r.desc)}</span>
+    </button>`).join("")}</div>`;
+}
+
+/** Fiche d'un rituel : description, conseils, événements et lieux liés. */
+export function ritualSheet(id) {
+  const r = (ref.rituals || []).find((x) => x.id === id);
+  if (!r) return "";
+  const evs = (r.events || []).map((eid) => (ref.events || []).find((e) => e.id === eid)).filter(Boolean);
+  const pls = (r.places || []).map((pid) => ref.places.find((p) => p.id === pid)).filter(Boolean);
+  return `
+    <span class="kicker">Fêtes & rituels · ${esc(r.when)}</span>
+    <h2 id="sheet-title">${esc(r.name)}</h2>
+    <p class="sheet__desc">${esc(r.desc)}</p>
+    ${r.tips?.length ? `<div class="fact"><div class="fact__label">Comment le vivre</div><ul class="tips">${r.tips.map((t) => `<li>${esc(t)}</li>`).join("")}</ul></div>` : ""}
+    ${evs.length ? `<div class="fact"><div class="fact__label">À l'agenda</div>${evs.map((e) => `<button class="pick" data-event="${esc(e.id)}"><span class="pick__name">${esc(e.name)}</span><span class="pick__meta">${esc(nextEdition(e).label || "")}</span></button>`).join("")}</div>` : ""}
+    ${pls.length ? `<div class="fact"><div class="fact__label">Adresses</div>${pls.map((p) => `<button class="pick" data-open="${esc(p.id)}"><span class="pick__name">${esc(p.name)}</span><span class="pick__meta">${esc(p.zone)}</span></button>`).join("")}</div>` : ""}
+    <p class="hint">Mois : ${r.months.map((x) => MONTHS[x - 1]).join(", ")}.</p>`;
+}

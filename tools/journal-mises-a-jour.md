@@ -1,5 +1,12 @@
 # Journal des mises à jour
 
+## 10 décembre 2026 (navigation par rubriques, version fixée à la fusion)
+- Demandes de Julie : voir toutes les rubriques sans passer par Explorer (disposition A+B validée), contenu pour « vivre comme une Américaine » : match (surtout basket), beauté, fêtes et rituels américains ; cinémas grand public avec bons plans ; type de chaque cinéma.
+- Nouvelle barre : Accueil · Chercher · Agenda · Yoga · Carnet. Accueil = grille de 19 rubriques en 4 familles ; rangée de rubriques collée en haut de chaque rubrique. Anciens liens (#explorer, #theatre, #balades, #local) redirigés. Rubriques configurées dans js/rubriques.js.
+- Fêtes & rituels : tools/rituals.json (f01-f12), reliés aux événements et adresses existants, dans la recherche.
+- 21 fiches r420-r440 : sport r420-r428 (Liberty, Nets, Knicks/St. John's au Garden, Rucker Park, The Cage, Dyckman, Yankees, Mets, Cyclones) ; cinémas grand public r429-r434 (AMC Lincoln Square, AMC Harlem, Regal Union Square, Regal Essex, Alamo Drafthouse, NYC Cinema Week) ; beauté r435-r440. Notes vérifiées sur Google Maps le 10 déc.
+- Type de chaque cinéma (art et essai, répertoire, grand public, ciné-dîner…) dans placeType.
+
 ## 10 décembre 2026 (v2.7.0)
 - Demandes de Julie : cinémas de quartier, rencontres, escapades d'un jour, carte IDNYC, filtres « pluie », « ouvert maintenant », « gratuit », et une façon de noter « j'y suis allée ».
 - 19 fiches : cinémas r401-r409 (Film Forum, Metrograph, IFC Center, Paris Theater, Film at Lincoln Center, Nitehawk Williamsburg, Maysles, Museum of the Moving Image, Roxy Cinema) ; rencontres r410-r415 (Langroops, Silent Book Club NYC, New York Cares, L'Alliance New York, Magnet Theater, Timeleft) ; escapades r416-r418 (Dia Beacon, Storm King, Sleepy Hollow) ; r419 carte IDNYC. Cold Spring (r080) passe dans « Escapades d'un jour ». Lieux vérifiés ouverts et notés 4,2 à 4,7/5 sur Google Maps le 10 déc.
