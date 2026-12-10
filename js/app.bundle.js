@@ -235,19 +235,20 @@
   }
 
   // js/data.js
-  var ref = { places: [], quotes: [], moods: [], walks: [], events: [] };
+  var ref = { places: [], quotes: [], moods: [], walks: [], events: [], rituals: [] };
   async function loadReference() {
     const get2 = (name) => window.ILNY_DATA?.[name] ? Promise.resolve(window.ILNY_DATA[name]) : fetch(`data/${name}.json`, { cache: "no-cache" }).then((r) => {
       if (!r.ok) throw new Error(name);
       return r.json();
     });
-    const [places, quotes, moods, walks, events2] = await Promise.all([get2("places"), get2("quotes"), get2("moods"), get2("walks").catch(() => ({ walks: [] })), get2("events").catch(() => ({ events: [] }))]);
+    const [places, quotes, moods, walks, events2, rituals2] = await Promise.all([get2("places"), get2("quotes"), get2("moods"), get2("walks").catch(() => ({ walks: [] })), get2("events").catch(() => ({ events: [] })), get2("rituals").catch(() => ({ rituals: [] }))]);
     ref.places = places.places;
     ref.quotes = quotes.quotes;
     ref.moods = moods.moods;
     ref.yoga = moods.yoga || null;
     ref.walks = walks.walks;
     ref.events = events2.events;
+    ref.rituals = rituals2.rituals;
   }
   var ZONES = ["East Harlem & UES (103 St)", "Harlem & Bronx", "Midtown", "Downtown", "Brooklyn", "Queens & \xCEles", "Hors de New York"];
   var CATEGORIES = [
@@ -264,7 +265,9 @@
     "Comme une New-Yorkaise",
     "Cin\xE9ma",
     "Rencontres",
-    "Escapades d'un jour"
+    "Escapades d'un jour",
+    "Sport",
+    "Beaut\xE9"
   ];
   var SEASONS = ["Printemps", "\xC9t\xE9", "Automne", "Hiver"];
   var SHELTER = { abri: "\xC0 l'abri", dehors: "En plein air", mixte: "Dedans et dehors" };
@@ -970,8 +973,8 @@
      */
     on: function(types, fn, context) {
       if (typeof types === "object") {
-        for (var type in types) {
-          this._on(type, types[type], fn);
+        for (var type2 in types) {
+          this._on(type2, types[type2], fn);
         }
       } else {
         types = splitWords(types);
@@ -996,8 +999,8 @@
       if (!arguments.length) {
         delete this._events;
       } else if (typeof types === "object") {
-        for (var type in types) {
-          this._off(type, types[type], fn);
+        for (var type2 in types) {
+          this._off(type2, types[type2], fn);
         }
       } else {
         types = splitWords(types);
@@ -1013,12 +1016,12 @@
       return this;
     },
     // attach listener (without syntactic sugar now)
-    _on: function(type, fn, context, _once) {
+    _on: function(type2, fn, context, _once) {
       if (typeof fn !== "function") {
         console.warn("wrong listener type: " + typeof fn);
         return;
       }
-      if (this._listens(type, fn, context) !== false) {
+      if (this._listens(type2, fn, context) !== false) {
         return;
       }
       if (context === this) {
@@ -1029,15 +1032,15 @@
         newListener.once = true;
       }
       this._events = this._events || {};
-      this._events[type] = this._events[type] || [];
-      this._events[type].push(newListener);
+      this._events[type2] = this._events[type2] || [];
+      this._events[type2].push(newListener);
     },
-    _off: function(type, fn, context) {
+    _off: function(type2, fn, context) {
       var listeners, i, len;
       if (!this._events) {
         return;
       }
-      listeners = this._events[type];
+      listeners = this._events[type2];
       if (!listeners) {
         return;
       }
@@ -1047,19 +1050,19 @@
             listeners[i].fn = falseFn;
           }
         }
-        delete this._events[type];
+        delete this._events[type2];
         return;
       }
       if (typeof fn !== "function") {
         console.warn("wrong listener type: " + typeof fn);
         return;
       }
-      var index = this._listens(type, fn, context);
+      var index = this._listens(type2, fn, context);
       if (index !== false) {
         var listener = listeners[index];
         if (this._firingCount) {
           listener.fn = falseFn;
-          this._events[type] = listeners = listeners.slice();
+          this._events[type2] = listeners = listeners.slice();
         }
         listeners.splice(index, 1);
       }
@@ -1068,24 +1071,24 @@
     // Fires an event of the specified type. You can optionally provide a data
     // object — the first argument of the listener function will contain its
     // properties. The event can optionally be propagated to event parents.
-    fire: function(type, data, propagate) {
-      if (!this.listens(type, propagate)) {
+    fire: function(type2, data, propagate) {
+      if (!this.listens(type2, propagate)) {
         return this;
       }
       var event = extend({}, data, {
-        type,
+        type: type2,
         target: this,
         sourceTarget: data && data.sourceTarget || this
       });
       if (this._events) {
-        var listeners = this._events[type];
+        var listeners = this._events[type2];
         if (listeners) {
           this._firingCount = this._firingCount + 1 || 1;
           for (var i = 0, len = listeners.length; i < len; i++) {
             var l = listeners[i];
             var fn = l.fn;
             if (l.once) {
-              this.off(type, fn, l.ctx);
+              this.off(type2, fn, l.ctx);
             }
             fn.call(l.ctx || this, event);
           }
@@ -1101,8 +1104,8 @@
     // @method listens(type: String, fn: Function, context?: Object, propagate?: Boolean): Boolean
     // Returns `true` if a particular event type has any listeners attached to it.
     // The verification can optionally be propagated, it will return `true` if parents have the listener attached to it.
-    listens: function(type, fn, context, propagate) {
-      if (typeof type !== "string") {
+    listens: function(type2, fn, context, propagate) {
+      if (typeof type2 !== "string") {
         console.warn('"string" type argument expected');
       }
       var _fn = fn;
@@ -1111,15 +1114,15 @@
         _fn = void 0;
         context = void 0;
       }
-      var listeners = this._events && this._events[type];
+      var listeners = this._events && this._events[type2];
       if (listeners && listeners.length) {
-        if (this._listens(type, _fn, context) !== false) {
+        if (this._listens(type2, _fn, context) !== false) {
           return true;
         }
       }
       if (propagate) {
         for (var id in this._eventParents) {
-          if (this._eventParents[id].listens(type, fn, context, propagate)) {
+          if (this._eventParents[id].listens(type2, fn, context, propagate)) {
             return true;
           }
         }
@@ -1127,11 +1130,11 @@
       return false;
     },
     // returns the index (number) or false
-    _listens: function(type, fn, context) {
+    _listens: function(type2, fn, context) {
       if (!this._events) {
         return false;
       }
-      var listeners = this._events[type] || [];
+      var listeners = this._events[type2] || [];
       if (!fn) {
         return !!listeners.length;
       }
@@ -1149,8 +1152,8 @@
     // Behaves as [`on(…)`](#evented-on), except the listener will only get fired once and then removed.
     once: function(types, fn, context) {
       if (typeof types === "object") {
-        for (var type in types) {
-          this._on(type, types[type], fn, true);
+        for (var type2 in types) {
+          this._on(type2, types[type2], fn, true);
         }
       } else {
         types = splitWords(types);
@@ -2026,24 +2029,24 @@
   };
   var _pointers = {};
   var _pointerDocListener = false;
-  function addPointerListener(obj2, type, handler) {
-    if (type === "touchstart") {
+  function addPointerListener(obj2, type2, handler) {
+    if (type2 === "touchstart") {
       _addPointerDocListener();
     }
-    if (!handle[type]) {
-      console.warn("wrong event specified:", type);
+    if (!handle[type2]) {
+      console.warn("wrong event specified:", type2);
       return falseFn;
     }
-    handler = handle[type].bind(this, handler);
-    obj2.addEventListener(pEvent[type], handler, false);
+    handler = handle[type2].bind(this, handler);
+    obj2.addEventListener(pEvent[type2], handler, false);
     return handler;
   }
-  function removePointerListener(obj2, type, handler) {
-    if (!pEvent[type]) {
-      console.warn("wrong event specified:", type);
+  function removePointerListener(obj2, type2, handler) {
+    if (!pEvent[type2]) {
+      console.warn("wrong event specified:", type2);
       return;
     }
-    obj2.removeEventListener(pEvent[type], handler, false);
+    obj2.removeEventListener(pEvent[type2], handler, false);
   }
   function _globalPointerDown(e) {
     _pointers[e.pointerId] = e;
@@ -2347,8 +2350,8 @@
   }
   function on(obj2, types, fn, context) {
     if (types && typeof types === "object") {
-      for (var type in types) {
-        addOne(obj2, type, types[type], fn);
+      for (var type2 in types) {
+        addOne(obj2, type2, types[type2], fn);
       }
     } else {
       types = splitWords(types);
@@ -2364,14 +2367,14 @@
       batchRemove(obj2);
       delete obj2[eventsKey];
     } else if (types && typeof types === "object") {
-      for (var type in types) {
-        removeOne(obj2, type, types[type], fn);
+      for (var type2 in types) {
+        removeOne(obj2, type2, types[type2], fn);
       }
     } else {
       types = splitWords(types);
       if (arguments.length === 2) {
-        batchRemove(obj2, function(type2) {
-          return indexOf(types, type2) !== -1;
+        batchRemove(obj2, function(type3) {
+          return indexOf(types, type3) !== -1;
         });
       } else {
         for (var i = 0, len = types.length; i < len; i++) {
@@ -2383,9 +2386,9 @@
   }
   function batchRemove(obj2, filterFn) {
     for (var id in obj2[eventsKey]) {
-      var type = id.split(/\d/)[0];
-      if (!filterFn || filterFn(type)) {
-        removeOne(obj2, type, null, null, id);
+      var type2 = id.split(/\d/)[0];
+      if (!filterFn || filterFn(type2)) {
+        removeOne(obj2, type2, null, null, id);
       }
     }
   }
@@ -2394,8 +2397,8 @@
     mouseleave: "mouseout",
     wheel: !("onwheel" in window) && "mousewheel"
   };
-  function addOne(obj2, type, fn, context) {
-    var id = type + stamp(fn) + (context ? "_" + stamp(context) : "");
+  function addOne(obj2, type2, fn, context) {
+    var id = type2 + stamp(fn) + (context ? "_" + stamp(context) : "");
     if (obj2[eventsKey] && obj2[eventsKey][id]) {
       return this;
     }
@@ -2403,44 +2406,44 @@
       return fn.call(context || obj2, e || window.event);
     };
     var originalHandler = handler;
-    if (!Browser.touchNative && Browser.pointer && type.indexOf("touch") === 0) {
-      handler = addPointerListener(obj2, type, handler);
-    } else if (Browser.touch && type === "dblclick") {
+    if (!Browser.touchNative && Browser.pointer && type2.indexOf("touch") === 0) {
+      handler = addPointerListener(obj2, type2, handler);
+    } else if (Browser.touch && type2 === "dblclick") {
       handler = addDoubleTapListener(obj2, handler);
     } else if ("addEventListener" in obj2) {
-      if (type === "touchstart" || type === "touchmove" || type === "wheel" || type === "mousewheel") {
-        obj2.addEventListener(mouseSubst[type] || type, handler, Browser.passiveEvents ? { passive: false } : false);
-      } else if (type === "mouseenter" || type === "mouseleave") {
+      if (type2 === "touchstart" || type2 === "touchmove" || type2 === "wheel" || type2 === "mousewheel") {
+        obj2.addEventListener(mouseSubst[type2] || type2, handler, Browser.passiveEvents ? { passive: false } : false);
+      } else if (type2 === "mouseenter" || type2 === "mouseleave") {
         handler = function(e) {
           e = e || window.event;
           if (isExternalTarget(obj2, e)) {
             originalHandler(e);
           }
         };
-        obj2.addEventListener(mouseSubst[type], handler, false);
+        obj2.addEventListener(mouseSubst[type2], handler, false);
       } else {
-        obj2.addEventListener(type, originalHandler, false);
+        obj2.addEventListener(type2, originalHandler, false);
       }
     } else {
-      obj2.attachEvent("on" + type, handler);
+      obj2.attachEvent("on" + type2, handler);
     }
     obj2[eventsKey] = obj2[eventsKey] || {};
     obj2[eventsKey][id] = handler;
   }
-  function removeOne(obj2, type, fn, context, id) {
-    id = id || type + stamp(fn) + (context ? "_" + stamp(context) : "");
+  function removeOne(obj2, type2, fn, context, id) {
+    id = id || type2 + stamp(fn) + (context ? "_" + stamp(context) : "");
     var handler = obj2[eventsKey] && obj2[eventsKey][id];
     if (!handler) {
       return this;
     }
-    if (!Browser.touchNative && Browser.pointer && type.indexOf("touch") === 0) {
-      removePointerListener(obj2, type, handler);
-    } else if (Browser.touch && type === "dblclick") {
+    if (!Browser.touchNative && Browser.pointer && type2.indexOf("touch") === 0) {
+      removePointerListener(obj2, type2, handler);
+    } else if (Browser.touch && type2 === "dblclick") {
       removeDoubleTapListener(obj2, handler);
     } else if ("removeEventListener" in obj2) {
-      obj2.removeEventListener(mouseSubst[type] || type, handler, false);
+      obj2.removeEventListener(mouseSubst[type2] || type2, handler, false);
     } else {
-      obj2.detachEvent("on" + type, handler);
+      obj2.detachEvent("on" + type2, handler);
     }
     obj2[eventsKey][id] = null;
   }
@@ -3530,15 +3533,15 @@
         this._resetView(this.getCenter(), this.getZoom());
       }
     },
-    _findEventTargets: function(e, type) {
-      var targets = [], target, isHover = type === "mouseout" || type === "mouseover", src = e.target || e.srcElement, dragging = false;
+    _findEventTargets: function(e, type2) {
+      var targets = [], target, isHover = type2 === "mouseout" || type2 === "mouseover", src = e.target || e.srcElement, dragging = false;
       while (src) {
         target = this._targets[stamp(src)];
-        if (target && (type === "click" || type === "preclick") && this._draggableMoved(target)) {
+        if (target && (type2 === "click" || type2 === "preclick") && this._draggableMoved(target)) {
           dragging = true;
           break;
         }
-        if (target && target.listens(type, true)) {
+        if (target && target.listens(type2, true)) {
           if (isHover && !isExternalTarget(src, e)) {
             break;
           }
@@ -3552,7 +3555,7 @@
         }
         src = src.parentNode;
       }
-      if (!targets.length && !dragging && !isHover && this.listens(type, true)) {
+      if (!targets.length && !dragging && !isHover && this.listens(type2, true)) {
         targets = [this];
       }
       return targets;
@@ -3570,24 +3573,24 @@
       if (!this._loaded || el["_leaflet_disable_events"] || e.type === "click" && this._isClickDisabled(el)) {
         return;
       }
-      var type = e.type;
-      if (type === "mousedown") {
+      var type2 = e.type;
+      if (type2 === "mousedown") {
         preventOutline(el);
       }
-      this._fireDOMEvent(e, type);
+      this._fireDOMEvent(e, type2);
     },
     _mouseEvents: ["click", "dblclick", "mouseover", "mouseout", "contextmenu"],
-    _fireDOMEvent: function(e, type, canvasTargets) {
+    _fireDOMEvent: function(e, type2, canvasTargets) {
       if (e.type === "click") {
         var synth = extend({}, e);
         synth.type = "preclick";
         this._fireDOMEvent(synth, synth.type, canvasTargets);
       }
-      var targets = this._findEventTargets(e, type);
+      var targets = this._findEventTargets(e, type2);
       if (canvasTargets) {
         var filtered = [];
         for (var i = 0; i < canvasTargets.length; i++) {
-          if (canvasTargets[i].listens(type, true)) {
+          if (canvasTargets[i].listens(type2, true)) {
             filtered.push(canvasTargets[i]);
           }
         }
@@ -3596,7 +3599,7 @@
       if (!targets.length) {
         return;
       }
-      if (type === "contextmenu") {
+      if (type2 === "contextmenu") {
         preventDefault(e);
       }
       var target = targets[0];
@@ -3610,8 +3613,8 @@
         data.latlng = isMarker ? target.getLatLng() : this.layerPointToLatLng(data.layerPoint);
       }
       for (i = 0; i < targets.length; i++) {
-        targets[i].fire(type, data, true);
-        if (data.originalEvent._stopped || targets[i].options.bubblingMouseEvents === false && indexOf(this._mouseEvents, type) !== -1) {
+        targets[i].fire(type2, data, true);
+        if (data.originalEvent._stopped || targets[i].options.bubblingMouseEvents === false && indexOf(this._mouseEvents, type2) !== -1) {
           return;
         }
       }
@@ -4121,9 +4124,9 @@
         this._update();
       }
       var obj2 = this._getLayer(stamp(e.target));
-      var type = obj2.overlay ? e.type === "add" ? "overlayadd" : "overlayremove" : e.type === "add" ? "baselayerchange" : null;
-      if (type) {
-        this._map.fire(type, obj2);
+      var type2 = obj2.overlay ? e.type === "add" ? "overlayadd" : "overlayremove" : e.type === "add" ? "baselayerchange" : null;
+      if (type2) {
+        this._map.fire(type2, obj2);
       }
     },
     // IE7 bugs out if you create a radio dynamically, so you have to do it this hacky way (see https://stackoverflow.com/a/119079)
@@ -6598,11 +6601,11 @@
     // Coordinates values are rounded with [`formatNum`](#util-formatnum) function with given `precision`.
     // Returns a [`GeoJSON`](https://en.wikipedia.org/wiki/GeoJSON) representation of the layer group (as a GeoJSON `FeatureCollection`, `GeometryCollection`, or `MultiPoint`).
     toGeoJSON: function(precision) {
-      var type = this.feature && this.feature.geometry && this.feature.geometry.type;
-      if (type === "MultiPoint") {
+      var type2 = this.feature && this.feature.geometry && this.feature.geometry.type;
+      if (type2 === "MultiPoint") {
         return this.toMultiPoint(precision);
       }
-      var isGeometryCollection = type === "GeometryCollection", jsons = [];
+      var isGeometryCollection = type2 === "GeometryCollection", jsons = [];
       this.eachLayer(function(layer) {
         if (layer.toGeoJSON) {
           var json = layer.toGeoJSON(precision);
@@ -9090,8 +9093,8 @@
         this._mouseHoverThrottled = false;
       }, this), 32);
     },
-    _fireEvent: function(layers2, e, type) {
-      this._map._fireDOMEvent(e, type || e.type, layers2);
+    _fireEvent: function(layers2, e, type2) {
+      this._map._fireDOMEvent(e, type2 || e.type, layers2);
     },
     _bringToFront: function(layer) {
       var order = layer._order;
@@ -9935,8 +9938,8 @@
     _isTapValid: function() {
       return this._newPos.distanceTo(this._startPos) <= this._map.options.tapTolerance;
     },
-    _simulateEvent: function(type, e) {
-      var simulatedEvent = new MouseEvent(type, {
+    _simulateEvent: function(type2, e) {
+      var simulatedEvent = new MouseEvent(type2, {
         bubbles: true,
         cancelable: true,
         view: window,
@@ -10260,7 +10263,7 @@
     if (f === "gf") return e.gf === "options" || e.gf === "100";
     return e.kind === f;
   }
-  function openAgenda(filter = "all") {
+  function agendaBlocks(filter) {
     const now = today();
     const list2 = events().filter((e) => matches(e, filter));
     const start2 = now.getMonth();
@@ -10279,13 +10282,17 @@
         ${season.length ? `<p class="hint agenda-season">Toute la saison : ${season.map((e) => `<button class="linklike" data-event="${esc(e.id)}">${esc(e.name)}</button>`).join(", ")}</p>` : ""}
       </section>`);
     }
+    return `
+    <div class="chips agenda-chips">${FILTERS.map(([v, l]) => `<button class="chip" data-afilter="${esc(v)}" aria-pressed="${v === filter}">${esc(l)}</button>`).join("")}</div>
+    ${blocks.join("") || `<p class="empty">${filter === "wish" ? "Aucune envie not\xE9e : touchez \xAB J'ai envie d'y aller \xBB sur un \xE9v\xE9nement." : "Aucun \xE9v\xE9nement ne correspond."}</p>`}`;
+  }
+  function openAgenda(filter = "all") {
     openSheet(
       `
     <span class="kicker">Agenda de New York</span>
     <h2 id="sheet-title">Les rendez-vous de l'ann\xE9e</h2>
     <p class="hint">Festivals, f\xEAtes de rue et traditions insolites qui reviennent chaque ann\xE9e. Quand la date n'est pas encore annonc\xE9e, c'est la derni\xE8re \xE9dition qui est indiqu\xE9e.</p>
-    <div class="chips agenda-chips">${FILTERS.map(([v, l]) => `<button class="chip" data-afilter="${esc(v)}" aria-pressed="${v === filter}">${esc(l)}</button>`).join("")}</div>
-    ${blocks.join("") || `<p class="empty">${filter === "wish" ? "Aucune envie not\xE9e : touchez \xAB J'ai envie d'y aller \xBB sur un \xE9v\xE9nement." : "Aucun \xE9v\xE9nement ne correspond."}</p>`}`,
+    ${agendaBlocks(filter)}`,
       (ev) => {
         const f = ev.target.closest("[data-afilter]");
         if (f) return openAgenda(f.dataset.afilter);
@@ -10293,6 +10300,25 @@
         if (o) return openEvent(o.dataset.event, () => openAgenda(filter));
       }
     );
+  }
+  var pageFilter = "all";
+  function renderAgendaPage() {
+    return `
+    <h2 class="section-title">Agenda</h2>
+    <p class="lede">Festivals, f\xEAtes de rue et traditions qui reviennent chaque ann\xE9e, mois par mois. Quand la date n'est pas encore annonc\xE9e, c'est la derni\xE8re \xE9dition qui est indiqu\xE9e.</p>
+    <div id="agenda-page">${agendaBlocks(pageFilter)}</div>`;
+  }
+  function bindAgendaPage(root) {
+    root.querySelector("#agenda-page").onclick = (ev) => {
+      const f = ev.target.closest("[data-afilter]");
+      if (f) {
+        pageFilter = f.dataset.afilter;
+        root.querySelector("#agenda-page").innerHTML = agendaBlocks(pageFilter);
+        return;
+      }
+      const o = ev.target.closest("[data-event]");
+      if (o) return openEvent(o.dataset.event);
+    };
   }
   function row(e, m, year, now) {
     const d = (e.dates || []).find((x) => {
@@ -10413,7 +10439,7 @@
   function timeNeeded(p) {
     const far = p.walk103 == null && ["Queens & \xCEles", "Harlem & Bronx"].includes(p.zone) && p.category === "Balades & Plages";
     if (far || p.placeType === "Plage") return "journ\xE9e";
-    if (["Mus\xE9e & galerie", "Atelier & cours", "Parc & jardin", "Spa & piscine", "Danse & musique live", "Th\xE9\xE2tre & sc\xE8ne", "Balade & itin\xE9raire"].includes(p.placeType)) return "demi";
+    if (["Mus\xE9e & galerie", "Atelier & cours", "Parc & jardin", "Spa & piscine", "Danse & musique live", "Th\xE9\xE2tre & sc\xE8ne", "Th\xE9\xE2tre immersif", "Cours de th\xE9\xE2tre & impro", "Salle de sport & piscine", "Balade & itin\xE9raire"].includes(p.placeType)) return "demi";
     return "court";
   }
   function minPrice(p) {
@@ -10425,7 +10451,7 @@
     return m <= 1 || m === 11 ? "Hiver" : m <= 4 ? "Printemps" : m <= 7 ? "\xC9t\xE9" : "Automne";
   }
   var SEASON_TYPES = {
-    Hiver: ["Mus\xE9e & galerie", "Spa & piscine", "Caf\xE9", "Librairie", "Th\xE9\xE2tre & sc\xE8ne", "Boulangerie & p\xE2tisserie", "Danse & musique live"],
+    Hiver: ["Mus\xE9e & galerie", "Spa & piscine", "Caf\xE9", "Librairie", "Th\xE9\xE2tre & sc\xE8ne", "Th\xE9\xE2tre immersif", "Boulangerie & p\xE2tisserie", "Danse & musique live"],
     Printemps: ["Parc & jardin", "Balade & itin\xE9raire", "Friperie & vintage", "March\xE9 & \xE9picerie"],
     \u00C9t\u00E9: ["Plage", "Parc & jardin", "Balade & itin\xE9raire", "Spa & piscine"],
     Automne: ["Parc & jardin", "Balade & itin\xE9raire", "Mus\xE9e & galerie", "Caf\xE9"]
@@ -11461,14 +11487,12 @@ Ce qui n'y figure pas sera perdu.`)) return;
     <details class="help__block" open>
       <summary>Les onglets, en un coup d'\u0153il</summary>
       <dl class="help__tabs">
-        <dt>Explorer</dt>
-        <dd>Toutes les adresses. Apr\xE8s une mise \xE0 jour du guide, un petit encart \xAB Quoi de neuf \xBB liste en tout premier les nouvelles adresses, les nouveaux \xE9v\xE9nements et les dates annonc\xE9es depuis votre derni\xE8re visite : touchez un nom pour l'ouvrir, puis \xAB Vu \xBB pour le fermer. En dessous, \xAB Envie de quoi ? \xBB propose des id\xE9es en 3 questions, une carte surprise, des lieux proches de 103 St et une s\xE9lection \xE0 partager avec des amis de passage. Puis la citation du jour, les \xE9v\xE9nements qui arrivent bient\xF4t et les adresses de saison. Sous la recherche, trois boutons s'activent d'un geste : \xAB \u2602 Plan pluie \xBB (seulement les lieux \xE0 l'abri), \xAB Ouvert maintenant \xBB (\xE0 l'heure de New York, seulement pour les lieux dont les horaires sont pr\xE9cis) et \xAB Gratuit \xBB. Les autres filtres (sans gluten, cuisine, quartier, cin\xE9ma, rencontres, escapades d'un jour\u2026) et la vue Carte se combinent avec eux.</dd>
-        <dt>Th\xE9\xE2tre</dt>
-        <dd>Loteries, places \xAB rush \xBB et cours : la routine pour voir Broadway sans payer le prix fort.</dd>
-        <dt>Balades</dt>
-        <dd>Des balades \xE0 th\xE8me de 30 min, 1 h ou 2 h, avec carte num\xE9rot\xE9e, \xE9tapes dans l'ordre et lien d'itin\xE9raire.</dd>
-        <dt>Vie Locale</dt>
-        <dd>Le quotidien autour de 103 St et les \xE9piceries du monde entier.</dd>
+        <dt>Accueil</dt>
+        <dd>Apr\xE8s une mise \xE0 jour, un encart \xAB Quoi de neuf \xBB liste d'abord les nouveaut\xE9s depuis votre derni\xE8re visite (touchez \xAB Vu \xBB pour le fermer). Puis la citation du jour et toutes les rubriques en grille, rang\xE9es en quatre familles : Sortir, D\xE9couvrir, Vivre ici, Prendre soin de moi. Touchez une case pour ouvrir la rubrique ; en haut de chaque rubrique, une rang\xE9e de boutons permet de passer directement \xE0 une autre. En bas de l'accueil, \xAB Envie de quoi ? \xBB propose des id\xE9es en 3 questions, une carte surprise et des lieux proches de 103 St.</dd>
+        <dt>Chercher</dt>
+        <dd>Une seule recherche pour tout : adresses, rubriques, balades, \xE9v\xE9nements, f\xEAtes. Sous la recherche, trois boutons s'activent d'un geste : \xAB \u2602 Plan pluie \xBB (seulement les lieux \xE0 l'abri), \xAB Ouvert maintenant \xBB (\xE0 l'heure de New York, seulement pour les lieux dont les horaires sont pr\xE9cis) et \xAB Gratuit \xBB. Les autres filtres (sans gluten, cuisine, quartier, type de lieu\u2026) et la vue Carte se combinent avec eux.</dd>
+        <dt>Agenda</dt>
+        <dd>Tous les \xE9v\xE9nements de l'ann\xE9e, mois par mois, avec des filtres (mes envies, gratuit, options sans gluten, type d'\xE9v\xE9nement).</dd>
         <dt>Yoga</dt>
         <dd>Des cha\xEEnes et s\xE9ances class\xE9es par style (somatique, doux, yin, vinyasa, visage, \xE0 la maison). Vous pouvez ajouter vos propres vid\xE9os.</dd>
         <dt>Mon Carnet</dt>
@@ -11622,16 +11646,16 @@ Ce qui n'y figure pas sera perdu.`)) return;
     bar.setAttribute("role", "status");
     const text = document.createElement("span");
     text.textContent = "Nouvelle version pr\xEAte.";
-    const go = document.createElement("button");
-    go.className = "btn btn--primary btn--small";
-    go.textContent = "Afficher";
-    go.onclick = () => location.reload();
+    const go2 = document.createElement("button");
+    go2.className = "btn btn--primary btn--small";
+    go2.textContent = "Afficher";
+    go2.onclick = () => location.reload();
     const later = document.createElement("button");
     later.className = "update-banner__close";
     later.setAttribute("aria-label", "Plus tard");
     later.textContent = "\xD7";
     later.onclick = () => bar.remove();
-    bar.append(text, go, later);
+    bar.append(text, go2, later);
     document.body.append(bar);
   }
   function setupUpdates() {
@@ -11725,76 +11749,281 @@ Ce qui n'y figure pas sera perdu.`)) return;
     box.querySelectorAll("[data-event]").forEach((b) => b.onclick = () => openEvent2(b.dataset.event));
   }
 
-  // js/app.js
-  var TABS = {
-    explorer: {
-      title: "Explorer",
-      lede: "Toutes les adresses, \xE0 combiner selon l'envie du moment.",
-      boost: true,
-      envies: true,
-      groups: ["gf", "cuisine", "placeType", "walk", "zone", "category", "season", "status"],
-      match: () => true
+  // js/rubriques.js
+  var has = (p, t) => (p.tags || []).includes(t);
+  var type = (p, ...list2) => list2.includes(p.placeType);
+  var cat = (p, ...list2) => list2.includes(p.category);
+  var FOOD = ["gf", "cuisine", "placeType", "zone", "walk", "season", "status"];
+  var PLACES = ["placeType", "zone", "season", "status"];
+  var FAMILIES = [
+    { id: "sortir", title: "Sortir", color: "hibiscus" },
+    { id: "decouvrir", title: "D\xE9couvrir", color: "jade" },
+    { id: "vivre", title: "Vivre ici", color: "marigold" },
+    { id: "soin", title: "Prendre soin de moi", color: "indigo" }
+  ];
+  var RUBRIQUES = [
+    {
+      id: "bons-plans",
+      fam: "sortir",
+      title: "Bons plans new-yorkais",
+      lede: "Ce que font les gens d'ici : gospel, stand-up, Central Park mode d'emploi, institutions et petits secrets.",
+      groups: PLACES,
+      match: (p) => has(p, "Bon plan new-yorkais") || cat(p, "Comme une New-Yorkaise")
     },
-    theatre: {
-      title: "Th\xE9\xE2tre",
-      lede: "Loteries, rush et cours en anglais. La routine qui marche : cocher les loteries le matin avec un caf\xE9, tenter TKTS au Lincoln Center l'apr\xE8s-midi.",
+    {
+      id: "manger",
+      fam: "sortir",
+      title: "Manger & boire",
+      lede: "Restaurants, caf\xE9s, boulangeries, brunchs : on filtre par cuisine, sans gluten ou quartier.",
+      groups: FOOD,
+      match: (p) => cat(p, "Restaurants & Caf\xE9s")
+    },
+    {
+      id: "soir",
+      fam: "sortir",
+      title: "Sortir le soir",
+      lede: "Bars musicaux, salsa, jazz, stand-up et sc\xE8nes ouvertes.",
+      groups: ["placeType", "zone", "status"],
+      match: (p) => cat(p, "Danse & Musique") || type(p, "Bar musical", "Bar \xE0 cocktails", "Bar", "Bar \xE0 vin", "Stand-up & com\xE9die", "Sc\xE8ne ouverte & r\xE9cits")
+    },
+    {
+      id: "spectacles",
+      fam: "sortir",
+      title: "Spectacles",
+      lede: "Loteries, places \xAB rush \xBB et cours : la routine qui marche, cocher les loteries le matin avec un caf\xE9, tenter TKTS l'apr\xE8s-midi.",
+      groups: ["placeType", "zone", "status"],
+      match: (p) => cat(p, "Th\xE9\xE2tre & Spectacles") || (p.tags || []).some((t) => /th[ée]âtre|opéra/i.test(t))
+    },
+    {
+      id: "cinema",
+      fam: "sortir",
+      title: "Cin\xE9ma",
+      lede: "Salles de quartier, classiques en 35 mm, festivals et d\xEEner pendant le film.",
       groups: ["zone", "status"],
-      match: (p) => p.category === "Th\xE9\xE2tre & Spectacles" || (p.tags || []).some((t) => /th[ée]âtre/i.test(t))
+      match: (p) => cat(p, "Cin\xE9ma")
     },
-    balades: {
+    {
+      id: "sport",
+      fam: "sortir",
+      title: "Sport \xE0 l'am\xE9ricaine",
+      lede: "Voir un match comme une New-Yorkaise : basket, baseball et les bons plans pour payer moins cher.",
+      groups: ["placeType", "zone", "season", "status"],
+      match: (p) => cat(p, "Sport")
+    },
+    {
+      id: "musees",
+      fam: "decouvrir",
+      title: "Mus\xE9es & art",
+      lede: "Mus\xE9es, galeries et la carte IDNYC qui en ouvre une trentaine gratuitement.",
+      groups: PLACES,
+      match: (p) => cat(p, "Mus\xE9es & Art")
+    },
+    {
+      id: "balades",
+      fam: "decouvrir",
       title: "Balades",
       lede: "\xC0 pied, \xE0 v\xE9lo, en ferry ou en train : New York sans voiture.",
       walks: true,
       groups: ["zone", "placeType", "season", "status"],
-      match: (p) => p.category === "Balades & Plages"
+      match: (p) => cat(p, "Balades & Plages")
     },
-    local: {
-      title: "Vie Locale",
-      lede: "Le quotidien autour de 103 St et les courses du monde entier.",
-      groups: ["gf", "cuisine", "placeType", "walk", "category", "season", "status"],
-      match: (p) => p.zone === "East Harlem & UES (103 St)" || p.category === "Courses & Monde"
+    {
+      id: "parcs",
+      fam: "decouvrir",
+      title: "Parcs & plages",
+      lede: "Central Park par zones, pique-niques, jardins et plages en m\xE9tro.",
+      groups: PLACES,
+      match: (p) => type(p, "Parc & jardin", "Plage", "Central Park", "Pique-nique", "Activit\xE9 en plein air")
     },
-    yoga: { title: "Yoga" },
-    carnet: { title: "Mon Carnet" }
-  };
-  var filters = Object.fromEntries(Object.keys(TABS).map((k) => [k, initialFilters()]));
-  var current = "explorer";
+    {
+      id: "escapades",
+      fam: "decouvrir",
+      title: "Escapades d'un jour",
+      lede: "Un train le matin, la vall\xE9e de l'Hudson ou l'art en pleine nature, retour le soir.",
+      groups: ["season", "status"],
+      match: (p) => cat(p, "Escapades d'un jour")
+    },
+    { id: "fetes", fam: "decouvrir", title: "F\xEAtes & rituels", lede: "Les f\xEAtes que vivent les Am\xE9ricains, et comment les New-Yorkais les c\xE9l\xE8brent.", rituals: true },
+    {
+      id: "quartier",
+      fam: "vivre",
+      title: "Pr\xE8s de chez moi",
+      lede: "Le quotidien autour de 103 St.",
+      groups: FOOD,
+      match: (p) => p.zone === "East Harlem & UES (103 St)"
+    },
+    {
+      id: "courses",
+      fam: "vivre",
+      title: "Courses & march\xE9s",
+      lede: "\xC9piceries du monde, march\xE9s et supermarch\xE9s.",
+      groups: ["placeType", "zone", "status"],
+      match: (p) => cat(p, "Courses & Monde") || type(p, "March\xE9 & \xE9picerie", "\xC9picerie fine", "Supermarch\xE9")
+    },
+    {
+      id: "travailler",
+      fam: "vivre",
+      title: "Travailler dehors",
+      lede: "Caf\xE9s et biblioth\xE8ques o\xF9 poser l'ordinateur : wifi, prises, calme.",
+      groups: ["placeType", "zone", "status"],
+      match: (p) => cat(p, "Travailler") || has(p, "Travailler")
+    },
+    {
+      id: "bien-etre",
+      fam: "soin",
+      title: "Bien-\xEAtre",
+      lede: "Massages, spas, bains, saunas et piscines, avec les bons plans pour payer moins cher.",
+      groups: PLACES,
+      match: (p) => cat(p, "Spas & Piscines") || type(p, "Appli bon plan")
+    },
+    {
+      id: "beaute",
+      fam: "soin",
+      title: "Beaut\xE9",
+      lede: "Manucure, coiffure, sourcils, et les applis pour payer moins : des adresses fiables et bien not\xE9es.",
+      groups: ["placeType", "zone", "status"],
+      match: (p) => cat(p, "Beaut\xE9")
+    },
+    {
+      id: "rencontres",
+      fam: "soin",
+      title: "Rencontres",
+      lede: "\xC9changes de langues, clubs de lecture, b\xE9n\xE9volat, culture francophone : se faire des amies.",
+      groups: ["placeType", "zone", "status"],
+      match: (p) => cat(p, "Rencontres") || has(p, "Rencontres")
+    },
+    {
+      id: "cours",
+      fam: "soin",
+      title: "Cours & ateliers",
+      lede: "Poterie, danse, langues, dessin.",
+      groups: PLACES,
+      match: (p) => cat(p, "Cours & Ateliers")
+    },
+    {
+      id: "shopping",
+      fam: "soin",
+      title: "Shopping",
+      lede: "Friperies, librairies, papeteries et cadeaux.",
+      groups: PLACES,
+      match: (p) => cat(p, "Librairies, Papeterie & Cadeaux") || type(p, "Friperie & vintage", "D\xE9guisements", "March\xE9 aux puces")
+    }
+  ];
+  var rubrique = (id) => RUBRIQUES.find((r) => r.id === id);
+  function renderGrid() {
+    return `
+    <section class="rubgrid" aria-labelledby="rubgrid-title">
+      <h2 class="visually-hidden" id="rubgrid-title">Rubriques</h2>
+      ${FAMILIES.map((f) => `
+        <div class="rubgrid__fam rubgrid__fam--${f.color}">
+          <h3 class="rubgrid__title">${esc(f.title)}</h3>
+          <div class="rubgrid__tiles">
+            ${RUBRIQUES.filter((r) => r.fam === f.id).map((r) => `<a class="rubtile" href="#r-${r.id}" data-rub="${r.id}">${esc(r.title)}</a>`).join("")}
+          </div>
+        </div>`).join("")}
+    </section>`;
+  }
+  function renderRubStrip(current2) {
+    return `<nav class="rubstrip" aria-label="Rubriques">
+    <a class="rubstrip__home" href="#accueil" data-rub-home>\u2190 Accueil</a>
+    ${RUBRIQUES.map((r) => `<a class="chip rubstrip__chip" href="#r-${r.id}" data-rub="${r.id}" ${r.id === current2 ? 'aria-current="page"' : ""}>${esc(r.title)}</a>`).join("")}
+  </nav>`;
+  }
+  function revealCurrent(root) {
+    const cur = root.querySelector('.rubstrip [aria-current="page"]');
+    cur?.scrollIntoView({ block: "nearest", inline: "center" });
+  }
+  var MONTHS2 = ["janvier", "f\xE9vrier", "mars", "avril", "mai", "juin", "juillet", "ao\xFBt", "septembre", "octobre", "novembre", "d\xE9cembre"];
+  function rituals() {
+    const m = (/* @__PURE__ */ new Date()).getMonth() + 1;
+    const dist = (r) => Math.min(...r.months.map((x) => (x - m + 12) % 12));
+    return [...ref.rituals || []].sort((a, b) => dist(a) - dist(b));
+  }
+  function renderRituals() {
+    const m = (/* @__PURE__ */ new Date()).getMonth() + 1;
+    return `<div class="rituals">${rituals().map((r) => `
+    <button class="ritual ${r.months.includes(m) ? "is-now" : ""}" data-ritual="${esc(r.id)}">
+      <span class="kicker">${r.months.includes(m) ? "En ce moment \xB7 " : ""}${esc(r.when)}</span>
+      <span class="ritual__name">${esc(r.name)}</span>
+      <span class="ritual__desc">${esc(r.desc)}</span>
+    </button>`).join("")}</div>`;
+  }
+  function ritualSheet(id) {
+    const r = (ref.rituals || []).find((x) => x.id === id);
+    if (!r) return "";
+    const evs = (r.events || []).map((eid) => (ref.events || []).find((e) => e.id === eid)).filter(Boolean);
+    const pls = (r.places || []).map((pid) => ref.places.find((p) => p.id === pid)).filter(Boolean);
+    return `
+    <span class="kicker">F\xEAtes & rituels \xB7 ${esc(r.when)}</span>
+    <h2 id="sheet-title">${esc(r.name)}</h2>
+    <p class="sheet__desc">${esc(r.desc)}</p>
+    ${r.tips?.length ? `<div class="fact"><div class="fact__label">Comment le vivre</div><ul class="tips">${r.tips.map((t) => `<li>${esc(t)}</li>`).join("")}</ul></div>` : ""}
+    ${evs.length ? `<div class="fact"><div class="fact__label">\xC0 l'agenda</div>${evs.map((e) => `<button class="pick" data-event="${esc(e.id)}"><span class="pick__name">${esc(e.name)}</span><span class="pick__meta">${esc(nextEdition(e).label || "")}</span></button>`).join("")}</div>` : ""}
+    ${pls.length ? `<div class="fact"><div class="fact__label">Adresses</div>${pls.map((p) => `<button class="pick" data-open="${esc(p.id)}"><span class="pick__name">${esc(p.name)}</span><span class="pick__meta">${esc(p.zone)}</span></button>`).join("")}</div>` : ""}
+    <p class="hint">Mois : ${r.months.map((x) => MONTHS2[x - 1]).join(", ")}.</p>`;
+  }
+
+  // js/app.js
+  var ALL_GROUPS = ["gf", "cuisine", "placeType", "walk", "zone", "category", "season", "status"];
+  var SEARCH = { title: "Chercher", lede: "Toutes les adresses, balades et \xE9v\xE9nements, \xE0 combiner avec les filtres.", groups: ALL_GROUPS, match: () => true };
+  var TABS = ["accueil", "chercher", "agenda", "yoga", "carnet"];
+  var OLD = { explorer: "accueil", theatre: "r-spectacles", balades: "r-balades", local: "r-quartier" };
+  var filters = {};
+  var current = "accueil";
+  var cfg = null;
   var main = document.getElementById("main");
-  function render(tab = current) {
-    current = tab;
-    document.querySelectorAll(".tabbar__item").forEach((b) => b.toggleAttribute("aria-current", b.dataset.tab === tab));
-    document.querySelectorAll(".tabbar__item[aria-current]").forEach((b) => b.setAttribute("aria-current", "page"));
-    if (tab === "yoga") {
+  var filtersOf = (route) => filters[route] ||= initialFilters();
+  var tabPlaces = (c) => allPlaces().filter(c.match);
+  function render(route = current) {
+    if (OLD[route]) route = OLD[route];
+    if (!TABS.includes(route) && !(route.startsWith("r-") && rubrique(route.slice(2)))) route = "accueil";
+    current = route;
+    const tab = route.startsWith("r-") ? "accueil" : route;
+    document.querySelectorAll(".tabbar__item").forEach((b) => {
+      if (b.dataset.tab === tab) b.setAttribute("aria-current", "page");
+      else b.removeAttribute("aria-current");
+    });
+    cfg = null;
+    if (route === "yoga") {
       main.innerHTML = renderYoga();
       bindYoga(main, () => render("yoga"));
       return;
     }
-    if (tab === "carnet") {
+    if (route === "carnet") {
       main.innerHTML = renderCarnet();
       bindCarnet(main, () => render("carnet"));
       hydrateThumbs(main);
       return;
     }
-    const cfg = TABS[tab];
+    if (route === "agenda") {
+      main.innerHTML = renderAgendaPage();
+      bindAgendaPage(main);
+      return;
+    }
+    if (route === "accueil") {
+      main.innerHTML = `${renderNews()}${renderBoost()}${renderGrid()}${renderEnvies()}`;
+      bindBoost(main);
+      bindEnvies(main, (id) => openDetail(id, onChange));
+      bindNews(main, openEvent);
+      return;
+    }
+    cfg = route === "chercher" ? SEARCH : rubrique(route.slice(2));
+    const isRub = route.startsWith("r-");
     main.innerHTML = `
-    ${cfg.envies ? renderNews() : ""}
-    ${cfg.envies ? renderEnvies() : ""}
-    ${cfg.boost ? renderBoost() : ""}
-    ${cfg.walks ? `<div id="walks-zone">${renderWalks()}</div>` : `<h2 class="section-title">${esc(cfg.title)}</h2>`}
-    <p class="lede">${esc(cfg.lede)}</p>
-    <div id="filter-zone">${renderFilters(filters[tab], cfg.groups, tabPlaces(cfg))}</div>
-    <p class="result-count" id="count" aria-live="polite"></p>
-    <div id="results"></div>`;
-    if (cfg.boost) bindBoost(main);
-    if (cfg.envies) bindEnvies(main, (id) => openDetail(id, onChange));
-    if (cfg.envies) bindNews(main, openEvent);
-    renderResults();
+    ${isRub ? renderRubStrip(cfg.id) : ""}
+    ${cfg.walks ? `<div id="walks-zone">${renderWalks()}</div>` : `<h2 class="section-title">${esc(cfg.title)}</h2><p class="lede">${esc(cfg.lede)}</p>`}
+    ${cfg.rituals ? renderRituals() : ""}
+    ${cfg.match ? `
+      <div id="filter-zone">${renderFilters(filtersOf(route), cfg.groups, tabPlaces(cfg))}</div>
+      <div id="extra"></div>
+      <p class="result-count" id="count" aria-live="polite"></p>
+      <div id="results"></div>` : ""}`;
+    if (isRub) revealCurrent(main);
+    if (cfg.match) renderResults();
   }
-  var tabPlaces = (cfg) => allPlaces().filter(cfg.match);
   function renderResults() {
-    const cfg = TABS[current];
-    if (!cfg.match) return;
-    const f = filters[current];
+    if (!cfg?.match) return;
+    const f = filtersOf(current);
     const list2 = applyFilters(tabPlaces(cfg), f);
     const count = document.getElementById("count");
     count.textContent = `${list2.length} adresse${list2.length > 1 ? "s" : ""}`;
@@ -11802,41 +12031,85 @@ Ce qui n'y figure pas sera perdu.`)) return;
       const unknown = applyFilters(tabPlaces(cfg), { ...f, openNow: false }).filter((p) => isOpenNow(p) === null).length;
       if (unknown) count.textContent += ` ouverte${list2.length > 1 ? "s" : ""} maintenant \xB7 ${unknown} autre${unknown > 1 ? "s" : ""} sans horaires pr\xE9cis, non affich\xE9e${unknown > 1 ? "s" : ""}`;
     }
+    renderExtra(f.q);
     const results = document.getElementById("results");
     if (f.view === "map") {
       results.innerHTML = `<div class="bigmap" id="bigmap"></div>`;
-      const n = renderMapView(document.getElementById("bigmap"), list2, (id) => openDetail(id, onChange));
+      renderMapView(document.getElementById("bigmap"), list2, (id) => openDetail(id, onChange));
       const off2 = list2.length - list2.filter((p) => p.pins?.length).length;
       if (off2) count.textContent += ` \xB7 ${off2} sans adresse fixe (en ligne ou lieu variable), visible${off2 > 1 ? "s" : ""} en mode Liste`;
-      return n;
+      return;
     }
     results.innerHTML = renderCards(list2);
     hydrateThumbs(results);
   }
+  var norm2 = (s) => String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+  function renderExtra(q) {
+    const box = document.getElementById("extra");
+    if (!box) return;
+    const words = norm2(q).split(/\s+/).filter(Boolean);
+    if (current !== "chercher" || !words.length) {
+      box.innerHTML = "";
+      return;
+    }
+    const hit = (txt) => words.every((w) => norm2(txt).includes(w));
+    const walks = (ref.walks || []).filter((w) => hit([w.title, w.theme, w.area, w.zone, w.desc].join(" "))).slice(0, 6);
+    const evs = (ref.events || []).filter((e) => hit([e.name, e.kind, e.zone, e.desc].join(" "))).slice(0, 6);
+    const rits = (ref.rituals || []).filter((r) => hit([r.name, r.desc].join(" "))).slice(0, 4);
+    const rubs = RUBRIQUES.filter((r) => hit(r.title));
+    const block = (title, items) => items ? `<div class="extra__block"><div class="filter-group__label">${title}</div>${items}</div>` : "";
+    box.innerHTML = block("Rubriques", rubs.map((r) => `<a class="chip" href="#r-${r.id}">${esc(r.title)}</a>`).join(" ")) + block("Balades", walks.map((w) => `<button class="pick" data-walk-open="${esc(w.id)}"><span class="pick__name">${esc(w.title)}</span><span class="pick__meta">${esc(w.area)}</span></button>`).join("")) + block("\xC9v\xE9nements", evs.map((e) => `<button class="pick" data-event="${esc(e.id)}"><span class="pick__name">${esc(e.name)}</span><span class="pick__meta">${esc(e.kind)}</span></button>`).join("")) + block("F\xEAtes & rituels", rits.map((r) => `<button class="pick" data-ritual="${esc(r.id)}"><span class="pick__name">${esc(r.name)}</span><span class="pick__meta">${esc(r.when)}</span></button>`).join(""));
+  }
   function refreshFilters() {
-    const cfg = TABS[current];
-    document.getElementById("filter-zone").innerHTML = renderFilters(filters[current], cfg.groups, tabPlaces(cfg));
+    document.getElementById("filter-zone").innerHTML = renderFilters(filtersOf(current), cfg.groups, tabPlaces(cfg));
     renderResults();
   }
   function onChange() {
     if (current === "carnet") render("carnet");
-    else renderResults();
+    else if (cfg?.match) renderResults();
   }
+  function openRitual(id) {
+    const sheet5 = document.getElementById("sheet");
+    sheet5.innerHTML = `<div class="sheet__inner"><button class="sheet__close" data-close aria-label="Fermer">\xD7</button>${ritualSheet(id)}</div>`;
+    sheet5.onclick = (e) => {
+      if (e.target === sheet5 || e.target.closest("[data-close]")) return sheet5.close();
+      const ev = e.target.closest("[data-event]");
+      if (ev) return openEvent(ev.dataset.event, () => openRitual(id));
+      const pl = e.target.closest("[data-open]");
+      if (pl) return openDetail(pl.dataset.open, onChange);
+    };
+    if (!sheet5.open) sheet5.showModal();
+  }
+  function go(route) {
+    if (location.hash.slice(1) === route) {
+      render(route);
+      window.scrollTo({ top: 0 });
+    } else location.hash = route;
+  }
+  window.addEventListener("hashchange", () => {
+    render(location.hash.slice(1) || "accueil");
+    window.scrollTo({ top: 0 });
+  });
   document.querySelector(".tabbar").addEventListener("click", (e) => {
     const b = e.target.closest("[data-tab]");
-    if (!b) return;
-    render(b.dataset.tab);
-    window.scrollTo({ top: 0 });
-    history.replaceState(null, "", "#" + b.dataset.tab);
+    if (b) go(b.dataset.tab);
   });
   main.addEventListener("click", (e) => {
     const t = e.target.closest("button");
     if (!t) return;
-    const f = filters[current];
     if (t.dataset.open) return openDetail(t.dataset.open, onChange);
+    if (t.dataset.ritual) return openRitual(t.dataset.ritual);
+    if (t.dataset.walkOpen) return openWalk(t.dataset.walkOpen, (id) => openDetail(id, onChange));
+    if (t.dataset.event && current === "chercher") return openEvent(t.dataset.event);
+    if (t.dataset.action === "add-place") return openForm(null, (id) => {
+      onChange();
+      if (id) openDetail(id, onChange);
+    });
     if (handleWalkClick(t, () => {
       document.getElementById("walks-zone").innerHTML = renderWalks();
     }, (id) => openDetail(id, onChange))) return;
+    if (!cfg?.match) return;
+    const f = filtersOf(current);
     if (t.dataset.filter) {
       f[t.dataset.filter] = t.dataset.value;
       return refreshFilters();
@@ -11858,16 +12131,11 @@ Ce qui n'y figure pas sera perdu.`)) return;
       case "reset-filters":
         Object.assign(f, initialFilters(), { open: f.open, view: f.view });
         return refreshFilters();
-      case "add-place":
-        return openForm(null, (id) => {
-          onChange();
-          if (id) openDetail(id, onChange);
-        });
     }
   });
   main.addEventListener("input", (e) => {
-    if (e.target.id === "search") {
-      filters[current].q = e.target.value;
+    if (e.target.id === "search" && cfg?.match) {
+      filtersOf(current).q = e.target.value;
       renderResults();
     }
   });
@@ -11879,8 +12147,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
       main.innerHTML = `<p class="empty">Impossible de charger le guide. V\xE9rifiez la connexion pour le premier lancement.</p>`;
       return;
     }
-    const fromHash = location.hash.slice(1);
-    render(Object.hasOwn(TABS, fromHash) ? fromHash : "explorer");
+    render(location.hash.slice(1) || "accueil");
     checkQuota();
     setupUpdates();
   })();

@@ -21,6 +21,7 @@ SHELTER_BY_TYPE = {
     "Central Park": "dehors", "Pique-nique": "dehors",
     "Spa & piscine": "mixte", "Escapade en train": "mixte",
     "Activité en plein air": "dehors",
+    "Basket de rue": "dehors", "Match de baseball": "dehors", "Bon plan cinéma": None, "Appli bon plan": None,
     "Rencontres & amitiés": None, "Carte & bon plan": None,
 }
 SHELTER_BY_ID = {
@@ -35,6 +36,7 @@ SHELTER_BY_ID = {
     "r411": "abri", "r413": "abri", "r414": "abri", "r415": "abri",
     "r416": "abri",    # Dia Beacon (musée couvert)
     "r417": "dehors",
+    "r514": "dehors",  # Shakespeare gratuit à Marcus Garvey Park
     # Fiches des autres versions (sans effet si absentes)
     "r335": "abri", "r336": "mixte", "r337": "dehors", "r338": "dehors",
 }
