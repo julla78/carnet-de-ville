@@ -16,75 +16,72 @@ const HELP = `
     <button class="sheet__close" data-close aria-label="Fermer">×</button>
     <span class="kicker">Mode d'emploi</span>
     <h2 id="help-title">Bien utiliser l'appli</h2>
-    <p class="help__lead">Cinq minutes pour tout comprendre. Touchez un titre pour l'ouvrir.</p>
+    <p class="help__lead">L'essentiel en deux minutes. Touchez un titre pour l'ouvrir.</p>
 
     <details class="help__block" open>
-      <summary>Les onglets, en un coup d'œil</summary>
-      <dl class="help__tabs">
-        <dt>Accueil</dt>
-        <dd>Après une mise à jour, un encart « Quoi de neuf » liste d'abord les nouveautés depuis votre dernière visite (touchez « Vu » pour le fermer). Puis la citation du jour et toutes les rubriques en grille, rangées en quatre familles : Sortir, Découvrir, Vivre ici, Prendre soin de moi. Touchez une case pour ouvrir la rubrique ; en haut de chaque rubrique, une rangée de boutons permet de passer directement à une autre. En bas de l'accueil, « Envie de quoi ? » propose des idées en 3 questions, une carte surprise et des lieux proches de 103 St.</dd>
-        <dt>Chercher</dt>
-        <dd>Une seule recherche pour tout : adresses, rubriques, balades, événements, fêtes. Sous la recherche, trois boutons s'activent d'un geste : « ☂ Plan pluie » (seulement les lieux à l'abri), « Ouvert maintenant » (à l'heure de New York, seulement pour les lieux dont les horaires sont précis) et « Gratuit ». Les autres filtres (sans gluten, cuisine, quartier, type de lieu…) et la vue Carte se combinent avec eux.</dd>
-        <dt>Manger &amp; boire</dt>
-        <dd>Le filtre « Brunch, café, resto, bar » montre ce que sert chaque lieu : un même endroit peut faire à la fois brunch, café et resto. Ces services s'affichent en badge sur chaque carte et dans la fiche (« On y vient pour »), et vous pouvez les corriger dans la fiche (avec « Autre… » pour le reste).</dd>
-        <dt>Agenda</dt>
-        <dd>Tous les événements de l'année, mois par mois, avec des filtres (mes envies, gratuit, options sans gluten, type d'événement).</dd>
-        <dt>Yoga</dt>
-        <dd>Des chaînes et séances classées par style (somatique, doux, yin, vinyasa, visage, à la maison). Vous pouvez ajouter vos propres vidéos.</dd>
-        <dt>Escapades</dt>
-        <dd>Rubrique « Escapades d'un à trois jours » (famille Découvrir). Le filtre « Type de lieu » trie par durée : un jour, deux jours, trois jours. Chaque fiche donne le trajet depuis 103 St, le budget, ce qu'il faut réserver et, en liste, ce qu'on fait sur place (« Au programme »).</dd>
-        <dt>Mon Carnet</dt>
-        <dd>Tout ce qui est à vous : lieux faits, notes en étoiles, appréciations, photos, adresses ajoutées, citations, envies d'événements, passeport des quartiers, et « Mes souvenirs » : chaque fois que vous touchez « J'y suis allée » sur une fiche, la date et un petit mot s'y ajoutent, mois par mois. C'est aussi là que se font les sauvegardes.</dd>
-      </dl>
+      <summary>Se repérer</summary>
+      <ul>
+        <li><strong>Accueil</strong> : la citation du jour, les cartes d'anglais, puis toutes les rubriques en grille. Touchez une case pour ouvrir une rubrique.</li>
+        <li><strong>Dans une rubrique</strong> : la rangée de boutons en haut mène aux autres rubriques ; « ← Accueil » ramène à l'accueil.</li>
+        <li><strong>Chercher</strong> : une seule recherche pour tout (adresses, balades, événements, cartes d'anglais), avec des filtres « Plan pluie », « Ouvert maintenant », « Gratuit ».</li>
+        <li><strong>Balades</strong> : départ en métro, étapes dans l'ordre, une pause sans gluten et un café sur le trajet. Quand c'est le même endroit, il n'apparaît qu'une fois.</li>
+        <li><strong>Escapades d'un à trois jours</strong> : le filtre « Type de lieu » trie par durée ; chaque fiche donne le trajet depuis 103 St, le budget, quoi réserver et la liste « Au programme ».</li>
+        <li><strong>Agenda</strong> : les événements de l'année, mois par mois.</li>
+        <li><strong>Amis de passage</strong> : rubrique « Dix jours à New York » › « Envoyer le guide ». Ils reçoivent un lien vers une page en français et en anglais (adresses, horaires, réservations, cartes), sans rien à installer.</li>
+        <li><strong>Yoga</strong> : des séances classées par style.</li>
+        <li><strong>Mon Carnet</strong> : vos lieux faits, notes, photos, souvenirs et la sauvegarde.</li>
+      </ul>
+    </details>
+
+    <details class="help__block">
+      <summary>Fiches : ouvrir, fermer, corriger</summary>
+      <ul>
+        <li>Touchez un lieu pour ouvrir sa fiche.</li>
+        <li>Pour la fermer : la croix ✕ en haut à droite (toujours visible), le bouton « Fermer » tout en bas, ou un toucher sur le fond gris.</li>
+        <li>« J'y suis allée » ajoute la date et un petit mot dans Mes souvenirs.</li>
+        <li>« Corriger une info » (en bas de la fiche) : tout se modifie, et « Revenir aux infos d'origine » annule.</li>
+        <li>Ajouter une adresse : Mon Carnet › « + Ajouter une adresse ».</li>
+      </ul>
+    </details>
+
+    <details class="help__block">
+      <summary>Cartes d'anglais</summary>
+      <ul>
+        <li>Touchez la carte pour la retourner : recto, l'expression en contexte ; verso, l'explication. On peut la retourner autant de fois qu'on veut.</li>
+        <li>Une fois retournée, choisissez « Facile » ou « Difficile ».</li>
+        <li>Facile : la carte revient de plus en plus tard (1, 3, 7, 16 puis 35 jours). Difficile : elle revient demain.</li>
+        <li>Chaque jour, l'accueil propose les cartes à revoir et 5 nouvelles. « 5 nouvelles cartes de plus » pour continuer.</li>
+        <li>Rubrique Anglais : toutes les cartes, avec filtres par niveau, type et thème.</li>
+      </ul>
     </details>
 
     <details class="help__block help__block--key">
-      <summary>Sauvegarder mon carnet : pourquoi et comment</summary>
-      <p><strong>Pourquoi ?</strong> Votre carnet (notes, photos, adresses ajoutées…) est enregistré <em>uniquement dans ce téléphone</em>, dans la mémoire de l'appli. Il n'existe nulle part ailleurs. Il disparaît si :</p>
+      <summary>Sauvegarder mon carnet (une fois par mois)</summary>
       <ul>
-        <li>vous changez de téléphone ou le réinitialisez ;</li>
-        <li>vous supprimez l'icône de l'écran d'accueil ;</li>
-        <li>vous effacez l'historique et les données de Safari (Réglages › Safari › Effacer historique et données) ;</li>
-        <li>vous utilisez la page dans Safari sans l'installer et ne l'ouvrez pas pendant plusieurs jours : Safari peut alors faire le ménage tout seul.</li>
+        <li>Votre carnet est enregistré seulement dans ce téléphone. Il est perdu si vous changez de téléphone, supprimez l'icône ou effacez les données de Safari.</li>
+        <li>Pour le garder : Mon Carnet › « Exporter ma sauvegarde » › « Enregistrer dans Fichiers » › iCloud Drive.</li>
+        <li>Pour le retrouver : Mon Carnet › « Importer une sauvegarde » (cela remplace le carnet actuel).</li>
       </ul>
-      <p>La sauvegarde est une copie de votre carnet dans un fichier que vous rangez où vous voulez. Avec elle, rien n'est perdu.</p>
-      <p><strong>Comment ?</strong></p>
-      <ol>
-        <li>Onglet Mon Carnet, rubrique « Sauvegarde », touchez « Exporter ma sauvegarde ».</li>
-        <li>Dans la fenêtre de partage, choisissez « Enregistrer dans Fichiers », puis iCloud Drive (le fichier sera aussi à l'abri sur vos autres appareils).</li>
-        <li>C'est fait. Le fichier s'appelle « i-love-ny-sauvegarde-date.json ».</li>
-      </ol>
-      <p><strong>Quand ?</strong> Une fois par mois, et toujours avant de changer de téléphone ou de faire du ménage dans Safari. Après une grosse séance de notes ou de photos, ça vaut aussi le coup.</p>
-      <p><strong>Restaurer :</strong> Mon Carnet › « Importer une sauvegarde », puis choisissez le fichier. Attention : l'import <em>remplace</em> le carnet actuel par celui du fichier.</p>
       <p class="hint" data-help="last-backup"></p>
       <div class="btn-row"><button class="btn btn--primary btn--small" data-help="export">Exporter ma sauvegarde maintenant</button></div>
-      <p class="hint">Un fichier de sauvegarde contient vos notes et photos : gardez-le pour vous. N'importez que vos propres sauvegardes.</p>
     </details>
 
     <details class="help__block">
-      <summary>Corriger une fiche, ajouter une adresse</summary>
-      <p><strong>Toutes les fiches se corrigent</strong>, y compris celles fournies avec l'appli : ouvrez la fiche, puis « Corriger une info » tout en bas. Nom, ce qu'on y trouve, quartier, type, cuisine, budget, brunch / café / resto / bar, sans gluten, horaires, adresse, site, appréciation : tout est modifiable.</p>
-      <p>Vos corrections restent sur ce téléphone et passent devant les infos d'origine sans les effacer. Le bouton « Revenir aux infos d'origine » annule toutes vos corrections de la fiche. Elles sont incluses dans la sauvegarde.</p>
-      <p><strong>Option « Autre… »</strong> : dans chaque liste de choix (quartier, catégorie, type de lieu, cuisine, budget, sans gluten), « Autre… » ouvre un champ libre si rien ne correspond. Pour la saison, le champ « Autre période » accepte par exemple « Fêtes de fin d'année ».</p>
-      <p><strong>Ajouter une adresse :</strong> Mon Carnet › « + Ajouter une adresse ». Elle apparaît ensuite dans tous les onglets, avec le badge « Ajoutée par moi ».</p>
+      <summary>Installer l'appli</summary>
+      <p data-help="installed" hidden><strong>C'est déjà fait :</strong> ouvrez-la toujours depuis l'icône de l'écran d'accueil.</p>
+      <ul>
+        <li>Dans Safari : bouton Partager (carré avec une flèche) › « Sur l'écran d'accueil » › « Ajouter ».</li>
+        <li>L'appli marche alors sans réseau, dans le métro aussi.</li>
+        <li>L'icône et la page Safari ont chacune leur carnet : utilisez toujours l'icône.</li>
+      </ul>
     </details>
 
     <details class="help__block">
-      <summary>Installer l'appli sur l'écran d'accueil</summary>
-      <p data-help="installed" hidden><strong>C'est déjà fait :</strong> vous utilisez l'appli installée. Ouvrez-la toujours depuis cette icône.</p>
-      <ol>
-        <li>Ouvrez l'adresse de l'appli dans <strong>Safari</strong>.</li>
-        <li>Touchez le bouton Partager (le carré avec une flèche vers le haut).</li>
-        <li>Choisissez « Sur l'écran d'accueil », puis « Ajouter ».</li>
-      </ol>
-      <p>Pourquoi l'installer : l'appli s'ouvre en plein écran, fonctionne sans réseau (dans le métro aussi), et le carnet échappe au ménage automatique que Safari fait sur les sites peu visités. La sauvegarde reste utile : elle seule protège d'un changement de téléphone.</p>
-      <p class="hint">Bon à savoir : l'appli installée et la page ouverte dans Safari ont chacune leur propre carnet. Utilisez toujours l'icône de l'écran d'accueil. Si vous aviez commencé dans Safari, exportez la sauvegarde depuis Safari puis importez-la dans l'appli.</p>
-    </details>
-
-    <details class="help__block">
-      <summary>Les mises à jour</summary>
-      <p>Rien à faire : quand le téléphone a du réseau, l'appli vérifie toute seule s'il existe une nouvelle version et la télécharge. Un bandeau « Nouvelle version prête » s'affiche alors en bas de l'écran : touchez « Afficher » pour en profiter tout de suite.</p>
-      <p>Les mises à jour ne touchent jamais à votre carnet : vos notes, photos et corrections restent en place. Inutile de réinstaller l'appli.</p>
+      <summary>Mises à jour</summary>
+      <ul>
+        <li>Rien à faire : quand le bandeau « Nouvelle version prête » apparaît, touchez « Afficher ».</li>
+        <li>Les mises à jour ne touchent jamais au carnet.</li>
+      </ul>
       <p class="hint">Version installée : <span data-help="version">…</span></p>
       <div class="btn-row"><button class="btn btn--ghost btn--small" data-help="check">Vérifier maintenant</button></div>
     </details>
@@ -92,13 +89,12 @@ const HELP = `
     <details class="help__block">
       <summary>Confidentialité</summary>
       <ul>
-        <li>Pas de compte, pas de mot de passe, pas de publicité, aucun outil de mesure d'audience. Comme tout hébergeur, GitHub (qui héberge l'appli) voit passer l'adresse internet du téléphone quand l'appli se charge.</li>
-        <li>Votre carnet ne quitte jamais le téléphone, sauf quand vous exportez vous-même une sauvegarde ou partagez une adresse.</li>
-        <li>Le guide (adresses, balades, citations) est le même pour tout le monde et ne contient aucune information personnelle. Il n'est pas référencé par les moteurs de recherche.</li>
-        <li>Les cartes viennent d'Esri ou d'OpenStreetMap : pour afficher un quartier, le téléphone leur demande les images de ce quartier, comme n'importe quelle appli de cartes. Les liens Google Maps, YouTube ou sites de lieux ouvrent ces services, qui ont leurs propres règles.</li>
-        <li>Quelqu'un qui a votre téléphone déverrouillé peut lire le carnet : le code de verrouillage du téléphone le protège.</li>
+        <li>Pas de compte, pas de publicité, aucune mesure d'audience.</li>
+        <li>Le carnet ne quitte jamais le téléphone, sauf si vous exportez une sauvegarde ou partagez une adresse.</li>
+        <li>La position (« Autour de moi ») est calculée sur le téléphone et n'est envoyée nulle part.</li>
       </ul>
     </details>
+    <button class="btn btn--ghost sheet__bottom-close" data-close>Fermer</button>
   </div>`;
 
 let dialog;

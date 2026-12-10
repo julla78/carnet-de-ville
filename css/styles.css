@@ -624,3 +624,30 @@ body::before{height:calc(6px + var(--safe-top));border-radius:0 0 12px 12px}
 .visit-season>li>span{display:block;font-weight:600}
 .visit-borough{font:700 .8rem/1.2 var(--sans);text-transform:uppercase;letter-spacing:.04em;color:#0B5C8C;margin:18px 0 8px}
 .visit-list{display:grid;gap:6px}
+
+/* ---------- Cartes à retourner (anglais, v2.16) : recto et verso empilés, un toucher retourne ---------- */
+.flip{perspective:1200px;cursor:pointer;margin:8px 0 10px;-webkit-tap-highlight-color:transparent;border-radius:var(--radius)}
+.flip:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.flip__inner{display:grid;transition:transform .5s cubic-bezier(.2,.7,.2,1);transform-style:preserve-3d;-webkit-transform-style:preserve-3d}
+.flip.is-flipped .flip__inner{transform:rotateY(180deg)}
+.flip__face{grid-area:1/1;background:var(--surface);border:2px solid var(--ink);border-radius:var(--radius);padding:16px 18px;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.flip__face--back{transform:rotateY(180deg);background:#FFFBEA}
+.flip__face .kicker{margin:0 0 4px}
+.flip__face{display:flex;flex-direction:column}
+.flip__cue{margin:auto 0 0;padding-top:10px;font:600 .82rem/1.3 var(--sans);color:var(--jade);text-align:right}
+.flip-actions{display:none;gap:10px;margin:0 0 6px}.flip-actions .btn{flex:1}
+.has-flipped>.flip-actions{display:flex}
+.has-flipped>.flip-hint{display:none}
+.en-day{padding:14px 16px}
+.en-day .linkish{margin-top:2px}
+@media (prefers-reduced-motion: reduce){.flip__inner{transition:none}}
+
+/* ---------- Feuilles (fiches, balades, événements, mode d'emploi) : la croix reste toujours visible ---------- */
+.sheet{overflow:hidden;max-height:92vh;max-height:92dvh}
+.sheet__inner{max-height:calc(92vh - 10px);max-height:calc(92dvh - 10px);overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
+.sheet .sheet__close{position:absolute;top:12px;right:12px;float:none;z-index:30;box-shadow:0 2px 8px rgba(0,0,0,.18)}
+.sheet__bottom-close{display:block;width:100%;margin:22px 0 0}
+html:has(dialog[open]){overflow:hidden}
+/* Listes d'idées (« ; » dans les textes) : une puce par idée */
+.bullets{margin:2px 0 0;padding-left:1.15em}.bullets li{margin:3px 0;line-height:1.45}
+.bullets li::marker{color:var(--hibiscus)}

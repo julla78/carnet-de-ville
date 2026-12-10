@@ -3,7 +3,7 @@
    tracé sur la carte, pause sans gluten et lien d'itinéraire piéton.
    ========================================================================== */
 import { ref, findPlace } from "./data.js";
-import { esc } from "./util.js";
+import { esc, bullets } from "./util.js";
 import { walkMap } from "./map.js";
 import { zoneAt } from "./zones.js";
 
@@ -39,7 +39,7 @@ export function renderWalks() {
             <span class="walk-card__body">
               <span class="kicker">${esc(w.theme)} · ${esc(w.area)}</span>
               <span class="walk-card__title">${esc(w.title)}</span>
-              <span class="walk-card__meta">${w.stops.length} étapes · ≈ ${w.walkMinutes} min de marche${w.cafe ? " · café" : ""}${w.gf ? " · pause GF" : ""}${w.safety && w.safety.level === "jour" ? " · sûre de jour mais moins le soir" : ""}</span>
+              <span class="walk-card__meta">${w.stops.length} étapes · ≈ ${w.walkMinutes} min de marche${w.gf && w.cafe && walkPauses(w).cafeIsGf ? " · café sans gluten" : `${w.cafe ? " · café" : ""}${w.gf ? " · pause GF" : ""}`}${w.safety && w.safety.level === "jour" ? " · sûre de jour mais moins le soir" : ""}</span>
               ${w.desc ? `<span class="walk-card__desc">${esc(w.desc)}</span>` : ""}
             </span>
           </button>`).join("") || `<p class="empty">Aucune balade pour cette combinaison.</p>`}
@@ -55,10 +55,28 @@ function directionsUrl(w) {
   return `https://www.google.com/maps/dir/?${q}`;
 }
 
+/* ---------- Pauses : jamais deux fois le même lieu ----------
+   Le café en route, la pause sans gluten et les étapes peuvent désigner le
+   même endroit (ex. Bub's Bakery, The Townhouse Cafe) : on ne l'affiche qu'une fois. */
+const norm = (s) => String(s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/\(.*?\)/g, "").replace(/[^a-z0-9]/g, "");
+const sameName = (a, b) => { const x = norm(a), y = norm(b); return !!x && !!y && (x === y || (Math.min(x.length, y.length) >= 6 && (x.startsWith(y) || y.startsWith(x)))); };
+
+/** Ce qui fait doublon dans une balade : étape = pause GF, étape = café, café = pause GF. */
+export function walkPauses(w) {
+  const gf = w.gf ? findPlace(w.gf) : null;
+  const c = w.cafe || null;
+  const isStop = (id, name) => w.stops.findIndex((s) => (id && s.place === id) || sameName(s.name, name));
+  const gfStop = gf ? isStop(gf.id, gf.name) : -1;
+  const cafeIsGf = !!(gf && c && (c.place === gf.id || sameName(c.name, gf.name)));
+  const cafeStop = c && !cafeIsGf ? isStop(c.place, c.name) : -1;
+  return { gf, gfStop, cafeIsGf, cafeStop };
+}
+
 /** Le café bien noté sur le trajet : une fiche du guide, ou un café relevé sur Google Maps. */
 function cafeBlock(w) {
   const c = w.cafe;
-  if (!c) return "";
+  const d = walkPauses(w);
+  if (!c || d.cafeIsGf || d.cafeStop >= 0) return "";
   const p = c.place ? findPlace(c.place) : null;
   const name = p ? `<button class="stop__name stop__name--link" data-open="${esc(p.id)}">${esc(c.name)}</button>` : `<span class="stop__name">${esc(c.name)}</span>`;
   const line = [c.address, c.rating].filter(Boolean).join(" · ");
@@ -68,15 +86,18 @@ function cafeBlock(w) {
 export function openWalk(id, openPlace) {
   const w = ref.walks.find((x) => x.id === id);
   if (!w) return;
-  const gf = w.gf ? findPlace(w.gf) : null;
+  const { gf, gfStop, cafeIsGf, cafeStop } = walkPauses(w);
+  const c = w.cafe;
+  /* Badge posé sur l'étape qui sert aussi de pause (au lieu d'un second encadré). */
+  const stopBadge = (i) => [i === gfStop ? (cafeIsGf ? "Pause café, sans gluten" : "Pause sans gluten") : "", i === cafeStop ? "Café en route" : ""].filter(Boolean).join(" · ");
   sheet().innerHTML = `
     <div class="sheet__inner">
       <button class="sheet__close" data-close aria-label="Fermer">×</button>
       <span class="kicker">${esc(w.theme)} · ${esc(durLabel(w.duration))} · ${esc(w.area)}</span>
       <h2 id="sheet-title">${esc(w.title)}</h2>
       ${w.desc ? `<p class="sheet__desc">${esc(w.desc)}</p>` : ""}
-      <p class="walk-start"><b>Départ</b> ${esc(w.start)}</p>
-      ${w.season ? `<p class="walk-season"><b>Au fil des saisons</b> ${esc(w.season)}</p>` : ""}
+      <div class="walk-start"><b>Départ</b> ${bullets(w.start)}</div>
+      ${w.season ? `<div class="walk-season"><b>Au fil des saisons</b> ${bullets(w.season)}</div>` : ""}
       ${w.safety ? `<p class="walk-safety walk-safety--${esc(w.safety.level)}"><b>${w.safety.level === "jour" ? "De jour" : "Le soir"}</b> ${esc(w.safety.text)}</p>` : ""}
       ${walkZoneNote(w)}
       <div class="minimap walkmap" id="walkmap" role="img" aria-label="Carte du parcours : ${w.stops.length} étapes numérotées"></div>
@@ -85,16 +106,20 @@ export function openWalk(id, openPlace) {
           <li class="stop">
             <span class="stop__n" aria-hidden="true">${i + 1}</span>
             <span class="stop__body">
+              ${stopBadge(i) ? `<span class="kicker">${esc(stopBadge(i))}</span>` : ""}
               ${s.place ? `<button class="stop__name stop__name--link" data-open="${esc(s.place)}">${esc(s.name)}</button>` : `<span class="stop__name">${esc(s.name)}</span>`}
               <span class="stop__note">${esc(s.note)}</span>
+              ${i === gfStop && w.gfNote ? `<div class="stop__note">${bullets(w.gfNote)}</div>` : ""}
             </span>
           </li>`).join("")}
       </ol>
-      ${gf ? `<div class="walk-gf"><span class="kicker">Pause sans gluten</span>
+      ${gf && gfStop >= 0 ? ""
+      : gf ? `<div class="walk-gf${cafeIsGf ? " walk-cafe" : ""}"><span class="kicker">${cafeIsGf ? "Pause café, sans gluten" : "Pause sans gluten"}</span>
         <button class="stop__name stop__name--link" data-open="${esc(gf.id)}">${esc(gf.name)}</button>
-        <span class="stop__note">${esc([gf.cuisine || gf.placeType, gf.address].filter(Boolean).join(" · "))}</span>
-        ${w.gfNote ? `<span class="stop__note">${esc(w.gfNote)}</span>` : ""}</div>`
-      : w.gfNote ? `<div class="walk-gf"><span class="kicker">Pause sans gluten</span><span class="stop__note">${esc(w.gfNote)}</span></div>` : ""}
+        <span class="stop__note">${esc([gf.cuisine || gf.placeType, gf.address].filter(Boolean).join(" · "))}${cafeIsGf && c.rating ? ` · ${esc(c.rating)}` : ""}</span>
+        ${w.gfNote ? `<div class="stop__note">${bullets(w.gfNote)}</div>` : ""}
+        ${cafeIsGf && c.note ? `<span class="stop__note">${esc(c.note)}</span>` : ""}</div>`
+      : w.gfNote ? `<div class="walk-gf"><span class="kicker">Pause sans gluten</span><div class="stop__note">${bullets(w.gfNote)}</div></div>` : ""}
       ${cafeBlock(w)}
       <p class="hint">Marche effective ≈ ${w.walkMinutes} min ; le reste du temps est pour regarder. Tracé indicatif : Google Maps donne le chemin exact.</p>
       <div class="btn-row">

@@ -5,7 +5,7 @@ import { GF, SHELTER, findPlace } from "./data.js";
 import { isOpenNow, nyClock } from "./hours.js";
 import { carnet, peek, entry, save, photos, isSafeImage } from "./store.js";
 import { addPhoto, removePhoto } from "./photos.js";
-import { esc, safeUrl, mapsUrl, copyText, shareText, toast } from "./util.js";
+import { esc, bullets, safeUrl, mapsUrl, copyText, shareText, toast } from "./util.js";
 import { openForm } from "./form.js";
 import { flagSvg, flagStyle } from "./flags.js";
 import { miniMap } from "./map.js";
@@ -103,7 +103,7 @@ export async function openDetail(id, onChange) {
   const mine = entry(p.id);
   const url = safeUrl(p.url);
   // Dans le classeur, pour les lieux « Sans objet », la colonne GF sert de description.
-  const gfText = p.gf === "na" ? "" : [GF[p.gf], p.gfNote].filter(Boolean).map(esc).join(" : ");
+  const gfText = p.gf === "na" ? "" : [GF[p.gf] ? esc(GF[p.gf]) : "", p.gfNote ? bullets(p.gfNote) : ""].filter(Boolean).join(p.gfNote && p.gfNote.includes(";") ? "" : " : ");
   const brief = p.gf === "na" && p.gfNote && !/^sans objet/i.test(p.gfNote) ? esc(p.gfNote) : "";
 
   sheet().innerHTML = `
@@ -155,17 +155,17 @@ export async function openDetail(id, onChange) {
         ${fact("Format et niveau", esc(p.format || ""))}
         ${Array.isArray(p.plan) && p.plan.length ? fact("Au programme", `<ul class="fact__list">${p.plan.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>`) : ""}
         ${fact("Adresse", esc(p.address) + (minutes(p) != null ? `<br><span class="hint">≈ ${minutes(p)} min à pied de la station 103 St (ligne 6)</span>` : "")
-          + (p.trip && !(minutes(p) != null && /^≈?\s*\d+ min à pied$/.test(p.trip)) ? `<br><span class="hint">Depuis 103 St : ${esc(p.trip)}</span>` : ""), p.isEdited ? "fact--edited" : "")}
+          + (p.trip && !(minutes(p) != null && /^≈?\s*\d+ min à pied$/.test(p.trip)) ? `<div class="hint">Depuis 103 St : ${bullets(p.trip)}</div>` : ""), p.isEdited ? "fact--edited" : "")}
         ${fact("On y vient pour", esc((p.services || []).join(" · ")))}
-        ${fact("Horaires", esc(p.hours) + openLine(p))}
+        ${fact("Horaires", bullets(p.hours) + openLine(p))}
         ${fact("Par temps de pluie", esc(SHELTER[p.shelter] || ""))}
-        ${fact("Réserver", esc(p.booking))}
-        ${fact("Éviter la foule", esc(p.crowd || ""))}
-        ${fact("Budget", esc([p.price, p.priceNote].filter(Boolean).join(" · ")))}
+        ${fact("Réserver", bullets(p.booking))}
+        ${fact("Éviter la foule", bullets(p.crowd || ""))}
+        ${fact("Budget", [esc(p.price), p.priceNote ? bullets(p.priceNote) : ""].filter(Boolean).join(p.priceNote?.includes(";") ? "" : " · "))}
         ${fact("Sans gluten", gfText)}
         ${fact("Occasions", esc((p.tags || []).join(" · ")))}
         ${url ? fact("Site", `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(url.replace(/^https?:\/\//, ""))}</a>`) : ""}
-        ${fact("Vérification", esc(p.verification))}
+        ${fact("Vérification", bullets(p.verification))}
         ${fact("Point de vigilance", esc(p.auditNote), "fact--audit")}
         ${fact("Le soir dans le quartier", esc(placeZoneWarning(p)), "fact--audit")}
       </div>

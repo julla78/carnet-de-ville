@@ -4,7 +4,7 @@
    architecturales et saisons (data/visite.json, construit par tools/build.py).
    ========================================================================== */
 import { ref, findPlace } from "./data.js";
-import { esc } from "./util.js";
+import { esc, shareText } from "./util.js";
 
 const walk = (id) => (ref.walks || []).find((w) => w.id === id);
 const event = (id) => (ref.events || []).find((e) => e.id === id);
@@ -24,8 +24,30 @@ const eventPick = (id) => {
 };
 const picks = (it) => [...(it.walks || []).map(walkPick), ...(it.places || []).map(placePick), ...(it.events || []).map(eventPick)].join("");
 
+/* Guide pratique à envoyer aux amis (guide.html, construit par tools/guide.py). */
+const GUIDE_URL = () => new URL("guide.html", location.href).href;
+const guideBox = () => `
+    <div class="visit-card visit-guide">
+      <h3 class="visit-card__title">Le guide à envoyer aux amis</h3>
+      <p>Une page en français et en anglais, à ouvrir sur n'importe quel téléphone, sans rien installer :</p>
+      <ul>
+        <li>chaque jour, les étapes dans l'ordre avec une heure conseillée ;</li>
+        <li>pour chaque lieu : adresse, horaires, prix, réservation, heures à éviter ;</li>
+        <li>un bouton « Itinéraire » vers Google Maps et une carte par jour ;</li>
+        <li>en tête, tout ce qu'il faut réserver avant de partir.</li>
+      </ul>
+      <div class="btn-row">
+        <button class="btn btn--primary btn--small" data-guide-share>Envoyer le guide</button>
+        <a class="btn btn--ghost btn--small" href="guide.html" target="_blank" rel="noopener">Ouvrir le guide</a>
+      </div>
+    </div>`;
+document.addEventListener("click", (e) => {
+  if (!e.target.closest("[data-guide-share]")) return;
+  shareText({ title: "New York en 10 jours · New York in 10 days", text: "Le guide pratique pour votre séjour (français / English) :", url: GUIDE_URL() });
+});
+
 function programme(v) {
-  return `<ol class="visit-days">${v.programme.map((d) => `
+  return `${guideBox()}<ol class="visit-days">${v.programme.map((d) => `
     <li class="visit-card">
       <span class="kicker">Jour ${d.day}</span>
       <h3 class="visit-card__title">${esc(d.title)}</h3>
