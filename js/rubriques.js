@@ -20,7 +20,7 @@ export const FAMILIES = [
   { id: "decouvrir", title: "Découvrir", color: "jade" },
   { id: "vivre", title: "Vivre ici", color: "marigold" },
   { id: "soin", title: "Prendre soin de moi", color: "indigo" },
-  { id: "visite", title: "Faire visiter New York", color: "papaya", note: "Pour les amis de passage : les incontournables des touristes, à part de tes rubriques." },
+  { id: "visite", title: "Les incontournables", color: "papaya", note: "Pour les amis de passage : ce que font les touristes, à part de tes rubriques." },
 ];
 
 export const RUBRIQUES = [
@@ -64,7 +64,7 @@ export const RUBRIQUES = [
     groups: PLACES, match: (p) => cat(p, "Librairies, Papeterie & Cadeaux") || type(p, "Friperie & vintage", "Déguisements", "Marché aux puces", "Grand magasin", "Déco & maison", "Ustensiles de cuisine") },
   /* ---- Faire visiter New York : pour les amis de passage (tools/visite.json) ---- */
   { id: "dix-jours", fam: "visite", title: "Dix jours à New York", lede: "Un programme type pour des amis qui découvrent la ville : un quartier par jour, ce qu'il faut réserver et quand éviter la foule.", visite: "programme" },
-  { id: "monuments", fam: "visite", title: "Monuments & incontournables", lede: "Gratte-ciel, observatoires, ponts, musées, cathédrales et universités : prix, réservations et heures creuses.",
+  { id: "monuments", fam: "visite", title: "Monuments & visites", lede: "Gratte-ciel, observatoires, ponts, musées, cathédrales et universités : prix, réservations et heures creuses.",
     groups: ["placeType", "zone", "status"], match: (p) => has(p, "Incontournable") && !type(p, "Comédie musicale", "Marché fermier", "Marché couvert", "Marché & épicerie") },
   { id: "quartiers", fam: "visite", title: "Quartiers à voir", lede: "Tous les quartiers à montrer en dix jours, d'après Lonely Planet et le Routard, avec les balades et les adresses du guide.", visite: "quartiers" },
   { id: "balades-archi", fam: "visite", title: "Balades architecturales", lede: "", visite: "archi" },
