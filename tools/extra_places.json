@@ -11149,6 +11149,882 @@
    "gfLabel": "",
    "seasons": [],
    "priceNote": ""
+  },
+  {
+   "id": "r561",
+   "name": "FIT HIT : self-défense pour femmes en 6 semaines (Chelsea)",
+   "category": "Cours & Ateliers",
+   "zone": "Midtown",
+   "address": "122 W 27th St (entre 6th et 7th Ave), New York, NY 10001",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "99 $ les 6 séances, sans abonnement ni reconduction",
+   "format": "Session de 6 cours d'une heure, une fois par semaine. Débutante complète : la plupart des inscrites n'ont jamais tapé dans un sac. Séminaires découverte ponctuels pour les femmes (inscription sur le site).",
+   "trip": "≈ 30 min : ligne 6 jusqu'à 28 St, puis 10 min à pied vers l'ouest",
+   "booking": "Réserver sa session sur fithit.com (Book Now) ; 22 places par groupe, les sessions d'automne étaient complètes.",
+   "hours": "Lundi, mardi ou jeudi 19h30-20h30, ou jeudi 13h-14h ; prochaines sessions à partir du 4, 5 et 7 janvier 2027",
+   "about": "Programme de self-défense réservé aux femmes : repérer, éviter, puis se dégager, en six semaines.",
+   "tags": [
+    "Cours",
+    "Self-défense",
+    "Femmes",
+    "Débutante",
+    "Confiance en soi"
+   ],
+   "rating": "4,7/5 sur Google (301 avis), relevé le 10 déc. 2026",
+   "verification": "Vérifié le 10 déc. 2026 sur fithit.com (dates, prix, places restantes)",
+   "sources": [
+    "https://fithit.com/women-self-defense-6-weeks-program/",
+    "https://fithit.com/women-self-defense-seminars/"
+   ],
+   "url": "https://fithit.com/women-self-defense-6-weeks-program/",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "seasons": [],
+   "toConfirm": false,
+   "_enrich": [
+    null,
+    "Self-défense",
+    null,
+    [
+     40.74575,
+     -73.9923
+    ]
+   ]
+  },
+  {
+   "id": "r562",
+   "name": "SMASH! : self-défense gratuite pour femmes (Chinese Hawaiian Kenpo Academy)",
+   "category": "Cours & Ateliers",
+   "zone": "Midtown",
+   "address": "Kung Fu School, 227 W 29th St (entre 7th et 8th Ave), New York, NY 10001",
+   "price": "🆓",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "Gratuit, à vie ; on demande seulement d'acheter une fois le t-shirt du club (25 $)",
+   "format": "Cours hebdomadaire sans inscription, à la séance : on vient quand on veut, autant de fois qu'on veut. Ouvert aux femmes de 14 ans et plus, tous niveaux. Une séance par semaine aussi sur Zoom.",
+   "trip": "≈ 35 min : ligne 6 jusqu'à 28 St, puis 15 min à pied vers l'ouest",
+   "booking": "Sans réservation ; signer la décharge en ligne (lien « Smash Waiver » sur la page) avant le premier cours. Pour le Zoom, s'inscrire par e-mail.",
+   "hours": "Lundi 18h-19h en présentiel ; mardi 18h-19h en ligne (planning de la semaine sur le site)",
+   "about": "Le plus ancien cours gratuit de self-défense pour femmes de New York, donné sans interruption depuis plus de trente ans.",
+   "tags": [
+    "Cours",
+    "Self-défense",
+    "Femmes",
+    "Gratuit",
+    "Bon plan",
+    "Débutante"
+   ],
+   "rating": "4,9/5 (56 avis Facebook relevés par Bing), le 10 déc. 2026",
+   "verification": "Vérifié le 10 déc. 2026 sur chka.studio (horaires, lieu, conditions)",
+   "sources": [
+    "https://chka.studio/smash-self-defense",
+    "https://documentedny.com/2023/10/13/self-defense-classes-nyc-basics"
+   ],
+   "url": "https://chka.studio/smash-self-defense",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "seasons": [],
+   "toConfirm": false,
+   "_enrich": [
+    null,
+    "Self-défense",
+    null,
+    [
+     40.74855,
+     -73.99397
+    ]
+   ]
+  },
+  {
+   "id": "r563",
+   "name": "Active Studios NYC : self-défense pour femmes (Upper East Side)",
+   "category": "Cours & Ateliers",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "1521 York Ave (entre 80th et 81st St), New York, NY 10028",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "1er cours gratuit, puis 35 $ la séance ; carnets disponibles",
+   "format": "Cours hebdomadaire à la séance (drop-in), pour adultes débutantes. Premier cours offert.",
+   "trip": "≈ 20 min : ligne 6 jusqu'à 77 St, puis 12 min à pied vers l'est (ou 33 min à pied)",
+   "booking": "Réserver le cours d'essai gratuit sur activestudiosnyc.com (bouton « Book Your Free Self-Defense Class »).",
+   "hours": "Lundi 18h-18h50",
+   "about": "Le cours de self-défense pour femmes le plus proche : vigilance, voix, gestes de dégagement, pas à pas.",
+   "tags": [
+    "Cours",
+    "Self-défense",
+    "Femmes",
+    "Débutante",
+    "Essai gratuit"
+   ],
+   "rating": "4,9/5 sur Google (56 avis), relevé le 10 déc. 2026",
+   "verification": "Vérifié le 10 déc. 2026 sur activestudiosnyc.com (horaire, prix)",
+   "sources": [
+    "https://www.activestudiosnyc.com/womens-self-defense/"
+   ],
+   "url": "https://www.activestudiosnyc.com/womens-self-defense/",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "seasons": [],
+   "toConfirm": false,
+   "_enrich": [
+    null,
+    "Self-défense",
+    null,
+    [
+     40.77252,
+     -73.94994
+    ]
+   ]
+  },
+  {
+   "id": "r564",
+   "name": "Prepare Inc. (IMPACT) : self-défense « empowerment » avec mises en situation",
+   "category": "Cours & Ateliers",
+   "zone": "Midtown",
+   "address": "147 W 25th St, 8e étage (entre 6th et 7th Ave), New York, NY 10001",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "Atelier d'initiation 3 h : 75 $ ; stage complet 16 h : payez ce que vous pouvez (acompte 150 $, valeur 495 $), aide financière possible",
+   "format": "Deux formats pour débutantes : un atelier d'initiation de 3 heures, ou le stage « Basics » de 16 heures sur deux week-ends. Mixte (toutes identités de genre), à partir de 16 ans.",
+   "trip": "≈ 30 min : ligne 6 jusqu'à 23 St, puis 10 min à pied vers l'ouest",
+   "booking": "Inscription et paiement sur prepareinc.com/register (PayPal ou paiement hors ligne par téléphone).",
+   "hours": "Initiation : dimanche 13 décembre 2026, 15h-18h ; Basics : 30-31 janvier et 6-7 février 2027, 12h-16h",
+   "about": "La méthode IMPACT : on rejoue des agressions réalistes face à un instructeur protégé, et on frappe pour de vrai.",
+   "tags": [
+    "Cours",
+    "Self-défense",
+    "Confiance en soi",
+    "Débutante"
+   ],
+   "rating": "5,0/5 sur Google (4 avis), relevé le 10 déc. 2026",
+   "verification": "Vérifié le 10 déc. 2026 sur prepareinc.com (dates, prix)",
+   "sources": [
+    "https://www.prepareinc.com/register/",
+    "https://www.prepareinc.com/events/adult-and-older-teens-16-hr-basics-all-genders-6/"
+   ],
+   "url": "https://www.prepareinc.com/register/",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "seasons": [],
+   "toConfirm": false,
+   "_enrich": [
+    null,
+    "Self-défense",
+    null,
+    [
+     40.74514,
+     -73.99358
+    ]
+   ]
+  },
+  {
+   "id": "r565",
+   "name": "Center for Anti-Violence Education (CAE) : ateliers gratuits de self-défense",
+   "category": "Cours & Ateliers",
+   "zone": "Brooklyn",
+   "address": "30 Third Ave, Suite 104 (YWCA, Boerum Hill), Brooklyn, NY 11217",
+   "price": "🆓",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "Ateliers communautaires gratuits",
+   "format": "Ateliers ponctuels gratuits, ouverts à toutes, accessibles aux débutantes ; en présentiel ou en ligne selon les dates.",
+   "trip": "≈ 45 min : ligne 6 jusqu'à 86 St, express 4/5 jusqu'à Atlantic Av-Barclays Ctr, puis 5 min à pied",
+   "booking": "Voir les ateliers à venir et s'inscrire sur caeny.org (page Programs) ; s'abonner à la lettre pour recevoir les dates.",
+   "hours": "Selon le programme des ateliers communautaires",
+   "about": "Association fondée par des féministes queer : self-défense physique, verbale et émotionnelle, gratuite.",
+   "tags": [
+    "Cours",
+    "Self-défense",
+    "Femmes",
+    "Gratuit",
+    "Confiance en soi"
+   ],
+   "rating": "Association reconnue (rapport annuel 2026 publié), relevé le 10 déc. 2026",
+   "verification": "Vérifié le 10 déc. 2026 sur caeny.org (programmes gratuits, adresse)",
+   "sources": [
+    "https://www.caeny.org/caeprograms",
+    "https://documentedny.com/2023/10/13/self-defense-classes-nyc-basics"
+   ],
+   "url": "https://www.caeny.org/caeprograms",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "seasons": [],
+   "toConfirm": false,
+   "_enrich": [
+    null,
+    "Self-défense",
+    null,
+    [
+     40.68574,
+     -73.98059
+    ]
+   ]
+  },
+  {
+   "id": "r566",
+   "name": "FEAR LESS GRRL : atelier de self-défense entre amies (Bring Your Bestie)",
+   "category": "Cours & Ateliers",
+   "zone": "Brooklyn",
+   "address": "Atelier privé à NYC, lieu fixé à la réservation (Brooklyn ou Manhattan)",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "100 $ par personne ; 2 amies pour 150 $ (+50 $ par amie en plus) ; groupe jusqu'à 3 : 240 $",
+   "format": "Atelier privé de 2 heures pour débutantes : 45 min d'outils mentaux et verbaux, puis 1h15 de technique physique « stun & run » (sonner et fuir).",
+   "trip": "Selon le lieu convenu",
+   "booking": "Formulaire de contact sur fearlessgrrl.com/booknow (choisir la formule « Bring Your Bestie »).",
+   "hours": "Sur rendez-vous",
+   "about": "Un atelier de deux heures à réserver avec une ou plusieurs copines, pensé pour les New-Yorkaises.",
+   "tags": [
+    "Cours",
+    "Self-défense",
+    "Femmes",
+    "Débutante",
+    "Entre amies"
+   ],
+   "rating": "Instructrice certifiée, ateliers depuis 2016 (site officiel), relevé le 10 déc. 2026",
+   "verification": "Vérifié le 10 déc. 2026 sur fearlessgrrl.com (formules et tarifs)",
+   "sources": [
+    "https://www.fearlessgrrl.com/",
+    "https://www.fearlessgrrl.com/booknow"
+   ],
+   "url": "https://www.fearlessgrrl.com/",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "seasons": [],
+   "toConfirm": false,
+   "_enrich": [
+    null,
+    "Self-défense",
+    null,
+    null
+   ]
+  },
+  {
+   "id": "r567",
+   "name": "G.A.N.G. UP Boxing : cours de boxe réservé aux femmes (East Village)",
+   "category": "Cours & Ateliers",
+   "zone": "Downtown",
+   "address": "51 Astor Pl (face à 8th St), New York, NY 10003",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 2
+   },
+   "priceNote": "Cours d'essai 15 $ ; semaine découverte 3 cours pour 75 $ (déduits du 1er mois) ; à la séance 50 $, 5 cours 200 $",
+   "format": "Cours « Women's Only Boxing » tous niveaux, et cours « Beginner Boxing » pour partir de zéro. Essai à 15 $, puis cours à la séance ou en carnet.",
+   "trip": "≈ 25 min : ligne 6 directe jusqu'à Astor Pl, la salle est à la sortie",
+   "booking": "Réserver le cours sur le planning MindBody (lien sur gangupboxing.com/trial-class).",
+   "hours": "Planning de la semaine sur le site (matin, midi, soir et week-end)",
+   "about": "Salle de vrais boxeurs, co-dirigée par une femme, avec un cours entre femmes donné par la co-fondatrice.",
+   "tags": [
+    "Cours",
+    "Boxe",
+    "Femmes",
+    "Débutante",
+    "Confiance en soi"
+   ],
+   "rating": "5,0/5 sur Google (52 avis), relevé le 10 déc. 2026",
+   "verification": "Vérifié le 10 déc. 2026 sur gangupboxing.com (cours, tarifs, offre d'essai)",
+   "sources": [
+    "https://www.gangupboxing.com/classes",
+    "https://www.gangupboxing.com/trial-class",
+    "https://www.gangupboxing.com/new-page-1"
+   ],
+   "url": "https://www.gangupboxing.com/classes",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "seasons": [],
+   "toConfirm": false,
+   "_enrich": [
+    null,
+    "Boxe",
+    null,
+    [
+     40.73017,
+     -73.99013
+    ]
+   ]
+  },
+  {
+   "id": "r568",
+   "name": "Mendez Boxing Harlem (125th St)",
+   "category": "Cours & Ateliers",
+   "zone": "Harlem & Bronx",
+   "address": "56 W 125th St (entre 5th et Lenox Ave), New York, NY 10027",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "Pass journée avec coach 39 $ (hors taxes) ; abonnement 209 $/mois",
+   "format": "Pass d'un jour avec entraîneur, sans engagement : idéal pour un premier essai. Les coachs entraînent aussi bien des débutantes en forme que des boxeurs amateurs et pros.",
+   "trip": "≈ 20 min : ligne 6 jusqu'à 125 St, puis 10 min à pied vers l'ouest (ou 30 min à pied)",
+   "booking": "Sans réservation pour le pass jour ; sonner à l'interphone Mendez Boxing pour entrer.",
+   "hours": "Lundi-vendredi 7h-21h, samedi 8h-20h, dimanche 9h-17h",
+   "about": "L'antenne de Harlem d'une salle de boxe new-yorkaise réputée, la plus proche pour un vrai cours avec coach.",
+   "tags": [
+    "Cours",
+    "Boxe",
+    "Débutante"
+   ],
+   "rating": "4,5/5 sur Google (64 avis), relevé le 10 déc. 2026",
+   "verification": "Vérifié le 10 déc. 2026 sur mendezboxinggym.com (horaires, tarifs)",
+   "sources": [
+    "https://www.mendezboxinggym.com/"
+   ],
+   "url": "https://www.mendezboxinggym.com/",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "seasons": [],
+   "toConfirm": false,
+   "_enrich": [
+    null,
+    "Boxe",
+    null,
+    [
+     40.80705,
+     -73.94438
+    ]
+   ]
+  },
+  {
+   "id": "r569",
+   "name": "Church Street Boxing Gym (TriBeCa)",
+   "category": "Cours & Ateliers",
+   "zone": "Downtown",
+   "address": "25 Park Pl (entre Church St et Broadway), New York, NY 10007",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "Cours d'essai gratuit ; abonnements et carnets à voir sur place",
+   "format": "Cours collectifs tous niveaux (« no experience necessary ») ; essai gratuit à réserver. Des coachs femmes, dont un cours du samedi midi très apprécié.",
+   "trip": "≈ 35 min : ligne 6 jusqu'à Brooklyn Bridge-City Hall, puis 5 min à pied",
+   "booking": "Réserver l'essai gratuit avec l'équipe sur csboxinggymparkplace.com (bouton « Free Trial »).",
+   "hours": "Ouvert dès 6h ; planning des cours sur le site",
+   "about": "La « fight gym » mythique de Downtown, ouverte en 1997, au sous-sol voûté d'un immeuble ancien.",
+   "tags": [
+    "Cours",
+    "Boxe",
+    "Débutante",
+    "Essai gratuit",
+    "Institution"
+   ],
+   "rating": "4,8/5 sur Google (258 avis), relevé le 10 déc. 2026",
+   "verification": "Vérifié le 10 déc. 2026 sur csboxinggymparkplace.com (essai gratuit, adresse)",
+   "sources": [
+    "https://csboxinggymparkplace.com/"
+   ],
+   "url": "https://csboxinggymparkplace.com/",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "seasons": [],
+   "toConfirm": false,
+   "_enrich": [
+    null,
+    "Boxe",
+    null,
+    [
+     40.71338,
+     -74.00875
+    ]
+   ]
+  },
+  {
+   "id": "r570",
+   "name": "Gleason's Gym (DUMBO), la salle de boxe légendaire",
+   "category": "Cours & Ateliers",
+   "zone": "Brooklyn",
+   "address": "130 Water St, Brooklyn, NY 11201",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "Pass jour 25 $ (salle seule) ; semaine 85 $ ; mois 120 $ ; coach personnel en plus",
+   "format": "Accès à la journée : on s'entraîne seule ou on demande à l'accueil d'être présentée à un entraîneur (séances payées en plus). Pour une première fois, prévoir une séance avec coach.",
+   "trip": "≈ 50 min : ligne 6 jusqu'à 86 St, express 4/5 jusqu'à Fulton St, puis A/C jusqu'à High St et 5 min à pied",
+   "booking": "Sans réservation pour le pass jour ; coach à demander à l'accueil.",
+   "hours": "Lundi-vendredi 5h-22h, samedi-dimanche 6h-18h",
+   "about": "La plus célèbre salle de boxe du monde, sous le pont de Brooklyn : on y vient aussi pour l'ambiance.",
+   "tags": [
+    "Cours",
+    "Boxe",
+    "Institution",
+    "Typique NY"
+   ],
+   "rating": "Salle historique ; tarifs relevés sur gleasonsgym.com le 10 déc. 2026",
+   "verification": "Vérifié le 10 déc. 2026 sur gleasonsgym.com (tarifs, horaires)",
+   "sources": [
+    "https://gleasonsgym.com/memberships"
+   ],
+   "url": "https://gleasonsgym.com/",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "seasons": [],
+   "toConfirm": false,
+   "_enrich": [
+    null,
+    "Boxe",
+    null,
+    [
+     40.70309,
+     -73.98989
+    ]
+   ]
+  },
+  {
+   "id": "r571",
+   "name": "Mila's Porcelain Bar : poterie à 5 minutes de 103 St",
+   "category": "Cours & Ateliers",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "1798 3rd Ave (entre 99th et 100th St), New York, NY 10029",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 3
+   },
+   "priceNote": "Cours d'essai 1h30 : 125 $ ; cours de 6 semaines : 540 $ tout compris ; soirée à deux : 295 $ le duo",
+   "format": "Trois portes d'entrée pour débutantes : le « Try-It Wheel Class » (1h30, 3 personnes maximum), le cours de 6 semaines au tour (2 h par semaine, 5 personnes maximum), ou la « Date Night » à deux.",
+   "booking": "Réserver en ligne (Acuity) depuis milasporcelainbar.com/offerings.",
+   "hours": "Cours mardi et jeudi matin, mercredi, jeudi et vendredi soir, samedi matin",
+   "about": "Le premier atelier de poterie d'East Harlem : tout petit, chaleureux, ouvert par une maman céramiste.",
+   "tags": [
+    "Cours",
+    "Poterie",
+    "Débutante",
+    "Dans le quartier",
+    "Entre amies"
+   ],
+   "rating": "5,0/5 sur Google (16 avis), relevé le 10 déc. 2026",
+   "verification": "Vérifié le 10 déc. 2026 sur milasporcelainbar.com et sa page de réservation (prix, formats)",
+   "sources": [
+    "https://www.milasporcelainbar.com/offerings",
+    "https://www.milasporcelainbar.com/wheelthrowingclasses",
+    "https://app.acuityscheduling.com/schedule.php?owner=36443027"
+   ],
+   "url": "https://www.milasporcelainbar.com/offerings",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "seasons": [],
+   "toConfirm": false,
+   "_enrich": [
+    null,
+    "Poterie & céramique",
+    null,
+    [
+     40.7877,
+     -73.94785
+    ]
+   ]
+  },
+  {
+   "id": "r572",
+   "name": "Earthworks Pottery (Yorkville)",
+   "category": "Cours & Ateliers",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "1705 1st Ave (entre 88th et 89th St), New York, NY 10128",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 3
+   },
+   "priceNote": "6 semaines de 3 h : 495 $ ; cuisson en plus (un mug ≈ 3 $)",
+   "format": "Cours en session de plusieurs semaines, une séance de 3 h par semaine, tous niveaux : tour électrique, modelage à la demande, décor et émaillage. Inscriptions de l'hiver 2027 ouvertes le 21 décembre à midi.",
+   "trip": "Ou ligne 6 jusqu'à 86 St, puis 10 min à pied vers l'est",
+   "booking": "Inscription en ligne sur earthworksnyc.com/classes dès l'ouverture (les places partent vite) ; groupes privés de 5 à 9 personnes le week-end en soirée.",
+   "hours": "Selon la session (une séance de 3 h par semaine)",
+   "about": "Atelier d'enseignement de quartier de plus de trente ans, repris par une nouvelle équipe.",
+   "tags": [
+    "Cours",
+    "Poterie",
+    "Débutante"
+   ],
+   "rating": "4,7/5 sur Google (26 avis), relevé le 10 déc. 2026",
+   "verification": "Vérifié le 10 déc. 2026 sur earthworksnyc.com (tarifs, calendrier)",
+   "sources": [
+    "https://earthworksnyc.com/classes",
+    "https://secretnyc.co/pottery-classes-in-nyc"
+   ],
+   "url": "https://earthworksnyc.com/classes",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "seasons": [],
+   "toConfirm": false,
+   "_enrich": [
+    null,
+    "Poterie & céramique",
+    null,
+    [
+     40.77855,
+     -73.94858
+    ]
+   ]
+  },
+  {
+   "id": "r573",
+   "name": "Pottery Studio 1 (Upper West Side) : cours unique de 2 heures",
+   "category": "Cours & Ateliers",
+   "zone": "Midtown",
+   "address": "216 W 104th St (près de Broadway), New York, NY 10025",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "Cours de 2 h : 90 $ ; avec peinture et émaillage : 130 $ ; en duo : 200 $",
+   "format": "Cours unique de 2 heures, sans engagement, pour grandes débutantes : tour et modelage, argile, outils et cuisson compris.",
+   "trip": "≈ 25 min : à pied par Central Park, ou bus M106 sur la 106th St",
+   "booking": "Réserver en ligne sur pottery1.com/nyc (offres Groupon valables à cette adresse).",
+   "hours": "Tous les jours, de 10h à 21h",
+   "about": "Le cours d'essai le plus simple : on arrive, on tourne, on repart avec une pièce cuite.",
+   "tags": [
+    "Cours",
+    "Poterie",
+    "Débutante",
+    "Entre amies"
+   ],
+   "rating": "5,0/5 sur Google (1 200 avis) ; Yelp 4,5/5 (31 avis), relevé le 10 déc. 2026",
+   "verification": "Vérifié le 10 déc. 2026 sur pottery1.com et newyorkpottery.com (prix, adresse)",
+   "sources": [
+    "https://pottery1.com/nyc",
+    "https://newyorkpottery.com/poyttry-upper"
+   ],
+   "url": "https://pottery1.com/nyc",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "seasons": [],
+   "toConfirm": false,
+   "_enrich": [
+    null,
+    "Poterie & céramique",
+    null,
+    [
+     40.79929,
+     -73.96757
+    ]
+   ]
+  },
+  {
+   "id": "r574",
+   "name": "Society of Illustrators : Sketch Night du mercredi",
+   "category": "Cours & Ateliers",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "128 E 63rd St (entre Park et Lexington Ave), New York, NY 10065",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "10 à 20 $ la soirée",
+   "format": "Séance de dessin d'après modèle vivant, à la soirée, tous niveaux ; une semaine sur deux, modèle costumé. Pas de cours magistral : on dessine, entourée d'illustrateurs.",
+   "trip": "≈ 15 min : ligne 6 jusqu'à 68 St-Hunter College, puis 6 min à pied",
+   "booking": "Billet en ligne sur societyillustrators.org (souvent complet : réserver quelques jours avant ; non remboursable).",
+   "hours": "Mercredi 18h30-20h30 (portes à 18h) ; prochaines dates : 23 et 30 décembre, 6, 13 et 20 janvier",
+   "about": "Dessiner un modèle, cocktail à la main, dans la maison des illustrateurs américains.",
+   "tags": [
+    "Cours",
+    "Dessin",
+    "Débutante",
+    "Soirée",
+    "Typique NY"
+   ],
+   "rating": "Rendez-vous hebdomadaire complet plusieurs semaines (calendrier du site), relevé le 10 déc. 2026",
+   "verification": "Vérifié le 10 déc. 2026 sur societyillustrators.org (dates, prix)",
+   "sources": [
+    "https://societyillustrators.org/events/category/sketch-night/list/",
+    "https://societyillustrators.org/event/sketch-night-12-16-2026/"
+   ],
+   "url": "https://societyillustrators.org/events/category/sketch-night/list/",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "seasons": [],
+   "toConfirm": false,
+   "_enrich": [
+    null,
+    "Dessin & peinture",
+    null,
+    [
+     40.7647,
+     -73.96691
+    ]
+   ]
+  },
+  {
+   "id": "r575",
+   "name": "Drop-in Drawing au Met Cloisters (gratuit avec l'entrée)",
+   "category": "Cours & Ateliers",
+   "zone": "Harlem & Bronx",
+   "address": "The Met Cloisters, 99 Margaret Corbin Dr, Fort Tryon Park, New York, NY 10040",
+   "price": "🆓 / $",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 1
+   },
+   "priceNote": "Gratuit avec l'entrée ; entrée à prix libre pour les résidents de l'État de New York",
+   "format": "Atelier libre de 2 heures, sans inscription : on passe quand on veut. Défis de dessin guidés par des artistes enseignants, matériel fourni. Tous âges, tous niveaux.",
+   "trip": "≈ 1 h : bus M4 direct depuis Madison Ave (terminus Fort Tryon Park-The Cloisters), trajet très joli",
+   "booking": "Sans réservation ; rendez-vous au Main Hall. Seuls les crayons à papier sont autorisés dans les salles.",
+   "hours": "Un samedi par mois, 13h-15h (2026 : 12 décembre ; les dates 2027 paraissent dans le calendrier du Met)",
+   "about": "Dessiner cloîtres, licornes et sculptures médiévales, guidée par des artistes, dans le plus beau coin du Met.",
+   "tags": [
+    "Cours",
+    "Dessin",
+    "Gratuit",
+    "Musée",
+    "Débutante",
+    "Week-end"
+   ],
+   "rating": "Le Cloisters : 4,7/5 sur Google (5 200 avis), relevé le 10 déc. 2026",
+   "verification": "Vérifié le 10 déc. 2026 sur metmuseum.org (dates 2026, horaires, conditions)",
+   "sources": [
+    "https://engage.metmuseum.org/events/education/workshops-and-classes/cloisters/drop-in-drawing-at-the-met-cloisters/fy27/drop-in-drawing-at-the-met-cloisters-2026"
+   ],
+   "url": "https://www.metmuseum.org/events/calendar",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "seasons": [],
+   "toConfirm": false,
+   "_enrich": [
+    null,
+    "Dessin & peinture",
+    null,
+    [
+     40.86487,
+     -73.93192
+    ]
+   ]
+  },
+  {
+   "id": "r576",
+   "name": "New York School of the Arts : initiation à la sculpture (Upper East Side)",
+   "category": "Cours & Ateliers",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "315 E 62nd St (entre 1st et 2nd Ave), New York, NY 10065",
+   "price": "$$$",
+   "priceFlags": {
+    "free": false,
+    "min": 3,
+    "max": 3
+   },
+   "priceNote": "8 séances de 3 h : 460 $ (initiation) ou 480 $ (sculpture en argile, portrait)",
+   "format": "Cours de 8 séances de 3 heures, niveau débutant : argile, bois, métal et plâtre, ou modelage d'argile, ou portrait sculpté (tous niveaux).",
+   "trip": "≈ 20 min : ligne 6 jusqu'à 68 St-Hunter College, puis 10 min à pied vers le sud-est",
+   "booking": "Réserver sur CourseHorse (page « Introduction to Sculpture ») ; une dizaine de places par session.",
+   "hours": "Initiation : mercredi 13h-16h dès le 27 janvier 2027 (puis le 31 mars) ; portrait : mercredi 16h30-19h30 dès le 28 janvier ou vendredi 13h30-16h30 dès le 30 janvier",
+   "about": "Une école d'art de quartier pour s'initier à la sculpture en touchant plusieurs matières.",
+   "tags": [
+    "Cours",
+    "Sculpture",
+    "Débutante"
+   ],
+   "rating": "92 avis sur CourseHorse ; 4/5 sur Bing (9 avis), relevé le 10 déc. 2026",
+   "verification": "Vérifié le 10 déc. 2026 sur coursehorse.com (dates, prix)",
+   "sources": [
+    "https://coursehorse.com/nyc/classes/art/sculpture"
+   ],
+   "url": "https://coursehorse.com/nyc/classes/art/sculpture",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "seasons": [],
+   "toConfirm": false,
+   "_enrich": [
+    null,
+    "Sculpture",
+    null,
+    [
+     40.76237,
+     -73.96213
+    ]
+   ]
+  },
+  {
+   "id": "r577",
+   "name": "The Compleat Sculptor : taille de pierre et de bois (Chelsea)",
+   "category": "Cours & Ateliers",
+   "zone": "Downtown",
+   "address": "110 W 19th St (entre 6th et 7th Ave), New York, NY 10011",
+   "price": "$$$",
+   "priceFlags": {
+    "free": false,
+    "min": 3,
+    "max": 3
+   },
+   "priceNote": "4 séances de 3 h : 375 $ (pierre ou bois), heures d'atelier libre comprises",
+   "format": "Atelier de 4 matinées, tous niveaux : on apprend à tailler, affiner et polir la pierre (ou le bois) avec les outils traditionnels, puis on avance à son rythme pendant les heures d'atelier libre.",
+   "trip": "≈ 30 min : ligne 6 jusqu'à 23 St, puis 10 min à pied vers le sud-ouest",
+   "booking": "Réserver sur CourseHorse (« Stone Carving with Alex Khalifa ») ; 5 à 10 places par session.",
+   "hours": "Samedi 10h-13h, sessions à partir du 9 janvier et du 6 février 2027",
+   "about": "Le magasin-atelier des sculpteurs new-yorkais : on y taille son premier bloc de pierre.",
+   "tags": [
+    "Cours",
+    "Sculpture",
+    "Débutante",
+    "Week-end"
+   ],
+   "rating": "61 avis sur CourseHorse, relevé le 10 déc. 2026",
+   "verification": "Vérifié le 10 déc. 2026 sur coursehorse.com (dates, prix)",
+   "sources": [
+    "https://coursehorse.com/nyc/classes/art/sculpture"
+   ],
+   "url": "https://coursehorse.com/nyc/classes/art/sculpture",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "seasons": [],
+   "toConfirm": false,
+   "_enrich": [
+    null,
+    "Sculpture",
+    null,
+    [
+     40.74073,
+     -73.99552
+    ]
+   ]
+  },
+  {
+   "id": "r578",
+   "name": "New York School of Burlesque : Essential Burlesque",
+   "category": "Cours & Ateliers",
+   "zone": "Downtown",
+   "address": "440 Lafayette St, 4e étage, salle 4C (NoHo), New York, NY 10003",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "165 $ les 4 cours (pas de cours à l'unité), prépaiement",
+   "format": "Série de 4 cours le dimanche, pour curieuses débutantes, sans spectacle à la fin. Aussi : chorégraphie le lundi, « Channeling The Wild Within » le mardi, et des cours en ligne.",
+   "trip": "≈ 25 min : ligne 6 directe jusqu'à Astor Pl, puis 2 min à pied",
+   "booking": "Inscription et paiement en ligne (PayPal) sur schoolofburlesque.com ; les séries affichent souvent complet.",
+   "hours": "Dimanche 13h-14h45 : 10, 17, 24 et 31 janvier 2027",
+   "about": "L'école de Jo Weldon, référence mondiale du burlesque, pour se sentir belle et puissante dans son corps.",
+   "tags": [
+    "Cours",
+    "Femmes",
+    "Danse",
+    "Confiance en soi",
+    "Débutante"
+   ],
+   "rating": "4,5/5 sur Bing (11 avis) ; 4,8/5 sur DanceHow (5 avis), relevé le 10 déc. 2026",
+   "verification": "Vérifié le 10 déc. 2026 sur schoolofburlesque.com (dates, prix, lieu)",
+   "sources": [
+    "https://www.schoolofburlesque.com/",
+    "https://www.schoolofburlesque.com/burlesqueseries.shtml"
+   ],
+   "url": "https://www.schoolofburlesque.com/burlesqueseries.shtml",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "seasons": [],
+   "toConfirm": false,
+   "_enrich": [
+    null,
+    "Burlesque & pole dance",
+    null,
+    [
+     40.7295,
+     -73.99199
+    ]
+   ]
+  },
+  {
+   "id": "r579",
+   "name": "Body & Pole : initiation à la pole dance et aux arts aériens (Chelsea)",
+   "category": "Cours & Ateliers",
+   "zone": "Midtown",
+   "address": "115 W 27th St (entre 6th et 7th Ave), New York, NY 10001",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "1er cours 25 $, ou 5 premiers cours pour 99 $ (valables 30 jours)",
+   "format": "Cours « Intro to Pole », « Intro to Hoop », « Intro to Hammock » ou « Intro to Silk » pour celles qui n'en ont jamais fait ; offre découverte pour les nouvelles.",
+   "trip": "≈ 30 min : ligne 6 jusqu'à 28 St, puis 8 min à pied vers l'ouest",
+   "booking": "Acheter l'offre découverte et réserver son cours d'initiation sur bodyandpole.com/new-student.",
+   "hours": "Planning des cours d'initiation sur le site",
+   "about": "Le plus grand studio de pole dance et d'arts aériens de New York : force, souplesse et confiance.",
+   "tags": [
+    "Cours",
+    "Femmes",
+    "Danse",
+    "Confiance en soi",
+    "Débutante"
+   ],
+   "rating": "4,1/5 sur Yelp (317 avis), relevé le 10 déc. 2026",
+   "verification": "Vérifié le 10 déc. 2026 sur bodyandpole.com (offres découverte)",
+   "sources": [
+    "https://bodyandpole.com/new-student/",
+    "https://polecommunity.com/studios/ny/body-and-pole"
+   ],
+   "url": "https://bodyandpole.com/new-student/",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "seasons": [],
+   "toConfirm": false,
+   "_enrich": [
+    null,
+    "Burlesque & pole dance",
+    null,
+    [
+     40.74602,
+     -73.99168
+    ]
+   ]
   }
  ],
  "patches": {
@@ -11379,6 +12255,47 @@
    "toConfirm": false,
    "verification": "Vérifié le 10 déc. 2026 sur Google (fiche du lieu) : ouvert",
    "rating": "4,3/5 sur Google (1 955 avis), relevé le 10 déc. 2026"
+  },
+  "r086": {
+   "format": "Céramique pour débutantes « Handbuilding and Wheel (Beginner) » : 6 séances de 3 h pour 495 $ (mercredi soir dès le 13 janvier, jeudi soir dès le 14, samedi après-midi dès le 16), ou 5 lundis soir pour 425 $. Peinture acrylique pour grandes débutantes : 6 séances pour 350 $ (soir) ou 420 $ (journée).",
+   "priceNote": "Céramique 6 × 3 h : 495 $ ; acrylique débutante 6 séances : 350-420 $",
+   "sources": [
+    "https://www.92ny.org/class/handbuilding-and-wheel-basic",
+    "https://www.92ny.org/class/acrylic-painting-for-absolute-beginners"
+   ],
+   "tags_add": [
+    "Poterie",
+    "Peinture",
+    "Débutante"
+   ]
+  },
+  "r087": {
+   "placeType": "Poterie & céramique",
+   "tags_add": [
+    "Poterie",
+    "Sculpture"
+   ]
+  },
+  "r088": {
+   "placeType": "Dessin & peinture",
+   "format": "Séances libres avec modèle vivant, sans inscription : du lundi au vendredi 17h05-18h35 pour 15 $, le vendredi 19h-22h15 pour 18 $ ; « Special Friday » (18-22 $) pour essayer un cours mensuel de dessin ou de peinture. Trois séances possibles sans payer l'inscription annuelle de 100 $. Cours mensuels de dessin, peinture et sculpture ensuite.",
+   "priceNote": "Séance libre avec modèle : 15-18 $ ; inscription annuelle de 100 $ après 3 séances",
+   "trip": "≈ 25 min : ligne 6 jusqu'à 59 St, puis N/R/W jusqu'à 57 St-7 Av",
+   "sources": [
+    "https://www.artstudentsleague.org/open-sessions"
+   ],
+   "tags_add": [
+    "Dessin",
+    "Peinture",
+    "Sculpture",
+    "Débutante"
+   ]
+  },
+  "r089": {
+   "placeType": "Poterie & céramique",
+   "tags_add": [
+    "Poterie"
+   ]
   }
  }
 }

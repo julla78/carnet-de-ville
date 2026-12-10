@@ -56,7 +56,7 @@ export const RUBRIQUES = [
     groups: ["placeType", "zone", "status"], match: (p) => cat(p, "Beauté") },
   { id: "rencontres", fam: "soin", title: "Rencontres", lede: "Échanges de langues, clubs de lecture, bénévolat, culture francophone : se faire des amies.",
     groups: ["placeType", "zone", "status"], match: (p) => cat(p, "Rencontres") || has(p, "Rencontres") },
-  { id: "cours", fam: "soin", title: "Cours & ateliers", lede: "Poterie, danse, langues, dessin.",
+  { id: "cours", fam: "soin", title: "Cours & ateliers", lede: "Poterie, dessin, peinture, sculpture, boxe, self-défense, burlesque, théâtre et langues : prix, format et niveau débutant pour chaque cours.",
     groups: PLACES, match: (p) => cat(p, "Cours & Ateliers") },
   { id: "shopping", fam: "soin", title: "Shopping", lede: "Friperies, librairies, papeteries, cadeaux, grands magasins, déco et cuisine à petits prix.",
     groups: PLACES, match: (p) => cat(p, "Librairies, Papeterie & Cadeaux") || type(p, "Friperie & vintage", "Déguisements", "Marché aux puces", "Grand magasin", "Déco & maison", "Ustensiles de cuisine") },
