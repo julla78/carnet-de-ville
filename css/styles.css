@@ -459,6 +459,7 @@ body::before{height:calc(6px + var(--safe-top));border-radius:0 0 12px 12px}
 .yoga-card__style{color:#0B6E4F;text-transform:uppercase;letter-spacing:.05em}
 .yoga-card__lang{color:#B3135F}
 .yoga-card__name{font-weight:700;font-size:1.02rem}
+.yoga-card__subs{font-size:.78rem;color:#6B5560}
 .yoga-card__desc{font-size:.9rem;line-height:1.4;color:#5C3D4E}
 
 /* v2.0.6 : une section par type de yoga, titres bien marqués */

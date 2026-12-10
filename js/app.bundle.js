@@ -11150,7 +11150,8 @@ Ce qui n'y figure pas sera perdu.`)) return;
   var card = (c) => `
   <a class="yoga-card" href="${esc(safeUrl(c.url))}" target="_blank" rel="noopener noreferrer">
     <span class="yoga-card__top"><span class="yoga-card__style">${esc(c.style)}</span><span class="yoga-card__lang">${esc(c.lang)}</span></span>
-    <span class="yoga-card__name">${esc(c.name)}</span>
+    <span class="yoga-card__name">${esc(c.name)}</span>${c.subs ? `
+    <span class="yoga-card__subs">${esc(c.subs)} sur YouTube</span>` : ""}
     <span class="yoga-card__desc">${esc(c.desc)}</span>
   </a>`;
   function renderYoga() {
