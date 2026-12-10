@@ -651,6 +651,8 @@
         <label>Tags / occasions <input type="text" name="tags" maxlength="300" value="${esc((p.tags || []).filter((t) => !(p.seasons || []).includes(t)).join(", "))}" placeholder="Brunch, Entre amies, Pluie\u2026"></label>
         <label>R\xE9servation <input type="text" name="booking" maxlength="300" value="${esc(p.booking)}"></label>
         <label>Horaires / infos pratiques <input type="text" name="hours" maxlength="300" value="${esc(p.hours)}"></label>
+        <label>Format et niveau (cours) <input type="text" name="format" maxlength="500" value="${esc(p.format)}" placeholder="Cours d'essai, \xE0 la s\xE9ance, session de 6 semaines\u2026"></label>
+        <label>Trajet depuis 103 St <input type="text" name="trip" maxlength="300" value="${esc(p.trip)}" placeholder="Ligne 6 jusqu'\xE0\u2026, puis 10 min \xE0 pied"></label>
         <label>Adresse ou lien Google Maps <input type="text" name="address" maxlength="400" value="${esc(p.address)}"></label>
         <label>Site web <input type="url" name="url" maxlength="500" value="${esc(p.url)}" placeholder="https://"></label>
         <label>En bref <textarea name="about" maxlength="1200">${esc(p.about)}</textarea></label>
@@ -697,6 +699,8 @@
         tags: fd.get("tags").split(",").map((t) => t.trim()).filter(Boolean),
         booking: fd.get("booking").trim(),
         hours: fd.get("hours").trim(),
+        format: (fd.get("format") || "").trim(),
+        trip: (fd.get("trip") || "").trim(),
         address: fd.get("address").trim(),
         url: fd.get("url").trim(),
         about: (fd.get("about") || "").trim()
@@ -10426,7 +10430,7 @@
 
   // js/envies.js
   var sheet2 = () => document.getElementById("sheet");
-  var SKIP = /* @__PURE__ */ new Set(["Billets & loteries", "Supermarch\xE9"]);
+  var SKIP = /* @__PURE__ */ new Set(["Billets & loteries", "Supermarch\xE9", "Supermarch\xE9 pas cher", "Supermarch\xE9 bio", "Pharmacie & droguerie", "Grand magasin", "D\xE9co & maison", "Ustensiles de cuisine"]);
   var shuffle = (a) => a.map((x) => [Math.random(), x]).sort((p, q) => p[0] - q[0]).map((x) => x[1]);
   var done = (p) => Boolean(peek(p.id)?.done);
   var LOW = ["Caf\xE9", "Restaurant", "Bar", "Bar \xE0 vin", "Bar \xE0 cocktails", "Librairie", "Biblioth\xE8que", "Spa & piscine", "Boulangerie & p\xE2tisserie", "Comptoir & street food", "\xC9picerie fine", "Papeterie & cadeaux"];
@@ -10824,7 +10828,8 @@
 
       <div class="facts">
         ${fact2("En bref", [p.desc ? esc(p.about) : "", brief].filter(Boolean).join("<br>"))}
-        ${fact2("Adresse", esc(p.address) + (minutes(p) != null ? `<br><span class="hint">\u2248 ${minutes(p)} min \xE0 pied de la station 103 St (ligne 6)</span>` : ""), p.isEdited ? "fact--edited" : "")}
+        ${fact2("Format et niveau", esc(p.format || ""))}
+        ${fact2("Adresse", esc(p.address) + (minutes(p) != null ? `<br><span class="hint">\u2248 ${minutes(p)} min \xE0 pied de la station 103 St (ligne 6)</span>` : "") + (p.trip && !(minutes(p) != null && /^≈?\s*\d+ min à pied$/.test(p.trip)) ? `<br><span class="hint">Depuis 103 St : ${esc(p.trip)}</span>` : ""), p.isEdited ? "fact--edited" : "")}
         ${fact2("Horaires", esc(p.hours) + openLine(p))}
         ${fact2("Par temps de pluie", esc(SHELTER[p.shelter] || ""))}
         ${fact2("R\xE9server", esc(p.booking))}
@@ -11856,7 +11861,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
       id: "courses",
       fam: "vivre",
       title: "Courses & march\xE9s",
-      lede: "\xC9piceries du monde, march\xE9s et supermarch\xE9s.",
+      lede: "Supermarch\xE9s (classiques, pas chers, bio), pharmacies, \xE9piceries du monde et march\xE9s.",
       groups: ["placeType", "zone", "status"],
       match: (p) => cat(p, "Courses & Monde") || type(p, "March\xE9 & \xE9picerie", "\xC9picerie fine", "Supermarch\xE9")
     },
@@ -11896,17 +11901,17 @@ Ce qui n'y figure pas sera perdu.`)) return;
       id: "cours",
       fam: "soin",
       title: "Cours & ateliers",
-      lede: "Poterie, danse, langues, dessin.",
+      lede: "Poterie, dessin, peinture, sculpture, boxe, self-d\xE9fense, burlesque, th\xE9\xE2tre et langues, bricolage, prise de parole, plus des lieux insolites autour du f\xE9minisme et de l'histoire des femmes : prix, format et niveau d\xE9butant pour chaque cours.",
       groups: PLACES,
-      match: (p) => cat(p, "Cours & Ateliers")
+      match: (p) => cat(p, "Cours & Ateliers") || type(p, "Corps & f\xE9minisme", "Histoire des femmes")
     },
     {
       id: "shopping",
       fam: "soin",
       title: "Shopping",
-      lede: "Friperies, librairies, papeteries et cadeaux.",
+      lede: "Friperies, librairies, papeteries, cadeaux, grands magasins, d\xE9co et cuisine \xE0 petits prix.",
       groups: PLACES,
-      match: (p) => cat(p, "Librairies, Papeterie & Cadeaux") || type(p, "Friperie & vintage", "D\xE9guisements", "March\xE9 aux puces")
+      match: (p) => cat(p, "Librairies, Papeterie & Cadeaux") || type(p, "Friperie & vintage", "D\xE9guisements", "March\xE9 aux puces", "Grand magasin", "D\xE9co & maison", "Ustensiles de cuisine")
     }
   ];
   var rubrique = (id) => RUBRIQUES.find((r) => r.id === id);

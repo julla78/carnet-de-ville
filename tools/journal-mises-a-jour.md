@@ -1,5 +1,28 @@
 # Journal des mises à jour
 
+## 10 décembre 2026 (v2.11.2)
+- Horaires relevés sur Google Maps le 10 déc. pour 86 adresses dont le texte était imprécis (« à confirmer », « horaires sur Google »…) : tools/maps_hours.json, appliqué par tools/practical.py (texte lisible + filtre « Ouvert maintenant », 143 fiches au lieu de 56). Corrections : Gray's Papaya n'est plus ouvert 24 h/24 (8h-23h) ; Polanco Social fermé le vendredi (casher). Odo East Village : horaires Time Out.
+
+## 10 décembre 2026 (v2.11.0 : féminisme, bricolage, prise de parole, corps)
+- Demande de Julie : des expériences insolites, féministes et stimulantes intellectuellement, pas forcément liées au corps ; priorité au bricolage entre femmes et à la prise de parole, la négociation et l'affirmation de soi. Pas de moto.
+- Fiches visibles dans la rubrique Cours & ateliers : r580 Museum of Sex, r581 « The Dinner Party » au Brooklyn Museum, r582 ateliers gratuits de The Pleasure Chest, r583 photo boudoir chez Le Studio NYC, r584 Dykes With Drills (bricolage, Brooklyn Army Terminal), r585 Makeville (menuiserie pour femmes), r586 East Side Toastmasters au 92NY, r587 visite She Was Here.
+- Nouveaux types : Corps & féminisme, Histoire des femmes, Bricolage & menuiserie, Prise de parole & affirmation. r577 Compleat Sculptor : ajout de l'atelier de moulage sur le vif (295 $).
+- Écartés : Lesbian Herstory Archives (retiré à la demande de Julie), ateliers de moulage intime (aucun à New York), Vulva Gala (Californie), Boudoir Studios New York (près de Rochester), Bluestockings (fermée fin 2025), conférences du Barnard Center for Research on Women (souvent réservées aux étudiantes), Morbid Anatomy (cours en ligne), NYAM (atelier d'anatomie arrêté en 2017), Ms. Fix It et Miss Fix It NYC (inactifs depuis 2019), Work Smart de l'AAUW (ateliers en personne suspendus), ateliers « assertive communication » du groupe Meetup A Vibrant Social Life (organisé par un centre de Scientologie), Women's Moto Project (Californie), cours de l'American Management Association (2 695 $).
+
+## 10 décembre 2026 (v2.10.0 : cours d'art, boxe, self-défense, ateliers femmes)
+- Demande de Julie : tous les cours de peinture, sculpture, dessin, poterie et céramique, boxe et self-défense pour femmes, et ateliers pour femmes qui s'assument, avec prix, format, niveau débutant et distance depuis 103 St.
+- 19 fiches r561-r579 dans « Cours & ateliers » : self-défense r561-r566 (FIT HIT, SMASH gratuit, Active Studios, Prepare/IMPACT, CAE gratuit, FEAR LESS GRRL) ; boxe r567-r570 (G.A.N.G. UP cours femmes, Mendez Harlem, Church Street, Gleason's) ; poterie r571-r573 (Mila's à 5 min, Earthworks, Pottery Studio 1 UWS) ; dessin r574-r575 (Sketch Night Society of Illustrators, Drop-in Drawing du Met Cloisters) ; sculpture r576-r577 (NY School of the Arts, Compleat Sculptor) ; ateliers femmes r578-r579 (NY School of Burlesque, Body & Pole).
+- Mises à jour : r086 92NY (céramique et acrylique débutantes, prix), r088 Art Students League (séances libres à 15 $), r087 et r089 en « Poterie & céramique ».
+- Nouveaux champs format (format et niveau) et trip (trajet depuis 103 St), affichés dans la fiche et corrigeables. Nouveaux types : Poterie & céramique, Dessin & peinture, Sculpture, Boxe, Self-défense, Burlesque & pole dance.
+- Vérifié le 10 déc. sur les sites officiels (prix, dates) et notes Google/Bing/Yelp. Coordonnées : Nominatim.
+- Écartés : WWBOX (salle fermée en 2024), HAVEN Boxing (fermeture), HEX Boxing (Massachusetts), Female Fight Club (Riverdale, surtout fitness), Self Offense (aucun prix publié).
+
+## 10 décembre 2026 (v2.9.1 : friperies et seconde main)
+- Demande de Julie : toutes les friperies adaptées à un style moderne et bohème, seconde main pas chère mais de qualité, portable au quotidien.
+- 19 fiches r621-r639 dans la rubrique Shopping : Goodwill, Vintage Thrift Shop, City Opera Thrift, Buffalo Exchange, Crossroads, Beacon's Closet, Flamingos (au poids), AuH2O, Screaming Mimis, Monk, Awoke, 10 Ft Single, Antoinette, Mirth, Urban Jungle ; marchés Artists & Fleas, Chelsea Flea, Brooklyn Flea ; calendrier des bonnes affaires (r639).
+- Chaque fiche : style, gamme de prix, astuces (remises, jours calmes) et trajet depuis 103 St (ligne 6). Vérifié le 10 déc. via Bing/Yelp dans Chrome (Google en CAPTCHA) et sites officiels.
+- Écartés car fermés : Miss Master's Closet, Fox & Fawn, Angel Street Thrift. Dobbin St Co-op (devenu surtout meubles) non retenu.
+
 ## 10 décembre 2026 (v2.9.0 : navigation par rubriques)
 - Demandes de Julie : voir toutes les rubriques sans passer par Explorer (disposition A+B validée), contenu pour « vivre comme une Américaine » : match (surtout basket), beauté, fêtes et rituels américains ; cinémas grand public avec bons plans ; type de chaque cinéma.
 - Nouvelle barre : Accueil · Chercher · Agenda · Yoga · Carnet. Accueil = grille de 19 rubriques en 4 familles ; rangée de rubriques collée en haut de chaque rubrique. Anciens liens (#explorer, #theatre, #balades, #local) redirigés. Rubriques configurées dans js/rubriques.js.

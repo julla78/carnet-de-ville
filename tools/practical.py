@@ -39,6 +39,8 @@ SHELTER_BY_ID = {
     "r416": "abri",    # Dia Beacon (musée couvert)
     "r417": "dehors",
     "r514": "dehors",  # Shakespeare gratuit à Marcus Garvey Park
+    "r637": "dehors",  # Chelsea Flea : parking en plein air
+    "r638": "mixte",   # Brooklyn Flea : sous l'arche du pont
     # Fiches des autres versions (sans effet si absentes)
     "r335": "abri", "r336": "mixte", "r337": "dehors", "r338": "dehors",
 }
