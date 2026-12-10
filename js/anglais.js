@@ -9,7 +9,11 @@
    - Sens inverse facultatif (désactivé par défaut) : à partir de la boîte 3,
      on voit l'explication et les phrases à trou, on retrouve l'expression.
    - Audio facultatif : synthèse vocale du navigateur, voix anglaise (US).
-   - Accueil : une carte du jour, la même toute la journée.
+   - Les cartes sont de vraies cartes à retourner (recto/verso, autant de fois
+     qu'on veut). Une fois retournée, « Facile » ou « Difficile » la range
+     dans sa boîte de Leitner.
+   - Accueil : « Word on the Street », une file de cartes du jour (les cartes
+     à revoir, puis quelques nouvelles), notées directement depuis l'accueil.
    Balisage des phrases : **texte** = expression surlignée ;
    {{forme complète|indice}} = trou d'une collocation à compléter.
    ========================================================================== */
@@ -18,8 +22,9 @@ import { carnet, save } from "./store.js";
 import { esc } from "./util.js";
 
 export const DAY_TITLE = "Word on the Street";
-const INTERVALS = [0, 1, 3, 7, 16, 35]; // jours d'attente après « Got it », par boîte (1 à 5)
+const INTERVALS = [0, 1, 3, 7, 16, 35]; // jours d'attente après « Facile », par boîte (1 à 5)
 const NEW_PER_SESSION = 10;
+const NEW_PER_DAY = 5; // nouvelles cartes proposées chaque jour sur l'accueil (« 5 de plus » pour en ajouter)
 
 export const TYPES = { pv: "Phrasal verbs", idiom: "Idioms", proverb: "Proverbs", col: "Collocations à compléter" };
 const TYPE_ONE = { pv: "phrasal verb", idiom: "idiom", proverb: "proverb", col: "collocation à compléter" };
@@ -101,7 +106,34 @@ function back(c, reversed) {
     ${c.type === "col" || reversed ? sayBtn(c) : ""}`;
 }
 
-/** Carte complète repliable (liste et accueil). */
+/** Carte à retourner : recto et verso empilés, un toucher la retourne (dans les deux sens). */
+function flipCard(c, reversed, kicker) {
+  return `
+    <div class="flip" role="button" tabindex="0" aria-pressed="false" aria-label="Carte ${esc(c.expr)} : toucher pour retourner">
+      <div class="flip__inner">
+        <div class="flip__face flip__face--front">
+          <p class="kicker">${kicker}</p>
+          ${front(c, reversed)}
+          <p class="flip__cue">Touchez la carte pour la retourner ↻</p>
+        </div>
+        <div class="flip__face flip__face--back" aria-hidden="true">
+          <p class="kicker">Verso · ${esc(c.expr)}</p>
+          ${back(c, reversed)}
+          <p class="flip__cue">Touchez pour revoir le recto ↻</p>
+        </div>
+      </div>
+    </div>`;
+}
+
+/** Note d'une carte : Facile = boîte suivante ; Difficile = retour en boîte 1, revient demain. */
+function rate(id, easy) {
+  const box = stateOf(id)?.[0] || 0;
+  if (!box) { const e = st(); todayNew(e); e.nd[1] += 1; }
+  st().c[id] = easy ? [Math.min(5, box + 1), addDays(INTERVALS[Math.min(5, box + 1)])] : [1, addDays(1)];
+  save();
+}
+
+/** Carte complète repliable (liste). */
 function foldCard(c, open = false) {
   const s = stateOf(c.id);
   const where = s ? `Boîte ${s[0]} sur 5 · revient le ${new Date(s[1] + "T12:00").toLocaleDateString("fr-FR", { day: "numeric", month: "long" })}` : "Pas encore révisée";
@@ -120,24 +152,97 @@ function foldCard(c, open = false) {
     </details>`;
 }
 
-/* ---------- Carte du jour (accueil) ---------- */
-export function renderDayCard() {
+/* ---------- Word on the Street (accueil) ---------- */
+const home = { skipped: [] }; // cartes passées pendant cette visite (remises en fin de file)
+
+function todayNew(e) {
+  const today = dayStr();
+  if (!Array.isArray(e.nd) || e.nd[0] !== today) e.nd = [today, 0, NEW_PER_DAY]; // [jour, nouvelles vues, plafond du jour]
+  return e.nd;
+}
+
+/** File du jour : d'abord les cartes à revoir (les plus anciennes d'abord), puis quelques nouvelles. */
+function homeQueue() {
+  const today = dayStr();
   const list = cards();
-  if (!list.length) return "";
-  const d = new Date();
-  const n = Math.floor(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 864e5);
-  const c = list[(n * 97) % list.length]; // pas de 97 premier avec la taille : on parcourt tout le paquet
+  const due = list.filter((c) => { const s = stateOf(c.id); return s && s[1] <= today; })
+    .sort((a, b) => stateOf(a.id)[1].localeCompare(stateOf(b.id)[1]) || a.id.localeCompare(b.id));
+  const nd = todayNew(st());
+  const fresh = list.map((c, i) => [c, (i * 97) % list.length]).sort((a, b) => a[1] - b[1]).map((x) => x[0])
+    .filter((c) => !stateOf(c.id)).slice(0, Math.max(0, nd[2] - nd[1]));
+  const q = [...due, ...fresh];
+  const sk = home.skipped.filter((id) => q.some((c) => c.id === id));
+  return [...q.filter((c) => !sk.includes(c.id)), ...sk.map((id) => q.find((c) => c.id === id))];
+}
+
+export function renderDayCard() {
+  if (!cards().length) return "";
+  const q = homeQueue();
+  const c = q[0];
+  let body;
+  if (c) {
+    const box = stateOf(c.id)?.[0] || 0;
+    const reversed = st().rev && c.type !== "col" && box >= 3;
+    const where = box ? `boîte ${box} sur 5` : "nouvelle carte";
+    body = `
+      ${flipCard(c, reversed, `${q.length} carte${q.length > 1 ? "s" : ""} pour aujourd'hui · ${esc(c.level)} · ${where}`)}
+      <div class="flip-actions">
+        <button class="btn btn--ghost" data-enh="hard" data-id="${esc(c.id)}">Difficile</button>
+        <button class="btn btn--primary" data-enh="easy" data-id="${esc(c.id)}">Facile</button>
+      </div>
+      <p class="hint flip-hint">Retournez la carte, puis dites si elle était facile ou difficile : elle reviendra au bon moment.</p>
+      ${q.length > 1 ? `<button class="linkish" data-enh="skip" data-id="${esc(c.id)}">Passer cette carte</button>` : ""}`;
+  } else {
+    const more = cards().some((x) => !stateOf(x.id));
+    body = `
+      <p class="en-done">Fini pour aujourd'hui. Les cartes reviendront d'elles-mêmes, au bon moment.</p>
+      ${more ? `<button class="btn btn--ghost btn--small" data-enh="more">5 nouvelles cartes de plus</button>` : ""}`;
+  }
   return `
-    <section class="en-day" aria-labelledby="en-day-title">
+    <section class="en-day" id="en-day" aria-labelledby="en-day-title">
       <p class="kicker" id="en-day-title">${esc(DAY_TITLE)}</p>
-      <p class="en-card__expr">${esc(c.expr)}</p>
-      <ul class="en-card__ex">${c.front.map((s) => `<li>${sentence(s, "front")}</li>`).join("")}</ul>
-      <details class="en-day__more"><summary>Voir le verso</summary>
-        ${back(c, false)}
-      </details>
-      <div class="en-day__foot">${c.type === "col" ? "" : sayBtn(c)}<a href="#r-anglais">Toutes les cartes →</a></div>
+      ${body}
+      <div class="en-day__foot"><a href="#r-anglais">Toutes les cartes →</a></div>
     </section>`;
 }
+
+function redrawDay() {
+  const el = document.getElementById("en-day");
+  if (!el) return;
+  el.outerHTML = renderDayCard();
+  document.querySelector("#en-day .flip")?.focus({ preventScroll: true });
+}
+
+document.addEventListener("click", (e) => {
+  const b = e.target.closest("[data-enh]");
+  if (!b || !b.closest("#en-day")) return;
+  const id = b.dataset.id;
+  switch (b.dataset.enh) {
+    case "easy": case "hard": rate(id, b.dataset.enh === "easy"); home.skipped = home.skipped.filter((x) => x !== id); break;
+    case "skip": home.skipped = [...home.skipped.filter((x) => x !== id), id]; break;
+    case "more": todayNew(st())[2] += 5; save(); break;
+    default: return;
+  }
+  redrawDay();
+});
+
+/* Retourner une carte (accueil et rubrique) : toucher la carte, ou Entrée / Espace. */
+function toggleFlip(f) {
+  const on = !f.classList.contains("is-flipped");
+  f.classList.toggle("is-flipped", on);
+  f.setAttribute("aria-pressed", String(on));
+  f.querySelector(".flip__face--front").setAttribute("aria-hidden", String(on));
+  f.querySelector(".flip__face--back").setAttribute("aria-hidden", String(!on));
+  f.parentElement.classList.add("has-flipped"); // les boutons Facile / Difficile apparaissent
+}
+document.addEventListener("click", (e) => {
+  const f = e.target.closest(".flip");
+  if (!f || e.target.closest("button, a")) return; // « Écouter » ne retourne pas la carte
+  toggleFlip(f);
+});
+document.addEventListener("keydown", (e) => {
+  if ((e.key === "Enter" || e.key === " ") && e.target.classList?.contains("flip")) { e.preventDefault(); toggleFlip(e.target); }
+});
 
 /* ---------- Page de la rubrique ---------- */
 function chips(name, options, value) {
@@ -170,15 +275,13 @@ function reviewBlock() {
     const box = stateOf(c.id)?.[0] || 0;
     const reversed = st().rev && c.type !== "col" && box >= 3;
     return `
-      <div class="en-card ${s.flipped ? "is-flipped" : ""}">
-        <p class="kicker">Carte ${s.i + 1} sur ${s.queue.length} · ${esc(c.level)} · ${esc(TYPE_ONE[c.type])}</p>
-        ${front(c, reversed)}
-        ${s.flipped ? `<div class="en-card__back">${back(c, reversed)}</div>
-          <div class="en-card__actions">
-            <button class="btn btn--ghost" data-en="again">Not yet</button>
-            <button class="btn btn--primary" data-en="got">Got it</button>
-          </div>`
-        : `<div class="en-card__actions"><button class="btn btn--accent" data-en="flip">Retourner la carte</button></div>`}
+      <div class="en-review">
+        ${flipCard(c, reversed, `Carte ${s.i + 1} sur ${s.queue.length} · ${esc(c.level)} · ${esc(TYPE_ONE[c.type])}`)}
+        <div class="flip-actions">
+          <button class="btn btn--ghost" data-en="again">Difficile</button>
+          <button class="btn btn--primary" data-en="got">Facile</button>
+        </div>
+        <p class="hint flip-hint">Retournez la carte (autant de fois que vous voulez), puis : facile ou difficile ?</p>
       </div>
       <p class="hint"><button class="linkish" data-en="stop">Arrêter là</button> · rien n'est perdu, les cartes reviendront.</p>`;
   }
@@ -215,7 +318,7 @@ function browseBlock() {
 export function renderEnglish() {
   return `
     <h2 class="section-title">Anglais</h2>
-    <p class="lede">Phrasal verbs, idioms, proverbes et collocations de niveau B2 à C2, en situation à New York. Recto : l'expression en contexte. Verso : l'explication en anglais.</p>
+    <p class="lede">Phrasal verbs, idioms, proverbes et collocations de niveau B2 à C2, en situation à New York. Recto : l'expression en contexte. Verso : l'explication en anglais. Touchez une carte pour la retourner.</p>
     <div class="en-tabs" role="group" aria-label="Mode">
       <button class="chip" data-en="view-review" aria-pressed="${ui.view === "review"}">Réviser</button>
       <button class="chip" data-en="view-browse" aria-pressed="${ui.view === "browse"}">Toutes les cartes</button>
@@ -254,24 +357,16 @@ export function bindEnglish(root, rerender) {
       case "view-browse": ui.view = "browse"; return rerender();
       case "start": {
         const { due, fresh } = dueCards();
-        ui.session = { queue: [...shuffle(due.map((c) => c.id)), ...shuffle(fresh.map((c) => c.id)).slice(0, NEW_PER_SESSION)], i: 0, flipped: false, retried: new Set() };
+        ui.session = { queue: [...shuffle(due.map((c) => c.id)), ...shuffle(fresh.map((c) => c.id)).slice(0, NEW_PER_SESSION)], i: 0, retried: new Set() };
         return rerender();
       }
-      case "flip": s.flipped = true; return rerender();
       case "got": case "again": {
         const id = s.queue[s.i];
-        const box = stateOf(id)?.[0] || 0;
-        if (t.dataset.en === "got") {
-          const nb = Math.min(5, box + 1);
-          st().c[id] = [nb, addDays(INTERVALS[nb])];
-        } else {
-          st().c[id] = [1, addDays(1)];
-          if (!s.retried.has(id)) { s.retried.add(id); s.queue.push(id); } // revue une fois en fin de séance
-        }
-        save();
-        s.i += 1; s.flipped = false;
+        rate(id, t.dataset.en === "got");
+        if (t.dataset.en === "again" && !s.retried.has(id)) { s.retried.add(id); s.queue.push(id); } // revue une fois en fin de séance
+        s.i += 1;
         rerender();
-        root.querySelector(".en-card, .en-start")?.scrollIntoView({ block: "nearest" });
+        root.querySelector(".en-review, .en-start")?.scrollIntoView({ block: "nearest" });
         return;
       }
       case "stop": s.i = s.queue.length; return rerender();

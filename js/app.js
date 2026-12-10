@@ -161,7 +161,27 @@ function go(route) {
   if (location.hash.slice(1) === route) { render(route); window.scrollTo({ top: 0 }); }
   else location.hash = route; // déclenche hashchange (le bouton Retour fonctionne)
 }
-window.addEventListener("hashchange", () => { render(location.hash.slice(1) || "accueil"); window.scrollTo({ top: 0 }); });
+window.addEventListener("hashchange", () => {
+  closeSheets(); // un lien vers une rubrique depuis une fiche ferme la fiche
+  render(location.hash.slice(1) || "accueil"); window.scrollTo({ top: 0 });
+});
+
+/* ---------- Feuilles (fiches, balades, événements) : toujours un moyen de fermer ---------- */
+function closeSheets() { document.querySelectorAll("dialog[open]").forEach((d) => d.close()); }
+/** Bouton « Fermer » en bas de chaque feuille, en plus de la croix (toujours visible) en haut. */
+function addBottomClose(d) {
+  const inner = d.querySelector(".sheet__inner");
+  if (!inner || inner.querySelector(".sheet__bottom-close")) return;
+  const b = document.createElement("button");
+  b.type = "button";
+  b.className = "btn btn--ghost sheet__bottom-close";
+  b.setAttribute("data-close", "");
+  b.textContent = "Fermer";
+  inner.append(b);
+}
+for (const d of document.querySelectorAll("#sheet")) {
+  new MutationObserver(() => addBottomClose(d)).observe(d, { childList: true });
+}
 
 document.querySelector(".tabbar").addEventListener("click", (e) => {
   const b = e.target.closest("[data-tab]");

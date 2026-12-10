@@ -59,3 +59,20 @@ export function formatBytes(n) {
 export function pick(list) {
   return list[Math.floor(Math.random() * list.length)];
 }
+
+/** Plusieurs idées séparées par « ; » (hors parenthèses) : une puce par idée.
+    Une seule idée : le texte tel quel. Tout passe par esc(). */
+export function bullets(value) {
+  const s = String(value ?? "").trim();
+  const parts = [];
+  let depth = 0, cur = "";
+  for (const ch of s) {
+    if (ch === "(") depth++;
+    if (ch === ")") depth = Math.max(0, depth - 1);
+    if (ch === ";" && depth === 0) { parts.push(cur); cur = ""; } else cur += ch;
+  }
+  parts.push(cur);
+  const items = parts.map((x) => x.trim().replace(/\.$/, "")).filter(Boolean);
+  if (items.length < 2) return esc(s);
+  return `<ul class="bullets">${items.map((x) => `<li>${esc(x.charAt(0).toUpperCase() + x.slice(1))}</li>`).join("")}</ul>`;
+}
