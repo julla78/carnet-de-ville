@@ -27,6 +27,8 @@ const HELP = `
         <dd>Une seule recherche pour tout : adresses, rubriques, balades, événements, fêtes. Sous la recherche, trois boutons s'activent d'un geste : « ☂ Plan pluie » (seulement les lieux à l'abri), « Ouvert maintenant » (à l'heure de New York, seulement pour les lieux dont les horaires sont précis) et « Gratuit ». Les autres filtres (sans gluten, cuisine, quartier, type de lieu…) et la vue Carte se combinent avec eux.</dd>
         <dt>Manger &amp; boire</dt>
         <dd>Le filtre « Brunch, café, resto, bar » montre ce que sert chaque lieu : un même endroit peut faire à la fois brunch, café et resto. Ces services s'affichent en badge sur chaque carte et dans la fiche (« On y vient pour »), et vous pouvez les corriger dans la fiche (avec « Autre… » pour le reste).</dd>
+        <dt>Balades</dt>
+        <dd>Chaque balade donne le départ en métro, les étapes dans l'ordre, une pause sans gluten et un café sur le trajet. Quand c'est le même endroit, il n'apparaît qu'une fois.</dd>
         <dt>Agenda</dt>
         <dd>Tous les événements de l'année, mois par mois, avec des filtres (mes envies, gratuit, options sans gluten, type d'événement).</dd>
         <dt>Yoga</dt>

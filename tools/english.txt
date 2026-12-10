@@ -80,7 +80,7 @@ N: Informal.
 
 @ to rack up | pv | C1 | money
 F: I **racked up** a huge Uber bill the month the L train was down.
-F: She's **racked up** so many miles on that card that her next flight to Paris is free.
+F: She's **racked up** so many miles on that card that her next flight to Chicago is free.
 B: To accumulate a large amount of something, such as costs, points or wins.
 O: Racking up the balls before a game of pool, or adding points on a scoring rack.
 N: Informal · often about debts, bills, points or awards.
@@ -419,7 +419,7 @@ N: Informal · noun: a tip-off.
 
 @ to rule out | pv | C1 | work
 F: The doctor **ruled out** anything serious, it's just stress.
-F: I wouldn't **rule out** moving back to Paris one day.
+F: I wouldn't **rule out** moving to Brooklyn one day.
 B: To decide that something is not possible or not worth considering.
 N: Neutral.
 
@@ -597,7 +597,7 @@ N: Neutral · show someone the ropes.
 
 @ to hit the ground running | idiom | C1 | work
 F: We need someone who can **hit the ground running** on Monday.
-F: She arrived from Paris on Sunday and **hit the ground running**.
+F: She arrived from Chicago on Sunday and **hit the ground running**.
 B: To start a new activity quickly and successfully, without needing time to adjust.
 N: Neutral · common in job ads.
 
@@ -1153,7 +1153,7 @@ B: Do not try to change something that already works well.
 N: Informal · American · ain't is deliberate here.
 
 @ Absence makes the heart grow fonder. | proverb | C1 | social
-F: Three months in Paris and I miss the city. **Absence makes the heart grow fonder.**
+F: Three months on the road and I miss New York. **Absence makes the heart grow fonder.**
 F: They say **absence makes the heart grow fonder**, but long-distance is hard.
 B: You love someone or something more when you are away from them.
 N: Neutral · the opposite proverb also exists: out of sight, out of mind.

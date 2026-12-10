@@ -1,5 +1,12 @@
 # Journal des mises à jour
 
+## 10 décembre 2026 (v2.15.2 : chaque fiche dans la bonne rubrique, plus de doublons)
+- Demande de Julie : des restaurants apparaissaient dans Spectacles ; revoir chaque rubrique, supprimer les doublons (pauses café en double dans les balades), retirer des textes toute allusion à la nationalité ou à la personnalité.
+- Rubriques (js/rubriques.js) : Spectacles ne prend plus que les spectacles (les restaurants « Avant le théâtre » Don Antonio, Nizza, Guantanamera et un cours de théâtre y entraient par leurs mots-clés) ; Sortir le soir sans les cultes gospel du dimanche ni les cours de danse ; Courses & marchés sans les grands magasins, la déco et les ustensiles (restés dans Shopping) ; Monuments & visites sans restaurants, stade, billetterie, marché aux puces ni épicerie (toujours dans le programme et les quartiers) ; Manger & boire reprend tous les cafés et boulangeries.
+- Fiches : Baked Cravings (r005) et By the Way Bakery (r024) passent de Shopping à Manger & boire ; Cumbe (r090) et Ailey Extension (r092) passent en Cours & ateliers (type « Cours de danse »). Doublons retirés : r477 (TDF, déjà r520) et r478 (LincTix, compris dans r521).
+- Balades : quand le café en route, la pause sans gluten ou une étape sont le même lieu (The Townhouse Cafe, Bub's Bakery, Sixteen Mill, Mushtari, TAP, Cha-An, Senza Gluten by Jemiko, Russ & Daughters…), il n'apparaît qu'une fois (js/walks.js, règle valable pour toutes les balades à venir).
+- Textes : retrait de « idéal pour une Française », « pas pour une Française sans gluten », « dans sa langue », « troupe de Français », « club des introvertis », « retrouver de vraies pâtisseries françaises » ; cartes d'anglais sans Paris.
+
 ## 10 décembre 2026 (v2.12.0 : rubrique Anglais et « Word on the Street »)
 - Demande de Julie : des flashcards d'anglais B2 à C2 (phrasal verbs, idioms, proverbes, collocations à compléter, pas de prepositional verbs). Recto : l'expression et deux phrases en contexte ; verso : l'explication en anglais.
 - 254 cartes dans tools/english.txt (79 phrasal verbs, 103 idioms, 34 proverbes, 38 collocations à trou ; B2 83, C1 131, C2 40), converties en data/english.json par tools/english.py (contrôle du format, des trous et des doublons).

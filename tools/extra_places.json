@@ -6401,7 +6401,7 @@
    "gfNote": "Sans objet.",
    "booking": "Spectacles et ateliers annoncés sur ateliertheatreny.com et Instagram (@ateliertheatreny).",
    "hours": "Ateliers pendant l'année scolaire ; spectacles en fin de saison et ponctuellement",
-   "about": "Une troupe de Français de New York qui joue en français (surtitré) et propose des ateliers de théâtre pour adultes.",
+   "about": "Une troupe new-yorkaise qui joue en français (surtitré) et propose des ateliers de théâtre pour adultes.",
    "tags": [
     "Théâtre",
     "En français",
@@ -6492,7 +6492,8 @@
     "Théâtre",
     "Bon plan",
     "Broadway",
-    "Off-Broadway"
+    "Off-Broadway",
+    "Bon plan new-yorkais"
    ],
    "seasons": [],
    "verification": "Vérifié le 10 déc. 2026 sur tdf.org",
@@ -6532,7 +6533,8 @@
     "Théâtre",
     "Bon plan",
     "Broadway",
-    "Off-Broadway"
+    "Off-Broadway",
+    "Bon plan new-yorkais"
    ],
    "seasons": [],
    "verification": "Vérifié le 10 déc. 2026 sur les sites des théâtres",
@@ -16242,7 +16244,8 @@
    "hours": "Lun-sam 11h-19h ; dim fermé (Google Maps, 9 déc. 2026)",
    "verification": "Vérifié sur Google Maps le 9 déc. 2026 : ouvert, horaires et note",
    "gfNote": "Cupcakes sans gluten très appréciés (avis Atly), mais pas toujours disponibles : appeler avant de venir pour ça.",
-   "toConfirm": false
+   "toConfirm": false,
+   "category": "Restaurants & Cafés"
   },
   "r006": {
    "rating": "4,7/5 sur Google (325 avis), relevé le 9 déc. 2026",
@@ -16365,7 +16368,8 @@
   "r024": {
    "rating": "4,5/5 sur Google (480 avis), relevé le 9 déc. 2026",
    "hours": "Tous les jours 8h-18h (Google Maps, 9 déc. 2026)",
-   "verification": "Vérifié sur Google Maps le 9 déc. 2026 : ouvert, horaires et note"
+   "verification": "Vérifié sur Google Maps le 9 déc. 2026 : ouvert, horaires et note",
+   "category": "Restaurants & Cafés"
   },
   "r025": {
    "rating": "4,3/5 sur Google (957 avis), relevé le 9 déc. 2026",
@@ -16792,13 +16796,17 @@
   "r090": {
    "priceNote": "Cours à l'unité 18 $ (en ligne 12 $) ; carte 5 cours 80 $, 10 cours 150 $ ; offre découverte 3 cours 24 $ (cumbedance.org, 10 déc. 2026)",
    "verification": "Vérifié le 10 déc. 2026 sur cumbedance.org : tarifs",
-   "hours": "Cours chaque jour de la semaine en soirée et le week-end : planning complet sur cumbedance.org/full-schedule"
+   "hours": "Cours chaque jour de la semaine en soirée et le week-end : planning complet sur cumbedance.org/full-schedule",
+   "category": "Cours & Ateliers",
+   "placeType": "Cours de danse"
   },
   "r092": {
    "priceNote": "Cours à l'unité 26 $ (en ligne 15 $) ; cartes 3 cours 72 $, 5 cours 115 $, 10 cours 220 $ ; découverte 2 cours 40 $ (ailey.org, 10 déc. 2026)",
    "verification": "Vérifié le 10 déc. 2026 sur ailey.org : tarifs",
    "hours": "Cours débutants tous les jours en soirée et le week-end : ex. ballet ven 18h et dim 11h30, hip-hop lun 18h, contemporain mer 18h30, Horton jeu 18h30, vogue sam 15h30 (ailey.org, déc. 2026)",
-   "booking": "Réserver à l'avance (cours vite complets) sur l'appli Ailey Extension / Mindbody ou à l'accueil ; dès 16 ans (ailey.org)."
+   "booking": "Réserver à l'avance (cours vite complets) sur l'appli Ailey Extension / Mindbody ou à l'accueil ; dès 16 ans (ailey.org).",
+   "category": "Cours & Ateliers",
+   "placeType": "Cours de danse"
   },
   "r099": {
    "priceNote": "Day pass à partir de 39 $ (Williamsburg et Flatiron), prix selon le jour et l'heure ; serviettes et produits fournis (bathhouse.com, 10 déc. 2026)",
@@ -17063,6 +17071,14 @@
    "tags_add": [
     "Incontournable"
    ]
+  },
+  "r477": {
+   "_remove": true,
+   "_why": "Doublon (déc. 2026) : r477 = r520 (TDF), r478 compris dans r521 (cartes jeunes, dont LincTix)."
+  },
+  "r478": {
+   "_remove": true,
+   "_why": "Doublon (déc. 2026) : r477 = r520 (TDF), r478 compris dans r521 (cartes jeunes, dont LincTix)."
   }
  }
 }
