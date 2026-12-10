@@ -16,6 +16,7 @@ import { renderWalks, handleWalkClick } from "./walks.js";
 import { mountHelpButton, setupUpdates } from "./help.js";
 import { renderNews, bindNews } from "./news.js";
 import { openEvent } from "./agenda.js";
+import { isOpenNow } from "./hours.js";
 
 const TABS = {
   explorer: {
@@ -96,6 +97,11 @@ function renderResults() {
   const list = applyFilters(tabPlaces(cfg), f);
   const count = document.getElementById("count");
   count.textContent = `${list.length} adresse${list.length > 1 ? "s" : ""}`;
+  if (f.openNow) {
+    // Sans horaires précis, on ne peut pas savoir : ces lieux sont mis de côté, et on le dit.
+    const unknown = applyFilters(tabPlaces(cfg), { ...f, openNow: false }).filter((p) => isOpenNow(p) === null).length;
+    if (unknown) count.textContent += ` ouverte${list.length > 1 ? "s" : ""} maintenant · ${unknown} autre${unknown > 1 ? "s" : ""} sans horaires précis, non affichée${unknown > 1 ? "s" : ""}`;
+  }
   const results = document.getElementById("results");
   if (f.view === "map") {
     results.innerHTML = `<div class="bigmap" id="bigmap"></div>`;
@@ -135,6 +141,7 @@ main.addEventListener("click", (e) => {
   if (t.dataset.open) return openDetail(t.dataset.open, onChange);
   if (handleWalkClick(t, () => { document.getElementById("walks-zone").innerHTML = renderWalks(); }, (id) => openDetail(id, onChange))) return;
   if (t.dataset.filter) { f[t.dataset.filter] = t.dataset.value; return refreshFilters(); }
+  if (t.dataset.quick) { f[t.dataset.quick] = !f[t.dataset.quick]; return refreshFilters(); }
   switch (t.dataset.action) {
     case "view-list": f.view = "list"; return refreshFilters();
     case "view-map": f.view = "map"; return refreshFilters();

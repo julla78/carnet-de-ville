@@ -1,5 +1,12 @@
 # Journal des mises à jour
 
+## 10 décembre 2026 (v2.7.0)
+- Demandes de Julie : cinémas de quartier, rencontres, escapades d'un jour, carte IDNYC, filtres « pluie », « ouvert maintenant », « gratuit », et une façon de noter « j'y suis allée ».
+- 19 fiches : cinémas r401-r409 (Film Forum, Metrograph, IFC Center, Paris Theater, Film at Lincoln Center, Nitehawk Williamsburg, Maysles, Museum of the Moving Image, Roxy Cinema) ; rencontres r410-r415 (Langroops, Silent Book Club NYC, New York Cares, L'Alliance New York, Magnet Theater, Timeleft) ; escapades r416-r418 (Dia Beacon, Storm King, Sleepy Hollow) ; r419 carte IDNYC. Cold Spring (r080) passe dans « Escapades d'un jour ». Lieux vérifiés ouverts et notés 4,2 à 4,7/5 sur Google Maps le 10 déc.
+- Nouvelles catégories « Cinéma », « Rencontres », « Escapades d'un jour » ; nouveau quartier « Hors de New York ».
+- tools/practical.py : champ shelter (à l'abri / plein air / mixte, d'après le type de lieu) et openHours (horaires lus seulement quand le texte est sans ambiguïté : 42 fiches sur 234).
+- Filtres rapides Plan pluie, Ouvert maintenant, Gratuit ; bouton « J'y suis allée » (date + mot) et section « Mes souvenirs » dans le carnet (inclus dans la sauvegarde).
+
 ## 9 décembre 2026 (v2.6.1)
 - Playlist : ajout de Wham! « Wake Me Up Before You Go-Go » (WhamVEVO, paroles Genius 118907), demande de Julie. Ajout de « You're the One That I Want » (Grease, extrait du film choisi par Julie, paroles Genius 710426) et de Bruce Channel « Hey! Baby » (Topic, paroles Genius 957781). 89 morceaux.
 - Boost (retours de Julie) : liste « La playlist » retirée, encadré compact avant le 1er tirage, bouton « Écouter sur YouTube » blanc (distinct de « Tirer au sort »), bouton « Voir les paroles » (paroles fermées par défaut, même style que « Écouter sur YouTube »), lien « Retirer du tirage » de nouveau lisible.
