@@ -153,6 +153,7 @@ export async function openDetail(id, onChange) {
       <div class="facts">
         ${fact("En bref", [p.desc ? esc(p.about) : "", brief].filter(Boolean).join("<br>"))}
         ${fact("Format et niveau", esc(p.format || ""))}
+        ${Array.isArray(p.plan) && p.plan.length ? fact("Au programme", `<ul class="fact__list">${p.plan.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>`) : ""}
         ${fact("Adresse", esc(p.address) + (minutes(p) != null ? `<br><span class="hint">≈ ${minutes(p)} min à pied de la station 103 St (ligne 6)</span>` : "")
           + (p.trip && !(minutes(p) != null && /^≈?\s*\d+ min à pied$/.test(p.trip)) ? `<br><span class="hint">Depuis 103 St : ${esc(p.trip)}</span>` : ""), p.isEdited ? "fact--edited" : "")}
         ${fact("On y vient pour", esc((p.services || []).join(" · ")))}

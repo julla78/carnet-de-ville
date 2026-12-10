@@ -31,6 +31,8 @@ const HELP = `
         <dd>Tous les événements de l'année, mois par mois, avec des filtres (mes envies, gratuit, options sans gluten, type d'événement).</dd>
         <dt>Yoga</dt>
         <dd>Des chaînes et séances classées par style (somatique, doux, yin, vinyasa, visage, à la maison). Vous pouvez ajouter vos propres vidéos.</dd>
+        <dt>Escapades</dt>
+        <dd>Rubrique « Escapades d'un à trois jours » (famille Découvrir). Le filtre « Type de lieu » trie par durée : un jour, deux jours, trois jours. Chaque fiche donne le trajet depuis 103 St, le budget, ce qu'il faut réserver et, en liste, ce qu'on fait sur place (« Au programme »).</dd>
         <dt>Mon Carnet</dt>
         <dd>Tout ce qui est à vous : lieux faits, notes en étoiles, appréciations, photos, adresses ajoutées, citations, envies d'événements, passeport des quartiers, et « Mes souvenirs » : chaque fois que vous touchez « J'y suis allée » sur une fiche, la date et un petit mot s'y ajoutent, mois par mois. C'est aussi là que se font les sauvegardes.</dd>
       </dl>

@@ -144,6 +144,8 @@ main:focus { outline: none; }
 .fact { background: var(--surface); border: 1px solid var(--line-soft); border-radius: 14px; padding: 10px 12px; }
 .fact__label { font: 700 .7rem/1 var(--sans); text-transform: uppercase; letter-spacing: .1em; color: var(--jade); margin-bottom: 4px; }
 .fact a { color: var(--indigo); word-break: break-word; }
+.fact__list { margin: 2px 0 0; padding-left: 1.1em; }
+.fact__list li { margin: 3px 0; }
 .fact--audit { background: var(--hibiscus-tint); border-color: var(--hibiscus); }
 .fact--edited { border-color: var(--indigo); border-width: 2px; }
 

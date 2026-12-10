@@ -527,7 +527,7 @@
           break;
       }
       if (q) {
-        const hay = norm([p.name, p.zone, p.category, (p.services || []).join(" "), p.cuisine, p.placeType, p.address, p.about, p.desc, (p.tags || []).join(" "), mine?.note].join(" "));
+        const hay = norm([p.name, p.zone, p.category, (p.services || []).join(" "), p.cuisine, p.placeType, p.address, p.about, p.desc, (p.tags || []).join(" "), (p.plan || []).join(" "), mine?.note].join(" "));
         if (!q.split(/\s+/).every((w) => hay.includes(w))) return false;
       }
       return true;
@@ -10364,7 +10364,10 @@
     });
     requestAnimationFrame(() => {
       big.invalidateSize();
-      if (pts.length) big.fitBounds(pts, { padding: [28, 28], maxZoom: 16 });
+      const onlyTrips = list2.every((p) => p.zone === "Hors de New York");
+      const near2 = pts.filter(([lat, lng]) => lat >= 40.49 && lat <= 41.55 && lng >= -74.27 && lng <= -73.7);
+      const fit = onlyTrips || !near2.length ? pts : near2;
+      if (fit.length) big.fitBounds(fit, { padding: [28, 28], maxZoom: 16 });
       else big.setView(HOME, 14);
     });
     return pts.length;
@@ -11033,6 +11036,7 @@
       <div class="facts">
         ${fact2("En bref", [p.desc ? esc(p.about) : "", brief].filter(Boolean).join("<br>"))}
         ${fact2("Format et niveau", esc(p.format || ""))}
+        ${Array.isArray(p.plan) && p.plan.length ? fact2("Au programme", `<ul class="fact__list">${p.plan.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>`) : ""}
         ${fact2("Adresse", esc(p.address) + (minutes(p) != null ? `<br><span class="hint">\u2248 ${minutes(p)} min \xE0 pied de la station 103 St (ligne 6)</span>` : "") + (p.trip && !(minutes(p) != null && /^≈?\s*\d+ min à pied$/.test(p.trip)) ? `<br><span class="hint">Depuis 103 St : ${esc(p.trip)}</span>` : ""), p.isEdited ? "fact--edited" : "")}
         ${fact2("On y vient pour", esc((p.services || []).join(" \xB7 ")))}
         ${fact2("Horaires", esc(p.hours) + openLine(p))}
@@ -11732,6 +11736,8 @@ Ce qui n'y figure pas sera perdu.`)) return;
         <dd>Tous les \xE9v\xE9nements de l'ann\xE9e, mois par mois, avec des filtres (mes envies, gratuit, options sans gluten, type d'\xE9v\xE9nement).</dd>
         <dt>Yoga</dt>
         <dd>Des cha\xEEnes et s\xE9ances class\xE9es par style (somatique, doux, yin, vinyasa, visage, \xE0 la maison). Vous pouvez ajouter vos propres vid\xE9os.</dd>
+        <dt>Escapades</dt>
+        <dd>Rubrique \xAB Escapades d'un \xE0 trois jours \xBB (famille D\xE9couvrir). Le filtre \xAB Type de lieu \xBB trie par dur\xE9e : un jour, deux jours, trois jours. Chaque fiche donne le trajet depuis 103 St, le budget, ce qu'il faut r\xE9server et, en liste, ce qu'on fait sur place (\xAB Au programme \xBB).</dd>
         <dt>Mon Carnet</dt>
         <dd>Tout ce qui est \xE0 vous : lieux faits, notes en \xE9toiles, appr\xE9ciations, photos, adresses ajout\xE9es, citations, envies d'\xE9v\xE9nements, passeport des quartiers, et \xAB Mes souvenirs \xBB : chaque fois que vous touchez \xAB J'y suis all\xE9e \xBB sur une fiche, la date et un petit mot s'y ajoutent, mois par mois. C'est aussi l\xE0 que se font les sauvegardes.</dd>
       </dl>
@@ -12421,9 +12427,9 @@ Ce qui n'y figure pas sera perdu.`)) return;
     {
       id: "escapades",
       fam: "decouvrir",
-      title: "Escapades d'un jour",
-      lede: "Un train le matin, la vall\xE9e de l'Hudson ou l'art en pleine nature, retour le soir.",
-      groups: ["season", "status"],
+      title: "Escapades d'un \xE0 trois jours",
+      lede: "Sans voiture, en train ou en bus : la vall\xE9e de l'Hudson pour une journ\xE9e, la mer ou la montagne pour un week-end, Philadelphie, Washington ou Boston en trois jours. Chaque fiche donne le trajet depuis 103 St, le budget, quoi faire et quoi r\xE9server.",
+      groups: ["placeType", "season", "status"],
       match: (p) => cat(p, "Escapades d'un jour")
     },
     { id: "fetes", fam: "decouvrir", title: "F\xEAtes & rituels", lede: "Les f\xEAtes que vivent les Am\xE9ricains, et comment les New-Yorkais les c\xE9l\xE8brent.", rituals: true },
