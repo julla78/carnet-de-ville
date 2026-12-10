@@ -1,6 +1,6 @@
 {
  "source": "xlsx",
- "count": 243,
+ "count": 254,
  "places": [
   {
    "id": "r001",
@@ -12938,7 +12938,7 @@
    "address": "1891 3rd Ave (entre 104th et 105th St), New York, NY 10029",
    "price": "$",
    "gf": "peu",
-   "gfNote": "Produits de base ; rayon sans gluten réduit, à vérifier en rayon.",
+   "gfNote": "Supermarché de quartier : produits de base naturellement sans gluten, rayon de produits étiquetés sans gluten réduit.",
    "booking": "Accès libre.",
    "hours": "Tous les jours 7h-23h (Google)",
    "about": "Supermarché de quartier aux petits prix, ouvert tard.",
@@ -13123,7 +13123,7 @@
    "address": "201 E 125th St (angle 3rd Ave, 1er étage), New York, NY 10035",
    "price": "$",
    "gf": "confirmer",
-   "gfNote": "Grand choix international et bio ; rayon sans gluten à repérer sur place.",
+   "gfNote": "Aucune info en ligne sur un rayon sans gluten : à repérer en rayon.",
    "booking": "Accès libre.",
    "hours": "Tous les jours 6h-22h30 (site de l'enseigne)",
    "about": "Immense supermarché aux produits du monde entier, avec 5 % de remise IDNYC en semaine.",
@@ -13358,8 +13358,8 @@
    "address": "517 E 117th St (East River Plaza), New York, NY 10035",
    "price": "$",
    "priceNote": "Carte de membre payante obligatoire (abonnement annuel).",
-   "gf": "confirmer",
-   "gfNote": "Quelques produits sans gluten en grand format, selon les arrivages.",
+   "gf": "options",
+   "gfNote": "Produits sans gluten en grand format selon les arrivages : pain Franz, cookies Tate's, farine Bob's Red Mill, chips Kirkland, crackers Mary's (guide Fearless Dining, déc. 2026).",
    "booking": "Carte de membre obligatoire.",
    "hours": "Lun-ven 10h-20h30, sam 9h30-19h, dim 10h-18h (site Costco)",
    "about": "Le grand entrepôt pour les gros achats, juste à côté de l'Aldi.",
@@ -13372,13 +13372,14 @@
    "rating": "4,4/5 sur Google (5 832 avis), relevé le 10 déc. 2026",
    "sources": [
     "Google, fiche du lieu (10 déc. 2026)",
-    "https://www.costco.com (Manhattan warehouse)"
+    "https://www.costco.com (Manhattan warehouse)",
+    "https://fearlessdining.com/new-gluten-foods-free-at-costco"
    ],
    "category": "Courses & Monde",
-   "gfLabel": "À confirmer",
+   "gfLabel": "Options GF sûres",
    "seasons": [],
    "verification": "Vérifié le 10 déc. 2026 sur Google (fiche du lieu) : ouvert",
-   "toConfirm": true,
+   "toConfirm": false,
    "mapsQuery": "Costco (East River Plaza, achats en gros), 517 E 117th St",
    "priceFlags": {
     "free": false,
@@ -13441,7 +13442,7 @@
      ]
     ]
    },
-   "desc": "Entrepôt Costco réservé aux membres (abonnement annuel payant) : produits en grand format à prix cassés, fruits, viande, poisson, boulangerie, café, produits ménagers, plus pharmacie, opticien et food court. Intéressant pour remplir les placards ou partager une carte à deux. Sans gluten : quelques produits selon les arrivages. Ouvert lun-ven 10h-20h30, sam 9h30-19h, dim 10h-18h. Livraison via Instacart ou Uber Eats. Accès : bus M15 ou 15 à 18 minutes à pied depuis le 103 St, même centre que l'Aldi."
+   "desc": "Entrepôt Costco réservé aux membres (abonnement annuel payant) : produits en grand format à prix cassés, fruits, viande, poisson, boulangerie, café, produits ménagers, plus pharmacie, opticien et food court. Intéressant pour remplir les placards ou partager une carte à deux. Côté sans gluten, on trouve selon les arrivages du pain Franz, des cookies Tate's, la farine Bob's Red Mill, des crackers Mary's et des chips Kirkland. Ouvert lun-ven 10h-20h30, sam 9h30-19h, dim 10h-18h. Livraison via Instacart ou Uber Eats. Accès : bus M15 ou 15 à 18 minutes à pied depuis le 103 St, même centre que l'Aldi."
   },
   {
    "id": "r159",
@@ -13544,7 +13545,7 @@
    "gf": "options",
    "gfNote": "Petite épicerie santé : pâtes, farines et snacks sans gluten, conseils du personnel.",
    "booking": "Accès libre ; livraison possible.",
-   "hours": "Lun-sam 9h-19h, dim 10h-18h30 (horaires variables selon les sources, à reconfirmer)",
+   "hours": "Lun-sam 9h-19h, dim 10h-18h30 (Yelp, Waze)",
    "about": "La petite épicerie bio indépendante adorée du quartier, prix raisonnables et conseils.",
    "tags": [
     "Bio",
@@ -13563,7 +13564,7 @@
    "gfLabel": "Options GF sûres",
    "seasons": [],
    "verification": "Vérifié le 10 déc. 2026 sur Google (fiche du lieu) : ouvert",
-   "toConfirm": true,
+   "toConfirm": false,
    "priceNote": "",
    "mapsQuery": "Food For Health (épicerie bio de quartier), 1653 3rd Ave",
    "priceFlags": {
@@ -13627,7 +13628,902 @@
      ]
     ]
    },
-   "desc": "Épicerie santé indépendante, installée depuis longtemps sur la 3e Avenue : fruits et légumes bio, vrac, produits sans gluten, cosmétiques naturels, grand choix de vitamines et compléments, smoothies. Les avis saluent des prix bas pour du bio et un personnel de bon conseil. Prix moyens ($$). Ouvert lun-sam 9h-19h, dim 10h-18h30 (à reconfirmer). Livraison possible (par téléphone ou Postmates). Accès : métro 6 à 96 St."
+   "desc": "Épicerie santé indépendante, installée depuis longtemps sur la 3e Avenue : fruits et légumes bio, vrac, produits sans gluten, cosmétiques naturels, grand choix de vitamines et compléments, smoothies. Les avis saluent des prix bas pour du bio et un personnel de bon conseil. Prix moyens ($$). Ouvert lun-sam 9h-19h, dim 10h-18h30. Livraison possible (par téléphone ou Postmates). Accès : métro 6 à 96 St."
+  },
+  {
+   "id": "r161",
+   "name": "CVS (pharmacie et droguerie, autour du 103 St)",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "1500 Lexington Ave (96th-97th St), NY 10029 | 1622 3rd Ave (91st-92nd St), NY 10128 | 130 Lenox Ave (116th-117th St), NY 10026 | 115 W 125th St, NY 10027",
+   "price": "$",
+   "gf": "options",
+   "gfNote": "Rayon snacks et épicerie avec quelques produits étiquetés sans gluten.",
+   "booking": "Accès libre ; ordonnances et vaccins sur l'appli ou cvs.com.",
+   "hours": "Lexington & 96th : magasin 7h-minuit, pharmacie lun-ven 8h-20h, sam 9h-18h, dim 10h-17h (pause 13h30-14h) ; autres adresses : magasin en général 7h-22h (Bing, annuaires)",
+   "about": "La pharmacie-droguerie de tous les jours : médicaments, beauté, snacks, photos.",
+   "tags": [
+    "Pharmacie",
+    "Quotidien",
+    "Livraison"
+   ],
+   "url": "https://www.cvs.com/store-locator/landing",
+   "rating": "Note variable selon les magasins (3/5 en moyenne sur les annuaires), relevé le 10 déc. 2026",
+   "sources": [
+    "cvs.com, store locator (adresses)",
+    "Bing, fiche CVS 1500 Lexington Ave (10 déc. 2026)"
+   ],
+   "verification": "Vérifié le 10 déc. 2026 (site de l'enseigne, Bing ou Yelp) : ouvert",
+   "toConfirm": false,
+   "category": "Courses & Monde",
+   "gfLabel": "Options GF sûres",
+   "seasons": [],
+   "priceNote": "",
+   "mapsQuery": "CVS (pharmacie et droguerie, autour du 103 St), 1500 Lexington Ave",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Pharmacie & droguerie",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.78602,
+     "lng": -73.95081,
+     "label": "Lexington & 96th"
+    },
+    {
+     "lat": 40.78209,
+     "lng": -73.9512,
+     "label": "3rd Ave & 92nd"
+    },
+    {
+     "lat": 40.80195,
+     "lng": -73.94995,
+     "label": "Lenox & 116th"
+    },
+    {
+     "lat": 40.8081,
+     "lng": -73.9464,
+     "label": "125th St"
+    }
+   ],
+   "walk103": 7,
+   "shelter": "abri",
+   "desc": "La chaîne de pharmacies-drogueries américaine : médicaments sans ordonnance, pharmacie (ordonnances, vaccins contre la grippe ou le Covid), maquillage et soins, hygiène, snacks, boissons, quelques produits d'épicerie et tirage photo. Prix moyens, avec des promos pour les membres ExtraCare (carte gratuite). Le plus proche est sur Lexington entre la 96e et la 97e, ouvert 7h-minuit (pharmacie lun-ven 8h-20h, sam 9h-18h, dim 10h-17h, pause de 13h30 à 14h). Autres adresses : 3rd Ave & 92nd, Lenox & 116th, 125th St (et un comptoir CVS dans le Target de la 125e). Livraison le jour même sur l'appli."
+  },
+  {
+   "id": "r162",
+   "name": "Target Harlem (125th St)",
+   "zone": "Harlem & Bronx",
+   "address": "123 W 125th St (entre Lenox et 7th Ave), New York, NY 10027",
+   "price": "$",
+   "gf": "options",
+   "gfNote": "Marque Good & Gather : nombreux produits étiquetés « gluten free ».",
+   "booking": "Accès libre ; retrait en magasin possible.",
+   "hours": "Tous les jours 7h-22h (Bing)",
+   "about": "Le Target du Harlem Empowerment Center, au-dessus du Trader Joe's, avec un comptoir CVS.",
+   "tags": [
+    "Supermarché classique",
+    "Grand magasin",
+    "Courses pas chères",
+    "Livraison"
+   ],
+   "url": "https://www.target.com/sl/harlem-125th-st/",
+   "rating": "3,5/5 sur Yelp (4 avis, magasin récent), relevé le 10 déc. 2026",
+   "sources": [
+    "target.com (Target Harlem 125th St)",
+    "https://www.cvs.com/store-locator/new-york-ny-pharmacies/123-west-125th-st-new-york-ny-10027/storeid=17849",
+    "https://www.thecuriousuptowner.com/post/checking-in-on-the-trader-joe-s-and-target-coming-to-125th-street-in-harlem"
+   ],
+   "verification": "Vérifié le 10 déc. 2026 (site de l'enseigne, Bing ou Yelp) : ouvert",
+   "toConfirm": false,
+   "category": "Courses & Monde",
+   "gfLabel": "Options GF sûres",
+   "seasons": [],
+   "priceNote": "",
+   "mapsQuery": "Target Harlem (125th St), 123 W 125th St",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Supermarché",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.80825,
+     "lng": -73.9469
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      420,
+      1320
+     ]
+    ],
+    "1": [
+     [
+      420,
+      1320
+     ]
+    ],
+    "2": [
+     [
+      420,
+      1320
+     ]
+    ],
+    "3": [
+     [
+      420,
+      1320
+     ]
+    ],
+    "4": [
+     [
+      420,
+      1320
+     ]
+    ],
+    "5": [
+     [
+      420,
+      1320
+     ]
+    ],
+    "6": [
+     [
+      420,
+      1320
+     ]
+    ]
+   },
+   "desc": "Target ouvert sur la 125e Rue, dans le même immeuble que le Trader Joe's : rayon alimentation (frais, surgelés, épicerie, marque Good & Gather avec beaucoup de produits sans gluten), maison, déco, beauté, vêtements, et un comptoir CVS pour la pharmacie. Prix bas ($). Ouvert tous les jours 7h-22h. Pratique pour faire Trader Joe's et Target dans la même sortie. Livraison le jour même et retrait en magasin. Accès : métro 2-3 à 125 St, ou bus M125 depuis Lexington."
+  },
+  {
+   "id": "r163",
+   "name": "Whole Foods Market Harlem (125th St)",
+   "zone": "Harlem & Bronx",
+   "address": "100 W 125th St (angle Lenox Ave), New York, NY 10027",
+   "price": "$$",
+   "gf": "options",
+   "gfNote": "Étiquetage clair des produits sans gluten, nombreux rayons régimes spéciaux.",
+   "booking": "Accès libre ; livraison Amazon pour les membres Prime.",
+   "hours": "Tous les jours 8h-21h (site Whole Foods)",
+   "about": "Le Whole Foods de Harlem, à combiner avec Trader Joe's et Target juste à côté.",
+   "tags": [
+    "Bio",
+    "Sans gluten",
+    "Livraison"
+   ],
+   "url": "https://www.wholefoodsmarket.com/stores/harlem",
+   "rating": "Note non relevée (Google indisponible le 10 déc. 2026)",
+   "sources": [
+    "https://www.wholefoodsmarket.com/stores/harlem",
+    "https://www.storeopeninghours.com/whole-foods-harlem"
+   ],
+   "verification": "Vérifié le 10 déc. 2026 (site de l'enseigne, Bing ou Yelp) : ouvert",
+   "toConfirm": false,
+   "category": "Courses & Monde",
+   "gfLabel": "Options GF sûres",
+   "seasons": [],
+   "priceNote": "",
+   "mapsQuery": "Whole Foods Market Harlem (125th St), 100 W 125th St",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Supermarché bio",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.80745,
+     "lng": -73.9456
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      480,
+      1260
+     ]
+    ],
+    "1": [
+     [
+      480,
+      1260
+     ]
+    ],
+    "2": [
+     [
+      480,
+      1260
+     ]
+    ],
+    "3": [
+     [
+      480,
+      1260
+     ]
+    ],
+    "4": [
+     [
+      480,
+      1260
+     ]
+    ],
+    "5": [
+     [
+      480,
+      1260
+     ]
+    ],
+    "6": [
+     [
+      480,
+      1260
+     ]
+    ]
+   },
+   "desc": "Le Whole Foods de Harlem, ouvert en 2017 à l'angle de Lenox : fruits et légumes bio, boucherie et poissonnerie, boulangerie, buffet chaud et salades, cosmétiques naturels et un grand choix de produits sans gluten bien étiquetés. Prix plutôt élevés ($$), promos pour les membres Amazon Prime. Le Trader Joe's et le Target sont à deux pas : une seule sortie pour tout faire. Ouvert tous les jours 8h-21h. Livraison et retrait via Amazon. Accès : métro 2-3 à 125 St."
+  },
+  {
+   "id": "r164",
+   "name": "Lidl Harlem (Frederick Douglass Blvd)",
+   "zone": "Harlem & Bronx",
+   "address": "2187 Frederick Douglass Blvd (près de 118th St), New York, NY 10026",
+   "price": "$",
+   "gf": "peu",
+   "gfNote": "Pas de gamme sans gluten maison signalée dans les Lidl américains : produits naturellement sans gluten et quelques marques étiquetées.",
+   "booking": "Accès libre.",
+   "hours": "Tous les jours 8h-23h (Bing, site Lidl)",
+   "about": "Le discount allemand sur deux niveaux, avec boulangerie et marque maison à petits prix.",
+   "tags": [
+    "Supermarché pas cher",
+    "Quotidien"
+   ],
+   "url": "https://www.lidl.com",
+   "rating": "2/5 sur Yelp (61 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://thecuriousuptowner.com/post/a-peek-inside-the-lidl-that-just-opened-in-harlem",
+    "https://www.mapquest.com/us/new-york/lidl-427143973"
+   ],
+   "verification": "Vérifié le 10 déc. 2026 (site de l'enseigne, Bing ou Yelp) : ouvert",
+   "toConfirm": false,
+   "category": "Courses & Monde",
+   "gfLabel": "Peu d'options GF",
+   "seasons": [],
+   "priceNote": "",
+   "mapsQuery": "Lidl Harlem (Frederick Douglass Blvd), 2187 Frederick Douglass Blvd",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Supermarché pas cher",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.8064,
+     "lng": -73.954
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      480,
+      1380
+     ]
+    ],
+    "1": [
+     [
+      480,
+      1380
+     ]
+    ],
+    "2": [
+     [
+      480,
+      1380
+     ]
+    ],
+    "3": [
+     [
+      480,
+      1380
+     ]
+    ],
+    "4": [
+     [
+      480,
+      1380
+     ]
+    ],
+    "5": [
+     [
+      480,
+      1380
+     ]
+    ],
+    "6": [
+     [
+      480,
+      1380
+     ]
+    ]
+   },
+   "desc": "Le premier Lidl de Manhattan, sur deux niveaux : au rez-de-chaussée la boulangerie (viennoiseries et pains cuits sur place), les fromages, les snacks et les plats préparés ; au sous-sol les fruits et légumes, la viande, le poisson, les bières allemandes, l'hygiène, les pâtes et un rayon ustensiles de cuisine qui change chaque semaine. Prix très bas ($) grâce à la marque maison. Ouvert tous les jours 8h-23h. Avis mitigés (2/5 sur Yelp) : fraîcheur des fruits inégale, mais prix imbattables. Peu de sans gluten dédié. Accès : métro B-C à 116 St, ou bus M116 depuis Lexington."
+  },
+  {
+   "id": "r165",
+   "name": "Marshalls (East River Plaza et 125th St)",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "517 E 117th St (East River Plaza, niveau 4A), NY 10035 | 125 W 125th St, NY 10027",
+   "price": "$",
+   "gf": "na",
+   "gfNote": "",
+   "booking": "Accès libre.",
+   "hours": "East River Plaza : lun-sam 9h30-21h30, dim 11h-20h ; 125th St : tous les jours 7h-22h (annuaire du centre, site Marshalls)",
+   "about": "Le magasin déstockage de marques : vêtements, chaussures, maison et cuisine à prix cassés.",
+   "tags": [
+    "Grand magasin",
+    "Déco pas chère",
+    "Mode"
+   ],
+   "url": "https://www.marshalls.com",
+   "rating": "Note non relevée (Google indisponible le 10 déc. 2026)",
+   "sources": [
+    "https://eastriverplaza.com/directory",
+    "https://www.storeopeninghours.com/marshalls-harlem-ny"
+   ],
+   "verification": "Vérifié le 10 déc. 2026 (annuaire East River Plaza, site de l'enseigne)",
+   "toConfirm": false,
+   "category": "Courses & Monde",
+   "gfLabel": "",
+   "seasons": [],
+   "priceNote": "",
+   "mapsQuery": "Marshalls (East River Plaza et 125th St), 517 E 117th St",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Grand magasin",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7968,
+     "lng": -73.9325,
+     "label": "East River Plaza"
+    },
+    {
+     "lat": 40.8083,
+     "lng": -73.9472,
+     "label": "125th St"
+    }
+   ],
+   "walk103": 25,
+   "shelter": "abri",
+   "desc": "Magasin de déstockage du groupe TJX (comme TJ Maxx et HomeGoods) : vêtements et chaussures de marque, sacs, beauté, et un rayon maison avec linge de lit, bougies, cadres, vaisselle et ustensiles de cuisine à prix cassés. Les arrivages changent toutes les semaines : on y passe souvent, on trouve vite. Deux adresses : East River Plaza (au 4e niveau, même centre que l'Aldi et le Costco), ouvert lun-sam 9h30-21h30 et dim 11h-20h, et la 125e Rue, à côté de Target, ouvert tous les jours 7h-22h."
+  },
+  {
+   "id": "r166",
+   "name": "Burlington (East River Plaza)",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "517 E 117th St (East River Plaza, niveau 3A), New York, NY 10035",
+   "price": "$",
+   "gf": "na",
+   "gfNote": "",
+   "booking": "Accès libre.",
+   "hours": "Lun-sam 9h-22h30, dim 9h-22h (annuaire du centre)",
+   "about": "Grand magasin discount : mode, maison et déco à petits prix.",
+   "tags": [
+    "Grand magasin",
+    "Déco pas chère",
+    "Mode"
+   ],
+   "url": "https://www.burlington.com",
+   "rating": "Note non relevée (Google indisponible le 10 déc. 2026)",
+   "sources": [
+    "https://eastriverplaza.com/directory"
+   ],
+   "verification": "Vérifié le 10 déc. 2026 (annuaire East River Plaza)",
+   "toConfirm": false,
+   "category": "Courses & Monde",
+   "gfLabel": "",
+   "seasons": [],
+   "priceNote": "",
+   "mapsQuery": "Burlington (East River Plaza), 517 E 117th St",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Grand magasin",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7967,
+     "lng": -73.93235
+    }
+   ],
+   "walk103": 25,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      540,
+      1350
+     ]
+    ],
+    "1": [
+     [
+      540,
+      1350
+     ]
+    ],
+    "2": [
+     [
+      540,
+      1350
+     ]
+    ],
+    "3": [
+     [
+      540,
+      1350
+     ]
+    ],
+    "4": [
+     [
+      540,
+      1350
+     ]
+    ],
+    "5": [
+     [
+      540,
+      1350
+     ]
+    ],
+    "6": [
+     [
+      540,
+      1320
+     ]
+    ]
+   },
+   "desc": "Grand magasin discount sur un niveau entier d'East River Plaza : vêtements, chaussures, sacs, et un grand rayon maison (linge, coussins, cadres, rangement, ustensiles et petit électroménager) à prix réduits. Il faut fouiller, mais les prix sont bas ($). Ouvert tard : lun-sam 9h-22h30, dim 9h-22h. Accès : bus M15 ou 15 à 18 minutes à pied depuis le 103 St, dans le même centre que l'Aldi, le Costco et le Marshalls."
+  },
+  {
+   "id": "r167",
+   "name": "Bob's Discount Furniture (East River Plaza)",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "517 E 117th St (East River Plaza, niveau 4A), New York, NY 10035",
+   "price": "$$",
+   "gf": "na",
+   "gfNote": "",
+   "booking": "Accès libre ; livraison à domicile payante.",
+   "hours": "Lun-sam 10h-22h, dim 11h-19h (annuaire du centre)",
+   "about": "Meubles et déco à prix discount, à voir en vrai avant d'acheter.",
+   "tags": [
+    "Déco pas chère",
+    "Meubles",
+    "Livraison"
+   ],
+   "url": "https://www.mybobs.com",
+   "rating": "Note non relevée (Google indisponible le 10 déc. 2026)",
+   "sources": [
+    "https://eastriverplaza.com/directory"
+   ],
+   "verification": "Vérifié le 10 déc. 2026 (annuaire East River Plaza)",
+   "toConfirm": false,
+   "category": "Courses & Monde",
+   "gfLabel": "",
+   "seasons": [],
+   "priceNote": "",
+   "mapsQuery": "Bob's Discount Furniture (East River Plaza), 517 E 117th St",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Déco & maison",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7966,
+     "lng": -73.93265
+    }
+   ],
+   "walk103": 24,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      600,
+      1320
+     ]
+    ],
+    "1": [
+     [
+      600,
+      1320
+     ]
+    ],
+    "2": [
+     [
+      600,
+      1320
+     ]
+    ],
+    "3": [
+     [
+      600,
+      1320
+     ]
+    ],
+    "4": [
+     [
+      600,
+      1320
+     ]
+    ],
+    "5": [
+     [
+      600,
+      1320
+     ]
+    ],
+    "6": [
+     [
+      660,
+      1140
+     ]
+    ]
+   },
+   "desc": "Magasin de meubles à prix discount, l'équivalent en boutique de ce qu'on achète en ligne sur Wayfair : canapés, lits et matelas, tables, rangements, tapis et quelques objets de déco, que l'on peut essayer avant d'acheter. Livraison à domicile (payante) pour les gros meubles. Ouvert lun-sam 10h-22h, dim 11h-19h. Accès : bus M15 ou 15 à 18 minutes à pied depuis le 103 St, au même niveau que le Marshalls."
+  },
+  {
+   "id": "r168",
+   "name": "HomeGoods (Upper West Side)",
+   "zone": "Midtown",
+   "address": "795 Columbus Ave (97th-100th St), New York, NY 10025",
+   "price": "$",
+   "gf": "na",
+   "gfNote": "",
+   "booking": "Accès libre.",
+   "hours": "Lun-mer 7h-22h, jeu-dim 8h-22h (site HomeGoods)",
+   "about": "La caverne d'Ali Baba de la déco à prix cassés : tapis, linge, vaisselle, cuisine.",
+   "tags": [
+    "Déco pas chère",
+    "Ustensiles de cuisine"
+   ],
+   "url": "https://www.homegoods.com/store-details/New-York-Upper-West-NY-10025/515",
+   "rating": "3,5/5 sur Yelp (110 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://www.homegoods.com/store-details/New-York-Upper-West-NY-10025/515",
+    "Bing, fiche du lieu (10 déc. 2026)"
+   ],
+   "verification": "Vérifié le 10 déc. 2026 (site de l'enseigne, Bing ou Yelp) : ouvert",
+   "toConfirm": false,
+   "category": "Courses & Monde",
+   "gfLabel": "",
+   "seasons": [],
+   "priceNote": "",
+   "mapsQuery": "HomeGoods (Upper West Side), 795 Columbus Ave",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Déco & maison",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7942,
+     "lng": -73.9676
+    }
+   ],
+   "walk103": 27,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      420,
+      1320
+     ]
+    ],
+    "1": [
+     [
+      420,
+      1320
+     ]
+    ],
+    "2": [
+     [
+      420,
+      1320
+     ]
+    ],
+    "3": [
+     [
+      480,
+      1320
+     ]
+    ],
+    "4": [
+     [
+      480,
+      1320
+     ]
+    ],
+    "5": [
+     [
+      480,
+      1320
+     ]
+    ],
+    "6": [
+     [
+      480,
+      1320
+     ]
+    ]
+   },
+   "desc": "Le seul HomeGoods de Manhattan, de l'autre côté de Central Park : déco et maison de marque à prix cassés, avec des arrivages qui changent chaque semaine. On y trouve des tapis, du linge de lit, des coussins, des bougies, de la vaisselle, des ustensiles de cuisine, des cocottes et des petits meubles. Les avis parlent de jolis tapis et d'ustensiles à bon prix, et de l'impossibilité d'en ressortir les mains vides. Ouvert lun-mer 7h-22h, jeu-dim 8h-22h. Accès : bus M96 ou M106 à travers le parc, ou métro B-C à 96 St."
+  },
+  {
+   "id": "r169",
+   "name": "IKEA Brooklyn (Red Hook)",
+   "zone": "Brooklyn",
+   "address": "1 Beard St, Brooklyn, NY 11231",
+   "price": "$",
+   "gf": "peu",
+   "gfNote": "Restaurant : saumon, boulettes végétales et frites (friteuse dédiée selon des avis) souvent sans gluten ; pas de garantie contre la contamination croisée (avis Find Me Gluten Free).",
+   "booking": "Accès libre ; livraison et retrait (Click & Collect) payants.",
+   "hours": "Lun-ven et dim 11h-20h, sam 10h-21h ; fermé le 25 déc. (site IKEA)",
+   "about": "Le grand IKEA de New York, avec sa vue sur la baie et son restaurant suédois.",
+   "tags": [
+    "Déco pas chère",
+    "Meubles",
+    "Ustensiles de cuisine",
+    "Livraison"
+   ],
+   "url": "https://www.ikea.com/us/en/stores/brooklyn/",
+   "rating": "Note non relevée (Google indisponible le 10 déc. 2026)",
+   "sources": [
+    "https://www.ikea.com/us/en/stores/brooklyn/",
+    "https://www.timeout.com/newyork/news/did-you-know-theres-a-free-ferry-service-between-manhattan-and-red-hook-102425",
+    "https://www.findmeglutenfree.com/biz/ikea/6431187614826496"
+   ],
+   "verification": "Vérifié le 10 déc. 2026 sur le site d'IKEA : ouvert",
+   "toConfirm": false,
+   "category": "Courses & Monde",
+   "gfLabel": "Peu d'options GF",
+   "seasons": [],
+   "priceNote": "",
+   "mapsQuery": "IKEA Brooklyn (Red Hook), 1 Beard St, Brooklyn, NY 11231",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Déco & maison",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.6719,
+     "lng": -74.0112
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Le grand IKEA de New York, au bord de l'eau à Red Hook : meubles, rangements, linge, luminaires, plantes et tout l'équipement de cuisine à petits prix (casseroles, couteaux, verres, boîtes). Restaurant suédois (11h-19h, 10h-20h le samedi ; saumon, boulettes végétales et frites souvent sans gluten selon les avis) et bistrot à la sortie. Ouvert lun-ven et dim 11h-20h, sam 10h-21h. En été, ferry NY Waterway depuis Wall Street (20 min, reprise au printemps) ; sinon environ 45 min en transports, bus devant le magasin. Livraison et Click & Collect payants."
+  },
+  {
+   "id": "r170",
+   "name": "Daiso (bazar japonais à petits prix)",
+   "zone": "Midtown",
+   "address": "220 E 57th St (entre 2nd et 3rd Ave), New York, NY 10022",
+   "price": "$",
+   "gf": "na",
+   "gfNote": "",
+   "booking": "Accès libre.",
+   "hours": "Lun-sam 9h-21h, dim 10h-20h (Yelp)",
+   "about": "Le bazar japonais où presque tout coûte moins de 2 $ : cuisine, rangement, papeterie.",
+   "tags": [
+    "Déco pas chère",
+    "Ustensiles de cuisine",
+    "Petits prix"
+   ],
+   "url": "https://daisous.com",
+   "rating": "Note non relevée (Google indisponible le 10 déc. 2026)",
+   "sources": [
+    "https://eastsidefeed.com/?p=8875",
+    "Bing, fiche Yelp (10 déc. 2026)"
+   ],
+   "verification": "Vérifié le 10 déc. 2026 (site de l'enseigne, Bing ou Yelp) : ouvert",
+   "toConfirm": false,
+   "category": "Courses & Monde",
+   "gfLabel": "",
+   "seasons": [],
+   "priceNote": "",
+   "mapsQuery": "Daiso (bazar japonais à petits prix), 220 E 57th St",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Ustensiles de cuisine",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.75945,
+     "lng": -73.96565
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      540,
+      1260
+     ]
+    ],
+    "1": [
+     [
+      540,
+      1260
+     ]
+    ],
+    "2": [
+     [
+      540,
+      1260
+     ]
+    ],
+    "3": [
+     [
+      540,
+      1260
+     ]
+    ],
+    "4": [
+     [
+      540,
+      1260
+     ]
+    ],
+    "5": [
+     [
+      540,
+      1260
+     ]
+    ],
+    "6": [
+     [
+      600,
+      1200
+     ]
+    ]
+   },
+   "desc": "Le premier Daiso de Manhattan, bazar japonais où la plupart des articles coûtent autour de 2 $ : ustensiles de cuisine malins (boîtes à bento, moules, couteaux, baguettes, bols), rangement, petite déco, papeterie, cosmétiques japonais, snacks et objets Hello Kitty. Idéal pour équiper une cuisine pour presque rien. Ouvert lun-sam 9h-21h, dim 10h-20h. Accès : métro 4-5-6 à 59 St, direct depuis le 103 St."
+  },
+  {
+   "id": "r171",
+   "name": "Chef Restaurant Supplies (Bowery)",
+   "zone": "Downtown",
+   "address": "294-298 Bowery (entre Houston et 1st St), New York, NY 10012",
+   "price": "$$",
+   "gf": "na",
+   "gfNote": "",
+   "booking": "Accès libre, ouvert aux particuliers.",
+   "hours": "Lun-sam 9h-17h30, fermé le dimanche (Yelp)",
+   "about": "Le fournisseur des restaurants ouvert à tous : vraie batterie de cuisine à prix pro.",
+   "tags": [
+    "Ustensiles de cuisine",
+    "Bon plan new-yorkais"
+   ],
+   "url": "https://chefrestaurantsupplies.com",
+   "rating": "3,9/5 sur Yelp (38 avis), relevé le 10 déc. 2026",
+   "sources": [
+    "https://timeout.com/newyork/shopping/chef-restaurant-supplies",
+    "Bing, fiche Yelp (10 déc. 2026)"
+   ],
+   "verification": "Vérifié le 10 déc. 2026 (site de l'enseigne, Bing ou Yelp) : ouvert",
+   "toConfirm": false,
+   "category": "Courses & Monde",
+   "gfLabel": "",
+   "seasons": [],
+   "priceNote": "",
+   "mapsQuery": "Chef Restaurant Supplies (Bowery), 294-298 Bowery",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Ustensiles de cuisine",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7248,
+     "lng": -73.9926
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      540,
+      1050
+     ]
+    ],
+    "1": [
+     [
+      540,
+      1050
+     ]
+    ],
+    "2": [
+     [
+      540,
+      1050
+     ]
+    ],
+    "3": [
+     [
+      540,
+      1050
+     ]
+    ],
+    "4": [
+     [
+      540,
+      1050
+     ]
+    ],
+    "5": [
+     [
+      540,
+      1050
+     ]
+    ]
+   },
+   "desc": "Un des derniers magasins de fournitures pour restaurants du Bowery, ouvert aux particuliers : couteaux, fonte, poêles et casseroles en inox, plaques et moules, ustensiles, verrerie, au même prix que pour les chefs. Solide, sans fioritures et moins cher que les boutiques de cuisine. Ouvert lun-sam 9h-17h30, fermé le dimanche. Noté 3,9/5 sur Yelp. Accès : métro 6 jusqu'à Bleecker St, direct depuis le 103 St."
   }
  ]
 }

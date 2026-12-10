@@ -16,7 +16,7 @@ import { flagSvg, COUNTRIES } from "./flags.js";
 import { renderAgendaStrip, bindAgenda } from "./agenda.js";
 
 const sheet = () => document.getElementById("sheet");
-const SKIP = new Set(["Billets & loteries", "Supermarché", "Supermarché pas cher", "Supermarché bio"]);
+const SKIP = new Set(["Billets & loteries", "Supermarché", "Supermarché pas cher", "Supermarché bio", "Pharmacie & droguerie", "Grand magasin", "Déco & maison", "Ustensiles de cuisine"]);
 const shuffle = (a) => a.map((x) => [Math.random(), x]).sort((p, q) => p[0] - q[0]).map((x) => x[1]);
 const done = (p) => Boolean(peek(p.id)?.done);
 

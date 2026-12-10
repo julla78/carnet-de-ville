@@ -185,6 +185,8 @@ def main():
         x = dict(x)
         cu, ty, co, ll = x.pop("_enrich")
         MULTI = {
+            "r161": [pin((40.78602, -73.95081), "Lexington & 96th"), pin((40.78209, -73.95120), "3rd Ave & 92nd"), pin((40.80195, -73.94995), "Lenox & 116th"), pin((40.80810, -73.94640), "125th St")],
+            "r165": [pin((40.79680, -73.93250), "East River Plaza"), pin((40.80830, -73.94720), "125th St")],
             "r112": [pin((40.74690, -73.88880), "Jackson Heights"), pin((40.71430, -73.95500), "Williamsburg"), pin((40.72450, -73.99240), "E Houston St & Bowery")],
             "r116": [pin((40.78540, -73.97450), "Upper West Side"), pin((40.75620, -73.99250), "Midtown")],
             "r117": [pin((40.70860, -73.95520), "Williamsburg"), pin((40.72640, -73.98380), "East Village")],
