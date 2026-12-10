@@ -103,3 +103,8 @@ seraient rattachées au mauvais lieu.
 - **Sécurité** : Content-Security-Policy en balise meta (scripts du site seulement, images de carte Esri / OSM France) ; tout le carnet (local ou importé) est re-typé par `sanitizeCarnet` (store.js) ; photos importées limitées aux images base64 ; sauvegarde ≤ 200 Mo ; liens externes `noopener noreferrer`.
 - **Saisies** : chaque liste de choix du formulaire a « Autre… » + champ libre ; toutes les fiches (y compris celles du guide) sont corrigeables (descriptif, type de lieu, cuisine compris), corrections locales annulables.
 - Leaflet 1.9.4 : CVE-2025-69993 concerne `bindPopup()` avec du texte non échappé ; ici tout contenu de popup et d'infobulle passe par `esc()`.
+
+## v2.11 : rubrique Anglais
+- Cartes : `tools/english.txt` (format décrit en tête de fichier), converties par `tools/english.py` (lancé par `build.py`) en `data/english.json` / `data/english.js`.
+- Code : `js/anglais.js` (révision Leitner, filtres, audio, carte du jour « Word on the Street »). Progression stockée dans le carnet (`carnet.english`).
+

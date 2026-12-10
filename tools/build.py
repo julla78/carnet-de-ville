@@ -61,8 +61,11 @@ def build_rituals():
     print(f"data/rituals.json : {len(out)} fêtes et rituels")
 build_rituals()
 
+import english
+english.main()  # cartes de la rubrique « Anglais » (tools/english.txt)
+
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-for name in ("places", "quotes", "moods", "walks", "events", "rituals"):
+for name in ("places", "quotes", "moods", "walks", "events", "rituals", "english"):
     data = json.loads((ROOT / "data" / f"{name}.json").read_text(encoding="utf-8"))
     js = ("/* Fichier généré par tools/build.py à partir de data/%s.json : ne pas modifier à la main. */\n"
           "window.ILNY_DATA = window.ILNY_DATA || {};\nwindow.ILNY_DATA.%s = %s;\n"

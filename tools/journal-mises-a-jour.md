@@ -1,5 +1,12 @@
 # Journal des mises à jour
 
+## 10 décembre 2026 (v2.11.0 : rubrique Anglais et « Word on the Street »)
+- Demande de Julie : des flashcards d'anglais B2 à C2 (phrasal verbs, idioms, proverbes, collocations à compléter, pas de prepositional verbs). Recto : l'expression et deux phrases en contexte ; verso : l'explication en anglais.
+- 254 cartes dans tools/english.txt (79 phrasal verbs, 103 idioms, 34 proverbes, 38 collocations à trou ; B2 83, C1 131, C2 40), converties en data/english.json par tools/english.py (contrôle du format, des trous et des doublons).
+- Rubrique « Anglais » (famille Vivre ici) : révision par boîtes de Leitner (1, 3, 7, 16, 35 jours) sans score ni série, sens inverse facultatif à partir de la boîte 3, filtres niveau/type/thème, liste avec recherche, audio par la synthèse vocale du navigateur. Progression dans le carnet (incluse dans la sauvegarde).
+- Accueil : carte du jour « Word on the Street » (titre choisi par Julie). Chercher trouve aussi les cartes.
+- Exemples et explications rédigés pour l'appli, rien de recopié des ouvrages de référence (servis seulement à calibrer les niveaux). Vérification : fréquence de chaque expression, sous la forme employée dans la phrase, dans Google Books Ngram (corpus anglais américain, 2010-2019) ; YouGlish (vidéos en anglais américain) pour les tournures surtout orales. Remplacés après vérification : « a grueling commute » (rare) par « a grueling schedule », « wear out your welcome » par « overstay your welcome » (forme la plus courante aux États-Unis). Retirés car trop faciles (B1) : move out, tidy up, show up, figure out, pay attention, keep in touch, etc.
+
 ## 10 décembre 2026 (v2.10.0 : cours d'art, boxe, self-défense, ateliers femmes)
 - Demande de Julie : tous les cours de peinture, sculpture, dessin, poterie et céramique, boxe et self-défense pour femmes, et ateliers pour femmes qui s'assument, avec prix, format, niveau débutant et distance depuis 103 St.
 - 19 fiches r561-r579 dans « Cours & ateliers » : self-défense r561-r566 (FIT HIT, SMASH gratuit, Active Studios, Prepare/IMPACT, CAE gratuit, FEAR LESS GRRL) ; boxe r567-r570 (G.A.N.G. UP cours femmes, Mendez Harlem, Church Street, Gleason's) ; poterie r571-r573 (Mila's à 5 min, Earthworks, Pottery Studio 1 UWS) ; dessin r574-r575 (Sketch Night Society of Illustrators, Drop-in Drawing du Met Cloisters) ; sculpture r576-r577 (NY School of the Arts, Compleat Sculptor) ; ateliers femmes r578-r579 (NY School of Burlesque, Body & Pole).
