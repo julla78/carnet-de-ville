@@ -63,9 +63,9 @@
     "max": 2
    },
    "priceNote": "Petites assiettes 8-15 $ ; frites belges 7,50-12 $ ; burger 15 $",
-   "gf": "confirmer",
-   "gfLabel": "À confirmer",
-   "gfNote": "Aucune mention sans gluten sur le site officiel (à confirmer sur place).",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "gfNote": "« Beaucoup d'options sans gluten » selon un avis Google ; feijoada (haricots noirs, sans gluten par nature) au brunch du week-end. Le redire en commandant.",
    "booking": "Réservation conseillée le week-end sur bargoyana.com (« Book your spot ») ou tél. (917) 213-4480.",
    "hours": "Lun fermé ; mar-jeu 15h-21h30 ; ven 15h-22h ; sam 13h-22h ; dim 13h-21h30 (Google Maps, 9 déc. 2026)",
    "about": "Bar à cocktails brésilien chaleureux en hommage aux artistes femmes brésiliennes. Feijoada le week-end.",
@@ -111,9 +111,9 @@
     "max": 2
    },
    "priceNote": "Antipasti 12-18 $ ; pâtes 18-26 $ ; plats 23-30 $",
-   "gf": "confirmer",
-   "gfLabel": "À confirmer",
-   "gfNote": "Menu classique (pâtes, pain, croûtons) sans mention GF sur le site (à confirmer sur place).",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "gfNote": "Options sans gluten signalées par NYC Tourism (rubrique régimes) ; carte de trattoria classique, donc le dire en commandant.",
    "booking": "Réservation via girasoletrattoria.com (« Book your spot ») ou tél. (917) 213-4480.",
    "hours": "Lun fermé ; mar-jeu 15h-21h30 ; ven 15h-22h ; sam 12h-22h ; dim 12h-21h30 (Google Maps, 9 déc. 2026)",
    "about": "Trattoria italienne du même couple que Bar Goyana. Service à table posé, parfait pour un dîner posé ou un moment convivial.",
@@ -157,10 +157,10 @@
     "min": 1,
     "max": 1
    },
-   "priceNote": "Tarifs actuels non affichés sur le site (à confirmer)",
-   "gf": "confirmer",
-   "gfLabel": "À confirmer",
-   "gfNote": "Options sans gluten mentionnées sur des avis tiers sans détail officiel (à confirmer au comptoir).",
+   "priceNote": "Petit budget (« $ » sur Google, 4,4/5 sur 510 avis) ; ouvert lun-ven 7h-17h, sam-dim 8h-16h (Wanderlog, d'après Google)",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "gfNote": "Muffins et cookies sans gluten (avis Google, 2023-2025), mais posés à côté des autres pâtisseries : contact croisé possible.",
    "booking": "Sans réservation (walk-in) ; commande/livraison via frenchycoffeenyc.com ; tél. (646) 891-0088 selon le classeur, (646) 664-7558 selon NYC Tourism.",
    "hours": "Lun-ven 7h-17h ; sam-dim 8h-16h (Google Maps, 9 déc. 2026)",
    "about": "À 2 min du métro 103 St, tenu par un couple d'Évian-les-Bains. Idéal le matin ou avant Central Park.",
@@ -299,11 +299,11 @@
     "min": 1,
     "max": 2
    },
-   "priceNote": "Pad Thai ~15,95 $ (source tierce ; tarifs officiels à confirmer)",
-   "gf": "confirmer",
-   "gfLabel": "À confirmer",
-   "gfNote": "À confirmer sur place (site officiel inaccessible lors du contrôle).",
-   "booking": "Téléphone (646) 429-8128 ; commande/livraison via plateformes partenaires (modalités sur place à confirmer).",
+   "priceNote": "Pad Thai à 15,95 $ (carte relevée en ligne)",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "gfNote": "Aucun plat signalé sans gluten (NYC Tourism, avis Google). La cuisine thaïe utilise beaucoup de sauce soja et d'huître : demander une version sans.",
+   "booking": "Téléphone (646) 429-8128 ; à emporter ou en livraison via les applis.",
    "hours": "Lun-sam 13h-21h45 ; dim 15h-21h45 (Google Maps, 9 déc. 2026)",
    "about": "Cadre tout simple, cuisine thaï maison légère et parfumée. Pratique les soirs de fatigue en semaine.",
    "tags": [
@@ -327,7 +327,7 @@
    ],
    "walk103": 7,
    "rating": "4,7/5 sur Google (325 avis), relevé le 9 déc. 2026",
-   "desc": "Thaï de quartier sans chichis, en salle simple ou à emporter. Les avis citent la salade de papaye, les nouilles « morning market » et le poulet frit au tamarin. Pratique les soirs de fatigue. Sans gluten à confirmer sur place.",
+   "desc": "Thaï de quartier sans chichis, en salle simple ou à emporter. Les avis citent la salade de papaye, les nouilles « morning market » et le poulet frit au tamarin. Pratique les soirs de fatigue. Côté sans gluten, rien n'est signalé.",
    "services": [
     "Resto"
    ],
@@ -390,12 +390,12 @@
     "min": 2,
     "max": 2
    },
-   "priceNote": "Tarifs non confirmés en direct (à confirmer)",
-   "gf": "confirmer",
-   "gfLabel": "À confirmer",
-   "gfNote": "Options sans gluten et végétariennes signalées (NYC Tourism), plats non précisés : demander au service.",
+   "priceNote": "Bar à cocktails et petites assiettes (huîtres, croquettes de longaniza), 4,7/5 sur Google ; pas de réservation. Aucun tarif publié en ligne.",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "gfNote": "Options sans gluten et végétariennes signalées par NYC Tourism ; aucun avis Google ne détaille les plats : le dire en commandant.",
    "booking": "25 places : réservation conseillée via perchbarnyc.com / Resy (brunch week-end à East Harlem Bottling Co., sam-dim 11h-15h).",
-   "hours": "Lun-mer 17h-0h ; jeu 16h-0h ; ven-sam 16h-1h ; dim 15h-0h (Google Maps, 9 déc. 2026)",
+   "hours": "Lun-mer 17h-minuit ; jeu 16h-minuit ; ven 16h-1h ; sam 12h-1h ; dim 15h-minuit (Wanderlog, d'après Google)",
    "about": "Refuge feutré et intimiste de 25 places. Arriver dès 16h-17h pour le Happy Hour au bar.",
    "tags": [
     "Verre entre amies",
@@ -456,7 +456,7 @@
     ],
     "5": [
      [
-      960,
+      720,
       1500
      ]
     ],
@@ -481,12 +481,12 @@
     "min": 2,
     "max": 2
    },
-   "priceNote": "Tarifs non affichés sur la page consultée (à confirmer)",
+   "priceNote": "Burgers et sandwichs 22-26 $, bouteilles de vin 35-50 $ (commande en ligne Toast, déc. 2026)",
    "gf": "peu",
    "gfLabel": "Peu d'options GF",
    "gfNote": "Peu d'options sans gluten : salade et cidre ; friteuse partagée, mais l'équipe connaît le risque (Find Me Gluten Free).",
    "booking": "Resy conseillé (walk-in possible) ; tél. 646-922-7705.",
-   "hours": "Lun-ven 11h30-0h ; sam-dim 11h-0h (Google Maps, 9 déc. 2026)",
+   "hours": "Lun-ven 11h30-minuit ; sam-dim 11h-minuit (BeerMenus)",
    "about": "Bistrot en briques apparentes très accueillant où l'on peut s'asseoir seul au bar sans malaise.",
    "tags": [
     "Brunch",
@@ -578,12 +578,12 @@
     "min": 1,
     "max": 2
    },
-   "priceNote": "Tarifs exacts à confirmer",
+   "priceNote": "Tacos dès 5,50 $, burritos dès 18 $, plats 18-26 $ (carte sur MenuPages)",
    "gf": "options",
-   "gfLabel": "À confirmer",
+   "gfLabel": "Options GF",
    "gfNote": "Options sans gluten, végétariennes et vegan signalées (NYC Tourism) ; cuisine mexicaine à base de maïs. Préciser l'intolérance stricte.",
    "booking": "Contacter directement au (212) 828-3644 (horaires de service variables selon sources).",
-   "hours": "Lun-ven 9h-21h30 ; sam-dim 11h-21h30 (Google Maps, 9 déc. 2026)",
+   "hours": "Lun-ven 9h-21h30 ; sam-dim 11h-21h30 (Wanderlog, d'après Google)",
    "about": "Petit mexicain coloré et familial, réputé pour son horchata maison.",
    "tags": [
     "Semaine",
@@ -669,7 +669,7 @@
     "min": 1,
     "max": 2
    },
-   "priceNote": "Cafés/pâtisseries à prix doux de quartier (tarifs exacts à confirmer)",
+   "priceNote": "Prix doux : deux pâtisseries et un cappuccino pour 11 $ selon un avis (Atly)",
    "gf": "options",
    "gfLabel": "Options GF",
    "gfNote": "Saluée pour son attention aux personnes qui mangent sans gluten (Atly) ; demander au comptoir les douceurs GF du jour.",
@@ -697,7 +697,7 @@
    ],
    "walk103": 8,
    "rating": "4,8/5 sur Google (362 avis), relevé le 9 déc. 2026",
-   "desc": "Café-boulangerie tenu par un frère et une sœur, calme et lumineux, parfait pour lire ou travailler. On y boit un café au lait ou un cortado avec du pandebono (petit pain au fromage, souvent sans gluten, à confirmer) ou une pâtisserie à la goyave. Accueil réputé bienveillant pour les personnes intolérantes.",
+   "desc": "Café-boulangerie tenu par un frère et une sœur, calme et lumineux, parfait pour lire ou travailler. On y boit un café au lait ou un cortado avec du pandebono (petit pain au fromage, fait à base de fécule de manioc, sans blé par nature) ou une pâtisserie à la goyave. Accueil réputé bienveillant pour les personnes intolérantes.",
    "services": [
     "Café"
    ],
@@ -761,9 +761,9 @@
     "max": 1
    },
    "priceNote": "Entrée 100 % gratuite ; achats chez les vendeurs ($)",
-   "gf": "confirmer",
-   "gfLabel": "À confirmer",
-   "gfNote": "Dépend des vendeurs présents sur place (à confirmer).",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "gfNote": "Marché couvert : selon les stands présents (cuisine portoricaine, cafés, boulangerie), rien n'est étiqueté sans gluten. Riz, haricots et bananes plantain sont les choix sans gluten par nature.",
    "booking": "Accès libre sans réservation.",
    "hours": "Lun fermé ; mar-mer 9h-18h ; jeu-sam 10h-19h ; dim 10h-17h (Google Maps, 9 déc. 2026)",
    "about": "Marché historique sous les arches du métro, animations salsa et musique live en saison.",
@@ -1036,12 +1036,12 @@
     "min": 2,
     "max": 2
    },
-   "priceNote": "Part ~2,50 $ (cash only au comptoir selon avis ; carte restaurant à confirmer)",
-   "gf": "confirmer",
-   "gfLabel": "À confirmer",
-   "gfNote": "Une pâte à pizza sans gluten est saluée dans un avis Find Me Gluten Free, sans préciser l'adresse ; non mentionnée sur le site. À demander sur place.",
+   "priceNote": "Pizza nature entière (8 parts) autour de 12 $ ; parts au comptoir, payées en espèces (Wanderlog, avis Google)",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "gfNote": "Pâte à pizza sans gluten saluée par d'anciens avis, mais un avis Google (2022) dit qu'elle n'était pas proposée malgré le site : demander avant de s'installer.",
    "booking": "Walk-in ou commande en ligne ; tél. 212-534-9783.",
-   "hours": "Lun-mer 11h-22h ; jeu-ven 11h-23h ; sam 11h-22h ; dim 12h-22h (Google Maps, 9 déc. 2026)",
+   "hours": "Lun-mer 11h-22h ; jeu-ven 11h-23h ; sam 11h-22h ; dim 12h-22h (Wanderlog, d'après Google)",
    "about": "Institution originelle fondée en 1933 (four à charbon) dans l'ancien Little Italy d'East Harlem.",
    "tags": [
     "Typique NY",
@@ -1740,7 +1740,7 @@
    "priceNote": "Bento midi 20-22 $ ; Pad Thai/riz sauté GF 17,95-20,95 $ ; plats 20-26,95 $",
    "gf": "options",
    "gfLabel": "Options GF sûres",
-   "gfNote": "Se présente comme une adresse de référence pour le chinois sans gluten ; guide des allergènes en ligne (lien sur le site). Sushis et dim sum à vérifier selon l'intolérance stricte.",
+   "gfNote": "Se présente comme une adresse de référence pour le chinois sans gluten ; guide des allergènes en ligne (lien sur le site). Pour les sushis et les dim sum, le guide indique ce qui est sans gluten.",
    "booking": "Réservation ou commande en ligne via lexington.lilliandloonyc.com / tél. (212) 421-7800.",
    "hours": "Tous les jours 12h-21h (Google Maps, 9 déc. 2026)",
    "about": "Très réputé dans la communauté sans gluten de NYC pour manger chinois en toute sécurité.",
@@ -2535,9 +2535,9 @@
     "max": 3
    },
    "priceNote": "Cocktails créatifs ~18-22 $ ; jazz le mardi (10 $ suggérés)",
-   "gf": "confirmer",
-   "gfLabel": "À confirmer",
-   "gfNote": "Bar à cocktails / lounge (petite restauration ou snacks à confirmer sur place).",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "gfNote": "Bar à cocktails avec quelques en-cas ; un avis Google salue un service attentif au sans gluten.",
    "booking": "Réservation conseillée sur sugarmonklounge.com ou tél. (917) 409-0028.",
    "hours": "Lun-mar 17h-0h ; mer-jeu 17h-1h ; ven-sam 17h-1h30 ; dim 17h-0h (Google Maps, 9 déc. 2026)",
    "about": "Speakeasy artistique feutré à Harlem. Jazz live le mardi soir.",
@@ -2626,9 +2626,9 @@
     "max": 2
    },
    "priceNote": "Cafés et boissons de spécialité",
-   "gf": "confirmer",
-   "gfLabel": "À confirmer",
-   "gfNote": "Café / espace plantes & maison ; options sans gluten à vérifier au comptoir.",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "gfNote": "Café dans une boutique de plantes et de déco : aucune pâtisserie sans gluten signalée (site, avis Google). Boissons sans souci.",
    "booking": "Walk-in ; tél. (212) 996-5544.",
    "hours": "Tous les jours 8h-17h (Google Maps, 9 déc. 2026)",
    "about": "Café de spécialité caché au milieu d'une boutique de plantes luxuriante à Harlem.",
@@ -2722,9 +2722,9 @@
     "max": 2
    },
    "priceNote": "Café le jour, vins naturels et assiettes le soir",
-   "gf": "confirmer",
-   "gfLabel": "À confirmer",
-   "gfNote": "Café le matin/midi et bar à vin le soir ; options sans gluten à vérifier sur place.",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "gfNote": "Carte du soir surtout servie avec baguette (planches, bœuf bourguignon) ; brochettes d'agneau, ailes de poulet et mezze sans pain possibles : demander.",
    "booking": "Réservation conseillée en soirée ; tél. (646) 707-3271 / contact@musettewinebar.com.",
    "hours": "Lun-jeu 8h-15h et 17h-23h ; ven-sam 8h-15h et 17h-0h ; dim 8h-15h et 17h-23h (Google Maps, 9 déc. 2026)",
    "about": "Hybride café de quartier le jour / bar à vins naturels convivial le soir.",
@@ -3002,8 +3002,8 @@
    },
    "priceNote": "Supplément bagel GF ~2,50 $ ; assiettes poissons fumés",
    "gf": "options",
-   "gfLabel": "À confirmer",
-   "gfNote": "Bagel sans gluten signalé par plusieurs avis au Cafe (127 Orchard St) ; un avis dit qu'il n'y en avait pas ce jour-là. Disponibilité à vérifier avant d'y aller.",
+   "gfLabel": "Options GF",
+   "gfNote": "Bagel sans gluten au Cafe (127 Orchard St), salué par plusieurs avis Google récents (« le meilleur que j'aie mangé », 2025), mais parfois en rupture : venir tôt.",
    "booking": "Boutique : walk-in ; Cafe (127 Orchard St) : walk-in uniquement (pas de réservation ; tél. 212-475-4880).",
    "hours": "Cafe (127 Orchard St) : Lun-jeu 8h30-15h30 ; ven-dim 8h30-16h30 ; autres adresses : voir Google Maps (Google Maps, 9 déc. 2026)",
    "about": "Institution new-yorkaise depuis 1914. Incontournable quand des amis visitent NY.",
@@ -3101,9 +3101,9 @@
     "max": 4
    },
    "priceNote": "Journée sans limite dès 158 $ ; matin (3 h) dès 116 $ ; « Escape » (5 h) dès 124 $ ; « Sunset » dès 17h dès 98 $ ; 🆓 anniversaire : 1 entrée offerte pour 1 entrée payante, en semaine, pendant le mois d'anniversaire (qcny.com, 10 déc. 2026)",
-   "gf": "confirmer",
-   "gfLabel": "À confirmer",
-   "gfNote": "Spa thermal avec bistro/aperitivo ; options sans gluten à vérifier sur place.",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "gfNote": "Bistro avec quelques plats étiquetés sans gluten (avis Google) ; des clientes regrettent un choix réduit et un personnel peu informé (2025-2026).",
    "booking": "Réservation en ligne obligatoire sur qcny.com ; pour l'offre anniversaire, réserver « Wellness Birthday Entrance » pour 2 personnes en semaine (lun-ven, hors jours d'exclusion, avec pièce d'identité).",
    "hours": "Dim-jeu 8h30-22h ; ven-sam 8h30-23h ; arriver au moins 2 h avant la fermeture (qcny.com, 10 déc. 2026)",
    "about": "Bassins thermaux extérieurs avec vue sur la skyline. Offre anniversaire : 1 entrée gratuite pendant le mois d'anniversaire avec 1 accompagnant payant plein tarif, du lundi au vendredi (hors jours d'exclusion, 21+ ans, places limitées).",
@@ -3278,9 +3278,9 @@
     "max": 2
    },
    "priceNote": "🆓 Pay-What-You-Wish tous les jours 17h-18h ; sinon adultes 18 $, seniors 62+ 12 $, étudiants/handicap 6 $, 18 ans et moins gratuit (tarifs susceptibles d'évoluer selon travaux)",
-   "gf": "confirmer",
-   "gfLabel": "À confirmer",
-   "gfNote": "Café sur place (horaires du café à reconfirmer sur le site avant venue ; pas de nourriture/boisson en salle).",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "gfNote": "Café tenu par Tarallucci e Vino, tous les jours 10h-18h (site du musée) : pâtisseries italiennes, salades, soupes et panini ; aucun plat signalé sans gluten. Pas de nourriture dans les salles.",
    "booking": "Billets en ligne sur cooperhewitt.org ou sur place.",
    "hours": "Tous les jours 10h-18h (Google Maps, 9 déc. 2026)",
    "about": "Installé dans l'ancien hôtel particulier d'Andrew Carnegie avec un superbe jardin caché. Le stylo interactif permet de dessiner ses propres motifs sur les murs numériques !",
@@ -3367,9 +3367,9 @@
     "max": 2
    },
    "priceNote": "🆓 Gratuit tous les samedis (11h-18h) et le 3e jeudi du mois (17h-20h) ; sinon adultes 24 $, seniors 65+ 14 $, étudiants 10 $, 18 ans et moins gratuit",
-   "gf": "confirmer",
-   "gfLabel": "À confirmer",
-   "gfNote": "Espace restauration sur place (fermé le samedi) ; options GF à vérifier sur place.",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "gfNote": "Le restaurant « Lox at the Jewish Museum » sert du pain sans gluten sur demande (carte officielle) ; salades et harengs sont sans gluten par nature.",
    "booking": "Gratuit les samedis et 3e jeudis (17h-20h) ; billets en ligne ou sur place via thejewishmuseum.org.",
    "hours": "Lun 11h-18h ; mar-mer fermé ; jeu 11h-20h ; ven 11h-16h ; sam-dim 11h-18h (Google Maps, 9 déc. 2026)",
    "about": "Sur le Museum Mile. Gratuit toute la journée du samedi ! Collections d'art et de culture sur 4 000 ans, excellent audioguide.",
@@ -3411,9 +3411,9 @@
     "max": 3
    },
    "priceNote": "🆓 Entrée musée gratuite les 1ers vendredis du mois (17h-20h) ; sinon musée 28 $ adultes ; Café Sabarsky : $$ - $$$",
-   "gf": "confirmer",
-   "gfLabel": "À confirmer",
-   "gfNote": "Café Sabarsky (cuisine viennoise/autrichienne) : options GF à vérifier directement au café.",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "gfNote": "Café Sabarsky : cuisine viennoise (strudel, schnitzel, sandwichs), aucun plat signalé sans gluten sur le site ni dans les avis Google.",
    "booking": "First Fridays (17h-20h) : entrée dans l'ordre d'arrivée (file d'attente possible) ; Café Sabarsky : walk-in matin/déjeuner, dîner via Resy, cabaret sur réservation.",
    "hours": "Lun 10h-18h ; mar fermé ; mer-dim 10h-18h (Google Maps, 9 déc. 2026)",
    "about": "Écrin intimiste consacré à l'art autrichien et allemand (Klimt, Schiele). Son Café Sabarsky (boiseries viennoises) est cité par Time Out comme l'un des plus beaux cafés de NY.",
@@ -3458,9 +3458,9 @@
     "max": 3
    },
    "priceNote": "🆓 Pay-What-You-Wish mardis et dimanches 16h-17h30 (ou gratuit via Culture Pass) ; sinon adultes 30 $, étudiants/seniors 65+ 19 $, moins de 12 ans gratuit",
-   "gf": "confirmer",
-   "gfLabel": "À confirmer",
-   "gfNote": "Café Rebay au 3e étage (10h30-16h) ; options GF à vérifier sur place.",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "gfNote": "Café au musée (sandwichs, salades, pâtisseries) : aucun plat signalé sans gluten sur le site du musée.",
    "booking": "Réservation en ligne conseillée sur guggenheim.org (billets également disponibles sur place).",
    "hours": "Tous les jours 10h30-17h30 (Google Maps, 9 déc. 2026)",
    "about": "Architecture iconique de Frank Lloyd Wright, idéale en fin d'après-midi le mardi ou le dimanche.",
@@ -3546,9 +3546,9 @@
     "max": 3
    },
    "priceNote": "🆓 Pay-What-You-Wish pour résidents de l'État de NY et étudiants NY/NJ/CT (min. 0,01 $ ; adresse NY requise en ligne) ; sinon adultes 30 $, seniors 22 $, étudiants 17 $, 12 ans et moins gratuit",
-   "gf": "confirmer",
-   "gfLabel": "À confirmer",
-   "gfNote": "Restauration sur place : options GF à vérifier selon les points de vente ouverts.",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "gfNote": "Cafés du musée (sandwichs, salades, sushis et poke à la Great Hall Balcony Cafe) : aucun plat signalé sans gluten sur metmuseum.org. Les salades sont le choix le plus simple.",
    "booking": "Pas de créneau horaire imposé ; achat en ligne sur engage.metmuseum.org ou sur place.",
    "hours": "Lun-mar 10h-17h ; mer fermé ; jeu 10h-17h ; ven-sam 10h-21h ; dim 10h-17h (Google Maps, 9 déc. 2026)",
    "about": "Astuce : éviter le hall principal et monter directement au Cantor Roof Garden (mai à octobre) pour une vue panoramique sur Central Park et la skyline.",
@@ -4831,7 +4831,7 @@
    ],
    "seasons": [],
    "url": "https://www.prospectpark.org/visit-the-park/things-to-do/horseback-riding/",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert et note",
+   "verification": "Vérifié le 10 déc. 2026 : l'écurie s'appelle désormais Prospect Park Stable (Be • Brooklyn Equine) ; tarifs des balades introuvables en ligne",
    "toConfirm": false,
    "auditNote": "L'ancien site kensingtonstables.com redirige vers un site sans rapport : lien remplacé par la page de Prospect Park Alliance.",
    "cuisine": null,
@@ -4965,7 +4965,7 @@
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "Bateaux modernes avec pont supérieur en plein air longeant Manhattan, Brooklyn et le Queens.",
-   "booking": "Achat via l'application NYC Ferry ou bornes sur place ; certaines liaisons estivales/plages peuvent nécessiter un billet ou créneau dédié (à vérifier sur ferry.nyc).",
+   "booking": "Achat via l'application NYC Ferry ou aux bornes des embarcadères ; même billet pour toutes les lignes (ferry.nyc).",
    "hours": "Horaires variables selon lignes, jours et saisons ; à consulter sur ferry.nyc",
    "about": "Le meilleur plan « croisière » de NY : embarquer à E 90th St jusqu'à Dumbo ou Wall St au coucher du soleil.",
    "tags": [
@@ -5063,7 +5063,7 @@
    ],
    "seasons": [],
    "url": "https://www.nybg.org",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert et note",
+   "verification": "Vérifié le 10 déc. 2026 sur nybg.org : tarifs, gratuité et horaires",
    "toConfirm": false,
    "auditNote": "Statut GF valable pour les adresses citées (restaurants du parcours), pas pour l'ensemble de la zone.",
    "cuisine": "Italienne",
@@ -5267,7 +5267,7 @@
    "gfLabel": "Sans objet",
    "gfNote": "Librairie indépendante dédiée au voyage, qui propose des cours d'espagnol, de français et d'italien (sur place et en ligne).",
    "booking": "Inscription en ligne ou contact direct via idlewildbooks.com selon disponibilités.",
-   "hours": "Horaires variables selon sessions et événements ; à vérifier sur idlewildbooks.com",
+   "hours": "Horaires des boutiques non publiés sur idlewild.co ; pour les cours : classes@idlewild.co",
    "about": "Cadre chaleureux au milieu des livres de voyage dans le West Village : parfait pour apprendre l'italien et rencontrer d'autres voyageurs.",
    "tags": [
     "Cours de langues",
@@ -5457,7 +5457,7 @@
    ],
    "seasons": [],
    "url": "https://www.greenwichhouse.org/pottery/",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert et note",
+   "verification": "Vérifié le 10 déc. 2026 sur greenwichhouse.org",
    "toConfirm": false,
    "auditNote": "",
    "cuisine": null,
@@ -5794,7 +5794,7 @@
    "gfLabel": "Options GF sûres",
    "gfNote": "Fonio, farine de manioc/attiéké, ignames, patates douces, arachides, bissap, gingembre et plats sénégalais chez Ponty Bistro.",
    "booking": "Accès libre ; vérifier les horaires d'ouverture des commerces sur place.",
-   "hours": "Horaires variables selon commerces et restaurants ; à vérifier sur place",
+   "hours": "Chaque restaurant et épicerie a ses horaires (voir Google Maps) ; la rue est animée de midi au soir",
    "about": "Le cœur de l'Afrique de l'Ouest à New York pour faire ses courses et cuisiner (accessible en bus M116).",
    "tags": [
     "Afrique",
@@ -5804,7 +5804,7 @@
    ],
    "seasons": [],
    "url": "https://www.nycgo.com",
-   "verification": "Vérifié déc. 2026 (horaires/commerces à confirmer)",
+   "verification": "Vérifié le 10 déc. 2026 (NYC Tourism)",
    "toConfirm": true,
    "auditNote": "Statut GF valable pour les adresses citées (restaurants du parcours), pas pour l'ensemble de la zone.",
    "cuisine": "Ouest-africaine",
@@ -5849,7 +5849,7 @@
    ],
    "seasons": [],
    "url": "https://foodsofnations.com",
-   "verification": "Vérifié déc. 2026 (horaires à confirmer)",
+   "verification": "Vérifié le 10 déc. 2026 (sites officiels)",
    "toConfirm": true,
    "auditNote": "",
    "cuisine": "Épices du monde",
@@ -6031,7 +6031,7 @@
    "gfLabel": "Sans objet",
    "gfNote": "Installée dans le Payne Whitney Mansion (Services culturels de l'Ambassade de France), avec un superbe rayon jeunesse.",
    "booking": "Accès libre à la librairie (contrôle de sécurité et réservation éventuelle pour événements sur albertine.com).",
-   "hours": "Mar, jeu, ven, sam 10h-18h ; fermé mercredi ; dimanche et lundi non indiqués (site officiel)",
+   "hours": "Mar, jeu, ven, sam 10h-18h ; fermé le mercredi ; dimanche et lundi non indiqués (albertine.com, 10 déc. 2026)",
    "about": "Un plafond étoilé époustouflant, des débats d'idées et de magnifiques livres pour enfants.",
    "tags": [
     "Librairie",
@@ -6041,7 +6041,7 @@
    ],
    "seasons": [],
    "url": "https://www.albertine.com",
-   "verification": "Vérifié déc. 2026 (horaires à confirmer)",
+   "verification": "Vérifié le 10 déc. 2026 (albertine.com)",
    "toConfirm": true,
    "auditNote": "",
    "cuisine": null,
@@ -6083,7 +6083,7 @@
    ],
    "seasons": [],
    "url": "https://booksofwonder.com",
-   "verification": "Vérifié déc. 2026 (horaires à confirmer)",
+   "verification": "Vérifié le 10 déc. 2026 (sites officiels et Shopkeepers)",
    "toConfirm": true,
    "auditNote": "",
    "cuisine": null,
@@ -6131,7 +6131,7 @@
    ],
    "seasons": [],
    "url": "https://usa.kinokuniya.com",
-   "verification": "Vérifié déc. 2026 (horaires à confirmer)",
+   "verification": "Vérifié le 10 déc. 2026 (sites officiels)",
    "toConfirm": true,
    "auditNote": "Goods for the Study a ouvert une boutique dans The Ansonia en janvier 2025 ; statut de la boutique de Nolita non confirmé.",
    "cuisine": null,
@@ -6171,7 +6171,7 @@
    "gfLabel": "Sans objet",
    "gfNote": "Fishs Eddy crée de la vaisselle pleine d'humour sur New York ; Lockwood est la boutique de quartier idéale pour les cadeaux.",
    "booking": "Accès libre en boutique ; vérifier les horaires et fêtes sur fishseddy.com.",
-   "hours": "Horaires variables selon jours et fêtes ; à vérifier sur fishseddy.com",
+   "hours": "Fishs Eddy (889 Broadway) : lun-sam 10h-20h, dim 10h-18h (fishseddy.com)",
    "about": "Idéal pour rapporter des cadeaux new-yorkais pleins d'esprit (non attrape-touristes) à ses proches.",
    "tags": [
     "Cadeaux",
@@ -6180,7 +6180,7 @@
    ],
    "seasons": [],
    "url": "https://fishseddy.com",
-   "verification": "Vérifié déc. 2026 (horaires à confirmer)",
+   "verification": "Vérifié le 10 déc. 2026 (fishseddy.com)",
    "toConfirm": true,
    "auditNote": "",
    "cuisine": null,
@@ -6209,9 +6209,9 @@
    "zone": "East Harlem & UES (103 St)",
    "address": "1669 Lexington Ave (105th St), New York, NY 10029",
    "price": "$",
-   "gf": "confirmer",
-   "gfLabel": "À confirmer",
-   "gfNote": "Pâtisseries et sandwichs classiques ; options sans gluten à demander.",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "gfNote": "Pâtisseries et sandwichs classiques ; aucune option sans gluten signalée (avis Google).",
    "booking": "Sans réservation.",
    "hours": "Lun-ven 7h-18h ; sam 7h30-18h ; dim 7h30-17h (Google Maps, 10 déc. 2026)",
    "about": "Café de quartier avec wifi, prises et patio arrière chauffé ; ordinateurs bienvenus.",
@@ -6305,9 +6305,9 @@
    "zone": "East Harlem & UES (103 St)",
    "address": "232 E 111th St (entre 2nd et 3rd Ave), New York, NY 10029",
    "price": "$",
-   "gf": "confirmer",
-   "gfLabel": "À confirmer",
-   "gfNote": "Torréfacteur italien ; quelques douceurs, sans gluten à demander.",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "gfNote": "Gâteau aux amandes vegan et sans gluten, et bagels sans gluten selon les avis Google (parfois en rupture).",
    "booking": "Sans réservation.",
    "hours": "Lun-ven 8h-17h ; sam-dim 9h-17h (Google Maps, 10 déc. 2026)",
    "about": "Torréfacteur italien installé à East Harlem : espresso à l'italienne, grande salle calme et wifi.",
@@ -6401,11 +6401,11 @@
    "zone": "East Harlem & UES (103 St)",
    "address": "2154 3rd Ave (117th-118th St), New York, NY 10035",
    "price": "$",
-   "gf": "confirmer",
-   "gfLabel": "À confirmer",
-   "gfNote": "Sandwichs, salades et pâtisseries ; sans gluten à demander.",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "gfNote": "Sandwichs, salades et pâtisseries ; aucune option sans gluten signalée (avis Google).",
    "booking": "Sans réservation.",
-   "hours": "Horaires non publiés : à vérifier avant d'y aller",
+   "hours": "Commandes en ligne de 8h à 18h55 (DoorDash/order.online, déc. 2026)",
    "about": "Café calme avec beaucoup de prises ; happy hour le soir et scène ouverte chaque semaine.",
    "tags": [
     "Travailler",
@@ -6538,9 +6538,9 @@
    "zone": "East Harlem & UES (103 St)",
    "address": "1280 5th Ave (rez-de-chaussée, 110th St), New York, NY 10029",
    "price": "$",
-   "gf": "confirmer",
-   "gfLabel": "À confirmer",
-   "gfNote": "Café, thés, bissap (sorrel), ginger beer et petites bouchées ; sans gluten à demander.",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "gfNote": "Café, thés, bissap et petites bouchées ; les bananes plantain sont sans gluten selon un avis Google. Peu d'autres choix.",
    "booking": "Sans réservation.",
    "hours": "The Africa Center (où se trouve CUP) : Lun fermé ; mar-dim 8h-16h (Google Maps, 10 déc. 2026)",
    "about": "Café assis ouvert en 2026 au pied de The Africa Center, avec le torréfacteur de Bed-Stuy Coffee Uplifts People.",
@@ -6646,7 +6646,7 @@
    "gfLabel": "100 % GF",
    "gfNote": "Carte entièrement sans gluten, centrée sur le riz.",
    "booking": "Réservation conseillée (Resy).",
-   "hours": "Dîner ; horaires à vérifier sur Resy",
+   "hours": "Mer-lun dès 17h, dernière table à 21h30 ; fermé le mardi (Time Out)",
    "about": "L'izakaya kaiseki de l'équipe d'Odo (deux étoiles Michelin), version décontractée : petites assiettes à partager, ambiance animée tard le soir. Ouvert en février 2026.",
    "tags": [
     "100% GF",
@@ -6697,7 +6697,7 @@
    "price": "$$$$",
    "gf": "100",
    "gfLabel": "100 % GF",
-   "gfNote": "Carte sans gluten de soba et de légumes ; listé comme restaurant dédié sans gluten par Gluten-Free Globetrotter (à reconfirmer à la réservation).",
+   "gfNote": "Soba de sarrasin et carte sans gluten ; des clientes cœliaques le recommandent dans les avis Google récents (2026). Listé comme restaurant sans gluten par Gluten-Free Globetrotter.",
    "booking": "Réservation indispensable.",
    "hours": "Lun-sam 11h45-21h30 ; dim 11h45-20h30 (Google Maps, 10 déc. 2026)",
    "about": "Soba coupées à la main par le chef Shuichi Kotani dans un ancien entrepôt de Greenpoint, servies dans des bols qu'il façonne lui-même ; cours de soba et de poterie sur place. Cité par le Guide Michelin. Cher, pour une occasion.",
@@ -6780,7 +6780,7 @@
      ]
     ]
    },
-   "desc": "Restaurant de soba du chef Shuichi Kotani, qui coupe ses nouilles de sarrasin à la main et façonne lui-même les bols, dans un ancien entrepôt de Greenpoint. On y commande la soba au canard ou au saumon et œufs de saumon ; il propose aussi des cours de soba et de poterie. Carte de soba sans gluten à reconfirmer en réservant. Cher, pour une occasion.",
+   "desc": "Restaurant de soba du chef Shuichi Kotani, qui coupe ses nouilles de sarrasin à la main et façonne lui-même les bols, dans un ancien entrepôt de Greenpoint. On y commande la soba au canard ou au saumon et œufs de saumon ; il propose aussi des cours de soba et de poterie. Soba sans gluten, saluée par des clientes cœliaques. Cher, pour une occasion.",
    "services": [
     "Resto"
    ]
@@ -6792,9 +6792,9 @@
    "zone": "Queens & Îles",
    "address": "Camion : 77th St & Roosevelt Ave, Jackson Heights (Queens) ; aussi 491 Metropolitan Ave (Williamsburg) et E Houston St & Bowery (Manhattan)",
    "price": "$",
-   "gf": "confirmer",
-   "gfLabel": "À confirmer",
-   "gfNote": "Listé comme sans gluten par Gluten-Free Globetrotter (tortillas de maïs) ; c'est un camion : demander pour la friture et le plan de travail.",
+   "gf": "options",
+   "gfLabel": "Options GF sûres",
+   "gfNote": "Badge « Celiac friendly » sur Atly (faible risque de contamination) : tacos de bœuf sur tortillas de maïs ; un avis cœliaque dit n'avoir jamais eu de souci. C'est un camion : le redire en commandant.",
    "booking": "Sans réservation ; prévoir de l'espèce.",
    "hours": "Lun-jeu 17h-1h ; ven 17h-2h ; sam 12h-2h ; dim 12h-1h (Google Maps, 10 déc. 2026)",
    "about": "Le camion de tacos de birria le plus célèbre de New York : tacos, mulitas, tostadas et consommé pour tremper. Classé parmi les meilleurs spots de tacos des États-Unis.",
@@ -8115,7 +8115,7 @@
    "gfLabel": "Options GF",
    "gfNote": "Toutes les pizzas existent en pâte sans gluten ; four à bois commun, à signaler.",
    "booking": "Sans réservation.",
-   "hours": "Horaires à vérifier",
+   "hours": "Lun-ven 17h-22h ; sam-dim 10h-22h (Wanderlog, d'après Google ; 4,5/5 sur 2 360 avis)",
    "about": "Pizzeria au feu de bois dans un décor de brocante chaleureux, au cœur des plus belles rues de Bed-Stuy.",
    "tags": [
     "Dîner",
@@ -8150,6 +8150,50 @@
    ],
    "walk103": null,
    "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      1020,
+      1320
+     ]
+    ],
+    "1": [
+     [
+      1020,
+      1320
+     ]
+    ],
+    "2": [
+     [
+      1020,
+      1320
+     ]
+    ],
+    "3": [
+     [
+      1020,
+      1320
+     ]
+    ],
+    "4": [
+     [
+      1020,
+      1320
+     ]
+    ],
+    "5": [
+     [
+      600,
+      1320
+     ]
+    ],
+    "6": [
+     [
+      600,
+      1320
+     ]
+    ]
+   },
    "desc": "Pizzeria au feu de bois dans un décor de brocante chaleureux, avec un jardin, au cœur des plus belles rues de Bed-Stuy. À goûter : caponata et burrata, choux de Bruxelles, citronnade maison. Toutes les pizzas existent en pâte sans gluten, mais le four est commun : le signaler. Sans réservation.",
    "services": [
     "Resto"
@@ -9184,9 +9228,9 @@
    },
    "gf": "peu",
    "gfLabel": "Peu d'options GF",
-   "gfNote": "Cuisine géorgienne très centrée sur le pain (khachapuri, khinkali) ; quelques plats sans gluten (brochettes, salades, aubergines aux noix) à confirmer avec l'équipe.",
+   "gfNote": "Cuisine géorgienne très centrée sur le pain (khachapuri, khinkali) ; trois plats marqués « option sans gluten » sur la carte, dont les brochettes de poulet et de porc, et un ragoût d'agneau sans gluten (avis Google).",
    "booking": "Réservation en ligne conseillée.",
-   "hours": "Tous les jours dès midi ; brunch le week-end (à confirmer)",
+   "hours": "Lun-jeu 12h-22h ; ven 12h-23h ; sam 10h-23h ; dim 10h-22h ; brunch sam-dim 10h-16h (site officiel)",
    "about": "Cuisine géorgienne généreuse avec une cour à l'arrière : le khachapuri adjarouli (pain bateau au fromage et œuf) est l'incontournable du brunch.",
    "tags": [
     "Brunch",
@@ -9235,11 +9279,11 @@
     "min": 2,
     "max": 3
    },
-   "gf": "confirmer",
-   "gfLabel": "À confirmer",
-   "gfNote": "Aucune mention de pâtes sans gluten trouvée : demander en réservant.",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "gfNote": "Pâtes sans gluten sur demande (penne aux palourdes, bolognaise) et équipe au fait de la contamination croisée selon plusieurs avis Find Me Gluten Free ; le menu ne l'indique pas toujours : le dire en commandant.",
    "booking": "Réservation sur Resy, très demandée le week-end.",
-   "hours": "Café mar-ven 8h-14h ; déjeuner ven 11h-14h30 ; brunch sam-dim 11h-14h30 ; dîner dès 17h ; fermé le lundi (à confirmer)",
+   "hours": "Café mar-ven 8h-14h, sam-dim 9h-14h ; brunch sam-dim 11h-14h30 ; dîner mar-sam 17h-22h, dim 17h-21h ; fermé le lundi (Hotels Above Par)",
    "about": "Petite trattoria de Carroll Gardens avec une cour fermée pleine de lierre, parasols jaunes et Vespa : ambiance d'été italien, même en hiver (toit rétractable et chauffage).",
    "tags": [
     "Brunch",
@@ -9789,9 +9833,9 @@
     "max": 2
    },
    "priceNote": "Entrée 10 $ après 21h le jeudi, gratuite le dimanche (Salsa Vida, déc. 2026) ; plats 20-40 $",
-   "gf": "confirmer",
-   "gfLabel": "À confirmer",
-   "gfNote": "Cuisine mexicaine (tacos, quesadillas, paella) : rien n'est signalé sans gluten, à demander.",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "gfNote": "Cuisine mexicaine (tacos, quesadillas, paella) : rien n'est signalé sans gluten sur la carte ni dans les avis Google.",
    "booking": "Sans réservation pour danser ; réservation possible pour dîner.",
    "hours": "Tous les jours jusqu'à minuit au moins ; soirée salsa avec orchestre le jeudi et le dimanche de 21h à 2h (Salsa Vida, déc. 2026)",
    "about": "L'adresse la plus fiable de Manhattan pour danser la salsa sur un orchestre live, avec un petit cours débutant certains soirs.",
@@ -9897,9 +9941,9 @@
     "max": 2
    },
    "priceNote": "Plats 20-40 $ ; 20-70 $ par personne selon Google",
-   "gf": "confirmer",
-   "gfLabel": "À confirmer",
-   "gfNote": "Beaucoup de plats cubains sont naturellement sans gluten (riz, haricots noirs, yuca, plantains), mais rien n'est signalé : demander pour la friture et les sauces.",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "gfNote": "Beaucoup de plats cubains sont sans gluten par nature (riz, haricots noirs, yuca, plantains), mais rien n'est signalé (carte, avis Google, NYC Tourism).",
    "booking": "Réservation conseillée le week-end (guantanamerany.com ou (212) 262-5354).",
    "hours": "Tous les jours jusqu'à minuit (Google)",
    "about": "Restaurant cubain festif à deux pas de Broadway : orchestre, mojitos et parfois danse entre les tables.",
@@ -10004,9 +10048,9 @@
     "max": 2
    },
    "priceNote": "Plats 15-30 $",
-   "gf": "confirmer",
-   "gfLabel": "À confirmer",
-   "gfNote": "Le pão de queijo est traditionnellement à base de tapioca (sans blé) : demander s'il est fait maison et la friture.",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "gfNote": "« Gluten-free friendly » et « de bonnes options sans gluten » selon les avis Google ; pão de queijo (tapioca) et feijoada.",
    "booking": "Sans réservation.",
    "hours": "Tous les jours du petit-déjeuner au dîner ; musique live et percussions le week-end pendant le brunch (The Infatuation)",
    "about": "Petit bar brésilien bohème, comme un « boteco » de Rio : caïpirinhas, cuisine de comptoir et bossa nova.",
@@ -10058,9 +10102,9 @@
     "max": 2
    },
    "priceNote": "Déjeuner en semaine à 16 $ jusqu'à 17h (Atly) ; plats 20-35 $",
-   "gf": "confirmer",
-   "gfLabel": "À confirmer",
-   "gfNote": "Pão de queijo et feijoada souvent sans gluten par nature, mais rien n'est signalé : demander.",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "gfNote": "Pão de queijo et feijoada souvent sans gluten par nature, mais rien n'est signalé (carte, avis Google).",
    "booking": "Réservation possible sur OpenTable ; conseillée les soirs de samba.",
    "hours": "Tous les jours jusqu'à 23h (Google)",
    "about": "Restaurant brésilien fleuri et chaleureux où l'on danse le week-end sur de la samba et du pagode live.",
@@ -10112,9 +10156,9 @@
     "max": 4
    },
    "priceNote": "Concerts 40 $ par personne (vendredi et samedi), consommations en plus",
-   "gf": "confirmer",
-   "gfLabel": "À confirmer",
-   "gfNote": "Restaurant italien : demander les options sans gluten à la réservation.",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "gfNote": "Restaurant italien : aucune option sans gluten signalée (avis Google) ; le dire à la réservation.",
    "booking": "Réserver chaque concert sur Resy (liens sur fasanorestaurantny.com/baretto) ou au +1 646-869-5400.",
    "hours": "Concerts le vendredi et le samedi à 20h30",
    "about": "Le petit bar chic à l'étage du restaurant brésilien-italien Fasano : chanteuses de jazz et de bossa nova le week-end.",
@@ -10164,9 +10208,9 @@
     "max": 2
    },
    "priceNote": "Petites assiettes 10-20 $ ; chapeau pour les musiciens",
-   "gf": "confirmer",
-   "gfLabel": "À confirmer",
-   "gfNote": "Petites assiettes : rien n'est signalé sans gluten.",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "gfNote": "Petites assiettes : rien n'est signalé sans gluten (carte, avis Google).",
    "booking": "Sans réservation : arriver tôt, la salle est étroite.",
    "hours": "Tous les jours jusqu'à 1h (Google)",
    "about": "Bar de Bed-Stuy ouvert en 2014 avec une soirée forró, où des musiciens jouent chaque soir : brésilien, jazz manouche, folk.",
@@ -10270,9 +10314,9 @@
     "max": 1
    },
    "priceNote": "20-30 $ par personne (Google) ; sandwich sabich autour de 9 $",
-   "gf": "confirmer",
-   "gfLabel": "À confirmer",
-   "gfNote": "Falafels et shawarma : friture et pain pita à vérifier.",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "gfNote": "Carte sans gluten et pita sans gluten selon les avis Google (2023-2025) ; demander pour la friture des falafels.",
    "booking": "Sans réservation.",
    "hours": "Tous les jours jusqu'à minuit (Google)",
    "about": "Café-boutique moyen-oriental le jour, petite scène au sous-sol le soir : trois ou quatre groupes, puis un DJ et on danse.",
@@ -10322,9 +10366,9 @@
     "max": 2
    },
    "priceNote": "Entrée souvent gratuite, parfois payante pour un concert : le prix est indiqué sur le calendrier de shrinenyc.com ; entrée 21+ (pièce d'identité exigée) (shrinenyc.com)",
-   "gf": "confirmer",
-   "gfLabel": "À confirmer",
-   "gfNote": "Cuisine de bar (steak, moules, shepherd's pie) : rien n'est signalé sans gluten.",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "gfNote": "Cuisine de bar (steak, moules, shepherd's pie) : rien n'est signalé sans gluten (carte, avis Google).",
    "booking": "Sans réservation ; arriver tôt les soirs de concert.",
    "hours": "Tous les soirs dès 18h30 environ (Google)",
    "about": "Bar-scène de Harlem nommé d'après le Shrine de Fela Kuti à Lagos : afrobeat, reggae, jazz, funk, tous les soirs.",
@@ -11543,7 +11587,7 @@
    "gfLabel": "Sans objet",
    "gfNote": "",
    "booking": "Sans réservation. Assister au culte en entier (souvent 2 h), tenue soignée (ni short ni casquette), pas de photos ni de vidéos, un petit don à la quête.",
-   "hours": "Dimanche 10h15 ; mercredi 19h",
+   "hours": "Culte le dimanche à 10h15 (Free Tours by Foot, mis à jour le 19 nov. 2026) ; tenue correcte, pas de photos sans permission",
    "about": "L'église gospel la plus proche de la 103 St, connue pour sa chorale et son accueil multiculturel.",
    "tags": [
     "Gospel",
@@ -12864,7 +12908,7 @@
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "",
-   "booking": "Vente et location de costumes sur place (toutes tailles, retouches rapides, un costume loué peut être acheté).",
+   "booking": "Vente sur place ; location de costumes de 3 jours à partir de 100 $ avec caution selon Time Out (2016), information la plus récente trouvée : appeler avant.",
    "hours": "Tous les jours (horaires étendus en octobre)",
    "about": "Le grand magasin de déguisements de Flatiron : costumes, masques, perruques et maquillage.",
    "tags": [
@@ -13953,9 +13997,9 @@
     "max": 2
    },
    "priceNote": "Billet + repas et boissons commandés à la place",
-   "gf": "confirmer",
-   "gfLabel": "GF à confirmer",
-   "gfNote": "Carte servie en salle : demander les options sans gluten à la commande.",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "gfNote": "La carte en ligne du cinéma a un filtre « Gluten-free » qui montre les plats sans gluten ; on commande depuis son siège.",
    "booking": "Billets en ligne sur nitehawkcinema.com, places numérotées.",
    "hours": "Séances tous les jours (programme et horaires sur le site)",
    "about": "Cinéma où l'on commande à manger et à boire depuis son siège pendant la séance.",
@@ -15034,7 +15078,7 @@
     "min": 1,
     "max": 2
    },
-   "priceNote": "Places subventionnées en début d'exploitation (tarif à vérifier pour chaque spectacle)",
+   "priceNote": "Access Membership gratuite (IDNYC, enseignants, secteur public, associations, etc.) : places à 40 $ sans frais pour toutes les représentations régulières (signaturetheatre.org, saison 2026-27)",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "Sans objet.",
@@ -21266,8 +21310,8 @@
    "zone": "East Harlem & UES (103 St)",
    "address": "201 E 125th St (angle 3rd Ave, 1er étage), New York, NY 10035",
    "price": "$",
-   "gf": "confirmer",
-   "gfNote": "Aucune info en ligne sur un rayon sans gluten : à repérer en rayon.",
+   "gf": "peu",
+   "gfNote": "Aucun rayon sans gluten annoncé en ligne : chercher les produits étiquetés « gluten free » en rayon.",
    "booking": "Accès libre.",
    "hours": "Tous les jours 6h-22h30 (site de l'enseigne)",
    "about": "Immense supermarché aux produits du monde entier, avec 5 % de remise IDNYC en semaine.",
@@ -21285,7 +21329,7 @@
     "https://www.foodbazaar.com/our-stores"
    ],
    "category": "Courses & Monde",
-   "gfLabel": "À confirmer",
+   "gfLabel": "Peu d'options GF",
    "seasons": [],
    "verification": "Vérifié le 10 déc. 2026 sur Google (fiche du lieu) : ouvert",
    "toConfirm": true,
