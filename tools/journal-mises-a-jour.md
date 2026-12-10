@@ -1,5 +1,8 @@
 # Journal des mises à jour
 
+## 10 décembre 2026 (v2.11.2)
+- Horaires relevés sur Google Maps le 10 déc. pour 86 adresses dont le texte était imprécis (« à confirmer », « horaires sur Google »…) : tools/maps_hours.json, appliqué par tools/practical.py (texte lisible + filtre « Ouvert maintenant », 143 fiches au lieu de 56). Corrections : Gray's Papaya n'est plus ouvert 24 h/24 (8h-23h) ; Polanco Social fermé le vendredi (casher). Odo East Village : horaires Time Out.
+
 ## 10 décembre 2026 (v2.11.0 : féminisme, bricolage, prise de parole, corps)
 - Demande de Julie : des expériences insolites, féministes et stimulantes intellectuellement, pas forcément liées au corps ; priorité au bricolage entre femmes et à la prise de parole, la négociation et l'affirmation de soi. Pas de moto.
 - Fiches visibles dans la rubrique Cours & ateliers : r580 Museum of Sex, r581 « The Dinner Party » au Brooklyn Museum, r582 ateliers gratuits de The Pleasure Chest, r583 photo boudoir chez Le Studio NYC, r584 Dykes With Drills (bricolage, Brooklyn Army Terminal), r585 Makeville (menuiserie pour femmes), r586 East Side Toastmasters au 92NY, r587 visite She Was Here.
