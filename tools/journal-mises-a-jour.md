@@ -1,11 +1,20 @@
 # Journal des mises à jour
 
-## 10 décembre 2026 (v2.11.0 : rubrique Anglais et « Word on the Street »)
+## 10 décembre 2026 (v2.12.0 : rubrique Anglais et « Word on the Street »)
 - Demande de Julie : des flashcards d'anglais B2 à C2 (phrasal verbs, idioms, proverbes, collocations à compléter, pas de prepositional verbs). Recto : l'expression et deux phrases en contexte ; verso : l'explication en anglais.
 - 254 cartes dans tools/english.txt (79 phrasal verbs, 103 idioms, 34 proverbes, 38 collocations à trou ; B2 83, C1 131, C2 40), converties en data/english.json par tools/english.py (contrôle du format, des trous et des doublons).
 - Rubrique « Anglais » (famille Vivre ici) : révision par boîtes de Leitner (1, 3, 7, 16, 35 jours) sans score ni série, sens inverse facultatif à partir de la boîte 3, filtres niveau/type/thème, liste avec recherche, audio par la synthèse vocale du navigateur. Progression dans le carnet (incluse dans la sauvegarde).
 - Accueil : carte du jour « Word on the Street » (titre choisi par Julie). Chercher trouve aussi les cartes.
 - Exemples et explications rédigés pour l'appli, rien de recopié des ouvrages de référence (servis seulement à calibrer les niveaux). Vérification : fréquence de chaque expression, sous la forme employée dans la phrase, dans Google Books Ngram (corpus anglais américain, 2010-2019) ; YouGlish (vidéos en anglais américain) pour les tournures surtout orales. Remplacés après vérification : « a grueling commute » (rare) par « a grueling schedule », « wear out your welcome » par « overstay your welcome » (forme la plus courante aux États-Unis). Retirés car trop faciles (B1) : move out, tidy up, show up, figure out, pay attention, keep in touch, etc.
+
+## 10 décembre 2026 (v2.11.2)
+- Horaires relevés sur Google Maps le 10 déc. pour 86 adresses dont le texte était imprécis (« à confirmer », « horaires sur Google »…) : tools/maps_hours.json, appliqué par tools/practical.py (texte lisible + filtre « Ouvert maintenant », 143 fiches au lieu de 56). Corrections : Gray's Papaya n'est plus ouvert 24 h/24 (8h-23h) ; Polanco Social fermé le vendredi (casher). Odo East Village : horaires Time Out.
+
+## 10 décembre 2026 (v2.11.0 : féminisme, bricolage, prise de parole, corps)
+- Demande de Julie : des expériences insolites, féministes et stimulantes intellectuellement, pas forcément liées au corps ; priorité au bricolage entre femmes et à la prise de parole, la négociation et l'affirmation de soi. Pas de moto.
+- Fiches visibles dans la rubrique Cours & ateliers : r580 Museum of Sex, r581 « The Dinner Party » au Brooklyn Museum, r582 ateliers gratuits de The Pleasure Chest, r583 photo boudoir chez Le Studio NYC, r584 Dykes With Drills (bricolage, Brooklyn Army Terminal), r585 Makeville (menuiserie pour femmes), r586 East Side Toastmasters au 92NY, r587 visite She Was Here.
+- Nouveaux types : Corps & féminisme, Histoire des femmes, Bricolage & menuiserie, Prise de parole & affirmation. r577 Compleat Sculptor : ajout de l'atelier de moulage sur le vif (295 $).
+- Écartés : Lesbian Herstory Archives (retiré à la demande de Julie), ateliers de moulage intime (aucun à New York), Vulva Gala (Californie), Boudoir Studios New York (près de Rochester), Bluestockings (fermée fin 2025), conférences du Barnard Center for Research on Women (souvent réservées aux étudiantes), Morbid Anatomy (cours en ligne), NYAM (atelier d'anatomie arrêté en 2017), Ms. Fix It et Miss Fix It NYC (inactifs depuis 2019), Work Smart de l'AAUW (ateliers en personne suspendus), ateliers « assertive communication » du groupe Meetup A Vibrant Social Life (organisé par un centre de Scientologie), Women's Moto Project (Californie), cours de l'American Management Association (2 695 $).
 
 ## 10 décembre 2026 (v2.10.0 : cours d'art, boxe, self-défense, ateliers femmes)
 - Demande de Julie : tous les cours de peinture, sculpture, dessin, poterie et céramique, boxe et self-défense pour femmes, et ateliers pour femmes qui s'assument, avec prix, format, niveau débutant et distance depuis 103 St.

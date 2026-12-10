@@ -231,7 +231,7 @@
    "gfLabel": "100 % GF",
    "gfNote": "Carte entièrement sans gluten, centrée sur le riz.",
    "booking": "Réservation conseillée (Resy).",
-   "hours": "Dîner ; horaires à vérifier sur Resy",
+   "hours": "Mer-lun dès 17h (dernière table à 21h30), fermé le mardi",
    "about": "L'izakaya kaiseki de l'équipe d'Odo (deux étoiles Michelin), version décontractée : petites assiettes à partager, ambiance animée tard le soir. Ouvert en février 2026.",
    "tags": [
     "100% GF",
@@ -245,7 +245,8 @@
    "sources": [
     "https://www.timeout.com/newyork/news/the-team-behind-two-michelin-starred-odo-opened-an-accessible-kaiseki-izakaya-in-the-east-village-021926",
     "https://blog.resy.com/2026/02/odo-east-village-nyc/",
-    "https://glutenfreeglobetrotter.com/glutenfreenyc/dedicatedglutenfreenyc/"
+    "https://glutenfreeglobetrotter.com/glutenfreenyc/dedicatedglutenfreenyc/",
+    "https://www.timeout.com/newyork/restaurants/odo-east-village"
    ],
    "_enrich": [
     "Japonaise",
@@ -1857,13 +1858,13 @@
     "min": 2,
     "max": 2
    },
-   "priceNote": "Entrée environ 10 $ le jeudi après 21h, gratuite le dimanche (selon Salsa Vida) ; plats 20-40 $",
+   "priceNote": "Entrée 10 $ le jeudi après 21h, gratuite le dimanche (Salsa Vida) ; plats 20-40 $",
    "gf": "confirmer",
    "gfLabel": "À confirmer",
-   "gfNote": "Cuisine mexicaine (tacos, quesadillas, paella) : rien n'est signalé sans gluten, à demander.",
+   "gfNote": "Aucun avis Google ni guide sans gluten ne mentionne ce restaurant : demander sur place.",
    "booking": "Sans réservation pour danser ; réservation possible pour dîner.",
-   "hours": "Tous les jours jusqu'à minuit au moins ; soirées salsa jusqu'à 2h (à confirmer)",
-   "about": "L'adresse la plus fiable de Manhattan pour danser la salsa sur un orchestre live, avec un petit cours débutant certains soirs.",
+   "hours": "Jeu et dim 16h-2h, ven-sam 16h-4h ; fermé lun-mar (Google Maps)",
+   "about": "L'adresse la plus fiable de Manhattan pour danser la salsa sur un orchestre live, avec un cours débutant avant le concert.",
    "tags": [
     "Salsa",
     "Musique live",
@@ -1872,8 +1873,8 @@
     "Soirée"
    ],
    "seasons": [],
-   "verification": "Vérifié le 9 déc. 2026 sur Google Maps : ouvert",
-   "toConfirm": true,
+   "verification": "Revérifié le 10 déc. 2026 (Google Maps : horaires et avis ; sites officiels)",
+   "toConfirm": false,
    "rating": "4,0/5 sur Google (2 161 avis), relevé le 9 déc. 2026",
    "sources": [
     "https://where-to-dance-salsa.com/guides/salsa-dancing-in-new-york/",
@@ -1918,8 +1919,8 @@
     "East Village"
    ],
    "seasons": [],
-   "verification": "Vérifié le 9 déc. 2026 sur Google Maps : ouvert",
-   "toConfirm": true,
+   "verification": "Revérifié le 10 déc. 2026 (Google Maps : horaires et avis ; sites officiels)",
+   "toConfirm": false,
    "rating": "3,9/5 sur Google (1 033 avis), relevé le 9 déc. 2026",
    "sources": [
     "https://where-to-dance-salsa.com/guides/salsa-dancing-in-new-york/",
@@ -1951,10 +1952,10 @@
    "priceNote": "Plats 20-40 $ ; 20-70 $ par personne selon Google",
    "gf": "confirmer",
    "gfLabel": "À confirmer",
-   "gfNote": "Beaucoup de plats cubains sont naturellement sans gluten (riz, haricots noirs, yuca, plantains), mais rien n'est signalé : demander pour la friture et les sauces.",
+   "gfNote": "Ni le menu, ni les avis Google, ni les guides sans gluten ne disent rien : à demander. Beaucoup de plats cubains sont naturellement sans gluten (riz, haricots noirs, yuca, plantains), attention à la friture.",
    "booking": "Réservation conseillée le week-end (guantanamerany.com ou (212) 262-5354).",
-   "hours": "Tous les jours jusqu'à minuit (Google)",
-   "about": "Restaurant cubain festif à deux pas de Broadway : orchestre, mojitos et parfois danse entre les tables.",
+   "hours": "Dîner dim-jeu 16h-minuit, ven-sam 16h-1h ; déjeuner mer-dim 12h-16h (site officiel)",
+   "about": "Restaurant cubain festif à deux pas de Broadway : orchestre cubain tous les soirs, mojitos et danse entre les tables.",
    "tags": [
     "Cuba",
     "Musique live",
@@ -1963,8 +1964,8 @@
     "Entre amies"
    ],
    "seasons": [],
-   "verification": "Vérifié le 9 déc. 2026 sur Google Maps : ouvert",
-   "toConfirm": true,
+   "verification": "Revérifié le 10 déc. 2026 (Google Maps : horaires et avis ; sites officiels) ; coordonnées relevées sur Google Maps",
+   "toConfirm": false,
    "rating": "4,5/5 sur Google (3 376 avis), relevé le 9 déc. 2026",
    "sources": [
     "https://www.nyctourism.com/places/guantanamera-midtown-west"
@@ -1974,8 +1975,8 @@
     "Bar musical",
     "CU",
     [
-     40.7655,
-     -73.9838
+     40.7659,
+     -73.98382
     ]
    ],
    "category": "Danse & Musique",
@@ -1992,12 +1993,12 @@
     "min": 1,
     "max": 2
    },
-   "priceNote": "Entrée gratuite le mardi, environ 20 $ le samedi (Atly) ; boissons autour de 8-12 $",
+   "priceNote": "Entrée gratuite le mardi, 20 $ le samedi (Atly) ; espèces seulement (Time Out)",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "Bar sans cuisine.",
    "booking": "Sans réservation ; souvent plein après 23h le week-end.",
-   "hours": "Tous les soirs dès 21h environ, jusqu'à 4h",
+   "hours": "Mar-sam 21h-4h ; fermé dim-lun (Google Maps)",
    "about": "Petit lounge éclairé à la bougie où l'on danse sur des rythmes afro-latins, avec des percussionnistes live.",
    "tags": [
     "Salsa",
@@ -2007,8 +2008,8 @@
     "Brooklyn"
    ],
    "seasons": [],
-   "verification": "Vérifié le 9 déc. 2026 sur Google Maps : ouvert",
-   "toConfirm": true,
+   "verification": "Revérifié le 10 déc. 2026 (Google Maps : horaires et avis ; sites officiels) ; coordonnées relevées sur Google Maps",
+   "toConfirm": false,
    "rating": "4,3/5 sur Google (1 388 avis), relevé le 9 déc. 2026",
    "sources": [
     "https://www.timeout.com/newyork/bars/bembe",
@@ -2020,8 +2021,8 @@
     "Bar musical",
     null,
     [
-     40.7107,
-     -73.9654
+     40.7111,
+     -73.96516
     ]
    ],
    "category": "Danse & Musique",
@@ -2039,12 +2040,12 @@
     "max": 2
    },
    "priceNote": "Plats 15-30 $",
-   "gf": "confirmer",
-   "gfLabel": "À confirmer",
-   "gfNote": "Le pão de queijo est traditionnellement à base de tapioca (sans blé) : demander s'il est fait maison et la friture.",
-   "booking": "Sans réservation.",
-   "hours": "Tous les jours jusqu'à 23h (Google ; à confirmer)",
-   "about": "Petit bar brésilien bohème, comme un « boteco » de Rio : caïpirinhas, cuisine de comptoir et bossa nova.",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "gfNote": "Avis Google : « gluten-free friendly », « great gluten free options », pão de queijo sans gluten (à base de tapioca).",
+   "booking": "Sans réservation (groupes de six et plus : info@becobar.com).",
+   "hours": "Lun-ven 12h-23h, sam-dim 11h-23h (site officiel)",
+   "about": "Petit « botequim » brésilien de quartier depuis 2009 : caïpirinhas, cuisine de comptoir, musique brésilienne et concerts certains soirs.",
    "tags": [
     "Brésil",
     "Musique",
@@ -2053,8 +2054,8 @@
     "Brooklyn"
    ],
    "seasons": [],
-   "verification": "Vérifié le 9 déc. 2026 sur Google Maps : ouvert",
-   "toConfirm": true,
+   "verification": "Revérifié le 10 déc. 2026 (Google Maps : horaires et avis ; sites officiels)",
+   "toConfirm": false,
    "rating": "4,5/5 sur Google (912 avis), relevé le 9 déc. 2026",
    "sources": [
     "https://www.nyctourism.com/articles/where-to-experience-brazilian-culture-in-nyc",
@@ -2086,10 +2087,10 @@
    "priceNote": "Déjeuner en semaine à 16 $ jusqu'à 17h (Atly) ; plats 20-35 $",
    "gf": "confirmer",
    "gfLabel": "À confirmer",
-   "gfNote": "Pão de queijo et feijoada souvent sans gluten par nature, mais rien n'est signalé : demander.",
+   "gfNote": "Aucun avis Google ni guide sans gluten ne mentionne ce restaurant : demander. Le pão de queijo est normalement à base de tapioca.",
    "booking": "Réservation possible sur OpenTable ; conseillée les soirs de samba.",
-   "hours": "Tous les jours jusqu'à 23h (Google)",
-   "about": "Restaurant brésilien fleuri et chaleureux où l'on danse le week-end sur de la samba et du pagode live.",
+   "hours": "Lun-jeu 11h-23h, ven-sam 11h-3h, dim 12h-minuit (Google Maps)",
+   "about": "Restaurant brésilien fleuri, point de ralliement de la communauté brésilienne : musique live le vendredi, samba et pagode le samedi, forró le dimanche.",
    "tags": [
     "Brésil",
     "Samba",
@@ -2098,8 +2099,8 @@
     "Week-end"
    ],
    "seasons": [],
-   "verification": "Vérifié le 9 déc. 2026 sur Google Maps : ouvert",
-   "toConfirm": true,
+   "verification": "Revérifié le 10 déc. 2026 (Google Maps : horaires et avis ; sites officiels)",
+   "toConfirm": false,
    "rating": "4,5/5 sur Google (1 214 avis), relevé le 9 déc. 2026",
    "sources": [
     "https://www.atly.com/location/BeijaFlor",
@@ -2131,7 +2132,7 @@
    "priceNote": "Concerts 40 $ par personne (vendredi et samedi), consommations en plus",
    "gf": "confirmer",
    "gfLabel": "À confirmer",
-   "gfNote": "Restaurant italien : demander les options sans gluten à la réservation.",
+   "gfNote": "Aucun avis Google ni guide sans gluten ne le mentionne : demander à la réservation (cuisine italienne, risottos naturellement sans gluten).",
    "booking": "Réserver chaque concert sur Resy (liens sur fasanorestaurantny.com/baretto) ou au +1 646-869-5400.",
    "hours": "Concerts le vendredi et le samedi à 20h30",
    "about": "Le petit bar chic à l'étage du restaurant brésilien-italien Fasano : chanteuses de jazz et de bossa nova le week-end.",
@@ -2143,7 +2144,7 @@
     "Soirée"
    ],
    "seasons": [],
-   "verification": "Vérifié le 9 déc. 2026 : programme de décembre sur le site, restaurant ouvert selon Google Maps",
+   "verification": "Revérifié le 10 déc. 2026 (Google Maps : horaires et avis ; sites officiels)",
    "toConfirm": false,
    "rating": "4,6/5 sur Google (389 avis), relevé le 9 déc. 2026",
    "sources": [
@@ -2172,23 +2173,23 @@
     "min": 2,
     "max": 2
    },
-   "priceNote": "Petites assiettes 10-20 $ ; chapeau pour les musiciens",
-   "gf": "confirmer",
-   "gfLabel": "À confirmer",
-   "gfNote": "Petites assiettes : rien n'est signalé sans gluten.",
+   "priceNote": "Participation suggérée 10 $ par personne pour les musiciens, en espèces ; petites assiettes 6-15 $",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "gfNote": "Le menu signale les plats sans gluten (gf) et ceux adaptables (gfo) : olives, haricots gigantes, houmous sans pita…",
    "booking": "Sans réservation : arriver tôt, la salle est étroite.",
-   "hours": "Tous les jours jusqu'à 1h (Google)",
-   "about": "Bar de Bed-Stuy ouvert en 2014 avec une soirée forró, où des musiciens jouent chaque soir : brésilien, jazz manouche, folk.",
+   "hours": "Tous les soirs 17h-1h ; happy hour 17h-19h ; dîner 18h-23h ; musique dès 21h (site officiel)",
+   "about": "Bar-restaurant tenu par des artistes à Bed-Stuy : concert de jazz tous les soirs dès 21h, souvent teinté de musique brésilienne.",
    "tags": [
+    "Jazz",
     "Brésil",
     "Musique live",
     "Cocon",
-    "Verre entre amies",
     "Brooklyn"
    ],
    "seasons": [],
-   "verification": "Vérifié le 9 déc. 2026 sur Google Maps : ouvert",
-   "toConfirm": true,
+   "verification": "Revérifié le 10 déc. 2026 (Google Maps : horaires et avis ; sites officiels)",
+   "toConfirm": false,
    "rating": "4,7/5 sur Google (1 082 avis), relevé le 9 déc. 2026",
    "sources": [
     "https://www.theinfatuation.com/new-york/reviews/bar-lunatico",
@@ -2218,13 +2219,13 @@
     "min": 2,
     "max": 2
    },
-   "priceNote": "Entrée variable selon le concert (à vérifier sur zincbar.com)",
+   "priceNote": "Concerts 35 $ à l'entrée ; bar sans droit d'entrée",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "Club de jazz : consommations seulement.",
-   "booking": "Billets ou entrée sur place selon les soirs (zincbar.com).",
-   "hours": "Tous les soirs jusqu'à 1h (Google)",
-   "about": "Club de jazz en sous-sol à Greenwich Village, spécialisé dans les rythmes latins, africains et brésiliens.",
+   "booking": "Sans réservation : arriver 20-30 min avant le concert (site officiel).",
+   "hours": "Lun-mer 17h-minuit, jeu 17h-1h, ven 17h-2h, sam 14h-2h, dim 17h-minuit (site officiel)",
+   "about": "Club de jazz en sous-sol, ancien Cinderella Club où chantait Billie Holiday : Cuban Jam le jeudi, musique brésilienne le dimanche.",
    "tags": [
     "Jazz",
     "Brésil",
@@ -2233,8 +2234,8 @@
     "Soirée"
    ],
    "seasons": [],
-   "verification": "Vérifié le 9 déc. 2026 sur Google Maps : ouvert",
-   "toConfirm": true,
+   "verification": "Revérifié le 10 déc. 2026 (Google Maps : horaires et avis ; sites officiels)",
+   "toConfirm": false,
    "rating": "4,4/5 sur Google (925 avis), relevé le 9 déc. 2026",
    "sources": [
     "https://www.jazznearyou.com/nyc/venue/zinc-bar"
@@ -2262,12 +2263,12 @@
     "min": 1,
     "max": 1
    },
-   "priceNote": "20-30 $ par personne (Google) ; sandwich sabich autour de 9 $",
-   "gf": "confirmer",
-   "gfLabel": "À confirmer",
-   "gfNote": "Falafels et shawarma : friture et pain pita à vérifier.",
+   "priceNote": "Concerts le plus souvent gratuits ; 10 $ certains soirs de week-end après 22h, 20 $ pour les spectacles d'humour (avis Google)",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "gfNote": "Avis Google : menu sans gluten et pita sans gluten ; un avis signale que les fritures sans gluten partagent la même friteuse.",
    "booking": "Sans réservation.",
-   "hours": "Tous les jours jusqu'à minuit (Google)",
+   "hours": "Lun-mer 9h-minuit, jeu-ven 9h-3h45, sam 10h-3h45, dim 10h-minuit (Google Maps)",
    "about": "Café-boutique moyen-oriental le jour, petite scène au sous-sol le soir : trois ou quatre groupes, puis un DJ et on danse.",
    "tags": [
     "Musique live",
@@ -2277,8 +2278,8 @@
     "Harlem"
    ],
    "seasons": [],
-   "verification": "Vérifié le 9 déc. 2026 sur Google Maps : ouvert",
-   "toConfirm": true,
+   "verification": "Revérifié le 10 déc. 2026 (Google Maps : horaires et avis ; sites officiels)",
+   "toConfirm": false,
    "rating": "4,4/5 sur Google (1 556 avis), relevé le 9 déc. 2026",
    "sources": [
     "https://spottedbylocals.com/newyork/silvana"
@@ -2306,12 +2307,12 @@
     "min": 1,
     "max": 2
    },
-   "priceNote": "Entrée gratuite la plupart des soirs, parfois payante pour un concert (à vérifier)",
+   "priceNote": "Entrée 10 $ certains soirs (avis Google 2025), sinon gratuite ; bières 6-9 $",
    "gf": "confirmer",
    "gfLabel": "À confirmer",
-   "gfNote": "Cuisine de bar (steak, moules, shepherd's pie) : rien n'est signalé sans gluten.",
+   "gfNote": "Cuisine de bar (steak, moules, shepherd's pie) : aucun avis ni guide ne parle du sans gluten, à demander.",
    "booking": "Sans réservation ; arriver tôt les soirs de concert.",
-   "hours": "Tous les soirs dès 18h30 environ (Google)",
+   "hours": "Tous les soirs 18h30-4h (Google Maps)",
    "about": "Bar-scène de Harlem nommé d'après le Shrine de Fela Kuti à Lagos : afrobeat, reggae, jazz, funk, tous les soirs.",
    "tags": [
     "Afrobeat",
@@ -2321,8 +2322,8 @@
     "Soirée"
    ],
    "seasons": [],
-   "verification": "Vérifié le 9 déc. 2026 sur Google Maps : ouvert",
-   "toConfirm": true,
+   "verification": "Revérifié le 10 déc. 2026 (Google Maps : horaires et avis ; sites officiels)",
+   "toConfirm": false,
    "rating": "4,5/5 sur Google (2 047 avis), relevé le 9 déc. 2026",
    "sources": [
     "https://theinfatuation.com/new-york/reviews/shrine",
@@ -2366,8 +2367,8 @@
     "Insolite"
    ],
    "seasons": [],
-   "verification": "Vérifié le 9 déc. 2026 sur Google Maps : ouvert",
-   "toConfirm": true,
+   "verification": "Revérifié le 10 déc. 2026 (Google Maps : horaires et avis ; sites officiels)",
+   "toConfirm": false,
    "rating": "4,5/5 sur Google (1 047 avis), relevé le 9 déc. 2026",
    "sources": [
     "https://www.newyorklatinculture.com/terraza-7-latin/",
@@ -2396,13 +2397,13 @@
     "min": 1,
     "max": 1
    },
-   "priceNote": "Participation suggérée pour les musiciens dans la salle du fond (à vérifier sur barbesbrooklyn.com)",
+   "priceNote": "Participation suggérée 15-20 $ par concert, plus un pourboire en espèces pour les musiciens (New York Latin Culture)",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "Bar : consommations seulement.",
    "booking": "Sans réservation.",
    "hours": "Tous les jours jusqu'à 2h (Google)",
-   "about": "Bar tenu par deux musiciens français, avec une petite salle au fond où jouent chaque soir des groupes du monde.",
+   "about": "Bar tenu par deux musiciens français, avec une petite salle au fond où jouent chaque soir deux ou trois groupes du monde.",
    "tags": [
     "Musique live",
     "Cumbia",
@@ -2411,8 +2412,8 @@
     "Original"
    ],
    "seasons": [],
-   "verification": "Vérifié le 9 déc. 2026 sur Google Maps : ouvert",
-   "toConfirm": true,
+   "verification": "Revérifié le 10 déc. 2026 (Google Maps : horaires et avis ; sites officiels)",
+   "toConfirm": false,
    "rating": "4,7/5 sur Google (920 avis), relevé le 9 déc. 2026",
    "sources": [
     "https://www.barbesbrooklyn.com",
@@ -2486,12 +2487,12 @@
     "min": 2,
     "max": 2
    },
-   "priceNote": "Billet à prendre en ligne (prix sur billsplaceharlem.com) ; on apporte ses boissons",
+   "priceNote": "Billet 38 $ en ligne, non remboursable (site officiel) ; on apporte ses boissons",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "Pas de cuisine ; on peut apporter ses boissons.",
    "booking": "Réservation obligatoire sur billsplaceharlem.com.",
-   "hours": "Vendredi et samedi, deux sets à 19h et 21h30",
+   "hours": "Vendredi et samedi, deux sets (19h et 21h30 selon le site ; certaines dates à 18h)",
    "about": "Salon de jazz minuscule dans une maison de la « Swing Street » de Harlem, où l'on écoute en silence et où l'on apporte sa bouteille.",
    "tags": [
     "Jazz",
@@ -2501,8 +2502,8 @@
     "Amis en visite"
    ],
    "seasons": [],
-   "verification": "Vérifié le 9 déc. 2026 sur Google Maps : ouvert",
-   "toConfirm": true,
+   "verification": "Revérifié le 10 déc. 2026 (Google Maps : horaires et avis ; sites officiels)",
+   "toConfirm": false,
    "rating": "4,8/5 sur Google (422 avis), relevé le 9 déc. 2026",
    "sources": [
     "https://billsplaceharlem.com",
@@ -11900,7 +11901,7 @@
     "max": 3
    },
    "priceNote": "4 séances de 3 h : 375 $ (pierre ou bois), heures d'atelier libre comprises",
-   "format": "Atelier de 4 matinées, tous niveaux : on apprend à tailler, affiner et polir la pierre (ou le bois) avec les outils traditionnels, puis on avance à son rythme pendant les heures d'atelier libre.",
+   "format": "Atelier de 4 matinées, tous niveaux : on apprend à tailler, affiner et polir la pierre (ou le bois) avec les outils traditionnels, puis on avance à son rythme pendant les heures d'atelier libre. Aussi : atelier de moulage sur le vif « Life Casting » (alginate et silicone, 5 h, 295 $), où l'on moule sa propre main ; complet le 10 déc. 2026, nouvelles dates à guetter sur CourseHorse.",
    "trip": "≈ 30 min : ligne 6 jusqu'à 23 St, puis 10 min à pied vers le sud-ouest",
    "booking": "Réserver sur CourseHorse (« Stone Carving with Alex Khalifa ») ; 5 à 10 places par session.",
    "hours": "Samedi 10h-13h, sessions à partir du 9 janvier et du 6 février 2027",
@@ -11909,12 +11910,14 @@
     "Cours",
     "Sculpture",
     "Débutante",
-    "Week-end"
+    "Week-end",
+    "Moulage"
    ],
    "rating": "61 avis sur CourseHorse, relevé le 10 déc. 2026",
    "verification": "Vérifié le 10 déc. 2026 sur coursehorse.com (dates, prix)",
    "sources": [
-    "https://coursehorse.com/nyc/classes/art/sculpture"
+    "https://coursehorse.com/nyc/classes/art/sculpture",
+    "https://coursehorse.com/nyc/classes/art/sculpture/life-casting-molding-the-head"
    ],
    "url": "https://coursehorse.com/nyc/classes/art/sculpture",
    "gf": "na",
@@ -12023,6 +12026,391 @@
     [
      40.74602,
      -73.99168
+    ]
+   ]
+  },
+  {
+   "id": "r580",
+   "name": "Museum of Sex : histoire et culture de la sexualité (NoMad)",
+   "category": "Musées & Art",
+   "zone": "Midtown",
+   "address": "233 5th Ave (angle 27th St), New York, NY 10016",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "À partir de 33 $ en semaine (billet Fever), plus cher le week-end ; 18+ uniquement, pièce d'identité demandée",
+   "format": "Visite libre d'environ 1 h 30 : expositions temporaires d'art et d'histoire, plus les étages ludiques de « Super Funland ». Aucun niveau requis.",
+   "trip": "≈ 25 min : ligne 6 jusqu'à 28 St, puis 5 min à pied vers l'ouest",
+   "booking": "Billets horodatés sur museumofsex.com ou Fever ; venir en semaine pour payer moins et éviter la foule.",
+   "hours": "Lundi-jeudi 13h-22h, vendredi 13h-minuit, samedi 12h-minuit, dimanche 12h-22h (dernière entrée 2 h avant la fermeture)",
+   "about": "Un vrai musée sur l'histoire, la science et l'art de la sexualité humaine, sérieux et plein d'humour.",
+   "tags": [
+    "Musée",
+    "Corps & féminisme",
+    "Femmes",
+    "Confiance en soi",
+    "Soirée",
+    "Pluie"
+   ],
+   "rating": "4,6/5 sur Bing (1 200 avis) ; 4,6/5 sur Fever (753 avis), relevé le 10 déc. 2026",
+   "verification": "Vérifié le 10 déc. 2026 sur museumofsex.com (horaires, expositions, règle 18+) et Fever (prix)",
+   "sources": [
+    "https://museumofsex.com/",
+    "https://www.museumofsex.com/faqs",
+    "https://feverup.com/m/93300"
+   ],
+   "url": "https://museumofsex.com/",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "seasons": [],
+   "toConfirm": false,
+   "_enrich": [
+    null,
+    "Corps & féminisme",
+    null,
+    [
+     40.74404,
+     -73.98736
+    ]
+   ]
+  },
+  {
+   "id": "r581",
+   "name": "Brooklyn Museum : « The Dinner Party » de Judy Chicago et le centre d'art féministe",
+   "category": "Musées & Art",
+   "zone": "Brooklyn",
+   "address": "200 Eastern Pkwy, 4e étage (Elizabeth A. Sackler Center for Feminist Art), Brooklyn, NY 11238",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "Prix suggéré 20 $ (prix libre au guichet) ; gratuit lors des First Saturdays, sur inscription",
+   "format": "Visite libre, sans niveau requis. Les First Saturdays (premier samedi de certains mois, en soirée) ajoutent visites guidées, conférences flash, ateliers d'art et concerts, gratuits.",
+   "trip": "≈ 50 min : ligne 6 jusqu'à 86 St, express 4 jusqu'à Nevins St, puis ligne 3 jusqu'à Eastern Pkwy-Brooklyn Museum",
+   "booking": "Billet sur brooklynmuseum.org, ou prix libre au guichet ; pour les First Saturdays, inscription gratuite en ligne (places ouvertes en janvier).",
+   "hours": "Mercredi-dimanche 11h-18h ; fermé lundi et mardi",
+   "about": "Le seul centre d'un grand musée américain consacré à l'art féministe, autour d'une œuvre culte.",
+   "tags": [
+    "Musée",
+    "Corps & féminisme",
+    "Femmes",
+    "Pluie",
+    "Week-end"
+   ],
+   "rating": "4,5/5 sur Bing (1 700 avis), relevé le 10 déc. 2026",
+   "verification": "Vérifié le 10 déc. 2026 sur brooklynmuseum.org (horaires, tarifs, First Saturdays)",
+   "sources": [
+    "https://www.brooklynmuseum.org/eascfa",
+    "https://www.brooklynmuseum.org/visit",
+    "https://brooklynmuseum.org/visit/tickets",
+    "https://brooklynmuseum.org/press/first-saturdays-2026"
+   ],
+   "url": "https://www.brooklynmuseum.org/eascfa",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "seasons": [],
+   "toConfirm": false,
+   "_enrich": [
+    null,
+    "Histoire des femmes",
+    null,
+    [
+     40.67095,
+     -73.96329
+    ]
+   ]
+  },
+  {
+   "id": "r582",
+   "name": "The Pleasure Chest : ateliers gratuits d'éducation au plaisir (Upper East Side)",
+   "category": "Cours & Ateliers",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "1150 2nd Ave (entre 60th et 61st St, entrée sur 2nd Ave), New York, NY 10065",
+   "price": "🆓",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "Ateliers gratuits ; quelques soirées payantes (spectacle d'humour à partir de 10 $)",
+   "format": "Ateliers d'environ 1 h 30 en soirée, animés par des sexologues et éducatrices, adultes uniquement, tous niveaux. Contenu franc et pratique (plaisir, corps, communication, nouvelles technologies), plus concret qu'intellectuel.",
+   "trip": "≈ 20 min : ligne 6 jusqu'à 59 St, puis 7 min à pied vers l'est",
+   "booking": "Inscription gratuite sur la page Eventbrite de The Pleasure Chest (programme publié quelques semaines à l'avance).",
+   "hours": "Boutique ouverte tous les jours 12h-22h ; ateliers surtout le vendredi ou le samedi vers 19h",
+   "about": "Boutique pionnière (depuis 1971) qui propose chaque semaine des ateliers gratuits d'éducation sexuelle.",
+   "tags": [
+    "Cours",
+    "Corps & féminisme",
+    "Femmes",
+    "Gratuit",
+    "Confiance en soi",
+    "Soirée"
+   ],
+   "rating": "4,3/5 sur Bing (80 avis), relevé le 10 déc. 2026",
+   "verification": "Vérifié le 10 déc. 2026 sur Eventbrite (programme et gratuité des ateliers) et Yelp (adresse, horaires relevés via Bing)",
+   "sources": [
+    "https://www.eventbrite.com/o/the-pleasure-chest-65136776923"
+   ],
+   "url": "https://www.eventbrite.com/o/the-pleasure-chest-65136776923",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "seasons": [],
+   "toConfirm": false,
+   "_enrich": [
+    null,
+    "Corps & féminisme",
+    null,
+    [
+     40.76144,
+     -73.96334
+    ]
+   ]
+  },
+  {
+   "id": "r583",
+   "name": "Le Studio NYC : séance photo boudoir (Brooklyn et Union Square)",
+   "category": "Cours & Ateliers",
+   "zone": "Brooklyn",
+   "address": "74 Verona St, Carroll Gardens, Brooklyn, NY 11231 ; ou 873 Broadway (Union Square), New York, NY 10003",
+   "price": "$$$",
+   "priceFlags": {
+    "free": false,
+    "min": 3,
+    "max": 3
+   },
+   "priceNote": "Séance de 45 min : 550 $ (10 photos haute définition, 2 retouchées) ; 2 h : 850 $ ; coiffure et maquillage 200 $ chacun ; +250 $ au studio de Manhattan",
+   "format": "Séance privée en studio, sans expérience : la photographe guide les poses, on apporte 2 à 4 tenues. Pas un cours, mais une expérience pour se voir autrement.",
+   "trip": "Union Square : ≈ 25 min, ligne 6 jusqu'à 23 St puis 7 min à pied ; Carroll Gardens : ≈ 55 min, ligne 6 jusqu'à Bleecker St, puis F de Broadway-Lafayette jusqu'à Carroll St et 10 min à pied",
+   "booking": "Appel découverte ou formulaire sur lestudionyc.com ; réserver quelques semaines à l'avance.",
+   "hours": "Sur rendez-vous",
+   "about": "Un studio réputé pour des photos boudoir élégantes, pensées pour prendre confiance en son corps.",
+   "tags": [
+    "Corps & féminisme",
+    "Femmes",
+    "Confiance en soi"
+   ],
+   "rating": "4,9/5 sur Google (130+ avis, affiché par le studio), relevé le 10 déc. 2026",
+   "verification": "Vérifié le 10 déc. 2026 sur lestudionyc.com (tarifs, adresses) et boudoirbynomi.com (tarifs)",
+   "sources": [
+    "https://www.lestudionyc.com/investment/boudoir-photography",
+    "https://www.lestudionyc.com",
+    "https://boudoirbynomi.com/contact"
+   ],
+   "url": "https://www.lestudionyc.com/investment/boudoir-photography",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "seasons": [],
+   "toConfirm": false,
+   "_enrich": [
+    null,
+    "Corps & féminisme",
+    null,
+    [
+     [
+      40.67928,
+      -74.00855,
+      "Carroll Gardens"
+     ],
+     [
+      40.73798,
+      -73.99023,
+      "Union Square"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "r584",
+   "name": "Dykes With Drills : ateliers de bricolage et menuiserie (Brooklyn Army Terminal)",
+   "category": "Cours & Ateliers",
+   "zone": "Brooklyn",
+   "address": "Futureworks NYC Makerspace, Brooklyn Army Terminal, 140 58th St, Brooklyn, NY 11220",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "150 $ l'atelier de 3 h, matériaux compris ; aide financière possible sur demande",
+   "format": "Atelier d'un samedi (11h-14h), débutantes complètes : on apprend la scie à onglet, la scie à ruban et la perceuse, puis on repart avec l'objet fabriqué. Ouvert à toutes et à tous, animé par des femmes.",
+   "trip": "≈ 1 h 10 : ligne 6 jusqu'à 86 St, 4 jusqu'à Atlantic Av, R jusqu'à 59 St, puis 12 min à pied ; ou NYC Ferry (ligne South Brooklyn) depuis Wall St-Pier 11",
+   "booking": "Réserver sur dykeswithdrills.com (page de chaque atelier, bouton « Sign Up ») ; petits groupes.",
+   "hours": "Samedis 11h-14h : porte-bouteilles suspendu le 19 déc. 2026, support à vinyles le 9 janv. 2027, rangement d'entrée le 23 janv., outils à main le 7 févr. et le 21 mars, tabouret-marchepied le 21 févr., étagère à plantes le 14 mars",
+   "about": "Un collectif né pour rendre les outils aux femmes : chaque mois, un vrai meuble à fabriquer de ses mains.",
+   "tags": [
+    "Cours",
+    "Bricolage",
+    "Femmes",
+    "Débutante",
+    "Week-end",
+    "Confiance en soi"
+   ],
+   "rating": "Collectif présent dans 5 villes ; programme vérifié le 10 déc. 2026",
+   "verification": "Vérifié le 10 déc. 2026 sur dykeswithdrills.com (dates, prix, lieu, ouverture à toutes)",
+   "sources": [
+    "https://www.dykeswithdrills.com"
+   ],
+   "url": "https://www.dykeswithdrills.com",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "seasons": [],
+   "toConfirm": false,
+   "_enrich": [
+    null,
+    "Bricolage & menuiserie",
+    null,
+    [
+     40.64486,
+     -74.0244
+    ]
+   ]
+  },
+  {
+   "id": "r585",
+   "name": "Makeville Studio : menuiserie pour femmes (Gowanus)",
+   "category": "Cours & Ateliers",
+   "zone": "Brooklyn",
+   "address": "125 8th St (Gowanus), Brooklyn, NY 11215",
+   "price": "$$$",
+   "priceFlags": {
+    "free": false,
+    "min": 3,
+    "max": 3
+   },
+   "priceNote": "595 $ les 5 séances (15 h), dont 100 $ de bois et d'équipement",
+   "format": "Session de 5 soirées de 3 h réservée aux femmes et personnes trans ou non binaires, grandes débutantes : physique du bois, sécurité, assemblages, machines. On fabrique une petite table d'appoint. Ensuite, on peut louer l'atelier pour ses propres projets.",
+   "trip": "≈ 55 min : ligne 6 jusqu'à 86 St, 4 jusqu'à Atlantic Av, R jusqu'à 9 St, puis 8 min à pied vers l'ouest",
+   "booking": "Sur CourseHorse ou makeville.com ; la dernière session était complète et les prochaines dates ne sont pas encore publiées (alerte possible sur CourseHorse).",
+   "hours": "Soirées 19h-22h, en sessions de 5 jours",
+   "about": "Le grand atelier de menuiserie de Brooklyn, qui tient à ouvrir le métier à celles qui n'y ont jamais eu leur place.",
+   "tags": [
+    "Cours",
+    "Bricolage",
+    "Femmes",
+    "Débutante"
+   ],
+   "rating": "4,7/5 sur CourseHorse (110 avis), relevé le 10 déc. 2026",
+   "verification": "Vérifié le 10 déc. 2026 sur coursehorse.com (prix, contenu, places)",
+   "sources": [
+    "https://coursehorse.com/nyc/classes/art/woodworking/woodworking-for-women-2",
+    "https://coursehorse.com/brooklyn/classes/art/woodworking/woodworking-for-women-boot-camp"
+   ],
+   "url": "https://coursehorse.com/nyc/classes/art/woodworking/woodworking-for-women-2",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "seasons": [],
+   "toConfirm": false,
+   "_enrich": [
+    null,
+    "Bricolage & menuiserie",
+    null,
+    [
+     40.6724,
+     -73.991
+    ]
+   ]
+  },
+  {
+   "id": "r586",
+   "name": "East Side Toastmasters : club de prise de parole au 92NY",
+   "category": "Cours & Ateliers",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "92NY, salle M3, 1395 Lexington Ave (entrée sur 91st St), New York, NY 10128",
+   "price": "🆓",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 1
+   },
+   "priceNote": "Visite gratuite en invitée ; pour devenir membre : 25 $ d'inscription puis 72 $ par semestre de cotisation internationale, plus la part du club",
+   "format": "Réunion chaque vendredi soir : discours préparés, improvisations d'une à deux minutes sur un sujet tiré au sort, et retours bienveillants et précis de chaque prestation. Les invitées peuvent seulement écouter tant qu'elles ne se sentent pas prêtes.",
+   "booking": "Venir le vendredi soir en invitée, sans réservation ; prévenir via la page du club sur toastmasters.org.",
+   "hours": "Vendredi 19h15 (participation en ligne possible)",
+   "about": "La méthode Toastmasters, à 10 minutes à pied : on apprend à parler en public en le faisant, chaque semaine.",
+   "tags": [
+    "Cours",
+    "Prise de parole",
+    "Confiance en soi",
+    "Gratuit",
+    "Débutante"
+   ],
+   "rating": "Club officiel Toastmasters International (n° 6138) ; fiche vérifiée le 10 déc. 2026",
+   "verification": "Vérifié le 10 déc. 2026 sur toastmasters.org (lieu, horaire, accueil des invitées, cotisations)",
+   "sources": [
+    "https://www.toastmasters.org/Find-a-Club/00006138-east-side-toastmasters",
+    "https://toastmasters.org/footer/faq/Membership-Dues"
+   ],
+   "url": "https://www.toastmasters.org/Find-a-Club/00006138-east-side-toastmasters",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "seasons": [],
+   "toConfirm": false,
+   "_enrich": [
+    null,
+    "Prise de parole & affirmation",
+    null,
+    [
+     40.78304,
+     -73.95277
+    ]
+   ]
+  },
+  {
+   "id": "r587",
+   "name": "She Was Here : visite guidée de l'histoire des femmes de Midtown",
+   "category": "Balades & Plages",
+   "zone": "Midtown",
+   "address": "Départ 51st St et 6th Ave (Radio City), arrivée au Women's Rights Pioneers Monument de Central Park",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "50 $ la visite publique ; privée à partir de 300 $",
+   "format": "Visite à pied de 2 h, moins de 3 km, 15 personnes maximum, avec des bancs en chemin. Aucun prérequis.",
+   "trip": "≈ 25 min : ligne 6 jusqu'à 51 St, puis 10 min à pied vers l'ouest",
+   "booking": "Réserver sur womenshistorynyc.com (visite publique) ; maintenue par tous les temps.",
+   "hours": "Samedi et dimanche, horaires sur le site de réservation",
+   "about": "Deux heures dans Midtown pour découvrir les femmes qui ont fait New York, et que les plaques oublient.",
+   "tags": [
+    "Balade",
+    "Histoire des femmes",
+    "Femmes",
+    "Week-end"
+   ],
+   "rating": "Témoignages très positifs (avril à novembre 2026) ; recommandée par Time Out (mars 2026)",
+   "verification": "Vérifié le 10 déc. 2026 sur shewashere.co (prix, durée, jours) et nyctourism.com",
+   "sources": [
+    "https://www.shewashere.co",
+    "https://nyctourism.com/attractions-tours/she-was-here/",
+    "https://www.timeout.com/newyork/news/a-new-nyc-walking-tour-is-telling-the-stories-of-the-citys-most-badass-women-031326"
+   ],
+   "url": "https://www.shewashere.co",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "seasons": [],
+   "toConfirm": false,
+   "_enrich": [
+    null,
+    "Histoire des femmes",
+    null,
+    [
+     40.75981,
+     -73.97928
     ]
    ]
   }
