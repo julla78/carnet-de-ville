@@ -339,6 +339,11 @@
     }
    ],
    "gf": "r096",
+   "cafe": {
+    "name": "Butler",
+    "address": "40 Water St, Brooklyn",
+    "rating": "4,5/5 (1200 avis Google)"
+   },
    "walkMinutes": 34,
    "desc": "Deux heures entre maisons de brique et vues spectaculaires : Brooklyn Heights, la Promenade face à Manhattan, Brooklyn Bridge Park, le carrousel de Jane et la rue pavée de DUMBO cadrée par le Manhattan Bridge. Superbe en fin de journée."
   },
@@ -533,6 +538,13 @@
    "safety": {
     "level": "jour",
     "text": "Sûre de jour mais moins le soir. Pour le jazz après la nuit tombée : restez sur Lenox Avenue et Frederick Douglass Boulevard, animés, et rentrez en taxi."
+   },
+   "cafe": {
+    "place": "r037",
+    "name": "Mushtari Cafe",
+    "address": "34 W 126th St, Harlem",
+    "rating": "4,6/5 (238 avis Google)",
+    "note": ""
    },
    "walkMinutes": 7,
    "desc": "Trente minutes au cœur musical de Harlem : l'Apollo Theater, le speakeasy Sugar Monk et l'ancien Hotel Theresa. À faire en début de soirée, avant un concert ou un verre."
@@ -2786,6 +2798,11 @@
    ],
    "gfNote": "Pas de pause sans gluten vérifiée dans le quartier.",
    "season": "Printemps et automne, quand les jardins et les haies sont au plus beau.",
+   "cafe": {
+    "name": "Forest Cafe",
+    "address": "68-04 Burns St, Forest Hills",
+    "rating": "4,7/5 (539 avis Google)"
+   },
    "walkMinutes": 11,
    "desc": "Trente minutes dans un village anglais du Queens : Station Square, Greenway Terrace et Austin Street."
   },
@@ -2828,6 +2845,12 @@
     "level": "jour",
     "text": "Sûre de jour mais moins le soir : le quartier compte plus d'agressions signalées que la plupart des balades du guide. Le soir, restez sur les avenues animées et rentrez en taxi ou en métro."
    },
+   "cafe": {
+    "name": "Topos Bookstore Cafe",
+    "address": "788 Woodward Ave, Ridgewood",
+    "rating": "4,6/5 (464 avis Google)",
+    "note": "Café-librairie de livres d'occasion."
+   },
    "walkMinutes": 27,
    "desc": "Une heure dans le Ridgewood des maisons en brique jaune : Stockholm Street, Église St. Aloysius, Woodward Avenue et Linden Street et Myrtle Avenue."
   },
@@ -2867,6 +2890,11 @@
    ],
    "gf": "r137",
    "gfNote": "100 % sans gluten, 31-00 47th Ave (Sans Bakery) : à 10 min à pied de la 45th Avenue.",
+   "cafe": {
+    "name": "Deploy Coffee",
+    "address": "47-40 Center Blvd, Long Island City",
+    "rating": "4,8/5 (177 avis Google)"
+   },
    "walkMinutes": 32,
    "desc": "Une heure entre maisons de 1870 et parcs au bord de l'eau : 45th Avenue, Vernon Boulevard, Gantry Plaza State Park et Hunters Point South Park. Pause 100 % sans gluten chez Sans Bakery."
   },
@@ -2906,6 +2934,11 @@
    ],
    "gfNote": "Pas de pause sans gluten vérifiée dans le quartier.",
    "season": "Été : la grande piscine publique d'Astoria Park (1936), gratuite.",
+   "cafe": {
+    "name": "Mighty Oak Roasters",
+    "address": "28-01 24th Ave, Astoria",
+    "rating": "4,6/5 (454 avis Google)"
+   },
    "walkMinutes": 29,
    "desc": "Une heure entre tavernes grecques et grands ponts : Ditmars Boulevard, Astoria Park, Hell Gate Bridge et Shore Boulevard."
   },
@@ -2944,6 +2977,11 @@
     }
    ],
    "gfNote": "Pas de pause sans gluten vérifiée dans le quartier.",
+   "cafe": {
+    "name": "Melting Cups",
+    "address": "43-45 40th St, Sunnyside",
+    "rating": "4,8/5 (190 avis Google)"
+   },
    "walkMinutes": 24,
    "desc": "Une heure dans une cité-jardin des années 1920 : Skillman Avenue, Sunnyside Gardens Historic District, Sunnyside Gardens Park et Arche de Sunnyside."
   },
@@ -3061,6 +3099,11 @@
    "gf": null,
    "gfNote": "Pas de pause sans gluten vérifiée dans le quartier.",
    "season": "Avril : les cerisiers de Sakura Park et de Riverside Park. Décembre : le grand concert du Nouvel An à la cathédrale.",
+   "cafe": {
+    "name": "The Hungarian Pastry Shop",
+    "address": "1030 Amsterdam Ave",
+    "rating": "4,6/5 (2600 avis Google)"
+   },
    "walkMinutes": 20,
    "desc": "Une heure autour de Columbia, de la pâtisserie hongroise aux paons de la cathédrale : Hungarian Pastry Shop, Cathédrale St. John the Divine, Campus de Columbia, Riverside Church et Sakura Park et Grant's Tomb."
   },
@@ -3210,6 +3253,13 @@
    "safety": {
     "level": "soir",
     "text": "Très fréquenté de jour comme le soir. La nuit, restez sur les rues passantes et éclairées."
+   },
+   "cafe": {
+    "place": "r028",
+    "name": "Senza Gluten by Jemiko (café-restaurant)",
+    "address": "626 10th Ave",
+    "rating": "4,8/5 (940 avis Google)",
+    "note": ""
    },
    "walkMinutes": 13,
    "desc": "Une demi-heure dans le Hell's Kitchen des habitants, jardins partagés et rues gourmandes : Clinton Community Garden, Ninth Avenue, Restaurant Row (West 46th Street) et Theatre Row (West 42nd Street). Pause 100 % sans gluten chez Senza Gluten by Jemiko Cafe & Bakery."
@@ -3516,6 +3566,12 @@
    "gf": "r035",
    "gfNote": "Options sans gluten, 341 5th Ave (Terre) : à 10 min au sud.",
    "season": "Halloween : les perrons des rues entre la 7e Avenue et Prospect Park West se couvrent de citrouilles et de décors.",
+   "cafe": {
+    "name": "Poetica Coffee",
+    "address": "240 7th Ave, Brooklyn",
+    "rating": "4,8/5 (348 avis Google)",
+    "note": "Sur la 7e Avenue, à 8 min au sud de Garfield Place."
+   },
    "walkMinutes": 16,
    "desc": "Une heure dans les ruelles cachées du nord de Park Slope : Garfield Place, Polhemus Place, Fiske Place, Prospect Park West et Montauk Club. Pause avec options sans gluten chez Terre."
   },
@@ -3556,6 +3612,12 @@
    "gf": null,
    "gfNote": "Pas de pause sans gluten vérifiée à proximité.",
    "season": "Ouvert tous les jours, gratuit ; en hiver, de 8 h à 17 h (portes fermées pile à l'heure). Printemps : magnolias et cerisiers.",
+   "cafe": {
+    "name": "Roots Cafe",
+    "address": "639 5th Ave, Brooklyn",
+    "rating": "4,7/5 (426 avis Google)",
+    "note": "À 10 min à pied au nord de la grande porte, sur la 5e Avenue."
+   },
    "walkMinutes": 12,
    "desc": "Une heure dans Green-Wood, cimetière-jardin du XIXe siècle et plus haut point de Brooklyn : Grande porte gothique, Valley Water, Chapelle de Green-Wood et Battle Hill."
   },
@@ -3704,6 +3766,11 @@
    ],
    "gf": null,
    "gfNote": "Pas de pause sans gluten vérifiée dans le quartier.",
+   "cafe": {
+    "name": "Healing Bean Cafe",
+    "address": "7904 3rd Ave, Brooklyn",
+    "rating": "4,9/5 (746 avis Google)"
+   },
    "walkMinutes": 35,
    "desc": "Une heure à Bay Ridge, entre promenade face à la baie et maison de conte de fées : American Veterans Memorial Pier, Narrows Botanical Garden, Shore Road, Gingerbread House et 3rd Avenue."
   },
@@ -3744,6 +3811,12 @@
    "gf": null,
    "gfNote": "Pas de pause sans gluten vérifiée dans le quartier.",
    "season": "Été : cinéma en plein air gratuit à Socrates Sculpture Park.",
+   "cafe": {
+    "name": "Cafe 9",
+    "address": "9-02 34th Ave, Astoria",
+    "rating": "4,8/5 (277 avis Google)",
+    "note": "Entre Socrates Sculpture Park et le musée Noguchi."
+   },
    "walkMinutes": 13,
    "desc": "Une demi-heure dans l'Astoria des artistes, des fresques au jardin Noguchi : Welling Court Mural Project, Hallets Cove, Socrates Sculpture Park et Noguchi Museum."
   },
@@ -3784,6 +3857,12 @@
    "gf": null,
    "gfNote": "Pas de pause sans gluten vérifiée ; café sur place à Wave Hill.",
    "season": "Printemps et automne pour les jardins ; en hiver, les serres de Wave Hill restent chaudes et fleuries.",
+   "cafe": {
+    "name": "Moss Café",
+    "address": "3260 Johnson Ave, Bronx",
+    "rating": "4,4/5 (671 avis Google)",
+    "note": "Près de la station 231 St et du bus Bx7, avant ou après Wave Hill."
+   },
    "walkMinutes": 43,
    "desc": "Deux heures à Riverdale, dans les jardins et villas au-dessus de l'Hudson : Wave Hill, Independence Avenue, Villas de Palisade Avenue et Henry Hudson Park."
   },
