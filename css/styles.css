@@ -742,3 +742,8 @@ html:has(dialog[open]){overflow:hidden}
 
 /* La date seule (Julie, 11 déc.) : une ligne sous l'en-tête, sans cadre. */
 .intro__date{margin:2px 0 12px;font-size:.8rem}
+
+/* Cartes d'anglais (v2.20.2) : l'ancienne animation « flip-in » de « Surprends-moi »
+   (rotateY -90° → 0) s'appliquait aussi à elles et les faisait d'abord tourner vers
+   le recto avant de passer au verso. Ici, seule la transition retourne la carte. */
+.en-flip.is-flipped .flip__inner{animation:none}
