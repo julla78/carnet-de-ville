@@ -738,3 +738,4 @@ html:has(dialog[open]){overflow:hidden}
 .en-say--icon{flex:0 0 40px;width:40px;height:40px;border-radius:50%;border:2px solid var(--ink);background:var(--surface);font-size:1rem;display:grid;place-items:center;cursor:pointer;padding:0}
 .flip--compact .flip__face--back .kicker{margin-bottom:6px}
 .flip--compact .flip__inner{min-height:0}
+.intro{margin-top:0}
