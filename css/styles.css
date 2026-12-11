@@ -708,3 +708,33 @@ html:has(dialog[open]){overflow:hidden}
 @keyframes flip-peek{0%,100%{transform:rotateY(0)}30%{transform:rotateY(-24deg)}55%{transform:rotateY(10deg)}75%{transform:rotateY(-4deg)}}
 .flip--hint:not(.is-flipped) .flip__inner{animation:flip-peek 1.4s ease-in-out .9s 2}
 @media (prefers-reduced-motion: reduce){.flip--hint:not(.is-flipped) .flip__inner{animation:none}}
+
+/* Accueil v2.20 (suite) : premier écran = présentation, Boost, carte d'anglais compacte,
+   et le début de « Envie de quoi ? ». */
+.intro{margin:8px 0 12px;padding:12px 14px}
+.intro__text{font-size:.88rem;line-height:1.4}
+/* Boost avant le premier tirage : une seule ligne (titre à gauche, bouton à droite). */
+.boost:has(.boost__body.is-empty){display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 14px 12px 18px;margin:0 0 14px}
+.boost:has(.boost__body.is-empty) .btn-row{margin:0}
+/* Carte du jour compacte : titre discret, une phrase, retournement sur place. */
+.en-day{margin:0 0 6px}
+.en-day__title{margin:0 0 6px;font:800 .78rem/1.2 var(--sans);text-transform:uppercase;letter-spacing:.1em;color:#0B6E4F}
+.flip--compact{margin:0 0 8px}
+.flip--compact .flip__face{padding:12px 14px 12px}
+.flip--compact .kicker{font-size:.68rem}
+.flip--compact .en-card__expr{font-size:1.2rem;margin:4px 0 6px}
+.flip--compact .en-card__answer{font-size:1.05rem;margin:2px 0 6px}
+.flip--compact .en-card__ex{margin:0 0 8px}.flip--compact .en-card__ex li{margin:0;line-height:1.4;font-size:.93rem}
+.flip--compact .en-card__expl{font-size:.93rem;margin:0 0 8px}
+.flip--compact .flip__cue{padding-top:6px}
+.flip--compact .flip__cue--front{padding:6px 12px;font-size:.82rem}
+.flip--compact .btn--listen, .flip--compact [data-say]{margin-top:auto}
+.en-day .flip-actions{margin:0 0 4px}.en-day .flip-actions .btn{min-height:40px;padding-top:8px;padding-bottom:8px}
+.en-day__links{margin:2px 0 0;font:600 .85rem/1.3 var(--sans);color:var(--ink-soft)}
+.en-day__links a,.en-day__links .linkish{color:#0B6E4F;font-weight:700}
+.en-day + .envies .section-title{margin-top:18px}
+.en-card__head{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.en-card__head .en-card__expr,.en-card__head .en-card__answer{flex:1}
+.en-say--icon{flex:0 0 40px;width:40px;height:40px;border-radius:50%;border:2px solid var(--ink);background:var(--surface);font-size:1rem;display:grid;place-items:center;cursor:pointer;padding:0}
+.flip--compact .flip__face--back .kicker{margin-bottom:6px}
+.flip--compact .flip__inner{min-height:0}

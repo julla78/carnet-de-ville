@@ -12259,20 +12259,28 @@ Ce qui n'y figure pas sera perdu.`)) return;
     speechSynthesis.speak(u);
   }
   var sayBtn = (c) => window.speechSynthesis ? `<button class="btn btn--ghost btn--small en-say" data-say="${esc(c.id)}" aria-label="\xC9couter les deux phrases">\u25B6 \xC9couter</button>` : "";
+  var sayIcon = (c) => window.speechSynthesis ? `<button class="en-say en-say--icon" data-say="${esc(c.id)}" aria-label="\xC9couter les deux phrases">\u{1F50A}</button>` : "";
   var meta = (c) => `<span class="badge">${esc(c.level)}</span> <span class="badge">${esc(TYPE_ONE[c.type])}</span> <span class="badge">${esc(THEMES[c.theme] || "")}</span>`;
-  function front(c, reversed) {
+  function front(c, reversed, compact = false) {
+    const ex = compact ? c.front.slice(0, 1) : c.front;
     if (reversed) {
       return `
       <p class="en-card__expl">${esc(c.back)}</p>
-      <ul class="en-card__ex">${c.front.map((s) => `<li>${sentence(s, "mask")}</li>`).join("")}</ul>
+      <ul class="en-card__ex">${ex.map((s) => `<li>${sentence(s, "mask")}</li>`).join("")}</ul>
       <p class="hint">Retrouvez l'expression.</p>`;
     }
     return `
-    <p class="en-card__expr">${esc(c.expr)}</p>
-    <ul class="en-card__ex">${c.front.map((s) => `<li>${sentence(s, "front")}</li>`).join("")}</ul>
-    ${c.type === "col" ? `<p class="hint">Compl\xE9tez, puis retournez la carte.</p>` : sayBtn(c)}`;
+    ${compact && c.type !== "col" ? `<div class="en-card__head"><p class="en-card__expr">${esc(c.expr)}</p>${sayIcon(c)}</div>` : `<p class="en-card__expr">${esc(c.expr)}</p>`}
+    <ul class="en-card__ex">${ex.map((s) => `<li>${sentence(s, "front")}</li>`).join("")}</ul>
+    ${compact ? "" : c.type === "col" ? `<p class="hint">Compl\xE9tez, puis retournez la carte.</p>` : sayBtn(c)}`;
   }
-  function back(c, reversed) {
+  function back(c, reversed, compact = false) {
+    if (compact) {
+      const head = c.type === "col" || reversed;
+      return `
+    ${head ? `<div class="en-card__head"><p class="en-card__answer">${esc(c.answer || c.expr)}</p>${sayIcon(c)}</div>` : ""}
+    ${reversed ? "" : `<p class="en-card__expl">${esc(c.back)}</p>`}`;
+    }
     return `
     ${c.type === "col" || reversed ? `<p class="en-card__answer">${esc(c.answer || c.expr)}</p>` : ""}
     ${c.type === "col" || reversed ? `<ul class="en-card__ex">${c.front.map((s) => `<li>${sentence(s, "back")}</li>`).join("")}</ul>` : ""}
@@ -12289,18 +12297,18 @@ Ce qui n'y figure pas sera perdu.`)) return;
       return true;
     }
   };
-  function flipCard(c, reversed, kicker) {
+  function flipCard(c, reversed, kicker, compact = false) {
     return `
-    <div class="flip${flipSeen() ? "" : " flip--hint"}" role="button" tabindex="0" aria-pressed="false" aria-label="Carte ${esc(c.expr)} : toucher pour retourner">
+    <div class="flip${compact ? " flip--compact" : ""}${flipSeen() ? "" : " flip--hint"}" role="button" tabindex="0" aria-pressed="false" aria-label="Carte ${esc(c.expr)} : toucher pour retourner">
       <div class="flip__inner">
         <div class="flip__face flip__face--front">
           <p class="kicker">${kicker}</p>
-          ${front(c, reversed)}
+          ${front(c, reversed, compact)}
           <p class="flip__cue flip__cue--front"><span aria-hidden="true">\u21BB</span> Touchez la carte pour la retourner</p>
         </div>
         <div class="flip__face flip__face--back" aria-hidden="true">
           <p class="kicker">Verso \xB7 ${esc(c.expr)}</p>
-          ${back(c, reversed)}
+          ${back(c, reversed, compact)}
           <p class="flip__cue">Touchez pour revoir le recto \u21BB</p>
         </div>
       </div>
@@ -12360,15 +12368,13 @@ Ce qui n'y figure pas sera perdu.`)) return;
     if (c) {
       const box = stateOf(c.id)?.[0] || 0;
       const reversed = st().rev && c.type !== "col" && box >= 3;
-      const where = box ? `bo\xEEte ${box} sur 5` : "nouvelle carte";
       body = `
-      ${flipCard(c, reversed, `${q.length} carte${q.length > 1 ? "s" : ""} pour aujourd'hui \xB7 ${esc(c.level)} \xB7 ${where}`)}
+      ${flipCard(c, reversed, `${q.length > 1 ? `${q.length} cartes aujourd'hui` : "Derni\xE8re carte du jour"} \xB7 ${esc(c.level)}${box ? ` \xB7 bo\xEEte ${box}/5` : " \xB7 nouvelle"}`, true)}
       <div class="flip-actions">
         <button class="btn btn--ghost" data-enh="hard" data-id="${esc(c.id)}">Difficile</button>
         <button class="btn btn--primary" data-enh="easy" data-id="${esc(c.id)}">Facile</button>
       </div>
-      <p class="hint flip-hint">Retournez la carte, puis dites si elle \xE9tait facile ou difficile : elle reviendra au bon moment.</p>
-      ${q.length > 1 ? `<button class="linkish" data-enh="skip" data-id="${esc(c.id)}">Passer cette carte</button>` : ""}`;
+      <p class="en-day__links">${q.length > 1 ? `<button class="linkish" data-enh="skip" data-id="${esc(c.id)}">Passer</button> \xB7 ` : ""}<a href="#r-anglais">Toutes les cartes \u2192</a></p>`;
     } else {
       const more = cards().some((x) => !stateOf(x.id));
       body = `
@@ -12377,9 +12383,9 @@ Ce qui n'y figure pas sera perdu.`)) return;
     }
     return `
     <section class="en-day" id="en-day" aria-labelledby="en-day-title">
-      <h2 class="section-title" id="en-day-title">${esc(DAY_TITLE)}</h2>
+      <h2 class="en-day__title" id="en-day-title">${esc(DAY_TITLE)}</h2>
       ${body}
-      <div class="en-day__foot"><a href="#r-anglais">Toutes les cartes \u2192</a></div>
+      ${c ? "" : `<div class="en-day__foot"><a href="#r-anglais">Toutes les cartes \u2192</a></div>`}
     </section>`;
   }
   function redrawDay() {
