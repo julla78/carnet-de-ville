@@ -11962,7 +11962,6 @@ Ce qui n'y figure pas sera perdu.`)) return;
         <li>Une fois retourn\xE9e, choisissez \xAB Facile \xBB ou \xAB Difficile \xBB.</li>
         <li>Facile : la carte revient de plus en plus tard (1, 3, 7, 16 puis 35 jours). Difficile : elle revient demain.</li>
         <li>Chaque jour, l'accueil propose les cartes \xE0 revoir et 5 nouvelles. \xAB 5 nouvelles cartes de plus \xBB pour continuer.</li>
-        <li>\u{1F50A} fait entendre l'expression (pas les phrases). Sur iPhone, pas de son si l'interrupteur sur le c\xF4t\xE9 est en mode silencieux (orange) : le basculer, puis monter le volume.</li>
         <li>Rubrique Anglais : toutes les cartes, avec filtres par niveau, type et th\xE8me.</li>
       </ul>
     </details>
@@ -12234,34 +12233,6 @@ Ce qui n'y figure pas sera perdu.`)) return;
     return t;
   }
   var plain = (s) => String(s).replace(/\{\{([^|}]+)\|[^}]+\}\}/g, "$1").replace(/\*\*/g, "");
-  function pickVoice() {
-    const vs = window.speechSynthesis?.getVoices() || [];
-    return vs.find((v) => v.lang === "en-US" && /samantha|google us|aria|jenny/i.test(v.name)) || vs.find((v) => v.lang === "en-US") || vs.find((v) => /^en[-_]/i.test(v.lang || "")) || null;
-  }
-  if (window.speechSynthesis) {
-    speechSynthesis.getVoices();
-    speechSynthesis.onvoiceschanged = () => speechSynthesis.getVoices();
-  }
-  function say(text) {
-    const ss = window.speechSynthesis;
-    if (!ss || !text) return;
-    const speak = () => {
-      const u = new SpeechSynthesisUtterance(text);
-      u.lang = "en-US";
-      u.rate = 0.9;
-      const v = pickVoice();
-      if (v) u.voice = v;
-      ss.resume();
-      ss.speak(u);
-    };
-    if (ss.speaking || ss.pending) {
-      ss.cancel();
-      setTimeout(speak, 80);
-    } else speak();
-  }
-  var spoken = (c) => String(c.type === "col" ? c.answer || c.expr : c.expr).replace(/[()]/g, "").replace(/\s*\/\s*/g, ", ").trim();
-  var sayBtn = (c) => window.speechSynthesis ? `<button class="btn btn--ghost btn--small en-say" data-say="${esc(c.id)}" aria-label="\xC9couter l'expression">\u{1F50A} \xC9couter</button>` : "";
-  var sayIcon = (c) => window.speechSynthesis ? `<button class="en-say en-say--icon" data-say="${esc(c.id)}" aria-label="\xC9couter l'expression">\u{1F50A}</button>` : "";
   var meta = (c) => `<span class="badge">${esc(c.level)}</span> <span class="badge">${esc(TYPE_ONE[c.type])}</span> <span class="badge">${esc(THEMES[c.theme] || "")}</span>`;
   function front(c, reversed, compact = false) {
     const ex = compact ? c.front.slice(0, 1) : c.front;
@@ -12272,15 +12243,15 @@ Ce qui n'y figure pas sera perdu.`)) return;
       <p class="hint">Retrouvez l'expression.</p>`;
     }
     return `
-    ${compact && c.type !== "col" ? `<div class="en-card__head"><p class="en-card__expr">${esc(c.expr)}</p>${sayIcon(c)}</div>` : `<p class="en-card__expr">${esc(c.expr)}</p>`}
+    <p class="en-card__expr">${esc(c.expr)}</p>
     <ul class="en-card__ex">${ex.map((s) => `<li>${sentence(s, "front")}</li>`).join("")}</ul>
-    ${compact ? "" : c.type === "col" ? `<p class="hint">Compl\xE9tez, puis retournez la carte.</p>` : sayBtn(c)}`;
+    ${!compact && c.type === "col" ? `<p class="hint">Compl\xE9tez, puis retournez la carte.</p>` : ""}`;
   }
   function back(c, reversed, compact = false) {
     if (compact) {
       const head = c.type === "col" || reversed;
       return `
-    ${head ? `<div class="en-card__head"><p class="en-card__answer">${esc(c.answer || c.expr)}</p>${sayIcon(c)}</div>` : ""}
+    ${head ? `<p class="en-card__answer">${esc(c.answer || c.expr)}</p>` : ""}
     ${reversed ? "" : `<p class="en-card__expl">${esc(c.back)}</p>`}`;
     }
     return `
@@ -12288,8 +12259,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
     ${c.type === "col" || reversed ? `<ul class="en-card__ex">${c.front.map((s) => `<li>${sentence(s, "back")}</li>`).join("")}</ul>` : ""}
     ${reversed ? "" : `<p class="en-card__expl">${esc(c.back)}</p>`}
     ${c.origin ? `<p class="en-card__origin"><em>Origin</em> : ${esc(c.origin)}</p>` : ""}
-    ${c.note ? `<p class="en-card__note">${esc(c.note)}</p>` : ""}
-    ${c.type === "col" || reversed ? sayBtn(c) : ""}`;
+    ${c.note ? `<p class="en-card__note">${esc(c.note)}</p>` : ""}`;
   }
   var FLIP_SEEN = "iloveny.flipSeen";
   var flipSeen = () => {
@@ -12339,7 +12309,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
         ${c.origin ? `<p class="en-card__origin"><em>Origin</em> : ${esc(c.origin)}</p>` : ""}
         ${c.note ? `<p class="en-card__note">${esc(c.note)}</p>` : ""}
         <p class="en-card__tags">${meta(c)}</p>
-        <div class="en-fold__foot">${sayBtn(c)}<span class="hint">${esc(where)}</span></div>
+        <div class="en-fold__foot"><span class="hint">${esc(where)}</span></div>
       </div>
     </details>`;
   }
@@ -12585,12 +12555,6 @@ Ce qui n'y figure pas sera perdu.`)) return;
       }
     };
   }
-  document.addEventListener("click", (e) => {
-    const b = e.target.closest("[data-say]");
-    if (!b) return;
-    const c = cards().find((x) => x.id === b.dataset.say);
-    if (c) say(spoken(c));
-  });
 
   // js/visite.js
   var walk2 = (id) => (ref.walks || []).find((w) => w.id === id);
