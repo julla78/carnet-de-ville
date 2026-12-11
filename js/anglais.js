@@ -107,14 +107,19 @@ function back(c, reversed) {
 }
 
 /** Carte à retourner : recto et verso empilés, un toucher la retourne (dans les deux sens). */
+/* Tant qu'aucune carte n'a été retournée, la carte « pivote » un peu une fois
+   à l'affichage, pour montrer qu'elle se retourne (v2.20). */
+const FLIP_SEEN = "iloveny.flipSeen";
+const flipSeen = () => { try { return localStorage.getItem(FLIP_SEEN) === "1"; } catch { return true; } };
+
 function flipCard(c, reversed, kicker) {
   return `
-    <div class="flip" role="button" tabindex="0" aria-pressed="false" aria-label="Carte ${esc(c.expr)} : toucher pour retourner">
+    <div class="flip${flipSeen() ? "" : " flip--hint"}" role="button" tabindex="0" aria-pressed="false" aria-label="Carte ${esc(c.expr)} : toucher pour retourner">
       <div class="flip__inner">
         <div class="flip__face flip__face--front">
           <p class="kicker">${kicker}</p>
           ${front(c, reversed)}
-          <p class="flip__cue">Touchez la carte pour la retourner ↻</p>
+          <p class="flip__cue flip__cue--front"><span aria-hidden="true">↻</span> Touchez la carte pour la retourner</p>
         </div>
         <div class="flip__face flip__face--back" aria-hidden="true">
           <p class="kicker">Verso · ${esc(c.expr)}</p>
@@ -234,6 +239,8 @@ function toggleFlip(f) {
   f.querySelector(".flip__face--front").setAttribute("aria-hidden", String(on));
   f.querySelector(".flip__face--back").setAttribute("aria-hidden", String(!on));
   f.parentElement.classList.add("has-flipped"); // les boutons Facile / Difficile apparaissent
+  f.classList.remove("flip--hint");
+  try { localStorage.setItem(FLIP_SEEN, "1"); } catch { /* navigation privée : tant pis */ }
 }
 document.addEventListener("click", (e) => {
   const f = e.target.closest(".flip");

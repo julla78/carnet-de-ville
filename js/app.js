@@ -54,7 +54,7 @@ function render(route = current) {
   if (route === "carnet") { main.innerHTML = renderCarnet(); bindCarnet(main, () => render("carnet")); hydrateThumbs(main); return; }
   if (route === "agenda") { main.innerHTML = renderAgendaPage(); bindAgendaPage(main); return; }
   if (route === "accueil") {
-    main.innerHTML = `${renderNews()}${renderIntro()}${renderBoost()}${renderEnvies()}${renderGrid()}${renderDayCard()}`;
+    main.innerHTML = `${renderNews()}${renderIntro()}${renderBoost()}${renderDayCard()}${renderEnvies()}${renderGrid()}`;
     bindBoost(main);
     bindEnvies(main, (id) => openDetail(id, onChange));
     bindNews(main, openEvent);

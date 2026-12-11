@@ -11912,9 +11912,9 @@ Ce qui n'y figure pas sera perdu.`)) return;
           <ul>
             <li>la date et la saison \xE0 New York ;</li>
             <li>le Boost du jour ;</li>
+            <li>les cartes d'anglais du jour (Word on the Street) : touchez la carte pour la retourner ;</li>
             <li>\xAB Envie de quoi ? \xBB, \xAB Bient\xF4t \xE0 New York \xBB et les id\xE9es de saison ;</li>
-            <li>\xAB Mes rubriques \xBB : une ligne par rubrique, rang\xE9es par famille. Les pastilles de couleur m\xE8nent directement \xE0 une famille ;</li>
-            <li>tout en bas, les cartes d'anglais du jour (Word on the Street).</li>
+            <li>\xAB Mes rubriques \xBB : une ligne par rubrique, rang\xE9es par famille. Les pastilles de couleur m\xE8nent directement \xE0 une famille.</li>
           </ul>
         </li>
         <li><strong>Dans une rubrique</strong> : la rang\xE9e de boutons en haut m\xE8ne aux autres rubriques ; \xAB \u2190 Accueil \xBB ram\xE8ne \xE0 l'accueil.</li>
@@ -12281,14 +12281,22 @@ Ce qui n'y figure pas sera perdu.`)) return;
     ${c.note ? `<p class="en-card__note">${esc(c.note)}</p>` : ""}
     ${c.type === "col" || reversed ? sayBtn(c) : ""}`;
   }
+  var FLIP_SEEN = "iloveny.flipSeen";
+  var flipSeen = () => {
+    try {
+      return localStorage.getItem(FLIP_SEEN) === "1";
+    } catch {
+      return true;
+    }
+  };
   function flipCard(c, reversed, kicker) {
     return `
-    <div class="flip" role="button" tabindex="0" aria-pressed="false" aria-label="Carte ${esc(c.expr)} : toucher pour retourner">
+    <div class="flip${flipSeen() ? "" : " flip--hint"}" role="button" tabindex="0" aria-pressed="false" aria-label="Carte ${esc(c.expr)} : toucher pour retourner">
       <div class="flip__inner">
         <div class="flip__face flip__face--front">
           <p class="kicker">${kicker}</p>
           ${front(c, reversed)}
-          <p class="flip__cue">Touchez la carte pour la retourner \u21BB</p>
+          <p class="flip__cue flip__cue--front"><span aria-hidden="true">\u21BB</span> Touchez la carte pour la retourner</p>
         </div>
         <div class="flip__face flip__face--back" aria-hidden="true">
           <p class="kicker">Verso \xB7 ${esc(c.expr)}</p>
@@ -12409,6 +12417,11 @@ Ce qui n'y figure pas sera perdu.`)) return;
     f.querySelector(".flip__face--front").setAttribute("aria-hidden", String(on2));
     f.querySelector(".flip__face--back").setAttribute("aria-hidden", String(!on2));
     f.parentElement.classList.add("has-flipped");
+    f.classList.remove("flip--hint");
+    try {
+      localStorage.setItem(FLIP_SEEN, "1");
+    } catch {
+    }
   }
   document.addEventListener("click", (e) => {
     const f = e.target.closest(".flip");
@@ -12991,7 +13004,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
       return;
     }
     if (route === "accueil") {
-      main.innerHTML = `${renderNews()}${renderIntro()}${renderBoost()}${renderEnvies()}${renderGrid()}${renderDayCard()}`;
+      main.innerHTML = `${renderNews()}${renderIntro()}${renderBoost()}${renderDayCard()}${renderEnvies()}${renderGrid()}`;
       bindBoost(main);
       bindEnvies(main, (id) => openDetail(id, onChange));
       bindNews(main, openEvent);

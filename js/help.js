@@ -25,9 +25,9 @@ const HELP = `
           <ul>
             <li>la date et la saison à New York ;</li>
             <li>le Boost du jour ;</li>
+            <li>les cartes d'anglais du jour (Word on the Street) : touchez la carte pour la retourner ;</li>
             <li>« Envie de quoi ? », « Bientôt à New York » et les idées de saison ;</li>
-            <li>« Mes rubriques » : une ligne par rubrique, rangées par famille. Les pastilles de couleur mènent directement à une famille ;</li>
-            <li>tout en bas, les cartes d'anglais du jour (Word on the Street).</li>
+            <li>« Mes rubriques » : une ligne par rubrique, rangées par famille. Les pastilles de couleur mènent directement à une famille.</li>
           </ul>
         </li>
         <li><strong>Dans une rubrique</strong> : la rangée de boutons en haut mène aux autres rubriques ; « ← Accueil » ramène à l'accueil.</li>

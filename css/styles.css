@@ -673,12 +673,12 @@ html:has(dialog[open]){overflow:hidden}
 .help__mapdemo { display: block; width: 100%; max-width: 360px; height: auto; margin: 6px 0 8px; font-family: var(--sans); }
 
 /* ---------- Accueil v2.20 : présentation, rubriques en liste, anglais sans double cadre ----------
-   Ordre : présentation datée, Boost, Envie de quoi, Bientôt à New York, De saison,
-   Mes rubriques (une ligne par rubrique), Word on the Street. */
+   Ordre : présentation datée, Boost, Word on the Street, Envie de quoi,
+   Bientôt à New York, De saison, Mes rubriques (une ligne par rubrique). */
 .intro{margin:12px 0 14px;padding:14px 16px;background:var(--surface);border-radius:22px 22px 22px 6px}
 .intro__date{margin:0 0 4px;font:700 .75rem/1.25 var(--sans);text-transform:uppercase;letter-spacing:.08em;color:#B3135F}
 .intro__text{margin:0;font-size:.93rem;line-height:1.45;color:var(--ink-soft)}
-.boost + .envies .section-title{margin-top:24px}
+.en-day + .envies .section-title{margin-top:24px}
 
 .rublist{margin:26px 0 8px}
 .rublist__jump{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 6px}
@@ -698,5 +698,13 @@ html:has(dialog[open]){overflow:hidden}
 .rubrow__chev{color:#B9A3AE;font:800 1.3rem/1 var(--sans)}
 
 /* Word on the Street : un seul cadre, celui de la carte (plus de cadre autour). */
-.en-day{background:none;border:0;box-shadow:none;border-radius:0;padding:0;margin:26px 0 18px}
+.en-day{background:none;border:0;box-shadow:none;border-radius:0;padding:0;margin:26px 0 8px}
 .en-day > .section-title{margin:0 0 6px}
+/* Indice « carte à retourner » : bouton bien visible sur le recto, et petit pivot
+   tant qu'aucune carte n'a jamais été retournée (désactivé si mouvement réduit). */
+.flip__cue--front{align-self:flex-start;text-align:left;margin-top:auto;display:inline-flex;align-items:center;gap:6px;background:#0B6E4F;color:#fff;border-radius:99px;padding:7px 13px;font:700 .85rem/1.2 var(--sans)}
+.flip__cue--front span{font-size:1.05rem}
+.flip__face--front{padding-bottom:14px}
+@keyframes flip-peek{0%,100%{transform:rotateY(0)}30%{transform:rotateY(-24deg)}55%{transform:rotateY(10deg)}75%{transform:rotateY(-4deg)}}
+.flip--hint:not(.is-flipped) .flip__inner{animation:flip-peek 1.4s ease-in-out .9s 2}
+@media (prefers-reduced-motion: reduce){.flip--hint:not(.is-flipped) .flip__inner{animation:none}}
