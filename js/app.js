@@ -14,7 +14,7 @@ import { renderCarnet, bindCarnet, checkQuota } from "./carnet.js";
 import { renderYoga, bindYoga } from "./moods.js";
 import { esc } from "./util.js";
 import { renderMapView } from "./map.js";
-import { renderEnvies, bindEnvies } from "./envies.js";
+import { renderEnvies, bindEnvies, renderIntro } from "./envies.js";
 import { renderWalks, handleWalkClick, openWalk } from "./walks.js";
 import { mountHelpButton, setupUpdates } from "./help.js";
 import { renderNews, bindNews } from "./news.js";
@@ -54,7 +54,7 @@ function render(route = current) {
   if (route === "carnet") { main.innerHTML = renderCarnet(); bindCarnet(main, () => render("carnet")); hydrateThumbs(main); return; }
   if (route === "agenda") { main.innerHTML = renderAgendaPage(); bindAgendaPage(main); return; }
   if (route === "accueil") {
-    main.innerHTML = `${renderNews()}${renderBoost()}${renderDayCard()}${renderGrid()}${renderEnvies()}`;
+    main.innerHTML = `${renderNews()}${renderIntro()}${renderBoost()}${renderDayCard()}${renderEnvies()}${renderGrid()}`;
     bindBoost(main);
     bindEnvies(main, (id) => openDetail(id, onChange));
     bindNews(main, openEvent);

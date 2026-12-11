@@ -58,6 +58,15 @@ function seasonal() {
   return { s, list: [...fresh, ...shuffle(list.filter((p) => !fresh.includes(p)))].slice(0, 10) };
 }
 
+/* ---------- Date en haut de l'accueil (v2.20) : le jour à New York, rien d'autre. ---------- */
+export function renderIntro(d = new Date()) {
+  let date;
+  try {
+    date = new Intl.DateTimeFormat("fr-FR", { timeZone: "America/New_York", weekday: "long", day: "numeric", month: "long" }).format(d);
+  } catch { date = d.toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" }); }
+  return `<p class="intro__date">${esc(date.charAt(0).toUpperCase() + date.slice(1))}</p>`;
+}
+
 /* ---------- Rendu de la section d'accueil ---------- */
 export function renderEnvies() {
   const { s, list } = seasonal();
