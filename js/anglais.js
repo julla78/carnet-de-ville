@@ -61,28 +61,38 @@ function sentence(s, mode) {
 }
 const plain = (s) => String(s).replace(/\{\{([^|}]+)\|[^}]+\}\}/g, "$1").replace(/\*\*/g, "");
 
-/* ---------- Audio ---------- */
-let voice = null;
+/* ---------- Audio ----------
+   On lit l'expression seule (pas les phrases). Sur iPhone (Safari et appli
+   installée) : la voix se choisit au moment de parler (la liste arrive tard),
+   on ne fait cancel() que si une lecture est en cours (cancel puis speak
+   dans la foulée est parfois ignoré), et resume() débloque une synthèse
+   restée en pause après un passage en arrière-plan. */
 function pickVoice() {
   const vs = window.speechSynthesis?.getVoices() || [];
-  voice = vs.find((v) => v.lang === "en-US" && /samantha|google us|aria|jenny/i.test(v.name))
-    || vs.find((v) => v.lang === "en-US") || vs.find((v) => v.lang?.startsWith("en")) || null;
+  return vs.find((v) => v.lang === "en-US" && /samantha|google us|aria|jenny/i.test(v.name))
+    || vs.find((v) => v.lang === "en-US") || vs.find((v) => /^en[-_]/i.test(v.lang || "")) || null;
 }
-if (window.speechSynthesis) { pickVoice(); speechSynthesis.onvoiceschanged = pickVoice; }
+if (window.speechSynthesis) { speechSynthesis.getVoices(); speechSynthesis.onvoiceschanged = () => speechSynthesis.getVoices(); }
 export function say(text) {
-  if (!window.speechSynthesis) return;
-  speechSynthesis.cancel();
-  const u = new SpeechSynthesisUtterance(text);
-  u.lang = "en-US"; u.rate = 0.95;
-  if (voice) u.voice = voice;
-  speechSynthesis.speak(u);
+  const ss = window.speechSynthesis;
+  if (!ss || !text) return;
+  const speak = () => {
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang = "en-US"; u.rate = 0.9;
+    const v = pickVoice();
+    if (v) u.voice = v;
+    ss.resume();
+    ss.speak(u);
+  };
+  if (ss.speaking || ss.pending) { ss.cancel(); setTimeout(speak, 80); } else speak();
 }
+/** Ce qu'on prononce : l'expression (ou la réponse complète d'une collocation), sans parenthèses. */
+const spoken = (c) => String(c.type === "col" ? (c.answer || c.expr) : c.expr).replace(/[()]/g, "").replace(/\s*\/\s*/g, ", ").trim();
 const sayBtn = (c) => (window.speechSynthesis
-  ? `<button class="btn btn--ghost btn--small en-say" data-say="${esc(c.id)}" aria-label="Écouter les deux phrases">▶ Écouter</button>` : "");
-
+  ? `<button class="btn btn--ghost btn--small en-say" data-say="${esc(c.id)}" aria-label="Écouter l'expression">🔊 Écouter</button>` : "");
 /* Version icône (carte compacte de l'accueil). */
 const sayIcon = (c) => (window.speechSynthesis
-  ? `<button class="en-say en-say--icon" data-say="${esc(c.id)}" aria-label="Écouter les deux phrases">🔊</button>` : "");
+  ? `<button class="en-say en-say--icon" data-say="${esc(c.id)}" aria-label="Écouter l'expression">🔊</button>` : "");
 
 /* ---------- Faces d'une carte ---------- */
 const meta = (c) => `<span class="badge">${esc(c.level)}</span> <span class="badge">${esc(TYPE_ONE[c.type])}</span> <span class="badge">${esc(THEMES[c.theme] || "")}</span>`;
@@ -397,5 +407,5 @@ document.addEventListener("click", (e) => {
   const b = e.target.closest("[data-say]");
   if (!b) return;
   const c = cards().find((x) => x.id === b.dataset.say);
-  if (c) say(c.front.map(plain).join(" ... "));
+  if (c) say(spoken(c));
 });

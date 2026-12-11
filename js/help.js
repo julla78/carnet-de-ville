@@ -82,6 +82,7 @@ const HELP = `
         <li>Une fois retournée, choisissez « Facile » ou « Difficile ».</li>
         <li>Facile : la carte revient de plus en plus tard (1, 3, 7, 16 puis 35 jours). Difficile : elle revient demain.</li>
         <li>Chaque jour, l'accueil propose les cartes à revoir et 5 nouvelles. « 5 nouvelles cartes de plus » pour continuer.</li>
+        <li>🔊 fait entendre l'expression (pas les phrases). Sur iPhone, pas de son si l'interrupteur sur le côté est en mode silencieux (orange) : le basculer, puis monter le volume.</li>
         <li>Rubrique Anglais : toutes les cartes, avec filtres par niveau, type et thème.</li>
       </ul>
     </details>
