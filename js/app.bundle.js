@@ -10817,6 +10817,22 @@
     const fresh = list2.filter((p) => (p.tags || []).includes("Nouveau"));
     return { s, list: [...fresh, ...shuffle(list2.filter((p) => !fresh.includes(p)))].slice(0, 10) };
   }
+  function renderIntro(d = /* @__PURE__ */ new Date()) {
+    let date;
+    try {
+      date = new Intl.DateTimeFormat("fr-FR", { timeZone: "America/New_York", weekday: "long", day: "numeric", month: "long" }).format(d);
+    } catch {
+      date = d.toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" });
+    }
+    const ny = new Date(d.toLocaleString("en-US", { timeZone: "America/New_York" }));
+    const s = currentSeason(isNaN(ny) ? d : ny);
+    const art = s === "Hiver" || s === "\xC9t\xE9" || s === "Automne" ? "l'" : "le ";
+    return `
+    <section class="intro" aria-label="Pr\xE9sentation">
+      <p class="intro__date">${esc(date.charAt(0).toUpperCase() + date.slice(1))} \xB7 ${esc(art + s.toLowerCase())} \xE0 New York</p>
+      <p class="intro__text">Des id\xE9es pour ce soir, les rendez-vous qui arrivent et toutes tes adresses, rang\xE9es par rubrique.</p>
+    </section>`;
+  }
   function renderEnvies() {
     const { s, list: list2 } = seasonal();
     return `
@@ -11892,7 +11908,15 @@ Ce qui n'y figure pas sera perdu.`)) return;
     <details class="help__block" open>
       <summary>Se rep\xE9rer</summary>
       <ul>
-        <li><strong>Accueil</strong> : la citation du jour, les cartes d'anglais, puis toutes les rubriques en grille. Touchez une case pour ouvrir une rubrique.</li>
+        <li><strong>Accueil</strong>, de haut en bas :
+          <ul>
+            <li>la date et la saison \xE0 New York ;</li>
+            <li>le Boost du jour ;</li>
+            <li>\xAB Envie de quoi ? \xBB, \xAB Bient\xF4t \xE0 New York \xBB et les id\xE9es de saison ;</li>
+            <li>\xAB Mes rubriques \xBB : une ligne par rubrique, rang\xE9es par famille. Les pastilles de couleur m\xE8nent directement \xE0 une famille ;</li>
+            <li>tout en bas, les cartes d'anglais du jour (Word on the Street).</li>
+          </ul>
+        </li>
         <li><strong>Dans une rubrique</strong> : la rang\xE9e de boutons en haut m\xE8ne aux autres rubriques ; \xAB \u2190 Accueil \xBB ram\xE8ne \xE0 l'accueil.</li>
         <li><strong>Chercher</strong> : une seule recherche pour tout (adresses, balades, \xE9v\xE9nements, cartes d'anglais), avec des filtres \xAB Plan pluie \xBB, \xAB Ouvert maintenant \xBB, \xAB Gratuit \xBB.</li>
         <li><strong>Une envie pr\xE9cise</strong> (sorbet, cheesecake, bubble tea, banh mi\u2026) : tapez-la dans Chercher. Chaque fiche dit si c'est sans gluten ; \xAB Peu d'options GF \xBB = plut\xF4t pour les amis.</li>
@@ -12345,7 +12369,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
     }
     return `
     <section class="en-day" id="en-day" aria-labelledby="en-day-title">
-      <p class="kicker" id="en-day-title">${esc(DAY_TITLE)}</p>
+      <h2 class="section-title" id="en-day-title">${esc(DAY_TITLE)}</h2>
       ${body}
       <div class="en-day__foot"><a href="#r-anglais">Toutes les cartes \u2192</a></div>
     </section>`;
@@ -12829,19 +12853,65 @@ Ce qui n'y figure pas sera perdu.`)) return;
     }
   ];
   var rubrique = (id) => RUBRIQUES.find((r) => r.id === id);
+  var LOOK = {
+    "bons-plans": ["\u{1F5FD}", "Gospel, stand-up, petits secrets d'ici"],
+    manger: ["\u{1F35C}", "Restos, caf\xE9s, brunchs, sans gluten"],
+    soir: ["\u{1F3B7}", "Jazz, salsa, bars musicaux"],
+    spectacles: ["\u{1F3AD}", "Th\xE9\xE2tre, op\xE9ra, loteries et places rush"],
+    cinema: ["\u{1F3AC}", "Salles de quartier, 35 mm, festivals"],
+    sport: ["\u{1F3C0}", "Voir un match sans se ruiner"],
+    musees: ["\u{1F5BC}\uFE0F", "Mus\xE9es, galeries, carte IDNYC"],
+    balades: ["\u{1F6B6}\u200D\u2640\uFE0F", "\xC0 pied, \xE0 v\xE9lo, en ferry"],
+    parcs: ["\u{1F333}", "Central Park, jardins, plages"],
+    escapades: ["\u{1F686}", "En train ou en bus, sans voiture"],
+    fetes: ["\u{1F389}", "Les f\xEAtes am\xE9ricaines, mois par mois"],
+    quartier: ["\u{1F3E0}", "Le quotidien autour de 103 St"],
+    courses: ["\u{1F6D2}", "Supermarch\xE9s, pharmacies, \xE9piceries"],
+    anglais: ["\u{1F4AC}", "Flashcards B2 \xE0 C2"],
+    travailler: ["\u{1F4BB}", "Caf\xE9s et biblioth\xE8ques, wifi, prises"],
+    "bien-etre": ["\u{1F486}\u200D\u2640\uFE0F", "Massages, spas, bains, piscines"],
+    beaute: ["\u{1F485}", "Manucure, coiffure, \xE9pilation"],
+    rencontres: ["\u{1F91D}", "\xC9changes de langues, clubs, b\xE9n\xE9volat"],
+    cours: ["\u{1F3A8}", "Poterie, danse, boxe, th\xE9\xE2tre"],
+    shopping: ["\u{1F6CD}\uFE0F", "Friperies, librairies, d\xE9co"],
+    "dix-jours": ["\u{1F5D3}\uFE0F", "Le programme type, jour par jour"],
+    monuments: ["\u{1F3D9}\uFE0F", "Prix, r\xE9servations, heures creuses"],
+    quartiers: ["\u{1F9ED}", "Les quartiers \xE0 montrer"],
+    "balades-archi": ["\u{1F3DB}\uFE0F", "Fa\xE7ades, gratte-ciel, styles"],
+    "comedies-musicales": ["\u{1F3A4}", "R\xE9server ou tenter la loterie"],
+    saisons: ["\u{1F342}", "Selon la saison du s\xE9jour"],
+    marches: ["\u{1F955}", "Greenmarkets, jour par jour"]
+  };
   function renderGrid() {
     return `
-    <section class="rubgrid" aria-labelledby="rubgrid-title">
-      <h2 class="visually-hidden" id="rubgrid-title">Rubriques</h2>
+    <section class="rublist" aria-labelledby="rublist-title">
+      <h2 class="section-title" id="rublist-title">Mes rubriques</h2>
+      <nav class="rublist__jump" aria-label="Aller \xE0 une famille de rubriques">
+        ${FAMILIES.map((f) => `<button class="rublist__pill rublist--${f.color}" data-jump="fam-${f.id}">${esc(f.title)}</button>`).join("")}
+      </nav>
       ${FAMILIES.map((f) => `
-        <div class="rubgrid__fam rubgrid__fam--${f.color}">
-          <h3 class="rubgrid__title">${esc(f.title)}</h3>${f.note ? `<p class="rubgrid__note">${esc(f.note)}</p>` : ""}
-          <div class="rubgrid__tiles">
-            ${RUBRIQUES.filter((r) => r.fam === f.id).map((r) => `<a class="rubtile" href="#r-${r.id}" data-rub="${r.id}">${esc(r.title)}</a>`).join("")}
-          </div>
-        </div>`).join("")}
+        <section class="rublist__fam rublist--${f.color}" id="fam-${f.id}" aria-labelledby="fam-${f.id}-t">
+          <h3 class="rublist__title" id="fam-${f.id}-t">${esc(f.title)}</h3>${f.note ? `<p class="rublist__note">${esc(f.note)}</p>` : ""}
+          ${RUBRIQUES.filter((r) => r.fam === f.id).map((r) => {
+      const [icon, short] = LOOK[r.id] || ["\u2022", ""];
+      return `<a class="rubrow" href="#r-${r.id}" data-rub="${r.id}">
+              <span class="rubrow__icon" aria-hidden="true">${icon}</span>
+              <span class="rubrow__text"><span class="rubrow__name">${esc(r.title)}</span>${short ? `<span class="rubrow__short">${esc(short)}</span>` : ""}</span>
+              <span class="rubrow__chev" aria-hidden="true">\u203A</span>
+            </a>`;
+    }).join("")}
+        </section>`).join("")}
     </section>`;
   }
+  document.addEventListener("click", (e) => {
+    const b = e.target.closest("[data-jump]");
+    if (!b) return;
+    const target = document.getElementById(b.dataset.jump);
+    if (!target) return;
+    const reduce = window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
+    target.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
+    target.querySelector(".rubrow")?.focus({ preventScroll: true });
+  });
   function renderRubStrip(current2) {
     return `<nav class="rubstrip" aria-label="Rubriques">
     <a class="rubstrip__home" href="#accueil" data-rub-home>\u2190 Accueil</a>
@@ -12921,7 +12991,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
       return;
     }
     if (route === "accueil") {
-      main.innerHTML = `${renderNews()}${renderBoost()}${renderDayCard()}${renderGrid()}${renderEnvies()}`;
+      main.innerHTML = `${renderNews()}${renderIntro()}${renderBoost()}${renderEnvies()}${renderGrid()}${renderDayCard()}`;
       bindBoost(main);
       bindEnvies(main, (id) => openDetail(id, onChange));
       bindNews(main, openEvent);

@@ -200,7 +200,7 @@ export function renderDayCard() {
   }
   return `
     <section class="en-day" id="en-day" aria-labelledby="en-day-title">
-      <p class="kicker" id="en-day-title">${esc(DAY_TITLE)}</p>
+      <h2 class="section-title" id="en-day-title">${esc(DAY_TITLE)}</h2>
       ${body}
       <div class="en-day__foot"><a href="#r-anglais">Toutes les cartes →</a></div>
     </section>`;

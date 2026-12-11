@@ -58,6 +58,23 @@ function seasonal() {
   return { s, list: [...fresh, ...shuffle(list.filter((p) => !fresh.includes(p)))].slice(0, 10) };
 }
 
+/* ---------- Présentation en haut de l'accueil (v2.20) ----------
+   La date et la saison à New York, puis une phrase qui dit ce que contient la page. */
+export function renderIntro(d = new Date()) {
+  let date;
+  try {
+    date = new Intl.DateTimeFormat("fr-FR", { timeZone: "America/New_York", weekday: "long", day: "numeric", month: "long" }).format(d);
+  } catch { date = d.toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" }); }
+  const ny = new Date(d.toLocaleString("en-US", { timeZone: "America/New_York" }));
+  const s = currentSeason(isNaN(ny) ? d : ny);
+  const art = s === "Hiver" || s === "Été" || s === "Automne" ? "l'" : "le ";
+  return `
+    <section class="intro" aria-label="Présentation">
+      <p class="intro__date">${esc(date.charAt(0).toUpperCase() + date.slice(1))} · ${esc(art + s.toLowerCase())} à New York</p>
+      <p class="intro__text">Des idées pour ce soir, les rendez-vous qui arrivent et toutes tes adresses, rangées par rubrique.</p>
+    </section>`;
+}
+
 /* ---------- Rendu de la section d'accueil ---------- */
 export function renderEnvies() {
   const { s, list } = seasonal();

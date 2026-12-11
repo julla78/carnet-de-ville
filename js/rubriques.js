@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Rubriques : la grille de l'accueil, la rangée collée en haut de chaque
+   Rubriques : la liste de l'accueil, la rangée collée en haut de chaque
    rubrique, et la rubrique « Fêtes & rituels » (data/rituals.json).
    Pour ajouter une rubrique : une ligne dans RUBRIQUES (match = quelles fiches).
    ========================================================================== */
@@ -77,20 +77,72 @@ export const RUBRIQUES = [
 
 export const rubrique = (id) => RUBRIQUES.find((r) => r.id === id);
 
-/* ---------- Grille de l'accueil ---------- */
+/* ---------- Liste de l'accueil (v2.20) ----------
+   Une famille = un bandeau de couleur ; une rubrique = une ligne lisible
+   (icône, nom sur une ligne, ce qu'on y trouve). Des pastilles en tête
+   mènent directement à chaque famille (sans toucher à l'adresse #). */
+const LOOK = {
+  "bons-plans": ["🗽", "Gospel, stand-up, petits secrets d'ici"],
+  manger: ["🍜", "Restos, cafés, brunchs, sans gluten"],
+  soir: ["🎷", "Jazz, salsa, bars musicaux"],
+  spectacles: ["🎭", "Théâtre, opéra, loteries et places rush"],
+  cinema: ["🎬", "Salles de quartier, 35 mm, festivals"],
+  sport: ["🏀", "Voir un match sans se ruiner"],
+  musees: ["🖼️", "Musées, galeries, carte IDNYC"],
+  balades: ["🚶‍♀️", "À pied, à vélo, en ferry"],
+  parcs: ["🌳", "Central Park, jardins, plages"],
+  escapades: ["🚆", "En train ou en bus, sans voiture"],
+  fetes: ["🎉", "Les fêtes américaines, mois par mois"],
+  quartier: ["🏠", "Le quotidien autour de 103 St"],
+  courses: ["🛒", "Supermarchés, pharmacies, épiceries"],
+  anglais: ["💬", "Flashcards B2 à C2"],
+  travailler: ["💻", "Cafés et bibliothèques, wifi, prises"],
+  "bien-etre": ["💆‍♀️", "Massages, spas, bains, piscines"],
+  beaute: ["💅", "Manucure, coiffure, épilation"],
+  rencontres: ["🤝", "Échanges de langues, clubs, bénévolat"],
+  cours: ["🎨", "Poterie, danse, boxe, théâtre"],
+  shopping: ["🛍️", "Friperies, librairies, déco"],
+  "dix-jours": ["🗓️", "Le programme type, jour par jour"],
+  monuments: ["🏙️", "Prix, réservations, heures creuses"],
+  quartiers: ["🧭", "Les quartiers à montrer"],
+  "balades-archi": ["🏛️", "Façades, gratte-ciel, styles"],
+  "comedies-musicales": ["🎤", "Réserver ou tenter la loterie"],
+  saisons: ["🍂", "Selon la saison du séjour"],
+  marches: ["🥕", "Greenmarkets, jour par jour"],
+};
+
 export function renderGrid() {
   return `
-    <section class="rubgrid" aria-labelledby="rubgrid-title">
-      <h2 class="visually-hidden" id="rubgrid-title">Rubriques</h2>
+    <section class="rublist" aria-labelledby="rublist-title">
+      <h2 class="section-title" id="rublist-title">Mes rubriques</h2>
+      <nav class="rublist__jump" aria-label="Aller à une famille de rubriques">
+        ${FAMILIES.map((f) => `<button class="rublist__pill rublist--${f.color}" data-jump="fam-${f.id}">${esc(f.title)}</button>`).join("")}
+      </nav>
       ${FAMILIES.map((f) => `
-        <div class="rubgrid__fam rubgrid__fam--${f.color}">
-          <h3 class="rubgrid__title">${esc(f.title)}</h3>${f.note ? `<p class="rubgrid__note">${esc(f.note)}</p>` : ""}
-          <div class="rubgrid__tiles">
-            ${RUBRIQUES.filter((r) => r.fam === f.id).map((r) => `<a class="rubtile" href="#r-${r.id}" data-rub="${r.id}">${esc(r.title)}</a>`).join("")}
-          </div>
-        </div>`).join("")}
+        <section class="rublist__fam rublist--${f.color}" id="fam-${f.id}" aria-labelledby="fam-${f.id}-t">
+          <h3 class="rublist__title" id="fam-${f.id}-t">${esc(f.title)}</h3>${f.note ? `<p class="rublist__note">${esc(f.note)}</p>` : ""}
+          ${RUBRIQUES.filter((r) => r.fam === f.id).map((r) => {
+            const [icon, short] = LOOK[r.id] || ["•", ""];
+            return `<a class="rubrow" href="#r-${r.id}" data-rub="${r.id}">
+              <span class="rubrow__icon" aria-hidden="true">${icon}</span>
+              <span class="rubrow__text"><span class="rubrow__name">${esc(r.title)}</span>${short ? `<span class="rubrow__short">${esc(short)}</span>` : ""}</span>
+              <span class="rubrow__chev" aria-hidden="true">›</span>
+            </a>`;
+          }).join("")}
+        </section>`).join("")}
     </section>`;
 }
+
+/* Pastilles : défilement jusqu'à la famille (le # sert au routage, on n'y touche pas). */
+document.addEventListener("click", (e) => {
+  const b = e.target.closest("[data-jump]");
+  if (!b) return;
+  const target = document.getElementById(b.dataset.jump);
+  if (!target) return;
+  const reduce = window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
+  target.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
+  target.querySelector(".rubrow")?.focus({ preventScroll: true });
+});
 
 /* ---------- Rangée collée en haut d'une rubrique ---------- */
 export function renderRubStrip(current) {

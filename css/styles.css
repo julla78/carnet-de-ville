@@ -671,3 +671,32 @@ html:has(dialog[open]){overflow:hidden}
 .map-legend__crowd svg { box-sizing: content-box; padding: 4px; border-radius: 50%; background: #1D5FD1; border: 2px solid #fff; box-shadow: 0 1px 3px rgba(0,0,0,.35); }
 .help .map-legend { max-width: none; margin: 8px 0; font-size: .85rem; }
 .help__mapdemo { display: block; width: 100%; max-width: 360px; height: auto; margin: 6px 0 8px; font-family: var(--sans); }
+
+/* ---------- Accueil v2.20 : présentation, rubriques en liste, anglais sans double cadre ----------
+   Ordre : présentation datée, Boost, Envie de quoi, Bientôt à New York, De saison,
+   Mes rubriques (une ligne par rubrique), Word on the Street. */
+.intro{margin:12px 0 14px;padding:14px 16px;background:var(--surface);border-radius:22px 22px 22px 6px}
+.intro__date{margin:0 0 4px;font:700 .75rem/1.25 var(--sans);text-transform:uppercase;letter-spacing:.08em;color:#B3135F}
+.intro__text{margin:0;font-size:.93rem;line-height:1.45;color:var(--ink-soft)}
+.boost + .envies .section-title{margin-top:24px}
+
+.rublist{margin:26px 0 8px}
+.rublist__jump{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 6px}
+.rublist__pill{border:0;border-radius:99px;padding:8px 13px;background:var(--c);color:#fff;font:700 .82rem/1 var(--sans);min-height:36px;cursor:pointer}
+.rublist__pill:focus-visible,.rubrow:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.rublist--hibiscus{--c:#B3135F}.rublist--jade{--c:#0B6E4F}.rublist--marigold{--c:#B4480A}.rublist--indigo{--c:#5A2A86}.rublist--papaya{--c:#0B5C8C}
+.rublist__fam{margin:14px 0 0;background:var(--surface);border-radius:24px;overflow:hidden;box-shadow:0 2px 12px rgba(0,0,0,.05);scroll-margin-top:12px}
+.rublist__title{margin:0;padding:11px 16px;background:var(--c);color:#fff;font:800 1.05rem/1.15 var(--serif);letter-spacing:-.01em}
+.rublist__note{margin:0;padding:9px 16px 2px;font:500 .8rem/1.35 var(--sans);color:var(--ink-soft)}
+.rubrow{display:flex;align-items:center;gap:12px;min-height:58px;padding:9px 14px 9px 16px;color:var(--ink);text-decoration:none;border-top:1px solid #F1E8EC}
+.rublist__title + .rubrow{border-top:0}
+.rubrow:active{background:#FFF3F7}
+.rubrow__icon{flex:0 0 38px;width:38px;height:38px;border-radius:12px;display:grid;place-items:center;font-size:1.2rem;background:color-mix(in srgb,var(--c) 12%,#fff)}
+.rubrow__text{flex:1;min-width:0;display:grid;gap:1px}
+.rubrow__name{font:800 .97rem/1.2 var(--sans)}
+.rubrow__short{font:500 .8rem/1.3 var(--sans);color:var(--ink-soft);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rubrow__chev{color:#B9A3AE;font:800 1.3rem/1 var(--sans)}
+
+/* Word on the Street : un seul cadre, celui de la carte (plus de cadre autour). */
+.en-day{background:none;border:0;box-shadow:none;border-radius:0;padding:0;margin:26px 0 18px}
+.en-day > .section-title{margin:0 0 6px}
