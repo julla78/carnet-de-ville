@@ -12271,7 +12271,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
   };
   function flipCard(c, reversed, kicker, compact = false) {
     return `
-    <div class="flip${compact ? " flip--compact" : ""}${flipSeen() ? "" : " flip--hint"}" role="button" tabindex="0" aria-pressed="false" aria-label="Carte ${esc(c.expr)} : toucher pour retourner">
+    <div class="flip en-flip${compact ? " flip--compact" : ""}${flipSeen() ? "" : " flip--hint"}" role="button" tabindex="0" aria-pressed="false" aria-label="Carte ${esc(c.expr)} : toucher pour retourner">
       <div class="flip__inner">
         <div class="flip__face flip__face--front">
           <p class="kicker">${kicker}</p>
