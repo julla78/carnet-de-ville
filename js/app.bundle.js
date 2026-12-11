@@ -12233,26 +12233,6 @@ Ce qui n'y figure pas sera perdu.`)) return;
     return t;
   }
   var plain = (s) => String(s).replace(/\{\{([^|}]+)\|[^}]+\}\}/g, "$1").replace(/\*\*/g, "");
-  var voice = null;
-  function pickVoice() {
-    const vs = window.speechSynthesis?.getVoices() || [];
-    voice = vs.find((v) => v.lang === "en-US" && /samantha|google us|aria|jenny/i.test(v.name)) || vs.find((v) => v.lang === "en-US") || vs.find((v) => v.lang?.startsWith("en")) || null;
-  }
-  if (window.speechSynthesis) {
-    pickVoice();
-    speechSynthesis.onvoiceschanged = pickVoice;
-  }
-  function say(text) {
-    if (!window.speechSynthesis) return;
-    speechSynthesis.cancel();
-    const u = new SpeechSynthesisUtterance(text);
-    u.lang = "en-US";
-    u.rate = 0.95;
-    if (voice) u.voice = voice;
-    speechSynthesis.speak(u);
-  }
-  var sayBtn = (c) => window.speechSynthesis ? `<button class="btn btn--ghost btn--small en-say" data-say="${esc(c.id)}" aria-label="\xC9couter les deux phrases">\u25B6 \xC9couter</button>` : "";
-  var sayIcon = (c) => window.speechSynthesis ? `<button class="en-say en-say--icon" data-say="${esc(c.id)}" aria-label="\xC9couter les deux phrases">\u{1F50A}</button>` : "";
   var meta = (c) => `<span class="badge">${esc(c.level)}</span> <span class="badge">${esc(TYPE_ONE[c.type])}</span> <span class="badge">${esc(THEMES[c.theme] || "")}</span>`;
   function front(c, reversed, compact = false) {
     const ex = compact ? c.front.slice(0, 1) : c.front;
@@ -12263,15 +12243,15 @@ Ce qui n'y figure pas sera perdu.`)) return;
       <p class="hint">Retrouvez l'expression.</p>`;
     }
     return `
-    ${compact && c.type !== "col" ? `<div class="en-card__head"><p class="en-card__expr">${esc(c.expr)}</p>${sayIcon(c)}</div>` : `<p class="en-card__expr">${esc(c.expr)}</p>`}
+    <p class="en-card__expr">${esc(c.expr)}</p>
     <ul class="en-card__ex">${ex.map((s) => `<li>${sentence(s, "front")}</li>`).join("")}</ul>
-    ${compact ? "" : c.type === "col" ? `<p class="hint">Compl\xE9tez, puis retournez la carte.</p>` : sayBtn(c)}`;
+    ${!compact && c.type === "col" ? `<p class="hint">Compl\xE9tez, puis retournez la carte.</p>` : ""}`;
   }
   function back(c, reversed, compact = false) {
     if (compact) {
       const head = c.type === "col" || reversed;
       return `
-    ${head ? `<div class="en-card__head"><p class="en-card__answer">${esc(c.answer || c.expr)}</p>${sayIcon(c)}</div>` : ""}
+    ${head ? `<p class="en-card__answer">${esc(c.answer || c.expr)}</p>` : ""}
     ${reversed ? "" : `<p class="en-card__expl">${esc(c.back)}</p>`}`;
     }
     return `
@@ -12279,8 +12259,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
     ${c.type === "col" || reversed ? `<ul class="en-card__ex">${c.front.map((s) => `<li>${sentence(s, "back")}</li>`).join("")}</ul>` : ""}
     ${reversed ? "" : `<p class="en-card__expl">${esc(c.back)}</p>`}
     ${c.origin ? `<p class="en-card__origin"><em>Origin</em> : ${esc(c.origin)}</p>` : ""}
-    ${c.note ? `<p class="en-card__note">${esc(c.note)}</p>` : ""}
-    ${c.type === "col" || reversed ? sayBtn(c) : ""}`;
+    ${c.note ? `<p class="en-card__note">${esc(c.note)}</p>` : ""}`;
   }
   var FLIP_SEEN = "iloveny.flipSeen";
   var flipSeen = () => {
@@ -12330,7 +12309,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
         ${c.origin ? `<p class="en-card__origin"><em>Origin</em> : ${esc(c.origin)}</p>` : ""}
         ${c.note ? `<p class="en-card__note">${esc(c.note)}</p>` : ""}
         <p class="en-card__tags">${meta(c)}</p>
-        <div class="en-fold__foot">${sayBtn(c)}<span class="hint">${esc(where)}</span></div>
+        <div class="en-fold__foot"><span class="hint">${esc(where)}</span></div>
       </div>
     </details>`;
   }
@@ -12576,12 +12555,6 @@ Ce qui n'y figure pas sera perdu.`)) return;
       }
     };
   }
-  document.addEventListener("click", (e) => {
-    const b = e.target.closest("[data-say]");
-    if (!b) return;
-    const c = cards().find((x) => x.id === b.dataset.say);
-    if (c) say(c.front.map(plain).join(" ... "));
-  });
 
   // js/visite.js
   var walk2 = (id) => (ref.walks || []).find((w) => w.id === id);

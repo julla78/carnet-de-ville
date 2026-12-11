@@ -61,29 +61,6 @@ function sentence(s, mode) {
 }
 const plain = (s) => String(s).replace(/\{\{([^|}]+)\|[^}]+\}\}/g, "$1").replace(/\*\*/g, "");
 
-/* ---------- Audio ---------- */
-let voice = null;
-function pickVoice() {
-  const vs = window.speechSynthesis?.getVoices() || [];
-  voice = vs.find((v) => v.lang === "en-US" && /samantha|google us|aria|jenny/i.test(v.name))
-    || vs.find((v) => v.lang === "en-US") || vs.find((v) => v.lang?.startsWith("en")) || null;
-}
-if (window.speechSynthesis) { pickVoice(); speechSynthesis.onvoiceschanged = pickVoice; }
-export function say(text) {
-  if (!window.speechSynthesis) return;
-  speechSynthesis.cancel();
-  const u = new SpeechSynthesisUtterance(text);
-  u.lang = "en-US"; u.rate = 0.95;
-  if (voice) u.voice = voice;
-  speechSynthesis.speak(u);
-}
-const sayBtn = (c) => (window.speechSynthesis
-  ? `<button class="btn btn--ghost btn--small en-say" data-say="${esc(c.id)}" aria-label="Écouter les deux phrases">▶ Écouter</button>` : "");
-
-/* Version icône (carte compacte de l'accueil). */
-const sayIcon = (c) => (window.speechSynthesis
-  ? `<button class="en-say en-say--icon" data-say="${esc(c.id)}" aria-label="Écouter les deux phrases">🔊</button>` : "");
-
 /* ---------- Faces d'une carte ---------- */
 const meta = (c) => `<span class="badge">${esc(c.level)}</span> <span class="badge">${esc(TYPE_ONE[c.type])}</span> <span class="badge">${esc(THEMES[c.theme] || "")}</span>`;
 
@@ -98,16 +75,16 @@ function front(c, reversed, compact = false) {
       <p class="hint">Retrouvez l'expression.</p>`;
   }
   return `
-    ${compact && c.type !== "col" ? `<div class="en-card__head"><p class="en-card__expr">${esc(c.expr)}</p>${sayIcon(c)}</div>` : `<p class="en-card__expr">${esc(c.expr)}</p>`}
+    <p class="en-card__expr">${esc(c.expr)}</p>
     <ul class="en-card__ex">${ex.map((s) => `<li>${sentence(s, "front")}</li>`).join("")}</ul>
-    ${compact ? "" : c.type === "col" ? `<p class="hint">Complétez, puis retournez la carte.</p>` : sayBtn(c)}`;
+    ${!compact && c.type === "col" ? `<p class="hint">Complétez, puis retournez la carte.</p>` : ""}`;
 }
 
 function back(c, reversed, compact = false) {
   if (compact) {
     const head = c.type === "col" || reversed;
     return `
-    ${head ? `<div class="en-card__head"><p class="en-card__answer">${esc(c.answer || c.expr)}</p>${sayIcon(c)}</div>` : ""}
+    ${head ? `<p class="en-card__answer">${esc(c.answer || c.expr)}</p>` : ""}
     ${reversed ? "" : `<p class="en-card__expl">${esc(c.back)}</p>`}`;
   }
   return `
@@ -115,8 +92,7 @@ function back(c, reversed, compact = false) {
     ${c.type === "col" || reversed ? `<ul class="en-card__ex">${c.front.map((s) => `<li>${sentence(s, "back")}</li>`).join("")}</ul>` : ""}
     ${reversed ? "" : `<p class="en-card__expl">${esc(c.back)}</p>`}
     ${c.origin ? `<p class="en-card__origin"><em>Origin</em> : ${esc(c.origin)}</p>` : ""}
-    ${c.note ? `<p class="en-card__note">${esc(c.note)}</p>` : ""}
-    ${c.type === "col" || reversed ? sayBtn(c) : ""}`;
+    ${c.note ? `<p class="en-card__note">${esc(c.note)}</p>` : ""}`;
 }
 
 /** Carte à retourner : recto et verso empilés, un toucher la retourne (dans les deux sens). */
@@ -165,7 +141,7 @@ function foldCard(c, open = false) {
         ${c.origin ? `<p class="en-card__origin"><em>Origin</em> : ${esc(c.origin)}</p>` : ""}
         ${c.note ? `<p class="en-card__note">${esc(c.note)}</p>` : ""}
         <p class="en-card__tags">${meta(c)}</p>
-        <div class="en-fold__foot">${sayBtn(c)}<span class="hint">${esc(where)}</span></div>
+        <div class="en-fold__foot"><span class="hint">${esc(where)}</span></div>
       </div>
     </details>`;
 }
@@ -255,7 +231,7 @@ function toggleFlip(f) {
 }
 document.addEventListener("click", (e) => {
   const f = e.target.closest(".flip");
-  if (!f || e.target.closest("button, a")) return; // « Écouter » ne retourne pas la carte
+  if (!f || e.target.closest("button, a")) return; // un bouton ou un lien ne retourne pas la carte
   toggleFlip(f);
 });
 document.addEventListener("keydown", (e) => {
@@ -392,10 +368,3 @@ export function bindEnglish(root, rerender) {
   };
 }
 
-/* Bouton « Écouter » (rubrique et accueil). */
-document.addEventListener("click", (e) => {
-  const b = e.target.closest("[data-say]");
-  if (!b) return;
-  const c = cards().find((x) => x.id === b.dataset.say);
-  if (c) say(c.front.map(plain).join(" ... "));
-});
