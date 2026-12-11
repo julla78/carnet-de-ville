@@ -10824,14 +10824,7 @@
     } catch {
       date = d.toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" });
     }
-    const ny = new Date(d.toLocaleString("en-US", { timeZone: "America/New_York" }));
-    const s = currentSeason(isNaN(ny) ? d : ny);
-    const art = s === "Hiver" || s === "\xC9t\xE9" || s === "Automne" ? "l'" : "le ";
-    return `
-    <section class="intro" aria-label="Pr\xE9sentation">
-      <p class="intro__date">${esc(date.charAt(0).toUpperCase() + date.slice(1))} \xB7 ${esc(art + s.toLowerCase())} \xE0 New York</p>
-      <p class="intro__text">Des id\xE9es pour ce soir, les rendez-vous qui arrivent et toutes tes adresses, rang\xE9es par rubrique.</p>
-    </section>`;
+    return `<p class="intro__date">${esc(date.charAt(0).toUpperCase() + date.slice(1))}</p>`;
   }
   function renderEnvies() {
     const { s, list: list2 } = seasonal();
@@ -11910,7 +11903,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
       <ul>
         <li><strong>Accueil</strong>, de haut en bas :
           <ul>
-            <li>la date et la saison \xE0 New York ;</li>
+            <li>la date du jour ;</li>
             <li>le Boost du jour ;</li>
             <li>les cartes d'anglais du jour (Word on the Street) : touchez la carte pour la retourner ;</li>
             <li>\xAB Envie de quoi ? \xBB, \xAB Bient\xF4t \xE0 New York \xBB et les id\xE9es de saison ;</li>

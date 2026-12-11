@@ -673,7 +673,7 @@ html:has(dialog[open]){overflow:hidden}
 .help__mapdemo { display: block; width: 100%; max-width: 360px; height: auto; margin: 6px 0 8px; font-family: var(--sans); }
 
 /* ---------- Accueil v2.20 : présentation, rubriques en liste, anglais sans double cadre ----------
-   Ordre : présentation datée, Boost, Word on the Street, Envie de quoi,
+   Ordre : date du jour, Boost, Word on the Street, Envie de quoi,
    Bientôt à New York, De saison, Mes rubriques (une ligne par rubrique). */
 .intro{margin:12px 0 14px;padding:14px 16px;background:var(--surface);border-radius:22px 22px 22px 6px}
 .intro__date{margin:0 0 4px;font:700 .75rem/1.25 var(--sans);text-transform:uppercase;letter-spacing:.08em;color:#B3135F}
@@ -739,3 +739,6 @@ html:has(dialog[open]){overflow:hidden}
 .flip--compact .flip__face--back .kicker{margin-bottom:6px}
 .flip--compact .flip__inner{min-height:0}
 .intro{margin-top:0}
+
+/* La date seule (Julie, 11 déc.) : une ligne sous l'en-tête, sans cadre. */
+.intro__date{margin:2px 0 12px;font-size:.8rem}

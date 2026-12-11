@@ -23,7 +23,7 @@ const HELP = `
       <ul>
         <li><strong>Accueil</strong>, de haut en bas :
           <ul>
-            <li>la date et la saison à New York ;</li>
+            <li>la date du jour ;</li>
             <li>le Boost du jour ;</li>
             <li>les cartes d'anglais du jour (Word on the Street) : touchez la carte pour la retourner ;</li>
             <li>« Envie de quoi ? », « Bientôt à New York » et les idées de saison ;</li>
