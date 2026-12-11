@@ -11,7 +11,9 @@ Sources : tools/guide.json (étapes, traductions, corrections pour visiteurs)
 et data/places.json, data/walks.json (fiches du guide, déjà vérifiées).
 Lancé par tools/build.py ; peut aussi se lancer seul : python3 tools/guide.py
 """
-import html, json, pathlib, urllib.parse
+import html, json, pathlib, sys, urllib.parse
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import practical
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 e = lambda s: html.escape(s or "", quote=True)
@@ -100,6 +102,9 @@ def main():
     def field(pid, lang, key):
         p, o = P[pid], G.get(pid, {})
         if lang == "en":
+            # Horaires relevés sur Google Maps (audit) : traduction calculée, toujours à jour.
+            if key == "hours" and p.get("openHours") and "(Google Maps, 10 déc. 2026)" in (p.get("hours") or "") and "hours" not in o.get("fr", {}):
+                return practical.fmt_week_en(p["openHours"])
             return o.get("en", {}).get(key, "")
         fr = o.get("fr", {})
         if key in fr:

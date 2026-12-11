@@ -1,5 +1,14 @@
 # Journal des mises à jour
 
+## 10 décembre 2026, soir (v2.19.2 : audit Google Maps de toutes les fiches)
+- 359 lieux qui ont une fiche Google Maps vérifiés un par un dans le Chrome de Julie (ouvert ou fermé, note et nombre d'avis, horaires de la semaine, adresse). Relevés bruts : notes de l'audit hors dépôt.
+- 332 notes Google mises à jour (date du relevé : 10 déc. 2026) ; 173 fiches reçoivent les horaires exacts de Google Maps (tools/maps_hours.json, clé « override »), ce qui alimente « Ouvert maintenant » (247 fiches sur 513 au lieu de 221).
+- Gardé tel quel : horaires des théâtres, cinémas, cours, églises, musées aux soirées gratuites, monuments et lieux à plusieurs adresses (le texte de la fiche est plus précis que la fiche Maps).
+- Retiré : r884 T-Time Boba (fermé définitivement sur Google Maps). Signalé : r689 Kimberly Spa « fermé temporairement ».
+- Adresse corrigée : r347 Shu Jiao Fu Zhou au 295 Grand St.
+- Broadway : SIX (r749) et & Juliet (r753) s'arrêtent le 3 janvier 2027.
+- Non vérifiés sur Maps (pas de fiche unique ou résultat ambigu) : r023, r033, r034, r042, r052, r054, r056, r058, r066, r083, r085, r095, r099, r103, r207, r513, r578, r582, r583, r716, r731, balades, Greenmarkets, bons plans sans adresse.
+
 ## 10 décembre 2026 (v2.16.2 : épilation au fil, jambes et aisselles, massages des pieds)
 - Demande de Julie : des salons d'épilation des sourcils au fil (indiens éventuellement), des esthéticiennes pour les jambes et les aisselles, et de bons masseurs de pieds, à Chinatown et ailleurs.
 - Rubrique Beauté : r681 Waxing & Threading Spa (Lexington, 108th St), r682 Shobha Midtown East (fil, cire et sucre ; tarifs du site), r683 Gulzar Beauty Salon (Jackson Heights, fil à 5 $), r684 European Wax Center First Avenue (jambes 91 $, aisselles 30 $), r685 Uni K Wax (84th St, -50 % la première fois).

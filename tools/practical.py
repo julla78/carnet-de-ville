@@ -141,6 +141,43 @@ def fmt_week(week):
     return text[0].upper() + text[1:]
 
 
+DAYS_EN = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
+
+
+def fmt_week_en(week):
+    """Même chose en anglais (guide des amis) : « Mon-Fri 10 am-9 pm, Sat 11 am-10 pm, closed Sun »."""
+    def t(m):
+        m %= 1440
+        if m == 0: return "midnight"
+        if m == 720: return "noon"
+        h, mi = divmod(m, 60)
+        return f"{(h - 1) % 12 + 1}{':%02d' % mi if mi else ''} {'am' if h < 12 else 'pm'}"
+    def rng(rs):
+        return " and ".join("24 hours" if a == 0 and b == 1440 else f"{t(a)}-{t(b)}" for a, b in rs)
+    days = [rng(week[str(d)]) if str(d) in week else None for d in range(7)]
+    if all(x == days[0] and x for x in days):
+        return f"Daily {days[0]}"
+    def names(ds):
+        runs, i = [], 0
+        while i < len(ds):
+            j = i
+            while j + 1 < len(ds) and ds[j + 1] == ds[j] + 1:
+                j += 1
+            a, b = ds[i], ds[j]
+            runs += [DAYS_EN[a]] if a == b else ([DAYS_EN[a], DAYS_EN[b]] if b == a + 1 else [f"{DAYS_EN[a]}-{DAYS_EN[b]}"])
+            i = j + 1
+        return ", ".join(runs)
+    order = []
+    for x in days:
+        if x is not None and x not in order:
+            order.append(x)
+    parts = [f"{names([d for d in range(7) if days[d] == x])} {x}" for x in order]
+    closed = [d for d in range(7) if days[d] is None]
+    if closed:
+        parts.append("closed " + names(closed))
+    return "; ".join(parts)
+
+
 def main():
     path = ROOT / "data" / "places.json"
     data = json.loads(path.read_text(encoding="utf-8"))
@@ -154,11 +191,12 @@ def main():
         p.pop("shelter", None); p.pop("openHours", None)
         if shelter:
             p["shelter"] = shelter
-        oh = parse_hours(p.get("hours"))
-        if not oh and p["id"] in maps:
-            m = maps[p["id"]]
+        m = maps.get(p["id"])
+        # « override » : relevé Google Maps de l'audit complet, prioritaire sur le texte saisi.
+        oh = None if (m and m.get("override")) else parse_hours(p.get("hours"))
+        if not oh and m:
             oh = m["openHours"]
-            p["hours"] = fmt_week(oh) + (f" ; {m['note']}" if m.get("note") else "") + " (Google Maps, déc. 2026)"
+            p["hours"] = fmt_week(oh) + (f" ; {m['note']}" if m.get("note") else "") + " (Google Maps, " + m.get("date", "déc. 2026") + ")"
         if oh:
             p["openHours"] = oh
             n_open += 1
