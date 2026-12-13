@@ -12,7 +12,9 @@
    3. Les autres (horaires « selon la programmation ») sont comptés à part,
       repliés, avec le conseil de vérifier avant d'y aller.
    ========================================================================== */
-import { allPlaces, ref } from "./data.js";
+import { allPlaces, ref, ZONES } from "./data.js";
+import { travel, travelLabel, aroundCount } from "./trajet.js";
+import { isFree, canEat } from "./filters.js";
 import { peek, isFav } from "./store.js";
 import { esc } from "./util.js";
 import { flagSvg } from "./flags.js";
@@ -151,15 +153,40 @@ export function availability(p, wd, mom) {
   return { level: "check" };
 }
 
+/* ---------- Affiner : quartier, prix, trajet (v2.24) ---------- */
+export const PRICES = [["all", "Tous les prix"], ["free", "Gratuit"], ["1", "$ petit budget"], ["2", "Jusqu'à $$"]];
+export const TRIPS = [["all", "Peu importe"], ["15", "≤ 15 min"], ["30", "≤ 30 min"], ["45", "≤ 45 min"]];
+const NO_BOOKING = /sans réserv|pas de réserv|walk-in|accès libre|entrée libre|pas besoin de réserv|sans rendez|premier arrivé|libre accès/i;
+const MUST_BOOK = /obligatoire|indispensable|uniquement sur réservation|sur rendez-vous/i;
+const SOLO_TYPES = ["Café", "Musée & galerie", "Librairie", "Bibliothèque", "Spa & piscine", "Balade & itinéraire", "Parc & jardin", "Central Park", "Boulangerie & pâtisserie", "Papeterie & cadeaux", "Friperie & vintage", "Massage", "Massage des pieds", "Manucure"];
+const FRIENDS_TYPES = ["Bar musical", "Bar à cocktails", "Bar", "Bar à vin", "Stand-up & comédie", "Pique-nique", "Danse & musique live", "Comédie musicale", "Match de basket", "Match de baseball", "Théâtre immersif"];
+const has = (p, ...t) => (p.tags || []).some((x) => t.includes(x));
+export const solo = (p) => has(p, "Seule", "Cocon", "Travailler") || SOLO_TYPES.includes(p.placeType) || p.category === "Cours & Ateliers" || p.category === "Cinéma" || p.category === "Travailler";
+export const friends = (p) => has(p, "Entre amies", "Entre amis", "Amis en visite", "Amis de passage", "Soirée") || FRIENDS_TYPES.includes(p.placeType) || (p.services || []).some((x) => x === "Resto" || x === "Bar" || x === "Brunch");
+export const noBooking = (p) => NO_BOOKING.test(p.booking || "") && !MUST_BOOK.test(p.booking || "");
+function keep(p, { zone = "all", price = "all", trip = "all", inout = "all", who = "all", nobook = false, eat = false }) {
+  if (inout === "in" && p.shelter !== "abri") return false;
+  if (inout === "out" && !["dehors", "mixte"].includes(p.shelter)) return false;
+  if (who === "solo" && !solo(p)) return false;
+  if (who === "friends" && !friends(p)) return false;
+  if (nobook && !noBooking(p)) return false;
+  if (eat && (p.services?.length || p.category === "Restaurants & Cafés") && !canEat(p)) return false;
+  if (zone !== "all" && p.zone !== zone) return false;
+  if (price === "free" && !isFree(p)) return false;
+  if (price !== "all" && price !== "free" && !(isFree(p) || (p.priceFlags?.min ?? 9) <= Number(price))) return false;
+  if (trip !== "all") { const t = travel(p); if (!t || t.min > Number(trip)) return false; }
+  return true;
+}
+
 /* ---------- Recherche ---------- */
 const SEASON_OF = (date) => currentSeason(date);
-export function findFor(dayIdx, mom, what) {
+export function findFor(dayIdx, mom, whats, opt = {}) {
   const day = nextDays()[dayIdx];
-  const w = WHATS.find(([k]) => k === what);
-  if (!day || !w) return null;
+  const ws = WHATS.filter(([k]) => [].concat(whats).includes(k));
+  if (!day || !ws.length) return null;
   const season = SEASON_OF(day.date);
   const pool = allPlaces().filter((p) => !NOT_A_PLACE.has(p.placeType) && !(p.tags || []).includes("Pour les amis") &&
-    p.zone !== "Hors de New York" && (!p.seasons?.length || p.seasons.includes(season)) && w[2](p));
+    p.zone !== "Hors de New York" && (!p.seasons?.length || p.seasons.includes(season)) && ws.some((w) => w[2](p)) && keep(p, opt));
   const res = { open: [], likely: [], check: [] };
   for (const p of pool) {
     const av = availability(p, day.wd, mom);
@@ -169,7 +196,7 @@ export function findFor(dayIdx, mom, what) {
   const score = ({ p }) => (isFav(p.id) ? 0 : 1000) + (peek(p.id)?.done ? 500 : 0) + (p.walk103 ?? 120);
   for (const k of Object.keys(res)) res[k].sort((x, y) => score(x) - score(y));
   // Balades du guide (pas d'horaires) : de jour, et le soir dans les quartiers animés.
-  res.walks = w[3] && mom !== "tard" ? (ref.walks || []).filter((x) => mom !== "soir" || Number(x.duration) <= 60) : [];
+  res.walks = ws.some((w) => w[3]) && opt.inout !== "in" && mom !== "tard" ? (ref.walks || []).filter((x) => mom !== "soir" || Number(x.duration) <= 60) : [];
   // Événements ce jour-là (agenda).
   const iso = `${day.date.getFullYear()}-${String(day.date.getMonth() + 1).padStart(2, "0")}-${String(day.date.getDate()).padStart(2, "0")}`;
   res.events = (ref.events || []).filter((e) => (e.dates || []).some((d) => d.start <= iso && iso <= (d.end || d.start))).slice(0, 3);
@@ -180,22 +207,25 @@ export function findFor(dayIdx, mom, what) {
 /* ---------- Feuille ---------- */
 let state = null;
 let more = false;
+let moreOpen = false;
 const chip = (attr, v, label, on) => `<button class="chip" ${attr}="${esc(v)}" aria-pressed="${on}">${esc(label)}</button>`;
 function item({ p, why }, level) {
   return `<button class="pick" data-open="${esc(p.id)}">
     <span class="kicker">${isFav(p.id) ? "♥ " : ""}${esc(p.cuisine || p.placeType || p.category)}${level === "open" ? " · ouvert" : ""}</span>
     <span class="pick__name">${esc(p.name)}</span>
-    <span class="pick__meta">${p.country ? flagSvg(p.country, "flag flag--chip") : ""}${esc([p.zone, p.walk103 != null ? `≈ ${p.walk103} min de 103 St` : ""].filter(Boolean).join(" · "))}</span>
+    <span class="pick__meta">${p.country ? flagSvg(p.country, "flag flag--chip") : ""}${esc([p.zone, travelLabel(travel(p)), p.price].filter(Boolean).join(" · "))}</span>
+    ${(() => { const n = aroundCount(p); return n ? `<span class="hint">+ ${n} idée${n > 1 ? "s" : ""} à faire autour, à moins de 10 min à pied</span>` : ""; })()}
     ${why ? `<span class="hint">Sans doute ouvert : ${esc(why)}. À vérifier.</span>` : p.hours && level === "check" ? `<span class="hint">${esc(p.hours)}</span>` : ""}
   </button>`;
 }
 export function renderQuand() {
   const days = nextDays();
-  state ||= { day: 0, mom: momentNow(), what: null };
-  const r = state.what ? findFor(state.day, state.mom, state.what) : null;
+  state ||= { day: 0, mom: momentNow(), whats: [], zone: "all", price: "all", trip: "all", inout: "all", who: "all", nobook: false, eat: false };
+  const r = state.whats.length ? findFor(state.day, state.mom, state.whats, state) : null;
+  const nOpt = ["zone", "price", "trip", "inout", "who"].filter((k) => state[k] !== "all").length + (state.nobook ? 1 : 0) + (state.eat ? 1 : 0);
   const sure = r ? [...r.open.map((x) => item(x, "open")), ...r.likely.map((x) => item(x, "likely"))] : [];
   const shown = more ? sure : sure.slice(0, 8);
-  const hint = r && state.what === "brunch" && ["soir", "tard"].includes(state.mom) ? `<p class="hint">Le brunch se prend le matin ou à midi, surtout le samedi et le dimanche.</p>` : "";
+  const hint = r && state.whats.length === 1 && state.whats[0] === "brunch" && ["soir", "tard"].includes(state.mom) ? `<p class="hint">Le brunch se prend le matin ou à midi, surtout le samedi et le dimanche.</p>` : "";
   return `
     <span class="kicker">Quel jour, quelle heure ?</span>
     <h2 id="sheet-title">Je cherche…</h2>
@@ -204,7 +234,27 @@ export function renderQuand() {
     <h3 class="strip__title">À quel moment ?</h3>
     <div class="chips chips--wrap">${MOMENTS.map(([k, l, h]) => chip("data-q-mom", k, `${l} (${h})`, state.mom === k)).join("")}</div>
     <h3 class="strip__title">Envie de quoi ?</h3>
-    <div class="chips chips--wrap">${WHATS.map(([k, l]) => chip("data-q-what", k, l, state.what === k)).join("")}</div>
+    <div class="chips chips--wrap">${WHATS.map(([k, l]) => chip("data-q-what", k, l, state.whats.includes(k))).join("")}</div>
+    <p class="hint">Plusieurs envies possibles : touchez-en autant que vous voulez (brunch + balade, par exemple).</p>
+    <details class="quand__more" ${nOpt || moreOpen ? "open" : ""}>
+      <summary>Affiner : quartier, prix, trajet, dedans ou dehors…${nOpt ? ` (${nOpt})` : ""}</summary>
+      <h3 class="strip__title">Quartier</h3>
+      <div class="chips chips--wrap">${[["all", "Tous"], ...ZONES.filter((z) => z !== "Hors de New York").map((z) => [z, z])].map(([v, l]) => chip("data-q-zone", v, l, state.zone === v)).join("")}</div>
+      <h3 class="strip__title">Prix</h3>
+      <div class="chips chips--wrap">${PRICES.map(([v, l]) => chip("data-q-price", v, l, state.price === v)).join("")}</div>
+      <h3 class="strip__title">Pratique</h3>
+      <div class="chips chips--wrap">
+        ${chip("data-q-toggle", "nobook", "Sans réservation", state.nobook)}
+        ${chip("data-q-toggle", "eat", "Je peux y manger (sans gluten)", state.eat)}
+      </div>
+      <h3 class="strip__title">Dedans ou dehors</h3>
+      <div class="chips chips--wrap">${[["all", "Peu importe"], ["in", "☂ Dedans, à l'abri"], ["out", "☀ Dehors"]].map(([v, l]) => chip("data-q-inout", v, l, state.inout === v)).join("")}</div>
+      <h3 class="strip__title">Avec qui</h3>
+      <div class="chips chips--wrap">${[["all", "Peu importe"], ["solo", "Seule"], ["friends", "Avec des amies"]].map(([v, l]) => chip("data-q-who", v, l, state.who === v)).join("")}</div>
+      <h3 class="strip__title">Trajet depuis 103 St</h3>
+      <div class="chips chips--wrap">${TRIPS.map(([v, l]) => chip("data-q-trip", v, l, state.trip === v)).join("")}</div>
+      <p class="hint">Temps de trajet : celui écrit sur la fiche, sinon une estimation métro + marche (Google Maps ne peut pas être interrogé depuis l'appli). Sur chaque fiche, « Itinéraire exact » ouvre Google Maps.</p>
+    </details>
     <div class="quand__results" aria-live="polite">
       ${!r ? `<p class="hint">Choisissez une envie : la liste montre ce qui est ouvert ce jour-là, à ce moment-là (heure de New York).</p>` : `
         ${hint}
@@ -225,8 +275,19 @@ export function quandClick(e) {
   const d = e.target.closest("[data-q-day]"), m = e.target.closest("[data-q-mom]"), w = e.target.closest("[data-q-what]");
   if (d) { state.day = Number(d.dataset.qDay); more = false; return true; }
   if (m) { state.mom = m.dataset.qMom; more = false; return true; }
-  if (w) { state.what = state.what === w.dataset.qWhat ? null : w.dataset.qWhat; more = false; return true; }
+  if (w) { const k = w.dataset.qWhat; state.whats = state.whats.includes(k) ? state.whats.filter((x) => x !== k) : [...state.whats, k]; more = false; return true; }
+  const sm = e.target.closest(".quand__more > summary");
+  if (sm) { moreOpen = !sm.parentElement.open; return false; }
+  const z = e.target.closest("[data-q-zone]"), pr = e.target.closest("[data-q-price]"), tr = e.target.closest("[data-q-trip]");
+  const io = e.target.closest("[data-q-inout]"), wh = e.target.closest("[data-q-who]"), tg = e.target.closest("[data-q-toggle]");
+  if (z || pr || tr || io || wh || tg) { moreOpen = true; more = false; }
+  if (io) { state.inout = io.dataset.qInout; return true; }
+  if (wh) { state.who = wh.dataset.qWho; return true; }
+  if (tg) { state[tg.dataset.qToggle] = !state[tg.dataset.qToggle]; return true; }
+  if (z) { state.zone = z.dataset.qZone; return true; }
+  if (pr) { state.price = pr.dataset.qPrice; return true; }
+  if (tr) { state.trip = tr.dataset.qTrip; return true; }
   if (e.target.closest("[data-q-more]")) { more = true; return true; }
   return false;
 }
-export function resetQuand() { state = null; more = false; }
+export function resetQuand() { state = null; more = false; moreOpen = false; }

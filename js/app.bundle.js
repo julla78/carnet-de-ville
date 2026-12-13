@@ -10800,6 +10800,47 @@
     });
   }
 
+  // js/trajet.js
+  var HOME2 = { lat: 40.7906, lng: -73.9475 };
+  var km = (a, b) => {
+    const dn = (a.lat - b.lat) * 111, de = (a.lng - b.lng) * 111 * Math.cos(a.lat * Math.PI / 180);
+    return Math.hypot(dn, de);
+  };
+  var walkMin = (a, b) => Math.round(km(a, b) * 1.3 * 1e3 / 80);
+  function travel(p) {
+    const m = /^≈\s*(\d+)\s*min/.exec(p.trip || "");
+    if (m && p.zone !== "Hors de New York") return { min: +m[1], how: /ligne|métro|bus|train|ferry/i.test(p.trip) ? "en m\xE9tro" : "\xE0 pied", estimated: false };
+    if (p.walk103 != null && p.walk103 <= 20) return { min: Math.round(p.walk103), how: "\xE0 pied", estimated: false };
+    if (!p.pins?.length || p.zone === "Hors de New York") return null;
+    const d = Math.min(...p.pins.map((x) => km(HOME2, x))) * 1.3;
+    const transfer = ["Brooklyn", "Queens & \xCEles"].includes(p.zone) || p.zone === "Harlem & Bronx" && p.pins[0].lat > 40.82 ? 8 : 0;
+    const min = Math.round((8 + d * 2.2 + 6 + transfer) / 5) * 5;
+    return { min: Math.max(min, 15), how: "en m\xE9tro", estimated: true };
+  }
+  function travelLabel(t) {
+    return t ? `\u2248 ${t.min} min ${t.how} depuis 103 St${t.estimated ? " (estimation)" : ""}` : "";
+  }
+  function directionsUrl(p) {
+    const dest = p.mapsQuery || p.address || p.name;
+    return `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(dest)}&travelmode=transit`;
+  }
+  var NOT_NEAR = /* @__PURE__ */ new Set(["Billets & loteries", "Carte & bon plan", "Appli bon plan", "Supermarch\xE9", "Supermarch\xE9 pas cher", "Supermarch\xE9 bio", "Pharmacie & droguerie", "Universit\xE9", "Ustensiles de cuisine", "D\xE9co & maison"]);
+  var kind = (p) => (p.services || []).some((s) => ["Brunch", "Caf\xE9", "Resto", "Bar"].includes(s)) || p.category === "Restaurants & Caf\xE9s" ? "manger" : p.category;
+  function around(p, max = 6, limit = 10) {
+    if (!p.pins?.length || p.zone === "Hors de New York") return [];
+    const near2 = allPlaces().filter((q) => q.id !== p.id && q.pins?.length && !NOT_NEAR.has(q.placeType) && !(q.tags || []).includes("Pour les amis")).map((q) => ({ q, m: Math.min(...q.pins.flatMap((a) => p.pins.map((b) => walkMin(a, b)))) })).filter((x) => x.m <= limit).sort((a, b) => a.m - b.m);
+    const out = [], seen = /* @__PURE__ */ new Map();
+    for (const x of near2) {
+      const k = kind(x.q);
+      if ((seen.get(k) || 0) >= 2) continue;
+      seen.set(k, (seen.get(k) || 0) + 1);
+      out.push(x);
+      if (out.length === max) break;
+    }
+    return out;
+  }
+  var aroundCount = (p) => around(p, 99).length;
+
   // js/agenda.js
   var sheet = () => document.getElementById("sheet");
   var MONTHS = ["janvier", "f\xE9vrier", "mars", "avril", "mai", "juin", "juillet", "ao\xFBt", "septembre", "octobre", "novembre", "d\xE9cembre"];
@@ -11470,13 +11511,39 @@
     if (txt) return overlap(txt, wd, a, b) >= need ? { level: "likely", why: "d'apr\xE8s les horaires de la fiche" } : { level: "check" };
     return { level: "check" };
   }
+  var PRICES2 = [["all", "Tous les prix"], ["free", "Gratuit"], ["1", "$ petit budget"], ["2", "Jusqu'\xE0 $$"]];
+  var TRIPS = [["all", "Peu importe"], ["15", "\u2264 15 min"], ["30", "\u2264 30 min"], ["45", "\u2264 45 min"]];
+  var NO_BOOKING = /sans réserv|pas de réserv|walk-in|accès libre|entrée libre|pas besoin de réserv|sans rendez|premier arrivé|libre accès/i;
+  var MUST_BOOK = /obligatoire|indispensable|uniquement sur réservation|sur rendez-vous/i;
+  var SOLO_TYPES = ["Caf\xE9", "Mus\xE9e & galerie", "Librairie", "Biblioth\xE8que", "Spa & piscine", "Balade & itin\xE9raire", "Parc & jardin", "Central Park", "Boulangerie & p\xE2tisserie", "Papeterie & cadeaux", "Friperie & vintage", "Massage", "Massage des pieds", "Manucure"];
+  var FRIENDS_TYPES = ["Bar musical", "Bar \xE0 cocktails", "Bar", "Bar \xE0 vin", "Stand-up & com\xE9die", "Pique-nique", "Danse & musique live", "Com\xE9die musicale", "Match de basket", "Match de baseball", "Th\xE9\xE2tre immersif"];
+  var has2 = (p, ...t) => (p.tags || []).some((x) => t.includes(x));
+  var solo = (p) => has2(p, "Seule", "Cocon", "Travailler") || SOLO_TYPES.includes(p.placeType) || p.category === "Cours & Ateliers" || p.category === "Cin\xE9ma" || p.category === "Travailler";
+  var friends = (p) => has2(p, "Entre amies", "Entre amis", "Amis en visite", "Amis de passage", "Soir\xE9e") || FRIENDS_TYPES.includes(p.placeType) || (p.services || []).some((x) => x === "Resto" || x === "Bar" || x === "Brunch");
+  var noBooking = (p) => NO_BOOKING.test(p.booking || "") && !MUST_BOOK.test(p.booking || "");
+  function keep(p, { zone = "all", price = "all", trip = "all", inout = "all", who = "all", nobook = false, eat = false }) {
+    if (inout === "in" && p.shelter !== "abri") return false;
+    if (inout === "out" && !["dehors", "mixte"].includes(p.shelter)) return false;
+    if (who === "solo" && !solo(p)) return false;
+    if (who === "friends" && !friends(p)) return false;
+    if (nobook && !noBooking(p)) return false;
+    if (eat && (p.services?.length || p.category === "Restaurants & Caf\xE9s") && !canEat(p)) return false;
+    if (zone !== "all" && p.zone !== zone) return false;
+    if (price === "free" && !isFree(p)) return false;
+    if (price !== "all" && price !== "free" && !(isFree(p) || (p.priceFlags?.min ?? 9) <= Number(price))) return false;
+    if (trip !== "all") {
+      const t = travel(p);
+      if (!t || t.min > Number(trip)) return false;
+    }
+    return true;
+  }
   var SEASON_OF = (date) => currentSeason(date);
-  function findFor(dayIdx, mom, what) {
+  function findFor(dayIdx, mom, whats, opt = {}) {
     const day2 = nextDays()[dayIdx];
-    const w = WHATS.find(([k]) => k === what);
-    if (!day2 || !w) return null;
+    const ws = WHATS.filter(([k]) => [].concat(whats).includes(k));
+    if (!day2 || !ws.length) return null;
     const season = SEASON_OF(day2.date);
-    const pool2 = allPlaces().filter((p) => !NOT_A_PLACE.has(p.placeType) && !(p.tags || []).includes("Pour les amis") && p.zone !== "Hors de New York" && (!p.seasons?.length || p.seasons.includes(season)) && w[2](p));
+    const pool2 = allPlaces().filter((p) => !NOT_A_PLACE.has(p.placeType) && !(p.tags || []).includes("Pour les amis") && p.zone !== "Hors de New York" && (!p.seasons?.length || p.seasons.includes(season)) && ws.some((w) => w[2](p)) && keep(p, opt));
     const res = { open: [], likely: [], check: [] };
     for (const p of pool2) {
       const av = availability(p, day2.wd, mom);
@@ -11484,7 +11551,7 @@
     }
     const score = ({ p }) => (isFav(p.id) ? 0 : 1e3) + (peek(p.id)?.done ? 500 : 0) + (p.walk103 ?? 120);
     for (const k of Object.keys(res)) res[k].sort((x, y) => score(x) - score(y));
-    res.walks = w[3] && mom !== "tard" ? (ref.walks || []).filter((x) => mom !== "soir" || Number(x.duration) <= 60) : [];
+    res.walks = ws.some((w) => w[3]) && opt.inout !== "in" && mom !== "tard" ? (ref.walks || []).filter((x) => mom !== "soir" || Number(x.duration) <= 60) : [];
     const iso = `${day2.date.getFullYear()}-${String(day2.date.getMonth() + 1).padStart(2, "0")}-${String(day2.date.getDate()).padStart(2, "0")}`;
     res.events = (ref.events || []).filter((e) => (e.dates || []).some((d) => d.start <= iso && iso <= (d.end || d.start))).slice(0, 3);
     res.day = day2;
@@ -11493,22 +11560,28 @@
   }
   var state = null;
   var more = false;
+  var moreOpen = false;
   var chip = (attr, v, label, on2) => `<button class="chip" ${attr}="${esc(v)}" aria-pressed="${on2}">${esc(label)}</button>`;
   function item({ p, why }, level) {
     return `<button class="pick" data-open="${esc(p.id)}">
     <span class="kicker">${isFav(p.id) ? "\u2665 " : ""}${esc(p.cuisine || p.placeType || p.category)}${level === "open" ? " \xB7 ouvert" : ""}</span>
     <span class="pick__name">${esc(p.name)}</span>
-    <span class="pick__meta">${p.country ? flagSvg(p.country, "flag flag--chip") : ""}${esc([p.zone, p.walk103 != null ? `\u2248 ${p.walk103} min de 103 St` : ""].filter(Boolean).join(" \xB7 "))}</span>
+    <span class="pick__meta">${p.country ? flagSvg(p.country, "flag flag--chip") : ""}${esc([p.zone, travelLabel(travel(p)), p.price].filter(Boolean).join(" \xB7 "))}</span>
+    ${(() => {
+      const n = aroundCount(p);
+      return n ? `<span class="hint">+ ${n} id\xE9e${n > 1 ? "s" : ""} \xE0 faire autour, \xE0 moins de 10 min \xE0 pied</span>` : "";
+    })()}
     ${why ? `<span class="hint">Sans doute ouvert : ${esc(why)}. \xC0 v\xE9rifier.</span>` : p.hours && level === "check" ? `<span class="hint">${esc(p.hours)}</span>` : ""}
   </button>`;
   }
   function renderQuand() {
     const days = nextDays();
-    state ||= { day: 0, mom: momentNow(), what: null };
-    const r = state.what ? findFor(state.day, state.mom, state.what) : null;
+    state ||= { day: 0, mom: momentNow(), whats: [], zone: "all", price: "all", trip: "all", inout: "all", who: "all", nobook: false, eat: false };
+    const r = state.whats.length ? findFor(state.day, state.mom, state.whats, state) : null;
+    const nOpt = ["zone", "price", "trip", "inout", "who"].filter((k) => state[k] !== "all").length + (state.nobook ? 1 : 0) + (state.eat ? 1 : 0);
     const sure = r ? [...r.open.map((x) => item(x, "open")), ...r.likely.map((x) => item(x, "likely"))] : [];
     const shown2 = more ? sure : sure.slice(0, 8);
-    const hint = r && state.what === "brunch" && ["soir", "tard"].includes(state.mom) ? `<p class="hint">Le brunch se prend le matin ou \xE0 midi, surtout le samedi et le dimanche.</p>` : "";
+    const hint = r && state.whats.length === 1 && state.whats[0] === "brunch" && ["soir", "tard"].includes(state.mom) ? `<p class="hint">Le brunch se prend le matin ou \xE0 midi, surtout le samedi et le dimanche.</p>` : "";
     return `
     <span class="kicker">Quel jour, quelle heure ?</span>
     <h2 id="sheet-title">Je cherche\u2026</h2>
@@ -11517,7 +11590,27 @@
     <h3 class="strip__title">\xC0 quel moment ?</h3>
     <div class="chips chips--wrap">${MOMENTS.map(([k, l, h]) => chip("data-q-mom", k, `${l} (${h})`, state.mom === k)).join("")}</div>
     <h3 class="strip__title">Envie de quoi ?</h3>
-    <div class="chips chips--wrap">${WHATS.map(([k, l]) => chip("data-q-what", k, l, state.what === k)).join("")}</div>
+    <div class="chips chips--wrap">${WHATS.map(([k, l]) => chip("data-q-what", k, l, state.whats.includes(k))).join("")}</div>
+    <p class="hint">Plusieurs envies possibles : touchez-en autant que vous voulez (brunch + balade, par exemple).</p>
+    <details class="quand__more" ${nOpt || moreOpen ? "open" : ""}>
+      <summary>Affiner : quartier, prix, trajet, dedans ou dehors\u2026${nOpt ? ` (${nOpt})` : ""}</summary>
+      <h3 class="strip__title">Quartier</h3>
+      <div class="chips chips--wrap">${[["all", "Tous"], ...ZONES.filter((z) => z !== "Hors de New York").map((z) => [z, z])].map(([v, l]) => chip("data-q-zone", v, l, state.zone === v)).join("")}</div>
+      <h3 class="strip__title">Prix</h3>
+      <div class="chips chips--wrap">${PRICES2.map(([v, l]) => chip("data-q-price", v, l, state.price === v)).join("")}</div>
+      <h3 class="strip__title">Pratique</h3>
+      <div class="chips chips--wrap">
+        ${chip("data-q-toggle", "nobook", "Sans r\xE9servation", state.nobook)}
+        ${chip("data-q-toggle", "eat", "Je peux y manger (sans gluten)", state.eat)}
+      </div>
+      <h3 class="strip__title">Dedans ou dehors</h3>
+      <div class="chips chips--wrap">${[["all", "Peu importe"], ["in", "\u2602 Dedans, \xE0 l'abri"], ["out", "\u2600 Dehors"]].map(([v, l]) => chip("data-q-inout", v, l, state.inout === v)).join("")}</div>
+      <h3 class="strip__title">Avec qui</h3>
+      <div class="chips chips--wrap">${[["all", "Peu importe"], ["solo", "Seule"], ["friends", "Avec des amies"]].map(([v, l]) => chip("data-q-who", v, l, state.who === v)).join("")}</div>
+      <h3 class="strip__title">Trajet depuis 103 St</h3>
+      <div class="chips chips--wrap">${TRIPS.map(([v, l]) => chip("data-q-trip", v, l, state.trip === v)).join("")}</div>
+      <p class="hint">Temps de trajet : celui \xE9crit sur la fiche, sinon une estimation m\xE9tro + marche (Google Maps ne peut pas \xEAtre interrog\xE9 depuis l'appli). Sur chaque fiche, \xAB Itin\xE9raire exact \xBB ouvre Google Maps.</p>
+    </details>
     <div class="quand__results" aria-live="polite">
       ${!r ? `<p class="hint">Choisissez une envie : la liste montre ce qui est ouvert ce jour-l\xE0, \xE0 ce moment-l\xE0 (heure de New York).</p>` : `
         ${hint}
@@ -11546,8 +11639,44 @@
       return true;
     }
     if (w) {
-      state.what = state.what === w.dataset.qWhat ? null : w.dataset.qWhat;
+      const k = w.dataset.qWhat;
+      state.whats = state.whats.includes(k) ? state.whats.filter((x) => x !== k) : [...state.whats, k];
       more = false;
+      return true;
+    }
+    const sm = e.target.closest(".quand__more > summary");
+    if (sm) {
+      moreOpen = !sm.parentElement.open;
+      return false;
+    }
+    const z = e.target.closest("[data-q-zone]"), pr = e.target.closest("[data-q-price]"), tr2 = e.target.closest("[data-q-trip]");
+    const io = e.target.closest("[data-q-inout]"), wh = e.target.closest("[data-q-who]"), tg = e.target.closest("[data-q-toggle]");
+    if (z || pr || tr2 || io || wh || tg) {
+      moreOpen = true;
+      more = false;
+    }
+    if (io) {
+      state.inout = io.dataset.qInout;
+      return true;
+    }
+    if (wh) {
+      state.who = wh.dataset.qWho;
+      return true;
+    }
+    if (tg) {
+      state[tg.dataset.qToggle] = !state[tg.dataset.qToggle];
+      return true;
+    }
+    if (z) {
+      state.zone = z.dataset.qZone;
+      return true;
+    }
+    if (pr) {
+      state.price = pr.dataset.qPrice;
+      return true;
+    }
+    if (tr2) {
+      state.trip = tr2.dataset.qTrip;
       return true;
     }
     if (e.target.closest("[data-q-more]")) {
@@ -11559,6 +11688,7 @@
   function resetQuand() {
     state = null;
     more = false;
+    moreOpen = false;
   }
 
   // js/walks.js
@@ -11599,7 +11729,7 @@
     </section>
     <h2 class="section-title">Grandes balades et plages</h2>`;
   }
-  function directionsUrl(w) {
+  function directionsUrl2(w) {
     const pts = w.stops.map((s) => `${s.lat},${s.lng}`);
     const q = new URLSearchParams({ api: "1", origin: pts[0], destination: pts[pts.length - 1], travelmode: "walking" });
     if (pts.length > 2) q.set("waypoints", pts.slice(1, -1).join("|"));
@@ -11665,7 +11795,7 @@
       ${cafeBlock(w)}
       <p class="hint">Marche effective \u2248 ${w.walkMinutes} min ; le reste du temps est pour regarder. Trac\xE9 indicatif : Google Maps donne le chemin exact.</p>
       <div class="btn-row">
-        <a class="btn btn--primary btn--small" href="${esc(directionsUrl(w))}" target="_blank" rel="noopener noreferrer">Itin\xE9raire \xE0 pied dans Google Maps</a>
+        <a class="btn btn--primary btn--small" href="${esc(directionsUrl2(w))}" target="_blank" rel="noopener noreferrer">Itin\xE9raire \xE0 pied dans Google Maps</a>
       </div>
     </div>`;
     sheet2().onclick = (e) => {
@@ -11953,7 +12083,7 @@
         sheet3().querySelector(".sheet__inner").scrollTop = y;
         if (e.target.closest("[data-q-what]") || e.target.closest("[data-q-day]") || e.target.closest("[data-q-mom]")) {
           const r = sheet3().querySelector(".quand__results h3, .quand__results .empty");
-          if (r && e.target.closest("[data-q-what]")) r.scrollIntoView({ behavior: "smooth", block: "start" });
+          if (r && e.target.closest("[data-q-what]") && sheet3().querySelectorAll('[data-q-what][aria-pressed="true"]').length === 1) r.scrollIntoView({ behavior: "smooth", block: "start" });
         }
         return;
       }
@@ -12020,7 +12150,7 @@
     carnet.friends = isFriendPick(id) ? carnet.friends.filter((x) => x !== id) : [...carnet.friends, id];
     save();
   }
-  function friends() {
+  function friends2() {
     carnet.friends ||= [];
     const all = allPlaces();
     const chosen = carnet.friends.map((id) => all.find((p) => p.id === id)).filter(Boolean);
@@ -12037,7 +12167,7 @@
         const add = e.target.closest("[data-add]"), del = e.target.closest("[data-del]");
         if (add || del) {
           toggleFriendPick((add || del).dataset.add || (add || del).dataset.del);
-          return friends();
+          return friends2();
         }
         const text = chosen.map((p) => `\u2022 ${p.name}${p.address ? ` : ${p.address}` : ""}
   ${mapsUrl(p.mapsQuery || p.address || p.name)}`).join("\n");
@@ -12076,7 +12206,7 @@
   function bindEnvies(root, open) {
     openPlace = open;
     bindAgenda(root);
-    root.querySelectorAll("[data-envie]").forEach((b) => b.onclick = () => ({ tonight, quand, near, friends })[b.dataset.envie]());
+    root.querySelectorAll("[data-envie]").forEach((b) => b.onclick = () => ({ tonight, quand, near, friends: friends2 })[b.dataset.envie]());
     const week = root.querySelector("#week");
     if (week) week.addEventListener("click", (e) => {
       const pl = e.target.closest("[data-plan]");
@@ -12188,6 +12318,7 @@
       <div class="btn-row">
         <a class="btn btn--primary btn--small" href="${esc(mapsUrl(p.mapsQuery || p.address || p.name))}" target="_blank" rel="noopener noreferrer">Ouvrir dans Google Maps</a>
         <a class="btn btn--ghost btn--small" href="${esc(mapsUrl(p.mapsQuery || p.address || p.name))}" target="_blank" rel="noopener noreferrer">Voir les photos</a>
+        ${p.pins?.length || p.address ? `<a class="btn btn--ghost btn--small" href="${esc(directionsUrl(p))}" target="_blank" rel="noopener noreferrer">Itin\xE9raire exact (Google Maps)</a>` : ""}
         <button class="btn btn--ghost btn--small" data-act="copy">Copier l'adresse</button>
         <button class="btn btn--ghost btn--small" data-act="share">Partager</button>
         <button class="btn btn--ghost btn--small" data-act="friend" aria-pressed="${isFriendPick(p.id) ? "true" : "false"}">${isFriendPick(p.id) ? "\u2605 Dans la s\xE9lection amis" : "\u2606 Pour les amis de passage"}</button>
@@ -12223,7 +12354,7 @@
         ${fact2("En bref", [p.desc ? esc(p.about) : "", brief].filter(Boolean).join("<br>"))}
         ${fact2("Format et niveau", esc(p.format || ""))}
         ${Array.isArray(p.plan) && p.plan.length ? fact2("Au programme", `<ul class="fact__list">${p.plan.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>`) : ""}
-        ${fact2("Adresse", esc(p.address) + (minutes(p) != null ? `<br><span class="hint">\u2248 ${minutes(p)} min \xE0 pied de la station 103 St (ligne 6)</span>` : "") + (p.trip && !(minutes(p) != null && /^≈?\s*\d+ min à pied$/.test(p.trip)) ? `<div class="hint">Depuis 103 St : ${bullets(p.trip)}</div>` : ""), p.isEdited ? "fact--edited" : "")}
+        ${fact2("Adresse", esc(p.address) + (minutes(p) != null ? `<br><span class="hint">\u2248 ${minutes(p)} min \xE0 pied de la station 103 St (ligne 6)</span>` : travel(p)?.estimated ? `<br><span class="hint">${esc(travelLabel(travel(p)))} : calcul approximatif, l'itin\xE9raire exact est dans Google Maps</span>` : "") + (p.trip && !(minutes(p) != null && /^≈?\s*\d+ min à pied$/.test(p.trip)) ? `<div class="hint">Depuis 103 St : ${bullets(p.trip)}</div>` : ""), p.isEdited ? "fact--edited" : "")}
         ${fact2("On y vient pour", esc((p.services || []).join(" \xB7 ")))}
         ${fact2("Horaires", bullets(p.hours) + openLine(p))}
         ${fact2("Par temps de pluie", esc(SHELTER[p.shelter] || ""))}
@@ -12238,6 +12369,8 @@
         ${fact2("Le soir dans le quartier", esc(placeZoneWarning(p)), "fact--audit")}
       </div>
 
+      ${aroundBlock(p)}
+
       <div class="btn-row">
         <button class="btn btn--ghost btn--small" data-act="edit">${p.isMine ? "Modifier l'adresse" : "Corriger une info"}</button>
         ${p.isEdited ? `<button class="btn btn--ghost btn--small" data-act="reset">Revenir aux infos d'origine</button>` : ""}
@@ -12248,6 +12381,18 @@
     bindDetail(p, mine, onChange2);
     if (!sheet4().open) sheet4().showModal();
     if (p.pins?.length) miniMap(document.getElementById("minimap"), p);
+  }
+  function aroundBlock(p) {
+    const list2 = around(p);
+    if (!list2.length) return "";
+    return `<section class="around" aria-labelledby="around-title">
+    <h3 id="around-title" class="strip__title">\xC0 faire autour \xB7 moins de 10 min \xE0 pied</h3>
+    <div class="around__list">${list2.map(({ q, m }) => `<button class="pick" data-near="${esc(q.id)}">
+      <span class="kicker">${esc(q.cuisine || q.placeType || q.category)} \xB7 ${m <= 1 ? "juste \xE0 c\xF4t\xE9" : `${m} min \xE0 pied`}</span>
+      <span class="pick__name">${esc(q.name)}</span>
+      ${q.hours ? `<span class="hint">${esc(q.hours.length > 90 ? q.hours.slice(0, 88) + "\u2026" : q.hours)}</span>` : ""}
+    </button>`).join("")}</div>
+  </section>`;
   }
   function placeZoneWarning(p) {
     for (const x of p.pins || []) {
@@ -12272,6 +12417,10 @@
         return;
       }
       if (t.hasAttribute("data-close")) return root.close();
+      if (t.dataset.near) {
+        root.querySelector(".sheet__inner")?.scrollTo(0, 0);
+        return openDetail(t.dataset.near, onChange2);
+      }
       if (t.dataset.star) {
         const n = Number(t.dataset.star);
         mine.rating = mine.rating === n ? 0 : n;
@@ -12848,7 +12997,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
             <li>la date du jour ;</li>
             <li>le Boost du jour ;</li>
             <li>les cartes d'anglais du jour (Word on the Street) : touchez la carte pour la retourner ;</li>
-            <li>\xAB Envie de quoi ? \xBB \u203A \xAB Quel jour, quelle heure ? \xBB : choisissez le jour (par exemple dimanche), le moment (matin, midi, apr\xE8s-midi, soir, tard) et l'envie (brunch, balade, mus\xE9e\u2026). La liste montre ce qui est ouvert \xE0 ce moment-l\xE0, heure de New York : \xAB ouvert \xBB = horaires relev\xE9s sur Google Maps ; \xAB sans doute ouvert \xBB = horaires lus sur la fiche ou habitudes du lieu, \xE0 v\xE9rifier ; les lieux sans horaires pr\xE9cis sont rang\xE9s \xE0 part, en bas ;</li>
+            <li>\xAB Envie de quoi ? \xBB \u203A \xAB Quel jour, quelle heure ? \xBB : choisissez le jour (par exemple dimanche), le moment (matin, midi, apr\xE8s-midi, soir, tard) et l'envie (brunch, balade, mus\xE9e\u2026). La liste montre ce qui est ouvert \xE0 ce moment-l\xE0, heure de New York : \xAB ouvert \xBB = horaires relev\xE9s sur Google Maps ; \xAB sans doute ouvert \xBB = horaires lus sur la fiche ou habitudes du lieu, \xE0 v\xE9rifier ; les lieux sans horaires pr\xE9cis sont rang\xE9s \xE0 part, en bas. On peut cocher plusieurs envies (brunch + balade). \xAB Affiner \xBB ajoute le quartier, le prix, \xAB Sans r\xE9servation \xBB, \xAB Je peux y manger \xBB, dedans ou dehors, seule ou avec des amies, et le temps de trajet depuis 103 St ;</li>
             <li>puis \xAB Cette semaine \xBB : trois id\xE9es (un cours, une sortie, un resto o\xF9 l'on peut manger sans gluten). \xAB \u{1F4C5} Je le cale \xBB fait choisir un jour et une heure, puis cr\xE9e le rendez-vous pour l'agenda du t\xE9l\xE9phone. \xAB Trois autres id\xE9es \xBB en propose d'autres ;</li>
             <li>\xAB Bient\xF4t \xE0 New York \xBB et les id\xE9es de saison ;</li>
             <li>\xAB Mes rubriques \xBB : une ligne par rubrique, rang\xE9es par famille. Les pastilles de couleur m\xE8nent directement \xE0 une famille.</li>
@@ -12874,6 +13023,8 @@ Ce qui n'y figure pas sera perdu.`)) return;
     <details class="help__block">
       <summary>Fiches : ouvrir, fermer, corriger</summary>
       <ul>
+        <li><strong>Temps de trajet</strong> : celui \xE9crit sur la fiche quand il existe ; sinon une estimation (m\xE9tro + marche depuis 103 St), marqu\xE9e \xAB estimation \xBB. L'appli ne peut pas interroger Google Maps : \xAB Itin\xE9raire exact (Google Maps) \xBB ouvre l'itin\xE9raire en transports depuis l'endroit o\xF9 vous \xEAtes.</li>
+        <li><strong>\xC0 faire autour</strong>, en bas de chaque fiche : les autres adresses du guide \xE0 moins de 10 min \xE0 pied, vari\xE9es (un caf\xE9, un mus\xE9e, une balade\u2026). Touchez-en une pour l'ouvrir.</li>
         <li>Touchez un lieu pour ouvrir sa fiche.</li>
         <li>Pour la fermer : la croix \u2715 en haut \xE0 droite (toujours visible), le bouton \xAB Fermer \xBB tout en bas, ou un toucher sur le fond gris.</li>
         <li>\xAB J'y suis all\xE9e \xBB ajoute la date et un petit mot dans Mes souvenirs.</li>
@@ -13602,10 +13753,10 @@ Ce qui n'y figure pas sera perdu.`)) return;
       <ul class="visit-season">${s.items.map((it) => `<li><span>${esc(it.text)}</span>${picks(it)}</li>`).join("")}</ul>
     </section>`).join("");
   }
-  function renderVisite(kind) {
+  function renderVisite(kind2) {
     const v = ref.visite;
     if (!v) return `<p class="empty">Contenu indisponible : recharger la page.</p>`;
-    return { programme, quartiers, archi, saisons }[kind]?.(v) || "";
+    return { programme, quartiers, archi, saisons }[kind2]?.(v) || "";
   }
 
   // js/app.js

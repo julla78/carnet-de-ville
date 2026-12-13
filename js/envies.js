@@ -262,7 +262,7 @@ function quand(fresh = true) {
       // Une envie choisie : on fait glisser la liste sous les yeux.
       if (e.target.closest("[data-q-what]") || e.target.closest("[data-q-day]") || e.target.closest("[data-q-mom]")) {
         const r = sheet().querySelector(".quand__results h3, .quand__results .empty");
-        if (r && e.target.closest("[data-q-what]")) r.scrollIntoView({ behavior: "smooth", block: "start" });
+        if (r && e.target.closest("[data-q-what]") && sheet().querySelectorAll('[data-q-what][aria-pressed="true"]').length === 1) r.scrollIntoView({ behavior: "smooth", block: "start" });
       }
       return;
     }
