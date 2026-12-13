@@ -60,7 +60,7 @@ export async function hydrateThumbs(root) {
   }
 }
 
-export function renderCards(list) {
+export function renderCards(list, note = null) {
   if (!list.length) return `<p class="empty">Aucune adresse ne correspond. Élargissez un filtre, New York fera le reste.</p>`;
   return `<ul class="cards">${list.map((p) => {
     const mine = peek(p.id);
@@ -72,9 +72,9 @@ export function renderCards(list) {
           <span class="kicker">${kickerOf(p)}</span>
           <h3 class="card__title">${esc(p.name)}</h3>
           ${cuisineLine(p)}
-          <span class="card__meta">${esc(p.zone)}${walk(p)} ${stars(mine?.rating)}</span>
+          <span class="card__meta">${esc(p.zone)}${walk(p) || (travel(p) ? ` · ${esc(travelLabel(travel(p)))}` : "")} ${stars(mine?.rating)}</span>
           ${p.desc || p.about ? `<p class="card__about">${esc(p.desc || p.about)}</p>` : ""}
-          <span class="badges">${badges(p, mine)}</span>
+          <span class="badges">${note ? note(p) : ""}${badges(p, mine)}</span>
         </span>
       </button>
     </li>`;

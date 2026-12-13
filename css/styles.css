@@ -787,3 +787,5 @@ html:has(dialog[open]){overflow:hidden}
 .around{margin:16px 0 8px}
 .around__list{display:grid;gap:8px}
 .around .pick .hint{display:block;font-size:.8rem;margin-top:2px}
+.when{margin:12px 0 6px;display:grid;gap:6px}
+.when__unsure{font-size:.92rem}
