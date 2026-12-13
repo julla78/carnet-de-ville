@@ -63,7 +63,7 @@ function drawCrowds(map, lang) {
   pane.style.zIndex = 390; // sous les zones à éviter (overlayPane, 400) et les pins
   for (const c of CROWDS) {
     L.polygon(c.ring, { ...CROWD_STYLE, pane }).addTo(map).bindPopup(
-      `<strong class="crowd-tip">${tr(lang, "Très fréquenté, sans danger", "Very busy, not dangerous")}</strong><br><strong>${tr(lang, esc(c.name), esc(c.nameEn))}</strong><br><span class="hint">${tr(lang, esc(c.when), esc(c.whenEn))}</span>`,
+      `<strong class="crowd-tip">${tr(lang, "Zone très fréquentée, sans danger", "Very busy area, not dangerous")}</strong><br><strong>${tr(lang, esc(c.name), esc(c.nameEn))}</strong><br><span class="hint">${tr(lang, esc(c.when), esc(c.whenEn))}</span>`,
     );
   }
 }
@@ -101,20 +101,46 @@ export function drawZones(map, lang = "fr") {
   map.whenReady(sync);
 }
 
-/** Légende en bas à gauche de chaque carte, ouverte d'office (on peut la replier). */
-export function addLegend(map, { open = true, lang = "fr" } = {}) {
-  const ctl = L.control({ position: "bottomleft" });
+/** Légende SOUS la carte (hors de la carte, pour ne rien cacher), toujours visible. */
+export function addLegend(map, { lang = "fr" } = {}) {
+  const el = map.getContainer();
+  const prev = el.nextElementSibling;
+  if (prev && prev.classList.contains("map-legend")) prev.remove(); // carte redessinée
+  const box = document.createElement("div");
+  box.className = "map-legend";
+  box.innerHTML = `<span class="map-legend__item"><span class="map-legend__danger" aria-hidden="true"><b>!</b></span><span>${tr(lang, "<strong>À éviter</strong> le soir et la nuit", "<strong>Avoid</strong> in the evening and at night")}</span></span>
+    <span class="map-legend__item"><span class="map-legend__crowd" aria-hidden="true">${CROWD_SVG}</span><span>${tr(lang, "<strong>Zone très fréquentée</strong>, sans danger", "<strong>Very busy</strong>, safe")}</span></span>`;
+  el.insertAdjacentElement("afterend", box);
+  map.on("unload", () => box.remove());
+  addFullscreen(map, box, lang);
+}
+
+/** Bouton « Agrandir » en haut à droite : la carte passe en plein écran
+    (légende collée en bas), « Réduire » ou la touche Échap la remet en place. */
+function addFullscreen(map, legend, lang) {
+  const el = map.getContainer();
+  const ctl = L.control({ position: "topright" });
   ctl.onAdd = () => {
-    const box = L.DomUtil.create("details", "map-legend");
-    if (open) box.open = true;
-    box.innerHTML = `<summary>${tr(lang, "Légende", "Key")}</summary>
-      <ul>
-        <li><span class="map-legend__danger" aria-hidden="true"><b>!</b></span><span>${tr(lang, "<strong>À éviter</strong> le soir", "<strong>Avoid</strong> at night")}</span></li>
-        <li><span class="map-legend__crowd" aria-hidden="true">${CROWD_SVG}</span><span>${tr(lang, "<strong>Foule</strong>, sans danger", "<strong>Crowds</strong>, safe")}</span></li>
-      </ul>`;
-    L.DomEvent.disableClickPropagation(box);
-    L.DomEvent.disableScrollPropagation(box);
-    return box;
+    const btn = L.DomUtil.create("button", "map-full-btn");
+    btn.type = "button";
+    const label = (full) => {
+      btn.innerHTML = full ? `✕ ${tr(lang, "Réduire", "Close")}` : `⤢ ${tr(lang, "Agrandir", "Full screen")}`;
+      btn.setAttribute("aria-label", full ? "Réduire la carte" : "Agrandir la carte en plein écran");
+    };
+    label(false);
+    const set = (full) => {
+      el.classList.toggle("map-full", full);
+      legend.classList.toggle("map-legend--full", full);
+      document.documentElement.classList.toggle("has-map-full", full);
+      label(full);
+      setTimeout(() => map.invalidateSize(), 60);
+    };
+    const onKey = (e) => { if (e.key === "Escape" && el.classList.contains("map-full")) { e.preventDefault(); set(false); } };
+    document.addEventListener("keydown", onKey);
+    map.on("unload", () => { document.removeEventListener("keydown", onKey); document.documentElement.classList.remove("has-map-full"); });
+    L.DomEvent.on(btn, "click", (e) => { L.DomEvent.stop(e); set(!el.classList.contains("map-full")); });
+    L.DomEvent.disableClickPropagation(btn);
+    return btn;
   };
   ctl.addTo(map);
 }

@@ -243,7 +243,7 @@ function groupsHtml(f, gs, places) {
 }
 
 /** Barre au-dessus des fiches : Type (Chercher) avec les nombres, puis Liste / Carte / Carte des favoris. */
-export function renderResultsBar(f, counts) {
+export function renderResultsBar(f, counts, mapOnly = false) {
   const seg = (attrs, label, on) => `<button class="seg__btn" ${attrs} aria-pressed="${on}">${label}</button>`;
   return `
     ${counts ? `<div class="seg seg--full seg--type" role="group" aria-label="Type">
@@ -253,8 +253,8 @@ export function renderResultsBar(f, counts) {
       ${seg(`data-filter="kind" data-value="events"`, `Événements <b>${counts.events}</b>`, f.kind === "events")}
     </div>` : ""}
     <div class="seg seg--full" role="group" aria-label="Affichage">
-      ${seg(`data-action="view-list"`, "Liste", f.view === "list")}
-      ${seg(`data-action="view-map"`, "Carte", f.view === "map" && !f.fav)}
+      ${mapOnly ? "" : seg(`data-action="view-list"`, "Liste", f.view === "list")}
+      ${seg(`data-action="view-map"`, mapOnly ? "Toutes les adresses" : "Carte", f.view === "map" && !f.fav)}
       ${seg(`data-action="fav-map"`, "♥ Favoris", f.view === "map" && f.fav)}
     </div>`;
 }

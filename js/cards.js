@@ -6,11 +6,12 @@ import { GF, SHELTER, findPlace } from "./data.js";
 import { isOpenNow, nyClock } from "./hours.js";
 import { carnet, peek, entry, save, photos, isSafeImage, isFav, toggleFav } from "./store.js";
 import { addPhoto, removePhoto } from "./photos.js";
-import { esc, bullets, safeUrl, mapsUrl, copyText, shareText, toast } from "./util.js";
+import { esc, bullets, safeUrl, mapsUrl, shareText, toast } from "./util.js";
 import { openForm } from "./form.js";
 import { flagSvg, flagStyle, country, shownCode, COUNTRIES } from "./flags.js";
 import { miniMap } from "./map.js";
 import { travel, travelLabel, directionsUrl, around } from "./trajet.js";
+import { openPlan } from "./plan.js";
 import { zoneAt, zoneWarning } from "./zones.js";
 import { isFriendPick, toggleFriendPick } from "./envies.js";
 
@@ -126,10 +127,8 @@ export async function openDetail(id, onChange) {
       ${p.pins?.length ? `<div class="minimap" id="minimap" role="img" aria-label="Carte : emplacement de ${esc(p.name)}"></div>` : ""}
 
       <div class="btn-row">
-        <a class="btn btn--primary btn--small" href="${esc(mapsUrl(p.mapsQuery || p.address || p.name))}" target="_blank" rel="noopener noreferrer">Ouvrir dans Google Maps</a>
-        <a class="btn btn--ghost btn--small" href="${esc(mapsUrl(p.mapsQuery || p.address || p.name))}" target="_blank" rel="noopener noreferrer">Voir les photos</a>
-        ${p.pins?.length || p.address ? `<a class="btn btn--ghost btn--small" href="${esc(directionsUrl(p))}" target="_blank" rel="noopener noreferrer">Itinéraire exact (Google Maps)</a>` : ""}
-        <button class="btn btn--ghost btn--small" data-act="copy">Copier l'adresse</button>
+        <button class="btn btn--accent btn--small" data-act="plan">📅 Je le cale</button>
+        <a class="btn btn--primary btn--small" href="${esc(p.pins?.length || p.address ? directionsUrl(p) : mapsUrl(p.mapsQuery || p.name))}" target="_blank" rel="noopener noreferrer">Itinéraire (Google Maps)</a>
         <button class="btn btn--ghost btn--small" data-act="share">Partager</button>
         <button class="btn btn--ghost btn--small" data-act="friend" aria-pressed="${isFriendPick(p.id) ? "true" : "false"}">${isFriendPick(p.id) ? "★ Dans la sélection amis" : "☆ Pour les amis de passage"}</button>
       </div>
@@ -170,7 +169,7 @@ export async function openDetail(id, onChange) {
         ${fact("Horaires", bullets(p.hours) + openLine(p))}
         ${fact("Par temps de pluie", esc(SHELTER[p.shelter] || ""))}
         ${fact("Réserver", bullets(p.booking))}
-        ${fact("Éviter la foule", bullets(p.crowd || ""))}
+        ${fact("Quand c'est très fréquenté", bullets(p.crowd || ""))}
         ${fact("Budget", [esc(p.price), p.priceNote ? bullets(p.priceNote) : ""].filter(Boolean).join(p.priceNote?.includes(";") ? "" : " · "))}
         ${fact("Sans gluten", gfText)}
         ${fact("Occasions", esc((p.tags || []).join(" · ")))}
@@ -259,7 +258,7 @@ function bindDetail(p, mine, onChange) {
       case "friend":
         toggleFriendPick(p.id); toast(isFriendPick(p.id) ? "Ajouté à la sélection amis" : "Retiré de la sélection amis");
         return openDetail(p.id, onChange);
-      case "copy": return copyText(p.address || p.name, "Adresse copiée");
+      case "plan": return openPlan({ id: p.id, name: p.name, address: p.address, hours: p.hours, details: [p.hours, p.booking].filter(Boolean).join(" · ") }, { back: () => openDetail(p.id, onChange) });
       case "share": return shareText({ title: p.name, text: [p.address, p.desc || p.about].filter(Boolean).join("\n"), url: safeUrl(p.url) || mapsUrl(p.mapsQuery || p.name) });
       case "edit": root.close(); return openForm(p, onChange);
       case "reset":

@@ -27,7 +27,7 @@ const HELP = `
             <li>le Boost du jour ;</li>
             <li>les cartes d'anglais du jour (Word on the Street) : touchez la carte pour la retourner ;</li>
             <li>« Envie de quoi ? » › « Quel jour, quelle heure ? » ouvre Chercher avec aujourd'hui et le moment présent déjà choisis, juste en dessous, on choisit son envie dans « Quoi ? » ;</li>
-            <li>puis « Cette semaine » : trois idées (un cours, une sortie, un resto où l'on peut manger sans gluten). « 📅 Je le cale » fait choisir un jour et une heure, puis crée le rendez-vous pour l'agenda du téléphone. « Trois autres idées » en propose d'autres ;</li>
+            <li>puis « Cette semaine » : trois idées (un cours, une sortie, un resto où l'on peut manger sans gluten). « 📅 Je le cale » fait choisir un jour, puis l'heure de début et de fin dans deux menus déroulants (« Autre… » pour une heure précise), et crée le rendez-vous pour l'agenda du téléphone. « Trois autres idées » en propose d'autres ;</li>
             <li>« Bientôt à New York » et les idées de saison ;</li>
             <li>« Mes rubriques » : une ligne par rubrique, rangées par famille. Les pastilles de couleur mènent directement à une famille.</li>
           </ul>
@@ -42,6 +42,7 @@ const HELP = `
             <li><strong>Plus de filtres</strong> (replié) : prix, trajet depuis 103 St, cuisine, type de lieu, pays, saison…</li>
           </ul>
           Les rangées de boutons défilent de gauche à droite. Toucher à nouveau un bouton allumé le retire. Dès qu'un choix est fait, une barre reste collée en haut : « N résultats ↓ » descend jusqu'aux fiches, <strong>« Tout effacer »</strong> remet tout à zéro.</li>
+        <li><strong>Carte</strong> (menu du bas) : toutes les adresses sur une seule carte, centrée sur le quartier. Les <strong>cœurs</strong> sont vos favoris, « ♥ Favoris » n'affiche qu'eux. Les filtres sont ceux de Chercher (Quand ? Quoi ? Où ?…). « ◎ Me situer » montre où vous êtes, « ⤢ Agrandir » passe en plein écran.</li>
         <li><strong>Résultats de Chercher</strong> : les balades du guide (bord vert) et les événements de l'agenda (bord rose, avec la date) sont des fiches comme les autres, triées avec les adresses et soumises aux mêmes filtres. Le sélecteur « Tout · Adresses · Balades · Événements » au-dessus des fiches choisit le type, avec le nombre de chaque.</li>
         <li><strong>Dans une rubrique</strong>, la même page existe, avec « Où ? », « Pratique » et « Plus de filtres » (et « Quand ? » quand la rubrique s'y prête).</li>
         <li><strong>« Je peux y manger »</strong> (dans Chercher, Manger & boire et Près de chez moi) : n'affiche que les lieux 100 % sans gluten ou avec des options sans gluten sûres. Éteint, il laisse tout voir, y compris les bonnes tables pour les amis.</li>
@@ -62,7 +63,7 @@ const HELP = `
     <details class="help__block">
       <summary>Fiches : ouvrir, fermer, corriger</summary>
       <ul>
-        <li><strong>Temps de trajet</strong> : celui écrit sur la fiche quand il existe ; sinon une estimation (métro + marche depuis 103 St), marquée « estimation ». L'appli ne peut pas interroger Google Maps : « Itinéraire exact (Google Maps) » ouvre l'itinéraire en transports depuis l'endroit où vous êtes.</li>
+        <li><strong>Temps de trajet</strong> : celui écrit sur la fiche quand il existe ; sinon une estimation (métro + marche depuis 103 St), marquée « estimation ». L'appli ne peut pas interroger Google Maps : « Itinéraire (Google Maps) » ouvre l'itinéraire en transports depuis l'endroit où vous êtes (les photos du lieu sont aussi sur Google Maps).</li>
         <li><strong>À faire autour</strong>, en bas de chaque fiche : les autres adresses du guide à moins de 10 min à pied, variées (un café, un musée, une balade…). Touchez-en une pour l'ouvrir.</li>
         <li>Touchez un lieu pour ouvrir sa fiche.</li>
         <li>Pour la fermer : la croix ✕ en haut à droite (toujours visible), le bouton « Fermer » tout en bas, ou un toucher sur le fond gris.</li>
@@ -82,6 +83,15 @@ const HELP = `
         <li>Sur toutes les cartes, un favori est un cœur au lieu d'un pin.</li>
       </ul>
     </details>
+    <details class="help__block">
+      <summary>Mettre une sortie dans son agenda</summary>
+      <ul>
+        <li>Sur chaque fiche, chaque balade et chaque événement de l'agenda, touchez « 📅 Je le cale ».</li>
+        <li>Choisissez le jour : les 7 prochains jours, ou « Autre date » pour n'importe quel jour (pour un événement, ses dates sont proposées).</li>
+        <li>Choisissez l'heure de début (« De ») et l'heure de fin (« À ») dans les deux menus déroulants, par demi-heure. « Autre… » permet une heure précise, par exemple 18h45. Quand on change le début, la fin suit en gardant la même durée.</li>
+        <li>Touchez « 📅 Ajouter à mon agenda » : le fichier s'ouvre dans l'agenda du téléphone, il suffit de l'ajouter. Rien n'est envoyé.</li>
+      </ul>
+    </details>
 
     <details class="help__block">
       <summary>Lire les cartes : zones à éviter et lieux fréquentés</summary>
@@ -95,14 +105,15 @@ const HELP = `
         <g transform="translate(228 58)"><path d="M0 0 a11 11 0 0 1 11 11 c0 8 -11 22 -11 22 s-11 -14 -11 -22 a11 11 0 0 1 11 -11z" fill="#B3135F" stroke="#1B1B1B" stroke-width="2"/>
           <circle cx="12" cy="-2" r="9" fill="#F5C518" stroke="#1B1B1B" stroke-width="2"/><circle cx="9.5" cy="-5" r="2" fill="#1B1B1B"/><circle cx="14.5" cy="-4.5" r="1.7" fill="#1B1B1B"/><path d="M5.5 2.5c0-2.6 1.8-4.2 4-4.2s4 1.6 4 4.2zM13.5 2.5c0-1.6-.4-2.8-1.2-3.6.4-.3.9-.5 1.6-.5 1.8 0 3.1 1.6 3.1 4.1z" fill="#1B1B1B"/></g>
         <text x="70" y="116" text-anchor="middle" font-size="10" font-weight="700" fill="#B42318">À éviter le soir</text>
-        <text x="218" y="116" text-anchor="middle" font-size="10" font-weight="700" fill="#7A5500">Très fréquenté, sans danger</text>
+        <text x="218" y="116" text-anchor="middle" font-size="10" font-weight="700" fill="#7A5500">Zone très fréquentée</text>
       </svg>
       <ul>
         <li><strong>Hachures rouges avec un triangle « ! »</strong> : zone à éviter le soir et la nuit (fusillades relevées par la police de New York). La zone suit les rues et les blocs vraiment touchés, ce n'est plus un simple rond. De jour, on peut y passer normalement. Touchez la zone pour savoir pourquoi.</li>
         <li><strong>Jaune uni, bord en pointillé</strong> : rue ou place très fréquentée (Times Square, pont de Brooklyn, High Line…), sans aucun danger. Touchez-la pour savoir quand il y a le plus de monde.</li>
-        <li><strong>Badge jaune sur un pin</strong> : lieu très fréquenté. La fiche indique les heures creuses (« Éviter la foule »).</li>
-        <li>Les deux ne se ressemblent jamais : le rouge hachuré est réservé au danger, le jaune à la foule.</li>
-        <li>Chaque carte affiche sa <strong>légende</strong> en bas à gauche, ouverte d'office. Touchez « Légende » pour la replier si elle cache un lieu.</li>
+        <li><strong>Badge jaune sur un pin</strong> : lieu très fréquenté. La fiche indique les heures creuses (« Quand c'est très fréquenté »).</li>
+        <li>Les deux ne se ressemblent jamais : le rouge hachuré est réservé au danger, le jaune aux zones très fréquentées.</li>
+        <li>La <strong>légende</strong> est écrite juste sous chaque carte : elle ne cache plus rien.</li>
+        <li><strong>⤢ Agrandir</strong> (en haut à droite de chaque carte) l'ouvre en plein écran, légende en bas. « ✕ Réduire » la remet à sa place.</li>
         <li>Les triangles « ! » apparaissent quand on zoome sur un quartier.</li>
       </ul>
     </details>
