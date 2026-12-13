@@ -18,8 +18,10 @@ const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&
 const tr = (lang, fr, en) => (lang === "both" ? `<span lang="fr">${fr}</span><span lang="en">${en}</span>` : fr);
 const PERIOD_EN = "Jan 2025 to Sept 2026";
 
-// Pictogramme « foule » (deux silhouettes), sur fond jaune : jamais de rouge ni de hachures.
-export const CROWD_SVG = '<svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="7" cy="6" r="3" fill="#1B1B1B"/><circle cx="14" cy="7" r="2.5" fill="#1B1B1B"/><path d="M1.5 17c0-3.6 2.5-6 5.5-6s5.5 2.4 5.5 6z" fill="#1B1B1B"/><path d="M13 17c0-2.2-.6-4-1.8-5.3.6-.4 1.3-.7 2.3-.7 2.6 0 4.5 2.2 4.5 6z" fill="#1B1B1B"/></svg>';
+// Badge « lieu très fréquenté » sur les pins : trois barres montantes (comme
+// une courbe d'affluence), blanches sur violet. Ni jaune (zones), ni rouge
+// (danger), ni silhouette qui ressemblerait à un visage.
+export const CROWD_SVG = '<svg viewBox="0 0 20 20" aria-hidden="true"><rect x="3" y="11" width="3.4" height="6" rx="1" fill="#fff"/><rect x="8.3" y="7" width="3.4" height="10" rx="1" fill="#fff"/><rect x="13.6" y="3" width="3.4" height="14" rx="1" fill="#fff"/></svg>';
 const CROWD = "#F5C518", CROWD_EDGE = "#9A6B00";
 const CROWD_STYLE = { color: CROWD_EDGE, weight: 2, dashArray: "5 4", opacity: 0.95, fillColor: CROWD, fillOpacity: 0.38, interactive: true };
 
@@ -109,7 +111,8 @@ export function addLegend(map, { lang = "fr" } = {}) {
   const box = document.createElement("div");
   box.className = "map-legend";
   box.innerHTML = `<span class="map-legend__item"><span class="map-legend__danger" aria-hidden="true"><b>!</b></span><span>${tr(lang, "<strong>À éviter</strong> le soir et la nuit", "<strong>Avoid</strong> in the evening and at night")}</span></span>
-    <span class="map-legend__item"><span class="map-legend__crowd" aria-hidden="true">${CROWD_SVG}</span><span>${tr(lang, "<strong>Zone très fréquentée</strong>, sans danger", "<strong>Very busy</strong>, safe")}</span></span>`;
+    <span class="map-legend__item"><span class="map-legend__crowd" aria-hidden="true"></span><span>${tr(lang, "<strong>Zone très fréquentée</strong>, sans danger", "<strong>Very busy</strong>, safe")}</span></span>
+    ${lang === "fr" ? `<span class="map-legend__item"><span class="map-legend__badge" aria-hidden="true">${CROWD_SVG}</span><span><strong>Lieu très fréquenté</strong> (badge sur le pin)</span></span>` : ""}`;
   el.insertAdjacentElement("afterend", box);
   map.on("unload", () => box.remove());
   addFullscreen(map, box, lang);
