@@ -2,6 +2,7 @@
    Onglet « Mon Carnet » : bilan, adresses ajoutées, citations,
    sauvegarde / restauration JSON et espace local utilisé.
    ========================================================================== */
+import { hoodLabel } from "./hoods.js";
 import { ref, findPlace, allPlaces } from "./data.js";
 import { carnet, save, replaceAll, photos, localStorageBytes, askPersistence, sanitizePhoto, lastBackup, markBackup } from "./store.js";
 import { renderCards, frenchDate } from "./cards.js";
@@ -24,7 +25,7 @@ export function renderCarnet() {
 
     <section class="panel stats" aria-label="Bilan">
       <div><div class="stat__n">${done}</div><div class="stat__l">déjà faits sur ${total}</div></div>
-      <div><div class="stat__n">${five}</div><div class="stat__l">coups de cœur ★★★★★</div></div>
+      <div><div class="stat__n">${five}</div><div class="stat__l">notés ★★★★★</div></div>
       <div><div class="stat__n">${carnet.custom.length}</div><div class="stat__l">adresses ajoutées</div></div>
     </section>
 
@@ -65,7 +66,7 @@ function renderSouvenirs() {
   const all = [];
   for (const [id, e] of Object.entries(carnet.places)) {
     const p = (e.visits || []).length ? findPlace(id) : null;
-    if (p) for (const v of e.visits) all.push({ ...v, id, name: p.name, zone: p.zone });
+    if (p) for (const v of e.visits) all.push({ ...v, id, name: p.name, zone: hoodLabel(p) });
   }
   all.sort((a, b) => b.date.localeCompare(a.date));
   const months = new Map();

@@ -11,6 +11,7 @@
      choisir un jour et une heure, puis l'ajouter à son agenda (.ics).
    Aucun compteur à remplir, aucune série de jours, aucun rappel.
    ========================================================================== */
+import { hoodLabel } from "./hoods.js";
 import { allPlaces, ZONES, ref } from "./data.js";
 import { carnet, peek, save } from "./store.js";
 import { esc, mapsUrl, shareText, copyText, toast } from "./util.js";
@@ -106,7 +107,7 @@ function renderWeek() {
         <button class="pick" data-open="${esc(p.id)}">
           <span class="kicker">${esc(k)} · ${esc(p.cuisine || p.placeType || p.category)}</span>
           <span class="pick__name">${esc(p.name)}</span>
-          <span class="pick__meta">${esc([p.zone, p.walk103 != null ? `≈ ${p.walk103} min de 103 St` : ""].filter(Boolean).join(" · "))}</span>
+          <span class="pick__meta">${esc([hoodLabel(p), p.walk103 != null ? `≈ ${p.walk103} min de 103 St` : ""].filter(Boolean).join(" · "))}</span>
         </button>
         <button class="btn btn--ghost btn--small week__plan" data-plan="${esc(p.id)}">📅 Je le cale</button>
       </div>`).join("")}</div>
@@ -161,7 +162,7 @@ function miniCard(p) {
   return `<button class="pick" data-open="${esc(p.id)}">
     <span class="kicker">${esc(p.placeType || p.category)}${fresh ? " · jamais testé" : ""}</span>
     <span class="pick__name">${esc(p.name)}</span>
-    <span class="pick__meta">${p.country ? flagSvg(p.country, "flag flag--chip") : ""}${esc([p.cuisine, p.zone, p.walk103 != null ? `≈ ${p.walk103} min de 103 St` : ""].filter(Boolean).join(" · "))}</span>
+    <span class="pick__meta">${p.country ? flagSvg(p.country, "flag flag--chip") : ""}${esc([p.cuisine, hoodLabel(p), p.walk103 != null ? `≈ ${p.walk103} min de 103 St` : ""].filter(Boolean).join(" · "))}</span>
   </button>`;
 }
 
