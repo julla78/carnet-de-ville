@@ -658,8 +658,7 @@ html:has(dialog[open]){overflow:hidden}
    Danger = rouge hachuré + triangle « ! » ; foule = aplat jaune en pointillé
    sur la carte et badge jaune sur le pin.
    Ces deux codes ne partagent ni couleur, ni motif, ni forme. */
-.pin { position: relative; }
-.pin__crowd { position: absolute; top: -6px; right: -8px; width: 18px; height: 18px; border-radius: 50%; background: #F5C518; border: 2px solid #1B1B1B; box-shadow: 0 1px 3px rgba(0,0,0,.35); display: grid; place-items: center; }
+.pin__crowd { position: absolute; top: -6px; right: -8px; width: 18px; height: 18px; border-radius: 50%; background: #6D28D9; border: 2px solid #fff; box-shadow: 0 1px 3px rgba(0,0,0,.35); display: grid; place-items: center; }
 .pin__crowd svg, .map-legend__crowd svg { width: 12px; height: 12px; display: block; }
 .zone-warn { background: none; border: 0; }
 .zone-warn span, .map-legend__danger b { display: grid; place-items: end center; width: 22px; height: 20px; background: #B42318; color: #fff; font: 800 12px/1 var(--sans); padding-bottom: 2px; box-sizing: border-box; clip-path: polygon(50% 0, 100% 100%, 0 100%); }
@@ -868,3 +867,5 @@ html.has-map-full, html.has-map-full body { overflow: hidden; }
 .plan-time input[type="time"], .plan-date input[type="date"] { border: 2px solid #F3C6D8; border-radius: 18px; padding: 10px 12px; font: inherit; background: #fff; }
 .plan-time input[type="time"][hidden] { display: none; }
 .section-title--small { font-size: 1.25rem; margin: 22px 0 6px; }
+.map-legend__badge { flex: 0 0 26px; display: grid; place-items: center; }
+.map-legend__badge svg { box-sizing: content-box; width: 11px; height: 11px; padding: 3px; border-radius: 50%; background: #6D28D9; border: 2px solid #fff; box-shadow: 0 1px 3px rgba(0,0,0,.35); display: block; }
