@@ -581,13 +581,22 @@
     composites.set(code, c);
     return c;
   };
+  var NO_FLAG = /* @__PURE__ */ new Set(["US"]);
+  function shownCode(code) {
+    if (typeof code !== "string" || code === "INTL") return code === "INTL" ? code : "";
+    return code.split("+").filter((c) => !NO_FLAG.has(c)).join("+");
+  }
+  function filterCountries(code) {
+    if (code === "INTL") return [["INTL", "International"]];
+    return countryCodes(code).map((c) => [c, COUNTRIES[c].name]);
+  }
   function flagSvg(code, cls = "flag") {
-    const c = country(code);
+    const c = country(shownCode(code));
     if (!c) return "";
     return `<svg class="${cls}" viewBox="0 0 30 20" role="img" aria-label="${esc(c.name)}"><title>${esc(c.name)}</title>${c.svg}<rect width="30" height="20" fill="none" stroke="rgba(31,26,23,.25)"/></svg>`;
   }
   function flagStyle(code) {
-    const c = country(code);
+    const c = country(shownCode(code));
     if (!c) return "";
     const n = c.stripe.length;
     const stops = c.stripe.map((col, i) => `${col} ${(i * 100 / n).toFixed(1)}% ${((i + 1) * 100 / n).toFixed(1)}%`).join(", ");
@@ -632,6 +641,7 @@
     category: { label: "Cat\xE9gorie / Occasion", options: [["all", "Tous"], ...CATEGORIES.map((c) => [c, c])] },
     cuisine: { label: "Type de cuisine", dynamic: "cuisine" },
     placeType: { label: "Type de lieu", dynamic: "placeType" },
+    country: { label: "Pays", dynamic: "country" },
     walk: { label: "\xC0 pied de 103 St", options: [["all", "Peu importe"], ["5", "\u2264 5 min"], ["10", "\u2264 10 min"], ["15", "\u2264 15 min"]] },
     season: { label: "Saison", options: [["all", "Toute l'ann\xE9e"], ...SEASONS.map((s) => [s, s])] },
     status: {
@@ -651,6 +661,15 @@
   function options(g, places) {
     const def = GROUPS[g];
     if (!def.dynamic) return def.options;
+    if (g === "country") {
+      const counts2 = /* @__PURE__ */ new Map(), names = /* @__PURE__ */ new Map();
+      for (const p of places) for (const [c, n] of filterCountries(p.country)) {
+        counts2.set(c, (counts2.get(c) || 0) + 1);
+        names.set(c, n);
+      }
+      const sorted2 = [...counts2].sort((a, b) => b[1] - a[1] || names.get(a[0]).localeCompare(names.get(b[0]), "fr"));
+      return [["all", "Tous"], ...sorted2.map(([c]) => [c, names.get(c), c === "INTL" ? null : c])];
+    }
     const counts = /* @__PURE__ */ new Map();
     for (const p of places) if (p[def.dynamic]) counts.set(p[def.dynamic], (counts.get(p[def.dynamic]) || 0) + 1);
     const flagOf = new Map(ref.places.filter((p) => p.country && p.cuisine).map((p) => [p.cuisine, p.country]));
@@ -658,7 +677,7 @@
     return [["all", "Tous"], ...sorted.map(([v]) => [v, v, def.dynamic === "cuisine" ? flagOf.get(v) : null])];
   }
   function initialFilters() {
-    return { q: "", service: "all", gf: "all", zone: "all", category: "all", cuisine: "all", placeType: "all", walk: "all", season: "all", status: "all", rain: false, openNow: false, free: false, canEat: false, open: false, view: "list" };
+    return { q: "", service: "all", gf: "all", zone: "all", category: "all", cuisine: "all", placeType: "all", country: "all", walk: "all", season: "all", status: "all", rain: false, openNow: false, free: false, canEat: false, open: false, view: "list" };
   }
   var norm = (s) => String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
   function applyFilters(places, f) {
@@ -671,6 +690,7 @@
       if (f.category !== "all" && p.category !== f.category) return false;
       if (f.cuisine !== "all" && p.cuisine !== f.cuisine) return false;
       if (f.placeType !== "all" && p.placeType !== f.placeType) return false;
+      if (f.country && f.country !== "all" && !filterCountries(p.country).some(([c]) => c === f.country)) return false;
       if (f.walk !== "all" && !(p.walk103 != null && p.walk103 <= Number(f.walk))) return false;
       if (f.season !== "all" && p.seasons?.length && !p.seasons.includes(f.season)) return false;
       if (f.rain && p.shelter !== "abri") return false;
@@ -10569,7 +10589,7 @@
   ];
   var HOME = [40.7906, -73.9475];
   function pinIcon(p) {
-    const c = country(p.country);
+    const c = country(shownCode(p.country));
     const fill = c ? c.stripe.find((x) => x.toUpperCase() !== "#FFFFFF") : "#B3135F";
     const crowd = p.crowd ? `<span class="pin__crowd" title="Lieu tr\xE8s fr\xE9quent\xE9">${CROWD_SVG}</span>` : "";
     return divIcon({
@@ -11307,7 +11327,7 @@
       ${here.length ? `<span class="stamp__places">${here.slice(0, 3).map((p) => esc(p.name.split(" (")[0])).join(" \xB7 ")}</span>` : ""}
     </div>`;
     }).join("");
-    const codesOf = (p) => p.country === "INTL" ? [] : countryCodes(p.country);
+    const codesOf = (p) => p.country === "INTL" ? [] : countryCodes(p.country).filter((c) => c !== "US");
     const countries = [...new Set(ref.places.flatMap(codesOf))];
     const flags = countries.map((c) => {
       const got = doneList.some((p) => codesOf(p).includes(c));
@@ -11361,8 +11381,10 @@
   }
   function cuisineLine(p, full = false) {
     if (!p.cuisine && !p.country) return "";
-    const c = full ? country(p.country) : null;
-    const names = c && (!p.cuisine || !Object.hasOwn(COUNTRIES, p.country)) ? `<span class="cuisine__pays">${esc(c.name)}</span>` : "";
+    const shown2 = shownCode(p.country);
+    const c = full ? country(shown2) : null;
+    if (!p.cuisine && !c) return "";
+    const names = c && (!p.cuisine || !Object.hasOwn(COUNTRIES, shown2)) ? `<span class="cuisine__pays">${esc(c.name)}</span>` : "";
     return `<span class="cuisine">${flagSvg(p.country)}${p.cuisine ? `<span>${esc(p.cuisine)}</span>` : ""}${names}</span>`;
   }
   var minutes = (p) => Number.isFinite(Number(p.walk103)) && p.walk103 !== null && p.walk103 !== "" ? Math.round(Number(p.walk103)) : null;
@@ -11385,7 +11407,7 @@
       const mine = peek(p.id);
       const thumb = mine?.photos?.[0];
       return `<li>
-      <button class="card ${mine?.done ? "is-done" : ""} ${p.country ? "card--flag" : ""}" data-open="${esc(p.id)}" style="${flagStyle(p.country)}">
+      <button class="card ${mine?.done ? "is-done" : ""} ${shownCode(p.country) ? "card--flag" : ""}" data-open="${esc(p.id)}" style="${flagStyle(p.country)}">
         ${thumb ? `<img class="card__thumb" alt="" data-photo="${esc(thumb)}">` : ""}
         <span class="card__body">
           <span class="kicker">${kickerOf(p)}</span>
@@ -11423,7 +11445,7 @@
     const gfText = p.gf === "na" ? "" : [GF[p.gf] ? esc(GF[p.gf]) : "", p.gfNote ? bullets(p.gfNote) : ""].filter(Boolean).join(p.gfNote && p.gfNote.includes(";") ? "" : " : ");
     const brief = p.gf === "na" && p.gfNote && !/^sans objet/i.test(p.gfNote) ? esc(p.gfNote) : "";
     sheet3().innerHTML = `
-    <div class="sheet__inner ${p.country ? "sheet--flag" : ""}" style="${flagStyle(p.country)}">
+    <div class="sheet__inner ${shownCode(p.country) ? "sheet--flag" : ""}" style="${flagStyle(p.country)}">
       <button class="sheet__close" data-close aria-label="Fermer">\xD7</button>
       <span class="kicker">${kickerOf(p)} \xB7 ${esc(p.zone)}</span>
       <h2 id="sheet-title">${esc(p.name)}</h2>
@@ -12195,7 +12217,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
         <li><strong>Cours & ateliers</strong> : le tag \xAB En s\xE9rie \xBB signale les cours o\xF9 l'on retrouve le m\xEAme groupe chaque semaine.</li>
         <li><strong>Rencontres</strong> : surtout des id\xE9es pour se faire des amies ; les soir\xE9es pour les rencontres amoureuses portent le tag \xAB Rencontres amoureuses \xBB.</li>
         <li><strong>\xC0 conseiller aux amis</strong> (famille \xAB Les incontournables \xBB) : les bons plans qui ne vous concernent pas, gard\xE9s pour les amis.</li>
-        <li><strong>Les drapeaux</strong> : le petit drapeau d'une fiche dit d'o\xF9 vient ce qu'on y trouve (cuisine, musique, th\xE9\xE2tre, langue). Un drapeau en tranches de plusieurs couleurs = plusieurs pays \xE0 la fois ; la fiche donne leurs noms. Sans drapeau = pas d'origine particuli\xE8re.</li>
+        <li><strong>Les drapeaux</strong> : le petit drapeau d'une fiche dit d'o\xF9 vient ce qu'on y trouve (cuisine, musique, th\xE9\xE2tre, langue). Un drapeau en tranches de plusieurs couleurs = plusieurs pays \xE0 la fois ; la fiche donne leurs noms. Les lieux am\xE9ricains n'ont pas de drapeau. Le filtre \xAB Pays \xBB (dans Filtres) retrouve tout, \xC9tats-Unis compris.</li>
         <li><strong>Une envie pr\xE9cise</strong> (sorbet, cheesecake, bubble tea, banh mi\u2026) : tapez-la dans Chercher. Chaque fiche dit si c'est sans gluten ; \xAB Peu d'options GF \xBB = plut\xF4t pour les amis.</li>
         <li><strong>Balades</strong> : d\xE9part en m\xE9tro, \xE9tapes dans l'ordre, une pause sans gluten et un caf\xE9 sur le trajet. Quand c'est le m\xEAme endroit, il n'appara\xEEt qu'une fois.</li>
         <li><strong>Escapades d'un \xE0 trois jours</strong> : le filtre \xAB Type de lieu \xBB trie par dur\xE9e ; chaque fiche donne le trajet depuis 103 St, le budget, quoi r\xE9server et la liste \xAB Au programme \xBB.</li>
@@ -12934,8 +12956,8 @@ Ce qui n'y figure pas sera perdu.`)) return;
   var has = (p, t) => (p.tags || []).includes(t);
   var type = (p, ...list2) => list2.includes(p.placeType);
   var cat = (p, ...list2) => list2.includes(p.category);
-  var FOOD = ["service", "gf", "cuisine", "placeType", "zone", "walk", "season", "status"];
-  var PLACES = ["placeType", "zone", "season", "status"];
+  var FOOD = ["service", "gf", "cuisine", "placeType", "zone", "walk", "season", "country", "status"];
+  var PLACES = ["placeType", "zone", "season", "country", "status"];
   var FAMILIES = [
     { id: "sortir", title: "Sortir", color: "hibiscus" },
     { id: "decouvrir", title: "D\xE9couvrir", color: "jade" },
@@ -12965,7 +12987,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
       fam: "sortir",
       title: "Sortir le soir",
       lede: "Bars musicaux, salsa, jazz, stand-up et sc\xE8nes ouvertes.",
-      groups: ["placeType", "zone", "status"],
+      groups: ["placeType", "zone", "country", "status"],
       match: (p) => cat(p, "Danse & Musique") && !type(p, "Gospel (culte du dimanche)") || type(p, "Bar musical", "Bar \xE0 cocktails", "Bar", "Bar \xE0 vin", "Stand-up & com\xE9die", "Sc\xE8ne ouverte & r\xE9cits")
     },
     {
@@ -12973,7 +12995,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
       fam: "sortir",
       title: "Spectacles",
       lede: "Th\xE9\xE2tre, stand-up, op\xE9ra, com\xE9dies musicales, et les loteries et places \xAB rush \xBB pour payer moins : cocher les loteries le matin, tenter TKTS l'apr\xE8s-midi.",
-      groups: ["placeType", "zone", "status"],
+      groups: ["placeType", "zone", "country", "status"],
       match: (p) => cat(p, "Th\xE9\xE2tre & Spectacles")
     },
     {
@@ -12981,7 +13003,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
       fam: "sortir",
       title: "Cin\xE9ma",
       lede: "Salles de quartier, classiques en 35 mm, festivals et d\xEEner pendant le film.",
-      groups: ["zone", "status"],
+      groups: ["zone", "country", "status"],
       match: (p) => cat(p, "Cin\xE9ma")
     },
     {
@@ -12989,7 +13011,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
       fam: "sortir",
       title: "Sport",
       lede: "Voir un match comme une New-Yorkaise (basket, baseball, avec les bons plans pour payer moins cher) et courir en groupe.",
-      groups: ["placeType", "zone", "season", "status"],
+      groups: ["placeType", "zone", "season", "country", "status"],
       match: (p) => cat(p, "Sport")
     },
     {
@@ -13006,7 +13028,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
       title: "Balades",
       lede: "\xC0 pied, \xE0 v\xE9lo, en ferry ou en train : New York sans voiture.",
       walks: true,
-      groups: ["zone", "placeType", "season", "status"],
+      groups: ["zone", "placeType", "season", "country", "status"],
       match: (p) => cat(p, "Balades & Plages")
     },
     {
@@ -13022,7 +13044,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
       fam: "decouvrir",
       title: "Escapades d'un \xE0 trois jours",
       lede: "Sans voiture, en train ou en bus : la vall\xE9e de l'Hudson pour une journ\xE9e, la mer ou la montagne pour un week-end, Philadelphie, Washington ou Boston en trois jours. Chaque fiche donne le trajet depuis 103 St, le budget, quoi faire et quoi r\xE9server.",
-      groups: ["placeType", "season", "status"],
+      groups: ["placeType", "season", "country", "status"],
       match: (p) => cat(p, "Escapades d'un jour")
     },
     { id: "fetes", fam: "decouvrir", title: "F\xEAtes & rituels", lede: "Les f\xEAtes que vivent les Am\xE9ricains, et comment les New-Yorkais les c\xE9l\xE8brent.", rituals: true },
@@ -13039,7 +13061,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
       fam: "vivre",
       title: "Courses & march\xE9s",
       lede: "Supermarch\xE9s (classiques, pas chers, bio), pharmacies, \xE9piceries du monde et march\xE9s.",
-      groups: ["placeType", "zone", "status"],
+      groups: ["placeType", "zone", "country", "status"],
       match: (p) => cat(p, "Courses & Monde") && !type(p, "Grand magasin", "D\xE9co & maison", "Ustensiles de cuisine") || type(p, "March\xE9 & \xE9picerie", "\xC9picerie fine", "Supermarch\xE9", "March\xE9 fermier", "March\xE9 couvert")
     },
     { id: "anglais", fam: "vivre", title: "Anglais", lede: "Flashcards B2 \xE0 C2 : phrasal verbs, idioms, proverbes et collocations, en situation \xE0 New York.", english: true },
@@ -13048,7 +13070,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
       fam: "vivre",
       title: "Travailler dehors",
       lede: "Caf\xE9s et biblioth\xE8ques o\xF9 poser l'ordinateur : wifi, prises, calme.",
-      groups: ["placeType", "zone", "status"],
+      groups: ["placeType", "zone", "country", "status"],
       match: (p) => cat(p, "Travailler") || has(p, "Travailler")
     },
     {
@@ -13064,7 +13086,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
       fam: "soin",
       title: "Beaut\xE9",
       lede: "Manucure, coiffure, sourcils au fil, \xE9pilation des jambes et des aisselles, et les applis pour payer moins : des adresses fiables et bien not\xE9es.",
-      groups: ["placeType", "zone", "status"],
+      groups: ["placeType", "zone", "country", "status"],
       match: (p) => cat(p, "Beaut\xE9")
     },
     {
@@ -13072,7 +13094,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
       fam: "soin",
       title: "Rencontres",
       lede: "Se faire des amies : \xE9changes de langues, lectures partag\xE9es, chorale, course en groupe, b\xE9n\xE9volat. Et, \xE0 part et clairement signal\xE9es, des soir\xE9es pour les rencontres amoureuses (tag \xAB Rencontres amoureuses \xBB).",
-      groups: ["placeType", "zone", "status"],
+      groups: ["placeType", "zone", "country", "status"],
       match: (p) => cat(p, "Rencontres") || has(p, "Rencontres")
     },
     {
@@ -13098,7 +13120,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
       fam: "visite",
       title: "Monuments & visites",
       lede: "Gratte-ciel, observatoires, ponts, mus\xE9es, cath\xE9drales et universit\xE9s : prix, r\xE9servations et heures creuses.",
-      groups: ["placeType", "zone", "status"],
+      groups: ["placeType", "zone", "country", "status"],
       match: (p) => has(p, "Incontournable") && !cat(p, "Restaurants & Caf\xE9s", "Sport") && !type(p, "Com\xE9die musicale", "March\xE9 fermier", "March\xE9 couvert", "March\xE9 & \xE9picerie", "March\xE9 aux puces", "Billets & loteries", "\xC9picerie fine")
     },
     { id: "quartiers", fam: "visite", title: "Quartiers \xE0 voir", lede: "Tous les quartiers \xE0 montrer en dix jours, d'apr\xE8s Lonely Planet et le Routard, avec les balades et les adresses du guide.", visite: "quartiers" },
@@ -13108,7 +13130,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
       fam: "visite",
       title: "Com\xE9dies musicales",
       lede: "Les grands classiques de Broadway \xE0 l'affiche (d\xE9cembre 2026) : lesquelles r\xE9server longtemps avant, lesquelles tenter au TKTS ou en loterie.",
-      groups: ["status"],
+      groups: ["country", "status"],
       match: (p) => type(p, "Com\xE9die musicale")
     },
     { id: "saisons", fam: "visite", title: "Au fil des saisons", lede: "Ce qu'on fait \xE0 New York selon la saison du s\xE9jour : cin\xE9ma en plein air l'\xE9t\xE9, sapins l'hiver, feuillages l'automne, cerisiers au printemps.", visite: "saisons" },
@@ -13117,7 +13139,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
       fam: "visite",
       title: "\xC0 conseiller aux amis",
       lede: "Les bons plans qui ne te concernent pas (cartes jeunes des th\xE9\xE2tres, avec une limite d'\xE2ge \xE0 35 ou 40) et les tables o\xF9 le sans gluten est impossible : \xE0 garder pour les amis.",
-      groups: ["zone", "status"],
+      groups: ["zone", "country", "status"],
       match: (p) => has(p, "Pour les amis")
     },
     {
@@ -13125,7 +13147,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
       fam: "visite",
       title: "March\xE9s fermiers",
       lede: "Les Greenmarkets de GrowNYC (fruits, l\xE9gumes, fromages des fermes de la r\xE9gion) et les march\xE9s couverts, jour par jour.",
-      groups: ["zone", "season", "status"],
+      groups: ["zone", "season", "country", "status"],
       match: (p) => type(p, "March\xE9 fermier", "March\xE9 couvert") || p.id === "r011"
     }
   ];
@@ -13236,7 +13258,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
   }
 
   // js/app.js
-  var ALL_GROUPS = ["service", "gf", "cuisine", "placeType", "walk", "zone", "category", "season", "status"];
+  var ALL_GROUPS = ["service", "gf", "cuisine", "placeType", "country", "walk", "zone", "category", "season", "status"];
   var SEARCH = { title: "Chercher", lede: "Toutes les adresses, balades et \xE9v\xE9nements, \xE0 combiner avec les filtres.", groups: ALL_GROUPS, match: () => true };
   var TABS = ["accueil", "chercher", "agenda", "yoga", "carnet"];
   var OLD = { explorer: "accueil", theatre: "r-spectacles", balades: "r-balades", local: "r-quartier" };

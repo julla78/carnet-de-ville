@@ -115,15 +115,29 @@ export const country = (code) => {
   return c;
 };
 
+// Pays gardés pour les filtres mais sans drapeau affiché (choix de Julie, 13 déc. 2026).
+const NO_FLAG = new Set(["US"]);
+/** Code à dessiner : « IT+US » devient « IT », « US » seul ne dessine rien. */
+export function shownCode(code) {
+  if (typeof code !== "string" || code === "INTL") return code === "INTL" ? code : "";
+  return code.split("+").filter((c) => !NO_FLAG.has(c)).join("+");
+}
+
+/** Pays pour le filtre « Pays » : [code, nom] ; « INTL » = International. */
+export function filterCountries(code) {
+  if (code === "INTL") return [["INTL", "International"]];
+  return countryCodes(code).map((c) => [c, COUNTRIES[c].name]);
+}
+
 export function flagSvg(code, cls = "flag") {
-  const c = country(code);
+  const c = country(shownCode(code));
   if (!c) return "";
   return `<svg class="${cls}" viewBox="0 0 30 20" role="img" aria-label="${esc(c.name)}"><title>${esc(c.name)}</title>${c.svg}<rect width="30" height="20" fill="none" stroke="rgba(31,26,23,.25)"/></svg>`;
 }
 
 /** Variables CSS d'une carte : liseré en bandes et teinte de fond. */
 export function flagStyle(code) {
-  const c = country(code);
+  const c = country(shownCode(code));
   if (!c) return "";
   const n = c.stripe.length;
   const stops = c.stripe.map((col, i) => `${col} ${(i * 100 / n).toFixed(1)}% ${((i + 1) * 100 / n).toFixed(1)}%`).join(", ");

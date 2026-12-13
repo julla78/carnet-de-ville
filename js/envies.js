@@ -361,7 +361,7 @@ export function renderPassport() {
     </div>`;
   }).join("");
   // Un tampon par pays : une fiche « IT+US » compte pour l'Italie et les États-Unis ; « INTL » ne compte pas.
-  const codesOf = (p) => (p.country === "INTL" ? [] : countryCodes(p.country));
+  const codesOf = (p) => (p.country === "INTL" ? [] : countryCodes(p.country).filter((c) => c !== "US"));
   const countries = [...new Set(ref.places.flatMap(codesOf))];
   const flags = countries.map((c) => {
     const got = doneList.some((p) => codesOf(p).includes(c));

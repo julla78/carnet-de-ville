@@ -12,7 +12,7 @@
    ========================================================================== */
 import * as L from "./vendor/leaflet.js";
 import { esc } from "./util.js";
-import { country } from "./flags.js";
+import { country, shownCode } from "./flags.js";
 import { drawZones, addLegend, CROWD_SVG } from "./zone-layer.js";
 
 const PROVIDERS = [
@@ -31,7 +31,7 @@ const PROVIDERS = [
 const HOME = [40.7906, -73.9475]; // station 103 St (ligne 6), repère du quartier
 
 function pinIcon(p) {
-  const c = country(p.country);
+  const c = country(shownCode(p.country));
   const fill = c ? c.stripe.find((x) => x.toUpperCase() !== "#FFFFFF") : "#B3135F";
   const crowd = p.crowd ? `<span class="pin__crowd" title="Lieu très fréquenté">${CROWD_SVG}</span>` : "";
   return L.divIcon({
