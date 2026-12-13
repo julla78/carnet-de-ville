@@ -747,3 +747,11 @@ html:has(dialog[open]){overflow:hidden}
    (rotateY -90° → 0) s'appliquait aussi à elles et les faisait d'abord tourner vers
    le recto avant de passer au verso. Ici, seule la transition retourne la carte. */
 .en-flip.is-flipped .flip__inner{animation:none}
+
+/* Cette semaine (v2.21) : 3 idées et « Je le cale » */
+.week { margin: 4px 0 14px; }
+.week__list { display: grid; gap: 10px; }
+.week__item { display: grid; gap: 6px; }
+.week__item .pick { width: 100%; }
+.week__plan { justify-self: start; }
+.week__again { margin-top: 8px; }

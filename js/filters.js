@@ -28,7 +28,11 @@ export const QUICK = [
   ["rain", "☂ Plan pluie", "Seulement les lieux où l'on est à l'abri"],
   ["openNow", "Ouvert maintenant", "Seulement les lieux dont les horaires sont connus et qui sont ouverts à cette heure-ci (heure de New York)"],
   ["free", "Gratuit", "Gratuit, au moins en partie (entrée libre, accès gratuit)"],
+  ["canEat", "Je peux y manger", "Seulement les lieux 100 % sans gluten ou avec des options sans gluten sûres (les autres restent visibles quand ce filtre est éteint)"],
 ];
+/** « Je peux y manger » : n'a de sens que dans les rubriques où l'on mange. */
+const quickFor = (groups) => QUICK.filter(([k]) => k !== "canEat" || groups.includes("gf"));
+export const canEat = (p) => p.gf === "100" || p.gf === "options";
 
 /** Gratuit au moins en partie : prix 🆓 ou « Gratuit », ou tag « Gratuit ». */
 export const isFree = (p) => Boolean(p.priceFlags?.free) || /🆓|gratuit/i.test(p.price || "") || (p.tags || []).includes("Gratuit");
@@ -45,7 +49,7 @@ function options(g, places) {
 }
 
 export function initialFilters() {
-  return { q: "", service: "all", gf: "all", zone: "all", category: "all", cuisine: "all", placeType: "all", walk: "all", season: "all", status: "all", rain: false, openNow: false, free: false, open: false, view: "list" };
+  return { q: "", service: "all", gf: "all", zone: "all", category: "all", cuisine: "all", placeType: "all", walk: "all", season: "all", status: "all", rain: false, openNow: false, free: false, canEat: false, open: false, view: "list" };
 }
 
 const norm = (s) => String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
@@ -66,6 +70,7 @@ export function applyFilters(places, f) {
     if (f.season !== "all" && p.seasons?.length && !p.seasons.includes(f.season)) return false;
     if (f.rain && p.shelter !== "abri") return false;
     if (f.free && !isFree(p)) return false;
+    if (f.canEat && !canEat(p)) return false;
     if (f.openNow && isOpenNow(p) !== true) return false;
     switch (f.status) {
       case "todo": if (mine?.done) return false; break;
@@ -84,7 +89,7 @@ export function applyFilters(places, f) {
 
 /** Nombre de filtres actifs (hors recherche texte). */
 export function activeCount(f, groups) {
-  return groups.filter((g) => f[g] !== "all").length + QUICK.filter(([k]) => f[k]).length;
+  return groups.filter((g) => f[g] !== "all").length + quickFor(groups).filter(([k]) => f[k]).length;
 }
 
 export function renderFilters(f, groups, places = []) {
@@ -93,7 +98,7 @@ export function renderFilters(f, groups, places = []) {
     <label class="visually-hidden" for="search">Rechercher</label>
     <input id="search" class="search" type="search" placeholder="Rechercher un lieu, un quartier, une envie…" value="${esc(f.q)}" autocomplete="off">
     <div class="quick" role="group" aria-label="Filtres rapides">
-      ${QUICK.map(([k, label, title]) => `<button class="chip quick__chip" data-quick="${k}" aria-pressed="${f[k]}" title="${esc(title)}">${esc(label)}</button>`).join("")}
+      ${quickFor(groups).map(([k, label, title]) => `<button class="chip quick__chip" data-quick="${k}" aria-pressed="${f[k]}" title="${esc(title)}">${esc(label)}</button>`).join("")}
     </div>
     <div class="btn-row filters__toggle">
       <button class="btn btn--ghost btn--small" data-action="toggle-filters" aria-expanded="${f.open}">

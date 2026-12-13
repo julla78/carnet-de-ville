@@ -26,12 +26,17 @@ const HELP = `
             <li>la date du jour ;</li>
             <li>le Boost du jour ;</li>
             <li>les cartes d'anglais du jour (Word on the Street) : touchez la carte pour la retourner ;</li>
-            <li>« Envie de quoi ? », « Bientôt à New York » et les idées de saison ;</li>
+            <li>« Envie de quoi ? », puis « Cette semaine » : trois idées (un cours, une sortie, un resto où l'on peut manger sans gluten). « 📅 Je le cale » fait choisir un jour et une heure, puis crée le rendez-vous pour l'agenda du téléphone. « Trois autres idées » en propose d'autres ;</li>
+            <li>« Bientôt à New York » et les idées de saison ;</li>
             <li>« Mes rubriques » : une ligne par rubrique, rangées par famille. Les pastilles de couleur mènent directement à une famille.</li>
           </ul>
         </li>
         <li><strong>Dans une rubrique</strong> : la rangée de boutons en haut mène aux autres rubriques ; « ← Accueil » ramène à l'accueil.</li>
-        <li><strong>Chercher</strong> : une seule recherche pour tout (adresses, balades, événements, cartes d'anglais), avec des filtres « Plan pluie », « Ouvert maintenant », « Gratuit ».</li>
+        <li><strong>Chercher</strong> : une seule recherche pour tout (adresses, balades, événements, cartes d'anglais), avec des filtres « Plan pluie », « Ouvert maintenant », « Gratuit » et « Je peux y manger ».</li>
+        <li><strong>« Je peux y manger »</strong> (dans Chercher, Manger & boire et Près de chez moi) : n'affiche que les lieux 100 % sans gluten ou avec des options sans gluten sûres. Éteint, il laisse tout voir, y compris les bonnes tables pour les amis.</li>
+        <li><strong>Cours & ateliers</strong> : le tag « En série » signale les cours où l'on retrouve le même groupe chaque semaine.</li>
+        <li><strong>Rencontres</strong> : surtout des idées pour se faire des amies ; les soirées pour les rencontres amoureuses portent le tag « Rencontres amoureuses ».</li>
+        <li><strong>À conseiller aux amis</strong> (famille « Les incontournables ») : les bons plans qui ne vous concernent pas, gardés pour les amis.</li>
         <li><strong>Une envie précise</strong> (sorbet, cheesecake, bubble tea, banh mi…) : tapez-la dans Chercher. Chaque fiche dit si c'est sans gluten ; « Peu d'options GF » = plutôt pour les amis.</li>
         <li><strong>Balades</strong> : départ en métro, étapes dans l'ordre, une pause sans gluten et un café sur le trajet. Quand c'est le même endroit, il n'apparaît qu'une fois.</li>
         <li><strong>Escapades d'un à trois jours</strong> : le filtre « Type de lieu » trie par durée ; chaque fiche donne le trajet depuis 103 St, le budget, quoi réserver et la liste « Au programme ».</li>

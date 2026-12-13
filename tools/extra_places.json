@@ -5219,7 +5219,7 @@
    "gfNote": "Sans objet.",
    "booking": "Inscription sur Meetup (groupe « New York Langroops Language Exchange »).",
    "hours": "Chaque week-end (horaires et lieu de la saison sur Meetup)",
-   "about": "Grand échange de langues : une table par langue, la moitié du temps on pratique, l'autre on aide.",
+   "about": "Grand échange de langues : une table par langue (italien, portugais, espagnol…), la moitié du temps on pratique, l'autre on aide.",
    "tags": [
     "Rencontres",
     "Gratuit",
@@ -5355,7 +5355,6 @@
    "hours": "Programme d'événements en semaine et le week-end (site officiel)",
    "about": "Le centre culturel francophone de New York : films, conférences, concerts, cours et bibliothèque.",
    "tags": [
-    "Rencontres",
     "France",
     "Pluie",
     "Cinéma"
@@ -5369,14 +5368,14 @@
    ],
    "_enrich": [
     null,
-    "Rencontres & amitiés",
+    "Théâtre & scène",
     null,
     [
      40.76384,
      -73.9703
     ]
    ],
-   "category": "Rencontres",
+   "category": "Théâtre & Spectacles",
    "url": "https://fiaf.org"
   },
   {
@@ -6554,7 +6553,8 @@
     "Bon plan",
     "Broadway",
     "Off-Broadway",
-    "Bon plan new-yorkais"
+    "Bon plan new-yorkais",
+    "Pour les amis"
    ],
    "seasons": [],
    "verification": "Vérifié le 10 déc. 2026 sur les sites des théâtres",
@@ -18170,7 +18170,8 @@
     "Tempura",
     "Grande occasion",
     "Dîner",
-    "Sélection gourmande"
+    "Sélection gourmande",
+    "Pour les amis"
    ],
    "rating": "Guide Michelin 2025 (coup de cœur des inspecteurs) ; The Infatuation (juillet 2026)",
    "verification": "Guide Michelin et The Infatuation relus le 10 déc. 2026 ; réservation sur TableCheck",
@@ -18516,6 +18517,1365 @@
      -73.9978
     ]
    ]
+  },
+  {
+   "id": "r900",
+   "name": "Café d'Anvers (bistrot et bar à vin, Lexington Ave)",
+   "category": "Restaurants & Cafés",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "1567 Lexington Ave (entre 100th et 101st St), New York, NY 10029",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "hours": "Tous les jours 11h-22h (Frankie, relevé le 13 déc. 2026)",
+   "booking": "Sans réservation en semaine ; réserver le week-end.",
+   "about": "Petit bistrot cosy de quartier : coq au vin, ratatouille, crème brûlée et un verre de vin.",
+   "tags": [
+    "Dans le quartier",
+    "Ligne 6",
+    "Cozy",
+    "Bistrot",
+    "Verre entre amies"
+   ],
+   "rating": "Plats les plus cités : coq au vin, ratatouille, crème brûlée (Frankie, avis relevés le 13 déc. 2026) ; ouvert d'après Yelp (mis à jour nov. 2026)",
+   "verification": "Vérifié le 13 déc. 2026 (Yelp : ouvert ; Frankie : horaires et plats)",
+   "sources": [
+    "https://frankiapp.com/business/cafe-d-anvers-772522.md",
+    "https://www.yelp.com/biz/cafe-d-anvers-new-york-2",
+    "https://www.nyctourism.com/restaurants/cafe-danvers"
+   ],
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "gfNote": "Aucune carte sans gluten publiée. La ratatouille est sans gluten par nature ; les sauces (coq au vin) sont souvent liées à la farine : demander.",
+   "_enrich": [
+    "Française",
+    "Restaurant",
+    "FR",
+    [
+     40.78884,
+     -73.94876
+    ]
+   ],
+   "seasons": [],
+   "toConfirm": false,
+   "url": "",
+   "priceNote": ""
+  },
+  {
+   "id": "r901",
+   "name": "Sylla (cuisine ivoirienne, Park Ave)",
+   "category": "Restaurants & Cafés",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "1666 Park Ave (entre 117th et 118th St), New York, NY 10035",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "hours": "Midi et soir ; horaires du jour sur Google Maps",
+   "booking": "Petite salle : venir tôt ou commander à emporter.",
+   "about": "La meilleure adresse d'East Harlem pour The Infatuation (8,6/10) : kedjenou de pintade, attiéké, alloco, sur fond d'afrobeat.",
+   "tags": [
+    "Afrique de l'Ouest",
+    "Côte d'Ivoire",
+    "Dîner",
+    "Dans le quartier",
+    "Cozy"
+   ],
+   "rating": "8,6/10 The Infatuation (guide East Harlem, mis à jour le 25 mars 2026) ; 9,1 sur Atly ; ouvert d'après Yelp (nov. 2026)",
+   "verification": "Vérifié le 13 déc. 2026 (The Infatuation, Yelp)",
+   "sources": [
+    "https://www.theinfatuation.com/new-york/guides/east-harlem-restaurants",
+    "https://www.atly.com/location/Sylla",
+    "https://www.yelp.com/biz/sylla-new-york"
+   ],
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "gfNote": "Pas de mention sans gluten publiée. L'attiéké (semoule de manioc), l'alloco (banane plantain) et le kedjenou (ragoût mijoté) sont sans gluten par nature : le dire au service avant de commander.",
+   "_enrich": [
+    "Ouest-africaine",
+    "Restaurant",
+    null,
+    [
+     40.80009,
+     -73.94253
+    ]
+   ],
+   "seasons": [],
+   "toConfirm": false,
+   "url": "",
+   "priceNote": ""
+  },
+  {
+   "id": "r902",
+   "name": "El Kallejon (cuisine mexicaine créative, 117th St)",
+   "category": "Restaurants & Cafés",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "209 E 117th St (entre 2nd et 3rd Ave), New York, NY 10035",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "hours": "Le soir ; horaires du jour sur Google Maps",
+   "booking": "Réserver le week-end.",
+   "about": "Salle en sous-sol couverte d'art populaire et patio à l'arrière : ceviche en verre à martini, tacos de poisson, escargots au mezcal.",
+   "tags": [
+    "Mexique",
+    "Dîner",
+    "Patio",
+    "Dans le quartier",
+    "Entre amies"
+   ],
+   "rating": "8,4/10 The Infatuation (14 févr. 2024 ; guide East Harlem mis à jour mars 2026) ; ouvert d'après Yelp (oct. 2026)",
+   "verification": "Vérifié le 13 déc. 2026 (The Infatuation, Yelp)",
+   "sources": [
+    "https://theinfatuation.com/new-york/reviews/el-kallejon",
+    "https://www.yelp.com/biz/el-kallejon-new-york"
+   ],
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "gfNote": "Tortillas de maïs et ceviche sans gluten par nature ; les flautas et les tostadas passent en friteuse commune. Demander au service.",
+   "_enrich": [
+    "Mexicaine",
+    "Restaurant",
+    "MX",
+    [
+     40.79804,
+     -73.93832
+    ]
+   ],
+   "seasons": [],
+   "toConfirm": false,
+   "url": "",
+   "priceNote": ""
+  },
+  {
+   "id": "r903",
+   "name": "Cocotazo (portoricain festif, 109th St)",
+   "category": "Restaurants & Cafés",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "349 E 109th St (entre 1st et 2nd Ave), New York, NY 10029",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 2
+   },
+   "hours": "Midi et soir ; horaires du jour sur Google Maps",
+   "booking": "Réserver le week-end.",
+   "about": "Salle animée, salsa en fond sonore : bacalaitos, sandwich tripleta et flan, dans l'esprit d'un bar de Porto Rico.",
+   "tags": [
+    "Porto Rico",
+    "Musique",
+    "Dans le quartier",
+    "Entre amies",
+    "Week-end"
+   ],
+   "rating": "8,0/10 The Infatuation (guide East Harlem, mars 2026) ; ouvert d'après Yelp (sept. 2026)",
+   "verification": "Vérifié le 13 déc. 2026 (The Infatuation, Yelp)",
+   "sources": [
+    "https://www.theinfatuation.com/new-york/guides/east-harlem-restaurants",
+    "https://www.yelp.com/biz/cocotazo-new-york"
+   ],
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "gfNote": "Beaucoup de fritures (bacalaitos à la farine). Le riz, les haricots et le porc rôti sont sans gluten par nature : demander.",
+   "_enrich": [
+    "Portoricaine",
+    "Restaurant",
+    null,
+    [
+     40.79239,
+     -73.93996
+    ]
+   ],
+   "seasons": [],
+   "toConfirm": false,
+   "url": "",
+   "priceNote": ""
+  },
+  {
+   "id": "r904",
+   "name": "La Fonda (portoricain, jazz latin le vendredi, 106th St)",
+   "category": "Restaurants & Cafés",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "169 E 106th St (entre Lexington et 3rd Ave), New York, NY 10029",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "hours": "Midi et soir ; horaires du jour sur Google Maps",
+   "booking": "Réservation sur Resy, conseillée le vendredi.",
+   "about": "À 5 minutes de 103 St : mofongo aux crevettes, côtelettes frites, jazz latin et salsa en live le vendredi, flamenco au brunch du week-end.",
+   "tags": [
+    "Porto Rico",
+    "Musique live",
+    "Salsa",
+    "Dans le quartier",
+    "Ligne 6",
+    "Brunch"
+   ],
+   "rating": "7,8/10 The Infatuation (guide East Harlem, mars 2026) ; ouvert d'après Yelp (mis à jour déc. 2026)",
+   "verification": "Vérifié le 13 déc. 2026 (The Infatuation, Yelp)",
+   "sources": [
+    "https://www.theinfatuation.com/new-york/guides/east-harlem-restaurants",
+    "https://www.yelp.com/biz/la-fonda-new-york-4"
+   ],
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "gfNote": "Le mofongo (plantain écrasé) est sans gluten par nature, mais friteuse commune probable : demander.",
+   "_enrich": [
+    "Portoricaine",
+    "Restaurant",
+    null,
+    [
+     40.79209,
+     -73.94514
+    ]
+   ],
+   "seasons": [],
+   "toConfirm": false,
+   "url": "",
+   "priceNote": ""
+  },
+  {
+   "id": "r905",
+   "name": "Cuchifritos (comptoir portoricain, 116th St)",
+   "category": "Restaurants & Cafés",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "168 E 116th St (entre Lexington et 3rd Ave), New York, NY 10029",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "hours": "Tous les jours, tard le soir ; horaires du jour sur Google Maps",
+   "booking": "Comptoir sans réservation ; service parfois lent.",
+   "about": "Le comptoir historique de la 116e rue : alcapurrias, pasteles, poulet rôti, riz aux haricots et tostones.",
+   "tags": [
+    "Porto Rico",
+    "Pas cher",
+    "Institution",
+    "Dans le quartier",
+    "Sur le pouce"
+   ],
+   "rating": "8,1/10 The Infatuation (guide East Harlem, mars 2026) ; ouvert d'après Yelp (déc. 2026)",
+   "verification": "Vérifié le 13 déc. 2026 (The Infatuation, Yelp)",
+   "sources": [
+    "https://www.theinfatuation.com/new-york/guides/east-harlem-restaurants",
+    "https://www.yelp.com/biz/cuchifritos-new-york-2"
+   ],
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "gfNote": "Fritures en friteuse commune. Poulet rôti, riz et haricots : sans gluten par nature, à confirmer au comptoir.",
+   "_enrich": [
+    "Portoricaine",
+    "Comptoir & street food",
+    null,
+    [
+     40.79823,
+     -73.94067
+    ]
+   ],
+   "seasons": [],
+   "toConfirm": false,
+   "url": "",
+   "priceNote": ""
+  },
+  {
+   "id": "r906",
+   "name": "Lechonera La Isla (lechón et poulet rôti, 125th St)",
+   "category": "Restaurants & Cafés",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "254 E 125th St (entre 2nd et 3rd Ave), New York, NY 10035",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "hours": "Midi et soir ; horaires du jour sur Google Maps",
+   "booking": "Petit comptoir, plutôt à emporter.",
+   "about": "Minuscule comptoir ouvert depuis plus de trois décennies : poulet rôti et lechón à la peau croustillante.",
+   "tags": [
+    "Porto Rico",
+    "Pas cher",
+    "Institution",
+    "À emporter"
+   ],
+   "rating": "8,2/10 The Infatuation (guide East Harlem, mars 2026)",
+   "verification": "Vérifié le 13 déc. 2026 (The Infatuation)",
+   "sources": [
+    "https://www.theinfatuation.com/new-york/guides/east-harlem-restaurants"
+   ],
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "gfNote": "Viandes rôties sans gluten par nature ; marinades non vérifiées : demander.",
+   "_enrich": [
+    "Portoricaine",
+    "Comptoir & street food",
+    null,
+    [
+     40.80294,
+     -73.93474
+    ]
+   ],
+   "seasons": [],
+   "toConfirm": false,
+   "url": "",
+   "priceNote": ""
+  },
+  {
+   "id": "r907",
+   "name": "Quesadillas Doña Maty (quesadillas faites main, 116th St)",
+   "category": "Restaurants & Cafés",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "228 E 116th St (entre 2nd et 3rd Ave), New York, NY 10029 ; 2e adresse sur E 110th St",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "hours": "116th St : ouvert jusqu'à 6h du matin ; E 110th St : jusqu'à 22h",
+   "booking": "Sans réservation.",
+   "about": "Quesadillas de maïs pétries à la main (tinga de poulet, bœuf et pommes de terre), dans une salle au décor marin.",
+   "tags": [
+    "Mexique",
+    "Pas cher",
+    "Tard le soir",
+    "Dans le quartier"
+   ],
+   "rating": "7,7/10 The Infatuation (guide East Harlem, mars 2026)",
+   "verification": "Vérifié le 13 déc. 2026 (The Infatuation)",
+   "sources": [
+    "https://www.theinfatuation.com/new-york/guides/east-harlem-restaurants"
+   ],
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "gfNote": "Pâte de maïs sans gluten par nature, mais plaque et friteuse communes : demander.",
+   "_enrich": [
+    "Mexicaine",
+    "Comptoir & street food",
+    "MX",
+    [
+     40.79743,
+     -73.93877
+    ]
+   ],
+   "seasons": [],
+   "toConfirm": false,
+   "url": "",
+   "priceNote": ""
+  },
+  {
+   "id": "r908",
+   "name": "Zabb PuTawn (thaï de l'Isan, 1st Ave)",
+   "category": "Restaurants & Cafés",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "1584 1st Ave (entre 82nd et 83rd St), New York, NY 10028",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "hours": "Midi et soir ; horaires du jour sur Google Maps",
+   "booking": "Petite salle pleine d'habitués : réserver ou venir tôt.",
+   "about": "Plafond doré et papier peint jaune : crevettes crues au nam pla, soupe gaeng om à la citronnelle, khao soi.",
+   "tags": [
+    "Thaï",
+    "Dîner",
+    "Ligne 6",
+    "Sans gluten"
+   ],
+   "rating": "8,1/10 The Infatuation ; dans le guide des meilleurs thaïs (mis à jour le 16 oct. 2026) ; ouvert d'après Yelp (nov. 2026)",
+   "verification": "Vérifié le 13 déc. 2026 (The Infatuation, Yelp, Find Me Gluten Free)",
+   "sources": [
+    "https://theinfatuation.com/new-york/reviews/zabb-putawn",
+    "https://www.theinfatuation.com/new-york/guides/thai-restaurant-nyc",
+    "https://www.findmeglutenfree.com/biz/putawn-local-thai-kitchen/6461141942403072"
+   ],
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "gfNote": "Plats sans gluten signalés sur la carte ; pad thaï et curry faits sans gluten sur demande, et le restaurant demande les allergies à la commande (Find Me Gluten Free).",
+   "trip": "6 jusqu'à 86 St puis 8 min à pied, environ 20 min",
+   "_enrich": [
+    "Thaïe",
+    "Restaurant",
+    "TH",
+    [
+     40.77481,
+     -73.95156
+    ]
+   ],
+   "seasons": [],
+   "toConfirm": false,
+   "url": "",
+   "priceNote": ""
+  },
+  {
+   "id": "r909",
+   "name": "Fish Cheeks (thaï de la mer, carte sans gluten, NoHo)",
+   "category": "Restaurants & Cafés",
+   "zone": "Downtown",
+   "address": "55 Bond St (entre Bowery et Lafayette St), New York, NY 10012",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 3
+   },
+   "hours": "Midi et soir ; horaires du jour sur Google Maps",
+   "booking": "Réserver (très demandé le soir).",
+   "about": "Thaï familial tourné vers la mer : crabe au curry rouge et lait de coco, crevettes au four et poitrine de porc sur vermicelles.",
+   "tags": [
+    "Thaï",
+    "Sans gluten",
+    "Dîner",
+    "Entre amies"
+   ],
+   "rating": "Recommandé par Time Out ; dans le guide des meilleurs thaïs de The Infatuation (16 oct. 2026) ; ouvert d'après Yelp (2 086 avis, nov. 2026)",
+   "verification": "Vérifié le 13 déc. 2026 (Time Out, The Infatuation, Yelp, Find Me Gluten Free)",
+   "sources": [
+    "https://www.timeout.com/newyork/restaurants/fish-cheeks",
+    "https://www.findmeglutenfree.com/biz/fish-cheeks/5560924906323968",
+    "https://www.yelp.com/biz/fish-cheeks-new-york"
+   ],
+   "gf": "options",
+   "gfLabel": "Options GF sûres",
+   "gfNote": "Carte sans gluten séparée et personnel formé (Find Me Gluten Free, 7 avis). Quelques plats gardent un risque de contact croisé : le dire en commandant.",
+   "trip": "6 direct jusqu'à Bleecker St, environ 25 min",
+   "_enrich": [
+    "Thaïe",
+    "Restaurant",
+    "TH",
+    [
+     40.7263,
+     -73.9935
+    ]
+   ],
+   "seasons": [],
+   "toConfirm": false,
+   "url": "",
+   "priceNote": ""
+  },
+  {
+   "id": "r910",
+   "name": "Bánh (vietnamien, Upper West Side)",
+   "category": "Restaurants & Cafés",
+   "zone": "Midtown",
+   "address": "942 Amsterdam Ave (entre 106th et 107th St), New York, NY 10025",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 2
+   },
+   "hours": "Midi et soir ; horaires du jour sur Google Maps",
+   "booking": "Sans réservation ; jusqu'à une heure d'attente, venir vers 17h.",
+   "about": "Petite adresse de quartier : bún bò bơ (nouilles froides au bœuf), phở, et plats du week-end qui changent.",
+   "tags": [
+    "Vietnamien",
+    "Soupes",
+    "Seule",
+    "Sans gluten"
+   ],
+   "rating": "8,3/10 The Infatuation (14 janv. 2022), toujours dans le guide des meilleurs vietnamiens (2 sept. 2026) ; ouvert d'après Yelp (391 avis, nov. 2026)",
+   "verification": "Vérifié le 13 déc. 2026 (The Infatuation, Yelp, Find Me Gluten Free)",
+   "sources": [
+    "https://theinfatuation.com/new-york/reviews/banh",
+    "https://www.findmeglutenfree.com/biz/banh/4716515415425024",
+    "https://www.yelp.com/biz/banh-new-york-3"
+   ],
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "gfNote": "Plats sans gluten marqués sur la carte ; le phở est sans gluten sans la sauce hoisin. Le personnel connaît mal le contact croisé (Find Me Gluten Free) : bien préciser.",
+   "trip": "Bus M106 ou M116 vers l'ouest, environ 25 min",
+   "_enrich": [
+    "Vietnamienne",
+    "Restaurant",
+    null,
+    [
+     40.8013,
+     -73.9663
+    ]
+   ],
+   "seasons": [],
+   "toConfirm": false,
+   "url": "",
+   "priceNote": ""
+  },
+  {
+   "id": "r911",
+   "name": "Saigon Social (bún chả et phở, Lower East Side)",
+   "category": "Restaurants & Cafés",
+   "zone": "Downtown",
+   "address": "172 Orchard St (entre Houston et Stanton St), New York, NY 10002",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "hours": "Lun et mer-ven 17h-22h ; sam-dim 12h-16h et 17h-22h ; fermé le mardi (Restaurantji)",
+   "booking": "Réservation en ligne.",
+   "about": "Bún chả à la hanoïenne, phở au bœuf, côtes à la citronnelle et poisson entier croustillant.",
+   "tags": [
+    "Vietnamien",
+    "Dîner",
+    "Entre amies"
+   ],
+   "rating": "4,2/5 (237 avis, nourriture 4,3) sur Restaurantji ; dans le guide des meilleurs vietnamiens de The Infatuation (2 sept. 2026) ; ouvert d'après Yelp (oct. 2026)",
+   "verification": "Vérifié le 13 déc. 2026 (Restaurantji, The Infatuation, Yelp)",
+   "sources": [
+    "https://www.restaurantji.com/ny/new-york/saigon-social-/",
+    "https://www.theinfatuation.com/new-york/guides/the-best-vietnamese-restaurants-in-nyc",
+    "https://www.yelp.com/biz/saigon-social-new-york-2"
+   ],
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "gfNote": "Bún chả et phở à base de nouilles de riz, mais aucune carte sans gluten publiée (sauces au soja possibles) : demander.",
+   "_enrich": [
+    "Vietnamienne",
+    "Restaurant",
+    null,
+    [
+     40.7216,
+     -73.9884
+    ]
+   ],
+   "seasons": [],
+   "toConfirm": false,
+   "url": "",
+   "priceNote": ""
+  },
+  {
+   "id": "r912",
+   "name": "Tanoshi Sushi (omakase à apporter son vin, York Ave)",
+   "category": "Restaurants & Cafés",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "1372 York Ave (entre 73rd et 74th St), New York, NY 10021",
+   "price": "$$$",
+   "priceFlags": {
+    "free": false,
+    "min": 3,
+    "max": 3
+   },
+   "hours": "Services du soir à heure fixe ; réservation obligatoire",
+   "booking": "Réserver plusieurs semaines à l'avance ; on apporte sa bouteille.",
+   "about": "Petit comptoir d'omakase sans chichis (120-125 $) : le chef sert les poissons un à un ; on apporte son vin ou son saké.",
+   "tags": [
+    "Japonais",
+    "Sushi",
+    "Occasion spéciale",
+    "Dîner"
+   ],
+   "rating": "7,9/10 The Infatuation (guide des sushis de l'Upper East Side) ; ouvert d'après Yelp (964 avis, nov. 2026)",
+   "verification": "Vérifié le 13 déc. 2026 (The Infatuation, Yelp)",
+   "sources": [
+    "https://theinfatuation.com/new-york/guides/best-sushi-upper-east-side",
+    "https://www.yelp.com/biz/tanoshi-sushi-sake-bar-new-york"
+   ],
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "gfNote": "Poisson et riz sans gluten par nature, mais sauce soja et marinades : prévenir à la réservation et apporter son tamari.",
+   "trip": "6 jusqu'à 77 St puis 12 min à pied, environ 25 min",
+   "_enrich": [
+    "Japonaise",
+    "Restaurant",
+    "JP",
+    [
+     40.7679,
+     -73.9526
+    ]
+   ],
+   "seasons": [],
+   "toConfirm": false,
+   "url": "",
+   "priceNote": ""
+  },
+  {
+   "id": "r920",
+   "name": "Studio Museum in Harlem (nouveau bâtiment, 125th St)",
+   "category": "Musées & Art",
+   "zone": "Harlem & Bronx",
+   "address": "144 W 125th St (entre Lenox et Adam Clayton Powell Jr Blvd), New York, NY 10027",
+   "price": "🆓 / $$",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 2
+   },
+   "priceNote": "Gratuit le dimanche (« Studio Sundays ») ; sinon 16 $ suggérés, 9 $ tarif réduit",
+   "hours": "Mer-dim 11h-18h, vendredi jusqu'à 21h ; fermé lundi et mardi",
+   "booking": "Billets en ligne ou sur place.",
+   "about": "Le musée des artistes noirs, rouvert le 15 nov. 2025 dans un bâtiment neuf après sept ans de travaux.",
+   "tags": [
+    "Musée",
+    "Art contemporain",
+    "Gratuit le dimanche",
+    "Harlem",
+    "Pluie",
+    "Nouveau"
+   ],
+   "rating": "Réouverture couverte par CBS, Hyperallergic, Artforum (nov. 2025)",
+   "verification": "Vérifié le 13 déc. 2026 sur studiomuseum.org (adresse, horaires, tarifs)",
+   "sources": [
+    "https://studiomuseum.org/visit",
+    "https://www.studiomuseum.org/press/studio-museum-in-harlem-opens-to-the-public-on-saturday-november-15"
+   ],
+   "url": "https://studiomuseum.org/visit",
+   "trip": "6 jusqu'à 125 St puis 12 min à pied, environ 25 min",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "_enrich": [
+    null,
+    "Musée & galerie",
+    null,
+    [
+     40.8086,
+     -73.9475
+    ]
+   ],
+   "seasons": [],
+   "toConfirm": false
+  },
+  {
+   "id": "r921",
+   "name": "Amateur Night à l'Apollo (le mercredi soir)",
+   "category": "Théâtre & Spectacles",
+   "zone": "Harlem & Bronx",
+   "address": "Apollo Theater, 253 W 125th St, New York, NY 10027",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "De 38 à 57 $ environ (TDF) ; -50 % « Half off for Harlem » sur certains spectacles pour les habitants de Harlem (inscription sur le site)",
+   "hours": "Mercredi 19h30, environ 2 h",
+   "booking": "Billets sur apollotheater.org ; parfois au TKTS.",
+   "about": "Le concours de talents mythique depuis 1934 : le public acclame ou hue, et l'Executioner fait sortir les recalés.",
+   "tags": [
+    "Musique",
+    "Spectacle",
+    "Harlem",
+    "Soirée",
+    "Entre amies"
+   ],
+   "rating": "Institution ; fiche TDF « open run »",
+   "verification": "Vérifié le 13 déc. 2026 (apollotheater.org, TDF)",
+   "sources": [
+    "https://www.apollotheater.org/posts/the-apollo-theater-announces-new-dates-for-amateur-night-at-the-apollo",
+    "https://www.tdf.org/shows/4479/Amateur-Night-at-The-Apollo",
+    "https://www.apollotheater.org/summer-2026"
+   ],
+   "url": "https://www.apollotheater.org",
+   "trip": "6 jusqu'à 125 St puis 15 min à pied, environ 25 min",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "_enrich": [
+    null,
+    "Théâtre & scène",
+    null,
+    [
+     40.81,
+     -73.9501
+    ]
+   ],
+   "seasons": [],
+   "toConfirm": false
+  },
+  {
+   "id": "r922",
+   "name": "Marjorie Eliot, Parlor Jazz (jazz gratuit dans un salon de Sugar Hill)",
+   "category": "Danse & Musique",
+   "zone": "Harlem & Bronx",
+   "address": "555 Edgecombe Ave, appartement 3F (160th St), New York, NY 10032",
+   "price": "🆓",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "Gratuit ; un don est bienvenu",
+   "hours": "Vendredi, samedi et dimanche après-midi (vers 15h-16h), environ 2 h",
+   "booking": "Sans réservation ; arriver en avance, le salon se remplit vite.",
+   "about": "Depuis plus de trois décennies, Marjorie Eliot ouvre son salon à des concerts de jazz gratuits : un moment hors du temps.",
+   "tags": [
+    "Jazz",
+    "Gratuit",
+    "Harlem",
+    "Insolite",
+    "Week-end",
+    "Seule"
+   ],
+   "rating": "Big Apple Jazz (janv. 2025), ABC7 (2025), Afar",
+   "verification": "Vérifié le 13 déc. 2026 (Big Apple Jazz, ABC7)",
+   "sources": [
+    "https://bigapplejazz.com/2025/01/24/marjorie-eliots-harlem-apartment-jazz-concerts-going-strong-in-its-3rd-decade/",
+    "https://abc7ny.com/post/harlem-legend-marjorie-elliot-keeps-decadeslong-sunday-jazz-tradition-alive-living-room/18649382/"
+   ],
+   "trip": "Bus M101 ou métro C jusqu'à 163 St, environ 40 min",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "_enrich": [
+    null,
+    "Danse & musique live",
+    null,
+    [
+     40.8355,
+     -73.9398
+    ]
+   ],
+   "seasons": [],
+   "toConfirm": false,
+   "url": ""
+  },
+  {
+   "id": "r923",
+   "name": "Schomburg Center (culture noire, expositions gratuites)",
+   "category": "Musées & Art",
+   "zone": "Harlem & Bronx",
+   "address": "515 Malcolm X Blvd (135th St), New York, NY 10037",
+   "price": "🆓",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "hours": "Expositions du lundi au samedi, 10h-18h",
+   "booking": "Entrée libre ; conférences et projections sur réservation (nypl.org).",
+   "about": "Le centre de recherche de la New York Public Library sur les cultures noires, qui fête ses 100 ans en 2026 : expositions, conférences, projections.",
+   "tags": [
+    "Musée",
+    "Gratuit",
+    "Harlem",
+    "Histoire",
+    "Pluie",
+    "Conférence"
+   ],
+   "rating": "Centenaire 2026 (CBS News, NYU)",
+   "verification": "Vérifié le 13 déc. 2026 (nypl.org : horaires des expositions)",
+   "sources": [
+    "https://www.nypl.org/node/144183",
+    "https://www.cbsnews.com/newyork/news/harlem-nypl-schomburg-center-centennial-2026"
+   ],
+   "url": "https://www.nypl.org/locations/schomburg",
+   "trip": "6 jusqu'à 125 St puis bus M102 ou 15 min à pied, environ 30 min",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "_enrich": [
+    null,
+    "Musée & galerie",
+    null,
+    [
+     40.8145,
+     -73.9409
+    ]
+   ],
+   "seasons": [],
+   "toConfirm": false,
+   "priceNote": ""
+  },
+  {
+   "id": "r924",
+   "name": "National Jazz Museum in Harlem (jam du lundi soir)",
+   "category": "Danse & Musique",
+   "zone": "Harlem & Bronx",
+   "address": "58 W 129th St (entre Lenox et 5th Ave), New York, NY 10027",
+   "price": "🆓 / $",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 1
+   },
+   "hours": "Musée jeu-sam 12h-17h ; Monday Night Jam le lundi soir (calendrier sur jmih.org)",
+   "booking": "Calendrier et réservation sur jmih.org.",
+   "about": "Petit musée du jazz de Harlem : jam du lundi soir avec la Jazz Foundation of America, et séances « jazz et yoga ».",
+   "tags": [
+    "Jazz",
+    "Musée",
+    "Harlem",
+    "Soirée"
+   ],
+   "rating": "Programme relevé sur jmih.org le 13 déc. 2026",
+   "verification": "Vérifié le 13 déc. 2026 sur jmih.org (adresse, horaires, programme de décembre)",
+   "sources": [
+    "https://jmih.org/calendar/list/"
+   ],
+   "url": "https://jmih.org",
+   "trip": "6 jusqu'à 125 St puis 10 min à pied, environ 20 min",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "_enrich": [
+    null,
+    "Musée & galerie",
+    null,
+    [
+     40.8085,
+     -73.9425
+    ]
+   ],
+   "seasons": [],
+   "toConfirm": false,
+   "priceNote": ""
+  },
+  {
+   "id": "r930",
+   "name": "Ballet Hispánico : salsa, tango, hip-hop pour adultes (Upper West Side)",
+   "category": "Cours & Ateliers",
+   "zone": "Midtown",
+   "address": "167 W 89th St (entre Amsterdam et Columbus Ave), New York, NY 10024",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "Cours d'essai 25 $ ; série de 11 à 13 cours 245-282 $ (sessions de 12 semaines)",
+   "format": "Cours d'une heure en série : salsa débutante (samedi 15h), salsa niveau 2 (jeudi 19h30), tango sans partenaire (mardi 19h30), hip-hop (mardi 19h15), flamenco, jazz, claquettes.",
+   "hours": "Session d'automne 2026 : du 14 sept. au 12 déc. ; la suivante démarre en janvier",
+   "booking": "Inscription et cours d'essai sur la page Mindbody de l'école (212-362-6710).",
+   "about": "L'école de la grande compagnie de danse latino de New York : on y apprend la salsa et le tango en groupe, sans partenaire, avec le même groupe chaque semaine.",
+   "tags": [
+    "Cours",
+    "Danse",
+    "Salsa",
+    "Tango",
+    "Débutante",
+    "En série"
+   ],
+   "rating": "Compagnie de référence ; programme adultes relevé sur ballethispanico.org le 13 déc. 2026",
+   "verification": "Vérifié le 13 déc. 2026 sur ballethispanico.org (horaires, tarifs, adresse)",
+   "sources": [
+    "https://www.ballethispanico.org/school/additional-learning/adult-classes",
+    "https://www.ballethispanico.org/school/additional-learning/drop-in-classes"
+   ],
+   "url": "https://www.ballethispanico.org/school/additional-learning/adult-classes",
+   "trip": "Bus M96 puis 5 min à pied, environ 25 min",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "_enrich": [
+    null,
+    "Cours de danse",
+    null,
+    [
+     40.7894,
+     -73.9724
+    ]
+   ],
+   "seasons": [],
+   "toConfirm": false
+  },
+  {
+   "id": "r931",
+   "name": "Capoeira Guatambu : capoeira pour adultes (Sheen Center, NoHo)",
+   "category": "Cours & Ateliers",
+   "zone": "Downtown",
+   "address": "Sheen Center, studio C, 18 Bleecker St, New York, NY 10012",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 2
+   },
+   "priceNote": "Tarifs sur la page de réservation (Momoyoga)",
+   "format": "Cours d'1 h 30 : mouvements, acrobaties douces, musique (berimbau, chants en portugais) et roda en fin de cours.",
+   "hours": "Mardi 19h-20h30",
+   "booking": "Réservation en ligne sur Momoyoga.",
+   "about": "L'art martial dansé afro-brésilien, avec percussions et chants en portugais : de la danse, du Brésil et de la musique en un seul cours.",
+   "tags": [
+    "Cours",
+    "Danse",
+    "Brésil",
+    "Musique",
+    "Portugais"
+   ],
+   "rating": "Cours hebdomadaire affiché pour 2026 sur Momoyoga",
+   "verification": "Vérifié le 13 déc. 2026 sur momoyoga.com (lieu, jour, horaire)",
+   "sources": [
+    "https://www.momoyoga.com/capoeiraguatambu-les/lesson/30578952/Adults-Capoeira-Class"
+   ],
+   "trip": "6 direct jusqu'à Bleecker St, environ 25 min",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "_enrich": [
+    null,
+    "Cours de danse",
+    "BR",
+    [
+     40.7253,
+     -73.9935
+    ]
+   ],
+   "seasons": [],
+   "toConfirm": false,
+   "url": ""
+  },
+  {
+   "id": "r932",
+   "name": "NY Tango School : ateliers de tango pour débutantes absolues",
+   "category": "Cours & Ateliers",
+   "zone": "Midtown",
+   "address": "412 8th Ave, 4e étage (31st St), New York, NY 10001",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "30 $ en prévente, 45 $ sur place, milonga comprise",
+   "format": "Atelier d'1 h 30 le dimanche après-midi, suivi d'une milonga (bal) jusqu'à 21h pour pratiquer.",
+   "hours": "Dimanches ponctuels (ex. 18 janv. 2026, 16h-17h30) ; dates sur dance.nyc",
+   "booking": "Billets en prévente.",
+   "about": "Un dimanche pour découvrir le tango argentin, puis mettre ses premiers pas en pratique au bal qui suit.",
+   "tags": [
+    "Cours",
+    "Danse",
+    "Tango",
+    "Débutante",
+    "Week-end"
+   ],
+   "rating": "Atelier listé sur dance.nyc (janv. 2026)",
+   "verification": "Vérifié le 13 déc. 2026 sur dance.nyc (lieu, prix, format)",
+   "sources": [
+    "https://www.dance.nyc/for-audiences/community-calendar/view/Absolute-Beginner-Tango-Workshop-4pm-530pm-Sunday-Jan-18/2026-01-18"
+   ],
+   "trip": "6 jusqu'à 33 St puis 15 min à pied, environ 35 min",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "_enrich": [
+    null,
+    "Cours de danse",
+    null,
+    [
+     40.7498,
+     -73.9956
+    ]
+   ],
+   "seasons": [],
+   "toConfirm": false,
+   "url": ""
+  },
+  {
+   "id": "r933",
+   "name": "Batalá New York : percussions afro-brésiliennes entre femmes",
+   "category": "Cours & Ateliers",
+   "zone": "Downtown",
+   "address": "Lieux de répétition communiqués aux nouvelles membres",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "Tarifs des ateliers communiqués à l'inscription",
+   "format": "Deux ateliers « nouvelles membres » par an, puis répétitions régulières et défilés (samba-reggae, rythmes de Bahia).",
+   "hours": "Dates des ateliers annoncées par la lettre d'information",
+   "booking": "S'inscrire à la lettre d'information sur batalanewyork.org.",
+   "about": "Un groupe de tambours entièrement féminin, ouvert à toutes, même sans aucune expérience musicale.",
+   "tags": [
+    "Cours",
+    "Musique",
+    "Brésil",
+    "Percussions",
+    "Entre femmes",
+    "En série"
+   ],
+   "rating": "Groupe actif depuis 2006 (Wikipédia, Kennedy Center, Make Music New York)",
+   "verification": "Vérifié le 13 déc. 2026 sur batalanewyork.org (conditions d'adhésion)",
+   "sources": [
+    "https://batalanewyork.org/",
+    "https://en.wikipedia.org/wiki/Batala_NYC"
+   ],
+   "url": "https://batalanewyork.org/",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "_enrich": [
+    null,
+    "Musique & chant",
+    "BR",
+    null
+   ],
+   "seasons": [],
+   "toConfirm": false
+  },
+  {
+   "id": "r934",
+   "name": "Gotham Rock Choir : chorale pop-rock sans audition",
+   "category": "Cours & Ateliers",
+   "zone": "Midtown",
+   "address": "Ripley-Grier Studios, 520 8th Ave, 16e étage (36th-37th St), New York, NY 10018",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "Cotisation de saison communiquée à l'inscription ; première répétition « nouvelles recrues » pour essayer",
+   "format": "Répétition de 2 h chaque semaine ; aucune audition, pas besoin de lire la musique.",
+   "hours": "Mardi 19h-21h",
+   "booking": "Inscription via Meetup (groupe Gotham Rock Choir).",
+   "about": "On chante des tubes pop et rock à plusieurs voix, chaque mardi, avec le même groupe : de la musique et des rencontres.",
+   "tags": [
+    "Cours",
+    "Chant",
+    "Musique",
+    "Débutante",
+    "En série",
+    "Rencontres"
+   ],
+   "rating": "Groupe Meetup actif (répétition de rentrée sept. 2025)",
+   "verification": "Vérifié le 13 déc. 2026 sur Meetup (lieu, jour, conditions)",
+   "sources": [
+    "https://www.meetup.com/gotham-rock-choir/events/310890520"
+   ],
+   "trip": "6 jusqu'à Grand Central puis navette S et 10 min à pied, environ 35 min",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "_enrich": [
+    null,
+    "Musique & chant",
+    null,
+    [
+     40.7537,
+     -73.9925
+    ]
+   ],
+   "seasons": [],
+   "toConfirm": false,
+   "url": ""
+  },
+  {
+   "id": "r936",
+   "name": "Gotham Writers : Write-In NYC (soirée d'écriture)",
+   "category": "Cours & Ateliers",
+   "zone": "Midtown",
+   "address": "Gotham Writers, 555 8th Ave (entre 37th et 38th St), New York, NY 10018",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "25 $, payable d'avance (non remboursable, avoir d'un an)",
+   "format": "2 h : on écrit sur des consignes données par un professeur, on lit si on veut, avec à boire et à manger entre deux tours.",
+   "hours": "Jeudis 12 févr. et 12 mars 2027, 18h30-20h30 (15 janv. complet)",
+   "booking": "Inscription sur writingclasses.com.",
+   "about": "L'école d'écriture la plus connue de New York, en version soirée : écrire en anglais, sans pression, entouré d'autres plumes.",
+   "tags": [
+    "Cours",
+    "Écriture",
+    "Anglais",
+    "Soirée",
+    "Rencontres"
+   ],
+   "rating": "École fondée en 1993 (Wikipédia, Time Out)",
+   "verification": "Vérifié le 13 déc. 2026 sur writingclasses.com (prix, dates, siège de l'école)",
+   "sources": [
+    "https://wp.writingclasses.com/courses/write-in-nyc/wi1p9c26-2h-5",
+    "https://www.writingclasses.com/classes/nyc"
+   ],
+   "url": "https://wp.writingclasses.com/courses/write-in-nyc/",
+   "trip": "6 jusqu'à Grand Central puis navette S et 10 min à pied, environ 35 min",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "_enrich": [
+    null,
+    "Écriture",
+    null,
+    [
+     40.7546,
+     -73.9918
+    ]
+   ],
+   "seasons": [],
+   "toConfirm": false
+  },
+  {
+   "id": "r937",
+   "name": "ICP à Hunter College : cours de photo (iPhone, numérique, argentique)",
+   "category": "Cours & Ateliers",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "904 Lexington Ave (68th St), New York, NY 10065",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 3
+   },
+   "priceNote": "Tarifs dans le programme du printemps 2027 sur icp.org",
+   "format": "Cours en petits groupes de l'International Center of Photography : iPhone Photography 101, bien utiliser son appareil (atelier d'une journée), argentique.",
+   "hours": "Sessions trimestrielles, en soirée et le week-end",
+   "booking": "Inscription sur icp.org (programme du printemps 2027).",
+   "about": "La grande école de photo de New York donne ses cours d'initiation à deux pas de la ligne 6.",
+   "tags": [
+    "Cours",
+    "Photographie",
+    "Débutante",
+    "Ligne 6"
+   ],
+   "rating": "École de l'International Center of Photography",
+   "verification": "Vérifié le 13 déc. 2026 sur icp.org (lieu, cours d'initiation)",
+   "sources": [
+    "https://www.icp.org/content/icp-x-hunter",
+    "https://www.icp.org/school/open-education"
+   ],
+   "url": "https://www.icp.org/content/icp-x-hunter",
+   "trip": "6 direct jusqu'à 68 St-Hunter College (5 arrêts), environ 15 min",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "_enrich": [
+    null,
+    "Photographie",
+    null,
+    [
+     40.76845,
+     -73.96365
+    ]
+   ],
+   "seasons": [],
+   "toConfirm": false
+  },
+  {
+   "id": "r938",
+   "name": "92NY : « Try it! Printmaking », gravure en une soirée",
+   "category": "Cours & Ateliers",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "92NY, 3e étage, 1395 Lexington Ave (92nd St), New York, NY 10128",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "45 $ la soirée de 3 h",
+   "format": "Initiation sans aucune expérience : on grave et on imprime sa propre estampe.",
+   "hours": "Jeudi 11 mars, 18h-21h",
+   "booking": "Inscription sur 92ny.org.",
+   "about": "Découvrir la gravure en une soirée, à 10 minutes de 103 St.",
+   "tags": [
+    "Cours",
+    "Art",
+    "Débutante",
+    "Dans le quartier",
+    "Ligne 6"
+   ],
+   "rating": "Programme 92NY relevé le 13 déc. 2026",
+   "verification": "Vérifié le 13 déc. 2026 sur 92ny.org (prix, date, niveau)",
+   "sources": [
+    "https://www.92ny.org/class/try-it-printmaking"
+   ],
+   "url": "https://www.92ny.org/class/try-it-printmaking",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "_enrich": [
+    null,
+    "Dessin & peinture",
+    null,
+    [
+     40.7832,
+     -73.95288
+    ]
+   ],
+   "seasons": [],
+   "toConfirm": false
+  },
+  {
+   "id": "r939",
+   "name": "League of Kitchens : cuisiner chez une cuisinière venue d'ailleurs",
+   "category": "Cours & Ateliers",
+   "zone": "Midtown",
+   "address": "Chez la cuisinière (adresse envoyée après l'inscription), dans les cinq arrondissements",
+   "price": "$$$",
+   "priceFlags": {
+    "free": false,
+    "min": 3,
+    "max": 3
+   },
+   "priceNote": "175 $ (2 h 30) ou 220 $ (4 h 30) ; 60 $ en ligne",
+   "format": "Six personnes au maximum, chez une cuisinière immigrée (afghane, bangladaise, libanaise, grecque, indienne…) ; on repart avec ses recettes de famille.",
+   "hours": "Dates sur leagueofkitchens.com",
+   "booking": "Réserver en ligne ; lire la liste des ingrédients et allergènes de chaque menu avant.",
+   "about": "Apprendre la cuisine d'un pays chez celle qui l'a apprise de sa mère, autour d'une même table.",
+   "tags": [
+    "Cours",
+    "Cuisine",
+    "Cuisines du monde",
+    "Rencontres"
+   ],
+   "rating": "Time Out, NYC Tourism",
+   "verification": "Vérifié le 13 déc. 2026 sur leagueofkitchens.com (prix, format, règles d'allergènes)",
+   "sources": [
+    "https://www.leagueofkitchens.com/how-it-works",
+    "https://www.timeout.com/newyork/things-to-do/league-of-kitchens"
+   ],
+   "url": "https://www.leagueofkitchens.com/",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "gfNote": "Menus non modifiables : choisir un menu dont la liste d'ingrédients est sans blé, et écrire à l'équipe avant de réserver.",
+   "_enrich": [
+    null,
+    "Cours de cuisine",
+    null,
+    null
+   ],
+   "seasons": [],
+   "toConfirm": false
+  },
+  {
+   "id": "r940",
+   "name": "Harlem Run : course en groupe gratuite du lundi soir",
+   "category": "Sport",
+   "zone": "Harlem & Bronx",
+   "address": "Marcus Garvey Park et alentours (point de départ annoncé chaque semaine)",
+   "price": "🆓",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "format": "Plusieurs distances au choix, de la courte boucle au long run ; on finit par des étirements en groupe.",
+   "hours": "Lundi 19h, départ à l'heure",
+   "booking": "Gratuit, sans inscription ; suivre le groupe pour le point de départ.",
+   "about": "Le club de course de Harlem, ouvert à toutes les allures, y compris la marche : courir et rencontrer du monde.",
+   "tags": [
+    "Sport",
+    "Course à pied",
+    "Gratuit",
+    "Harlem",
+    "Rencontres",
+    "En série"
+   ],
+   "rating": "Fondé en 2013 par Alison Mariella Désir (Running Crews, DNAinfo)",
+   "verification": "Vérifié le 13 déc. 2026 (Running Crews)",
+   "sources": [
+    "https://runningcrews.com/blog/harlem-run-new-york-city",
+    "https://runningcrews.com/crews/harlem-run"
+   ],
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "_enrich": [
+    null,
+    "Course à pied",
+    null,
+    [
+     40.8045,
+     -73.9435
+    ]
+   ],
+   "seasons": [],
+   "toConfirm": false,
+   "url": "",
+   "priceNote": ""
+  },
+  {
+   "id": "r945",
+   "name": "Rencontres amoureuses : speed dating 40+ à Midtown",
+   "category": "Rencontres",
+   "zone": "Midtown",
+   "address": "Bars de Midtown (ex. Printers Alley, 215 W 40th St ; The Dawson 39, 54 W 39th St)",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "Prix affiché sur chaque événement Eventbrite",
+   "format": "Soirée d'1 h 30 : une série de tête-à-tête de quelques minutes, avec des questions pour briser la glace ; on indique ensuite qui on veut revoir.",
+   "hours": "Plusieurs soirées par mois, souvent le samedi en début de soirée",
+   "booking": "Réserver sur Eventbrite (organisateur « Social Events », catégorie 40s/50s).",
+   "about": "Pour les rencontres amoureuses : des soirées par tranche d'âge (40s et 50s), dans un bar, avec un cadre et une durée fixés.",
+   "tags": [
+    "Rencontres",
+    "Rencontres amoureuses",
+    "Soirée"
+   ],
+   "rating": "Soirées 40s/50s régulières en 2026 (Eventbrite)",
+   "verification": "Vérifié le 13 déc. 2026 sur Eventbrite (lieux, format, tranche d'âge)",
+   "sources": [
+    "https://www.eventbrite.com/e/2004089411378",
+    "https://www.eventbrite.com/e/1992181073218"
+   ],
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "_enrich": [
+    null,
+    "Rencontres amoureuses",
+    null,
+    null
+   ],
+   "seasons": [],
+   "toConfirm": false,
+   "url": ""
+  },
+  {
+   "id": "r946",
+   "name": "Reading Rhythms : soirées de lecture partagée",
+   "category": "Rencontres",
+   "zone": "Midtown",
+   "address": "Lieux variables à Manhattan (Midtown, Lower Manhattan, Washington Heights, Bryant Park l'été)",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 0,
+    "max": 1
+   },
+   "priceNote": "Prix affiché sur chaque événement (Luma)",
+   "format": "On apporte un livre, on lit en silence sur de la musique live, puis on discute en tête-à-tête et en petits groupes.",
+   "hours": "Plusieurs soirées par mois selon les quartiers",
+   "booking": "Réserver sur Luma (« Reading Rhythms NYC »).",
+   "about": "« Pas un club de lecture, une fête de la lecture » : une façon douce de rencontrer du monde autour des livres.",
+   "tags": [
+    "Rencontres",
+    "Lecture",
+    "Soirée",
+    "Seule"
+   ],
+   "rating": "Cité par Time Out (février 2024)",
+   "verification": "Vérifié le 13 déc. 2026 (Luma, Time Out)",
+   "sources": [
+    "https://luma.com/dmf63e70",
+    "https://timeout.com/newyork/news/forget-the-apps-nyc-singles-are-finding-love-and-lust-at-these-in-person-events-020224"
+   ],
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "_enrich": [
+    null,
+    "Rencontres & amitiés",
+    null,
+    null
+   ],
+   "seasons": [],
+   "toConfirm": false,
+   "url": ""
   }
  ],
  "patches": {

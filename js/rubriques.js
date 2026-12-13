@@ -34,7 +34,7 @@ export const RUBRIQUES = [
     groups: ["placeType", "zone", "status"], match: (p) => cat(p, "Théâtre & Spectacles") },
   { id: "cinema", fam: "sortir", title: "Cinéma", lede: "Salles de quartier, classiques en 35 mm, festivals et dîner pendant le film.",
     groups: ["zone", "status"], match: (p) => cat(p, "Cinéma") },
-  { id: "sport", fam: "sortir", title: "Sport à l'américaine", lede: "Voir un match comme une New-Yorkaise : basket, baseball et les bons plans pour payer moins cher.",
+  { id: "sport", fam: "sortir", title: "Sport", lede: "Voir un match comme une New-Yorkaise (basket, baseball, avec les bons plans pour payer moins cher) et courir en groupe.",
     groups: ["placeType", "zone", "season", "status"], match: (p) => cat(p, "Sport") },
   { id: "musees", fam: "decouvrir", title: "Musées & art", lede: "Musées, galeries et la carte IDNYC qui en ouvre une trentaine gratuitement.",
     groups: PLACES, match: (p) => cat(p, "Musées & Art") },
@@ -56,9 +56,9 @@ export const RUBRIQUES = [
     groups: PLACES, match: (p) => cat(p, "Spas & Piscines") || type(p, "Appli bon plan") },
   { id: "beaute", fam: "soin", title: "Beauté", lede: "Manucure, coiffure, sourcils au fil, épilation des jambes et des aisselles, et les applis pour payer moins : des adresses fiables et bien notées.",
     groups: ["placeType", "zone", "status"], match: (p) => cat(p, "Beauté") },
-  { id: "rencontres", fam: "soin", title: "Rencontres", lede: "Échanges de langues, clubs de lecture, bénévolat, culture francophone : se faire des amies.",
+  { id: "rencontres", fam: "soin", title: "Rencontres", lede: "Se faire des amies : échanges de langues, lectures partagées, chorale, course en groupe, bénévolat. Et, à part et clairement signalées, des soirées pour les rencontres amoureuses (tag « Rencontres amoureuses »).",
     groups: ["placeType", "zone", "status"], match: (p) => cat(p, "Rencontres") || has(p, "Rencontres") },
-  { id: "cours", fam: "soin", title: "Cours & ateliers", lede: "Poterie, dessin, peinture, sculpture, danse, boxe, self-défense, burlesque, théâtre et langues, bricolage, prise de parole, plus des lieux insolites autour du féminisme et de l'histoire des femmes : prix, format et niveau débutant pour chaque cours.",
+  { id: "cours", fam: "soin", title: "Cours & ateliers", lede: "Danse (salsa, tango, capoeira, afro), musique et chant, écriture, photo, cuisine, poterie, dessin, gravure, sculpture, boxe, self-défense, burlesque, théâtre et langues, bricolage, prise de parole, plus des lieux insolites autour du féminisme et de l'histoire des femmes : prix, format et niveau débutant pour chaque cours. Les cours « En série » retrouvent le même groupe chaque semaine : c'est là que naissent les amitiés.",
     groups: PLACES, match: (p) => cat(p, "Cours & Ateliers") || type(p, "Corps & féminisme", "Histoire des femmes") },
   { id: "shopping", fam: "soin", title: "Shopping", lede: "Friperies, librairies, papeteries, cadeaux, grands magasins, déco et cuisine à petits prix.",
     groups: PLACES, match: (p) => cat(p, "Librairies, Papeterie & Cadeaux") || type(p, "Friperie & vintage", "Déguisements", "Marché aux puces", "Grand magasin", "Déco & maison", "Ustensiles de cuisine") },
@@ -71,9 +71,19 @@ export const RUBRIQUES = [
   { id: "comedies-musicales", fam: "visite", title: "Comédies musicales", lede: "Les grands classiques de Broadway à l'affiche (décembre 2026) : lesquelles réserver longtemps avant, lesquelles tenter au TKTS ou en loterie.",
     groups: ["status"], match: (p) => type(p, "Comédie musicale") },
   { id: "saisons", fam: "visite", title: "Au fil des saisons", lede: "Ce qu'on fait à New York selon la saison du séjour : cinéma en plein air l'été, sapins l'hiver, feuillages l'automne, cerisiers au printemps.", visite: "saisons" },
+  { id: "pour-amis", fam: "visite", title: "À conseiller aux amis", lede: "Les bons plans qui ne te concernent pas (cartes jeunes des théâtres, avec une limite d'âge à 35 ou 40) et les tables où le sans gluten est impossible : à garder pour les amis.",
+    groups: ["zone", "status"], match: (p) => has(p, "Pour les amis") },
   { id: "marches", fam: "visite", title: "Marchés fermiers", lede: "Les Greenmarkets de GrowNYC (fruits, légumes, fromages des fermes de la région) et les marchés couverts, jour par jour.",
     groups: ["zone", "season", "status"], match: (p) => type(p, "Marché fermier", "Marché couvert") || p.id === "r011" },
 ];
+
+/* Fiches marquées « Pour les amis » (ex. cartes jeunes à limite d'âge) : hors des rubriques
+   personnelles, regroupées dans « À conseiller aux amis ». */
+for (const r of RUBRIQUES) {
+  if (!r.match || r.fam === "visite") continue;
+  const m = r.match;
+  r.match = (p) => !has(p, "Pour les amis") && m(p);
+}
 
 export const rubrique = (id) => RUBRIQUES.find((r) => r.id === id);
 
@@ -87,7 +97,7 @@ const LOOK = {
   soir: ["🎷", "Jazz, salsa, bars musicaux"],
   spectacles: ["🎭", "Théâtre, opéra, loteries et places rush"],
   cinema: ["🎬", "Salles de quartier, 35 mm, festivals"],
-  sport: ["🏀", "Voir un match sans se ruiner"],
+  sport: ["🏀", "Matchs pas chers, course en groupe"],
   musees: ["🖼️", "Musées, galeries, carte IDNYC"],
   balades: ["🚶‍♀️", "À pied, à vélo, en ferry"],
   parcs: ["🌳", "Central Park, jardins, plages"],
@@ -99,8 +109,8 @@ const LOOK = {
   travailler: ["💻", "Cafés et bibliothèques, wifi, prises"],
   "bien-etre": ["💆‍♀️", "Massages, spas, bains, piscines"],
   beaute: ["💅", "Manucure, coiffure, épilation"],
-  rencontres: ["🤝", "Échanges de langues, clubs, bénévolat"],
-  cours: ["🎨", "Poterie, danse, boxe, théâtre"],
+  rencontres: ["🤝", "Amitiés, langues, lecture ; amour à part"],
+  cours: ["🎨", "Danse, musique, photo, poterie, théâtre"],
   shopping: ["🛍️", "Friperies, librairies, déco"],
   "dix-jours": ["🗓️", "Le programme type, jour par jour"],
   monuments: ["🏙️", "Prix, réservations, heures creuses"],
@@ -109,6 +119,7 @@ const LOOK = {
   "comedies-musicales": ["🎤", "Réserver ou tenter la loterie"],
   saisons: ["🍂", "Selon la saison du séjour"],
   marches: ["🥕", "Greenmarkets, jour par jour"],
+  "pour-amis": ["🎁", "Bons plans pour les autres"],
 };
 
 export function renderGrid() {
