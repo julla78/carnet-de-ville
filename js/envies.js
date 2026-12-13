@@ -14,7 +14,7 @@
 import { allPlaces, ZONES, ref } from "./data.js";
 import { carnet, peek, save } from "./store.js";
 import { esc, mapsUrl, shareText, copyText, toast } from "./util.js";
-import { flagSvg, COUNTRIES } from "./flags.js";
+import { flagSvg, COUNTRIES, countryCodes } from "./flags.js";
 import { renderAgendaStrip, bindAgenda } from "./agenda.js";
 import { canEat } from "./filters.js";
 
@@ -360,9 +360,11 @@ export function renderPassport() {
       ${here.length ? `<span class="stamp__places">${here.slice(0, 3).map((p) => esc(p.name.split(" (")[0])).join(" · ")}</span>` : ""}
     </div>`;
   }).join("");
-  const countries = [...new Set(ref.places.map((p) => p.country).filter(Boolean))];
+  // Un tampon par pays : une fiche « IT+US » compte pour l'Italie et les États-Unis ; « INTL » ne compte pas.
+  const codesOf = (p) => (p.country === "INTL" ? [] : countryCodes(p.country).filter((c) => c !== "US"));
+  const countries = [...new Set(ref.places.flatMap(codesOf))];
   const flags = countries.map((c) => {
-    const got = doneList.some((p) => p.country === c);
+    const got = doneList.some((p) => codesOf(p).includes(c));
     return `<span class="passport__flag ${got ? "is-inked" : ""}" >${flagSvg(c)}<small>${esc(COUNTRIES[c]?.name || c)}</small></span>`;
   }).join("");
   return `

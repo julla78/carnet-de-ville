@@ -3,7 +3,7 @@
    Chaque onglet garde son propre état de filtres pendant la session.
    ========================================================================== */
 import { ZONES, CATEGORIES, SEASONS, SERVICES, ref } from "./data.js";
-import { flagSvg } from "./flags.js";
+import { flagSvg, filterCountries } from "./flags.js";
 import { peek } from "./store.js";
 import { isOpenNow } from "./hours.js";
 import { esc } from "./util.js";
@@ -15,6 +15,7 @@ export const GROUPS = {
   category: { label: "Catégorie / Occasion", options: [["all", "Tous"], ...CATEGORIES.map((c) => [c, c])] },
   cuisine: { label: "Type de cuisine", dynamic: "cuisine" },
   placeType: { label: "Type de lieu", dynamic: "placeType" },
+  country: { label: "Pays", dynamic: "country" },
   walk: { label: "À pied de 103 St", options: [["all", "Peu importe"], ["5", "≤ 5 min"], ["10", "≤ 10 min"], ["15", "≤ 15 min"]] },
   season: { label: "Saison", options: [["all", "Toute l'année"], ...SEASONS.map((s) => [s, s])] },
   status: {
@@ -41,6 +42,13 @@ export const isFree = (p) => Boolean(p.priceFlags?.free) || /🆓|gratuit/i.test
 function options(g, places) {
   const def = GROUPS[g];
   if (!def.dynamic) return def.options;
+  if (g === "country") {
+    // Une fiche à plusieurs pays compte pour chacun ; les pays sans drapeau affiché (US) restent filtrables.
+    const counts = new Map(), names = new Map();
+    for (const p of places) for (const [c, n] of filterCountries(p.country)) { counts.set(c, (counts.get(c) || 0) + 1); names.set(c, n); }
+    const sorted = [...counts].sort((a, b) => b[1] - a[1] || names.get(a[0]).localeCompare(names.get(b[0]), "fr"));
+    return [["all", "Tous"], ...sorted.map(([c]) => [c, names.get(c), c === "INTL" ? null : c])];
+  }
   const counts = new Map();
   for (const p of places) if (p[def.dynamic]) counts.set(p[def.dynamic], (counts.get(p[def.dynamic]) || 0) + 1);
   const flagOf = new Map(ref.places.filter((p) => p.country && p.cuisine).map((p) => [p.cuisine, p.country]));
@@ -49,7 +57,7 @@ function options(g, places) {
 }
 
 export function initialFilters() {
-  return { q: "", service: "all", gf: "all", zone: "all", category: "all", cuisine: "all", placeType: "all", walk: "all", season: "all", status: "all", rain: false, openNow: false, free: false, canEat: false, open: false, view: "list" };
+  return { q: "", service: "all", gf: "all", zone: "all", category: "all", cuisine: "all", placeType: "all", country: "all", walk: "all", season: "all", status: "all", rain: false, openNow: false, free: false, canEat: false, open: false, view: "list" };
 }
 
 const norm = (s) => String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
@@ -65,6 +73,7 @@ export function applyFilters(places, f) {
     if (f.category !== "all" && p.category !== f.category) return false;
     if (f.cuisine !== "all" && p.cuisine !== f.cuisine) return false;
     if (f.placeType !== "all" && p.placeType !== f.placeType) return false;
+    if (f.country && f.country !== "all" && !filterCountries(p.country).some(([c]) => c === f.country)) return false;
     if (f.walk !== "all" && !(p.walk103 != null && p.walk103 <= Number(f.walk))) return false;
     // Une fiche sans saison précisée est valable toute l'année.
     if (f.season !== "all" && p.seasons?.length && !p.seasons.includes(f.season)) return false;
