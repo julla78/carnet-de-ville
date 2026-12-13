@@ -60,22 +60,24 @@ const HELP = `
 
     <details class="help__block">
       <summary>Lire les cartes : zones à éviter et lieux fréquentés</summary>
-      <svg class="help__mapdemo" viewBox="0 0 300 110" role="img" aria-label="Exemple : à gauche une zone hachurée de rouge avec un triangle, à éviter le soir ; à droite un pin avec un badge bleu, lieu très fréquenté.">
+      <svg class="help__mapdemo" viewBox="0 0 300 120" role="img" aria-label="Exemple : à gauche une zone hachurée de rouge qui suit deux rues, avec un triangle, à éviter le soir ; à droite une place en jaune, très fréquentée, et un pin avec un badge jaune.">
         <defs><pattern id="help-hatch" patternUnits="userSpaceOnUse" width="8" height="8" patternTransform="rotate(45)"><rect width="8" height="8" fill="#B42318" fill-opacity=".10"/><rect width="3" height="8" fill="#B42318" fill-opacity=".55"/></pattern></defs>
-        <rect width="300" height="110" rx="10" fill="#F4EFE6"/>
-        <path d="M0 78 H300 M120 0 V110 M230 0 V110" stroke="#fff" stroke-width="9"/>
-        <circle cx="62" cy="52" r="40" fill="url(#help-hatch)" stroke="#B42318" stroke-width="2"/>
-        <path d="M62 38 L74 60 H50 Z" fill="#B42318"/><text x="62" y="58" text-anchor="middle" font-size="12" font-weight="800" fill="#fff">!</text>
-        <g transform="translate(185 30)"><path d="M0 0 a11 11 0 0 1 11 11 c0 8 -11 22 -11 22 s-11 -14 -11 -22 a11 11 0 0 1 11 -11z" fill="#B3135F" stroke="#1B1B1B" stroke-width="2" transform="translate(-11 0) translate(11 0)"/>
-          <circle cx="12" cy="-2" r="9" fill="#1D5FD1" stroke="#fff" stroke-width="2"/><circle cx="9.5" cy="-5" r="2" fill="#fff"/><circle cx="14.5" cy="-4.5" r="1.7" fill="#fff"/><path d="M5.5 2.5c0-2.6 1.8-4.2 4-4.2s4 1.6 4 4.2zM13.5 2.5c0-1.6-.4-2.8-1.2-3.6.4-.3.9-.5 1.6-.5 1.8 0 3.1 1.6 3.1 4.1z" fill="#fff"/></g>
-        <text x="62" y="104" text-anchor="middle" font-size="10" font-weight="700" fill="#B42318">À éviter le soir</text>
-        <text x="190" y="104" text-anchor="middle" font-size="10" font-weight="700" fill="#1D5FD1">Lieu très fréquenté</text>
+        <rect width="300" height="120" rx="10" fill="#F4EFE6"/>
+        <path d="M0 40 H300 M0 80 H300 M50 0 V120 M150 0 V120 M240 0 V120" stroke="#fff" stroke-width="9"/>
+        <path d="M14 30 H86 Q98 30 98 42 V58 H120 Q130 58 130 68 V92 Q130 100 120 100 H96 Q86 100 86 90 V54 H22 Q12 54 12 44 V38 Q12 30 14 30 Z" fill="url(#help-hatch)" stroke="#B42318" stroke-width="2"/>
+        <path d="M60 32 L72 52 H48 Z" fill="#B42318"/><text x="60" y="50" text-anchor="middle" font-size="12" font-weight="800" fill="#fff">!</text>
+        <rect x="172" y="22" width="92" height="38" rx="8" fill="#F5C518" fill-opacity=".45" stroke="#9A6B00" stroke-width="2" stroke-dasharray="5 4"/>
+        <g transform="translate(228 58)"><path d="M0 0 a11 11 0 0 1 11 11 c0 8 -11 22 -11 22 s-11 -14 -11 -22 a11 11 0 0 1 11 -11z" fill="#B3135F" stroke="#1B1B1B" stroke-width="2"/>
+          <circle cx="12" cy="-2" r="9" fill="#F5C518" stroke="#1B1B1B" stroke-width="2"/><circle cx="9.5" cy="-5" r="2" fill="#1B1B1B"/><circle cx="14.5" cy="-4.5" r="1.7" fill="#1B1B1B"/><path d="M5.5 2.5c0-2.6 1.8-4.2 4-4.2s4 1.6 4 4.2zM13.5 2.5c0-1.6-.4-2.8-1.2-3.6.4-.3.9-.5 1.6-.5 1.8 0 3.1 1.6 3.1 4.1z" fill="#1B1B1B"/></g>
+        <text x="70" y="116" text-anchor="middle" font-size="10" font-weight="700" fill="#B42318">À éviter le soir</text>
+        <text x="218" y="116" text-anchor="middle" font-size="10" font-weight="700" fill="#7A5500">Très fréquenté, sans danger</text>
       </svg>
       <ul>
-        <li><strong>Hachures rouges avec un triangle « ! »</strong> : zone à éviter le soir et la nuit (fusillades relevées par la police de New York). De jour, on peut y passer normalement. Touchez la zone pour savoir pourquoi.</li>
-        <li><strong>Badge bleu sur un pin</strong> : lieu très fréquenté, sans aucun danger. La fiche indique les heures creuses (« Éviter la foule »).</li>
-        <li>Les deux ne se ressemblent jamais : le rouge hachuré est réservé au danger.</li>
-        <li>Chaque carte a sa <strong>légende</strong> en bas à gauche : touchez « Légende » pour l'ouvrir ou la fermer.</li>
+        <li><strong>Hachures rouges avec un triangle « ! »</strong> : zone à éviter le soir et la nuit (fusillades relevées par la police de New York). La zone suit les rues et les blocs vraiment touchés, ce n'est plus un simple rond. De jour, on peut y passer normalement. Touchez la zone pour savoir pourquoi.</li>
+        <li><strong>Jaune uni, bord en pointillé</strong> : rue ou place très fréquentée (Times Square, pont de Brooklyn, High Line…), sans aucun danger. Touchez-la pour savoir quand il y a le plus de monde.</li>
+        <li><strong>Badge jaune sur un pin</strong> : lieu très fréquenté. La fiche indique les heures creuses (« Éviter la foule »).</li>
+        <li>Les deux ne se ressemblent jamais : le rouge hachuré est réservé au danger, le jaune à la foule.</li>
+        <li>Chaque carte affiche sa <strong>légende</strong> en bas à gauche, ouverte d'office. Touchez « Légende » pour la replier si elle cache un lieu.</li>
         <li>Les triangles « ! » apparaissent quand on zoome sur un quartier.</li>
       </ul>
     </details>

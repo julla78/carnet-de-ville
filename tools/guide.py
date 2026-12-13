@@ -50,8 +50,8 @@ TIPS = [
      "The big observation decks are similar: one or two are enough for the whole trip."),
     ("Le soir, dans le nord de Manhattan (Harlem, Hamilton Heights), rentrer en taxi.",
      "In the evening, in northern Manhattan (Harlem, Hamilton Heights), take a taxi back."),
-    ("Sur les cartes, les hachures rouges avec un triangle « ! » signalent les zones à éviter le soir et la nuit (fusillades relevées par la police de New York). De jour, on y passe normalement. Touchez la zone pour savoir pourquoi.",
-     "On the maps, red hatching with a \u201c!\u201d triangle marks areas to avoid in the evening and at night (shootings recorded by the NYPD). In daytime they are fine to walk through. Tap an area to see why."),
+    ("Sur les cartes, les hachures rouges avec un triangle « ! » signalent les zones à éviter le soir et la nuit (fusillades relevées par la police de New York). De jour, on y passe normalement. Touchez la zone pour savoir pourquoi. Les zones jaunes sont seulement très fréquentées (foule), sans danger.",
+     "On the maps, red hatching with a \u201c!\u201d triangle marks areas to avoid in the evening and at night (shootings recorded by the NYPD). In daytime they are fine to walk through. Tap an area to see why. Yellow areas are just very busy (crowds), not dangerous."),
 ]
 TYPE_FR_EN = {}  # les types anglais sont dans guide.json (places.<id>.en.type)
 

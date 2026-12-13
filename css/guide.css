@@ -76,3 +76,12 @@ main { max-width: 720px; margin: 0 auto; padding: 0 12px 40px; }
 .map-legend li { display: flex; gap: 8px; align-items: center; margin: 0; }
 .map-legend__danger { flex: 0 0 30px; height: 22px; border: 2px solid #B42318; border-radius: 4px; display: grid; place-items: center;
   background: repeating-linear-gradient(45deg, rgba(180,35,24,.55) 0 3px, rgba(180,35,24,.10) 3px 8px); }
+/* Zones très fréquentées (foule, sans danger) : jaune, jamais hachuré. */
+.map-legend__crowd { flex: 0 0 30px; height: 22px; display: grid; place-items: center; box-sizing: border-box; border: 2px dashed #9A6B00; border-radius: 4px; background: rgba(245,197,24,.45); }
+.map-legend__crowd svg { width: 13px; height: 13px; display: block; }
+.crowd-tip { color: #7A5500; }
+.map-legend { font-size: .7rem !important; line-height: 1.2 !important; padding: 3px 7px !important; max-width: 170px !important; }
+.map-legend summary { font-size: .72rem !important; padding: 0 !important; min-height: 28px; }
+.map-legend ul { gap: 3px !important; margin: 2px 0 1px !important; }
+.map-legend__danger, .map-legend__crowd { flex-basis: 26px !important; height: 20px !important; overflow: hidden; }
+.map-legend__danger b { transform: scale(.75); }
