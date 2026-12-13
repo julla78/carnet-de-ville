@@ -869,3 +869,7 @@ html.has-map-full, html.has-map-full body { overflow: hidden; }
 .section-title--small { font-size: 1.25rem; margin: 22px 0 6px; }
 .map-legend__badge { flex: 0 0 26px; display: grid; place-items: center; }
 .map-legend__badge svg { box-sizing: content-box; width: 11px; height: 11px; padding: 3px; border-radius: 50%; background: #6D28D9; border: 2px solid #fff; box-shadow: 0 1px 3px rgba(0,0,0,.35); display: block; }
+/* v2.30.1 : repli <dialog> pour iOS 15.0-15.3 (js/compat.js). Sans effet ailleurs. */
+dialog:not([open]){display:none}
+dialog.dialog--modal{position:fixed;left:0;right:0;bottom:0;z-index:1000;box-shadow:0 0 0 100vmax rgba(28,28,28,.45);overflow:auto}
+html.has-dialog{overflow:hidden}

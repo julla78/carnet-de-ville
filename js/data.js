@@ -77,5 +77,5 @@ export function findPlace(id) {
 }
 
 export function moods() {
-  return carnet.moods || structuredClone(ref.moods);
+  return carnet.moods || JSON.parse(JSON.stringify(ref.moods));
 }
