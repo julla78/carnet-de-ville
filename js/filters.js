@@ -116,7 +116,7 @@ export function applyFilters(places, f) {
 
 /* ---------- Barre de recherche (v2.25 : refonte pour la lisibilité) ----------
    Principe : peu de choses visibles d'emblée. Sous le champ texte, trois
-   boutons qui résument le choix en cours : « Quoi ? », « Quand ? »,
+   boutons qui résument le choix en cours : « Quand ? », « Quoi ? »,
    « Filtres ». Un seul panneau s'ouvre à la fois. Les choix actifs
    s'affichent en pastilles, chacune effaçable d'un geste, et les résultats
    arrivent tout de suite en dessous. */
@@ -181,8 +181,8 @@ export function renderFilters(f, groups, places = []) {
     <label class="visually-hidden" for="search">Rechercher</label>
     <input id="search" class="search" type="search" placeholder="${hasWhat ? "Un nom, un quartier, une envie (tacos, jazz…)" : "Chercher dans cette rubrique…"}" value="${esc(f.q)}" autocomplete="off">
     <div class="steps">
-      ${hasWhat ? tab("what", "Quoi ?", whatSummary(f), (f.whats || []).length) : ""}
       ${hasWhen ? tab("when", "Quand ?", whenSummary(f), f.day !== "all") : ""}
+      ${hasWhat ? tab("what", "Quoi ?", whatSummary(f), (f.whats || []).length) : ""}
       ${tab("filters", "Filtres", n ? `${n} choisi${n > 1 ? "s" : ""}` : "Aucun", n)}
     </div>
 
@@ -206,7 +206,7 @@ export function renderFilters(f, groups, places = []) {
       </div>
       <p class="hint">Matin 8h-11h30 · midi 11h30-14h30 · après-midi 14h30-18h · soir 18h-22h · tard après 22h (heure de New York).</p>
       <label class="check"><input type="checkbox" data-unsure ${f.unsure ? "checked" : ""}> Montrer aussi les lieux dont on ne connaît pas les horaires</label>` : ""}
-      ${ok}
+      <div class="btn-row">${hasWhat ? `<button class="btn btn--primary btn--small" data-panel="what">Ensuite : envie de quoi ?</button><button class="btn btn--ghost btn--small" data-panel="none">Voir les résultats</button>` : ok}</div>
     </div>` : ""}
 
     ${panel === "filters" ? `<div class="panel-step">

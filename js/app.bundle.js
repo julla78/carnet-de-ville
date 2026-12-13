@@ -1946,8 +1946,8 @@
     <label class="visually-hidden" for="search">Rechercher</label>
     <input id="search" class="search" type="search" placeholder="${hasWhat ? "Un nom, un quartier, une envie (tacos, jazz\u2026)" : "Chercher dans cette rubrique\u2026"}" value="${esc(f.q)}" autocomplete="off">
     <div class="steps">
-      ${hasWhat ? tab("what", "Quoi ?", whatSummary(f), (f.whats || []).length) : ""}
       ${hasWhen ? tab("when", "Quand ?", whenSummary(f), f.day !== "all") : ""}
+      ${hasWhat ? tab("what", "Quoi ?", whatSummary(f), (f.whats || []).length) : ""}
       ${tab("filters", "Filtres", n ? `${n} choisi${n > 1 ? "s" : ""}` : "Aucun", n)}
     </div>
 
@@ -1971,7 +1971,7 @@
       </div>
       <p class="hint">Matin 8h-11h30 \xB7 midi 11h30-14h30 \xB7 apr\xE8s-midi 14h30-18h \xB7 soir 18h-22h \xB7 tard apr\xE8s 22h (heure de New York).</p>
       <label class="check"><input type="checkbox" data-unsure ${f.unsure ? "checked" : ""}> Montrer aussi les lieux dont on ne conna\xEEt pas les horaires</label>` : ""}
-      ${ok}
+      <div class="btn-row">${hasWhat ? `<button class="btn btn--primary btn--small" data-panel="what">Ensuite : envie de quoi ?</button><button class="btn btn--ghost btn--small" data-panel="none">Voir les r\xE9sultats</button>` : ok}</div>
     </div>` : ""}
 
     ${panel === "filters" ? `<div class="panel-step">
@@ -12951,7 +12951,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
             <li>la date du jour ;</li>
             <li>le Boost du jour ;</li>
             <li>les cartes d'anglais du jour (Word on the Street) : touchez la carte pour la retourner ;</li>
-            <li>\xAB Envie de quoi ? \xBB \u203A \xAB Quel jour, quelle heure ? \xBB ouvre Chercher avec aujourd'hui et le moment pr\xE9sent d\xE9j\xE0 choisis, et la liste \xAB Quoi ? \xBB ouverte pour choisir son envie ;</li>
+            <li>\xAB Envie de quoi ? \xBB \u203A \xAB Quel jour, quelle heure ? \xBB ouvre Chercher avec aujourd'hui et le moment pr\xE9sent d\xE9j\xE0 choisis, et le panneau \xAB Quand ? \xBB ouvert : on confirme ou change le jour et le moment, puis \xAB Ensuite : envie de quoi ? \xBB ;</li>
             <li>puis \xAB Cette semaine \xBB : trois id\xE9es (un cours, une sortie, un resto o\xF9 l'on peut manger sans gluten). \xAB \u{1F4C5} Je le cale \xBB fait choisir un jour et une heure, puis cr\xE9e le rendez-vous pour l'agenda du t\xE9l\xE9phone. \xAB Trois autres id\xE9es \xBB en propose d'autres ;</li>
             <li>\xAB Bient\xF4t \xE0 New York \xBB et les id\xE9es de saison ;</li>
             <li>\xAB Mes rubriques \xBB : une ligne par rubrique, rang\xE9es par famille. Les pastilles de couleur m\xE8nent directement \xE0 une famille.</li>
@@ -12960,8 +12960,8 @@ Ce qui n'y figure pas sera perdu.`)) return;
         <li><strong>Dans une rubrique</strong> : la rang\xE9e de boutons en haut m\xE8ne aux autres rubriques ; \xAB \u2190 Accueil \xBB ram\xE8ne \xE0 l'accueil.</li>
         <li><strong>Chercher</strong> : une seule recherche pour tout (adresses, balades, \xE9v\xE9nements, cartes d'anglais). Sous le champ texte, trois boutons :
           <ul>
+            <li><strong>Quand ?</strong> : \xAB Maintenant \xBB, ou un jour puis un moment (matin, midi, apr\xE8s-midi, soir, tard). La liste ne garde que ce qui est ouvert \xE0 ce moment-l\xE0, heure de New York : \xAB Ouvert \xE0 ce moment-l\xE0 \xBB = horaires relev\xE9s sur Google Maps ; \xAB Sans doute ouvert \xBB = horaires lus sur la fiche ou habitudes du lieu, \xE0 v\xE9rifier. Les lieux dont on ne conna\xEEt pas les horaires sont masqu\xE9s (une case les fait appara\xEEtre). \xAB Ensuite : envie de quoi ? \xBB passe au bouton suivant ;</li>
             <li><strong>Quoi ?</strong> : une ou plusieurs envies (brunch, balade, mus\xE9e\u2026) ;</li>
-            <li><strong>Quand ?</strong> : \xAB Maintenant \xBB, ou un jour puis un moment (matin, midi, apr\xE8s-midi, soir, tard). La liste ne garde que ce qui est ouvert \xE0 ce moment-l\xE0, heure de New York : \xAB Ouvert \xE0 ce moment-l\xE0 \xBB = horaires relev\xE9s sur Google Maps ; \xAB Sans doute ouvert \xBB = horaires lus sur la fiche ou habitudes du lieu, \xE0 v\xE9rifier. Les lieux dont on ne conna\xEEt pas les horaires sont masqu\xE9s (une case les fait appara\xEEtre) ;</li>
             <li><strong>Filtres</strong> : Gratuit, Sans r\xE9servation, Je peux y manger, Mes favoris, puis le quartier, le prix, le trajet depuis 103 St, dedans (\xE0 l'abri de la pluie) ou dehors, seule ou avec des amies. \xAB Plus de filtres \xBB : cuisine, type de lieu, pays, saison\u2026</li>
           </ul>
           Chaque bouton r\xE9sume le choix en cours ; les filtres choisis apparaissent en pastilles roses : touchez \xD7 pour en retirer un, \xAB Tout effacer \xBB pour repartir de z\xE9ro. Les balades du guide et les \xE9v\xE9nements du jour d\xE9filent de gauche \xE0 droite au-dessus des r\xE9sultats.</li>
@@ -13762,7 +13762,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
       main.innerHTML = `${renderNews()}${renderIntro()}${renderBoost()}${renderDayCard()}${renderEnvies()}${renderGrid()}`;
       bindBoost(main);
       bindEnvies(main, (id) => openDetail(id, onChange), () => {
-        Object.assign(filtersOf("chercher"), { day: "0", mom: momentNow(), view: "list", panel: "what" });
+        Object.assign(filtersOf("chercher"), { day: "0", mom: momentNow(), view: "list", panel: "when" });
         go("chercher");
       });
       bindNews(main, openEvent);

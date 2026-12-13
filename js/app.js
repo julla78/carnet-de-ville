@@ -60,7 +60,7 @@ function render(route = current) {
     bindBoost(main);
     bindEnvies(main, (id) => openDetail(id, onChange), () => {
       // « Quel jour, quelle heure ? » : Chercher, avec aujourd'hui et le moment présent.
-      Object.assign(filtersOf("chercher"), { day: "0", mom: momentNow(), view: "list", panel: "what" });
+      Object.assign(filtersOf("chercher"), { day: "0", mom: momentNow(), view: "list", panel: "when" });
       go("chercher");
     });
     bindNews(main, openEvent);
