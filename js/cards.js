@@ -3,7 +3,7 @@
    ========================================================================== */
 import { GF, SHELTER, findPlace } from "./data.js";
 import { isOpenNow, nyClock } from "./hours.js";
-import { carnet, peek, entry, save, photos, isSafeImage } from "./store.js";
+import { carnet, peek, entry, save, photos, isSafeImage, isFav, toggleFav } from "./store.js";
 import { addPhoto, removePhoto } from "./photos.js";
 import { esc, bullets, safeUrl, mapsUrl, copyText, shareText, toast } from "./util.js";
 import { openForm } from "./form.js";
@@ -31,6 +31,7 @@ function badges(p, mine) {
     p.toConfirm && !p.isMine ? `<span class="badge badge--confirm">Infos à reconfirmer</span>` : "",
     p.isMine ? `<span class="badge badge--mine">Ajoutée par moi</span>` : "",
     mine?.done ? `<span class="badge badge--done">✓ Déjà fait</span>` : "",
+    mine?.fav ? `<span class="badge badge--fav">♥ Favori</span>` : "",
   ].join("");
 }
 
@@ -116,6 +117,7 @@ export async function openDetail(id, onChange) {
       <button class="sheet__close" data-close aria-label="Fermer">×</button>
       <span class="kicker">${kickerOf(p)} · ${esc(p.zone)}</span>
       <h2 id="sheet-title">${esc(p.name)}</h2>
+      <button class="btn btn--small fav-btn" data-act="fav" aria-pressed="${isFav(p.id)}">${isFav(p.id) ? "♥ Dans mes favoris" : "♡ Ajouter aux favoris"}</button>
       ${cuisineLine(p, true)}
       ${p.desc || p.about ? `<p class="sheet__desc">${esc(p.desc || p.about)}</p>` : ""}
       <div class="badges">${badges(p, mine)}</div>
@@ -231,6 +233,9 @@ function bindDetail(p, mine, onChange) {
         return;
       }
       case "visit-cancel": return openDetail(p.id, onChange);
+      case "fav":
+        toast(toggleFav(p.id) ? "Ajouté aux favoris : il apparaît sur la carte des favoris" : "Retiré des favoris");
+        onChange(); return openDetail(p.id, onChange);
       case "friend":
         toggleFriendPick(p.id); toast(isFriendPick(p.id) ? "Ajouté à la sélection amis" : "Retiré de la sélection amis");
         return openDetail(p.id, onChange);

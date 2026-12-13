@@ -1,7 +1,7 @@
 /* ==========================================================================
    « Envies » : des raccourcis pour donner envie de sortir, sans pression.
    - Ce soir / ce week-end : 3 questions (énergie, temps, budget) -> 3 lieux.
-   - Surprends-moi : une carte à retourner.
+   - Quel jour, quelle heure ? : jour, moment, envie -> ce qui est ouvert (js/quand.js).
    - Autour de moi : position calculée sur le téléphone, jamais envoyée.
    - Amis de passage : sélection partageable en texte.
    - Bientôt à New York : événements récurrents à venir (js/agenda.js).
@@ -17,6 +17,9 @@ import { esc, mapsUrl, shareText, copyText, toast } from "./util.js";
 import { flagSvg, COUNTRIES, countryCodes } from "./flags.js";
 import { renderAgendaStrip, bindAgenda } from "./agenda.js";
 import { canEat } from "./filters.js";
+import { renderQuand, quandClick, resetQuand } from "./quand.js";
+import { openEvent } from "./agenda.js";
+import { openWalk } from "./walks.js";
 
 const sheet = () => document.getElementById("sheet");
 const SKIP = new Set(["Billets & loteries", "Supermarché", "Supermarché pas cher", "Supermarché bio", "Pharmacie & droguerie", "Grand magasin", "Déco & maison", "Ustensiles de cuisine"]);
@@ -167,7 +170,7 @@ export function renderEnvies() {
       <h2 class="section-title" id="envies-title">Envie de quoi ?</h2>
       <div class="envies__grid">
         <button class="envie envie--marigold" data-envie="tonight"><span class="envie__t">Ce soir · ce week-end</span><span class="envie__s">3 questions, 3 idées</span></button>
-        <button class="envie envie--hibiscus" data-envie="surprise"><span class="envie__t">Surprends-moi</span><span class="envie__s">Une carte à retourner</span></button>
+        <button class="envie envie--hibiscus" data-envie="quand"><span class="envie__t">Quel jour, quelle heure ?</span><span class="envie__s">Jour, moment, envie : ce qui est ouvert</span></button>
         <button class="envie envie--jade" data-envie="near"><span class="envie__t">Autour de moi</span><span class="envie__s">À moins de 15 min à pied</span></button>
         <button class="envie envie--indigo" data-envie="friends"><span class="envie__t">Amis de passage</span><span class="envie__s">Une sélection à partager</span></button>
       </div>
@@ -248,34 +251,25 @@ function tonight(answers = {}) {
   });
 }
 
-/* 2. Surprends-moi */
-function surprise() {
-  const pool = allPlaces().filter((p) => !SKIP.has(p.placeType) && !done(p));
-  const p = pool[Math.floor(Math.random() * pool.length)];
-  if (!p) return toast("Tout a déjà été testé : bravo, et place aux nouvelles adresses !");
-  openSheet(`
-    <span class="kicker">Surprends-moi</span>
-    <div class="flip" data-flip tabindex="0" role="button" aria-label="Retourner la carte">
-      <div class="flip__inner">
-        <div class="flip__face flip__front"><span>I <b>♥</b> NY</span><small>Toucher pour retourner</small></div>
-        <div class="flip__face flip__back">
-          <span class="kicker">${esc(p.placeType || p.category)}</span>
-          <span class="flip__name">${esc(p.name.split(" (")[0])}</span>
-          <span class="pick__meta">${p.country ? flagSvg(p.country, "flag flag--chip") : ""}${esc([p.cuisine, p.zone].filter(Boolean).join(" · "))}</span>
-          ${p.about ? `<p>${esc(p.about)}</p>` : ""}
-        </div>
-      </div>
-    </div>
-    <div class="btn-row">
-      <button class="btn btn--primary btn--small" data-open="${esc(p.id)}">Voir la fiche</button>
-      <button class="btn btn--ghost btn--small" data-again>Une autre carte</button>
-    </div>`,
-  (e) => {
-    if (e.target.closest("[data-flip]")) return e.target.closest("[data-flip]").classList.toggle("is-flipped");
-    if (e.target.closest("[data-again]")) return surprise();
+/* 2. Quel jour, quelle heure ? (remplace « Surprends-moi », v2.22) */
+function quand(fresh = true) {
+  if (fresh) resetQuand();
+  openSheet(renderQuand(), (e) => {
+    if (quandClick(e)) {
+      const y = sheet().querySelector(".sheet__inner")?.scrollTop || 0;
+      quand(false);
+      sheet().querySelector(".sheet__inner").scrollTop = y;
+      // Une envie choisie : on fait glisser la liste sous les yeux.
+      if (e.target.closest("[data-q-what]") || e.target.closest("[data-q-day]") || e.target.closest("[data-q-mom]")) {
+        const r = sheet().querySelector(".quand__results h3, .quand__results .empty");
+        if (r && e.target.closest("[data-q-what]")) r.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+      return;
+    }
+    const ev = e.target.closest("[data-event]"); if (ev) return openEvent(ev.dataset.event, () => quand(false));
+    const wk = e.target.closest("[data-walk-open]"); if (wk) return openWalk(wk.dataset.walkOpen, openPlace);
     const o = e.target.closest("[data-open]"); if (o) openPlace(o.dataset.open);
   });
-  sheet().querySelector("[data-flip]").onkeydown = (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); e.currentTarget.classList.toggle("is-flipped"); } };
 }
 
 /* 3. Autour de moi : calcul local, rien n'est envoyé */
@@ -382,7 +376,7 @@ let openPlace = () => {};
 export function bindEnvies(root, open) {
   openPlace = open;
   bindAgenda(root);
-  root.querySelectorAll("[data-envie]").forEach((b) => b.onclick = () => ({ tonight, surprise, near, friends })[b.dataset.envie]());
+  root.querySelectorAll("[data-envie]").forEach((b) => b.onclick = () => ({ tonight, quand, near, friends })[b.dataset.envie]());
   const week = root.querySelector("#week");
   if (week) week.addEventListener("click", (e) => {
     const pl = e.target.closest("[data-plan]"); if (pl) return plan(pl.dataset.plan);
