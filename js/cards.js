@@ -7,7 +7,7 @@ import { carnet, peek, entry, save, photos, isSafeImage, isFav, toggleFav } from
 import { addPhoto, removePhoto } from "./photos.js";
 import { esc, bullets, safeUrl, mapsUrl, copyText, shareText, toast } from "./util.js";
 import { openForm } from "./form.js";
-import { flagSvg, flagStyle } from "./flags.js";
+import { flagSvg, flagStyle, country, shownCode, COUNTRIES } from "./flags.js";
 import { miniMap } from "./map.js";
 import { zoneAt, zoneWarning } from "./zones.js";
 import { isFriendPick, toggleFriendPick } from "./envies.js";
@@ -36,9 +36,14 @@ function badges(p, mine) {
 }
 
 /** Bandeau cuisine : drapeau + type de cuisine, bien visible près du nom. */
-export function cuisineLine(p) {
+export function cuisineLine(p, full = false) {
   if (!p.cuisine && !p.country) return "";
-  return `<span class="cuisine">${flagSvg(p.country)}${p.cuisine ? `<span>${esc(p.cuisine)}</span>` : ""}</span>`;
+  // Dans la fiche : le nom des pays quand le drapeau en mêle plusieurs ou qu'aucune cuisine ne l'explique.
+  const shown = shownCode(p.country);
+  const c = full ? country(shown) : null;
+  if (!p.cuisine && !c) return "";
+  const names = c && (!p.cuisine || !Object.hasOwn(COUNTRIES, shown)) ? `<span class="cuisine__pays">${esc(c.name)}</span>` : "";
+  return `<span class="cuisine">${flagSvg(p.country)}${p.cuisine ? `<span>${esc(p.cuisine)}</span>` : ""}${names}</span>`;
 }
 const minutes = (p) => (Number.isFinite(Number(p.walk103)) && p.walk103 !== null && p.walk103 !== "" ? Math.round(Number(p.walk103)) : null);
 const walk = (p) => minutes(p) != null ? ` · ≈ ${minutes(p)} min à pied de 103 St` : "";
@@ -60,7 +65,7 @@ export function renderCards(list) {
     const mine = peek(p.id);
     const thumb = mine?.photos?.[0];
     return `<li>
-      <button class="card ${mine?.done ? "is-done" : ""} ${p.country ? "card--flag" : ""}" data-open="${esc(p.id)}" style="${flagStyle(p.country)}">
+      <button class="card ${mine?.done ? "is-done" : ""} ${shownCode(p.country) ? "card--flag" : ""}" data-open="${esc(p.id)}" style="${flagStyle(p.country)}">
         ${thumb ? `<img class="card__thumb" alt="" data-photo="${esc(thumb)}">` : ""}
         <span class="card__body">
           <span class="kicker">${kickerOf(p)}</span>
@@ -108,12 +113,12 @@ export async function openDetail(id, onChange) {
   const brief = p.gf === "na" && p.gfNote && !/^sans objet/i.test(p.gfNote) ? esc(p.gfNote) : "";
 
   sheet().innerHTML = `
-    <div class="sheet__inner ${p.country ? "sheet--flag" : ""}" style="${flagStyle(p.country)}">
+    <div class="sheet__inner ${shownCode(p.country) ? "sheet--flag" : ""}" style="${flagStyle(p.country)}">
       <button class="sheet__close" data-close aria-label="Fermer">×</button>
       <span class="kicker">${kickerOf(p)} · ${esc(p.zone)}</span>
       <h2 id="sheet-title">${esc(p.name)}</h2>
       <button class="btn btn--small fav-btn" data-act="fav" aria-pressed="${isFav(p.id)}">${isFav(p.id) ? "♥ Dans mes favoris" : "♡ Ajouter aux favoris"}</button>
-      ${cuisineLine(p)}
+      ${cuisineLine(p, true)}
       ${p.desc || p.about ? `<p class="sheet__desc">${esc(p.desc || p.about)}</p>` : ""}
       <div class="badges">${badges(p, mine)}</div>
       ${p.pins?.length ? `<div class="minimap" id="minimap" role="img" aria-label="Carte : emplacement de ${esc(p.name)}"></div>` : ""}

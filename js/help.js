@@ -38,6 +38,7 @@ const HELP = `
         <li><strong>Cours & ateliers</strong> : le tag « En série » signale les cours où l'on retrouve le même groupe chaque semaine.</li>
         <li><strong>Rencontres</strong> : surtout des idées pour se faire des amies ; les soirées pour les rencontres amoureuses portent le tag « Rencontres amoureuses ».</li>
         <li><strong>À conseiller aux amis</strong> (famille « Les incontournables ») : les bons plans qui ne vous concernent pas, gardés pour les amis.</li>
+        <li><strong>Les drapeaux</strong> : le petit drapeau d'une fiche dit d'où vient ce qu'on y trouve (cuisine, musique, théâtre, langue). Un drapeau en tranches de plusieurs couleurs = plusieurs pays à la fois ; la fiche donne leurs noms. Les lieux américains n'ont pas de drapeau. Le filtre « Pays » (dans Filtres) retrouve tout, États-Unis compris.</li>
         <li><strong>Une envie précise</strong> (sorbet, cheesecake, bubble tea, banh mi…) : tapez-la dans Chercher. Chaque fiche dit si c'est sans gluten ; « Peu d'options GF » = plutôt pour les amis.</li>
         <li><strong>Balades</strong> : départ en métro, étapes dans l'ordre, une pause sans gluten et un café sur le trajet. Quand c'est le même endroit, il n'apparaît qu'une fois.</li>
         <li><strong>Escapades d'un à trois jours</strong> : le filtre « Type de lieu » trie par durée ; chaque fiche donne le trajet depuis 103 St, le budget, quoi réserver et la liste « Au programme ».</li>

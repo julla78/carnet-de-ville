@@ -439,16 +439,172 @@
       stripe: ["#C1272D", "#006233", "#C1272D"],
       tint: "#FBEDEE",
       svg: `<rect width="30" height="20" fill="#C1272D"/><path d="M15 5.2l2.8 8.6-7.3-5.3h9l-7.3 5.3z" fill="none" stroke="#006233" stroke-width=".9" stroke-linejoin="round"/>`
+    },
+    TW: {
+      name: "Ta\xEFwan",
+      stripe: ["#FE0000", "#000095"],
+      tint: "#FBEDED",
+      svg: `<rect width="30" height="20" fill="#FE0000"/><rect width="15" height="10" fill="#000095"/><circle cx="7.5" cy="5" r="2.6" fill="#fff"/>`
+    },
+    VN: {
+      name: "Vi\xEAt Nam",
+      stripe: ["#DA251D", "#FFFF00"],
+      tint: "#FBEDEC",
+      svg: `<rect width="30" height="20" fill="#DA251D"/><path d="M15 4.5l1.6 4.8h5l-4.1 3 1.6 4.8-4.1-3-4.1 3 1.6-4.8-4.1-3h5z" fill="#FFFF00"/>`
+    },
+    US: {
+      name: "\xC9tats-Unis",
+      stripe: ["#B22234", "#FFFFFF", "#3C3B6E"],
+      tint: "#F2F2F8",
+      svg: `<rect width="30" height="20" fill="#fff"/><g fill="#B22234">${[0, 2, 4, 6, 8, 10, 12].map((i) => `<rect y="${(i * 20 / 13).toFixed(2)}" width="30" height="1.54"/>`).join("")}</g><rect width="12" height="10.77" fill="#3C3B6E"/><g fill="#fff">${[[2, 2], [5, 2], [8, 2], [3.5, 4.2], [6.5, 4.2], [2, 6.4], [5, 6.4], [8, 6.4], [3.5, 8.6], [6.5, 8.6]].map(([x, y]) => `<circle cx="${x + 1}" cy="${y}" r=".55"/>`).join("")}</g>`
+    },
+    GB: {
+      name: "Royaume-Uni",
+      stripe: ["#012169", "#FFFFFF", "#C8102E"],
+      tint: "#EEF0F7",
+      svg: `<rect width="30" height="20" fill="#012169"/><path d="M0 0l30 20M30 0L0 20" stroke="#fff" stroke-width="4"/><path d="M0 0l30 20M30 0L0 20" stroke="#C8102E" stroke-width="1.4"/><path d="M15 0v20M0 10h30" stroke="#fff" stroke-width="6"/><path d="M15 0v20M0 10h30" stroke="#C8102E" stroke-width="3.4"/>`
+    },
+    IE: {
+      name: "Irlande",
+      stripe: ["#169B62", "#FFFFFF", "#FF883E"],
+      tint: "#EBF6F0",
+      svg: `<rect width="10" height="20" fill="#169B62"/><rect x="10" width="10" height="20" fill="#fff"/><rect x="20" width="10" height="20" fill="#FF883E"/>`
+    },
+    PR: {
+      name: "Porto Rico",
+      stripe: ["#ED0000", "#FFFFFF", "#0050F0"],
+      tint: "#FCEEEE",
+      svg: `<rect width="30" height="20" fill="#fff"/><g fill="#ED0000"><rect width="30" height="4"/><rect y="8" width="30" height="4"/><rect y="16" width="30" height="4"/></g><path d="M0 0 15 10 0 20z" fill="#0050F0"/><path d="M5 7.6l.6 1.8h1.9l-1.5 1.1.6 1.8L5 11.2l-1.6 1.1.6-1.8-1.5-1.1h1.9z" fill="#fff"/>`
+    },
+    JM: {
+      name: "Jama\xEFque",
+      stripe: ["#009B3A", "#FED100", "#000000"],
+      tint: "#EEF7EE",
+      svg: `<rect width="30" height="20" fill="#009B3A"/><path d="M0 0 13 10 0 20zM30 0 17 10 30 20z" fill="#000"/><path d="M0 0l30 20M30 0L0 20" stroke="#FED100" stroke-width="2.6"/>`
+    },
+    CI: {
+      name: "C\xF4te d'Ivoire",
+      stripe: ["#F77F00", "#FFFFFF", "#009E60"],
+      tint: "#FEF3E8",
+      svg: `<rect width="10" height="20" fill="#F77F00"/><rect x="10" width="10" height="20" fill="#fff"/><rect x="20" width="10" height="20" fill="#009E60"/>`
+    },
+    AR: {
+      name: "Argentine",
+      stripe: ["#74ACDF", "#FFFFFF", "#74ACDF"],
+      tint: "#EFF5FB",
+      svg: `<rect width="30" height="20" fill="#74ACDF"/><rect y="6.7" width="30" height="6.6" fill="#fff"/><circle cx="15" cy="10" r="2" fill="#F6B40E"/>`
+    },
+    ES: {
+      name: "Espagne",
+      stripe: ["#AA151B", "#F1BF00", "#AA151B"],
+      tint: "#FCF5E3",
+      svg: `<rect width="30" height="20" fill="#AA151B"/><rect y="5" width="30" height="10" fill="#F1BF00"/>`
+    },
+    AU: {
+      name: "Australie",
+      stripe: ["#012169", "#FFFFFF", "#E4002B"],
+      tint: "#EEF0F7",
+      svg: `<rect width="30" height="20" fill="#012169"/><path d="M0 0l15 10M15 0L0 10" stroke="#fff" stroke-width="2"/><path d="M0 0l15 10M15 0L0 10" stroke="#E4002B" stroke-width=".7"/><path d="M7.5 0v10M0 5h15" stroke="#fff" stroke-width="3"/><path d="M7.5 0v10M0 5h15" stroke="#E4002B" stroke-width="1.7"/><g fill="#fff"><circle cx="7.5" cy="15" r="1.4"/><circle cx="22.5" cy="4" r=".8"/><circle cx="19.5" cy="9" r=".8"/><circle cx="25.5" cy="8" r=".8"/><circle cx="22.5" cy="16" r=".9"/></g>`
+    },
+    RU: {
+      name: "Russie",
+      stripe: ["#FFFFFF", "#0039A6", "#D52B1E"],
+      tint: "#F0F2F9",
+      svg: `<rect width="30" height="20" fill="#fff"/><rect y="6.7" width="30" height="6.6" fill="#0039A6"/><rect y="13.3" width="30" height="6.7" fill="#D52B1E"/>`
+    },
+    TR: {
+      name: "Turquie",
+      stripe: ["#E30A17", "#FFFFFF"],
+      tint: "#FCEDEE",
+      svg: `<rect width="30" height="20" fill="#E30A17"/><circle cx="11" cy="10" r="5" fill="#fff"/><circle cx="12.3" cy="10" r="4" fill="#E30A17"/><path d="M17.5 10l-2.9.95 1.8-2.45v3l-1.8-2.45z" fill="#fff" transform="translate(1.2 0)"/>`
+    },
+    LB: {
+      name: "Liban",
+      stripe: ["#ED1C24", "#FFFFFF", "#00A651"],
+      tint: "#FCEEEF",
+      svg: `<rect width="30" height="20" fill="#ED1C24"/><rect y="5" width="30" height="10" fill="#fff"/><path d="M15 6.2l4 6.4h-3.2v1.4h-1.6v-1.4H11z" fill="#00A651"/>`
+    },
+    DE: {
+      name: "Allemagne",
+      stripe: ["#000000", "#DD0000", "#FFCE00"],
+      tint: "#FBF3E6",
+      svg: `<rect width="30" height="6.7" fill="#000"/><rect y="6.7" width="30" height="6.6" fill="#DD0000"/><rect y="13.3" width="30" height="6.7" fill="#FFCE00"/>`
+    },
+    NG: {
+      name: "Nigeria",
+      stripe: ["#008751", "#FFFFFF", "#008751"],
+      tint: "#EAF5EF",
+      svg: `<rect width="30" height="20" fill="#008751"/><rect x="10" width="10" height="20" fill="#fff"/>`
+    },
+    GN: {
+      name: "Guin\xE9e",
+      stripe: ["#CE1126", "#FCD116", "#009460"],
+      tint: "#FDF6E4",
+      svg: `<rect width="10" height="20" fill="#CE1126"/><rect x="10" width="10" height="20" fill="#FCD116"/><rect x="20" width="10" height="20" fill="#009460"/>`
+    },
+    GH: {
+      name: "Ghana",
+      stripe: ["#CE1126", "#FCD116", "#006B3F"],
+      tint: "#FDF6E4",
+      svg: `<rect width="30" height="6.7" fill="#CE1126"/><rect y="6.7" width="30" height="6.6" fill="#FCD116"/><rect y="13.3" width="30" height="6.7" fill="#006B3F"/><path d="M15 7.2l.75 2.2h2.3l-1.85 1.35.7 2.2L15 11.6l-1.9 1.35.7-2.2-1.85-1.35h2.3z" fill="#000"/>`
+    },
+    VE: {
+      name: "Venezuela",
+      stripe: ["#FFCC00", "#00247D", "#CF142B"],
+      tint: "#FDF8E6",
+      svg: `<rect width="30" height="6.7" fill="#FFCC00"/><rect y="6.7" width="30" height="6.6" fill="#00247D"/><rect y="13.3" width="30" height="6.7" fill="#CF142B"/><g fill="#fff">${[0, 1, 2, 3, 4, 5, 6, 7].map((i) => {
+        const a = Math.PI * (0.15 + 0.7 * i / 7);
+        return `<circle cx="${(15 - 4 * Math.cos(a)).toFixed(2)}" cy="${(12 - 3.5 * Math.sin(a)).toFixed(2)}" r=".45"/>`;
+      }).join("")}</g>`
+    },
+    EU: {
+      name: "Europe",
+      stripe: ["#003399", "#FFCC00"],
+      tint: "#EEF1F9",
+      svg: `<rect width="30" height="20" fill="#003399"/><g fill="#FFCC00">${Array.from({ length: 12 }, (_, i) => `<circle cx="${(15 + 6 * Math.cos(i * Math.PI / 6)).toFixed(2)}" cy="${(10 + 6 * Math.sin(i * Math.PI / 6)).toFixed(2)}" r=".75"/>`).join("")}</g>`
     }
   };
-  var country = (code) => typeof code === "string" && Object.hasOwn(COUNTRIES, code) ? COUNTRIES[code] : null;
+  var INTL_MIX = ["BR", "NG", "IN", "JP", "MX", "IT"];
+  function countryCodes(code) {
+    if (typeof code !== "string") return [];
+    if (code === "INTL") return INTL_MIX;
+    return code.split("+").filter((c) => Object.hasOwn(COUNTRIES, c));
+  }
+  var composites = /* @__PURE__ */ new Map();
+  var country = (code) => {
+    if (typeof code !== "string") return null;
+    if (Object.hasOwn(COUNTRIES, code)) return COUNTRIES[code];
+    if (composites.has(code)) return composites.get(code);
+    const codes = countryCodes(code);
+    if (codes.length < 2) return codes.length ? COUNTRIES[codes[0]] : null;
+    const w = 30 / codes.length;
+    const main2 = (c2) => COUNTRIES[c2].stripe.find((x) => x.toUpperCase() !== "#FFFFFF");
+    const c = {
+      name: code === "INTL" ? "International" : codes.map((k) => COUNTRIES[k].name).join(" \xB7 "),
+      stripe: codes.map(main2),
+      tint: "#F7F4EF",
+      // Une tranche verticale de chaque drapeau, centrée (preserveAspectRatio « slice »).
+      svg: codes.map((k, i) => `<svg x="${(i * w).toFixed(2)}" width="${w.toFixed(2)}" height="20" viewBox="0 0 30 20" preserveAspectRatio="xMidYMid slice">${COUNTRIES[k].svg}</svg>`).join("")
+    };
+    composites.set(code, c);
+    return c;
+  };
+  var NO_FLAG = /* @__PURE__ */ new Set(["US"]);
+  function shownCode(code) {
+    if (typeof code !== "string" || code === "INTL") return code === "INTL" ? code : "";
+    return code.split("+").filter((c) => !NO_FLAG.has(c)).join("+");
+  }
+  function filterCountries(code) {
+    if (code === "INTL") return [["INTL", "International"]];
+    return countryCodes(code).map((c) => [c, COUNTRIES[c].name]);
+  }
   function flagSvg(code, cls = "flag") {
-    const c = country(code);
+    const c = country(shownCode(code));
     if (!c) return "";
     return `<svg class="${cls}" viewBox="0 0 30 20" role="img" aria-label="${esc(c.name)}"><title>${esc(c.name)}</title>${c.svg}<rect width="30" height="20" fill="none" stroke="rgba(31,26,23,.25)"/></svg>`;
   }
   function flagStyle(code) {
-    const c = country(code);
+    const c = country(shownCode(code));
     if (!c) return "";
     const n = c.stripe.length;
     const stops = c.stripe.map((col, i) => `${col} ${(i * 100 / n).toFixed(1)}% ${((i + 1) * 100 / n).toFixed(1)}%`).join(", ");
@@ -493,6 +649,7 @@
     category: { label: "Cat\xE9gorie / Occasion", options: [["all", "Tous"], ...CATEGORIES.map((c) => [c, c])] },
     cuisine: { label: "Type de cuisine", dynamic: "cuisine" },
     placeType: { label: "Type de lieu", dynamic: "placeType" },
+    country: { label: "Pays", dynamic: "country" },
     walk: { label: "\xC0 pied de 103 St", options: [["all", "Peu importe"], ["5", "\u2264 5 min"], ["10", "\u2264 10 min"], ["15", "\u2264 15 min"]] },
     season: { label: "Saison", options: [["all", "Toute l'ann\xE9e"], ...SEASONS.map((s) => [s, s])] },
     status: {
@@ -513,6 +670,15 @@
   function options(g, places) {
     const def = GROUPS[g];
     if (!def.dynamic) return def.options;
+    if (g === "country") {
+      const counts2 = /* @__PURE__ */ new Map(), names = /* @__PURE__ */ new Map();
+      for (const p of places) for (const [c, n] of filterCountries(p.country)) {
+        counts2.set(c, (counts2.get(c) || 0) + 1);
+        names.set(c, n);
+      }
+      const sorted2 = [...counts2].sort((a, b) => b[1] - a[1] || names.get(a[0]).localeCompare(names.get(b[0]), "fr"));
+      return [["all", "Tous"], ...sorted2.map(([c]) => [c, names.get(c), c === "INTL" ? null : c])];
+    }
     const counts = /* @__PURE__ */ new Map();
     for (const p of places) if (p[def.dynamic]) counts.set(p[def.dynamic], (counts.get(p[def.dynamic]) || 0) + 1);
     const flagOf = new Map(ref.places.filter((p) => p.country && p.cuisine).map((p) => [p.cuisine, p.country]));
@@ -520,7 +686,7 @@
     return [["all", "Tous"], ...sorted.map(([v]) => [v, v, def.dynamic === "cuisine" ? flagOf.get(v) : null])];
   }
   function initialFilters() {
-    return { q: "", service: "all", gf: "all", zone: "all", category: "all", cuisine: "all", placeType: "all", walk: "all", season: "all", status: "all", fav: false, rain: false, openNow: false, free: false, canEat: false, open: false, view: "list" };
+    return { q: "", service: "all", gf: "all", zone: "all", category: "all", cuisine: "all", placeType: "all", country: "all", walk: "all", season: "all", status: "all", fav: false, rain: false, openNow: false, free: false, canEat: false, open: false, view: "list" };
   }
   var norm = (s) => String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
   function applyFilters(places, f) {
@@ -533,6 +699,7 @@
       if (f.category !== "all" && p.category !== f.category) return false;
       if (f.cuisine !== "all" && p.cuisine !== f.cuisine) return false;
       if (f.placeType !== "all" && p.placeType !== f.placeType) return false;
+      if (f.country && f.country !== "all" && !filterCountries(p.country).some(([c]) => c === f.country)) return false;
       if (f.walk !== "all" && !(p.walk103 != null && p.walk103 <= Number(f.walk))) return false;
       if (f.season !== "all" && p.seasons?.length && !p.seasons.includes(f.season)) return false;
       if (f.fav && !isFav(p.id)) return false;
@@ -10438,7 +10605,7 @@
   }
   function pinIcon(p) {
     if (isFav(p.id)) return heartIcon();
-    const c = country(p.country);
+    const c = country(shownCode(p.country));
     const fill = c ? c.stripe.find((x) => x.toUpperCase() !== "#FFFFFF") : "#B3135F";
     const crowd = p.crowd ? `<span class="pin__crowd" title="Lieu tr\xE8s fr\xE9quent\xE9">${CROWD_SVG}</span>` : "";
     return divIcon({
@@ -10831,8 +10998,8 @@
   var has = (p, t) => (p.tags || []).includes(t);
   var type = (p, ...list2) => list2.includes(p.placeType);
   var cat = (p, ...list2) => list2.includes(p.category);
-  var FOOD = ["service", "gf", "cuisine", "placeType", "zone", "walk", "season", "status"];
-  var PLACES = ["placeType", "zone", "season", "status"];
+  var FOOD = ["service", "gf", "cuisine", "placeType", "zone", "walk", "season", "country", "status"];
+  var PLACES = ["placeType", "zone", "season", "country", "status"];
   var FAMILIES = [
     { id: "sortir", title: "Sortir", color: "hibiscus" },
     { id: "decouvrir", title: "D\xE9couvrir", color: "jade" },
@@ -10862,7 +11029,7 @@
       fam: "sortir",
       title: "Sortir le soir",
       lede: "Bars musicaux, salsa, jazz, stand-up et sc\xE8nes ouvertes.",
-      groups: ["placeType", "zone", "status"],
+      groups: ["placeType", "zone", "country", "status"],
       match: (p) => cat(p, "Danse & Musique") && !type(p, "Gospel (culte du dimanche)") || type(p, "Bar musical", "Bar \xE0 cocktails", "Bar", "Bar \xE0 vin", "Stand-up & com\xE9die", "Sc\xE8ne ouverte & r\xE9cits")
     },
     {
@@ -10870,7 +11037,7 @@
       fam: "sortir",
       title: "Spectacles",
       lede: "Th\xE9\xE2tre, stand-up, op\xE9ra, com\xE9dies musicales, et les loteries et places \xAB rush \xBB pour payer moins : cocher les loteries le matin, tenter TKTS l'apr\xE8s-midi.",
-      groups: ["placeType", "zone", "status"],
+      groups: ["placeType", "zone", "country", "status"],
       match: (p) => cat(p, "Th\xE9\xE2tre & Spectacles")
     },
     {
@@ -10878,7 +11045,7 @@
       fam: "sortir",
       title: "Cin\xE9ma",
       lede: "Salles de quartier, classiques en 35 mm, festivals et d\xEEner pendant le film.",
-      groups: ["zone", "status"],
+      groups: ["zone", "country", "status"],
       match: (p) => cat(p, "Cin\xE9ma")
     },
     {
@@ -10886,7 +11053,7 @@
       fam: "sortir",
       title: "Sport",
       lede: "Voir un match comme une New-Yorkaise (basket, baseball, avec les bons plans pour payer moins cher) et courir en groupe.",
-      groups: ["placeType", "zone", "season", "status"],
+      groups: ["placeType", "zone", "season", "country", "status"],
       match: (p) => cat(p, "Sport")
     },
     {
@@ -10903,7 +11070,7 @@
       title: "Balades",
       lede: "\xC0 pied, \xE0 v\xE9lo, en ferry ou en train : New York sans voiture.",
       walks: true,
-      groups: ["zone", "placeType", "season", "status"],
+      groups: ["zone", "placeType", "season", "country", "status"],
       match: (p) => cat(p, "Balades & Plages")
     },
     {
@@ -10919,7 +11086,7 @@
       fam: "decouvrir",
       title: "Escapades d'un \xE0 trois jours",
       lede: "Sans voiture, en train ou en bus : la vall\xE9e de l'Hudson pour une journ\xE9e, la mer ou la montagne pour un week-end, Philadelphie, Washington ou Boston en trois jours. Chaque fiche donne le trajet depuis 103 St, le budget, quoi faire et quoi r\xE9server.",
-      groups: ["placeType", "season", "status"],
+      groups: ["placeType", "season", "country", "status"],
       match: (p) => cat(p, "Escapades d'un jour")
     },
     { id: "fetes", fam: "decouvrir", title: "F\xEAtes & rituels", lede: "Les f\xEAtes que vivent les Am\xE9ricains, et comment les New-Yorkais les c\xE9l\xE8brent.", rituals: true },
@@ -10936,7 +11103,7 @@
       fam: "vivre",
       title: "Courses & march\xE9s",
       lede: "Supermarch\xE9s (classiques, pas chers, bio), pharmacies, \xE9piceries du monde et march\xE9s.",
-      groups: ["placeType", "zone", "status"],
+      groups: ["placeType", "zone", "country", "status"],
       match: (p) => cat(p, "Courses & Monde") && !type(p, "Grand magasin", "D\xE9co & maison", "Ustensiles de cuisine") || type(p, "March\xE9 & \xE9picerie", "\xC9picerie fine", "Supermarch\xE9", "March\xE9 fermier", "March\xE9 couvert")
     },
     { id: "anglais", fam: "vivre", title: "Anglais", lede: "Flashcards B2 \xE0 C2 : phrasal verbs, idioms, proverbes et collocations, en situation \xE0 New York.", english: true },
@@ -10945,7 +11112,7 @@
       fam: "vivre",
       title: "Travailler dehors",
       lede: "Caf\xE9s et biblioth\xE8ques o\xF9 poser l'ordinateur : wifi, prises, calme.",
-      groups: ["placeType", "zone", "status"],
+      groups: ["placeType", "zone", "country", "status"],
       match: (p) => cat(p, "Travailler") || has(p, "Travailler")
     },
     {
@@ -10961,7 +11128,7 @@
       fam: "soin",
       title: "Beaut\xE9",
       lede: "Manucure, coiffure, sourcils au fil, \xE9pilation des jambes et des aisselles, et les applis pour payer moins : des adresses fiables et bien not\xE9es.",
-      groups: ["placeType", "zone", "status"],
+      groups: ["placeType", "zone", "country", "status"],
       match: (p) => cat(p, "Beaut\xE9")
     },
     {
@@ -10969,14 +11136,14 @@
       fam: "soin",
       title: "Rencontres",
       lede: "Se faire des amies : \xE9changes de langues, lectures partag\xE9es, chorale, course en groupe, b\xE9n\xE9volat. Et, \xE0 part et clairement signal\xE9es, des soir\xE9es pour les rencontres amoureuses (tag \xAB Rencontres amoureuses \xBB).",
-      groups: ["placeType", "zone", "status"],
+      groups: ["placeType", "zone", "country", "status"],
       match: (p) => cat(p, "Rencontres") || has(p, "Rencontres")
     },
     {
       id: "cours",
       fam: "soin",
       title: "Cours & ateliers",
-      lede: "Danse (salsa, tango, capoeira, afro), musique et chant, \xE9criture, photo, cuisine, poterie, dessin, gravure, sculpture, boxe, self-d\xE9fense, burlesque, th\xE9\xE2tre et langues, bricolage, prise de parole, plus des lieux insolites autour du f\xE9minisme et de l'histoire des femmes : prix, format et niveau d\xE9butant pour chaque cours. Les cours \xAB En s\xE9rie \xBB retrouvent le m\xEAme groupe chaque semaine : c'est l\xE0 que naissent les amiti\xE9s.",
+      lede: "Danse (salsa, tango, capoeira, afro), musique et chant, \xE9criture, photo, cuisine, poterie, dessin, gravure, sculpture, boxe, self-d\xE9fense, burlesque, th\xE9\xE2tre pour com\xE9diens confirm\xE9s, italien et portugais, bricolage, prise de parole, plus des lieux insolites autour du f\xE9minisme et de l'histoire des femmes : prix, format et niveau pour chaque cours. Les cours \xAB En s\xE9rie \xBB retrouvent le m\xEAme groupe chaque semaine : c'est l\xE0 que naissent les amiti\xE9s.",
       groups: PLACES,
       match: (p) => cat(p, "Cours & Ateliers") || type(p, "Corps & f\xE9minisme", "Histoire des femmes")
     },
@@ -10995,7 +11162,7 @@
       fam: "visite",
       title: "Monuments & visites",
       lede: "Gratte-ciel, observatoires, ponts, mus\xE9es, cath\xE9drales et universit\xE9s : prix, r\xE9servations et heures creuses.",
-      groups: ["placeType", "zone", "status"],
+      groups: ["placeType", "zone", "country", "status"],
       match: (p) => has(p, "Incontournable") && !cat(p, "Restaurants & Caf\xE9s", "Sport") && !type(p, "Com\xE9die musicale", "March\xE9 fermier", "March\xE9 couvert", "March\xE9 & \xE9picerie", "March\xE9 aux puces", "Billets & loteries", "\xC9picerie fine")
     },
     { id: "quartiers", fam: "visite", title: "Quartiers \xE0 voir", lede: "Tous les quartiers \xE0 montrer en dix jours, d'apr\xE8s Lonely Planet et le Routard, avec les balades et les adresses du guide.", visite: "quartiers" },
@@ -11005,7 +11172,7 @@
       fam: "visite",
       title: "Com\xE9dies musicales",
       lede: "Les grands classiques de Broadway \xE0 l'affiche (d\xE9cembre 2026) : lesquelles r\xE9server longtemps avant, lesquelles tenter au TKTS ou en loterie.",
-      groups: ["status"],
+      groups: ["country", "status"],
       match: (p) => type(p, "Com\xE9die musicale")
     },
     { id: "saisons", fam: "visite", title: "Au fil des saisons", lede: "Ce qu'on fait \xE0 New York selon la saison du s\xE9jour : cin\xE9ma en plein air l'\xE9t\xE9, sapins l'hiver, feuillages l'automne, cerisiers au printemps.", visite: "saisons" },
@@ -11014,7 +11181,7 @@
       fam: "visite",
       title: "\xC0 conseiller aux amis",
       lede: "Les bons plans qui ne te concernent pas (cartes jeunes des th\xE9\xE2tres, avec une limite d'\xE2ge \xE0 35 ou 40) et les tables o\xF9 le sans gluten est impossible : \xE0 garder pour les amis.",
-      groups: ["zone", "status"],
+      groups: ["zone", "country", "status"],
       match: (p) => has(p, "Pour les amis")
     },
     {
@@ -11022,7 +11189,7 @@
       fam: "visite",
       title: "March\xE9s fermiers",
       lede: "Les Greenmarkets de GrowNYC (fruits, l\xE9gumes, fromages des fermes de la r\xE9gion) et les march\xE9s couverts, jour par jour.",
-      groups: ["zone", "season", "status"],
+      groups: ["zone", "season", "country", "status"],
       match: (p) => type(p, "March\xE9 fermier", "March\xE9 couvert") || p.id === "r011"
     }
   ];
@@ -11844,9 +12011,10 @@
       ${here.length ? `<span class="stamp__places">${here.slice(0, 3).map((p) => esc(p.name.split(" (")[0])).join(" \xB7 ")}</span>` : ""}
     </div>`;
     }).join("");
-    const countries = [...new Set(ref.places.map((p) => p.country).filter(Boolean))];
+    const codesOf = (p) => p.country === "INTL" ? [] : countryCodes(p.country).filter((c) => c !== "US");
+    const countries = [...new Set(ref.places.flatMap(codesOf))];
     const flags = countries.map((c) => {
-      const got = doneList.some((p) => p.country === c);
+      const got = doneList.some((p) => codesOf(p).includes(c));
       return `<span class="passport__flag ${got ? "is-inked" : ""}" >${flagSvg(c)}<small>${esc(COUNTRIES[c]?.name || c)}</small></span>`;
     }).join("");
     return `
@@ -11896,9 +12064,13 @@
       mine?.fav ? `<span class="badge badge--fav">\u2665 Favori</span>` : ""
     ].join("");
   }
-  function cuisineLine(p) {
+  function cuisineLine(p, full = false) {
     if (!p.cuisine && !p.country) return "";
-    return `<span class="cuisine">${flagSvg(p.country)}${p.cuisine ? `<span>${esc(p.cuisine)}</span>` : ""}</span>`;
+    const shown2 = shownCode(p.country);
+    const c = full ? country(shown2) : null;
+    if (!p.cuisine && !c) return "";
+    const names = c && (!p.cuisine || !Object.hasOwn(COUNTRIES, shown2)) ? `<span class="cuisine__pays">${esc(c.name)}</span>` : "";
+    return `<span class="cuisine">${flagSvg(p.country)}${p.cuisine ? `<span>${esc(p.cuisine)}</span>` : ""}${names}</span>`;
   }
   var minutes = (p) => Number.isFinite(Number(p.walk103)) && p.walk103 !== null && p.walk103 !== "" ? Math.round(Number(p.walk103)) : null;
   var walk = (p) => minutes(p) != null ? ` \xB7 \u2248 ${minutes(p)} min \xE0 pied de 103 St` : "";
@@ -11920,7 +12092,7 @@
       const mine = peek(p.id);
       const thumb = mine?.photos?.[0];
       return `<li>
-      <button class="card ${mine?.done ? "is-done" : ""} ${p.country ? "card--flag" : ""}" data-open="${esc(p.id)}" style="${flagStyle(p.country)}">
+      <button class="card ${mine?.done ? "is-done" : ""} ${shownCode(p.country) ? "card--flag" : ""}" data-open="${esc(p.id)}" style="${flagStyle(p.country)}">
         ${thumb ? `<img class="card__thumb" alt="" data-photo="${esc(thumb)}">` : ""}
         <span class="card__body">
           <span class="kicker">${kickerOf(p)}</span>
@@ -11958,12 +12130,12 @@
     const gfText = p.gf === "na" ? "" : [GF[p.gf] ? esc(GF[p.gf]) : "", p.gfNote ? bullets(p.gfNote) : ""].filter(Boolean).join(p.gfNote && p.gfNote.includes(";") ? "" : " : ");
     const brief = p.gf === "na" && p.gfNote && !/^sans objet/i.test(p.gfNote) ? esc(p.gfNote) : "";
     sheet4().innerHTML = `
-    <div class="sheet__inner ${p.country ? "sheet--flag" : ""}" style="${flagStyle(p.country)}">
+    <div class="sheet__inner ${shownCode(p.country) ? "sheet--flag" : ""}" style="${flagStyle(p.country)}">
       <button class="sheet__close" data-close aria-label="Fermer">\xD7</button>
       <span class="kicker">${kickerOf(p)} \xB7 ${esc(p.zone)}</span>
       <h2 id="sheet-title">${esc(p.name)}</h2>
       <button class="btn btn--small fav-btn" data-act="fav" aria-pressed="${isFav(p.id)}">${isFav(p.id) ? "\u2665 Dans mes favoris" : "\u2661 Ajouter aux favoris"}</button>
-      ${cuisineLine(p)}
+      ${cuisineLine(p, true)}
       ${p.desc || p.about ? `<p class="sheet__desc">${esc(p.desc || p.about)}</p>` : ""}
       <div class="badges">${badges(p, mine)}</div>
       ${p.pins?.length ? `<div class="minimap" id="minimap" role="img" aria-label="Carte : emplacement de ${esc(p.name)}"></div>` : ""}
@@ -12643,6 +12815,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
         <li><strong>Cours & ateliers</strong> : le tag \xAB En s\xE9rie \xBB signale les cours o\xF9 l'on retrouve le m\xEAme groupe chaque semaine.</li>
         <li><strong>Rencontres</strong> : surtout des id\xE9es pour se faire des amies ; les soir\xE9es pour les rencontres amoureuses portent le tag \xAB Rencontres amoureuses \xBB.</li>
         <li><strong>\xC0 conseiller aux amis</strong> (famille \xAB Les incontournables \xBB) : les bons plans qui ne vous concernent pas, gard\xE9s pour les amis.</li>
+        <li><strong>Les drapeaux</strong> : le petit drapeau d'une fiche dit d'o\xF9 vient ce qu'on y trouve (cuisine, musique, th\xE9\xE2tre, langue). Un drapeau en tranches de plusieurs couleurs = plusieurs pays \xE0 la fois ; la fiche donne leurs noms. Les lieux am\xE9ricains n'ont pas de drapeau. Le filtre \xAB Pays \xBB (dans Filtres) retrouve tout, \xC9tats-Unis compris.</li>
         <li><strong>Une envie pr\xE9cise</strong> (sorbet, cheesecake, bubble tea, banh mi\u2026) : tapez-la dans Chercher. Chaque fiche dit si c'est sans gluten ; \xAB Peu d'options GF \xBB = plut\xF4t pour les amis.</li>
         <li><strong>Balades</strong> : d\xE9part en m\xE9tro, \xE9tapes dans l'ordre, une pause sans gluten et un caf\xE9 sur le trajet. Quand c'est le m\xEAme endroit, il n'appara\xEEt qu'une fois.</li>
         <li><strong>Escapades d'un \xE0 trois jours</strong> : le filtre \xAB Type de lieu \xBB trie par dur\xE9e ; chaque fiche donne le trajet depuis 103 St, le budget, quoi r\xE9server et la liste \xAB Au programme \xBB.</li>
@@ -13389,7 +13562,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
   }
 
   // js/app.js
-  var ALL_GROUPS = ["service", "gf", "cuisine", "placeType", "walk", "zone", "category", "season", "status"];
+  var ALL_GROUPS = ["service", "gf", "cuisine", "placeType", "country", "walk", "zone", "category", "season", "status"];
   var SEARCH = { title: "Chercher", lede: "Toutes les adresses, balades et \xE9v\xE9nements, \xE0 combiner avec les filtres.", groups: ALL_GROUPS, match: () => true };
   var TABS = ["accueil", "chercher", "agenda", "yoga", "carnet"];
   var OLD = { explorer: "accueil", theatre: "r-spectacles", balades: "r-balades", local: "r-quartier" };
