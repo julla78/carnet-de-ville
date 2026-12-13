@@ -165,28 +165,6 @@ export function renderMapView(el, list, onOpen, { aroundHome = false } = {}) {
 }
 
 let favM;
-/** Carte des favoris (Mon Carnet) : un cœur par lieu, coloré selon la famille de rubriques. */
-export function favMap(el, items, onOpen) {
-  if (favM) { favM.remove(); favM = null; }
-  if (!el) return;
-  favM = baseMap(el, { scrollWheelZoom: true });
-  const pts = [];
-  for (const { p, color, rub } of items) {
-    for (const x of p.pins || []) {
-      pts.push([x.lat, x.lng]);
-      L.marker([x.lat, x.lng], { icon: heartIcon(color), title: p.name }).addTo(favM)
-        .bindPopup(`<strong>${esc(p.name)}</strong>${rub ? `<br>${esc(rub)}` : ""}${x.label ? `<br>${esc(x.label)}` : ""}<br><button class="btn btn--primary btn--small" data-open-map="${esc(p.id)}">Voir la fiche</button>`);
-    }
-  }
-  L.circleMarker(HOME, { radius: 7, color: "#0B6E4F", weight: 3, fillColor: "#FFF7F3", fillOpacity: 1 }).addTo(favM).bindTooltip("103 St (ligne 6)");
-  el.onclick = (e) => { const b = e.target.closest("[data-open-map]"); if (b) onOpen(b.dataset.openMap); };
-  requestAnimationFrame(() => {
-    favM.invalidateSize();
-    const near = pts.filter(([lat, lng]) => lat >= 40.49 && lat <= 41.55 && lng >= -74.27 && lng <= -73.70);
-    const fit = near.length ? near : pts;
-    if (fit.length) favM.fitBounds(fit, { padding: [28, 28], maxZoom: 15 }); else favM.setView(HOME, 13);
-  });
-}
 
 let walkM;
 /** Carte d'une balade : étapes numérotées reliées par un tracé. */
