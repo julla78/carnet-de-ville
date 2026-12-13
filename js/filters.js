@@ -7,6 +7,7 @@ import { flagSvg, filterCountries } from "./flags.js";
 import { peek, isFav } from "./store.js";
 import { isOpenNow } from "./hours.js";
 import { esc } from "./util.js";
+import { BOROS, OUTSIDE, matchHood, hoodCounts, hoodValueLabel, hoodLabel } from "./hoods.js";
 import { MOMENTS, WHATS, PRICES, TRIPS, nextDays, matchWhats, keepExtra, availabilityOn } from "./quand.js";
 
 export const GROUPS = {
@@ -23,7 +24,7 @@ export const GROUPS = {
   price: { label: "Prix", lazy: () => PRICES },
   trip: { label: "Trajet depuis 103 St (estimé)", lazy: () => TRIPS },
   inout: { label: "Dedans ou dehors", options: [["all", "Peu importe"], ["in", "☂ Dedans, à l'abri"], ["out", "☀ Dehors"]] },
-  who: { label: "Avec qui", options: [["all", "Peu importe"], ["solo", "Seule"], ["friends", "Avec des amies"]] },
+  who: { label: "Avec qui", options: [["all", "Peu importe"], ["solo", "Seule"], ["friends", "Avec des amis"]] },
   status: {
     label: "Mon carnet",
     options: [["all", "Tous"], ["todo", "À faire"], ["done", "Déjà fait"], ["five", "5 étoiles"], ["mine", "Ajoutées par moi"], ["photo", "Avec photo"]],
@@ -78,7 +79,7 @@ export function applyFilters(places, f) {
     const mine = peek(p.id);
     if (f.service && f.service !== "all" && !(p.services || []).includes(f.service)) return false;
     if (f.gf !== "all" && p.gf !== f.gf) return false;
-    if (f.zone !== "all" && p.zone !== f.zone) return false;
+    if (f.zone !== "all" && !matchHood(p, f.zone)) return false;
     if (f.category !== "all" && p.category !== f.category) return false;
     if (f.cuisine !== "all" && p.cuisine !== f.cuisine) return false;
     if (f.placeType !== "all" && p.placeType !== f.placeType) return false;
@@ -107,7 +108,7 @@ export function applyFilters(places, f) {
       case "photo": if (!mine?.photos?.length) return false; break;
     }
     if (q) {
-      const hay = norm([p.name, p.zone, p.category, (p.services || []).join(" "), p.cuisine, p.placeType, p.address, p.about, p.desc, (p.tags || []).join(" "), (p.plan || []).join(" "), mine?.note].join(" "));
+      const hay = norm([p.name, p.zone, hoodLabel(p), p.category, (p.services || []).join(" "), p.cuisine, p.placeType, p.address, p.about, p.desc, (p.tags || []).join(" "), (p.plan || []).join(" "), mine?.note].join(" "));
       if (!q.split(/\s+/).every((w) => hay.includes(w))) return false;
     }
     return true;
@@ -126,12 +127,12 @@ const PRACTICAL = [
   ["canEat", "Sans gluten sûr"],
   ["fav", "♥ Favoris"],
 ];
-const PAIRS = { inout: [["in", "☂ Dedans"], ["out", "☀ Dehors"]], who: [["solo", "Seule"], ["friends", "Avec des amies"]] };
+const PAIRS = { inout: [["in", "☂ Dedans"], ["out", "☀ Dehors"]], who: [["solo", "Seule"], ["friends", "Avec des amis"]] };
 const shortDay = (d, i) => (i === 0 ? "Aujourd'hui" : i === 1 ? "Demain" : d.label.replace(/^([A-Za-zéû]{3})[a-zéû]*/, "$1."));
 const chip = (attrs, label, on) => `<button class="chip" ${attrs} aria-pressed="${on}">${esc(label)}</button>`;
 const labelOf = (g, v, places) => (options(g, places).find(([x]) => x === v) || [v, v])[1];
 const practicalFor = (groups) => PRACTICAL.filter(([k]) => k !== "canEat" || groups.includes("gf"));
-const SECONDARY = (groups) => groups.filter((g) => GROUPS[g] && !(g in PAIRS));
+const SECONDARY = (groups) => groups.filter((g) => GROUPS[g] && !(g in PAIRS) && g !== "zone");
 
 /** Libellés courts des pastilles des filtres secondaires. */
 const PILL = {
@@ -189,6 +190,8 @@ export function renderFilters(f, groups, places = []) {
       <div class="row row--two">${WHATS.map(([k, l]) => chip(`data-multi="${esc(k)}"`, l, (f.whats || []).includes(k))).join("")}</div>
     </section>` : ""}
 
+    ${groups.includes("zone") ? whereHtml(f, places, title) : ""}
+
     <section class="sect">
       ${title("Pratique", (practicalFor(groups).filter(([k]) => f[k]).length + Object.keys(PAIRS).filter((g) => groups.includes(g) && f[g] !== "all").length) || "")}
       <div class="row">
@@ -198,10 +201,34 @@ export function renderFilters(f, groups, places = []) {
     </section>
 
     <details class="more-filters" ${f.moreOpen ? "open" : ""}>
-      <summary data-more-filters>Plus de filtres${n2 ? ` (${n2})` : ""} · <span class="hint">quartier, prix, trajet, cuisine, pays…</span></summary>
+      <summary data-more-filters>Plus de filtres${n2 ? ` (${n2})` : ""} · <span class="hint">prix, trajet, cuisine, pays…</span></summary>
       ${groupsHtml(f, SECONDARY(groups), places)}
     </details>
     ${secondaryPills(f, groups, places)}`;
+}
+
+/* « Où ? » (v2.27) : les boroughs, puis tous les quartiers du borough choisi,
+   par ordre alphabétique (on cherche un nom connu), avec le nombre de fiches. */
+function whereHtml(f, places, title) {
+  const { boros, outside } = hoodCounts(places);
+  const v = f.zone || "all";
+  const boroOn = v.startsWith("b:") ? v.slice(2) : v.startsWith("h:") ? [...boros].find(([, B]) => B.hoods.has(v.slice(2)))?.[0] : null;
+  const num = (n) => ` <span class="chip__n">${n}</span>`;
+  const btn = (val, label, n, on, off) => `<button class="chip" data-filter="zone" data-value="${esc(val)}"${off ? ` data-off="${esc(off)}"` : ""} aria-pressed="${on}">${esc(label)}${n != null ? num(n) : ""}</button>`;
+  const B = boroOn && boros.get(boroOn);
+  const hoods = B ? [...B.hoods].sort((a, b) => a[0].localeCompare(b[0], "fr")) : [];
+  return `<section class="sect">
+      ${title("Où ?", v !== "all" ? "1" : "")} <span class="hint sect__hint">${B ? "choisis un quartier" : "un borough, puis un quartier"}</span>
+      <div class="row">
+        ${btn("all", "Partout", null, v === "all")}
+        ${BOROS.filter((b) => boros.get(b).n).map((b) => btn(`b:${b}`, b, boros.get(b).n, boroOn === b)).join("")}
+        ${outside ? btn("x", OUTSIDE, outside, v === "x") : ""}
+      </div>
+      ${B && hoods.length ? `<div class="hoods">
+        ${btn(`b:${boroOn}`, `Tout ${boroOn}`, null, v === `b:${boroOn}`)}
+        ${hoods.map(([h, n]) => btn(`h:${h}`, h, n, v === `h:${h}`, `b:${boroOn}`)).join("")}
+      </div>` : ""}
+    </section>`;
 }
 
 function groupsHtml(f, gs, places) {

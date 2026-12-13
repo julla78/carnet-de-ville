@@ -37,12 +37,13 @@ const HELP = `
           <ul>
             <li><strong>Quand ?</strong> : « Maintenant », ou un jour puis un moment (matin, midi, après-midi, soir, tard). La liste ne garde que ce qui est ouvert à ce moment-là, heure de New York : « Ouvert à ce moment-là » = horaires relevés sur Google Maps ; « Sans doute ouvert » = horaires lus sur la fiche ou habitudes du lieu, à vérifier. Une case montre aussi les lieux aux horaires inconnus ;</li>
             <li><strong>Quoi ?</strong> : une ou plusieurs envies (brunch, balade, musée…) ;</li>
-            <li><strong>Pratique</strong> : Gratuit, Sans réservation, Sans gluten sûr, Favoris, Dedans ou Dehors, Seule ou Avec des amies ;</li>
-            <li><strong>Plus de filtres</strong> (replié) : quartier, prix, trajet depuis 103 St, cuisine, type de lieu, pays, saison…</li>
+            <li><strong>Où ?</strong> : Manhattan, Brooklyn, Queens, le Bronx, Staten Island ou Hors de New York, puis le quartier (SoHo, NoLita, Upper West Side, Williamsburg…), avec le nombre de fiches de chacun. Le quartier de chaque fiche est aussi écrit sur sa carte, et on peut le taper dans la recherche ;</li>
+            <li><strong>Pratique</strong> : Gratuit, Sans réservation, Sans gluten sûr, Favoris, Dedans ou Dehors, Seule ou Avec des amis ;</li>
+            <li><strong>Plus de filtres</strong> (replié) : prix, trajet depuis 103 St, cuisine, type de lieu, pays, saison…</li>
           </ul>
           Les rangées de boutons défilent de gauche à droite. Toucher à nouveau un bouton allumé le retire. Dès qu'un choix est fait, une barre reste collée en haut : « N résultats ↓ » descend jusqu'aux fiches, <strong>« Tout effacer »</strong> remet tout à zéro.</li>
         <li><strong>Résultats de Chercher</strong> : les balades du guide (bord vert) et les événements de l'agenda (bord rose, avec la date) sont des fiches comme les autres, triées avec les adresses et soumises aux mêmes filtres. Le sélecteur « Tout · Adresses · Balades · Événements » au-dessus des fiches choisit le type, avec le nombre de chaque.</li>
-        <li><strong>Dans une rubrique</strong>, la même page existe, avec « Quand ? », « Pratique » et « Plus de filtres ».</li>
+        <li><strong>Dans une rubrique</strong>, la même page existe, avec « Où ? », « Pratique » et « Plus de filtres » (et « Quand ? » quand la rubrique s'y prête).</li>
         <li><strong>« Je peux y manger »</strong> (dans Chercher, Manger & boire et Près de chez moi) : n'affiche que les lieux 100 % sans gluten ou avec des options sans gluten sûres. Éteint, il laisse tout voir, y compris les bonnes tables pour les amis.</li>
         <li><strong>Cours & ateliers</strong> : le tag « En série » signale les cours où l'on retrouve le même groupe chaque semaine.</li>
         <li><strong>Rencontres</strong> : surtout des idées pour se faire des amies ; les soirées pour les rencontres amoureuses portent le tag « Rencontres amoureuses ».</li>

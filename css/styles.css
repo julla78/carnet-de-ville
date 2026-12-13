@@ -852,3 +852,10 @@ html:has(dialog[open]){overflow:hidden}
 .result-count:empty{display:none}
 #filter-zone{display:contents}
 #resbar{scroll-margin-top:64px}
+/* v2.27 : « Où ? » boroughs et quartiers, avec le nombre de fiches */
+.chip__n{display:inline-block;margin-left:6px;font-size:.78em;font-weight:700;opacity:.65}
+.chip[aria-pressed="true"] .chip__n{opacity:.9}
+.row--hoods{margin-top:8px}
+/* Quartiers : tous visibles d'un coup (pas de défilement de côté), boutons plus compacts */
+.hoods{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.hoods .chip{min-height:38px;padding:6px 12px;font-size:.88rem}

@@ -3,7 +3,7 @@
    ========================================================================== */
 import { carnet, peek } from "./store.js";
 
-export const ref = { places: [], quotes: [], moods: [], walks: [], events: [], rituals: [], english: [], visite: null };
+export const ref = { hoods: null, places: [], quotes: [], moods: [], walks: [], events: [], rituals: [], english: [], visite: null };
 
 /**
  * Les données sont chargées par des <script src="data/*.js"> classiques
@@ -17,7 +17,7 @@ export async function loadReference() {
       if (!r.ok) throw new Error(name);
       return r.json();
     });
-  const [places, quotes, moods, walks, events, rituals, english, visite] = await Promise.all([get("places"), get("quotes"), get("moods"), get("walks").catch(() => ({ walks: [] })), get("events").catch(() => ({ events: [] })), get("rituals").catch(() => ({ rituals: [] })), get("english").catch(() => ({ english: [] })), get("visite").catch(() => null)]);
+  const [places, quotes, moods, walks, events, rituals, english, visite, hoods] = await Promise.all([get("places"), get("quotes"), get("moods"), get("walks").catch(() => ({ walks: [] })), get("events").catch(() => ({ events: [] })), get("rituals").catch(() => ({ rituals: [] })), get("english").catch(() => ({ english: [] })), get("visite").catch(() => null), get("hoods").catch(() => null)]);
   ref.places = places.places;
   ref.quotes = quotes.quotes;
   ref.moods = moods.moods;
@@ -27,6 +27,7 @@ export async function loadReference() {
   ref.rituals = rituals.rituals;
   ref.english = english.english;
   ref.visite = visite;
+  ref.hoods = hoods;
 }
 
 /* Listes officielles des filtres (ordre d'affichage). */
