@@ -6,13 +6,13 @@
    Le filtre « Type » choisit Adresses, Balades ou Événements.
    ========================================================================== */
 import { ref } from "./data.js";
+import { matchHood, hoodsOf } from "./hoods.js";
 import { esc } from "./util.js";
 import { eventsOn, nextDays } from "./quand.js";
 import { nextEdition } from "./agenda.js";
 
 const norm = (s) => String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
 const PLACE_ONLY = ["service", "gf", "cuisine", "placeType", "country", "walk", "category", "season", "status", "trip"];
-const WALK_ZONES = { Uptown: ["East Harlem & UES (103 St)", "Harlem & Bronx"], Bronx: ["Harlem & Bronx"], Midtown: ["Midtown"], Downtown: ["Downtown"], Brooklyn: ["Brooklyn"], Queens: ["Queens & Îles"], "Staten Island": ["Queens & Îles"] };
 const EVENT_WHATS = { Food: ["resto", "cafe"], "Musique & danse": ["musique"], Culture: ["spectacle", "musee"], "Fêtes, parades & street fairs": ["balade"], Insolite: ["balade"], "Lumières & saison": ["balade"] };
 const durLabel = (d) => (d >= 120 ? `${d / 60} h` : Number(d) === 60 ? "1 h" : `${d} min`);
 
@@ -26,8 +26,8 @@ export function extrasFor(f) {
   const whats = f.whats || [];
   const walks = (ref.walks || []).filter((w) =>
     (!whats.length || whats.includes("balade")) && !(day && f.mom === "tard") &&
-    (f.zone === "all" || (WALK_ZONES[w.zone] || []).includes(f.zone)) &&
-    hit([w.title, w.theme, w.area, w.zone, w.desc].join(" ")));
+    matchHood(w, f.zone, "walk") &&
+    hit([w.title, w.theme, w.area, w.zone, w.desc, ...hoodsOf(w, "walk").map(([h]) => h)].join(" ")));
   const now = new Date(); now.setHours(12, 0, 0, 0);
   const pool = day ? eventsOn(f.day) : (ref.events || []).filter((e) => {
     if (words.length) return true;
@@ -36,8 +36,8 @@ export function extrasFor(f) {
   });
   const events = pool.filter((e) => (!(f.free || f.price === "free") || e.free) &&
     (!whats.length || (EVENT_WHATS[e.kind] || []).some((k) => whats.includes(k))) &&
-    (f.zone === "all" || e.zone === f.zone || e.zone === "Partout") &&
-    hit([e.name, e.kind, e.zone, e.desc].join(" ")));
+    matchHood(e, f.zone, "event") &&
+    hit([e.name, e.kind, e.zone, e.desc, ...hoodsOf(e, "event").map(([h]) => h)].join(" ")));
   return { walks, events };
 }
 
@@ -60,7 +60,7 @@ export function eventCard(e, dayIdx) {
     <span class="card__body">
       <span class="kicker kicker--event">Événement · ${esc(when)}</span>
       <h3 class="card__title">${esc(e.name)}</h3>
-      <span class="card__meta">${esc([e.kind, e.zone].filter(Boolean).join(" · "))}</span>
+      <span class="card__meta">${esc([e.kind, hoodsOf(e, "event")[0]?.[0] || e.zone].filter(Boolean).join(" · "))}</span>
       ${e.desc ? `<p class="card__about">${esc(e.desc)}</p>` : ""}
       <span class="badges">${e.free ? `<span class="badge badge--gfopt">Gratuit</span>` : e.price ? `<span class="badge">${esc(e.price.length > 40 ? e.price.slice(0, 38) + "…" : e.price)}</span>` : ""}</span>
     </span></button></li>`;

@@ -270,13 +270,13 @@
   }
 
   // js/data.js
-  var ref = { places: [], quotes: [], moods: [], walks: [], events: [], rituals: [], english: [], visite: null };
+  var ref = { hoods: null, places: [], quotes: [], moods: [], walks: [], events: [], rituals: [], english: [], visite: null };
   async function loadReference() {
     const get2 = (name) => window.ILNY_DATA?.[name] ? Promise.resolve(window.ILNY_DATA[name]) : fetch(`data/${name}.json`, { cache: "no-cache" }).then((r) => {
       if (!r.ok) throw new Error(name);
       return r.json();
     });
-    const [places, quotes, moods, walks, events2, rituals2, english, visite] = await Promise.all([get2("places"), get2("quotes"), get2("moods"), get2("walks").catch(() => ({ walks: [] })), get2("events").catch(() => ({ events: [] })), get2("rituals").catch(() => ({ rituals: [] })), get2("english").catch(() => ({ english: [] })), get2("visite").catch(() => null)]);
+    const [places, quotes, moods, walks, events2, rituals2, english, visite, hoods] = await Promise.all([get2("places"), get2("quotes"), get2("moods"), get2("walks").catch(() => ({ walks: [] })), get2("events").catch(() => ({ events: [] })), get2("rituals").catch(() => ({ rituals: [] })), get2("english").catch(() => ({ english: [] })), get2("visite").catch(() => null), get2("hoods").catch(() => null)]);
     ref.places = places.places;
     ref.quotes = quotes.quotes;
     ref.moods = moods.moods;
@@ -286,6 +286,7 @@
     ref.rituals = rituals2.rituals;
     ref.english = english.english;
     ref.visite = visite;
+    ref.hoods = hoods;
   }
   var ZONES = ["East Harlem & UES (103 St)", "Harlem & Bronx", "Midtown", "Downtown", "Brooklyn", "Queens & \xCEles", "Hors de New York"];
   var CATEGORIES = [
@@ -639,6 +640,65 @@
     if (today3.some(([a, b]) => min >= a && min < b)) return true;
     const yesterday = oh[(day2 + 6) % 7] || [];
     return yesterday.some(([, b]) => b > 1440 && min < b - 1440);
+  }
+
+  // js/hoods.js
+  var BOROS = ["Manhattan", "Brooklyn", "Queens", "Bronx", "Staten Island"];
+  var OUTSIDE = "Hors de New York";
+  var ZONE_BORO = {
+    "East Harlem & UES (103 St)": "Manhattan",
+    "Harlem & Bronx": "Manhattan",
+    Midtown: "Manhattan",
+    Downtown: "Manhattan",
+    Uptown: "Manhattan",
+    Brooklyn: "Brooklyn",
+    "Queens & \xCEles": "Queens",
+    Queens: "Queens",
+    Bronx: "Bronx",
+    "Staten Island": "Staten Island"
+  };
+  var H = () => ref.hoods || { places: {}, walks: {}, events: {} };
+  function hoodsOf(x, kind2 = "place") {
+    const list2 = H()[kind2 === "walk" ? "walks" : kind2 === "event" ? "events" : "places"][x.id];
+    if (list2?.length) return list2;
+    const b = ZONE_BORO[x.zone];
+    return b ? [[null, b]] : [];
+  }
+  function hoodLabel(p) {
+    if (p.zone === OUTSIDE) return OUTSIDE;
+    const names = hoodsOf(p).map(([h]) => h).filter(Boolean);
+    if (!names.length) return p.zone || "";
+    return names.length > 2 ? `${names[0]} \xB7 ${names[1]}\u2026` : names.join(" \xB7 ");
+  }
+  function matchHood(x, v, kind2 = "place") {
+    if (!v || v === "all") return true;
+    if (v === "x") return x.zone === OUTSIDE;
+    if (kind2 === "event" && x.zone === "Partout") return v.startsWith("b:");
+    const hs = hoodsOf(x, kind2);
+    if (v.startsWith("b:")) return hs.some(([, b]) => b === v.slice(2));
+    if (v.startsWith("h:")) return hs.some(([h]) => h === v.slice(2));
+    return x.zone === v;
+  }
+  function hoodCounts(places) {
+    const boros = new Map(BOROS.map((b) => [b, { n: 0, hoods: /* @__PURE__ */ new Map() }]));
+    let outside = 0;
+    for (const p of places) {
+      if (p.zone === OUTSIDE) {
+        outside++;
+        continue;
+      }
+      const seenB = /* @__PURE__ */ new Set();
+      for (const [h, b] of hoodsOf(p)) {
+        const B = boros.get(b);
+        if (!B) continue;
+        if (!seenB.has(b)) {
+          B.n++;
+          seenB.add(b);
+        }
+        if (h) B.hoods.set(h, (B.hoods.get(h) || 0) + 1);
+      }
+    }
+    return { boros, outside };
   }
 
   // js/trajet.js
@@ -1801,7 +1861,7 @@
     price: { label: "Prix", lazy: () => PRICES },
     trip: { label: "Trajet depuis 103 St (estim\xE9)", lazy: () => TRIPS },
     inout: { label: "Dedans ou dehors", options: [["all", "Peu importe"], ["in", "\u2602 Dedans, \xE0 l'abri"], ["out", "\u2600 Dehors"]] },
-    who: { label: "Avec qui", options: [["all", "Peu importe"], ["solo", "Seule"], ["friends", "Avec des amies"]] },
+    who: { label: "Avec qui", options: [["all", "Peu importe"], ["solo", "Seule"], ["friends", "Avec des amis"]] },
     status: {
       label: "Mon carnet",
       options: [["all", "Tous"], ["todo", "\xC0 faire"], ["done", "D\xE9j\xE0 fait"], ["five", "5 \xE9toiles"], ["mine", "Ajout\xE9es par moi"], ["photo", "Avec photo"]]
@@ -1838,7 +1898,7 @@
       const mine = peek(p.id);
       if (f.service && f.service !== "all" && !(p.services || []).includes(f.service)) return false;
       if (f.gf !== "all" && p.gf !== f.gf) return false;
-      if (f.zone !== "all" && p.zone !== f.zone) return false;
+      if (f.zone !== "all" && !matchHood(p, f.zone)) return false;
       if (f.category !== "all" && p.category !== f.category) return false;
       if (f.cuisine !== "all" && p.cuisine !== f.cuisine) return false;
       if (f.placeType !== "all" && p.placeType !== f.placeType) return false;
@@ -1876,7 +1936,7 @@
           break;
       }
       if (q) {
-        const hay = norm([p.name, p.zone, p.category, (p.services || []).join(" "), p.cuisine, p.placeType, p.address, p.about, p.desc, (p.tags || []).join(" "), (p.plan || []).join(" "), mine?.note].join(" "));
+        const hay = norm([p.name, p.zone, hoodLabel(p), p.category, (p.services || []).join(" "), p.cuisine, p.placeType, p.address, p.about, p.desc, (p.tags || []).join(" "), (p.plan || []).join(" "), mine?.note].join(" "));
         if (!q.split(/\s+/).every((w) => hay.includes(w))) return false;
       }
       return true;
@@ -1888,12 +1948,12 @@
     ["canEat", "Sans gluten s\xFBr"],
     ["fav", "\u2665 Favoris"]
   ];
-  var PAIRS = { inout: [["in", "\u2602 Dedans"], ["out", "\u2600 Dehors"]], who: [["solo", "Seule"], ["friends", "Avec des amies"]] };
+  var PAIRS = { inout: [["in", "\u2602 Dedans"], ["out", "\u2600 Dehors"]], who: [["solo", "Seule"], ["friends", "Avec des amis"]] };
   var shortDay = (d, i) => i === 0 ? "Aujourd'hui" : i === 1 ? "Demain" : d.label.replace(/^([A-Za-zéû]{3})[a-zéû]*/, "$1.");
   var chip = (attrs, label, on2) => `<button class="chip" ${attrs} aria-pressed="${on2}">${esc(label)}</button>`;
   var labelOf = (g, v, places) => (options(g, places).find(([x]) => x === v) || [v, v])[1];
   var practicalFor = (groups) => PRACTICAL.filter(([k]) => k !== "canEat" || groups.includes("gf"));
-  var SECONDARY = (groups) => groups.filter((g) => GROUPS[g] && !(g in PAIRS));
+  var SECONDARY = (groups) => groups.filter((g) => GROUPS[g] && !(g in PAIRS) && g !== "zone");
   var PILL = {
     zone: (l) => l,
     placeType: (l) => l,
@@ -1950,6 +2010,8 @@
       <div class="row row--two">${WHATS.map(([k, l]) => chip(`data-multi="${esc(k)}"`, l, (f.whats || []).includes(k))).join("")}</div>
     </section>` : ""}
 
+    ${groups.includes("zone") ? whereHtml(f, places, title) : ""}
+
     <section class="sect">
       ${title("Pratique", practicalFor(groups).filter(([k]) => f[k]).length + Object.keys(PAIRS).filter((g) => groups.includes(g) && f[g] !== "all").length || "")}
       <div class="row">
@@ -1959,10 +2021,31 @@
     </section>
 
     <details class="more-filters" ${f.moreOpen ? "open" : ""}>
-      <summary data-more-filters>Plus de filtres${n2 ? ` (${n2})` : ""} \xB7 <span class="hint">quartier, prix, trajet, cuisine, pays\u2026</span></summary>
+      <summary data-more-filters>Plus de filtres${n2 ? ` (${n2})` : ""} \xB7 <span class="hint">prix, trajet, cuisine, pays\u2026</span></summary>
       ${groupsHtml(f, SECONDARY(groups), places)}
     </details>
     ${secondaryPills(f, groups, places)}`;
+  }
+  function whereHtml(f, places, title) {
+    const { boros, outside } = hoodCounts(places);
+    const v = f.zone || "all";
+    const boroOn = v.startsWith("b:") ? v.slice(2) : v.startsWith("h:") ? [...boros].find(([, B2]) => B2.hoods.has(v.slice(2)))?.[0] : null;
+    const num = (n) => ` <span class="chip__n">${n}</span>`;
+    const btn = (val, label, n, on2, off2) => `<button class="chip" data-filter="zone" data-value="${esc(val)}"${off2 ? ` data-off="${esc(off2)}"` : ""} aria-pressed="${on2}">${esc(label)}${n != null ? num(n) : ""}</button>`;
+    const B = boroOn && boros.get(boroOn);
+    const hoods = B ? [...B.hoods].sort((a, b) => a[0].localeCompare(b[0], "fr")) : [];
+    return `<section class="sect">
+      ${title("O\xF9 ?", v !== "all" ? "1" : "")} <span class="hint sect__hint">${B ? "choisis un quartier" : "un borough, puis un quartier"}</span>
+      <div class="row">
+        ${btn("all", "Partout", null, v === "all")}
+        ${BOROS.filter((b) => boros.get(b).n).map((b) => btn(`b:${b}`, b, boros.get(b).n, boroOn === b)).join("")}
+        ${outside ? btn("x", OUTSIDE, outside, v === "x") : ""}
+      </div>
+      ${B && hoods.length ? `<div class="hoods">
+        ${btn(`b:${boroOn}`, `Tout ${boroOn}`, null, v === `b:${boroOn}`)}
+        ${hoods.map(([h, n]) => btn(`h:${h}`, h, n, v === `h:${h}`, `b:${boroOn}`)).join("")}
+      </div>` : ""}
+    </section>`;
   }
   function groupsHtml(f, gs, places) {
     return gs.filter((g) => GROUPS[g] && options(g, places).length > 2).map((g) => `
@@ -1993,7 +2076,6 @@
   // js/extras.js
   var norm2 = (s) => String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
   var PLACE_ONLY = ["service", "gf", "cuisine", "placeType", "country", "walk", "category", "season", "status", "trip"];
-  var WALK_ZONES = { Uptown: ["East Harlem & UES (103 St)", "Harlem & Bronx"], Bronx: ["Harlem & Bronx"], Midtown: ["Midtown"], Downtown: ["Downtown"], Brooklyn: ["Brooklyn"], Queens: ["Queens & \xCEles"], "Staten Island": ["Queens & \xCEles"] };
   var EVENT_WHATS = { Food: ["resto", "cafe"], "Musique & danse": ["musique"], Culture: ["spectacle", "musee"], "F\xEAtes, parades & street fairs": ["balade"], Insolite: ["balade"], "Lumi\xE8res & saison": ["balade"] };
   var durLabel = (d) => d >= 120 ? `${d / 60} h` : Number(d) === 60 ? "1 h" : `${d} min`;
   function extrasFor(f) {
@@ -2003,7 +2085,7 @@
     const hit = (txt) => words.every((w) => norm2(txt).includes(w));
     const day2 = f.day && f.day !== "all";
     const whats = f.whats || [];
-    const walks = (ref.walks || []).filter((w) => (!whats.length || whats.includes("balade")) && !(day2 && f.mom === "tard") && (f.zone === "all" || (WALK_ZONES[w.zone] || []).includes(f.zone)) && hit([w.title, w.theme, w.area, w.zone, w.desc].join(" ")));
+    const walks = (ref.walks || []).filter((w) => (!whats.length || whats.includes("balade")) && !(day2 && f.mom === "tard") && matchHood(w, f.zone, "walk") && hit([w.title, w.theme, w.area, w.zone, w.desc, ...hoodsOf(w, "walk").map(([h]) => h)].join(" ")));
     const now = /* @__PURE__ */ new Date();
     now.setHours(12, 0, 0, 0);
     const pool2 = day2 ? eventsOn(f.day) : (ref.events || []).filter((e) => {
@@ -2011,7 +2093,7 @@
       const n = nextEdition(e, now);
       return n.confirmed && (n.ongoing || (n.sort - now) / 864e5 <= 45);
     });
-    const events2 = pool2.filter((e) => (!(f.free || f.price === "free") || e.free) && (!whats.length || (EVENT_WHATS[e.kind] || []).some((k) => whats.includes(k))) && (f.zone === "all" || e.zone === f.zone || e.zone === "Partout") && hit([e.name, e.kind, e.zone, e.desc].join(" ")));
+    const events2 = pool2.filter((e) => (!(f.free || f.price === "free") || e.free) && (!whats.length || (EVENT_WHATS[e.kind] || []).some((k) => whats.includes(k))) && matchHood(e, f.zone, "event") && hit([e.name, e.kind, e.zone, e.desc, ...hoodsOf(e, "event").map(([h]) => h)].join(" ")));
     return { walks, events: events2 };
   }
   function walkCard(w) {
@@ -2032,7 +2114,7 @@
     <span class="card__body">
       <span class="kicker kicker--event">\xC9v\xE9nement \xB7 ${esc(when)}</span>
       <h3 class="card__title">${esc(e.name)}</h3>
-      <span class="card__meta">${esc([e.kind, e.zone].filter(Boolean).join(" \xB7 "))}</span>
+      <span class="card__meta">${esc([e.kind, hoodsOf(e, "event")[0]?.[0] || e.zone].filter(Boolean).join(" \xB7 "))}</span>
       ${e.desc ? `<p class="card__about">${esc(e.desc)}</p>` : ""}
       <span class="badges">${e.free ? `<span class="badge badge--gfopt">Gratuit</span>` : e.price ? `<span class="badge">${esc(e.price.length > 40 ? e.price.slice(0, 38) + "\u2026" : e.price)}</span>` : ""}</span>
     </span></button></li>`;
@@ -12126,7 +12208,7 @@
           <span class="kicker">${kickerOf(p)}</span>
           <h3 class="card__title">${esc(p.name)}</h3>
           ${cuisineLine(p)}
-          <span class="card__meta">${esc(p.zone)}${walk(p) || (travel(p) ? ` \xB7 ${esc(travelLabel(travel(p)))}` : "")} ${stars(mine?.rating)}</span>
+          <span class="card__meta">${esc(hoodLabel(p))}${walk(p) || (travel(p) ? ` \xB7 ${esc(travelLabel(travel(p)))}` : "")} ${stars(mine?.rating)}</span>
           ${p.desc || p.about ? `<p class="card__about">${esc(p.desc || p.about)}</p>` : ""}
           <span class="badges">${note ? note(p) : ""}${badges(p, mine)}</span>
         </span>
@@ -12160,7 +12242,7 @@
     sheet3().innerHTML = `
     <div class="sheet__inner ${shownCode(p.country) ? "sheet--flag" : ""}" style="${flagStyle(p.country)}">
       <button class="sheet__close" data-close aria-label="Fermer">\xD7</button>
-      <span class="kicker">${kickerOf(p)} \xB7 ${esc(p.zone)}</span>
+      <span class="kicker">${kickerOf(p)} \xB7 ${esc(hoodLabel(p))}</span>
       <h2 id="sheet-title">${esc(p.name)}</h2>
       <button class="btn btn--small fav-btn" data-act="fav" aria-pressed="${isFav(p.id)}">${isFav(p.id) ? "\u2665 Dans mes favoris" : "\u2661 Ajouter aux favoris"}</button>
       ${cuisineLine(p, true)}
@@ -12994,12 +13076,13 @@ Ce qui n'y figure pas sera perdu.`)) return;
           <ul>
             <li><strong>Quand ?</strong> : \xAB Maintenant \xBB, ou un jour puis un moment (matin, midi, apr\xE8s-midi, soir, tard). La liste ne garde que ce qui est ouvert \xE0 ce moment-l\xE0, heure de New York : \xAB Ouvert \xE0 ce moment-l\xE0 \xBB = horaires relev\xE9s sur Google Maps ; \xAB Sans doute ouvert \xBB = horaires lus sur la fiche ou habitudes du lieu, \xE0 v\xE9rifier. Une case montre aussi les lieux aux horaires inconnus ;</li>
             <li><strong>Quoi ?</strong> : une ou plusieurs envies (brunch, balade, mus\xE9e\u2026) ;</li>
-            <li><strong>Pratique</strong> : Gratuit, Sans r\xE9servation, Sans gluten s\xFBr, Favoris, Dedans ou Dehors, Seule ou Avec des amies ;</li>
-            <li><strong>Plus de filtres</strong> (repli\xE9) : quartier, prix, trajet depuis 103 St, cuisine, type de lieu, pays, saison\u2026</li>
+            <li><strong>O\xF9 ?</strong> : Manhattan, Brooklyn, Queens, le Bronx, Staten Island ou Hors de New York, puis le quartier (SoHo, NoLita, Upper West Side, Williamsburg\u2026), avec le nombre de fiches de chacun. Le quartier de chaque fiche est aussi \xE9crit sur sa carte, et on peut le taper dans la recherche ;</li>
+            <li><strong>Pratique</strong> : Gratuit, Sans r\xE9servation, Sans gluten s\xFBr, Favoris, Dedans ou Dehors, Seule ou Avec des amis ;</li>
+            <li><strong>Plus de filtres</strong> (repli\xE9) : prix, trajet depuis 103 St, cuisine, type de lieu, pays, saison\u2026</li>
           </ul>
           Les rang\xE9es de boutons d\xE9filent de gauche \xE0 droite. Toucher \xE0 nouveau un bouton allum\xE9 le retire. D\xE8s qu'un choix est fait, une barre reste coll\xE9e en haut : \xAB N r\xE9sultats \u2193 \xBB descend jusqu'aux fiches, <strong>\xAB Tout effacer \xBB</strong> remet tout \xE0 z\xE9ro.</li>
         <li><strong>R\xE9sultats de Chercher</strong> : les balades du guide (bord vert) et les \xE9v\xE9nements de l'agenda (bord rose, avec la date) sont des fiches comme les autres, tri\xE9es avec les adresses et soumises aux m\xEAmes filtres. Le s\xE9lecteur \xAB Tout \xB7 Adresses \xB7 Balades \xB7 \xC9v\xE9nements \xBB au-dessus des fiches choisit le type, avec le nombre de chaque.</li>
-        <li><strong>Dans une rubrique</strong>, la m\xEAme page existe, avec \xAB Quand ? \xBB, \xAB Pratique \xBB et \xAB Plus de filtres \xBB.</li>
+        <li><strong>Dans une rubrique</strong>, la m\xEAme page existe, avec \xAB O\xF9 ? \xBB, \xAB Pratique \xBB et \xAB Plus de filtres \xBB (et \xAB Quand ? \xBB quand la rubrique s'y pr\xEAte).</li>
         <li><strong>\xAB Je peux y manger \xBB</strong> (dans Chercher, Manger & boire et Pr\xE8s de chez moi) : n'affiche que les lieux 100 % sans gluten ou avec des options sans gluten s\xFBres. \xC9teint, il laisse tout voir, y compris les bonnes tables pour les amis.</li>
         <li><strong>Cours & ateliers</strong> : le tag \xAB En s\xE9rie \xBB signale les cours o\xF9 l'on retrouve le m\xEAme groupe chaque semaine.</li>
         <li><strong>Rencontres</strong> : surtout des id\xE9es pour se faire des amies ; les soir\xE9es pour les rencontres amoureuses portent le tag \xAB Rencontres amoureuses \xBB.</li>
@@ -13986,7 +14069,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
     const f = filtersOf(current);
     if (t.dataset.filter) {
       const g = t.dataset.filter, v = t.dataset.value;
-      f[g] = f[g] === v && v !== "all" ? "all" : v;
+      f[g] = f[g] === v && v !== "all" ? t.dataset.off || "all" : v;
       if (g === "day" && f.day === "all") f.mom = "all";
       return refreshFilters();
     }

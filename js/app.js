@@ -251,9 +251,9 @@ main.addEventListener("click", (e) => {
   if (!cfg?.match) return;
   const f = filtersOf(current);
   if (t.dataset.filter) {
-    // Toucher à nouveau un choix actif le retire (Dedans/Dehors, Seule/Avec des amies, un jour…).
+    // Toucher à nouveau un choix actif le retire (Dedans/Dehors, Seule/Avec des amis, un jour…).
     const g = t.dataset.filter, v = t.dataset.value;
-    f[g] = f[g] === v && v !== "all" ? "all" : v;
+    f[g] = f[g] === v && v !== "all" ? (t.dataset.off || "all") : v;
     if (g === "day" && f.day === "all") f.mom = "all";
     return refreshFilters();
   }

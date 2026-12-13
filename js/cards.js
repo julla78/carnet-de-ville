@@ -1,6 +1,7 @@
 /* ==========================================================================
    Cartes de la liste et feuille de détail d'une fiche.
    ========================================================================== */
+import { hoodLabel } from "./hoods.js";
 import { GF, SHELTER, findPlace } from "./data.js";
 import { isOpenNow, nyClock } from "./hours.js";
 import { carnet, peek, entry, save, photos, isSafeImage, isFav, toggleFav } from "./store.js";
@@ -72,7 +73,7 @@ export function renderCards(list, note = null) {
           <span class="kicker">${kickerOf(p)}</span>
           <h3 class="card__title">${esc(p.name)}</h3>
           ${cuisineLine(p)}
-          <span class="card__meta">${esc(p.zone)}${walk(p) || (travel(p) ? ` · ${esc(travelLabel(travel(p)))}` : "")} ${stars(mine?.rating)}</span>
+          <span class="card__meta">${esc(hoodLabel(p))}${walk(p) || (travel(p) ? ` · ${esc(travelLabel(travel(p)))}` : "")} ${stars(mine?.rating)}</span>
           ${p.desc || p.about ? `<p class="card__about">${esc(p.desc || p.about)}</p>` : ""}
           <span class="badges">${note ? note(p) : ""}${badges(p, mine)}</span>
         </span>
@@ -116,7 +117,7 @@ export async function openDetail(id, onChange) {
   sheet().innerHTML = `
     <div class="sheet__inner ${shownCode(p.country) ? "sheet--flag" : ""}" style="${flagStyle(p.country)}">
       <button class="sheet__close" data-close aria-label="Fermer">×</button>
-      <span class="kicker">${kickerOf(p)} · ${esc(p.zone)}</span>
+      <span class="kicker">${kickerOf(p)} · ${esc(hoodLabel(p))}</span>
       <h2 id="sheet-title">${esc(p.name)}</h2>
       <button class="btn btn--small fav-btn" data-act="fav" aria-pressed="${isFav(p.id)}">${isFav(p.id) ? "♥ Dans mes favoris" : "♡ Ajouter aux favoris"}</button>
       ${cuisineLine(p, true)}
