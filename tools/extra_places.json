@@ -3565,7 +3565,7 @@
     "min": 1,
     "max": 1
    },
-   "priceNote": "",
+   "priceNote": "Billets souvent 5-15 $ ; certains spectacles gratuits",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "",
@@ -5379,50 +5379,6 @@
    "url": "https://fiaf.org"
   },
   {
-   "id": "r414",
-   "name": "Magnet Theater (cours d'impro pour débutants)",
-   "zone": "Midtown",
-   "address": "254 W 29th St, New York, NY 10001",
-   "price": "$$",
-   "priceFlags": {
-    "free": false,
-    "min": 1,
-    "max": 3
-   },
-   "priceNote": "Spectacles à petit prix ; cours d'initiation payants (prix sur le site)",
-   "gf": "na",
-   "gfLabel": "Sans objet",
-   "gfNote": "Sans objet.",
-   "booking": "Inscription aux cours et billets sur magnettheater.com.",
-   "hours": "Spectacles tous les soirs ; cours en semaine et le week-end",
-   "about": "Théâtre d'improvisation de Chelsea, réputé pour ses cours de débutants où l'on se fait des amis.",
-   "tags": [
-    "Rencontres",
-    "Cours",
-    "Rire",
-    "Soirée"
-   ],
-   "seasons": [],
-   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
-   "toConfirm": false,
-   "rating": "4,7/5 sur Google (424 avis), relevé le 10 déc. 2026",
-   "sources": [
-    "https://magnettheater.com",
-    "https://timeleft.com/blog/how-to-make-friends-in-nyc/"
-   ],
-   "_enrich": [
-    null,
-    "Rencontres & amitiés",
-    null,
-    [
-     40.74873,
-     -73.99542
-    ]
-   ],
-   "category": "Rencontres",
-   "url": "https://magnettheater.com"
-  },
-  {
    "id": "r415",
    "name": "Timeleft (dîners entre inconnus, dont dîners entre femmes)",
    "zone": "Downtown",
@@ -6576,95 +6532,6 @@
    "url": "https://www.roundabouttheatre.org/get-tickets/hiptix/"
   },
   {
-   "id": "r522",
-   "name": "UCB : cours d'impro Improv 101 (Upright Citizens Brigade)",
-   "zone": "Downtown",
-   "address": "Upright Citizens Brigade Theatre, 242 E 14th St, New York, NY 10003",
-   "price": "$$$",
-   "priceFlags": {
-    "free": false,
-    "min": 3,
-    "max": 3
-   },
-   "priceNote": "500-525 $ les 8 séances ; intensif 475 $",
-   "gf": "na",
-   "gfLabel": "Sans objet",
-   "gfNote": "Sans objet.",
-   "booking": "Inscription sur ucbcomedy.com (rubrique Training Center) ; les sessions se remplissent vite.",
-   "hours": "Huit séances de 3 h (une par semaine), ou intensif d'une semaine en journée",
-   "about": "L'école d'impro la plus connue des États-Unis, rouverte à New York en 2024.",
-   "tags": [
-    "Cours",
-    "Impro",
-    "Anglais",
-    "Rencontres",
-    "Rire"
-   ],
-   "seasons": [],
-   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
-   "toConfirm": false,
-   "rating": "4,6/5 sur Google (138 avis), relevé le 10 déc. 2026",
-   "sources": [
-    "https://ucbcomedy.com/ucb-improv-classes-in-nyc",
-    "https://en.wikipedia.org/wiki/Upright_Citizens_Brigade"
-   ],
-   "_enrich": [
-    null,
-    "Cours de théâtre & impro",
-    null,
-    [
-     40.7325,
-     -73.98567
-    ]
-   ],
-   "category": "Cours & Ateliers",
-   "url": "https://ucbcomedy.com/training-center/improv-101/"
-  },
-  {
-   "id": "r523",
-   "name": "The PIT (cours d'impro à la séance, Chelsea)",
-   "zone": "Midtown",
-   "address": "154 W 29th St, New York, NY 10001",
-   "price": "$",
-   "priceFlags": {
-    "free": false,
-    "min": 1,
-    "max": 1
-   },
-   "priceNote": "35 $ la séance",
-   "gf": "na",
-   "gfLabel": "Sans objet",
-   "gfNote": "Sans objet.",
-   "booking": "Réservation sur thepit-nyc.com : 15 $ en ligne + 20 $ en espèces sur place (35 $ au total) ; cursus complets aussi.",
-   "hours": "Cours à la séance (drop-in) plusieurs fois par semaine, par exemple le vendredi 13h30-15h30",
-   "about": "Le Peoples Improv Theater : on peut essayer l'impro une seule fois, sans s'engager pour une session.",
-   "tags": [
-    "Cours",
-    "Impro",
-    "Anglais",
-    "Rencontres",
-    "Rire"
-   ],
-   "seasons": [],
-   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
-   "toConfirm": false,
-   "rating": "4,5/5 sur Google (571 avis), relevé le 10 déc. 2026",
-   "sources": [
-    "https://thepit-nyc.com/drop-in-classes"
-   ],
-   "_enrich": [
-    null,
-    "Cours de théâtre & impro",
-    null,
-    [
-     40.74737,
-     -73.9923
-    ]
-   ],
-   "category": "Cours & Ateliers",
-   "url": "https://thepit-nyc.com"
-  },
-  {
    "id": "r524",
    "name": "The Shakespeare Forum : atelier ouvert du mardi (East Harlem)",
    "zone": "East Harlem & UES (103 St)",
@@ -6681,14 +6548,15 @@
    "gfNote": "Sans objet.",
    "booking": "Sans réservation : on arrive, on joue ou on regarde. Don suggéré de 5 $.",
    "hours": "Le mardi de 20h à 22h (vérifier la page Workshops avant de venir)",
-   "about": "Un atelier Shakespeare ouvert à tous, bienveillant, où l'on travaille un monologue devant le groupe.",
+   "about": "Un atelier Shakespeare fréquenté par des comédiens professionnels : on travaille un monologue devant le groupe, avec des retours précis.",
    "tags": [
     "Cours",
     "Shakespeare",
     "Anglais",
     "Rencontres",
     "Dans le quartier",
-    "Bon plan"
+    "Bon plan",
+    "Niveau confirmé"
    ],
    "seasons": [],
    "verification": "Vérifié le 10 déc. 2026 (site, Facebook juin 2026, Google Maps)",
@@ -6710,92 +6578,8 @@
    "url": "https://www.theshakespeareforum.org/workshops"
   },
   {
-   "id": "r525",
-   "name": "Stella Adler Studio : programme du soir pour débutants",
-   "zone": "Downtown",
-   "address": "65 Broadway, 2nd Floor, New York, NY 10006",
-   "price": "$$$",
-   "priceFlags": {
-    "free": false,
-    "min": 3,
-    "max": 3
-   },
-   "priceNote": "2 050 $ les 8 semaines (12 h par semaine)",
-   "gf": "na",
-   "gfLabel": "Sans objet",
-   "gfNote": "Sans objet.",
-   "booking": "Candidature en ligne sur stellaadler.com, puis entretien.",
-   "hours": "8 semaines, mardi, mercredi et jeudi 18h-22h (session du 2 février au 1er avril 2027)",
-   "about": "L'école fondée par Stella Adler (qui a formé Marlon Brando), avec un programme d'initiation du soir.",
-   "tags": [
-    "Cours",
-    "Anglais",
-    "École d'acteurs"
-   ],
-   "seasons": [],
-   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
-   "toConfirm": false,
-   "rating": "4,5/5 sur Google (71 avis), relevé le 10 déc. 2026",
-   "sources": [
-    "https://classes.stellaadler.com/workshops/eip"
-   ],
-   "_enrich": [
-    null,
-    "Cours de théâtre & impro",
-    null,
-    [
-     40.70718,
-     -74.01241
-    ]
-   ],
-   "category": "Cours & Ateliers",
-   "url": "https://classes.stellaadler.com/workshops/eip"
-  },
-  {
-   "id": "r526",
-   "name": "Atlantic Acting School : Beginners Acting Lab",
-   "zone": "Downtown",
-   "address": "76 9th Ave, Suite 313, New York, NY 10011",
-   "price": "$$",
-   "priceFlags": {
-    "free": false,
-    "min": 2,
-    "max": 3
-   },
-   "priceNote": "Tarif non publié",
-   "gf": "na",
-   "gfLabel": "Sans objet",
-   "gfNote": "Sans objet.",
-   "booking": "Inscription sur atlanticactingschool.org (cours à temps partiel) ; tarif à demander à admissions@atlantictheater.org.",
-   "hours": "6 semaines, à chaque saison (automne, hiver, printemps, été)",
-   "about": "L'école de la troupe Atlantic Theater Company (David Mamet, William H. Macy), méthode Practical Aesthetics.",
-   "tags": [
-    "Cours",
-    "Anglais",
-    "École d'acteurs"
-   ],
-   "seasons": [],
-   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
-   "toConfirm": true,
-   "rating": "4,4/5 sur Google (26 avis), relevé le 10 déc. 2026",
-   "sources": [
-    "https://atlanticactingschool.org/programs/part-time-classes/"
-   ],
-   "_enrich": [
-    null,
-    "Cours de théâtre & impro",
-    null,
-    [
-     40.74178,
-     -74.0045
-    ]
-   ],
-   "category": "Cours & Ateliers",
-   "url": "https://atlanticactingschool.org/programs/part-time-classes/"
-  },
-  {
    "id": "r527",
-   "name": "T. Schreiber Studio : Meisner pour débutants (Chelsea)",
+   "name": "T. Schreiber Studio : Advanced Scene Study (Chelsea)",
    "zone": "Midtown",
    "address": "151 W 26th St, 10th Floor, New York, NY 10001",
    "price": "$$",
@@ -6804,24 +6588,26 @@
     "min": 2,
     "max": 2
    },
-   "priceNote": "595 $ les 10 semaines (+ 49 $ à l'inscription)",
+   "priceNote": "355 $ le cycle de 6 semaines (+ 49 $ à la première inscription)",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "Sans objet.",
-   "booking": "Inscription sur tschreiber.org (frais de 49 $ à la première inscription).",
-   "hours": "10 semaines, le mercredi 18h30-21h30",
-   "about": "Un studio indépendant réputé pour la technique Meisner, avec des classes de débutants en soirée.",
+   "booking": "Inscription sur tschreiber.org (2 places restantes le 13 déc. 2026) ; pour le cours sur audition, envoyer une vidéo à gillian@tschreiber.org.",
+   "hours": "Jeudi 15h-18h, 6 semaines (7 janv. au 11 févr. 2027) ; Intermediate/Advanced Scene Study de Sally Dunn sur audition, dates à venir",
+   "about": "Un studio réputé pour la technique Meisner, avec des cycles de scènes réservés aux comédiens expérimentés.",
    "tags": [
     "Cours",
     "Anglais",
-    "École d'acteurs"
+    "École d'acteurs",
+    "Niveau confirmé"
    ],
    "seasons": [],
-   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "verification": "Vérifié le 13 déc. 2026 sur tschreiber.org",
    "toConfirm": false,
    "rating": "4,7/5 sur Google (38 avis), relevé le 10 déc. 2026",
    "sources": [
-    "https://tschreiber.org"
+    "https://tschreiber.org/advanced-scene-study/",
+    "https://tschreiber.org/intermediate-advanced-scene-study-w-sally-dunn/"
    ],
    "_enrich": [
     null,
@@ -6833,7 +6619,7 @@
     ]
    ],
    "category": "Cours & Ateliers",
-   "url": "https://tschreiber.org"
+   "url": "https://tschreiber.org/advanced-scene-study/"
   },
   {
    "id": "r528",
@@ -19876,6 +19662,140 @@
    "seasons": [],
    "toConfirm": false,
    "url": ""
+  },
+  {
+   "id": "r950",
+   "name": "IACE : cours d'italien à l'Istituto Italiano di Cultura (Park Ave)",
+   "category": "Cours & Ateliers",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "Istituto Italiano di Cultura, 686 Park Ave (68th-69th St), New York, NY 10065",
+   "price": "$$$",
+   "priceFlags": {
+    "free": false,
+    "min": 3,
+    "max": 3
+   },
+   "priceNote": "Environ 460-480 $ la session de 10 semaines (tarifs IACE 2026), + 40 $ de manuel ; test de niveau gratuit",
+   "hours": "Session d'hiver dès le 25 janv. 2027 : un cours de 1 h 25 par semaine pendant 10 semaines, en soirée ; aussi à la Columbus Citizens Foundation (8 E 69th St), le lundi 18h30-20h",
+   "booking": "Inscription sur iacelanguage.org : choisir « A1.1 Absolute beginner » pour débuter, ou passer le test de niveau. 10 personnes maximum par groupe.",
+   "about": "Les cours officiels de l'Institut culturel italien, dans un hôtel particulier de Park Avenue, à deux pas de la ligne 6.",
+   "tags": [
+    "Cours",
+    "Italien",
+    "En série",
+    "Ligne 6",
+    "Langues"
+   ],
+   "rating": "Partenaire officiel de l'Istituto Italiano di Cultura de New York (iicnewyork.esteri.it)",
+   "verification": "Vérifié le 13 déc. 2026 sur iicnewyork.esteri.it et iacelanguage.org",
+   "sources": [
+    "https://iicnewyork.esteri.it/en/?p=82",
+    "https://www.iacelanguage.org/registration-page/",
+    "https://www.iacelanguage.org/product/columbus-club/"
+   ],
+   "url": "https://www.iacelanguage.org/registration-page/",
+   "trip": "6 direct de 103 St à 68 St-Hunter College, environ 10 min, puis 3 min à pied",
+   "_enrich": [
+    "Italienne",
+    "Cours de langue",
+    "IT",
+    [
+     40.76898,
+     -73.96523
+    ]
+   ],
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "seasons": [],
+   "toConfirm": false
+  },
+  {
+   "id": "r951",
+   "name": "Italian Chat : « Aperitivo con Amici » (conversation en italien, Chelsea)",
+   "category": "Rencontres",
+   "zone": "Midtown",
+   "address": "Lulla, 113 W 24th St (entre 6th et 7th Ave), New York, NY 10011",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 1
+   },
+   "priceNote": "Gratuit ; boisson facultative mais conseillée (bar payant)",
+   "hours": "Un mercredi sur deux à 17h30 (prochains : 23 déc. 2026, 6 et 20 janv. 2027)",
+   "booking": "S'inscrire sur Meetup (groupe « Italian Chat », plus de 5 000 membres) ; tous niveaux.",
+   "about": "Apéritif en italien entre passionnés et apprenants : on vient seule, on repart avec des contacts.",
+   "tags": [
+    "Rencontres",
+    "Italien",
+    "Gratuit",
+    "Soirée",
+    "Langues",
+    "Seule"
+   ],
+   "rating": "Groupe Meetup actif : 5 050 membres, deux rencontres ou plus par mois (relevé le 13 déc. 2026)",
+   "verification": "Vérifié le 13 déc. 2026 sur Meetup",
+   "sources": [
+    "https://www.meetup.com/italian-chat"
+   ],
+   "url": "https://www.meetup.com/italian-chat",
+   "_enrich": [
+    "Italienne",
+    "Rencontres & amitiés",
+    "IT",
+    [
+     40.74372,
+     -73.99318
+    ]
+   ],
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "seasons": [],
+   "toConfirm": false
+  },
+  {
+   "id": "r952",
+   "name": "Brooklyn Portuguese Conversation Group (portugais du Brésil, en sortie)",
+   "category": "Rencontres",
+   "zone": "Brooklyn",
+   "address": "Lieu variable : bars et restaurants de Brooklyn et du Queens (Time Out Market à Dumbo, BeijaFlor à Astoria…)",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 1
+   },
+   "priceNote": "Gratuit ; on paie ce qu'on consomme",
+   "hours": "Sorties annoncées sur Meetup, souvent le week-end après-midi ou en début de soirée (ex. : 27 sept., 16 août et 10 août 2026)",
+   "booking": "Rejoindre le groupe sur Meetup (692 membres) pour voir les prochaines dates.",
+   "about": "Des sorties détendues pour parler portugais du Brésil, parfois autour d'une soirée forró.",
+   "tags": [
+    "Rencontres",
+    "Portugais",
+    "Brésil",
+    "Gratuit",
+    "Langues",
+    "Forró"
+   ],
+   "rating": "Groupe Meetup de 692 membres, 41 rencontres passées (relevé le 13 déc. 2026)",
+   "verification": "Vérifié le 13 déc. 2026 sur Meetup",
+   "sources": [
+    "https://www.meetup.com/brooklyn-portuguese-conversation-group/"
+   ],
+   "url": "https://www.meetup.com/brooklyn-portuguese-conversation-group/",
+   "_enrich": [
+    "Brésilienne",
+    "Rencontres & amitiés",
+    "BR",
+    null
+   ],
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "seasons": [],
+   "toConfirm": false
   }
  ],
  "patches": {
@@ -20240,23 +20160,21 @@
    ]
   },
   "r067": {
-   "priceNote": "Barrow Group : 575 $ les 10 semaines (débutants) ; HB Studio : Acting 1 à 675 $ les 10 semaines",
-   "hours": "Barrow Group : samedi 15h-18h (Beginner Acting Class I) ; HB Studio : une séance par semaine pendant 10 semaines (sessions dès le 4 janv. 2027)",
+   "priceNote": "HB Studio : Scene Study 3, 685 $ les 10 semaines ; The Barrow Group : Intermediate Scene Study I ou cours professionnels, sur vidéo ou audition (tarifs sur barrowgroup.org)",
+   "hours": "HB Studio : Scene Study 3 le mardi 18h30 (Josiah Bania, dès le 5 janv. 2027) ou le dimanche 13h15 (Michael Beckett, dès le 10 janv. 2027) ; The Barrow Group : auditions chaque semaine (créneaux mis à jour le lundi)",
    "tags_add": [
     "Anglais",
-    "École d'acteurs"
+    "École d'acteurs",
+    "Niveau confirmé",
+    "En série"
    ],
    "placeType": "Cours de théâtre & impro",
    "toConfirm": false,
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
-   "rating": "4,8/5 sur Google (267 avis), relevé le 10 déc. 2026"
-  },
-  "r414": {
-   "priceNote": "Improv Level One : 299 $ les 8 séances de 2 h, avec spectacle de fin",
-   "tags_add": [
-    "Impro",
-    "Anglais"
-   ]
+   "verification": "Vérifié le 13 déc. 2026 sur hbstudio.org (CourseStorm) et barrowgroup.org (FAQ)",
+   "rating": "4,8/5 sur Google (267 avis), relevé le 10 déc. 2026",
+   "name": "HB Studio & The Barrow Group (scene study pour comédiens confirmés)",
+   "booking": "HB Studio : formulaire de placement en ligne pour le niveau 3 (registration@hbstudio.org). Barrow Group : monologue contemporain d'une minute en vidéo à info@barrowgroup.org, ou audition pour les cours professionnels.",
+   "about": "Deux écoles de référence pour retravailler des scènes avec des comédiens déjà formés, en anglais."
   },
   "r323": {
    "priceNote": "Cours Improv Level 1 : 375 $ la session (frais compris) ; ateliers d'essai à la séance",
@@ -20546,9 +20464,16 @@
    "verification": "Vérifié le 10 déc. 2026 sur bathhouse.com : tarifs, horaires et réservation"
   },
   "r083": {
-   "priceNote": "Cours de langues en petit groupe (français, espagnol, italien, allemand ; portugais sur demande) : 345 $ la session de 7 semaines, du débutant à l'avancé (CourseTakers, fiche Idlewild)",
+   "priceNote": "Cours d'italien en petit groupe, du débutant à l'avancé, 345 $ la session de 7 semaines ; portugais sur demande (CourseTakers, fiche Idlewild)",
    "verification": "Vérifié le 10 déc. 2026 : tarifs des cours (CourseTakers) ; horaires de la librairie sur Google Maps",
-   "hours": "Horaires des boutiques non publiés sur idlewild.co ; pour les cours : classes@idlewild.co"
+   "hours": "Horaires des boutiques non publiés sur idlewild.co ; pour les cours : classes@idlewild.co",
+   "name": "Idlewild Books (cours d'italien et librairie de voyage)",
+   "tags": [
+    "Cours de langues",
+    "Italien",
+    "Portugais",
+    "Librairie"
+   ]
   },
   "r065": {
    "hours": "Times Square (Broadway et W 47th St) : lun, mar, ven 15h-20h ; mer, jeu, sam, dim 11h-20h. Lincoln Center (61 W 62nd St) : mar-sam 11h-18h, fermé dim-lun (tdf.org, 10 déc. 2026)",
@@ -20575,7 +20500,8 @@
    "priceNote": "🆓 Gratuit (Langroops : participation libre dès 1 $ ; Language Collective : prendre au moins une boisson)",
    "booking": "Inscription sur Meetup (obligatoire pour Langroops à Manhattan ; le lieu peut changer le matin même).",
    "auditNote": "La page New York de Mundo Lingo n'annonce plus d'événement (déc. 2026) : alternatives actives indiquées.",
-   "verification": "Vérifié le 10 déc. 2026 sur mundolingo.org et Meetup"
+   "verification": "Vérifié le 10 déc. 2026 sur mundolingo.org et Meetup",
+   "about": "Échanges de langues gratuits et chaleureux : on choisit la table d'italien ou de portugais et on discute avec des gens du monde entier."
   },
   "r091": {
    "address": "Clemente Cultural Center, salle 203, 107 Suffolk St, Lower East Side (cours du mercredi) ; l'été, en plein air (City Hall Park, Central Park, Washington Square)",
@@ -20607,8 +20533,8 @@
    ]
   },
   "r085": {
-   "hours": "Groupes de conversation We Speak NYC gratuits, débutant à avancé, plusieurs fois par semaine à la Stavros Niarchos Foundation Library (455 5th Ave) et dans d'autres bibliothèques ; sans inscription en présentiel, inscription pour les séances en ligne (nypl.org)",
-   "verification": "Vérifié le 10 déc. 2026 sur nypl.org"
+   "_remove": true,
+   "_why": "13 déc. 2026 : conversation d'anglais de base, hors besoin (consigne Julie : pas de cours d'anglais sauf rencontres ou original)."
   },
   "r100": {
    "priceNote": "Entrée libre ; livres en français neufs ; rencontres et lectures souvent gratuites",
@@ -21429,24 +21355,8 @@
   "r517": {
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert"
   },
-  "r522": {
-   "rating": "4,6/5 sur Google (138 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note"
-  },
-  "r523": {
-   "rating": "4,5/5 sur Google (571 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note"
-  },
   "r524": {
    "rating": "4,9/5 sur Google (187 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note"
-  },
-  "r525": {
-   "rating": "4,5/5 sur Google (71 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note"
-  },
-  "r526": {
-   "rating": "4,4/5 sur Google (26 avis), relevé le 10 déc. 2026",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note"
   },
   "r527": {
