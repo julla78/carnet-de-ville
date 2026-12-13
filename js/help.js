@@ -26,7 +26,8 @@ const HELP = `
             <li>la date du jour ;</li>
             <li>le Boost du jour ;</li>
             <li>les cartes d'anglais du jour (Word on the Street) : touchez la carte pour la retourner ;</li>
-            <li>« Envie de quoi ? », puis « Cette semaine » : trois idées (un cours, une sortie, un resto où l'on peut manger sans gluten). « 📅 Je le cale » fait choisir un jour et une heure, puis crée le rendez-vous pour l'agenda du téléphone. « Trois autres idées » en propose d'autres ;</li>
+            <li>« Envie de quoi ? » › « Quel jour, quelle heure ? » : choisissez le jour (par exemple dimanche), le moment (matin, midi, après-midi, soir, tard) et l'envie (brunch, balade, musée…). La liste montre ce qui est ouvert à ce moment-là, heure de New York : « ouvert » = horaires relevés sur Google Maps ; « sans doute ouvert » = horaires lus sur la fiche ou habitudes du lieu, à vérifier ; les lieux sans horaires précis sont rangés à part, en bas ;</li>
+            <li>puis « Cette semaine » : trois idées (un cours, une sortie, un resto où l'on peut manger sans gluten). « 📅 Je le cale » fait choisir un jour et une heure, puis crée le rendez-vous pour l'agenda du téléphone. « Trois autres idées » en propose d'autres ;</li>
             <li>« Bientôt à New York » et les idées de saison ;</li>
             <li>« Mes rubriques » : une ligne par rubrique, rangées par famille. Les pastilles de couleur mènent directement à une famille.</li>
           </ul>
@@ -37,6 +38,7 @@ const HELP = `
         <li><strong>Cours & ateliers</strong> : le tag « En série » signale les cours où l'on retrouve le même groupe chaque semaine.</li>
         <li><strong>Rencontres</strong> : surtout des idées pour se faire des amies ; les soirées pour les rencontres amoureuses portent le tag « Rencontres amoureuses ».</li>
         <li><strong>À conseiller aux amis</strong> (famille « Les incontournables ») : les bons plans qui ne vous concernent pas, gardés pour les amis.</li>
+        <li><strong>Les drapeaux</strong> : le petit drapeau d'une fiche dit d'où vient ce qu'on y trouve (cuisine, musique, théâtre, langue). Un drapeau en tranches de plusieurs couleurs = plusieurs pays à la fois ; la fiche donne leurs noms. Les lieux américains n'ont pas de drapeau. Le filtre « Pays » (dans Filtres) retrouve tout, États-Unis compris.</li>
         <li><strong>Une envie précise</strong> (sorbet, cheesecake, bubble tea, banh mi…) : tapez-la dans Chercher. Chaque fiche dit si c'est sans gluten ; « Peu d'options GF » = plutôt pour les amis.</li>
         <li><strong>Balades</strong> : départ en métro, étapes dans l'ordre, une pause sans gluten et un café sur le trajet. Quand c'est le même endroit, il n'apparaît qu'une fois.</li>
         <li><strong>Escapades d'un à trois jours</strong> : le filtre « Type de lieu » trie par durée ; chaque fiche donne le trajet depuis 103 St, le budget, quoi réserver et la liste « Au programme ».</li>
@@ -55,6 +57,17 @@ const HELP = `
         <li>« J'y suis allée » ajoute la date et un petit mot dans Mes souvenirs.</li>
         <li>« Corriger une info » (en bas de la fiche) : tout se modifie, et « Revenir aux infos d'origine » annule.</li>
         <li>Ajouter une adresse : Mon Carnet › « + Ajouter une adresse ».</li>
+      </ul>
+    </details>
+
+    <details class="help__block">
+      <summary>Favoris et carte des favoris</summary>
+      <ul>
+        <li>Sur une fiche, touchez « ♡ Ajouter aux favoris » : le bouton devient « ♥ Dans mes favoris ». Touchez-le encore pour retirer le lieu.</li>
+        <li>Dans chaque rubrique, le bouton « ♥ Favoris » (à côté de Liste et Carte) affiche la carte des favoris de cette rubrique : un cœur par lieu. Touchez un cœur, puis « Voir la fiche ».</li>
+        <li>Le filtre « ♥ Mes favoris » fait la même chose en liste.</li>
+        <li>Mon Carnet › « Ma carte des favoris » : tous les favoris sur une seule carte, avec une couleur par famille de rubriques et des pastilles pour n'afficher qu'une rubrique.</li>
+        <li>Sur toutes les cartes, un favori est un cœur au lieu d'un pin.</li>
       </ul>
     </details>
 
