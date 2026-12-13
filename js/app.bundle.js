@@ -1142,7 +1142,7 @@
       match: (p) => cat(p, "Librairies, Papeterie & Cadeaux") || type(p, "Friperie & vintage", "D\xE9guisements", "March\xE9 aux puces", "Grand magasin", "D\xE9co & maison", "Ustensiles de cuisine")
     },
     /* ---- Faire visiter New York : pour les amis de passage (tools/visite.json) ---- */
-    { id: "dix-jours", fam: "visite", title: "Dix jours \xE0 New York", lede: "Un programme type pour des amis qui d\xE9couvrent la ville : un quartier par jour, ce qu'il faut r\xE9server et quand \xE9viter la foule.", visite: "programme" },
+    { id: "dix-jours", fam: "visite", title: "Dix jours \xE0 New York", lede: "Un programme type pour des amis qui d\xE9couvrent la ville : un quartier par jour, ce qu'il faut r\xE9server et les heures o\xF9 c'est tr\xE8s fr\xE9quent\xE9.", visite: "programme" },
     {
       id: "monuments",
       fam: "visite",
@@ -11929,7 +11929,7 @@
     pane.style.zIndex = 390;
     for (const c of CROWDS) {
       polygon(c.ring, { ...CROWD_STYLE, pane }).addTo(map).bindPopup(
-        `<strong class="crowd-tip">${tr(lang, "Tr\xE8s fr\xE9quent\xE9, sans danger", "Very busy, not dangerous")}</strong><br><strong>${tr(lang, esc2(c.name), esc2(c.nameEn))}</strong><br><span class="hint">${tr(lang, esc2(c.when), esc2(c.whenEn))}</span>`
+        `<strong class="crowd-tip">${tr(lang, "Zone tr\xE8s fr\xE9quent\xE9e, sans danger", "Very busy area, not dangerous")}</strong><br><strong>${tr(lang, esc2(c.name), esc2(c.nameEn))}</strong><br><span class="hint">${tr(lang, esc2(c.when), esc2(c.whenEn))}</span>`
       );
     }
   }
@@ -11966,19 +11966,53 @@
     map.on("zoomend", sync);
     map.whenReady(sync);
   }
-  function addLegend(map, { open = true, lang = "fr" } = {}) {
-    const ctl = control({ position: "bottomleft" });
+  function addLegend(map, { lang = "fr" } = {}) {
+    const el = map.getContainer();
+    const prev = el.nextElementSibling;
+    if (prev && prev.classList.contains("map-legend")) prev.remove();
+    const box = document.createElement("div");
+    box.className = "map-legend";
+    box.innerHTML = `<span class="map-legend__item"><span class="map-legend__danger" aria-hidden="true"><b>!</b></span><span>${tr(lang, "<strong>\xC0 \xE9viter</strong> le soir et la nuit", "<strong>Avoid</strong> in the evening and at night")}</span></span>
+    <span class="map-legend__item"><span class="map-legend__crowd" aria-hidden="true">${CROWD_SVG}</span><span>${tr(lang, "<strong>Zone tr\xE8s fr\xE9quent\xE9e</strong>, sans danger", "<strong>Very busy</strong>, safe")}</span></span>`;
+    el.insertAdjacentElement("afterend", box);
+    map.on("unload", () => box.remove());
+    addFullscreen(map, box, lang);
+  }
+  function addFullscreen(map, legend, lang) {
+    const el = map.getContainer();
+    const ctl = control({ position: "topright" });
     ctl.onAdd = () => {
-      const box = DomUtil.create("details", "map-legend");
-      if (open) box.open = true;
-      box.innerHTML = `<summary>${tr(lang, "L\xE9gende", "Key")}</summary>
-      <ul>
-        <li><span class="map-legend__danger" aria-hidden="true"><b>!</b></span><span>${tr(lang, "<strong>\xC0 \xE9viter</strong> le soir", "<strong>Avoid</strong> at night")}</span></li>
-        <li><span class="map-legend__crowd" aria-hidden="true">${CROWD_SVG}</span><span>${tr(lang, "<strong>Foule</strong>, sans danger", "<strong>Crowds</strong>, safe")}</span></li>
-      </ul>`;
-      DomEvent.disableClickPropagation(box);
-      DomEvent.disableScrollPropagation(box);
-      return box;
+      const btn = DomUtil.create("button", "map-full-btn");
+      btn.type = "button";
+      const label = (full) => {
+        btn.innerHTML = full ? `\u2715 ${tr(lang, "R\xE9duire", "Close")}` : `\u2922 ${tr(lang, "Agrandir", "Full screen")}`;
+        btn.setAttribute("aria-label", full ? "R\xE9duire la carte" : "Agrandir la carte en plein \xE9cran");
+      };
+      label(false);
+      const set = (full) => {
+        el.classList.toggle("map-full", full);
+        legend.classList.toggle("map-legend--full", full);
+        document.documentElement.classList.toggle("has-map-full", full);
+        label(full);
+        setTimeout(() => map.invalidateSize(), 60);
+      };
+      const onKey = (e) => {
+        if (e.key === "Escape" && el.classList.contains("map-full")) {
+          e.preventDefault();
+          set(false);
+        }
+      };
+      document.addEventListener("keydown", onKey);
+      map.on("unload", () => {
+        document.removeEventListener("keydown", onKey);
+        document.documentElement.classList.remove("has-map-full");
+      });
+      DomEvent.on(btn, "click", (e) => {
+        DomEvent.stop(e);
+        set(!el.classList.contains("map-full"));
+      });
+      DomEvent.disableClickPropagation(btn);
+      return btn;
     };
     ctl.addTo(map);
   }
@@ -12294,7 +12328,7 @@
         ${fact2("Horaires", bullets(p.hours) + openLine(p))}
         ${fact2("Par temps de pluie", esc(SHELTER[p.shelter] || ""))}
         ${fact2("R\xE9server", bullets(p.booking))}
-        ${fact2("\xC9viter la foule", bullets(p.crowd || ""))}
+        ${fact2("Quand c'est tr\xE8s fr\xE9quent\xE9", bullets(p.crowd || ""))}
         ${fact2("Budget", [esc(p.price), p.priceNote ? bullets(p.priceNote) : ""].filter(Boolean).join(p.priceNote?.includes(";") ? "" : " \xB7 "))}
         ${fact2("Sans gluten", gfText)}
         ${fact2("Occasions", esc((p.tags || []).join(" \xB7 ")))}
@@ -13134,14 +13168,15 @@ Ce qui n'y figure pas sera perdu.`)) return;
         <g transform="translate(228 58)"><path d="M0 0 a11 11 0 0 1 11 11 c0 8 -11 22 -11 22 s-11 -14 -11 -22 a11 11 0 0 1 11 -11z" fill="#B3135F" stroke="#1B1B1B" stroke-width="2"/>
           <circle cx="12" cy="-2" r="9" fill="#F5C518" stroke="#1B1B1B" stroke-width="2"/><circle cx="9.5" cy="-5" r="2" fill="#1B1B1B"/><circle cx="14.5" cy="-4.5" r="1.7" fill="#1B1B1B"/><path d="M5.5 2.5c0-2.6 1.8-4.2 4-4.2s4 1.6 4 4.2zM13.5 2.5c0-1.6-.4-2.8-1.2-3.6.4-.3.9-.5 1.6-.5 1.8 0 3.1 1.6 3.1 4.1z" fill="#1B1B1B"/></g>
         <text x="70" y="116" text-anchor="middle" font-size="10" font-weight="700" fill="#B42318">\xC0 \xE9viter le soir</text>
-        <text x="218" y="116" text-anchor="middle" font-size="10" font-weight="700" fill="#7A5500">Tr\xE8s fr\xE9quent\xE9, sans danger</text>
+        <text x="218" y="116" text-anchor="middle" font-size="10" font-weight="700" fill="#7A5500">Zone tr\xE8s fr\xE9quent\xE9e</text>
       </svg>
       <ul>
         <li><strong>Hachures rouges avec un triangle \xAB ! \xBB</strong> : zone \xE0 \xE9viter le soir et la nuit (fusillades relev\xE9es par la police de New York). La zone suit les rues et les blocs vraiment touch\xE9s, ce n'est plus un simple rond. De jour, on peut y passer normalement. Touchez la zone pour savoir pourquoi.</li>
         <li><strong>Jaune uni, bord en pointill\xE9</strong> : rue ou place tr\xE8s fr\xE9quent\xE9e (Times Square, pont de Brooklyn, High Line\u2026), sans aucun danger. Touchez-la pour savoir quand il y a le plus de monde.</li>
-        <li><strong>Badge jaune sur un pin</strong> : lieu tr\xE8s fr\xE9quent\xE9. La fiche indique les heures creuses (\xAB \xC9viter la foule \xBB).</li>
-        <li>Les deux ne se ressemblent jamais : le rouge hachur\xE9 est r\xE9serv\xE9 au danger, le jaune \xE0 la foule.</li>
-        <li>Chaque carte affiche sa <strong>l\xE9gende</strong> en bas \xE0 gauche, ouverte d'office. Touchez \xAB L\xE9gende \xBB pour la replier si elle cache un lieu.</li>
+        <li><strong>Badge jaune sur un pin</strong> : lieu tr\xE8s fr\xE9quent\xE9. La fiche indique les heures creuses (\xAB Quand c'est tr\xE8s fr\xE9quent\xE9 \xBB).</li>
+        <li>Les deux ne se ressemblent jamais : le rouge hachur\xE9 est r\xE9serv\xE9 au danger, le jaune aux zones tr\xE8s fr\xE9quent\xE9es.</li>
+        <li>La <strong>l\xE9gende</strong> est \xE9crite juste sous chaque carte : elle ne cache plus rien.</li>
+        <li><strong>\u2922 Agrandir</strong> (en haut \xE0 droite de chaque carte) l'ouvre en plein \xE9cran, l\xE9gende en bas. \xAB \u2715 R\xE9duire \xBB la remet \xE0 sa place.</li>
         <li>Les triangles \xAB ! \xBB apparaissent quand on zoome sur un quartier.</li>
       </ul>
     </details>

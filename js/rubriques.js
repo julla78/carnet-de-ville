@@ -63,7 +63,7 @@ export const RUBRIQUES = [
   { id: "shopping", fam: "soin", title: "Shopping", lede: "Friperies, librairies, papeteries, cadeaux, grands magasins, déco et cuisine à petits prix.",
     groups: PLACES, match: (p) => cat(p, "Librairies, Papeterie & Cadeaux") || type(p, "Friperie & vintage", "Déguisements", "Marché aux puces", "Grand magasin", "Déco & maison", "Ustensiles de cuisine") },
   /* ---- Faire visiter New York : pour les amis de passage (tools/visite.json) ---- */
-  { id: "dix-jours", fam: "visite", title: "Dix jours à New York", lede: "Un programme type pour des amis qui découvrent la ville : un quartier par jour, ce qu'il faut réserver et quand éviter la foule.", visite: "programme" },
+  { id: "dix-jours", fam: "visite", title: "Dix jours à New York", lede: "Un programme type pour des amis qui découvrent la ville : un quartier par jour, ce qu'il faut réserver et les heures où c'est très fréquenté.", visite: "programme" },
   { id: "monuments", fam: "visite", title: "Monuments & visites", lede: "Gratte-ciel, observatoires, ponts, musées, cathédrales et universités : prix, réservations et heures creuses.",
     groups: ["placeType", "zone", "country", "status"], match: (p) => has(p, "Incontournable") && !cat(p, "Restaurants & Cafés", "Sport") && !type(p, "Comédie musicale", "Marché fermier", "Marché couvert", "Marché & épicerie", "Marché aux puces", "Billets & loteries", "Épicerie fine") },
   { id: "quartiers", fam: "visite", title: "Quartiers à voir", lede: "Tous les quartiers à montrer en dix jours, d'après Lonely Planet et le Routard, avec les balades et les adresses du guide.", visite: "quartiers" },
