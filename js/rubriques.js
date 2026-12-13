@@ -85,6 +85,12 @@ for (const r of RUBRIQUES) {
   r.match = (p) => !has(p, "Pour les amis") && m(p);
 }
 
+/* v2.25 : « Quand ? », prix et trajet dans toutes les rubriques, comme dans Chercher. */
+for (const r of RUBRIQUES) {
+  if (!r.groups) continue;
+  r.groups = [...new Set(["when", ...r.groups.filter((g) => g !== "status"), "price", "trip", ...(r.groups.includes("status") ? ["status"] : [])])];
+}
+
 export const rubrique = (id) => RUBRIQUES.find((r) => r.id === id);
 
 /* ---------- Liste de l'accueil (v2.20) ----------
