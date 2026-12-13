@@ -45,7 +45,7 @@ export function cuisineLine(p, full = false) {
   const shown = shownCode(p.country);
   const c = full ? country(shown) : null;
   if (!p.cuisine && !c) return "";
-  const names = c && (!p.cuisine || !Object.hasOwn(COUNTRIES, shown)) ? `<span class="cuisine__pays">${esc(c.name)}</span>` : "";
+  const names = c && (!p.cuisine || !Object.prototype.hasOwnProperty.call(COUNTRIES, shown)) ? `<span class="cuisine__pays">${esc(c.name)}</span>` : "";
   return `<span class="cuisine">${flagSvg(p.country)}${p.cuisine ? `<span>${esc(p.cuisine)}</span>` : ""}${names}</span>`;
 }
 const minutes = (p) => (Number.isFinite(Number(p.walk103)) && p.walk103 !== null && p.walk103 !== "" ? Math.round(Number(p.walk103)) : null);

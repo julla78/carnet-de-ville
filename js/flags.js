@@ -91,14 +91,14 @@ const INTL_MIX = ["BR", "NG", "IN", "JP", "MX", "IT"];
 export function countryCodes(code) {
   if (typeof code !== "string") return [];
   if (code === "INTL") return INTL_MIX;
-  return code.split("+").filter((c) => Object.hasOwn(COUNTRIES, c));
+  return code.split("+").filter((c) => Object.prototype.hasOwnProperty.call(COUNTRIES, c));
 }
 
 const composites = new Map();
 /** Pays connu (jamais une clé héritée comme « constructor ») ; plusieurs pays = drapeau en tranches. */
 export const country = (code) => {
   if (typeof code !== "string") return null;
-  if (Object.hasOwn(COUNTRIES, code)) return COUNTRIES[code];
+  if (Object.prototype.hasOwnProperty.call(COUNTRIES, code)) return COUNTRIES[code];
   if (composites.has(code)) return composites.get(code);
   const codes = countryCodes(code);
   if (codes.length < 2) return codes.length ? COUNTRIES[codes[0]] : null;

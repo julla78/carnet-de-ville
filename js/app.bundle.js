@@ -1,4 +1,57 @@
 (() => {
+  // js/compat.js
+  var has = (o, k) => Object.prototype.hasOwnProperty.call(o, k);
+  if (!Object.hasOwn) Object.defineProperty(Object, "hasOwn", { value: (o, k) => has(Object(o), k), configurable: true, writable: true });
+  if (!Array.prototype.at) {
+    Object.defineProperty(Array.prototype, "at", { value(i) {
+      i = Math.trunc(i) || 0;
+      if (i < 0) i += this.length;
+      return this[i];
+    }, configurable: true, writable: true });
+  }
+  if (!String.prototype.at) {
+    Object.defineProperty(String.prototype, "at", { value(i) {
+      i = Math.trunc(i) || 0;
+      if (i < 0) i += this.length;
+      return this[i];
+    }, configurable: true, writable: true });
+  }
+  if (typeof window !== "undefined" && !window.structuredClone) window.structuredClone = (v) => JSON.parse(JSON.stringify(v));
+  if (typeof window !== "undefined" && typeof window.HTMLDialogElement === "undefined") {
+    const P = HTMLElement.prototype;
+    const anyOpen = () => document.querySelector("dialog[open]");
+    if (!("open" in P)) {
+      Object.defineProperty(P, "open", { get() {
+        return this.hasAttribute("open");
+      }, set(v) {
+        if (v) this.setAttribute("open", "");
+        else this.removeAttribute("open");
+      }, configurable: true });
+    }
+    P.show = function() {
+      this.setAttribute("open", "");
+    };
+    P.showModal = function() {
+      this.setAttribute("open", "");
+      this.classList.add("dialog--modal");
+      document.documentElement.classList.add("has-dialog");
+    };
+    P.close = function(v) {
+      if (!this.hasAttribute("open")) return;
+      this.removeAttribute("open");
+      this.classList.remove("dialog--modal");
+      if (v !== void 0) this.returnValue = v;
+      if (!anyOpen()) document.documentElement.classList.remove("has-dialog");
+      this.dispatchEvent(new Event("close"));
+    };
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") {
+        const d = [...document.querySelectorAll("dialog[open]")].pop();
+        if (d) d.close();
+      }
+    });
+  }
+
   // js/util.js
   function esc(value) {
     return String(value ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
@@ -569,12 +622,12 @@
   function countryCodes(code) {
     if (typeof code !== "string") return [];
     if (code === "INTL") return INTL_MIX;
-    return code.split("+").filter((c) => Object.hasOwn(COUNTRIES, c));
+    return code.split("+").filter((c) => Object.prototype.hasOwnProperty.call(COUNTRIES, c));
   }
   var composites = /* @__PURE__ */ new Map();
   var country = (code) => {
     if (typeof code !== "string") return null;
-    if (Object.hasOwn(COUNTRIES, code)) return COUNTRIES[code];
+    if (Object.prototype.hasOwnProperty.call(COUNTRIES, code)) return COUNTRIES[code];
     if (composites.has(code)) return composites.get(code);
     const codes = countryCodes(code);
     if (codes.length < 2) return codes.length ? COUNTRIES[codes[0]] : null;
@@ -1143,7 +1196,7 @@
   }
 
   // js/rubriques.js
-  var has = (p, t) => (p.tags || []).includes(t);
+  var has2 = (p, t) => (p.tags || []).includes(t);
   var type = (p, ...list2) => list2.includes(p.placeType);
   var cat = (p, ...list2) => list2.includes(p.category);
   var FOOD = ["service", "gf", "cuisine", "placeType", "zone", "walk", "season", "country", "status"];
@@ -1162,7 +1215,7 @@
       title: "Bons plans new-yorkais",
       lede: "Ce que font les gens d'ici : gospel, stand-up, Central Park mode d'emploi, institutions et petits secrets.",
       groups: PLACES,
-      match: (p) => has(p, "Bon plan new-yorkais") || cat(p, "Comme une New-Yorkaise")
+      match: (p) => has2(p, "Bon plan new-yorkais") || cat(p, "Comme une New-Yorkaise")
     },
     {
       id: "manger",
@@ -1261,7 +1314,7 @@
       title: "Travailler dehors",
       lede: "Caf\xE9s et biblioth\xE8ques o\xF9 poser l'ordinateur : wifi, prises, calme.",
       groups: ["placeType", "zone", "country", "status"],
-      match: (p) => cat(p, "Travailler") || has(p, "Travailler")
+      match: (p) => cat(p, "Travailler") || has2(p, "Travailler")
     },
     {
       id: "bien-etre",
@@ -1285,7 +1338,7 @@
       title: "Rencontres",
       lede: "Se faire des amies : \xE9changes de langues, lectures partag\xE9es, chorale, course en groupe, b\xE9n\xE9volat. Et, \xE0 part et clairement signal\xE9es, des soir\xE9es pour les rencontres amoureuses (tag \xAB Rencontres amoureuses \xBB).",
       groups: ["placeType", "zone", "country", "status"],
-      match: (p) => cat(p, "Rencontres") || has(p, "Rencontres")
+      match: (p) => cat(p, "Rencontres") || has2(p, "Rencontres")
     },
     {
       id: "cours",
@@ -1311,7 +1364,7 @@
       title: "Monuments & visites",
       lede: "Gratte-ciel, observatoires, ponts, mus\xE9es, cath\xE9drales et universit\xE9s : prix, r\xE9servations et heures creuses.",
       groups: ["placeType", "zone", "country", "status"],
-      match: (p) => has(p, "Incontournable") && !cat(p, "Restaurants & Caf\xE9s", "Sport") && !type(p, "Com\xE9die musicale", "March\xE9 fermier", "March\xE9 couvert", "March\xE9 & \xE9picerie", "March\xE9 aux puces", "Billets & loteries", "\xC9picerie fine")
+      match: (p) => has2(p, "Incontournable") && !cat(p, "Restaurants & Caf\xE9s", "Sport") && !type(p, "Com\xE9die musicale", "March\xE9 fermier", "March\xE9 couvert", "March\xE9 & \xE9picerie", "March\xE9 aux puces", "Billets & loteries", "\xC9picerie fine")
     },
     { id: "quartiers", fam: "visite", title: "Quartiers \xE0 voir", lede: "Tous les quartiers \xE0 montrer en dix jours, d'apr\xE8s Lonely Planet et le Routard, avec les balades et les adresses du guide.", visite: "quartiers" },
     { id: "balades-archi", fam: "visite", title: "Balades architecturales", lede: "", visite: "archi" },
@@ -1330,7 +1383,7 @@
       title: "\xC0 conseiller aux amis",
       lede: "Les bons plans qui ne te concernent pas (cartes jeunes des th\xE9\xE2tres, avec une limite d'\xE2ge \xE0 35 ou 40) et les tables o\xF9 le sans gluten est impossible : \xE0 garder pour les amis.",
       groups: ["zone", "country", "status"],
-      match: (p) => has(p, "Pour les amis")
+      match: (p) => has2(p, "Pour les amis")
     },
     {
       id: "marches",
@@ -1344,7 +1397,7 @@
   for (const r of RUBRIQUES) {
     if (!r.match || r.fam === "visite") continue;
     const m = r.match;
-    r.match = (p) => !has(p, "Pour les amis") && m(p);
+    r.match = (p) => !has2(p, "Pour les amis") && m(p);
   }
   for (const r of RUBRIQUES) {
     if (!r.groups) continue;
@@ -1897,9 +1950,9 @@
   var MUST_BOOK = /obligatoire|indispensable|uniquement sur réservation|sur rendez-vous/i;
   var SOLO_TYPES = ["Caf\xE9", "Mus\xE9e & galerie", "Librairie", "Biblioth\xE8que", "Spa & piscine", "Balade & itin\xE9raire", "Parc & jardin", "Central Park", "Boulangerie & p\xE2tisserie", "Papeterie & cadeaux", "Friperie & vintage", "Massage", "Massage des pieds", "Manucure"];
   var FRIENDS_TYPES = ["Bar musical", "Bar \xE0 cocktails", "Bar", "Bar \xE0 vin", "Stand-up & com\xE9die", "Pique-nique", "Danse & musique live", "Com\xE9die musicale", "Match de basket", "Match de baseball", "Th\xE9\xE2tre immersif"];
-  var has2 = (p, ...t) => (p.tags || []).some((x) => t.includes(x));
-  var solo = (p) => has2(p, "Seule", "Cocon", "Travailler") || SOLO_TYPES.includes(p.placeType) || p.category === "Cours & Ateliers" || p.category === "Cin\xE9ma" || p.category === "Travailler";
-  var friends2 = (p) => has2(p, "Entre amies", "Entre amis", "Amis en visite", "Amis de passage", "Soir\xE9e") || FRIENDS_TYPES.includes(p.placeType) || (p.services || []).some((x) => x === "Resto" || x === "Bar" || x === "Brunch");
+  var has3 = (p, ...t) => (p.tags || []).some((x) => t.includes(x));
+  var solo = (p) => has3(p, "Seule", "Cocon", "Travailler") || SOLO_TYPES.includes(p.placeType) || p.category === "Cours & Ateliers" || p.category === "Cin\xE9ma" || p.category === "Travailler";
+  var friends2 = (p) => has3(p, "Entre amies", "Entre amis", "Amis en visite", "Amis de passage", "Soir\xE9e") || FRIENDS_TYPES.includes(p.placeType) || (p.services || []).some((x) => x === "Resto" || x === "Bar" || x === "Brunch");
   var noBooking = (p) => NO_BOOKING.test(p.booking || "") && !MUST_BOOK.test(p.booking || "");
   function keep(p, { zone = "all", price = "all", trip = "all", inout = "all", who = "all", nobook = false, eat = false }) {
     if (inout === "in" && p.shelter !== "abri") return false;
@@ -12340,7 +12393,7 @@
     const shown2 = shownCode(p.country);
     const c = full ? country(shown2) : null;
     if (!p.cuisine && !c) return "";
-    const names = c && (!p.cuisine || !Object.hasOwn(COUNTRIES, shown2)) ? `<span class="cuisine__pays">${esc(c.name)}</span>` : "";
+    const names = c && (!p.cuisine || !Object.prototype.hasOwnProperty.call(COUNTRIES, shown2)) ? `<span class="cuisine__pays">${esc(c.name)}</span>` : "";
     return `<span class="cuisine">${flagSvg(p.country)}${p.cuisine ? `<span>${esc(p.cuisine)}</span>` : ""}${names}</span>`;
   }
   var minutes = (p) => Number.isFinite(Number(p.walk103)) && p.walk103 !== null && p.walk103 !== "" ? Math.round(Number(p.walk103)) : null;

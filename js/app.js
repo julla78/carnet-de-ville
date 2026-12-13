@@ -5,6 +5,7 @@
    - Rubrique (#r-<id>) : rangée des rubriques collée en haut, puis la liste.
    Les rubriques se règlent dans js/rubriques.js.
    ========================================================================== */
+import "./compat.js"; // en premier : fonctions absentes de Safari 15.0-15.3
 import { loadReference, allPlaces, ref } from "./data.js";
 import { initialFilters, applyFilters, renderFilters, renderResultsBar } from "./filters.js";
 import { extrasFor, walkCard, eventCard } from "./extras.js";
