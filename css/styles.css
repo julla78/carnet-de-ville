@@ -861,3 +861,9 @@ html:has(dialog[open]){overflow:hidden}
 .map-full { position: fixed !important; top: 0; left: 0; right: 0; bottom: 44px; width: auto !important; height: auto !important; max-height: none !important; z-index: 3000; border-radius: 0 !important; border: 0 !important; margin: 0 !important; bottom: calc(62px + env(safe-area-inset-bottom, 0px)) !important; }
 .map-legend--full { position: fixed; left: 0; right: 0; bottom: 0; height: calc(62px + env(safe-area-inset-bottom, 0px)); box-sizing: border-box; margin: 0; padding: 4px 12px env(safe-area-inset-bottom, 0px); font-size: .74rem; gap: 2px 12px; background: #fff; border-top: 2px solid #1B1B1B; z-index: 3001; justify-content: center; }
 html.has-map-full, html.has-map-full body { overflow: hidden; }
+/* « Je le cale » : jour + heures de début et de fin (js/plan.js) */
+.plan-date { display: flex; align-items: center; gap: 10px; margin: 8px 0 4px; font-weight: 500; font-size: .92rem; }
+.plan-time { margin: 4px 0 10px; }
+.plan-time__row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.plan-time input[type="time"], .plan-date input[type="date"] { border: 2px solid #F3C6D8; border-radius: 18px; padding: 10px 12px; font: inherit; background: #fff; }
+.plan-time input[type="time"][hidden] { display: none; }
