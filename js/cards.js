@@ -169,7 +169,7 @@ export async function openDetail(id, onChange) {
         ${fact("Horaires", bullets(p.hours) + openLine(p))}
         ${fact("Par temps de pluie", esc(SHELTER[p.shelter] || ""))}
         ${fact("Réserver", bullets(p.booking))}
-        ${fact("Éviter la foule", bullets(p.crowd || ""))}
+        ${fact("Quand c'est très fréquenté", bullets(p.crowd || ""))}
         ${fact("Budget", [esc(p.price), p.priceNote ? bullets(p.priceNote) : ""].filter(Boolean).join(p.priceNote?.includes(";") ? "" : " · "))}
         ${fact("Sans gluten", gfText)}
         ${fact("Occasions", esc((p.tags || []).join(" · ")))}
