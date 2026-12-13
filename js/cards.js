@@ -9,6 +9,7 @@ import { esc, bullets, safeUrl, mapsUrl, copyText, shareText, toast } from "./ut
 import { openForm } from "./form.js";
 import { flagSvg, flagStyle, country, shownCode, COUNTRIES } from "./flags.js";
 import { miniMap } from "./map.js";
+import { travel, travelLabel, directionsUrl, around } from "./trajet.js";
 import { zoneAt, zoneWarning } from "./zones.js";
 import { isFriendPick, toggleFriendPick } from "./envies.js";
 
@@ -59,7 +60,7 @@ export async function hydrateThumbs(root) {
   }
 }
 
-export function renderCards(list) {
+export function renderCards(list, note = null) {
   if (!list.length) return `<p class="empty">Aucune adresse ne correspond. Élargissez un filtre, New York fera le reste.</p>`;
   return `<ul class="cards">${list.map((p) => {
     const mine = peek(p.id);
@@ -71,9 +72,9 @@ export function renderCards(list) {
           <span class="kicker">${kickerOf(p)}</span>
           <h3 class="card__title">${esc(p.name)}</h3>
           ${cuisineLine(p)}
-          <span class="card__meta">${esc(p.zone)}${walk(p)} ${stars(mine?.rating)}</span>
+          <span class="card__meta">${esc(p.zone)}${walk(p) || (travel(p) ? ` · ${esc(travelLabel(travel(p)))}` : "")} ${stars(mine?.rating)}</span>
           ${p.desc || p.about ? `<p class="card__about">${esc(p.desc || p.about)}</p>` : ""}
-          <span class="badges">${badges(p, mine)}</span>
+          <span class="badges">${note ? note(p) : ""}${badges(p, mine)}</span>
         </span>
       </button>
     </li>`;
@@ -126,6 +127,7 @@ export async function openDetail(id, onChange) {
       <div class="btn-row">
         <a class="btn btn--primary btn--small" href="${esc(mapsUrl(p.mapsQuery || p.address || p.name))}" target="_blank" rel="noopener noreferrer">Ouvrir dans Google Maps</a>
         <a class="btn btn--ghost btn--small" href="${esc(mapsUrl(p.mapsQuery || p.address || p.name))}" target="_blank" rel="noopener noreferrer">Voir les photos</a>
+        ${p.pins?.length || p.address ? `<a class="btn btn--ghost btn--small" href="${esc(directionsUrl(p))}" target="_blank" rel="noopener noreferrer">Itinéraire exact (Google Maps)</a>` : ""}
         <button class="btn btn--ghost btn--small" data-act="copy">Copier l'adresse</button>
         <button class="btn btn--ghost btn--small" data-act="share">Partager</button>
         <button class="btn btn--ghost btn--small" data-act="friend" aria-pressed="${isFriendPick(p.id) ? "true" : "false"}">${isFriendPick(p.id) ? "★ Dans la sélection amis" : "☆ Pour les amis de passage"}</button>
@@ -161,7 +163,7 @@ export async function openDetail(id, onChange) {
         ${fact("En bref", [p.desc ? esc(p.about) : "", brief].filter(Boolean).join("<br>"))}
         ${fact("Format et niveau", esc(p.format || ""))}
         ${Array.isArray(p.plan) && p.plan.length ? fact("Au programme", `<ul class="fact__list">${p.plan.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>`) : ""}
-        ${fact("Adresse", esc(p.address) + (minutes(p) != null ? `<br><span class="hint">≈ ${minutes(p)} min à pied de la station 103 St (ligne 6)</span>` : "")
+        ${fact("Adresse", esc(p.address) + (minutes(p) != null ? `<br><span class="hint">≈ ${minutes(p)} min à pied de la station 103 St (ligne 6)</span>` : travel(p)?.estimated ? `<br><span class="hint">${esc(travelLabel(travel(p)))} : calcul approximatif, l'itinéraire exact est dans Google Maps</span>` : "")
           + (p.trip && !(minutes(p) != null && /^≈?\s*\d+ min à pied$/.test(p.trip)) ? `<div class="hint">Depuis 103 St : ${bullets(p.trip)}</div>` : ""), p.isEdited ? "fact--edited" : "")}
         ${fact("On y vient pour", esc((p.services || []).join(" · ")))}
         ${fact("Horaires", bullets(p.hours) + openLine(p))}
@@ -177,6 +179,8 @@ export async function openDetail(id, onChange) {
         ${fact("Le soir dans le quartier", esc(placeZoneWarning(p)), "fact--audit")}
       </div>
 
+      ${aroundBlock(p)}
+
       <div class="btn-row">
         <button class="btn btn--ghost btn--small" data-act="edit">${p.isMine ? "Modifier l'adresse" : "Corriger une info"}</button>
         ${p.isEdited ? `<button class="btn btn--ghost btn--small" data-act="reset">Revenir aux infos d'origine</button>` : ""}
@@ -188,6 +192,20 @@ export async function openDetail(id, onChange) {
   bindDetail(p, mine, onChange);
   if (!sheet().open) sheet().showModal();
   if (p.pins?.length) miniMap(document.getElementById("minimap"), p);
+}
+
+/** « À faire autour » : les autres fiches à moins de 10 min à pied (v2.24). */
+function aroundBlock(p) {
+  const list = around(p);
+  if (!list.length) return "";
+  return `<section class="around" aria-labelledby="around-title">
+    <h3 id="around-title" class="strip__title">À faire autour · moins de 10 min à pied</h3>
+    <div class="around__list">${list.map(({ q, m }) => `<button class="pick" data-near="${esc(q.id)}">
+      <span class="kicker">${esc(q.cuisine || q.placeType || q.category)} · ${m <= 1 ? "juste à côté" : `${m} min à pied`}</span>
+      <span class="pick__name">${esc(q.name)}</span>
+      ${q.hours ? `<span class="hint">${esc(q.hours.length > 90 ? q.hours.slice(0, 88) + "…" : q.hours)}</span>` : ""}
+    </button>`).join("")}</div>
+  </section>`;
 }
 
 /** Avertissement si l'un des lieux de la fiche est dans une zone à éviter le soir. */
@@ -213,6 +231,7 @@ function bindDetail(p, mine, onChange) {
     const t = ev.target.closest("button, [data-close]");
     if (!t) { if (ev.target === root) root.close(); return; } // clic sur le fond
     if (t.hasAttribute("data-close")) return root.close();
+    if (t.dataset.near) { root.querySelector(".sheet__inner")?.scrollTo(0, 0); return openDetail(t.dataset.near, onChange); }
     if (t.dataset.star) {
       const n = Number(t.dataset.star);
       mine.rating = mine.rating === n ? 0 : n; // re-cliquer la même étoile efface la note

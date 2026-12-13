@@ -26,14 +26,23 @@ const HELP = `
             <li>la date du jour ;</li>
             <li>le Boost du jour ;</li>
             <li>les cartes d'anglais du jour (Word on the Street) : touchez la carte pour la retourner ;</li>
-            <li>« Envie de quoi ? » › « Quel jour, quelle heure ? » : choisissez le jour (par exemple dimanche), le moment (matin, midi, après-midi, soir, tard) et l'envie (brunch, balade, musée…). La liste montre ce qui est ouvert à ce moment-là, heure de New York : « ouvert » = horaires relevés sur Google Maps ; « sans doute ouvert » = horaires lus sur la fiche ou habitudes du lieu, à vérifier ; les lieux sans horaires précis sont rangés à part, en bas ;</li>
+            <li>« Envie de quoi ? » › « Quel jour, quelle heure ? » ouvre Chercher avec aujourd'hui et le moment présent déjà choisis (voir Chercher) ;</li>
             <li>puis « Cette semaine » : trois idées (un cours, une sortie, un resto où l'on peut manger sans gluten). « 📅 Je le cale » fait choisir un jour et une heure, puis crée le rendez-vous pour l'agenda du téléphone. « Trois autres idées » en propose d'autres ;</li>
             <li>« Bientôt à New York » et les idées de saison ;</li>
             <li>« Mes rubriques » : une ligne par rubrique, rangées par famille. Les pastilles de couleur mènent directement à une famille.</li>
           </ul>
         </li>
         <li><strong>Dans une rubrique</strong> : la rangée de boutons en haut mène aux autres rubriques ; « ← Accueil » ramène à l'accueil.</li>
-        <li><strong>Chercher</strong> : une seule recherche pour tout (adresses, balades, événements, cartes d'anglais), avec des filtres « Plan pluie », « Ouvert maintenant », « Gratuit » et « Je peux y manger ».</li>
+        <li><strong>Chercher</strong> : une seule recherche pour tout (adresses, balades, événements, cartes d'anglais), avec des filtres « Plan pluie », « Ouvert maintenant », « Gratuit », « Sans réservation » et « Je peux y manger ».</li>
+        <li><strong>Chercher › Quand ?</strong> : choisissez un jour (par exemple dimanche), puis un moment (matin, midi, après-midi, soir, tard), et cochez une ou plusieurs envies (brunch + balade…). La liste montre ce qui est ouvert à ce moment-là, heure de New York :
+          <ul>
+            <li>« Ouvert à ce moment-là » : horaires relevés sur Google Maps ;</li>
+            <li>« Sans doute ouvert » : horaires lus sur la fiche ou habitudes du lieu (théâtres du mardi au dimanche soir…), à vérifier ;</li>
+            <li>les lieux sans horaires précis sont masqués ; la case « Montrer aussi les lieux sans horaires précis » les fait apparaître ;</li>
+            <li>les balades du guide et les événements du jour s'ajoutent en haut.</li>
+          </ul>
+        </li>
+        <li><strong>Chercher › Filtres</strong> : en plus du quartier et du pays, le prix, le trajet depuis 103 St, dedans ou dehors, seule ou avec des amies.</li>
         <li><strong>« Je peux y manger »</strong> (dans Chercher, Manger & boire et Près de chez moi) : n'affiche que les lieux 100 % sans gluten ou avec des options sans gluten sûres. Éteint, il laisse tout voir, y compris les bonnes tables pour les amis.</li>
         <li><strong>Cours & ateliers</strong> : le tag « En série » signale les cours où l'on retrouve le même groupe chaque semaine.</li>
         <li><strong>Rencontres</strong> : surtout des idées pour se faire des amies ; les soirées pour les rencontres amoureuses portent le tag « Rencontres amoureuses ».</li>
@@ -52,6 +61,8 @@ const HELP = `
     <details class="help__block">
       <summary>Fiches : ouvrir, fermer, corriger</summary>
       <ul>
+        <li><strong>Temps de trajet</strong> : celui écrit sur la fiche quand il existe ; sinon une estimation (métro + marche depuis 103 St), marquée « estimation ». L'appli ne peut pas interroger Google Maps : « Itinéraire exact (Google Maps) » ouvre l'itinéraire en transports depuis l'endroit où vous êtes.</li>
+        <li><strong>À faire autour</strong>, en bas de chaque fiche : les autres adresses du guide à moins de 10 min à pied, variées (un café, un musée, une balade…). Touchez-en une pour l'ouvrir.</li>
         <li>Touchez un lieu pour ouvrir sa fiche.</li>
         <li>Pour la fermer : la croix ✕ en haut à droite (toujours visible), le bouton « Fermer » tout en bas, ou un toucher sur le fond gris.</li>
         <li>« J'y suis allée » ajoute la date et un petit mot dans Mes souvenirs.</li>
