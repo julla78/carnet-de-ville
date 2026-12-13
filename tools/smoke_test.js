@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-/* Test de fumée de Chercher (recherche, filtres, fiche), dans un Chromium normal
+/* Test de fumée de Chercher (recherche, filtres, vue Carte, fiche), dans un Chromium normal
    puis en « vieux Safari » : on retire les fonctions absentes d'iOS 15.0-15.3
    (Object.hasOwn, Array.prototype.at, structuredClone, HTMLDialogElement).
    Bug de la v2.30.0 : sans Object.hasOwn, aucune fiche ne s'affichait.
@@ -36,6 +36,10 @@ const OLD = () => { delete Object.hasOwn; delete Array.prototype.at; delete Stri
     await step("filtre Brunch", async () => { await pg.fill("#search", "", T); await pg.click('[data-multi="brunch"]', T); await pg.waitForTimeout(300); n1 = await cards(); return n1 > 0; });
     await step("Brunch + Manhattan", async () => { await pg.click('[data-filter="zone"][data-value="b:Manhattan"]', T); await pg.waitForTimeout(300); const n2 = await cards(); return n2 > 0 && n2 <= n1; });
     await step("Tout effacer", async () => { await pg.click('[data-action="reset-filters"]', T); await pg.waitForTimeout(300); return (await cards()) > 100; });
+    const pins = () => pg.$$eval("#bigmap .leaflet-marker-icon.pin", (e) => e.length);
+    let p0 = 0;
+    await step("vue Carte de Chercher", async () => { await pg.click('[data-action="view-map"]', T); await pg.waitForTimeout(800); p0 = await pins(); return p0 > 100; });
+    await step("la carte suit les filtres", async () => { await pg.click('[data-multi="brunch"]', T); await pg.waitForTimeout(800); const p1 = await pins(); await pg.click('[data-action="reset-filters"]', T); await pg.click('[data-action="view-list"]', T); await pg.waitForTimeout(300); return p1 > 0 && p1 < p0; });
     await step("ouvrir une fiche", async () => { await pg.click("#results .card", T); await pg.waitForTimeout(500); return pg.$eval("#sheet", (d) => d.hasAttribute("open")); });
     check("aucune erreur JavaScript", !errs.length); if (errs.length) console.log("   ", [...new Set(errs)].join(" | "));
     await ctx.close();

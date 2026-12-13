@@ -30,9 +30,8 @@ import { RUBRIQUES, rubrique, renderGrid, renderRubStrip, revealCurrent, renderR
 
 const ALL_GROUPS = ["what", "when", "service", "gf", "cuisine", "placeType", "country", "walk", "zone", "price", "trip", "inout", "who", "category", "season", "status"];
 const SEARCH = { title: "Chercher", lede: "", groups: ALL_GROUPS, match: () => true };
-const TABS = ["accueil", "chercher", "carte", "agenda", "yoga", "carnet"];
-// Onglet Carte : toutes les adresses sur une seule carte, avec les filtres de Chercher (sans liste).
-const CARTE = { title: "Carte", lede: "Toutes les adresses autour de vous. Les cœurs sont vos favoris. Les filtres sont sous la carte.", groups: ALL_GROUPS, match: () => true, mapOnly: true };
+const TABS = ["accueil", "chercher", "agenda", "yoga", "carnet"];
+// v2.31 : plus d'onglet Carte (doublon de Chercher, retour de Julie) : la carte est la vue « Carte » de Chercher.
 /** Anciennes adresses (#explorer, #theatre…) : on les redirige. */
 const OLD = { explorer: "accueil", theatre: "r-spectacles", balades: "r-balades", local: "r-quartier" };
 
@@ -41,12 +40,15 @@ let current = "accueil";
 let cfg = null; // configuration de la liste affichée (rubrique ou recherche)
 const main = document.getElementById("main");
 
-const filtersOf = (route) => (filters[route] ||= route === "carte" ? { ...initialFilters(), view: "map" } : initialFilters());
+const filtersOf = (route) => (filters[route] ||= initialFilters());
 const tabPlaces = (c) => allPlaces().filter(c.match);
 
 /* ---------- Rendu ---------- */
 function render(route = current) {
   if (OLD[route]) route = OLD[route];
+  if (route === "carte") { // ancien onglet Carte (v2.29-v2.30) : Chercher en vue carte
+    filtersOf("chercher").view = "map"; history.replaceState(null, "", "#chercher"); route = "chercher";
+  }
   if (!TABS.includes(route) && !(route.startsWith("r-") && rubrique(route.slice(2)))) route = "accueil";
   current = route;
   const tab = route.startsWith("r-") ? "accueil" : route;
@@ -57,7 +59,15 @@ function render(route = current) {
   main.onclick = main.oninput = main.onchange = null; // gestionnaires posés par la rubrique Anglais
 
   if (route === "yoga") { main.innerHTML = renderYoga(); bindYoga(main, () => render("yoga")); return; }
-  if (route === "carnet") { main.innerHTML = renderCarnet(); bindCarnet(main, () => render("carnet")); hydrateThumbs(main); return; }
+  if (route === "carnet") {
+    main.innerHTML = renderCarnet(); bindCarnet(main, () => render("carnet")); hydrateThumbs(main);
+    // « Mes favoris » : Chercher, filtré sur les favoris (carte ou liste).
+    main.querySelectorAll("[data-fav-go]").forEach((b) => b.onclick = () => {
+      filters.chercher = { ...initialFilters(), fav: true, view: b.dataset.favGo };
+      go("chercher");
+    });
+    return;
+  }
   if (route === "agenda") { main.innerHTML = renderAgendaPage(); bindAgendaPage(main); return; }
   if (route === "accueil") {
     main.innerHTML = `${renderNews()}${renderIntro()}${renderBoost()}${renderDayCard()}${renderEnvies()}${renderGrid()}`;
@@ -71,7 +81,7 @@ function render(route = current) {
     return;
   }
 
-  cfg = route === "chercher" ? SEARCH : route === "carte" ? CARTE : rubrique(route.slice(2));
+  cfg = route === "chercher" ? SEARCH : rubrique(route.slice(2));
   const isRub = route.startsWith("r-");
   if (cfg.english) {
     const draw = () => { main.innerHTML = `${renderRubStrip(cfg.id)}${renderEnglish()}`; revealCurrent(main); };
@@ -88,13 +98,7 @@ function render(route = current) {
     ${isRub ? renderRubStrip(cfg.id) : ""}
     ${cfg.walks ? `<div id="walks-zone">${renderWalks()}</div>` : `<h2 class="section-title">${esc(cfg.title)}</h2>${cfg.lede ? `<p class="lede">${esc(cfg.lede)}</p>` : ""}`}
     ${cfg.rituals ? renderRituals() : ""}
-    ${cfg.mapOnly ? `
-      <div id="resbar" class="resbar"></div>
-      <div id="results"></div>
-      <p class="result-count" id="count" aria-live="polite"></p>
-      <div id="extra"></div>
-      <h3 class="section-title section-title--small">Filtrer la carte</h3>
-      <div id="filter-zone">${renderFilters(filtersOf(route), cfg.groups, tabPlaces(cfg))}</div>` : cfg.match ? `
+    ${cfg.match ? `
       <div id="filter-zone">${renderFilters(filtersOf(route), cfg.groups, tabPlaces(cfg))}</div>
       <div id="resbar" class="resbar"></div>
       <p class="result-count" id="count" aria-live="polite"></p>
@@ -117,8 +121,7 @@ function renderResults() {
   let list = k === "all" || k === "places" ? allPlacesHere : [];
   const walks = k === "all" || k === "walks" ? ex.walks : [];
   const evs = k === "all" || k === "events" ? ex.events : [];
-  if (cfg.mapOnly) f.view = "map";
-  document.getElementById("resbar").innerHTML = renderResultsBar(f, counts, !!cfg.mapOnly);
+  document.getElementById("resbar").innerHTML = renderResultsBar(f, counts);
   const total = list.length + walks.length + evs.length;
   const sum = document.getElementById("sumcount");
   if (sum) sum.textContent = `${total} résultat${total > 1 ? "s" : ""}`;
@@ -152,11 +155,11 @@ function renderResults() {
     }
     results.innerHTML = `<div class="bigmap" id="bigmap"></div>`;
     renderMapView(document.getElementById("bigmap"), list, (id) => openDetail(id, onChange), {
-      // Onglet Carte sans filtre : on cadre sur le quartier, pas sur toute la ville.
-      aroundHome: !!cfg.mapOnly && !f.fav && list.length === tabPlaces(cfg).length,
+      // Chercher sans aucun filtre : on cadre sur le quartier, pas sur toute la ville.
+      aroundHome: current === "chercher" && !f.fav && list.length === tabPlaces(cfg).length,
     });
     const off = list.length - list.filter((p) => p.pins?.length).length;
-    if (off) count.textContent += ` · ${off} sans adresse fixe (en ligne ou lieu variable)${cfg.mapOnly ? ", à retrouver dans Chercher" : `, visible${off > 1 ? "s" : ""} en mode Liste`}`;
+    if (off) count.textContent += `${count.textContent ? " · " : ""}${off} sans adresse fixe (en ligne ou lieu variable)${`, visible${off > 1 ? "s" : ""} en mode Liste`}`;
     return;
   }
   results.innerHTML = `<p class="add-hint">Une adresse manque ? <button class="linklike" data-action="add-place">L'ajouter</button></p>`;
