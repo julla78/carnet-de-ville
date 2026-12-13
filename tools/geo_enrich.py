@@ -157,6 +157,73 @@ E = {
  "r103": (None, "Papeterie & cadeaux", None, [pin((40.73890, -73.99030), "Fishs Eddy"), pin((40.76230, -73.92100), "Lockwood")]),
 }
 
+# --- Drapeaux ajoutés (13 déc. 2026, demande de Julie) ------------------------
+# Un drapeau quand l'origine est le sujet du lieu (cuisine, répertoire, langue,
+# musique, enseigne venue d'ailleurs). Drapeau US seulement quand l'américain
+# est le sujet (cuisine américaine, jazz, gospel, baseball, Broadway…), pas sur
+# les parcs, supermarchés ou salons. Plusieurs pays : codes joints par « + »
+# (drapeau multicolore) ; « INTL » = international sans liste précise.
+COUNTRY_FIX = {
+ # Cuisine américaine, delis et douceurs new-yorkaises
+ **{k: "US" for k in "r005 r007 r008 r020 r023 r034 r039 r042 r143 r149 r150 r340 r341 r342 r343 r344 r346 r350 r491 r864 r881 r882".split()},
+ "r345": "IT+US",            # pizza italo-américaine
+ "r349": "JM+GB",            # cuisine jamaïcaine et britannique
+ "r010": "CO",               # pandebono colombien
+ "r134": "MX+CO+BR",         # tacos, arepas, pain au fromage brésilien
+ **{k: "PR" for k in "r330 r903 r904 r905 r906".split()},
+ "r901": "CI",
+ "r910": "VN", "r911": "VN",
+ "r011": "PR+DO+CU",         # stands latino-caribéens
+ "r096": "IN+LB",            # Kalustyan's, Sahadi's (levantin)
+ "r155": "INTL",             # produits du monde entier
+ "r729": "MX+JP+US",         # tacos, ramen, homard
+ "r730": "INTL",             # épiceries du monde
+ "r737": "JP+MX+CN",         # ramen, tacos, dumplings
+ "r939": "INTL",             # cuisinières venues d'ailleurs
+ # Musique et danse
+ **{k: "US" for k in "r214 r215 r479 r921 r922 r924".split()},   # jazz, Apollo
+ **{k: "US" for k in "r315 r316 r317 r318 r319".split()},        # gospel
+ "r202": "PR+CU",            # salsa
+ "r204": "CU+JM+DO+NG",      # afro-latin, reggae, bachata, afrobeats
+ "r207": "BR",               # Baretto de São Paulo, bossa nova
+ "r208": "US+BR",            # jazz et musiciens brésiliens
+ "r209": "CU+BR",            # jazz latin et brésilien
+ "r210": "INTL",             # groupes du monde
+ "r211": "NG+JM+US",         # afrobeat, reggae, jazz, soul
+ "r213": "CO+VE+FR+GN",      # cumbia, joropo, musette, guitare mandingue
+ "r090": "GN+SN+NG+BR",      # danses guinéennes, sénégalaises, afrobeat, samba
+ "r092": "US+BR+NG+CU",      # Horton, samba, afrobeat, salsa
+ "r093": "BR+NG",            # S.O.B.'s, Nublu
+ "r930": "CU+AR+US",         # salsa, tango, hip-hop
+ "r932": "AR",               # tango
+ # Langues
+ "r082": "US+ES+BR+IT", "r410": "IT+BR+ES+JP+US", "r083": "ES+FR+IT", "r084": "IT+BR",
+ # Théâtre et spectacle
+ **{k: "GB" for k in "r066 r501 r513 r514 r515 r524".split()},   # Shakespeare
+ "r502": "RU+GB+DE",         # Tchekhov, Shakespeare, Brecht
+ "r503": "INTL",             # mises en scène internationales
+ "r504": "GB+IE+EU",         # compagnies du Royaume-Uni, d'Irlande, d'Europe
+ "r511": "IE",
+ "r512": "FR+GB",            # Le Fantôme de l'Opéra
+ **{k: "FR" for k in "r413 r516 r517 r518 r519".split()},
+ "r326": "PR+US",            # Nuyorican
+ **{k: "US" for k in "r741 r742 r743 r744 r745 r746 r747 r748 r751 r754".split()},
+ **{k: "GB" for k in "r749 r750 r753".split()},                  # créations londoniennes
+ "r752": "KR+US",            # histoire coréenne, auteurs coréen et américain
+ # Sport américain
+ **{k: "US" for k in "r420 r421 r422 r423 r424 r425 r426 r427 r428".split()},
+ # Lieux, musées, quartiers
+ "r045": "PR+DO+CU+MX",      # art latino-américain et caribéen
+ "r108": "SN+NG+GH+CI",      # The Africa Center
+ "r472": "US",               # musée d'art américain
+ "r701": "US", "r731": "INTL",
+ "r710": "IT", "r711": "CN", "r079": "IT",
+ "r712": "DE+IT+IE+CN",      # familles allemandes, italiennes, irlandaises, chinoises
+ # Bains, soins, boutiques venues d'ailleurs
+ "r335": "RU+TR", "r447": "RU", "r448": "INTL", "r690": "CN",
+ "r056": "JP", "r059": "JP", "r170": "JP", "r627": "ES", "r631": "AU",
+}
+
 # Boîte englobante de contrôle (NYC + Hudson Valley) : toute erreur grossière saute.
 def in_bounds(p, far=False):
     if far:  # escapades « Hors de New York » : de Washington à Boston
@@ -220,6 +287,7 @@ def main():
     missing = []
     for pl in data["places"]:
         cuisine, ptype, country, pins = E[pl["id"]]
+        country = COUNTRY_FIX.get(pl["id"], country)
         pl["cuisine"], pl["placeType"], pl["country"], pl["pins"] = cuisine, ptype, country, pins
         for p in pins:
             assert in_bounds(p, pl.get("zone") == "Hors de New York"), (pl["id"], p)

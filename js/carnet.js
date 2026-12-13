@@ -2,9 +2,11 @@
    Onglet « Mon Carnet » : bilan, adresses ajoutées, citations,
    sauvegarde / restauration JSON et espace local utilisé.
    ========================================================================== */
-import { ref, findPlace } from "./data.js";
+import { ref, findPlace, allPlaces } from "./data.js";
+import { RUBRIQUES, FAMILIES } from "./rubriques.js";
+import { favMap } from "./map.js";
 import { carnet, save, replaceAll, photos, localStorageBytes, askPersistence, sanitizePhoto, lastBackup, markBackup } from "./store.js";
-import { renderCards, frenchDate } from "./cards.js";
+import { renderCards, frenchDate, openDetail } from "./cards.js";
 import { renderMyQuotes, bindMyQuotes } from "./quotes.js";
 import { esc, toast, formatBytes } from "./util.js";
 import { renderPassport } from "./envies.js";
@@ -27,6 +29,8 @@ export function renderCarnet() {
       <div><div class="stat__n">${five}</div><div class="stat__l">coups de cœur ★★★★★</div></div>
       <div><div class="stat__n">${carnet.custom.length}</div><div class="stat__l">adresses ajoutées</div></div>
     </section>
+
+    ${renderFavs()}
 
     ${renderSouvenirs()}
 
@@ -90,7 +94,47 @@ function backupLine() {
     : "Aucune sauvegarde exportée depuis ce téléphone pour l'instant.";
 }
 
+/* ---------- Ma carte des favoris (v2.22) ----------
+   Un cœur par favori, coloré selon la famille de rubriques ; des pastilles
+   pour n'afficher qu'une rubrique, comme les listes de Google Maps. */
+const FAM_COLOR = { sortir: "#B3135F", decouvrir: "#0B6E4F", vivre: "#B4480A", soin: "#5A2A86", visite: "#0B5C8C" };
+let favRub = "all";
+function favItems() {
+  const favs = allPlaces().filter((p) => carnet.places[p.id]?.fav === true);
+  const rubs = RUBRIQUES.filter((r) => r.match);
+  return favs.map((p) => {
+    const mine = rubs.filter((r) => r.match(p));
+    const first = mine[0];
+    return { p, rubs: mine.map((r) => r.id), rub: first?.title || "", color: FAM_COLOR[first?.fam] || "#B3135F" };
+  });
+}
+function renderFavs() {
+  const items = favItems();
+  const rubs = RUBRIQUES.filter((r) => items.some((x) => x.rubs.includes(r.id)));
+  if (favRub !== "all" && !rubs.some((r) => r.id === favRub)) favRub = "all";
+  const shown = favRub === "all" ? items : items.filter((x) => x.rubs.includes(favRub));
+  return `
+    <section class="panel favs" aria-labelledby="favs-title">
+      <h3 id="favs-title">♥ Ma carte des favoris</h3>
+      ${items.length ? `
+        <div class="chips chips--wrap" role="group" aria-label="Rubrique">
+          <button class="chip" data-fav-rub="all" aria-pressed="${favRub === "all"}">Toutes (${items.length})</button>
+          ${rubs.map((r) => `<button class="chip" data-fav-rub="${esc(r.id)}" aria-pressed="${favRub === r.id}"><span class="fav-dot" style="background:${FAM_COLOR[r.fam]}"></span>${esc(r.title)} (${items.filter((x) => x.rubs.includes(r.id)).length})</button>`).join("")}
+        </div>
+        <div class="bigmap favs__map" id="favmap" role="img" aria-label="Carte de mes favoris"></div>
+        <p class="hint">${FAMILIES.filter((f) => items.some((x) => x.color === FAM_COLOR[f.id])).map((f) => `<span class="fav-dot" style="background:${FAM_COLOR[f.id]}"></span>${esc(f.title)}`).join(" · ")}</p>
+        <details><summary>La liste (${shown.length})</summary>${renderCards(shown.map((x) => x.p))}</details>`
+      : `<p class="hint">Touchez « ♡ Ajouter aux favoris » sur une fiche : un cœur s'ajoute ici, sur la carte, et dans la « ♥ Carte des favoris » de sa rubrique.</p>`}
+    </section>`;
+}
+
 export function bindCarnet(root, rerender) {
+  const fm = root.querySelector("#favmap");
+  if (fm) {
+    const items = favItems();
+    favMap(fm, favRub === "all" ? items : items.filter((x) => x.rubs.includes(favRub)), (id) => openDetail(id, rerender));
+  }
+  root.querySelectorAll("[data-fav-rub]").forEach((b) => b.onclick = () => { favRub = b.dataset.favRub; rerender(); });
   bindMyQuotes(root, rerender);
   bindEventWishes(root, rerender);
   root.querySelector('[data-action="export"]').onclick = exportBackup;

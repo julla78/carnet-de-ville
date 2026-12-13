@@ -381,7 +381,7 @@
    "auditNote": "",
    "cuisine": "Pâtisserie",
    "placeType": "Boulangerie & pâtisserie",
-   "country": null,
+   "country": "US",
    "pins": [
     {
      "lat": 40.79186,
@@ -557,7 +557,7 @@
    "auditNote": "",
    "cuisine": "Américaine",
    "placeType": "Bar à cocktails",
-   "country": null,
+   "country": "US",
    "pins": [
     {
      "lat": 40.79281,
@@ -649,7 +649,7 @@
    "auditNote": "",
    "cuisine": "Américaine",
    "placeType": "Restaurant",
-   "country": null,
+   "country": "US",
    "pins": [
     {
      "lat": 40.79313,
@@ -836,7 +836,7 @@
    "auditNote": "",
    "cuisine": "Café & boulangerie",
    "placeType": "Café",
-   "country": null,
+   "country": "CO",
    "pins": [
     {
      "lat": 40.79518,
@@ -928,7 +928,7 @@
    "auditNote": "",
    "cuisine": "Latino-caribéenne",
    "placeType": "Marché & épicerie",
-   "country": null,
+   "country": "PR+DO+CU",
    "pins": [
     {
      "lat": 40.79887,
@@ -1716,7 +1716,7 @@
    "auditNote": "",
    "cuisine": "Américaine",
    "placeType": "Bar",
-   "country": null,
+   "country": "US",
    "pins": [
     {
      "lat": 40.78691,
@@ -1854,7 +1854,7 @@
    "auditNote": "Commande en ligne ouverte (déc. 2026) pour l'Upper East Side (1427 3rd Ave), Chelsea (139 W 14th St) et Tribeca (130 Duane St).",
    "cuisine": "Bagels",
    "placeType": "Café",
-   "country": null,
+   "country": "US",
    "pins": [
     {
      "lat": 40.77543,
@@ -2735,7 +2735,7 @@
    "auditNote": "",
    "cuisine": "Américaine",
    "placeType": "Restaurant",
-   "country": null,
+   "country": "US",
    "pins": [],
    "rating": "4,4/5 (4700 avis) et 4,8/5 (820 avis) selon l'adresse, sur Google, relevé le 7 déc. 2026",
    "desc": "Brasserie américaine conviviale (plusieurs adresses), parfaite avec des amis qui mangent de tout. Les avis citent le chicken and waffles (gaufre sans gluten), le burger, le pastrami et les œufs bénédicte au saumon. Pain, gaufres et pancakes sans gluten à la carte, cuisine non dédiée.",
@@ -3175,7 +3175,7 @@
    "auditNote": "",
    "cuisine": "Américaine",
    "placeType": "Restaurant",
-   "country": null,
+   "country": "US",
    "pins": [
     {
      "lat": 40.7303,
@@ -3409,7 +3409,7 @@
    "auditNote": "Statut aligné sur le supplément bagel GF déjà mentionné dans les tarifs ; disponibilité variable selon les avis.",
    "cuisine": "Deli & bagels",
    "placeType": "Épicerie fine",
-   "country": null,
+   "country": "US",
    "pins": [
     {
      "lat": 40.7224,
@@ -3644,7 +3644,7 @@
    "auditNote": "",
    "cuisine": null,
    "placeType": "Musée & galerie",
-   "country": null,
+   "country": "PR+DO+CU+MX",
    "pins": [
     {
      "lat": 40.79285,
@@ -4474,7 +4474,7 @@
    "auditNote": "",
    "cuisine": null,
    "placeType": "Friperie & vintage",
-   "country": null,
+   "country": "JP",
    "pins": [
     {
      "lat": 40.77099,
@@ -4737,7 +4737,7 @@
    "auditNote": "",
    "cuisine": null,
    "placeType": "Friperie & vintage",
-   "country": null,
+   "country": "JP",
    "pins": [
     {
      "lat": 40.7273,
@@ -5167,7 +5167,7 @@
    "auditNote": "",
    "cuisine": null,
    "placeType": "Théâtre & scène",
-   "country": null,
+   "country": "GB",
    "pins": [
     {
      "lat": 40.7802,
@@ -5757,7 +5757,7 @@
    "auditNote": "Statut GF valable pour les adresses citées (restaurants du parcours), pas pour l'ensemble de la zone.",
    "cuisine": "Italienne",
    "placeType": "Parc & jardin",
-   "country": null,
+   "country": "IT",
    "pins": [
     {
      "lat": 40.8616,
@@ -5942,7 +5942,7 @@
    "auditNote": "La page New York de Mundo Lingo n'annonce plus d'événement (déc. 2026) : alternatives actives indiquées.",
    "cuisine": null,
    "placeType": "Atelier & cours",
-   "country": null,
+   "country": "US+ES+BR+IT",
    "pins": [],
    "desc": "Soirées d'échange linguistique hebdomadaires dans un bar : chacun porte des petits drapeaux des langues qu'il parle et de celles qu'il apprend, et l'on passe d'une conversation à l'autre. On y pratique l'anglais, l'espagnol, le portugais ou l'italien avec des gens du monde entier. Ambiance détendue, consommations à sa charge.",
    "shelter": "abri"
@@ -5980,7 +5980,7 @@
    "auditNote": "La librairie a déménagé (617 Hudson St) et ne propose pas de portugais, contrairement au classeur.",
    "cuisine": null,
    "placeType": "Librairie",
-   "country": null,
+   "country": "ES+FR+IT",
    "pins": [
     {
      "lat": 40.7379,
@@ -6030,7 +6030,7 @@
    "auditNote": "BrazilAhead fonctionne surtout en cours en ligne ; pas d'adresse publique trouvée.",
    "cuisine": null,
    "placeType": "Atelier & cours",
-   "country": null,
+   "country": "IT+BR",
    "pins": [
     {
      "lat": 40.7472,
@@ -6266,7 +6266,7 @@
    "auditNote": "",
    "cuisine": null,
    "placeType": "Cours de danse",
-   "country": null,
+   "country": "GN+SN+NG+BR",
    "pins": [
     {
      "lat": 40.68,
@@ -6394,7 +6394,7 @@
    "auditNote": "",
    "cuisine": null,
    "placeType": "Cours de danse",
-   "country": null,
+   "country": "US+BR+NG+CU",
    "pins": [
     {
      "lat": 40.7663,
@@ -6483,7 +6483,7 @@
    "auditNote": "Statut GF valable pour les adresses citées (restaurants du parcours), pas pour l'ensemble de la zone.",
    "cuisine": null,
    "placeType": "Danse & musique live",
-   "country": null,
+   "country": "BR+NG",
    "pins": [
     {
      "lat": 40.7283,
@@ -6651,7 +6651,7 @@
    "auditNote": "",
    "cuisine": "Épices du monde",
    "placeType": "Épicerie fine",
-   "country": null,
+   "country": "IN+LB",
    "pins": [
     {
      "lat": 40.7432,
@@ -7458,7 +7458,7 @@
    ],
    "cuisine": null,
    "placeType": "Café",
-   "country": null,
+   "country": "SN+NG+GH+CI",
    "pins": [
     {
      "lat": 40.7969,
@@ -9835,7 +9835,7 @@
    "auditNote": "",
    "cuisine": "Latino-américaine",
    "placeType": "Restaurant",
-   "country": null,
+   "country": "MX+CO+BR",
    "pins": [
     {
      "lat": 40.6897,
@@ -10588,7 +10588,7 @@
    "auditNote": "",
    "cuisine": "Américaine",
    "placeType": "Restaurant",
-   "country": null,
+   "country": "US",
    "pins": [
     {
      "lat": 40.72451,
@@ -11190,7 +11190,7 @@
    "auditNote": "",
    "cuisine": "Américaine",
    "placeType": "Restaurant",
-   "country": null,
+   "country": "US",
    "pins": [
     {
      "lat": 40.7142,
@@ -11290,7 +11290,7 @@
    "auditNote": "",
    "cuisine": "Fruits de mer",
    "placeType": "Bar à cocktails",
-   "country": null,
+   "country": "US",
    "pins": [
     {
      "lat": 40.71427,
@@ -11568,7 +11568,7 @@
    "auditNote": "",
    "cuisine": null,
    "placeType": "Bar musical",
-   "country": null,
+   "country": "PR+CU",
    "pins": [
     {
      "lat": 40.72938,
@@ -11763,7 +11763,7 @@
    "auditNote": "",
    "cuisine": null,
    "placeType": "Bar musical",
-   "country": null,
+   "country": "CU+JM+DO+NG",
    "pins": [
     {
      "lat": 40.7111,
@@ -12043,7 +12043,7 @@
    "auditNote": "",
    "cuisine": null,
    "placeType": "Bar musical",
-   "country": null,
+   "country": "BR",
    "pins": [
     {
      "lat": 40.75677,
@@ -12111,7 +12111,7 @@
    "auditNote": "",
    "cuisine": null,
    "placeType": "Bar musical",
-   "country": null,
+   "country": "US+BR",
    "pins": [
     {
      "lat": 40.6834,
@@ -12207,7 +12207,7 @@
    "auditNote": "",
    "cuisine": null,
    "placeType": "Bar musical",
-   "country": null,
+   "country": "CU+BR",
    "pins": [
     {
      "lat": 40.72967,
@@ -12303,7 +12303,7 @@
    "auditNote": "",
    "cuisine": "Moyen-orientale",
    "placeType": "Bar musical",
-   "country": null,
+   "country": "INTL",
    "pins": [
     {
      "lat": 40.80443,
@@ -12400,7 +12400,7 @@
    "auditNote": "",
    "cuisine": null,
    "placeType": "Bar musical",
-   "country": null,
+   "country": "NG+JM+US",
    "pins": [
     {
      "lat": 40.81431,
@@ -12594,7 +12594,7 @@
    "auditNote": "",
    "cuisine": null,
    "placeType": "Bar musical",
-   "country": null,
+   "country": "CO+VE+FR+GN",
    "pins": [
     {
      "lat": 40.66776,
@@ -12691,7 +12691,7 @@
    "auditNote": "",
    "cuisine": null,
    "placeType": "Bar musical",
-   "country": null,
+   "country": "US",
    "pins": [
     {
      "lat": 40.7332,
@@ -12789,7 +12789,7 @@
    "auditNote": "",
    "cuisine": null,
    "placeType": "Bar musical",
-   "country": null,
+   "country": "US",
    "pins": [
     {
      "lat": 40.81337,
@@ -13592,7 +13592,7 @@
    "crowd": "Arriver 30 min avant l'office, s'habiller correctement et rester jusqu'à la fin : c'est un culte, pas un spectacle.",
    "cuisine": null,
    "placeType": "Gospel (culte du dimanche)",
-   "country": null,
+   "country": "US",
    "pins": [
     {
      "lat": 40.80185,
@@ -13642,7 +13642,7 @@
    "auditNote": "",
    "cuisine": null,
    "placeType": "Gospel (culte du dimanche)",
-   "country": null,
+   "country": "US",
    "pins": [
     {
      "lat": 40.80248,
@@ -13692,7 +13692,7 @@
    "auditNote": "",
    "cuisine": null,
    "placeType": "Gospel (culte du dimanche)",
-   "country": null,
+   "country": "US",
    "pins": [
     {
      "lat": 40.80832,
@@ -13741,7 +13741,7 @@
    "auditNote": "",
    "cuisine": null,
    "placeType": "Gospel (culte du dimanche)",
-   "country": null,
+   "country": "US",
    "pins": [
     {
      "lat": 40.80256,
@@ -13791,7 +13791,7 @@
    "auditNote": "",
    "cuisine": null,
    "placeType": "Gospel (culte du dimanche)",
-   "country": null,
+   "country": "US",
    "pins": [
     {
      "lat": 40.69079,
@@ -14149,7 +14149,7 @@
    ],
    "cuisine": null,
    "placeType": "Scène ouverte & récits",
-   "country": null,
+   "country": "PR+US",
    "pins": [
     {
      "lat": 40.7254,
@@ -14457,7 +14457,7 @@
    ],
    "cuisine": "Portoricaine",
    "placeType": "Café",
-   "country": null,
+   "country": "PR",
    "pins": [
     {
      "lat": 40.73395,
@@ -14956,7 +14956,7 @@
    ],
    "cuisine": null,
    "placeType": "Spa & piscine",
-   "country": null,
+   "country": "RU+TR",
    "pins": [
     {
      "lat": 40.72823,
@@ -15343,7 +15343,7 @@
    "crowd": "File très longue le week-end à midi : venir en semaine en milieu d'après-midi, ou tard le soir.",
    "cuisine": "Deli juive new-yorkaise",
    "placeType": "Restaurant",
-   "country": null,
+   "country": "US",
    "pins": [
     {
      "lat": 40.72223,
@@ -15439,7 +15439,7 @@
    "auditNote": "",
    "cuisine": "Américaine",
    "placeType": "Comptoir & street food",
-   "country": null,
+   "country": "US",
    "pins": [
     {
      "lat": 40.77839,
@@ -15540,7 +15540,7 @@
    "crowd": "File longue les week-ends d'été ; le 4 juillet, concours de mangeurs de hot-dogs et foule énorme.",
    "cuisine": "Américaine",
    "placeType": "Comptoir & street food",
-   "country": null,
+   "country": "US",
    "pins": [
     {
      "lat": 40.57527,
@@ -15636,7 +15636,7 @@
    "auditNote": "",
    "cuisine": "Deli juive new-yorkaise",
    "placeType": "Restaurant",
-   "country": null,
+   "country": "US",
    "pins": [
     {
      "lat": 40.78797,
@@ -15729,7 +15729,7 @@
    "crowd": "Brunch gospel du dimanche très demandé : réserver.",
    "cuisine": "Soul food",
    "placeType": "Restaurant",
-   "country": null,
+   "country": "US",
    "pins": [
     {
      "lat": 40.80864,
@@ -15826,7 +15826,7 @@
    "auditNote": "",
    "cuisine": "Italo-américaine",
    "placeType": "Comptoir & street food",
-   "country": null,
+   "country": "IT+US",
    "pins": [
     {
      "lat": 40.73066,
@@ -15922,7 +15922,7 @@
    "auditNote": "",
    "cuisine": "Américaine",
    "placeType": "Restaurant",
-   "country": null,
+   "country": "US",
    "pins": [
     {
      "lat": 40.69015,
@@ -16214,7 +16214,7 @@
    "auditNote": "",
    "cuisine": "Jamaïcaine",
    "placeType": "Restaurant",
-   "country": null,
+   "country": "JM+GB",
    "pins": [
     {
      "lat": 40.81989,
@@ -16305,7 +16305,7 @@
    "auditNote": "",
    "cuisine": "Américaine",
    "placeType": "Restaurant",
-   "country": null,
+   "country": "US",
    "pins": [
     {
      "lat": 40.71975,
@@ -16866,7 +16866,7 @@
    "auditNote": "",
    "cuisine": null,
    "placeType": "Rencontres & amitiés",
-   "country": null,
+   "country": "IT+BR+ES+JP+US",
    "pins": [
     {
      "lat": 40.76214,
@@ -17004,7 +17004,7 @@
    "auditNote": "",
    "cuisine": null,
    "placeType": "Théâtre & scène",
-   "country": null,
+   "country": "FR",
    "pins": [
     {
      "lat": 40.76384,
@@ -17336,7 +17336,7 @@
    "auditNote": "",
    "cuisine": null,
    "placeType": "Théâtre & scène",
-   "country": null,
+   "country": "GB",
    "pins": [
     {
      "lat": 40.68752,
@@ -17385,7 +17385,7 @@
    "auditNote": "",
    "cuisine": null,
    "placeType": "Théâtre & scène",
-   "country": null,
+   "country": "RU+GB+DE",
    "pins": [
     {
      "lat": 40.73271,
@@ -17437,7 +17437,7 @@
    ],
    "cuisine": null,
    "placeType": "Théâtre & scène",
-   "country": null,
+   "country": "INTL",
    "pins": [
     {
      "lat": 40.68675,
@@ -17488,7 +17488,7 @@
    ],
    "cuisine": null,
    "placeType": "Théâtre & scène",
-   "country": null,
+   "country": "GB+IE+EU",
    "pins": [
     {
      "lat": 40.70377,
@@ -17841,7 +17841,7 @@
    ],
    "cuisine": null,
    "placeType": "Théâtre & scène",
-   "country": null,
+   "country": "IE",
    "pins": [
     {
      "lat": 40.74263,
@@ -17891,7 +17891,7 @@
    "auditNote": "",
    "cuisine": null,
    "placeType": "Théâtre immersif",
-   "country": null,
+   "country": "FR+GB",
    "pins": [
     {
      "lat": 40.76572,
@@ -17941,7 +17941,7 @@
    "auditNote": "",
    "cuisine": null,
    "placeType": "Théâtre immersif",
-   "country": null,
+   "country": "GB",
    "pins": [
     {
      "lat": 40.75187,
@@ -17993,7 +17993,7 @@
    "auditNote": "",
    "cuisine": null,
    "placeType": "Théâtre & scène",
-   "country": null,
+   "country": "GB",
    "pins": [
     {
      "lat": 40.8042,
@@ -18044,7 +18044,7 @@
    ],
    "cuisine": null,
    "placeType": "Théâtre & scène",
-   "country": null,
+   "country": "GB",
    "pins": [],
    "shelter": "abri",
    "desc": "Une association new-yorkaise qui organise des soirées autour de Shakespeare : conférences, lectures, scènes jouées par ses jeunes acteurs. Sa page « Local Productions » est la meilleure liste à jour de toutes les pièces de Shakespeare jouées dans la région."
@@ -18091,7 +18091,7 @@
    ],
    "cuisine": null,
    "placeType": "Théâtre & scène",
-   "country": null,
+   "country": "FR",
    "pins": [
     {
      "lat": 40.76359,
@@ -18143,7 +18143,7 @@
    ],
    "cuisine": null,
    "placeType": "Théâtre & scène",
-   "country": null,
+   "country": "FR",
    "pins": [
     {
      "lat": 40.76884,
@@ -18193,7 +18193,7 @@
    "auditNote": "",
    "cuisine": null,
    "placeType": "Théâtre & scène",
-   "country": null,
+   "country": "FR",
    "pins": [],
    "shelter": "abri",
    "desc": "Une troupe new-yorkaise qui monte chaque saison une ou deux pièces en français surtitrées en anglais (7 minutes de Stefano Massini en juin 2026, au Chain Theatre). Elle propose aussi des ateliers de théâtre en français pour adultes : un bon moyen de jouer en français et de rencontrer du monde."
@@ -18239,7 +18239,7 @@
    "auditNote": "",
    "cuisine": null,
    "placeType": "Théâtre & scène",
-   "country": null,
+   "country": "FR",
    "pins": [],
    "shelter": "abri",
    "desc": "Pendant une semaine fin septembre, l'université de Princeton accueille des metteurs en scène et comédiens français pour des spectacles en français, des lectures et des rencontres, tous gratuits. À environ 1 h 15 de Penn Station en train : une escapade d'une journée pour voir du théâtre français contemporain."
@@ -18374,7 +18374,7 @@
    "auditNote": "",
    "cuisine": null,
    "placeType": "Cours de théâtre & impro",
-   "country": null,
+   "country": "GB",
    "pins": [
     {
      "lat": 40.78709,
@@ -18812,7 +18812,7 @@
    "auditNote": "",
    "cuisine": null,
    "placeType": "Match de basket",
-   "country": null,
+   "country": "US",
    "pins": [
     {
      "lat": 40.68265,
@@ -18863,7 +18863,7 @@
    "auditNote": "",
    "cuisine": null,
    "placeType": "Match de basket",
-   "country": null,
+   "country": "US",
    "pins": [
     {
      "lat": 40.68265,
@@ -18914,7 +18914,7 @@
    "auditNote": "",
    "cuisine": null,
    "placeType": "Match de basket",
-   "country": null,
+   "country": "US",
    "pins": [
     {
      "lat": 40.7505,
@@ -18965,7 +18965,7 @@
    "auditNote": "",
    "cuisine": null,
    "placeType": "Basket de rue",
-   "country": null,
+   "country": "US",
    "pins": [
     {
      "lat": 40.82917,
@@ -19016,7 +19016,7 @@
    "auditNote": "",
    "cuisine": null,
    "placeType": "Basket de rue",
-   "country": null,
+   "country": "US",
    "pins": [
     {
      "lat": 40.73121,
@@ -19066,7 +19066,7 @@
    "auditNote": "",
    "cuisine": null,
    "placeType": "Basket de rue",
-   "country": null,
+   "country": "US",
    "pins": [
     {
      "lat": 40.86262,
@@ -19119,7 +19119,7 @@
    "auditNote": "",
    "cuisine": null,
    "placeType": "Match de baseball",
-   "country": null,
+   "country": "US",
    "pins": [
     {
      "lat": 40.82964,
@@ -19170,7 +19170,7 @@
    "auditNote": "",
    "cuisine": null,
    "placeType": "Match de baseball",
-   "country": null,
+   "country": "US",
    "pins": [
     {
      "lat": 40.757,
@@ -19221,7 +19221,7 @@
    "auditNote": "",
    "cuisine": null,
    "placeType": "Match de baseball",
-   "country": null,
+   "country": "US",
    "pins": [
     {
      "lat": 40.57469,
@@ -20440,7 +20440,7 @@
    "auditNote": "",
    "cuisine": null,
    "placeType": "Spa & piscine",
-   "country": null,
+   "country": "RU",
    "pins": [
     {
      "lat": 40.70911,
@@ -20537,7 +20537,7 @@
    "auditNote": "",
    "cuisine": null,
    "placeType": "Spa & piscine",
-   "country": null,
+   "country": "INTL",
    "pins": [
     {
      "lat": 40.61532,
@@ -21179,7 +21179,7 @@
    "auditNote": "",
    "cuisine": null,
    "placeType": "Friperie & vintage",
-   "country": null,
+   "country": "ES",
    "pins": [
     {
      "lat": 40.729,
@@ -21499,7 +21499,7 @@
    "auditNote": "",
    "cuisine": null,
    "placeType": "Friperie & vintage",
-   "country": null,
+   "country": "AU",
    "pins": [
     {
      "lat": 40.7183,
@@ -22219,7 +22219,7 @@
    "crowd": "Les billets gratuits du vendredi partent vite : réserver dès leur mise en ligne. Sur place, le monde arrive vers 18h30 ; les terrasses du haut sont plus calmes vers 21h.",
    "cuisine": null,
    "placeType": "Musée & galerie",
-   "country": null,
+   "country": "US",
    "pins": [
     {
      "lat": 40.7396,
@@ -22472,7 +22472,7 @@
    ],
    "cuisine": null,
    "placeType": "Carte & bon plan",
-   "country": null,
+   "country": "US",
    "pins": [
     {
      "lat": 40.7686,
@@ -23069,7 +23069,7 @@
    "auditNote": "",
    "cuisine": "Fruits de mer",
    "placeType": "Restaurant",
-   "country": null,
+   "country": "US",
    "pins": [
     {
      "lat": 40.74813,
@@ -24107,7 +24107,7 @@
    "auditNote": "",
    "cuisine": null,
    "placeType": "Supermarché",
-   "country": null,
+   "country": "INTL",
    "pins": [
     {
      "lat": 40.80334,
@@ -25443,7 +25443,7 @@
    ],
    "cuisine": null,
    "placeType": "Ustensiles de cuisine",
-   "country": null,
+   "country": "JP",
    "pins": [
     {
      "lat": 40.75945,
@@ -27195,7 +27195,7 @@
    "auditNote": "",
    "cuisine": null,
    "placeType": "Monument",
-   "country": null,
+   "country": "US",
    "pins": [
     {
      "lat": 40.7035,
@@ -27553,7 +27553,7 @@
    "auditNote": "",
    "cuisine": null,
    "placeType": "Quartier & rue",
-   "country": null,
+   "country": "IT",
    "pins": [
     {
      "lat": 40.719,
@@ -27602,7 +27602,7 @@
    "auditNote": "",
    "cuisine": null,
    "placeType": "Quartier & rue",
-   "country": null,
+   "country": "CN",
    "pins": [
     {
      "lat": 40.7155,
@@ -27653,7 +27653,7 @@
    "auditNote": "",
    "cuisine": null,
    "placeType": "Musée & galerie",
-   "country": null,
+   "country": "DE+IT+IE+CN",
    "pins": [
     {
      "lat": 40.7188,
@@ -28671,7 +28671,7 @@
    "auditNote": "",
    "cuisine": null,
    "placeType": "Marché couvert",
-   "country": null,
+   "country": "MX+JP+US",
    "pins": [
     {
      "lat": 40.7423,
@@ -28764,7 +28764,7 @@
    "auditNote": "",
    "cuisine": null,
    "placeType": "Marché couvert",
-   "country": null,
+   "country": "INTL",
    "pins": [
     {
      "lat": 40.7183,
@@ -28861,7 +28861,7 @@
    ],
    "cuisine": null,
    "placeType": "Comédie musicale",
-   "country": null,
+   "country": "US",
    "pins": [
     {
      "lat": 40.76098,
@@ -28914,7 +28914,7 @@
    ],
    "cuisine": null,
    "placeType": "Comédie musicale",
-   "country": null,
+   "country": "US",
    "pins": [
     {
      "lat": 40.7577,
@@ -28967,7 +28967,7 @@
    ],
    "cuisine": null,
    "placeType": "Comédie musicale",
-   "country": null,
+   "country": "US",
    "pins": [
     {
      "lat": 40.7625,
@@ -29020,7 +29020,7 @@
    ],
    "cuisine": null,
    "placeType": "Comédie musicale",
-   "country": null,
+   "country": "US",
    "pins": [
     {
      "lat": 40.759,
@@ -29073,7 +29073,7 @@
    ],
    "cuisine": null,
    "placeType": "Comédie musicale",
-   "country": null,
+   "country": "US",
    "pins": [
     {
      "lat": 40.7561,
@@ -29126,7 +29126,7 @@
    ],
    "cuisine": null,
    "placeType": "Comédie musicale",
-   "country": null,
+   "country": "US",
    "pins": [
     {
      "lat": 40.7604,
@@ -29179,7 +29179,7 @@
    ],
    "cuisine": null,
    "placeType": "Comédie musicale",
-   "country": null,
+   "country": "US",
    "pins": [
     {
      "lat": 40.7633,
@@ -29232,7 +29232,7 @@
    ],
    "cuisine": null,
    "placeType": "Comédie musicale",
-   "country": null,
+   "country": "US",
    "pins": [
     {
      "lat": 40.7602,
@@ -29286,7 +29286,7 @@
    ],
    "cuisine": null,
    "placeType": "Comédie musicale",
-   "country": null,
+   "country": "GB",
    "pins": [
     {
      "lat": 40.7599,
@@ -29339,7 +29339,7 @@
    ],
    "cuisine": null,
    "placeType": "Comédie musicale",
-   "country": null,
+   "country": "GB",
    "pins": [
     {
      "lat": 40.7566,
@@ -29392,7 +29392,7 @@
    ],
    "cuisine": null,
    "placeType": "Comédie musicale",
-   "country": null,
+   "country": "US",
    "pins": [
     {
      "lat": 40.7633,
@@ -29445,7 +29445,7 @@
    ],
    "cuisine": null,
    "placeType": "Comédie musicale",
-   "country": null,
+   "country": "KR+US",
    "pins": [
     {
      "lat": 40.7565,
@@ -29499,7 +29499,7 @@
    ],
    "cuisine": null,
    "placeType": "Comédie musicale",
-   "country": null,
+   "country": "GB",
    "pins": [
     {
      "lat": 40.756,
@@ -29552,7 +29552,7 @@
    ],
    "cuisine": null,
    "placeType": "Comédie musicale",
-   "country": null,
+   "country": "US",
    "pins": [
     {
      "lat": 40.7585,
@@ -31415,7 +31415,7 @@
    "auditNote": "",
    "cuisine": null,
    "placeType": "Monument",
-   "country": null,
+   "country": "INTL",
    "pins": [
     {
      "lat": 40.7518,
@@ -31730,7 +31730,7 @@
    "auditNote": "",
    "cuisine": null,
    "placeType": "Comptoir & street food",
-   "country": null,
+   "country": "JP+MX+CN",
    "pins": [
     {
      "lat": 40.7219,
@@ -32667,7 +32667,7 @@
    "auditNote": "",
    "cuisine": null,
    "placeType": "Massage des pieds",
-   "country": null,
+   "country": "CN",
    "pins": [
     {
      "lat": 40.7155,
@@ -33802,7 +33802,7 @@
    "auditNote": "",
    "cuisine": "Pâtisserie",
    "placeType": "Boulangerie & pâtisserie",
-   "country": null,
+   "country": "US",
    "pins": [
     {
      "lat": 40.804,
@@ -34985,7 +34985,7 @@
    "auditNote": "",
    "cuisine": "Pâtisserie",
    "placeType": "Boulangerie & pâtisserie",
-   "country": null,
+   "country": "US",
    "pins": [
     {
      "lat": 40.7215,
@@ -35085,7 +35085,7 @@
    "auditNote": "",
    "cuisine": "Pâtisserie",
    "placeType": "Boulangerie & pâtisserie",
-   "country": null,
+   "country": "US",
    "pins": [
     {
      "lat": 40.7191,
@@ -35476,7 +35476,7 @@
    "auditNote": "",
    "cuisine": "Ouest-africaine",
    "placeType": "Restaurant",
-   "country": null,
+   "country": "CI",
    "pins": [
     {
      "lat": 40.80009,
@@ -35582,7 +35582,7 @@
    "auditNote": "",
    "cuisine": "Portoricaine",
    "placeType": "Restaurant",
-   "country": null,
+   "country": "PR",
    "pins": [
     {
      "lat": 40.79239,
@@ -35636,7 +35636,7 @@
    "auditNote": "",
    "cuisine": "Portoricaine",
    "placeType": "Restaurant",
-   "country": null,
+   "country": "PR",
    "pins": [
     {
      "lat": 40.79209,
@@ -35689,7 +35689,7 @@
    "auditNote": "",
    "cuisine": "Portoricaine",
    "placeType": "Comptoir & street food",
-   "country": null,
+   "country": "PR",
    "pins": [
     {
      "lat": 40.79823,
@@ -35740,7 +35740,7 @@
    "auditNote": "",
    "cuisine": "Portoricaine",
    "placeType": "Comptoir & street food",
-   "country": null,
+   "country": "PR",
    "pins": [
     {
      "lat": 40.80294,
@@ -35953,7 +35953,7 @@
    "auditNote": "",
    "cuisine": "Vietnamienne",
    "placeType": "Restaurant",
-   "country": null,
+   "country": "VN",
    "pins": [
     {
      "lat": 40.8013,
@@ -36005,7 +36005,7 @@
    "auditNote": "",
    "cuisine": "Vietnamienne",
    "placeType": "Restaurant",
-   "country": null,
+   "country": "VN",
    "pins": [
     {
      "lat": 40.7216,
@@ -36166,7 +36166,7 @@
    "auditNote": "",
    "cuisine": null,
    "placeType": "Théâtre & scène",
-   "country": null,
+   "country": "US",
    "pins": [
     {
      "lat": 40.81,
@@ -36218,7 +36218,7 @@
    "auditNote": "",
    "cuisine": null,
    "placeType": "Danse & musique live",
-   "country": null,
+   "country": "US",
    "pins": [
     {
      "lat": 40.8355,
@@ -36319,7 +36319,7 @@
    "auditNote": "",
    "cuisine": null,
    "placeType": "Musée & galerie",
-   "country": null,
+   "country": "US",
    "pins": [
     {
      "lat": 40.8085,
@@ -36372,7 +36372,7 @@
    "auditNote": "",
    "cuisine": null,
    "placeType": "Cours de danse",
-   "country": null,
+   "country": "CU+AR+US",
    "pins": [
     {
      "lat": 40.7894,
@@ -36485,7 +36485,7 @@
    ],
    "cuisine": null,
    "placeType": "Cours de danse",
-   "country": null,
+   "country": "AR",
    "pins": [
     {
      "lat": 40.7498,
@@ -36794,7 +36794,7 @@
    "auditNote": "",
    "cuisine": null,
    "placeType": "Cours de cuisine",
-   "country": null,
+   "country": "INTL",
    "pins": [],
    "shelter": "abri",
    "desc": "Cours de cuisine chez des cuisinières immigrées, six personnes au maximum. Lire la liste des ingrédients de chaque menu : les menus ne sont pas modifiables."

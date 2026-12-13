@@ -63,6 +63,7 @@ export function sanitizeCarnet(raw) {
     out.places[id] = {
       ...x,
       done: x.done === true,
+      fav: x.fav === true,
       rating: Math.max(0, Math.min(5, Math.round(Number(x.rating) || 0))),
       note: str(x.note),
       photos: strList(x.photos).filter((p) => SAFE_ID.test(p)),
@@ -164,6 +165,15 @@ export function entry(placeId) {
 
 export function peek(placeId) {
   return carnet.places[placeId] || null;
+}
+
+/* Favoris (v2.22) : un cœur sur la fiche, comme les listes enregistrées de Google Maps. */
+export const isFav = (placeId) => carnet.places[placeId]?.fav === true;
+export function toggleFav(placeId) {
+  const e = entry(placeId);
+  e.fav = !e.fav;
+  save();
+  return e.fav;
 }
 
 export function replaceAll(data) {

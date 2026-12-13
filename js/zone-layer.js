@@ -1,22 +1,27 @@
 /* ==========================================================================
    Zones à éviter le soir et la nuit (données : js/zones.js), communes à
    l'appli (js/map.js) et au guide des amis (js/guide.js).
-   Code visuel réservé au danger, pour ne jamais le confondre avec un lieu
-   fréquenté : hachures rouges en diagonale, contour rouge plein et
-   triangle « ! » au centre. Rien d'autre sur les cartes n'utilise le rouge
-   hachuré ; la foule est signalée par un badge bleu sur le pin du lieu.
+   Deux codes visuels qui ne se ressemblent jamais :
+   - DANGER (le soir et la nuit) : hachures rouges en diagonale, contour
+     rouge plein et triangle « ! ». Les zones suivent les rues et les blocs
+     touchés (js/zones.js), pas un cercle. Seul usage du rouge hachuré.
+   - FOULE (sans danger) : aplat jaune uni, contour jaune foncé en
+     pointillé (js/crowds.js), et badge jaune sur le pin des lieux concernés.
    Textes : lang "fr" (appli) ou "both" (guide : <span lang> FR et EN,
    la page masque la langue non choisie).
    ========================================================================== */
 import * as L from "./vendor/leaflet.js";
-import { CIRCLES, AREAS, ZONES_PERIOD } from "./zones.js";
+import { ZONES, AREAS, ZONES_PERIOD } from "./zones.js";
+import { CROWDS } from "./crowds.js";
 
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 const tr = (lang, fr, en) => (lang === "both" ? `<span lang="fr">${fr}</span><span lang="en">${en}</span>` : fr);
 const PERIOD_EN = "Jan 2025 to Sept 2026";
 
-// Pictogramme « foule » (deux silhouettes), en bleu : jamais de rouge ni de hachures.
-export const CROWD_SVG = '<svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="7" cy="6" r="3" fill="#fff"/><circle cx="14" cy="7" r="2.5" fill="#fff"/><path d="M1.5 17c0-3.6 2.5-6 5.5-6s5.5 2.4 5.5 6z" fill="#fff"/><path d="M13 17c0-2.2-.6-4-1.8-5.3.6-.4 1.3-.7 2.3-.7 2.6 0 4.5 2.2 4.5 6z" fill="#fff"/></svg>';
+// Pictogramme « foule » (deux silhouettes), sur fond jaune : jamais de rouge ni de hachures.
+export const CROWD_SVG = '<svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="7" cy="6" r="3" fill="#1B1B1B"/><circle cx="14" cy="7" r="2.5" fill="#1B1B1B"/><path d="M1.5 17c0-3.6 2.5-6 5.5-6s5.5 2.4 5.5 6z" fill="#1B1B1B"/><path d="M13 17c0-2.2-.6-4-1.8-5.3.6-.4 1.3-.7 2.3-.7 2.6 0 4.5 2.2 4.5 6z" fill="#1B1B1B"/></svg>';
+const CROWD = "#F5C518", CROWD_EDGE = "#9A6B00";
+const CROWD_STYLE = { color: CROWD_EDGE, weight: 2, dashArray: "5 4", opacity: 0.95, fillColor: CROWD, fillOpacity: 0.38, interactive: true };
 
 const DANGER = "#B42318";
 const ZONE_STYLE = { color: DANGER, weight: 2, opacity: 0.9, fillOpacity: 1, interactive: true };
@@ -52,7 +57,19 @@ function corridor(line, half = 25) {
 
 const warnIcon = () => L.divIcon({ className: "zone-warn", html: "<span>!</span>", iconSize: [22, 20], iconAnchor: [11, 10] });
 
+/** Zones très fréquentées, en jaune, sous les zones dangereuses. */
+function drawCrowds(map, lang) {
+  const pane = map.getPane("crowdPane") || map.createPane("crowdPane");
+  pane.style.zIndex = 390; // sous les zones à éviter (overlayPane, 400) et les pins
+  for (const c of CROWDS) {
+    L.polygon(c.ring, { ...CROWD_STYLE, pane }).addTo(map).bindPopup(
+      `<strong class="crowd-tip">${tr(lang, "Très fréquenté, sans danger", "Very busy, not dangerous")}</strong><br><strong>${tr(lang, esc(c.name), esc(c.nameEn))}</strong><br><span class="hint">${tr(lang, esc(c.when), esc(c.whenEn))}</span>`,
+    );
+  }
+}
+
 export function drawZones(map, lang = "fr") {
+  drawCrowds(map, lang);
   const head = `<strong class="zone-tip">⚠ ${tr(lang, "À éviter le soir et la nuit", "Avoid in the evening and at night")}</strong>`;
   const tip = (title, why) => `${head}<br><strong>${title}</strong><br><span class="hint">${why}</span>`;
   const { renderer, fill } = hatchRenderer(map);
@@ -62,11 +79,12 @@ export function drawZones(map, lang = "fr") {
     shape.addTo(map).bindPopup(html);
     L.marker(center, { icon: warnIcon(), keyboard: false, title: lang === "both" ? "⚠" : "Zone à éviter le soir" }).bindPopup(html).addTo(warns);
   };
-  for (const [lat, lng, r, n, where] of CIRCLES) {
-    const whereEn = where.replace(/\(autour d(?:e |')/, "(around ");
-    add(L.circle([lat, lng], { ...style, radius: r }), [lat, lng], tip(
-      tr(lang, esc(where), esc(whereEn)),
-      tr(lang, `${n} fusillades à moins de ${r} m (NYPD, ${ZONES_PERIOD}).`, `${n} shootings within ${r} m (NYPD, ${PERIOD_EN}).`),
+  for (const z of ZONES) {
+    const whereEn = z.where.replace(/\(autour d(?:e |')/, "(around ");
+    const shape = L.polygon(z.rings, style);
+    add(shape, z.c, tip(
+      tr(lang, esc(z.where), esc(whereEn)),
+      tr(lang, `${z.n} fusillades dans ce secteur (NYPD, ${ZONES_PERIOD}).`, `${z.n} shootings in this area (NYPD, ${PERIOD_EN}).`),
     ));
   }
   for (const a of AREAS) {
@@ -83,16 +101,16 @@ export function drawZones(map, lang = "fr") {
   map.whenReady(sync);
 }
 
-/** Légende repliable en bas à gauche de chaque carte. */
-export function addLegend(map, { open = false, crowd = true, lang = "fr" } = {}) {
+/** Légende en bas à gauche de chaque carte, ouverte d'office (on peut la replier). */
+export function addLegend(map, { open = true, lang = "fr" } = {}) {
   const ctl = L.control({ position: "bottomleft" });
   ctl.onAdd = () => {
     const box = L.DomUtil.create("details", "map-legend");
     if (open) box.open = true;
     box.innerHTML = `<summary>${tr(lang, "Légende", "Key")}</summary>
       <ul>
-        <li><span class="map-legend__danger" aria-hidden="true"><b>!</b></span><span>${tr(lang, "<strong>À éviter le soir</strong> et la nuit", "<strong>Avoid in the evening</strong> and at night")}</span></li>
-        ${crowd ? `<li><span class="map-legend__crowd" aria-hidden="true">${CROWD_SVG}</span><span>${tr(lang, "<strong>Très fréquenté</strong>, sans danger", "<strong>Very busy</strong>, not dangerous")}</span></li>` : ""}
+        <li><span class="map-legend__danger" aria-hidden="true"><b>!</b></span><span>${tr(lang, "<strong>À éviter</strong> le soir", "<strong>Avoid</strong> at night")}</span></li>
+        <li><span class="map-legend__crowd" aria-hidden="true">${CROWD_SVG}</span><span>${tr(lang, "<strong>Foule</strong>, sans danger", "<strong>Crowds</strong>, safe")}</span></li>
       </ul>`;
     L.DomEvent.disableClickPropagation(box);
     L.DomEvent.disableScrollPropagation(box);

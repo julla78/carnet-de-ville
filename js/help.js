@@ -26,7 +26,8 @@ const HELP = `
             <li>la date du jour ;</li>
             <li>le Boost du jour ;</li>
             <li>les cartes d'anglais du jour (Word on the Street) : touchez la carte pour la retourner ;</li>
-            <li>« Envie de quoi ? », puis « Cette semaine » : trois idées (un cours, une sortie, un resto où l'on peut manger sans gluten). « 📅 Je le cale » fait choisir un jour et une heure, puis crée le rendez-vous pour l'agenda du téléphone. « Trois autres idées » en propose d'autres ;</li>
+            <li>« Envie de quoi ? » › « Quel jour, quelle heure ? » : choisissez le jour (par exemple dimanche), le moment (matin, midi, après-midi, soir, tard) et l'envie (brunch, balade, musée…). La liste montre ce qui est ouvert à ce moment-là, heure de New York : « ouvert » = horaires relevés sur Google Maps ; « sans doute ouvert » = horaires lus sur la fiche ou habitudes du lieu, à vérifier ; les lieux sans horaires précis sont rangés à part, en bas ;</li>
+            <li>puis « Cette semaine » : trois idées (un cours, une sortie, un resto où l'on peut manger sans gluten). « 📅 Je le cale » fait choisir un jour et une heure, puis crée le rendez-vous pour l'agenda du téléphone. « Trois autres idées » en propose d'autres ;</li>
             <li>« Bientôt à New York » et les idées de saison ;</li>
             <li>« Mes rubriques » : une ligne par rubrique, rangées par famille. Les pastilles de couleur mènent directement à une famille.</li>
           </ul>
@@ -37,6 +38,7 @@ const HELP = `
         <li><strong>Cours & ateliers</strong> : le tag « En série » signale les cours où l'on retrouve le même groupe chaque semaine.</li>
         <li><strong>Rencontres</strong> : surtout des idées pour se faire des amies ; les soirées pour les rencontres amoureuses portent le tag « Rencontres amoureuses ».</li>
         <li><strong>À conseiller aux amis</strong> (famille « Les incontournables ») : les bons plans qui ne vous concernent pas, gardés pour les amis.</li>
+        <li><strong>Les drapeaux</strong> : le petit drapeau d'une fiche dit d'où vient ce qu'on y trouve (cuisine, musique, théâtre, langue). Un drapeau en tranches de plusieurs couleurs = plusieurs pays à la fois ; la fiche donne leurs noms. Les lieux américains n'ont pas de drapeau. Le filtre « Pays » (dans Filtres) retrouve tout, États-Unis compris.</li>
         <li><strong>Une envie précise</strong> (sorbet, cheesecake, bubble tea, banh mi…) : tapez-la dans Chercher. Chaque fiche dit si c'est sans gluten ; « Peu d'options GF » = plutôt pour les amis.</li>
         <li><strong>Balades</strong> : départ en métro, étapes dans l'ordre, une pause sans gluten et un café sur le trajet. Quand c'est le même endroit, il n'apparaît qu'une fois.</li>
         <li><strong>Escapades d'un à trois jours</strong> : le filtre « Type de lieu » trie par durée ; chaque fiche donne le trajet depuis 103 St, le budget, quoi réserver et la liste « Au programme ».</li>
@@ -59,23 +61,36 @@ const HELP = `
     </details>
 
     <details class="help__block">
+      <summary>Favoris et carte des favoris</summary>
+      <ul>
+        <li>Sur une fiche, touchez « ♡ Ajouter aux favoris » : le bouton devient « ♥ Dans mes favoris ». Touchez-le encore pour retirer le lieu.</li>
+        <li>Dans chaque rubrique, le bouton « ♥ Favoris » (à côté de Liste et Carte) affiche la carte des favoris de cette rubrique : un cœur par lieu. Touchez un cœur, puis « Voir la fiche ».</li>
+        <li>Le filtre « ♥ Mes favoris » fait la même chose en liste.</li>
+        <li>Mon Carnet › « Ma carte des favoris » : tous les favoris sur une seule carte, avec une couleur par famille de rubriques et des pastilles pour n'afficher qu'une rubrique.</li>
+        <li>Sur toutes les cartes, un favori est un cœur au lieu d'un pin.</li>
+      </ul>
+    </details>
+
+    <details class="help__block">
       <summary>Lire les cartes : zones à éviter et lieux fréquentés</summary>
-      <svg class="help__mapdemo" viewBox="0 0 300 110" role="img" aria-label="Exemple : à gauche une zone hachurée de rouge avec un triangle, à éviter le soir ; à droite un pin avec un badge bleu, lieu très fréquenté.">
+      <svg class="help__mapdemo" viewBox="0 0 300 120" role="img" aria-label="Exemple : à gauche une zone hachurée de rouge qui suit deux rues, avec un triangle, à éviter le soir ; à droite une place en jaune, très fréquentée, et un pin avec un badge jaune.">
         <defs><pattern id="help-hatch" patternUnits="userSpaceOnUse" width="8" height="8" patternTransform="rotate(45)"><rect width="8" height="8" fill="#B42318" fill-opacity=".10"/><rect width="3" height="8" fill="#B42318" fill-opacity=".55"/></pattern></defs>
-        <rect width="300" height="110" rx="10" fill="#F4EFE6"/>
-        <path d="M0 78 H300 M120 0 V110 M230 0 V110" stroke="#fff" stroke-width="9"/>
-        <circle cx="62" cy="52" r="40" fill="url(#help-hatch)" stroke="#B42318" stroke-width="2"/>
-        <path d="M62 38 L74 60 H50 Z" fill="#B42318"/><text x="62" y="58" text-anchor="middle" font-size="12" font-weight="800" fill="#fff">!</text>
-        <g transform="translate(185 30)"><path d="M0 0 a11 11 0 0 1 11 11 c0 8 -11 22 -11 22 s-11 -14 -11 -22 a11 11 0 0 1 11 -11z" fill="#B3135F" stroke="#1B1B1B" stroke-width="2" transform="translate(-11 0) translate(11 0)"/>
-          <circle cx="12" cy="-2" r="9" fill="#1D5FD1" stroke="#fff" stroke-width="2"/><circle cx="9.5" cy="-5" r="2" fill="#fff"/><circle cx="14.5" cy="-4.5" r="1.7" fill="#fff"/><path d="M5.5 2.5c0-2.6 1.8-4.2 4-4.2s4 1.6 4 4.2zM13.5 2.5c0-1.6-.4-2.8-1.2-3.6.4-.3.9-.5 1.6-.5 1.8 0 3.1 1.6 3.1 4.1z" fill="#fff"/></g>
-        <text x="62" y="104" text-anchor="middle" font-size="10" font-weight="700" fill="#B42318">À éviter le soir</text>
-        <text x="190" y="104" text-anchor="middle" font-size="10" font-weight="700" fill="#1D5FD1">Lieu très fréquenté</text>
+        <rect width="300" height="120" rx="10" fill="#F4EFE6"/>
+        <path d="M0 40 H300 M0 80 H300 M50 0 V120 M150 0 V120 M240 0 V120" stroke="#fff" stroke-width="9"/>
+        <path d="M14 30 H86 Q98 30 98 42 V58 H120 Q130 58 130 68 V92 Q130 100 120 100 H96 Q86 100 86 90 V54 H22 Q12 54 12 44 V38 Q12 30 14 30 Z" fill="url(#help-hatch)" stroke="#B42318" stroke-width="2"/>
+        <path d="M60 32 L72 52 H48 Z" fill="#B42318"/><text x="60" y="50" text-anchor="middle" font-size="12" font-weight="800" fill="#fff">!</text>
+        <rect x="172" y="22" width="92" height="38" rx="8" fill="#F5C518" fill-opacity=".45" stroke="#9A6B00" stroke-width="2" stroke-dasharray="5 4"/>
+        <g transform="translate(228 58)"><path d="M0 0 a11 11 0 0 1 11 11 c0 8 -11 22 -11 22 s-11 -14 -11 -22 a11 11 0 0 1 11 -11z" fill="#B3135F" stroke="#1B1B1B" stroke-width="2"/>
+          <circle cx="12" cy="-2" r="9" fill="#F5C518" stroke="#1B1B1B" stroke-width="2"/><circle cx="9.5" cy="-5" r="2" fill="#1B1B1B"/><circle cx="14.5" cy="-4.5" r="1.7" fill="#1B1B1B"/><path d="M5.5 2.5c0-2.6 1.8-4.2 4-4.2s4 1.6 4 4.2zM13.5 2.5c0-1.6-.4-2.8-1.2-3.6.4-.3.9-.5 1.6-.5 1.8 0 3.1 1.6 3.1 4.1z" fill="#1B1B1B"/></g>
+        <text x="70" y="116" text-anchor="middle" font-size="10" font-weight="700" fill="#B42318">À éviter le soir</text>
+        <text x="218" y="116" text-anchor="middle" font-size="10" font-weight="700" fill="#7A5500">Très fréquenté, sans danger</text>
       </svg>
       <ul>
-        <li><strong>Hachures rouges avec un triangle « ! »</strong> : zone à éviter le soir et la nuit (fusillades relevées par la police de New York). De jour, on peut y passer normalement. Touchez la zone pour savoir pourquoi.</li>
-        <li><strong>Badge bleu sur un pin</strong> : lieu très fréquenté, sans aucun danger. La fiche indique les heures creuses (« Éviter la foule »).</li>
-        <li>Les deux ne se ressemblent jamais : le rouge hachuré est réservé au danger.</li>
-        <li>Chaque carte a sa <strong>légende</strong> en bas à gauche : touchez « Légende » pour l'ouvrir ou la fermer.</li>
+        <li><strong>Hachures rouges avec un triangle « ! »</strong> : zone à éviter le soir et la nuit (fusillades relevées par la police de New York). La zone suit les rues et les blocs vraiment touchés, ce n'est plus un simple rond. De jour, on peut y passer normalement. Touchez la zone pour savoir pourquoi.</li>
+        <li><strong>Jaune uni, bord en pointillé</strong> : rue ou place très fréquentée (Times Square, pont de Brooklyn, High Line…), sans aucun danger. Touchez-la pour savoir quand il y a le plus de monde.</li>
+        <li><strong>Badge jaune sur un pin</strong> : lieu très fréquenté. La fiche indique les heures creuses (« Éviter la foule »).</li>
+        <li>Les deux ne se ressemblent jamais : le rouge hachuré est réservé au danger, le jaune à la foule.</li>
+        <li>Chaque carte affiche sa <strong>légende</strong> en bas à gauche, ouverte d'office. Touchez « Légende » pour la replier si elle cache un lieu.</li>
         <li>Les triangles « ! » apparaissent quand on zoome sur un quartier.</li>
       </ul>
     </details>
