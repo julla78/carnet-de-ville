@@ -253,7 +253,7 @@ function bindDetail(p, mine, onChange) {
       }
       case "visit-cancel": return openDetail(p.id, onChange);
       case "fav":
-        toast(toggleFav(p.id) ? "Ajouté aux favoris : il apparaît sur la carte des favoris" : "Retiré des favoris");
+        toast(toggleFav(p.id) ? "Ajouté aux favoris : un cœur sur toutes les cartes" : "Retiré des favoris");
         onChange(); return openDetail(p.id, onChange);
       case "friend":
         toggleFriendPick(p.id); toast(isFriendPick(p.id) ? "Ajouté à la sélection amis" : "Retiré de la sélection amis");

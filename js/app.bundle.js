@@ -2207,7 +2207,7 @@
       </div>
     </div>`).join("");
   }
-  function renderResultsBar(f, counts, mapOnly = false) {
+  function renderResultsBar(f, counts) {
     const seg = (attrs, label, on2) => `<button class="seg__btn" ${attrs} aria-pressed="${on2}">${label}</button>`;
     return `
     ${counts ? `<div class="seg seg--full seg--type" role="group" aria-label="Type">
@@ -2217,8 +2217,8 @@
       ${seg(`data-filter="kind" data-value="events"`, `\xC9v\xE9nements <b>${counts.events}</b>`, f.kind === "events")}
     </div>` : ""}
     <div class="seg seg--full" role="group" aria-label="Affichage">
-      ${mapOnly ? "" : seg(`data-action="view-list"`, "Liste", f.view === "list")}
-      ${seg(`data-action="view-map"`, mapOnly ? "Toutes les adresses" : "Carte", f.view === "map" && !f.fav)}
+      ${seg(`data-action="view-list"`, "Liste", f.view === "list")}
+      ${seg(`data-action="view-map"`, "Carte", f.view === "map" && !f.fav)}
       ${seg(`data-action="fav-map"`, "\u2665 Favoris", f.view === "map" && f.fav)}
     </div>`;
   }
@@ -12318,34 +12318,6 @@
     locateControl(big);
     return pts.length;
   }
-  var favM;
-  function favMap(el, items, onOpen) {
-    if (favM) {
-      favM.remove();
-      favM = null;
-    }
-    if (!el) return;
-    favM = baseMap(el, { scrollWheelZoom: true });
-    const pts = [];
-    for (const { p, color, rub } of items) {
-      for (const x of p.pins || []) {
-        pts.push([x.lat, x.lng]);
-        marker([x.lat, x.lng], { icon: heartIcon(color), title: p.name }).addTo(favM).bindPopup(`<strong>${esc(p.name)}</strong>${rub ? `<br>${esc(rub)}` : ""}${x.label ? `<br>${esc(x.label)}` : ""}<br><button class="btn btn--primary btn--small" data-open-map="${esc(p.id)}">Voir la fiche</button>`);
-      }
-    }
-    circleMarker(HOME2, { radius: 7, color: "#0B6E4F", weight: 3, fillColor: "#FFF7F3", fillOpacity: 1 }).addTo(favM).bindTooltip("103 St (ligne 6)");
-    el.onclick = (e) => {
-      const b = e.target.closest("[data-open-map]");
-      if (b) onOpen(b.dataset.openMap);
-    };
-    requestAnimationFrame(() => {
-      favM.invalidateSize();
-      const near2 = pts.filter(([lat, lng]) => lat >= 40.49 && lat <= 41.55 && lng >= -74.27 && lng <= -73.7);
-      const fit = near2.length ? near2 : pts;
-      if (fit.length) favM.fitBounds(fit, { padding: [28, 28], maxZoom: 15 });
-      else favM.setView(HOME2, 13);
-    });
-  }
   var walkM;
   function walkMap(el, walk3) {
     if (!el) return;
@@ -12597,7 +12569,7 @@
         case "visit-cancel":
           return openDetail(p.id, onChange2);
         case "fav":
-          toast(toggleFav(p.id) ? "Ajout\xE9 aux favoris : il appara\xEEt sur la carte des favoris" : "Retir\xE9 des favoris");
+          toast(toggleFav(p.id) ? "Ajout\xE9 aux favoris : un c\u0153ur sur toutes les cartes" : "Retir\xE9 des favoris");
           onChange2();
           return openDetail(p.id, onChange2);
         case "friend":
@@ -12918,45 +12890,19 @@
     const d = lastBackup();
     return d ? `Derni\xE8re sauvegarde export\xE9e depuis ce t\xE9l\xE9phone : ${esc(d.toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric" }))}.` : "Aucune sauvegarde export\xE9e depuis ce t\xE9l\xE9phone pour l'instant.";
   }
-  var FAM_COLOR = { sortir: "#B3135F", decouvrir: "#0B6E4F", vivre: "#B4480A", soin: "#5A2A86", visite: "#0B5C8C" };
-  var favRub = "all";
-  function favItems() {
-    const favs = allPlaces().filter((p) => carnet.places[p.id]?.fav === true);
-    const rubs = RUBRIQUES.filter((r) => r.match);
-    return favs.map((p) => {
-      const mine = rubs.filter((r) => r.match(p));
-      const first = mine[0];
-      return { p, rubs: mine.map((r) => r.id), rub: first?.title || "", color: FAM_COLOR[first?.fam] || "#B3135F" };
-    });
-  }
   function renderFavs() {
-    const items = favItems();
-    const rubs = RUBRIQUES.filter((r) => items.some((x) => x.rubs.includes(r.id)));
-    if (favRub !== "all" && !rubs.some((r) => r.id === favRub)) favRub = "all";
-    const shown2 = favRub === "all" ? items : items.filter((x) => x.rubs.includes(favRub));
+    const n = allPlaces().filter((p) => carnet.places[p.id]?.fav === true).length;
     return `
     <section class="panel favs" aria-labelledby="favs-title">
-      <h3 id="favs-title">\u2665 Ma carte des favoris</h3>
-      ${items.length ? `
-        <div class="chips chips--wrap" role="group" aria-label="Rubrique">
-          <button class="chip" data-fav-rub="all" aria-pressed="${favRub === "all"}">Toutes (${items.length})</button>
-          ${rubs.map((r) => `<button class="chip" data-fav-rub="${esc(r.id)}" aria-pressed="${favRub === r.id}"><span class="fav-dot" style="background:${FAM_COLOR[r.fam]}"></span>${esc(r.title)} (${items.filter((x) => x.rubs.includes(r.id)).length})</button>`).join("")}
+      <h3 id="favs-title">\u2665 Mes favoris${n ? ` (${n})` : ""}</h3>
+      ${n ? `<div class="favs__go">
+          <button class="btn btn--primary" data-fav-go="map">Voir sur la carte</button>
+          <button class="btn" data-fav-go="list">Voir la liste</button>
         </div>
-        <div class="bigmap favs__map" id="favmap" role="img" aria-label="Carte de mes favoris"></div>
-        <p class="hint">${FAMILIES.filter((f) => items.some((x) => x.color === FAM_COLOR[f.id])).map((f) => `<span class="fav-dot" style="background:${FAM_COLOR[f.id]}"></span>${esc(f.title)}`).join(" \xB7 ")}</p>
-        <details><summary>La liste (${shown2.length})</summary>${renderCards(shown2.map((x) => x.p))}</details>` : `<p class="hint">Touchez \xAB \u2661 Ajouter aux favoris \xBB sur une fiche : un c\u0153ur s'ajoute ici, sur la carte, et dans la \xAB \u2665 Carte des favoris \xBB de sa rubrique.</p>`}
+        <p class="hint">Ils s'ouvrent dans Chercher : vous pouvez y ajouter un quartier, une envie, un jour\u2026</p>` : `<p class="hint">Touchez \xAB \u2661 Ajouter aux favoris \xBB sur une fiche : le lieu appara\xEEt ici, et en c\u0153ur sur toutes les cartes.</p>`}
     </section>`;
   }
   function bindCarnet(root, rerender) {
-    const fm = root.querySelector("#favmap");
-    if (fm) {
-      const items = favItems();
-      favMap(fm, favRub === "all" ? items : items.filter((x) => x.rubs.includes(favRub)), (id) => openDetail(id, rerender));
-    }
-    root.querySelectorAll("[data-fav-rub]").forEach((b) => b.onclick = () => {
-      favRub = b.dataset.favRub;
-      rerender();
-    });
     bindMyQuotes(root, rerender);
     bindEventWishes(root, rerender);
     root.querySelector('[data-action="export"]').onclick = exportBackup;
@@ -13295,7 +13241,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
             <li><strong>Plus de filtres</strong> (repli\xE9) : prix, trajet depuis 103 St, cuisine, type de lieu, pays, saison\u2026</li>
           </ul>
           Les rang\xE9es de boutons d\xE9filent de gauche \xE0 droite. Toucher \xE0 nouveau un bouton allum\xE9 le retire. D\xE8s qu'un choix est fait, une barre reste coll\xE9e en haut : \xAB N r\xE9sultats \u2193 \xBB descend jusqu'aux fiches, <strong>\xAB Tout effacer \xBB</strong> remet tout \xE0 z\xE9ro.</li>
-        <li><strong>Carte</strong> (menu du bas) : toutes les adresses sur une seule carte, centr\xE9e sur le quartier. Les <strong>c\u0153urs</strong> sont vos favoris, \xAB \u2665 Favoris \xBB n'affiche qu'eux. Les filtres sont ceux de Chercher (Quand ? Quoi ? O\xF9 ?\u2026). \xAB \u25CE Me situer \xBB montre o\xF9 vous \xEAtes, \xAB \u2922 Agrandir \xBB passe en plein \xE9cran.</li>
+        <li><strong>Liste ou Carte</strong> (juste au-dessus des r\xE9sultats de Chercher) : \xAB Carte \xBB montre les m\xEAmes r\xE9sultats sur une carte, qui suit la recherche et chaque filtre en direct. Sans filtre, elle est centr\xE9e sur le quartier. Les <strong>c\u0153urs</strong> sont vos favoris, \xAB \u2665 Favoris \xBB n'affiche qu'eux. \xAB \u25CE Me situer \xBB montre o\xF9 vous \xEAtes, \xAB \u2922 Agrandir \xBB passe en plein \xE9cran. Les balades et les \xE9v\xE9nements restent dans la liste.</li>
         <li><strong>R\xE9sultats de Chercher</strong> : les balades du guide (bord vert) et les \xE9v\xE9nements de l'agenda (bord rose, avec la date) sont des fiches comme les autres, tri\xE9es avec les adresses et soumises aux m\xEAmes filtres. Le s\xE9lecteur \xAB Tout \xB7 Adresses \xB7 Balades \xB7 \xC9v\xE9nements \xBB au-dessus des fiches choisit le type, avec le nombre de chaque.</li>
         <li><strong>Dans une rubrique</strong>, la m\xEAme page existe, avec \xAB O\xF9 ? \xBB, \xAB Pratique \xBB et \xAB Plus de filtres \xBB (et \xAB Quand ? \xBB quand la rubrique s'y pr\xEAte).</li>
         <li><strong>\xAB Je peux y manger \xBB</strong> (dans Chercher, Manger & boire et Pr\xE8s de chez moi) : n'affiche que les lieux 100 % sans gluten ou avec des options sans gluten s\xFBres. \xC9teint, il laisse tout voir, y compris les bonnes tables pour les amis.</li>
@@ -13327,12 +13273,12 @@ Ce qui n'y figure pas sera perdu.`)) return;
     </details>
 
     <details class="help__block">
-      <summary>Favoris et carte des favoris</summary>
+      <summary>Favoris</summary>
       <ul>
         <li>Sur une fiche, touchez \xAB \u2661 Ajouter aux favoris \xBB : le bouton devient \xAB \u2665 Dans mes favoris \xBB. Touchez-le encore pour retirer le lieu.</li>
         <li>Dans chaque rubrique, le bouton \xAB \u2665 Favoris \xBB (\xE0 c\xF4t\xE9 de Liste et Carte) affiche la carte des favoris de cette rubrique : un c\u0153ur par lieu. Touchez un c\u0153ur, puis \xAB Voir la fiche \xBB.</li>
         <li>Pratique \u203A \xAB \u2665 Favoris \xBB fait la m\xEAme chose en liste.</li>
-        <li>Mon Carnet \u203A \xAB Ma carte des favoris \xBB : tous les favoris sur une seule carte, avec une couleur par famille de rubriques et des pastilles pour n'afficher qu'une rubrique.</li>
+        <li>Mon Carnet \u203A \xAB \u2665 Mes favoris \xBB : \xAB Voir sur la carte \xBB ou \xAB Voir la liste \xBB ouvre Chercher avec seulement vos favoris ; on peut y ajouter un quartier, une envie, un jour.</li>
         <li>Sur toutes les cartes, un favori est un c\u0153ur au lieu d'un pin.</li>
       </ul>
     </details>
@@ -14065,17 +14011,21 @@ Ce qui n'y figure pas sera perdu.`)) return;
   // js/app.js
   var ALL_GROUPS = ["what", "when", "service", "gf", "cuisine", "placeType", "country", "walk", "zone", "price", "trip", "inout", "who", "category", "season", "status"];
   var SEARCH = { title: "Chercher", lede: "", groups: ALL_GROUPS, match: () => true };
-  var TABS = ["accueil", "chercher", "carte", "agenda", "yoga", "carnet"];
-  var CARTE = { title: "Carte", lede: "Toutes les adresses autour de vous. Les c\u0153urs sont vos favoris. Les filtres sont sous la carte.", groups: ALL_GROUPS, match: () => true, mapOnly: true };
+  var TABS = ["accueil", "chercher", "agenda", "yoga", "carnet"];
   var OLD = { explorer: "accueil", theatre: "r-spectacles", balades: "r-balades", local: "r-quartier" };
   var filters = {};
   var current = "accueil";
   var cfg = null;
   var main = document.getElementById("main");
-  var filtersOf = (route) => filters[route] ||= route === "carte" ? { ...initialFilters(), view: "map" } : initialFilters();
+  var filtersOf = (route) => filters[route] ||= initialFilters();
   var tabPlaces = (c) => allPlaces().filter(c.match);
   function render(route = current) {
     if (OLD[route]) route = OLD[route];
+    if (route === "carte") {
+      filtersOf("chercher").view = "map";
+      history.replaceState(null, "", "#chercher");
+      route = "chercher";
+    }
     if (!TABS.includes(route) && !(route.startsWith("r-") && rubrique(route.slice(2)))) route = "accueil";
     current = route;
     const tab = route.startsWith("r-") ? "accueil" : route;
@@ -14094,6 +14044,10 @@ Ce qui n'y figure pas sera perdu.`)) return;
       main.innerHTML = renderCarnet();
       bindCarnet(main, () => render("carnet"));
       hydrateThumbs(main);
+      main.querySelectorAll("[data-fav-go]").forEach((b) => b.onclick = () => {
+        filters.chercher = { ...initialFilters(), fav: true, view: b.dataset.favGo };
+        go("chercher");
+      });
       return;
     }
     if (route === "agenda") {
@@ -14111,7 +14065,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
       bindNews(main, openEvent);
       return;
     }
-    cfg = route === "chercher" ? SEARCH : route === "carte" ? CARTE : rubrique(route.slice(2));
+    cfg = route === "chercher" ? SEARCH : rubrique(route.slice(2));
     const isRub = route.startsWith("r-");
     if (cfg.english) {
       const draw2 = () => {
@@ -14131,13 +14085,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
     ${isRub ? renderRubStrip(cfg.id) : ""}
     ${cfg.walks ? `<div id="walks-zone">${renderWalks()}</div>` : `<h2 class="section-title">${esc(cfg.title)}</h2>${cfg.lede ? `<p class="lede">${esc(cfg.lede)}</p>` : ""}`}
     ${cfg.rituals ? renderRituals() : ""}
-    ${cfg.mapOnly ? `
-      <div id="resbar" class="resbar"></div>
-      <div id="results"></div>
-      <p class="result-count" id="count" aria-live="polite"></p>
-      <div id="extra"></div>
-      <h3 class="section-title section-title--small">Filtrer la carte</h3>
-      <div id="filter-zone">${renderFilters(filtersOf(route), cfg.groups, tabPlaces(cfg))}</div>` : cfg.match ? `
+    ${cfg.match ? `
       <div id="filter-zone">${renderFilters(filtersOf(route), cfg.groups, tabPlaces(cfg))}</div>
       <div id="resbar" class="resbar"></div>
       <p class="result-count" id="count" aria-live="polite"></p>
@@ -14157,8 +14105,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
     let list2 = k === "all" || k === "places" ? allPlacesHere : [];
     const walks = k === "all" || k === "walks" ? ex.walks : [];
     const evs = k === "all" || k === "events" ? ex.events : [];
-    if (cfg.mapOnly) f.view = "map";
-    document.getElementById("resbar").innerHTML = renderResultsBar(f, counts, !!cfg.mapOnly);
+    document.getElementById("resbar").innerHTML = renderResultsBar(f, counts);
     const total = list2.length + walks.length + evs.length;
     const sum = document.getElementById("sumcount");
     if (sum) sum.textContent = `${total} r\xE9sultat${total > 1 ? "s" : ""}`;
@@ -14190,11 +14137,11 @@ Ce qui n'y figure pas sera perdu.`)) return;
       }
       results.innerHTML = `<div class="bigmap" id="bigmap"></div>`;
       renderMapView(document.getElementById("bigmap"), list2, (id) => openDetail(id, onChange), {
-        // Onglet Carte sans filtre : on cadre sur le quartier, pas sur toute la ville.
-        aroundHome: !!cfg.mapOnly && !f.fav && list2.length === tabPlaces(cfg).length
+        // Chercher sans aucun filtre : on cadre sur le quartier, pas sur toute la ville.
+        aroundHome: current === "chercher" && !f.fav && list2.length === tabPlaces(cfg).length
       });
       const off2 = list2.length - list2.filter((p) => p.pins?.length).length;
-      if (off2) count.textContent += ` \xB7 ${off2} sans adresse fixe (en ligne ou lieu variable)${cfg.mapOnly ? ", \xE0 retrouver dans Chercher" : `, visible${off2 > 1 ? "s" : ""} en mode Liste`}`;
+      if (off2) count.textContent += `${count.textContent ? " \xB7 " : ""}${off2} sans adresse fixe (en ligne ou lieu variable)${`, visible${off2 > 1 ? "s" : ""} en mode Liste`}`;
       return;
     }
     results.innerHTML = `<p class="add-hint">Une adresse manque ? <button class="linklike" data-action="add-place">L'ajouter</button></p>`;
