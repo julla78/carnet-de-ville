@@ -102,6 +102,10 @@ function renderResults() {
   renderExtra(f.q);
   const results = document.getElementById("results");
   if (f.view === "map") {
+    if (f.fav && !list.length) {
+      results.innerHTML = `<p class="empty">Aucun favori ici pour l'instant. Ouvrez une fiche et touchez « ♡ Ajouter aux favoris » : son pin apparaîtra sur cette carte.</p>`;
+      return;
+    }
     results.innerHTML = `<div class="bigmap" id="bigmap"></div>`;
     renderMapView(document.getElementById("bigmap"), list, (id) => openDetail(id, onChange));
     const off = list.length - list.filter((p) => p.pins?.length).length;
@@ -204,7 +208,8 @@ main.addEventListener("click", (e) => {
   if (t.dataset.quick) { f[t.dataset.quick] = !f[t.dataset.quick]; return refreshFilters(); }
   switch (t.dataset.action) {
     case "view-list": f.view = "list"; return refreshFilters();
-    case "view-map": f.view = "map"; return refreshFilters();
+    case "view-map": f.view = "map"; f.fav = false; return refreshFilters();
+    case "fav-map": f.view = "map"; f.fav = true; return refreshFilters();
     case "toggle-filters": f.open = !f.open; return refreshFilters();
     case "reset-filters": Object.assign(f, initialFilters(), { open: f.open, view: f.view }); return refreshFilters();
   }

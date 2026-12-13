@@ -4,7 +4,7 @@
    ========================================================================== */
 import { ZONES, CATEGORIES, SEASONS, SERVICES, ref } from "./data.js";
 import { flagSvg } from "./flags.js";
-import { peek } from "./store.js";
+import { peek, isFav } from "./store.js";
 import { isOpenNow } from "./hours.js";
 import { esc } from "./util.js";
 
@@ -25,6 +25,7 @@ export const GROUPS = {
 
 /** Filtres pratiques toujours visibles, à côté de la recherche (on les active d'un geste). */
 export const QUICK = [
+  ["fav", "♥ Mes favoris", "Seulement les lieux que j'ai mis en favori (cœur sur la fiche)"],
   ["rain", "☂ Plan pluie", "Seulement les lieux où l'on est à l'abri"],
   ["openNow", "Ouvert maintenant", "Seulement les lieux dont les horaires sont connus et qui sont ouverts à cette heure-ci (heure de New York)"],
   ["free", "Gratuit", "Gratuit, au moins en partie (entrée libre, accès gratuit)"],
@@ -49,7 +50,7 @@ function options(g, places) {
 }
 
 export function initialFilters() {
-  return { q: "", service: "all", gf: "all", zone: "all", category: "all", cuisine: "all", placeType: "all", walk: "all", season: "all", status: "all", rain: false, openNow: false, free: false, canEat: false, open: false, view: "list" };
+  return { q: "", service: "all", gf: "all", zone: "all", category: "all", cuisine: "all", placeType: "all", walk: "all", season: "all", status: "all", fav: false, rain: false, openNow: false, free: false, canEat: false, open: false, view: "list" };
 }
 
 const norm = (s) => String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
@@ -68,6 +69,7 @@ export function applyFilters(places, f) {
     if (f.walk !== "all" && !(p.walk103 != null && p.walk103 <= Number(f.walk))) return false;
     // Une fiche sans saison précisée est valable toute l'année.
     if (f.season !== "all" && p.seasons?.length && !p.seasons.includes(f.season)) return false;
+    if (f.fav && !isFav(p.id)) return false;
     if (f.rain && p.shelter !== "abri") return false;
     if (f.free && !isFree(p)) return false;
     if (f.canEat && !canEat(p)) return false;
@@ -108,7 +110,8 @@ export function renderFilters(f, groups, places = []) {
       <button class="btn btn--ghost btn--small" data-action="add-place">+ Ajouter</button>
       <span class="seg" role="group" aria-label="Affichage">
         <button class="seg__btn" data-action="view-list" aria-pressed="${f.view === "list"}">Liste</button>
-        <button class="seg__btn" data-action="view-map" aria-pressed="${f.view === "map"}">Carte</button>
+        <button class="seg__btn" data-action="view-map" aria-pressed="${f.view === "map" && !f.fav}">Carte</button>
+        <button class="seg__btn" data-action="fav-map" aria-pressed="${f.view === "map" && f.fav}">♥ Favoris</button>
       </span>
     </div>
     <div class="filters" ${f.open ? "" : "hidden"}>

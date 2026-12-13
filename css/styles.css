@@ -755,3 +755,19 @@ html:has(dialog[open]){overflow:hidden}
 .week__item .pick { width: 100%; }
 .week__plan { justify-self: start; }
 .week__again { margin-top: 8px; }
+
+/* v2.22 : « Quel jour, quelle heure ? » et favoris */
+.chips--wrap{flex-wrap:wrap;overflow:visible}
+.quand__results{margin-top:14px;border-top:2px dashed rgba(30,26,29,.18);padding-top:6px}
+.quand__results .picks{display:grid;gap:8px}
+.quand__results .pick .hint{display:block;font-size:.8rem;margin-top:2px}
+.quand__check{margin-top:12px}
+.quand__check summary{cursor:pointer;font-weight:700;padding:6px 0}
+.fav-btn{margin:2px 0 8px;border:2px solid #B3135F;color:#B3135F;background:#fff}
+.fav-btn[aria-pressed="true"]{background:#B3135F;color:#fff}
+.badge--fav{background:#FFE1EE;color:#B3135F;border-color:#B3135F}
+.pin--fav{background:none;border:0}
+.pin__heart{display:block;filter:drop-shadow(0 2px 2px rgba(0,0,0,.3))}
+.fav-dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:middle;border:1px solid #1E1A1D}
+.favs__map{margin:10px 0 6px}
+

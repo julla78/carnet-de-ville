@@ -14,6 +14,7 @@ import * as L from "./vendor/leaflet.js";
 import { esc } from "./util.js";
 import { country } from "./flags.js";
 import { drawZones, addLegend, CROWD_SVG } from "./zone-layer.js";
+import { isFav } from "./store.js";
 
 const PROVIDERS = [
   {
@@ -30,7 +31,14 @@ const PROVIDERS = [
 ];
 const HOME = [40.7906, -73.9475]; // station 103 St (ligne 6), repère du quartier
 
+/** Pin en forme de cœur pour les favoris (couleur de la famille de rubriques sur la carte du carnet). */
+const HEART = (fill) => `<svg class="pin__heart" viewBox="0 0 32 30" width="30" height="28" aria-hidden="true"><path d="M16 28.5S2 20 2 10.2C2 5.6 5.5 2 9.8 2c2.7 0 4.9 1.4 6.2 3.5C17.3 3.4 19.5 2 22.2 2 26.5 2 30 5.6 30 10.2 30 20 16 28.5 16 28.5z" fill="${fill}" stroke="#1E1A1D" stroke-width="2.2" stroke-linejoin="round"/></svg>`;
+function heartIcon(fill = "#B3135F") {
+  return L.divIcon({ className: "pin pin--fav", html: HEART(fill), iconSize: [30, 28], iconAnchor: [15, 27], popupAnchor: [0, -24] });
+}
+
 function pinIcon(p) {
+  if (isFav(p.id)) return heartIcon();
   const c = country(p.country);
   const fill = c ? c.stripe.find((x) => x.toUpperCase() !== "#FFFFFF") : "#B3135F";
   const crowd = p.crowd ? `<span class="pin__crowd" title="Lieu très fréquenté">${CROWD_SVG}</span>` : "";
@@ -126,6 +134,30 @@ export function renderMapView(el, list, onOpen) {
     if (fit.length) big.fitBounds(fit, { padding: [28, 28], maxZoom: 16 }); else big.setView(HOME, 14);
   });
   return pts.length;
+}
+
+let favM;
+/** Carte des favoris (Mon Carnet) : un cœur par lieu, coloré selon la famille de rubriques. */
+export function favMap(el, items, onOpen) {
+  if (favM) { favM.remove(); favM = null; }
+  if (!el) return;
+  favM = baseMap(el, { scrollWheelZoom: true }, { open: true, crowd: false });
+  const pts = [];
+  for (const { p, color, rub } of items) {
+    for (const x of p.pins || []) {
+      pts.push([x.lat, x.lng]);
+      L.marker([x.lat, x.lng], { icon: heartIcon(color), title: p.name }).addTo(favM)
+        .bindPopup(`<strong>${esc(p.name)}</strong>${rub ? `<br>${esc(rub)}` : ""}${x.label ? `<br>${esc(x.label)}` : ""}<br><button class="btn btn--primary btn--small" data-open-map="${esc(p.id)}">Voir la fiche</button>`);
+    }
+  }
+  L.circleMarker(HOME, { radius: 7, color: "#0B6E4F", weight: 3, fillColor: "#FFF7F3", fillOpacity: 1 }).addTo(favM).bindTooltip("103 St (ligne 6)");
+  el.onclick = (e) => { const b = e.target.closest("[data-open-map]"); if (b) onOpen(b.dataset.openMap); };
+  requestAnimationFrame(() => {
+    favM.invalidateSize();
+    const near = pts.filter(([lat, lng]) => lat >= 40.49 && lat <= 41.55 && lng >= -74.27 && lng <= -73.70);
+    const fit = near.length ? near : pts;
+    if (fit.length) favM.fitBounds(fit, { padding: [28, 28], maxZoom: 15 }); else favM.setView(HOME, 13);
+  });
 }
 
 let walkM;
