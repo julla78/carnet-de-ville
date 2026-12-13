@@ -7,6 +7,8 @@
    - Bientôt à New York : événements récurrents à venir (js/agenda.js).
    - De saison : fil mis en avant selon la saison en cours.
    - Passeport : tampons de quartiers et drapeaux, pour le plaisir de la collection.
+   - Cette semaine : 3 idées (apprendre, sortir, manger) et un bouton pour
+     choisir un jour et une heure, puis l'ajouter à son agenda (.ics).
    Aucun compteur à remplir, aucune série de jours, aucun rappel.
    ========================================================================== */
 import { allPlaces, ZONES, ref } from "./data.js";
@@ -14,6 +16,7 @@ import { carnet, peek, save } from "./store.js";
 import { esc, mapsUrl, shareText, copyText, toast } from "./util.js";
 import { flagSvg, COUNTRIES } from "./flags.js";
 import { renderAgendaStrip, bindAgenda } from "./agenda.js";
+import { canEat } from "./filters.js";
 
 const sheet = () => document.getElementById("sheet");
 const SKIP = new Set(["Billets & loteries", "Supermarché", "Supermarché pas cher", "Supermarché bio", "Pharmacie & droguerie", "Grand magasin", "Déco & maison", "Ustensiles de cuisine"]);
@@ -67,6 +70,95 @@ export function renderIntro(d = new Date()) {
   return `<p class="intro__date">${esc(date.charAt(0).toUpperCase() + date.slice(1))}</p>`;
 }
 
+
+/* ---------- Cette semaine : 3 idées et un créneau à caler ----------
+   Les mêmes idées toute la semaine (tirage fixé par le numéro de semaine),
+   « Trois autres idées » en propose d'autres. Décider d'avance du jour et de
+   l'heure aide à passer à l'acte : le bouton prépare le rendez-vous (.ics). */
+let weekShift = 0;
+const tagged = (p, t) => (p.tags || []).includes(t);
+function weekNumber(d = new Date()) { return Math.floor((d - new Date(2026, 0, 5)) / 6048e5); }
+function seeded(list, seed) {
+  let a = (seed * 2654435761) >>> 0;
+  const rnd = () => { a = (a + 0x6D2B79F5) >>> 0; let t = Math.imul(a ^ (a >>> 15), 1 | a); t ^= t + Math.imul(t ^ (t >>> 7), 61 | t); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
+  return list.map((x) => [rnd(), x]).sort((p, q) => p[0] - q[0]).map((x) => x[1]);
+}
+function weekPicks() {
+  const s = currentSeason();
+  const base = allPlaces().filter((p) => !p.isMine && !SKIP.has(p.placeType) && !done(p) && !tagged(p, "Pour les amis") &&
+    !tagged(p, "Incontournable") && p.placeType !== "Comédie musicale" && (!p.seasons?.length || p.seasons.includes(s)));
+  const learn = base.filter((p) => p.category === "Cours & Ateliers");
+  const seed = weekNumber() * 7 + weekShift;
+  const groups = [
+    ["Apprendre", [...learn.filter((p) => tagged(p, "En série")), ...learn]],   // les cours en série comptent double
+    ["Sortir", base.filter((p) => ["Danse & Musique", "Théâtre & Spectacles", "Musées & Art", "Cinéma"].includes(p.category))],
+    ["Manger", base.filter((p) => p.category === "Restaurants & Cafés" && canEat(p))],
+  ];
+  return groups.map(([k, list], i) => ({ k, p: seeded(list, seed + i * 101)[0] })).filter((x) => x.p);
+}
+function renderWeek() {
+  const picks = weekPicks();
+  return `<div class="week" id="week">
+    <h3 class="strip__title">Cette semaine</h3>
+    <div class="week__list">${picks.map(({ k, p }) => `
+      <div class="week__item">
+        <button class="pick" data-open="${esc(p.id)}">
+          <span class="kicker">${esc(k)} · ${esc(p.cuisine || p.placeType || p.category)}</span>
+          <span class="pick__name">${esc(p.name)}</span>
+          <span class="pick__meta">${esc([p.zone, p.walk103 != null ? `≈ ${p.walk103} min de 103 St` : ""].filter(Boolean).join(" · "))}</span>
+        </button>
+        <button class="btn btn--ghost btn--small week__plan" data-plan="${esc(p.id)}">📅 Je le cale</button>
+      </div>`).join("")}</div>
+    <button class="linklike week__again" data-week-again>Trois autres idées</button>
+  </div>`;
+}
+
+/* Choisir un jour (7 prochains jours) et une heure, puis créer le fichier .ics. */
+const WD = ["dim.", "lun.", "mar.", "mer.", "jeu.", "ven.", "sam."];
+function slotsFor(d) {
+  const w = d.getDay();
+  if (w === 0 || w === 6) return ["11:00", "15:00", "19:00"];
+  return w >= 4 ? ["17:30", "18:30", "19:30", "20:30"] : ["17:30", "18:30", "19:30"];
+}
+function plan(id, dayIdx = null) {
+  const p = allPlaces().find((x) => x.id === id);
+  if (!p) return;
+  const days = [...Array(7)].map((_, i) => { const d = new Date(); d.setHours(0, 0, 0, 0); d.setDate(d.getDate() + i); return d; });
+  const d = dayIdx == null ? null : days[dayIdx];
+  openSheet(`
+    <span class="kicker">Je le cale</span>
+    <h2 id="sheet-title">${esc(p.name)}</h2>
+    ${p.hours ? `<p class="hint">Horaires : ${esc(p.hours)}</p>` : ""}
+    <h3 class="strip__title">Quel jour ?</h3>
+    <div class="chips">${days.map((x, i) => `<button class="chip" data-day="${i}" aria-pressed="${i === dayIdx}">${i === 0 ? "Aujourd'hui" : `${WD[x.getDay()]} ${x.getDate()}`}</button>`).join("")}</div>
+    ${d ? `<h3 class="strip__title">À quelle heure ?</h3>
+    <div class="chips">${slotsFor(d).map((t) => `<button class="chip" data-time="${t}">${t.replace(":", "h")}</button>`).join("")}</div>
+    <p class="hint">Le fichier s'ouvre dans l'agenda du téléphone : il suffit de l'ajouter. Rien n'est envoyé.</p>` : ""}`,
+  (e) => {
+    const b = e.target.closest("[data-day]"); if (b) return plan(id, Number(b.dataset.day));
+    const t = e.target.closest("[data-time]"); if (t && d) { slotIcs(p, d, t.dataset.time); sheet().close(); }
+  });
+}
+function slotIcs(p, d, hhmm) {
+  const [h, m] = hhmm.split(":").map(Number);
+  const start = new Date(d); start.setHours(h, m, 0, 0);
+  const end = new Date(start.getTime() + 2 * 3600e3);
+  const pad = (n) => String(n).padStart(2, "0");
+  const stamp = (x) => `${x.getFullYear()}${pad(x.getMonth() + 1)}${pad(x.getDate())}T${pad(x.getHours())}${pad(x.getMinutes())}00`;
+  const txt = (s) => String(s || "").replace(/[\\;,]/g, (c) => "\\" + c).replace(/\n/g, "\\n");
+  const ics = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//ILoveNY//Semaine//FR", "BEGIN:VEVENT",
+    `UID:${p.id}-${stamp(start)}@iloveny`, `DTSTAMP:${new Date().toISOString().replace(/[-:]/g, "").slice(0, 15)}Z`,
+    `DTSTART:${stamp(start)}`, `DTEND:${stamp(end)}`, `SUMMARY:${txt(p.name)}`, `LOCATION:${txt(p.address)}`,
+    `DESCRIPTION:${txt([p.hours, p.booking, mapsUrl(p.mapsQuery || p.address || p.name)].filter(Boolean).join(" · "))}`,
+    "END:VEVENT", "END:VCALENDAR"].join("\r\n");
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([ics], { type: "text/calendar" }));
+  a.download = `${p.id}.ics`;
+  document.body.append(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+  toast("Rendez-vous créé : l'ouvrir pour l'ajouter à l'agenda.");
+}
+
 /* ---------- Rendu de la section d'accueil ---------- */
 export function renderEnvies() {
   const { s, list } = seasonal();
@@ -79,6 +171,7 @@ export function renderEnvies() {
         <button class="envie envie--jade" data-envie="near"><span class="envie__t">Autour de moi</span><span class="envie__s">À moins de 15 min à pied</span></button>
         <button class="envie envie--indigo" data-envie="friends"><span class="envie__t">Amis de passage</span><span class="envie__s">Une sélection à partager</span></button>
       </div>
+      ${renderWeek()}
       ${renderAgendaStrip()}
       <h3 class="strip__title">De saison · ${esc(s.toLowerCase())}</h3>
       <div class="strip" role="list">
@@ -288,4 +381,9 @@ export function bindEnvies(root, open) {
   openPlace = open;
   bindAgenda(root);
   root.querySelectorAll("[data-envie]").forEach((b) => b.onclick = () => ({ tonight, surprise, near, friends })[b.dataset.envie]());
+  const week = root.querySelector("#week");
+  if (week) week.addEventListener("click", (e) => {
+    const pl = e.target.closest("[data-plan]"); if (pl) return plan(pl.dataset.plan);
+    if (e.target.closest("[data-week-again]")) { weekShift += 1; week.outerHTML = renderWeek(); bindEnvies(root, openPlace); }
+  });
 }

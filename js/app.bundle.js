@@ -495,8 +495,11 @@
   var QUICK = [
     ["rain", "\u2602 Plan pluie", "Seulement les lieux o\xF9 l'on est \xE0 l'abri"],
     ["openNow", "Ouvert maintenant", "Seulement les lieux dont les horaires sont connus et qui sont ouverts \xE0 cette heure-ci (heure de New York)"],
-    ["free", "Gratuit", "Gratuit, au moins en partie (entr\xE9e libre, acc\xE8s gratuit)"]
+    ["free", "Gratuit", "Gratuit, au moins en partie (entr\xE9e libre, acc\xE8s gratuit)"],
+    ["canEat", "Je peux y manger", "Seulement les lieux 100 % sans gluten ou avec des options sans gluten s\xFBres (les autres restent visibles quand ce filtre est \xE9teint)"]
   ];
+  var quickFor = (groups) => QUICK.filter(([k]) => k !== "canEat" || groups.includes("gf"));
+  var canEat = (p) => p.gf === "100" || p.gf === "options";
   var isFree = (p) => Boolean(p.priceFlags?.free) || /🆓|gratuit/i.test(p.price || "") || (p.tags || []).includes("Gratuit");
   function options(g, places) {
     const def = GROUPS[g];
@@ -508,7 +511,7 @@
     return [["all", "Tous"], ...sorted.map(([v]) => [v, v, def.dynamic === "cuisine" ? flagOf.get(v) : null])];
   }
   function initialFilters() {
-    return { q: "", service: "all", gf: "all", zone: "all", category: "all", cuisine: "all", placeType: "all", walk: "all", season: "all", status: "all", rain: false, openNow: false, free: false, open: false, view: "list" };
+    return { q: "", service: "all", gf: "all", zone: "all", category: "all", cuisine: "all", placeType: "all", walk: "all", season: "all", status: "all", rain: false, openNow: false, free: false, canEat: false, open: false, view: "list" };
   }
   var norm = (s) => String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
   function applyFilters(places, f) {
@@ -525,6 +528,7 @@
       if (f.season !== "all" && p.seasons?.length && !p.seasons.includes(f.season)) return false;
       if (f.rain && p.shelter !== "abri") return false;
       if (f.free && !isFree(p)) return false;
+      if (f.canEat && !canEat(p)) return false;
       if (f.openNow && isOpenNow(p) !== true) return false;
       switch (f.status) {
         case "todo":
@@ -551,7 +555,7 @@
     });
   }
   function activeCount(f, groups) {
-    return groups.filter((g) => f[g] !== "all").length + QUICK.filter(([k]) => f[k]).length;
+    return groups.filter((g) => f[g] !== "all").length + quickFor(groups).filter(([k]) => f[k]).length;
   }
   function renderFilters(f, groups, places = []) {
     const n = activeCount(f, groups);
@@ -559,7 +563,7 @@
     <label class="visually-hidden" for="search">Rechercher</label>
     <input id="search" class="search" type="search" placeholder="Rechercher un lieu, un quartier, une envie\u2026" value="${esc(f.q)}" autocomplete="off">
     <div class="quick" role="group" aria-label="Filtres rapides">
-      ${QUICK.map(([k, label, title]) => `<button class="chip quick__chip" data-quick="${k}" aria-pressed="${f[k]}" title="${esc(title)}">${esc(label)}</button>`).join("")}
+      ${quickFor(groups).map(([k, label, title]) => `<button class="chip quick__chip" data-quick="${k}" aria-pressed="${f[k]}" title="${esc(title)}">${esc(label)}</button>`).join("")}
     </div>
     <div class="btn-row filters__toggle">
       <button class="btn btn--ghost btn--small" data-action="toggle-filters" aria-expanded="${f.open}">
@@ -10826,6 +10830,119 @@
     }
     return `<p class="intro__date">${esc(date.charAt(0).toUpperCase() + date.slice(1))}</p>`;
   }
+  var weekShift = 0;
+  var tagged = (p, t) => (p.tags || []).includes(t);
+  function weekNumber(d = /* @__PURE__ */ new Date()) {
+    return Math.floor((d - new Date(2026, 0, 5)) / 6048e5);
+  }
+  function seeded(list2, seed) {
+    let a = seed * 2654435761 >>> 0;
+    const rnd = () => {
+      a = a + 1831565813 >>> 0;
+      let t = Math.imul(a ^ a >>> 15, 1 | a);
+      t ^= t + Math.imul(t ^ t >>> 7, 61 | t);
+      return ((t ^ t >>> 14) >>> 0) / 4294967296;
+    };
+    return list2.map((x) => [rnd(), x]).sort((p, q) => p[0] - q[0]).map((x) => x[1]);
+  }
+  function weekPicks() {
+    const s = currentSeason();
+    const base = allPlaces().filter((p) => !p.isMine && !SKIP.has(p.placeType) && !done(p) && !tagged(p, "Pour les amis") && !tagged(p, "Incontournable") && p.placeType !== "Com\xE9die musicale" && (!p.seasons?.length || p.seasons.includes(s)));
+    const learn = base.filter((p) => p.category === "Cours & Ateliers");
+    const seed = weekNumber() * 7 + weekShift;
+    const groups = [
+      ["Apprendre", [...learn.filter((p) => tagged(p, "En s\xE9rie")), ...learn]],
+      // les cours en série comptent double
+      ["Sortir", base.filter((p) => ["Danse & Musique", "Th\xE9\xE2tre & Spectacles", "Mus\xE9es & Art", "Cin\xE9ma"].includes(p.category))],
+      ["Manger", base.filter((p) => p.category === "Restaurants & Caf\xE9s" && canEat(p))]
+    ];
+    return groups.map(([k, list2], i) => ({ k, p: seeded(list2, seed + i * 101)[0] })).filter((x) => x.p);
+  }
+  function renderWeek() {
+    const picks2 = weekPicks();
+    return `<div class="week" id="week">
+    <h3 class="strip__title">Cette semaine</h3>
+    <div class="week__list">${picks2.map(({ k, p }) => `
+      <div class="week__item">
+        <button class="pick" data-open="${esc(p.id)}">
+          <span class="kicker">${esc(k)} \xB7 ${esc(p.cuisine || p.placeType || p.category)}</span>
+          <span class="pick__name">${esc(p.name)}</span>
+          <span class="pick__meta">${esc([p.zone, p.walk103 != null ? `\u2248 ${p.walk103} min de 103 St` : ""].filter(Boolean).join(" \xB7 "))}</span>
+        </button>
+        <button class="btn btn--ghost btn--small week__plan" data-plan="${esc(p.id)}">\u{1F4C5} Je le cale</button>
+      </div>`).join("")}</div>
+    <button class="linklike week__again" data-week-again>Trois autres id\xE9es</button>
+  </div>`;
+  }
+  var WD = ["dim.", "lun.", "mar.", "mer.", "jeu.", "ven.", "sam."];
+  function slotsFor(d) {
+    const w = d.getDay();
+    if (w === 0 || w === 6) return ["11:00", "15:00", "19:00"];
+    return w >= 4 ? ["17:30", "18:30", "19:30", "20:30"] : ["17:30", "18:30", "19:30"];
+  }
+  function plan(id, dayIdx = null) {
+    const p = allPlaces().find((x) => x.id === id);
+    if (!p) return;
+    const days = [...Array(7)].map((_, i) => {
+      const d2 = /* @__PURE__ */ new Date();
+      d2.setHours(0, 0, 0, 0);
+      d2.setDate(d2.getDate() + i);
+      return d2;
+    });
+    const d = dayIdx == null ? null : days[dayIdx];
+    openSheet2(
+      `
+    <span class="kicker">Je le cale</span>
+    <h2 id="sheet-title">${esc(p.name)}</h2>
+    ${p.hours ? `<p class="hint">Horaires : ${esc(p.hours)}</p>` : ""}
+    <h3 class="strip__title">Quel jour ?</h3>
+    <div class="chips">${days.map((x, i) => `<button class="chip" data-day="${i}" aria-pressed="${i === dayIdx}">${i === 0 ? "Aujourd'hui" : `${WD[x.getDay()]} ${x.getDate()}`}</button>`).join("")}</div>
+    ${d ? `<h3 class="strip__title">\xC0 quelle heure ?</h3>
+    <div class="chips">${slotsFor(d).map((t) => `<button class="chip" data-time="${t}">${t.replace(":", "h")}</button>`).join("")}</div>
+    <p class="hint">Le fichier s'ouvre dans l'agenda du t\xE9l\xE9phone : il suffit de l'ajouter. Rien n'est envoy\xE9.</p>` : ""}`,
+      (e) => {
+        const b = e.target.closest("[data-day]");
+        if (b) return plan(id, Number(b.dataset.day));
+        const t = e.target.closest("[data-time]");
+        if (t && d) {
+          slotIcs(p, d, t.dataset.time);
+          sheet2().close();
+        }
+      }
+    );
+  }
+  function slotIcs(p, d, hhmm) {
+    const [h, m] = hhmm.split(":").map(Number);
+    const start2 = new Date(d);
+    start2.setHours(h, m, 0, 0);
+    const end = new Date(start2.getTime() + 2 * 36e5);
+    const pad2 = (n) => String(n).padStart(2, "0");
+    const stamp2 = (x) => `${x.getFullYear()}${pad2(x.getMonth() + 1)}${pad2(x.getDate())}T${pad2(x.getHours())}${pad2(x.getMinutes())}00`;
+    const txt = (s) => String(s || "").replace(/[\\;,]/g, (c) => "\\" + c).replace(/\n/g, "\\n");
+    const ics = [
+      "BEGIN:VCALENDAR",
+      "VERSION:2.0",
+      "PRODID:-//ILoveNY//Semaine//FR",
+      "BEGIN:VEVENT",
+      `UID:${p.id}-${stamp2(start2)}@iloveny`,
+      `DTSTAMP:${(/* @__PURE__ */ new Date()).toISOString().replace(/[-:]/g, "").slice(0, 15)}Z`,
+      `DTSTART:${stamp2(start2)}`,
+      `DTEND:${stamp2(end)}`,
+      `SUMMARY:${txt(p.name)}`,
+      `LOCATION:${txt(p.address)}`,
+      `DESCRIPTION:${txt([p.hours, p.booking, mapsUrl(p.mapsQuery || p.address || p.name)].filter(Boolean).join(" \xB7 "))}`,
+      "END:VEVENT",
+      "END:VCALENDAR"
+    ].join("\r\n");
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(new Blob([ics], { type: "text/calendar" }));
+    a.download = `${p.id}.ics`;
+    document.body.append(a);
+    a.click();
+    a.remove();
+    setTimeout(() => URL.revokeObjectURL(a.href), 4e3);
+    toast("Rendez-vous cr\xE9\xE9 : l'ouvrir pour l'ajouter \xE0 l'agenda.");
+  }
   function renderEnvies() {
     const { s, list: list2 } = seasonal();
     return `
@@ -10837,6 +10954,7 @@
         <button class="envie envie--jade" data-envie="near"><span class="envie__t">Autour de moi</span><span class="envie__s">\xC0 moins de 15 min \xE0 pied</span></button>
         <button class="envie envie--indigo" data-envie="friends"><span class="envie__t">Amis de passage</span><span class="envie__s">Une s\xE9lection \xE0 partager</span></button>
       </div>
+      ${renderWeek()}
       ${renderAgendaStrip()}
       <h3 class="strip__title">De saison \xB7 ${esc(s.toLowerCase())}</h3>
       <div class="strip" role="list">
@@ -11062,6 +11180,16 @@
     openPlace = open;
     bindAgenda(root);
     root.querySelectorAll("[data-envie]").forEach((b) => b.onclick = () => ({ tonight, surprise, near, friends })[b.dataset.envie]());
+    const week = root.querySelector("#week");
+    if (week) week.addEventListener("click", (e) => {
+      const pl = e.target.closest("[data-plan]");
+      if (pl) return plan(pl.dataset.plan);
+      if (e.target.closest("[data-week-again]")) {
+        weekShift += 1;
+        week.outerHTML = renderWeek();
+        bindEnvies(root, openPlace);
+      }
+    });
   }
 
   // js/cards.js
@@ -11906,12 +12034,17 @@ Ce qui n'y figure pas sera perdu.`)) return;
             <li>la date du jour ;</li>
             <li>le Boost du jour ;</li>
             <li>les cartes d'anglais du jour (Word on the Street) : touchez la carte pour la retourner ;</li>
-            <li>\xAB Envie de quoi ? \xBB, \xAB Bient\xF4t \xE0 New York \xBB et les id\xE9es de saison ;</li>
+            <li>\xAB Envie de quoi ? \xBB, puis \xAB Cette semaine \xBB : trois id\xE9es (un cours, une sortie, un resto o\xF9 l'on peut manger sans gluten). \xAB \u{1F4C5} Je le cale \xBB fait choisir un jour et une heure, puis cr\xE9e le rendez-vous pour l'agenda du t\xE9l\xE9phone. \xAB Trois autres id\xE9es \xBB en propose d'autres ;</li>
+            <li>\xAB Bient\xF4t \xE0 New York \xBB et les id\xE9es de saison ;</li>
             <li>\xAB Mes rubriques \xBB : une ligne par rubrique, rang\xE9es par famille. Les pastilles de couleur m\xE8nent directement \xE0 une famille.</li>
           </ul>
         </li>
         <li><strong>Dans une rubrique</strong> : la rang\xE9e de boutons en haut m\xE8ne aux autres rubriques ; \xAB \u2190 Accueil \xBB ram\xE8ne \xE0 l'accueil.</li>
-        <li><strong>Chercher</strong> : une seule recherche pour tout (adresses, balades, \xE9v\xE9nements, cartes d'anglais), avec des filtres \xAB Plan pluie \xBB, \xAB Ouvert maintenant \xBB, \xAB Gratuit \xBB.</li>
+        <li><strong>Chercher</strong> : une seule recherche pour tout (adresses, balades, \xE9v\xE9nements, cartes d'anglais), avec des filtres \xAB Plan pluie \xBB, \xAB Ouvert maintenant \xBB, \xAB Gratuit \xBB et \xAB Je peux y manger \xBB.</li>
+        <li><strong>\xAB Je peux y manger \xBB</strong> (dans Chercher, Manger & boire et Pr\xE8s de chez moi) : n'affiche que les lieux 100 % sans gluten ou avec des options sans gluten s\xFBres. \xC9teint, il laisse tout voir, y compris les bonnes tables pour les amis.</li>
+        <li><strong>Cours & ateliers</strong> : le tag \xAB En s\xE9rie \xBB signale les cours o\xF9 l'on retrouve le m\xEAme groupe chaque semaine.</li>
+        <li><strong>Rencontres</strong> : surtout des id\xE9es pour se faire des amies ; les soir\xE9es pour les rencontres amoureuses portent le tag \xAB Rencontres amoureuses \xBB.</li>
+        <li><strong>\xC0 conseiller aux amis</strong> (famille \xAB Les incontournables \xBB) : les bons plans qui ne vous concernent pas, gard\xE9s pour les amis.</li>
         <li><strong>Une envie pr\xE9cise</strong> (sorbet, cheesecake, bubble tea, banh mi\u2026) : tapez-la dans Chercher. Chaque fiche dit si c'est sans gluten ; \xAB Peu d'options GF \xBB = plut\xF4t pour les amis.</li>
         <li><strong>Balades</strong> : d\xE9part en m\xE9tro, \xE9tapes dans l'ordre, une pause sans gluten et un caf\xE9 sur le trajet. Quand c'est le m\xEAme endroit, il n'appara\xEEt qu'une fois.</li>
         <li><strong>Escapades d'un \xE0 trois jours</strong> : le filtre \xAB Type de lieu \xBB trie par dur\xE9e ; chaque fiche donne le trajet depuis 103 St, le budget, quoi r\xE9server et la liste \xAB Au programme \xBB.</li>
@@ -12703,8 +12836,8 @@ Ce qui n'y figure pas sera perdu.`)) return;
     {
       id: "sport",
       fam: "sortir",
-      title: "Sport \xE0 l'am\xE9ricaine",
-      lede: "Voir un match comme une New-Yorkaise : basket, baseball et les bons plans pour payer moins cher.",
+      title: "Sport",
+      lede: "Voir un match comme une New-Yorkaise (basket, baseball, avec les bons plans pour payer moins cher) et courir en groupe.",
       groups: ["placeType", "zone", "season", "status"],
       match: (p) => cat(p, "Sport")
     },
@@ -12787,7 +12920,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
       id: "rencontres",
       fam: "soin",
       title: "Rencontres",
-      lede: "\xC9changes de langues, clubs de lecture, b\xE9n\xE9volat, culture francophone : se faire des amies.",
+      lede: "Se faire des amies : \xE9changes de langues, lectures partag\xE9es, chorale, course en groupe, b\xE9n\xE9volat. Et, \xE0 part et clairement signal\xE9es, des soir\xE9es pour les rencontres amoureuses (tag \xAB Rencontres amoureuses \xBB).",
       groups: ["placeType", "zone", "status"],
       match: (p) => cat(p, "Rencontres") || has(p, "Rencontres")
     },
@@ -12795,7 +12928,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
       id: "cours",
       fam: "soin",
       title: "Cours & ateliers",
-      lede: "Poterie, dessin, peinture, sculpture, danse, boxe, self-d\xE9fense, burlesque, th\xE9\xE2tre et langues, bricolage, prise de parole, plus des lieux insolites autour du f\xE9minisme et de l'histoire des femmes : prix, format et niveau d\xE9butant pour chaque cours.",
+      lede: "Danse (salsa, tango, capoeira, afro), musique et chant, \xE9criture, photo, cuisine, poterie, dessin, gravure, sculpture, boxe, self-d\xE9fense, burlesque, th\xE9\xE2tre et langues, bricolage, prise de parole, plus des lieux insolites autour du f\xE9minisme et de l'histoire des femmes : prix, format et niveau d\xE9butant pour chaque cours. Les cours \xAB En s\xE9rie \xBB retrouvent le m\xEAme groupe chaque semaine : c'est l\xE0 que naissent les amiti\xE9s.",
       groups: PLACES,
       match: (p) => cat(p, "Cours & Ateliers") || type(p, "Corps & f\xE9minisme", "Histoire des femmes")
     },
@@ -12829,6 +12962,14 @@ Ce qui n'y figure pas sera perdu.`)) return;
     },
     { id: "saisons", fam: "visite", title: "Au fil des saisons", lede: "Ce qu'on fait \xE0 New York selon la saison du s\xE9jour : cin\xE9ma en plein air l'\xE9t\xE9, sapins l'hiver, feuillages l'automne, cerisiers au printemps.", visite: "saisons" },
     {
+      id: "pour-amis",
+      fam: "visite",
+      title: "\xC0 conseiller aux amis",
+      lede: "Les bons plans qui ne te concernent pas (cartes jeunes des th\xE9\xE2tres, avec une limite d'\xE2ge \xE0 35 ou 40) et les tables o\xF9 le sans gluten est impossible : \xE0 garder pour les amis.",
+      groups: ["zone", "status"],
+      match: (p) => has(p, "Pour les amis")
+    },
+    {
       id: "marches",
       fam: "visite",
       title: "March\xE9s fermiers",
@@ -12837,6 +12978,11 @@ Ce qui n'y figure pas sera perdu.`)) return;
       match: (p) => type(p, "March\xE9 fermier", "March\xE9 couvert") || p.id === "r011"
     }
   ];
+  for (const r of RUBRIQUES) {
+    if (!r.match || r.fam === "visite") continue;
+    const m = r.match;
+    r.match = (p) => !has(p, "Pour les amis") && m(p);
+  }
   var rubrique = (id) => RUBRIQUES.find((r) => r.id === id);
   var LOOK = {
     "bons-plans": ["\u{1F5FD}", "Gospel, stand-up, petits secrets d'ici"],
@@ -12844,7 +12990,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
     soir: ["\u{1F3B7}", "Jazz, salsa, bars musicaux"],
     spectacles: ["\u{1F3AD}", "Th\xE9\xE2tre, op\xE9ra, loteries et places rush"],
     cinema: ["\u{1F3AC}", "Salles de quartier, 35 mm, festivals"],
-    sport: ["\u{1F3C0}", "Voir un match sans se ruiner"],
+    sport: ["\u{1F3C0}", "Matchs pas chers, course en groupe"],
     musees: ["\u{1F5BC}\uFE0F", "Mus\xE9es, galeries, carte IDNYC"],
     balades: ["\u{1F6B6}\u200D\u2640\uFE0F", "\xC0 pied, \xE0 v\xE9lo, en ferry"],
     parcs: ["\u{1F333}", "Central Park, jardins, plages"],
@@ -12856,8 +13002,8 @@ Ce qui n'y figure pas sera perdu.`)) return;
     travailler: ["\u{1F4BB}", "Caf\xE9s et biblioth\xE8ques, wifi, prises"],
     "bien-etre": ["\u{1F486}\u200D\u2640\uFE0F", "Massages, spas, bains, piscines"],
     beaute: ["\u{1F485}", "Manucure, coiffure, \xE9pilation"],
-    rencontres: ["\u{1F91D}", "\xC9changes de langues, clubs, b\xE9n\xE9volat"],
-    cours: ["\u{1F3A8}", "Poterie, danse, boxe, th\xE9\xE2tre"],
+    rencontres: ["\u{1F91D}", "Amiti\xE9s, langues, lecture ; amour \xE0 part"],
+    cours: ["\u{1F3A8}", "Danse, musique, photo, poterie, th\xE9\xE2tre"],
     shopping: ["\u{1F6CD}\uFE0F", "Friperies, librairies, d\xE9co"],
     "dix-jours": ["\u{1F5D3}\uFE0F", "Le programme type, jour par jour"],
     monuments: ["\u{1F3D9}\uFE0F", "Prix, r\xE9servations, heures creuses"],
@@ -12865,7 +13011,8 @@ Ce qui n'y figure pas sera perdu.`)) return;
     "balades-archi": ["\u{1F3DB}\uFE0F", "Fa\xE7ades, gratte-ciel, styles"],
     "comedies-musicales": ["\u{1F3A4}", "R\xE9server ou tenter la loterie"],
     saisons: ["\u{1F342}", "Selon la saison du s\xE9jour"],
-    marches: ["\u{1F955}", "Greenmarkets, jour par jour"]
+    marches: ["\u{1F955}", "Greenmarkets, jour par jour"],
+    "pour-amis": ["\u{1F381}", "Bons plans pour les autres"]
   };
   function renderGrid() {
     return `
@@ -13163,7 +13310,3 @@ Ce qui n'y figure pas sera perdu.`)) return;
     setupUpdates();
   })();
 })();
-/* @preserve
- * Leaflet 1.9.4, a JS library for interactive maps. https://leafletjs.com
- * (c) 2010-2023 Vladimir Agafonkin, (c) 2010-2011 CloudMade
- */
