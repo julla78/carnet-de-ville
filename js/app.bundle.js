@@ -741,8 +741,161 @@
     return out;
   }
 
-  // js/agenda.js
+  // js/plan.js
   var sheet = () => document.getElementById("sheet");
+  var WD = ["dim.", "lun.", "mar.", "mer.", "jeu.", "ven.", "sam."];
+  var MON = ["janv.", "f\xE9vr.", "mars", "avr.", "mai", "juin", "juil.", "ao\xFBt", "sept.", "oct.", "nov.", "d\xE9c."];
+  var HALF = [...Array(36)].map((_, i) => {
+    const m = 360 + i * 30;
+    return `${String(m / 60 | 0).padStart(2, "0")}:${m % 60 ? "30" : "00"}`;
+  });
+  var hLabel = (t) => t.replace(":", "h").replace(/h00$/, "h");
+  var toMin = (t) => {
+    const [h, m] = t.split(":").map(Number);
+    return h * 60 + m;
+  };
+  var toHHMM = (n) => {
+    n = (n % 1440 + 1440) % 1440;
+    return `${String(n / 60 | 0).padStart(2, "0")}:${String(n % 60).padStart(2, "0")}`;
+  };
+  var ymd = (d) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+  var midnight = (d) => {
+    const x = new Date(d);
+    x.setHours(0, 0, 0, 0);
+    return x;
+  };
+  function suggestStart(d) {
+    const w = d.getDay();
+    return w === 0 || w === 6 ? "11:00" : "17:30";
+  }
+  function nextDays(n = 7) {
+    return [...Array(n)].map((_, i) => {
+      const d = midnight(/* @__PURE__ */ new Date());
+      d.setDate(d.getDate() + i);
+      return d;
+    });
+  }
+  function dayLabel(d) {
+    const t = midnight(/* @__PURE__ */ new Date());
+    if (+d === +t) return "Aujourd'hui";
+    return `${WD[d.getDay()]} ${d.getDate()}${d.getMonth() !== t.getMonth() ? ` ${MON[d.getMonth()]}` : ""}`;
+  }
+  function timeSelect(name, label, value) {
+    const known = HALF.includes(value);
+    return `<label>${label} <select name="${name}">
+      ${HALF.map((t) => `<option value="${t}" ${t === value ? "selected" : ""}>${hLabel(t)}</option>`).join("")}
+      <option value="other" ${known ? "" : "selected"}>Autre\u2026</option></select>
+    <input type="time" name="${name}Free" value="${esc(value)}" ${known ? "hidden" : ""} aria-label="${label} : heure pr\xE9cise"></label>`;
+  }
+  function openPlan(item, opts = {}, dayIdx = null) {
+    const days = (opts.days && opts.days.length ? opts.days : nextDays()).map(midnight);
+    if (dayIdx == null && days.length === 1) dayIdx = 0;
+    const d = dayIdx == null ? null : days[dayIdx];
+    const start0 = d ? suggestStart(d) : "17:30";
+    const dur0 = opts.minutes || 120;
+    sheet().innerHTML = `<div class="sheet__inner">
+    <button class="sheet__close" data-close aria-label="Fermer">\xD7</button>
+    <span class="kicker">Je le cale</span>
+    <h2 id="sheet-title">${esc(item.name)}</h2>
+    ${item.hours ? `<p class="hint">Horaires : ${esc(item.hours)}</p>` : ""}
+    <h3 class="strip__title">Quel jour ?</h3>
+    <div class="chips">${days.map((x, i) => `<button class="chip" data-day="${i}" aria-pressed="${i === dayIdx}">${dayLabel(x)}</button>`).join("")}</div>
+    ${opts.fixedDays ? "" : `<label class="plan-date">Autre date <input type="date" name="otherDate" min="${ymd(midnight(/* @__PURE__ */ new Date()))}" value="${d ? ymd(d) : ""}"></label>`}
+    ${d ? `<h3 class="strip__title">\xC0 quelle heure ?</h3>
+    <form class="form plan-time" novalidate>
+      <div class="plan-time__row">${timeSelect("start", "De", start0)}${timeSelect("end", "\xC0", toHHMM(toMin(start0) + dur0))}</div>
+      <button type="submit" class="btn btn--primary">\u{1F4C5} Ajouter \xE0 mon agenda</button>
+    </form>` : ""}
+    ${opts.allDay ? `<button class="btn btn--ghost btn--small" data-allday>Ou toute la journ\xE9e, sans heure</button>` : ""}
+    <p class="hint">Le fichier s'ouvre dans l'agenda du t\xE9l\xE9phone : il suffit de l'ajouter. Rien n'est envoy\xE9.</p>
+    ${opts.back ? `<button class="btn btn--ghost btn--small" data-back>\u2190 Retour</button>` : ""}
+  </div>`;
+    sheet().onclick = (e) => {
+      if (e.target === sheet() || e.target.closest("[data-close]")) return sheet().close();
+      if (e.target.closest("[data-back]")) return opts.back();
+      if (e.target.closest("[data-allday]")) {
+        opts.allDay();
+        return sheet().close();
+      }
+      const b = e.target.closest("[data-day]");
+      if (b) return openPlan(item, opts, Number(b.dataset.day));
+    };
+    if (!sheet().open) sheet().showModal();
+    sheet().querySelector(".sheet__inner").scrollTop = 0;
+    sheet().querySelector('[name="otherDate"]')?.addEventListener("change", (e) => {
+      if (!e.target.value) return;
+      const [y, mo, da] = e.target.value.split("-").map(Number);
+      const picked = new Date(y, mo - 1, da);
+      const list2 = days.some((x) => +x === +picked) ? days : [...days, picked].sort((a, b) => a - b);
+      openPlan(item, { ...opts, days: list2 }, list2.findIndex((x) => +x === +picked));
+    });
+    const form = sheet().querySelector(".plan-time");
+    if (!form) return;
+    let dur = dur0;
+    const val = (n) => form[n].value === "other" ? form[n + "Free"].value || "" : form[n].value;
+    const setVal = (n, t) => {
+      const known = HALF.includes(t);
+      form[n].value = known ? t : "other";
+      form[n + "Free"].value = t;
+      form[n + "Free"].hidden = known;
+    };
+    form.addEventListener("change", (e) => {
+      const n = e.target.name.replace("Free", "");
+      if (e.target.tagName === "SELECT") {
+        form[n + "Free"].hidden = e.target.value !== "other";
+        if (e.target.value === "other") {
+          form[n + "Free"].value ||= n === "start" ? start0 : toHHMM(toMin(start0) + dur);
+          form[n + "Free"].focus();
+        }
+      }
+      if (n === "start" && val("start")) setVal("end", toHHMM(toMin(val("start")) + dur));
+      if (n === "end" && val("start") && val("end")) dur = (toMin(val("end")) - toMin(val("start")) + 1440) % 1440 || 1440;
+    });
+    form.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const s = val("start"), en = val("end");
+      if (!s || !en) return toast("Choisir une heure de d\xE9but et de fin.");
+      downloadIcs(item, d, s, en);
+      sheet().close();
+    });
+  }
+  function downloadIcs(item, d, hhmm, endHHMM) {
+    const [h, m] = hhmm.split(":").map(Number);
+    const start2 = new Date(d);
+    start2.setHours(h, m, 0, 0);
+    const dur = (toMin(endHHMM) - toMin(hhmm) + 1440) % 1440 || 1440;
+    const end = new Date(start2.getTime() + dur * 6e4);
+    const pad2 = (n) => String(n).padStart(2, "0");
+    const stamp2 = (x) => `${x.getFullYear()}${pad2(x.getMonth() + 1)}${pad2(x.getDate())}T${pad2(x.getHours())}${pad2(x.getMinutes())}00`;
+    const txt = (s) => String(s || "").replace(/[\;,]/g, (c) => "\\" + c).replace(/\n/g, "\\n");
+    const where = item.address || "";
+    const ics = [
+      "BEGIN:VCALENDAR",
+      "VERSION:2.0",
+      "PRODID:-//ILoveNY//Je le cale//FR",
+      "BEGIN:VEVENT",
+      `UID:${item.id}-${stamp2(start2)}@iloveny`,
+      `DTSTAMP:${(/* @__PURE__ */ new Date()).toISOString().replace(/[-:]/g, "").slice(0, 15)}Z`,
+      `DTSTART:${stamp2(start2)}`,
+      `DTEND:${stamp2(end)}`,
+      `SUMMARY:${txt(item.name)}`,
+      `LOCATION:${txt(where)}`,
+      `DESCRIPTION:${txt([item.details, where ? mapsUrl(where) : ""].filter(Boolean).join(" \xB7 "))}`,
+      "END:VEVENT",
+      "END:VCALENDAR"
+    ].join("\r\n");
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(new Blob([ics], { type: "text/calendar" }));
+    a.download = `${item.id}.ics`;
+    document.body.append(a);
+    a.click();
+    a.remove();
+    setTimeout(() => URL.revokeObjectURL(a.href), 4e3);
+    toast("Rendez-vous cr\xE9\xE9 : l'ouvrir pour l'ajouter \xE0 l'agenda.");
+  }
+
+  // js/agenda.js
+  var sheet2 = () => document.getElementById("sheet");
   var MONTHS = ["janvier", "f\xE9vrier", "mars", "avril", "mai", "juin", "juillet", "ao\xFBt", "septembre", "octobre", "novembre", "d\xE9cembre"];
   var KINDS = ["Food", "F\xEAtes, parades & street fairs", "Insolite", "Musique & danse", "Culture", "Lumi\xE8res & saison"];
   var SHORT = { "F\xEAtes, parades & street fairs": "F\xEAtes & parades", "Lumi\xE8res & saison": "Saison" };
@@ -797,19 +950,19 @@
         </button>`).join("") || `<p class="hint">Rien d'annonc\xE9 dans les semaines qui viennent : l'agenda de l'ann\xE9e montre la suite.</p>`}
     </div>`;
   }
-  var MON = ["janv.", "f\xE9vr.", "mars", "avr.", "mai", "juin", "juil.", "ao\xFBt", "sept.", "oct.", "nov.", "d\xE9c."];
+  var MON2 = ["janv.", "f\xE9vr.", "mars", "avr.", "mai", "juin", "juil.", "ao\xFBt", "sept.", "oct.", "nov.", "d\xE9c."];
   var shortDate = (s) => {
     const d = day(s);
-    return `${d.getDate()} ${MON[d.getMonth()]}`;
+    return `${d.getDate()} ${MON2[d.getMonth()]}`;
   };
   function openSheet(html, bind2) {
-    sheet().innerHTML = `<div class="sheet__inner"><button class="sheet__close" data-close aria-label="Fermer">\xD7</button>${html}</div>`;
-    sheet().onclick = (ev) => {
-      if (ev.target === sheet() || ev.target.closest("[data-close]")) return sheet().close();
+    sheet2().innerHTML = `<div class="sheet__inner"><button class="sheet__close" data-close aria-label="Fermer">\xD7</button>${html}</div>`;
+    sheet2().onclick = (ev) => {
+      if (ev.target === sheet2() || ev.target.closest("[data-close]")) return sheet2().close();
       bind2?.(ev);
     };
-    if (!sheet().open) sheet().showModal();
-    sheet().querySelector(".sheet__inner").scrollTop = 0;
+    if (!sheet2().open) sheet2().showModal();
+    sheet2().querySelector(".sheet__inner").scrollTop = 0;
   }
   var FILTERS = [["all", "Tout"], ["wish", "Mes envies"], ["free", "Gratuit"], ["gf", "Options GF"], ...KINDS.map((k) => [k, SHORT[k] || k])];
   function matches(e, f) {
@@ -912,7 +1065,7 @@
     </div>
     <div class="btn-row">
       <button class="btn ${wished(e.id) ? "btn--accent" : "btn--ghost"} btn--small" data-wish aria-pressed="${wished(e.id)}">${wished(e.id) ? "\u2665 J'ai envie d'y aller" : "\u2661 J'ai envie d'y aller"}</button>
-      ${n.confirmed ? `<button class="btn btn--primary btn--small" data-ics>Ajouter \xE0 mon calendrier</button>` : ""}
+      <button class="btn btn--primary btn--small" data-ics>\u{1F4C5} Je le cale</button>
       ${e.address ? `<a class="btn btn--ghost btn--small" href="${esc(mapsUrl(e.address))}" target="_blank" rel="noopener noreferrer">Itin\xE9raire</a>` : ""}
       ${url ? `<a class="btn btn--ghost btn--small" href="${esc(url)}" target="_blank" rel="noopener noreferrer">Site et programme</a>` : ""}
     </div>
@@ -927,12 +1080,21 @@
           onWishChange?.();
           return openEvent(id, back2);
         }
-        if (ev.target.closest("[data-ics]")) return downloadIcs(e, n.date);
+        if (ev.target.closest("[data-ics]")) {
+          const days = [];
+          if (n.confirmed) for (const d of n.all) {
+            for (let x = day(d.start); x <= day(d.end || d.start) && days.length < 31; x = new Date(x.getTime() + 864e5)) if (x >= today()) days.push(x);
+          }
+          return openPlan(
+            { id: e.id, name: e.name, address: e.address || String(e.where || "").split("\n")[0], details: [n.label, e.tip, e.url].filter(Boolean).join(" \xB7 ") },
+            { days, back: () => openEvent(id, back2), allDay: n.confirmed ? () => downloadIcs2(e, n.date) : null }
+          );
+        }
       }
     );
   }
-  function downloadIcs(e, d) {
-    const ymd = (s) => s.replaceAll("-", "");
+  function downloadIcs2(e, d) {
+    const ymd2 = (s) => s.replaceAll("-", "");
     const end = new Date(day(d.end || d.start).getTime() + 864e5).toISOString().slice(0, 10);
     const txt = (s) => String(s).replace(/[\\;,]/g, (c) => "\\" + c).replace(/\n/g, "\\n");
     const ics = [
@@ -940,10 +1102,10 @@
       "VERSION:2.0",
       "PRODID:-//ILoveNY//Agenda//FR",
       "BEGIN:VEVENT",
-      `UID:${e.id}-${ymd(d.start)}@iloveny`,
+      `UID:${e.id}-${ymd2(d.start)}@iloveny`,
       `DTSTAMP:${(/* @__PURE__ */ new Date()).toISOString().replace(/[-:]/g, "").slice(0, 15)}Z`,
-      `DTSTART;VALUE=DATE:${ymd(d.start)}`,
-      `DTEND;VALUE=DATE:${ymd(end)}`,
+      `DTSTART;VALUE=DATE:${ymd2(d.start)}`,
+      `DTEND;VALUE=DATE:${ymd2(end)}`,
       `SUMMARY:${txt(e.name)}`,
       `LOCATION:${txt(e.address || e.where)}`,
       `DESCRIPTION:${txt(`${d.label}. ${e.tip || ""} ${e.url || ""}`)}`,
@@ -1290,7 +1452,7 @@
   }
 
   // js/envies.js
-  var sheet2 = () => document.getElementById("sheet");
+  var sheet3 = () => document.getElementById("sheet");
   var SKIP = /* @__PURE__ */ new Set(["Billets & loteries", "Supermarch\xE9", "Supermarch\xE9 pas cher", "Supermarch\xE9 bio", "Pharmacie & droguerie", "Grand magasin", "D\xE9co & maison", "Ustensiles de cuisine"]);
   var shuffle = (a) => a.map((x) => [Math.random(), x]).sort((p, q) => p[0] - q[0]).map((x) => x[1]);
   var done = (p) => Boolean(peek(p.id)?.done);
@@ -1380,74 +1542,9 @@
     <button class="linklike week__again" data-week-again>Trois autres id\xE9es</button>
   </div>`;
   }
-  var WD = ["dim.", "lun.", "mar.", "mer.", "jeu.", "ven.", "sam."];
-  function slotsFor(d) {
-    const w = d.getDay();
-    if (w === 0 || w === 6) return ["11:00", "15:00", "19:00"];
-    return w >= 4 ? ["17:30", "18:30", "19:30", "20:30"] : ["17:30", "18:30", "19:30"];
-  }
-  function plan(id, dayIdx = null) {
+  function plan(id) {
     const p = allPlaces().find((x) => x.id === id);
-    if (!p) return;
-    const days = [...Array(7)].map((_, i) => {
-      const d2 = /* @__PURE__ */ new Date();
-      d2.setHours(0, 0, 0, 0);
-      d2.setDate(d2.getDate() + i);
-      return d2;
-    });
-    const d = dayIdx == null ? null : days[dayIdx];
-    openSheet2(
-      `
-    <span class="kicker">Je le cale</span>
-    <h2 id="sheet-title">${esc(p.name)}</h2>
-    ${p.hours ? `<p class="hint">Horaires : ${esc(p.hours)}</p>` : ""}
-    <h3 class="strip__title">Quel jour ?</h3>
-    <div class="chips">${days.map((x, i) => `<button class="chip" data-day="${i}" aria-pressed="${i === dayIdx}">${i === 0 ? "Aujourd'hui" : `${WD[x.getDay()]} ${x.getDate()}`}</button>`).join("")}</div>
-    ${d ? `<h3 class="strip__title">\xC0 quelle heure ?</h3>
-    <div class="chips">${slotsFor(d).map((t) => `<button class="chip" data-time="${t}">${t.replace(":", "h")}</button>`).join("")}</div>
-    <p class="hint">Le fichier s'ouvre dans l'agenda du t\xE9l\xE9phone : il suffit de l'ajouter. Rien n'est envoy\xE9.</p>` : ""}`,
-      (e) => {
-        const b = e.target.closest("[data-day]");
-        if (b) return plan(id, Number(b.dataset.day));
-        const t = e.target.closest("[data-time]");
-        if (t && d) {
-          slotIcs(p, d, t.dataset.time);
-          sheet2().close();
-        }
-      }
-    );
-  }
-  function slotIcs(p, d, hhmm) {
-    const [h, m] = hhmm.split(":").map(Number);
-    const start2 = new Date(d);
-    start2.setHours(h, m, 0, 0);
-    const end = new Date(start2.getTime() + 2 * 36e5);
-    const pad2 = (n) => String(n).padStart(2, "0");
-    const stamp2 = (x) => `${x.getFullYear()}${pad2(x.getMonth() + 1)}${pad2(x.getDate())}T${pad2(x.getHours())}${pad2(x.getMinutes())}00`;
-    const txt = (s) => String(s || "").replace(/[\\;,]/g, (c) => "\\" + c).replace(/\n/g, "\\n");
-    const ics = [
-      "BEGIN:VCALENDAR",
-      "VERSION:2.0",
-      "PRODID:-//ILoveNY//Semaine//FR",
-      "BEGIN:VEVENT",
-      `UID:${p.id}-${stamp2(start2)}@iloveny`,
-      `DTSTAMP:${(/* @__PURE__ */ new Date()).toISOString().replace(/[-:]/g, "").slice(0, 15)}Z`,
-      `DTSTART:${stamp2(start2)}`,
-      `DTEND:${stamp2(end)}`,
-      `SUMMARY:${txt(p.name)}`,
-      `LOCATION:${txt(p.address)}`,
-      `DESCRIPTION:${txt([p.hours, p.booking, mapsUrl(p.mapsQuery || p.address || p.name)].filter(Boolean).join(" \xB7 "))}`,
-      "END:VEVENT",
-      "END:VCALENDAR"
-    ].join("\r\n");
-    const a = document.createElement("a");
-    a.href = URL.createObjectURL(new Blob([ics], { type: "text/calendar" }));
-    a.download = `${p.id}.ics`;
-    document.body.append(a);
-    a.click();
-    a.remove();
-    setTimeout(() => URL.revokeObjectURL(a.href), 4e3);
-    toast("Rendez-vous cr\xE9\xE9 : l'ouvrir pour l'ajouter \xE0 l'agenda.");
+    if (p) openPlan({ id: p.id, name: p.name, address: p.address, hours: p.hours, details: [p.hours, p.booking].filter(Boolean).join(" \xB7 ") });
   }
   function renderEnvies() {
     const { s, list: list2 } = seasonal();
@@ -1474,12 +1571,12 @@
     </section>`;
   }
   function openSheet2(html, bind2) {
-    sheet2().innerHTML = `<div class="sheet__inner"><button class="sheet__close" data-close aria-label="Fermer">\xD7</button>${html}</div>`;
-    sheet2().onclick = (e) => {
-      if (e.target === sheet2() || e.target.closest("[data-close]")) return sheet2().close();
+    sheet3().innerHTML = `<div class="sheet__inner"><button class="sheet__close" data-close aria-label="Fermer">\xD7</button>${html}</div>`;
+    sheet3().onclick = (e) => {
+      if (e.target === sheet3() || e.target.closest("[data-close]")) return sheet3().close();
       bind2?.(e);
     };
-    if (!sheet2().open) sheet2().showModal();
+    if (!sheet3().open) sheet3().showModal();
   }
   function miniCard(p) {
     const fresh = !done(p);
@@ -1687,7 +1784,7 @@
     }
   }
   var WEEK = ["dimanche", "lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi"];
-  function nextDays() {
+  function nextDays2() {
     const t = nyParts();
     return [...Array(7)].map((_, i) => {
       const date = new Date(t.y, t.m - 1, t.d + i, 12);
@@ -1827,7 +1924,7 @@
   }
   var RANK = { open: 3, likely: 2, check: 1, closed: 0 };
   function availabilityOn(p, dayIdx, mom) {
-    const day2 = nextDays()[Number(dayIdx)];
+    const day2 = nextDays2()[Number(dayIdx)];
     if (!day2) return { level: "open" };
     if (p.seasons?.length && !p.seasons.includes(currentSeason(day2.date))) return { level: "closed" };
     if (mom && mom !== "all") return availability(p, day2.wd, mom);
@@ -1840,7 +1937,7 @@
     return best;
   }
   function eventsOn(dayIdx) {
-    const day2 = nextDays()[Number(dayIdx)];
+    const day2 = nextDays2()[Number(dayIdx)];
     if (!day2) return [];
     const d = day2.date, iso = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
     return (ref.events || []).filter((e) => (e.dates || []).some((x) => x.start <= iso && iso <= (x.end || x.start)));
@@ -1981,7 +2078,7 @@
     const hasWhat = groups.includes("what");
     const n = activeCount(f, groups);
     const n2 = secondaryCount(f, groups);
-    const days = nextDays();
+    const days = nextDays2();
     const title = (t, k) => `<h3 class="sect__t">${t}${k ? ` <span class="sect__n">${k}</span>` : ""}</h3>`;
     return `
     <label class="visually-hidden" for="search">Rechercher</label>
@@ -2108,7 +2205,7 @@
   }
   function eventCard(e, dayIdx) {
     const n = nextEdition(e);
-    const d = dayIdx != null && dayIdx !== "all" ? nextDays()[Number(dayIdx)] : null;
+    const d = dayIdx != null && dayIdx !== "all" ? nextDays2()[Number(dayIdx)] : null;
     const when = d ? d.label.replace(/^Aujourd'hui · /, "Aujourd'hui, ").replace(/^Demain · /, "Demain, ") : n.ongoing ? "En ce moment" : n.label;
     return `<li><button class="card card--event" data-event="${esc(e.id)}">
     <span class="card__body">
@@ -12228,7 +12325,7 @@
     const o = isOpenNow(p);
     return o == null ? "" : `<br><span class="hint">${o ? "Ouvert" : "Ferm\xE9"} en ce moment : il est ${nyClock()} \xE0 New York</span>`;
   }
-  var sheet3 = () => document.getElementById("sheet");
+  var sheet4 = () => document.getElementById("sheet");
   function fact2(label, value, extra = "") {
     return value ? `<div class="fact ${extra}"><div class="fact__label">${esc(label)}</div>${value}</div>` : "";
   }
@@ -12239,7 +12336,7 @@
     const url = safeUrl(p.url);
     const gfText = p.gf === "na" ? "" : [GF[p.gf] ? esc(GF[p.gf]) : "", p.gfNote ? bullets(p.gfNote) : ""].filter(Boolean).join(p.gfNote && p.gfNote.includes(";") ? "" : " : ");
     const brief = p.gf === "na" && p.gfNote && !/^sans objet/i.test(p.gfNote) ? esc(p.gfNote) : "";
-    sheet3().innerHTML = `
+    sheet4().innerHTML = `
     <div class="sheet__inner ${shownCode(p.country) ? "sheet--flag" : ""}" style="${flagStyle(p.country)}">
       <button class="sheet__close" data-close aria-label="Fermer">\xD7</button>
       <span class="kicker">${kickerOf(p)} \xB7 ${esc(hoodLabel(p))}</span>
@@ -12251,10 +12348,8 @@
       ${p.pins?.length ? `<div class="minimap" id="minimap" role="img" aria-label="Carte : emplacement de ${esc(p.name)}"></div>` : ""}
 
       <div class="btn-row">
-        <a class="btn btn--primary btn--small" href="${esc(mapsUrl(p.mapsQuery || p.address || p.name))}" target="_blank" rel="noopener noreferrer">Ouvrir dans Google Maps</a>
-        <a class="btn btn--ghost btn--small" href="${esc(mapsUrl(p.mapsQuery || p.address || p.name))}" target="_blank" rel="noopener noreferrer">Voir les photos</a>
-        ${p.pins?.length || p.address ? `<a class="btn btn--ghost btn--small" href="${esc(directionsUrl(p))}" target="_blank" rel="noopener noreferrer">Itin\xE9raire exact (Google Maps)</a>` : ""}
-        <button class="btn btn--ghost btn--small" data-act="copy">Copier l'adresse</button>
+        <button class="btn btn--accent btn--small" data-act="plan">\u{1F4C5} Je le cale</button>
+        <a class="btn btn--primary btn--small" href="${esc(p.pins?.length || p.address ? directionsUrl(p) : mapsUrl(p.mapsQuery || p.name))}" target="_blank" rel="noopener noreferrer">Itin\xE9raire (Google Maps)</a>
         <button class="btn btn--ghost btn--small" data-act="share">Partager</button>
         <button class="btn btn--ghost btn--small" data-act="friend" aria-pressed="${isFriendPick(p.id) ? "true" : "false"}">${isFriendPick(p.id) ? "\u2605 Dans la s\xE9lection amis" : "\u2606 Pour les amis de passage"}</button>
       </div>
@@ -12314,7 +12409,7 @@
     </div>`;
     renderPhotos(p.id);
     bindDetail(p, mine, onChange2);
-    if (!sheet3().open) sheet3().showModal();
+    if (!sheet4().open) sheet4().showModal();
     if (p.pins?.length) miniMap(document.getElementById("minimap"), p);
   }
   function aroundBlock(p) {
@@ -12344,7 +12439,7 @@
     <div class="photo"><img src="${esc(ph.dataUrl)}" alt="Photo souvenir"><button data-del-photo="${esc(ph.id)}" aria-label="Supprimer la photo">\xD7</button></div>`).join("");
   }
   function bindDetail(p, mine, onChange2) {
-    const root = sheet3();
+    const root = sheet4();
     root.onclick = async (ev) => {
       const t = ev.target.closest("button, [data-close]");
       if (!t) {
@@ -12392,8 +12487,8 @@
           toggleFriendPick(p.id);
           toast(isFriendPick(p.id) ? "Ajout\xE9 \xE0 la s\xE9lection amis" : "Retir\xE9 de la s\xE9lection amis");
           return openDetail(p.id, onChange2);
-        case "copy":
-          return copyText(p.address || p.name, "Adresse copi\xE9e");
+        case "plan":
+          return openPlan({ id: p.id, name: p.name, address: p.address, hours: p.hours, details: [p.hours, p.booking].filter(Boolean).join(" \xB7 ") }, { back: () => openDetail(p.id, onChange2) });
         case "share":
           return shareText({ title: p.name, text: [p.address, p.desc || p.about].filter(Boolean).join("\n"), url: safeUrl(p.url) || mapsUrl(p.mapsQuery || p.name) });
         case "edit":
@@ -12918,7 +13013,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
   // js/walks.js
   var state = { dur: "all", theme: "all", zone: "all" };
   var ZONES3 = ["Uptown", "Midtown", "Downtown", "Brooklyn", "Queens", "Bronx", "Staten Island"];
-  var sheet4 = () => document.getElementById("sheet");
+  var sheet5 = () => document.getElementById("sheet");
   var DUR = [["all", "Toutes"], ["30", "30 min"], ["60", "1 h"], ["120", "2 h"]];
   var durLabel2 = (d) => d >= 120 ? `${d / 60} h` : d === 60 ? "1 h" : `${d} min`;
   function list() {
@@ -12988,7 +13083,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
     const { gf, gfStop, cafeIsGf, cafeStop } = walkPauses(w);
     const c = w.cafe;
     const stopBadge = (i) => [i === gfStop ? cafeIsGf ? "Pause caf\xE9, sans gluten" : "Pause sans gluten" : "", i === cafeStop ? "Caf\xE9 en route" : ""].filter(Boolean).join(" \xB7 ");
-    sheet4().innerHTML = `
+    sheet5().innerHTML = `
     <div class="sheet__inner">
       <button class="sheet__close" data-close aria-label="Fermer">\xD7</button>
       <span class="kicker">${esc(w.theme)} \xB7 ${esc(durLabel2(w.duration))} \xB7 ${esc(w.area)}</span>
@@ -13019,15 +13114,17 @@ Ce qui n'y figure pas sera perdu.`)) return;
       ${cafeBlock(w)}
       <p class="hint">Marche effective \u2248 ${w.walkMinutes} min ; le reste du temps est pour regarder. Trac\xE9 indicatif : Google Maps donne le chemin exact.</p>
       <div class="btn-row">
+        <button class="btn btn--accent btn--small" data-plan-walk>\u{1F4C5} Je le cale</button>
         <a class="btn btn--primary btn--small" href="${esc(directionsUrl2(w))}" target="_blank" rel="noopener noreferrer">Itin\xE9raire \xE0 pied dans Google Maps</a>
       </div>
     </div>`;
-    sheet4().onclick = (e) => {
-      if (e.target === sheet4() || e.target.closest("[data-close]")) return sheet4().close();
+    sheet5().onclick = (e) => {
+      if (e.target === sheet5() || e.target.closest("[data-close]")) return sheet5().close();
+      if (e.target.closest("[data-plan-walk]")) return openPlan({ id: w.id, name: `Balade : ${w.title}`, address: String(w.start || "").split("\n")[0], details: `${durLabel2(w.duration)} \xB7 ${w.area}` }, { minutes: Math.max(60, w.duration), back: () => openWalk(id, openPlace2) });
       const o = e.target.closest("[data-open]");
       if (o) openPlace2(o.dataset.open);
     };
-    if (!sheet4().open) sheet4().showModal();
+    if (!sheet5().open) sheet5().showModal();
     walkMap(document.getElementById("walkmap"), w);
   }
   function handleWalkClick(t, rerender, openPlace2) {
@@ -13066,7 +13163,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
             <li>le Boost du jour ;</li>
             <li>les cartes d'anglais du jour (Word on the Street) : touchez la carte pour la retourner ;</li>
             <li>\xAB Envie de quoi ? \xBB \u203A \xAB Quel jour, quelle heure ? \xBB ouvre Chercher avec aujourd'hui et le moment pr\xE9sent d\xE9j\xE0 choisis, juste en dessous, on choisit son envie dans \xAB Quoi ? \xBB ;</li>
-            <li>puis \xAB Cette semaine \xBB : trois id\xE9es (un cours, une sortie, un resto o\xF9 l'on peut manger sans gluten). \xAB \u{1F4C5} Je le cale \xBB fait choisir un jour et une heure, puis cr\xE9e le rendez-vous pour l'agenda du t\xE9l\xE9phone. \xAB Trois autres id\xE9es \xBB en propose d'autres ;</li>
+            <li>puis \xAB Cette semaine \xBB : trois id\xE9es (un cours, une sortie, un resto o\xF9 l'on peut manger sans gluten). \xAB \u{1F4C5} Je le cale \xBB fait choisir un jour, puis l'heure de d\xE9but et de fin dans deux menus d\xE9roulants (\xAB Autre\u2026 \xBB pour une heure pr\xE9cise), et cr\xE9e le rendez-vous pour l'agenda du t\xE9l\xE9phone. \xAB Trois autres id\xE9es \xBB en propose d'autres ;</li>
             <li>\xAB Bient\xF4t \xE0 New York \xBB et les id\xE9es de saison ;</li>
             <li>\xAB Mes rubriques \xBB : une ligne par rubrique, rang\xE9es par famille. Les pastilles de couleur m\xE8nent directement \xE0 une famille.</li>
           </ul>
@@ -13101,7 +13198,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
     <details class="help__block">
       <summary>Fiches : ouvrir, fermer, corriger</summary>
       <ul>
-        <li><strong>Temps de trajet</strong> : celui \xE9crit sur la fiche quand il existe ; sinon une estimation (m\xE9tro + marche depuis 103 St), marqu\xE9e \xAB estimation \xBB. L'appli ne peut pas interroger Google Maps : \xAB Itin\xE9raire exact (Google Maps) \xBB ouvre l'itin\xE9raire en transports depuis l'endroit o\xF9 vous \xEAtes.</li>
+        <li><strong>Temps de trajet</strong> : celui \xE9crit sur la fiche quand il existe ; sinon une estimation (m\xE9tro + marche depuis 103 St), marqu\xE9e \xAB estimation \xBB. L'appli ne peut pas interroger Google Maps : \xAB Itin\xE9raire (Google Maps) \xBB ouvre l'itin\xE9raire en transports depuis l'endroit o\xF9 vous \xEAtes (les photos du lieu sont aussi sur Google Maps).</li>
         <li><strong>\xC0 faire autour</strong>, en bas de chaque fiche : les autres adresses du guide \xE0 moins de 10 min \xE0 pied, vari\xE9es (un caf\xE9, un mus\xE9e, une balade\u2026). Touchez-en une pour l'ouvrir.</li>
         <li>Touchez un lieu pour ouvrir sa fiche.</li>
         <li>Pour la fermer : la croix \u2715 en haut \xE0 droite (toujours visible), le bouton \xAB Fermer \xBB tout en bas, ou un toucher sur le fond gris.</li>
@@ -13119,6 +13216,15 @@ Ce qui n'y figure pas sera perdu.`)) return;
         <li>Pratique \u203A \xAB \u2665 Favoris \xBB fait la m\xEAme chose en liste.</li>
         <li>Mon Carnet \u203A \xAB Ma carte des favoris \xBB : tous les favoris sur une seule carte, avec une couleur par famille de rubriques et des pastilles pour n'afficher qu'une rubrique.</li>
         <li>Sur toutes les cartes, un favori est un c\u0153ur au lieu d'un pin.</li>
+      </ul>
+    </details>
+    <details class="help__block">
+      <summary>Mettre une sortie dans son agenda</summary>
+      <ul>
+        <li>Sur chaque fiche, chaque balade et chaque \xE9v\xE9nement de l'agenda, touchez \xAB \u{1F4C5} Je le cale \xBB.</li>
+        <li>Choisissez le jour : les 7 prochains jours, ou \xAB Autre date \xBB pour n'importe quel jour (pour un \xE9v\xE9nement, ses dates sont propos\xE9es).</li>
+        <li>Choisissez l'heure de d\xE9but (\xAB De \xBB) et l'heure de fin (\xAB \xC0 \xBB) dans les deux menus d\xE9roulants, par demi-heure. \xAB Autre\u2026 \xBB permet une heure pr\xE9cise, par exemple 18h45. Quand on change le d\xE9but, la fin suit en gardant la m\xEAme dur\xE9e.</li>
+        <li>Touchez \xAB \u{1F4C5} Ajouter \xE0 mon agenda \xBB : le fichier s'ouvre dans l'agenda du t\xE9l\xE9phone, il suffit de l'ajouter. Rien n'est envoy\xE9.</li>
       </ul>
     </details>
 
@@ -13937,7 +14043,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
       const rank = { open: 0, likely: 1, check: 2 };
       when = new Map(list2.map((p) => [p.id, availabilityOn(p, f.day, f.mom)]));
       list2 = [...list2].sort((a, b) => rank[when.get(a.id).level] - rank[when.get(b.id).level] || (travel(a)?.min ?? 999) - (travel(b)?.min ?? 999));
-      const d = nextDays()[Number(f.day)], m = MOMENTS.find(([k2]) => k2 === f.mom);
+      const d = nextDays2()[Number(f.day)], m = MOMENTS.find(([k2]) => k2 === f.mom);
       count.textContent = `${count.textContent ? `${count.textContent} \xB7 o` : "O"}uvert ${d.label.toLowerCase()}${m ? `, ${m[1].toLowerCase()}` : ""}`;
       if (!f.unsure && (k === "all" || k === "places")) {
         const hidden2 = applyFilters(tabPlaces(cfg), { ...f, unsure: true }).length - allPlacesHere.length;
@@ -14000,16 +14106,16 @@ Ce qui n'y figure pas sera perdu.`)) return;
     else if (cfg?.match) renderResults();
   }
   function openRitual(id) {
-    const sheet5 = document.getElementById("sheet");
-    sheet5.innerHTML = `<div class="sheet__inner"><button class="sheet__close" data-close aria-label="Fermer">\xD7</button>${ritualSheet(id)}</div>`;
-    sheet5.onclick = (e) => {
-      if (e.target === sheet5 || e.target.closest("[data-close]")) return sheet5.close();
+    const sheet6 = document.getElementById("sheet");
+    sheet6.innerHTML = `<div class="sheet__inner"><button class="sheet__close" data-close aria-label="Fermer">\xD7</button>${ritualSheet(id)}</div>`;
+    sheet6.onclick = (e) => {
+      if (e.target === sheet6 || e.target.closest("[data-close]")) return sheet6.close();
       const ev = e.target.closest("[data-event]");
       if (ev) return openEvent(ev.dataset.event, () => openRitual(id));
       const pl = e.target.closest("[data-open]");
       if (pl) return openDetail(pl.dataset.open, onChange);
     };
-    if (!sheet5.open) sheet5.showModal();
+    if (!sheet6.open) sheet6.showModal();
   }
   function go(route) {
     if (location.hash.slice(1) === route) {

@@ -6,6 +6,7 @@ import { ref, findPlace } from "./data.js";
 import { esc, bullets } from "./util.js";
 import { walkMap } from "./map.js";
 import { zoneAt } from "./zones.js";
+import { openPlan } from "./plan.js";
 
 const state = { dur: "all", theme: "all", zone: "all" };
 const ZONES = ["Uptown", "Midtown", "Downtown", "Brooklyn", "Queens", "Bronx", "Staten Island"];
@@ -123,11 +124,13 @@ export function openWalk(id, openPlace) {
       ${cafeBlock(w)}
       <p class="hint">Marche effective ≈ ${w.walkMinutes} min ; le reste du temps est pour regarder. Tracé indicatif : Google Maps donne le chemin exact.</p>
       <div class="btn-row">
+        <button class="btn btn--accent btn--small" data-plan-walk>📅 Je le cale</button>
         <a class="btn btn--primary btn--small" href="${esc(directionsUrl(w))}" target="_blank" rel="noopener noreferrer">Itinéraire à pied dans Google Maps</a>
       </div>
     </div>`;
   sheet().onclick = (e) => {
     if (e.target === sheet() || e.target.closest("[data-close]")) return sheet().close();
+    if (e.target.closest("[data-plan-walk]")) return openPlan({ id: w.id, name: `Balade : ${w.title}`, address: String(w.start || "").split("\n")[0], details: `${durLabel(w.duration)} · ${w.area}` }, { minutes: Math.max(60, w.duration), back: () => openWalk(id, openPlace) });
     const o = e.target.closest("[data-open]");
     if (o) openPlace(o.dataset.open);
   };

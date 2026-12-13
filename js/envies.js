@@ -17,6 +17,7 @@ import { esc, mapsUrl, shareText, copyText, toast } from "./util.js";
 import { flagSvg, COUNTRIES, countryCodes } from "./flags.js";
 import { renderAgendaStrip, bindAgenda } from "./agenda.js";
 import { canEat } from "./filters.js";
+import { openPlan } from "./plan.js";
 
 const sheet = () => document.getElementById("sheet");
 const SKIP = new Set(["Billets & loteries", "Supermarché", "Supermarché pas cher", "Supermarché bio", "Pharmacie & droguerie", "Grand magasin", "Déco & maison", "Ustensiles de cuisine"]);
@@ -113,50 +114,10 @@ function renderWeek() {
   </div>`;
 }
 
-/* Choisir un jour (7 prochains jours) et une heure, puis créer le fichier .ics. */
-const WD = ["dim.", "lun.", "mar.", "mer.", "jeu.", "ven.", "sam."];
-function slotsFor(d) {
-  const w = d.getDay();
-  if (w === 0 || w === 6) return ["11:00", "15:00", "19:00"];
-  return w >= 4 ? ["17:30", "18:30", "19:30", "20:30"] : ["17:30", "18:30", "19:30"];
-}
-function plan(id, dayIdx = null) {
+/* « Je le cale » : sélecteur partagé (js/plan.js). */
+function plan(id) {
   const p = allPlaces().find((x) => x.id === id);
-  if (!p) return;
-  const days = [...Array(7)].map((_, i) => { const d = new Date(); d.setHours(0, 0, 0, 0); d.setDate(d.getDate() + i); return d; });
-  const d = dayIdx == null ? null : days[dayIdx];
-  openSheet(`
-    <span class="kicker">Je le cale</span>
-    <h2 id="sheet-title">${esc(p.name)}</h2>
-    ${p.hours ? `<p class="hint">Horaires : ${esc(p.hours)}</p>` : ""}
-    <h3 class="strip__title">Quel jour ?</h3>
-    <div class="chips">${days.map((x, i) => `<button class="chip" data-day="${i}" aria-pressed="${i === dayIdx}">${i === 0 ? "Aujourd'hui" : `${WD[x.getDay()]} ${x.getDate()}`}</button>`).join("")}</div>
-    ${d ? `<h3 class="strip__title">À quelle heure ?</h3>
-    <div class="chips">${slotsFor(d).map((t) => `<button class="chip" data-time="${t}">${t.replace(":", "h")}</button>`).join("")}</div>
-    <p class="hint">Le fichier s'ouvre dans l'agenda du téléphone : il suffit de l'ajouter. Rien n'est envoyé.</p>` : ""}`,
-  (e) => {
-    const b = e.target.closest("[data-day]"); if (b) return plan(id, Number(b.dataset.day));
-    const t = e.target.closest("[data-time]"); if (t && d) { slotIcs(p, d, t.dataset.time); sheet().close(); }
-  });
-}
-function slotIcs(p, d, hhmm) {
-  const [h, m] = hhmm.split(":").map(Number);
-  const start = new Date(d); start.setHours(h, m, 0, 0);
-  const end = new Date(start.getTime() + 2 * 3600e3);
-  const pad = (n) => String(n).padStart(2, "0");
-  const stamp = (x) => `${x.getFullYear()}${pad(x.getMonth() + 1)}${pad(x.getDate())}T${pad(x.getHours())}${pad(x.getMinutes())}00`;
-  const txt = (s) => String(s || "").replace(/[\\;,]/g, (c) => "\\" + c).replace(/\n/g, "\\n");
-  const ics = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//ILoveNY//Semaine//FR", "BEGIN:VEVENT",
-    `UID:${p.id}-${stamp(start)}@iloveny`, `DTSTAMP:${new Date().toISOString().replace(/[-:]/g, "").slice(0, 15)}Z`,
-    `DTSTART:${stamp(start)}`, `DTEND:${stamp(end)}`, `SUMMARY:${txt(p.name)}`, `LOCATION:${txt(p.address)}`,
-    `DESCRIPTION:${txt([p.hours, p.booking, mapsUrl(p.mapsQuery || p.address || p.name)].filter(Boolean).join(" · "))}`,
-    "END:VEVENT", "END:VCALENDAR"].join("\r\n");
-  const a = document.createElement("a");
-  a.href = URL.createObjectURL(new Blob([ics], { type: "text/calendar" }));
-  a.download = `${p.id}.ics`;
-  document.body.append(a); a.click(); a.remove();
-  setTimeout(() => URL.revokeObjectURL(a.href), 4000);
-  toast("Rendez-vous créé : l'ouvrir pour l'ajouter à l'agenda.");
+  if (p) openPlan({ id: p.id, name: p.name, address: p.address, hours: p.hours, details: [p.hours, p.booking].filter(Boolean).join(" · ") });
 }
 
 /* ---------- Rendu de la section d'accueil ---------- */

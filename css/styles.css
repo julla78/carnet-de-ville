@@ -859,3 +859,9 @@ html:has(dialog[open]){overflow:hidden}
 /* Quartiers : tous visibles d'un coup (pas de défilement de côté), boutons plus compacts */
 .hoods{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
 .hoods .chip{min-height:38px;padding:6px 12px;font-size:.88rem}
+/* « Je le cale » : jour + heures de début et de fin (js/plan.js) */
+.plan-date { display: flex; align-items: center; gap: 10px; margin: 8px 0 4px; font-weight: 500; font-size: .92rem; }
+.plan-time { margin: 4px 0 10px; }
+.plan-time__row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.plan-time input[type="time"], .plan-date input[type="date"] { border: 2px solid #F3C6D8; border-radius: 18px; padding: 10px 12px; font: inherit; background: #fff; }
+.plan-time input[type="time"][hidden] { display: none; }
