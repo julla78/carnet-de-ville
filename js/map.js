@@ -90,7 +90,7 @@ let mini;
 export function miniMap(el, p) {
   if (!el) return;
   if (mini) { mini.remove(); mini = null; }
-  mini = baseMap(el, { dragging: !L.Browser.mobile, tap: false }, { crowd: !!p.crowd });
+  mini = baseMap(el, { dragging: !L.Browser.mobile, tap: false });
   const pts = p.pins.map((x) => [x.lat, x.lng]);
   p.pins.forEach((x) => {
     const m = L.marker([x.lat, x.lng], { icon: pinIcon(p), keyboard: false }).addTo(mini);
@@ -107,7 +107,7 @@ let big;
 /** Vue Carte : un pin par lieu (plusieurs pour les fiches à plusieurs adresses). */
 export function renderMapView(el, list, onOpen) {
   if (big) { big.remove(); big = null; }
-  big = baseMap(el, { scrollWheelZoom: true }, { open: true, crowd: list.some((p) => p.crowd) });
+  big = baseMap(el, { scrollWheelZoom: true });
   const pts = [];
   for (const p of list) {
     for (const x of p.pins || []) {
@@ -141,7 +141,7 @@ let favM;
 export function favMap(el, items, onOpen) {
   if (favM) { favM.remove(); favM = null; }
   if (!el) return;
-  favM = baseMap(el, { scrollWheelZoom: true }, { open: true, crowd: false });
+  favM = baseMap(el, { scrollWheelZoom: true });
   const pts = [];
   for (const { p, color, rub } of items) {
     for (const x of p.pins || []) {
@@ -165,7 +165,7 @@ let walkM;
 export function walkMap(el, walk) {
   if (!el) return;
   if (walkM) { walkM.remove(); walkM = null; }
-  walkM = baseMap(el, { dragging: !L.Browser.mobile, tap: false }, { crowd: false });
+  walkM = baseMap(el, { dragging: !L.Browser.mobile, tap: false });
   const pts = walk.stops.map((s) => [s.lat, s.lng]);
   L.polyline(pts, { color: "#B3135F", weight: 4, dashArray: "2 8", lineCap: "round" }).addTo(walkM);
   walk.stops.forEach((s, i) => {
