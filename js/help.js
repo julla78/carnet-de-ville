@@ -27,7 +27,7 @@ const HELP = `
             <li>le Boost du jour ;</li>
             <li>les cartes d'anglais du jour (Word on the Street) : touchez la carte pour la retourner ;</li>
             <li>« Envie de quoi ? » › « Quel jour, quelle heure ? » ouvre Chercher avec aujourd'hui et le moment présent déjà choisis, juste en dessous, on choisit son envie dans « Quoi ? » ;</li>
-            <li>puis « Cette semaine » : trois idées (un cours, une sortie, un resto où l'on peut manger sans gluten). « 📅 Je le cale » fait choisir un jour et une heure, puis crée le rendez-vous pour l'agenda du téléphone. « Trois autres idées » en propose d'autres ;</li>
+            <li>puis « Cette semaine » : trois idées (un cours, une sortie, un resto où l'on peut manger sans gluten). « 📅 Je le cale » fait choisir un jour, puis l'heure de début et de fin dans deux menus déroulants (« Autre… » pour une heure précise), et crée le rendez-vous pour l'agenda du téléphone. « Trois autres idées » en propose d'autres ;</li>
             <li>« Bientôt à New York » et les idées de saison ;</li>
             <li>« Mes rubriques » : une ligne par rubrique, rangées par famille. Les pastilles de couleur mènent directement à une famille.</li>
           </ul>
@@ -62,7 +62,7 @@ const HELP = `
     <details class="help__block">
       <summary>Fiches : ouvrir, fermer, corriger</summary>
       <ul>
-        <li><strong>Temps de trajet</strong> : celui écrit sur la fiche quand il existe ; sinon une estimation (métro + marche depuis 103 St), marquée « estimation ». L'appli ne peut pas interroger Google Maps : « Itinéraire exact (Google Maps) » ouvre l'itinéraire en transports depuis l'endroit où vous êtes.</li>
+        <li><strong>Temps de trajet</strong> : celui écrit sur la fiche quand il existe ; sinon une estimation (métro + marche depuis 103 St), marquée « estimation ». L'appli ne peut pas interroger Google Maps : « Itinéraire (Google Maps) » ouvre l'itinéraire en transports depuis l'endroit où vous êtes (les photos du lieu sont aussi sur Google Maps).</li>
         <li><strong>À faire autour</strong>, en bas de chaque fiche : les autres adresses du guide à moins de 10 min à pied, variées (un café, un musée, une balade…). Touchez-en une pour l'ouvrir.</li>
         <li>Touchez un lieu pour ouvrir sa fiche.</li>
         <li>Pour la fermer : la croix ✕ en haut à droite (toujours visible), le bouton « Fermer » tout en bas, ou un toucher sur le fond gris.</li>
@@ -80,6 +80,15 @@ const HELP = `
         <li>Pratique › « ♥ Favoris » fait la même chose en liste.</li>
         <li>Mon Carnet › « Ma carte des favoris » : tous les favoris sur une seule carte, avec une couleur par famille de rubriques et des pastilles pour n'afficher qu'une rubrique.</li>
         <li>Sur toutes les cartes, un favori est un cœur au lieu d'un pin.</li>
+      </ul>
+    </details>
+    <details class="help__block">
+      <summary>Mettre une sortie dans son agenda</summary>
+      <ul>
+        <li>Sur chaque fiche, chaque balade et chaque événement de l'agenda, touchez « 📅 Je le cale ».</li>
+        <li>Choisissez le jour : les 7 prochains jours, ou « Autre date » pour n'importe quel jour (pour un événement, ses dates sont proposées).</li>
+        <li>Choisissez l'heure de début (« De ») et l'heure de fin (« À ») dans les deux menus déroulants, par demi-heure. « Autre… » permet une heure précise, par exemple 18h45. Quand on change le début, la fin suit en gardant la même durée.</li>
+        <li>Touchez « 📅 Ajouter à mon agenda » : le fichier s'ouvre dans l'agenda du téléphone, il suffit de l'ajouter. Rien n'est envoyé.</li>
       </ul>
     </details>
 

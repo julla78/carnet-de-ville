@@ -11,6 +11,7 @@
 import { ref } from "./data.js";
 import { carnet, save } from "./store.js";
 import { esc, bullets, safeUrl, mapsUrl, toast } from "./util.js";
+import { openPlan } from "./plan.js";
 
 const sheet = () => document.getElementById("sheet");
 const MONTHS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"];
@@ -188,7 +189,7 @@ export function openEvent(id, back) {
     </div>
     <div class="btn-row">
       <button class="btn ${wished(e.id) ? "btn--accent" : "btn--ghost"} btn--small" data-wish aria-pressed="${wished(e.id)}">${wished(e.id) ? "♥ J'ai envie d'y aller" : "♡ J'ai envie d'y aller"}</button>
-      ${n.confirmed ? `<button class="btn btn--primary btn--small" data-ics>Ajouter à mon calendrier</button>` : ""}
+      <button class="btn btn--primary btn--small" data-ics>📅 Je le cale</button>
       ${e.address ? `<a class="btn btn--ghost btn--small" href="${esc(mapsUrl(e.address))}" target="_blank" rel="noopener noreferrer">Itinéraire</a>` : ""}
       ${url ? `<a class="btn btn--ghost btn--small" href="${esc(url)}" target="_blank" rel="noopener noreferrer">Site et programme</a>` : ""}
     </div>
@@ -203,7 +204,15 @@ export function openEvent(id, back) {
       onWishChange?.();
       return openEvent(id, back);
     }
-    if (ev.target.closest("[data-ics]")) return downloadIcs(e, n.date);
+    if (ev.target.closest("[data-ics]")) {
+      // Jours de l'édition annoncée (à partir d'aujourd'hui, 31 au plus) ; sinon, n'importe quel jour.
+      const days = [];
+      if (n.confirmed) for (const d of n.all) {
+        for (let x = day(d.start); x <= day(d.end || d.start) && days.length < 31; x = new Date(x.getTime() + 86400000)) if (x >= today()) days.push(x);
+      }
+      return openPlan({ id: e.id, name: e.name, address: e.address || String(e.where || "").split("\n")[0], details: [n.label, e.tip, e.url].filter(Boolean).join(" · ") },
+        { days, back: () => openEvent(id, back), allDay: n.confirmed ? () => downloadIcs(e, n.date) : null });
+    }
   });
 }
 
