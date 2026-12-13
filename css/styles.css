@@ -214,6 +214,8 @@ details summary { min-height: var(--tap); display: flex; align-items: center; fo
 /* ---------- Cuisine et pays (drapeau, liseré, teinte légère) ---------- */
 .cuisine { display: inline-flex; align-items: center; gap: 7px; margin: 4px 0 2px; padding: 4px 11px 4px 5px; border-radius: 999px; background: var(--ink); color: var(--paper); font: 700 .84rem/1.2 var(--sans); letter-spacing: .01em; }
 .cuisine:not(:has(.flag)) { padding-left: 11px; }
+.cuisine span + .cuisine__pays::before { content: "· "; }
+.cuisine__pays { font-weight: 600; }
 .flag { width: 24px; height: 16px; border-radius: 3px; flex: 0 0 auto; display: inline-block; vertical-align: middle; }
 .flag--chip { width: 20px; height: 13px; margin-right: 6px; }
 .card--flag, .sheet--flag { position: relative; background: var(--flag-tint, var(--surface)); }
