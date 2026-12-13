@@ -6,7 +6,8 @@
    Les rubriques se règlent dans js/rubriques.js.
    ========================================================================== */
 import { loadReference, allPlaces, ref } from "./data.js";
-import { initialFilters, applyFilters, renderFilters } from "./filters.js";
+import { initialFilters, applyFilters, renderFilters, renderResultsBar } from "./filters.js";
+import { extrasFor, walkCard, eventCard } from "./extras.js";
 import { renderCards, openDetail, hydrateThumbs } from "./cards.js";
 import { openForm } from "./form.js";
 import { renderBoost, bindBoost } from "./quotes.js";
@@ -27,7 +28,7 @@ import { renderVisite } from "./visite.js";
 import { RUBRIQUES, rubrique, renderGrid, renderRubStrip, revealCurrent, renderRituals, ritualSheet } from "./rubriques.js";
 
 const ALL_GROUPS = ["what", "when", "service", "gf", "cuisine", "placeType", "country", "walk", "zone", "price", "trip", "inout", "who", "category", "season", "status"];
-const SEARCH = { title: "Chercher", lede: "Toutes les adresses, balades et événements.", groups: ALL_GROUPS, match: () => true };
+const SEARCH = { title: "Chercher", lede: "", groups: ALL_GROUPS, match: () => true };
 const TABS = ["accueil", "chercher", "agenda", "yoga", "carnet"];
 /** Anciennes adresses (#explorer, #theatre…) : on les redirige. */
 const OLD = { explorer: "accueil", theatre: "r-spectacles", balades: "r-balades", local: "r-quartier" };
@@ -60,7 +61,7 @@ function render(route = current) {
     bindBoost(main);
     bindEnvies(main, (id) => openDetail(id, onChange), () => {
       // « Quel jour, quelle heure ? » : Chercher, avec aujourd'hui et le moment présent.
-      Object.assign(filtersOf("chercher"), { day: "0", mom: momentNow(), view: "list", panel: "when" });
+      Object.assign(filtersOf("chercher"), { day: "0", mom: momentNow(), view: "list" });
       go("chercher");
     });
     bindNews(main, openEvent);
@@ -82,10 +83,11 @@ function render(route = current) {
   }
   main.innerHTML = `
     ${isRub ? renderRubStrip(cfg.id) : ""}
-    ${cfg.walks ? `<div id="walks-zone">${renderWalks()}</div>` : `<h2 class="section-title">${esc(cfg.title)}</h2><p class="lede">${esc(cfg.lede)}</p>`}
+    ${cfg.walks ? `<div id="walks-zone">${renderWalks()}</div>` : `<h2 class="section-title">${esc(cfg.title)}</h2>${cfg.lede ? `<p class="lede">${esc(cfg.lede)}</p>` : ""}`}
     ${cfg.rituals ? renderRituals() : ""}
     ${cfg.match ? `
       <div id="filter-zone">${renderFilters(filtersOf(route), cfg.groups, tabPlaces(cfg))}</div>
+      <div id="resbar" class="resbar"></div>
       <p class="result-count" id="count" aria-live="polite"></p>
       <div id="extra"></div>
       <div id="results"></div>` : ""}`;
@@ -97,9 +99,22 @@ function render(route = current) {
 function renderResults() {
   if (!cfg?.match) return;
   const f = filtersOf(current);
-  let list = applyFilters(tabPlaces(cfg), f);
+  const allPlacesHere = applyFilters(tabPlaces(cfg), f);
+  // Chercher : balades du guide et événements, mêlés aux adresses (filtre « Type »).
+  const ex = current === "chercher" ? extrasFor(f) : { walks: [], events: [] };
+  const counts = current === "chercher" ? { places: allPlacesHere.length, walks: ex.walks.length, events: ex.events.length } : null;
+  if (counts) counts.all = counts.places + counts.walks + counts.events;
+  const k = f.kind || "all";
+  let list = k === "all" || k === "places" ? allPlacesHere : [];
+  const walks = k === "all" || k === "walks" ? ex.walks : [];
+  const evs = k === "all" || k === "events" ? ex.events : [];
+  document.getElementById("resbar").innerHTML = renderResultsBar(f, counts);
+  const total = list.length + walks.length + evs.length;
+  const sum = document.getElementById("sumcount");
+  if (sum) sum.textContent = `${total} résultat${total > 1 ? "s" : ""}`;
   const count = document.getElementById("count");
   count.textContent = `${list.length} adresse${list.length > 1 ? "s" : ""}`;
+  if (counts) count.textContent = ""; // le sélecteur Type affiche déjà les nombres
   let when = null;
   if (f.day && f.day !== "all") {
     // Ouvert à coup sûr d'abord, puis « sans doute ouvert », puis à vérifier ; à égalité, le plus proche.
@@ -107,9 +122,9 @@ function renderResults() {
     when = new Map(list.map((p) => [p.id, availabilityOn(p, f.day, f.mom)]));
     list = [...list].sort((a, b) => rank[when.get(a.id).level] - rank[when.get(b.id).level] || (travel(a)?.min ?? 999) - (travel(b)?.min ?? 999));
     const d = nextDays()[Number(f.day)], m = MOMENTS.find(([k]) => k === f.mom);
-    count.textContent += ` ouverte${list.length > 1 ? "s" : ""} ${d.label.toLowerCase()}${m ? `, ${m[1].toLowerCase()}` : ""}`;
-    if (!f.unsure) {
-      const hidden = applyFilters(tabPlaces(cfg), { ...f, unsure: true }).length - list.length;
+    count.textContent = `${count.textContent ? `${count.textContent} · o` : "O"}uvert ${d.label.toLowerCase()}${m ? `, ${m[1].toLowerCase()}` : ""}`;
+    if (!f.unsure && (k === "all" || k === "places")) {
+      const hidden = applyFilters(tabPlaces(cfg), { ...f, unsure: true }).length - allPlacesHere.length;
       if (hidden) count.textContent += ` · ${hidden} autre${hidden > 1 ? "s" : ""} sans horaires précis, masquée${hidden > 1 ? "s" : ""}`;
     }
   }
@@ -132,12 +147,18 @@ function renderResults() {
     return;
   }
   results.innerHTML = `<p class="add-hint">Une adresse manque ? <button class="linklike" data-action="add-place">L'ajouter</button></p>`;
-  results.insertAdjacentHTML("afterbegin", renderCards(list, when ? (p) => {
+  // Événements d'abord (datés), puis les adresses ; les balades en tête si on a coché « Balade », sinon après.
+  const walkFirst = (f.whats || []).includes("balade") || k === "walks";
+  const exHtml = (arr) => arr.length ? `<ul class="cards">${arr.join("")}</ul>` : "";
+  if (!walkFirst) results.insertAdjacentHTML("afterbegin", exHtml(walks.map(walkCard)));
+  results.insertAdjacentHTML("afterbegin", list.length || !total ? renderCards(list, when ? (p) => {
     const a = when.get(p.id);
     return a.level === "open" ? `<span class="badge badge--gfopt">Ouvert à ce moment-là</span>`
       : a.level === "likely" ? `<span class="badge">Sans doute ouvert${a.why ? ` : ${a.why}` : ""}</span>`
       : `<span class="badge badge--confirm">Horaires à vérifier</span>`;
-  } : null));
+  } : null) : "");
+  if (walkFirst) results.insertAdjacentHTML("afterbegin", exHtml(walks.map(walkCard)));
+  results.insertAdjacentHTML("afterbegin", exHtml(evs.map((e) => eventCard(e, f.day))));
   hydrateThumbs(results);
 }
 
@@ -149,19 +170,14 @@ function renderExtra(q) {
   const words = norm(q).split(/\s+/).filter(Boolean);
   const f = filtersOf(current);
   const day = f.day && f.day !== "all";
-  if (current !== "chercher" || (!words.length && !day && !wantsWalks(f.whats))) { box.innerHTML = ""; return; }
+  if (current !== "chercher" || !words.length) { box.innerHTML = ""; return; }
   const hit = (txt) => words.every((w) => norm(txt).includes(w));
-  const walkOk = wantsWalks(f.whats) || (!f.whats?.length && words.length);
-  const walks = walkOk && f.mom !== "tard" ? (ref.walks || []).filter((w) => hit([w.title, w.theme, w.area, w.zone, w.desc].join(" "))).slice(0, 6) : [];
-  const evs = (day ? eventsOn(f.day) : words.length ? ref.events || [] : []).filter((e) => hit([e.name, e.kind, e.zone, e.desc].join(" "))).slice(0, day ? 3 : 6);
   const rits = words.length ? (ref.rituals || []).filter((r) => hit([r.name, r.desc].join(" "))).slice(0, 4) : [];
   const rubs = words.length ? RUBRIQUES.filter((r) => hit(r.title)) : [];
   const cards = words.length ? searchCards(q).slice(0, 6) : [];
   const block = (title, items) => items ? `<div class="extra__block"><div class="filter-group__label">${title}</div><div class="extra__row">${items}</div></div>` : "";
   box.innerHTML =
     block("Rubriques", rubs.map((r) => `<a class="chip" href="#r-${r.id}">${esc(r.title)}</a>`).join(" ")) +
-    block("Balades", walks.map((w) => `<button class="pick" data-walk-open="${esc(w.id)}"><span class="pick__name">${esc(w.title)}</span><span class="pick__meta">${esc(w.area)}</span></button>`).join("")) +
-    block(day ? "Ce jour-là à New York" : "Événements", evs.map((e) => `<button class="pick" data-event="${esc(e.id)}"><span class="pick__name">${esc(e.name)}</span><span class="pick__meta">${esc(e.kind)}</span></button>`).join("")) +
     block("Anglais", cards.map((c) => `<button class="pick" data-en-open="${esc(c.id)}"><span class="pick__name">${esc(c.expr)}</span><span class="pick__meta">${esc(c.level)}</span></button>`).join("")) +
     block("Fêtes & rituels", rits.map((r) => `<button class="pick" data-ritual="${esc(r.id)}"><span class="pick__name">${esc(r.name)}</span><span class="pick__meta">${esc(r.when)}</span></button>`).join(""));
 }
@@ -234,7 +250,14 @@ main.addEventListener("click", (e) => {
   if (handleWalkClick(t, () => { document.getElementById("walks-zone").innerHTML = renderWalks(); }, (id) => openDetail(id, onChange))) return;
   if (!cfg?.match) return;
   const f = filtersOf(current);
-  if (t.dataset.filter) { f[t.dataset.filter] = t.dataset.value; return refreshFilters(); }
+  if (t.dataset.filter) {
+    // Toucher à nouveau un choix actif le retire (Dedans/Dehors, Seule/Avec des amies, un jour…).
+    const g = t.dataset.filter, v = t.dataset.value;
+    f[g] = f[g] === v && v !== "all" ? "all" : v;
+    if (g === "day" && f.day === "all") f.mom = "all";
+    return refreshFilters();
+  }
+  if (t.hasAttribute("data-goto-results")) return document.getElementById("resbar")?.scrollIntoView({ behavior: "smooth", block: "start" });
   if (t.dataset.quick) { f[t.dataset.quick] = !f[t.dataset.quick]; return refreshFilters(); }
   if (t.dataset.panel) {
     f.panel = t.dataset.panel === "none" || f.panel === t.dataset.panel ? null : t.dataset.panel;

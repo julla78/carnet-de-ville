@@ -75,6 +75,7 @@ seraient rattachées au mauvais lieu.
 ## Envies, balades et passeport (v1.6)
 
 - `js/envies.js` : « Ce soir · ce week-end » (3 questions, 3 idées), « Quel jour, quelle heure ? » (raccourci vers Chercher, jour et moment pré-remplis ; disponibilités dans `js/quand.js` ; trajet estimé et « À faire autour » dans `js/trajet.js`), « Autour de moi » (position calculée sur le téléphone, jamais envoyée), « Amis de passage » (sélection partageable, stockée dans le carnet local), fil « De saison », passeport des quartiers et drapeaux dans Mon Carnet. Pas de série, pas de compteur à remplir, pas de notification.
+- `js/extras.js` : balades du guide et événements de l'agenda présentés comme des fiches dans les résultats de Chercher (mêmes filtres que les adresses, sélecteur « Tout · Adresses · Balades · Événements »).
 - `tools/walks.py` : les balades à thème (30 min, 1 h, 2 h). Chaque balade a un départ en métro, des étapes ordonnées (coordonnées, une note, lien éventuel vers une fiche), une pause sans gluten (`gf`, `gfNote`). Le script vérifie que la durée annoncée laisse le temps de marcher. `python3 tools/build.py` régénère `data/walks.js`.
 - `js/walks.js` : section Balades à thème de l'onglet Balades (filtres durée et thème, carte numérotée, lien d'itinéraire piéton Google Maps).
 

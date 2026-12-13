@@ -66,7 +66,7 @@ function options(g, places) {
 }
 
 export function initialFilters() {
-  return { q: "", service: "all", gf: "all", zone: "all", category: "all", cuisine: "all", placeType: "all", country: "all", walk: "all", season: "all", status: "all", day: "all", mom: "all", whats: [], price: "all", trip: "all", inout: "all", who: "all", nobook: false, unsure: false, fav: false, rain: false, openNow: false, free: false, canEat: false, open: false, view: "list" };
+  return { q: "", service: "all", gf: "all", zone: "all", category: "all", cuisine: "all", placeType: "all", country: "all", walk: "all", season: "all", status: "all", kind: "all", day: "all", mom: "all", whats: [], price: "all", trip: "all", inout: "all", who: "all", nobook: false, unsure: false, fav: false, rain: false, openNow: false, free: false, canEat: false, open: false, view: "list" };
 }
 
 const norm = (s) => String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
@@ -114,121 +114,94 @@ export function applyFilters(places, f) {
   });
 }
 
-/* ---------- Barre de recherche (v2.25 : refonte pour la lisibilité) ----------
-   Principe : peu de choses visibles d'emblée. Sous le champ texte, trois
-   boutons qui résument le choix en cours : « Quand ? », « Quoi ? »,
-   « Filtres ». Un seul panneau s'ouvre à la fois. Les choix actifs
-   s'affichent en pastilles, chacune effaçable d'un geste, et les résultats
-   arrivent tout de suite en dessous. */
+/* ---------- Barre de recherche (v2.26 : tout sur une seule page) ----------
+   Retour de Julie sur la v2.25 : plus de panneaux à ouvrir, tout sur la page,
+   et « Tout effacer » facile à trouver, en haut. Revue design : chaque groupe
+   tient sur une ou deux lignes qui défilent de côté (la page reste courte),
+   les filtres secondaires sont repliés sous « Plus de filtres (n) », et une
+   barre collée en haut résume « N résultats ↓ · Tout effacer (n) ». */
 const PRACTICAL = [
   ["free", "Gratuit"],
   ["nobook", "Sans réservation"],
-  ["canEat", "Je peux y manger (sans gluten)"],
-  ["fav", "♥ Mes favoris"],
+  ["canEat", "Sans gluten sûr"],
+  ["fav", "♥ Favoris"],
 ];
-const MAIN_GROUPS = ["zone", "price", "trip", "inout", "who"];
+const PAIRS = { inout: [["in", "☂ Dedans"], ["out", "☀ Dehors"]], who: [["solo", "Seule"], ["friends", "Avec des amies"]] };
 const shortDay = (d, i) => (i === 0 ? "Aujourd'hui" : i === 1 ? "Demain" : d.label.replace(/^([A-Za-zéû]{3})[a-zéû]*/, "$1."));
 const chip = (attrs, label, on) => `<button class="chip" ${attrs} aria-pressed="${on}">${esc(label)}</button>`;
 const labelOf = (g, v, places) => (options(g, places).find(([x]) => x === v) || [v, v])[1];
 const practicalFor = (groups) => PRACTICAL.filter(([k]) => k !== "canEat" || groups.includes("gf"));
+const SECONDARY = (groups) => groups.filter((g) => GROUPS[g] && !(g in PAIRS));
 
-/** Nombre de filtres actifs dans le panneau « Filtres » (hors Quoi et Quand). */
-export function activeCount(f, groups) {
-  return groups.filter((g) => GROUPS[g] && f[g] !== "all").length + practicalFor(groups).filter(([k]) => f[k]).length + (f.rain ? 1 : 0) + (f.openNow ? 1 : 0);
-}
-
-function whenSummary(f) {
-  if (!f.day || f.day === "all") return "N'importe quand";
-  const i = Number(f.day), d = nextDays()[i];
-  const m = MOMENTS.find(([k]) => k === f.mom);
-  return `${shortDay(d, i)}${m ? `, ${m[1].toLowerCase()}` : ""}`;
-}
-function whatSummary(f) {
-  const ws = (f.whats || []).map((k) => WHATS.find(([w]) => w === k)?.[1].replace(/^\S+\s/, "")).filter(Boolean);
-  return ws.length ? (ws.length > 2 ? `${ws.slice(0, 2).join(", ")} +${ws.length - 2}` : ws.join(", ")) : "Tout";
-}
-
-/** Libellés courts des pastilles (« Trajet ≤ 30 min » plutôt que le titre complet). */
+/** Libellés courts des pastilles des filtres secondaires. */
 const PILL = {
-  zone: (l) => l, inout: (l) => l, who: (l) => l, placeType: (l) => l, cuisine: (l) => l, country: (l) => l, season: (l) => l,
+  zone: (l) => l, placeType: (l) => l, cuisine: (l) => l, country: (l) => l, season: (l) => l,
   trip: (l) => `Trajet ${l}`, price: (l) => l, walk: (l) => `À pied ${l}`, gf: (l) => l, service: (l) => l,
 };
-/** Pastilles des choix actifs : chacune s'efface d'un geste. */
-function activePills(f, groups, places) {
-  const pills = [];
-  // Quoi et Quand se lisent déjà sur leurs boutons : ici, seulement les filtres.
-  for (const [k, l] of practicalFor(groups)) if (f[k]) pills.push([`data-clear="${k}"`, l]);
+
+/** Nombre total de choix actifs (pour « Tout effacer (n) »). */
+export function activeCount(f, groups) {
+  return (groups.includes("when") && f.day !== "all" ? 1 : 0) + (groups.includes("what") ? (f.whats || []).length : 0)
+    + groups.filter((g) => GROUPS[g] && f[g] !== "all").length + practicalFor(groups).filter(([k]) => f[k]).length
+    + (f.rain ? 1 : 0) + (f.openNow ? 1 : 0);
+}
+const secondaryCount = (f, groups) => SECONDARY(groups).filter((g) => f[g] !== "all").length;
+
+function secondaryPills(f, groups, places) {
+  const pills = SECONDARY(groups).filter((g) => f[g] !== "all")
+    .map((g) => [`data-clear="${g}"`, PILL[g] ? PILL[g](labelOf(g, f[g], places)) : `${GROUPS[g].label} : ${labelOf(g, f[g], places)}`]);
   if (f.rain) pills.push([`data-clear="rain"`, "☂ À l'abri"]);
   if (f.openNow) pills.push([`data-clear="openNow"`, "Ouvert maintenant"]);
-  for (const g of groups) if (GROUPS[g] && f[g] !== "all") pills.push([`data-clear="${g}"`, PILL[g] ? PILL[g](labelOf(g, f[g], places)) : `${GROUPS[g].label} : ${labelOf(g, f[g], places)}`]);
-  if (!pills.length && !f.q && !(f.whats || []).length && (!f.day || f.day === "all")) return "";
-  return `<div class="active" aria-label="Choix en cours">
-    ${pills.map(([a, l]) => `<button class="pill" ${a} aria-label="Retirer : ${esc(l)}">${esc(l)} <span aria-hidden="true">×</span></button>`).join("")}
-    <button class="linklike" data-action="reset-filters">Tout effacer</button>
-  </div>`;
+  return pills.length ? `<div class="active">${pills.map(([a, l]) => `<button class="pill" ${a} aria-label="Retirer : ${esc(l)}">${esc(l)} <span aria-hidden="true">×</span></button>`).join("")}</div>` : "";
 }
 
 export function renderFilters(f, groups, places = []) {
   const hasWhen = groups.includes("when");
   const hasWhat = groups.includes("what");
   const n = activeCount(f, groups);
-  const panel = f.panel || null;
-  const tab = (id, title, value, on) => `<button class="stepbtn ${on ? "is-set" : ""}" data-panel="${id}" aria-expanded="${panel === id}">
-      <span class="stepbtn__t">${title}</span><span class="stepbtn__v">${esc(value)}</span></button>`;
+  const n2 = secondaryCount(f, groups);
   const days = nextDays();
-  const ok = `<button class="btn btn--primary btn--small panel-step__ok" data-panel="none">Voir les résultats</button>`;
+  const title = (t, k) => `<h3 class="sect__t">${t}${k ? ` <span class="sect__n">${k}</span>` : ""}</h3>`;
   return `
     <label class="visually-hidden" for="search">Rechercher</label>
     <input id="search" class="search" type="search" placeholder="${hasWhat ? "Un nom, un quartier, une envie (tacos, jazz…)" : "Chercher dans cette rubrique…"}" value="${esc(f.q)}" autocomplete="off">
-    <div class="steps">
-      ${hasWhen ? tab("when", "Quand ?", whenSummary(f), f.day !== "all") : ""}
-      ${hasWhat ? tab("what", "Quoi ?", whatSummary(f), (f.whats || []).length) : ""}
-      ${tab("filters", "Filtres", n ? `${n} choisi${n > 1 ? "s" : ""}` : "Aucun", n)}
+    <div class="sumbar" ${n || f.q ? "" : "hidden"}>
+      <button class="sumbar__count" data-goto-results><span id="sumcount"></span> ↓</button>
+      <button class="sumbar__reset" data-action="reset-filters">Tout effacer${n ? ` (${n})` : ""}</button>
     </div>
 
-    ${panel === "what" ? `<div class="panel-step">
-      <p class="panel-step__q">Envie de quoi ? <span class="hint">Une ou plusieurs.</span></p>
-      <div class="chips chips--wrap">${WHATS.map(([k, l]) => chip(`data-multi="${esc(k)}"`, l, (f.whats || []).includes(k))).join("")}</div>
-      ${ok}
-    </div>` : ""}
-
-    ${panel === "when" ? `<div class="panel-step">
-      <p class="panel-step__q">Quel jour ?</p>
-      <div class="chips chips--wrap">
+    ${hasWhen ? `<section class="sect">
+      ${title("Quand ?", f.day !== "all" ? "1" : "")}
+      <div class="row">
         ${chip(`data-filter="day" data-value="all"`, "N'importe quand", f.day === "all")}
         ${chip(`data-now`, "Maintenant", false)}
         ${days.map((d, i) => chip(`data-filter="day" data-value="${i}"`, shortDay(d, i), f.day === String(i))).join("")}
       </div>
-      ${f.day !== "all" ? `<p class="panel-step__q">À quel moment ?</p>
-      <div class="chips chips--wrap">
+      ${f.day !== "all" ? `<div class="row">
         ${chip(`data-filter="mom" data-value="all"`, "Toute la journée", f.mom === "all")}
-        ${MOMENTS.map(([k, l]) => chip(`data-filter="mom" data-value="${k}"`, l, f.mom === k)).join("")}
+        ${MOMENTS.map(([k, l, h]) => chip(`data-filter="mom" data-value="${k}" title="${esc(h)}"`, l, f.mom === k)).join("")}
       </div>
-      <p class="hint">Matin 8h-11h30 · midi 11h30-14h30 · après-midi 14h30-18h · soir 18h-22h · tard après 22h (heure de New York).</p>
-      <label class="check"><input type="checkbox" data-unsure ${f.unsure ? "checked" : ""}> Montrer aussi les lieux dont on ne connaît pas les horaires</label>` : ""}
-      <div class="btn-row">${hasWhat ? `<button class="btn btn--primary btn--small" data-panel="what">Ensuite : envie de quoi ?</button><button class="btn btn--ghost btn--small" data-panel="none">Voir les résultats</button>` : ok}</div>
-    </div>` : ""}
+      <label class="check sect__check"><input type="checkbox" data-unsure ${f.unsure ? "checked" : ""}> Montrer aussi les lieux aux horaires inconnus</label>` : ""}
+    </section>` : ""}
 
-    ${panel === "filters" ? `<div class="panel-step">
-      <p class="panel-step__q">Pratique</p>
-      <div class="chips chips--wrap">${practicalFor(groups).map(([k, l]) => chip(`data-quick="${k}"`, l, f[k])).join("")}</div>
-      ${groupsHtml(f, groups.filter((g) => MAIN_GROUPS.includes(g)), places)}
-      ${groups.some((g) => GROUPS[g] && !MAIN_GROUPS.includes(g)) ? `<details class="more-filters" ${f.moreOpen ? "open" : ""}>
-        <summary data-more-filters>Plus de filtres (cuisine, type de lieu, pays, saison…)</summary>
-        ${groupsHtml(f, groups.filter((g) => GROUPS[g] && !MAIN_GROUPS.includes(g)), places)}
-      </details>` : ""}
-      ${ok}
-    </div>` : ""}
+    ${hasWhat ? `<section class="sect">
+      ${title("Quoi ?", (f.whats || []).length || "")} <span class="hint sect__hint">plusieurs possibles</span>
+      <div class="row row--two">${WHATS.map(([k, l]) => chip(`data-multi="${esc(k)}"`, l, (f.whats || []).includes(k))).join("")}</div>
+    </section>` : ""}
 
-    ${activePills(f, groups, places)}
+    <section class="sect">
+      ${title("Pratique", (practicalFor(groups).filter(([k]) => f[k]).length + Object.keys(PAIRS).filter((g) => groups.includes(g) && f[g] !== "all").length) || "")}
+      <div class="row">
+        ${practicalFor(groups).map(([k, l]) => chip(`data-quick="${k}"`, l, f[k])).join("")}
+        ${Object.entries(PAIRS).filter(([g]) => groups.includes(g)).map(([g, opts]) => `<span class="pair">${opts.map(([v, l]) => chip(`data-filter="${g}" data-value="${v}"`, l, f[g] === v)).join("")}</span>`).join("")}
+      </div>
+    </section>
 
-    <div class="resbar">
-      <span class="seg" role="group" aria-label="Affichage">
-        <button class="seg__btn" data-action="view-list" aria-pressed="${f.view === "list"}">Liste</button>
-        <button class="seg__btn" data-action="view-map" aria-pressed="${f.view === "map" && !f.fav}">Carte</button>
-        <button class="seg__btn" data-action="fav-map" aria-pressed="${f.view === "map" && f.fav}">♥ Carte des favoris</button>
-      </span>
-    </div>`;
+    <details class="more-filters" ${f.moreOpen ? "open" : ""}>
+      <summary data-more-filters>Plus de filtres${n2 ? ` (${n2})` : ""} · <span class="hint">quartier, prix, trajet, cuisine, pays…</span></summary>
+      ${groupsHtml(f, SECONDARY(groups), places)}
+    </details>
+    ${secondaryPills(f, groups, places)}`;
 }
 
 function groupsHtml(f, gs, places) {
@@ -240,4 +213,21 @@ function groupsHtml(f, gs, places) {
           <button class="chip" data-filter="${g}" data-value="${esc(value)}" aria-pressed="${f[g] === value}">${flag ? flagSvg(flag, "flag flag--chip") : ""}${esc(label)}</button>`).join("")}
       </div>
     </div>`).join("");
+}
+
+/** Barre au-dessus des fiches : Type (Chercher) avec les nombres, puis Liste / Carte / Carte des favoris. */
+export function renderResultsBar(f, counts) {
+  const seg = (attrs, label, on) => `<button class="seg__btn" ${attrs} aria-pressed="${on}">${label}</button>`;
+  return `
+    ${counts ? `<div class="seg seg--full seg--type" role="group" aria-label="Type">
+      ${seg(`data-filter="kind" data-value="all"`, `Tout <b>${counts.all}</b>`, f.kind === "all")}
+      ${seg(`data-filter="kind" data-value="places"`, `Adresses <b>${counts.places}</b>`, f.kind === "places")}
+      ${seg(`data-filter="kind" data-value="walks"`, `Balades <b>${counts.walks}</b>`, f.kind === "walks")}
+      ${seg(`data-filter="kind" data-value="events"`, `Événements <b>${counts.events}</b>`, f.kind === "events")}
+    </div>` : ""}
+    <div class="seg seg--full" role="group" aria-label="Affichage">
+      ${seg(`data-action="view-list"`, "Liste", f.view === "list")}
+      ${seg(`data-action="view-map"`, "Carte", f.view === "map" && !f.fav)}
+      ${seg(`data-action="fav-map"`, "♥ Favoris", f.view === "map" && f.fav)}
+    </div>`;
 }
