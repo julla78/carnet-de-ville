@@ -1,7 +1,7 @@
 /* ==========================================================================
    « Envies » : des raccourcis pour donner envie de sortir, sans pression.
    - Ce soir / ce week-end : 3 questions (énergie, temps, budget) -> 3 lieux.
-   - Quel jour, quelle heure ? : jour, moment, envie -> ce qui est ouvert (js/quand.js).
+   - Quel jour, quelle heure ? : raccourci vers Chercher, jour et moment pré-remplis (js/quand.js).
    - Autour de moi : position calculée sur le téléphone, jamais envoyée.
    - Amis de passage : sélection partageable en texte.
    - Bientôt à New York : événements récurrents à venir (js/agenda.js).
@@ -17,9 +17,6 @@ import { esc, mapsUrl, shareText, copyText, toast } from "./util.js";
 import { flagSvg, COUNTRIES, countryCodes } from "./flags.js";
 import { renderAgendaStrip, bindAgenda } from "./agenda.js";
 import { canEat } from "./filters.js";
-import { renderQuand, quandClick, resetQuand } from "./quand.js";
-import { openEvent } from "./agenda.js";
-import { openWalk } from "./walks.js";
 
 const sheet = () => document.getElementById("sheet");
 const SKIP = new Set(["Billets & loteries", "Supermarché", "Supermarché pas cher", "Supermarché bio", "Pharmacie & droguerie", "Grand magasin", "Déco & maison", "Ustensiles de cuisine"]);
@@ -251,26 +248,9 @@ function tonight(answers = {}) {
   });
 }
 
-/* 2. Quel jour, quelle heure ? (remplace « Surprends-moi », v2.22) */
-function quand(fresh = true) {
-  if (fresh) resetQuand();
-  openSheet(renderQuand(), (e) => {
-    if (quandClick(e)) {
-      const y = sheet().querySelector(".sheet__inner")?.scrollTop || 0;
-      quand(false);
-      sheet().querySelector(".sheet__inner").scrollTop = y;
-      // Une envie choisie : on fait glisser la liste sous les yeux.
-      if (e.target.closest("[data-q-what]") || e.target.closest("[data-q-day]") || e.target.closest("[data-q-mom]")) {
-        const r = sheet().querySelector(".quand__results h3, .quand__results .empty");
-        if (r && e.target.closest("[data-q-what]")) r.scrollIntoView({ behavior: "smooth", block: "start" });
-      }
-      return;
-    }
-    const ev = e.target.closest("[data-event]"); if (ev) return openEvent(ev.dataset.event, () => quand(false));
-    const wk = e.target.closest("[data-walk-open]"); if (wk) return openWalk(wk.dataset.walkOpen, openPlace);
-    const o = e.target.closest("[data-open]"); if (o) openPlace(o.dataset.open);
-  });
-}
+/* 2. Quel jour, quelle heure ? : ouvre Chercher avec le jour d'aujourd'hui (v2.24) */
+let toSearch = () => {};
+function quand() { toSearch(); }
 
 /* 3. Autour de moi : calcul local, rien n'est envoyé */
 function minutesFrom(lat, lng, p) {
@@ -373,13 +353,14 @@ export function renderPassport() {
 
 /* ---------- Liaison ---------- */
 let openPlace = () => {};
-export function bindEnvies(root, open) {
+export function bindEnvies(root, open, search) {
   openPlace = open;
+  if (search) toSearch = search;
   bindAgenda(root);
   root.querySelectorAll("[data-envie]").forEach((b) => b.onclick = () => ({ tonight, quand, near, friends })[b.dataset.envie]());
   const week = root.querySelector("#week");
   if (week) week.addEventListener("click", (e) => {
     const pl = e.target.closest("[data-plan]"); if (pl) return plan(pl.dataset.plan);
-    if (e.target.closest("[data-week-again]")) { weekShift += 1; week.outerHTML = renderWeek(); bindEnvies(root, openPlace); }
+    if (e.target.closest("[data-week-again]")) { weekShift += 1; week.outerHTML = renderWeek(); bindEnvies(root, openPlace, toSearch); }
   });
 }

@@ -7,6 +7,7 @@ import { flagSvg, filterCountries } from "./flags.js";
 import { peek, isFav } from "./store.js";
 import { isOpenNow } from "./hours.js";
 import { esc } from "./util.js";
+import { MOMENTS, WHATS, PRICES, TRIPS, nextDays, matchWhats, keepExtra, availabilityOn } from "./quand.js";
 
 export const GROUPS = {
   service: { label: "Brunch, café, resto, bar", options: [["all", "Tous"], ...SERVICES.map((s) => [s, s])] },
@@ -18,6 +19,11 @@ export const GROUPS = {
   country: { label: "Pays", dynamic: "country" },
   walk: { label: "À pied de 103 St", options: [["all", "Peu importe"], ["5", "≤ 5 min"], ["10", "≤ 10 min"], ["15", "≤ 15 min"]] },
   season: { label: "Saison", options: [["all", "Toute l'année"], ...SEASONS.map((s) => [s, s])] },
+  /* v2.24 : « Affiner » (venus de « Quel jour, quelle heure ? ») */
+  price: { label: "Prix", lazy: () => PRICES },
+  trip: { label: "Trajet depuis 103 St (estimé)", lazy: () => TRIPS },
+  inout: { label: "Dedans ou dehors", options: [["all", "Peu importe"], ["in", "☂ Dedans, à l'abri"], ["out", "☀ Dehors"]] },
+  who: { label: "Avec qui", options: [["all", "Peu importe"], ["solo", "Seule"], ["friends", "Avec des amies"]] },
   status: {
     label: "Mon carnet",
     options: [["all", "Tous"], ["todo", "À faire"], ["done", "Déjà fait"], ["five", "5 étoiles"], ["mine", "Ajoutées par moi"], ["photo", "Avec photo"]],
@@ -30,6 +36,7 @@ export const QUICK = [
   ["rain", "☂ Plan pluie", "Seulement les lieux où l'on est à l'abri"],
   ["openNow", "Ouvert maintenant", "Seulement les lieux dont les horaires sont connus et qui sont ouverts à cette heure-ci (heure de New York)"],
   ["free", "Gratuit", "Gratuit, au moins en partie (entrée libre, accès gratuit)"],
+  ["nobook", "Sans réservation", "Seulement les lieux où l'on peut entrer sans réserver (d'après la fiche)"],
   ["canEat", "Je peux y manger", "Seulement les lieux 100 % sans gluten ou avec des options sans gluten sûres (les autres restent visibles quand ce filtre est éteint)"],
 ];
 /** « Je peux y manger » : n'a de sens que dans les rubriques où l'on mange. */
@@ -42,6 +49,7 @@ export const isFree = (p) => Boolean(p.priceFlags?.free) || /🆓|gratuit/i.test
 /** Options tirées des données (les plus fréquentes d'abord). */
 function options(g, places) {
   const def = GROUPS[g];
+  if (def.lazy) return def.lazy();
   if (!def.dynamic) return def.options;
   if (g === "country") {
     // Une fiche à plusieurs pays compte pour chacun ; les pays sans drapeau affiché (US) restent filtrables.
@@ -58,7 +66,7 @@ function options(g, places) {
 }
 
 export function initialFilters() {
-  return { q: "", service: "all", gf: "all", zone: "all", category: "all", cuisine: "all", placeType: "all", country: "all", walk: "all", season: "all", status: "all", fav: false, rain: false, openNow: false, free: false, canEat: false, open: false, view: "list" };
+  return { q: "", service: "all", gf: "all", zone: "all", category: "all", cuisine: "all", placeType: "all", country: "all", walk: "all", season: "all", status: "all", day: "all", mom: "all", whats: [], price: "all", trip: "all", inout: "all", who: "all", nobook: false, unsure: false, fav: false, rain: false, openNow: false, free: false, canEat: false, open: false, view: "list" };
 }
 
 const norm = (s) => String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
@@ -83,6 +91,14 @@ export function applyFilters(places, f) {
     if (f.free && !isFree(p)) return false;
     if (f.canEat && !canEat(p)) return false;
     if (f.openNow && isOpenNow(p) !== true) return false;
+    if (f.whats?.length && !matchWhats(p, f.whats)) return false;
+    if ((f.price && f.price !== "all") || (f.trip && f.trip !== "all") || (f.inout && f.inout !== "all") || (f.who && f.who !== "all") || f.nobook) {
+      if (!keepExtra(p, { price: f.price, trip: f.trip, inout: f.inout, who: f.who, nobook: f.nobook })) return false;
+    }
+    if (f.day && f.day !== "all") {
+      const lv = availabilityOn(p, f.day, f.mom).level;
+      if (lv === "closed" || (lv === "check" && !f.unsure)) return false;
+    }
     switch (f.status) {
       case "todo": if (mine?.done) return false; break;
       case "done": if (!mine?.done) return false; break;
@@ -100,7 +116,7 @@ export function applyFilters(places, f) {
 
 /** Nombre de filtres actifs (hors recherche texte). */
 export function activeCount(f, groups) {
-  return groups.filter((g) => f[g] !== "all").length + quickFor(groups).filter(([k]) => f[k]).length;
+  return groups.filter((g) => GROUPS[g] && f[g] !== "all").length + quickFor(groups).filter(([k]) => f[k]).length;
 }
 
 export function renderFilters(f, groups, places = []) {
@@ -108,6 +124,7 @@ export function renderFilters(f, groups, places = []) {
   return `
     <label class="visually-hidden" for="search">Rechercher</label>
     <input id="search" class="search" type="search" placeholder="Rechercher un lieu, un quartier, une envie…" value="${esc(f.q)}" autocomplete="off">
+    ${groups.includes("when") ? renderWhen(f) : ""}
     <div class="quick" role="group" aria-label="Filtres rapides">
       ${quickFor(groups).map(([k, label, title]) => `<button class="chip quick__chip" data-quick="${k}" aria-pressed="${f[k]}" title="${esc(title)}">${esc(label)}</button>`).join("")}
     </div>
@@ -124,7 +141,7 @@ export function renderFilters(f, groups, places = []) {
       </span>
     </div>
     <div class="filters" ${f.open ? "" : "hidden"}>
-      ${groups.filter((g) => options(g, places).length > 2).map((g) => `
+      ${groups.filter((g) => GROUPS[g] && options(g, places).length > 2).map((g) => `
         <div class="filter-group" role="group" aria-label="${esc(GROUPS[g].label)}">
           <div class="filter-group__label">${esc(GROUPS[g].label)}</div>
           <div class="chips">
@@ -132,5 +149,20 @@ export function renderFilters(f, groups, places = []) {
               <button class="chip" data-filter="${g}" data-value="${esc(value)}" aria-pressed="${f[g] === value}">${flag ? flagSvg(flag, "flag flag--chip") : ""}${esc(label)}</button>`).join("")}
           </div>
         </div>`).join("")}
+    </div>`;
+}
+
+/* ---------- « Quand ? » et envies (Chercher, v2.24) ---------- */
+function renderWhen(f) {
+  const chip = (attr, v, label, on) => `<button class="chip" ${attr}="${esc(v)}" aria-pressed="${on}">${esc(label)}</button>`;
+  const days = nextDays();
+  return `
+    <div class="when" role="group" aria-label="Quand et envie de quoi">
+      <div class="filter-group__label">Quand ?</div>
+      <div class="chips chips--wrap">${chip('data-filter="day" data-value', "all", "N'importe quand", f.day === "all")}${days.map((d, i) => chip('data-filter="day" data-value', String(i), d.label, f.day === String(i))).join("")}</div>
+      ${f.day !== "all" ? `<div class="chips chips--wrap">${chip('data-filter="mom" data-value', "all", "Toute la journée", f.mom === "all")}${MOMENTS.map(([k, l, h]) => chip('data-filter="mom" data-value', k, `${l} (${h})`, f.mom === k)).join("")}</div>` : ""}
+      <div class="filter-group__label">Envie de quoi ? <span class="hint">plusieurs possibles</span></div>
+      <div class="chips chips--wrap">${WHATS.map(([k, l]) => chip("data-multi", k, l, (f.whats || []).includes(k))).join("")}</div>
+      ${f.day !== "all" ? `<label class="check when__unsure"><input type="checkbox" data-unsure ${f.unsure ? "checked" : ""}> Montrer aussi les lieux sans horaires précis (à vérifier)</label>` : ""}
     </div>`;
 }

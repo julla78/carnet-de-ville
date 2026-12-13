@@ -780,3 +780,12 @@ html:has(dialog[open]){overflow:hidden}
 .fav-dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:middle;border:1px solid #1E1A1D}
 .favs__map{margin:10px 0 6px}
 
+
+/* v2.24 : affiner « Quel jour, quelle heure ? », À faire autour */
+.quand__more{margin-top:12px;border:2px solid rgba(30,26,29,.15);border-radius:18px;padding:6px 12px}
+.quand__more summary{cursor:pointer;font-weight:700;padding:6px 0}
+.around{margin:16px 0 8px}
+.around__list{display:grid;gap:8px}
+.around .pick .hint{display:block;font-size:.8rem;margin-top:2px}
+.when{margin:12px 0 6px;display:grid;gap:6px}
+.when__unsure{font-size:.92rem}
