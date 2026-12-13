@@ -789,3 +789,34 @@ html:has(dialog[open]){overflow:hidden}
 .around .pick .hint{display:block;font-size:.8rem;margin-top:2px}
 .when{margin:12px 0 6px;display:grid;gap:6px}
 .when__unsure{font-size:.92rem}
+
+/* v2.25 : Chercher plus lisible (Quoi ? Quand ? Filtres, pastilles des choix) */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(0,1fr));gap:8px;margin:10px 0 8px}
+.stepbtn{display:grid;gap:2px;text-align:left;padding:10px 12px;border:2px solid var(--ink);border-radius:18px;background:var(--surface);min-height:58px;cursor:pointer}
+.stepbtn__t{font:700 .72rem/1 var(--sans);text-transform:uppercase;letter-spacing:.08em;color:var(--ink-soft)}
+.stepbtn__v{font:600 .95rem/1.2 var(--sans);color:var(--ink);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.stepbtn.is-set{background:#0B6E4F;border-color:#0B6E4F}
+.stepbtn.is-set .stepbtn__t,.stepbtn.is-set .stepbtn__v{color:#fff}
+.stepbtn[aria-expanded="true"]{box-shadow:0 0 0 3px #FFC4DD}
+.panel-step{border:2px solid rgba(30,26,29,.15);border-radius:20px;padding:12px;margin:0 0 10px;background:#fff;display:grid;gap:8px}
+.panel-step__q{font:700 1rem/1.3 var(--sans);margin:4px 0 0}
+.panel-step__ok{justify-self:start;margin-top:4px}
+.panel-step .filter-group{margin:4px 0}
+.more-filters summary{cursor:pointer;font-weight:700;padding:8px 0}
+.active{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:4px 0 8px}
+.pill{border:0;border-radius:999px;background:#FFE1EE;color:#7A0E41;font:600 .85rem/1 var(--sans);padding:8px 12px;cursor:pointer}
+.pill span{margin-left:4px;font-weight:800}
+.resbar{display:flex;justify-content:flex-end;margin:4px 0 2px}
+.resbar .seg{margin-left:0}
+.add-hint{text-align:center;color:var(--ink-soft);font-size:.9rem;margin:18px 0 8px}
+.stepbtn__v{white-space:normal;font-size:.88rem;line-height:1.15;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+#extra .pick{padding:8px 12px;min-height:0}
+#extra .pick__name{font:700 .95rem/1.25 var(--sans)}
+#extra .pick__meta{font-size:.8rem}
+#extra .extra__block{display:grid;gap:6px}
+.result-count{font-weight:600;color:var(--ink)}
+.extra__row{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.extra__row::-webkit-scrollbar{display:none}
+.extra__row .pick{flex:0 0 66%;max-width:240px}
+.extra__row .chip{flex:0 0 auto}
+#extra .extra__block{display:block;margin:6px 0 10px}

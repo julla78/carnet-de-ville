@@ -26,8 +26,8 @@ import { renderEnglish, bindEnglish, renderDayCard, searchCards, focusCard } fro
 import { renderVisite } from "./visite.js";
 import { RUBRIQUES, rubrique, renderGrid, renderRubStrip, revealCurrent, renderRituals, ritualSheet } from "./rubriques.js";
 
-const ALL_GROUPS = ["when", "service", "gf", "cuisine", "placeType", "country", "walk", "zone", "price", "trip", "inout", "who", "category", "season", "status"];
-const SEARCH = { title: "Chercher", lede: "Toutes les adresses, balades et événements, à combiner avec les filtres.", groups: ALL_GROUPS, match: () => true };
+const ALL_GROUPS = ["what", "when", "service", "gf", "cuisine", "placeType", "country", "walk", "zone", "price", "trip", "inout", "who", "category", "season", "status"];
+const SEARCH = { title: "Chercher", lede: "Toutes les adresses, balades et événements.", groups: ALL_GROUPS, match: () => true };
 const TABS = ["accueil", "chercher", "agenda", "yoga", "carnet"];
 /** Anciennes adresses (#explorer, #theatre…) : on les redirige. */
 const OLD = { explorer: "accueil", theatre: "r-spectacles", balades: "r-balades", local: "r-quartier" };
@@ -60,7 +60,7 @@ function render(route = current) {
     bindBoost(main);
     bindEnvies(main, (id) => openDetail(id, onChange), () => {
       // « Quel jour, quelle heure ? » : Chercher, avec aujourd'hui et le moment présent.
-      Object.assign(filtersOf("chercher"), { day: "0", mom: momentNow(), view: "list" });
+      Object.assign(filtersOf("chercher"), { day: "0", mom: momentNow(), view: "list", panel: "what" });
       go("chercher");
     });
     bindNews(main, openEvent);
@@ -86,8 +86,8 @@ function render(route = current) {
     ${cfg.rituals ? renderRituals() : ""}
     ${cfg.match ? `
       <div id="filter-zone">${renderFilters(filtersOf(route), cfg.groups, tabPlaces(cfg))}</div>
-      <div id="extra"></div>
       <p class="result-count" id="count" aria-live="polite"></p>
+      <div id="extra"></div>
       <div id="results"></div>` : ""}`;
   if (isRub) revealCurrent(main);
   if (cfg.match) renderResults();
@@ -131,12 +131,13 @@ function renderResults() {
     if (off) count.textContent += ` · ${off} sans adresse fixe (en ligne ou lieu variable), visible${off > 1 ? "s" : ""} en mode Liste`;
     return;
   }
-  results.innerHTML = renderCards(list, when ? (p) => {
+  results.innerHTML = `<p class="add-hint">Une adresse manque ? <button class="linklike" data-action="add-place">L'ajouter</button></p>`;
+  results.insertAdjacentHTML("afterbegin", renderCards(list, when ? (p) => {
     const a = when.get(p.id);
     return a.level === "open" ? `<span class="badge badge--gfopt">Ouvert à ce moment-là</span>`
       : a.level === "likely" ? `<span class="badge">Sans doute ouvert${a.why ? ` : ${a.why}` : ""}</span>`
       : `<span class="badge badge--confirm">Horaires à vérifier</span>`;
-  } : null);
+  } : null));
   hydrateThumbs(results);
 }
 
@@ -152,11 +153,11 @@ function renderExtra(q) {
   const hit = (txt) => words.every((w) => norm(txt).includes(w));
   const walkOk = wantsWalks(f.whats) || (!f.whats?.length && words.length);
   const walks = walkOk && f.mom !== "tard" ? (ref.walks || []).filter((w) => hit([w.title, w.theme, w.area, w.zone, w.desc].join(" "))).slice(0, 6) : [];
-  const evs = (day ? eventsOn(f.day) : words.length ? ref.events || [] : []).filter((e) => hit([e.name, e.kind, e.zone, e.desc].join(" "))).slice(0, 6);
+  const evs = (day ? eventsOn(f.day) : words.length ? ref.events || [] : []).filter((e) => hit([e.name, e.kind, e.zone, e.desc].join(" "))).slice(0, day ? 3 : 6);
   const rits = words.length ? (ref.rituals || []).filter((r) => hit([r.name, r.desc].join(" "))).slice(0, 4) : [];
   const rubs = words.length ? RUBRIQUES.filter((r) => hit(r.title)) : [];
   const cards = words.length ? searchCards(q).slice(0, 6) : [];
-  const block = (title, items) => items ? `<div class="extra__block"><div class="filter-group__label">${title}</div>${items}</div>` : "";
+  const block = (title, items) => items ? `<div class="extra__block"><div class="filter-group__label">${title}</div><div class="extra__row">${items}</div></div>` : "";
   box.innerHTML =
     block("Rubriques", rubs.map((r) => `<a class="chip" href="#r-${r.id}">${esc(r.title)}</a>`).join(" ")) +
     block("Balades", walks.map((w) => `<button class="pick" data-walk-open="${esc(w.id)}"><span class="pick__name">${esc(w.title)}</span><span class="pick__meta">${esc(w.area)}</span></button>`).join("")) +
@@ -220,6 +221,8 @@ document.querySelector(".tabbar").addEventListener("click", (e) => {
 });
 
 main.addEventListener("click", (e) => {
+  const mf = e.target.closest("[data-more-filters]");
+  if (mf && cfg?.match) { filtersOf(current).moreOpen = !mf.parentElement.open; return; }
   const t = e.target.closest("button");
   if (!t) return;
   if (t.dataset.open) return openDetail(t.dataset.open, onChange);
@@ -233,13 +236,25 @@ main.addEventListener("click", (e) => {
   const f = filtersOf(current);
   if (t.dataset.filter) { f[t.dataset.filter] = t.dataset.value; return refreshFilters(); }
   if (t.dataset.quick) { f[t.dataset.quick] = !f[t.dataset.quick]; return refreshFilters(); }
+  if (t.dataset.panel) {
+    f.panel = t.dataset.panel === "none" || f.panel === t.dataset.panel ? null : t.dataset.panel;
+    refreshFilters();
+    if (!f.panel) document.getElementById("count")?.scrollIntoView({ behavior: "smooth", block: "center" });
+    return;
+  }
+  if (t.hasAttribute("data-now")) { Object.assign(f, { day: "0", mom: momentNow() }); return refreshFilters(); }
+  if (t.dataset.clear) {
+    const k = t.dataset.clear, init = initialFilters();
+    if (k === "day") Object.assign(f, { day: "all", mom: "all" }); else f[k] = init[k];
+    return refreshFilters();
+  }
   if (t.dataset.multi) { const k = t.dataset.multi; f.whats = (f.whats || []).includes(k) ? f.whats.filter((x) => x !== k) : [...(f.whats || []), k]; return refreshFilters(); }
   switch (t.dataset.action) {
     case "view-list": f.view = "list"; return refreshFilters();
     case "view-map": f.view = "map"; f.fav = false; return refreshFilters();
     case "fav-map": f.view = "map"; f.fav = true; return refreshFilters();
     case "toggle-filters": f.open = !f.open; return refreshFilters();
-    case "reset-filters": Object.assign(f, initialFilters(), { open: f.open, view: f.view }); return refreshFilters();
+    case "reset-filters": Object.assign(f, initialFilters(), { panel: f.panel, view: f.view }); return refreshFilters();
   }
 });
 
