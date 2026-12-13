@@ -1,6 +1,6 @@
 # Journal des mises à jour
 
-## 13 décembre 2026 (v2.30.0 : infos manquantes complétées et belles plages, sans Chrome)
+## 13 décembre 2026 (v2.31.0 : infos manquantes complétées et belles plages, sans Chrome)
 - 9 escapades plage ajoutées (r813-r821) : Jones Beach, Long Beach, Sandy Hook, Asbury Park et Ocean Grove, Cape May, Southampton (Coopers Beach), Block Island, Watch Hill et Misquamicut, Robert Moses et le phare de Fire Island. Trajet sans voiture depuis 103 St, budget, saison, foule, plages naturistes signalées.
 - 165 fiches complétées : prix, lien officiel, « Éviter la foule », réservation ; drapeau « Infos à reconfirmer » levé sur les fiches déjà vérifiées (Google Maps ou site officiel, 10-13 déc.).
 - Fait sans Google Maps : chaque complément est noté dans « Vérification » ; les champs à repasser dans Chrome sont listés dans le champ interne aVerifier. Script : tools/completer_2026_12_13.py (relançable).
