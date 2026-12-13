@@ -26,21 +26,23 @@ const HELP = `
             <li>la date du jour ;</li>
             <li>le Boost du jour ;</li>
             <li>les cartes d'anglais du jour (Word on the Street) : touchez la carte pour la retourner ;</li>
-            <li>« Envie de quoi ? » › « Quel jour, quelle heure ? » ouvre Chercher avec aujourd'hui et le moment présent déjà choisis, et le panneau « Quand ? » ouvert : on confirme ou change le jour et le moment, puis « Ensuite : envie de quoi ? » ;</li>
+            <li>« Envie de quoi ? » › « Quel jour, quelle heure ? » ouvre Chercher avec aujourd'hui et le moment présent déjà choisis, juste en dessous, on choisit son envie dans « Quoi ? » ;</li>
             <li>puis « Cette semaine » : trois idées (un cours, une sortie, un resto où l'on peut manger sans gluten). « 📅 Je le cale » fait choisir un jour et une heure, puis crée le rendez-vous pour l'agenda du téléphone. « Trois autres idées » en propose d'autres ;</li>
             <li>« Bientôt à New York » et les idées de saison ;</li>
             <li>« Mes rubriques » : une ligne par rubrique, rangées par famille. Les pastilles de couleur mènent directement à une famille.</li>
           </ul>
         </li>
         <li><strong>Dans une rubrique</strong> : la rangée de boutons en haut mène aux autres rubriques ; « ← Accueil » ramène à l'accueil.</li>
-        <li><strong>Chercher</strong> : une seule recherche pour tout (adresses, balades, événements, cartes d'anglais). Sous le champ texte, trois boutons :
+        <li><strong>Chercher</strong> : tout sur une seule page, de haut en bas :
           <ul>
-            <li><strong>Quand ?</strong> : « Maintenant », ou un jour puis un moment (matin, midi, après-midi, soir, tard). La liste ne garde que ce qui est ouvert à ce moment-là, heure de New York : « Ouvert à ce moment-là » = horaires relevés sur Google Maps ; « Sans doute ouvert » = horaires lus sur la fiche ou habitudes du lieu, à vérifier. Les lieux dont on ne connaît pas les horaires sont masqués (une case les fait apparaître). « Ensuite : envie de quoi ? » passe au bouton suivant ;</li>
+            <li><strong>Quand ?</strong> : « Maintenant », ou un jour puis un moment (matin, midi, après-midi, soir, tard). La liste ne garde que ce qui est ouvert à ce moment-là, heure de New York : « Ouvert à ce moment-là » = horaires relevés sur Google Maps ; « Sans doute ouvert » = horaires lus sur la fiche ou habitudes du lieu, à vérifier. Une case montre aussi les lieux aux horaires inconnus ;</li>
             <li><strong>Quoi ?</strong> : une ou plusieurs envies (brunch, balade, musée…) ;</li>
-            <li><strong>Filtres</strong> : Gratuit, Sans réservation, Je peux y manger, Mes favoris, puis le quartier, le prix, le trajet depuis 103 St, dedans (à l'abri de la pluie) ou dehors, seule ou avec des amies. « Plus de filtres » : cuisine, type de lieu, pays, saison…</li>
+            <li><strong>Pratique</strong> : Gratuit, Sans réservation, Sans gluten sûr, Favoris, Dedans ou Dehors, Seule ou Avec des amies ;</li>
+            <li><strong>Plus de filtres</strong> (replié) : quartier, prix, trajet depuis 103 St, cuisine, type de lieu, pays, saison…</li>
           </ul>
-          Chaque bouton résume le choix en cours ; les filtres choisis apparaissent en pastilles roses : touchez × pour en retirer un, « Tout effacer » pour repartir de zéro. Les balades du guide et les événements du jour défilent de gauche à droite au-dessus des résultats.</li>
-        <li><strong>Dans une rubrique</strong>, la même barre existe, avec « Quand ? » et « Filtres ».</li>
+          Les rangées de boutons défilent de gauche à droite. Toucher à nouveau un bouton allumé le retire. Dès qu'un choix est fait, une barre reste collée en haut : « N résultats ↓ » descend jusqu'aux fiches, <strong>« Tout effacer »</strong> remet tout à zéro.</li>
+        <li><strong>Résultats de Chercher</strong> : les balades du guide (bord vert) et les événements de l'agenda (bord rose, avec la date) sont des fiches comme les autres, triées avec les adresses et soumises aux mêmes filtres. Le sélecteur « Tout · Adresses · Balades · Événements » au-dessus des fiches choisit le type, avec le nombre de chaque.</li>
+        <li><strong>Dans une rubrique</strong>, la même page existe, avec « Quand ? », « Pratique » et « Plus de filtres ».</li>
         <li><strong>« Je peux y manger »</strong> (dans Chercher, Manger & boire et Près de chez moi) : n'affiche que les lieux 100 % sans gluten ou avec des options sans gluten sûres. Éteint, il laisse tout voir, y compris les bonnes tables pour les amis.</li>
         <li><strong>Cours & ateliers</strong> : le tag « En série » signale les cours où l'on retrouve le même groupe chaque semaine.</li>
         <li><strong>Rencontres</strong> : surtout des idées pour se faire des amies ; les soirées pour les rencontres amoureuses portent le tag « Rencontres amoureuses ».</li>
@@ -73,8 +75,8 @@ const HELP = `
       <summary>Favoris et carte des favoris</summary>
       <ul>
         <li>Sur une fiche, touchez « ♡ Ajouter aux favoris » : le bouton devient « ♥ Dans mes favoris ». Touchez-le encore pour retirer le lieu.</li>
-        <li>Dans chaque rubrique, le bouton « ♥ Carte des favoris » (à côté de Liste et Carte) affiche la carte des favoris de cette rubrique : un cœur par lieu. Touchez un cœur, puis « Voir la fiche ».</li>
-        <li>Filtres › « ♥ Mes favoris » fait la même chose en liste.</li>
+        <li>Dans chaque rubrique, le bouton « ♥ Favoris » (à côté de Liste et Carte) affiche la carte des favoris de cette rubrique : un cœur par lieu. Touchez un cœur, puis « Voir la fiche ».</li>
+        <li>Pratique › « ♥ Favoris » fait la même chose en liste.</li>
         <li>Mon Carnet › « Ma carte des favoris » : tous les favoris sur une seule carte, avec une couleur par famille de rubriques et des pastilles pour n'afficher qu'une rubrique.</li>
         <li>Sur toutes les cartes, un favori est un cœur au lieu d'un pin.</li>
       </ul>
