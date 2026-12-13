@@ -103,9 +103,36 @@ export function miniMap(el, p) {
   });
 }
 
+/** Bouton « Me situer » : point bleu sur la position actuelle (rien n'est enregistré). */
+function locateControl(map) {
+  if (!navigator.geolocation) return;
+  const ctl = L.control({ position: "topright" });
+  let dot = null;
+  ctl.onAdd = () => {
+    const btn = L.DomUtil.create("button", "map-full-btn map-locate-btn");
+    btn.type = "button";
+    btn.textContent = "◎ Me situer";
+    btn.setAttribute("aria-label", "Me situer sur la carte");
+    L.DomEvent.on(btn, "click", (e) => {
+      L.DomEvent.stop(e);
+      btn.textContent = "◎ …";
+      navigator.geolocation.getCurrentPosition((pos) => {
+        const ll = [pos.coords.latitude, pos.coords.longitude];
+        if (dot) dot.remove();
+        dot = L.circleMarker(ll, { radius: 8, color: "#fff", weight: 3, fillColor: "#1D5FD1", fillOpacity: 1 }).addTo(map).bindTooltip("Vous êtes ici");
+        map.setView(ll, 16);
+        btn.textContent = "◎ Me situer";
+      }, () => { btn.textContent = "◎ Position indisponible"; setTimeout(() => (btn.textContent = "◎ Me situer"), 3000); }, { enableHighAccuracy: true, timeout: 10000 });
+    });
+    L.DomEvent.disableClickPropagation(btn);
+    return btn;
+  };
+  ctl.addTo(map);
+}
+
 let big;
 /** Vue Carte : un pin par lieu (plusieurs pour les fiches à plusieurs adresses). */
-export function renderMapView(el, list, onOpen) {
+export function renderMapView(el, list, onOpen, { aroundHome = false } = {}) {
   if (big) { big.remove(); big = null; }
   big = baseMap(el, { scrollWheelZoom: true });
   const pts = [];
@@ -113,7 +140,7 @@ export function renderMapView(el, list, onOpen) {
     for (const x of p.pins || []) {
       pts.push([x.lat, x.lng]);
       const label = `<strong>${esc(p.name)}</strong>${x.label ? `<br>${esc(x.label)}` : ""}${p.cuisine ? `<br>${esc(p.cuisine)}` : ""}`;
-      L.marker([x.lat, x.lng], { icon: pinIcon(p), title: p.name })
+      L.marker([x.lat, x.lng], { icon: isFav(p.id) ? heartIcon() : pinIcon(p), title: p.name, zIndexOffset: isFav(p.id) ? 500 : 0 })
         .addTo(big)
         .bindPopup(`${label}<br><button class="btn btn--primary btn--small" data-open-map="${esc(p.id)}">Voir la fiche</button>`);
     }
@@ -131,8 +158,9 @@ export function renderMapView(el, list, onOpen) {
     const onlyTrips = list.every((p) => p.zone === "Hors de New York");
     const near = pts.filter(([lat, lng]) => lat >= 40.49 && lat <= 41.55 && lng >= -74.27 && lng <= -73.70);
     const fit = onlyTrips || !near.length ? pts : near;
-    if (fit.length) big.fitBounds(fit, { padding: [28, 28], maxZoom: 16 }); else big.setView(HOME, 14);
+    if (aroundHome || !fit.length) big.setView(HOME, 15); else big.fitBounds(fit, { padding: [28, 28], maxZoom: 16 });
   });
+  locateControl(big);
   return pts.length;
 }
 

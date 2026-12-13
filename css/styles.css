@@ -867,3 +867,4 @@ html.has-map-full, html.has-map-full body { overflow: hidden; }
 .plan-time__row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
 .plan-time input[type="time"], .plan-date input[type="date"] { border: 2px solid #F3C6D8; border-radius: 18px; padding: 10px 12px; font: inherit; background: #fff; }
 .plan-time input[type="time"][hidden] { display: none; }
+.section-title--small { font-size: 1.25rem; margin: 22px 0 6px; }

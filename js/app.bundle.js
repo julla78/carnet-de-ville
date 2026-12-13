@@ -2154,7 +2154,7 @@
       </div>
     </div>`).join("");
   }
-  function renderResultsBar(f, counts) {
+  function renderResultsBar(f, counts, mapOnly = false) {
     const seg = (attrs, label, on2) => `<button class="seg__btn" ${attrs} aria-pressed="${on2}">${label}</button>`;
     return `
     ${counts ? `<div class="seg seg--full seg--type" role="group" aria-label="Type">
@@ -2164,8 +2164,8 @@
       ${seg(`data-filter="kind" data-value="events"`, `\xC9v\xE9nements <b>${counts.events}</b>`, f.kind === "events")}
     </div>` : ""}
     <div class="seg seg--full" role="group" aria-label="Affichage">
-      ${seg(`data-action="view-list"`, "Liste", f.view === "list")}
-      ${seg(`data-action="view-map"`, "Carte", f.view === "map" && !f.fav)}
+      ${mapOnly ? "" : seg(`data-action="view-list"`, "Liste", f.view === "list")}
+      ${seg(`data-action="view-map"`, mapOnly ? "Toutes les adresses" : "Carte", f.view === "map" && !f.fav)}
       ${seg(`data-action="fav-map"`, "\u2665 Favoris", f.view === "map" && f.fav)}
     </div>`;
   }
@@ -12205,8 +12205,36 @@
       else mini.fitBounds(pts, { padding: [24, 24], maxZoom: 15 });
     });
   }
+  function locateControl(map) {
+    if (!navigator.geolocation) return;
+    const ctl = control({ position: "topright" });
+    let dot = null;
+    ctl.onAdd = () => {
+      const btn = DomUtil.create("button", "map-full-btn map-locate-btn");
+      btn.type = "button";
+      btn.textContent = "\u25CE Me situer";
+      btn.setAttribute("aria-label", "Me situer sur la carte");
+      DomEvent.on(btn, "click", (e) => {
+        DomEvent.stop(e);
+        btn.textContent = "\u25CE \u2026";
+        navigator.geolocation.getCurrentPosition((pos) => {
+          const ll = [pos.coords.latitude, pos.coords.longitude];
+          if (dot) dot.remove();
+          dot = circleMarker(ll, { radius: 8, color: "#fff", weight: 3, fillColor: "#1D5FD1", fillOpacity: 1 }).addTo(map).bindTooltip("Vous \xEAtes ici");
+          map.setView(ll, 16);
+          btn.textContent = "\u25CE Me situer";
+        }, () => {
+          btn.textContent = "\u25CE Position indisponible";
+          setTimeout(() => btn.textContent = "\u25CE Me situer", 3e3);
+        }, { enableHighAccuracy: true, timeout: 1e4 });
+      });
+      DomEvent.disableClickPropagation(btn);
+      return btn;
+    };
+    ctl.addTo(map);
+  }
   var big;
-  function renderMapView(el, list2, onOpen) {
+  function renderMapView(el, list2, onOpen, { aroundHome = false } = {}) {
     if (big) {
       big.remove();
       big = null;
@@ -12217,7 +12245,7 @@
       for (const x of p.pins || []) {
         pts.push([x.lat, x.lng]);
         const label = `<strong>${esc(p.name)}</strong>${x.label ? `<br>${esc(x.label)}` : ""}${p.cuisine ? `<br>${esc(p.cuisine)}` : ""}`;
-        marker([x.lat, x.lng], { icon: pinIcon(p), title: p.name }).addTo(big).bindPopup(`${label}<br><button class="btn btn--primary btn--small" data-open-map="${esc(p.id)}">Voir la fiche</button>`);
+        marker([x.lat, x.lng], { icon: isFav(p.id) ? heartIcon() : pinIcon(p), title: p.name, zIndexOffset: isFav(p.id) ? 500 : 0 }).addTo(big).bindPopup(`${label}<br><button class="btn btn--primary btn--small" data-open-map="${esc(p.id)}">Voir la fiche</button>`);
       }
     }
     circleMarker(HOME2, { radius: 7, color: "#0B6E4F", weight: 3, fillColor: "#FFF7F3", fillOpacity: 1 }).addTo(big).bindTooltip("103 St (ligne 6)");
@@ -12230,9 +12258,10 @@
       const onlyTrips = list2.every((p) => p.zone === "Hors de New York");
       const near2 = pts.filter(([lat, lng]) => lat >= 40.49 && lat <= 41.55 && lng >= -74.27 && lng <= -73.7);
       const fit = onlyTrips || !near2.length ? pts : near2;
-      if (fit.length) big.fitBounds(fit, { padding: [28, 28], maxZoom: 16 });
-      else big.setView(HOME2, 14);
+      if (aroundHome || !fit.length) big.setView(HOME2, 15);
+      else big.fitBounds(fit, { padding: [28, 28], maxZoom: 16 });
     });
+    locateControl(big);
     return pts.length;
   }
   var favM;
@@ -13212,6 +13241,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
             <li><strong>Plus de filtres</strong> (repli\xE9) : prix, trajet depuis 103 St, cuisine, type de lieu, pays, saison\u2026</li>
           </ul>
           Les rang\xE9es de boutons d\xE9filent de gauche \xE0 droite. Toucher \xE0 nouveau un bouton allum\xE9 le retire. D\xE8s qu'un choix est fait, une barre reste coll\xE9e en haut : \xAB N r\xE9sultats \u2193 \xBB descend jusqu'aux fiches, <strong>\xAB Tout effacer \xBB</strong> remet tout \xE0 z\xE9ro.</li>
+        <li><strong>Carte</strong> (menu du bas) : toutes les adresses sur une seule carte, centr\xE9e sur le quartier. Les <strong>c\u0153urs</strong> sont vos favoris, \xAB \u2665 Favoris \xBB n'affiche qu'eux. Les filtres sont ceux de Chercher (Quand ? Quoi ? O\xF9 ?\u2026). \xAB \u25CE Me situer \xBB montre o\xF9 vous \xEAtes, \xAB \u2922 Agrandir \xBB passe en plein \xE9cran.</li>
         <li><strong>R\xE9sultats de Chercher</strong> : les balades du guide (bord vert) et les \xE9v\xE9nements de l'agenda (bord rose, avec la date) sont des fiches comme les autres, tri\xE9es avec les adresses et soumises aux m\xEAmes filtres. Le s\xE9lecteur \xAB Tout \xB7 Adresses \xB7 Balades \xB7 \xC9v\xE9nements \xBB au-dessus des fiches choisit le type, avec le nombre de chaque.</li>
         <li><strong>Dans une rubrique</strong>, la m\xEAme page existe, avec \xAB O\xF9 ? \xBB, \xAB Pratique \xBB et \xAB Plus de filtres \xBB (et \xAB Quand ? \xBB quand la rubrique s'y pr\xEAte).</li>
         <li><strong>\xAB Je peux y manger \xBB</strong> (dans Chercher, Manger & boire et Pr\xE8s de chez moi) : n'affiche que les lieux 100 % sans gluten ou avec des options sans gluten s\xFBres. \xC9teint, il laisse tout voir, y compris les bonnes tables pour les amis.</li>
@@ -13981,13 +14011,14 @@ Ce qui n'y figure pas sera perdu.`)) return;
   // js/app.js
   var ALL_GROUPS = ["what", "when", "service", "gf", "cuisine", "placeType", "country", "walk", "zone", "price", "trip", "inout", "who", "category", "season", "status"];
   var SEARCH = { title: "Chercher", lede: "", groups: ALL_GROUPS, match: () => true };
-  var TABS = ["accueil", "chercher", "agenda", "yoga", "carnet"];
+  var TABS = ["accueil", "chercher", "carte", "agenda", "yoga", "carnet"];
+  var CARTE = { title: "Carte", lede: "Toutes les adresses autour de vous. Les c\u0153urs sont vos favoris. Les filtres sont sous la carte.", groups: ALL_GROUPS, match: () => true, mapOnly: true };
   var OLD = { explorer: "accueil", theatre: "r-spectacles", balades: "r-balades", local: "r-quartier" };
   var filters = {};
   var current = "accueil";
   var cfg = null;
   var main = document.getElementById("main");
-  var filtersOf = (route) => filters[route] ||= initialFilters();
+  var filtersOf = (route) => filters[route] ||= route === "carte" ? { ...initialFilters(), view: "map" } : initialFilters();
   var tabPlaces = (c) => allPlaces().filter(c.match);
   function render(route = current) {
     if (OLD[route]) route = OLD[route];
@@ -14026,7 +14057,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
       bindNews(main, openEvent);
       return;
     }
-    cfg = route === "chercher" ? SEARCH : rubrique(route.slice(2));
+    cfg = route === "chercher" ? SEARCH : route === "carte" ? CARTE : rubrique(route.slice(2));
     const isRub = route.startsWith("r-");
     if (cfg.english) {
       const draw2 = () => {
@@ -14046,7 +14077,13 @@ Ce qui n'y figure pas sera perdu.`)) return;
     ${isRub ? renderRubStrip(cfg.id) : ""}
     ${cfg.walks ? `<div id="walks-zone">${renderWalks()}</div>` : `<h2 class="section-title">${esc(cfg.title)}</h2>${cfg.lede ? `<p class="lede">${esc(cfg.lede)}</p>` : ""}`}
     ${cfg.rituals ? renderRituals() : ""}
-    ${cfg.match ? `
+    ${cfg.mapOnly ? `
+      <div id="resbar" class="resbar"></div>
+      <div id="results"></div>
+      <p class="result-count" id="count" aria-live="polite"></p>
+      <div id="extra"></div>
+      <h3 class="section-title section-title--small">Filtrer la carte</h3>
+      <div id="filter-zone">${renderFilters(filtersOf(route), cfg.groups, tabPlaces(cfg))}</div>` : cfg.match ? `
       <div id="filter-zone">${renderFilters(filtersOf(route), cfg.groups, tabPlaces(cfg))}</div>
       <div id="resbar" class="resbar"></div>
       <p class="result-count" id="count" aria-live="polite"></p>
@@ -14066,7 +14103,8 @@ Ce qui n'y figure pas sera perdu.`)) return;
     let list2 = k === "all" || k === "places" ? allPlacesHere : [];
     const walks = k === "all" || k === "walks" ? ex.walks : [];
     const evs = k === "all" || k === "events" ? ex.events : [];
-    document.getElementById("resbar").innerHTML = renderResultsBar(f, counts);
+    if (cfg.mapOnly) f.view = "map";
+    document.getElementById("resbar").innerHTML = renderResultsBar(f, counts, !!cfg.mapOnly);
     const total = list2.length + walks.length + evs.length;
     const sum = document.getElementById("sumcount");
     if (sum) sum.textContent = `${total} r\xE9sultat${total > 1 ? "s" : ""}`;
@@ -14097,9 +14135,12 @@ Ce qui n'y figure pas sera perdu.`)) return;
         return;
       }
       results.innerHTML = `<div class="bigmap" id="bigmap"></div>`;
-      renderMapView(document.getElementById("bigmap"), list2, (id) => openDetail(id, onChange));
+      renderMapView(document.getElementById("bigmap"), list2, (id) => openDetail(id, onChange), {
+        // Onglet Carte sans filtre : on cadre sur le quartier, pas sur toute la ville.
+        aroundHome: !!cfg.mapOnly && !f.fav && list2.length === tabPlaces(cfg).length
+      });
       const off2 = list2.length - list2.filter((p) => p.pins?.length).length;
-      if (off2) count.textContent += ` \xB7 ${off2} sans adresse fixe (en ligne ou lieu variable), visible${off2 > 1 ? "s" : ""} en mode Liste`;
+      if (off2) count.textContent += ` \xB7 ${off2} sans adresse fixe (en ligne ou lieu variable)${cfg.mapOnly ? ", \xE0 retrouver dans Chercher" : `, visible${off2 > 1 ? "s" : ""} en mode Liste`}`;
       return;
     }
     results.innerHTML = `<p class="add-hint">Une adresse manque ? <button class="linklike" data-action="add-place">L'ajouter</button></p>`;

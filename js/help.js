@@ -42,6 +42,7 @@ const HELP = `
             <li><strong>Plus de filtres</strong> (replié) : prix, trajet depuis 103 St, cuisine, type de lieu, pays, saison…</li>
           </ul>
           Les rangées de boutons défilent de gauche à droite. Toucher à nouveau un bouton allumé le retire. Dès qu'un choix est fait, une barre reste collée en haut : « N résultats ↓ » descend jusqu'aux fiches, <strong>« Tout effacer »</strong> remet tout à zéro.</li>
+        <li><strong>Carte</strong> (menu du bas) : toutes les adresses sur une seule carte, centrée sur le quartier. Les <strong>cœurs</strong> sont vos favoris, « ♥ Favoris » n'affiche qu'eux. Les filtres sont ceux de Chercher (Quand ? Quoi ? Où ?…). « ◎ Me situer » montre où vous êtes, « ⤢ Agrandir » passe en plein écran.</li>
         <li><strong>Résultats de Chercher</strong> : les balades du guide (bord vert) et les événements de l'agenda (bord rose, avec la date) sont des fiches comme les autres, triées avec les adresses et soumises aux mêmes filtres. Le sélecteur « Tout · Adresses · Balades · Événements » au-dessus des fiches choisit le type, avec le nombre de chaque.</li>
         <li><strong>Dans une rubrique</strong>, la même page existe, avec « Où ? », « Pratique » et « Plus de filtres » (et « Quand ? » quand la rubrique s'y prête).</li>
         <li><strong>« Je peux y manger »</strong> (dans Chercher, Manger & boire et Près de chez moi) : n'affiche que les lieux 100 % sans gluten ou avec des options sans gluten sûres. Éteint, il laisse tout voir, y compris les bonnes tables pour les amis.</li>
