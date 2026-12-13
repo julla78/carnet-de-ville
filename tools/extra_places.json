@@ -19796,6 +19796,633 @@
    "gfNote": "Sans objet.",
    "seasons": [],
    "toConfirm": false
+  },
+  {
+   "category": "Escapades d'un jour",
+   "zone": "Hors de New York",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Restaurants non vérifiés pour le sans gluten : repérer une adresse sur place avant de partir.",
+   "auditNote": "",
+   "toConfirm": false,
+   "id": "r813",
+   "desc": "Une plage océane de 10 km de sable blanc, bordée d'un boardwalk de 1929 et de deux bains publics en briques Art déco. On y va pour nager l'été (maîtres-nageurs de fin mai à début septembre), marcher sur le boardwalk et, certains soirs, écouter un concert en plein air. Accès sans voiture : train LIRR jusqu'à Freeport puis bus d'été n88X. Plage gratuite à pied.",
+   "name": "Jones Beach (10 km de sable blanc et boardwalk Art déco, Long Island)",
+   "address": "Jones Beach State Park, 1 Ocean Pkwy, Wantagh, NY 11793 ; bus depuis la gare LIRR de Freeport",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "LIRR jusqu'à Freeport, environ 10 à 14 $ l'aller selon l'heure ; bus n88X environ 3 $ l'aller ; plage gratuite à pied (seules les voitures paient)",
+   "booking": "Sans réservation. Billets de train sur l'appli TrainTime ; le LIRR vend l'été une formule train + bus (« Jones Beach Deal »). Le bus n88X part du coin nord-est de la gare de Freeport et va jusqu'au West Bathhouse ; il ne prend pas OMNY.",
+   "hours": "Plage ouverte toute l'année ; baignade surveillée de Memorial Day (fin mai) à Labor Day (début septembre) ; bus n88X seulement l'été",
+   "about": "La grande plage océane des New-Yorkais : sable blanc, boardwalk de 1929 et concerts en plein air.",
+   "tags": [
+    "Escapade train",
+    "Mer",
+    "Plage"
+   ],
+   "seasons": [
+    "Été"
+   ],
+   "trip": "≈ 35 min jusqu'à Penn Station / Moynihan : ligne 6 jusqu'à 33 St, puis 15 min à pied vers l'ouest ; puis 40 à 55 min en LIRR (ligne de Babylon) jusqu'à Freeport et 15 min de bus n88X (l'été). Compter 1 h 45 à 2 h porte à porte.",
+   "plan": [
+    "Le boardwalk de près de 4 km et ses deux bains publics de 1929 en briques (West et East Bathhouse)",
+    "Les plages des Fields 6 et 4, plus calmes que le Central Mall le week-end",
+    "Un concert à la Northwell at Jones Beach Theater l'été (billets à réserver)",
+    "Le feu d'artifice du 4 Juillet et le Bethpage Air Show fin mai (énorme foule : partir très tôt)"
+   ],
+   "crowd": "Le week-end de juillet-août, bus et trains sont pleins dès 10 h : partir avant 9 h ou venir en semaine. Le Central Mall est le plus bondé ; marcher vers l'est (Field 6) pour avoir de la place.",
+   "url": "https://parks.ny.gov/parks/jonesbeach/",
+   "verification": "Vérifié le 13 déc. 2026 : National Geographic (accès LIRR + n88X, durée), nicebus.com (bus n88X, tarif, OMNY), away.mta.info (formule LIRR) ; à vérifier dans Chrome : tarif LIRR 2027 et dates du bus",
+   "aVerifier": [
+    "priceNote",
+    "hours"
+   ],
+   "sources": [
+    "https://www.nationalgeographic.com/travel/article/weekend-getaway-beaches-nyc-new-york-city",
+    "https://nicebus.com/Passenger-Information/Jones-Beach",
+    "https://away.mta.info/articles/car-free-beach-guide-long-island-edition"
+   ],
+   "_enrich": [
+    null,
+    "Escapade d'un jour",
+    null,
+    [
+     [
+      40.596,
+      -73.509,
+      "Jones Beach, Central Mall"
+     ],
+     [
+      40.6576,
+      -73.5832,
+      "Gare de Freeport (bus n88X)"
+     ]
+    ]
+   ]
+  },
+  {
+   "category": "Escapades d'un jour",
+   "zone": "Hors de New York",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Restaurants non vérifiés pour le sans gluten : repérer une adresse sur place avant de partir.",
+   "auditNote": "",
+   "toConfirm": false,
+   "id": "r814",
+   "desc": "La plage la plus simple à rejoindre en train : la gare est à trois rues du sable. Un boardwalk de 3,5 km, des surfeurs vers Lincoln Boulevard, des bars de plage et des fruits de mer dans le West End. L'été, bracelet plage de 16 $ la journée pour les visiteurs ; hors saison, sable gratuit et presque désert.",
+   "name": "Long Beach (la plage à 5 minutes à pied du train, Long Island)",
+   "address": "Gare LIRR de Long Beach, Park Pl & Park Ave, Long Beach, NY 11561 ; plage et boardwalk à 3 rues au sud",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "Bracelet plage 16 $ la journée pour les non-résidents (vendu à l'entrée, y compris à la gare) ; LIRR environ 10 à 14 $ l'aller",
+   "booking": "Sans réservation. L'été, le LIRR vend une formule train + bracelet plage (« Long Beach Deal ») sur l'appli TrainTime.",
+   "hours": "Plage payante et surveillée : le week-end de fin mai à mi-juin, puis tous les jours de mi-juin à Labor Day (en 2026 : 10h-18h en semaine, 9h-18h le week-end). Hors saison, accès libre au sable et au boardwalk",
+   "about": "Une vraie ville de plage au bout de la ligne : on descend du train et on est sur le sable.",
+   "tags": [
+    "Escapade train",
+    "Mer",
+    "Plage"
+   ],
+   "seasons": [
+    "Été",
+    "Automne"
+   ],
+   "trip": "≈ 35 min jusqu'à Penn Station / Moynihan : ligne 6 jusqu'à 33 St, puis 15 min à pied vers l'ouest ; puis 50 à 60 min en LIRR direct jusqu'au terminus de Long Beach (parfois changement à Jamaica). Aucun bus à prendre.",
+   "plan": [
+    "Le boardwalk de 3,5 km, à pied ou à vélo (location en ville)",
+    "Regarder les surfeurs vers Lincoln Boulevard, ou prendre un cours (écoles sur la plage l'été)",
+    "Le West End : petits bungalows des années 1920, bars de plage et fruits de mer",
+    "Le samedi d'été, le marché d'artisans « Arts in the Plaza » près de la gare",
+    "Hors saison : la plage est gratuite et presque vide, parfaite pour une marche d'automne"
+   ],
+   "crowd": "Les samedis et dimanches de juillet-août, train bondé vers 10-11 h ; l'idéal est un jour de semaine ou après 15 h (bracelet toujours exigé jusqu'à 18 h). Septembre est la meilleure période : eau encore chaude, peu de monde.",
+   "url": "https://www.longbeachny.gov/beachfaq",
+   "verification": "Vérifié le 13 déc. 2026 : longbeachny.gov (tarif non-résidents 16 $, dates et horaires de la saison 2026), National Geographic (LIRR direct, moins d'une heure) ; à vérifier dans Chrome : tarifs 2027",
+   "aVerifier": [
+    "priceNote"
+   ],
+   "sources": [
+    "https://www.longbeachny.gov/beachfaq",
+    "https://www.nationalgeographic.com/travel/article/weekend-getaway-beaches-nyc-new-york-city"
+   ],
+   "_enrich": [
+    null,
+    "Escapade d'un jour",
+    null,
+    [
+     [
+      40.586,
+      -73.664,
+      "Long Beach, boardwalk"
+     ],
+     [
+      40.5893,
+      -73.6646,
+      "Gare LIRR de Long Beach"
+     ]
+    ]
+   ]
+  },
+  {
+   "category": "Escapades d'un jour",
+   "zone": "Hors de New York",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Restaurants non vérifiés pour le sans gluten : repérer une adresse sur place avant de partir.",
+   "auditNote": "",
+   "toConfirm": false,
+   "id": "r815",
+   "desc": "Une presqu'île sauvage du New Jersey, à 50 minutes de ferry depuis Manhattan : plages de sable, dunes, forêt de houx, le plus ancien phare des États-Unis en service (1764) et les maisons jaunes de Fort Hancock. Depuis North Beach, on voit la skyline de Manhattan. Ferry Seastreak l'été, 60 $ l'aller-retour en 2026. Gunnison Beach est naturiste : choisir North Beach ou les plages B à D.",
+   "name": "Sandy Hook (plages, phare de 1764 et vue sur Manhattan, en ferry)",
+   "address": "Ferry Seastreak depuis l'East 35th St (FDR Drive) ou le Battery Maritime Building ; débarcadère de Fort Hancock, Sandy Hook, NJ 07732",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "Ferry Seastreak 60 $ l'aller-retour en 2026 (adulte) ; vélo 5 $ ; navette de plage sur place et plages gratuites pour les piétons",
+   "booking": "Billets aller-retour sur seastreak.com, à prendre à l'avance pour les week-ends de juillet-août. Pas de service le 4 Juillet.",
+   "hours": "Ferry de plage seulement l'été (environ fin mai à début septembre, surtout le week-end) ; le parc national est ouvert toute l'année",
+   "about": "Une longue presqu'île sauvage du New Jersey, à 50 minutes de bateau, avec Manhattan à l'horizon.",
+   "tags": [
+    "Escapade train",
+    "Mer",
+    "Plage",
+    "Nature"
+   ],
+   "seasons": [
+    "Été"
+   ],
+   "trip": "≈ 30 min jusqu'au quai de l'East 35th St : ligne 6 jusqu'à 33 St, puis 10 min à pied vers l'East River ; puis environ 50 min de ferry Seastreak.",
+   "plan": [
+    "Le phare de Sandy Hook (1764), le plus ancien phare des États-Unis encore en service",
+    "Les maisons d'officiers jaunes de Fort Hancock et les batteries militaires",
+    "North Beach et sa plateforme d'observation face à la skyline de Manhattan",
+    "La piste cyclable qui longe toute la presqu'île (emporter son vélo sur le ferry)",
+    "À savoir : Gunnison Beach est une plage naturiste ; North Beach et les plages B à D sont classiques"
+   ],
+   "crowd": "Le ferry du samedi matin est souvent complet en juillet-août : réserver une semaine avant. Sur place, il y a de la place dès qu'on s'éloigne du débarcadère.",
+   "url": "https://seastreak.com/ferry-routes-and-schedules/between-new-york-city-sandy-hook-beach-nj/",
+   "verification": "Vérifié le 13 déc. 2026 : seastreak.com (quais, prix 2026, pas de service le 4 Juillet), National Geographic (50 min, phare, Fort Hancock) ; à vérifier dans Chrome : calendrier 2027",
+   "aVerifier": [
+    "hours",
+    "priceNote"
+   ],
+   "sources": [
+    "https://seastreak.com/ferry-routes-and-schedules/between-new-york-city-sandy-hook-beach-nj/",
+    "https://www.nationalgeographic.com/travel/article/weekend-getaway-beaches-nyc-new-york-city"
+   ],
+   "_enrich": [
+    null,
+    "Escapade d'un jour",
+    null,
+    [
+     [
+      40.4617,
+      -74.0022,
+      "Phare de Sandy Hook"
+     ],
+     [
+      40.471,
+      -74.006,
+      "North Beach"
+     ]
+    ]
+   ]
+  },
+  {
+   "category": "Escapades d'un jour",
+   "zone": "Hors de New York",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Restaurants non vérifiés pour le sans gluten : repérer une adresse sur place avant de partir.",
+   "auditNote": "",
+   "toConfirm": false,
+   "id": "r816",
+   "desc": "Une ville de plage rock et artiste : boardwalk, Convention Hall de 1930, la salle mythique du Stone Pony, un musée de flippers où l'on joue, et des fresques géantes. À 10 minutes à pied au sud, Ocean Grove aligne ses maisons victoriennes et ses tentes de toile de 1869. Train NJ Transit depuis Penn Station, environ 1 h 30 ; badge plage de 7 à 13 $ la journée l'été.",
+   "name": "Asbury Park et Ocean Grove (boardwalk, rock et maisons victoriennes, New Jersey)",
+   "address": "Gare NJ Transit d'Asbury Park, Main St & Cookman Ave, Asbury Park, NJ 07712 ; Convention Hall, 1300 Ocean Ave",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 2
+   },
+   "priceNote": "Badge plage d'Asbury Park 7 $ en semaine, 10 $ le week-end ; bracelet d'Ocean Grove 13 $ la journée (tarifs 2026) ; train NJ Transit environ 18 à 20 $ l'aller",
+   "booking": "Sans réservation pour la plage (badge acheté à l'entrée). Billets de train sur l'appli NJ Transit. Pour un concert au Stone Pony, réserver sur stoneponyonline.com.",
+   "hours": "Badges exigés de fin mai à Labor Day ; boardwalk, cafés et bars ouverts toute l'année (plus calmes l'hiver)",
+   "about": "Une ville de plage rock et artiste, et juste à côté un village victorien aux maisons en dentelle.",
+   "tags": [
+    "Escapade train",
+    "Mer",
+    "Plage",
+    "Musique"
+   ],
+   "seasons": [
+    "Été",
+    "Automne"
+   ],
+   "trip": "≈ 35 min jusqu'à Penn Station / Moynihan : ligne 6 jusqu'à 33 St, puis 15 min à pied vers l'ouest ; puis 1 h 30 à 1 h 50 en NJ Transit (ligne North Jersey Coast, parfois changement à Long Branch) ; la plage est à 15 min à pied de la gare.",
+   "plan": [
+    "Le boardwalk, le Convention Hall de 1930 et le Paramount Theatre",
+    "The Stone Pony, la salle où ont joué Bruce Springsteen et Bon Jovi",
+    "Silverball, musée-salle de jeux de flippers en libre accès à l'heure",
+    "Les fresques géantes du Wooden Walls Project autour du Carousel",
+    "À 10 min à pied au sud, Ocean Grove : maisons victoriennes, tentes de toile de 1869 et le Great Auditorium et son orgue"
+   ],
+   "crowd": "Le samedi d'été, train plein en fin de matinée et plage dense près du Convention Hall : marcher vers le sud (Ocean Grove) pour plus de calme. En septembre et octobre, festivals et terrasses sans la foule.",
+   "url": "https://www.cityofasburypark.com",
+   "verification": "Vérifié le 13 déc. 2026 : National Geographic (NJ Transit, 1 h 30, lieux), Inquirer et The Local Girl (badges 2026 d'Asbury Park et d'Ocean Grove) ; à vérifier dans Chrome : prix du train et site de la ville",
+   "aVerifier": [
+    "priceNote",
+    "url"
+   ],
+   "sources": [
+    "https://www.nationalgeographic.com/travel/article/weekend-getaway-beaches-nyc-new-york-city",
+    "https://www.inquirer.com/news/new-jersey/jersey-shore-beach-badges-prices-2026-wildwood-sea-isle-20260403.html",
+    "https://thelocalgirl.com/news/beach-badge-prices-2026-jersey-shore/"
+   ],
+   "_enrich": [
+    null,
+    "Escapade d'un jour",
+    null,
+    [
+     [
+      40.2251,
+      -73.9985,
+      "Convention Hall, Asbury Park"
+     ],
+     [
+      40.216,
+      -74.0145,
+      "Gare d'Asbury Park"
+     ],
+     [
+      40.2118,
+      -74.0068,
+      "Ocean Grove, Great Auditorium"
+     ]
+    ]
+   ]
+  },
+  {
+   "category": "Escapades d'un jour",
+   "zone": "Hors de New York",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Restaurants non vérifiés pour le sans gluten : repérer une adresse sur place avant de partir.",
+   "auditNote": "",
+   "toConfirm": false,
+   "id": "r817",
+   "desc": "Toute la ville est classée : des centaines de maisons victoriennes colorées, une rue piétonne, un phare à monter (199 marches) et des plages calmes. Au Sunset Beach, on cherche les « Cape May diamonds » (galets de quartz) et on regarde le soleil se coucher sur la baie. Bus depuis Port Authority (4 h 30 à 5 h) : prévoir 2 ou 3 jours, de préférence en juin ou en septembre.",
+   "name": "Cape May (ville victorienne, phare et couchers de soleil sur la baie)",
+   "address": "Arrêt de bus du Welcome Center, 609 Lafayette St, Cape May, NJ 08204 ; phare de Cape May Point, 215 Lighthouse Ave",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 3
+   },
+   "priceNote": "Bus depuis Port Authority environ 30 à 80 $ l'aller selon la formule ; badge plage 10 $ la journée ou 20 $ pour 3 jours (2026) ; montée au phare payante",
+   "booking": "Bus NJ Transit (via Atlantic City) à réserver sur l'appli NJ Transit ou au guichet de Port Authority. Hébergement : réserver des semaines avant pour un week-end d'été ; les B&B victoriens imposent souvent 2 nuits minimum.",
+   "hours": "Ville ouverte toute l'année ; badges plage de fin mai à fin septembre ; phare ouvert presque tous les jours en saison",
+   "about": "La pointe sud du New Jersey : des centaines de maisons victoriennes colorées, un phare et des plages au calme.",
+   "tags": [
+    "Escapade train",
+    "Mer",
+    "Plage",
+    "Nature"
+   ],
+   "seasons": [
+    "Été",
+    "Printemps",
+    "Automne"
+   ],
+   "trip": "≈ 35 min jusqu'à Port Authority : ligne 6 jusqu'à Grand Central, navette S vers Times Square, puis 5 min à pied ; puis 4 h 30 à 5 h de bus NJ Transit (ligne 319, avec parfois un changement à Atlantic City). Prévoir 2 ou 3 jours.",
+   "plan": [
+    "Une balade dans le quartier historique, classé : maisons « gingerbread » et Emlen Physick Estate (visite guidée)",
+    "Monter les 199 marches du phare de Cape May Point",
+    "Sunset Beach : chercher les « Cape May diamonds » (galets de quartz) et assister au coucher du soleil et à la cérémonie du drapeau",
+    "Observer les oiseaux migrateurs au Cape May Point State Park (au printemps et à l'automne)",
+    "Le Washington Street Mall, rue piétonne de boutiques et glaciers"
+   ],
+   "crowd": "En juillet-août, les prix des chambres doublent et la ville est pleine : juin et septembre sont les meilleurs mois. Le Sunset Beach est très fréquenté au coucher du soleil, arriver 30 min avant.",
+   "url": "https://www.capemaymac.org",
+   "verification": "Vérifié le 13 déc. 2026 : rome2rio (bus 319 et 552 depuis Port Authority, 5 h, 26 à 84 $), Inquirer (badges 2026) ; à vérifier dans Chrome : ligne de bus directe, horaires du phare, site officiel",
+   "aVerifier": [
+    "trip",
+    "priceNote",
+    "hours",
+    "url"
+   ],
+   "sources": [
+    "https://www.rome2rio.com/s/Manhattan/Cape-May",
+    "https://www.inquirer.com/news/new-jersey/jersey-shore-beach-badges-prices-2026-wildwood-sea-isle-20260403.html"
+   ],
+   "_enrich": [
+    null,
+    "Escapade de trois jours",
+    null,
+    [
+     [
+      38.9351,
+      -74.9244,
+      "Cape May, Welcome Center (bus)"
+     ],
+     [
+      38.9332,
+      -74.96,
+      "Phare de Cape May Point"
+     ]
+    ]
+   ]
+  },
+  {
+   "category": "Escapades d'un jour",
+   "zone": "Hors de New York",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Restaurants non vérifiés pour le sans gluten : repérer une adresse sur place avant de partir.",
+   "auditNote": "",
+   "toConfirm": false,
+   "id": "r818",
+   "desc": "La plage des Hamptons qu'on rejoint en train : sable fin, dunes et eau claire, souvent classée parmi les plus belles des États-Unis. Autour, le village de Southampton (boutiques, glaciers) et le Parrish Art Museum. Train LIRR jusqu'à Southampton puis 8 minutes de taxi. Plage payante pour les visiteurs l'été, hébergement cher : un week-end de septembre est le meilleur compromis.",
+   "name": "Southampton et Coopers Beach (la plage des Hamptons, en train)",
+   "address": "Gare LIRR de Southampton, 37 Railroad Plaza, Southampton, NY 11968 ; Coopers Beach, 268 Meadow Ln",
+   "price": "$$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 3
+   },
+   "priceNote": "LIRR environ 20 à 30 $ l'aller (Hampton Jitney en car, plus cher) ; plage payante pour les non-résidents l'été (le tarif de 50 $ concerne le parking) ; hébergement cher",
+   "booking": "Billets LIRR sur TrainTime ; l'été, le Cannonball express (vendredi, retour dimanche) se réserve à l'avance. Taxi ou VTC de la gare à la plage (8 min).",
+   "hours": "Plage surveillée de fin mai à Labor Day ; village et musée toute l'année",
+   "about": "Une plage de sable fin souvent classée parmi les plus belles des États-Unis, au bout d'un trajet en train.",
+   "tags": [
+    "Escapade train",
+    "Mer",
+    "Plage"
+   ],
+   "seasons": [
+    "Été",
+    "Automne"
+   ],
+   "trip": "≈ 35 min jusqu'à Penn Station / Moynihan : ligne 6 jusqu'à 33 St, puis 15 min à pied vers l'ouest ; puis 2 h 15 à 2 h 45 en LIRR (ligne de Montauk) jusqu'à Southampton, et 8 min de taxi jusqu'à la plage.",
+   "plan": [
+    "Coopers Beach : dunes, eau claire, buvette et transats à louer",
+    "Job's Lane et Main Street : boutiques, glaciers et la Rogers Memorial Library",
+    "Le Parrish Art Museum à Water Mill (10 min en taxi), musée d'art américain dans un grand hangar en bois",
+    "Les fermes et stands de produits frais de la route 27 en saison"
+   ],
+   "crowd": "Le samedi de juillet-août, train complet et plage pleine à midi : venir en semaine ou en septembre. Le Cannonball du vendredi soir est le plus demandé.",
+   "url": "https://www.southamptonvillage.org",
+   "verification": "Vérifié le 13 déc. 2026 : away.mta.info (LIRR jusqu'à Southampton puis 8 min en VTC, plage payante pour les non-résidents), Social Life Magazine (forfait de 50 $) ; à vérifier dans Chrome : tarif piéton de Coopers Beach, prix du LIRR",
+   "aVerifier": [
+    "priceNote",
+    "url"
+   ],
+   "sources": [
+    "https://away.mta.info/articles/car-free-beach-guide-long-island-edition",
+    "https://sociallifemagazine.com/luxury-lifestyle/southampton-beaches-coopers-beach/"
+   ],
+   "_enrich": [
+    null,
+    "Escapade de deux jours",
+    null,
+    [
+     [
+      40.8642,
+      -72.3935,
+      "Coopers Beach"
+     ],
+     [
+      40.8946,
+      -72.39,
+      "Gare de Southampton"
+     ]
+    ]
+   ]
+  },
+  {
+   "category": "Escapades d'un jour",
+   "zone": "Hors de New York",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Restaurants non vérifiés pour le sans gluten : repérer une adresse sur place avant de partir.",
+   "auditNote": "",
+   "toConfirm": false,
+   "id": "r819",
+   "desc": "Une petite île de Rhode Island, sans chaînes ni immeubles : falaises d'argile de Mohegan Bluffs, deux phares, landes et 27 km de plages qu'on parcourt à vélo. Amtrak jusqu'à Kingston, taxi jusqu'au port de Point Judith, puis 30 à 55 minutes de ferry. À faire en 2 ou 3 jours, idéalement en juin ou en septembre.",
+   "name": "Block Island (falaises, phares et plages à vélo, Rhode Island)",
+   "address": "Ferry depuis Point Judith, Galilee State Pier, Narragansett, RI 02882 ; arrivée à Old Harbor, Block Island, RI 02807",
+   "price": "$$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 3
+   },
+   "priceNote": "Amtrak jusqu'à Kingston (RI), prix variable selon la date ; taxi jusqu'au ferry environ 20 min ; ferry traditionnel ou rapide (aller-retour à vérifier) ; vélo à louer sur l'île",
+   "booking": "Amtrak à réserver tôt ; ferry sur blockislandferry.com (le rapide l'été est souvent complet) ; hébergement à réserver longtemps avant pour juillet-août.",
+   "hours": "Ferry traditionnel toute l'année (55 min), ferry rapide l'été (30 min) ; l'île vit surtout de juin à septembre",
+   "about": "Une petite île sans gratte-ciel ni chaînes : falaises d'argile, deux phares et 27 km de plages.",
+   "tags": [
+    "Escapade train",
+    "Mer",
+    "Plage",
+    "Nature"
+   ],
+   "seasons": [
+    "Été",
+    "Automne"
+   ],
+   "trip": "≈ 35 min jusqu'à Penn Station / Moynihan : ligne 6 jusqu'à 33 St, puis 15 min à pied vers l'ouest ; puis environ 3 h en Amtrak jusqu'à Kingston (RI), 20 min de taxi jusqu'à Point Judith, et 30 à 55 min de ferry. Prévoir 2 ou 3 jours.",
+   "plan": [
+    "Mohegan Bluffs : les 141 marches qui descendent des falaises à la plage",
+    "Le phare de Southeast Light, en briques rouges, au bord des falaises",
+    "Crescent Beach (Fred Benson Town Beach), la plage familiale à pied depuis le port",
+    "Le tour de l'île à vélo jusqu'au phare de North Light et Sandy Point",
+    "Les sentiers de Clay Head et du Greenway, entre landes et murets de pierre"
+   ],
+   "crowd": "Le samedi matin de juillet-août, ferry et port d'Old Harbor sont pleins : arriver un jeudi ou venir en juin ou en septembre, quand l'île est calme et l'eau encore douce.",
+   "url": "https://www.blockislandferry.com",
+   "verification": "Vérifié le 13 déc. 2026 : blockislandferry.com (durées des ferries, saison du rapide, 20 min de Kingston), rome2rio (Amtrak jusqu'à Kingston) ; à vérifier dans Chrome : tarifs du ferry 2027",
+   "aVerifier": [
+    "priceNote"
+   ],
+   "sources": [
+    "https://www.blockislandferry.com/faqs/",
+    "https://www.rome2rio.com/s/Manhattan/Point-Judith"
+   ],
+   "_enrich": [
+    null,
+    "Escapade de trois jours",
+    null,
+    [
+     [
+      41.1722,
+      -71.556,
+      "Old Harbor (arrivée du ferry)"
+     ],
+     [
+      41.153,
+      -71.552,
+      "Mohegan Bluffs"
+     ]
+    ]
+   ]
+  },
+  {
+   "category": "Escapades d'un jour",
+   "zone": "Hors de New York",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Restaurants non vérifiés pour le sans gluten : repérer une adresse sur place avant de partir.",
+   "auditNote": "",
+   "toConfirm": false,
+   "id": "r820",
+   "desc": "Un petit port chic de Nouvelle-Angleterre avec un carrousel de chevaux suspendus parmi les plus anciens des États-Unis, un phare de 1856 et la pointe sauvage de Napatree Point. Juste à côté, Misquamicut State Beach, longue plage populaire avec son vieux parc d'attractions. Amtrak jusqu'à Westerly (environ 3 h), puis 10 minutes de taxi.",
+   "name": "Watch Hill et Misquamicut (plages et carrousel ancien, Rhode Island)",
+   "address": "Gare Amtrak de Westerly, 14 Railroad Ave, Westerly, RI 02891 ; Watch Hill, Bay St ; Misquamicut State Beach, 257 Atlantic Ave",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 3
+   },
+   "priceNote": "Amtrak jusqu'à Westerly, prix variable (moins cher en réservant tôt) ; plages d'État gratuites pour les piétons (seul le parking est payant) ; tour de carrousel quelques dollars",
+   "booking": "Amtrak (Northeast Regional) à réserver tôt ; taxi ou VTC de la gare à Watch Hill (10 min). Hébergement à réserver à l'avance l'été.",
+   "hours": "Plages surveillées de fin mai à Labor Day ; le carrousel et les boutiques de Watch Hill tournent surtout l'été",
+   "about": "Un petit port chic de Nouvelle-Angleterre, une pointe sauvage et une longue plage populaire, à 3 h de train.",
+   "tags": [
+    "Escapade train",
+    "Mer",
+    "Plage",
+    "Nature"
+   ],
+   "seasons": [
+    "Été",
+    "Automne"
+   ],
+   "trip": "≈ 35 min jusqu'à Penn Station / Moynihan : ligne 6 jusqu'à 33 St, puis 15 min à pied vers l'ouest ; puis environ 2 h 45 à 3 h en Amtrak jusqu'à Westerly, et 10 min de taxi jusqu'à Watch Hill ou Misquamicut.",
+   "plan": [
+    "Le Flying Horse Carousel de Watch Hill, l'un des plus anciens des États-Unis (chevaux suspendus)",
+    "La pointe de Napatree Point : réserve naturelle et plage sauvage à pied",
+    "Le phare de Watch Hill (1856) et son petit musée gratuit",
+    "Misquamicut State Beach et Atlantic Beach Park (manège et salle de jeux de 1921)",
+    "Un dîner face à l'eau, puis le Westerly Museum of American Impressionism"
+   ],
+   "crowd": "En juillet-août, Watch Hill est bondé le week-end en fin de matinée ; Napatree Point reste calme tôt le matin. Juin et septembre sont parfaits.",
+   "url": "https://www.watchhillri.org",
+   "verification": "Vérifié le 13 déc. 2026 : Inquirer (Atlantic Beach Park, phare et musée gratuit, musée de l'impressionnisme, juil. 2026), Wikivoyage (Misquamicut) ; à vérifier dans Chrome : site officiel, prix et horaires du carrousel",
+   "aVerifier": [
+    "url",
+    "priceNote",
+    "hours"
+   ],
+   "sources": [
+    "https://www.inquirer.com/life/field-trip-westerly-ri-watch-hill-ocean-house-weekapaug-inn-beaches-lighthouse-20260718.html",
+    "https://en.wikivoyage.org/wiki/Misquamicut"
+   ],
+   "_enrich": [
+    null,
+    "Escapade de deux jours",
+    null,
+    [
+     [
+      41.3105,
+      -71.8586,
+      "Watch Hill"
+     ],
+     [
+      41.322,
+      -71.803,
+      "Misquamicut State Beach"
+     ],
+     [
+      41.3814,
+      -71.8306,
+      "Gare de Westerly"
+     ]
+    ]
+   ]
+  },
+  {
+   "category": "Escapades d'un jour",
+   "zone": "Hors de New York",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Restaurants non vérifiés pour le sans gluten : repérer une adresse sur place avant de partir.",
+   "auditNote": "",
+   "toConfirm": false,
+   "id": "r821",
+   "desc": "La pointe ouest de Fire Island : une plage océane immense et surveillée l'été, des dunes et une promenade en planches jusqu'au phare noir et blanc, qu'on peut monter pour la vue. Train LIRR jusqu'à Babylon puis bus d'été. La plage à l'est du phare est naturiste : rester côté Fields 2 à 5.",
+   "name": "Robert Moses et le phare de Fire Island (plage océane, sans voiture)",
+   "address": "Robert Moses State Park, Field 5, Babylon, NY 11702 ; phare de Fire Island, 4640 Captree Island",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "LIRR jusqu'à Babylon environ 10 à 14 $ l'aller ; bus Suffolk County Transit l'été quelques dollars ; plage gratuite à pied ; montée au phare payante",
+   "booking": "Sans réservation. L'été, le LIRR vend une formule train + bus (« Robert Moses Deal ») sur TrainTime.",
+   "hours": "Plage ouverte toute l'année ; baignade surveillée et bus de Babylon seulement l'été ; phare ouvert surtout d'avril à décembre",
+   "about": "La pointe ouest de Fire Island : plage immense, dunes et phare noir et blanc, sans voiture.",
+   "tags": [
+    "Escapade train",
+    "Mer",
+    "Plage",
+    "Nature"
+   ],
+   "seasons": [
+    "Été",
+    "Automne"
+   ],
+   "trip": "≈ 35 min jusqu'à Penn Station / Moynihan : ligne 6 jusqu'à 33 St, puis 15 min à pied vers l'ouest ; puis environ 1 h en LIRR (ligne de Babylon) et 30 min de bus l'été jusqu'à Robert Moses.",
+   "plan": [
+    "Les plages des Fields 2 à 5, larges et surveillées",
+    "La promenade en planches depuis le Field 5 jusqu'au phare de Fire Island (environ 1 km)",
+    "Monter au sommet du phare pour la vue sur l'océan et la Great South Bay",
+    "À savoir : la plage à l'est du phare est naturiste ; rester côté Fields 2 à 5"
+   ],
+   "crowd": "Le week-end d'été, Field 5 est le plus chargé ; le Field 2 est plus calme. Partir tôt : le dernier bus du retour part en fin d'après-midi.",
+   "url": "https://parks.ny.gov/parks/robertmoses/",
+   "verification": "Vérifié le 13 déc. 2026 : away.mta.info (LIRR jusqu'à Babylon puis bus Suffolk County Transit, formule « Robert Moses Deal ») ; à vérifier dans Chrome : numéro de la ligne de bus, horaires du phare",
+   "aVerifier": [
+    "priceNote",
+    "hours",
+    "trip"
+   ],
+   "sources": [
+    "https://away.mta.info/articles/car-free-beach-guide-long-island-edition"
+   ],
+   "_enrich": [
+    null,
+    "Escapade d'un jour",
+    null,
+    [
+     [
+      40.6262,
+      -73.247,
+      "Robert Moses, Field 5"
+     ],
+     [
+      40.6326,
+      -73.2188,
+      "Phare de Fire Island"
+     ]
+    ]
+   ]
   }
  ],
  "patches": {
@@ -19821,7 +20448,8 @@
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
    "gf": "peu",
    "gfLabel": "Peu d'options GF",
-   "gfNote": "Café dans une boutique de plantes et de déco : aucune pâtisserie sans gluten signalée (site, avis Google). Boissons sans souci."
+   "gfNote": "Café dans une boutique de plantes et de déco : aucune pâtisserie sans gluten signalée (site, avis Google). Boissons sans souci.",
+   "toConfirm": false
   },
   "r004": {
    "tags_add": [
@@ -19836,15 +20464,22 @@
    "gf": "options",
    "gfLabel": "Options GF",
    "gfNote": "Muffins et cookies sans gluten (avis Google, 2023-2025), mais posés à côté des autres pâtisseries : contact croisé possible.",
-   "priceNote": "Petit budget (« $ » sur Google, 4,4/5 sur 510 avis) ; ouvert lun-ven 7h-17h, sam-dim 8h-16h (Wanderlog, d'après Google)"
+   "priceNote": "Petit budget (« $ » sur Google, 4,4/5 sur 510 avis) ; ouvert lun-ven 7h-17h, sam-dim 8h-16h (Wanderlog, d'après Google)",
+   "toConfirm": false
   },
   "r052": {
    "tags_add": [
     "Travailler"
-   ]
+   ],
+   "crowd": "Les réservations Culture Pass des grands musées (Guggenheim, MoMA) partent vite : réserver dès la mise en ligne, le matin.",
+   "verification": "Vérifié web déc. 2026 | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)"
   },
   "r068": {
-   "about": "Idéal quand des amis sont en visite, ou pour rencontrer d'autres curieux en petit groupe sans se ruiner."
+   "about": "Idéal quand des amis sont en visite, ou pour rencontrer d'autres curieux en petit groupe sans se ruiner.",
+   "toConfirm": false,
+   "aVerifier": [
+    "hours"
+   ]
   },
   "r001": {
    "rating": "4,8/5 sur Google (1837 avis), relevé le 10 déc. 2026",
@@ -20091,7 +20726,8 @@
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
    "gf": "peu",
    "gfLabel": "Peu d'options GF",
-   "gfNote": "Carte du soir surtout servie avec baguette (planches, bœuf bourguignon) ; brochettes d'agneau, ailes de poulet et mezze sans pain possibles : demander."
+   "gfNote": "Carte du soir surtout servie avec baguette (planches, bœuf bourguignon) ; brochettes d'agneau, ailes de poulet et mezze sans pain possibles : demander.",
+   "toConfirm": false
   },
   "r039": {
    "rating": "4,4/5 sur Google (1260 avis), relevé le 10 déc. 2026",
@@ -20150,14 +20786,16 @@
    "priceNote": "Train environ 30 $ aller-retour en heures creuses le week-end (Secret NYC, sept. 2026) ; village et sentiers gratuits",
    "hours": "Gare de Breakneck Ridge fermée pour travaux (avril 2025-2027) et sentiers de Breakneck Ridge fermés jusqu'à mi-2027 : randonner depuis Cold Spring (Bull Hill, autres sentiers du parc Hudson Highlands)",
    "auditNote": "Breakneck Ridge : gare et sentiers principaux fermés pour travaux jusqu'à mi-2027 (Wikipédia, Secret NYC sept. 2026).",
-   "verification": "Vérifié le 10 déc. 2026 : tarif, durée et fermeture de Breakneck Ridge",
+   "verification": "Vérifié le 10 déc. 2026 : tarif, durée et fermeture de Breakneck Ridge | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
    "trip": "≈ 15 min : ligne 6 jusqu'à 125 St, puis 2 min à pied jusqu'à la gare Metro-North Harlem-125th St (Park Ave) ; puis environ 1 h 10 de Metro-North (ligne Hudson) jusqu'à Cold Spring",
    "plan": [
     "Main Street : antiquaires, cafés et boutiques, à 2 min de la gare",
     "Dockside Park pour la vue sur l'Hudson et les montagnes",
     "Randonnée depuis le village (Bull Hill) : Breakneck Ridge est fermé jusqu'à mi-2027",
     "Magazzino Italian Art, musée d'art italien moderne (navette depuis la gare)"
-   ]
+   ],
+   "toConfirm": false,
+   "booking": "Sans réservation : billets Metro-North sur l'appli TrainTime (moins cher hors heures de pointe)."
   },
   "r067": {
    "priceNote": "HB Studio : Scene Study 3, 685 $ les 10 semaines ; The Barrow Group : Intermediate Scene Study I ou cours professionnels, sur vidéo ou audition (tarifs sur barrowgroup.org)",
@@ -20183,7 +20821,8 @@
     "Cours"
    ],
    "rating": "4,8/5 sur Google (81 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
+   "url": "https://www.brooklyncomedy.com"
   },
   "r016": {
    "hours": "Tous les jours 8h30-21h (Google)",
@@ -20213,7 +20852,8 @@
    "hours": "Séances « Try it! » en semaine le matin (10h-13h) ou le soir (18h-21h ou 19h-22h) selon les dates (92ny.org)",
    "gfNote": "Pas de café-restaurant indiqué pour les ateliers : prévoir son en-cas.",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
-   "rating": "4,1/5 sur Google (291 avis), relevé le 10 déc. 2026"
+   "rating": "4,1/5 sur Google (291 avis), relevé le 10 déc. 2026",
+   "toConfirm": false
   },
   "r087": {
    "placeType": "Poterie & céramique",
@@ -20244,7 +20884,8 @@
    "hours": "Accueil : lun-ven 8h30-19h30, sam-dim 8h30-16h ; Open Sketch lun-ven 17h05-18h35, ven 19h-22h15, sam-dim 8h45-12h30 ou 13h-16h45 (artstudentsleague.org)",
    "booking": "Ticket Open Sketch à acheter le jour même à l'accueil, non remboursable ; arriver 10 min avant.",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
-   "rating": "4,7/5 sur Google (214 avis), relevé le 10 déc. 2026"
+   "rating": "4,7/5 sur Google (214 avis), relevé le 10 déc. 2026",
+   "toConfirm": false
   },
   "r089": {
    "placeType": "Poterie & céramique",
@@ -20255,7 +20896,8 @@
    "priceNote": "Initiation au tour « One Day Wheel » : 97,99 $ par personne pour 2 h (CourseHorse, déc. 2026)",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
    "hours": "Initiation de 2 h et créneaux d'atelier libre de 2 h sur réservation ; cuisson et émaillage compris, pièce à récupérer à l'atelier (Time Out, CourseHorse)",
-   "rating": "4,5/5 sur Google (37 avis), relevé le 10 déc. 2026"
+   "rating": "4,5/5 sur Google (37 avis), relevé le 10 déc. 2026",
+   "toConfirm": false
   },
   "r011": {
    "rating": "4,3/5 sur Google (544 avis), relevé le 10 déc. 2026",
@@ -20275,15 +20917,17 @@
    "about": "Sur le Museum Mile, côté East Harlem. Art latino, caribéen et latino-américain vibrant. Le billet donne aussi accès au Museum of the City of New York voisin.",
    "gf": "na",
    "gfLabel": "Sans objet",
-   "gfNote": "El Café toujours annoncé « bientôt ouvert » (elmuseo.org, déc. 2026) : prévoir son en-cas."
+   "gfNote": "El Café toujours annoncé « bientôt ouvert » (elmuseo.org, déc. 2026) : prévoir son en-cas.",
+   "toConfirm": false
   },
   "r046": {
    "rating": "4,5/5 sur Google (6554 avis), relevé le 10 déc. 2026",
    "hours": "Lun-mar 10h-17h ; mer 10h-21h ; jeu-ven 10h-17h ; sam-dim 10h-18h (Google Maps, 9 déc. 2026)",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
    "tags_add": [
     "Incontournable"
-   ]
+   ],
+   "crowd": "Le mercredi gratuit (jusqu'à 21h) attire du monde en fin d'après-midi ; en semaine le matin, le musée est presque vide."
   },
   "r047": {
    "rating": "4,4/5 sur Google (3192 avis), relevé le 10 déc. 2026",
@@ -20291,7 +20935,8 @@
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
    "gf": "peu",
    "gfLabel": "Peu d'options GF",
-   "gfNote": "Café tenu par Tarallucci e Vino, tous les jours 10h-18h (site du musée) : pâtisseries italiennes, salades, soupes et panini ; aucun plat signalé sans gluten. Pas de nourriture dans les salles."
+   "gfNote": "Café tenu par Tarallucci e Vino, tous les jours 10h-18h (site du musée) : pâtisseries italiennes, salades, soupes et panini ; aucun plat signalé sans gluten. Pas de nourriture dans les salles.",
+   "toConfirm": false
   },
   "r048": {
    "rating": "4,4/5 sur Google (1915 avis), relevé le 10 déc. 2026",
@@ -20299,7 +20944,8 @@
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
    "gf": "options",
    "gfLabel": "Options GF",
-   "gfNote": "Le restaurant « Lox at the Jewish Museum » sert du pain sans gluten sur demande (carte officielle) ; salades et harengs sont sans gluten par nature."
+   "gfNote": "Le restaurant « Lox at the Jewish Museum » sert du pain sans gluten sur demande (carte officielle) ; salades et harengs sont sans gluten par nature.",
+   "toConfirm": false
   },
   "r049": {
    "rating": "4,3/5 sur Google (1312 avis), relevé le 10 déc. 2026",
@@ -20307,7 +20953,8 @@
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
    "gf": "peu",
    "gfLabel": "Peu d'options GF",
-   "gfNote": "Café Sabarsky : cuisine viennoise (strudel, schnitzel, sandwichs), aucun plat signalé sans gluten sur le site ni dans les avis Google."
+   "gfNote": "Café Sabarsky : cuisine viennoise (strudel, schnitzel, sandwichs), aucun plat signalé sans gluten sur le site ni dans les avis Google.",
+   "toConfirm": false
   },
   "r050": {
    "rating": "4,3/5 sur Google (27174 avis), relevé le 10 déc. 2026",
@@ -20319,7 +20966,8 @@
    "tags_add": [
     "Incontournable"
    ],
-   "crowd": "Venir à l'ouverture : la rampe se remplit vite l'après-midi et le week-end."
+   "crowd": "Venir à l'ouverture : la rampe se remplit vite l'après-midi et le week-end.",
+   "toConfirm": false
   },
   "r051": {
    "rating": "4,8/5 sur Google (95925 avis), relevé le 10 déc. 2026",
@@ -20331,15 +20979,17 @@
    "tags_add": [
     "Incontournable"
    ],
-   "crowd": "Le moins de monde : en semaine à l'ouverture (10 h). Nocturnes le vendredi et le samedi jusqu'à 21 h, plus calmes en fin de soirée. Fermé le mercredi."
+   "crowd": "Le moins de monde : en semaine à l'ouverture (10 h). Nocturnes le vendredi et le samedi jusqu'à 21 h, plus calmes en fin de soirée. Fermé le mercredi.",
+   "toConfirm": false
   },
   "r053": {
    "rating": "4,5/5 sur Google (271 avis), relevé le 10 déc. 2026",
    "hours": "Lun-mar fermé ; mer-dim 12h-18h (Google Maps, 9 déc. 2026)",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
    "toConfirm": false,
    "priceNote": "🆓 Entrée libre dans les deux lieux",
-   "booking": "Sans réservation ; fermé le lundi et le mardi (Google Maps)."
+   "booking": "Sans réservation ; fermé le lundi et le mardi (Google Maps).",
+   "crowd": "Rarement plein ; les vernissages le soir sont animés. Le week-end après-midi, SoHo est bondé dans la rue mais pas dans la galerie."
   },
   "r055": {
    "rating": "4,6/5 sur Google (45 avis), relevé le 10 déc. 2026",
@@ -20389,14 +21039,15 @@
   },
   "r074": {
    "rating": "4,6/5 sur Google (27 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié le 10 déc. 2026 : l'écurie s'appelle désormais Prospect Park Stable (Be • Brooklyn Equine) ; tarifs des balades introuvables en ligne",
+   "verification": "Vérifié le 10 déc. 2026 : l'écurie s'appelle désormais Prospect Park Stable (Be • Brooklyn Equine) ; tarifs des balades introuvables en ligne | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
    "toConfirm": false,
    "name": "Prospect Park Stable (ex-Kensington Stables, balade à cheval dans Prospect Park - Brooklyn)",
    "priceNote": "Balades encadrées sur 5,5 km de sentiers cavaliers, cours et tours de poney ; tarifs des balades non publiés en ligne (seul le tour de poney d'Halloween est affiché, 25 $) : demander par e-mail à Be@Quadrozzi.com",
    "booking": "Écurie tenue par Be • Brooklyn Equine ; réservation par e-mail (Be@Quadrozzi.com). Tours de poney pour les petits de mai à octobre, le dimanche 13h-15h (beponyrider.myshopify.com).",
    "hours": "Horaires des balades non publiés en ligne ; tours de poney de mai à octobre le dimanche 13h-15h (Be • Brooklyn Equine, 10 déc. 2026)",
    "url": "https://www.prospectpark.org/visit-the-park/things-to-do/horseback-riding/",
-   "auditNote": "L'ancien site kensingtonstables.com redirige vers un site sans rapport : lien remplacé par la page de Prospect Park Alliance."
+   "auditNote": "L'ancien site kensingtonstables.com redirige vers un site sans rapport : lien remplacé par la page de Prospect Park Alliance.",
+   "crowd": "Les promenades du week-end se réservent quelques jours avant ; en semaine, plus de créneaux."
   },
   "r079": {
    "rating": "4,7/5 sur Google (13323 avis), relevé le 10 déc. 2026",
@@ -20416,29 +21067,34 @@
    "booking": "Réserver par téléphone ou à l'accueil 1 à 7 jours avant ; 1re séance obligatoire = demi-heure privée d'évaluation ; annulation 24 h avant sinon facturée (riverdalestables.com).",
    "hours": "Sur rendez-vous, 7 j/7 : lun-ven 10h-19h ; sam-dim 8h-18h (riverdalestables.com, 10 déc. 2026)",
    "verification": "Vérifié le 10 déc. 2026 sur le site officiel : tarifs, horaires et conditions",
-   "about": "Insolite et dépaysant : apprendre à monter à cheval au bord de Van Cortlandt Park, au bout de la ligne de métro 1, sans voiture. Le site officiel ne propose plus que des cours (pas de balade libre en forêt)."
+   "about": "Insolite et dépaysant : apprendre à monter à cheval au bord de Van Cortlandt Park, au bout de la ligne de métro 1, sans voiture. Le site officiel ne propose plus que des cours (pas de balade libre en forêt).",
+   "toConfirm": false
   },
   "r076": {
    "priceNote": "Tramway : un trajet au tarif du métro, OMNY et forfaits illimités acceptés ; Four Freedoms State Park : entrée libre",
    "hours": "Tramway : dim-jeu 6h-2h, ven-sam 6h-3h30, toutes les 7 min 30 en heure de pointe, sinon 15 min (rioc.ny.gov) ; Four Freedoms Park : 9h-17h, fermé le mardi (fdrfourfreedomspark.org, 10 déc. 2026)",
-   "verification": "Vérifié le 10 déc. 2026 sur rioc.ny.gov et fdrfourfreedomspark.org",
+   "verification": "Vérifié le 10 déc. 2026 sur rioc.ny.gov et fdrfourfreedomspark.org | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
    "tags_add": [
     "Incontournable"
    ],
-   "crowd": "Éviter les heures de pointe (8h-9h30, 17h-19h) où les habitants rentrent chez eux."
+   "crowd": "Éviter les heures de pointe (8h-9h30, 17h-19h) où les habitants rentrent chez eux.",
+   "toConfirm": false,
+   "booking": "Sans réservation : on passe le tourniquet avec OMNY ou une MetroCard, comme dans le métro."
   },
   "r077": {
    "priceNote": "5 $ le trajet depuis le 19 oct. 2026 ; carnet de 10 trajets 30 $ ; billet illimité 2 jours 15 $ ; tarif réduit 1,50 $ (6sqft, oct. 2026)",
    "auditNote": "",
    "verification": "Vérifié le 10 déc. 2026 : nouveau tarif d'octobre 2026 (6sqft, NYC EDC)",
-   "booking": "Achat via l'application NYC Ferry ou aux bornes des embarcadères ; même billet pour toutes les lignes (ferry.nyc)."
+   "booking": "Achat via l'application NYC Ferry ou aux bornes des embarcadères ; même billet pour toutes les lignes (ferry.nyc).",
+   "toConfirm": false
   },
   "r081": {
    "address": "Governors Island, New York, NY (ferry depuis le Battery Maritime Building, 10 South St, Manhattan ; NYC Ferry depuis Brooklyn)",
    "hours": "Île ouverte tous les jours toute l'année ; de Labor Day à Memorial Day 7h-18h ; ferries tous les jours (govisland.com, 10 déc. 2026)",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
    "priceNote": "Ferry depuis Manhattan : 5 $ aller-retour ; 🆓 gratuit pour tous le samedi et le dimanche avant 11h, et toujours pour les seniors (65+), les moins de 12 ans et les détenteurs de l'IDNYC (govisland.com, 10 déc. 2026). Ferry de Brooklyn arrêté jusqu'au printemps.",
-   "rating": "4,7/5 sur Google (1472 avis), relevé le 10 déc. 2026"
+   "rating": "4,7/5 sur Google (1472 avis), relevé le 10 déc. 2026",
+   "toConfirm": false
   },
   "r090": {
    "priceNote": "Cours à l'unité 18 $ (en ligne 12 $) ; carte 5 cours 80 $, 10 cours 150 $ ; offre découverte 3 cours 24 $ (cumbedance.org, 10 déc. 2026)",
@@ -20446,7 +21102,8 @@
    "hours": "Cours chaque jour de la semaine en soirée et le week-end : planning complet sur cumbedance.org/full-schedule",
    "category": "Cours & Ateliers",
    "placeType": "Cours de danse",
-   "rating": "4,9/5 sur Google (72 avis), relevé le 10 déc. 2026"
+   "rating": "4,9/5 sur Google (72 avis), relevé le 10 déc. 2026",
+   "toConfirm": false
   },
   "r092": {
    "priceNote": "Cours à l'unité 26 $ (en ligne 15 $) ; cartes 3 cours 72 $, 5 cours 115 $, 10 cours 220 $ ; découverte 2 cours 40 $ (ailey.org, 10 déc. 2026)",
@@ -20455,13 +21112,16 @@
    "booking": "Réserver à l'avance (cours vite complets) sur l'appli Ailey Extension / Mindbody ou à l'accueil ; dès 16 ans (ailey.org).",
    "category": "Cours & Ateliers",
    "placeType": "Cours de danse",
-   "rating": "4,5/5 sur Google (307 avis), relevé le 10 déc. 2026"
+   "rating": "4,5/5 sur Google (307 avis), relevé le 10 déc. 2026",
+   "toConfirm": false
   },
   "r099": {
    "priceNote": "Day pass à partir de 39 $ (Williamsburg et Flatiron), prix selon le jour et l'heure ; serviettes et produits fournis (bathhouse.com, 10 déc. 2026)",
    "hours": "Bathhouse Williamsburg et Flatiron : tous les jours 8h-23h30 ; restaurant 10h-22h (bathhouse.com, 10 déc. 2026)",
    "booking": "Réservation obligatoire en ligne, entrée unique sans ressortie (bathhouse.com).",
-   "verification": "Vérifié le 10 déc. 2026 sur bathhouse.com : tarifs, horaires et réservation"
+   "verification": "Vérifié le 10 déc. 2026 sur bathhouse.com : tarifs, horaires et réservation | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
+   "toConfirm": false,
+   "crowd": "Le week-end après 14h, bassins pleins et attente : réserver le matin ou en semaine."
   },
   "r083": {
    "priceNote": "Cours d'italien en petit groupe, du débutant à l'avancé, 345 $ la session de 7 semaines ; portugais sur demande (CourseTakers, fiche Idlewild)",
@@ -20473,7 +21133,8 @@
     "Italien",
     "Portugais",
     "Librairie"
-   ]
+   ],
+   "toConfirm": false
   },
   "r065": {
    "hours": "Times Square (Broadway et W 47th St) : lun, mar, ven 15h-20h ; mer, jeu, sam, dim 11h-20h. Lincoln Center (61 W 62nd St) : mar-sam 11h-18h, fermé dim-lun (tdf.org, 10 déc. 2026)",
@@ -20481,18 +21142,21 @@
    "verification": "Vérifié le 10 déc. 2026 sur tdf.org : horaires, réductions et frais",
    "tags_add": [
     "Incontournable"
-   ]
+   ],
+   "toConfirm": false
   },
   "r066": {
    "booking": "Saison 2026 : billets gratuits distribués chaque jour à midi dans 50 lieux des cinq arrondissements, plus des tirages au sort en personne ; le programme 2027 sera annoncé au printemps (Time Out, avril 2026).",
    "hours": "Saison 2026 : du 22 mai au 8 septembre (Roméo et Juliette, Le Conte d'hiver) ; saison 2027 annoncée au printemps (publictheater.org)",
-   "verification": "Vérifié le 10 déc. 2026 : saison 2026 (Time Out, Public Theater) ; 2027 pas encore annoncée"
+   "verification": "Vérifié le 10 déc. 2026 : saison 2026 (Time Out, Public Theater) ; 2027 pas encore annoncée",
+   "toConfirm": false
   },
   "r094": {
    "priceNote": "🆓 Gratuit, inscription obligatoire en ligne ; apporter son tapis",
    "hours": "Saison 2026 : du 27 mai au 16 septembre, le mardi à 10h (Upper Terrace) et le mercredi à 18h (pelouse), 1 h ; reprise fin mai (Secret NYC, bryantpark.org)",
    "address": "Bryant Park, New York, NY (Upper Terrace le mardi, pelouse le mercredi)",
-   "verification": "Vérifié le 10 déc. 2026 : saison 2026 (bryantpark.org, Secret NYC)"
+   "verification": "Vérifié le 10 déc. 2026 : saison 2026 (bryantpark.org, Secret NYC)",
+   "toConfirm": false
   },
   "r082": {
    "address": "Pas de rendez-vous Mundo Lingo programmé à New York en déc. 2026 ; à la place : Langroops (sam 16h au 590 Madison Ave ; dim 15h au Washington Commons, 748 Washington Ave, Brooklyn) ou The Language Collective (mar 19h-22h, Lulla NYC, 113 W 24th St)",
@@ -20501,14 +21165,16 @@
    "booking": "Inscription sur Meetup (obligatoire pour Langroops à Manhattan ; le lieu peut changer le matin même).",
    "auditNote": "La page New York de Mundo Lingo n'annonce plus d'événement (déc. 2026) : alternatives actives indiquées.",
    "verification": "Vérifié le 10 déc. 2026 sur mundolingo.org et Meetup",
-   "about": "Échanges de langues gratuits et chaleureux : on choisit la table d'italien ou de portugais et on discute avec des gens du monde entier."
+   "about": "Échanges de langues gratuits et chaleureux : on choisit la table d'italien ou de portugais et on discute avec des gens du monde entier.",
+   "toConfirm": false
   },
   "r091": {
    "address": "Clemente Cultural Center, salle 203, 107 Suffolk St, Lower East Side (cours du mercredi) ; l'été, en plein air (City Hall Park, Central Park, Washington Square)",
    "hours": "Cours chaque mercredi 19h-21h : débutants 19h-20h, intermédiaires 20h-21h (forronewyork.com, déc. 2026) ; week-end Forró New York du 19 au 21 févr. 2027",
    "priceNote": "Tarif du cours affiché sur le lien de réservation de chaque séance (forronewyork.com)",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
-   "rating": "4,5/5 sur Google (155 avis), relevé le 10 déc. 2026"
+   "rating": "4,5/5 sur Google (155 avis), relevé le 10 déc. 2026",
+   "toConfirm": false
   },
   "r093": {
    "address": "204 Varick St, New York, NY 10014 (S.O.B.'s)",
@@ -20521,16 +21187,20 @@
   "r097": {
    "priceNote": "🆓 Gratuit et ouvert à tous ; apporter un cadenas solide pour le casier (NYC Parks)",
    "hours": "Saison 2026 : du 27 juin au 13 septembre, tous les jours 11h-19h avec pause nettoyage 15h-16h ; la saison 2027 sera annoncée en juin (nyc.gov)",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : piscine fermée hors saison (normal en hiver), note",
-   "rating": "4,1/5 sur Google (235 avis), relevé le 10 déc. 2026"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : piscine fermée hors saison (normal en hiver), note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
+   "rating": "4,1/5 sur Google (235 avis), relevé le 10 déc. 2026",
+   "toConfirm": false,
+   "crowd": "Le samedi de canicule, file avant l'ouverture (11h) : y aller en semaine ou après la pause de 15h-16h."
   },
   "r098": {
    "address": "Rockaway Beach & Boardwalk, Queens : métro A direction Far Rockaway jusqu'à Beach 67 St (plages de surf) ou A puis navette S jusqu'à Beach 90/98 St ; NYC Ferry depuis Wall St/Pier 11 (moins d'une heure, 5 $)",
    "hours": "Saison 2026 : du 23 mai au 13 septembre, maîtres-nageurs tous les jours 10h-18h ; baignade interdite en dehors (Secret NYC)",
-   "verification": "Vérifié le 10 déc. 2026 : saison 2026 et accès (Secret NYC, NYC Parks)",
+   "verification": "Vérifié le 10 déc. 2026 : saison 2026 et accès (Secret NYC, NYC Parks) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
    "tags_add": [
     "Incontournable"
-   ]
+   ],
+   "toConfirm": false,
+   "booking": "Sans réservation."
   },
   "r085": {
    "_remove": true,
@@ -20540,23 +21210,27 @@
    "priceNote": "Entrée libre ; livres en français neufs ; rencontres et lectures souvent gratuites",
    "hours": "Mar, jeu, ven, sam 10h-18h ; fermé le mercredi ; dimanche et lundi non indiqués (albertine.com, 10 déc. 2026)",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
-   "rating": "4,6/5 sur Google (643 avis), relevé le 10 déc. 2026"
+   "rating": "4,6/5 sur Google (643 avis), relevé le 10 déc. 2026",
+   "toConfirm": false
   },
   "r101": {
    "priceNote": "Livres neufs au prix éditeur ; entrée libre",
    "hours": "Books of Wonder : tous les jours 11h-19h (site officiel) ; The Corner Bookstore (1313 Madison Ave) : 10h-18h (Shopkeepers)",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
-   "rating": "4,8/5 sur Google (584 avis), relevé le 10 déc. 2026"
+   "rating": "4,8/5 sur Google (584 avis), relevé le 10 déc. 2026",
+   "toConfirm": false
   },
   "r102": {
    "priceNote": "Entrée libre ; papeterie japonaise de quelques dollars (stylos, carnets) à beaucoup plus",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
-   "rating": "4,7/5 sur Google (9770 avis), relevé le 10 déc. 2026"
+   "rating": "4,7/5 sur Google (9770 avis), relevé le 10 déc. 2026",
+   "toConfirm": false
   },
   "r103": {
    "priceNote": "Entrée libre ; vaisselle et cadeaux de quelques dollars à quelques dizaines de dollars",
    "hours": "Fishs Eddy (889 Broadway) : lun-sam 10h-20h, dim 10h-18h (fishseddy.com)",
-   "verification": "Vérifié le 10 déc. 2026 (fishseddy.com)"
+   "verification": "Vérifié le 10 déc. 2026 (fishseddy.com)",
+   "toConfirm": false
   },
   "r043": {
    "hours": "Tous les jours : 7h-20h du 1er décembre au 31 mars, 7h-22h d'avril à novembre ; Rail Yard Preserve (30th-34th St) fermé à la tombée de la nuit (thehighline.org, 10 déc. 2026)",
@@ -20565,36 +21239,44 @@
     "Incontournable"
    ],
    "crowd": "Le matin en semaine, c'est une promenade ; le week-end de 11 h à 17 h, on avance au pas. Entrée la plus calme : Gansevoort Street, à l'ouverture.",
-   "rating": "4,7/5 sur Google (69374 avis), relevé le 10 déc. 2026"
+   "rating": "4,7/5 sur Google (69374 avis), relevé le 10 déc. 2026",
+   "toConfirm": false
   },
   "r044": {
    "hours": "Dim-jeu 8h30-22h ; ven-sam 8h30-23h ; arriver au moins 2 h avant la fermeture (qcny.com, 10 déc. 2026)",
    "priceNote": "Journée sans limite dès 158 $ ; matin (3 h) dès 116 $ ; « Escape » (5 h) dès 124 $ ; « Sunset » dès 17h dès 98 $ ; 🆓 anniversaire : 1 entrée offerte pour 1 entrée payante, en semaine, pendant le mois d'anniversaire (qcny.com, 10 déc. 2026)",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
    "gf": "peu",
    "gfLabel": "Peu d'options GF",
    "gfNote": "Bistro avec quelques plats étiquetés sans gluten (avis Google) ; des clientes regrettent un choix réduit et un personnel peu informé (2025-2026).",
-   "rating": "3,9/5 sur Google (3242 avis), relevé le 10 déc. 2026"
+   "rating": "3,9/5 sur Google (3242 avis), relevé le 10 déc. 2026",
+   "toConfirm": false,
+   "crowd": "Le week-end, l'île et le spa sont très demandés : réserver le créneau et le ferry ; en semaine c'est bien plus calme."
   },
   "r084": {
    "address": "SpeakItaly NYC : 49 W 28th St, 2e-3e étage (sonnette 1), entre Broadway et 6th Ave, New York, NY 10001",
    "priceNote": "SpeakItaly : cours privés, en groupe et thématiques, sans session ouverte affichée en déc. 2026 ; à titre de comparaison, débutant total en italien chez ABC Languages (26 Broadway) : 480 $ les 8 séances de 1 h 30 (CourseHorse)",
    "hours": "SpeakItaly : aucune session de groupe programmée en déc. 2026 (CourseHorse) ; ABC Languages : mardi 19h-20h30 dès le 19 janv. 2027 ou mercredi 17h30-19h dès le 10 févr. 2027",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
-   "rating": "4,9/5 sur Google (215 avis), relevé le 10 déc. 2026"
+   "rating": "4,9/5 sur Google (215 avis), relevé le 10 déc. 2026",
+   "toConfirm": false
   },
   "r069": {
    "hours": "Programmes gratuits surtout le week-end, publiés au fil de la saison sur nycgovparks.org/events/urbanparkrangers ; certains sur tirage au sort (camping, canoë, visites de Hart Island), d'autres sans inscription (NYC Parks)",
-   "verification": "Vérifié le 10 déc. 2026 sur nycgovparks.org"
+   "verification": "Vérifié le 10 déc. 2026 sur nycgovparks.org",
+   "toConfirm": false
   },
   "r070": {
    "hours": "Shorewalkers : plus de 200 marches par an, dont la marche du 1er janvier, la Great Saunter (1er samedi de mai, tour de Manhattan) et « Walk Off the Turkey » (samedi après Thanksgiving) ; inscription aux marches sur Meetup (shorewalkers.org)",
    "priceNote": "Adhésion Shorewalkers 2027 ouverte (tarifs sur shorewalkers.org) ; marches réservées aux membres via leur groupe Meetup",
-   "verification": "Vérifié le 10 déc. 2026 sur shorewalkers.org"
+   "verification": "Vérifié le 10 déc. 2026 sur shorewalkers.org",
+   "toConfirm": false
   },
   "r071": {
    "hours": "Accès libre jour et nuit ; East River Esplanade : tronçon 70th-78th St fermé pour travaux depuis 2022, réouverture par phases annoncée à partir de mars 2026 (CBS New York, juil. 2025)",
-   "verification": "Vérifié le 10 déc. 2026 : travaux de l'East River Esplanade (CBS New York)"
+   "verification": "Vérifié le 10 déc. 2026 : travaux de l'East River Esplanade (CBS New York) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
+   "toConfirm": false,
+   "booking": "Sans réservation."
   },
   "r075": {
    "hours": "Plage et boardwalk ouverts toute l'année ; baignade surveillée du 23 mai au 13 sept. (saison 2026) ; Luna Park et la Wonder Wheel rouvrent fin mars (28-29 mars en 2026), le week-end jusqu'à Memorial Day puis tous les jours l'été (Brooklyn Paper)",
@@ -20602,73 +21284,99 @@
    "tags_add": [
     "Incontournable"
    ],
-   "crowd": "Le week-end d'été, la plage est bondée et la ligne de métro aussi : y aller en semaine ou tôt. Manèges ouverts de fin mars à octobre."
+   "crowd": "Le week-end d'été, la plage est bondée et la ligne de métro aussi : y aller en semaine ou tôt. Manèges ouverts de fin mars à octobre.",
+   "toConfirm": false
   },
   "r078": {
    "address": "City Island Ave, Bronx, NY 10464 : métro 6 jusqu'au terminus Pelham Bay Park, puis bus Bx29 jusqu'à City Island Ave et Kilroe St (NYC Tourism)",
-   "verification": "Vérifié le 10 déc. 2026 : accès en transports (NYC Tourism)"
+   "verification": "Vérifié le 10 déc. 2026 : accès en transports (NYC Tourism) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
+   "toConfirm": false,
+   "booking": "Sans réservation."
   },
   "r473": {
    "tags_add": [
     "Incontournable"
    ],
-   "crowd": "Pour des amis de passage (non-résidents), le billet est payant ; la file est longue le week-end, acheter en ligne et venir à l'ouverture. Les vendredis gratuits sont réservés aux résidents.",
+   "crowd": "Le vendredi soir, file au 5e étage (Van Gogh, Monet) : commencer par le haut dès l'ouverture puis redescendre.",
    "rating": "4,6/5 sur Google (62058 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
+   "priceNote": "🆓 Gratuit le vendredi 17h30-20h30 pour les résidents de l'État de New York (billet à réserver) ; sinon environ 30 $",
+   "url": "https://www.moma.org/visit"
   },
   "r474": {
    "tags_add": [
     "Incontournable"
    ],
-   "crowd": "Bondé de familles le week-end et pendant les vacances scolaires : en semaine dès l'ouverture. Pour des amis non-résidents, le billet est payant.",
+   "crowd": "Vacances scolaires et week-end : familles et groupes dès 10h. Venir en semaine après 15h, ou entrer par la 81st St (station du métro B/C) pour éviter la file de Central Park West.",
    "rating": "4,6/5 sur Google (27515 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
+   "priceNote": "🆓 Prix libre pour l'entrée générale avec une pièce d'identité de l'État de New York ; expositions spéciales payantes",
+   "url": "https://www.amnh.org/plan-your-visit"
   },
   "r472": {
    "tags_add": [
     "Incontournable"
    ],
-   "crowd": "Vendredi soir gratuit = longue file : arriver avant 17 h ou venir un autre jour.",
+   "crowd": "Les billets gratuits du vendredi partent vite : réserver dès leur mise en ligne. Sur place, le monde arrive vers 18h30 ; les terrasses du haut sont plus calmes vers 21h.",
    "rating": "4,5/5 sur Google (15452 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
+   "priceNote": "🆓 Gratuit le vendredi 17h-22h et le 2e dimanche du mois (billet gratuit à réserver) ; sinon environ 30 $",
+   "url": "https://whitney.org/visit"
   },
   "r475": {
    "tags_add": [
     "Incontournable"
    ],
-   "crowd": "Petit musée, jauge limitée : réserver un créneau en ligne.",
+   "crowd": "Les billets gratuits du premier vendredi partent en quelques minutes : les guetter en ligne. Le mercredi à prix libre est plus facile.",
    "rating": "4,6/5 sur Google (5316 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
+   "priceNote": "🆓 Gratuit le premier vendredi du mois en nocturne (sauf janvier et septembre) ; prix libre le mercredi 13h30-17h30 ; sinon environ 30 $",
+   "url": "https://www.frick.org/visit"
   },
   "r301": {
    "tags_add": [
     "Incontournable"
    ],
-   "crowd": "Le parc se vide après le coucher du soleil : y entrer de jour, rester sur les grandes allées le soir."
+   "crowd": "Le parc est immense : le monde se concentre au sud de la 72nd St. Au nord de la 86th St, même un dimanche, on trouve le calme.",
+   "url": "https://www.centralparknyc.org",
+   "priceNote": "🆓 100 % gratuit",
+   "verification": "Vérifié le 9 déc. 2026 (NYC Parks, Central Park Conservancy) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)"
   },
   "r306": {
    "tags_add": [
     "Incontournable"
    ],
-   "crowd": "Bethesda Terrace est le point le plus photographié du parc : tôt le matin pour les photos sans monde."
+   "crowd": "Bethesda Terrace est très touristique de 11h à 18h ; tôt le matin, on a la fontaine pour soi.",
+   "url": "https://www.centralparknyc.org/locations/bethesda-terrace",
+   "priceNote": "🆓 100 % gratuit",
+   "verification": "Vérifié le 9 déc. 2026 (centralpark.com, NYC Parks) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)"
   },
   "r310": {
    "tags_add": [
     "Incontournable"
    ],
-   "crowd": "Calme en semaine ; l'automne (feuillages) et le week-end attirent plus de monde."
+   "crowd": "Les Cloisters sont plus calmes en semaine le matin ; le Heather Garden est superbe et peu fréquenté hors week-end.",
+   "priceNote": "Parc gratuit ; The Met Cloisters à prix libre pour les résidents de l'État de New York, sinon environ 30 $",
+   "url": "https://www.metmuseum.org/plan-your-visit/met-cloisters",
+   "verification": "Vérifié le 9 déc. 2026 (Met Museum, Time Out) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)"
   },
   "r311": {
    "tags_add": [
     "Incontournable"
    ],
-   "crowd": "Le coucher du soleil est le moment le plus couru (et le plus beau) ; le matin, presque vide."
+   "crowd": "Le week-end d'été, les pelouses du Pier 1 sont prises dès midi ; les piers 5-6 sont plus tranquilles.",
+   "priceNote": "🆓 100 % gratuit",
+   "url": "https://www.brooklynbridgepark.org",
+   "verification": "Vérifié le 9 déc. 2026 (Brooklyn Bridge Park) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)"
   },
   "r314": {
    "tags_add": [
     "Incontournable"
    ],
-   "crowd": "Le week-end d'été, les pelouses sont prises d'assaut ; en semaine, c'est très calme."
+   "crowd": "Le soir d'été et le week-end, la promenade est très animée ; en semaine le matin, c'est calme.",
+   "priceNote": "🆓 100 % gratuit",
+   "url": "https://www.dominopark.com",
+   "verification": "Revérifié le 10 déc. 2026 : dominopark.com | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)"
   },
   "r342": {
    "tags_add": [
@@ -20718,7 +21426,8 @@
     "Incontournable"
    ],
    "rating": "4,7/5 sur Google (10585 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
+   "crowd": "Les First Saturdays (gratuits) sont très fréquentés le soir : s'inscrire et arriver à l'ouverture. En semaine, « The Dinner Party » se visite au calme."
   },
   "r337": {
    "tags_add": [
@@ -20736,29 +21445,46 @@
   "r307": {
    "tags_add": [
     "Incontournable"
-   ]
+   ],
+   "url": "https://www.centralparknyc.org/locations/sheep-meadow",
+   "priceNote": "🆓 100 % gratuit",
+   "crowd": "Sheep Meadow est pleine les après-midi ensoleillés du week-end ; Strawberry Fields est bondé autour du 8 décembre (anniversaire de la mort de Lennon).",
+   "verification": "Vérifié le 9 déc. 2026 (NYC Parks, centralpark.com) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)"
   },
   "r304": {
    "tags_add": [
     "Incontournable"
-   ]
+   ],
+   "url": "https://www.centralparknyc.org/locations/belvedere-castle",
+   "priceNote": "🆓 100 % gratuit",
+   "crowd": "Belvedere Castle a une petite file l'après-midi le week-end ; le Shakespeare Garden reste calme.",
+   "verification": "Vérifié le 9 déc. 2026 (NYC Parks, Central Park Conservancy) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)"
   },
   "r308": {
    "tags_add": [
     "Incontournable"
-   ]
+   ],
+   "url": "https://www.centralparknyc.org/locations/hallett-nature-sanctuary",
+   "priceNote": "🆓 100 % gratuit",
+   "crowd": "Le sud du parc est le plus touristique ; Wollman Rink est plein le week-end en décembre. Hallett reste calme (accès limité).",
+   "verification": "Revérifié le 10 déc. 2026 : centralparknyc.org (Hallett Nature Sanctuary) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)"
   },
   "r021": {
    "tags_add": [
     "Incontournable"
    ],
    "rating": "4,8/5 sur Google (2994 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
+   "crowd": "Le samedi de printemps, séances photo de mariages et de quinceañeras : venir en semaine ou tôt le matin pour le calme."
   },
   "r497": {
    "tags_add": [
     "Incontournable"
-   ]
+   ],
+   "priceNote": "🆓 Patinoire gratuite avec ses patins ; location de patins environ 19 à 65 $ selon le créneau",
+   "url": "https://bryantpark.org",
+   "crowd": "En soirée et le week-end de décembre, les créneaux partent dès leur mise en ligne : réserver une semaine avant, ou patiner tôt le matin en semaine.",
+   "verification": "Vérifié le 10 déc. 2026 (Fox 5, saison 2026-2027) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)"
   },
   "r477": {
    "_remove": true,
@@ -20920,11 +21646,16 @@
   },
   "r107": {
    "rating": "4,2/5 sur Google (159 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
+   "priceNote": "🆓 Gratuit (wifi et prises)"
   },
   "r108": {
    "rating": "4,5/5 sur Google (138 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix",
+   "priceNote": "Petit budget : café et pâtisserie autour de 5 à 12 $",
+   "aVerifier": [
+    "priceNote"
+   ]
   },
   "r109": {
    "rating": "4,6/5 sur Google (115 avis), relevé le 10 déc. 2026",
@@ -21169,67 +21900,144 @@
   },
   "r320": {
    "rating": "4,8/5 sur Google (8552 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix",
+   "priceNote": "Environ 15 à 30 $ la place, plus un minimum de 2 consommations par personne",
+   "url": "https://www.comedycellar.com",
+   "aVerifier": [
+    "priceNote"
+   ]
   },
   "r321": {
    "rating": "4,8/5 sur Google (533 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix",
+   "priceNote": "Environ 10 à 25 $ selon la soirée",
+   "url": "https://caveat.nyc",
+   "aVerifier": [
+    "priceNote"
+   ]
   },
   "r322": {
    "rating": "4,4/5 sur Google (1801 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix",
+   "priceNote": "Environ 15 à 40 $ la place, plus un minimum de consommation",
+   "url": "https://www.thestandnyc.com",
+   "aVerifier": [
+    "priceNote"
+   ]
   },
   "r324": {
    "rating": "4,7/5 sur Google (263 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix",
+   "priceNote": "Souvent 5 à 20 $ la soirée",
+   "url": "https://www.qedastoria.com",
+   "aVerifier": [
+    "priceNote"
+   ]
   },
   "r325": {
    "rating": "4,5/5 sur Google (2124 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
+   "priceNote": "Environ 20 $ la soirée (billets en ligne)",
+   "url": "https://themoth.org/events"
   },
   "r326": {
    "rating": "4,6/5 sur Google (131 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix",
+   "priceNote": "Environ 10 à 20 $ selon la soirée",
+   "url": "https://www.nuyorican.org",
+   "aVerifier": [
+    "priceNote"
+   ]
   },
   "r328": {
    "rating": "4,4/5 sur Google (350 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix",
+   "priceNote": "Petit budget : boisson et pâtisserie autour de 5 à 12 $ ; consommer régulièrement si l'on reste longtemps",
+   "aVerifier": [
+    "priceNote"
+   ]
   },
   "r329": {
    "rating": "4,6/5 sur Google (514 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix",
+   "priceNote": "Petit budget : boisson et pâtisserie autour de 5 à 12 $ ; consommer régulièrement si l'on reste longtemps",
+   "aVerifier": [
+    "priceNote"
+   ]
   },
   "r330": {
    "rating": "4,9/5 sur Google (5014 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix, lien",
+   "priceNote": "Petit budget : boisson et pâtisserie autour de 5 à 12 $ ; consommer régulièrement si l'on reste longtemps",
+   "aVerifier": [
+    "priceNote",
+    "url"
+   ],
+   "url": "https://787coffee.com"
   },
   "r331": {
    "rating": "4,4/5 sur Google (977 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix, lien",
+   "priceNote": "Petit budget : boisson et pâtisserie autour de 5 à 12 $ ; consommer régulièrement si l'on reste longtemps",
+   "aVerifier": [
+    "priceNote",
+    "url"
+   ],
+   "url": "https://www.varietycoffeeroasters.com"
   },
   "r332": {
    "rating": "4,3/5 sur Google (1024 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix",
+   "priceNote": "Café le jour (5 à 12 $), cocktails le soir ; places de travail réservables sur Resy",
+   "aVerifier": [
+    "priceNote"
+   ]
   },
   "r333": {
    "rating": "4,4/5 sur Google (1192 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
+   "priceNote": "🆓 Gratuit (wifi, prises, terrasse sur le toit)",
+   "url": "https://www.nypl.org/locations/snfl",
+   "crowd": "Les grandes tables du haut sont prises dès 10h30 en semaine ; arriver à l'ouverture."
   },
   "r334": {
    "rating": "4,6/5 sur Google (721 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix",
+   "priceNote": "Petit budget : boisson et pâtisserie autour de 5 à 12 $ ; consommer régulièrement si l'on reste longtemps",
+   "aVerifier": [
+    "priceNote"
+   ]
   },
   "r335": {
    "rating": "4,2/5 sur Google (760 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix",
+   "priceNote": "Entrée à la journée environ 60 $ ; massages et gommages en plus (petit budget selon Time Out)",
+   "url": "https://www.russianturkishbaths.com",
+   "crowd": "Le samedi et le dimanche après-midi, les salles sont pleines : venir en semaine à l'ouverture (12h). Se renseigner sur les créneaux réservés aux femmes.",
+   "aVerifier": [
+    "priceNote"
+   ]
   },
   "r336": {
    "rating": "4,2/5 sur Google (2351 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : lien",
+   "priceNote": "🆓 Entrée libre ; vintage, artisanat et antiquités de quelques dollars à plusieurs centaines",
+   "url": "https://grandbazaarnyc.org",
+   "crowd": "Le dimanche vers 13h, les allées intérieures sont bondées : venir à l'ouverture (10h).",
+   "aVerifier": [
+    "url"
+   ]
   },
   "r339": {
    "rating": "4,5/5 sur Google (1235 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix, lien",
+   "priceNote": "Accessoires dès quelques dollars ; costumes de 40 à plus de 100 $ ; location à partir d'environ 100 $ avec caution",
+   "url": "https://www.abracadabrasuperstore.com",
+   "crowd": "En octobre, file sur le trottoir le week-end avant Halloween : venir début octobre en semaine.",
+   "aVerifier": [
+    "priceNote",
+    "url"
+   ]
   },
   "r341": {
    "rating": "4,2/5 sur Google (6969 avis), relevé le 10 déc. 2026",
@@ -21310,39 +22118,70 @@
   },
   "r503": {
    "rating": "4,6/5 sur Google (821 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix",
+   "priceNote": "En général 25 à 120 $ selon le spectacle ; places à petit prix pour certains âges et en dernière minute",
+   "aVerifier": [
+    "priceNote"
+   ]
   },
   "r504": {
    "rating": "4,7/5 sur Google (652 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix",
+   "priceNote": "En général 40 à 100 $ ; quelques places à petit prix par spectacle",
+   "aVerifier": [
+    "priceNote"
+   ]
   },
   "r505": {
    "rating": "4,6/5 sur Google (1376 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix",
+   "toConfirm": false,
+   "priceNote": "En général 40 à 150 $ selon la production ; quelques places à prix réduit",
+   "aVerifier": [
+    "priceNote"
+   ]
   },
   "r506": {
    "rating": "4,7/5 sur Google (1793 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix",
+   "priceNote": "En général 30 à 120 $ ; rush numérique à petit prix le jour même sur certains spectacles ; Joe's Pub environ 20 à 40 $",
+   "aVerifier": [
+    "priceNote"
+   ]
   },
   "r507": {
    "rating": "4,8/5 sur Google (343 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix",
+   "priceNote": "En général 30 à 100 $ ; places « CheapTix » à petit prix certains soirs",
+   "aVerifier": [
+    "priceNote"
+   ]
   },
   "r508": {
    "rating": "4,7/5 sur Google (382 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
+   "priceNote": "Souvent 20 à 40 $"
   },
   "r509": {
    "rating": "4,7/5 sur Google (1055 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
+   "toConfirm": false
   },
   "r510": {
    "rating": "4,8/5 sur Google (1119 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix",
+   "priceNote": "En général 50 à 200 $ ; LincTix (jeunes adultes) 35 à 40,50 $",
+   "aVerifier": [
+    "priceNote"
+   ]
   },
   "r511": {
    "rating": "4,8/5 sur Google (362 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix",
+   "priceNote": "En général 40 à 90 $",
+   "aVerifier": [
+    "priceNote"
+   ]
   },
   "r512": {
    "rating": "4,8/5 sur Google (602 avis), relevé le 10 déc. 2026",
@@ -21350,14 +22189,25 @@
   },
   "r516": {
    "rating": "4,5/5 sur Google (92 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix",
+   "priceNote": "En général 20 à 40 $ ; réductions pour les membres",
+   "aVerifier": [
+    "priceNote"
+   ]
   },
   "r517": {
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix",
+   "toConfirm": false,
+   "priceNote": "Souvent 15 à 30 $, certaines rencontres gratuites",
+   "aVerifier": [
+    "priceNote"
+   ]
   },
   "r524": {
    "rating": "4,9/5 sur Google (187 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
+   "toConfirm": false,
+   "priceNote": "Don suggéré de 5 $"
   },
   "r527": {
    "rating": "4,7/5 sur Google (38 avis), relevé le 10 déc. 2026",
@@ -21377,7 +22227,8 @@
   },
   "r531": {
    "rating": "4,3/5 sur Google (169 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
+   "toConfirm": false
   },
   "r429": {
    "rating": "4,4/5 sur Google (9229 avis), relevé le 10 déc. 2026",
@@ -21481,7 +22332,11 @@
   },
   "r629": {
    "rating": "4,4/5 sur Google (98 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : lien",
+   "url": "https://www.screamingmimis.com",
+   "aVerifier": [
+    "url"
+   ]
   },
   "r630": {
    "rating": "3,8/5 sur Google (187 avis), relevé le 10 déc. 2026",
@@ -21517,7 +22372,10 @@
   },
   "r476": {
    "rating": "4,7/5 sur Google (5522 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
+   "priceNote": "🆓 Gratuit le vendredi 17h-19h (billet à réserver) ; sinon environ 25 $",
+   "url": "https://www.themorgan.org/visit",
+   "crowd": "Le créneau gratuit du vendredi se remplit : réserver quelques jours avant. La grande bibliothèque de Pierpont Morgan est plus calme en fin de créneau."
   },
   "r490": {
    "rating": "4,4/5 sur Google (888 avis), relevé le 10 déc. 2026",
@@ -21601,31 +22459,59 @@
   },
   "r165": {
    "rating": "4,3/5 sur Google (786 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix",
+   "priceNote": "Petits prix : marques dégriffées, souvent 20 à 60 % sous le prix d'origine",
+   "aVerifier": [
+    "priceNote"
+   ]
   },
   "r166": {
    "rating": "3,9/5 sur Google (280 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix",
+   "priceNote": "Petits prix : marques dégriffées, souvent 20 à 60 % sous le prix d'origine",
+   "aVerifier": [
+    "priceNote"
+   ]
   },
   "r167": {
    "rating": "4,8/5 sur Google (7191 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix",
+   "priceNote": "Meubles à petits prix (canapés dès quelques centaines de dollars) ; livraison payante",
+   "aVerifier": [
+    "priceNote"
+   ]
   },
   "r168": {
    "rating": "4,5/5 sur Google (1462 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix",
+   "priceNote": "Petits prix : déco et linge de maison dégriffés",
+   "aVerifier": [
+    "priceNote"
+   ]
   },
   "r169": {
    "rating": "4,1/5 sur Google (17763 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix",
+   "priceNote": "Petits prix (meubles en kit, déco, cuisine) ; navette en ferry depuis Wall Street (pier 11)",
+   "aVerifier": [
+    "priceNote"
+   ]
   },
   "r170": {
    "rating": "4,5/5 sur Google (300 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix",
+   "priceNote": "Petits prix : la plupart des articles entre 2 et 10 $",
+   "aVerifier": [
+    "priceNote"
+   ]
   },
   "r171": {
    "rating": "4,2/5 sur Google (139 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix",
+   "priceNote": "Prix de grossiste : ustensiles et vaisselle souvent moins chers qu'en boutique",
+   "aVerifier": [
+    "priceNote"
+   ]
   },
   "r563": {
    "rating": "4,9/5 sur Google (56 avis), relevé le 10 déc. 2026",
@@ -21673,7 +22559,8 @@
   },
   "r580": {
    "rating": "4,4/5 sur Google (6340 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
+   "crowd": "Le samedi soir, file à l'entrée : venir en semaine en début d'après-midi."
   },
   "r585": {
    "rating": "4,6/5 sur Google (44 avis), relevé le 10 déc. 2026",
@@ -21769,11 +22656,348 @@
   },
   "r749": {
    "hours": "Mar-dim, en soirée et en matinée le week-end (horaires sur le site du spectacle) ; dernière représentation le 3 janvier 2027",
-   "verification": "Vérifié le 10 déc. 2026 : à l'affiche jusqu'au 3 janvier 2027 (Broadway News, 27 août 2026 ; TheaterTickets, 28 nov. 2026)"
+   "verification": "Vérifié le 10 déc. 2026 : à l'affiche jusqu'au 3 janvier 2027 (Broadway News, 27 août 2026 ; TheaterTickets, 28 nov. 2026) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : lien",
+   "url": "https://broadwaydirect.com/show/six/",
+   "aVerifier": [
+    "url"
+   ]
   },
   "r753": {
    "hours": "Mar-dim, en soirée et en matinée le week-end (horaires sur le site du spectacle) ; dernière représentation le 3 janvier 2027",
-   "verification": "Vérifié le 10 déc. 2026 : à l'affiche jusqu'au 3 janvier 2027 (Broadway News, 27 août 2026 ; TheaterTickets, 28 nov. 2026)"
+   "verification": "Vérifié le 10 déc. 2026 : à l'affiche jusqu'au 3 janvier 2027 (Broadway News, 27 août 2026 ; TheaterTickets, 28 nov. 2026) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : lien",
+   "url": "https://broadwaydirect.com/show/and-juliet/",
+   "aVerifier": [
+    "url"
+   ]
+  },
+  "r518": {
+   "toConfirm": false
+  },
+  "r515": {
+   "toConfirm": false,
+   "priceNote": "Soirées souvent gratuites ou à petit prix (conférences, lectures)",
+   "aVerifier": [
+    "priceNote"
+   ],
+   "verification": "Vérifié le 10 déc. 2026 (site et page Facebook) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix"
+  },
+  "r054": {
+   "toConfirm": false,
+   "aVerifier": [
+    "hours"
+   ]
+  },
+  "r062": {
+   "toConfirm": false,
+   "aVerifier": [
+    "hours"
+   ]
+  },
+  "r063": {
+   "toConfirm": false,
+   "aVerifier": [
+    "hours"
+   ]
+  },
+  "r064": {
+   "toConfirm": false,
+   "aVerifier": [
+    "hours"
+   ]
+  },
+  "r072": {
+   "toConfirm": false,
+   "aVerifier": [
+    "hours"
+   ]
+  },
+  "r489": {
+   "priceNote": "🆓 Entrée libre ; un verre de vin est souvent offert aux vernissages",
+   "url": "https://www.nyartbeat.com",
+   "crowd": "Le jeudi entre 18h30 et 19h30, les galeries des 20th à 26th St sont pleines : commencer par celles du nord (26th St) à 18h.",
+   "verification": "Vérifié le 10 déc. 2026 (Spotted by Locals, avril 2025) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)"
+  },
+  "r923": {
+   "priceNote": "🆓 Entrée libre pour les expositions ; conférences et projections parfois payantes",
+   "verification": "Vérifié le 13 déc. 2026 (nypl.org : horaires des expositions) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)"
+  },
+  "r920": {
+   "crowd": "Le dimanche gratuit et le vendredi soir sont les moments les plus fréquentés ; en semaine à 11h, on a les salles pour soi.",
+   "verification": "Vérifié le 13 déc. 2026 sur studiomuseum.org (adresse, horaires, tarifs) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)"
+  },
+  "r302": {
+   "url": "https://daviscenter.centralparknyc.org",
+   "priceNote": "Parc gratuit ; patinoire du Davis Center payante l'hiver (location de patins 10 $), piscine gratuite l'été",
+   "verification": "Vérifié le 9 déc. 2026 : patinoire Gottesman ouverte depuis nov. 2025 (Central Park Conservancy) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)"
+  },
+  "r303": {
+   "url": "https://www.centralparknyc.org/locations/jacqueline-kennedy-onassis-reservoir",
+   "priceNote": "🆓 100 % gratuit",
+   "crowd": "Le tour du Réservoir est chargé de coureurs de 7h à 9h et de 17h à 19h en semaine.",
+   "verification": "Vérifié le 9 déc. 2026 (NYC Parks) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)"
+  },
+  "r305": {
+   "url": "https://www.centralparknyc.org/locations/the-ramble",
+   "priceNote": "Parc gratuit ; barques 25 $ l'heure du lundi au jeudi, 30 $ du vendredi au dimanche",
+   "crowd": "Les barques font la queue le week-end après-midi : venir en semaine ou vers 10h.",
+   "verification": "Revérifié le 10 déc. 2026 : tarifs 2026 (Nomad Lawyer, oct. 2026 ; Central Park Conservancy) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)"
+  },
+  "r309": {
+   "priceNote": "🆓 100 % gratuit",
+   "url": "https://www.carlschurzparknyc.org",
+   "crowd": "Calme en semaine ; le week-end, beaucoup de familles près des aires de jeux, mais la promenade reste agréable.",
+   "verification": "Vérifié le 9 déc. 2026 (NYC Parks) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)"
+  },
+  "r312": {
+   "priceNote": "🆓 100 % gratuit",
+   "url": "https://www.prospectpark.org",
+   "crowd": "Le Long Meadow est grand : même un samedi d'été on trouve de la place, en s'éloignant de l'entrée de Grand Army Plaza.",
+   "verification": "Vérifié le 9 déc. 2026 (Prospect Park Alliance, Time Out) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)"
+  },
+  "r498": {
+   "priceNote": "🆓 100 % gratuit",
+   "crowd": "À midi en semaine, les employés du quartier prennent toutes les tables : venir avant 11h30 ou après 14h.",
+   "verification": "Revérifié le 10 déc. 2026 : Google (horaires) ; Time Out | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)"
+  },
+  "r713": {
+   "priceNote": "🆓 100 % gratuit",
+   "url": "https://www.nycgovparks.org/parks/washington-square-park",
+   "verification": "Vérifié le 10 déc. 2026 (Lonely Planet, Routard) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)"
+  },
+  "r313": {
+   "priceNote": "Adultes 10 $, étudiants et seniors 6 $ ; 🆓 gratuit le jeudi toute la journée",
+   "url": "https://www.wavehill.org/visit",
+   "hours": "Mar-dim 10h-16h30, fermé le lundi ; horaires prolongés certains jeudis et samedis de décembre",
+   "verification": "Vérifié le 13 déc. 2026 sur wavehill.org : tarifs, jeudi gratuit, horaires",
+   "crowd": "Le jeudi gratuit attire du monde l'après-midi ; le matin en semaine, les jardins sont presque vides."
+  },
+  "r338": {
+   "priceNote": "🆓 Gratuit (kayak, pagaie et gilet fournis)",
+   "url": "https://www.downtownboathouse.org",
+   "crowd": "Le samedi et le dimanche de juillet, file d'attente d'une heure vers midi : venir à l'ouverture ou un soir de semaine.",
+   "verification": "Vérifié le 9 déc. 2026 : fermé pour la saison, réouverture 2027 annoncée (Hudson River Park) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)"
+  },
+  "r587": {
+   "crowd": "Groupes limités : réserver une semaine avant pour le week-end.",
+   "verification": "Vérifié le 10 déc. 2026 sur shewashere.co (prix, durée, jours) et nyctourism.com | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)"
+  },
+  "r416": {
+   "crowd": "Le samedi d'automne (feuillages), trains et musée sont pleins : venir le vendredi ou le lundi, ou dès l'ouverture.",
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)"
+  },
+  "r417": {
+   "crowd": "Week-ends de mai et d'octobre très fréquentés : billets horodatés complets, réserver une à deux semaines avant.",
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps et stormking.org : fermé pour la saison | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)"
+  },
+  "r418": {
+   "crowd": "En octobre, Sleepy Hollow est pris d'assaut pour Halloween (billets des événements complets des semaines avant) ; le reste de l'année, c'est calme.",
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)"
+  },
+  "r801": {
+   "crowd": "La Liberty Bell a une file en milieu de journée : y aller à l'ouverture (9h). Le Barnes se réserve à l'avance le week-end.",
+   "verification": "Vérifié le 10 déc. 2026 : nps.gov (horaires Liberty Bell et Independence Hall), barnesfoundation.org, phillymagicgardens.org, njtransit.com (trajet), comparatif des tarifs nov. 2025 | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)"
+  },
+  "r802": {
+   "crowd": "Pendant les cerisiers (fin mars-début avril), la ville est pleine et les trains chers : réserver tôt. Les musées du Smithsonian sont plus calmes en semaine le matin.",
+   "verification": "Vérifié le 10 déc. 2026 : si.edu (horaires et gratuité), nmaahc.si.edu (pass), loc.gov (horaires et pass), wanderu.com (durées et prix), WJLA (dates du festival 2027) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)"
+  },
+  "r803": {
+   "crowd": "Le Freedom Trail est encombré l'été vers midi ; le musée Gardner se réserve pour le week-end. Octobre (feuillages) est la saison la plus demandée.",
+   "verification": "Vérifié le 10 déc. 2026 : nps.gov (Freedom Trail), gardnermuseum.org (prix, jeudis gratuits), comparatif des transports NYC-Boston 2026 | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)"
+  },
+  "r804": {
+   "crowd": "Warren Street est animée le samedi ; la maison d'Olana se visite en petits groupes, à réserver pour le week-end.",
+   "verification": "Vérifié le 10 déc. 2026 : olana.org (horaires, taxis), iloveny.com (trajet et adresses), wanderu.com (durée du train) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)"
+  },
+  "r805": {
+   "crowd": "Les parkings de Minnewaska et Mohonk ferment quand ils sont pleins, mais à pied ou en bus on entre quand même. Le samedi d'octobre est le plus chargé.",
+   "verification": "Vérifié le 10 déc. 2026 : mohonkpreserve.org (tarifs, horaires, Nature Bus), ulstercountyny.gov (Nature Bus 2026), iloveny.com (trajet) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)"
+  },
+  "r806": {
+   "crowd": "Calme en semaine ; le week-end d'automne, le pont est plein en milieu de journée. Le coucher de soleil vaut le détour.",
+   "verification": "Vérifié le 10 déc. 2026 : walkway.org (horaires, distance depuis la gare, ascenseur), iloveny.com (trajet et visites) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)"
+  },
+  "r807": {
+   "crowd": "Le samedi de juillet-août, le village et les vignobles sont pleins ; septembre (vendanges) est plus agréable.",
+   "verification": "Vérifié le 10 déc. 2026 : iloveny.com (trajet, adresses), horaires LIRR Ronkonkoma-Greenport sur longisland.com | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)"
+  },
+  "r808": {
+   "crowd": "Juillet-août : Montauk est très fréquenté et les hébergements chers ; juin et septembre sont plus calmes, l'eau reste bonne en septembre.",
+   "verification": "Vérifié le 10 déc. 2026 : governor.ny.gov (train direct toute l'année), secretnyc.co (Cannonball 2026), thedigestonline.com (durée, prix, activités, mai 2026) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)"
+  },
+  "r809": {
+   "crowd": "Pendant les week-ends de remise des diplômes (fin mai) et de rentrée (septembre), le campus est très fréquenté ; sinon calme.",
+   "verification": "Vérifié le 10 déc. 2026 : artmuseum.princeton.edu (horaires, gratuité), njtransit.com (Dinky), princeton.edu (réouverture oct. 2025) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)"
+  },
+  "r810": {
+   "crowd": "Les pizzerias (Frank Pepe, Sally's) ont des files le soir et le week-end : y aller vers 16h.",
+   "verification": "Vérifié le 10 déc. 2026 : artgallery.yale.edu et britishart.yale.edu (horaires, gratuité, adresse) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)"
+  },
+  "r811": {
+   "crowd": "Les manoirs de Newport sont pleins en juillet-août ; décembre (décorations de Noël) et septembre sont plus calmes. Les soirs de WaterFire à Providence, la ville est bondée.",
+   "verification": "Vérifié le 10 déc. 2026 : wanderu.com (train), whatsupnewp.com (ferry 2026, prix), discovernewport.org (bus, ferry), newportmansions.org (horaires) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)"
+  },
+  "r812": {
+   "crowd": "Le week-end d'octobre (feuillages), bus complets : réserver. Le reste de l'année, village calme.",
+   "verification": "Vérifié le 10 déc. 2026 : wanderu.com (bus, durée, prix), iloveny.com (adresses et accès) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)"
+  },
+  "r327": {
+   "priceNote": "25 $ la place « Rush » (frais compris)",
+   "url": "https://www.metopera.org/tickets/rush-tickets/",
+   "aVerifier": [
+    "url"
+   ],
+   "verification": "Vérifié le 9 déc. 2026 (metopera.org) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : lien"
+  },
+  "r479": {
+   "priceNote": "Hot Seats : 10 $ ; 54 Below : places au bar et soirées à petit prix, plus un minimum de consommation",
+   "url": "https://jazz.org",
+   "aVerifier": [
+    "url"
+   ],
+   "verification": "Vérifié le 10 déc. 2026 (BroadwayWorld, mai 2026) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : lien"
+  },
+  "r481": {
+   "priceNote": "🆓 Beaucoup de représentations gratuites ; certaines à prix libre ou à petit prix",
+   "url": "https://www.juilliard.edu/calendar",
+   "aVerifier": [
+    "url"
+   ],
+   "verification": "Vérifié le 10 déc. 2026 (juilliard.edu) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : lien"
+  },
+  "r513": {
+   "priceNote": "Environ 49 à 119 $ (21+, pièce d'identité demandée)",
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)"
+  },
+  "r514": {
+   "priceNote": "🆓 Gratuit",
+   "verification": "Vérifié le 10 déc. 2026 (cthnyc.org) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)"
+  },
+  "r519": {
+   "priceNote": "🆓 Gratuit",
+   "verification": "Vérifié le 10 déc. 2026 (arts.princeton.edu) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)"
+  },
+  "r741": {
+   "url": "https://chicagothemusical.com",
+   "aVerifier": [
+    "url"
+   ],
+   "verification": "Vérifié le 10 déc. 2026 : à l'affiche d'après Broadway Direct (1er déc. 2026) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : lien"
+  },
+  "r742": {
+   "url": "https://www.lionking.com",
+   "aVerifier": [
+    "url"
+   ],
+   "verification": "Vérifié le 10 déc. 2026 : à l'affiche d'après Broadway Direct (1er déc. 2026) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : lien"
+  },
+  "r743": {
+   "url": "https://wickedthemusical.com",
+   "aVerifier": [
+    "url"
+   ],
+   "verification": "Vérifié le 10 déc. 2026 : à l'affiche d'après Broadway Direct (1er déc. 2026) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : lien"
+  },
+  "r744": {
+   "url": "https://hamiltonmusical.com",
+   "aVerifier": [
+    "url"
+   ],
+   "verification": "Vérifié le 10 déc. 2026 : à l'affiche d'après Broadway Direct (1er déc. 2026) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : lien"
+  },
+  "r745": {
+   "url": "https://www.aladdinthemusical.com",
+   "aVerifier": [
+    "url"
+   ],
+   "verification": "Vérifié le 10 déc. 2026 : à l'affiche d'après Broadway Direct (1er déc. 2026) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : lien"
+  },
+  "r746": {
+   "url": "https://bookofmormonbroadway.com",
+   "aVerifier": [
+    "url"
+   ],
+   "verification": "Vérifié le 10 déc. 2026 : à l'affiche d'après Broadway Direct (1er déc. 2026) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : lien"
+  },
+  "r747": {
+   "url": "https://broadwaydirect.com/show/mj/",
+   "aVerifier": [
+    "url"
+   ],
+   "verification": "Vérifié le 10 déc. 2026 : à l'affiche d'après Broadway Direct (1er déc. 2026) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : lien"
+  },
+  "r748": {
+   "url": "https://www.hadestown.com",
+   "aVerifier": [
+    "url"
+   ],
+   "verification": "Vérifié le 10 déc. 2026 : à l'affiche d'après Broadway Direct (1er déc. 2026) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : lien"
+  },
+  "r750": {
+   "url": "https://www.harrypottertheplay.com/us/",
+   "aVerifier": [
+    "url"
+   ],
+   "verification": "Vérifié le 10 déc. 2026 : à l'affiche d'après Broadway Direct (1er déc. 2026) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : lien"
+  },
+  "r751": {
+   "url": "https://broadwaydirect.com/show/the-great-gatsby/",
+   "aVerifier": [
+    "url"
+   ],
+   "verification": "Vérifié le 10 déc. 2026 : à l'affiche d'après Broadway Direct (1er déc. 2026) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : lien"
+  },
+  "r752": {
+   "url": "https://www.maybehappyending.com",
+   "aVerifier": [
+    "url"
+   ],
+   "verification": "Vérifié le 10 déc. 2026 : à l'affiche d'après Broadway Direct (1er déc. 2026) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : lien"
+  },
+  "r754": {
+   "url": "https://broadwaydirect.com/show/the-outsiders/",
+   "aVerifier": [
+    "url"
+   ],
+   "verification": "Vérifié le 10 déc. 2026 : à l'affiche d'après Broadway Direct (1er déc. 2026) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : lien"
+  },
+  "r940": {
+   "priceNote": "🆓 Gratuit, sans inscription",
+   "url": "https://www.strava.com/clubs/HarlemRun",
+   "verification": "Vérifié le 13 déc. 2026 : runningcrews.com (lundi 19h, départ à l'heure, gratuit), club Strava"
+  },
+  "r934": {
+   "url": "https://www.meetup.com/gotham-rock-choir/",
+   "verification": "Vérifié le 13 déc. 2026 sur Meetup (lieu, jour, conditions) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)"
+  },
+  "r931": {
+   "url": "https://www.momoyoga.com/capoeiraguatambu-les/",
+   "verification": "Vérifié le 13 déc. 2026 sur momoyoga.com (lieu, jour, horaire) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)"
+  },
+  "r932": {
+   "url": "https://www.dance.nyc/for-audiences/community-calendar/",
+   "aVerifier": [
+    "hours"
+   ],
+   "verification": "Vérifié le 13 déc. 2026 sur dance.nyc (lieu, prix, format) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : horaires"
+  },
+  "r946": {
+   "url": "https://luma.com/dmf63e70",
+   "aVerifier": [
+    "url"
+   ],
+   "verification": "Vérifié le 13 déc. 2026 (Luma, Time Out) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : lien"
+  },
+  "r945": {
+   "url": "https://www.eventbrite.com",
+   "aVerifier": [
+    "url"
+   ],
+   "verification": "Vérifié le 13 déc. 2026 sur Eventbrite (lieux, format, tranche d'âge) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : lien"
+  },
+  "r639": {
+   "hours": "Selon les dates de chaque vente (voir le détail ci-dessous)",
+   "verification": "Vérifié le 10 déc. 2026 (housingworks.org : Best of Spring 2026, Fashion for Action 2026, National Thrift Shop Day 2025 ; Time Out, avr. 2025 ; goodwillnynj.org ; EV Grieve, mai 2025) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)"
   }
  }
 }

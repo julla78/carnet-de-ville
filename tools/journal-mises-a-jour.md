@@ -1,5 +1,10 @@
 # Journal des mises à jour
 
+## 13 décembre 2026 (v2.23.0 : infos manquantes complétées et belles plages, sans Chrome)
+- 9 escapades plage ajoutées (r813-r821) : Jones Beach, Long Beach, Sandy Hook, Asbury Park et Ocean Grove, Cape May, Southampton (Coopers Beach), Block Island, Watch Hill et Misquamicut, Robert Moses et le phare de Fire Island. Trajet sans voiture depuis 103 St, budget, saison, foule, plages naturistes signalées.
+- 165 fiches complétées : prix, lien officiel, « Éviter la foule », réservation ; drapeau « Infos à reconfirmer » levé sur les fiches déjà vérifiées (Google Maps ou site officiel, 10-13 déc.).
+- Fait sans Google Maps : chaque complément est noté dans « Vérification » ; les champs à repasser dans Chrome sont listés dans le champ interne aVerifier. Script : tools/completer_2026_12_13.py (relançable).
+
 ## 10 décembre 2026, soir (v2.19.2 : audit Google Maps de toutes les fiches)
 - 359 lieux qui ont une fiche Google Maps vérifiés un par un dans le Chrome de Julie (ouvert ou fermé, note et nombre d'avis, horaires de la semaine, adresse). Relevés bruts : notes de l'audit hors dépôt.
 - 332 notes Google mises à jour (date du relevé : 10 déc. 2026) ; 173 fiches reçoivent les horaires exacts de Google Maps (tools/maps_hours.json, clé « override »), ce qui alimente « Ouvert maintenant » (247 fiches sur 513 au lieu de 221).

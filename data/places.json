@@ -1,6 +1,6 @@
 {
  "source": "xlsx",
- "count": 540,
+ "count": 549,
  "places": [
   {
    "id": "r001",
@@ -282,7 +282,7 @@
    "seasons": [],
    "url": "https://frenchycoffeenyc.com",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
-   "toConfirm": true,
+   "toConfirm": false,
    "auditNote": "Deux numéros de téléphone différents selon les sources.",
    "cuisine": "Française",
    "placeType": "Café",
@@ -1804,7 +1804,7 @@
    ],
    "seasons": [],
    "url": "https://www.centralparknyc.org/locations/conservatory-garden",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
    "toConfirm": false,
    "auditNote": "",
    "cuisine": null,
@@ -1819,6 +1819,7 @@
    "walk103": 8,
    "desc": "Le seul jardin classique de Central Park, caché derrière les grilles de la 105e rue sur la 5e Avenue. Trois jardins (italien, français, anglais), des tulipes au printemps et des chrysanthèmes à l'automne, des bancs à l'ombre et très peu de monde. Gratuit, idéal pour lire au calme.",
    "rating": "4,8/5 sur Google (2994 avis), relevé le 10 déc. 2026",
+   "crowd": "Le samedi de printemps, séances photo de mariages et de quinceañeras : venir en semaine ou tôt le matin pour le calme.",
    "shelter": "dehors"
   },
   {
@@ -2956,7 +2957,7 @@
    "seasons": [],
    "url": "https://www.instagram.com/mushtaricafe/",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
-   "toConfirm": true,
+   "toConfirm": false,
    "auditNote": "",
    "cuisine": null,
    "placeType": "Café",
@@ -3050,7 +3051,7 @@
    "seasons": [],
    "url": "https://www.musettewinebar.com/",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
-   "toConfirm": true,
+   "toConfirm": false,
    "auditNote": "",
    "cuisine": null,
    "placeType": "Bar à vin",
@@ -3459,7 +3460,7 @@
    "seasons": [],
    "url": "https://www.thehighline.org",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
-   "toConfirm": true,
+   "toConfirm": false,
    "auditNote": "",
    "cuisine": null,
    "placeType": "Parc & jardin",
@@ -3548,8 +3549,8 @@
    ],
    "seasons": [],
    "url": "https://www.qcny.com/wellness-birthday",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
-   "toConfirm": true,
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
+   "toConfirm": false,
    "auditNote": "Governors Island est rattaché à Manhattan ; classé « Queens & Îles » au sens « îles ».",
    "cuisine": null,
    "placeType": "Spa & piscine",
@@ -3563,6 +3564,7 @@
    "walk103": null,
    "desc": "Spa thermal sur Governors Island, avec des bassins chauds en plein air face à la skyline de Manhattan et à la Statue de la Liberté. On y passe la journée entre bassins, saunas, hammams et un bistrot avec apéritif. Réservation obligatoire ; offre anniversaire gratuite en semaine si la personne qui vous accompagne paie plein tarif (accès 21+).",
    "rating": "3,9/5 sur Google (3242 avis), relevé le 10 déc. 2026",
+   "crowd": "Le week-end, l'île et le spa sont très demandés : réserver le créneau et le ferry ; en semaine c'est bien plus calme.",
    "shelter": "mixte",
    "openHours": {
     "0": [
@@ -3638,7 +3640,7 @@
    "seasons": [],
    "url": "https://elmuseo.org/visit/plan-your-visit/",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
-   "toConfirm": true,
+   "toConfirm": false,
    "auditNote": "",
    "cuisine": null,
    "placeType": "Musée & galerie",
@@ -3709,7 +3711,7 @@
    ],
    "seasons": [],
    "url": "https://www.mcny.org/visit",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
    "toConfirm": false,
    "auditNote": "",
    "cuisine": null,
@@ -3724,6 +3726,7 @@
    "walk103": 6,
    "desc": "Le musée de l'histoire de New York, à l'angle de la 103e rue et de la 5e Avenue. L'exposition permanente « New York at Its Core » raconte la ville en 400 ans, et les expositions temporaires parlent de mode, de hip-hop ou d'activisme. Gratuit le mercredi en nocturne jusqu'à 21 h.",
    "rating": "4,5/5 sur Google (6554 avis), relevé le 10 déc. 2026",
+   "crowd": "Le mercredi gratuit (jusqu'à 21h) attire du monde en fin d'après-midi ; en semaine le matin, le musée est presque vide.",
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -3799,7 +3802,7 @@
    "seasons": [],
    "url": "https://www.cooperhewitt.org/visit/plan-your-visit/",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
-   "toConfirm": true,
+   "toConfirm": false,
    "auditNote": "Le site signale des tarifs réduits et le 3e étage fermé pendant un changement d'exposition (déc. 2026).",
    "cuisine": null,
    "placeType": "Musée & galerie",
@@ -3887,7 +3890,7 @@
    "seasons": [],
    "url": "https://thejewishmuseum.org/visit/",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
-   "toConfirm": true,
+   "toConfirm": false,
    "auditNote": "",
    "cuisine": null,
    "placeType": "Musée & galerie",
@@ -3963,7 +3966,7 @@
    "seasons": [],
    "url": "https://www.neuegalerie.org/cafesabarsky",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
-   "toConfirm": true,
+   "toConfirm": false,
    "auditNote": "",
    "cuisine": "Autrichienne",
    "placeType": "Musée & galerie",
@@ -4049,7 +4052,7 @@
    "seasons": [],
    "url": "https://www.guggenheim.org/plan-your-visit",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
-   "toConfirm": true,
+   "toConfirm": false,
    "auditNote": "",
    "cuisine": null,
    "placeType": "Musée & galerie",
@@ -4147,7 +4150,7 @@
    ],
    "url": "https://engage.metmuseum.org/admission",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
-   "toConfirm": true,
+   "toConfirm": false,
    "auditNote": "",
    "cuisine": null,
    "placeType": "Musée & galerie",
@@ -4230,7 +4233,7 @@
    ],
    "seasons": [],
    "url": "https://www.culturepass.nyc/faq",
-   "verification": "Vérifié web déc. 2026",
+   "verification": "Vérifié web déc. 2026 | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
    "toConfirm": false,
    "auditNote": "",
    "cuisine": null,
@@ -4244,6 +4247,7 @@
    ],
    "walk103": 8,
    "desc": "Avec une carte complète de bibliothèque new-yorkaise (NYPL, BPL ou QPL), Culture Pass donne des entrées gratuites pour plus de 100 musées et jardins, souvent avec des accompagnants. On obtient la carte en bibliothèque avec un justificatif d'adresse, puis on réserve sur culturepass.nyc. La bibliothèque Aguilar est la plus proche d'East Harlem.",
+   "crowd": "Les réservations Culture Pass des grands musées (Guggenheim, MoMA) partent vite : réserver dès la mise en ligne, le matin.",
    "shelter": "abri"
   },
   {
@@ -4273,7 +4277,7 @@
    ],
    "seasons": [],
    "url": "https://can-ny.org/who/",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
    "toConfirm": false,
    "auditNote": "Le lien pointe vers can-ny.org (annuaire) et non vers les sites officiels drawingcenter.org / artistsspace.org.",
    "cuisine": null,
@@ -4294,6 +4298,7 @@
    "walk103": null,
    "desc": "Deux lieux d'art contemporain toujours gratuits : le Drawing Center (SoHo), seul musée de New York consacré au dessin, et Artists Space (Tribeca), pionnier de l'art expérimental. Visites courtes, expos exigeantes, parfaites pendant une balade downtown.",
    "rating": "4,5/5 sur Google (271 avis), relevé le 10 déc. 2026",
+   "crowd": "Rarement plein ; les vernissages le soir sont animés. Le week-end après-midi, SoHo est bondé dans la rue mais pas dans la galerie.",
    "shelter": "abri"
   },
   {
@@ -4325,7 +4330,7 @@
    "seasons": [],
    "url": "https://www.housingworks.org/locations/west-village-thrift-shop",
    "verification": "Vérifié web déc. 2026",
-   "toConfirm": true,
+   "toConfirm": false,
    "auditNote": "",
    "cuisine": null,
    "placeType": "Friperie & vintage",
@@ -4344,6 +4349,9 @@
    ],
    "walk103": 18,
    "desc": "Friperie solidaire dont les bénéfices soutiennent la lutte contre le VIH et le sans-abrisme. Sur 2nd Avenue, on trouve des pièces de créateurs, des manteaux, de la vaisselle et des livres à petits prix ; l'adresse du West Village est une autre pépite. Les arrivages changent tous les jours.",
+   "aVerifier": [
+    "hours"
+   ],
    "shelter": "abri"
   },
   {
@@ -4983,13 +4991,16 @@
    "seasons": [],
    "url": "https://www.todaytix.com",
    "verification": "Vérifié web déc. 2026 (tarifs/règles variables selon shows)",
-   "toConfirm": true,
+   "toConfirm": false,
    "auditNote": "",
    "cuisine": null,
    "placeType": "Billets & loteries",
    "country": null,
    "pins": [],
    "desc": "L'application de billetterie la plus utilisée pour voir Broadway sans se ruiner. On s'inscrit aux loteries du jour depuis son téléphone et on achète des places « Rush » à prix réduit quand elles sont ouvertes, le matin. Le Off-Broadway y est souvent encore plus accessible. Les règles changent selon chaque spectacle.",
+   "aVerifier": [
+    "hours"
+   ],
    "shelter": "abri"
   },
   {
@@ -5020,13 +5031,16 @@
    "seasons": [],
    "url": "https://rush.telecharge.com",
    "verification": "Vérifié web déc. 2026 (horaires/tarifs variables selon shows)",
-   "toConfirm": true,
+   "toConfirm": false,
    "auditNote": "",
    "cuisine": null,
    "placeType": "Billets & loteries",
    "country": null,
    "pins": [],
    "desc": "Le site officiel de Telecharge pour les places Rush et les loteries de nombreux théâtres de Broadway et Off-Broadway, sans frais de revente. À consulter en complément de TodayTix, car chaque spectacle n'est que sur l'un des deux. Les horaires d'ouverture varient selon les productions.",
+   "aVerifier": [
+    "hours"
+   ],
    "shelter": "abri"
   },
   {
@@ -5056,13 +5070,16 @@
    "seasons": [],
    "url": "https://lottery.broadwaydirect.com",
    "verification": "Vérifié web déc. 2026 (horaires/tarifs variables selon shows)",
-   "toConfirm": true,
+   "toConfirm": false,
    "auditNote": "Jujamcyn a fusionné avec ATG en 2023 : vérifier la liste des théâtres couverts.",
    "cuisine": null,
    "placeType": "Billets & loteries",
    "country": null,
    "pins": [],
    "desc": "Les loteries officielles des grands producteurs : Broadway Direct (Disney, Nederlander : Wicked, Moulin Rouge, Hadestown...) et Lucky Seat. On s'inscrit gratuitement en ligne la veille, puis on reçoit un e-mail si l'on est tirée au sort. Astuce : une alarme vers 9 h 30 pour tout cocher en 2 minutes.",
+   "aVerifier": [
+    "hours"
+   ],
    "shelter": "abri"
   },
   {
@@ -5094,7 +5111,7 @@
    "seasons": [],
    "url": "https://www.tdf.org/discount-ticket-programs/tkts-by-tdf/",
    "verification": "Vérifié le 10 déc. 2026 sur tdf.org : horaires, réductions et frais",
-   "toConfirm": true,
+   "toConfirm": false,
    "auditNote": "",
    "cuisine": null,
    "placeType": "Billets & loteries",
@@ -5146,7 +5163,7 @@
    ],
    "url": "https://publictheater.org/programs/shakespeare-in-the-park/",
    "verification": "Vérifié le 10 déc. 2026 : saison 2026 (Time Out, Public Theater) ; 2027 pas encore annoncée",
-   "toConfirm": true,
+   "toConfirm": false,
    "auditNote": "",
    "cuisine": null,
    "placeType": "Théâtre & scène",
@@ -5243,13 +5260,16 @@
    "seasons": [],
    "url": "https://bigapplegreeter.org",
    "verification": "Vérifié web déc. 2026",
-   "toConfirm": true,
+   "toConfirm": false,
    "auditNote": "",
    "cuisine": null,
    "placeType": "Balade & itinéraire",
    "country": null,
    "pins": [],
    "desc": "Deux façons de visiter avec des habitants. Big Apple Greeter jumelle gratuitement un visiteur ou un petit groupe avec un bénévole passionné, à demander plusieurs semaines à l'avance. Free Tours by Foot propose des balades thématiques en groupe, payées au pourboire.",
+   "aVerifier": [
+    "hours"
+   ],
    "shelter": "dehors"
   },
   {
@@ -5280,7 +5300,7 @@
    "seasons": [],
    "url": "https://www.nycgovparks.org/events/urban-park-rangers",
    "verification": "Vérifié le 10 déc. 2026 sur nycgovparks.org",
-   "toConfirm": true,
+   "toConfirm": false,
    "auditNote": "",
    "cuisine": null,
    "placeType": "Balade & itinéraire",
@@ -5317,7 +5337,7 @@
    "seasons": [],
    "url": "https://shorewalkers.org",
    "verification": "Vérifié le 10 déc. 2026 sur shorewalkers.org",
-   "toConfirm": true,
+   "toConfirm": false,
    "auditNote": "",
    "cuisine": null,
    "placeType": "Balade & itinéraire",
@@ -5343,7 +5363,7 @@
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "Pistes cyclables et piétonnes continues au bord de l'eau, sans voitures.",
-   "booking": "Accès libre ; vérifier les éventuels tronçons en travaux ou fermetures temporaires sur nycgovparks.org.",
+   "booking": "Sans réservation.",
    "hours": "Accès libre jour et nuit ; East River Esplanade : tronçon 70th-78th St fermé pour travaux depuis 2022, réouverture par phases annoncée à partir de mars 2026 (CBS New York, juil. 2025)",
    "about": "Côté est, l'Esplanade longe l'East River pour courir ou marcher ; côté ouest, la piste de l'Hudson au coucher du soleil.",
    "tags": [
@@ -5354,8 +5374,8 @@
    ],
    "seasons": [],
    "url": "https://www.nycgovparks.org",
-   "verification": "Vérifié le 10 déc. 2026 : travaux de l'East River Esplanade (CBS New York)",
-   "toConfirm": true,
+   "verification": "Vérifié le 10 déc. 2026 : travaux de l'East River Esplanade (CBS New York) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
+   "toConfirm": false,
    "auditNote": "",
    "cuisine": null,
    "placeType": "Balade & itinéraire",
@@ -5404,7 +5424,7 @@
    "seasons": [],
    "url": "https://www.nycgo.com",
    "verification": "Vérifié web déc. 2026 (itinéraire libre)",
-   "toConfirm": true,
+   "toConfirm": false,
    "auditNote": "Statut GF valable pour les adresses citées (restaurants du parcours), pas pour l'ensemble de la zone.",
    "cuisine": null,
    "placeType": "Balade & itinéraire",
@@ -5418,6 +5438,9 @@
    ],
    "walk103": null,
    "desc": "La balade coup de cœur à pied : Little Italy et ses enseignes, les immeubles en fonte de SoHo, les boutiques indépendantes de Nolita, puis les rues arborées de Greenwich Village. Pauses possibles chez Rubirosa, Porto Rico Importing Co. ou Hudson Clearwater. Compter une demi-journée tranquille.",
+   "aVerifier": [
+    "hours"
+   ],
    "shelter": "dehors"
   },
   {
@@ -5449,7 +5472,7 @@
    "seasons": [],
    "url": "https://www.riverdalestables.com",
    "verification": "Vérifié le 10 déc. 2026 sur le site officiel : tarifs, horaires et conditions",
-   "toConfirm": true,
+   "toConfirm": false,
    "auditNote": "",
    "cuisine": null,
    "placeType": "Balade & itinéraire",
@@ -5491,7 +5514,7 @@
    ],
    "seasons": [],
    "url": "https://www.prospectpark.org/visit-the-park/things-to-do/horseback-riding/",
-   "verification": "Vérifié le 10 déc. 2026 : l'écurie s'appelle désormais Prospect Park Stable (Be • Brooklyn Equine) ; tarifs des balades introuvables en ligne",
+   "verification": "Vérifié le 10 déc. 2026 : l'écurie s'appelle désormais Prospect Park Stable (Be • Brooklyn Equine) ; tarifs des balades introuvables en ligne | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
    "toConfirm": false,
    "auditNote": "L'ancien site kensingtonstables.com redirige vers un site sans rapport : lien remplacé par la page de Prospect Park Alliance.",
    "cuisine": null,
@@ -5506,6 +5529,7 @@
    "walk103": null,
    "desc": "Écurie historique au bord de Prospect Park, à Brooklyn, qui propose des promenades encadrées sur les sentiers cavaliers du parc. À combiner avec une balade à Park Slope. Réservation préalable.",
    "rating": "4,6/5 sur Google (27 avis), relevé le 10 déc. 2026",
+   "crowd": "Les promenades du week-end se réservent quelques jours avant ; en semaine, plus de créneaux.",
    "shelter": "dehors"
   },
   {
@@ -5538,7 +5562,7 @@
    "seasons": [],
    "url": "https://www.nycgovparks.org/parks/coney-island-beach-and-boardwalk",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert",
-   "toConfirm": true,
+   "toConfirm": false,
    "auditNote": "Statut GF valable pour les adresses citées (restaurants du parcours), pas pour l'ensemble de la zone.",
    "cuisine": null,
    "placeType": "Plage",
@@ -5577,7 +5601,7 @@
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "Survol de l'East River en téléphérique rouge suivi d'une balade au calme face à l'ONU et la skyline.",
-   "booking": "Tramway : accès via titre de transport valide ; vérifier les horaires et fermetures du parc sur fdrfourfreedomspark.org.",
+   "booking": "Sans réservation : on passe le tourniquet avec OMNY ou une MetroCard, comme dans le métro.",
    "hours": "Tramway : dim-jeu 6h-2h, ven-sam 6h-3h30, toutes les 7 min 30 en heure de pointe, sinon 15 min (rioc.ny.gov) ; Four Freedoms Park : 9h-17h, fermé le mardi (fdrfourfreedomspark.org, 10 déc. 2026)",
    "about": "Vue spectaculaire pour le prix d'un ticket de métro, idéale au coucher du soleil ou avec des amis.",
    "tags": [
@@ -5589,8 +5613,8 @@
    ],
    "seasons": [],
    "url": "https://rioc.ny.gov/302/Tram",
-   "verification": "Vérifié le 10 déc. 2026 sur rioc.ny.gov et fdrfourfreedomspark.org",
-   "toConfirm": true,
+   "verification": "Vérifié le 10 déc. 2026 sur rioc.ny.gov et fdrfourfreedomspark.org | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
+   "toConfirm": false,
    "auditNote": "",
    "cuisine": null,
    "placeType": "Balade & itinéraire",
@@ -5641,7 +5665,7 @@
    "seasons": [],
    "url": "https://www.ferry.nyc",
    "verification": "Vérifié le 10 déc. 2026 : nouveau tarif d'octobre 2026 (6sqft, NYC EDC)",
-   "toConfirm": true,
+   "toConfirm": false,
    "auditNote": "",
    "cuisine": null,
    "placeType": "Balade & itinéraire",
@@ -5674,7 +5698,7 @@
    "gf": "options",
    "gfLabel": "Options GF sûres",
    "gfNote": "Poissons grillés, huîtres, crevettes et homard dans les cabanes marines (ex. Sammy's Fish Box, Artie's Steak & Seafood).",
-   "booking": "Accès libre ; vérifier les itinéraires de bus/métro et les horaires des commerces locaux.",
+   "booking": "Sans réservation.",
    "hours": "Accès libre ; horaires des restaurants et commerces variables selon saisons et jours",
    "about": "On se croirait dans un village de pêcheurs de Nouvelle-Angleterre, sans quitter le Bronx.",
    "tags": [
@@ -5684,8 +5708,8 @@
    ],
    "seasons": [],
    "url": "https://www.nycgo.com",
-   "verification": "Vérifié le 10 déc. 2026 : accès en transports (NYC Tourism)",
-   "toConfirm": true,
+   "verification": "Vérifié le 10 déc. 2026 : accès en transports (NYC Tourism) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
+   "toConfirm": false,
    "auditNote": "Statut GF valable pour les adresses citées (restaurants du parcours), pas pour l'ensemble de la zone.",
    "cuisine": null,
    "placeType": "Balade & itinéraire",
@@ -5807,7 +5831,7 @@
    "gf": "options",
    "gfLabel": "Options GF sûres",
    "gfNote": "Cafés et bistrots de Main Street (Cold Spring Depot, Hudson Hil's) avec options sans gluten.",
-   "booking": "Consulter les horaires et billets sur mta.info / TrainTime ; vérifier l'ouverture et la sécurité des sentiers avant départ.",
+   "booking": "Sans réservation : billets Metro-North sur l'appli TrainTime (moins cher hors heures de pointe).",
    "hours": "Gare de Breakneck Ridge fermée pour travaux (avril 2025-2027) et sentiers de Breakneck Ridge fermés jusqu'à mi-2027 : randonner depuis Cold Spring (Bull Hill, autres sentiers du parc Hudson Highlands)",
    "about": "L'escapade nature ultime sans voiture : monter dans le train à 125th St et descendre 1h10 plus tard dans un village historique au bord de l'Hudson avec antiquaires et sentiers.",
    "tags": [
@@ -5817,8 +5841,8 @@
    ],
    "seasons": [],
    "url": "https://new.mta.info",
-   "verification": "Vérifié le 10 déc. 2026 : tarif, durée et fermeture de Breakneck Ridge",
-   "toConfirm": true,
+   "verification": "Vérifié le 10 déc. 2026 : tarif, durée et fermeture de Breakneck Ridge | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
+   "toConfirm": false,
    "auditNote": "Breakneck Ridge : gare et sentiers principaux fermés pour travaux jusqu'à mi-2027 (Wikipédia, Secret NYC sept. 2026).",
    "cuisine": null,
    "placeType": "Escapade d'un jour",
@@ -5869,7 +5893,7 @@
    "seasons": [],
    "url": "https://www.govisland.com",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
-   "toConfirm": true,
+   "toConfirm": false,
    "auditNote": "Statut GF valable pour les adresses citées (restaurants du parcours), pas pour l'ensemble de la zone.",
    "cuisine": null,
    "placeType": "Parc & jardin",
@@ -5914,7 +5938,7 @@
    "seasons": [],
    "url": "https://mundolingo.org/city/New-York",
    "verification": "Vérifié le 10 déc. 2026 sur mundolingo.org et Meetup",
-   "toConfirm": true,
+   "toConfirm": false,
    "auditNote": "La page New York de Mundo Lingo n'annonce plus d'événement (déc. 2026) : alternatives actives indiquées.",
    "cuisine": null,
    "placeType": "Atelier & cours",
@@ -5952,7 +5976,7 @@
    "seasons": [],
    "url": "https://idlewildbooks.com",
    "verification": "Vérifié le 10 déc. 2026 : tarifs des cours (CourseTakers) ; horaires de la librairie sur Google Maps",
-   "toConfirm": true,
+   "toConfirm": false,
    "auditNote": "La librairie a déménagé (617 Hudson St) et ne propose pas de portugais, contrairement au classeur.",
    "cuisine": null,
    "placeType": "Librairie",
@@ -6002,7 +6026,7 @@
    "seasons": [],
    "url": "https://www.speakitalynyc.com",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
-   "toConfirm": true,
+   "toConfirm": false,
    "auditNote": "BrazilAhead fonctionne surtout en cours en ligne ; pas d'adresse publique trouvée.",
    "cuisine": null,
    "placeType": "Atelier & cours",
@@ -6049,7 +6073,7 @@
    "seasons": [],
    "url": "https://www.92ny.org",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
-   "toConfirm": true,
+   "toConfirm": false,
    "auditNote": "La colonne « Détails Sans Gluten » contenait une description du lieu (champ décalé).",
    "cuisine": null,
    "placeType": "Atelier & cours",
@@ -6144,7 +6168,7 @@
    "seasons": [],
    "url": "https://www.artstudentsleague.org",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
-   "toConfirm": true,
+   "toConfirm": false,
    "auditNote": "",
    "cuisine": null,
    "placeType": "Dessin & peinture",
@@ -6193,7 +6217,7 @@
    "seasons": [],
    "url": "https://www.choplet.com",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
-   "toConfirm": true,
+   "toConfirm": false,
    "auditNote": "Brickhouse Ceramic Art Center est à Long Island City (Queens) : seule l'adresse de Choplet est renseignée.",
    "cuisine": null,
    "placeType": "Poterie & céramique",
@@ -6238,7 +6262,7 @@
    "seasons": [],
    "url": "https://www.cumbedance.org",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
-   "toConfirm": true,
+   "toConfirm": false,
    "auditNote": "",
    "cuisine": null,
    "placeType": "Cours de danse",
@@ -6327,7 +6351,7 @@
    "seasons": [],
    "url": "https://www.forronewyork.com",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
-   "toConfirm": true,
+   "toConfirm": false,
    "auditNote": "",
    "cuisine": null,
    "placeType": "Danse & musique live",
@@ -6366,7 +6390,7 @@
    "seasons": [],
    "url": "https://www.aileyextension.com",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
-   "toConfirm": true,
+   "toConfirm": false,
    "auditNote": "",
    "cuisine": null,
    "placeType": "Cours de danse",
@@ -6534,7 +6558,7 @@
    ],
    "url": "https://bryantpark.org",
    "verification": "Vérifié le 10 déc. 2026 : saison 2026 (bryantpark.org, Secret NYC)",
-   "toConfirm": true,
+   "toConfirm": false,
    "auditNote": "« Yoga to the People » a fermé ses studios en 2020 : retiré du nom.",
    "cuisine": null,
    "placeType": "Atelier & cours",
@@ -6675,8 +6699,8 @@
     "Été"
    ],
    "url": "https://www.nycgovparks.org/facilities/outdoor-pools",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : piscine fermée hors saison (normal en hiver), note",
-   "toConfirm": true,
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : piscine fermée hors saison (normal en hiver), note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
+   "toConfirm": false,
    "auditNote": "La colonne « Détails Sans Gluten » contenait une description du lieu (champ décalé).",
    "cuisine": null,
    "placeType": "Spa & piscine",
@@ -6691,6 +6715,7 @@
    "walk103": 18,
    "desc": "Les piscines municipales extérieures sont gratuites en été. Thomas Jefferson Pool, à East Harlem, permet de nager en plein air près de chez soi ; Astoria Pool, dans le Queens, est l'une des plus grandes, avec vue sur les ponts. Venir avec un cadenas et vérifier le règlement (tenue, horaires) sur le site de NYC Parks.",
    "rating": "4,1/5 sur Google (235 avis), relevé le 10 déc. 2026",
+   "crowd": "Le samedi de canicule, file avant l'ouverture (11h) : y aller en semaine ou après la pause de 15h-16h.",
    "shelter": "dehors"
   },
   {
@@ -6710,7 +6735,7 @@
    "gf": "options",
    "gfLabel": "Options GF sûres",
    "gfNote": "Tacos sur tortillas de maïs chez Tacoway Beach (Beach 87th St) et stands de plage en été.",
-   "booking": "Accès libre ; vérifier les conditions de baignade, saisons et éventuelles fermetures sur nycgovparks.org.",
+   "booking": "Sans réservation.",
    "hours": "Saison 2026 : du 23 mai au 13 septembre, maîtres-nageurs tous les jours 10h-18h ; baignade interdite en dehors (Secret NYC)",
    "about": "L'océan Atlantique au bout du métro : surfer, marcher des kilomètres sur le sable et boire un verre au coucher du soleil.",
    "tags": [
@@ -6723,8 +6748,8 @@
     "Été"
    ],
    "url": "https://www.nycgovparks.org/parks/rockaway-beach-and-boardwalk",
-   "verification": "Vérifié le 10 déc. 2026 : saison 2026 et accès (Secret NYC, NYC Parks)",
-   "toConfirm": true,
+   "verification": "Vérifié le 10 déc. 2026 : saison 2026 et accès (Secret NYC, NYC Parks) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
+   "toConfirm": false,
    "auditNote": "Statut GF valable pour les adresses citées (restaurants du parcours), pas pour l'ensemble de la zone.",
    "cuisine": null,
    "placeType": "Plage",
@@ -6766,8 +6791,8 @@
    ],
    "seasons": [],
    "url": "https://www.abathhouse.com",
-   "verification": "Vérifié le 10 déc. 2026 sur bathhouse.com : tarifs, horaires et réservation",
-   "toConfirm": true,
+   "verification": "Vérifié le 10 déc. 2026 sur bathhouse.com : tarifs, horaires et réservation | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
+   "toConfirm": false,
    "auditNote": "",
    "cuisine": null,
    "placeType": "Spa & piscine",
@@ -6786,6 +6811,7 @@
    ],
    "walk103": null,
    "desc": "Bathhouse (Williamsburg et Flatiron) propose 3 heures de bains chauds et froids, saunas et hammams dans un décor industriel, avec un restaurant, pour bien moins cher que QC Spa en semaine. AIRE Ancient Baths, à Tribeca, offre des bains à la bougie façon thermes antiques, plus luxueux. Réservation en ligne.",
+   "crowd": "Le week-end après 14h, bassins pleins et attente : réserver le matin ou en semaine.",
    "shelter": "abri"
   },
   {
@@ -6817,7 +6843,7 @@
    "seasons": [],
    "url": "https://www.albertine.com",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
-   "toConfirm": true,
+   "toConfirm": false,
    "auditNote": "",
    "cuisine": null,
    "placeType": "Librairie",
@@ -6898,7 +6924,7 @@
    "seasons": [],
    "url": "https://booksofwonder.com",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
-   "toConfirm": true,
+   "toConfirm": false,
    "auditNote": "",
    "cuisine": null,
    "placeType": "Librairie",
@@ -6947,7 +6973,7 @@
    "seasons": [],
    "url": "https://usa.kinokuniya.com",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
-   "toConfirm": true,
+   "toConfirm": false,
    "auditNote": "Goods for the Study a ouvert une boutique dans The Ansonia en janvier 2025 ; statut de la boutique de Nolita non confirmé.",
    "cuisine": null,
    "placeType": "Papeterie & cadeaux",
@@ -6997,7 +7023,7 @@
    "seasons": [],
    "url": "https://fishseddy.com",
    "verification": "Vérifié le 10 déc. 2026 (fishseddy.com)",
-   "toConfirm": true,
+   "toConfirm": false,
    "auditNote": "",
    "cuisine": null,
    "placeType": "Papeterie & cadeaux",
@@ -7326,7 +7352,7 @@
     "Dans le quartier"
    ],
    "url": "https://www.nypl.org/locations/96th-street",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
    "toConfirm": false,
    "sources": [
     "https://web.nypl.org/locations/96th-street"
@@ -7337,7 +7363,7 @@
     "min": 1,
     "max": 1
    },
-   "priceNote": "",
+   "priceNote": "🆓 Gratuit (wifi et prises)",
    "seasons": [],
    "auditNote": "",
    "rating": "4,2/5 sur Google (159 avis), relevé le 10 déc. 2026",
@@ -7411,7 +7437,7 @@
     "Nouveau"
    ],
    "url": "https://theafricacenter.org",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix",
    "toConfirm": false,
    "sources": [
     "https://theafricacenter.org/post/The-Africa-Center-and-Coffee-Uplifts-People-Partner-on-New-Sit-Down-Cafe",
@@ -7424,9 +7450,12 @@
     "min": 1,
     "max": 1
    },
-   "priceNote": "",
+   "priceNote": "Petit budget : café et pâtisserie autour de 5 à 12 $",
    "seasons": [],
    "auditNote": "",
+   "aVerifier": [
+    "priceNote"
+   ],
    "cuisine": null,
    "placeType": "Café",
    "country": null,
@@ -12799,7 +12828,7 @@
     "min": 0,
     "max": 0
    },
-   "priceNote": "",
+   "priceNote": "🆓 100 % gratuit",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "",
@@ -12815,7 +12844,7 @@
     "Incontournable"
    ],
    "seasons": [],
-   "verification": "Vérifié le 9 déc. 2026 (NYC Parks, Central Park Conservancy)",
+   "verification": "Vérifié le 9 déc. 2026 (NYC Parks, Central Park Conservancy) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
    "toConfirm": false,
    "rating": "",
    "sources": [
@@ -12823,10 +12852,10 @@
     "https://www.centralparknyc.org"
    ],
    "category": "Balades & Plages",
-   "url": "",
+   "url": "https://www.centralparknyc.org",
    "mapsQuery": "Central Park, mode d'emploi (les parties du parc et le wifi), Central Park, de la 59th à la 110th St, New York, NY",
    "auditNote": "",
-   "crowd": "Le parc se vide après le coucher du soleil : y entrer de jour, rester sur les grandes allées le soir.",
+   "crowd": "Le parc est immense : le monde se concentre au sud de la 72nd St. Au nord de la 86th St, même un dimanche, on trouve le calme.",
    "cuisine": null,
    "placeType": "Central Park",
    "country": null,
@@ -12851,7 +12880,7 @@
     "min": 0,
     "max": 0
    },
-   "priceNote": "",
+   "priceNote": "Parc gratuit ; patinoire du Davis Center payante l'hiver (location de patins 10 $), piscine gratuite l'été",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "",
@@ -12867,7 +12896,7 @@
     "Bon plan new-yorkais"
    ],
    "seasons": [],
-   "verification": "Vérifié le 9 déc. 2026 : patinoire Gottesman ouverte depuis nov. 2025 (Central Park Conservancy)",
+   "verification": "Vérifié le 9 déc. 2026 : patinoire Gottesman ouverte depuis nov. 2025 (Central Park Conservancy) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
    "toConfirm": false,
    "rating": "",
    "sources": [
@@ -12875,7 +12904,7 @@
     "https://www.6sqft.com/ice-skating-opens-at-davis-center-central-park/"
    ],
    "category": "Balades & Plages",
-   "url": "",
+   "url": "https://daviscenter.centralparknyc.org",
    "mapsQuery": "Central Park nord : Harlem Meer, patinoire du Davis Center et North Woods, Davis Center, 106-51 East Drive",
    "auditNote": "",
    "cuisine": null,
@@ -12902,7 +12931,7 @@
     "min": 0,
     "max": 0
    },
-   "priceNote": "",
+   "priceNote": "🆓 100 % gratuit",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "",
@@ -12917,7 +12946,7 @@
     "Bon plan new-yorkais"
    ],
    "seasons": [],
-   "verification": "Vérifié le 9 déc. 2026 (NYC Parks)",
+   "verification": "Vérifié le 9 déc. 2026 (NYC Parks) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
    "toConfirm": false,
    "rating": "",
    "sources": [
@@ -12925,9 +12954,10 @@
     "https://www.centralparknyc.org"
    ],
    "category": "Balades & Plages",
-   "url": "",
+   "url": "https://www.centralparknyc.org/locations/jacqueline-kennedy-onassis-reservoir",
    "mapsQuery": "Central Park : le Réservoir et le North Meadow (courir, jouer, wifi), Jacqueline Kennedy Onassis Reservoir",
    "auditNote": "",
+   "crowd": "Le tour du Réservoir est chargé de coureurs de 7h à 9h et de 17h à 19h en semaine.",
    "cuisine": null,
    "placeType": "Central Park",
    "country": null,
@@ -12952,7 +12982,7 @@
     "min": 0,
     "max": 0
    },
-   "priceNote": "",
+   "priceNote": "🆓 100 % gratuit",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "",
@@ -12968,7 +12998,7 @@
     "Incontournable"
    ],
    "seasons": [],
-   "verification": "Vérifié le 9 déc. 2026 (NYC Parks, Central Park Conservancy)",
+   "verification": "Vérifié le 9 déc. 2026 (NYC Parks, Central Park Conservancy) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
    "toConfirm": false,
    "rating": "",
    "sources": [
@@ -12976,9 +13006,10 @@
     "https://www.centralparknyc.org"
    ],
    "category": "Balades & Plages",
-   "url": "",
+   "url": "https://www.centralparknyc.org/locations/belvedere-castle",
    "mapsQuery": "Central Park : Great Lawn, Belvedere Castle et Shakespeare Garden, Great Lawn",
    "auditNote": "",
+   "crowd": "Belvedere Castle a une petite file l'après-midi le week-end ; le Shakespeare Garden reste calme.",
    "cuisine": null,
    "placeType": "Central Park",
    "country": null,
@@ -13003,7 +13034,7 @@
     "min": 2,
     "max": 2
    },
-   "priceNote": "",
+   "priceNote": "Parc gratuit ; barques 25 $ l'heure du lundi au jeudi, 30 $ du vendredi au dimanche",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "",
@@ -13024,7 +13055,7 @@
     "Été",
     "Automne"
    ],
-   "verification": "Revérifié le 10 déc. 2026 : tarifs 2026 (Nomad Lawyer, oct. 2026 ; Central Park Conservancy)",
+   "verification": "Revérifié le 10 déc. 2026 : tarifs 2026 (Nomad Lawyer, oct. 2026 ; Central Park Conservancy) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
    "toConfirm": false,
    "rating": "",
    "sources": [
@@ -13032,9 +13063,10 @@
     "https://www.centralparknyc.org"
    ],
    "category": "Balades & Plages",
-   "url": "",
+   "url": "https://www.centralparknyc.org/locations/the-ramble",
    "mapsQuery": "Central Park : la Ramble, le Lac et les barques du Loeb Boathouse, Loeb Boathouse, E 72nd St & Park Dr North, Central Park, New York, NY 10021",
    "auditNote": "",
+   "crowd": "Les barques font la queue le week-end après-midi : venir en semaine ou vers 10h.",
    "cuisine": null,
    "placeType": "Central Park",
    "country": null,
@@ -13059,7 +13091,7 @@
     "min": 0,
     "max": 0
    },
-   "priceNote": "",
+   "priceNote": "🆓 100 % gratuit",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "",
@@ -13077,7 +13109,7 @@
     "Incontournable"
    ],
    "seasons": [],
-   "verification": "Vérifié le 9 déc. 2026 (centralpark.com, NYC Parks)",
+   "verification": "Vérifié le 9 déc. 2026 (centralpark.com, NYC Parks) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
    "toConfirm": false,
    "rating": "",
    "sources": [
@@ -13086,10 +13118,10 @@
     "https://www.centralpark.com/news/conservatory-water-to-close-for-multi-year-restoration/"
    ],
    "category": "Balades & Plages",
-   "url": "",
+   "url": "https://www.centralparknyc.org/locations/bethesda-terrace",
    "mapsQuery": "Central Park : Bethesda Terrace, le Mall et le cercle des patineurs, Bethesda Terrace, 72nd St Cross Dr, Central Park, New York, NY 10023",
    "auditNote": "",
-   "crowd": "Bethesda Terrace est le point le plus photographié du parc : tôt le matin pour les photos sans monde.",
+   "crowd": "Bethesda Terrace est très touristique de 11h à 18h ; tôt le matin, on a la fontaine pour soi.",
    "cuisine": null,
    "placeType": "Central Park",
    "country": null,
@@ -13114,7 +13146,7 @@
     "min": 0,
     "max": 0
    },
-   "priceNote": "",
+   "priceNote": "🆓 100 % gratuit",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "",
@@ -13133,7 +13165,7 @@
     "Printemps",
     "Été"
    ],
-   "verification": "Vérifié le 9 déc. 2026 (NYC Parks, centralpark.com)",
+   "verification": "Vérifié le 9 déc. 2026 (NYC Parks, centralpark.com) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
    "toConfirm": false,
    "rating": "",
    "sources": [
@@ -13141,9 +13173,10 @@
     "https://centralpark.com/blog/best-spot-work-central-park"
    ],
    "category": "Balades & Plages",
-   "url": "",
+   "url": "https://www.centralparknyc.org/locations/sheep-meadow",
    "mapsQuery": "Central Park : Sheep Meadow et Strawberry Fields (pique-nique et bronzette), Sheep Meadow",
    "auditNote": "",
+   "crowd": "Sheep Meadow est pleine les après-midi ensoleillés du week-end ; Strawberry Fields est bondé autour du 8 décembre (anniversaire de la mort de Lennon).",
    "cuisine": null,
    "placeType": "Central Park",
    "country": null,
@@ -13168,7 +13201,7 @@
     "min": 0,
     "max": 0
    },
-   "priceNote": "",
+   "priceNote": "🆓 100 % gratuit",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "",
@@ -13184,7 +13217,7 @@
     "Incontournable"
    ],
    "seasons": [],
-   "verification": "Revérifié le 10 déc. 2026 : centralparknyc.org (Hallett Nature Sanctuary)",
+   "verification": "Revérifié le 10 déc. 2026 : centralparknyc.org (Hallett Nature Sanctuary) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
    "toConfirm": false,
    "rating": "",
    "sources": [
@@ -13192,9 +13225,10 @@
     "https://www.nycgovparks.org/parks/central-park/facilities/wifi"
    ],
    "category": "Balades & Plages",
-   "url": "",
+   "url": "https://www.centralparknyc.org/locations/hallett-nature-sanctuary",
    "mapsQuery": "Central Park sud : The Pond, Hallett Nature Sanctuary et Wollman Rink, Hallett Nature Sanctuary, près de la 5th Ave & E 60th St, Central Park, New York, NY",
    "auditNote": "",
+   "crowd": "Le sud du parc est le plus touristique ; Wollman Rink est plein le week-end en décembre. Hallett reste calme (accès limité).",
    "cuisine": null,
    "placeType": "Central Park",
    "country": null,
@@ -13219,7 +13253,7 @@
     "min": 0,
     "max": 0
    },
-   "priceNote": "",
+   "priceNote": "🆓 100 % gratuit",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "",
@@ -13234,16 +13268,17 @@
     "Bon plan new-yorkais"
    ],
    "seasons": [],
-   "verification": "Vérifié le 9 déc. 2026 (NYC Parks)",
+   "verification": "Vérifié le 9 déc. 2026 (NYC Parks) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
    "toConfirm": false,
    "rating": "",
    "sources": [
     "Google Maps, fiche du lieu (9 déc. 2026)"
    ],
    "category": "Balades & Plages",
-   "url": "",
+   "url": "https://www.carlschurzparknyc.org",
    "mapsQuery": "Carl Schurz Park et la promenade John Finley (pique-nique au bord de l'East River), East End Ave & E 86th St, New York, NY 10028",
    "auditNote": "",
+   "crowd": "Calme en semaine ; le week-end, beaucoup de familles près des aires de jeux, mais la promenade reste agréable.",
    "cuisine": null,
    "placeType": "Pique-nique",
    "country": null,
@@ -13268,7 +13303,7 @@
     "min": 0,
     "max": 0
    },
-   "priceNote": "",
+   "priceNote": "Parc gratuit ; The Met Cloisters à prix libre pour les résidents de l'État de New York, sinon environ 30 $",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "",
@@ -13288,7 +13323,7 @@
     "Printemps",
     "Automne"
    ],
-   "verification": "Vérifié le 9 déc. 2026 (Met Museum, Time Out)",
+   "verification": "Vérifié le 9 déc. 2026 (Met Museum, Time Out) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
    "toConfirm": false,
    "rating": "",
    "sources": [
@@ -13296,10 +13331,10 @@
     "https://www.timeout.com/newyork/things-to-do/the-best-picnic-spots-in-nyc"
    ],
    "category": "Balades & Plages",
-   "url": "",
+   "url": "https://www.metmuseum.org/plan-your-visit/met-cloisters",
    "mapsQuery": "Fort Tryon Park, Heather Garden et The Met Cloisters, Fort Tryon Park, Margaret Corbin Dr, New York, NY 10040",
    "auditNote": "",
-   "crowd": "Calme en semaine ; l'automne (feuillages) et le week-end attirent plus de monde.",
+   "crowd": "Les Cloisters sont plus calmes en semaine le matin ; le Heather Garden est superbe et peu fréquenté hors week-end.",
    "cuisine": null,
    "placeType": "Pique-nique",
    "country": null,
@@ -13324,7 +13359,7 @@
     "min": 0,
     "max": 0
    },
-   "priceNote": "",
+   "priceNote": "🆓 100 % gratuit",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "",
@@ -13340,17 +13375,17 @@
     "Incontournable"
    ],
    "seasons": [],
-   "verification": "Vérifié le 9 déc. 2026 (Brooklyn Bridge Park)",
+   "verification": "Vérifié le 9 déc. 2026 (Brooklyn Bridge Park) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
    "toConfirm": false,
    "rating": "",
    "sources": [
     "Google Maps, fiche du lieu (9 déc. 2026)"
    ],
    "category": "Balades & Plages",
-   "url": "",
+   "url": "https://www.brooklynbridgepark.org",
    "mapsQuery": "Brooklyn Bridge Park (pelouses face à la skyline), Pier 1, 102 Furman St, Brooklyn, NY 11201",
    "auditNote": "",
-   "crowd": "Le coucher du soleil est le moment le plus couru (et le plus beau) ; le matin, presque vide.",
+   "crowd": "Le week-end d'été, les pelouses du Pier 1 sont prises dès midi ; les piers 5-6 sont plus tranquilles.",
    "cuisine": null,
    "placeType": "Pique-nique",
    "country": null,
@@ -13375,7 +13410,7 @@
     "min": 0,
     "max": 0
    },
-   "priceNote": "",
+   "priceNote": "🆓 100 % gratuit",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "",
@@ -13390,7 +13425,7 @@
     "Bon plan new-yorkais"
    ],
    "seasons": [],
-   "verification": "Vérifié le 9 déc. 2026 (Prospect Park Alliance, Time Out)",
+   "verification": "Vérifié le 9 déc. 2026 (Prospect Park Alliance, Time Out) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
    "toConfirm": false,
    "rating": "",
    "sources": [
@@ -13398,9 +13433,10 @@
     "https://www.timeout.com/newyork/things-to-do/the-best-picnic-spots-in-nyc"
    ],
    "category": "Balades & Plages",
-   "url": "",
+   "url": "https://www.prospectpark.org",
    "mapsQuery": "Prospect Park : le Long Meadow, Long Meadow, Prospect Park",
    "auditNote": "",
+   "crowd": "Le Long Meadow est grand : même un samedi d'été on trouve de la place, en s'éloignant de l'entrée de Grand Army Plaza.",
    "cuisine": null,
    "placeType": "Pique-nique",
    "country": null,
@@ -13425,12 +13461,12 @@
     "min": 1,
     "max": 1
    },
-   "priceNote": "",
+   "priceNote": "Adultes 10 $, étudiants et seniors 6 $ ; 🆓 gratuit le jeudi toute la journée",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "",
    "booking": "Billets à l'entrée ; gratuit le jeudi toute la journée.",
-   "hours": "Mar-dim 10h-16h30 l'hiver (17h30 le reste de l'année), fermé le lundi",
+   "hours": "Mar-dim 10h-16h30, fermé le lundi ; horaires prolongés certains jeudis et samedis de décembre",
    "about": "Un domaine à jardins au-dessus de l'Hudson, avec chaises Adirondack face aux falaises des Palisades.",
    "tags": [
     "Pique-nique",
@@ -13440,16 +13476,17 @@
     "Bon plan new-yorkais"
    ],
    "seasons": [],
-   "verification": "Revérifié le 10 déc. 2026 : wavehill.org (Know Before You Go)",
+   "verification": "Vérifié le 13 déc. 2026 sur wavehill.org : tarifs, jeudi gratuit, horaires",
    "toConfirm": false,
    "rating": "",
    "sources": [
     "https://www.wavehill.org/visit"
    ],
    "category": "Balades & Plages",
-   "url": "",
+   "url": "https://www.wavehill.org/visit",
    "mapsQuery": "Wave Hill (jardins sur l'Hudson, Bronx), 4900 Independence Ave, Bronx, NY 10471",
    "auditNote": "",
+   "crowd": "Le jeudi gratuit attire du monde l'après-midi ; le matin en semaine, les jardins sont presque vides.",
    "cuisine": null,
    "placeType": "Pique-nique",
    "country": null,
@@ -13474,7 +13511,7 @@
     "min": 0,
     "max": 0
    },
-   "priceNote": "",
+   "priceNote": "🆓 100 % gratuit",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "",
@@ -13490,17 +13527,17 @@
     "Incontournable"
    ],
    "seasons": [],
-   "verification": "Revérifié le 10 déc. 2026 : dominopark.com",
+   "verification": "Revérifié le 10 déc. 2026 : dominopark.com | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
    "toConfirm": false,
    "rating": "",
    "sources": [
     "Google Maps, fiche du lieu (9 déc. 2026)"
    ],
    "category": "Balades & Plages",
-   "url": "",
+   "url": "https://www.dominopark.com",
    "mapsQuery": "Domino Park (Williamsburg, au bord de l'East River), 15 River St, Brooklyn, NY 11249",
    "auditNote": "",
-   "crowd": "Le week-end d'été, les pelouses sont prises d'assaut ; en semaine, c'est très calme.",
+   "crowd": "Le soir d'été et le week-end, la promenade est très animée ; en semaine le matin, c'est calme.",
    "cuisine": null,
    "placeType": "Pique-nique",
    "country": null,
@@ -13776,7 +13813,7 @@
     "min": 2,
     "max": 2
    },
-   "priceNote": "",
+   "priceNote": "Environ 15 à 30 $ la place, plus un minimum de 2 consommations par personne",
    "gf": "peu",
    "gfLabel": "Peu d'options GF",
    "gfNote": "Carte de bar (burgers, falafels) : peu d'options GF, manger avant.",
@@ -13790,16 +13827,19 @@
     "Bon plan new-yorkais"
    ],
    "seasons": [],
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix",
    "toConfirm": false,
    "rating": "4,8/5 sur Google (8552 avis), relevé le 10 déc. 2026",
    "sources": [
     "https://timeout.com/newyork/comedy/best-comedy-clubs-in-new-york"
    ],
    "category": "Théâtre & Spectacles",
-   "url": "",
+   "url": "https://www.comedycellar.com",
    "mapsQuery": "Comedy Cellar (le club de stand-up mythique), 117 MacDougal St, New York, NY 10012",
    "auditNote": "",
+   "aVerifier": [
+    "priceNote"
+   ],
    "cuisine": null,
    "placeType": "Stand-up & comédie",
    "country": null,
@@ -13824,7 +13864,7 @@
     "min": 1,
     "max": 1
    },
-   "priceNote": "",
+   "priceNote": "Environ 10 à 25 $ selon la soirée",
    "gf": "peu",
    "gfLabel": "Peu d'options GF",
    "gfNote": "Carte de bar : empanadas, samosas vegan, popcorn et bonbons ; aucun plat signalé sans gluten sur la carte en ligne. Le popcorn est le seul choix sans gluten par nature.",
@@ -13838,16 +13878,19 @@
     "Bon plan new-yorkais"
    ],
    "seasons": [],
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix",
    "toConfirm": false,
    "rating": "4,8/5 sur Google (533 avis), relevé le 10 déc. 2026",
    "sources": [
     "https://timeout.com/newyork/comedy/best-comedy-clubs-in-new-york"
    ],
    "category": "Théâtre & Spectacles",
-   "url": "",
+   "url": "https://caveat.nyc",
    "mapsQuery": "Caveat (stand-up « nerd », Lower East Side), 21 A Clinton St, New York, NY 10002",
    "auditNote": "",
+   "aVerifier": [
+    "priceNote"
+   ],
    "cuisine": null,
    "placeType": "Stand-up & comédie",
    "country": null,
@@ -13872,7 +13915,7 @@
     "min": 2,
     "max": 2
    },
-   "priceNote": "",
+   "priceNote": "Environ 15 à 40 $ la place, plus un minimum de consommation",
    "gf": "peu",
    "gfLabel": "Peu d'options GF",
    "gfNote": "Cuisine italienne au four à bois, grill et bar à huîtres ; aucun plat signalé sans gluten sur la carte : huîtres, viandes grillées et salades sont les choix sans gluten par nature, à signaler au serveur.",
@@ -13886,16 +13929,19 @@
     "Bon plan new-yorkais"
    ],
    "seasons": [],
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix",
    "toConfirm": false,
    "rating": "4,4/5 sur Google (1801 avis), relevé le 10 déc. 2026",
    "sources": [
     "https://timeout.com/newyork/comedy/best-comedy-clubs-in-new-york"
    ],
    "category": "Théâtre & Spectacles",
-   "url": "",
+   "url": "https://www.thestandnyc.com",
    "mapsQuery": "The Stand (comédie et restaurant, Gramercy), 116 E 16th St, New York, NY 10003",
    "auditNote": "",
+   "aVerifier": [
+    "priceNote"
+   ],
    "cuisine": null,
    "placeType": "Stand-up & comédie",
    "country": null,
@@ -13936,14 +13982,14 @@
     "Cours"
    ],
    "seasons": [],
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
    "toConfirm": false,
    "rating": "4,8/5 sur Google (81 avis), relevé le 10 déc. 2026",
    "sources": [
     "Google Maps, fiche du lieu (9 déc. 2026)"
    ],
    "category": "Théâtre & Spectacles",
-   "url": "",
+   "url": "https://www.brooklyncomedy.com",
    "mapsQuery": "Brooklyn Comedy Collective (East Williamsburg), 167 Graham Ave, Brooklyn, NY 11206",
    "auditNote": "",
    "cuisine": null,
@@ -13970,7 +14016,7 @@
     "min": 1,
     "max": 1
    },
-   "priceNote": "",
+   "priceNote": "Souvent 5 à 20 $ la soirée",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "",
@@ -13985,7 +14031,7 @@
     "Bon plan new-yorkais"
    ],
    "seasons": [],
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix",
    "toConfirm": false,
    "rating": "4,7/5 sur Google (263 avis), relevé le 10 déc. 2026",
    "sources": [
@@ -13993,9 +14039,12 @@
     "https://qedastoria.com"
    ],
    "category": "Théâtre & Spectacles",
-   "url": "",
+   "url": "https://www.qedastoria.com",
    "mapsQuery": "QED Astoria (comédie et récits, Queens), 27-16 23rd Ave, Astoria, NY 11105",
    "auditNote": "",
+   "aVerifier": [
+    "priceNote"
+   ],
    "cuisine": null,
    "placeType": "Stand-up & comédie",
    "country": null,
@@ -14020,7 +14069,7 @@
     "min": 1,
     "max": 1
    },
-   "priceNote": "",
+   "priceNote": "Environ 20 $ la soirée (billets en ligne)",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "",
@@ -14035,7 +14084,7 @@
     "Bon plan new-yorkais"
    ],
    "seasons": [],
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
    "toConfirm": false,
    "rating": "4,5/5 sur Google (2124 avis), relevé le 10 déc. 2026",
    "sources": [
@@ -14043,7 +14092,7 @@
     "https://themoth.org"
    ],
    "category": "Théâtre & Spectacles",
-   "url": "",
+   "url": "https://themoth.org/events",
    "mapsQuery": "The Moth StorySLAM (raconter ou écouter des histoires vraies), The Bell House, 149 7th St, Brooklyn, NY 11215",
    "auditNote": "",
    "cuisine": null,
@@ -14070,7 +14119,7 @@
     "min": 1,
     "max": 1
    },
-   "priceNote": "",
+   "priceNote": "Environ 10 à 20 $ selon la soirée",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "",
@@ -14085,16 +14134,19 @@
     "Bon plan new-yorkais"
    ],
    "seasons": [],
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix",
    "toConfirm": false,
    "rating": "4,6/5 sur Google (131 avis), relevé le 10 déc. 2026",
    "sources": [
     "https://nuyorican.org/slam"
    ],
    "category": "Théâtre & Spectacles",
-   "url": "",
+   "url": "https://www.nuyorican.org",
    "mapsQuery": "Slams de poésie du Nuyorican Poets Café, Bowery Poetry Club, 308 Bowery, New York, NY 10012",
    "auditNote": "",
+   "aVerifier": [
+    "priceNote"
+   ],
    "cuisine": null,
    "placeType": "Scène ouverte & récits",
    "country": null,
@@ -14119,7 +14171,7 @@
     "min": 1,
     "max": 1
    },
-   "priceNote": "",
+   "priceNote": "25 $ la place « Rush » (frais compris)",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "",
@@ -14138,16 +14190,19 @@
     "Hiver",
     "Printemps"
    ],
-   "verification": "Vérifié le 9 déc. 2026 (metopera.org)",
+   "verification": "Vérifié le 9 déc. 2026 (metopera.org) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : lien",
    "toConfirm": false,
    "rating": "",
    "sources": [
     "https://www.metopera.org/Season/Tickets/Rush-Page"
    ],
    "category": "Théâtre & Spectacles",
-   "url": "",
+   "url": "https://www.metopera.org/tickets/rush-tickets/",
    "mapsQuery": "Met Opera Rush : l'opéra à 25 $, Metropolitan Opera, 30 Lincoln Center Plaza, New York, NY 10023",
    "auditNote": "",
+   "aVerifier": [
+    "url"
+   ],
    "cuisine": null,
    "placeType": "Billets & loteries",
    "country": null,
@@ -14172,7 +14227,7 @@
     "min": 1,
     "max": 1
    },
-   "priceNote": "",
+   "priceNote": "Petit budget : boisson et pâtisserie autour de 5 à 12 $ ; consommer régulièrement si l'on reste longtemps",
    "gf": "peu",
    "gfLabel": "Peu d'options GF",
    "gfNote": "Chai, café et lassi sans souci ; en-cas (sandwich au naan, pâtisseries indiennes) à base de blé, aucun signalé sans gluten.",
@@ -14188,7 +14243,7 @@
     "Bon plan new-yorkais"
    ],
    "seasons": [],
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix",
    "toConfirm": false,
    "rating": "4,4/5 sur Google (350 avis), relevé le 10 déc. 2026",
    "sources": [
@@ -14198,6 +14253,9 @@
    "url": "",
    "mapsQuery": "Kaafi (café pour travailler, Harlem), 171 Lenox Ave, New York, NY 10026",
    "auditNote": "",
+   "aVerifier": [
+    "priceNote"
+   ],
    "cuisine": "Indienne",
    "placeType": "Café",
    "country": "IN",
@@ -14269,7 +14327,7 @@
     "min": 1,
     "max": 1
    },
-   "priceNote": "",
+   "priceNote": "Petit budget : boisson et pâtisserie autour de 5 à 12 $ ; consommer régulièrement si l'on reste longtemps",
    "gf": "peu",
    "gfLabel": "Peu d'options GF",
    "gfNote": "Carte brunch (biscuits, pancakes, pain perdu, po' boy) à base de blé, aucun plat signalé sans gluten ; les grits aux crevettes (maïs) sont le plat le plus proche, à signaler.",
@@ -14284,7 +14342,7 @@
     "Bon plan new-yorkais"
    ],
    "seasons": [],
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix",
    "toConfirm": false,
    "rating": "4,6/5 sur Google (514 avis), relevé le 10 déc. 2026",
    "sources": [
@@ -14294,6 +14352,9 @@
    "url": "",
    "mapsQuery": "NBHD Brûlée (café-porche pour travailler, Harlem), 2620 Frederick Douglass Blvd, New York, NY 10030",
    "auditNote": "",
+   "aVerifier": [
+    "priceNote"
+   ],
    "cuisine": null,
    "placeType": "Café",
    "country": null,
@@ -14365,7 +14426,7 @@
     "min": 1,
     "max": 1
    },
-   "priceNote": "",
+   "priceNote": "Petit budget : boisson et pâtisserie autour de 5 à 12 $ ; consommer régulièrement si l'on reste longtemps",
    "gf": "options",
    "gfLabel": "Options GF",
    "gfNote": "Deux cakes maison sans gluten, au citron et au potiron épicé (annoncés par le café).",
@@ -14380,16 +14441,20 @@
     "Bon plan new-yorkais"
    ],
    "seasons": [],
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix, lien",
    "toConfirm": false,
    "rating": "4,9/5 sur Google (5014 avis), relevé le 10 déc. 2026",
    "sources": [
     "https://www.halfhalftravel.com/travel-guides/laptop-friendly-cafes-in-manhattan.html"
    ],
    "category": "Travailler",
-   "url": "",
+   "url": "https://787coffee.com",
    "mapsQuery": "787 Coffee (West Village, plein de prises), 204 W 10th St, New York, NY 10014",
    "auditNote": "",
+   "aVerifier": [
+    "priceNote",
+    "url"
+   ],
    "cuisine": "Portoricaine",
    "placeType": "Café",
    "country": null,
@@ -14461,7 +14526,7 @@
     "min": 1,
     "max": 1
    },
-   "priceNote": "",
+   "priceNote": "Petit budget : boisson et pâtisserie autour de 5 à 12 $ ; consommer régulièrement si l'on reste longtemps",
    "gf": "peu",
    "gfLabel": "Peu d'options GF",
    "gfNote": "Café sans cuisine : boissons sans souci, viennoiseries au blé, pas de pâtisserie sans gluten signalée.",
@@ -14476,16 +14541,20 @@
     "Bon plan new-yorkais"
    ],
    "seasons": [],
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix, lien",
    "toConfirm": false,
    "rating": "4,4/5 sur Google (977 avis), relevé le 10 déc. 2026",
    "sources": [
     "https://www.halfhalftravel.com/travel-guides/laptop-friendly-cafes-in-manhattan.html"
    ],
    "category": "Travailler",
-   "url": "",
+   "url": "https://www.varietycoffeeroasters.com",
    "mapsQuery": "Variety Coffee Roasters (Chelsea), 261 7th Ave, New York, NY 10001",
    "auditNote": "",
+   "aVerifier": [
+    "priceNote",
+    "url"
+   ],
    "cuisine": null,
    "placeType": "Café",
    "country": null,
@@ -14557,7 +14626,7 @@
     "min": 2,
     "max": 2
    },
-   "priceNote": "",
+   "priceNote": "Café le jour (5 à 12 $), cocktails le soir ; places de travail réservables sur Resy",
    "gf": "peu",
    "gfLabel": "Peu d'options GF",
    "gfNote": "Café le jour, bar à cocktails le soir ; aucun plat signalé sans gluten sur le site.",
@@ -14572,7 +14641,7 @@
     "Bon plan new-yorkais"
    ],
    "seasons": [],
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix",
    "toConfirm": false,
    "rating": "4,3/5 sur Google (1024 avis), relevé le 10 déc. 2026",
    "sources": [
@@ -14582,6 +14651,9 @@
    "url": "",
    "mapsQuery": "Conwell Coffee & Cocktail Hall (Financial District), 6 Hanover St, New York, NY 10005",
    "auditNote": "",
+   "aVerifier": [
+    "priceNote"
+   ],
    "cuisine": null,
    "placeType": "Café",
    "country": null,
@@ -14654,7 +14726,7 @@
     "min": 0,
     "max": 0
    },
-   "priceNote": "",
+   "priceNote": "🆓 Gratuit (wifi, prises, terrasse sur le toit)",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "",
@@ -14670,16 +14742,17 @@
     "Bon plan new-yorkais"
    ],
    "seasons": [],
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
    "toConfirm": false,
    "rating": "4,4/5 sur Google (1192 avis), relevé le 10 déc. 2026",
    "sources": [
     "https://www.nypl.org/snfl"
    ],
    "category": "Travailler",
-   "url": "",
+   "url": "https://www.nypl.org/locations/snfl",
    "mapsQuery": "Stavros Niarchos Foundation Library (SNFL, la bibliothèque-bureau), 455 5th Ave",
    "auditNote": "",
+   "crowd": "Les grandes tables du haut sont prises dès 10h30 en semaine ; arriver à l'ouverture.",
    "cuisine": null,
    "placeType": "Bibliothèque",
    "country": null,
@@ -14748,7 +14821,7 @@
     "min": 1,
     "max": 1
    },
-   "priceNote": "",
+   "priceNote": "Petit budget : boisson et pâtisserie autour de 5 à 12 $ ; consommer régulièrement si l'on reste longtemps",
    "gf": "peu",
    "gfLabel": "Peu d'options GF",
    "gfNote": "Tartine d'avocat, yaourt-granola et sandwichs : aucune option sans gluten signalée.",
@@ -14763,7 +14836,7 @@
     "Bon plan new-yorkais"
    ],
    "seasons": [],
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix",
    "toConfirm": false,
    "rating": "4,6/5 sur Google (721 avis), relevé le 10 déc. 2026",
    "sources": [
@@ -14774,6 +14847,9 @@
    "url": "",
    "mapsQuery": "Nook (café-bar pour travailler, Bushwick), 45 Irving Ave, Brooklyn, NY 11237",
    "auditNote": "",
+   "aVerifier": [
+    "priceNote"
+   ],
    "cuisine": null,
    "placeType": "Café",
    "country": null,
@@ -14846,7 +14922,7 @@
     "min": 2,
     "max": 2
    },
-   "priceNote": "",
+   "priceNote": "Entrée à la journée environ 60 $ ; massages et gommages en plus (petit budget selon Time Out)",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "",
@@ -14863,7 +14939,7 @@
    "seasons": [
     "Hiver"
    ],
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix",
    "toConfirm": false,
    "rating": "4,2/5 sur Google (760 avis), relevé le 10 déc. 2026",
    "sources": [
@@ -14871,9 +14947,13 @@
     "https://en.wikipedia.org/wiki/Russian_%26_Turkish_Baths"
    ],
    "category": "Spas & Piscines",
-   "url": "",
+   "url": "https://www.russianturkishbaths.com",
    "mapsQuery": "Russian & Turkish Baths (bains de l'East Village depuis 1892), 268 E 10th St, New York, NY 10009",
    "auditNote": "",
+   "crowd": "Le samedi et le dimanche après-midi, les salles sont pleines : venir en semaine à l'ouverture (12h). Se renseigner sur les créneaux réservés aux femmes.",
+   "aVerifier": [
+    "priceNote"
+   ],
    "cuisine": null,
    "placeType": "Spa & piscine",
    "country": null,
@@ -14942,7 +15022,7 @@
     "min": 0,
     "max": 0
    },
-   "priceNote": "",
+   "priceNote": "🆓 Entrée libre ; vintage, artisanat et antiquités de quelques dollars à plusieurs centaines",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "",
@@ -14957,7 +15037,7 @@
     "Bon plan new-yorkais"
    ],
    "seasons": [],
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : lien",
    "toConfirm": false,
    "rating": "4,2/5 sur Google (2351 avis), relevé le 10 déc. 2026",
    "sources": [
@@ -14965,9 +15045,13 @@
     "https://www.amny.com/lifestyle/grand-bazaar-nycs-oldest-flea-market-still-thrives"
    ],
    "category": "Comme une New-Yorkaise",
-   "url": "",
+   "url": "https://grandbazaarnyc.org",
    "mapsQuery": "Grand Bazaar NYC (marché aux puces du dimanche, Upper West Side), 100 W 77th St",
    "auditNote": "",
+   "crowd": "Le dimanche vers 13h, les allées intérieures sont bondées : venir à l'ouverture (10h).",
+   "aVerifier": [
+    "url"
+   ],
    "cuisine": null,
    "placeType": "Marché aux puces",
    "country": null,
@@ -15082,7 +15166,7 @@
     "min": 0,
     "max": 0
    },
-   "priceNote": "",
+   "priceNote": "🆓 Gratuit (kayak, pagaie et gilet fournis)",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "",
@@ -15099,7 +15183,7 @@
    "seasons": [
     "Été"
    ],
-   "verification": "Vérifié le 9 déc. 2026 : fermé pour la saison, réouverture 2027 annoncée (Hudson River Park)",
+   "verification": "Vérifié le 9 déc. 2026 : fermé pour la saison, réouverture 2027 annoncée (Hudson River Park) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
    "toConfirm": false,
    "rating": "",
    "sources": [
@@ -15107,9 +15191,10 @@
     "https://www.timeout.com/newyork/things-to-do/free-kayaking-in-new-york-where-to-kayak-on-the-nyc-waterways"
    ],
    "category": "Comme une New-Yorkaise",
-   "url": "",
+   "url": "https://www.downtownboathouse.org",
    "mapsQuery": "Downtown Boathouse : kayak gratuit sur l'Hudson, Pier 26, Hudson River Park",
    "auditNote": "",
+   "crowd": "Le samedi et le dimanche de juillet, file d'attente d'une heure vers midi : venir à l'ouverture ou un soir de semaine.",
    "cuisine": null,
    "placeType": "Activité en plein air",
    "country": null,
@@ -15134,7 +15219,7 @@
     "min": 2,
     "max": 2
    },
-   "priceNote": "",
+   "priceNote": "Accessoires dès quelques dollars ; costumes de 40 à plus de 100 $ ; location à partir d'environ 100 $ avec caution",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "",
@@ -15151,7 +15236,7 @@
    "seasons": [
     "Automne"
    ],
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix, lien",
    "toConfirm": false,
    "rating": "4,5/5 sur Google (1235 avis), relevé le 10 déc. 2026",
    "sources": [
@@ -15159,9 +15244,14 @@
     "https://flatironnomad.nyc/history/abracadabra/"
    ],
    "category": "Comme une New-Yorkaise",
-   "url": "",
+   "url": "https://www.abracadabrasuperstore.com",
    "mapsQuery": "Abracadabra (déguisements pour Halloween et soirées), 19 W 21st St, New York, NY 10010",
    "auditNote": "",
+   "crowd": "En octobre, file sur le trottoir le week-end avant Halloween : venir début octobre en semaine.",
+   "aVerifier": [
+    "priceNote",
+    "url"
+   ],
    "cuisine": null,
    "placeType": "Déguisements",
    "country": null,
@@ -16992,7 +17082,7 @@
     "Week-end"
    ],
    "seasons": [],
-   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
    "toConfirm": false,
    "rating": "4,5/5 sur Google (3 407 avis), relevé le 10 déc. 2026",
    "sources": [
@@ -17009,6 +17099,7 @@
    ],
    "mapsQuery": "Dia Beacon et le village de Beacon (art contemporain sur l'Hudson), 3 Beekman St, Beacon, NY 12508",
    "auditNote": "",
+   "crowd": "Le samedi d'automne (feuillages), trains et musée sont pleins : venir le vendredi ou le lundi, ou dès l'ouverture.",
    "cuisine": null,
    "placeType": "Escapade d'un jour",
    "country": null,
@@ -17077,7 +17168,7 @@
     "Été",
     "Automne"
    ],
-   "verification": "Vérifié le 10 déc. 2026 sur Google Maps et stormking.org : fermé pour la saison",
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps et stormking.org : fermé pour la saison | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
    "toConfirm": false,
    "rating": "4,7/5 sur Google (5 281 avis), relevé le 10 déc. 2026",
    "sources": [
@@ -17093,6 +17184,7 @@
    ],
    "mapsQuery": "Storm King Art Center (sculptures géantes dans la nature), 1 Museum Rd, New Windsor, NY 12553",
    "auditNote": "",
+   "crowd": "Week-ends de mai et d'octobre très fréquentés : billets horodatés complets, réserver une à deux semaines avant.",
    "cuisine": null,
    "placeType": "Escapade d'un jour",
    "country": null,
@@ -17133,7 +17225,7 @@
    "seasons": [
     "Automne"
    ],
-   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
    "toConfirm": false,
    "rating": "Philipsburg Manor : 4,4/5 sur Google (478 avis), relevé le 10 déc. 2026",
    "sources": [
@@ -17150,6 +17242,7 @@
    ],
    "mapsQuery": "Sleepy Hollow et Tarrytown (légende, manoirs et Hudson), Gare Metro-North de Tarrytown, puis Philipsburg Manor, 381 N Broadway, Sleepy Hollow, NY 10591",
    "auditNote": "",
+   "crowd": "En octobre, Sleepy Hollow est pris d'assaut pour Halloween (billets des événements complets des semaines avant) ; le reste de l'année, c'est calme.",
    "cuisine": null,
    "placeType": "Escapade d'un jour",
    "country": null,
@@ -17314,7 +17407,7 @@
     "min": 1,
     "max": 3
    },
-   "priceNote": "",
+   "priceNote": "En général 25 à 120 $ selon le spectacle ; places à petit prix pour certains âges et en dernière minute",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "Sans objet.",
@@ -17329,7 +17422,7 @@
     "Pluie"
    ],
    "seasons": [],
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix",
    "toConfirm": false,
    "rating": "4,6/5 sur Google (821 avis), relevé le 10 déc. 2026",
    "sources": [
@@ -17339,6 +17432,9 @@
    "url": "https://www.bam.org",
    "mapsQuery": "BAM (Brooklyn Academy of Music) : théâtre international et Next Wave, Howard Gilman Opera House, 30 Lafayette Ave, Brooklyn, NY 11217",
    "auditNote": "",
+   "aVerifier": [
+    "priceNote"
+   ],
    "cuisine": null,
    "placeType": "Théâtre & scène",
    "country": null,
@@ -17363,7 +17459,7 @@
     "min": 2,
     "max": 3
    },
-   "priceNote": "",
+   "priceNote": "En général 40 à 100 $ ; quelques places à petit prix par spectacle",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "Sans objet.",
@@ -17377,7 +17473,7 @@
     "Entre amies"
    ],
    "seasons": [],
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix",
    "toConfirm": false,
    "rating": "4,7/5 sur Google (652 avis), relevé le 10 déc. 2026",
    "sources": [
@@ -17387,6 +17483,9 @@
    "url": "https://stannswarehouse.org",
    "mapsQuery": "St. Ann's Warehouse (théâtre international, Dumbo), 45 Water St, Brooklyn, NY 11201",
    "auditNote": "",
+   "aVerifier": [
+    "priceNote"
+   ],
    "cuisine": null,
    "placeType": "Théâtre & scène",
    "country": null,
@@ -17411,7 +17510,7 @@
     "min": 1,
     "max": 3
    },
-   "priceNote": "",
+   "priceNote": "En général 40 à 150 $ selon la production ; quelques places à prix réduit",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "Sans objet.",
@@ -17425,8 +17524,8 @@
     "Ligne 6"
    ],
    "seasons": [],
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
-   "toConfirm": true,
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix",
+   "toConfirm": false,
    "rating": "4,6/5 sur Google (1376 avis), relevé le 10 déc. 2026",
    "sources": [
     "https://www.armoryonpark.org"
@@ -17435,6 +17534,9 @@
    "url": "https://www.armoryonpark.org",
    "mapsQuery": "Park Avenue Armory (spectacles monumentaux, Upper East Side), 643 Park Ave, New York, NY 10065",
    "auditNote": "",
+   "aVerifier": [
+    "priceNote"
+   ],
    "cuisine": null,
    "placeType": "Théâtre & scène",
    "country": null,
@@ -17459,7 +17561,7 @@
     "min": 1,
     "max": 3
    },
-   "priceNote": "",
+   "priceNote": "En général 30 à 120 $ ; rush numérique à petit prix le jour même sur certains spectacles ; Joe's Pub environ 20 à 40 $",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "Sans objet.",
@@ -17474,7 +17576,7 @@
     "Seule"
    ],
    "seasons": [],
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix",
    "toConfirm": false,
    "rating": "4,7/5 sur Google (1793 avis), relevé le 10 déc. 2026",
    "sources": [
@@ -17484,6 +17586,9 @@
    "url": "https://publictheater.org",
    "mapsQuery": "The Public Theater (Astor Place, Joe's Pub), 425 Lafayette St, New York, NY 10003",
    "auditNote": "",
+   "aVerifier": [
+    "priceNote"
+   ],
    "cuisine": null,
    "placeType": "Théâtre & scène",
    "country": null,
@@ -17508,7 +17613,7 @@
     "min": 1,
     "max": 2
    },
-   "priceNote": "",
+   "priceNote": "En général 30 à 100 $ ; places « CheapTix » à petit prix certains soirs",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "Sans objet.",
@@ -17522,7 +17627,7 @@
     "Pluie"
    ],
    "seasons": [],
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix",
    "toConfirm": false,
    "rating": "4,8/5 sur Google (343 avis), relevé le 10 déc. 2026",
    "sources": [
@@ -17532,6 +17637,9 @@
    "url": "https://www.nytw.org",
    "mapsQuery": "New York Theatre Workshop (East Village), 79 E 4th St, New York, NY 10003",
    "auditNote": "",
+   "aVerifier": [
+    "priceNote"
+   ],
    "cuisine": null,
    "placeType": "Théâtre & scène",
    "country": null,
@@ -17556,7 +17664,7 @@
     "min": 1,
     "max": 2
    },
-   "priceNote": "",
+   "priceNote": "Souvent 20 à 40 $",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "Sans objet.",
@@ -17570,7 +17678,7 @@
     "Pluie"
    ],
    "seasons": [],
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
    "toConfirm": false,
    "rating": "4,7/5 sur Google (382 avis), relevé le 10 déc. 2026",
    "sources": [
@@ -17620,7 +17728,7 @@
    ],
    "seasons": [],
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
-   "toConfirm": true,
+   "toConfirm": false,
    "rating": "4,7/5 sur Google (1055 avis), relevé le 10 déc. 2026",
    "sources": [
     "https://signaturetheatre.org"
@@ -17653,7 +17761,7 @@
     "min": 1,
     "max": 3
    },
-   "priceNote": "",
+   "priceNote": "En général 50 à 200 $ ; LincTix (jeunes adultes) 35 à 40,50 $",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "Sans objet.",
@@ -17667,7 +17775,7 @@
     "Pluie"
    ],
    "seasons": [],
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix",
    "toConfirm": false,
    "rating": "4,8/5 sur Google (1119 avis), relevé le 10 déc. 2026",
    "sources": [
@@ -17677,6 +17785,9 @@
    "url": "https://www.lct.org",
    "mapsQuery": "Lincoln Center Theater (Vivian Beaumont et Mitzi E. Newhouse), 150 W 65th St, New York, NY 10023",
    "auditNote": "",
+   "aVerifier": [
+    "priceNote"
+   ],
    "cuisine": null,
    "placeType": "Théâtre & scène",
    "country": null,
@@ -17701,7 +17812,7 @@
     "min": 1,
     "max": 2
    },
-   "priceNote": "",
+   "priceNote": "En général 40 à 90 $",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "Sans objet.",
@@ -17715,7 +17826,7 @@
     "Seule"
    ],
    "seasons": [],
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix",
    "toConfirm": false,
    "rating": "4,8/5 sur Google (362 avis), relevé le 10 déc. 2026",
    "sources": [
@@ -17725,6 +17836,9 @@
    "url": "https://irishrep.org",
    "mapsQuery": "Irish Repertory Theatre (Wilde, Shaw, Beckett, Chelsea), 132 W 22nd St, New York, NY 10011",
    "auditNote": "",
+   "aVerifier": [
+    "priceNote"
+   ],
    "cuisine": null,
    "placeType": "Théâtre & scène",
    "country": null,
@@ -17799,7 +17913,7 @@
     "min": 2,
     "max": 3
    },
-   "priceNote": "",
+   "priceNote": "Environ 49 à 119 $ (21+, pièce d'identité demandée)",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "Sans objet.",
@@ -17815,7 +17929,7 @@
     "Amis de passage"
    ],
    "seasons": [],
-   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
    "toConfirm": false,
    "rating": "4,8/5 sur Google (2 830 avis), relevé le 10 déc. 2026",
    "sources": [
@@ -17849,7 +17963,7 @@
     "min": 0,
     "max": 0
    },
-   "priceNote": "",
+   "priceNote": "🆓 Gratuit",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "Sans objet.",
@@ -17867,7 +17981,7 @@
    "seasons": [
     "Été"
    ],
-   "verification": "Vérifié le 10 déc. 2026 (cthnyc.org)",
+   "verification": "Vérifié le 10 déc. 2026 (cthnyc.org) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
    "toConfirm": false,
    "rating": "Saison 2026 relevée sur cthnyc.org le 10 déc. 2026",
    "sources": [
@@ -17901,7 +18015,7 @@
     "min": 0,
     "max": 2
    },
-   "priceNote": "",
+   "priceNote": "Soirées souvent gratuites ou à petit prix (conférences, lectures)",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "Sans objet.",
@@ -17915,8 +18029,8 @@
     "Intello"
    ],
    "seasons": [],
-   "verification": "Vérifié le 10 déc. 2026 (site et page Facebook)",
-   "toConfirm": true,
+   "verification": "Vérifié le 10 déc. 2026 (site et page Facebook) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix",
+   "toConfirm": false,
    "rating": "4,4/5 sur Facebook (37 votes), relevé le 10 déc. 2026",
    "sources": [
     "https://www.shakespearesociety.org/local-productions"
@@ -17925,6 +18039,9 @@
    "url": "https://www.shakespearesociety.org",
    "mapsQuery": "The Shakespeare Society (soirées et agenda Shakespeare à New York), Lieux variables dans Manhattan",
    "auditNote": "",
+   "aVerifier": [
+    "priceNote"
+   ],
    "cuisine": null,
    "placeType": "Théâtre & scène",
    "country": null,
@@ -17943,7 +18060,7 @@
     "min": 1,
     "max": 2
    },
-   "priceNote": "",
+   "priceNote": "En général 20 à 40 $ ; réductions pour les membres",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "Sans objet.",
@@ -17958,7 +18075,7 @@
     "Pluie"
    ],
    "seasons": [],
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix",
    "toConfirm": false,
    "rating": "4,5/5 sur Google (92 avis), relevé le 10 déc. 2026",
    "sources": [
@@ -17969,6 +18086,9 @@
    "url": "https://lallianceny.org",
    "mapsQuery": "L'Alliance New York : théâtre et danse en français (Florence Gould Theater), Florence Gould Theater, 55 E 59th St, New York, NY 10022",
    "auditNote": "",
+   "aVerifier": [
+    "priceNote"
+   ],
    "cuisine": null,
    "placeType": "Théâtre & scène",
    "country": null,
@@ -17993,7 +18113,7 @@
     "min": 0,
     "max": 2
    },
-   "priceNote": "",
+   "priceNote": "Souvent 15 à 30 $, certaines rencontres gratuites",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "Sans objet.",
@@ -18007,8 +18127,8 @@
     "Conférence"
    ],
    "seasons": [],
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert",
-   "toConfirm": true,
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix",
+   "toConfirm": false,
    "rating": "",
    "sources": [
     "https://culturalcenter.lfny.org/home-french",
@@ -18018,6 +18138,9 @@
    "url": "https://culturalcenter.lfny.org/home-french",
    "mapsQuery": "Cultural Center du Lycée Français (théâtre et rencontres en français), Lycée Français de New York, 505 E 75th St, New York, NY 10021",
    "auditNote": "",
+   "aVerifier": [
+    "priceNote"
+   ],
    "cuisine": null,
    "placeType": "Théâtre & scène",
    "country": null,
@@ -18058,7 +18181,7 @@
    ],
    "seasons": [],
    "verification": "Vérifié le 10 déc. 2026 (French Morning, Instagram)",
-   "toConfirm": true,
+   "toConfirm": false,
    "rating": "",
    "sources": [
     "https://www.frenchmorning.com/eventspage/latelier-theatre-new-york-7-minutes-au-chain-theatre/",
@@ -18086,7 +18209,7 @@
     "min": 0,
     "max": 0
    },
-   "priceNote": "",
+   "priceNote": "🆓 Gratuit",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "Sans objet.",
@@ -18104,7 +18227,7 @@
    "seasons": [
     "Automne"
    ],
-   "verification": "Vérifié le 10 déc. 2026 (arts.princeton.edu)",
+   "verification": "Vérifié le 10 déc. 2026 (arts.princeton.edu) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
    "toConfirm": false,
    "rating": "Édition 2026 relevée le 10 déc. 2026",
    "sources": [
@@ -18222,7 +18345,7 @@
     "min": 0,
     "max": 1
    },
-   "priceNote": "",
+   "priceNote": "Don suggéré de 5 $",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "Sans objet.",
@@ -18239,8 +18362,8 @@
     "Niveau confirmé"
    ],
    "seasons": [],
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
-   "toConfirm": true,
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
+   "toConfirm": false,
    "rating": "4,9/5 sur Google (187 avis), relevé le 10 déc. 2026",
    "sources": [
     "https://www.theshakespeareforum.org/workshops"
@@ -18581,7 +18704,7 @@
    ],
    "seasons": [],
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
-   "toConfirm": true,
+   "toConfirm": false,
    "rating": "4,3/5 sur Google (169 avis), relevé le 10 déc. 2026",
    "sources": [
     "https://92ny.org/maycenter/membership",
@@ -21177,16 +21300,19 @@
     "Institution"
    ],
    "seasons": [],
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : lien",
    "toConfirm": false,
    "rating": "4,4/5 sur Google (98 avis), relevé le 10 déc. 2026",
    "sources": [
     "https://nyctourism.com/articles/vintage-stores-thrift-shops-flea-markets-nyc"
    ],
    "category": "Librairies, Papeterie & Cadeaux",
-   "url": "",
+   "url": "https://www.screamingmimis.com",
    "mapsQuery": "Screaming Mimis (West Village), 240 W 14th St",
    "auditNote": "",
+   "aVerifier": [
+    "url"
+   ],
    "cuisine": null,
    "placeType": "Friperie & vintage",
    "country": null,
@@ -21983,7 +22109,7 @@
    "gfLabel": "Sans objet",
    "gfNote": "",
    "booking": "Sans réservation.",
-   "hours": "",
+   "hours": "Selon les dates de chaque vente (voir le détail ci-dessous)",
    "about": "Le calendrier de l'année. Mars : Best of Spring chez Housing Works (une soirée par boutique, dont Yorkville au 1730 2nd Ave). Avril : vente à 1 $ de Buffalo Exchange pour le Jour de la Terre. Mi-août : National Thrift Shop Day (remises croisées entre Housing Works et les boutiques du quartier). Mi-novembre : Fashion for Action chez Housing Works Chelsea (vêtements neufs de marque à -50 à -80 %). Toute l'année : 25 % chez Monk Vintage contre un don, 30 % au-delà de 2,5 livres chez Flamingos, 5 $ offerts à l'inscription Goodwill Insider.",
    "tags": [
     "Soldes",
@@ -21991,7 +22117,7 @@
     "Friperie"
    ],
    "seasons": [],
-   "verification": "Vérifié le 10 déc. 2026 (housingworks.org : Best of Spring 2026, Fashion for Action 2026, National Thrift Shop Day 2025 ; Time Out, avr. 2025 ; goodwillnynj.org ; EV Grieve, mai 2025)",
+   "verification": "Vérifié le 10 déc. 2026 (housingworks.org : Best of Spring 2026, Fashion for Action 2026, National Thrift Shop Day 2025 ; Time Out, avr. 2025 ; goodwillnynj.org ; EV Grieve, mai 2025) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
    "toConfirm": false,
    "rating": "",
    "sources": [
@@ -22064,7 +22190,7 @@
     "min": 0,
     "max": 0
    },
-   "priceNote": "",
+   "priceNote": "🆓 Gratuit le vendredi 17h-22h et le 2e dimanche du mois (billet gratuit à réserver) ; sinon environ 30 $",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "",
@@ -22080,17 +22206,17 @@
     "Incontournable"
    ],
    "seasons": [],
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
    "toConfirm": false,
    "rating": "4,5/5 sur Google (15452 avis), relevé le 10 déc. 2026",
    "sources": [
     "https://secretnyc.co/free-museum-days-nyc-2026-schedule/"
    ],
    "category": "Musées & Art",
-   "url": "",
+   "url": "https://whitney.org/visit",
    "mapsQuery": "Whitney Museum : gratuit le vendredi soir, 99 Gansevoort St, New York, NY 10014",
    "auditNote": "",
-   "crowd": "Vendredi soir gratuit = longue file : arriver avant 17 h ou venir un autre jour.",
+   "crowd": "Les billets gratuits du vendredi partent vite : réserver dès leur mise en ligne. Sur place, le monde arrive vers 18h30 ; les terrasses du haut sont plus calmes vers 21h.",
    "cuisine": null,
    "placeType": "Musée & galerie",
    "country": null,
@@ -22115,7 +22241,7 @@
     "min": 0,
     "max": 0
    },
-   "priceNote": "",
+   "priceNote": "🆓 Gratuit le vendredi 17h30-20h30 pour les résidents de l'État de New York (billet à réserver) ; sinon environ 30 $",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "",
@@ -22130,17 +22256,17 @@
     "Incontournable"
    ],
    "seasons": [],
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
    "toConfirm": false,
    "rating": "4,6/5 sur Google (62058 avis), relevé le 10 déc. 2026",
    "sources": [
     "https://secretnyc.co/free-museum-days-nyc-2026-schedule/"
    ],
    "category": "Musées & Art",
-   "url": "",
+   "url": "https://www.moma.org/visit",
    "mapsQuery": "MoMA : gratuit le vendredi soir pour les résidents, 11 W 53rd St, New York, NY 10019",
    "auditNote": "",
-   "crowd": "Pour des amis de passage (non-résidents), le billet est payant ; la file est longue le week-end, acheter en ligne et venir à l'ouverture. Les vendredis gratuits sont réservés aux résidents.",
+   "crowd": "Le vendredi soir, file au 5e étage (Van Gogh, Monet) : commencer par le haut dès l'ouverture puis redescendre.",
    "cuisine": null,
    "placeType": "Musée & galerie",
    "country": null,
@@ -22165,7 +22291,7 @@
     "min": 0,
     "max": 0
    },
-   "priceNote": "",
+   "priceNote": "🆓 Prix libre pour l'entrée générale avec une pièce d'identité de l'État de New York ; expositions spéciales payantes",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "",
@@ -22180,17 +22306,17 @@
     "Incontournable"
    ],
    "seasons": [],
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
    "toConfirm": false,
    "rating": "4,6/5 sur Google (27515 avis), relevé le 10 déc. 2026",
    "sources": [
     "https://secretnyc.co/free-museum-days-nyc-2026-schedule/"
    ],
    "category": "Musées & Art",
-   "url": "",
+   "url": "https://www.amnh.org/plan-your-visit",
    "mapsQuery": "American Museum of Natural History : prix libre pour les New-Yorkais, 200 Central Park West, New York, NY 10024",
    "auditNote": "",
-   "crowd": "Bondé de familles le week-end et pendant les vacances scolaires : en semaine dès l'ouverture. Pour des amis non-résidents, le billet est payant.",
+   "crowd": "Vacances scolaires et week-end : familles et groupes dès 10h. Venir en semaine après 15h, ou entrer par la 81st St (station du métro B/C) pour éviter la file de Central Park West.",
    "cuisine": null,
    "placeType": "Musée & galerie",
    "country": null,
@@ -22215,7 +22341,7 @@
     "min": 0,
     "max": 0
    },
-   "priceNote": "",
+   "priceNote": "🆓 Gratuit le premier vendredi du mois en nocturne (sauf janvier et septembre) ; prix libre le mercredi 13h30-17h30 ; sinon environ 30 $",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "",
@@ -22231,17 +22357,17 @@
     "Incontournable"
    ],
    "seasons": [],
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
    "toConfirm": false,
    "rating": "4,6/5 sur Google (5316 avis), relevé le 10 déc. 2026",
    "sources": [
     "https://secretnyc.co/free-museum-days-nyc-2026-schedule/"
    ],
    "category": "Musées & Art",
-   "url": "",
+   "url": "https://www.frick.org/visit",
    "mapsQuery": "The Frick Collection : gratuit le premier vendredi du mois, 1 E 70th St, New York, NY 10021",
    "auditNote": "",
-   "crowd": "Petit musée, jauge limitée : réserver un créneau en ligne.",
+   "crowd": "Les billets gratuits du premier vendredi partent en quelques minutes : les guetter en ligne. Le mercredi à prix libre est plus facile.",
    "cuisine": null,
    "placeType": "Musée & galerie",
    "country": null,
@@ -22266,7 +22392,7 @@
     "min": 0,
     "max": 0
    },
-   "priceNote": "",
+   "priceNote": "🆓 Gratuit le vendredi 17h-19h (billet à réserver) ; sinon environ 25 $",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "",
@@ -22281,16 +22407,17 @@
     "Bon plan new-yorkais"
    ],
    "seasons": [],
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
    "toConfirm": false,
    "rating": "4,7/5 sur Google (5522 avis), relevé le 10 déc. 2026",
    "sources": [
     "https://secretnyc.co/free-museum-days-nyc-2026-schedule/"
    ],
    "category": "Musées & Art",
-   "url": "",
+   "url": "https://www.themorgan.org/visit",
    "mapsQuery": "Morgan Library & Museum : gratuit le vendredi 17h-19h, 225 Madison Ave, New York, NY 10016",
    "auditNote": "",
+   "crowd": "Le créneau gratuit du vendredi se remplit : réserver quelques jours avant. La grande bibliothèque de Pierpont Morgan est plus calme en fin de créneau.",
    "cuisine": null,
    "placeType": "Musée & galerie",
    "country": null,
@@ -22315,7 +22442,7 @@
     "min": 1,
     "max": 1
    },
-   "priceNote": "",
+   "priceNote": "Hot Seats : 10 $ ; 54 Below : places au bar et soirées à petit prix, plus un minimum de consommation",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "",
@@ -22330,16 +22457,19 @@
     "Bon plan new-yorkais"
    ],
    "seasons": [],
-   "verification": "Vérifié le 10 déc. 2026 (BroadwayWorld, mai 2026)",
+   "verification": "Vérifié le 10 déc. 2026 (BroadwayWorld, mai 2026) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : lien",
    "toConfirm": false,
    "rating": "",
    "sources": [
     "https://www.broadwayworld.com/article/Where-to-Find-Free-Discounted-Cheap-Tickets-in-2026-20260505"
    ],
    "category": "Théâtre & Spectacles",
-   "url": "",
+   "url": "https://jazz.org",
    "mapsQuery": "Jazz et cabaret à 10-15 $ : Hot Seats et 54 Below, Jazz at Lincoln Center, 10 Columbus Circle, New York, NY 10019",
    "auditNote": "",
+   "aVerifier": [
+    "url"
+   ],
    "cuisine": null,
    "placeType": "Carte & bon plan",
    "country": null,
@@ -22411,7 +22541,7 @@
     "min": 0,
     "max": 0
    },
-   "priceNote": "",
+   "priceNote": "🆓 Beaucoup de représentations gratuites ; certaines à prix libre ou à petit prix",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "",
@@ -22426,16 +22556,19 @@
     "Bon plan new-yorkais"
    ],
    "seasons": [],
-   "verification": "Vérifié le 10 déc. 2026 (juilliard.edu)",
+   "verification": "Vérifié le 10 déc. 2026 (juilliard.edu) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : lien",
    "toConfirm": false,
    "rating": "",
    "sources": [
     "https://www.juilliard.edu/stage-beyond/performances/performance-tickets"
    ],
    "category": "Théâtre & Spectacles",
-   "url": "",
+   "url": "https://www.juilliard.edu/calendar",
    "mapsQuery": "Juilliard : concerts, danse et théâtre gratuits ou à prix libre, The Juilliard School, 60 Lincoln Center Plaza, New York, NY 10023",
    "auditNote": "",
+   "aVerifier": [
+    "url"
+   ],
    "cuisine": null,
    "placeType": "Carte & bon plan",
    "country": null,
@@ -22763,7 +22896,7 @@
     "min": 0,
     "max": 0
    },
-   "priceNote": "",
+   "priceNote": "🆓 Entrée libre ; un verre de vin est souvent offert aux vernissages",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "",
@@ -22778,16 +22911,17 @@
     "Bon plan new-yorkais"
    ],
    "seasons": [],
-   "verification": "Vérifié le 10 déc. 2026 (Spotted by Locals, avril 2025)",
+   "verification": "Vérifié le 10 déc. 2026 (Spotted by Locals, avril 2025) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
    "toConfirm": false,
    "rating": "",
    "sources": [
     "https://spottedbylocals.com/new-york/art-gallery-hopping"
    ],
    "category": "Musées & Art",
-   "url": "",
+   "url": "https://www.nyartbeat.com",
    "mapsQuery": "Vernissages de Chelsea le jeudi soir, Chelsea, entre la 10e et la 11e Avenue, de la 19th à la 26th St, New York, NY 10011",
    "auditNote": "",
+   "crowd": "Le jeudi entre 18h30 et 19h30, les galeries des 20th à 26th St sont pleines : commencer par celles du nord (26th St) à 18h.",
    "cuisine": null,
    "placeType": "Carte & bon plan",
    "country": null,
@@ -23481,7 +23615,7 @@
     "min": 0,
     "max": 0
    },
-   "priceNote": "",
+   "priceNote": "🆓 Patinoire gratuite avec ses patins ; location de patins environ 19 à 65 $ selon le créneau",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "",
@@ -23499,16 +23633,17 @@
    "seasons": [
     "Hiver"
    ],
-   "verification": "Vérifié le 10 déc. 2026 (Fox 5, saison 2026-2027)",
+   "verification": "Vérifié le 10 déc. 2026 (Fox 5, saison 2026-2027) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
    "toConfirm": false,
    "rating": "",
    "sources": [
     "https://www.fox5ny.com/news/bank-america-winter-village-bryant-park-2026-hours-free-admission-skating-holiday-shops"
    ],
    "category": "Comme une New-Yorkaise",
-   "url": "",
+   "url": "https://bryantpark.org",
    "mapsQuery": "Bryant Park Winter Village : patiner gratuitement, Bryant Park, 6th Ave & W 42nd St, New York, NY 10018",
    "auditNote": "",
+   "crowd": "En soirée et le week-end de décembre, les créneaux partent dès leur mise en ligne : réserver une semaine avant, ou patiner tôt le matin en semaine.",
    "cuisine": null,
    "placeType": "Activité en plein air",
    "country": null,
@@ -23533,7 +23668,7 @@
     "min": 0,
     "max": 0
    },
-   "priceNote": "",
+   "priceNote": "🆓 100 % gratuit",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "",
@@ -23547,7 +23682,7 @@
     "Bon plan new-yorkais"
    ],
    "seasons": [],
-   "verification": "Revérifié le 10 déc. 2026 : Google (horaires) ; Time Out",
+   "verification": "Revérifié le 10 déc. 2026 : Google (horaires) ; Time Out | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
    "toConfirm": false,
    "rating": "",
    "sources": [
@@ -23557,6 +23692,7 @@
    "url": "",
    "mapsQuery": "Greenacre Park (la cascade secrète de Midtown), 217 E 51st St, New York, NY 10022",
    "auditNote": "",
+   "crowd": "À midi en semaine, les employés du quartier prennent toutes les tables : venir avant 11h30 ou après 14h.",
    "cuisine": null,
    "placeType": "Parc & jardin",
    "country": null,
@@ -24853,12 +24989,12 @@
     "https://eastriverplaza.com/directory",
     "https://www.storeopeninghours.com/marshalls-harlem-ny"
    ],
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix",
    "toConfirm": false,
    "category": "Courses & Monde",
    "gfLabel": "",
    "seasons": [],
-   "priceNote": "",
+   "priceNote": "Petits prix : marques dégriffées, souvent 20 à 60 % sous le prix d'origine",
    "mapsQuery": "Marshalls (East River Plaza et 125th St), 517 E 117th St",
    "priceFlags": {
     "free": false,
@@ -24866,6 +25002,9 @@
     "max": 1
    },
    "auditNote": "",
+   "aVerifier": [
+    "priceNote"
+   ],
    "cuisine": null,
    "placeType": "Grand magasin",
    "country": null,
@@ -24906,12 +25045,12 @@
    "sources": [
     "https://eastriverplaza.com/directory"
    ],
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix",
    "toConfirm": false,
    "category": "Courses & Monde",
    "gfLabel": "",
    "seasons": [],
-   "priceNote": "",
+   "priceNote": "Petits prix : marques dégriffées, souvent 20 à 60 % sous le prix d'origine",
    "mapsQuery": "Burlington (East River Plaza), 517 E 117th St",
    "priceFlags": {
     "free": false,
@@ -24919,6 +25058,9 @@
     "max": 1
    },
    "auditNote": "",
+   "aVerifier": [
+    "priceNote"
+   ],
    "cuisine": null,
    "placeType": "Grand magasin",
    "country": null,
@@ -24997,12 +25139,12 @@
    "sources": [
     "https://eastriverplaza.com/directory"
    ],
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix",
    "toConfirm": false,
    "category": "Courses & Monde",
    "gfLabel": "",
    "seasons": [],
-   "priceNote": "",
+   "priceNote": "Meubles à petits prix (canapés dès quelques centaines de dollars) ; livraison payante",
    "mapsQuery": "Bob's Discount Furniture (East River Plaza), 517 E 117th St",
    "priceFlags": {
     "free": false,
@@ -25010,6 +25152,9 @@
     "max": 1
    },
    "auditNote": "",
+   "aVerifier": [
+    "priceNote"
+   ],
    "cuisine": null,
    "placeType": "Déco & maison",
    "country": null,
@@ -25088,12 +25233,12 @@
     "https://www.homegoods.com/store-details/New-York-Upper-West-NY-10025/515",
     "Bing, fiche du lieu (10 déc. 2026)"
    ],
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix",
    "toConfirm": false,
    "category": "Courses & Monde",
    "gfLabel": "",
    "seasons": [],
-   "priceNote": "",
+   "priceNote": "Petits prix : déco et linge de maison dégriffés",
    "mapsQuery": "HomeGoods (Upper West Side), 795 Columbus Ave",
    "priceFlags": {
     "free": false,
@@ -25101,6 +25246,9 @@
     "max": 1
    },
    "auditNote": "",
+   "aVerifier": [
+    "priceNote"
+   ],
    "cuisine": null,
    "placeType": "Déco & maison",
    "country": null,
@@ -25182,12 +25330,12 @@
     "https://www.timeout.com/newyork/news/did-you-know-theres-a-free-ferry-service-between-manhattan-and-red-hook-102425",
     "https://www.findmeglutenfree.com/biz/ikea/6431187614826496"
    ],
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix",
    "toConfirm": false,
    "category": "Courses & Monde",
    "gfLabel": "Peu d'options GF",
    "seasons": [],
-   "priceNote": "",
+   "priceNote": "Petits prix (meubles en kit, déco, cuisine) ; navette en ferry depuis Wall Street (pier 11)",
    "mapsQuery": "IKEA Brooklyn (Red Hook), 1 Beard St, Brooklyn, NY 11231",
    "priceFlags": {
     "free": false,
@@ -25195,6 +25343,9 @@
     "max": 1
    },
    "auditNote": "",
+   "aVerifier": [
+    "priceNote"
+   ],
    "cuisine": null,
    "placeType": "Déco & maison",
    "country": null,
@@ -25274,12 +25425,12 @@
     "https://eastsidefeed.com/?p=8875",
     "Bing, fiche Yelp (10 déc. 2026)"
    ],
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix",
    "toConfirm": false,
    "category": "Courses & Monde",
    "gfLabel": "",
    "seasons": [],
-   "priceNote": "",
+   "priceNote": "Petits prix : la plupart des articles entre 2 et 10 $",
    "mapsQuery": "Daiso (bazar japonais à petits prix), 220 E 57th St",
    "priceFlags": {
     "free": false,
@@ -25287,6 +25438,9 @@
     "max": 1
    },
    "auditNote": "",
+   "aVerifier": [
+    "priceNote"
+   ],
    "cuisine": null,
    "placeType": "Ustensiles de cuisine",
    "country": null,
@@ -25365,12 +25519,12 @@
     "https://timeout.com/newyork/shopping/chef-restaurant-supplies",
     "Bing, fiche Yelp (10 déc. 2026)"
    ],
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix",
    "toConfirm": false,
    "category": "Courses & Monde",
    "gfLabel": "",
    "seasons": [],
-   "priceNote": "",
+   "priceNote": "Prix de grossiste : ustensiles et vaisselle souvent moins chers qu'en boutique",
    "mapsQuery": "Chef Restaurant Supplies (Bowery), 294-298 Bowery",
    "priceFlags": {
     "free": false,
@@ -25378,6 +25532,9 @@
     "max": 1
    },
    "auditNote": "",
+   "aVerifier": [
+    "priceNote"
+   ],
    "cuisine": null,
    "placeType": "Ustensiles de cuisine",
    "country": null,
@@ -26522,7 +26679,7 @@
     "Pluie"
    ],
    "rating": "4,4/5 sur Google (6340 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
    "sources": [
     "https://museumofsex.com/",
     "https://www.museumofsex.com/faqs",
@@ -26536,6 +26693,7 @@
    "toConfirm": false,
    "mapsQuery": "Museum of Sex : histoire et culture de la sexualité (NoMad), 233 5th Ave",
    "auditNote": "",
+   "crowd": "Le samedi soir, file à l'entrée : venir en semaine en début d'après-midi.",
    "cuisine": null,
    "placeType": "Corps & féminisme",
    "country": null,
@@ -26620,7 +26778,7 @@
     "Incontournable"
    ],
    "rating": "4,7/5 sur Google (10585 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
    "sources": [
     "https://www.brooklynmuseum.org/eascfa",
     "https://www.brooklynmuseum.org/visit",
@@ -26635,6 +26793,7 @@
    "toConfirm": false,
    "mapsQuery": "Brooklyn Museum : « The Dinner Party » de Judy Chicago et le centre d'art féministe, 200 Eastern Pkwy, 4e étage",
    "auditNote": "",
+   "crowd": "Les First Saturdays (gratuits) sont très fréquentés le soir : s'inscrire et arriver à l'ouverture. En semaine, « The Dinner Party » se visite au calme.",
    "cuisine": null,
    "placeType": "Histoire des femmes",
    "country": null,
@@ -26968,7 +27127,7 @@
     "Week-end"
    ],
    "rating": "Témoignages très positifs (avril à novembre 2026) ; recommandée par Time Out (mars 2026)",
-   "verification": "Vérifié le 10 déc. 2026 sur shewashere.co (prix, durée, jours) et nyctourism.com",
+   "verification": "Vérifié le 10 déc. 2026 sur shewashere.co (prix, durée, jours) et nyctourism.com | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
    "sources": [
     "https://www.shewashere.co",
     "https://nyctourism.com/attractions-tours/she-was-here/",
@@ -26982,6 +27141,7 @@
    "toConfirm": false,
    "mapsQuery": "She Was Here : visite guidée de l'histoire des femmes de Midtown, Départ 51st St et 6th Ave",
    "auditNote": "",
+   "crowd": "Groupes limités : réserver une semaine avant pour le week-end.",
    "cuisine": null,
    "placeType": "Histoire des femmes",
    "country": null,
@@ -27516,7 +27676,7 @@
     "min": 0,
     "max": 0
    },
-   "priceNote": "",
+   "priceNote": "🆓 100 % gratuit",
    "hours": "Tous les jours 6h-minuit",
    "booking": "Accès libre ; les bâtiments de NYU sont réservés aux étudiants.",
    "crowd": "Le week-end après-midi : musiciens, acrobates, foule joyeuse. Pour le calme, tôt le matin.",
@@ -27528,12 +27688,12 @@
     "Amis en visite"
    ],
    "rating": "",
-   "verification": "Vérifié le 10 déc. 2026 (Lonely Planet, Routard)",
+   "verification": "Vérifié le 10 déc. 2026 (Lonely Planet, Routard) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
    "sources": [
     "https://www.lonelyplanet.com/articles/best-neighborhoods-in-nyc",
     "https://www.routard.com/guide_voyage_lieu/1524-manhattan.htm"
    ],
-   "url": "",
+   "url": "https://www.nycgovparks.org/parks/washington-square-park",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "",
@@ -28683,12 +28843,12 @@
     "Amis en visite"
    ],
    "rating": "",
-   "verification": "Vérifié le 10 déc. 2026 : à l'affiche d'après Broadway Direct (1er déc. 2026)",
+   "verification": "Vérifié le 10 déc. 2026 : à l'affiche d'après Broadway Direct (1er déc. 2026) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : lien",
    "sources": [
     "https://broadwaydirect.com/your-broadway-show-guide-whats-on-stage-right-now/",
     "https://www.newyorktheatreguide.com/whats-on/broadway-musicals/dec"
    ],
-   "url": "",
+   "url": "https://chicagothemusical.com",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "",
@@ -28696,6 +28856,9 @@
    "toConfirm": false,
    "mapsQuery": "Chicago (Ambassador Theatre), Ambassador Theatre, 219 W 49th St, New York, NY 10019",
    "auditNote": "",
+   "aVerifier": [
+    "url"
+   ],
    "cuisine": null,
    "placeType": "Comédie musicale",
    "country": null,
@@ -28733,12 +28896,12 @@
     "Amis en visite"
    ],
    "rating": "",
-   "verification": "Vérifié le 10 déc. 2026 : à l'affiche d'après Broadway Direct (1er déc. 2026)",
+   "verification": "Vérifié le 10 déc. 2026 : à l'affiche d'après Broadway Direct (1er déc. 2026) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : lien",
    "sources": [
     "https://broadwaydirect.com/your-broadway-show-guide-whats-on-stage-right-now/",
     "https://www.newyorktheatreguide.com/whats-on/broadway-musicals/dec"
    ],
-   "url": "",
+   "url": "https://www.lionking.com",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "",
@@ -28746,6 +28909,9 @@
    "toConfirm": false,
    "mapsQuery": "Le Roi Lion (Minskoff Theatre), Minskoff Theatre, 200 W 45th St, New York, NY 10036",
    "auditNote": "",
+   "aVerifier": [
+    "url"
+   ],
    "cuisine": null,
    "placeType": "Comédie musicale",
    "country": null,
@@ -28783,12 +28949,12 @@
     "Amis en visite"
    ],
    "rating": "",
-   "verification": "Vérifié le 10 déc. 2026 : à l'affiche d'après Broadway Direct (1er déc. 2026)",
+   "verification": "Vérifié le 10 déc. 2026 : à l'affiche d'après Broadway Direct (1er déc. 2026) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : lien",
    "sources": [
     "https://broadwaydirect.com/your-broadway-show-guide-whats-on-stage-right-now/",
     "https://www.newyorktheatreguide.com/whats-on/broadway-musicals/dec"
    ],
-   "url": "",
+   "url": "https://wickedthemusical.com",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "",
@@ -28796,6 +28962,9 @@
    "toConfirm": false,
    "mapsQuery": "Wicked (Gershwin Theatre), Gershwin Theatre, 222 W 51st St, New York, NY 10019",
    "auditNote": "",
+   "aVerifier": [
+    "url"
+   ],
    "cuisine": null,
    "placeType": "Comédie musicale",
    "country": null,
@@ -28833,12 +29002,12 @@
     "Amis en visite"
    ],
    "rating": "",
-   "verification": "Vérifié le 10 déc. 2026 : à l'affiche d'après Broadway Direct (1er déc. 2026)",
+   "verification": "Vérifié le 10 déc. 2026 : à l'affiche d'après Broadway Direct (1er déc. 2026) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : lien",
    "sources": [
     "https://broadwaydirect.com/your-broadway-show-guide-whats-on-stage-right-now/",
     "https://www.newyorktheatreguide.com/whats-on/broadway-musicals/dec"
    ],
-   "url": "",
+   "url": "https://hamiltonmusical.com",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "",
@@ -28846,6 +29015,9 @@
    "toConfirm": false,
    "mapsQuery": "Hamilton (Richard Rodgers Theatre), Richard Rodgers Theatre, 226 W 46th St, New York, NY 10036",
    "auditNote": "",
+   "aVerifier": [
+    "url"
+   ],
    "cuisine": null,
    "placeType": "Comédie musicale",
    "country": null,
@@ -28883,12 +29055,12 @@
     "Amis en visite"
    ],
    "rating": "",
-   "verification": "Vérifié le 10 déc. 2026 : à l'affiche d'après Broadway Direct (1er déc. 2026)",
+   "verification": "Vérifié le 10 déc. 2026 : à l'affiche d'après Broadway Direct (1er déc. 2026) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : lien",
    "sources": [
     "https://broadwaydirect.com/your-broadway-show-guide-whats-on-stage-right-now/",
     "https://www.newyorktheatreguide.com/whats-on/broadway-musicals/dec"
    ],
-   "url": "",
+   "url": "https://www.aladdinthemusical.com",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "",
@@ -28896,6 +29068,9 @@
    "toConfirm": false,
    "mapsQuery": "Aladdin (New Amsterdam Theatre), New Amsterdam Theatre, 214 W 42nd St, New York, NY 10036",
    "auditNote": "",
+   "aVerifier": [
+    "url"
+   ],
    "cuisine": null,
    "placeType": "Comédie musicale",
    "country": null,
@@ -28933,12 +29108,12 @@
     "Amis en visite"
    ],
    "rating": "",
-   "verification": "Vérifié le 10 déc. 2026 : à l'affiche d'après Broadway Direct (1er déc. 2026)",
+   "verification": "Vérifié le 10 déc. 2026 : à l'affiche d'après Broadway Direct (1er déc. 2026) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : lien",
    "sources": [
     "https://broadwaydirect.com/your-broadway-show-guide-whats-on-stage-right-now/",
     "https://www.newyorktheatreguide.com/whats-on/broadway-musicals/dec"
    ],
-   "url": "",
+   "url": "https://bookofmormonbroadway.com",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "",
@@ -28946,6 +29121,9 @@
    "toConfirm": false,
    "mapsQuery": "The Book of Mormon (Eugene O'Neill Theatre), Eugene O'Neill Theatre, 230 W 49th St, New York, NY 10019",
    "auditNote": "",
+   "aVerifier": [
+    "url"
+   ],
    "cuisine": null,
    "placeType": "Comédie musicale",
    "country": null,
@@ -28983,12 +29161,12 @@
     "Amis en visite"
    ],
    "rating": "",
-   "verification": "Vérifié le 10 déc. 2026 : à l'affiche d'après Broadway Direct (1er déc. 2026)",
+   "verification": "Vérifié le 10 déc. 2026 : à l'affiche d'après Broadway Direct (1er déc. 2026) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : lien",
    "sources": [
     "https://broadwaydirect.com/your-broadway-show-guide-whats-on-stage-right-now/",
     "https://www.newyorktheatreguide.com/whats-on/broadway-musicals/dec"
    ],
-   "url": "",
+   "url": "https://broadwaydirect.com/show/mj/",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "",
@@ -28996,6 +29174,9 @@
    "toConfirm": false,
    "mapsQuery": "MJ, la comédie musicale Michael Jackson (Neil Simon Theatre), Neil Simon Theatre, 250 W 52nd St, New York, NY 10019",
    "auditNote": "",
+   "aVerifier": [
+    "url"
+   ],
    "cuisine": null,
    "placeType": "Comédie musicale",
    "country": null,
@@ -29033,12 +29214,12 @@
     "Amis en visite"
    ],
    "rating": "",
-   "verification": "Vérifié le 10 déc. 2026 : à l'affiche d'après Broadway Direct (1er déc. 2026)",
+   "verification": "Vérifié le 10 déc. 2026 : à l'affiche d'après Broadway Direct (1er déc. 2026) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : lien",
    "sources": [
     "https://broadwaydirect.com/your-broadway-show-guide-whats-on-stage-right-now/",
     "https://www.newyorktheatreguide.com/whats-on/broadway-musicals/dec"
    ],
-   "url": "",
+   "url": "https://www.hadestown.com",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "",
@@ -29046,6 +29227,9 @@
    "toConfirm": false,
    "mapsQuery": "Hadestown (Walter Kerr Theatre), Walter Kerr Theatre, 219 W 48th St, New York, NY 10036",
    "auditNote": "",
+   "aVerifier": [
+    "url"
+   ],
    "cuisine": null,
    "placeType": "Comédie musicale",
    "country": null,
@@ -29084,12 +29268,12 @@
     "Femmes"
    ],
    "rating": "",
-   "verification": "Vérifié le 10 déc. 2026 : à l'affiche jusqu'au 3 janvier 2027 (Broadway News, 27 août 2026 ; TheaterTickets, 28 nov. 2026)",
+   "verification": "Vérifié le 10 déc. 2026 : à l'affiche jusqu'au 3 janvier 2027 (Broadway News, 27 août 2026 ; TheaterTickets, 28 nov. 2026) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : lien",
    "sources": [
     "https://broadwaydirect.com/your-broadway-show-guide-whats-on-stage-right-now/",
     "https://www.newyorktheatreguide.com/whats-on/broadway-musicals/dec"
    ],
-   "url": "",
+   "url": "https://broadwaydirect.com/show/six/",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "",
@@ -29097,6 +29281,9 @@
    "toConfirm": false,
    "mapsQuery": "SIX (Lena Horne Theatre), Lena Horne Theatre, 256 W 47th St, New York, NY 10036",
    "auditNote": "",
+   "aVerifier": [
+    "url"
+   ],
    "cuisine": null,
    "placeType": "Comédie musicale",
    "country": null,
@@ -29134,12 +29321,12 @@
     "Amis en visite"
    ],
    "rating": "",
-   "verification": "Vérifié le 10 déc. 2026 : à l'affiche d'après Broadway Direct (1er déc. 2026)",
+   "verification": "Vérifié le 10 déc. 2026 : à l'affiche d'après Broadway Direct (1er déc. 2026) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : lien",
    "sources": [
     "https://broadwaydirect.com/your-broadway-show-guide-whats-on-stage-right-now/",
     "https://www.newyorktheatreguide.com/whats-on/broadway-musicals/dec"
    ],
-   "url": "",
+   "url": "https://www.harrypottertheplay.com/us/",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "",
@@ -29147,6 +29334,9 @@
    "toConfirm": false,
    "mapsQuery": "Harry Potter et l'Enfant maudit (Lyric Theatre), Lyric Theatre, 214 W 43rd St, New York, NY 10036",
    "auditNote": "",
+   "aVerifier": [
+    "url"
+   ],
    "cuisine": null,
    "placeType": "Comédie musicale",
    "country": null,
@@ -29184,12 +29374,12 @@
     "Amis en visite"
    ],
    "rating": "",
-   "verification": "Vérifié le 10 déc. 2026 : à l'affiche d'après Broadway Direct (1er déc. 2026)",
+   "verification": "Vérifié le 10 déc. 2026 : à l'affiche d'après Broadway Direct (1er déc. 2026) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : lien",
    "sources": [
     "https://broadwaydirect.com/your-broadway-show-guide-whats-on-stage-right-now/",
     "https://www.newyorktheatreguide.com/whats-on/broadway-musicals/dec"
    ],
-   "url": "",
+   "url": "https://broadwaydirect.com/show/the-great-gatsby/",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "",
@@ -29197,6 +29387,9 @@
    "toConfirm": false,
    "mapsQuery": "The Great Gatsby (Broadway Theatre), Broadway Theatre, 1681 Broadway, New York, NY 10019",
    "auditNote": "",
+   "aVerifier": [
+    "url"
+   ],
    "cuisine": null,
    "placeType": "Comédie musicale",
    "country": null,
@@ -29234,12 +29427,12 @@
     "Amis en visite"
    ],
    "rating": "",
-   "verification": "Vérifié le 10 déc. 2026 : à l'affiche d'après Broadway Direct (1er déc. 2026)",
+   "verification": "Vérifié le 10 déc. 2026 : à l'affiche d'après Broadway Direct (1er déc. 2026) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : lien",
    "sources": [
     "https://broadwaydirect.com/your-broadway-show-guide-whats-on-stage-right-now/",
     "https://www.newyorktheatreguide.com/whats-on/broadway-musicals/dec"
    ],
-   "url": "",
+   "url": "https://www.maybehappyending.com",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "",
@@ -29247,6 +29440,9 @@
    "toConfirm": false,
    "mapsQuery": "Maybe Happy Ending (Belasco Theatre), Belasco Theatre, 111 W 44th St, New York, NY 10036",
    "auditNote": "",
+   "aVerifier": [
+    "url"
+   ],
    "cuisine": null,
    "placeType": "Comédie musicale",
    "country": null,
@@ -29285,12 +29481,12 @@
     "Femmes"
    ],
    "rating": "",
-   "verification": "Vérifié le 10 déc. 2026 : à l'affiche jusqu'au 3 janvier 2027 (Broadway News, 27 août 2026 ; TheaterTickets, 28 nov. 2026)",
+   "verification": "Vérifié le 10 déc. 2026 : à l'affiche jusqu'au 3 janvier 2027 (Broadway News, 27 août 2026 ; TheaterTickets, 28 nov. 2026) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : lien",
    "sources": [
     "https://broadwaydirect.com/your-broadway-show-guide-whats-on-stage-right-now/",
     "https://www.newyorktheatreguide.com/whats-on/broadway-musicals/dec"
    ],
-   "url": "",
+   "url": "https://broadwaydirect.com/show/and-juliet/",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "",
@@ -29298,6 +29494,9 @@
    "toConfirm": false,
    "mapsQuery": "& Juliet (Stephen Sondheim Theatre), Stephen Sondheim Theatre, 124 W 43rd St, New York, NY 10036",
    "auditNote": "",
+   "aVerifier": [
+    "url"
+   ],
    "cuisine": null,
    "placeType": "Comédie musicale",
    "country": null,
@@ -29335,12 +29534,12 @@
     "Amis en visite"
    ],
    "rating": "",
-   "verification": "Vérifié le 10 déc. 2026 : à l'affiche d'après Broadway Direct (1er déc. 2026)",
+   "verification": "Vérifié le 10 déc. 2026 : à l'affiche d'après Broadway Direct (1er déc. 2026) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : lien",
    "sources": [
     "https://broadwaydirect.com/your-broadway-show-guide-whats-on-stage-right-now/",
     "https://www.newyorktheatreguide.com/whats-on/broadway-musicals/dec"
    ],
-   "url": "",
+   "url": "https://broadwaydirect.com/show/the-outsiders/",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "",
@@ -29348,6 +29547,9 @@
    "toConfirm": false,
    "mapsQuery": "The Outsiders (Bernard B. Jacobs Theatre), Bernard B. Jacobs Theatre, 242 W 45th St, New York, NY 10036",
    "auditNote": "",
+   "aVerifier": [
+    "url"
+   ],
    "cuisine": null,
    "placeType": "Comédie musicale",
    "country": null,
@@ -32554,7 +32756,7 @@
     "Les marches du musée d'art (celles du film Rocky) et la Benjamin Franklin Parkway",
     "Faisable en une journée ; un week-end permet de voir les musées sans courir"
    ],
-   "verification": "Vérifié le 10 déc. 2026 : nps.gov (horaires Liberty Bell et Independence Hall), barnesfoundation.org, phillymagicgardens.org, njtransit.com (trajet), comparatif des tarifs nov. 2025",
+   "verification": "Vérifié le 10 déc. 2026 : nps.gov (horaires Liberty Bell et Independence Hall), barnesfoundation.org, phillymagicgardens.org, njtransit.com (trajet), comparatif des tarifs nov. 2025 | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
    "toConfirm": false,
    "sources": [
     "https://www.nps.gov/inde/planyourvisit/hours.htm",
@@ -32567,6 +32769,7 @@
    "url": "https://www.nps.gov/inde/planyourvisit/hours.htm",
    "mapsQuery": "Philadelphie (cloche de la Liberté, Barnes et murs de mosaïque), Train jusqu'à 30th Street Station ou Jefferson Station ; Liberty Bell Center, 526 Market St, Philadelphia, PA 19106",
    "auditNote": "",
+   "crowd": "La Liberty Bell a une file en milieu de journée : y aller à l'ouverture (9h). Le Barnes se réserve à l'avance le week-end.",
    "cuisine": null,
    "placeType": "Escapade de deux jours",
    "country": null,
@@ -32623,7 +32826,7 @@
     "Festival des cerisiers du 20 mars au 11 avril 2027, centenaire des arbres : réserver train et hôtel très tôt",
     "Vérifier les jours d'ouverture de chaque musée : ils ne sont pas tous ouverts les mêmes jours"
    ],
-   "verification": "Vérifié le 10 déc. 2026 : si.edu (horaires et gratuité), nmaahc.si.edu (pass), loc.gov (horaires et pass), wanderu.com (durées et prix), WJLA (dates du festival 2027)",
+   "verification": "Vérifié le 10 déc. 2026 : si.edu (horaires et gratuité), nmaahc.si.edu (pass), loc.gov (horaires et pass), wanderu.com (durées et prix), WJLA (dates du festival 2027) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
    "toConfirm": false,
    "sources": [
     "https://www.si.edu/visit/hours",
@@ -32636,6 +32839,7 @@
    "url": "https://www.si.edu/visit/hours",
    "mapsQuery": "Washington DC (musées gratuits, monuments, cerisiers au printemps), Amtrak jusqu'à Union Station",
    "auditNote": "",
+   "crowd": "Pendant les cerisiers (fin mars-début avril), la ville est pleine et les trains chers : réserver tôt. Les musées du Smithsonian sont plus calmes en semaine le matin.",
    "cuisine": null,
    "placeType": "Escapade de trois jours",
    "country": null,
@@ -32689,7 +32893,7 @@
     "Cambridge en métro : le campus de Harvard, Harvard Square et ses librairies",
     "Beacon Hill et le Public Garden au coucher du soleil"
    ],
-   "verification": "Vérifié le 10 déc. 2026 : nps.gov (Freedom Trail), gardnermuseum.org (prix, jeudis gratuits), comparatif des transports NYC-Boston 2026",
+   "verification": "Vérifié le 10 déc. 2026 : nps.gov (Freedom Trail), gardnermuseum.org (prix, jeudis gratuits), comparatif des transports NYC-Boston 2026 | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
    "toConfirm": false,
    "sources": [
     "https://www.nps.gov/thingstodo/walk-the-freedom-trail.htm",
@@ -32700,6 +32904,7 @@
    "url": "https://www.nps.gov/thingstodo/walk-the-freedom-trail.htm",
    "mapsQuery": "Boston et Cambridge (Freedom Trail, Harvard, musée Gardner), Amtrak jusqu'à South Station",
    "auditNote": "",
+   "crowd": "Le Freedom Trail est encombré l'été vers midi ; le musée Gardner se réserve pour le week-end. Octobre (feuillages) est la saison la plus demandée.",
    "cuisine": null,
    "placeType": "Escapade de trois jours",
    "country": null,
@@ -32751,7 +32956,7 @@
     "Basilica Hudson : concerts et marchés dans une ancienne usine au bord de l'eau (programme sur leur site)",
     "Faisable en un jour ; avec une nuit sur place, on profite du coucher de soleil sur la rivière"
    ],
-   "verification": "Vérifié le 10 déc. 2026 : olana.org (horaires, taxis), iloveny.com (trajet et adresses), wanderu.com (durée du train)",
+   "verification": "Vérifié le 10 déc. 2026 : olana.org (horaires, taxis), iloveny.com (trajet et adresses), wanderu.com (durée du train) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
    "toConfirm": false,
    "sources": [
     "https://olana.org/hours-directions",
@@ -32762,6 +32967,7 @@
    "url": "https://olana.org/hours-directions",
    "mapsQuery": "Hudson et Olana (antiquaires de Warren Street et maison-tableau), Gare Amtrak de Hudson, 69 S Front St, Hudson, NY 12534 ; Olana, 5720 Route 9G, Hudson, NY 12534",
    "auditNote": "",
+   "crowd": "Warren Street est animée le samedi ; la maison d'Olana se visite en petits groupes, à réserver pour le week-end.",
    "cuisine": null,
    "placeType": "Escapade de deux jours",
    "country": null,
@@ -32818,7 +33024,7 @@
     "Vergers et cueillette en saison (Dressel Farms) ; cidre au Brooklyn Cider House",
     "Le Mohonk Mountain House, château victorien au bord d'un lac, se voit depuis les sentiers"
    ],
-   "verification": "Vérifié le 10 déc. 2026 : mohonkpreserve.org (tarifs, horaires, Nature Bus), ulstercountyny.gov (Nature Bus 2026), iloveny.com (trajet)",
+   "verification": "Vérifié le 10 déc. 2026 : mohonkpreserve.org (tarifs, horaires, Nature Bus), ulstercountyny.gov (Nature Bus 2026), iloveny.com (trajet) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
    "toConfirm": false,
    "sources": [
     "https://www.mohonkpreserve.org/plan-your-visit/",
@@ -32829,6 +33035,7 @@
    "url": "https://www.mohonkpreserve.org/plan-your-visit/",
    "mapsQuery": "New Paltz, Mohonk et Minnewaska (falaises, lacs et randonnées), Arrêt Trailways de New Paltz, 139 Main St, New Paltz, NY 12561 ; Mohonk Preserve Visitor Center, Route 44/55, Gardiner, NY",
    "auditNote": "",
+   "crowd": "Les parkings de Minnewaska et Mohonk ferment quand ils sont pleins, mais à pied ou en bus on entre quand même. Le samedi d'octobre est le plus chargé.",
    "cuisine": null,
    "placeType": "Escapade de deux jours",
    "country": null,
@@ -32884,7 +33091,7 @@
     "Locust Grove, la propriété de Samuel Morse, et le musée d'art de Vassar (Frances Lehman Loeb)",
     "À éviter par grand vent ou orage : le pont ferme si la météo est mauvaise"
    ],
-   "verification": "Vérifié le 10 déc. 2026 : walkway.org (horaires, distance depuis la gare, ascenseur), iloveny.com (trajet et visites)",
+   "verification": "Vérifié le 10 déc. 2026 : walkway.org (horaires, distance depuis la gare, ascenseur), iloveny.com (trajet et visites) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
    "toConfirm": false,
    "sources": [
     "https://walkway.org/visit/",
@@ -32894,6 +33101,7 @@
    "url": "https://walkway.org/visit/",
    "mapsQuery": "Poughkeepsie et la Walkway Over the Hudson (le plus long pont piéton), Gare Metro-North de Poughkeepsie ; entrée par l'escalier de Washington Street, 131 Washington St, Poughkeepsie, NY 12601",
    "auditNote": "",
+   "crowd": "Calme en semaine ; le week-end d'automne, le pont est plein en milieu de journée. Le coucher de soleil vaut le détour.",
    "cuisine": null,
    "placeType": "Escapade d'un jour",
    "country": null,
@@ -32949,7 +33157,7 @@
     "67 Steps Beach, une plage de galets au pied d'un escalier dans les dunes",
     "Brasserie Greenport Harbor et cocktails au Brix & Rye le soir"
    ],
-   "verification": "Vérifié le 10 déc. 2026 : iloveny.com (trajet, adresses), horaires LIRR Ronkonkoma-Greenport sur longisland.com",
+   "verification": "Vérifié le 10 déc. 2026 : iloveny.com (trajet, adresses), horaires LIRR Ronkonkoma-Greenport sur longisland.com | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
    "toConfirm": false,
    "sources": [
     "https://www.iloveny.com/blog/post/car-free-weekend-getaways-from-nyc",
@@ -32959,6 +33167,7 @@
    "url": "https://www.mta.info/schedules/lirr/ronkonkoma",
    "mapsQuery": "Greenport et la North Fork (port, vignobles et plages de Long Island), Gare LIRR de Greenport, 3rd St, Greenport, NY 11944",
    "auditNote": "",
+   "crowd": "Le samedi de juillet-août, le village et les vignobles sont pleins ; septembre (vendanges) est plus agréable.",
    "cuisine": null,
    "placeType": "Escapade de deux jours",
    "country": null,
@@ -33009,7 +33218,7 @@
     "Balade à cheval jusqu'à la plage de sable violet d'Oyster Pond (Deep Hollow Ranch, sur réservation)",
     "Fruits de mer au port (Gosman's Dock)"
    ],
-   "verification": "Vérifié le 10 déc. 2026 : governor.ny.gov (train direct toute l'année), secretnyc.co (Cannonball 2026), thedigestonline.com (durée, prix, activités, mai 2026)",
+   "verification": "Vérifié le 10 déc. 2026 : governor.ny.gov (train direct toute l'année), secretnyc.co (Cannonball 2026), thedigestonline.com (durée, prix, activités, mai 2026) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
    "toConfirm": false,
    "sources": [
     "https://governor.ny.gov/news/governor-hochul-announces-service-and-infrastructure-upgrades-long-island-rail-roads-montauk",
@@ -33020,6 +33229,7 @@
    "url": "https://www.mta.info/schedules/lirr/montauk",
    "mapsQuery": "Montauk (phare, plages de surf et falaises au bout de Long Island), Gare LIRR de Montauk, Edgemere St, Montauk, NY 11954 ; phare de Montauk Point, 2000 Montauk Hwy",
    "auditNote": "",
+   "crowd": "Juillet-août : Montauk est très fréquenté et les hébergements chers ; juin et septembre sont plus calmes, l'eau reste bonne en septembre.",
    "cuisine": null,
    "placeType": "Escapade de deux jours",
    "country": null,
@@ -33072,7 +33282,7 @@
     "Nassau Street : librairies, cafés et glaciers",
     "Le soir, le musée reste ouvert jusqu'à 20h le jeudi et le vendredi"
    ],
-   "verification": "Vérifié le 10 déc. 2026 : artmuseum.princeton.edu (horaires, gratuité), njtransit.com (Dinky), princeton.edu (réouverture oct. 2025)",
+   "verification": "Vérifié le 10 déc. 2026 : artmuseum.princeton.edu (horaires, gratuité), njtransit.com (Dinky), princeton.edu (réouverture oct. 2025) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
    "toConfirm": false,
    "sources": [
     "https://artmuseum.princeton.edu/visit",
@@ -33083,6 +33293,7 @@
    "url": "https://artmuseum.princeton.edu/visit",
    "mapsQuery": "Princeton (campus gothique et nouveau musée d'art gratuit), Gare NJ Transit de Princeton",
    "auditNote": "",
+   "crowd": "Pendant les week-ends de remise des diplômes (fin mai) et de rentrée (septembre), le campus est très fréquenté ; sinon calme.",
    "cuisine": null,
    "placeType": "Escapade d'un jour",
    "country": null,
@@ -33135,7 +33346,7 @@
     "Pour les amis : la pizza « apizza » de Wooster Street (Frank Pepe, Sally's), pas sans gluten",
     "Venir du mardi au dimanche : les musées sont fermés le lundi"
    ],
-   "verification": "Vérifié le 10 déc. 2026 : artgallery.yale.edu et britishart.yale.edu (horaires, gratuité, adresse)",
+   "verification": "Vérifié le 10 déc. 2026 : artgallery.yale.edu et britishart.yale.edu (horaires, gratuité, adresse) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
    "toConfirm": false,
    "sources": [
     "https://artgallery.yale.edu/visit",
@@ -33145,6 +33356,7 @@
    "url": "https://artgallery.yale.edu/visit",
    "mapsQuery": "New Haven et Yale (deux musées gratuits et la pizza locale), Gare de New Haven Union Station ; Yale University Art Gallery, 1111 Chapel St ; Yale Center for British Art, 1080 Chapel St, New Haven, CT 06510",
    "auditNote": "",
+   "crowd": "Les pizzerias (Frank Pepe, Sally's) ont des files le soir et le week-end : y aller vers 16h.",
    "cuisine": null,
    "placeType": "Escapade d'un jour",
    "country": null,
@@ -33200,7 +33412,7 @@
     "Cliff Walk : 5 km de sentier entre l'océan et les jardins des palais",
     "The Breakers, le palais d'été des Vanderbilt, et les autres demeures de Bellevue Avenue"
    ],
-   "verification": "Vérifié le 10 déc. 2026 : wanderu.com (train), whatsupnewp.com (ferry 2026, prix), discovernewport.org (bus, ferry), newportmansions.org (horaires)",
+   "verification": "Vérifié le 10 déc. 2026 : wanderu.com (train), whatsupnewp.com (ferry 2026, prix), discovernewport.org (bus, ferry), newportmansions.org (horaires) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
    "toConfirm": false,
    "sources": [
     "https://www.wanderu.com/en-us/train/us-ny/new-york/us-ri/providence",
@@ -33212,6 +33424,7 @@
    "url": "https://www.discovernewport.org/about-newport/getting-here",
    "mapsQuery": "Providence et Newport (feux sur la rivière, falaises et palais d'été), Gare Amtrak de Providence, 100 Gaspee St, Providence, RI 02903 ; Newport à 1 h de ferry ou de bus",
    "auditNote": "",
+   "crowd": "Les manoirs de Newport sont pleins en juillet-août ; décembre (décorations de Noël) et septembre sont plus calmes. Les soirs de WaterFire à Providence, la ville est bondée.",
    "cuisine": null,
    "placeType": "Escapade de trois jours",
    "country": null,
@@ -33268,7 +33481,7 @@
     "Le soir, concert au Bearsville Theater ou au Woodstock Playhouse",
     "Automne : les couleurs des Catskills, à réserver tôt"
    ],
-   "verification": "Vérifié le 10 déc. 2026 : wanderu.com (bus, durée, prix), iloveny.com (adresses et accès)",
+   "verification": "Vérifié le 10 déc. 2026 : wanderu.com (bus, durée, prix), iloveny.com (adresses et accès) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
    "toConfirm": false,
    "sources": [
     "https://www.wanderu.com/en-us/bus/us-ny/new-york/us-ny/woodstock/",
@@ -33278,6 +33491,7 @@
    "url": "https://www.iloveny.com/blog/post/car-free-weekend-getaways-from-nyc",
    "mapsQuery": "Woodstock et les Catskills (village d'artistes et monastère), Arrêt Trailways de Woodstock, centre du village",
    "auditNote": "",
+   "crowd": "Le week-end d'octobre (feuillages), bus complets : réserver. Le reste de l'année, village calme.",
    "cuisine": null,
    "placeType": "Escapade de deux jours",
    "country": null,
@@ -35883,7 +36097,7 @@
     "Nouveau"
    ],
    "rating": "Réouverture couverte par CBS, Hyperallergic, Artforum (nov. 2025)",
-   "verification": "Vérifié le 13 déc. 2026 sur studiomuseum.org (adresse, horaires, tarifs)",
+   "verification": "Vérifié le 13 déc. 2026 sur studiomuseum.org (adresse, horaires, tarifs) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
    "sources": [
     "https://studiomuseum.org/visit",
     "https://www.studiomuseum.org/press/studio-museum-in-harlem-opens-to-the-public-on-saturday-november-15"
@@ -35897,6 +36111,7 @@
    "toConfirm": false,
    "mapsQuery": "Studio Museum in Harlem (nouveau bâtiment, 125th St), 144 W 125th St",
    "auditNote": "",
+   "crowd": "Le dimanche gratuit et le vendredi soir sont les moments les plus fréquentés ; en semaine à 11h, on a les salles pour soi.",
    "cuisine": null,
    "placeType": "Musée & galerie",
    "country": null,
@@ -36038,7 +36253,7 @@
     "Conférence"
    ],
    "rating": "Centenaire 2026 (CBS News, NYU)",
-   "verification": "Vérifié le 13 déc. 2026 (nypl.org : horaires des expositions)",
+   "verification": "Vérifié le 13 déc. 2026 (nypl.org : horaires des expositions) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
    "sources": [
     "https://www.nypl.org/node/144183",
     "https://www.cbsnews.com/newyork/news/harlem-nypl-schomburg-center-centennial-2026"
@@ -36050,7 +36265,7 @@
    "gfNote": "Sans objet.",
    "seasons": [],
    "toConfirm": false,
-   "priceNote": "",
+   "priceNote": "🆓 Entrée libre pour les expositions ; conférences et projections parfois payantes",
    "mapsQuery": "Schomburg Center (culture noire, expositions gratuites), 515 Malcolm X Blvd",
    "auditNote": "",
    "cuisine": null,
@@ -36193,7 +36408,7 @@
     "Portugais"
    ],
    "rating": "Cours hebdomadaire affiché pour 2026 sur Momoyoga",
-   "verification": "Vérifié le 13 déc. 2026 sur momoyoga.com (lieu, jour, horaire)",
+   "verification": "Vérifié le 13 déc. 2026 sur momoyoga.com (lieu, jour, horaire) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
    "sources": [
     "https://www.momoyoga.com/capoeiraguatambu-les/lesson/30578952/Adults-Capoeira-Class"
    ],
@@ -36203,7 +36418,7 @@
    "gfNote": "Sans objet.",
    "seasons": [],
    "toConfirm": false,
-   "url": "",
+   "url": "https://www.momoyoga.com/capoeiraguatambu-les/",
    "mapsQuery": "Capoeira Guatambu : capoeira pour adultes (Sheen Center, NoHo), Sheen Center, studio C, 18 Bleecker St, New York, NY 10012",
    "auditNote": "",
    "cuisine": null,
@@ -36252,7 +36467,7 @@
     "Week-end"
    ],
    "rating": "Atelier listé sur dance.nyc (janv. 2026)",
-   "verification": "Vérifié le 13 déc. 2026 sur dance.nyc (lieu, prix, format)",
+   "verification": "Vérifié le 13 déc. 2026 sur dance.nyc (lieu, prix, format) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : horaires",
    "sources": [
     "https://www.dance.nyc/for-audiences/community-calendar/view/Absolute-Beginner-Tango-Workshop-4pm-530pm-Sunday-Jan-18/2026-01-18"
    ],
@@ -36262,9 +36477,12 @@
    "gfNote": "Sans objet.",
    "seasons": [],
    "toConfirm": false,
-   "url": "",
+   "url": "https://www.dance.nyc/for-audiences/community-calendar/",
    "mapsQuery": "NY Tango School : ateliers de tango pour débutantes absolues, 412 8th Ave, 4e étage",
    "auditNote": "",
+   "aVerifier": [
+    "hours"
+   ],
    "cuisine": null,
    "placeType": "Cours de danse",
    "country": null,
@@ -36350,7 +36568,7 @@
     "Rencontres"
    ],
    "rating": "Groupe Meetup actif (répétition de rentrée sept. 2025)",
-   "verification": "Vérifié le 13 déc. 2026 sur Meetup (lieu, jour, conditions)",
+   "verification": "Vérifié le 13 déc. 2026 sur Meetup (lieu, jour, conditions) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
    "sources": [
     "https://www.meetup.com/gotham-rock-choir/events/310890520"
    ],
@@ -36360,7 +36578,7 @@
    "gfNote": "Sans objet.",
    "seasons": [],
    "toConfirm": false,
-   "url": "",
+   "url": "https://www.meetup.com/gotham-rock-choir/",
    "mapsQuery": "Gotham Rock Choir : chorale pop-rock sans audition, Ripley-Grier Studios, 520 8th Ave, 16e étage",
    "auditNote": "",
    "cuisine": null,
@@ -36606,7 +36824,7 @@
     "En série"
    ],
    "rating": "Fondé en 2013 par Alison Mariella Désir (Running Crews, DNAinfo)",
-   "verification": "Vérifié le 13 déc. 2026 (Running Crews)",
+   "verification": "Vérifié le 13 déc. 2026 : runningcrews.com (lundi 19h, départ à l'heure, gratuit), club Strava",
    "sources": [
     "https://runningcrews.com/blog/harlem-run-new-york-city",
     "https://runningcrews.com/crews/harlem-run"
@@ -36616,8 +36834,8 @@
    "gfNote": "Sans objet.",
    "seasons": [],
    "toConfirm": false,
-   "url": "",
-   "priceNote": "",
+   "url": "https://www.strava.com/clubs/HarlemRun",
+   "priceNote": "🆓 Gratuit, sans inscription",
    "mapsQuery": "Harlem Run : course en groupe gratuite du lundi soir, Marcus Garvey Park et alentours",
    "auditNote": "",
    "cuisine": null,
@@ -36656,7 +36874,7 @@
     "Soirée"
    ],
    "rating": "Soirées 40s/50s régulières en 2026 (Eventbrite)",
-   "verification": "Vérifié le 13 déc. 2026 sur Eventbrite (lieux, format, tranche d'âge)",
+   "verification": "Vérifié le 13 déc. 2026 sur Eventbrite (lieux, format, tranche d'âge) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : lien",
    "sources": [
     "https://www.eventbrite.com/e/2004089411378",
     "https://www.eventbrite.com/e/1992181073218"
@@ -36666,9 +36884,12 @@
    "gfNote": "Sans objet.",
    "seasons": [],
    "toConfirm": false,
-   "url": "",
+   "url": "https://www.eventbrite.com",
    "mapsQuery": "Rencontres amoureuses : speed dating 40+ à Midtown, Bars de Midtown",
    "auditNote": "",
+   "aVerifier": [
+    "url"
+   ],
    "cuisine": null,
    "placeType": "Rencontres amoureuses",
    "country": null,
@@ -36700,7 +36921,7 @@
     "Seule"
    ],
    "rating": "Cité par Time Out (février 2024)",
-   "verification": "Vérifié le 13 déc. 2026 (Luma, Time Out)",
+   "verification": "Vérifié le 13 déc. 2026 (Luma, Time Out) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : lien",
    "sources": [
     "https://luma.com/dmf63e70",
     "https://timeout.com/newyork/news/forget-the-apps-nyc-singles-are-finding-love-and-lust-at-these-in-person-events-020224"
@@ -36710,9 +36931,12 @@
    "gfNote": "Sans objet.",
    "seasons": [],
    "toConfirm": false,
-   "url": "",
+   "url": "https://luma.com/dmf63e70",
    "mapsQuery": "Reading Rhythms : soirées de lecture partagée, Lieux variables à Manhattan",
    "auditNote": "",
+   "aVerifier": [
+    "url"
+   ],
    "cuisine": null,
    "placeType": "Rencontres & amitiés",
    "country": null,
@@ -36862,6 +37086,642 @@
    "country": "BR",
    "pins": [],
    "desc": "Un groupe de conversation en portugais du Brésil qui se retrouve dans des bars et des restaurants de Brooklyn et d'Astoria, parfois pour une soirée forró au BeijaFlor. Ambiance détendue, tous niveaux, petits groupes de 7 à 18 personnes. Les dates sont publiées au fil de l'eau sur Meetup."
+  },
+  {
+   "category": "Escapades d'un jour",
+   "zone": "Hors de New York",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Restaurants non vérifiés pour le sans gluten : repérer une adresse sur place avant de partir.",
+   "auditNote": "",
+   "toConfirm": false,
+   "id": "r813",
+   "desc": "Une plage océane de 10 km de sable blanc, bordée d'un boardwalk de 1929 et de deux bains publics en briques Art déco. On y va pour nager l'été (maîtres-nageurs de fin mai à début septembre), marcher sur le boardwalk et, certains soirs, écouter un concert en plein air. Accès sans voiture : train LIRR jusqu'à Freeport puis bus d'été n88X. Plage gratuite à pied.",
+   "name": "Jones Beach (10 km de sable blanc et boardwalk Art déco, Long Island)",
+   "address": "Jones Beach State Park, 1 Ocean Pkwy, Wantagh, NY 11793 ; bus depuis la gare LIRR de Freeport",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "LIRR jusqu'à Freeport, environ 10 à 14 $ l'aller selon l'heure ; bus n88X environ 3 $ l'aller ; plage gratuite à pied (seules les voitures paient)",
+   "booking": "Sans réservation. Billets de train sur l'appli TrainTime ; le LIRR vend l'été une formule train + bus (« Jones Beach Deal »). Le bus n88X part du coin nord-est de la gare de Freeport et va jusqu'au West Bathhouse ; il ne prend pas OMNY.",
+   "hours": "Plage ouverte toute l'année ; baignade surveillée de Memorial Day (fin mai) à Labor Day (début septembre) ; bus n88X seulement l'été",
+   "about": "La grande plage océane des New-Yorkais : sable blanc, boardwalk de 1929 et concerts en plein air.",
+   "tags": [
+    "Escapade train",
+    "Mer",
+    "Plage"
+   ],
+   "seasons": [
+    "Été"
+   ],
+   "trip": "≈ 35 min jusqu'à Penn Station / Moynihan : ligne 6 jusqu'à 33 St, puis 15 min à pied vers l'ouest ; puis 40 à 55 min en LIRR (ligne de Babylon) jusqu'à Freeport et 15 min de bus n88X (l'été). Compter 1 h 45 à 2 h porte à porte.",
+   "plan": [
+    "Le boardwalk de près de 4 km et ses deux bains publics de 1929 en briques (West et East Bathhouse)",
+    "Les plages des Fields 6 et 4, plus calmes que le Central Mall le week-end",
+    "Un concert à la Northwell at Jones Beach Theater l'été (billets à réserver)",
+    "Le feu d'artifice du 4 Juillet et le Bethpage Air Show fin mai (énorme foule : partir très tôt)"
+   ],
+   "crowd": "Le week-end de juillet-août, bus et trains sont pleins dès 10 h : partir avant 9 h ou venir en semaine. Le Central Mall est le plus bondé ; marcher vers l'est (Field 6) pour avoir de la place.",
+   "url": "https://parks.ny.gov/parks/jonesbeach/",
+   "verification": "Vérifié le 13 déc. 2026 : National Geographic (accès LIRR + n88X, durée), nicebus.com (bus n88X, tarif, OMNY), away.mta.info (formule LIRR) ; à vérifier dans Chrome : tarif LIRR 2027 et dates du bus",
+   "aVerifier": [
+    "priceNote",
+    "hours"
+   ],
+   "sources": [
+    "https://www.nationalgeographic.com/travel/article/weekend-getaway-beaches-nyc-new-york-city",
+    "https://nicebus.com/Passenger-Information/Jones-Beach",
+    "https://away.mta.info/articles/car-free-beach-guide-long-island-edition"
+   ],
+   "mapsQuery": "Jones Beach (10 km de sable blanc et boardwalk Art déco, Long Island), Jones Beach State Park, 1 Ocean Pkwy, Wantagh, NY 11793 ; bus depuis la gare LIRR de Freeport",
+   "cuisine": null,
+   "placeType": "Escapade d'un jour",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.596,
+     "lng": -73.509,
+     "label": "Jones Beach, Central Mall"
+    },
+    {
+     "lat": 40.6576,
+     "lng": -73.5832,
+     "label": "Gare de Freeport (bus n88X)"
+    }
+   ],
+   "walk103": null,
+   "shelter": "mixte"
+  },
+  {
+   "category": "Escapades d'un jour",
+   "zone": "Hors de New York",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Restaurants non vérifiés pour le sans gluten : repérer une adresse sur place avant de partir.",
+   "auditNote": "",
+   "toConfirm": false,
+   "id": "r814",
+   "desc": "La plage la plus simple à rejoindre en train : la gare est à trois rues du sable. Un boardwalk de 3,5 km, des surfeurs vers Lincoln Boulevard, des bars de plage et des fruits de mer dans le West End. L'été, bracelet plage de 16 $ la journée pour les visiteurs ; hors saison, sable gratuit et presque désert.",
+   "name": "Long Beach (la plage à 5 minutes à pied du train, Long Island)",
+   "address": "Gare LIRR de Long Beach, Park Pl & Park Ave, Long Beach, NY 11561 ; plage et boardwalk à 3 rues au sud",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "Bracelet plage 16 $ la journée pour les non-résidents (vendu à l'entrée, y compris à la gare) ; LIRR environ 10 à 14 $ l'aller",
+   "booking": "Sans réservation. L'été, le LIRR vend une formule train + bracelet plage (« Long Beach Deal ») sur l'appli TrainTime.",
+   "hours": "Plage payante et surveillée : le week-end de fin mai à mi-juin, puis tous les jours de mi-juin à Labor Day (en 2026 : 10h-18h en semaine, 9h-18h le week-end). Hors saison, accès libre au sable et au boardwalk",
+   "about": "Une vraie ville de plage au bout de la ligne : on descend du train et on est sur le sable.",
+   "tags": [
+    "Escapade train",
+    "Mer",
+    "Plage"
+   ],
+   "seasons": [
+    "Été",
+    "Automne"
+   ],
+   "trip": "≈ 35 min jusqu'à Penn Station / Moynihan : ligne 6 jusqu'à 33 St, puis 15 min à pied vers l'ouest ; puis 50 à 60 min en LIRR direct jusqu'au terminus de Long Beach (parfois changement à Jamaica). Aucun bus à prendre.",
+   "plan": [
+    "Le boardwalk de 3,5 km, à pied ou à vélo (location en ville)",
+    "Regarder les surfeurs vers Lincoln Boulevard, ou prendre un cours (écoles sur la plage l'été)",
+    "Le West End : petits bungalows des années 1920, bars de plage et fruits de mer",
+    "Le samedi d'été, le marché d'artisans « Arts in the Plaza » près de la gare",
+    "Hors saison : la plage est gratuite et presque vide, parfaite pour une marche d'automne"
+   ],
+   "crowd": "Les samedis et dimanches de juillet-août, train bondé vers 10-11 h ; l'idéal est un jour de semaine ou après 15 h (bracelet toujours exigé jusqu'à 18 h). Septembre est la meilleure période : eau encore chaude, peu de monde.",
+   "url": "https://www.longbeachny.gov/beachfaq",
+   "verification": "Vérifié le 13 déc. 2026 : longbeachny.gov (tarif non-résidents 16 $, dates et horaires de la saison 2026), National Geographic (LIRR direct, moins d'une heure) ; à vérifier dans Chrome : tarifs 2027",
+   "aVerifier": [
+    "priceNote"
+   ],
+   "sources": [
+    "https://www.longbeachny.gov/beachfaq",
+    "https://www.nationalgeographic.com/travel/article/weekend-getaway-beaches-nyc-new-york-city"
+   ],
+   "mapsQuery": "Long Beach (la plage à 5 minutes à pied du train, Long Island), Gare LIRR de Long Beach, Park Pl & Park Ave, Long Beach, NY 11561 ; plage et boardwalk à 3 rues au sud",
+   "cuisine": null,
+   "placeType": "Escapade d'un jour",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.586,
+     "lng": -73.664,
+     "label": "Long Beach, boardwalk"
+    },
+    {
+     "lat": 40.5893,
+     "lng": -73.6646,
+     "label": "Gare LIRR de Long Beach"
+    }
+   ],
+   "walk103": null,
+   "shelter": "mixte"
+  },
+  {
+   "category": "Escapades d'un jour",
+   "zone": "Hors de New York",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Restaurants non vérifiés pour le sans gluten : repérer une adresse sur place avant de partir.",
+   "auditNote": "",
+   "toConfirm": false,
+   "id": "r815",
+   "desc": "Une presqu'île sauvage du New Jersey, à 50 minutes de ferry depuis Manhattan : plages de sable, dunes, forêt de houx, le plus ancien phare des États-Unis en service (1764) et les maisons jaunes de Fort Hancock. Depuis North Beach, on voit la skyline de Manhattan. Ferry Seastreak l'été, 60 $ l'aller-retour en 2026. Gunnison Beach est naturiste : choisir North Beach ou les plages B à D.",
+   "name": "Sandy Hook (plages, phare de 1764 et vue sur Manhattan, en ferry)",
+   "address": "Ferry Seastreak depuis l'East 35th St (FDR Drive) ou le Battery Maritime Building ; débarcadère de Fort Hancock, Sandy Hook, NJ 07732",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "Ferry Seastreak 60 $ l'aller-retour en 2026 (adulte) ; vélo 5 $ ; navette de plage sur place et plages gratuites pour les piétons",
+   "booking": "Billets aller-retour sur seastreak.com, à prendre à l'avance pour les week-ends de juillet-août. Pas de service le 4 Juillet.",
+   "hours": "Ferry de plage seulement l'été (environ fin mai à début septembre, surtout le week-end) ; le parc national est ouvert toute l'année",
+   "about": "Une longue presqu'île sauvage du New Jersey, à 50 minutes de bateau, avec Manhattan à l'horizon.",
+   "tags": [
+    "Escapade train",
+    "Mer",
+    "Plage",
+    "Nature"
+   ],
+   "seasons": [
+    "Été"
+   ],
+   "trip": "≈ 30 min jusqu'au quai de l'East 35th St : ligne 6 jusqu'à 33 St, puis 10 min à pied vers l'East River ; puis environ 50 min de ferry Seastreak.",
+   "plan": [
+    "Le phare de Sandy Hook (1764), le plus ancien phare des États-Unis encore en service",
+    "Les maisons d'officiers jaunes de Fort Hancock et les batteries militaires",
+    "North Beach et sa plateforme d'observation face à la skyline de Manhattan",
+    "La piste cyclable qui longe toute la presqu'île (emporter son vélo sur le ferry)",
+    "À savoir : Gunnison Beach est une plage naturiste ; North Beach et les plages B à D sont classiques"
+   ],
+   "crowd": "Le ferry du samedi matin est souvent complet en juillet-août : réserver une semaine avant. Sur place, il y a de la place dès qu'on s'éloigne du débarcadère.",
+   "url": "https://seastreak.com/ferry-routes-and-schedules/between-new-york-city-sandy-hook-beach-nj/",
+   "verification": "Vérifié le 13 déc. 2026 : seastreak.com (quais, prix 2026, pas de service le 4 Juillet), National Geographic (50 min, phare, Fort Hancock) ; à vérifier dans Chrome : calendrier 2027",
+   "aVerifier": [
+    "hours",
+    "priceNote"
+   ],
+   "sources": [
+    "https://seastreak.com/ferry-routes-and-schedules/between-new-york-city-sandy-hook-beach-nj/",
+    "https://www.nationalgeographic.com/travel/article/weekend-getaway-beaches-nyc-new-york-city"
+   ],
+   "mapsQuery": "Sandy Hook (plages, phare de 1764 et vue sur Manhattan, en ferry), Ferry Seastreak depuis l'East 35th St",
+   "cuisine": null,
+   "placeType": "Escapade d'un jour",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.4617,
+     "lng": -74.0022,
+     "label": "Phare de Sandy Hook"
+    },
+    {
+     "lat": 40.471,
+     "lng": -74.006,
+     "label": "North Beach"
+    }
+   ],
+   "walk103": null,
+   "shelter": "mixte"
+  },
+  {
+   "category": "Escapades d'un jour",
+   "zone": "Hors de New York",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Restaurants non vérifiés pour le sans gluten : repérer une adresse sur place avant de partir.",
+   "auditNote": "",
+   "toConfirm": false,
+   "id": "r816",
+   "desc": "Une ville de plage rock et artiste : boardwalk, Convention Hall de 1930, la salle mythique du Stone Pony, un musée de flippers où l'on joue, et des fresques géantes. À 10 minutes à pied au sud, Ocean Grove aligne ses maisons victoriennes et ses tentes de toile de 1869. Train NJ Transit depuis Penn Station, environ 1 h 30 ; badge plage de 7 à 13 $ la journée l'été.",
+   "name": "Asbury Park et Ocean Grove (boardwalk, rock et maisons victoriennes, New Jersey)",
+   "address": "Gare NJ Transit d'Asbury Park, Main St & Cookman Ave, Asbury Park, NJ 07712 ; Convention Hall, 1300 Ocean Ave",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 2
+   },
+   "priceNote": "Badge plage d'Asbury Park 7 $ en semaine, 10 $ le week-end ; bracelet d'Ocean Grove 13 $ la journée (tarifs 2026) ; train NJ Transit environ 18 à 20 $ l'aller",
+   "booking": "Sans réservation pour la plage (badge acheté à l'entrée). Billets de train sur l'appli NJ Transit. Pour un concert au Stone Pony, réserver sur stoneponyonline.com.",
+   "hours": "Badges exigés de fin mai à Labor Day ; boardwalk, cafés et bars ouverts toute l'année (plus calmes l'hiver)",
+   "about": "Une ville de plage rock et artiste, et juste à côté un village victorien aux maisons en dentelle.",
+   "tags": [
+    "Escapade train",
+    "Mer",
+    "Plage",
+    "Musique"
+   ],
+   "seasons": [
+    "Été",
+    "Automne"
+   ],
+   "trip": "≈ 35 min jusqu'à Penn Station / Moynihan : ligne 6 jusqu'à 33 St, puis 15 min à pied vers l'ouest ; puis 1 h 30 à 1 h 50 en NJ Transit (ligne North Jersey Coast, parfois changement à Long Branch) ; la plage est à 15 min à pied de la gare.",
+   "plan": [
+    "Le boardwalk, le Convention Hall de 1930 et le Paramount Theatre",
+    "The Stone Pony, la salle où ont joué Bruce Springsteen et Bon Jovi",
+    "Silverball, musée-salle de jeux de flippers en libre accès à l'heure",
+    "Les fresques géantes du Wooden Walls Project autour du Carousel",
+    "À 10 min à pied au sud, Ocean Grove : maisons victoriennes, tentes de toile de 1869 et le Great Auditorium et son orgue"
+   ],
+   "crowd": "Le samedi d'été, train plein en fin de matinée et plage dense près du Convention Hall : marcher vers le sud (Ocean Grove) pour plus de calme. En septembre et octobre, festivals et terrasses sans la foule.",
+   "url": "https://www.cityofasburypark.com",
+   "verification": "Vérifié le 13 déc. 2026 : National Geographic (NJ Transit, 1 h 30, lieux), Inquirer et The Local Girl (badges 2026 d'Asbury Park et d'Ocean Grove) ; à vérifier dans Chrome : prix du train et site de la ville",
+   "aVerifier": [
+    "priceNote",
+    "url"
+   ],
+   "sources": [
+    "https://www.nationalgeographic.com/travel/article/weekend-getaway-beaches-nyc-new-york-city",
+    "https://www.inquirer.com/news/new-jersey/jersey-shore-beach-badges-prices-2026-wildwood-sea-isle-20260403.html",
+    "https://thelocalgirl.com/news/beach-badge-prices-2026-jersey-shore/"
+   ],
+   "mapsQuery": "Asbury Park et Ocean Grove (boardwalk, rock et maisons victoriennes, New Jersey), Gare NJ Transit d'Asbury Park, Main St & Cookman Ave, Asbury Park, NJ 07712 ; Convention Hall, 1300 Ocean Ave",
+   "cuisine": null,
+   "placeType": "Escapade d'un jour",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.2251,
+     "lng": -73.9985,
+     "label": "Convention Hall, Asbury Park"
+    },
+    {
+     "lat": 40.216,
+     "lng": -74.0145,
+     "label": "Gare d'Asbury Park"
+    },
+    {
+     "lat": 40.2118,
+     "lng": -74.0068,
+     "label": "Ocean Grove, Great Auditorium"
+    }
+   ],
+   "walk103": null,
+   "shelter": "mixte"
+  },
+  {
+   "category": "Escapades d'un jour",
+   "zone": "Hors de New York",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Restaurants non vérifiés pour le sans gluten : repérer une adresse sur place avant de partir.",
+   "auditNote": "",
+   "toConfirm": false,
+   "id": "r817",
+   "desc": "Toute la ville est classée : des centaines de maisons victoriennes colorées, une rue piétonne, un phare à monter (199 marches) et des plages calmes. Au Sunset Beach, on cherche les « Cape May diamonds » (galets de quartz) et on regarde le soleil se coucher sur la baie. Bus depuis Port Authority (4 h 30 à 5 h) : prévoir 2 ou 3 jours, de préférence en juin ou en septembre.",
+   "name": "Cape May (ville victorienne, phare et couchers de soleil sur la baie)",
+   "address": "Arrêt de bus du Welcome Center, 609 Lafayette St, Cape May, NJ 08204 ; phare de Cape May Point, 215 Lighthouse Ave",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 3
+   },
+   "priceNote": "Bus depuis Port Authority environ 30 à 80 $ l'aller selon la formule ; badge plage 10 $ la journée ou 20 $ pour 3 jours (2026) ; montée au phare payante",
+   "booking": "Bus NJ Transit (via Atlantic City) à réserver sur l'appli NJ Transit ou au guichet de Port Authority. Hébergement : réserver des semaines avant pour un week-end d'été ; les B&B victoriens imposent souvent 2 nuits minimum.",
+   "hours": "Ville ouverte toute l'année ; badges plage de fin mai à fin septembre ; phare ouvert presque tous les jours en saison",
+   "about": "La pointe sud du New Jersey : des centaines de maisons victoriennes colorées, un phare et des plages au calme.",
+   "tags": [
+    "Escapade train",
+    "Mer",
+    "Plage",
+    "Nature"
+   ],
+   "seasons": [
+    "Été",
+    "Printemps",
+    "Automne"
+   ],
+   "trip": "≈ 35 min jusqu'à Port Authority : ligne 6 jusqu'à Grand Central, navette S vers Times Square, puis 5 min à pied ; puis 4 h 30 à 5 h de bus NJ Transit (ligne 319, avec parfois un changement à Atlantic City). Prévoir 2 ou 3 jours.",
+   "plan": [
+    "Une balade dans le quartier historique, classé : maisons « gingerbread » et Emlen Physick Estate (visite guidée)",
+    "Monter les 199 marches du phare de Cape May Point",
+    "Sunset Beach : chercher les « Cape May diamonds » (galets de quartz) et assister au coucher du soleil et à la cérémonie du drapeau",
+    "Observer les oiseaux migrateurs au Cape May Point State Park (au printemps et à l'automne)",
+    "Le Washington Street Mall, rue piétonne de boutiques et glaciers"
+   ],
+   "crowd": "En juillet-août, les prix des chambres doublent et la ville est pleine : juin et septembre sont les meilleurs mois. Le Sunset Beach est très fréquenté au coucher du soleil, arriver 30 min avant.",
+   "url": "https://www.capemaymac.org",
+   "verification": "Vérifié le 13 déc. 2026 : rome2rio (bus 319 et 552 depuis Port Authority, 5 h, 26 à 84 $), Inquirer (badges 2026) ; à vérifier dans Chrome : ligne de bus directe, horaires du phare, site officiel",
+   "aVerifier": [
+    "trip",
+    "priceNote",
+    "hours",
+    "url"
+   ],
+   "sources": [
+    "https://www.rome2rio.com/s/Manhattan/Cape-May",
+    "https://www.inquirer.com/news/new-jersey/jersey-shore-beach-badges-prices-2026-wildwood-sea-isle-20260403.html"
+   ],
+   "mapsQuery": "Cape May (ville victorienne, phare et couchers de soleil sur la baie), Arrêt de bus du Welcome Center, 609 Lafayette St, Cape May, NJ 08204 ; phare de Cape May Point, 215 Lighthouse Ave",
+   "cuisine": null,
+   "placeType": "Escapade de trois jours",
+   "country": null,
+   "pins": [
+    {
+     "lat": 38.9351,
+     "lng": -74.9244,
+     "label": "Cape May, Welcome Center (bus)"
+    },
+    {
+     "lat": 38.9332,
+     "lng": -74.96,
+     "label": "Phare de Cape May Point"
+    }
+   ],
+   "walk103": null,
+   "shelter": "mixte"
+  },
+  {
+   "category": "Escapades d'un jour",
+   "zone": "Hors de New York",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Restaurants non vérifiés pour le sans gluten : repérer une adresse sur place avant de partir.",
+   "auditNote": "",
+   "toConfirm": false,
+   "id": "r818",
+   "desc": "La plage des Hamptons qu'on rejoint en train : sable fin, dunes et eau claire, souvent classée parmi les plus belles des États-Unis. Autour, le village de Southampton (boutiques, glaciers) et le Parrish Art Museum. Train LIRR jusqu'à Southampton puis 8 minutes de taxi. Plage payante pour les visiteurs l'été, hébergement cher : un week-end de septembre est le meilleur compromis.",
+   "name": "Southampton et Coopers Beach (la plage des Hamptons, en train)",
+   "address": "Gare LIRR de Southampton, 37 Railroad Plaza, Southampton, NY 11968 ; Coopers Beach, 268 Meadow Ln",
+   "price": "$$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 3
+   },
+   "priceNote": "LIRR environ 20 à 30 $ l'aller (Hampton Jitney en car, plus cher) ; plage payante pour les non-résidents l'été (le tarif de 50 $ concerne le parking) ; hébergement cher",
+   "booking": "Billets LIRR sur TrainTime ; l'été, le Cannonball express (vendredi, retour dimanche) se réserve à l'avance. Taxi ou VTC de la gare à la plage (8 min).",
+   "hours": "Plage surveillée de fin mai à Labor Day ; village et musée toute l'année",
+   "about": "Une plage de sable fin souvent classée parmi les plus belles des États-Unis, au bout d'un trajet en train.",
+   "tags": [
+    "Escapade train",
+    "Mer",
+    "Plage"
+   ],
+   "seasons": [
+    "Été",
+    "Automne"
+   ],
+   "trip": "≈ 35 min jusqu'à Penn Station / Moynihan : ligne 6 jusqu'à 33 St, puis 15 min à pied vers l'ouest ; puis 2 h 15 à 2 h 45 en LIRR (ligne de Montauk) jusqu'à Southampton, et 8 min de taxi jusqu'à la plage.",
+   "plan": [
+    "Coopers Beach : dunes, eau claire, buvette et transats à louer",
+    "Job's Lane et Main Street : boutiques, glaciers et la Rogers Memorial Library",
+    "Le Parrish Art Museum à Water Mill (10 min en taxi), musée d'art américain dans un grand hangar en bois",
+    "Les fermes et stands de produits frais de la route 27 en saison"
+   ],
+   "crowd": "Le samedi de juillet-août, train complet et plage pleine à midi : venir en semaine ou en septembre. Le Cannonball du vendredi soir est le plus demandé.",
+   "url": "https://www.southamptonvillage.org",
+   "verification": "Vérifié le 13 déc. 2026 : away.mta.info (LIRR jusqu'à Southampton puis 8 min en VTC, plage payante pour les non-résidents), Social Life Magazine (forfait de 50 $) ; à vérifier dans Chrome : tarif piéton de Coopers Beach, prix du LIRR",
+   "aVerifier": [
+    "priceNote",
+    "url"
+   ],
+   "sources": [
+    "https://away.mta.info/articles/car-free-beach-guide-long-island-edition",
+    "https://sociallifemagazine.com/luxury-lifestyle/southampton-beaches-coopers-beach/"
+   ],
+   "mapsQuery": "Southampton et Coopers Beach (la plage des Hamptons, en train), Gare LIRR de Southampton, 37 Railroad Plaza, Southampton, NY 11968 ; Coopers Beach, 268 Meadow Ln",
+   "cuisine": null,
+   "placeType": "Escapade de deux jours",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.8642,
+     "lng": -72.3935,
+     "label": "Coopers Beach"
+    },
+    {
+     "lat": 40.8946,
+     "lng": -72.39,
+     "label": "Gare de Southampton"
+    }
+   ],
+   "walk103": null,
+   "shelter": "mixte"
+  },
+  {
+   "category": "Escapades d'un jour",
+   "zone": "Hors de New York",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Restaurants non vérifiés pour le sans gluten : repérer une adresse sur place avant de partir.",
+   "auditNote": "",
+   "toConfirm": false,
+   "id": "r819",
+   "desc": "Une petite île de Rhode Island, sans chaînes ni immeubles : falaises d'argile de Mohegan Bluffs, deux phares, landes et 27 km de plages qu'on parcourt à vélo. Amtrak jusqu'à Kingston, taxi jusqu'au port de Point Judith, puis 30 à 55 minutes de ferry. À faire en 2 ou 3 jours, idéalement en juin ou en septembre.",
+   "name": "Block Island (falaises, phares et plages à vélo, Rhode Island)",
+   "address": "Ferry depuis Point Judith, Galilee State Pier, Narragansett, RI 02882 ; arrivée à Old Harbor, Block Island, RI 02807",
+   "price": "$$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 3
+   },
+   "priceNote": "Amtrak jusqu'à Kingston (RI), prix variable selon la date ; taxi jusqu'au ferry environ 20 min ; ferry traditionnel ou rapide (aller-retour à vérifier) ; vélo à louer sur l'île",
+   "booking": "Amtrak à réserver tôt ; ferry sur blockislandferry.com (le rapide l'été est souvent complet) ; hébergement à réserver longtemps avant pour juillet-août.",
+   "hours": "Ferry traditionnel toute l'année (55 min), ferry rapide l'été (30 min) ; l'île vit surtout de juin à septembre",
+   "about": "Une petite île sans gratte-ciel ni chaînes : falaises d'argile, deux phares et 27 km de plages.",
+   "tags": [
+    "Escapade train",
+    "Mer",
+    "Plage",
+    "Nature"
+   ],
+   "seasons": [
+    "Été",
+    "Automne"
+   ],
+   "trip": "≈ 35 min jusqu'à Penn Station / Moynihan : ligne 6 jusqu'à 33 St, puis 15 min à pied vers l'ouest ; puis environ 3 h en Amtrak jusqu'à Kingston (RI), 20 min de taxi jusqu'à Point Judith, et 30 à 55 min de ferry. Prévoir 2 ou 3 jours.",
+   "plan": [
+    "Mohegan Bluffs : les 141 marches qui descendent des falaises à la plage",
+    "Le phare de Southeast Light, en briques rouges, au bord des falaises",
+    "Crescent Beach (Fred Benson Town Beach), la plage familiale à pied depuis le port",
+    "Le tour de l'île à vélo jusqu'au phare de North Light et Sandy Point",
+    "Les sentiers de Clay Head et du Greenway, entre landes et murets de pierre"
+   ],
+   "crowd": "Le samedi matin de juillet-août, ferry et port d'Old Harbor sont pleins : arriver un jeudi ou venir en juin ou en septembre, quand l'île est calme et l'eau encore douce.",
+   "url": "https://www.blockislandferry.com",
+   "verification": "Vérifié le 13 déc. 2026 : blockislandferry.com (durées des ferries, saison du rapide, 20 min de Kingston), rome2rio (Amtrak jusqu'à Kingston) ; à vérifier dans Chrome : tarifs du ferry 2027",
+   "aVerifier": [
+    "priceNote"
+   ],
+   "sources": [
+    "https://www.blockislandferry.com/faqs/",
+    "https://www.rome2rio.com/s/Manhattan/Point-Judith"
+   ],
+   "mapsQuery": "Block Island (falaises, phares et plages à vélo, Rhode Island), Ferry depuis Point Judith, Galilee State Pier, Narragansett, RI 02882 ; arrivée à Old Harbor, Block Island, RI 02807",
+   "cuisine": null,
+   "placeType": "Escapade de trois jours",
+   "country": null,
+   "pins": [
+    {
+     "lat": 41.1722,
+     "lng": -71.556,
+     "label": "Old Harbor (arrivée du ferry)"
+    },
+    {
+     "lat": 41.153,
+     "lng": -71.552,
+     "label": "Mohegan Bluffs"
+    }
+   ],
+   "walk103": null,
+   "shelter": "mixte"
+  },
+  {
+   "category": "Escapades d'un jour",
+   "zone": "Hors de New York",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Restaurants non vérifiés pour le sans gluten : repérer une adresse sur place avant de partir.",
+   "auditNote": "",
+   "toConfirm": false,
+   "id": "r820",
+   "desc": "Un petit port chic de Nouvelle-Angleterre avec un carrousel de chevaux suspendus parmi les plus anciens des États-Unis, un phare de 1856 et la pointe sauvage de Napatree Point. Juste à côté, Misquamicut State Beach, longue plage populaire avec son vieux parc d'attractions. Amtrak jusqu'à Westerly (environ 3 h), puis 10 minutes de taxi.",
+   "name": "Watch Hill et Misquamicut (plages et carrousel ancien, Rhode Island)",
+   "address": "Gare Amtrak de Westerly, 14 Railroad Ave, Westerly, RI 02891 ; Watch Hill, Bay St ; Misquamicut State Beach, 257 Atlantic Ave",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 3
+   },
+   "priceNote": "Amtrak jusqu'à Westerly, prix variable (moins cher en réservant tôt) ; plages d'État gratuites pour les piétons (seul le parking est payant) ; tour de carrousel quelques dollars",
+   "booking": "Amtrak (Northeast Regional) à réserver tôt ; taxi ou VTC de la gare à Watch Hill (10 min). Hébergement à réserver à l'avance l'été.",
+   "hours": "Plages surveillées de fin mai à Labor Day ; le carrousel et les boutiques de Watch Hill tournent surtout l'été",
+   "about": "Un petit port chic de Nouvelle-Angleterre, une pointe sauvage et une longue plage populaire, à 3 h de train.",
+   "tags": [
+    "Escapade train",
+    "Mer",
+    "Plage",
+    "Nature"
+   ],
+   "seasons": [
+    "Été",
+    "Automne"
+   ],
+   "trip": "≈ 35 min jusqu'à Penn Station / Moynihan : ligne 6 jusqu'à 33 St, puis 15 min à pied vers l'ouest ; puis environ 2 h 45 à 3 h en Amtrak jusqu'à Westerly, et 10 min de taxi jusqu'à Watch Hill ou Misquamicut.",
+   "plan": [
+    "Le Flying Horse Carousel de Watch Hill, l'un des plus anciens des États-Unis (chevaux suspendus)",
+    "La pointe de Napatree Point : réserve naturelle et plage sauvage à pied",
+    "Le phare de Watch Hill (1856) et son petit musée gratuit",
+    "Misquamicut State Beach et Atlantic Beach Park (manège et salle de jeux de 1921)",
+    "Un dîner face à l'eau, puis le Westerly Museum of American Impressionism"
+   ],
+   "crowd": "En juillet-août, Watch Hill est bondé le week-end en fin de matinée ; Napatree Point reste calme tôt le matin. Juin et septembre sont parfaits.",
+   "url": "https://www.watchhillri.org",
+   "verification": "Vérifié le 13 déc. 2026 : Inquirer (Atlantic Beach Park, phare et musée gratuit, musée de l'impressionnisme, juil. 2026), Wikivoyage (Misquamicut) ; à vérifier dans Chrome : site officiel, prix et horaires du carrousel",
+   "aVerifier": [
+    "url",
+    "priceNote",
+    "hours"
+   ],
+   "sources": [
+    "https://www.inquirer.com/life/field-trip-westerly-ri-watch-hill-ocean-house-weekapaug-inn-beaches-lighthouse-20260718.html",
+    "https://en.wikivoyage.org/wiki/Misquamicut"
+   ],
+   "mapsQuery": "Watch Hill et Misquamicut (plages et carrousel ancien, Rhode Island), Gare Amtrak de Westerly, 14 Railroad Ave, Westerly, RI 02891 ; Watch Hill, Bay St ; Misquamicut State Beach, 257 Atlantic Ave",
+   "cuisine": null,
+   "placeType": "Escapade de deux jours",
+   "country": null,
+   "pins": [
+    {
+     "lat": 41.3105,
+     "lng": -71.8586,
+     "label": "Watch Hill"
+    },
+    {
+     "lat": 41.322,
+     "lng": -71.803,
+     "label": "Misquamicut State Beach"
+    },
+    {
+     "lat": 41.3814,
+     "lng": -71.8306,
+     "label": "Gare de Westerly"
+    }
+   ],
+   "walk103": null,
+   "shelter": "mixte"
+  },
+  {
+   "category": "Escapades d'un jour",
+   "zone": "Hors de New York",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Restaurants non vérifiés pour le sans gluten : repérer une adresse sur place avant de partir.",
+   "auditNote": "",
+   "toConfirm": false,
+   "id": "r821",
+   "desc": "La pointe ouest de Fire Island : une plage océane immense et surveillée l'été, des dunes et une promenade en planches jusqu'au phare noir et blanc, qu'on peut monter pour la vue. Train LIRR jusqu'à Babylon puis bus d'été. La plage à l'est du phare est naturiste : rester côté Fields 2 à 5.",
+   "name": "Robert Moses et le phare de Fire Island (plage océane, sans voiture)",
+   "address": "Robert Moses State Park, Field 5, Babylon, NY 11702 ; phare de Fire Island, 4640 Captree Island",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "LIRR jusqu'à Babylon environ 10 à 14 $ l'aller ; bus Suffolk County Transit l'été quelques dollars ; plage gratuite à pied ; montée au phare payante",
+   "booking": "Sans réservation. L'été, le LIRR vend une formule train + bus (« Robert Moses Deal ») sur TrainTime.",
+   "hours": "Plage ouverte toute l'année ; baignade surveillée et bus de Babylon seulement l'été ; phare ouvert surtout d'avril à décembre",
+   "about": "La pointe ouest de Fire Island : plage immense, dunes et phare noir et blanc, sans voiture.",
+   "tags": [
+    "Escapade train",
+    "Mer",
+    "Plage",
+    "Nature"
+   ],
+   "seasons": [
+    "Été",
+    "Automne"
+   ],
+   "trip": "≈ 35 min jusqu'à Penn Station / Moynihan : ligne 6 jusqu'à 33 St, puis 15 min à pied vers l'ouest ; puis environ 1 h en LIRR (ligne de Babylon) et 30 min de bus l'été jusqu'à Robert Moses.",
+   "plan": [
+    "Les plages des Fields 2 à 5, larges et surveillées",
+    "La promenade en planches depuis le Field 5 jusqu'au phare de Fire Island (environ 1 km)",
+    "Monter au sommet du phare pour la vue sur l'océan et la Great South Bay",
+    "À savoir : la plage à l'est du phare est naturiste ; rester côté Fields 2 à 5"
+   ],
+   "crowd": "Le week-end d'été, Field 5 est le plus chargé ; le Field 2 est plus calme. Partir tôt : le dernier bus du retour part en fin d'après-midi.",
+   "url": "https://parks.ny.gov/parks/robertmoses/",
+   "verification": "Vérifié le 13 déc. 2026 : away.mta.info (LIRR jusqu'à Babylon puis bus Suffolk County Transit, formule « Robert Moses Deal ») ; à vérifier dans Chrome : numéro de la ligne de bus, horaires du phare",
+   "aVerifier": [
+    "priceNote",
+    "hours",
+    "trip"
+   ],
+   "sources": [
+    "https://away.mta.info/articles/car-free-beach-guide-long-island-edition"
+   ],
+   "mapsQuery": "Robert Moses et le phare de Fire Island (plage océane, sans voiture), Robert Moses State Park, Field 5, Babylon, NY 11702 ; phare de Fire Island, 4640 Captree Island",
+   "cuisine": null,
+   "placeType": "Escapade d'un jour",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.6262,
+     "lng": -73.247,
+     "label": "Robert Moses, Field 5"
+    },
+    {
+     "lat": 40.6326,
+     "lng": -73.2188,
+     "label": "Phare de Fire Island"
+    }
+   ],
+   "walk103": null,
+   "shelter": "mixte"
   }
  ]
 }
