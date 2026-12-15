@@ -32,6 +32,7 @@ const HELP = `
             <li>« Mes rubriques » : une ligne par rubrique, rangées par famille. Les pastilles de couleur mènent directement à une famille.</li>
           </ul>
         </li>
+        <li><strong>Revenir à l'accueil</strong>, de n'importe où : touchez le titre « I ♥ NY » tout en haut (ou « Accueil » dans la barre du bas).</li>
         <li><strong>Dans une rubrique</strong> : la rangée de boutons en haut mène aux autres rubriques ; « ← Accueil » ramène à l'accueil.</li>
         <li><strong>Chercher</strong> : tout sur une seule page, de haut en bas :
           <ul>
