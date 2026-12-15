@@ -13231,6 +13231,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
             <li>\xAB Mes rubriques \xBB : une ligne par rubrique, rang\xE9es par famille. Les pastilles de couleur m\xE8nent directement \xE0 une famille.</li>
           </ul>
         </li>
+        <li><strong>Revenir \xE0 l'accueil</strong>, de n'importe o\xF9 : touchez le titre \xAB I \u2665 NY \xBB tout en haut (ou \xAB Accueil \xBB dans la barre du bas).</li>
         <li><strong>Dans une rubrique</strong> : la rang\xE9e de boutons en haut m\xE8ne aux autres rubriques ; \xAB \u2190 Accueil \xBB ram\xE8ne \xE0 l'accueil.</li>
         <li><strong>Chercher</strong> : tout sur une seule page, de haut en bas :
           <ul>
@@ -14221,6 +14222,12 @@ Ce qui n'y figure pas sera perdu.`)) return;
   for (const d of document.querySelectorAll("#sheet")) {
     new MutationObserver(() => addBottomClose(d)).observe(d, { childList: true });
   }
+  document.querySelector(".masthead__home")?.addEventListener("click", (e) => {
+    if (e.metaKey || e.ctrlKey || e.shiftKey || e.button > 0) return;
+    e.preventDefault();
+    closeSheets();
+    go("accueil");
+  });
   document.querySelector(".tabbar").addEventListener("click", (e) => {
     const b = e.target.closest("[data-tab]");
     if (b) go(b.dataset.tab);

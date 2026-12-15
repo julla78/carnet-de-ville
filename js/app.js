@@ -247,6 +247,16 @@ for (const d of document.querySelectorAll("#sheet")) {
   new MutationObserver(() => addBottomClose(d)).observe(d, { childList: true });
 }
 
+// Le titre « I ♥ NY » ramène à l'accueil depuis n'importe quelle page (demande de Julie, v2.32).
+// Lien #accueil : marche aussi sans JS ; ici on referme les fiches et on remonte en haut
+// même quand on est déjà sur l'accueil (l'adresse ne change pas, donc pas de hashchange).
+document.querySelector(".masthead__home")?.addEventListener("click", (e) => {
+  if (e.metaKey || e.ctrlKey || e.shiftKey || e.button > 0) return; // nouvel onglet : laisser faire
+  e.preventDefault();
+  closeSheets();
+  go("accueil");
+});
+
 document.querySelector(".tabbar").addEventListener("click", (e) => {
   const b = e.target.closest("[data-tab]");
   if (b) go(b.dataset.tab);
