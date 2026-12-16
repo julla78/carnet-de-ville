@@ -38,7 +38,7 @@ export const QUICK = [
   ["openNow", "Ouvert maintenant", "Seulement les lieux dont les horaires sont connus et qui sont ouverts à cette heure-ci (heure de New York)"],
   ["free", "Gratuit", "Gratuit, au moins en partie (entrée libre, accès gratuit)"],
   ["nobook", "Sans réservation", "Seulement les lieux où l'on peut entrer sans réserver (d'après la fiche)"],
-  ["canEat", "Je peux y manger", "Seulement les lieux 100 % sans gluten ou avec des options sans gluten sûres (les autres restent visibles quand ce filtre est éteint)"],
+  ["canEat", "Sans gluten sûr", "Seulement les lieux 100 % sans gluten ou avec des options sans gluten sûres (les autres restent visibles quand ce filtre est éteint)"],
 ];
 /** « Je peux y manger » : n'a de sens que dans les rubriques où l'on mange. */
 const quickFor = (groups) => QUICK.filter(([k]) => k !== "canEat" || groups.includes("gf"));
