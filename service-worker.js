@@ -8,7 +8,7 @@
    Le carnet personnel (localStorage / IndexedDB) n'est jamais touché ici.
    Incrémenter VERSION à chaque publication.
    ========================================================================== */
-const VERSION = "v2.32.0";
+const VERSION = "v2.33.0";
 const CACHE = `iloveny-${VERSION}`;
 const NETWORK_TIMEOUT_MS = 3500;
 

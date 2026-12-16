@@ -19796,6 +19796,46 @@
    "gfNote": "Sans objet.",
    "seasons": [],
    "toConfirm": false
+  },
+  {
+   "id": "r886",
+   "name": "Norte",
+   "category": "Restaurants & Cafés",
+   "zone": "Midtown",
+   "address": "39 W 19th St (entre 5th et 6th Ave), Flatiron, NY 10011",
+   "price": "$$$$",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "gfNote": "Tacos au maïs (trompo, poisson zarandeado, portobello), guacamole avec tostadas de maïs, viandes au feu de bois, ceviches et huîtres du Bar de Mar ; les tacos Bachi, sirloin et campechano, les burritos, le queso fundido et le French dip sont au blé ; la carte précise : « cuisine non sans gluten, contamination croisée possible », donc bien signaler l'intolérance en commandant.",
+   "booking": "Réservation conseillée (Resy) ; 150 couverts et un bar de 16 places.",
+   "hours": "Lun-mer 17h-23h ; jeu-ven 17h-minuit ; sam 12h-minuit ; dim 12h-22h (site officiel, relevé le 16 déc. 2026)",
+   "about": "Steakhouse du nord du Mexique ouvert fin octobre 2026 dans un immeuble de 1910 de Flatiron : viandes grillées au charbon, tacos de trompo, chicharrón servi au chariot et comptoir de fruits de mer.",
+   "tags": [
+    "Dîner",
+    "Nouveau",
+    "Grande occasion"
+   ],
+   "url": "https://www.nortenyc.com",
+   "verification": "Ouvert le 29 oct. 2026 (NRN, 25 nov. 2026) ; adresse, horaires et téléphone (646) 208-8404 sur nortenyc.com, carte et mention gluten dans le menu PDF officiel, relevés le 16 déc. 2026",
+   "toConfirm": false,
+   "rating": "4,4/5 (RESIDENT, 5 nov. 2026) ; critique positive de The Infatuation (déc. 2026)",
+   "priceNote": "Tacos 18-28 $, plats 28-37 $, rib eye dès 58 $, cocktails 17-19 $ (carte officielle, 16 déc. 2026)",
+   "sources": [
+    "https://www.nortenyc.com/hours-location.html",
+    "https://www.nortenyc.com/menu/assets/pdf/food-cocktails.pdf",
+    "https://www.nrn.com/independent-restaurants/mexican-steakhouse-norte-is-now-open-in-new-york-city-s-flatiron-district",
+    "https://resident.com/food-and-drink/2026/11/05/norte-nyc-review-northern-mexican-steakhouse-flatiron",
+    "https://www.theinfatuation.com/new-york/reviews/norte"
+   ],
+   "_enrich": [
+    "Mexicaine",
+    "Restaurant",
+    "MX",
+    [
+     40.7394,
+     -73.9927
+    ]
+   ]
   }
  ],
  "patches": {
