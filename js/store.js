@@ -99,12 +99,13 @@ function sanitizeEnglish(v) {
   return { c, rev: x.rev === true };
 }
 
-/** Boost du jour : dernier type tiré et éléments déjà vus par type (alternance sans répétition). */
+/** Boost du jour : position dans le cycle et éléments déjà vus par type (alternance sans répétition). */
 const BOOST_KINDS = ["song", "image", "quote"];
 function sanitizeBoost(v) {
   const x = obj(v), seen = {}, s = obj(x.seen);
   for (const k of BOOST_KINDS) seen[k] = strList(s[k]).slice(0, 1000);
-  return { last: BOOST_KINDS.includes(x.last) ? x.last : "", seen };
+  const pos = Number.isInteger(x.pos) && x.pos >= 0 && x.pos < 5 ? x.pos : -1;
+  return { pos, seen };
 }
 
 /** Souvenirs « J'y suis allée » : date AAAA-MM-JJ et un mot facultatif. */

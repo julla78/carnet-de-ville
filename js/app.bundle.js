@@ -211,7 +211,8 @@
   function sanitizeBoost(v) {
     const x = obj(v), seen = {}, s = obj(x.seen);
     for (const k of BOOST_KINDS) seen[k] = strList(s[k]).slice(0, 1e3);
-    return { last: BOOST_KINDS.includes(x.last) ? x.last : "", seen };
+    const pos = Number.isInteger(x.pos) && x.pos >= 0 && x.pos < 5 ? x.pos : -1;
+    return { pos, seen };
   }
   var ISO_DAY = /^\d{4}-\d{2}-\d{2}$/;
   function sanitizeVisits(v) {
@@ -12653,29 +12654,34 @@
     return [...ref.quotes, ...carnet.myQuotes.map((q) => ({ ...q, category: "Ma citation" }))].filter((q) => !h.has(q.text));
   }
   var shown = null;
-  var CYCLE = ["song", "image", "quote"];
+  var KINDS2 = ["song", "image", "quote"];
+  var CYCLE = ["song", "quote", "song", "image", "quote"];
   var kindOf = (q) => q.kind === "song" || q.kind === "image" ? q.kind : "quote";
   var boostState = () => {
-    const b = carnet.boost ||= { last: "", seen: {} };
-    for (const k of CYCLE) b.seen[k] ||= [];
+    const b = carnet.boost ||= { pos: -1, seen: {} };
+    for (const k of KINDS2) b.seen[k] ||= [];
+    if (!Number.isInteger(b.pos)) b.pos = -1;
     return b;
   };
   function draw(list2 = pool()) {
     if (!list2.length) return void 0;
     const st2 = boostState();
-    const byKind = Object.fromEntries(CYCLE.map((k) => [k, list2.filter((q2) => kindOf(q2) === k)]));
-    const start2 = CYCLE.indexOf(st2.last) + 1;
-    let kind2 = null;
-    for (let i = 0; i < CYCLE.length; i++) {
-      const k = CYCLE[(start2 + i) % CYCLE.length];
-      if (byKind[k].length && (k !== st2.last || CYCLE.every((o) => o === k || !byKind[o].length))) {
-        kind2 = k;
+    const byKind = Object.fromEntries(KINDS2.map((k) => [k, list2.filter((q2) => kindOf(q2) === k)]));
+    const lastKind = st2.pos >= 0 ? CYCLE[st2.pos % CYCLE.length] : "";
+    const onlyOne = KINDS2.filter((k) => byKind[k].length).length === 1;
+    let pos = -1;
+    for (let i = 1; i <= CYCLE.length; i++) {
+      const p = (st2.pos + i + CYCLE.length) % CYCLE.length;
+      const k = CYCLE[p];
+      if (byKind[k].length && (k !== lastKind || onlyOne)) {
+        pos = p;
         break;
       }
     }
-    if (!kind2) return void 0;
+    if (pos < 0) return void 0;
+    const kind2 = CYCLE[pos];
     const items = byKind[kind2];
-    let seen = new Set(st2.seen[kind2]);
+    const seen = new Set(st2.seen[kind2]);
     let fresh = items.filter((q2) => !seen.has(q2.text));
     if (!fresh.length) {
       const lastSeen = st2.seen[kind2][st2.seen[kind2].length - 1];
@@ -12684,7 +12690,7 @@
     }
     const q = fresh[Math.floor(Math.random() * fresh.length)];
     st2.seen[kind2].push(q.text);
-    st2.last = kind2;
+    st2.pos = pos;
     save();
     return q;
   }
@@ -13265,7 +13271,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
         <li><strong>Accueil</strong>, de haut en bas :
           <ul>
             <li>la date du jour ;</li>
-            <li>le Boost du jour : \xAB \u2726 Tirer au sort \xBB donne tour \xE0 tour une chanson, une affiche illustr\xE9e, puis une citation (jamais deux du m\xEAme genre \xE0 la suite, m\xEAme d'un jour \xE0 l'autre, et rien ne revient avant d'avoir tout vu). \xAB Retirer du tirage \xBB \xE9carte ce qui ne pla\xEEt pas ;</li>
+            <li>le Boost du jour : \xAB \u2726 Tirer au sort \xBB donne tour \xE0 tour une chanson, une citation, une chanson, une affiche illustr\xE9e, une citation, puis recommence (jamais deux du m\xEAme genre \xE0 la suite, m\xEAme d'un jour \xE0 l'autre, et rien ne revient avant d'avoir tout vu). \xAB Retirer du tirage \xBB \xE9carte ce qui ne pla\xEEt pas ;</li>
             <li>les cartes d'anglais du jour (Word on the Street) : touchez la carte pour la retourner ;</li>
             <li>\xAB Envie de quoi ? \xBB \u203A \xAB Quel jour, quelle heure ? \xBB ouvre Chercher avec aujourd'hui et le moment pr\xE9sent d\xE9j\xE0 choisis, juste en dessous, on choisit son envie dans \xAB Quoi ? \xBB ;</li>
             <li>puis \xAB Cette semaine \xBB : trois id\xE9es (un cours, une sortie, un resto o\xF9 l'on peut manger sans gluten). \xAB \u{1F4C5} Je le cale \xBB fait choisir un jour, puis l'heure de d\xE9but et de fin dans deux menus d\xE9roulants (\xAB Autre\u2026 \xBB pour une heure pr\xE9cise), et cr\xE9e le rendez-vous pour l'agenda du t\xE9l\xE9phone. \xAB Trois autres id\xE9es \xBB en propose d'autres ;</li>

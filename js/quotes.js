@@ -13,33 +13,38 @@ function pool() {
 }
 let shown = null; // élément actuellement affiché dans le Boost
 
-/* ---------- Alternance chanson → affiche → citation ----------
+/* ---------- Alternance chanson / citation / chanson / affiche / citation ----------
    Jamais deux éléments du même type à la suite, y compris d'un jour à l'autre :
-   le dernier type tiré est gardé dans le carnet (sur ce téléphone).
+   la position dans le cycle est gardée dans le carnet (sur ce téléphone).
    Dans chaque type, on pioche dans un « sac » : rien ne revient avant que tout
    le type ait été vu. Un type vide (tout retiré du tirage) est simplement sauté. */
-const CYCLE = ["song", "image", "quote"];
+const KINDS = ["song", "image", "quote"];
+const CYCLE = ["song", "quote", "song", "image", "quote"];
 const kindOf = (q) => (q.kind === "song" || q.kind === "image" ? q.kind : "quote");
 const boostState = () => {
-  const b = (carnet.boost ||= { last: "", seen: {} });
-  for (const k of CYCLE) b.seen[k] ||= [];
+  const b = (carnet.boost ||= { pos: -1, seen: {} });
+  for (const k of KINDS) b.seen[k] ||= [];
+  if (!Number.isInteger(b.pos)) b.pos = -1;
   return b;
 };
 
-/** Tire l'élément suivant : type suivant dans le cycle, élément pas encore vu de ce type. */
+/** Tire l'élément suivant : position suivante du cycle, élément pas encore vu de ce type. */
 export function draw(list = pool()) {
   if (!list.length) return undefined;
   const st = boostState();
-  const byKind = Object.fromEntries(CYCLE.map((k) => [k, list.filter((q) => kindOf(q) === k)]));
-  const start = CYCLE.indexOf(st.last) + 1; // -1 + 1 = 0 : on commence par une chanson
-  let kind = null;
-  for (let i = 0; i < CYCLE.length; i++) {
-    const k = CYCLE[(start + i) % CYCLE.length];
-    if (byKind[k].length && (k !== st.last || CYCLE.every((o) => o === k || !byKind[o].length))) { kind = k; break; }
+  const byKind = Object.fromEntries(KINDS.map((k) => [k, list.filter((q) => kindOf(q) === k)]));
+  const lastKind = st.pos >= 0 ? CYCLE[st.pos % CYCLE.length] : "";
+  const onlyOne = KINDS.filter((k) => byKind[k].length).length === 1;
+  let pos = -1;
+  for (let i = 1; i <= CYCLE.length; i++) {
+    const p = (st.pos + i + CYCLE.length) % CYCLE.length;
+    const k = CYCLE[p];
+    if (byKind[k].length && (k !== lastKind || onlyOne)) { pos = p; break; }
   }
-  if (!kind) return undefined;
+  if (pos < 0) return undefined;
+  const kind = CYCLE[pos];
   const items = byKind[kind];
-  let seen = new Set(st.seen[kind]);
+  const seen = new Set(st.seen[kind]);
   let fresh = items.filter((q) => !seen.has(q.text));
   if (!fresh.length) { // sac épuisé : on recommence, sans redonner tout de suite le dernier vu
     const lastSeen = st.seen[kind][st.seen[kind].length - 1];
@@ -48,7 +53,7 @@ export function draw(list = pool()) {
   }
   const q = fresh[Math.floor(Math.random() * fresh.length)];
   st.seen[kind].push(q.text);
-  st.last = kind;
+  st.pos = pos;
   save();
   return q;
 }
