@@ -19836,6 +19836,246 @@
      -73.9927
     ]
    ]
+  },
+  {
+   "category": "Restaurants & Cafés",
+   "toConfirm": false,
+   "id": "r887",
+   "name": "Bar Italia Madison",
+   "zone": "Midtown",
+   "address": "768 Madison Ave (entre 65th et 66th St), Upper East Side, NY 10065",
+   "price": "$$$",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "gfNote": "Carte sans gluten à part (au dos du menu) avec un grand choix de pâtes et de pizzas sans gluten, dont les spaghetti à la truffe, et un tiramisu sans gluten ; cuisine partagée, donc préciser l'intolérance.",
+   "booking": "Réservation par téléphone (pas sur OpenTable).",
+   "hours": "Tous les jours 12h-21h45 (déjeuner jusqu'à 16h ; OpenTable, relevé le 16 déc. 2026)",
+   "about": "Trattoria chic et légère de Madison Avenue, à deux pas de la station 68 St de la ligne 6 : pâtes et pizzas sans gluten, poulpe grillé, bar au four.",
+   "tags": [
+    "Dîner",
+    "Déjeuner",
+    "Ligne 6",
+    "Pizza",
+    "Pâtes sans gluten"
+   ],
+   "url": "",
+   "verification": "Ouvert (Yelp, mis à jour déc. 2026) ; horaires et prix OpenTable relevé le 16 déc. 2026 ; carte sans gluten citée par Atly et Ms. Celiac Says",
+   "rating": "4,6/5 (908 avis OpenTable), relevé le 16 déc. 2026",
+   "priceNote": "Plats autour de 30 $, 31-50 $ par personne (OpenTable)",
+   "sources": [
+    "https://www.opentable.com/r/bar-italia-new-york",
+    "https://www.timeout.com/newyork/restaurants/bar-italia-madison",
+    "https://www.atly.com/gluten-free/location/BarItalia5",
+    "http://www.msceliacsays.com/2011/10/bar-italia.html",
+    "https://www.yelp.com/biz/bar-italia-madison-new-york"
+   ],
+   "_enrich": [
+    "Italienne",
+    "Restaurant",
+    "IT",
+    [
+     40.7681,
+     -73.9683
+    ]
+   ]
+  },
+  {
+   "category": "Restaurants & Cafés",
+   "toConfirm": false,
+   "id": "r888",
+   "name": "Jack's All Day",
+   "zone": "Midtown",
+   "address": "731 8th Ave (angle 46th St), Theater District, NY 10036",
+   "price": "$$",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "gfNote": "Du groupe Friedman's, connu pour son attention au sans gluten : la plus grande partie de la carte est sans gluten par nature, desserts compris, et les burgers existent sur pain sans gluten (Eater, cité par OpenTable) ; le préciser en commandant.",
+   "booking": "Réservation sur OpenTable.",
+   "hours": "Lun-ven 11h-23h ; sam-dim 10h-23h (courte pause de 16h à 16h30 ; OpenTable, relevé le 16 déc. 2026)",
+   "about": "Brasserie américaine au début de Restaurant Row, parfaite avant ou après un spectacle de Broadway : burger, Caesar, ailes de poulet, entrecôte.",
+   "tags": [
+    "Dîner",
+    "Déjeuner",
+    "Brunch",
+    "Avant le théâtre",
+    "Burger"
+   ],
+   "url": "",
+   "verification": "Ouvert (Yelp, sept. 2026) ; horaires, note et mentions sans gluten sur OpenTable, relevé le 16 déc. 2026",
+   "rating": "4,7/5 (146 avis OpenTable), relevé le 16 déc. 2026",
+   "priceNote": "Moins de 30 $ par personne (OpenTable)",
+   "sources": [
+    "https://www.opentable.com/r/jacks-all-day-new-york",
+    "https://www.theinfatuation.com/new-york/reviews/jacks-all-day",
+    "https://www.nyctourism.com/restaurants/jacks-all-day/",
+    "https://www.yelp.com/biz/jacks-all-day-new-york-2"
+   ],
+   "_enrich": [
+    "Américaine",
+    "Restaurant",
+    "US",
+    [
+     40.7598,
+     -73.9877
+    ]
+   ]
+  },
+  {
+   "category": "Restaurants & Cafés",
+   "toConfirm": false,
+   "id": "r889",
+   "name": "Deux Luxe",
+   "zone": "Downtown",
+   "address": "384 Broome St (entre Mulberry et Mott St), Nolita, NY 10012",
+   "price": "$$",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "gfNote": "Pain à burger sans gluten en option sur tous les burgers ; frites, sandwich au poulet pané, bâtonnets de mozzarella (panure aux cornflakes) marqués sans gluten ; presque tous les cookies et le brownie sont sans gluten (carte Toast) ; cuisine partagée.",
+   "booking": "Sans réservation.",
+   "hours": "Dim-jeu 11h30-22h ; ven-sam 11h30-minuit (Time Out, Spinach, relevé le 16 déc. 2026)",
+   "about": "Le comptoir à burgers des sœurs Denoyer (Café Deux) à Nolita : double burger au wagyu primé, Au Poivre, burger au portobello.",
+   "tags": [
+    "Déjeuner",
+    "Dîner",
+    "Burger",
+    "Entre amis"
+   ],
+   "url": "",
+   "verification": "Ouvert (Yelp, mis à jour déc. 2026) ; carte et mentions sans gluten sur la page de commande Toast ; horaires Time Out, relevé le 16 déc. 2026",
+   "rating": "59 avis Yelp (déc. 2026) ; meilleur burger au wagyu selon Westchester Magazine",
+   "priceNote": "Burgers 15,50-19 $, frites 4-5,60 $, cookies 5-6 $ (carte Toast)",
+   "sources": [
+    "https://order.toasttab.com/online/deuxluxe",
+    "https://www.timeout.com/newyork/restaurants/deux-luxe",
+    "https://spinach.guide/venues/deux-luxe-235835/",
+    "https://www.yelp.com/biz/deux-luxe-new-york"
+   ],
+   "_enrich": [
+    "Américaine",
+    "Comptoir & street food",
+    "US",
+    [
+     40.7203,
+     -73.9967
+    ]
+   ]
+  },
+  {
+   "category": "Restaurants & Cafés",
+   "toConfirm": false,
+   "id": "r890",
+   "name": "Opto",
+   "zone": "Midtown",
+   "address": "35 W 20th St (entre 5th et 6th Ave), Flatiron, NY 10011",
+   "price": "$$$$",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "gfNote": "Options sans gluten signalées par NYC Tourism, Atly et Find Me Gluten Free, et recommandé par un compte cœliaque new-yorkais ; la carte ne marque rien : poissons, viandes grillées, crudo et accompagnements sont les choix sûrs, et pour les pâtes sans gluten appeler avant (212 463 7890).",
+   "booking": "Réservation conseillée (Resy), surtout le week-end.",
+   "hours": "Lun-mer 17h-22h ; jeu 17h-23h ; ven-sam 17h-minuit ; dim 17h-22h (Atly, relevé le 16 déc. 2026)",
+   "about": "Grande table méditerranéenne de Flatiron (ex-Periyali) : simit turc et dips, poulpe grillé, spaghetti au homard épicé, côtelettes d'agneau.",
+   "tags": [
+    "Dîner",
+    "Grande occasion",
+    "Fruits de mer"
+   ],
+   "url": "https://optonyc.com",
+   "verification": "Ouvert (Yelp, mis à jour déc. 2026) ; carte sur optonyc.com, horaires Atly, relevé le 16 déc. 2026",
+   "rating": "4,7/5 sur Google (149 avis, d'après Atly), relevé le 16 déc. 2026",
+   "priceNote": "Entrées 26-45 $, pâtes 35-115 $, plats 45-140 $ (carte officielle, 16 déc. 2026)",
+   "sources": [
+    "https://optonyc.com/food",
+    "https://www.atly.com/location/OPTO.md",
+    "https://nyctourism.com/restaurants/opto/",
+    "https://www.yelp.com/biz/opto-new-york"
+   ],
+   "_enrich": [
+    "Méditerranéenne",
+    "Restaurant",
+    "TR+IT",
+    [
+     40.7401,
+     -73.9926
+    ]
+   ]
+  },
+  {
+   "category": "Restaurants & Cafés",
+   "toConfirm": false,
+   "id": "r891",
+   "name": "Bungalow",
+   "zone": "Downtown",
+   "address": "24 1st Ave (entre 1st et 2nd St), East Village, NY 10009",
+   "price": "$$$",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "gfNote": "La carte officielle signale le gluten plat par plat : la plupart des currys, tandooris, daals, le biryani, le riz et plusieurs desserts n'en ont pas ; tous les pains (naan, roti, paratha, puri) en contiennent ; le restaurant prévient d'une contamination croisée possible.",
+   "booking": "Réservation sur Resy, difficile : guetter les créneaux.",
+   "hours": "Mar-dim 17h-23h ; fermé le lundi (dernière table à 22h ; site officiel, relevé le 16 déc. 2026)",
+   "about": "La table indienne du chef étoilé Vikas Khanna, sous une verrière plantée de jasmin : côtelettes d'agneau de sa mère, Banarasi puri, currys régionaux.",
+   "tags": [
+    "Dîner",
+    "Grande occasion"
+   ],
+   "url": "https://www.bungalowny.com",
+   "verification": "Ouvert (site officiel et Resy, mai 2026) ; horaires et carte avec allergènes sur bungalowny.com, relevé le 16 déc. 2026",
+   "rating": "4,7/5 sur Resy (mai 2026) ; recommandé par le Guide Michelin",
+   "priceNote": "Entrées 15-39 $, plats 26-42 $ (carte officielle, 16 déc. 2026)",
+   "sources": [
+    "https://www.bungalowny.com",
+    "https://www.bungalowny.com/menu",
+    "https://www.timeout.com/newyork/restaurants/bungalow",
+    "https://blog.resy.com/2026/05/vikas-khanna-bungalow/"
+   ],
+   "_enrich": [
+    "Indienne",
+    "Restaurant",
+    "IN",
+    [
+     40.7236,
+     -73.9881
+    ]
+   ]
+  },
+  {
+   "category": "Restaurants & Cafés",
+   "toConfirm": false,
+   "id": "r892",
+   "name": "Breakfast by Salt's Cure",
+   "zone": "Downtown",
+   "address": "27½ Morton St (près de 7th Ave South), West Village, NY 10014",
+   "price": "$$",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "gfNote": "Toutes les griddle cakes (épaisses crêpes à l'avoine) existent en version sans gluten, comme l'« OG » et la banane-noix (Atly, avis de cœliaques) ; personnel formé mais cuisine partagée, risque de contamination signalé.",
+   "booking": "Sans réservation : arriver tôt, on fait la queue le week-end.",
+   "hours": "Mar-dim 8h-15h ; fermé le lundi (Frankie, relevé le 16 déc. 2026)",
+   "about": "Petit-déjeuner culte du West Village venu de Los Angeles : griddle cakes à l'avoine (myrtille, banane-noix, chocolat), œufs brouillés, jambon glacé, hash browns.",
+   "tags": [
+    "Petit-déjeuner",
+    "Brunch",
+    "Week-end"
+   ],
+   "url": "https://www.breakfastbysaltscure.com",
+   "verification": "Ouvert (Yelp, mis à jour nov. 2026) ; horaires Frankie et options sans gluten Atly, relevé le 16 déc. 2026",
+   "rating": "358 avis Yelp (nov. 2026)",
+   "priceNote": "Griddle cake OG autour de 10 $ (Time Out, 2023)",
+   "sources": [
+    "https://www.atly.com/gluten-free/location/Breakfast-by-Salt's-Cure6",
+    "https://theinfatuation.com/new-york/reviews/breakfast-by-salts-cure-west-village",
+    "https://frankiapp.com/business/breakfast-by-salt-s-cure-39620.md",
+    "https://www.yelp.com/biz/breakfast-by-salt-s-cure-new-york",
+    "https://timeout.com/newyork/restaurants/breakfast-by-salts-cure-brooklyn"
+   ],
+   "_enrich": [
+    "Américaine",
+    "Café",
+    "US",
+    [
+     40.7303,
+     -74.004
+    ]
+   ]
   }
  ],
  "patches": {
