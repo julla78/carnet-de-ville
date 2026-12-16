@@ -168,10 +168,16 @@ export function bindBoost(root) {
       if (shown.kind === "song") mountLyrics(body, shown);
     }
   });
+  // Un seul tirage à la fois : des touches rapides pendant le fondu
+  // tiraient plusieurs éléments en cachette et cassaient l'alternance visible.
+  let busy = false;
   btn.onclick = () => {
+    if (busy) return;
+    busy = true;
     const body = root.querySelector(".boost__body");
     body.classList.add("is-leaving");
     setTimeout(() => {
+      busy = false;
       shown = draw();
       lyricsOpen = false;
       body.innerHTML = quoteHtml(shown);
