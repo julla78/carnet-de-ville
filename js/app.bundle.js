@@ -12804,10 +12804,14 @@
         if (shown.kind === "song") mountLyrics(body, shown);
       }
     });
+    let busy = false;
     btn.onclick = () => {
+      if (busy) return;
+      busy = true;
       const body2 = root.querySelector(".boost__body");
       body2.classList.add("is-leaving");
       setTimeout(() => {
+        busy = false;
         shown = draw();
         lyricsOpen = false;
         body2.innerHTML = quoteHtml(shown);
