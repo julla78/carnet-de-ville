@@ -6,8 +6,6 @@ import { ref } from "./data.js";
 import { carnet, save } from "./store.js";
 import { esc, safeUrl, toast } from "./util.js";
 
-let lastIndex = -1;
-
 const hidden = () => (carnet.hiddenQuotes ||= []);
 function pool() {
   const h = new Set(hidden());
@@ -15,14 +13,44 @@ function pool() {
 }
 let shown = null; // élément actuellement affiché dans le Boost
 
-/** Tire une citation différente de la précédente. */
-function draw() {
-  const list = pool();
-  if (list.length < 2) return list[0];
-  let i;
-  do { i = Math.floor(Math.random() * list.length); } while (i === lastIndex);
-  lastIndex = i;
-  return list[i];
+/* ---------- Alternance chanson → affiche → citation ----------
+   Jamais deux éléments du même type à la suite, y compris d'un jour à l'autre :
+   le dernier type tiré est gardé dans le carnet (sur ce téléphone).
+   Dans chaque type, on pioche dans un « sac » : rien ne revient avant que tout
+   le type ait été vu. Un type vide (tout retiré du tirage) est simplement sauté. */
+const CYCLE = ["song", "image", "quote"];
+const kindOf = (q) => (q.kind === "song" || q.kind === "image" ? q.kind : "quote");
+const boostState = () => {
+  const b = (carnet.boost ||= { last: "", seen: {} });
+  for (const k of CYCLE) b.seen[k] ||= [];
+  return b;
+};
+
+/** Tire l'élément suivant : type suivant dans le cycle, élément pas encore vu de ce type. */
+export function draw(list = pool()) {
+  if (!list.length) return undefined;
+  const st = boostState();
+  const byKind = Object.fromEntries(CYCLE.map((k) => [k, list.filter((q) => kindOf(q) === k)]));
+  const start = CYCLE.indexOf(st.last) + 1; // -1 + 1 = 0 : on commence par une chanson
+  let kind = null;
+  for (let i = 0; i < CYCLE.length; i++) {
+    const k = CYCLE[(start + i) % CYCLE.length];
+    if (byKind[k].length && (k !== st.last || CYCLE.every((o) => o === k || !byKind[o].length))) { kind = k; break; }
+  }
+  if (!kind) return undefined;
+  const items = byKind[kind];
+  let seen = new Set(st.seen[kind]);
+  let fresh = items.filter((q) => !seen.has(q.text));
+  if (!fresh.length) { // sac épuisé : on recommence, sans redonner tout de suite le dernier vu
+    const lastSeen = st.seen[kind][st.seen[kind].length - 1];
+    st.seen[kind] = [];
+    fresh = items.length > 1 ? items.filter((q) => q.text !== lastSeen) : items;
+  }
+  const q = fresh[Math.floor(Math.random() * fresh.length)];
+  st.seen[kind].push(q.text);
+  st.last = kind;
+  save();
+  return q;
 }
 
 /* ---------- Paroles affichées dans le Boost ----------
@@ -76,6 +104,13 @@ function mountLyrics(root, q) {
 function quoteHtml(q) {
   if (!q) return "";
   const del = `<p class="boost__meta"><button class="linklike" data-action="hide-quote">Retirer du tirage</button></p>`;
+  if (q.kind === "image") {
+    return `
+    <figure class="boost__poster">
+      <img src="${esc(q.src)}" alt="${esc(q.text)}" width="720" height="960" decoding="async">
+      <figcaption class="boost__poster-alt" lang="en">« ${esc(q.text)} »</figcaption>
+    </figure>${del}`;
+  }
   if (q.kind === "song") {
     const listen = safeUrl(q.listen);
     return `
@@ -107,6 +142,11 @@ export function bindBoost(root) {
   const btn = root.querySelector('[data-action="draw-quote"]');
   if (!btn) return;
   const body = root.querySelector(".boost__body");
+  // Affiche introuvable (hors ligne, jamais vue) : on garde son texte à la place.
+  body.addEventListener("error", (e) => {
+    const f = e.target.closest && e.target.closest(".boost__poster");
+    if (f) f.classList.add("is-broken");
+  }, true);
   body.addEventListener("click", (e) => {
     const b = e.target.closest("[data-action]");
     if (!b || !shown) return;

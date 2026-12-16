@@ -192,6 +192,7 @@
     out.friends = strList(c.friends);
     if ("eventWishes" in c) out.eventWishes = strList(c.eventWishes);
     if ("hiddenQuotes" in c) out.hiddenQuotes = strList(c.hiddenQuotes);
+    if ("boost" in c) out.boost = sanitizeBoost(c.boost);
     if ("myVideos" in c) out.myVideos = (Array.isArray(c.myVideos) ? c.myVideos : []).map(obj).map((v) => ({ title: str(v.title, 300), url: str(v.url, 1e3) })).filter((v) => v.url);
     if ("english" in c) out.english = sanitizeEnglish(c.english);
     out.updatedAt = typeof c.updatedAt === "string" && !Number.isNaN(Date.parse(c.updatedAt)) ? c.updatedAt : null;
@@ -205,6 +206,12 @@
       if (box >= 1 && box <= 5 && typeof s[1] === "string" && ISO_DAY.test(s[1])) c[id] = [box, s[1]];
     }
     return { c, rev: x.rev === true };
+  }
+  var BOOST_KINDS = ["song", "image", "quote"];
+  function sanitizeBoost(v) {
+    const x = obj(v), seen = {}, s = obj(x.seen);
+    for (const k of BOOST_KINDS) seen[k] = strList(s[k]).slice(0, 1e3);
+    return { last: BOOST_KINDS.includes(x.last) ? x.last : "", seen };
   }
   var ISO_DAY = /^\d{4}-\d{2}-\d{2}$/;
   function sanitizeVisits(v) {
@@ -12640,22 +12647,46 @@
   }
 
   // js/quotes.js
-  var lastIndex = -1;
   var hidden = () => carnet.hiddenQuotes ||= [];
   function pool() {
     const h = new Set(hidden());
     return [...ref.quotes, ...carnet.myQuotes.map((q) => ({ ...q, category: "Ma citation" }))].filter((q) => !h.has(q.text));
   }
   var shown = null;
-  function draw() {
-    const list2 = pool();
-    if (list2.length < 2) return list2[0];
-    let i;
-    do {
-      i = Math.floor(Math.random() * list2.length);
-    } while (i === lastIndex);
-    lastIndex = i;
-    return list2[i];
+  var CYCLE = ["song", "image", "quote"];
+  var kindOf = (q) => q.kind === "song" || q.kind === "image" ? q.kind : "quote";
+  var boostState = () => {
+    const b = carnet.boost ||= { last: "", seen: {} };
+    for (const k of CYCLE) b.seen[k] ||= [];
+    return b;
+  };
+  function draw(list2 = pool()) {
+    if (!list2.length) return void 0;
+    const st2 = boostState();
+    const byKind = Object.fromEntries(CYCLE.map((k) => [k, list2.filter((q2) => kindOf(q2) === k)]));
+    const start2 = CYCLE.indexOf(st2.last) + 1;
+    let kind2 = null;
+    for (let i = 0; i < CYCLE.length; i++) {
+      const k = CYCLE[(start2 + i) % CYCLE.length];
+      if (byKind[k].length && (k !== st2.last || CYCLE.every((o) => o === k || !byKind[o].length))) {
+        kind2 = k;
+        break;
+      }
+    }
+    if (!kind2) return void 0;
+    const items = byKind[kind2];
+    let seen = new Set(st2.seen[kind2]);
+    let fresh = items.filter((q2) => !seen.has(q2.text));
+    if (!fresh.length) {
+      const lastSeen = st2.seen[kind2][st2.seen[kind2].length - 1];
+      st2.seen[kind2] = [];
+      fresh = items.length > 1 ? items.filter((q2) => q2.text !== lastSeen) : items;
+    }
+    const q = fresh[Math.floor(Math.random() * fresh.length)];
+    st2.seen[kind2].push(q.text);
+    st2.last = kind2;
+    save();
+    return q;
   }
   var LYRICS_TIMEOUT_MS = 9e3;
   function lyricsFallback(el, q, why) {
@@ -12709,6 +12740,13 @@
   function quoteHtml(q) {
     if (!q) return "";
     const del = `<p class="boost__meta"><button class="linklike" data-action="hide-quote">Retirer du tirage</button></p>`;
+    if (q.kind === "image") {
+      return `
+    <figure class="boost__poster">
+      <img src="${esc(q.src)}" alt="${esc(q.text)}" width="720" height="960" decoding="async">
+      <figcaption class="boost__poster-alt" lang="en">\xAB ${esc(q.text)} \xBB</figcaption>
+    </figure>${del}`;
+    }
     if (q.kind === "song") {
       const listen = safeUrl(q.listen);
       return `
@@ -12738,6 +12776,10 @@
     const btn = root.querySelector('[data-action="draw-quote"]');
     if (!btn) return;
     const body = root.querySelector(".boost__body");
+    body.addEventListener("error", (e) => {
+      const f = e.target.closest && e.target.closest(".boost__poster");
+      if (f) f.classList.add("is-broken");
+    }, true);
     body.addEventListener("click", (e) => {
       const b = e.target.closest("[data-action]");
       if (!b || !shown) return;
@@ -13223,7 +13265,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
         <li><strong>Accueil</strong>, de haut en bas :
           <ul>
             <li>la date du jour ;</li>
-            <li>le Boost du jour ;</li>
+            <li>le Boost du jour : \xAB \u2726 Tirer au sort \xBB donne tour \xE0 tour une chanson, une affiche illustr\xE9e, puis une citation (jamais deux du m\xEAme genre \xE0 la suite, m\xEAme d'un jour \xE0 l'autre, et rien ne revient avant d'avoir tout vu). \xAB Retirer du tirage \xBB \xE9carte ce qui ne pla\xEEt pas ;</li>
             <li>les cartes d'anglais du jour (Word on the Street) : touchez la carte pour la retourner ;</li>
             <li>\xAB Envie de quoi ? \xBB \u203A \xAB Quel jour, quelle heure ? \xBB ouvre Chercher avec aujourd'hui et le moment pr\xE9sent d\xE9j\xE0 choisis, juste en dessous, on choisit son envie dans \xAB Quoi ? \xBB ;</li>
             <li>puis \xAB Cette semaine \xBB : trois id\xE9es (un cours, une sortie, un resto o\xF9 l'on peut manger sans gluten). \xAB \u{1F4C5} Je le cale \xBB fait choisir un jour, puis l'heure de d\xE9but et de fin dans deux menus d\xE9roulants (\xAB Autre\u2026 \xBB pour une heure pr\xE9cise), et cr\xE9e le rendez-vous pour l'agenda du t\xE9l\xE9phone. \xAB Trois autres id\xE9es \xBB en propose d'autres ;</li>

@@ -80,6 +80,7 @@ export function sanitizeCarnet(raw) {
   out.friends = strList(c.friends);
   if ("eventWishes" in c) out.eventWishes = strList(c.eventWishes);
   if ("hiddenQuotes" in c) out.hiddenQuotes = strList(c.hiddenQuotes);
+  if ("boost" in c) out.boost = sanitizeBoost(c.boost);
   if ("myVideos" in c) out.myVideos = (Array.isArray(c.myVideos) ? c.myVideos : []).map(obj)
     .map((v) => ({ title: str(v.title, 300), url: str(v.url, 1000) })).filter((v) => v.url);
   if ("english" in c) out.english = sanitizeEnglish(c.english);
@@ -96,6 +97,14 @@ function sanitizeEnglish(v) {
     if (box >= 1 && box <= 5 && typeof s[1] === "string" && ISO_DAY.test(s[1])) c[id] = [box, s[1]];
   }
   return { c, rev: x.rev === true };
+}
+
+/** Boost du jour : dernier type tiré et éléments déjà vus par type (alternance sans répétition). */
+const BOOST_KINDS = ["song", "image", "quote"];
+function sanitizeBoost(v) {
+  const x = obj(v), seen = {}, s = obj(x.seen);
+  for (const k of BOOST_KINDS) seen[k] = strList(s[k]).slice(0, 1000);
+  return { last: BOOST_KINDS.includes(x.last) ? x.last : "", seen };
 }
 
 /** Souvenirs « J'y suis allée » : date AAAA-MM-JJ et un mot facultatif. */
