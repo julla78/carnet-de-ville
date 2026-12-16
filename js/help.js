@@ -24,7 +24,7 @@ const HELP = `
         <li><strong>Accueil</strong>, de haut en bas :
           <ul>
             <li>la date du jour ;</li>
-            <li>le Boost du jour ;</li>
+            <li>le Boost du jour : « ✦ Tirer au sort » donne tour à tour une chanson, une citation, une chanson, une affiche illustrée, une citation, puis recommence (jamais deux du même genre à la suite, même d'un jour à l'autre, et rien ne revient avant d'avoir tout vu). « Retirer du tirage » écarte ce qui ne plaît pas ;</li>
             <li>les cartes d'anglais du jour (Word on the Street) : touchez la carte pour la retourner ;</li>
             <li>« Envie de quoi ? » › « Quel jour, quelle heure ? » ouvre Chercher avec aujourd'hui et le moment présent déjà choisis, juste en dessous, on choisit son envie dans « Quoi ? » ;</li>
             <li>puis « Cette semaine » : trois idées (un cours, une sortie, un resto où l'on peut manger sans gluten). « 📅 Je le cale » fait choisir un jour, puis l'heure de début et de fin dans deux menus déroulants (« Autre… » pour une heure précise), et crée le rendez-vous pour l'agenda du téléphone. « Trois autres idées » en propose d'autres ;</li>

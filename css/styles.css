@@ -880,3 +880,10 @@ html.has-dialog{overflow:hidden}
 .masthead__home:active{opacity:.75}
 .masthead__home:focus-visible{outline:3px solid #0B6E4F;outline-offset:4px}
 @media (prefers-reduced-motion:reduce){.masthead__home .heart{transition:none}.masthead__home:hover .heart{transform:none}}
+
+/* Boost du jour : affiches illustrées (v2.34) */
+.boost__poster { margin: 10px auto 6px; max-width: 340px; }
+.boost__poster img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 4; border-radius: 12px; background: rgba(255,255,255,.12); box-shadow: 0 6px 18px rgba(0,0,0,.25); }
+.boost__poster-alt { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.boost__poster.is-broken img { display: none; }
+.boost__poster.is-broken .boost__poster-alt { position: static; width: auto; height: auto; overflow: visible; clip: auto; white-space: normal; font: 600 1.2rem/1.4 var(--serif); color: inherit; }
