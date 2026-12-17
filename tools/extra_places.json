@@ -20076,6 +20076,52 @@
      -74.004
     ]
    ]
+  },
+  {
+   "id": "r953",
+   "name": "Twin Tails (thaï-vietnamien, Columbus Circle)",
+   "category": "Restaurants & Cafés",
+   "zone": "Midtown",
+   "address": "10 Columbus Circle, 3e étage (The Shops at Columbus Circle), New York, NY 10019",
+   "price": "$$$",
+   "priceFlags": {
+    "free": false,
+    "min": 3,
+    "max": 3
+   },
+   "hours": "Lun-ven 11h30-15h ; sam-dim 11h-15h ; lun et dim 17h-22h ; mar-sam 17h-23h (OpenTable, relevé le 17 déc. 2026)",
+   "booking": "Réserver sur OpenTable (très demandé le soir) ; menu pré-théâtre à 65 $.",
+   "about": "Thaï et vietnamien chic du groupe de Bad Roman, dans un décor spectaculaire : crudos, salades aux herbes, canard Cho Lon, pad thaï aux crevettes tigrées, homard « drunken noodles », soufflés en dessert.",
+   "tags": [
+    "Thaï",
+    "Vietnamien",
+    "Sans gluten",
+    "Dîner",
+    "Entre amies"
+   ],
+   "rating": "4,8/5 sur OpenTable (1 255 avis) ; ouvert d'après Yelp (224 avis, nov. 2026)",
+   "verification": "Vérifié le 17 déc. 2026 (OpenTable : adresse, horaires, plats marqués GF ; NYC Tourism ; Yelp)",
+   "sources": [
+    "https://www.opentable.com/r/twin-tails-new-york",
+    "https://www.nyctourism.com/restaurants/twin-tails",
+    "https://www.yelp.com/biz/twin-tails-new-york"
+   ],
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "gfNote": "La carte marque les plats sans gluten (GF) : César thaï, rouleaux de printemps au poulet en feuille de salade, galettes de riz au crabe et mangue, pad thaï maison ; la salade Emerald Goddess peut être faite sans gluten (OpenTable). Aucun avis de cœliaque trouvé : signaler l'intolérance en commandant.",
+   "_enrich": [
+    "Thaïe",
+    "Restaurant",
+    "TH+VN",
+    [
+     40.7682,
+     -73.9828
+    ]
+   ],
+   "seasons": [],
+   "toConfirm": false,
+   "url": "https://twintailsnyc.com",
+   "priceNote": "Autour de 80 $ par personne selon le guide Michelin ; menu pré-théâtre 65 $ (OpenTable)"
   }
  ],
  "patches": {
