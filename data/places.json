@@ -1,6 +1,6 @@
 {
  "source": "xlsx",
- "count": 557,
+ "count": 571,
  "places": [
   {
    "id": "r001",
@@ -12273,7 +12273,8 @@
     "Danser",
     "Pas cher",
     "Afrobeat",
-    "Harlem"
+    "Harlem",
+    "Perle cachée"
    ],
    "seasons": [],
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
@@ -38514,6 +38515,1158 @@
    ],
    "walk103": null,
    "shelter": "mixte"
+  },
+  {
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "booking": "Sans réservation.",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "id": "r954",
+   "name": "Ginjan Cafe (café ouest-africain, 125th St)",
+   "category": "Restaurants & Cafés",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "85 E 125th St (angle Park Ave, immeuble du Corn Exchange), New York, NY 10035",
+   "hours": "Lun-ven 7h-17h ; sam-dim 8h-16h (Google Maps, relevé le 19 déc. 2026)",
+   "about": "Café lumineux tenu par deux frères venus de Guinée : ginjan (jus de gingembre bio) froid, chaud ou en latte, bissap à l'hibiscus, thé kinkeliba.",
+   "gfNote": "Les boissons (ginjan, bissap, thés, café) sont sans gluten par nature ; aucune pâtisserie sans gluten signalée.",
+   "priceNote": "Petit budget (boissons et pâtisseries)",
+   "tags": [
+    "Perle cachée",
+    "Café cozy",
+    "Petit prix",
+    "Harlem"
+   ],
+   "url": "https://ginjanbros.com",
+   "rating": "4,8/5 sur Google (701 avis), relevé le 19 déc. 2026",
+   "verification": "Vérifié le 19 déc. 2026 : Google Maps (ouvert, adresse, note, horaires) ; The Infatuation, Columbia Neighbors (fondateurs, adresse)",
+   "sources": [
+    "https://theinfatuation.com/new-york/reviews/ginjan-cafe",
+    "https://neighbors.columbia.edu/node/913"
+   ],
+   "mapsQuery": "Ginjan Cafe (café ouest-africain, 125th St), 85 E 125th St",
+   "cuisine": "Ouest-africaine",
+   "placeType": "Café",
+   "country": "GN",
+   "pins": [
+    {
+     "lat": 40.80538,
+     "lng": -73.93922
+    }
+   ],
+   "walk103": 24,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      420,
+      1020
+     ]
+    ],
+    "1": [
+     [
+      420,
+      1020
+     ]
+    ],
+    "2": [
+     [
+      420,
+      1020
+     ]
+    ],
+    "3": [
+     [
+      420,
+      1020
+     ]
+    ],
+    "4": [
+     [
+      420,
+      1020
+     ]
+    ],
+    "5": [
+     [
+      480,
+      960
+     ]
+    ],
+    "6": [
+     [
+      480,
+      960
+     ]
+    ]
+   },
+   "desc": "Au pied du Metro-North de 125th St, un café ouest-africain ouvert par les frères Diallo, venus de Guinée. La spécialité : le ginjan, un jus de gingembre bio bien piquant, servi en bouteille, chaud ou en latte. Aussi : bissap à l'hibiscus, thé kinkeliba sans caféine, thé à la menthe, espresso et pâtisseries. Drapeaux des pays d'Afrique au mur et musique africaine.",
+   "services": [
+    "Café"
+   ]
+  },
+  {
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 1,
+    "max": 1
+   },
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "Peu d'avis Google et programme irrégulier, fermé pendant les vacances universitaires : vérifier la date sur le site avant de venir.",
+   "booking": "Sans réservation.",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "id": "r955",
+   "name": "Postcrypt Coffeehouse (folk gratuit dans une crypte, Columbia)",
+   "category": "Danse & Musique",
+   "zone": "Harlem & Bronx",
+   "address": "Sous-sol de St. Paul's Chapel, campus de Columbia, 1160 Amsterdam Ave (116th St), New York, NY 10027",
+   "hours": "Vendredi et samedi 20h30-23h30 pendant l'année universitaire (pas l'été ni pendant les vacances de fin d'année)",
+   "about": "Un petit café-concert tenu par des étudiants dans la crypte d'une chapelle : folk et acoustique, entrée gratuite.",
+   "priceNote": "🆓 Entrée gratuite et ouverte à tous",
+   "tags": [
+    "Perle cachée",
+    "Gratuit",
+    "Musique live",
+    "Insolite",
+    "Soirée"
+   ],
+   "url": "https://www.columbia.edu/~acd2145/",
+   "rating": "3,6/5 sur Google (5 avis), relevé le 19 déc. 2026",
+   "verification": "Vérifié le 19 déc. 2026 : Google Maps (ouvert, adresse, note, horaires) ; site de Postcrypt (gratuit, vendredi et samedi 20h30-23h30 pendant l'année universitaire), Untapped Cities",
+   "sources": [
+    "https://www.columbia.edu/~acd2145/",
+    "https://untappedcities.com/8-quirky-coffee-shop-combinations-in-new-york-city",
+    "https://en.wikipedia.org/wiki/Postcrypt_Coffeehouse"
+   ],
+   "mapsQuery": "Postcrypt Coffeehouse (folk gratuit dans une crypte, Columbia), Sous-sol de St. Paul's Chapel, campus de Columbia, 1160 Amsterdam Ave",
+   "cuisine": null,
+   "placeType": "Danse & musique live",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.80785,
+     "lng": -73.96092
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Sous la chapelle St. Paul's du campus de Columbia, une ancienne réserve devenue un café-concert folk tenu par des étudiants. Musiciens acoustiques et chanteuses folk, tout petit public, ambiance de cave. Entrée gratuite et ouverte à tous. Programme irrégulier : regarder le site ou Instagram avant d'y aller."
+  },
+  {
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "booking": "Sans réservation.",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "id": "r956",
+   "name": "The Hungarian Pastry Shop (le café des écrivains, Morningside)",
+   "category": "Restaurants & Cafés",
+   "zone": "Harlem & Bronx",
+   "address": "1030 Amsterdam Ave (entre 110th et 111th St, face à la cathédrale St. John the Divine), New York, NY 10025",
+   "hours": "Lun-ven 7h30-20h30 ; sam-dim 8h30-20h30 (Google Maps, relevé le 19 déc. 2026)",
+   "about": "Pâtisserie hongroise de 1961, sombre et bohème, où l'on vient lire et écrire : café resservi gratuitement, pas de wifi, pas de musique.",
+   "gfNote": "Pâtisseries à la farine de blé ; rien de sans gluten signalé : y aller pour le café ou le thé.",
+   "priceNote": "Petit budget : café resservi gratuitement",
+   "tags": [
+    "Perle cachée",
+    "Café cozy",
+    "Institution",
+    "Seule",
+    "Cocon"
+   ],
+   "url": "https://www.hungarianpastryshop.com",
+   "rating": "4,6/5 sur Google (2 595 avis), relevé le 19 déc. 2026",
+   "verification": "Vérifié le 19 déc. 2026 : Google Maps (ouvert, adresse, note, horaires) ; Columbia Magazine (histoire, pas de wifi, café resservi), CBS New York",
+   "sources": [
+    "https://magazine.columbia.edu/article/hanging-out-hungarian-pastry-shop",
+    "https://www.cbsnews.com/newyork/news/hungarian-pastry-shop-the-dig"
+   ],
+   "mapsQuery": "The Hungarian Pastry Shop (le café des écrivains, Morningside), 1030 Amsterdam Ave",
+   "cuisine": "Pâtisserie",
+   "placeType": "Boulangerie & pâtisserie",
+   "country": "HU",
+   "pins": [
+    {
+     "lat": 40.80358,
+     "lng": -73.96369
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      450,
+      1230
+     ]
+    ],
+    "1": [
+     [
+      450,
+      1230
+     ]
+    ],
+    "2": [
+     [
+      450,
+      1230
+     ]
+    ],
+    "3": [
+     [
+      450,
+      1230
+     ]
+    ],
+    "4": [
+     [
+      450,
+      1230
+     ]
+    ],
+    "5": [
+     [
+      510,
+      1230
+     ]
+    ],
+    "6": [
+     [
+      510,
+      1230
+     ]
+    ]
+   },
+   "desc": "Ouverte en 1961 par un immigré hongrois, la pâtisserie est restée telle quelle : salle sombre, tables serrées, terrasse face à la cathédrale St. John the Divine. Pas de wifi, pas de prises, pas de musique : on y lit, on écrit, on discute. Au mur, les couvertures des livres écrits en partie ici (Ta-Nehisi Coates, Julie Otsuka, Nathan Englander). Café resservi gratuitement, gâteaux et pâtisseries hongroises.",
+   "services": [
+    "Café"
+   ]
+  },
+  {
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "booking": "Sans réservation.",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "id": "r957",
+   "name": "Église des marins norvégiens (gaufres et café, Midtown East)",
+   "category": "Restaurants & Cafés",
+   "zone": "Midtown",
+   "address": "317 E 52nd St (entre 1st et 2nd Ave), New York, NY 10022",
+   "hours": "Mer-sam 12h-16h ; dim 11h-14h ; fermé lundi et mardi (Google Maps, relevé le 19 déc. 2026)",
+   "about": "Un café caché au fond d'une église norvégienne : gaufres en libre-service, café, riz au lait le samedi. Ouvert à tous.",
+   "gfNote": "Gaufres et pâtisseries au blé ; rien de sans gluten signalé.",
+   "priceNote": "Petit prix : café et gaufres pour quelques dollars (prix non affichés en ligne)",
+   "tags": [
+    "Perle cachée",
+    "Insolite",
+    "Goûter",
+    "Petit prix",
+    "Cocon"
+   ],
+   "url": "https://www.sjomannskirken.no/new-york/",
+   "rating": "4,8/5 sur Google (116 avis), relevé le 19 déc. 2026",
+   "verification": "Vérifié le 19 déc. 2026 : Google Maps (ouvert, adresse, note, horaires) ; site de l'église (café ouvert du mercredi au dimanche, gaufres, riz au lait le samedi, ouvert à tous), Untapped Cities",
+   "sources": [
+    "https://www.sjomannskirken.no/kirke/new-york/aktuelt/information-in-english",
+    "https://untappedcities.com/2023/05/10/hidden-coffee-shops-nyc/5/"
+   ],
+   "mapsQuery": "Église des marins norvégiens (gaufres et café, Midtown East), 317 E 52nd St",
+   "cuisine": null,
+   "placeType": "Café",
+   "country": "NO",
+   "pins": [
+    {
+     "lat": 40.75591,
+     "lng": -73.9666
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "2": [
+     [
+      720,
+      960
+     ]
+    ],
+    "3": [
+     [
+      720,
+      960
+     ]
+    ],
+    "4": [
+     [
+      720,
+      960
+     ]
+    ],
+    "5": [
+     [
+      720,
+      960
+     ]
+    ],
+    "6": [
+     [
+      660,
+      840
+     ]
+    ]
+   },
+   "desc": "Derrière la façade de l'église des marins norvégiens, un salon-café où les Norvégiens de New York viennent se retrouver. Gaufres norvégiennes en libre-service avec confiture et fromage brun, café, riz au lait traditionnel le samedi, petite épicerie de produits norvégiens. Calme, chaleureux, ouvert à tout le monde (pas besoin de parler norvégien).",
+   "services": [
+    "Café"
+   ]
+  },
+  {
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "booking": "Sans réservation.",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "id": "r958",
+   "name": "Église de Suède (café suédois caché, près du Rockefeller Center)",
+   "category": "Restaurants & Cafés",
+   "zone": "Midtown",
+   "address": "5 E 48th St (entre 5th et Madison Ave), New York, NY 10017",
+   "hours": "Mer-sam 12h-18h ; dim 12h30-16h ; fermé lundi et mardi (Google Maps, relevé le 19 déc. 2026)",
+   "about": "À deux rues du Rockefeller Center, un café suédois dans une église : brioches au safran et à la cardamome, fleurs, produits suédois.",
+   "gfNote": "Brioches et gâteaux au blé ; rien de sans gluten signalé.",
+   "priceNote": "Petit prix (prix non affichés en ligne)",
+   "tags": [
+    "Perle cachée",
+    "Insolite",
+    "Goûter",
+    "Cocon",
+    "Pluie"
+   ],
+   "url": "https://www.svenskakyrkan.se/newyork",
+   "rating": "4,8/5 sur Google (213 avis), relevé le 19 déc. 2026",
+   "verification": "Vérifié le 19 déc. 2026 : Google Maps (ouvert, adresse, note, horaires) ; Untapped Cities (café, brioches, produits suédois)",
+   "sources": [
+    "https://untappedcities.com/nyc-coziest-coffee-shops",
+    "https://untappedcities.com/8-quirky-coffee-shop-combinations-in-new-york-city"
+   ],
+   "mapsQuery": "Église de Suède (café suédois caché, près du Rockefeller Center), 5 E 48th St",
+   "cuisine": null,
+   "placeType": "Café",
+   "country": "SE",
+   "pins": [
+    {
+     "lat": 40.75713,
+     "lng": -73.97746
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "2": [
+     [
+      720,
+      1080
+     ]
+    ],
+    "3": [
+     [
+      720,
+      1080
+     ]
+    ],
+    "4": [
+     [
+      720,
+      1080
+     ]
+    ],
+    "5": [
+     [
+      720,
+      1080
+     ]
+    ],
+    "6": [
+     [
+      750,
+      960
+     ]
+    ]
+   },
+   "desc": "Une pause au calme en plein Midtown, à deux rues du Rockefeller Center : le café de l'église de Suède sert des brioches suédoises au safran et à la cardamome et du café, entre drapeaux, bouquets et rayons de produits suédois. Idéal après les vitrines de Noël, loin de la foule.",
+   "services": [
+    "Café"
+   ]
+  },
+  {
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "booking": "Sans réservation.",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "id": "r959",
+   "name": "Book Club Bar (librairie, café et bar, East Village)",
+   "category": "Librairies, Papeterie & Cadeaux",
+   "zone": "Downtown",
+   "address": "197 E 3rd St (angle Avenue B), New York, NY 10009",
+   "hours": "Dim-mer 9h-minuit ; jeu-sam 9h-1h (site officiel, relevé le 19 déc. 2026)",
+   "about": "Librairie indépendante qui fait café le matin et bar le soir, avec des concerts acoustiques gratuits chaque semaine au fond.",
+   "gfNote": "Petite restauration ; rien de sans gluten signalé.",
+   "priceNote": "Café et vin à prix de bar ; concerts Nightmusic gratuits",
+   "tags": [
+    "Perle cachée",
+    "Café cozy",
+    "Musique live",
+    "Soirée",
+    "Seule"
+   ],
+   "url": "https://www.bookclubbar.com",
+   "rating": "4,6/5 sur Google (1 156 avis), relevé le 19 déc. 2026",
+   "verification": "Vérifié le 19 déc. 2026 : Google Maps (ouvert, adresse, note, horaires) ; site officiel (horaires, concerts gratuits Nightmusic)",
+   "sources": [
+    "https://www.bookclubbar.com"
+   ],
+   "mapsQuery": "Book Club Bar (librairie, café et bar, East Village), 197 E 3rd St",
+   "cuisine": null,
+   "placeType": "Librairie",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.723,
+     "lng": -73.98321
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "6": [
+     [
+      540,
+      1440
+     ]
+    ],
+    "0": [
+     [
+      540,
+      1440
+     ]
+    ],
+    "1": [
+     [
+      540,
+      1440
+     ]
+    ],
+    "2": [
+     [
+      540,
+      1440
+     ]
+    ],
+    "3": [
+     [
+      540,
+      1500
+     ]
+    ],
+    "4": [
+     [
+      540,
+      1500
+     ]
+    ],
+    "5": [
+     [
+      540,
+      1500
+     ]
+    ]
+   },
+   "desc": "Une librairie indépendante où l'on peut lire avec un café le matin ou un verre de vin le soir, entre les étagères. Chaque semaine, la série « Nightmusic » : un concert acoustique gratuit au fond de la boutique, pendant qu'on continue de feuilleter. Aussi des rencontres d'auteurs et des clubs de lecture. Une deuxième adresse à Bushwick (380 Troutman St)."
+  },
+  {
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "booking": "Sans réservation en général ; réservation possible pour un groupe jusqu'à 12, de 1 à 30 jours à l'avance, payée d'avance.",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "id": "r960",
+   "name": "The Uncommons (café de jeux de société, Greenwich Village)",
+   "category": "Rencontres",
+   "zone": "Downtown",
+   "address": "230 Thompson St (entre Bleecker et W 3rd St), New York, NY 10012",
+   "hours": "Dim-jeu 10h-23h ; ven-sam 10h-minuit (Google Maps, relevé le 19 déc. 2026)",
+   "about": "Le premier café de jeux de société de Manhattan : une immense ludothèque, du café, de la bière, des soirées jeux et des tournois.",
+   "gfNote": "Snacks ; rien de sans gluten signalé.",
+   "priceNote": "Frais de jeu par personne (17 $ par personne en réservation, 3 h maximum, site officiel) ; boissons en plus",
+   "crowd": "Plein le week-end, les jours fériés et beaucoup de soirs, avec parfois 3 h d'attente : venir en semaine avant 17 h.",
+   "tags": [
+    "Perle cachée",
+    "Entre amies",
+    "Pluie",
+    "Soirée",
+    "Rencontres"
+   ],
+   "url": "https://uncommonsnyc.com",
+   "rating": "4,6/5 sur Google (1 634 avis), relevé le 19 déc. 2026",
+   "verification": "Vérifié le 19 déc. 2026 : Google Maps (ouvert, adresse, note, horaires) ; site officiel (tarif de réservation, attente, capacité)",
+   "sources": [
+    "https://uncommonsnyc.com/reservations/",
+    "https://www.timeout.com/newyork/things-to-do/the-uncommons"
+   ],
+   "mapsQuery": "The Uncommons (café de jeux de société, Greenwich Village), 230 Thompson St",
+   "cuisine": null,
+   "placeType": "Café",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.72941,
+     "lng": -73.99871
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "6": [
+     [
+      600,
+      1380
+     ]
+    ],
+    "0": [
+     [
+      600,
+      1380
+     ]
+    ],
+    "1": [
+     [
+      600,
+      1380
+     ]
+    ],
+    "2": [
+     [
+      600,
+      1380
+     ]
+    ],
+    "3": [
+     [
+      600,
+      1380
+     ]
+    ],
+    "4": [
+     [
+      600,
+      1440
+     ]
+    ],
+    "5": [
+     [
+      600,
+      1440
+     ]
+    ]
+   },
+   "desc": "Un café où l'on choisit un jeu dans une immense ludothèque et où le personnel explique les règles. Café, thé, bière et snacks ; tournois Magic, soirées jeux. Parfait un soir de pluie entre amies, ou seule pour rejoindre une table. Souvent plein le week-end (jusqu'à 3 h d'attente) : venir en semaine en fin d'après-midi.",
+   "services": [
+    "Café"
+   ]
+  },
+  {
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "booking": "Sans réservation.",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "id": "r961",
+   "name": "Caffe Reggio (le café de 1927, Greenwich Village)",
+   "category": "Restaurants & Cafés",
+   "zone": "Downtown",
+   "address": "119 MacDougal St (entre W 3rd St et Minetta Ln), New York, NY 10012",
+   "hours": "Dim-jeu 9h-3h ; ven-sam 9h-4h (Google Maps, relevé le 19 déc. 2026)",
+   "about": "Le café qui a fait découvrir le cappuccino à l'Amérique en 1927 : plafond en étain, tableaux anciens, ouvert jusqu'au milieu de la nuit.",
+   "gfNote": "Pâtisseries italiennes au blé ; rien de sans gluten signalé.",
+   "priceNote": "Petit budget (café et pâtisserie)",
+   "tags": [
+    "Perle cachée",
+    "Institution",
+    "Histoire",
+    "Cocon",
+    "Ouvert tard"
+   ],
+   "url": "https://www.caffereggio.com",
+   "rating": "4,2/5 sur Google (2 179 avis), relevé le 19 déc. 2026",
+   "verification": "Vérifié le 19 déc. 2026 : Google Maps (ouvert, adresse, note, horaires) ; Tasting Table (histoire, cappuccino, machine de 1902, tableau, films)",
+   "sources": [
+    "https://www.tastingtable.com/2094330/oldest-coffee-shop-us-caffe-reggio-cappuccino",
+    "https://untappedcities.com/nyc-coziest-coffee-shops"
+   ],
+   "mapsQuery": "Caffe Reggio (le café de 1927, Greenwich Village), 119 MacDougal St",
+   "cuisine": "Café italien",
+   "placeType": "Café",
+   "country": "IT",
+   "pins": [
+    {
+     "lat": 40.73031,
+     "lng": -74.00037
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "6": [
+     [
+      540,
+      1620
+     ]
+    ],
+    "0": [
+     [
+      540,
+      1620
+     ]
+    ],
+    "1": [
+     [
+      540,
+      1620
+     ]
+    ],
+    "2": [
+     [
+      540,
+      1620
+     ]
+    ],
+    "3": [
+     [
+      540,
+      1620
+     ]
+    ],
+    "4": [
+     [
+      540,
+      1680
+     ]
+    ],
+    "5": [
+     [
+      540,
+      1680
+     ]
+    ]
+   },
+   "desc": "Ouvert en 1927, Caffe Reggio revendique le premier cappuccino servi aux États-Unis. On s'y installe sous un plafond en étain, entre un tableau de l'école du Caravage et une machine à espresso de 1902 (décorative aujourd'hui). Décor de « Godfather II » et « Inside Llewyn Davis ». Cappuccino et pâtisseries italiennes jusqu'à 3 h du matin : parfait après un concert ou un stand-up dans le Village.",
+   "services": [
+    "Café"
+   ]
+  },
+  {
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "booking": "Sans réservation.",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "id": "r962",
+   "name": "Crossroads Cafe (fresques, vinyles et concerts, Bushwick)",
+   "category": "Travailler",
+   "zone": "Brooklyn",
+   "address": "119 Knickerbocker Ave (angle Flushing Ave), Bushwick, Brooklyn, NY 11237",
+   "hours": "Lun-ven 8h-18h ; sam-dim 10h-18h (Google Maps, relevé le 19 déc. 2026)",
+   "about": "Un café-caverne au bout d'un couloir : fresques psychédéliques, meubles dépareillés, platine vinyle, jeux, cour ensoleillée et concerts.",
+   "gfNote": "Focaccia, toasts et gâteaux au blé ; rien de sans gluten signalé.",
+   "priceNote": "Petit budget (café et en-cas)",
+   "tags": [
+    "Perle cachée",
+    "Travailler",
+    "Musique live",
+    "Prises",
+    "Patio"
+   ],
+   "url": "https://www.xroads.cafe",
+   "rating": "4,8/5 sur Google (364 avis), relevé le 19 déc. 2026",
+   "verification": "Vérifié le 19 déc. 2026 : Google Maps (ouvert, adresse, note, horaires) ; site officiel (adresse, horaires des fêtes), Atly (décor, concerts, travail)",
+   "sources": [
+    "https://www.xroads.cafe",
+    "https://www.atly.com/location/CrossroadsCafe"
+   ],
+   "mapsQuery": "Crossroads Cafe (fresques, vinyles et concerts, Bushwick), 119 Knickerbocker Ave",
+   "cuisine": null,
+   "placeType": "Café",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.70495,
+     "lng": -73.92881
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      480,
+      1080
+     ]
+    ],
+    "1": [
+     [
+      480,
+      1080
+     ]
+    ],
+    "2": [
+     [
+      480,
+      1080
+     ]
+    ],
+    "3": [
+     [
+      480,
+      1080
+     ]
+    ],
+    "4": [
+     [
+      480,
+      1080
+     ]
+    ],
+    "5": [
+     [
+      600,
+      1080
+     ]
+    ],
+    "6": [
+     [
+      600,
+      1080
+     ]
+    ]
+   },
+   "desc": "On entre par un couloir étroit et on tombe sur une grande salle aux fresques psychédéliques, meubles chinés, platine vinyle et jeux de société, avec une cour ensoleillée derrière. Beaucoup de place et de prises pour travailler le jour ; concerts et soirées plusieurs fois par semaine (calendrier sur le site). Focaccia, toasts, cookies et gâteaux.",
+   "services": [
+    "Café"
+   ]
+  },
+  {
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "Le site officiel indique n'ouvrir que pour des événements (décembre 2026), alors que Google Maps affiche encore des horaires de café : regarder le calendrier avant d'y aller.",
+   "booking": "Sans réservation.",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "id": "r963",
+   "name": "Cafe Erzulie (jazz et soirées haïtiennes, jardin tropical, Bushwick)",
+   "category": "Danse & Musique",
+   "zone": "Brooklyn",
+   "address": "894 Broadway (entre Bushwick et Bed-Stuy), Brooklyn, NY 11206",
+   "hours": "Selon le calendrier des événements du site (en décembre 2026, le lieu n'ouvre que pour des événements publics ou privés)",
+   "about": "Un café-club haïtien qui porte le nom de l'esprit vaudou de l'amour et de la danse : jazz et musique live en semaine, soirées dansantes le week-end, jardin tropical.",
+   "gfNote": "Riz noir et banane plantain sans gluten par nature, sans garantie (friture et sauces non vérifiées).",
+   "priceNote": "Entrée selon l'événement (gratuite ou payante) ; cocktails à prix de bar",
+   "tags": [
+    "Perle cachée",
+    "Musique live",
+    "Danser",
+    "Jardin",
+    "Soirée"
+   ],
+   "url": "https://www.cafeerzulie.com",
+   "rating": "4,3/5 sur Google (417 avis), relevé le 19 déc. 2026",
+   "verification": "Vérifié le 19 déc. 2026 : Google Maps (ouvert, adresse, note, horaires) ; site officiel (concept, ouverture sur événements), The Infatuation (plats, concerts dans le jardin)",
+   "sources": [
+    "https://www.cafeerzulie.com/about",
+    "https://www.theinfatuation.com/new-york/reviews/cafe-ezrulie"
+   ],
+   "mapsQuery": "Cafe Erzulie (jazz et soirées haïtiennes, jardin tropical, Bushwick), 894 Broadway",
+   "cuisine": "Haïtienne",
+   "placeType": "Bar musical",
+   "country": "HT",
+   "pins": [
+    {
+     "lat": 40.69786,
+     "lng": -73.93721
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Erzulie, c'est l'esprit vaudou haïtien de l'amour, de la beauté et de la danse. En semaine, jazz et musique live avec cuisine et cocktails d'inspiration haïtienne (chips de banane plantain, pâtés au bœuf, riz noir et pikliz) ; le week-end, soirée dansante. Le jardin à l'arrière donne l'impression d'être sous les tropiques. Programme sur le site : le lieu n'ouvre plus en café de jour.",
+   "services": [
+    "Bar"
+   ]
+  },
+  {
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "booking": "Sans réservation.",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "id": "r964",
+   "name": "Ngatso Cafe (café tibétain, Woodside)",
+   "category": "Travailler",
+   "zone": "Queens & Îles",
+   "address": "39-08 63rd St, Woodside, Queens, NY 11377",
+   "hours": "Tous les jours 7h30-20h (Google Maps, relevé le 19 déc. 2026)",
+   "about": "Un café cozy d'inspiration tibétaine : cafés, thés, thé au beurre salé, pâtisseries, livres et objets de l'Himalaya, wifi.",
+   "gfNote": "Pâtisseries au blé ; rien de sans gluten signalé.",
+   "priceNote": "Petit budget (café, thé et pâtisseries)",
+   "tags": [
+    "Perle cachée",
+    "Travailler",
+    "Wifi",
+    "Café cozy",
+    "Insolite"
+   ],
+   "url": "https://ngatso.com/ngatso-cafe",
+   "rating": "4,9/5 sur Google (197 avis), relevé le 19 déc. 2026",
+   "verification": "Vérifié le 19 déc. 2026 : Google Maps (ouvert, adresse, note, horaires) ; Atly (art et culture tibétains, jeux, événements), Frankie (thé au beurre, wifi)",
+   "sources": [
+    "https://www.atly.com/united-states/new-york/best-hidden-gems-work-friendly",
+    "https://frankiapp.com/business/ngatso-cafe-767663.md"
+   ],
+   "mapsQuery": "Ngatso Cafe (café tibétain, Woodside), 39-08 63rd St, Woodside, Queens, NY 11377",
+   "cuisine": null,
+   "placeType": "Café",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.74645,
+     "lng": -73.90106
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      450,
+      1200
+     ]
+    ],
+    "1": [
+     [
+      450,
+      1200
+     ]
+    ],
+    "2": [
+     [
+      450,
+      1200
+     ]
+    ],
+    "3": [
+     [
+      450,
+      1200
+     ]
+    ],
+    "4": [
+     [
+      450,
+      1200
+     ]
+    ],
+    "5": [
+     [
+      450,
+      1200
+     ]
+    ],
+    "6": [
+     [
+      450,
+      1200
+     ]
+    ]
+   },
+   "desc": "Entre Woodside et Jackson Heights, un café tenu dans l'esprit tibétain : café de spécialité, thés, thé au beurre salé traditionnel (surprenant), pâtisseries maison, et un coin boutique de livres et d'objets de l'Himalaya. Fauteuils confortables, wifi gratuit, tables communes et parfois des soirées culturelles : un bon endroit pour travailler loin de Manhattan.",
+   "services": [
+    "Café"
+   ]
+  },
+  {
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "booking": "Sans réservation.",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "id": "r965",
+   "name": "Mya Coffee, Bakery & Wine Bar (ambiance bibliothèque, gâteaux sans gluten, Williamsburg)",
+   "category": "Travailler",
+   "zone": "Brooklyn",
+   "address": "46 Roebling St (Williamsburg), Brooklyn, NY 11211",
+   "hours": "Tous les jours 7h-17h (Google Maps, relevé le 19 déc. 2026)",
+   "about": "Café-boulangerie aux allures de bibliothèque : beaucoup de prises, jeux de société, pain et petits gâteaux sans gluten maison.",
+   "gfNote": "Pain sans gluten maison et petits gâteaux sans gluten (citron, pistache-citron, carotte) cités par les avis Atly ; aucune précision sur la contamination croisée : signaler l'intolérance.",
+   "priceNote": "Petit budget : pâtisserie autour de 6 $ (Atly)",
+   "tags": [
+    "Perle cachée",
+    "Travailler",
+    "Sans gluten",
+    "Prises",
+    "Goûter"
+   ],
+   "url": "https://www.myabrooklyncafe.com",
+   "rating": "4,5/5 sur Google (270 avis), relevé le 19 déc. 2026",
+   "verification": "Vérifié le 19 déc. 2026 : Google Maps (ouvert, adresse, note, horaires) ; Atly (sans gluten, prises, jeux, prix), Greenpointers (ouverture)",
+   "sources": [
+    "https://www.atly.com/gluten-free/location/Mya-Brooklyn-Coffee-Bakery",
+    "https://greenpointers.com/2024/01/16/coffee-shop-and-bakery-mya-brooklyn-opens-in-williamsburg/"
+   ],
+   "mapsQuery": "Mya Coffee, Bakery & Wine Bar (ambiance bibliothèque, gâteaux sans gluten, Williamsburg), 46 Roebling St",
+   "cuisine": null,
+   "placeType": "Café",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.71765,
+     "lng": -73.954
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      420,
+      1020
+     ]
+    ],
+    "1": [
+     [
+      420,
+      1020
+     ]
+    ],
+    "2": [
+     [
+      420,
+      1020
+     ]
+    ],
+    "3": [
+     [
+      420,
+      1020
+     ]
+    ],
+    "4": [
+     [
+      420,
+      1020
+     ]
+    ],
+    "5": [
+     [
+      420,
+      1020
+     ]
+    ],
+    "6": [
+     [
+      420,
+      1020
+     ]
+    ]
+   },
+   "desc": "Un café-boulangerie de Williamsburg qui ressemble à une bibliothèque : grandes tables, beaucoup de prises, jeux de société, chiens bienvenus. Le plus : du pain sans gluten maison (en toast) et des petits gâteaux sans gluten (citron, pistache, carotte). Pâtisseries autour de 6 $.",
+   "services": [
+    "Café"
+   ]
+  },
+  {
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "booking": "Café sans réservation ; bains sonores, breathwork et concerts sur réservation (luma.com/reforesters-laboratory).",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "id": "r966",
+   "name": "Reforesters Laboratory (café adaptogène et salle d'écoute, Williamsburg)",
+   "category": "Restaurants & Cafés",
+   "zone": "Brooklyn",
+   "address": "147 Metropolitan Ave (Williamsburg), Brooklyn, NY 11249",
+   "hours": "Café : en semaine 8h-14h, le week-end 8h-16h (site officiel) ; Google Maps l'indique fermé lundi et mardi : vérifier avant ; bains sonores et concerts sur réservation",
+   "about": "Un café très calme, plein de plantes, doublé d'une salle d'écoute au son spatialisé : bains sonores, breathwork, concerts ambient.",
+   "gfNote": "Gâteaux, crêpes et biscuits sans gluten cités par les avis Atly ; signaler l'intolérance en commandant.",
+   "priceNote": "Café et en-cas à petit prix ; bains sonores et concerts payants (billets sur Luma)",
+   "tags": [
+    "Perle cachée",
+    "Bien-être",
+    "Sans gluten",
+    "Musique",
+    "Insolite"
+   ],
+   "url": "https://reforesters.io",
+   "rating": "4,7/5 sur Google (92 avis), relevé le 19 déc. 2026",
+   "verification": "Vérifié le 19 déc. 2026 : Google Maps (ouvert, adresse, note, horaires) ; site officiel (concept, horaires du café), Atly (options sans gluten), Luma (programme)",
+   "sources": [
+    "https://reforesters.io",
+    "https://www.atly.com/united-states/new-york/new-york/williamsburg/best-cozy-gluten-free",
+    "https://luma.com/reforesters-laboratory"
+   ],
+   "mapsQuery": "Reforesters Laboratory (café adaptogène et salle d'écoute, Williamsburg), 147 Metropolitan Ave",
+   "cuisine": null,
+   "placeType": "Café",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.71624,
+     "lng": -73.96193
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Le jour, un café paisible et végétal qui sert boissons aux plantes adaptogènes, crêpes, gâteaux et biscuits (avec options sans gluten). Le soir et le week-end, la « salle d'écoute » et son système sonore spatialisé de 24 canaux accueillent bains sonores, breathwork et concerts ambient ou électroniques (billets sur Luma). Une parenthèse de calme à Williamsburg.",
+   "services": [
+    "Café"
+   ]
+  },
+  {
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "booking": "Sans réservation.",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "id": "r967",
+   "name": "Root Hill Cafe (carte sans gluten, Park Slope)",
+   "category": "Travailler",
+   "zone": "Brooklyn",
+   "address": "262 4th Ave (Park Slope / Gowanus), Brooklyn, NY 11215",
+   "hours": "Horaires du jour sur Google Maps",
+   "about": "Café de quartier chaleureux, petit-déjeuner toute la journée, une vraie carte sans gluten, ordinateurs bienvenus.",
+   "gfNote": "Carte sans gluten dédiée et toasts sans gluten (Atly) ; pas d'information sur la contamination croisée.",
+   "priceNote": "Petit budget (petit-déjeuner et café)",
+   "tags": [
+    "Perle cachée",
+    "Travailler",
+    "Sans gluten",
+    "Brunch"
+   ],
+   "url": "https://root-hill-cafe.square.site",
+   "rating": "4,4/5 sur Google (262 avis), relevé le 19 déc. 2026",
+   "verification": "Vérifié le 19 déc. 2026 : Google Maps (ouvert, adresse, note, horaires) ; Atly (carte sans gluten, ambiance), site officiel",
+   "sources": [
+    "https://www.atly.com/gluten-free/location/RootHillCafe",
+    "https://root-hill-cafe.square.site"
+   ],
+   "mapsQuery": "Root Hill Cafe (carte sans gluten, Park Slope), 262 4th Ave",
+   "cuisine": null,
+   "placeType": "Café",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.67635,
+     "lng": -73.98413
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Un café de quartier à l'ambiance de boulangerie, apprécié des gens qui travaillent à distance : petit-déjeuner toute la journée, sandwichs, pâtisseries et café. Le plus : une carte sans gluten dédiée (toasts, pâtisseries). Attente possible le week-end.",
+   "services": [
+    "Café"
+   ]
   }
  ]
 }
