@@ -1,5 +1,12 @@
 # Journal des mises à jour
 
+## 19 décembre 2026 (v2.39.0 : 14 perles cozy, bohèmes et cafés pour télétravailler)
+- Demande de Julie : des « perles » pas chères, originales, cozy, pour un café ou télétravailler, sans gluten si possible ; pas de lieux chics ni de spots à influenceurs. Toutes choisies par Julie.
+- r954-r967 : Ginjan Cafe (East Harlem), Postcrypt Coffeehouse (folk gratuit, Columbia), Hungarian Pastry Shop, église des marins norvégiens, église de Suède, Book Club Bar, The Uncommons, Caffe Reggio, Crossroads Cafe, Cafe Erzulie (sur événements seulement), Ngatso Cafe, Mya Coffee (sans gluten), Reforesters Laboratory (sans gluten), Root Hill Cafe (carte sans gluten). Silvana (r210) déjà présente : marquée « Perle cachée ».
+- Toutes vérifiées sur Google Maps le 19 déc. (ouvertes, note, horaires, coordonnées exactes) et sur les sites officiels. Nouveau tag « Perle cachée » ; drapeaux Hongrie, Norvège, Suède ajoutés.
+- Écartés : Ground Central et Alice's Tea Cup Chapter II (fermés), Alice's Tea Cup et Devoción (trop « Instagram »), Little Choc Apothecary (statut incertain), Black Cat LES (4,1/5).
+- Script : tools/perles_2026_12_19.py (relançable, avant build.py).
+
 ## 19 décembre 2026 (v2.38.0 : vérification des fiches récentes, infos complétées et belles plages)
 - Passe Google Maps (navigateur de Claude) sur 87 fiches récentes ou complétées le 13 déc. : toutes ouvertes. Horaires corrigés : Café d'Anvers, Sylla (1664 Park Ave), Cocotazo, Cuchifritos, Lechonera La Isla (devenue « La Pequeña Lechonera » sur Maps), Quesadillas Doña Maty, Zabb PuTawn, Bánh, Saigon Social, Tanoshi, Bungalow, Marjorie Eliot (interphone 107).
 - Liens corrigés : Hamilton (la page anglaise menait à Londres), MJ, Harry Potter, & Juliet (Broadway Direct renvoyait vers Chicago), Abracadabra, Southampton, Watch Hill (domaine à vendre, remplacé par RI Parks), Reading Rhythms.

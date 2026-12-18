@@ -82,6 +82,12 @@ export const COUNTRIES = {
     svg: `<rect width="30" height="6.7" fill="#FFCC00"/><rect y="6.7" width="30" height="6.6" fill="#00247D"/><rect y="13.3" width="30" height="6.7" fill="#CF142B"/><g fill="#fff">${[0, 1, 2, 3, 4, 5, 6, 7].map((i) => { const a = Math.PI * (0.15 + 0.7 * i / 7); return `<circle cx="${(15 - 4 * Math.cos(a)).toFixed(2)}" cy="${(12 - 3.5 * Math.sin(a)).toFixed(2)}" r=".45"/>`; }).join("")}</g>` },
   EU: { name: "Europe", stripe: ["#003399", "#FFCC00"], tint: "#EEF1F9",
     svg: `<rect width="30" height="20" fill="#003399"/><g fill="#FFCC00">${Array.from({ length: 12 }, (_, i) => `<circle cx="${(15 + 6 * Math.cos(i * Math.PI / 6)).toFixed(2)}" cy="${(10 + 6 * Math.sin(i * Math.PI / 6)).toFixed(2)}" r=".75"/>`).join("")}</g>` },
+  HU: { name: "Hongrie", stripe: ["#CD2A3E", "#FFFFFF", "#436F4D"], tint: "#FBEEF0",
+    svg: `<rect width="30" height="6.7" fill="#CD2A3E"/><rect y="6.7" width="30" height="6.6" fill="#fff"/><rect y="13.3" width="30" height="6.7" fill="#436F4D"/>` },
+  NO: { name: "Norvège", stripe: ["#BA0C2F", "#FFFFFF", "#00205B"], tint: "#FBEDF0",
+    svg: `<rect width="30" height="20" fill="#BA0C2F"/><rect x="8" width="6" height="20" fill="#fff"/><rect y="7" width="30" height="6" fill="#fff"/><rect x="9.5" width="3" height="20" fill="#00205B"/><rect y="8.5" width="30" height="3" fill="#00205B"/>` },
+  SE: { name: "Suède", stripe: ["#006AA7", "#FECC00", "#006AA7"], tint: "#EBF3F9",
+    svg: `<rect width="30" height="20" fill="#006AA7"/><rect x="9" width="3.5" height="20" fill="#FECC00"/><rect y="8.25" width="30" height="3.5" fill="#FECC00"/>` },
 };
 
 // Drapeau multicolore « international » sans liste précise : un pays par continent.
