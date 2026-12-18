@@ -245,7 +245,7 @@
    "months": [
     1
    ],
-   "pattern": "Chaque année, sur une dizaine de jours de début à mi-janvier ; dates 2027 à annoncer.",
+   "pattern": "Chaque année, sur une dizaine de jours de début à mi-janvier.",
    "dates": [
     {
      "start": "2026-01-09",
@@ -1712,6 +1712,11 @@
      "start": "2026-09-08",
      "end": "2026-09-20",
      "label": "8 – 20 sept. 2026"
+    },
+    {
+     "start": "2027-01-19",
+     "end": "2027-02-11",
+     "label": "19 janv. – 11 févr. 2027 (billets en vente le 6 janv.)"
     }
    ],
    "free": false,
@@ -1723,7 +1728,8 @@
    "url": "https://www.nyctourism.com/broadway-week",
    "sources": [
     "https://www.broadwaynews.com/fall-2026-nyc-broadway-week-announces-dates-and-participating-shows/",
-    "https://www.cbsnews.com/newyork/news/nyc-broadway-week-2026-january-february"
+    "https://www.cbsnews.com/newyork/news/nyc-broadway-week-2026-january-february",
+    "https://www.nyctourism.com/broadway-week/"
    ]
   },
   {
@@ -1737,7 +1743,7 @@
     3,
     10
    ],
-   "pattern": "Deux fois par an, au printemps et en octobre.",
+   "pattern": "Deux fois par an, au printemps (parfois dès l'hiver) et en octobre ; prochaine édition annoncée pour l'hiver 2027, dates pas encore publiées.",
    "dates": [
     {
      "start": "2026-10-06",
@@ -1753,7 +1759,8 @@
    "tip": "Regarder la liste dès l'ouverture et choisir un spectacle qu'on ne verrait pas autrement.",
    "url": "https://www.nyctourism.com/off-broadway-week/",
    "sources": [
-    "https://www.timeout.com/newyork/news/off-broadway-week-is-back-with-matchless-two-for-one-ticket-deals-100626"
+    "https://www.timeout.com/newyork/news/off-broadway-week-is-back-with-matchless-two-for-one-ticket-deals-100626",
+    "https://www.nyctourism.com/off-broadway-week/"
    ]
   },
   {
@@ -1772,8 +1779,8 @@
    "dates": [
     {
      "start": "2026-12-02",
-     "end": "2026-12-02",
-     "label": "Illumination le 2 déc. 2026"
+     "end": "2027-01-15",
+     "label": "Illumination le 2 déc. 2026 ; sapin en place jusqu'à mi-janvier (date exacte à vérifier)"
     }
    ],
    "free": true,

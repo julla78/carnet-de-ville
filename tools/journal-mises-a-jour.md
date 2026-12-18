@@ -1,5 +1,12 @@
 # Journal des mises à jour
 
+## 15 décembre 2026 (v2.36.1 : mise à jour bimensuelle, publiée le 18 déc.)
+- Événements : NYC Broadway Week d'hiver ajoutée (19 janv. – 11 févr. 2027, site NYC Tourism) ; sapin du Rockefeller Center affiché en cours jusqu'à mi-janvier (date exacte à vérifier) ; Winter Jazzfest 2027 (12-19 janv.) reconfirmé ; Off-Broadway Week annoncée pour l'hiver 2027 sans dates. Restaurant Week (19 janv. – 11 févr.) reconfirmée sur le site officiel.
+- Pas encore de dates 2027 publiées : Phagwah Parade, Hanami Nights, Macy's Flower Show, Japan Fes, Smorgasburg, Queens Night Market, Off-Broadway Week.
+- Lieux : toutes les fiches ont été vérifiées sur Google Maps le 10 déc. ; ce passage croise les listes de fermetures d'octobre et novembre 2026 (WhatNow, presse NYC) avec le guide : aucune fiche concernée. Friedman's prépare une adresse au 541-555 Amsterdam Ave (pas encore ouverte, à surveiller).
+- Nouvelles adresses : aucune (piste écartée : Vinny's Gluten-Free Kitchen, cuisine partagée et informations contradictoires).
+- Reprise de la vérification des lieux au prochain passage : fiches non vérifiées sur Maps le 10 déc. (r023, r033, r034, r042, r052, r054…) puis restaurants r001 et suivants.
+
 ## 10 décembre 2026, soir (v2.19.2 : audit Google Maps de toutes les fiches)
 - 359 lieux qui ont une fiche Google Maps vérifiés un par un dans le Chrome de Julie (ouvert ou fermé, note et nombre d'avis, horaires de la semaine, adresse). Relevés bruts : notes de l'audit hors dépôt.
 - 332 notes Google mises à jour (date du relevé : 10 déc. 2026) ; 173 fiches reçoivent les horaires exacts de Google Maps (tools/maps_hours.json, clé « override »), ce qui alimente « Ouvert maintenant » (247 fiches sur 513 au lieu de 221).

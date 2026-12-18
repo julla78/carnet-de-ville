@@ -19,6 +19,7 @@ import { renderMapView } from "./map.js";
 import { renderEnvies, bindEnvies, renderIntro } from "./envies.js";
 import { renderWalks, handleWalkClick, openWalk } from "./walks.js";
 import { mountHelpButton, setupUpdates } from "./help.js";
+import { setupRowFades, renderTip, bindTip } from "./hints.js";
 import { renderNews, bindNews } from "./news.js";
 import { openEvent, renderAgendaPage, bindAgendaPage } from "./agenda.js";
 import { isOpenNow } from "./hours.js";
@@ -70,7 +71,7 @@ function render(route = current) {
   }
   if (route === "agenda") { main.innerHTML = renderAgendaPage(); bindAgendaPage(main); return; }
   if (route === "accueil") {
-    main.innerHTML = `${renderNews()}${renderIntro()}${renderBoost()}${renderDayCard()}${renderEnvies()}${renderGrid()}`;
+    main.innerHTML = `${renderNews()}${renderIntro()}${renderBoost()}${renderDayCard()}${renderTip()}${renderEnvies()}${renderGrid()}`;
     bindBoost(main);
     bindEnvies(main, (id) => openDetail(id, onChange), () => {
       // « Quel jour, quelle heure ? » : Chercher, avec aujourd'hui et le moment présent.
@@ -78,6 +79,7 @@ function render(route = current) {
       go("chercher");
     });
     bindNews(main, openEvent);
+    bindTip(main);
     return;
   }
 
@@ -247,6 +249,16 @@ for (const d of document.querySelectorAll("#sheet")) {
   new MutationObserver(() => addBottomClose(d)).observe(d, { childList: true });
 }
 
+// Le titre « I ♥ NY » ramène à l'accueil depuis n'importe quelle page (demande de Julie, v2.32).
+// Lien #accueil : marche aussi sans JS ; ici on referme les fiches et on remonte en haut
+// même quand on est déjà sur l'accueil (l'adresse ne change pas, donc pas de hashchange).
+document.querySelector(".masthead__home")?.addEventListener("click", (e) => {
+  if (e.metaKey || e.ctrlKey || e.shiftKey || e.button > 0) return; // nouvel onglet : laisser faire
+  e.preventDefault();
+  closeSheets();
+  go("accueil");
+});
+
 document.querySelector(".tabbar").addEventListener("click", (e) => {
   const b = e.target.closest("[data-tab]");
   if (b) go(b.dataset.tab);
@@ -308,6 +320,7 @@ main.addEventListener("input", (e) => {
 /* ---------- Démarrage ---------- */
 (async function start() {
   mountHelpButton();
+  setupRowFades();
   try {
     await loadReference();
   } catch {

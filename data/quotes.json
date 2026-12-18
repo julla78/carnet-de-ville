@@ -1,5 +1,5 @@
 {
- "_doc": "Citations en version originale avec auteur et source ; mantras ; chansons (titre, artiste, lien direct vers le morceau, lien vers les paroles sur Genius : les paroles ne sont jamais recopiées ici).",
+ "_doc": "Citations en version originale avec auteur et source ; mantras ; chansons (titre, artiste, lien direct vers le morceau, lien vers les paroles sur Genius : les paroles ne sont jamais recopiées ici). Affiches illustrées (kind image) : src = image dans img/boost/, text = texte de l'affiche (alternative pour lecteurs d'écran).",
  "quotes": [
   {
    "text": "La culture c’est comme la confiture, moins on en a, plus on l’étale.",
@@ -1339,6 +1339,132 @@
    "listen": "https://www.youtube.com/watch?v=knwhV_uUNb0",
    "lyrics": "https://genius.com/Bruce-channel-hey-baby-lyrics",
    "geniusId": 957781
+  },
+  {
+   "kind": "image",
+   "src": "img/boost/batman.webp",
+   "text": "Always be yourself. Unless you can be Batman, then always be Batman.",
+   "category": "Affiche",
+   "lang": "en"
+  },
+  {
+   "kind": "image",
+   "src": "img/boost/chef.webp",
+   "text": "Chef was cute, would eat here again.",
+   "category": "Affiche",
+   "lang": "en"
+  },
+  {
+   "kind": "image",
+   "src": "img/boost/conversation.webp",
+   "text": "The older I get, the more I understand why cats just walk away mid conversation.",
+   "category": "Affiche",
+   "lang": "en"
+  },
+  {
+   "kind": "image",
+   "src": "img/boost/dramatic.webp",
+   "text": "Honestly, I don't think I'm being dramatic enough.",
+   "category": "Affiche",
+   "lang": "en"
+  },
+  {
+   "kind": "image",
+   "src": "img/boost/dramato-cat.webp",
+   "text": "I'll get over it. I just need to be dramatic first.",
+   "category": "Affiche",
+   "lang": "en"
+  },
+  {
+   "kind": "image",
+   "src": "img/boost/fly.webp",
+   "text": "Fly above the bullshit.",
+   "category": "Affiche",
+   "lang": "en"
+  },
+  {
+   "kind": "image",
+   "src": "img/boost/grow.webp",
+   "text": "If it doesn't help me grow, glow or flow, it's a hell no.",
+   "category": "Affiche",
+   "lang": "en"
+  },
+  {
+   "kind": "image",
+   "src": "img/boost/invited.webp",
+   "text": "I wanna be invited, but I also don't wanna go.",
+   "category": "Affiche",
+   "lang": "en"
+  },
+  {
+   "kind": "image",
+   "src": "img/boost/magic.webp",
+   "text": "Stop letting people with zero abracadabra ruin your magic.",
+   "category": "Affiche",
+   "lang": "en"
+  },
+  {
+   "kind": "image",
+   "src": "img/boost/nap.webp",
+   "text": "You're one nap away from greatness.",
+   "category": "Affiche",
+   "lang": "en"
+  },
+  {
+   "kind": "image",
+   "src": "img/boost/overthink.webp",
+   "text": "I overthink. But do I overthink enough?",
+   "category": "Affiche",
+   "lang": "en"
+  },
+  {
+   "kind": "image",
+   "src": "img/boost/point.webp",
+   "text": "I'm at the point in my life where I don't even know the point I'm at… but I'm at the point.",
+   "category": "Affiche",
+   "lang": "en"
+  },
+  {
+   "kind": "image",
+   "src": "img/boost/relax.webp",
+   "text": "Relax, nothing is under control.",
+   "category": "Affiche",
+   "lang": "en"
+  },
+  {
+   "kind": "image",
+   "src": "img/boost/sad.webp",
+   "text": "Don't be sad. Sad spelled backwards is das, and das is not good.",
+   "category": "Affiche",
+   "lang": "en"
+  },
+  {
+   "kind": "image",
+   "src": "img/boost/therapy.webp",
+   "text": "You do you. But also maybe you do therapy.",
+   "category": "Affiche",
+   "lang": "en"
+  },
+  {
+   "kind": "image",
+   "src": "img/boost/weird-forever.webp",
+   "text": "Looks fade, but weird is forever.",
+   "category": "Affiche",
+   "lang": "en"
+  },
+  {
+   "kind": "image",
+   "src": "img/boost/weird.webp",
+   "text": "Don't forget to be a little weird today.",
+   "category": "Affiche",
+   "lang": "en"
+  },
+  {
+   "kind": "image",
+   "src": "img/boost/worrying.webp",
+   "text": "Worryin' is a waste of your imagination, amigo.",
+   "category": "Affiche",
+   "lang": "en"
   }
  ]
 }

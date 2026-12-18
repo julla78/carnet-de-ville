@@ -188,10 +188,11 @@
     }
     out.custom = (Array.isArray(c.custom) ? c.custom : []).map((p) => sanitizePlace(obj(p))).filter((p) => SAFE_ID.test(p.id || "") && p.name);
     out.moods = c.moods ?? null;
-    out.myQuotes = (Array.isArray(c.myQuotes) ? c.myQuotes : []).map(obj).filter((q) => q.text).map((q) => ({ text: str(q.text), author: str(q.author, 300) }));
+    out.myQuotes = (Array.isArray(c.myQuotes) ? c.myQuotes : []).map(obj).filter((q2) => q2.text).map((q2) => ({ text: str(q2.text), author: str(q2.author, 300) }));
     out.friends = strList(c.friends);
     if ("eventWishes" in c) out.eventWishes = strList(c.eventWishes);
     if ("hiddenQuotes" in c) out.hiddenQuotes = strList(c.hiddenQuotes);
+    if ("boost" in c) out.boost = sanitizeBoost(c.boost);
     if ("myVideos" in c) out.myVideos = (Array.isArray(c.myVideos) ? c.myVideos : []).map(obj).map((v) => ({ title: str(v.title, 300), url: str(v.url, 1e3) })).filter((v) => v.url);
     if ("english" in c) out.english = sanitizeEnglish(c.english);
     out.updatedAt = typeof c.updatedAt === "string" && !Number.isNaN(Date.parse(c.updatedAt)) ? c.updatedAt : null;
@@ -205,6 +206,13 @@
       if (box >= 1 && box <= 5 && typeof s[1] === "string" && ISO_DAY.test(s[1])) c[id] = [box, s[1]];
     }
     return { c, rev: x.rev === true };
+  }
+  var BOOST_KINDS = ["song", "image", "quote"];
+  function sanitizeBoost(v) {
+    const x = obj(v), seen = {}, s = obj(x.seen);
+    for (const k of BOOST_KINDS) seen[k] = strList(s[k]).slice(0, 1e3);
+    const pos = Number.isInteger(x.pos) && x.pos >= 0 && x.pos < 5 ? x.pos : -1;
+    return { pos, seen };
   }
   var ISO_DAY = /^\d{4}-\d{2}-\d{2}$/;
   function sanitizeVisits(v) {
@@ -782,7 +790,7 @@
   var kind = (p) => (p.services || []).some((s) => ["Brunch", "Caf\xE9", "Resto", "Bar"].includes(s)) || p.category === "Restaurants & Caf\xE9s" ? "manger" : p.category;
   function around(p, max = 6, limit = 10) {
     if (!p.pins?.length || p.zone === "Hors de New York") return [];
-    const near2 = allPlaces().filter((q) => q.id !== p.id && q.pins?.length && !NOT_NEAR.has(q.placeType) && !(q.tags || []).includes("Pour les amis")).map((q) => ({ q, m: Math.min(...q.pins.flatMap((a) => p.pins.map((b) => walkMin(a, b)))) })).filter((x) => x.m <= limit).sort((a, b) => a.m - b.m);
+    const near2 = allPlaces().filter((q2) => q2.id !== p.id && q2.pins?.length && !NOT_NEAR.has(q2.placeType) && !(q2.tags || []).includes("Pour les amis")).map((q2) => ({ q: q2, m: Math.min(...q2.pins.flatMap((a) => p.pins.map((b) => walkMin(a, b)))) })).filter((x) => x.m <= limit).sort((a, b) => a.m - b.m);
     const out = [], seen = /* @__PURE__ */ new Map();
     for (const x of near2) {
       const k = kind(x.q);
@@ -1494,7 +1502,7 @@
   // js/envies.js
   var sheet3 = () => document.getElementById("sheet");
   var SKIP = /* @__PURE__ */ new Set(["Billets & loteries", "Supermarch\xE9", "Supermarch\xE9 pas cher", "Supermarch\xE9 bio", "Pharmacie & droguerie", "Grand magasin", "D\xE9co & maison", "Ustensiles de cuisine"]);
-  var shuffle = (a) => a.map((x) => [Math.random(), x]).sort((p, q) => p[0] - q[0]).map((x) => x[1]);
+  var shuffle = (a) => a.map((x) => [Math.random(), x]).sort((p, q2) => p[0] - q2[0]).map((x) => x[1]);
   var done = (p) => Boolean(peek(p.id)?.done);
   var LOW = ["Caf\xE9", "Restaurant", "Bar", "Bar \xE0 vin", "Bar \xE0 cocktails", "Librairie", "Biblioth\xE8que", "Spa & piscine", "Boulangerie & p\xE2tisserie", "Comptoir & street food", "\xC9picerie fine", "Papeterie & cadeaux"];
   var HIGH = ["Plage", "Balade & itin\xE9raire", "Danse & musique live"];
@@ -1551,7 +1559,7 @@
       t ^= t + Math.imul(t ^ t >>> 7, 61 | t);
       return ((t ^ t >>> 14) >>> 0) / 4294967296;
     };
-    return list2.map((x) => [rnd(), x]).sort((p, q) => p[0] - q[0]).map((x) => x[1]);
+    return list2.map((x) => [rnd(), x]).sort((p, q2) => p[0] - q2[0]).map((x) => x[1]);
   }
   function weekPicks() {
     const s = currentSeason();
@@ -2030,7 +2038,7 @@
   }
   var norm = (s) => String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
   function applyFilters(places, f) {
-    const q = norm(f.q);
+    const q2 = norm(f.q);
     return places.filter((p) => {
       const mine = peek(p.id);
       if (f.service && f.service !== "all" && !(p.services || []).includes(f.service)) return false;
@@ -2072,9 +2080,9 @@
           if (!mine?.photos?.length) return false;
           break;
       }
-      if (q) {
+      if (q2) {
         const hay = norm([p.name, p.zone, hoodLabel(p), p.category, (p.services || []).join(" "), p.cuisine, p.placeType, p.address, p.about, p.desc, (p.tags || []).join(" "), (p.plan || []).join(" "), mine?.note].join(" "));
-        if (!q.split(/\s+/).every((w) => hay.includes(w))) return false;
+        if (!q2.split(/\s+/).every((w) => hay.includes(w))) return false;
       }
       return true;
     });
@@ -9798,9 +9806,9 @@
         if (!tile.current || !tile.loaded) {
           continue;
         }
-        var fade = Math.min(1, (now - tile.loaded) / 200);
-        setOpacity(tile.el, fade);
-        if (fade < 1) {
+        var fade2 = Math.min(1, (now - tile.loaded) / 200);
+        setOpacity(tile.el, fade2);
+        if (fade2 < 1) {
           nextFrame = true;
         } else {
           if (tile.active) {
@@ -12493,10 +12501,10 @@
     if (!list2.length) return "";
     return `<section class="around" aria-labelledby="around-title">
     <h3 id="around-title" class="strip__title">\xC0 faire autour \xB7 moins de 10 min \xE0 pied</h3>
-    <div class="around__list">${list2.map(({ q, m }) => `<button class="pick" data-near="${esc(q.id)}">
-      <span class="kicker">${esc(q.cuisine || q.placeType || q.category)} \xB7 ${m <= 1 ? "juste \xE0 c\xF4t\xE9" : `${m} min \xE0 pied`}</span>
-      <span class="pick__name">${esc(q.name)}</span>
-      ${q.hours ? `<span class="hint">${esc(q.hours.length > 90 ? q.hours.slice(0, 88) + "\u2026" : q.hours)}</span>` : ""}
+    <div class="around__list">${list2.map(({ q: q2, m }) => `<button class="pick" data-near="${esc(q2.id)}">
+      <span class="kicker">${esc(q2.cuisine || q2.placeType || q2.category)} \xB7 ${m <= 1 ? "juste \xE0 c\xF4t\xE9" : `${m} min \xE0 pied`}</span>
+      <span class="pick__name">${esc(q2.name)}</span>
+      ${q2.hours ? `<span class="hint">${esc(q2.hours.length > 90 ? q2.hours.slice(0, 88) + "\u2026" : q2.hours)}</span>` : ""}
     </button>`).join("")}</div>
   </section>`;
   }
@@ -12627,26 +12635,55 @@
   }
 
   // js/quotes.js
-  var lastIndex = -1;
   var hidden = () => carnet.hiddenQuotes ||= [];
   function pool() {
     const h = new Set(hidden());
-    return [...ref.quotes, ...carnet.myQuotes.map((q) => ({ ...q, category: "Ma citation" }))].filter((q) => !h.has(q.text));
+    return [...ref.quotes, ...carnet.myQuotes.map((q2) => ({ ...q2, category: "Ma citation" }))].filter((q2) => !h.has(q2.text));
   }
   var shown = null;
-  function draw() {
-    const list2 = pool();
-    if (list2.length < 2) return list2[0];
-    let i;
-    do {
-      i = Math.floor(Math.random() * list2.length);
-    } while (i === lastIndex);
-    lastIndex = i;
-    return list2[i];
+  var KINDS2 = ["song", "image", "quote"];
+  var CYCLE = ["song", "quote", "song", "image", "quote"];
+  var kindOf = (q2) => q2.kind === "song" || q2.kind === "image" ? q2.kind : "quote";
+  var boostState = () => {
+    const b = carnet.boost ||= { pos: -1, seen: {} };
+    for (const k of KINDS2) b.seen[k] ||= [];
+    if (!Number.isInteger(b.pos)) b.pos = -1;
+    return b;
+  };
+  function draw(list2 = pool()) {
+    if (!list2.length) return void 0;
+    const st2 = boostState();
+    const byKind = Object.fromEntries(KINDS2.map((k) => [k, list2.filter((q3) => kindOf(q3) === k)]));
+    const lastKind = st2.pos >= 0 ? CYCLE[st2.pos % CYCLE.length] : "";
+    const onlyOne = KINDS2.filter((k) => byKind[k].length).length === 1;
+    let pos = -1;
+    for (let i = 1; i <= CYCLE.length; i++) {
+      const p = (st2.pos + i + CYCLE.length) % CYCLE.length;
+      const k = CYCLE[p];
+      if (byKind[k].length && (k !== lastKind || onlyOne)) {
+        pos = p;
+        break;
+      }
+    }
+    if (pos < 0) return void 0;
+    const kind2 = CYCLE[pos];
+    const items = byKind[kind2];
+    const seen = new Set(st2.seen[kind2]);
+    let fresh = items.filter((q3) => !seen.has(q3.text));
+    if (!fresh.length) {
+      const lastSeen = st2.seen[kind2][st2.seen[kind2].length - 1];
+      st2.seen[kind2] = [];
+      fresh = items.length > 1 ? items.filter((q3) => q3.text !== lastSeen) : items;
+    }
+    const q2 = fresh[Math.floor(Math.random() * fresh.length)];
+    st2.seen[kind2].push(q2.text);
+    st2.pos = pos;
+    save();
+    return q2;
   }
   var LYRICS_TIMEOUT_MS = 9e3;
-  function lyricsFallback(el, q, why) {
-    const url = safeUrl(q.lyrics);
+  function lyricsFallback(el, q2, why) {
+    const url = safeUrl(q2.lyrics);
     el.innerHTML = url ? `<p class="boost__meta">${why} <a href="${esc(url)}" target="_blank" rel="noopener noreferrer">Voir les paroles sur Genius</a></p>` : "";
   }
   var lyricsOpen = false;
@@ -12657,7 +12694,7 @@
   function lyricsToggle(on2) {
     return `<button class="btn btn--listen btn--small" data-action="toggle-lyrics" aria-expanded="${on2}">${on2 ? "Masquer les paroles" : "\u266A Voir les paroles"}</button>`;
   }
-  function mountLyrics(root, q) {
+  function mountLyrics(root, q2) {
     const el = root.querySelector("[data-lyrics]");
     if (!el) return;
     const t = root.querySelector('[data-action="toggle-lyrics"]');
@@ -12666,12 +12703,12 @@
       el.innerHTML = "";
       return;
     }
-    if (!q.geniusId) return lyricsFallback(el, q, "");
-    if (!navigator.onLine) return lyricsFallback(el, q, "Paroles indisponibles hors ligne.");
+    if (!q2.geniusId) return lyricsFallback(el, q2, "");
+    if (!navigator.onLine) return lyricsFallback(el, q2, "Paroles indisponibles hors ligne.");
     el.innerHTML = `<p class="boost__meta lyrics__wait">Chargement des paroles\u2026</p>
-    <iframe class="lyrics__frame" title="Paroles de ${esc(q.text)}" loading="eager"
+    <iframe class="lyrics__frame" title="Paroles de ${esc(q2.text)}" loading="eager"
       sandbox="allow-scripts allow-popups allow-popups-to-escape-sandbox"
-      src="paroles.html?id=${encodeURIComponent(String(q.geniusId).replace(/\D/g, ""))}"></iframe>`;
+      src="paroles.html?id=${encodeURIComponent(String(q2.geniusId).replace(/\D/g, ""))}"></iframe>`;
     const frame = el.querySelector("iframe");
     let done2 = false;
     const onMsg = (e) => {
@@ -12683,34 +12720,41 @@
         frame.style.height = Math.min(Math.max(Number(e.data.h) || 0, 120), 4e3) + "px";
       } else if (!done2) {
         window.removeEventListener("message", onMsg);
-        lyricsFallback(el, q, "Les paroles n'ont pas pu s'afficher.");
+        lyricsFallback(el, q2, "Les paroles n'ont pas pu s'afficher.");
       }
     };
     window.addEventListener("message", onMsg);
     setTimeout(() => {
       if (done2 || !el.isConnected) return;
       window.removeEventListener("message", onMsg);
-      lyricsFallback(el, q, "Les paroles n'ont pas pu s'afficher.");
+      lyricsFallback(el, q2, "Les paroles n'ont pas pu s'afficher.");
     }, LYRICS_TIMEOUT_MS);
   }
-  function quoteHtml(q) {
-    if (!q) return "";
+  function quoteHtml(q2) {
+    if (!q2) return "";
     const del = `<p class="boost__meta"><button class="linklike" data-action="hide-quote">Retirer du tirage</button></p>`;
-    if (q.kind === "song") {
-      const listen = safeUrl(q.listen);
+    if (q2.kind === "image") {
       return `
-    <p class="boost__quote">\u266A ${esc(q.text)}</p>
-    <div class="boost__meta">${esc(q.author)}</div>
+    <figure class="boost__poster">
+      <img src="${esc(q2.src)}" alt="${esc(q2.text)}" width="720" height="960" decoding="async">
+      <figcaption class="boost__poster-alt" lang="en">\xAB ${esc(q2.text)} \xBB</figcaption>
+    </figure>${del}`;
+    }
+    if (q2.kind === "song") {
+      const listen = safeUrl(q2.listen);
+      return `
+    <p class="boost__quote">\u266A ${esc(q2.text)}</p>
+    <div class="boost__meta">${esc(q2.author)}</div>
     <div class="btn-row boost__listen">
-      ${q.geniusId || q.lyrics ? lyricsToggle(lyricsOn()) : ""}
+      ${q2.geniusId || q2.lyrics ? lyricsToggle(lyricsOn()) : ""}
       ${listen ? `<a class="btn btn--listen btn--small" href="${esc(listen)}" target="_blank" rel="noopener noreferrer">\u25B6 \xC9couter sur YouTube</a>` : ""}
     </div>
     <div class="lyrics" data-lyrics></div>${del}`;
     }
-    const who = [q.author, q.source].filter(Boolean).join(" \xB7 ");
-    const lang = q.lang ? ` lang="${esc(q.lang)}"` : "";
+    const who = [q2.author, q2.source].filter(Boolean).join(" \xB7 ");
+    const lang = q2.lang ? ` lang="${esc(q2.lang)}"` : "";
     return `
-    <blockquote class="boost__quote"${lang}>\xAB ${esc(q.text)} \xBB</blockquote>
+    <blockquote class="boost__quote"${lang}>\xAB ${esc(q2.text)} \xBB</blockquote>
     ${who ? `<div class="boost__meta">${esc(who)}</div>` : ""}${del}`;
   }
   function renderBoost() {
@@ -12725,6 +12769,10 @@
     const btn = root.querySelector('[data-action="draw-quote"]');
     if (!btn) return;
     const body = root.querySelector(".boost__body");
+    body.addEventListener("error", (e) => {
+      const f = e.target.closest && e.target.closest(".boost__poster");
+      if (f) f.classList.add("is-broken");
+    }, true);
     body.addEventListener("click", (e) => {
       const b = e.target.closest("[data-action]");
       if (!b || !shown) return;
@@ -12743,10 +12791,14 @@
         if (shown.kind === "song") mountLyrics(body, shown);
       }
     });
+    let busy = false;
     btn.onclick = () => {
+      if (busy) return;
+      busy = true;
       const body2 = root.querySelector(".boost__body");
       body2.classList.add("is-leaving");
       setTimeout(() => {
+        busy = false;
         shown = draw();
         lyricsOpen = false;
         body2.innerHTML = quoteHtml(shown);
@@ -12761,8 +12813,8 @@
     <details class="panel">
       <summary>Mes citations (${carnet.myQuotes.length})${hidden().length ? ` \xB7 ${hidden().length} retir\xE9e(s)` : ""}</summary>
       <p class="hint">Elles rejoignent le tirage au sort et restent uniquement sur ce t\xE9l\xE9phone.</p>
-      <ul class="link-list">${carnet.myQuotes.map((q, i) => `
-        <li><span>\xAB ${esc(q.text)} \xBB${q.author ? ` \xB7 ${esc(q.author)}` : ""}</span>
+      <ul class="link-list">${carnet.myQuotes.map((q2, i) => `
+        <li><span>\xAB ${esc(q2.text)} \xBB${q2.author ? ` \xB7 ${esc(q2.author)}` : ""}</span>
         <button class="btn btn--ghost btn--small" data-del-quote="${i}" aria-label="Supprimer">\xD7</button></li>`).join("")}
       </ul>
       ${hidden().length ? `<div class="filter-group__label">Retir\xE9es du tirage (${hidden().length})</div>
@@ -12837,7 +12889,7 @@
 
     <section class="panel" aria-labelledby="backup-title">
       <h3 id="backup-title">Sauvegarde</h3>
-      <p class="hint">Votre carnet n'existe que sur ce t\xE9l\xE9phone. La sauvegarde en fait une copie que vous rangez o\xF9 vous voulez (iCloud Drive conseill\xE9). Sur iPhone : \xAB Exporter \xBB, puis \xAB Enregistrer dans Fichiers \xBB. Pour restaurer : \xAB Importer \xBB et choisir ce fichier. Le mode d'emploi (bouton ? en haut) explique tout.</p>
+      <p class="hint">Votre carnet n'existe que sur ce t\xE9l\xE9phone. La sauvegarde en fait une copie que vous rangez o\xF9 vous voulez (iCloud Drive conseill\xE9). Sur iPhone : \xAB Exporter \xBB, puis \xAB Enregistrer dans Fichiers \xBB. Pour restaurer : \xAB Importer \xBB et choisir ce fichier.</p>
       <p class="hint" id="last-backup">${backupLine()}</p>
       <div class="btn-row">
         <button class="btn btn--primary btn--small" data-action="export">Exporter ma sauvegarde (JSON)</button>
@@ -13099,9 +13151,9 @@ Ce qui n'y figure pas sera perdu.`)) return;
   }
   function directionsUrl2(w) {
     const pts = w.stops.map((s) => `${s.lat},${s.lng}`);
-    const q = new URLSearchParams({ api: "1", origin: pts[0], destination: pts[pts.length - 1], travelmode: "walking" });
-    if (pts.length > 2) q.set("waypoints", pts.slice(1, -1).join("|"));
-    return `https://www.google.com/maps/dir/?${q}`;
+    const q2 = new URLSearchParams({ api: "1", origin: pts[0], destination: pts[pts.length - 1], travelmode: "walking" });
+    if (pts.length > 2) q2.set("waypoints", pts.slice(1, -1).join("|"));
+    return `https://www.google.com/maps/dir/?${q2}`;
   }
   var norm3 = (s) => String(s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/\(.*?\)/g, "").replace(/[^a-z0-9]/g, "");
   var sameName = (a, b) => {
@@ -13196,90 +13248,42 @@ Ce qui n'y figure pas sera perdu.`)) return;
 
   // js/help.js
   var isInstalled = () => window.matchMedia?.("(display-mode: standalone)").matches || navigator.standalone === true;
+  var q = (summary, body, extra = "") => `<details class="help__block${extra}"><summary>${summary}</summary>${body}</details>`;
   var HELP = `
   <div class="sheet__inner help">
     <button class="sheet__close" data-close aria-label="Fermer">\xD7</button>
-    <span class="kicker">Mode d'emploi</span>
-    <h2 id="help-title">Bien utiliser l'appli</h2>
-    <p class="help__lead">L'essentiel en deux minutes. Touchez un titre pour l'ouvrir.</p>
+    <span class="kicker">Questions fr\xE9quentes</span>
+    <h2 id="help-title">Comment faire pour\u2026</h2>
+    <p class="help__lead">Touchez une question pour voir la r\xE9ponse.</p>
 
-    <details class="help__block" open>
-      <summary>Se rep\xE9rer</summary>
-      <ul>
-        <li><strong>Accueil</strong>, de haut en bas :
-          <ul>
-            <li>la date du jour ;</li>
-            <li>le Boost du jour ;</li>
-            <li>les cartes d'anglais du jour (Word on the Street) : touchez la carte pour la retourner ;</li>
-            <li>\xAB Envie de quoi ? \xBB \u203A \xAB Quel jour, quelle heure ? \xBB ouvre Chercher avec aujourd'hui et le moment pr\xE9sent d\xE9j\xE0 choisis, juste en dessous, on choisit son envie dans \xAB Quoi ? \xBB ;</li>
-            <li>puis \xAB Cette semaine \xBB : trois id\xE9es (un cours, une sortie, un resto o\xF9 l'on peut manger sans gluten). \xAB \u{1F4C5} Je le cale \xBB fait choisir un jour, puis l'heure de d\xE9but et de fin dans deux menus d\xE9roulants (\xAB Autre\u2026 \xBB pour une heure pr\xE9cise), et cr\xE9e le rendez-vous pour l'agenda du t\xE9l\xE9phone. \xAB Trois autres id\xE9es \xBB en propose d'autres ;</li>
-            <li>\xAB Bient\xF4t \xE0 New York \xBB et les id\xE9es de saison ;</li>
-            <li>\xAB Mes rubriques \xBB : une ligne par rubrique, rang\xE9es par famille. Les pastilles de couleur m\xE8nent directement \xE0 une famille.</li>
-          </ul>
-        </li>
-        <li><strong>Dans une rubrique</strong> : la rang\xE9e de boutons en haut m\xE8ne aux autres rubriques ; \xAB \u2190 Accueil \xBB ram\xE8ne \xE0 l'accueil.</li>
-        <li><strong>Chercher</strong> : tout sur une seule page, de haut en bas :
-          <ul>
-            <li><strong>Quand ?</strong> : \xAB Maintenant \xBB, ou un jour puis un moment (matin, midi, apr\xE8s-midi, soir, tard). La liste ne garde que ce qui est ouvert \xE0 ce moment-l\xE0, heure de New York : \xAB Ouvert \xE0 ce moment-l\xE0 \xBB = horaires relev\xE9s sur Google Maps ; \xAB Sans doute ouvert \xBB = horaires lus sur la fiche ou habitudes du lieu, \xE0 v\xE9rifier. Une case montre aussi les lieux aux horaires inconnus ;</li>
-            <li><strong>Quoi ?</strong> : une ou plusieurs envies (brunch, balade, mus\xE9e\u2026) ;</li>
-            <li><strong>O\xF9 ?</strong> : Manhattan, Brooklyn, Queens, le Bronx, Staten Island ou Hors de New York, puis le quartier (SoHo, NoLita, Upper West Side, Williamsburg\u2026), avec le nombre de fiches de chacun. Le quartier de chaque fiche est aussi \xE9crit sur sa carte, et on peut le taper dans la recherche ;</li>
-            <li><strong>Pratique</strong> : Gratuit, Sans r\xE9servation, Sans gluten s\xFBr, Favoris, Dedans ou Dehors, Seule ou Avec des amis ;</li>
-            <li><strong>Plus de filtres</strong> (repli\xE9) : prix, trajet depuis 103 St, cuisine, type de lieu, pays, saison\u2026</li>
-          </ul>
-          Les rang\xE9es de boutons d\xE9filent de gauche \xE0 droite. Toucher \xE0 nouveau un bouton allum\xE9 le retire. D\xE8s qu'un choix est fait, une barre reste coll\xE9e en haut : \xAB N r\xE9sultats \u2193 \xBB descend jusqu'aux fiches, <strong>\xAB Tout effacer \xBB</strong> remet tout \xE0 z\xE9ro.</li>
-        <li><strong>Liste ou Carte</strong> (juste au-dessus des r\xE9sultats de Chercher) : \xAB Carte \xBB montre les m\xEAmes r\xE9sultats sur une carte, qui suit la recherche et chaque filtre en direct. Sans filtre, elle est centr\xE9e sur le quartier. Les <strong>c\u0153urs</strong> sont vos favoris, \xAB \u2665 Favoris \xBB n'affiche qu'eux. \xAB \u25CE Me situer \xBB montre o\xF9 vous \xEAtes, \xAB \u2922 Agrandir \xBB passe en plein \xE9cran. Les balades et les \xE9v\xE9nements restent dans la liste.</li>
-        <li><strong>R\xE9sultats de Chercher</strong> : les balades du guide (bord vert) et les \xE9v\xE9nements de l'agenda (bord rose, avec la date) sont des fiches comme les autres, tri\xE9es avec les adresses et soumises aux m\xEAmes filtres. Le s\xE9lecteur \xAB Tout \xB7 Adresses \xB7 Balades \xB7 \xC9v\xE9nements \xBB au-dessus des fiches choisit le type, avec le nombre de chaque.</li>
-        <li><strong>Dans une rubrique</strong>, la m\xEAme page existe, avec \xAB O\xF9 ? \xBB, \xAB Pratique \xBB et \xAB Plus de filtres \xBB (et \xAB Quand ? \xBB quand la rubrique s'y pr\xEAte).</li>
-        <li><strong>\xAB Je peux y manger \xBB</strong> (dans Chercher, Manger & boire et Pr\xE8s de chez moi) : n'affiche que les lieux 100 % sans gluten ou avec des options sans gluten s\xFBres. \xC9teint, il laisse tout voir, y compris les bonnes tables pour les amis.</li>
-        <li><strong>Cours & ateliers</strong> : le tag \xAB En s\xE9rie \xBB signale les cours o\xF9 l'on retrouve le m\xEAme groupe chaque semaine.</li>
-        <li><strong>Rencontres</strong> : surtout des id\xE9es pour se faire des amies ; les soir\xE9es pour les rencontres amoureuses portent le tag \xAB Rencontres amoureuses \xBB.</li>
-        <li><strong>\xC0 conseiller aux amis</strong> (famille \xAB Les incontournables \xBB) : les bons plans qui ne vous concernent pas, gard\xE9s pour les amis.</li>
-        <li><strong>Les drapeaux</strong> : le petit drapeau d'une fiche dit d'o\xF9 vient ce qu'on y trouve (cuisine, musique, th\xE9\xE2tre, langue). Un drapeau en tranches de plusieurs couleurs = plusieurs pays \xE0 la fois ; la fiche donne leurs noms. Les lieux am\xE9ricains n'ont pas de drapeau. Le filtre \xAB Pays \xBB (dans Filtres) retrouve tout, \xC9tats-Unis compris.</li>
-        <li><strong>Une envie pr\xE9cise</strong> (sorbet, cheesecake, bubble tea, banh mi\u2026) : tapez-la dans Chercher. Chaque fiche dit si c'est sans gluten ; \xAB Peu d'options GF \xBB = plut\xF4t pour les amis.</li>
-        <li><strong>Balades</strong> : d\xE9part en m\xE9tro, \xE9tapes dans l'ordre, une pause sans gluten et un caf\xE9 sur le trajet. Quand c'est le m\xEAme endroit, il n'appara\xEEt qu'une fois.</li>
-        <li><strong>Escapades d'un \xE0 trois jours</strong> : le filtre \xAB Type de lieu \xBB trie par dur\xE9e ; chaque fiche donne le trajet depuis 103 St, le budget, quoi r\xE9server et la liste \xAB Au programme \xBB.</li>
-        <li><strong>Agenda</strong> : les \xE9v\xE9nements de l'ann\xE9e, mois par mois.</li>
-        <li><strong>Amis de passage</strong> : rubrique \xAB Dix jours \xE0 New York \xBB \u203A \xAB Envoyer le guide \xBB. Ils re\xE7oivent un lien vers une page en fran\xE7ais et en anglais (adresses, horaires, r\xE9servations, cartes), sans rien \xE0 installer.</li>
-        <li><strong>Yoga</strong> : des s\xE9ances class\xE9es par style.</li>
-        <li><strong>Mon Carnet</strong> : vos lieux faits, notes, photos, souvenirs et la sauvegarde.</li>
-      </ul>
-    </details>
+    <h3 class="help__group">Trouver une sortie</h3>
+    ${q(
+    "Trouver une id\xE9e pour ce soir ou ce week-end ?",
+    `<p>\xC0 l'accueil, touchez \xAB Ce soir \xB7 ce week-end \xBB : trois questions, trois id\xE9es. Ou dans Chercher, touchez \xAB Maintenant \xBB.</p>`
+  )}
+    ${q(
+    "Trouver un brunch dimanche midi (ou autre chose, un autre jour) ?",
+    `<p>Dans Chercher, choisissez le jour et le moment sous \xAB Quand ? \xBB, puis \xAB Brunch \xBB sous \xAB Quoi ? \xBB. Il ne reste que les lieux ouverts \xE0 ce moment-l\xE0, heure de New York.</p>`
+  )}
+    ${q(
+    "Ne voir que les endroits o\xF9 je peux manger ?",
+    `<p>Touchez \xAB Sans gluten s\xFBr \xBB (sous \xAB Pratique \xBB). \xC9teint, tout reste visible, y compris les bonnes tables pour les amis.</p>`
+  )}
+    ${q(
+    "Voir les r\xE9sultats sur une carte ?",
+    `<p>Juste au-dessus des r\xE9sultats, touchez \xAB Carte \xBB. Elle suit la recherche et les filtres en direct.</p>`
+  )}
+    ${q(
+    "Retirer un filtre, ou tout remettre \xE0 z\xE9ro ?",
+    `<p>Touchez \xE0 nouveau un bouton allum\xE9 (marqu\xE9 \xD7) pour le retirer. \xAB Tout effacer \xBB, dans la barre coll\xE9e en haut, retire tout.</p>`
+  )}
+    ${q(
+    "\xAB Ouvert \xE0 ce moment-l\xE0 \xBB ou \xAB Sans doute ouvert \xBB ?",
+    `<ul><li><strong>Ouvert \xE0 ce moment-l\xE0</strong> : horaires relev\xE9s sur Google Maps.</li><li><strong>Sans doute ouvert</strong> : horaires d\xE9duits de la fiche, \xE0 v\xE9rifier avant d'y aller.</li></ul>`
+  )}
 
-    <details class="help__block">
-      <summary>Fiches : ouvrir, fermer, corriger</summary>
-      <ul>
-        <li><strong>Temps de trajet</strong> : celui \xE9crit sur la fiche quand il existe ; sinon une estimation (m\xE9tro + marche depuis 103 St), marqu\xE9e \xAB estimation \xBB. L'appli ne peut pas interroger Google Maps : \xAB Itin\xE9raire (Google Maps) \xBB ouvre l'itin\xE9raire en transports depuis l'endroit o\xF9 vous \xEAtes (les photos du lieu sont aussi sur Google Maps).</li>
-        <li><strong>\xC0 faire autour</strong>, en bas de chaque fiche : les autres adresses du guide \xE0 moins de 10 min \xE0 pied, vari\xE9es (un caf\xE9, un mus\xE9e, une balade\u2026). Touchez-en une pour l'ouvrir.</li>
-        <li>Touchez un lieu pour ouvrir sa fiche.</li>
-        <li>Pour la fermer : la croix \u2715 en haut \xE0 droite (toujours visible), le bouton \xAB Fermer \xBB tout en bas, ou un toucher sur le fond gris.</li>
-        <li>\xAB J'y suis all\xE9e \xBB ajoute la date et un petit mot dans Mes souvenirs.</li>
-        <li>\xAB Corriger une info \xBB (en bas de la fiche) : tout se modifie, et \xAB Revenir aux infos d'origine \xBB annule.</li>
-        <li>Ajouter une adresse : Mon Carnet \u203A \xAB + Ajouter une adresse \xBB.</li>
-      </ul>
-    </details>
-
-    <details class="help__block">
-      <summary>Favoris</summary>
-      <ul>
-        <li>Sur une fiche, touchez \xAB \u2661 Ajouter aux favoris \xBB : le bouton devient \xAB \u2665 Dans mes favoris \xBB. Touchez-le encore pour retirer le lieu.</li>
-        <li>Dans chaque rubrique, le bouton \xAB \u2665 Favoris \xBB (\xE0 c\xF4t\xE9 de Liste et Carte) affiche la carte des favoris de cette rubrique : un c\u0153ur par lieu. Touchez un c\u0153ur, puis \xAB Voir la fiche \xBB.</li>
-        <li>Pratique \u203A \xAB \u2665 Favoris \xBB fait la m\xEAme chose en liste.</li>
-        <li>Mon Carnet \u203A \xAB \u2665 Mes favoris \xBB : \xAB Voir sur la carte \xBB ou \xAB Voir la liste \xBB ouvre Chercher avec seulement vos favoris ; on peut y ajouter un quartier, une envie, un jour.</li>
-        <li>Sur toutes les cartes, un favori est un c\u0153ur au lieu d'un pin.</li>
-      </ul>
-    </details>
-    <details class="help__block">
-      <summary>Mettre une sortie dans son agenda</summary>
-      <ul>
-        <li>Sur chaque fiche, chaque balade et chaque \xE9v\xE9nement de l'agenda, touchez \xAB \u{1F4C5} Je le cale \xBB.</li>
-        <li>Choisissez le jour : les 7 prochains jours, ou \xAB Autre date \xBB pour n'importe quel jour (pour un \xE9v\xE9nement, ses dates sont propos\xE9es).</li>
-        <li>Choisissez l'heure de d\xE9but (\xAB De \xBB) et l'heure de fin (\xAB \xC0 \xBB) dans les deux menus d\xE9roulants, par demi-heure. \xAB Autre\u2026 \xBB permet une heure pr\xE9cise, par exemple 18h45. Quand on change le d\xE9but, la fin suit en gardant la m\xEAme dur\xE9e.</li>
-        <li>Touchez \xAB \u{1F4C5} Ajouter \xE0 mon agenda \xBB : le fichier s'ouvre dans l'agenda du t\xE9l\xE9phone, il suffit de l'ajouter. Rien n'est envoy\xE9.</li>
-      </ul>
-    </details>
-
-    <details class="help__block">
-      <summary>Lire les cartes : zones \xE0 \xE9viter et lieux fr\xE9quent\xE9s</summary>
+    <h3 class="help__group">Cartes et fiches</h3>
+    ${q("Que veulent dire le rouge et le jaune sur les cartes ?", `
       <svg class="help__mapdemo" viewBox="0 0 300 120" role="img" aria-label="Exemple : \xE0 gauche une zone hachur\xE9e de rouge qui suit deux rues, avec un triangle, \xE0 \xE9viter le soir ; \xE0 droite une place en jaune, tr\xE8s fr\xE9quent\xE9e, et un pin avec un badge violet.">
         <defs><pattern id="help-hatch" patternUnits="userSpaceOnUse" width="8" height="8" patternTransform="rotate(45)"><rect width="8" height="8" fill="#B42318" fill-opacity=".10"/><rect width="3" height="8" fill="#B42318" fill-opacity=".55"/></pattern></defs>
         <rect width="300" height="120" rx="10" fill="#F4EFE6"/>
@@ -13293,66 +13297,52 @@ Ce qui n'y figure pas sera perdu.`)) return;
         <text x="218" y="116" text-anchor="middle" font-size="10" font-weight="700" fill="#7A5500">Zone tr\xE8s fr\xE9quent\xE9e</text>
       </svg>
       <ul>
-        <li><strong>Hachures rouges avec un triangle \xAB ! \xBB</strong> : zone \xE0 \xE9viter le soir et la nuit (fusillades relev\xE9es par la police de New York). La zone suit au plus pr\xE8s les rues et les cit\xE9s vraiment touch\xE9es (au moins 3 fusillades \xE0 moins de 200 m en 21 mois), ce n'est pas un simple rond. De jour, on peut y passer normalement. Touchez la zone pour savoir pourquoi.</li>
-        <li><strong>Jaune uni, bord en pointill\xE9</strong> : rue ou place tr\xE8s fr\xE9quent\xE9e (Times Square, pont de Brooklyn, High Line\u2026), sans aucun danger. Touchez-la pour savoir quand il y a le plus de monde.</li>
-        <li><strong>Badge violet \xE0 trois barres sur un pin</strong> : lieu tr\xE8s fr\xE9quent\xE9. La fiche indique les heures creuses (\xAB Quand c'est tr\xE8s fr\xE9quent\xE9 \xBB).</li>
-        <li>Les deux ne se ressemblent jamais : le rouge hachur\xE9 est r\xE9serv\xE9 au danger, le jaune aux zones tr\xE8s fr\xE9quent\xE9es.</li>
-        <li>La <strong>l\xE9gende</strong> est \xE9crite juste sous chaque carte : elle ne cache plus rien.</li>
-        <li><strong>\u2922 Agrandir</strong> (en haut \xE0 droite de chaque carte) l'ouvre en plein \xE9cran, l\xE9gende en bas. \xAB \u2715 R\xE9duire \xBB la remet \xE0 sa place.</li>
-        <li>Les triangles \xAB ! \xBB apparaissent quand on zoome sur un quartier.</li>
+        <li><strong>Hachures rouges et \xAB ! \xBB</strong> : \xE0 \xE9viter le soir et la nuit. De jour, on y passe normalement.</li>
+        <li><strong>Jaune</strong> : rue ou place tr\xE8s fr\xE9quent\xE9e, sans danger.</li>
+        <li><strong>Badge violet sur un pin</strong> : lieu tr\xE8s fr\xE9quent\xE9 ; la fiche donne les heures creuses.</li>
       </ul>
-    </details>
+      <p class="hint">Touchez une zone pour savoir pourquoi. La l\xE9gende est sous chaque carte.</p>`)}
+    ${q(
+    "Que veut dire le petit drapeau d'une fiche ?",
+    `<p>D'o\xF9 vient ce qu'on y trouve (cuisine, musique, th\xE9\xE2tre, langue). Plusieurs couleurs : plusieurs pays, nomm\xE9s sur la fiche.</p>`
+  )}
+    ${q(
+    "Mettre une sortie dans mon agenda ?",
+    `<p>Sur la fiche, touchez \xAB \u{1F4C5} Je le cale \xBB, choisissez le jour, l'heure de d\xE9but et de fin, puis \xAB Ajouter \xE0 mon agenda \xBB. Rien n'est envoy\xE9.</p>`
+  )}
+    ${q(
+    "Garder un lieu pour plus tard ?",
+    `<p>Sur la fiche, touchez \xAB \u2661 Ajouter aux favoris \xBB. Vous les retrouvez dans Mon Carnet \u203A \xAB \u2665 Mes favoris \xBB, en liste ou sur la carte.</p>`
+  )}
+    ${q(
+    "Corriger une info fausse, ou ajouter une adresse ?",
+    `<ul><li>Corriger : \xAB Corriger une info \xBB, en bas de la fiche (\xAB Revenir aux infos d'origine \xBB annule).</li><li>Ajouter : Mon Carnet \u203A \xAB + Ajouter une adresse \xBB.</li></ul>`
+  )}
+    ${q(
+    "Pr\xE9parer la venue d'amis ?",
+    `<p>Rubrique \xAB Dix jours \xE0 New York \xBB \u203A \xAB Envoyer le guide \xBB : ils re\xE7oivent un lien en fran\xE7ais et en anglais, sans rien \xE0 installer.</p>`
+  )}
+    ${q(
+    "Comment marchent les cartes d'anglais ?",
+    `<p>Touchez la carte pour la retourner, puis choisissez \xAB Facile \xBB (elle reviendra dans quelques jours) ou \xAB Difficile \xBB (elle revient demain).</p>`
+  )}
 
-    <details class="help__block">
-      <summary>Cartes d'anglais</summary>
-      <ul>
-        <li>Touchez la carte pour la retourner : recto, l'expression en contexte ; verso, l'explication. On peut la retourner autant de fois qu'on veut.</li>
-        <li>Une fois retourn\xE9e, choisissez \xAB Facile \xBB ou \xAB Difficile \xBB.</li>
-        <li>Facile : la carte revient de plus en plus tard (1, 3, 7, 16 puis 35 jours). Difficile : elle revient demain.</li>
-        <li>Chaque jour, l'accueil propose les cartes \xE0 revoir et 5 nouvelles. \xAB 5 nouvelles cartes de plus \xBB pour continuer.</li>
-        <li>Rubrique Anglais : toutes les cartes, avec filtres par niveau, type et th\xE8me.</li>
-      </ul>
-    </details>
-
-    <details class="help__block help__block--key">
-      <summary>Sauvegarder mon carnet (une fois par mois)</summary>
-      <ul>
-        <li>Votre carnet est enregistr\xE9 seulement dans ce t\xE9l\xE9phone. Il est perdu si vous changez de t\xE9l\xE9phone, supprimez l'ic\xF4ne ou effacez les donn\xE9es de Safari.</li>
-        <li>Pour le garder : Mon Carnet \u203A \xAB Exporter ma sauvegarde \xBB \u203A \xAB Enregistrer dans Fichiers \xBB \u203A iCloud Drive.</li>
-        <li>Pour le retrouver : Mon Carnet \u203A \xAB Importer une sauvegarde \xBB (cela remplace le carnet actuel).</li>
-      </ul>
+    <h3 class="help__group">Mon carnet et l'appli</h3>
+    ${q("Ne pas perdre mon carnet ?", `
+      <p>Il n'existe que sur ce t\xE9l\xE9phone. Une fois par mois, exportez une sauvegarde et rangez-la dans Fichiers \u203A iCloud Drive. Pour la retrouver : Mon Carnet \u203A \xAB Importer une sauvegarde \xBB.</p>
       <p class="hint" data-help="last-backup"></p>
-      <div class="btn-row"><button class="btn btn--primary btn--small" data-help="export">Exporter ma sauvegarde maintenant</button></div>
-    </details>
-
-    <details class="help__block">
-      <summary>Installer l'appli</summary>
-      <p data-help="installed" hidden><strong>C'est d\xE9j\xE0 fait :</strong> ouvrez-la toujours depuis l'ic\xF4ne de l'\xE9cran d'accueil.</p>
-      <ul>
-        <li>Dans Safari : bouton Partager (carr\xE9 avec une fl\xE8che) \u203A \xAB Sur l'\xE9cran d'accueil \xBB \u203A \xAB Ajouter \xBB.</li>
-        <li>L'appli marche alors sans r\xE9seau, dans le m\xE9tro aussi.</li>
-        <li>L'ic\xF4ne et la page Safari ont chacune leur carnet : utilisez toujours l'ic\xF4ne.</li>
-      </ul>
-    </details>
-
-    <details class="help__block">
-      <summary>Mises \xE0 jour</summary>
-      <ul>
-        <li>Rien \xE0 faire : quand le bandeau \xAB Nouvelle version pr\xEAte \xBB appara\xEEt, touchez \xAB Afficher \xBB.</li>
-        <li>Les mises \xE0 jour ne touchent jamais au carnet.</li>
-      </ul>
+      <div class="btn-row"><button class="btn btn--primary btn--small" data-help="export">Exporter ma sauvegarde maintenant</button></div>`, " help__block--key")}
+    ${q("Utiliser l'appli sans r\xE9seau, dans le m\xE9tro ?", `
+      <p data-help="installed" hidden><strong>C'est d\xE9j\xE0 fait</strong> : ouvrez-la toujours depuis son ic\xF4ne.</p>
+      <p data-help="not-installed">Dans Safari : bouton Partager (carr\xE9 avec une fl\xE8che) \u203A \xAB Sur l'\xE9cran d'accueil \xBB. Ouvrez-la ensuite toujours depuis l'ic\xF4ne (la page Safari a un carnet \xE0 part).</p>`)}
+    ${q("Avoir la derni\xE8re version ?", `
+      <p>Rien \xE0 faire : quand \xAB Nouvelle version pr\xEAte \xBB appara\xEEt, touchez \xAB Afficher \xBB. Le carnet n'est jamais touch\xE9.</p>
       <p class="hint">Version install\xE9e : <span data-help="version">\u2026</span></p>
-      <div class="btn-row"><button class="btn btn--ghost btn--small" data-help="check">V\xE9rifier maintenant</button></div>
-    </details>
-
-    <details class="help__block">
-      <summary>Confidentialit\xE9</summary>
-      <ul>
-        <li>Pas de compte, pas de publicit\xE9, aucune mesure d'audience.</li>
-        <li>Le carnet ne quitte jamais le t\xE9l\xE9phone, sauf si vous exportez une sauvegarde ou partagez une adresse.</li>
-        <li>La position (\xAB Autour de moi \xBB) est calcul\xE9e sur le t\xE9l\xE9phone et n'est envoy\xE9e nulle part.</li>
-      </ul>
-    </details>
+      <div class="btn-row"><button class="btn btn--ghost btn--small" data-help="check">V\xE9rifier maintenant</button></div>`)}
+    ${q(
+    "Mes donn\xE9es partent-elles quelque part ?",
+    `<p>Non. Pas de compte, pas de publicit\xE9, aucune mesure d'audience. Le carnet et la position restent sur le t\xE9l\xE9phone.</p>`
+  )}
     <button class="btn btn--ghost sheet__bottom-close" data-close>Fermer</button>
   </div>`;
   var dialog2;
@@ -13384,6 +13374,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
   function openHelp() {
     const d = ensureDialog();
     d.querySelector('[data-help="installed"]').hidden = !isInstalled();
+    d.querySelector('[data-help="not-installed"]').hidden = isInstalled();
     showLastBackup();
     swVersion().then((v) => {
       d.querySelector('[data-help="version"]').textContent = v || "(version web)";
@@ -13396,8 +13387,8 @@ Ce qui n'y figure pas sera perdu.`)) return;
     const b = document.createElement("button");
     b.type = "button";
     b.className = "help-btn";
-    b.setAttribute("aria-label", "Mode d'emploi");
-    b.title = "Mode d'emploi";
+    b.setAttribute("aria-label", "Questions fr\xE9quentes");
+    b.title = "Questions fr\xE9quentes";
     b.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M9.6 9.3a2.5 2.5 0 0 1 4.9.7c0 1.7-2.5 2.2-2.5 3.8"/><circle cx="12" cy="17" r=".6" class="dot"/></svg>`;
     b.onclick = openHelp;
     head.append(b);
@@ -13463,6 +13454,88 @@ Ce qui n'y figure pas sera perdu.`)) return;
     });
     document.addEventListener("visibilitychange", () => {
       if (document.visibilityState === "visible" && Date.now() - lastCheck > 30 * 60 * 1e3) checkForUpdate();
+    });
+  }
+
+  // js/hints.js
+  var ROWS = ".row, .chips, .strip, .rubstrip, .extra__row";
+  function fade(el) {
+    if (el.classList.contains("chips--wrap")) return;
+    const more = el.scrollWidth - el.clientWidth - el.scrollLeft > 6;
+    el.classList.toggle("has-more", more);
+  }
+  var pending = false;
+  function refresh() {
+    if (pending) return;
+    pending = true;
+    requestAnimationFrame(() => {
+      pending = false;
+      document.querySelectorAll(ROWS).forEach(fade);
+    });
+  }
+  function setupRowFades() {
+    document.addEventListener("scroll", (e) => {
+      if (e.target.matches?.(ROWS)) fade(e.target);
+    }, { capture: true, passive: true });
+    window.addEventListener("resize", refresh);
+    if ("MutationObserver" in window) new MutationObserver(refresh).observe(document.body, { childList: true, subtree: true });
+    refresh();
+  }
+  var SNOOZE_KEY = "iloveny.tipSnooze";
+  var MONTH = 30 * 24 * 3600 * 1e3;
+  var snoozed = (kind2) => {
+    try {
+      const v = JSON.parse(localStorage.getItem(SNOOZE_KEY) || "{}")[kind2];
+      return v && Date.now() < v;
+    } catch {
+      return false;
+    }
+  };
+  function snooze(kind2, days) {
+    try {
+      const all = JSON.parse(localStorage.getItem(SNOOZE_KEY) || "{}");
+      all[kind2] = Date.now() + days * 24 * 3600 * 1e3;
+      localStorage.setItem(SNOOZE_KEY, JSON.stringify(all));
+    } catch {
+    }
+  }
+  var isIOS = () => /iPhone|iPad|iPod/.test(navigator.userAgent) || navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1;
+  function whichTip() {
+    const last = lastBackup();
+    const hasData = Boolean(carnet.updatedAt);
+    if (hasData && (!last || Date.now() - last.getTime() > MONTH) && !snoozed("backup")) return "backup";
+    if (isIOS() && !isInstalled() && !snoozed("install")) return "install";
+    return null;
+  }
+  function renderTip() {
+    const kind2 = whichTip();
+    if (kind2 === "backup") {
+      const last = lastBackup();
+      return `<aside class="tip" data-tip="backup" role="note">
+      <p><strong>Pensez \xE0 sauvegarder votre carnet.</strong> ${last ? "Derni\xE8re sauvegarde il y a plus d'un mois." : "Il n'existe que sur ce t\xE9l\xE9phone."}</p>
+      <div class="tip__actions"><button class="btn btn--primary btn--small" data-tip-go>Sauvegarder</button><button class="linkish" data-tip-later>Plus tard</button></div>
+    </aside>`;
+    }
+    if (kind2 === "install") {
+      return `<aside class="tip" data-tip="install" role="note">
+      <p><strong>Hors ligne, m\xEAme dans le m\xE9tro.</strong> Ajoutez l'appli \xE0 l'\xE9cran d'accueil : bouton Partager \u203A \xAB Sur l'\xE9cran d'accueil \xBB.</p>
+      <div class="tip__actions"><button class="linkish" data-tip-later>Compris</button></div>
+    </aside>`;
+    }
+    return "";
+  }
+  function bindTip(root) {
+    const tip = root.querySelector(".tip");
+    if (!tip) return;
+    const kind2 = tip.dataset.tip;
+    tip.addEventListener("click", async (e) => {
+      if (e.target.closest("[data-tip-go]")) {
+        await exportBackup();
+        tip.remove();
+      } else if (e.target.closest("[data-tip-later]")) {
+        snooze(kind2, kind2 === "backup" ? 7 : 3650);
+        tip.remove();
+      }
     });
   }
 
@@ -13676,25 +13749,26 @@ Ce qui n'y figure pas sera perdu.`)) return;
     }).sort((a, b) => stateOf(a.id)[1].localeCompare(stateOf(b.id)[1]) || a.id.localeCompare(b.id));
     const nd = todayNew(st());
     const fresh = list2.map((c, i) => [c, i * 97 % list2.length]).sort((a, b) => a[1] - b[1]).map((x) => x[0]).filter((c) => !stateOf(c.id)).slice(0, Math.max(0, nd[2] - nd[1]));
-    const q = [...due, ...fresh];
-    const sk = home.skipped.filter((id) => q.some((c) => c.id === id));
-    return [...q.filter((c) => !sk.includes(c.id)), ...sk.map((id) => q.find((c) => c.id === id))];
+    const q2 = [...due, ...fresh];
+    const sk = home.skipped.filter((id) => q2.some((c) => c.id === id));
+    return [...q2.filter((c) => !sk.includes(c.id)), ...sk.map((id) => q2.find((c) => c.id === id))];
   }
   function renderDayCard() {
     if (!cards().length) return "";
-    const q = homeQueue();
-    const c = q[0];
+    const q2 = homeQueue();
+    const c = q2[0];
     let body;
     if (c) {
       const box = stateOf(c.id)?.[0] || 0;
       const reversed = st().rev && c.type !== "col" && box >= 3;
       body = `
-      ${flipCard(c, reversed, `${q.length > 1 ? `${q.length} cartes aujourd'hui` : "Derni\xE8re carte du jour"} \xB7 ${esc(c.level)}${box ? ` \xB7 bo\xEEte ${box}/5` : " \xB7 nouvelle"}`, true)}
+      ${flipCard(c, reversed, `${q2.length > 1 ? `${q2.length} cartes aujourd'hui` : "Derni\xE8re carte du jour"} \xB7 ${esc(c.level)}${box ? ` \xB7 bo\xEEte ${box}/5` : " \xB7 nouvelle"}`, true)}
       <div class="flip-actions">
         <button class="btn btn--ghost" data-enh="hard" data-id="${esc(c.id)}">Difficile</button>
         <button class="btn btn--primary" data-enh="easy" data-id="${esc(c.id)}">Facile</button>
       </div>
-      <p class="en-day__links">${q.length > 1 ? `<button class="linkish" data-enh="skip" data-id="${esc(c.id)}">Passer</button> \xB7 ` : ""}<a href="#r-anglais">Toutes les cartes \u2192</a></p>`;
+      <p class="hint flip-hint">Difficile : elle revient demain. Facile : dans quelques jours.</p>
+      <p class="en-day__links">${q2.length > 1 ? `<button class="linkish" data-enh="skip" data-id="${esc(c.id)}">Passer</button> \xB7 ` : ""}<a href="#r-anglais">Toutes les cartes \u2192</a></p>`;
     } else {
       const more = cards().some((x) => !stateOf(x.id));
       body = `
@@ -13796,7 +13870,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
           <button class="btn btn--ghost" data-en="again">Difficile</button>
           <button class="btn btn--primary" data-en="got">Facile</button>
         </div>
-        <p class="hint flip-hint">Retournez la carte (autant de fois que vous voulez), puis : facile ou difficile ?</p>
+        <p class="hint flip-hint">Difficile : elle revient demain. Facile : dans quelques jours.</p>
       </div>
       <p class="hint"><button class="linkish" data-en="stop">Arr\xEAter l\xE0</button> \xB7 rien n'est perdu, les cartes reviendront.</p>`;
     }
@@ -13813,8 +13887,8 @@ Ce qui n'y figure pas sera perdu.`)) return;
     <label class="en-rev"><input type="checkbox" data-en="rev" ${st().rev ? "checked" : ""}> Sens inverse \xE0 partir de la bo\xEEte 3 : voir l'explication, retrouver l'expression</label>`;
   }
   var norm4 = (s) => String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
-  var searchCards = (q) => {
-    const w = norm4(q).split(/\s+/).filter(Boolean).map((x) => new RegExp(`\\b${x.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}`));
+  var searchCards = (q2) => {
+    const w = norm4(q2).split(/\s+/).filter(Boolean).map((x) => new RegExp(`\\b${x.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}`));
     return w.length ? cards().filter((c) => w.every((x) => x.test(norm4([c.expr, c.answer, c.back, ...c.front.map(plain)].join(" "))))) : [];
   };
   function browseBlock() {
@@ -13959,17 +14033,17 @@ Ce qui n'y figure pas sera perdu.`)) return;
   function quartiers(v) {
     const src = (keys) => keys.map((k) => v.sources[k]).filter(Boolean).map((s) => `<a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.label)}</a>`).join(", ");
     let last = "";
-    return v.quartiers.map((q) => {
-      const head = q.borough !== last ? `<h3 class="visit-borough">${esc(q.borough)}</h3>` : "";
-      last = q.borough;
+    return v.quartiers.map((q2) => {
+      const head = q2.borough !== last ? `<h3 class="visit-borough">${esc(q2.borough)}</h3>` : "";
+      last = q2.borough;
       return `${head}
     <article class="visit-card">
-      <h4 class="visit-card__title">${esc(q.name)}</h4>
-      <p>${esc(q.why)}</p>
-      <ul class="visit-see">${q.see.map((s) => `<li>${esc(s)}</li>`).join("")}</ul>
-      ${q.tip ? `<p class="visit-tip">${esc(q.tip)}</p>` : ""}
-      <details class="visit-more"><summary>Balades et adresses</summary>${picks(q)}</details>
-      ${q.src.length ? `<p class="hint">Recommand\xE9 par : ${src(q.src)}</p>` : ""}
+      <h4 class="visit-card__title">${esc(q2.name)}</h4>
+      <p>${esc(q2.why)}</p>
+      <ul class="visit-see">${q2.see.map((s) => `<li>${esc(s)}</li>`).join("")}</ul>
+      ${q2.tip ? `<p class="visit-tip">${esc(q2.tip)}</p>` : ""}
+      <details class="visit-more"><summary>Balades et adresses</summary>${picks(q2)}</details>
+      ${q2.src.length ? `<p class="hint">Recommand\xE9 par : ${src(q2.src)}</p>` : ""}
     </article>`;
     }).join("");
   }
@@ -14042,13 +14116,14 @@ Ce qui n'y figure pas sera perdu.`)) return;
       return;
     }
     if (route === "accueil") {
-      main.innerHTML = `${renderNews()}${renderIntro()}${renderBoost()}${renderDayCard()}${renderEnvies()}${renderGrid()}`;
+      main.innerHTML = `${renderNews()}${renderIntro()}${renderBoost()}${renderDayCard()}${renderTip()}${renderEnvies()}${renderGrid()}`;
       bindBoost(main);
       bindEnvies(main, (id) => openDetail(id, onChange), () => {
         Object.assign(filtersOf("chercher"), { day: "0", mom: momentNow(), view: "list" });
         go("chercher");
       });
       bindNews(main, openEvent);
+      bindTip(main);
       return;
     }
     cfg = route === "chercher" ? SEARCH : rubrique(route.slice(2));
@@ -14143,10 +14218,10 @@ Ce qui n'y figure pas sera perdu.`)) return;
     hydrateThumbs(results);
   }
   var norm5 = (s) => String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
-  function renderExtra(q) {
+  function renderExtra(q2) {
     const box = document.getElementById("extra");
     if (!box) return;
-    const words = norm5(q).split(/\s+/).filter(Boolean);
+    const words = norm5(q2).split(/\s+/).filter(Boolean);
     const f = filtersOf(current);
     const day2 = f.day && f.day !== "all";
     if (current !== "chercher" || !words.length) {
@@ -14156,7 +14231,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
     const hit = (txt) => words.every((w) => norm5(txt).includes(w));
     const rits = words.length ? (ref.rituals || []).filter((r) => hit([r.name, r.desc].join(" "))).slice(0, 4) : [];
     const rubs = words.length ? RUBRIQUES.filter((r) => hit(r.title)) : [];
-    const cards2 = words.length ? searchCards(q).slice(0, 6) : [];
+    const cards2 = words.length ? searchCards(q2).slice(0, 6) : [];
     const block = (title, items) => items ? `<div class="extra__block"><div class="filter-group__label">${title}</div><div class="extra__row">${items}</div></div>` : "";
     box.innerHTML = block("Rubriques", rubs.map((r) => `<a class="chip" href="#r-${r.id}">${esc(r.title)}</a>`).join(" ")) + block("Anglais", cards2.map((c) => `<button class="pick" data-en-open="${esc(c.id)}"><span class="pick__name">${esc(c.expr)}</span><span class="pick__meta">${esc(c.level)}</span></button>`).join("")) + block("F\xEAtes & rituels", rits.map((r) => `<button class="pick" data-ritual="${esc(r.id)}"><span class="pick__name">${esc(r.name)}</span><span class="pick__meta">${esc(r.when)}</span></button>`).join(""));
   }
@@ -14207,6 +14282,12 @@ Ce qui n'y figure pas sera perdu.`)) return;
   for (const d of document.querySelectorAll("#sheet")) {
     new MutationObserver(() => addBottomClose(d)).observe(d, { childList: true });
   }
+  document.querySelector(".masthead__home")?.addEventListener("click", (e) => {
+    if (e.metaKey || e.ctrlKey || e.shiftKey || e.button > 0) return;
+    e.preventDefault();
+    closeSheets();
+    go("accueil");
+  });
   document.querySelector(".tabbar").addEventListener("click", (e) => {
     const b = e.target.closest("[data-tab]");
     if (b) go(b.dataset.tab);
@@ -14302,6 +14383,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
   });
   (async function start() {
     mountHelpButton();
+    setupRowFades();
     try {
       await loadReference();
     } catch {

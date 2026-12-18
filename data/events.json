@@ -215,7 +215,7 @@
    "months": [
     1
    ],
-   "pattern": "Chaque année, sur une dizaine de jours de début à mi-janvier ; dates 2027 à annoncer.",
+   "pattern": "Chaque année, sur une dizaine de jours de début à mi-janvier.",
    "dates": [
     {
      "start": "2026-01-09",
@@ -1517,6 +1517,11 @@
      "start": "2026-09-08",
      "end": "2026-09-20",
      "label": "8 – 20 sept. 2026"
+    },
+    {
+     "start": "2027-01-19",
+     "end": "2027-02-11",
+     "label": "19 janv. – 11 févr. 2027 (billets en vente le 6 janv.)"
     }
    ],
    "free": false,
@@ -1538,7 +1543,7 @@
     3,
     10
    ],
-   "pattern": "Deux fois par an, au printemps et en octobre.",
+   "pattern": "Deux fois par an, au printemps (parfois dès l'hiver) et en octobre ; prochaine édition annoncée pour l'hiver 2027, dates pas encore publiées.",
    "dates": [
     {
      "start": "2026-10-06",
@@ -1570,8 +1575,8 @@
    "dates": [
     {
      "start": "2026-12-02",
-     "end": "2026-12-02",
-     "label": "Illumination le 2 déc. 2026"
+     "end": "2027-01-15",
+     "label": "Illumination le 2 déc. 2026 ; sapin en place jusqu'à mi-janvier (date exacte à vérifier)"
     }
    ],
    "free": true,
