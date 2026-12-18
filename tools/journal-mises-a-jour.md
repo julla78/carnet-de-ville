@@ -1,5 +1,16 @@
 # Journal des mises à jour
 
+## 19 décembre 2026 (v2.38.0 : vérification des fiches récentes, infos complétées et belles plages)
+- Passe Google Maps (navigateur de Claude) sur 87 fiches récentes ou complétées le 13 déc. : toutes ouvertes. Horaires corrigés : Café d'Anvers, Sylla (1664 Park Ave), Cocotazo, Cuchifritos, Lechonera La Isla (devenue « La Pequeña Lechonera » sur Maps), Quesadillas Doña Maty, Zabb PuTawn, Bánh, Saigon Social, Tanoshi, Bungalow, Marjorie Eliot (interphone 107).
+- Liens corrigés : Hamilton (la page anglaise menait à Londres), MJ, Harry Potter, & Juliet (Broadway Direct renvoyait vers Chicago), Abracadabra, Southampton, Watch Hill (domaine à vendre, remplacé par RI Parks), Reading Rhythms.
+- Prix confirmés sur les sites officiels : Russian & Turkish Baths 60 $ (créneaux réservés aux hommes signalés), Seastreak Sandy Hook 60 $, Long Beach 16 $, NYTW CheapTix 25 $, LincTix 32-35,50 $.
+- Champ interne aVerifier levé partout. Script : tools/verifier_2026_12_19.py (à lancer après completer_2026_12_13.py, avant build.py).
+
+## 13 décembre 2026 (infos manquantes complétées et belles plages, sans Chrome ; publié en v2.38.0)
+- 9 escapades plage ajoutées (r813-r821) : Jones Beach, Long Beach, Sandy Hook, Asbury Park et Ocean Grove, Cape May, Southampton (Coopers Beach), Block Island, Watch Hill et Misquamicut, Robert Moses et le phare de Fire Island. Trajet sans voiture depuis 103 St, budget, saison, foule, plages naturistes signalées.
+- 165 fiches complétées : prix, lien officiel, « Éviter la foule », réservation ; drapeau « Infos à reconfirmer » levé sur les fiches déjà vérifiées (Google Maps ou site officiel, 10-13 déc.).
+- Fait sans Google Maps : chaque complément est noté dans « Vérification » ; les champs à repasser dans Chrome sont listés dans le champ interne aVerifier. Script : tools/completer_2026_12_13.py (relançable).
+
 ## 15 décembre 2026 (v2.36.1 : mise à jour bimensuelle, publiée le 18 déc.)
 - Événements : NYC Broadway Week d'hiver ajoutée (19 janv. – 11 févr. 2027, site NYC Tourism) ; sapin du Rockefeller Center affiché en cours jusqu'à mi-janvier (date exacte à vérifier) ; Winter Jazzfest 2027 (12-19 janv.) reconfirmé ; Off-Broadway Week annoncée pour l'hiver 2027 sans dates. Restaurant Week (19 janv. – 11 févr.) reconfirmée sur le site officiel.
 - Pas encore de dates 2027 publiées : Phagwah Parade, Hanami Nights, Macy's Flower Show, Japan Fes, Smorgasburg, Queens Night Market, Off-Broadway Week.
