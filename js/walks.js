@@ -2,6 +2,7 @@
    Balades à thème : 30 min, 1 h, 2 h. Départ en métro, étapes dans l'ordre,
    tracé sur la carte, pause sans gluten et lien d'itinéraire piéton.
    ========================================================================== */
+import { BOROS, hoodsOf } from "./hoods.js";
 import { ref, findPlace } from "./data.js";
 import { esc, bullets } from "./util.js";
 import { walkMap } from "./map.js";
@@ -9,13 +10,12 @@ import { zoneAt } from "./zones.js";
 import { openPlan } from "./plan.js";
 
 const state = { dur: "all", theme: "all", zone: "all" };
-const ZONES = ["Uptown", "Midtown", "Downtown", "Brooklyn", "Queens", "Bronx", "Staten Island"];
 const sheet = () => document.getElementById("sheet");
 const DUR = [["all", "Toutes"], ["30", "30 min"], ["60", "1 h"], ["120", "2 h"]];
 const durLabel = (d) => (d >= 120 ? `${d / 60} h` : d === 60 ? "1 h" : `${d} min`);
 
 function list() {
-  return ref.walks.filter((w) => (state.dur === "all" || String(w.duration) === state.dur) && (state.theme === "all" || w.theme === state.theme) && (state.zone === "all" || w.zone === state.zone));
+  return ref.walks.filter((w) => (state.dur === "all" || String(w.duration) === state.dur) && (state.theme === "all" || w.theme === state.theme) && (state.zone === "all" || hoodsOf(w, "walk").some(([, b]) => b === state.zone)));
 }
 
 function chips(key, options) {
@@ -30,7 +30,7 @@ export function renderWalks() {
     <section class="walks" aria-labelledby="walks-title">
       <h2 class="section-title" id="walks-title">Balades à thème</h2>
       <p class="lede">Un départ en métro, des étapes dans l'ordre, une pause sans gluten. Ou simplement flâner.</p>
-      <div class="filter-group"><div class="filter-group__label">Quartier</div><div class="chips">${chips("zone", [["all", "Partout"], ...ZONES.filter((z) => ref.walks.some((w) => w.zone === z)).map((z) => [z, z])])}</div></div>
+      <div class="filter-group"><div class="filter-group__label">Quartier</div><div class="chips">${chips("zone", [["all", "Partout"], ...BOROS.filter((b) => ref.walks.some((w) => hoodsOf(w, "walk").some(([, x]) => x === b))).map((b) => [b, b])])}</div></div>
       <div class="filter-group"><div class="filter-group__label">Durée</div><div class="chips">${chips("dur", DUR)}</div></div>
       <div class="filter-group"><div class="filter-group__label">Thème</div><div class="chips">${chips("theme", [["all", "Tous"], ...themes.map((t) => [t, t])])}</div></div>
       <div class="walk-list">

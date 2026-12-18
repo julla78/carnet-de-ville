@@ -1000,7 +1000,7 @@
     return `
     <div class="agenda-head">
       <h3 class="strip__title">Bient\xF4t \xE0 New York</h3>
-      <button class="btn btn--ghost btn--small" data-agenda="all">Agenda de l'ann\xE9e</button>
+      <a class="btn btn--ghost btn--small" href="#agenda">Agenda de l'ann\xE9e</a>
     </div>
     <div class="strip" role="list">
       ${soon.map(({ e, n }) => `
@@ -1038,10 +1038,14 @@
     const list2 = events().filter((e) => matches(e, filter));
     const start2 = now.getMonth();
     const blocks = [];
+    const shown2 = /* @__PURE__ */ new Set();
     for (let i = 0; i < 12; i++) {
       const m = (start2 + i) % 12 + 1;
       const year = now.getFullYear() + (start2 + i >= 12 ? 1 : 0);
-      const here = list2.filter((e) => e.months.includes(m));
+      const first = new Date(year, m - 1, 1), last = new Date(year, m, 0);
+      const continues = (e) => shown2.has(e.id) && (e.dates || []).some((x) => day(x.start) < first && day(x.end || x.start) >= first);
+      const here = list2.filter((e) => e.months.includes(m) && !continues(e));
+      here.forEach((e) => shown2.add(e.id));
       const point = here.filter((e) => !e.season);
       const season = here.filter((e) => e.season);
       if (!here.length) continue;
@@ -1055,21 +1059,6 @@
     return `
     <div class="chips agenda-chips">${FILTERS.map(([v, l]) => `<button class="chip" data-afilter="${esc(v)}" aria-pressed="${v === filter}">${esc(l)}</button>`).join("")}</div>
     ${blocks.join("") || `<p class="empty">${filter === "wish" ? "Aucune envie not\xE9e : touchez \xAB J'ai envie d'y aller \xBB sur un \xE9v\xE9nement." : "Aucun \xE9v\xE9nement ne correspond."}</p>`}`;
-  }
-  function openAgenda(filter = "all") {
-    openSheet(
-      `
-    <span class="kicker">Agenda de New York</span>
-    <h2 id="sheet-title">Les rendez-vous de l'ann\xE9e</h2>
-    <p class="hint">Festivals, f\xEAtes de rue et traditions insolites qui reviennent chaque ann\xE9e. Quand la date n'est pas encore annonc\xE9e, c'est la derni\xE8re \xE9dition qui est indiqu\xE9e.</p>
-    ${agendaBlocks(filter)}`,
-      (ev) => {
-        const f = ev.target.closest("[data-afilter]");
-        if (f) return openAgenda(f.dataset.afilter);
-        const o = ev.target.closest("[data-event]");
-        if (o) return openEvent(o.dataset.event, () => openAgenda(filter));
-      }
-    );
   }
   var pageFilter = "all";
   function renderAgendaPage() {
@@ -1101,7 +1090,7 @@
     return `<li><button class="agenda-item" data-event="${esc(e.id)}">
     <span class="agenda-item__when">${esc(when)}</span>
     <span class="pick__name">${wished(e.id) ? "\u2665 " : ""}${esc(e.name)}</span>
-    <span class="pick__meta">${esc([SHORT[e.kind] || e.kind, e.zone !== "Partout" ? e.zone.replace(" (103 St)", "") : "Toute la ville", e.free ? "Gratuit" : ""].filter(Boolean).join(" \xB7 "))}</span>
+    <span class="pick__meta">${esc([SHORT[e.kind] || e.kind, e.zone !== "Partout" ? hoodsOf(e, "event")[0]?.[0] || e.zone.replace(" (103 St)", "") : "Toute la ville", e.free ? "Gratuit" : ""].filter(Boolean).join(" \xB7 "))}</span>
   </button></li>`;
   }
   var fact = (label, html) => html ? `<div class="fact"><div class="fact__label">${label}</div>${html}</div>` : "";
@@ -1184,7 +1173,6 @@
   }
   function bindAgenda(root) {
     onWishChange = null;
-    root.querySelectorAll("[data-agenda]").forEach((b) => b.onclick = () => openAgenda());
     root.querySelectorAll(".strip [data-event]").forEach((b) => b.onclick = () => openEvent(b.dataset.event));
   }
   function renderEventWishes() {
@@ -1194,11 +1182,10 @@
       <h3>Mes envies d'\xE9v\xE9nements</h3>
       ${list2.length ? `<ul class="agenda-list">${list2.map(({ e, n }) => `<li><button class="agenda-item" data-event="${esc(e.id)}">
         <span class="agenda-item__when">${esc(whenLine(e, n))}</span><span class="pick__name">${esc(e.name)}</span></button></li>`).join("")}</ul>` : `<p class="hint">Touchez \xAB J'ai envie d'y aller \xBB sur un \xE9v\xE9nement de l'agenda pour le retrouver ici.</p>`}
-      <div class="btn-row"><button class="btn btn--ghost btn--small" data-agenda="all">Ouvrir l'agenda de l'ann\xE9e</button></div>
+      <div class="btn-row"><a class="btn btn--ghost btn--small" href="#agenda">Ouvrir l'agenda</a></div>
     </section>`;
   }
   function bindEventWishes(root, rerender) {
-    root.querySelectorAll("[data-agenda]").forEach((b) => b.onclick = () => openAgenda());
     root.querySelectorAll(".agenda-list [data-event]").forEach((b) => b.onclick = () => openEvent(b.dataset.event));
     onWishChange = rerender;
   }
@@ -1508,7 +1495,7 @@
     <p class="sheet__desc">${esc(r.desc)}</p>
     ${r.tips?.length ? `<div class="fact"><div class="fact__label">Comment le vivre</div><ul class="tips">${r.tips.map((t) => `<li>${esc(t)}</li>`).join("")}</ul></div>` : ""}
     ${evs.length ? `<div class="fact"><div class="fact__label">\xC0 l'agenda</div>${evs.map((e) => `<button class="pick" data-event="${esc(e.id)}"><span class="pick__name">${esc(e.name)}</span><span class="pick__meta">${esc(nextEdition(e).label || "")}</span></button>`).join("")}</div>` : ""}
-    ${pls.length ? `<div class="fact"><div class="fact__label">Adresses</div>${pls.map((p) => `<button class="pick" data-open="${esc(p.id)}"><span class="pick__name">${esc(p.name)}</span><span class="pick__meta">${esc(p.zone)}</span></button>`).join("")}</div>` : ""}
+    ${pls.length ? `<div class="fact"><div class="fact__label">Adresses</div>${pls.map((p) => `<button class="pick" data-open="${esc(p.id)}"><span class="pick__name">${esc(p.name)}</span><span class="pick__meta">${esc(hoodLabel(p))}</span></button>`).join("")}</div>` : ""}
     <p class="hint">Mois : ${r.months.map((x) => MONTHS2[x - 1]).join(", ")}.</p>`;
   }
 
@@ -1596,7 +1583,7 @@
         <button class="pick" data-open="${esc(p.id)}">
           <span class="kicker">${esc(k)} \xB7 ${esc(p.cuisine || p.placeType || p.category)}</span>
           <span class="pick__name">${esc(p.name)}</span>
-          <span class="pick__meta">${esc([p.zone, p.walk103 != null ? `\u2248 ${p.walk103} min de 103 St` : ""].filter(Boolean).join(" \xB7 "))}</span>
+          <span class="pick__meta">${esc([hoodLabel(p), p.walk103 != null ? `\u2248 ${p.walk103} min de 103 St` : ""].filter(Boolean).join(" \xB7 "))}</span>
         </button>
         <button class="btn btn--ghost btn--small week__plan" data-plan="${esc(p.id)}">\u{1F4C5} Je le cale</button>
       </div>`).join("")}</div>
@@ -1644,7 +1631,7 @@
     return `<button class="pick" data-open="${esc(p.id)}">
     <span class="kicker">${esc(p.placeType || p.category)}${fresh ? " \xB7 jamais test\xE9" : ""}</span>
     <span class="pick__name">${esc(p.name)}</span>
-    <span class="pick__meta">${p.country ? flagSvg(p.country, "flag flag--chip") : ""}${esc([p.cuisine, p.zone, p.walk103 != null ? `\u2248 ${p.walk103} min de 103 St` : ""].filter(Boolean).join(" \xB7 "))}</span>
+    <span class="pick__meta">${p.country ? flagSvg(p.country, "flag flag--chip") : ""}${esc([p.cuisine, hoodLabel(p), p.walk103 != null ? `\u2248 ${p.walk103} min de 103 St` : ""].filter(Boolean).join(" \xB7 "))}</span>
   </button>`;
   }
   var Q = [
@@ -12880,7 +12867,7 @@
 
     <section class="panel stats" aria-label="Bilan">
       <div><div class="stat__n">${done2}</div><div class="stat__l">d\xE9j\xE0 faits sur ${total}</div></div>
-      <div><div class="stat__n">${five}</div><div class="stat__l">coups de c\u0153ur \u2605\u2605\u2605\u2605\u2605</div></div>
+      <div><div class="stat__n">${five}</div><div class="stat__l">not\xE9s \u2605\u2605\u2605\u2605\u2605</div></div>
       <div><div class="stat__n">${carnet.custom.length}</div><div class="stat__l">adresses ajout\xE9es</div></div>
     </section>
 
@@ -12919,7 +12906,7 @@
     const all = [];
     for (const [id, e] of Object.entries(carnet.places)) {
       const p = (e.visits || []).length ? findPlace(id) : null;
-      if (p) for (const v of e.visits) all.push({ ...v, id, name: p.name, zone: p.zone });
+      if (p) for (const v of e.visits) all.push({ ...v, id, name: p.name, zone: hoodLabel(p) });
     }
     all.sort((a, b) => b.date.localeCompare(a.date));
     const months = /* @__PURE__ */ new Map();
@@ -13127,12 +13114,11 @@ Ce qui n'y figure pas sera perdu.`)) return;
 
   // js/walks.js
   var state = { dur: "all", theme: "all", zone: "all" };
-  var ZONES3 = ["Uptown", "Midtown", "Downtown", "Brooklyn", "Queens", "Bronx", "Staten Island"];
   var sheet5 = () => document.getElementById("sheet");
   var DUR = [["all", "Toutes"], ["30", "30 min"], ["60", "1 h"], ["120", "2 h"]];
   var durLabel2 = (d) => d >= 120 ? `${d / 60} h` : d === 60 ? "1 h" : `${d} min`;
   function list() {
-    return ref.walks.filter((w) => (state.dur === "all" || String(w.duration) === state.dur) && (state.theme === "all" || w.theme === state.theme) && (state.zone === "all" || w.zone === state.zone));
+    return ref.walks.filter((w) => (state.dur === "all" || String(w.duration) === state.dur) && (state.theme === "all" || w.theme === state.theme) && (state.zone === "all" || hoodsOf(w, "walk").some(([, b]) => b === state.zone)));
   }
   function chips(key, options3) {
     return options3.map(([v, l]) => `<button class="chip" data-walk-f="${key}" data-value="${esc(v)}" aria-pressed="${state[key] === v}">${esc(l)}</button>`).join("");
@@ -13145,7 +13131,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
     <section class="walks" aria-labelledby="walks-title">
       <h2 class="section-title" id="walks-title">Balades \xE0 th\xE8me</h2>
       <p class="lede">Un d\xE9part en m\xE9tro, des \xE9tapes dans l'ordre, une pause sans gluten. Ou simplement fl\xE2ner.</p>
-      <div class="filter-group"><div class="filter-group__label">Quartier</div><div class="chips">${chips("zone", [["all", "Partout"], ...ZONES3.filter((z) => ref.walks.some((w) => w.zone === z)).map((z) => [z, z])])}</div></div>
+      <div class="filter-group"><div class="filter-group__label">Quartier</div><div class="chips">${chips("zone", [["all", "Partout"], ...BOROS.filter((b) => ref.walks.some((w) => hoodsOf(w, "walk").some(([, x]) => x === b))).map((b) => [b, b])])}</div></div>
       <div class="filter-group"><div class="filter-group__label">Dur\xE9e</div><div class="chips">${chips("dur", DUR)}</div></div>
       <div class="filter-group"><div class="filter-group__label">Th\xE8me</div><div class="chips">${chips("theme", [["all", "Tous"], ...themes.map((t) => [t, t])])}</div></div>
       <div class="walk-list">
