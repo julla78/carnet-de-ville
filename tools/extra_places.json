@@ -21356,6 +21356,465 @@
      -73.98413
     ]
    ]
+  },
+  {
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "booking": "Sans réservation.",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "id": "r968",
+   "name": "Lexington Candy Shop (comptoir de 1925, Lexington et 83rd)",
+   "category": "Restaurants & Cafés",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "1226 Lexington Ave (angle 83rd St), New York, NY 10028",
+   "hours": "Lun-ven 7h-18h ; sam 8h-18h ; dim 8h-16h (site officiel, relevé le 19 déc. 2026)",
+   "about": "Luncheonette ouverte en 1925 et restée dans son jus : comptoir, tabourets, milkshakes et egg creams faits à l'ancienne.",
+   "gfNote": "Carte de diner classique au blé ; omelettes et œufs sans pain possibles, rien de certifié sans gluten.",
+   "priceNote": "Petit budget (diner de quartier)",
+   "tags": [
+    "Perle cachée",
+    "Institution",
+    "Typique NY",
+    "Petit-déjeuner",
+    "Goûter"
+   ],
+   "url": "https://lexingtoncandyshop.com",
+   "rating": "Institution ouverte depuis 1925, toujours en activité (site officiel et Wikipedia, relevé le 19 déc. 2026)",
+   "verification": "Vérifié le 19 déc. 2026 : ouvert ; zones à éviter le soir contrôlées (aucune à moins de 300 m) ; site officiel (horaires), Wikipedia (histoire), Secret NYC (centenaire)",
+   "sources": [
+    "https://lexingtoncandyshop.com",
+    "https://en.wikipedia.org/wiki/Lexington_Candy_Shop",
+    "https://secretnyc.co/lexington-candy-shop-turns-100/"
+   ],
+   "_enrich": [
+    "Américaine",
+    "Restaurant",
+    "US",
+    [
+     40.7774,
+     -73.954
+    ]
+   ]
+  },
+  {
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "booking": "Sans réservation.",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "id": "r969",
+   "name": "The Chipped Cup (café avec jardin caché, Hamilton Heights)",
+   "category": "Travailler",
+   "zone": "Harlem & Bronx",
+   "address": "3610 Broadway (entre 148th et 149th St), New York, NY 10031",
+   "hours": "Lun-ven 7h-17h ; sam-dim 8h-17h (relevé le 19 déc. 2026)",
+   "about": "Petit café de quartier aux allures de speakeasy, avec un grand jardin à l'arrière : calme le matin, parfait pour lire ou travailler.",
+   "gfNote": "Pâtisseries et gaufres au blé ; rien de sans gluten signalé.",
+   "priceNote": "Petit budget",
+   "tags": [
+    "Perle cachée",
+    "Café cozy",
+    "Télétravail",
+    "Jardin",
+    "Harlem"
+   ],
+   "url": "",
+   "rating": "4,6/5 sur Google (888 avis), relevé le 19 déc. 2026",
+   "verification": "Vérifié le 19 déc. 2026 : ouvert ; zones à éviter le soir contrôlées (aucune à moins de 300 m) ; Google Maps (note, ouvert), Spinach (horaires, jardin)",
+   "sources": [
+    "https://spinach.guide/venues/the-chipped-cup-153049/"
+   ],
+   "_enrich": [
+    null,
+    "Café",
+    null,
+    [
+     40.8291,
+     -73.9467
+    ]
+   ]
+  },
+  {
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "booking": "Sans réservation.",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "id": "r970",
+   "name": "Housing Works Bookstore Café (librairie solidaire, SoHo)",
+   "category": "Librairies, Papeterie & Cadeaux",
+   "zone": "Downtown",
+   "address": "126 Crosby St (entre Houston et Prince St), New York, NY 10012",
+   "hours": "Lun-sam 11h-19h ; dim 11h-17h (site officiel, relevé le 19 déc. 2026)",
+   "about": "Grande librairie d'occasion avec mezzanine en bois et café : tous les bénéfices financent une association.",
+   "gfNote": "Petite carte d'en-cas ; rien de sans gluten signalé.",
+   "priceNote": "Livres d'occasion à petits prix",
+   "tags": [
+    "Perle cachée",
+    "Café cozy",
+    "Livres",
+    "Seule",
+    "Pluie"
+   ],
+   "url": "https://www.housingworks.org/locations/bookstore-cafe",
+   "rating": "4,6/5 sur Google, relevé le 19 déc. 2026",
+   "verification": "Vérifié le 19 déc. 2026 : ouvert ; zones à éviter le soir contrôlées (aucune à moins de 300 m) ; site officiel (horaires, café, bénéfices reversés), Time Out",
+   "sources": [
+    "https://www.housingworks.org/locations/bookstore-cafe",
+    "https://timeout.com/newyork/shopping/housing-works-bookstore-cafe-1"
+   ],
+   "_enrich": [
+    null,
+    "Librairie",
+    null,
+    [
+     40.7247,
+     -73.9965
+    ]
+   ]
+  },
+  {
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "Horaires variables : vérifier sur Google Maps le jour même.",
+   "booking": "Sans réservation.",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "id": "r971",
+   "name": "Cafe con Libros (librairie-café féministe, Crown Heights)",
+   "category": "Librairies, Papeterie & Cadeaux",
+   "zone": "Brooklyn",
+   "address": "724 Prospect Pl (entre Rogers et Nostrand Ave), Brooklyn, NY 11216",
+   "hours": "En journée, souvent 10h-16h ; horaires variables selon le jour (relevé le 19 déc. 2026)",
+   "about": "Minuscule librairie-café féministe ouverte par un couple : romans de femmes, café, club de lecture.",
+   "gfNote": "Boissons surtout ; rien de sans gluten signalé.",
+   "priceNote": "Petit budget",
+   "tags": [
+    "Perle cachée",
+    "Café cozy",
+    "Livres",
+    "Femmes",
+    "Seule"
+   ],
+   "url": "",
+   "rating": "4,7/5 sur Google (274 avis), relevé le 19 déc. 2026",
+   "verification": "Vérifié le 19 déc. 2026 : ouvert ; zones à éviter le soir contrôlées (aucune à moins de 300 m) ; Google Maps (note), Wikipedia et Brownstoner (concept, fondateurs)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Caf%C3%A9_con_Libros",
+    "https://www.brownstoner.com/brooklyn-life/crown-heights-bookstore-cafe-con-libros-724-prospect-place-feminist-bookclub-kalima-desuze"
+   ],
+   "_enrich": [
+    null,
+    "Librairie",
+    null,
+    [
+     40.6745,
+     -73.9518
+    ]
+   ]
+  },
+  {
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "booking": "Sans réservation.",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "id": "r972",
+   "name": "Hibiscus Brew (café caribéen, Flatbush)",
+   "category": "Restaurants & Cafés",
+   "zone": "Brooklyn",
+   "address": "546 Flatbush Ave (près de Lincoln Rd, au bord de Prospect Park), Brooklyn, NY 11225",
+   "hours": "Lun-ven 7h30-18h ; sam-dim 8h30-18h (relevé le 19 déc. 2026)",
+   "about": "Café caribéen coloré : lattes au red velvet, glace à l'hibiscus, pâtisseries végétaliennes et options sans gluten.",
+   "gfNote": "Options sans gluten proposées (cookies notamment) : demander au comptoir.",
+   "priceNote": "Petit budget",
+   "tags": [
+    "Perle cachée",
+    "Café cozy",
+    "Goûter",
+    "Prospect Park"
+   ],
+   "url": "",
+   "rating": "4,8/5 sur Google (418 avis), relevé le 19 déc. 2026",
+   "verification": "Vérifié le 19 déc. 2026 : ouvert ; zones à éviter le soir contrôlées (aucune à moins de 300 m) ; Google Maps (note), Spinach (horaires, options sans gluten), EatOkra",
+   "sources": [
+    "https://spinach.guide/venues/hibiscus-brew-161681/",
+    "https://www.eatokra.com/businesses/hibiscus-brew"
+   ],
+   "_enrich": [
+    "Latino-caribéenne",
+    "Café",
+    null,
+    [
+     40.6607,
+     -73.9612
+    ]
+   ]
+  },
+  {
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "booking": "Sans réservation.",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "id": "r973",
+   "name": "Milk & Roses (bistro italien, mur de livres et jardin, Greenpoint)",
+   "category": "Restaurants & Cafés",
+   "zone": "Brooklyn",
+   "address": "1110 Manhattan Ave (angle Box St), Brooklyn, NY 11222",
+   "hours": "Lun-jeu 11h-22h ; ven 11h-23h ; sam 10h-23h ; dim 10h-21h (site officiel, relevé le 19 déc. 2026)",
+   "about": "Bistro intimiste à l'italienne avec un mur de livres, des bougies et un jardin : brunch du week-end réputé.",
+   "gfNote": "Rien de sans gluten signalé sur la carte : demander.",
+   "priceNote": "Prix moyens (bistro)",
+   "tags": [
+    "Perle cachée",
+    "Brunch",
+    "Jardin",
+    "Cocon",
+    "Greenpoint"
+   ],
+   "url": "https://milkandrosesbk.com",
+   "rating": "4,2/5 sur Google, relevé le 19 déc. 2026",
+   "verification": "Vérifié le 19 déc. 2026 : ouvert ; zones à éviter le soir contrôlées (aucune à moins de 300 m) ; site officiel (horaires, jardin), Time Out (mur de livres, brunch)",
+   "sources": [
+    "https://milkandrosesbk.com",
+    "https://www.timeout.com/newyork/bars/milk-and-roses"
+   ],
+   "_enrich": [
+    "Italienne",
+    "Restaurant",
+    "IT",
+    [
+     40.7375,
+     -73.9553
+    ]
+   ]
+  },
+  {
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "booking": "Sans réservation.",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "id": "r974",
+   "name": "Palenque (arepas colombiennes sans gluten, East Williamsburg)",
+   "category": "Restaurants & Cafés",
+   "zone": "Brooklyn",
+   "address": "298 Graham Ave (entre Ainslie et Devoe St), Brooklyn, NY 11211",
+   "hours": "Midi et soir ; happy hour en semaine 17h-20h (relevé le 19 déc. 2026)",
+   "about": "Petit restaurant colombien chaleureux : arepas sans gluten (quinoa, maïs, multicéréales), empanadas, plantains.",
+   "gfNote": "Arepas annoncées sans gluten sur la carte ; empanadas sans gluten signalées. Pas de cuisine séparée : risque de contamination croisée, prévenir en commandant.",
+   "priceNote": "Plats de 4 $ à 28 $ (carte relevée le 19 déc. 2026)",
+   "tags": [
+    "Perle cachée",
+    "Petit prix",
+    "Sans gluten",
+    "Williamsburg"
+   ],
+   "url": "",
+   "rating": "4,4/5 sur Google, relevé le 19 déc. 2026",
+   "verification": "Vérifié le 19 déc. 2026 : ouvert ; zones à éviter le soir contrôlées (aucune à moins de 300 m) ; carte en ligne (arepas sans gluten, prix), Atly (empanadas sans gluten, happy hour)",
+   "sources": [
+    "https://places.singleplatform.com/palenque-colombian-food/menu",
+    "https://www.atly.com/gluten-free/location/PalenqueColombianFood1"
+   ],
+   "_enrich": [
+    "Colombienne",
+    "Restaurant",
+    "CO",
+    [
+     40.7134,
+     -73.9444
+    ]
+   ]
+  },
+  {
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 1,
+    "max": 1
+   },
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "booking": "Sans réservation.",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "id": "r975",
+   "name": "Pete's Candy Store (concerts gratuits et quiz, Williamsburg)",
+   "category": "Danse & Musique",
+   "zone": "Brooklyn",
+   "address": "709 Lorimer St (entre Frost et Richardson St), Brooklyn, NY 11211",
+   "hours": "Tous les soirs à partir de 17h ; concerts chaque soir (programme sur petescandystore.com, relevé le 19 déc. 2026)",
+   "about": "Ancienne confiserie des années 1920 devenue petit bar à concerts : musique gratuite chaque soir dans une salle en wagon de train, quiz et Scrabble.",
+   "priceNote": "🆓 Entrée gratuite, don suggéré aux musiciens",
+   "tags": [
+    "Perle cachée",
+    "Gratuit",
+    "Musique live",
+    "Soirée",
+    "Williamsburg"
+   ],
+   "url": "https://petescandystore.com",
+   "rating": "Lieu culte depuis 1999, concerts gratuits (site officiel, relevé le 19 déc. 2026)",
+   "verification": "Vérifié le 19 déc. 2026 : ouvert ; zones à éviter le soir contrôlées (aucune à moins de 300 m) ; site officiel (histoire, concerts gratuits), Time Out (salle, quiz, Scrabble)",
+   "sources": [
+    "https://petescandystore.com/history",
+    "https://www.timeout.com/newyork/bars/petes-candy-store"
+   ],
+   "_enrich": [
+    null,
+    "Bar musical",
+    null,
+    [
+     40.7181,
+     -73.9506
+    ]
+   ]
+  },
+  {
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "booking": "Sans réservation.",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "id": "r976",
+   "name": "Cellar Dog (jazz, ping-pong et échecs, West Village)",
+   "category": "Danse & Musique",
+   "zone": "Downtown",
+   "address": "75 Christopher St (entre 7th Ave South et Bleecker St), New York, NY 10014",
+   "hours": "Lun-mar 16h-1h ; mer 16h-2h ; jeu 16h-3h ; ven 16h-4h ; sam 14h-4h ; dim 16h-2h (Time Out, relevé le 19 déc. 2026)",
+   "about": "Grande cave du West Village (l'ancien Fat Cat) : jazz live le soir, billard, ping-pong, baby-foot, échecs et dames.",
+   "priceNote": "Petit budget (verres et parties de jeux)",
+   "tags": [
+    "Perle cachée",
+    "Jazz",
+    "Musique live",
+    "Jeux",
+    "West Village",
+    "Soirée"
+   ],
+   "url": "",
+   "rating": "Recommandé par Time Out (relevé le 19 déc. 2026)",
+   "verification": "Vérifié le 19 déc. 2026 : ouvert ; zones à éviter le soir contrôlées (aucune à moins de 300 m) ; Time Out (horaires, jazz), Cititour (jeux, ancien Fat Cat)",
+   "sources": [
+    "https://www.timeout.com/newyork/music/cellar-dog",
+    "https://m.cititour.com/NYC_News/GAME-ON-CELLAR-DOG-OPENS-IN-WEST-VILLAGE/5491"
+   ],
+   "_enrich": [
+    null,
+    "Bar musical",
+    null,
+    [
+     40.7334,
+     -74.0028
+    ]
+   ]
+  },
+  {
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "booking": "Sans réservation.",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "id": "r977",
+   "name": "Bohemian Hall & Beer Garden (brasserie tchèque de 1910, Astoria)",
+   "category": "Restaurants & Cafés",
+   "zone": "Queens & Îles",
+   "address": "29-19 24th Ave (entre 29th et 31st St), Astoria, NY 11102",
+   "hours": "Lun-jeu 17h-1h ; ven 15h-3h ; sam 12h-3h ; dim 12h-minuit (Time Out, relevé le 19 déc. 2026)",
+   "about": "La plus ancienne brasserie en plein air de New York, tenue par une association tchèque et slovaque : grand jardin sous les arbres, bières d'Europe centrale.",
+   "gfNote": "Cuisine tchèque (pain, knedlíky, panure) ; peu d'options sans gluten.",
+   "priceNote": "Petit budget : bière autour de 7 $",
+   "tags": [
+    "Perle cachée",
+    "Institution",
+    "Jardin",
+    "Été",
+    "Astoria"
+   ],
+   "url": "",
+   "rating": "Institution depuis 1910, recommandée par Time Out (relevé le 19 déc. 2026)",
+   "verification": "Vérifié le 19 déc. 2026 : ouvert ; zones à éviter le soir contrôlées (aucune à moins de 300 m) ; Time Out (fondation, horaires, prix), Bowery Boys (histoire)",
+   "sources": [
+    "https://www.timeout.com/newyork/bars/bohemian-hall-and-beer-garden",
+    "https://boweryboyshistory.com/?p=1151"
+   ],
+   "_enrich": [
+    "Tchèque",
+    "Bar",
+    "CZ",
+    [
+     40.7726,
+     -73.9155
+    ]
+   ]
   }
  ],
  "patches": {
@@ -21365,7 +21824,8 @@
    "address": "34 W 126th St, Harlem, NY 10027 (adresse du registre sanitaire de la ville ; certains annuaires indiquent 31 W 125th St)",
    "hours": "Tous les jours 8h-17h (Google Maps, 9 déc. 2026)",
    "tags_add": [
-    "Travailler"
+    "Travailler",
+    "Perle cachée"
    ],
    "sources": [
     "https://cremaapp.com/shop/502939bd-b0bc-4439-af8e-43f9a7e566c2",
@@ -22583,7 +23043,10 @@
   "r108": {
    "rating": "4,5/5 sur Google (138 avis), relevé le 10 déc. 2026",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
-   "priceNote": "Petit budget : café et pâtisserie autour de 5 à 12 $"
+   "priceNote": "Petit budget : café et pâtisserie autour de 5 à 12 $",
+   "tags_add": [
+    "Perle cachée"
+   ]
   },
   "r109": {
    "rating": "4,6/5 sur Google (115 avis), relevé le 10 déc. 2026",
@@ -22655,7 +23118,10 @@
   },
   "r126": {
    "rating": "4,2/5 sur Google (1336 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
+   "tags_add": [
+    "Perle cachée"
+   ]
   },
   "r127": {
    "rating": "4,3/5 sur Google (3194 avis), relevé le 10 déc. 2026",
@@ -22780,7 +23246,10 @@
   },
   "r208": {
    "rating": "4,7/5 sur Google (1082 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
+   "tags_add": [
+    "Perle cachée"
+   ]
   },
   "r209": {
    "rating": "4,4/5 sur Google (925 avis), relevé le 10 déc. 2026",
@@ -22799,19 +23268,32 @@
   },
   "r212": {
    "rating": "4,5/5 sur Google (1047 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
+   "tags_add": [
+    "Perle cachée"
+   ]
   },
   "r213": {
    "rating": "4,7/5 sur Google (920 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
+   "tags_add": [
+    "Perle cachée"
+   ]
   },
   "r214": {
    "rating": "4,3/5 sur Google (1131 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
+   "tags_add": [
+    "Perle cachée"
+   ]
   },
   "r215": {
    "rating": "4,8/5 sur Google (422 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
+   "tags_add": [
+    "Perle cachée"
+   ],
+   "auditNote": "Le soir : arriver et repartir par Malcolm X Blvd (Lenox Ave, avenue animée, métro 2/3 à 135th St) ou en taxi ; un secteur à éviter le soir se trouve à environ 200 m."
   },
   "r316": {
    "rating": "4,4/5 sur Google (510 avis), relevé le 10 déc. 2026",
@@ -22908,7 +23390,10 @@
    "rating": "4,2/5 sur Google (760 avis), relevé le 10 déc. 2026",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
    "url": "https://www.russianturkishbaths.com",
-   "crowd": "Le samedi et le dimanche après-midi, les salles sont pleines : venir en semaine à l'ouverture (12h). Se renseigner sur les créneaux réservés aux femmes."
+   "crowd": "Le samedi et le dimanche après-midi, les salles sont pleines : venir en semaine à l'ouverture (12h). Se renseigner sur les créneaux réservés aux femmes.",
+   "tags_add": [
+    "Perle cachée"
+   ]
   },
   "r336": {
    "rating": "4,2/5 sur Google (2351 avis), relevé le 10 déc. 2026",
@@ -22990,7 +23475,10 @@
   },
   "r409": {
    "rating": "4,5/5 sur Google (252 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
+   "tags_add": [
+    "Perle cachée"
+   ]
   },
   "r501": {
    "rating": "4,7/5 sur Google (280 avis), relevé le 10 déc. 2026",
@@ -23527,7 +24015,10 @@
    "priceNote": "🆓 Entrée libre ; un verre de vin est souvent offert aux vernissages",
    "url": "https://www.nyartbeat.com",
    "crowd": "Le jeudi entre 18h30 et 19h30, les galeries des 20th à 26th St sont pleines : commencer par celles du nord (26th St) à 18h.",
-   "verification": "Vérifié le 10 déc. 2026 (Spotted by Locals, avril 2025) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)"
+   "verification": "Vérifié le 10 déc. 2026 (Spotted by Locals, avril 2025) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
+   "tags_add": [
+    "Perle cachée"
+   ]
   },
   "r923": {
    "priceNote": "🆓 Entrée libre pour les expositions ; conférences et projections parfois payantes",
@@ -23569,7 +24060,10 @@
   "r498": {
    "priceNote": "🆓 100 % gratuit",
    "crowd": "À midi en semaine, les employés du quartier prennent toutes les tables : venir avant 11h30 ou après 14h.",
-   "verification": "Revérifié le 10 déc. 2026 : Google (horaires) ; Time Out | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)"
+   "verification": "Revérifié le 10 déc. 2026 : Google (horaires) ; Time Out | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
+   "tags_add": [
+    "Perle cachée"
+   ]
   },
   "r713": {
    "priceNote": "🆓 100 % gratuit",
@@ -23752,6 +24246,16 @@
   "r639": {
    "hours": "Selon les dates de chaque vente (voir le détail ci-dessous)",
    "verification": "Vérifié le 10 déc. 2026 (housingworks.org : Best of Spring 2026, Fashion for Action 2026, National Thrift Shop Day 2025 ; Time Out, avr. 2025 ; goodwillnynj.org ; EV Grieve, mai 2025) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)"
+  },
+  "r922": {
+   "tags_add": [
+    "Perle cachée"
+   ]
+  },
+  "r411": {
+   "tags_add": [
+    "Perle cachée"
+   ]
   }
  }
 }

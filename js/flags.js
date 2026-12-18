@@ -54,6 +54,8 @@ export const COUNTRIES = {
     svg: `<rect width="10" height="20" fill="#169B62"/><rect x="10" width="10" height="20" fill="#fff"/><rect x="20" width="10" height="20" fill="#FF883E"/>` },
   PR: { name: "Porto Rico", stripe: ["#ED0000", "#FFFFFF", "#0050F0"], tint: "#FCEEEE",
     svg: `<rect width="30" height="20" fill="#fff"/><g fill="#ED0000"><rect width="30" height="4"/><rect y="8" width="30" height="4"/><rect y="16" width="30" height="4"/></g><path d="M0 0 15 10 0 20z" fill="#0050F0"/><path d="M5 7.6l.6 1.8h1.9l-1.5 1.1.6 1.8L5 11.2l-1.6 1.1.6-1.8-1.5-1.1h1.9z" fill="#fff"/>` },
+  CZ: { name: "Tchéquie", stripe: ["#FFFFFF", "#D7141A", "#11457E"], tint: "#EEF2F8",
+    svg: `<rect width="30" height="20" fill="#fff"/><rect y="10" width="30" height="10" fill="#D7141A"/><path d="M0 0 15 10 0 20z" fill="#11457E"/>` },
   JM: { name: "Jamaïque", stripe: ["#009B3A", "#FED100", "#000000"], tint: "#EEF7EE",
     svg: `<rect width="30" height="20" fill="#009B3A"/><path d="M0 0 13 10 0 20zM30 0 17 10 30 20z" fill="#000"/><path d="M0 0l30 20M30 0L0 20" stroke="#FED100" stroke-width="2.6"/>` },
   CI: { name: "Côte d'Ivoire", stripe: ["#F77F00", "#FFFFFF", "#009E60"], tint: "#FEF3E8",
