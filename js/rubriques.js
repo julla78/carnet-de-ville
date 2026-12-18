@@ -3,6 +3,7 @@
    rubrique, et la rubrique « Fêtes & rituels » (data/rituals.json).
    Pour ajouter une rubrique : une ligne dans RUBRIQUES (match = quelles fiches).
    ========================================================================== */
+import { hoodLabel } from "./hoods.js";
 import { ref } from "./data.js";
 import { esc } from "./util.js";
 import { nextEdition } from "./agenda.js";
@@ -207,6 +208,6 @@ export function ritualSheet(id) {
     <p class="sheet__desc">${esc(r.desc)}</p>
     ${r.tips?.length ? `<div class="fact"><div class="fact__label">Comment le vivre</div><ul class="tips">${r.tips.map((t) => `<li>${esc(t)}</li>`).join("")}</ul></div>` : ""}
     ${evs.length ? `<div class="fact"><div class="fact__label">À l'agenda</div>${evs.map((e) => `<button class="pick" data-event="${esc(e.id)}"><span class="pick__name">${esc(e.name)}</span><span class="pick__meta">${esc(nextEdition(e).label || "")}</span></button>`).join("")}</div>` : ""}
-    ${pls.length ? `<div class="fact"><div class="fact__label">Adresses</div>${pls.map((p) => `<button class="pick" data-open="${esc(p.id)}"><span class="pick__name">${esc(p.name)}</span><span class="pick__meta">${esc(p.zone)}</span></button>`).join("")}</div>` : ""}
+    ${pls.length ? `<div class="fact"><div class="fact__label">Adresses</div>${pls.map((p) => `<button class="pick" data-open="${esc(p.id)}"><span class="pick__name">${esc(p.name)}</span><span class="pick__meta">${esc(hoodLabel(p))}</span></button>`).join("")}</div>` : ""}
     <p class="hint">Mois : ${r.months.map((x) => MONTHS[x - 1]).join(", ")}.</p>`;
 }

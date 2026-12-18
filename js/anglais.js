@@ -183,6 +183,7 @@ export function renderDayCard() {
         <button class="btn btn--ghost" data-enh="hard" data-id="${esc(c.id)}">Difficile</button>
         <button class="btn btn--primary" data-enh="easy" data-id="${esc(c.id)}">Facile</button>
       </div>
+      <p class="hint flip-hint">Difficile : elle revient demain. Facile : dans quelques jours.</p>
       <p class="en-day__links">${q.length > 1 ? `<button class="linkish" data-enh="skip" data-id="${esc(c.id)}">Passer</button> · ` : ""}<a href="#r-anglais">Toutes les cartes →</a></p>`;
   } else {
     const more = cards().some((x) => !stateOf(x.id));
@@ -275,7 +276,7 @@ function reviewBlock() {
           <button class="btn btn--ghost" data-en="again">Difficile</button>
           <button class="btn btn--primary" data-en="got">Facile</button>
         </div>
-        <p class="hint flip-hint">Retournez la carte (autant de fois que vous voulez), puis : facile ou difficile ?</p>
+        <p class="hint flip-hint">Difficile : elle revient demain. Facile : dans quelques jours.</p>
       </div>
       <p class="hint"><button class="linkish" data-en="stop">Arrêter là</button> · rien n'est perdu, les cartes reviendront.</p>`;
   }

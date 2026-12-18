@@ -2,6 +2,7 @@
    Onglet « Mon Carnet » : bilan, adresses ajoutées, citations,
    sauvegarde / restauration JSON et espace local utilisé.
    ========================================================================== */
+import { hoodLabel } from "./hoods.js";
 import { ref, findPlace, allPlaces } from "./data.js";
 import { carnet, save, replaceAll, photos, localStorageBytes, askPersistence, sanitizePhoto, lastBackup, markBackup } from "./store.js";
 import { renderCards, frenchDate } from "./cards.js";
@@ -24,7 +25,7 @@ export function renderCarnet() {
 
     <section class="panel stats" aria-label="Bilan">
       <div><div class="stat__n">${done}</div><div class="stat__l">déjà faits sur ${total}</div></div>
-      <div><div class="stat__n">${five}</div><div class="stat__l">coups de cœur ★★★★★</div></div>
+      <div><div class="stat__n">${five}</div><div class="stat__l">notés ★★★★★</div></div>
       <div><div class="stat__n">${carnet.custom.length}</div><div class="stat__l">adresses ajoutées</div></div>
     </section>
 
@@ -46,7 +47,7 @@ export function renderCarnet() {
 
     <section class="panel" aria-labelledby="backup-title">
       <h3 id="backup-title">Sauvegarde</h3>
-      <p class="hint">Votre carnet n'existe que sur ce téléphone. La sauvegarde en fait une copie que vous rangez où vous voulez (iCloud Drive conseillé). Sur iPhone : « Exporter », puis « Enregistrer dans Fichiers ». Pour restaurer : « Importer » et choisir ce fichier. Le mode d'emploi (bouton ? en haut) explique tout.</p>
+      <p class="hint">Votre carnet n'existe que sur ce téléphone. La sauvegarde en fait une copie que vous rangez où vous voulez (iCloud Drive conseillé). Sur iPhone : « Exporter », puis « Enregistrer dans Fichiers ». Pour restaurer : « Importer » et choisir ce fichier.</p>
       <p class="hint" id="last-backup">${backupLine()}</p>
       <div class="btn-row">
         <button class="btn btn--primary btn--small" data-action="export">Exporter ma sauvegarde (JSON)</button>
@@ -65,7 +66,7 @@ function renderSouvenirs() {
   const all = [];
   for (const [id, e] of Object.entries(carnet.places)) {
     const p = (e.visits || []).length ? findPlace(id) : null;
-    if (p) for (const v of e.visits) all.push({ ...v, id, name: p.name, zone: p.zone });
+    if (p) for (const v of e.visits) all.push({ ...v, id, name: p.name, zone: hoodLabel(p) });
   }
   all.sort((a, b) => b.date.localeCompare(a.date));
   const months = new Map();
