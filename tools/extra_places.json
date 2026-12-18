@@ -4102,7 +4102,7 @@
     "min": 2,
     "max": 2
    },
-   "priceNote": "",
+   "priceNote": "Entrée 60 $ (site officiel, relevé le 19 déc. 2026) ; massages et gommages en plus. Mixte presque tout le temps, mais réservé aux hommes le jeudi 12h-17h et le dimanche 9h-14h",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "",
@@ -4119,7 +4119,7 @@
    "seasons": [
     "Hiver"
    ],
-   "verification": "Revérifié le 10 déc. 2026 : russianturkishbaths.com (horaires et tarif)",
+   "verification": "Revérifié le 10 déc. 2026 : russianturkishbaths.com (horaires et tarif) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
    "toConfirm": false,
    "rating": "4,2/5 sur Google (760 avis), relevé le 9 déc. 2026",
    "sources": [
@@ -4302,7 +4302,7 @@
    "seasons": [
     "Automne"
    ],
-   "verification": "Revérifié le 10 déc. 2026 : Google Maps : ouvert ; Peerspace (nov. 2025) et Time Out (location)",
+   "verification": "Revérifié le 10 déc. 2026 : Google Maps : ouvert ; Peerspace (nov. 2025) et Time Out (location) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
    "toConfirm": false,
    "rating": "4,5/5 sur Google (1235 avis), relevé le 9 déc. 2026",
    "sources": [
@@ -4319,7 +4319,7 @@
     ]
    ],
    "category": "Comme une New-Yorkaise",
-   "url": ""
+   "url": "https://abracadabranyc.com"
   },
   {
    "id": "r340",
@@ -5888,7 +5888,7 @@
     "min": 1,
     "max": 2
    },
-   "priceNote": "",
+   "priceNote": "En général 30 à 100 $ ; CheapTix : toutes les places à 25 $ aux deux premières représentations de chaque spectacle ; CheapTix Rush à 25 $ le jour même pour certains publics (moins de 25, 65+, artistes, habitants de l'East Village et du Lower East Side), au guichet",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "Sans objet.",
@@ -5902,7 +5902,7 @@
     "Pluie"
    ],
    "seasons": [],
-   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
    "toConfirm": false,
    "rating": "4,8/5 sur Google (343 avis), relevé le 10 déc. 2026",
    "sources": [
@@ -6018,7 +6018,7 @@
     "min": 1,
     "max": 3
    },
-   "priceNote": "",
+   "priceNote": "En général 50 à 200 $ ; LincTix (18-35, inscription gratuite) : 35,50 $ en ligne, 32 $ au guichet",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "Sans objet.",
@@ -6032,7 +6032,7 @@
     "Pluie"
    ],
    "seasons": [],
-   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert",
+   "verification": "Vérifié le 10 déc. 2026 sur Google Maps : ouvert ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
    "toConfirm": false,
    "rating": "4,7/5 sur Google (1 013 avis), relevé le 10 déc. 2026",
    "sources": [
@@ -13642,12 +13642,12 @@
     "Amis en visite"
    ],
    "rating": "",
-   "verification": "Vérifié le 10 déc. 2026 : à l'affiche d'après Broadway Direct (1er déc. 2026)",
+   "verification": "Vérifié le 10 déc. 2026 : à l'affiche d'après Broadway Direct (1er déc. 2026) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
    "sources": [
     "https://broadwaydirect.com/your-broadway-show-guide-whats-on-stage-right-now/",
     "https://www.newyorktheatreguide.com/whats-on/broadway-musicals/dec"
    ],
-   "url": "",
+   "url": "https://hamiltonmusical.com/new-york/",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "",
@@ -13777,12 +13777,12 @@
     "Amis en visite"
    ],
    "rating": "",
-   "verification": "Vérifié le 10 déc. 2026 : à l'affiche d'après Broadway Direct (1er déc. 2026)",
+   "verification": "Vérifié le 10 déc. 2026 : à l'affiche d'après Broadway Direct (1er déc. 2026) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
    "sources": [
     "https://broadwaydirect.com/your-broadway-show-guide-whats-on-stage-right-now/",
     "https://www.newyorktheatreguide.com/whats-on/broadway-musicals/dec"
    ],
-   "url": "",
+   "url": "https://mjthemusical.com",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "",
@@ -13913,12 +13913,12 @@
     "Amis en visite"
    ],
    "rating": "",
-   "verification": "Vérifié le 10 déc. 2026 : à l'affiche d'après Broadway Direct (1er déc. 2026)",
+   "verification": "Vérifié le 10 déc. 2026 : à l'affiche d'après Broadway Direct (1er déc. 2026) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
    "sources": [
     "https://broadwaydirect.com/your-broadway-show-guide-whats-on-stage-right-now/",
     "https://www.newyorktheatreguide.com/whats-on/broadway-musicals/dec"
    ],
-   "url": "",
+   "url": "https://broadway.harrypottertheplay.com",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "",
@@ -14049,12 +14049,12 @@
     "Femmes"
    ],
    "rating": "",
-   "verification": "Vérifié le 10 déc. 2026 : à l'affiche d'après Broadway Direct (1er déc. 2026)",
+   "verification": "Vérifié le 10 déc. 2026 : à l'affiche d'après Broadway Direct (1er déc. 2026) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
    "sources": [
     "https://broadwaydirect.com/your-broadway-show-guide-whats-on-stage-right-now/",
     "https://www.newyorktheatreguide.com/whats-on/broadway-musicals/dec"
    ],
-   "url": "",
+   "url": "https://andjulietbroadway.com",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "",
@@ -18316,7 +18316,7 @@
     "min": 2,
     "max": 2
    },
-   "hours": "Tous les jours 11h-22h (Frankie, relevé le 13 déc. 2026)",
+   "hours": "Mer-dim 15h-21h30 ; fermé lundi et mardi (Google Maps, relevé le 19 déc. 2026)",
    "booking": "Sans réservation en semaine ; réserver le week-end.",
    "about": "Petit bistrot cosy de quartier : coq au vin, ratatouille, crème brûlée et un verre de vin.",
    "tags": [
@@ -18326,8 +18326,8 @@
     "Bistrot",
     "Verre entre amies"
    ],
-   "rating": "Plats les plus cités : coq au vin, ratatouille, crème brûlée (Frankie, avis relevés le 13 déc. 2026) ; ouvert d'après Yelp (mis à jour nov. 2026)",
-   "verification": "Vérifié le 13 déc. 2026 (Yelp : ouvert ; Frankie : horaires et plats)",
+   "rating": "4,7/5 sur Google (110 avis), relevé le 19 déc. 2026",
+   "verification": "Vérifié le 13 déc. 2026 (Yelp : ouvert ; Frankie : horaires et plats) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
    "sources": [
     "https://frankiapp.com/business/cafe-d-anvers-772522.md",
     "https://www.yelp.com/biz/cafe-d-anvers-new-york-2",
@@ -18355,14 +18355,14 @@
    "name": "Sylla (cuisine ivoirienne, Park Ave)",
    "category": "Restaurants & Cafés",
    "zone": "East Harlem & UES (103 St)",
-   "address": "1666 Park Ave (entre 117th et 118th St), New York, NY 10035",
+   "address": "1664 Park Ave (entre 117th et 118th St), New York, NY 10035",
    "price": "$$",
    "priceFlags": {
     "free": false,
     "min": 2,
     "max": 2
    },
-   "hours": "Midi et soir ; horaires du jour sur Google Maps",
+   "hours": "Tous les jours 9h-2h (Google Maps, relevé le 19 déc. 2026)",
    "booking": "Petite salle : venir tôt ou commander à emporter.",
    "about": "La meilleure adresse d'East Harlem pour The Infatuation (8,6/10) : kedjenou de pintade, attiéké, alloco, sur fond d'afrobeat.",
    "tags": [
@@ -18372,8 +18372,8 @@
     "Dans le quartier",
     "Cozy"
    ],
-   "rating": "8,6/10 The Infatuation (guide East Harlem, mis à jour le 25 mars 2026) ; 9,1 sur Atly ; ouvert d'après Yelp (nov. 2026)",
-   "verification": "Vérifié le 13 déc. 2026 (The Infatuation, Yelp)",
+   "rating": "4,6/5 sur Google (247 avis), relevé le 19 déc. 2026",
+   "verification": "Vérifié le 13 déc. 2026 (The Infatuation, Yelp) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
    "sources": [
     "https://www.theinfatuation.com/new-york/guides/east-harlem-restaurants",
     "https://www.atly.com/location/Sylla",
@@ -18418,8 +18418,8 @@
     "Dans le quartier",
     "Entre amies"
    ],
-   "rating": "8,4/10 The Infatuation (14 févr. 2024 ; guide East Harlem mis à jour mars 2026) ; ouvert d'après Yelp (oct. 2026)",
-   "verification": "Vérifié le 13 déc. 2026 (The Infatuation, Yelp)",
+   "rating": "4,6/5 sur Google (484 avis), relevé le 19 déc. 2026",
+   "verification": "Vérifié le 13 déc. 2026 (The Infatuation, Yelp) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
    "sources": [
     "https://theinfatuation.com/new-york/reviews/el-kallejon",
     "https://www.yelp.com/biz/el-kallejon-new-york"
@@ -18453,7 +18453,7 @@
     "min": 1,
     "max": 2
    },
-   "hours": "Midi et soir ; horaires du jour sur Google Maps",
+   "hours": "Mer-jeu 12h-19h ; ven-sam 13h-21h ; dim 11h-18h ; fermé lundi et mardi (Google Maps, relevé le 19 déc. 2026)",
    "booking": "Réserver le week-end.",
    "about": "Salle animée, salsa en fond sonore : bacalaitos, sandwich tripleta et flan, dans l'esprit d'un bar de Porto Rico.",
    "tags": [
@@ -18463,8 +18463,8 @@
     "Entre amies",
     "Week-end"
    ],
-   "rating": "8,0/10 The Infatuation (guide East Harlem, mars 2026) ; ouvert d'après Yelp (sept. 2026)",
-   "verification": "Vérifié le 13 déc. 2026 (The Infatuation, Yelp)",
+   "rating": "4,6/5 sur Google (1 005 avis), relevé le 19 déc. 2026",
+   "verification": "Vérifié le 13 déc. 2026 (The Infatuation, Yelp) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
    "sources": [
     "https://www.theinfatuation.com/new-york/guides/east-harlem-restaurants",
     "https://www.yelp.com/biz/cocotazo-new-york"
@@ -18509,8 +18509,8 @@
     "Ligne 6",
     "Brunch"
    ],
-   "rating": "7,8/10 The Infatuation (guide East Harlem, mars 2026) ; ouvert d'après Yelp (mis à jour déc. 2026)",
-   "verification": "Vérifié le 13 déc. 2026 (The Infatuation, Yelp)",
+   "rating": "4,0/5 sur Google (1 173 avis), relevé le 19 déc. 2026",
+   "verification": "Vérifié le 13 déc. 2026 (The Infatuation, Yelp) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
    "sources": [
     "https://www.theinfatuation.com/new-york/guides/east-harlem-restaurants",
     "https://www.yelp.com/biz/la-fonda-new-york-4"
@@ -18544,7 +18544,7 @@
     "min": 1,
     "max": 1
    },
-   "hours": "Tous les jours, tard le soir ; horaires du jour sur Google Maps",
+   "hours": "Tous les jours 9h30-21h30 (Google Maps, relevé le 19 déc. 2026)",
    "booking": "Comptoir sans réservation ; service parfois lent.",
    "about": "Le comptoir historique de la 116e rue : alcapurrias, pasteles, poulet rôti, riz aux haricots et tostones.",
    "tags": [
@@ -18554,8 +18554,8 @@
     "Dans le quartier",
     "Sur le pouce"
    ],
-   "rating": "8,1/10 The Infatuation (guide East Harlem, mars 2026) ; ouvert d'après Yelp (déc. 2026)",
-   "verification": "Vérifié le 13 déc. 2026 (The Infatuation, Yelp)",
+   "rating": "4,1/5 sur Google (1 732 avis), relevé le 19 déc. 2026",
+   "verification": "Vérifié le 13 déc. 2026 (The Infatuation, Yelp) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
    "sources": [
     "https://www.theinfatuation.com/new-york/guides/east-harlem-restaurants",
     "https://www.yelp.com/biz/cuchifritos-new-york-2"
@@ -18589,7 +18589,7 @@
     "min": 1,
     "max": 1
    },
-   "hours": "Midi et soir ; horaires du jour sur Google Maps",
+   "hours": "Lun-ven 10h-19h ; sam 10h-20h ; fermé le dimanche (Google Maps, relevé le 19 déc. 2026)",
    "booking": "Petit comptoir, plutôt à emporter.",
    "about": "Minuscule comptoir ouvert depuis plus de trois décennies : poulet rôti et lechón à la peau croustillante.",
    "tags": [
@@ -18598,8 +18598,8 @@
     "Institution",
     "À emporter"
    ],
-   "rating": "8,2/10 The Infatuation (guide East Harlem, mars 2026)",
-   "verification": "Vérifié le 13 déc. 2026 (The Infatuation)",
+   "rating": "4,4/5 sur Google (368 avis), relevé le 19 déc. 2026",
+   "verification": "Vérifié le 13 déc. 2026 (The Infatuation) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
    "sources": [
     "https://www.theinfatuation.com/new-york/guides/east-harlem-restaurants"
    ],
@@ -18618,7 +18618,8 @@
    "seasons": [],
    "toConfirm": false,
    "url": "",
-   "priceNote": ""
+   "priceNote": "",
+   "auditNote": "Sur Google Maps, le comptoir du 254 E 125th St s'appelle désormais « La Pequeña Lechonera » (même adresse, ouvert)."
   },
   {
    "id": "r907",
@@ -18632,7 +18633,7 @@
     "min": 1,
     "max": 1
    },
-   "hours": "116th St : ouvert jusqu'à 6h du matin ; E 110th St : jusqu'à 22h",
+   "hours": "116th St : tous les jours 10h-4h (Google Maps, relevé le 19 déc. 2026) ; E 110th St : jusqu'à 22h",
    "booking": "Sans réservation.",
    "about": "Quesadillas de maïs pétries à la main (tinga de poulet, bœuf et pommes de terre), dans une salle au décor marin.",
    "tags": [
@@ -18641,8 +18642,8 @@
     "Tard le soir",
     "Dans le quartier"
    ],
-   "rating": "7,7/10 The Infatuation (guide East Harlem, mars 2026)",
-   "verification": "Vérifié le 13 déc. 2026 (The Infatuation)",
+   "rating": "4,1/5 sur Google (621 avis), relevé le 19 déc. 2026",
+   "verification": "Vérifié le 13 déc. 2026 (The Infatuation) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
    "sources": [
     "https://www.theinfatuation.com/new-york/guides/east-harlem-restaurants"
    ],
@@ -18675,7 +18676,7 @@
     "min": 2,
     "max": 2
    },
-   "hours": "Midi et soir ; horaires du jour sur Google Maps",
+   "hours": "Tous les jours 12h-16h et 17h-22h (Google Maps, relevé le 19 déc. 2026)",
    "booking": "Petite salle pleine d'habitués : réserver ou venir tôt.",
    "about": "Plafond doré et papier peint jaune : crevettes crues au nam pla, soupe gaeng om à la citronnelle, khao soi.",
    "tags": [
@@ -18684,8 +18685,8 @@
     "Ligne 6",
     "Sans gluten"
    ],
-   "rating": "8,1/10 The Infatuation ; dans le guide des meilleurs thaïs (mis à jour le 16 oct. 2026) ; ouvert d'après Yelp (nov. 2026)",
-   "verification": "Vérifié le 13 déc. 2026 (The Infatuation, Yelp, Find Me Gluten Free)",
+   "rating": "4,7/5 sur Google (455 avis), relevé le 19 déc. 2026",
+   "verification": "Vérifié le 13 déc. 2026 (The Infatuation, Yelp, Find Me Gluten Free) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
    "sources": [
     "https://theinfatuation.com/new-york/reviews/zabb-putawn",
     "https://www.theinfatuation.com/new-york/guides/thai-restaurant-nyc",
@@ -18730,8 +18731,8 @@
     "Dîner",
     "Entre amies"
    ],
-   "rating": "Recommandé par Time Out ; dans le guide des meilleurs thaïs de The Infatuation (16 oct. 2026) ; ouvert d'après Yelp (2 086 avis, nov. 2026)",
-   "verification": "Vérifié le 13 déc. 2026 (Time Out, The Infatuation, Yelp, Find Me Gluten Free)",
+   "rating": "4,7/5 sur Google (5 978 avis), relevé le 19 déc. 2026",
+   "verification": "Vérifié le 13 déc. 2026 (Time Out, The Infatuation, Yelp, Find Me Gluten Free) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
    "sources": [
     "https://www.timeout.com/newyork/restaurants/fish-cheeks",
     "https://www.findmeglutenfree.com/biz/fish-cheeks/5560924906323968",
@@ -18767,7 +18768,7 @@
     "min": 1,
     "max": 2
    },
-   "hours": "Midi et soir ; horaires du jour sur Google Maps",
+   "hours": "Mar-mer 18h-22h ; ven-sam 12h-16h et 18h-22h ; dim 12h-16h et 18h-21h ; fermé le lundi (Google Maps, relevé le 19 déc. 2026)",
    "booking": "Sans réservation ; jusqu'à une heure d'attente, venir vers 17h.",
    "about": "Petite adresse de quartier : bún bò bơ (nouilles froides au bœuf), phở, et plats du week-end qui changent.",
    "tags": [
@@ -18776,8 +18777,8 @@
     "Seule",
     "Sans gluten"
    ],
-   "rating": "8,3/10 The Infatuation (14 janv. 2022), toujours dans le guide des meilleurs vietnamiens (2 sept. 2026) ; ouvert d'après Yelp (391 avis, nov. 2026)",
-   "verification": "Vérifié le 13 déc. 2026 (The Infatuation, Yelp, Find Me Gluten Free)",
+   "rating": "4,5/5 sur Google (713 avis), relevé le 19 déc. 2026",
+   "verification": "Vérifié le 13 déc. 2026 (The Infatuation, Yelp, Find Me Gluten Free) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
    "sources": [
     "https://theinfatuation.com/new-york/reviews/banh",
     "https://www.findmeglutenfree.com/biz/banh/4716515415425024",
@@ -18813,7 +18814,7 @@
     "min": 2,
     "max": 2
    },
-   "hours": "Lun et mer-ven 17h-22h ; sam-dim 12h-16h et 17h-22h ; fermé le mardi (Restaurantji)",
+   "hours": "Lun et mer-ven 17h-22h ; sam-dim 12h-22h ; fermé le mardi (Google Maps, relevé le 19 déc. 2026)",
    "booking": "Réservation en ligne.",
    "about": "Bún chả à la hanoïenne, phở au bœuf, côtes à la citronnelle et poisson entier croustillant.",
    "tags": [
@@ -18821,8 +18822,8 @@
     "Dîner",
     "Entre amies"
    ],
-   "rating": "4,2/5 (237 avis, nourriture 4,3) sur Restaurantji ; dans le guide des meilleurs vietnamiens de The Infatuation (2 sept. 2026) ; ouvert d'après Yelp (oct. 2026)",
-   "verification": "Vérifié le 13 déc. 2026 (Restaurantji, The Infatuation, Yelp)",
+   "rating": "4,4/5 sur Google (553 avis), relevé le 19 déc. 2026",
+   "verification": "Vérifié le 13 déc. 2026 (Restaurantji, The Infatuation, Yelp) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
    "sources": [
     "https://www.restaurantji.com/ny/new-york/saigon-social-/",
     "https://www.theinfatuation.com/new-york/guides/the-best-vietnamese-restaurants-in-nyc",
@@ -18857,7 +18858,7 @@
     "min": 3,
     "max": 3
    },
-   "hours": "Services du soir à heure fixe ; réservation obligatoire",
+   "hours": "Lun-mer et ven-sam 11h30-13h45 et 18h-22h ; dim 18h-22h ; réservation obligatoire (Google Maps, relevé le 19 déc. 2026)",
    "booking": "Réserver plusieurs semaines à l'avance ; on apporte sa bouteille.",
    "about": "Petit comptoir d'omakase sans chichis (120-125 $) : le chef sert les poissons un à un ; on apporte son vin ou son saké.",
    "tags": [
@@ -18866,8 +18867,8 @@
     "Occasion spéciale",
     "Dîner"
    ],
-   "rating": "7,9/10 The Infatuation (guide des sushis de l'Upper East Side) ; ouvert d'après Yelp (964 avis, nov. 2026)",
-   "verification": "Vérifié le 13 déc. 2026 (The Infatuation, Yelp)",
+   "rating": "4,7/5 sur Google (672 avis), relevé le 19 déc. 2026",
+   "verification": "Vérifié le 13 déc. 2026 (The Infatuation, Yelp) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
    "sources": [
     "https://theinfatuation.com/new-york/guides/best-sushi-upper-east-side",
     "https://www.yelp.com/biz/tanoshi-sushi-sake-bar-new-york"
@@ -18989,7 +18990,7 @@
    "name": "Marjorie Eliot, Parlor Jazz (jazz gratuit dans un salon de Sugar Hill)",
    "category": "Danse & Musique",
    "zone": "Harlem & Bronx",
-   "address": "555 Edgecombe Ave, appartement 3F (160th St), New York, NY 10032",
+   "address": "555 Edgecombe Ave, appartement 3F, interphone 107 (160th St), New York, NY 10032",
    "price": "🆓",
    "priceFlags": {
     "free": true,
@@ -18997,7 +18998,7 @@
     "max": 0
    },
    "priceNote": "Gratuit ; un don est bienvenu",
-   "hours": "Vendredi, samedi et dimanche après-midi (vers 15h-16h), environ 2 h",
+   "hours": "Vendredi, samedi et dimanche 15h30-17h30 (Google Maps, relevé le 19 déc. 2026)",
    "booking": "Sans réservation ; arriver en avance, le salon se remplit vite.",
    "about": "Depuis plus de trois décennies, Marjorie Eliot ouvre son salon à des concerts de jazz gratuits : un moment hors du temps.",
    "tags": [
@@ -19009,7 +19010,7 @@
     "Seule"
    ],
    "rating": "Big Apple Jazz (janv. 2025), ABC7 (2025), Afar",
-   "verification": "Vérifié le 13 déc. 2026 (Big Apple Jazz, ABC7)",
+   "verification": "Vérifié le 13 déc. 2026 (Big Apple Jazz, ABC7) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
    "sources": [
     "https://bigapplejazz.com/2025/01/24/marjorie-eliots-harlem-apartment-jazz-concerts-going-strong-in-its-3rd-decade/",
     "https://abc7ny.com/post/harlem-legend-marjorie-elliot-keeps-decadeslong-sunday-jazz-tradition-alive-living-room/18649382/"
@@ -19645,7 +19646,7 @@
     "Seule"
    ],
    "rating": "Cité par Time Out (février 2024)",
-   "verification": "Vérifié le 13 déc. 2026 (Luma, Time Out)",
+   "verification": "Vérifié le 13 déc. 2026 (Luma, Time Out) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
    "sources": [
     "https://luma.com/dmf63e70",
     "https://timeout.com/newyork/news/forget-the-apps-nyc-singles-are-finding-love-and-lust-at-these-in-person-events-020224"
@@ -19661,7 +19662,7 @@
    ],
    "seasons": [],
    "toConfirm": false,
-   "url": ""
+   "url": "https://readingrhythms.co"
   },
   {
    "id": "r950",
@@ -19816,9 +19817,9 @@
     "Grande occasion"
    ],
    "url": "https://www.nortenyc.com",
-   "verification": "Ouvert le 29 oct. 2026 (NRN, 25 nov. 2026) ; adresse, horaires et téléphone (646) 208-8404 sur nortenyc.com, carte et mention gluten dans le menu PDF officiel, relevés le 16 déc. 2026",
+   "verification": "Ouvert le 29 oct. 2026 (NRN, 25 nov. 2026) ; adresse, horaires et téléphone (646) 208-8404 sur nortenyc.com, carte et mention gluten dans le menu PDF officiel, relevés le 16 déc. 2026 ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
    "toConfirm": false,
-   "rating": "4,4/5 (RESIDENT, 5 nov. 2026) ; critique positive de The Infatuation (déc. 2026)",
+   "rating": "4,6/5 sur Google (182 avis), relevé le 19 déc. 2026",
    "priceNote": "Tacos 18-28 $, plats 28-37 $, rib eye dès 58 $, cocktails 17-19 $ (carte officielle, 16 déc. 2026)",
    "sources": [
     "https://www.nortenyc.com/hours-location.html",
@@ -19859,8 +19860,8 @@
     "Pâtes sans gluten"
    ],
    "url": "",
-   "verification": "Ouvert (Yelp, mis à jour déc. 2026) ; horaires et prix OpenTable relevé le 16 déc. 2026 ; carte sans gluten citée par Atly et Ms. Celiac Says",
-   "rating": "4,6/5 (908 avis OpenTable), relevé le 16 déc. 2026",
+   "verification": "Ouvert (Yelp, mis à jour déc. 2026) ; horaires et prix OpenTable relevé le 16 déc. 2026 ; carte sans gluten citée par Atly et Ms. Celiac Says ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
+   "rating": "4,3/5 sur Google (547 avis), relevé le 19 déc. 2026",
    "priceNote": "Plats autour de 30 $, 31-50 $ par personne (OpenTable)",
    "sources": [
     "https://www.opentable.com/r/bar-italia-new-york",
@@ -19901,8 +19902,8 @@
     "Burger"
    ],
    "url": "",
-   "verification": "Ouvert (Yelp, sept. 2026) ; horaires, note et mentions sans gluten sur OpenTable, relevé le 16 déc. 2026",
-   "rating": "4,7/5 (146 avis OpenTable), relevé le 16 déc. 2026",
+   "verification": "Ouvert (Yelp, sept. 2026) ; horaires, note et mentions sans gluten sur OpenTable, relevé le 16 déc. 2026 ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
+   "rating": "4,8/5 sur Google (685 avis), relevé le 19 déc. 2026",
    "priceNote": "Moins de 30 $ par personne (OpenTable)",
    "sources": [
     "https://www.opentable.com/r/jacks-all-day-new-york",
@@ -19941,8 +19942,8 @@
     "Entre amis"
    ],
    "url": "",
-   "verification": "Ouvert (Yelp, mis à jour déc. 2026) ; carte et mentions sans gluten sur la page de commande Toast ; horaires Time Out, relevé le 16 déc. 2026",
-   "rating": "59 avis Yelp (déc. 2026) ; meilleur burger au wagyu selon Westchester Magazine",
+   "verification": "Ouvert (Yelp, mis à jour déc. 2026) ; carte et mentions sans gluten sur la page de commande Toast ; horaires Time Out, relevé le 16 déc. 2026 ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
+   "rating": "4,6/5 sur Google (434 avis), relevé le 19 déc. 2026",
    "priceNote": "Burgers 15,50-19 $, frites 4-5,60 $, cookies 5-6 $ (carte Toast)",
    "sources": [
     "https://order.toasttab.com/online/deuxluxe",
@@ -19980,8 +19981,8 @@
     "Fruits de mer"
    ],
    "url": "https://optonyc.com",
-   "verification": "Ouvert (Yelp, mis à jour déc. 2026) ; carte sur optonyc.com, horaires Atly, relevé le 16 déc. 2026",
-   "rating": "4,7/5 sur Google (149 avis, d'après Atly), relevé le 16 déc. 2026",
+   "verification": "Ouvert (Yelp, mis à jour déc. 2026) ; carte sur optonyc.com, horaires Atly, relevé le 16 déc. 2026 ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
+   "rating": "4,6/5 sur Google (240 avis), relevé le 19 déc. 2026",
    "priceNote": "Entrées 26-45 $, pâtes 35-115 $, plats 45-140 $ (carte officielle, 16 déc. 2026)",
    "sources": [
     "https://optonyc.com/food",
@@ -20011,15 +20012,15 @@
    "gfLabel": "Options GF",
    "gfNote": "La carte officielle signale le gluten plat par plat : la plupart des currys, tandooris, daals, le biryani, le riz et plusieurs desserts n'en ont pas ; tous les pains (naan, roti, paratha, puri) en contiennent ; le restaurant prévient d'une contamination croisée possible.",
    "booking": "Réservation sur Resy, difficile : guetter les créneaux.",
-   "hours": "Mar-dim 17h-23h ; fermé le lundi (dernière table à 22h ; site officiel, relevé le 16 déc. 2026)",
+   "hours": "Mar-mer et dim 17h-22h30 ; jeu-sam 17h-23h ; fermé le lundi (Google Maps, relevé le 19 déc. 2026)",
    "about": "La table indienne du chef étoilé Vikas Khanna, sous une verrière plantée de jasmin : côtelettes d'agneau de sa mère, Banarasi puri, currys régionaux.",
    "tags": [
     "Dîner",
     "Grande occasion"
    ],
    "url": "https://www.bungalowny.com",
-   "verification": "Ouvert (site officiel et Resy, mai 2026) ; horaires et carte avec allergènes sur bungalowny.com, relevé le 16 déc. 2026",
-   "rating": "4,7/5 sur Resy (mai 2026) ; recommandé par le Guide Michelin",
+   "verification": "Ouvert (site officiel et Resy, mai 2026) ; horaires et carte avec allergènes sur bungalowny.com, relevé le 16 déc. 2026 ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
+   "rating": "4,5/5 sur Google (3 422 avis), relevé le 19 déc. 2026",
    "priceNote": "Entrées 15-39 $, plats 26-42 $ (carte officielle, 16 déc. 2026)",
    "sources": [
     "https://www.bungalowny.com",
@@ -20057,8 +20058,8 @@
     "Week-end"
    ],
    "url": "https://www.breakfastbysaltscure.com",
-   "verification": "Ouvert (Yelp, mis à jour nov. 2026) ; horaires Frankie et options sans gluten Atly, relevé le 16 déc. 2026",
-   "rating": "358 avis Yelp (nov. 2026)",
+   "verification": "Ouvert (Yelp, mis à jour nov. 2026) ; horaires Frankie et options sans gluten Atly, relevé le 16 déc. 2026 ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
+   "rating": "4,5/5 sur Google (868 avis), relevé le 19 déc. 2026",
    "priceNote": "Griddle cake OG autour de 10 $ (Time Out, 2023)",
    "sources": [
     "https://www.atly.com/gluten-free/location/Breakfast-by-Salt's-Cure6",
@@ -20099,8 +20100,8 @@
     "Dîner",
     "Entre amies"
    ],
-   "rating": "4,8/5 sur OpenTable (1 255 avis) ; ouvert d'après Yelp (224 avis, nov. 2026)",
-   "verification": "Vérifié le 17 déc. 2026 (OpenTable : adresse, horaires, plats marqués GF ; NYC Tourism ; Yelp)",
+   "rating": "4,4/5 sur Google (391 avis), relevé le 19 déc. 2026",
+   "verification": "Vérifié le 17 déc. 2026 (OpenTable : adresse, horaires, plats marqués GF ; NYC Tourism ; Yelp) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
    "sources": [
     "https://www.opentable.com/r/twin-tails-new-york",
     "https://www.nyctourism.com/restaurants/twin-tails",
@@ -20162,11 +20163,7 @@
    ],
    "crowd": "Le week-end de juillet-août, bus et trains sont pleins dès 10 h : partir avant 9 h ou venir en semaine. Le Central Mall est le plus bondé ; marcher vers l'est (Field 6) pour avoir de la place.",
    "url": "https://parks.ny.gov/parks/jonesbeach/",
-   "verification": "Vérifié le 13 déc. 2026 : National Geographic (accès LIRR + n88X, durée), nicebus.com (bus n88X, tarif, OMNY), away.mta.info (formule LIRR) ; à vérifier dans Chrome : tarif LIRR 2027 et dates du bus",
-   "aVerifier": [
-    "priceNote",
-    "hours"
-   ],
+   "verification": "Vérifié le 13 déc. 2026 : National Geographic (accès LIRR + n88X, durée), nicebus.com (bus n88X, tarif, OMNY), away.mta.info (formule LIRR) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
    "sources": [
     "https://www.nationalgeographic.com/travel/article/weekend-getaway-beaches-nyc-new-york-city",
     "https://nicebus.com/Passenger-Information/Jones-Beach",
@@ -20231,10 +20228,7 @@
    ],
    "crowd": "Les samedis et dimanches de juillet-août, train bondé vers 10-11 h ; l'idéal est un jour de semaine ou après 15 h (bracelet toujours exigé jusqu'à 18 h). Septembre est la meilleure période : eau encore chaude, peu de monde.",
    "url": "https://www.longbeachny.gov/beachfaq",
-   "verification": "Vérifié le 13 déc. 2026 : longbeachny.gov (tarif non-résidents 16 $, dates et horaires de la saison 2026), National Geographic (LIRR direct, moins d'une heure) ; à vérifier dans Chrome : tarifs 2027",
-   "aVerifier": [
-    "priceNote"
-   ],
+   "verification": "Vérifié le 13 déc. 2026 : longbeachny.gov (tarif non-résidents 16 $, dates et horaires de la saison 2026), National Geographic (LIRR direct, moins d'une heure) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
    "sources": [
     "https://www.longbeachny.gov/beachfaq",
     "https://www.nationalgeographic.com/travel/article/weekend-getaway-beaches-nyc-new-york-city"
@@ -20275,7 +20269,7 @@
     "min": 2,
     "max": 2
    },
-   "priceNote": "Ferry Seastreak 60 $ l'aller-retour en 2026 (adulte) ; vélo 5 $ ; navette de plage sur place et plages gratuites pour les piétons",
+   "priceNote": "Ferry Seastreak 60 $ l'aller-retour (adulte, tarif 2026), 16 $ jusqu'à 12 ans ; vélo 5 $ ; départs de l'East 35th St ou du Battery Maritime Building (Slip 5) ; plages gratuites pour les piétons",
    "booking": "Billets aller-retour sur seastreak.com, à prendre à l'avance pour les week-ends de juillet-août. Pas de service le 4 Juillet.",
    "hours": "Ferry de plage seulement l'été (environ fin mai à début septembre, surtout le week-end) ; le parc national est ouvert toute l'année",
    "about": "Une longue presqu'île sauvage du New Jersey, à 50 minutes de bateau, avec Manhattan à l'horizon.",
@@ -20298,11 +20292,7 @@
    ],
    "crowd": "Le ferry du samedi matin est souvent complet en juillet-août : réserver une semaine avant. Sur place, il y a de la place dès qu'on s'éloigne du débarcadère.",
    "url": "https://seastreak.com/ferry-routes-and-schedules/between-new-york-city-sandy-hook-beach-nj/",
-   "verification": "Vérifié le 13 déc. 2026 : seastreak.com (quais, prix 2026, pas de service le 4 Juillet), National Geographic (50 min, phare, Fort Hancock) ; à vérifier dans Chrome : calendrier 2027",
-   "aVerifier": [
-    "hours",
-    "priceNote"
-   ],
+   "verification": "Vérifié le 13 déc. 2026 : seastreak.com (quais, prix 2026, pas de service le 4 Juillet), National Geographic (50 min, phare, Fort Hancock) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
    "sources": [
     "https://seastreak.com/ferry-routes-and-schedules/between-new-york-city-sandy-hook-beach-nj/",
     "https://www.nationalgeographic.com/travel/article/weekend-getaway-beaches-nyc-new-york-city"
@@ -20367,11 +20357,7 @@
    ],
    "crowd": "Le samedi d'été, train plein en fin de matinée et plage dense près du Convention Hall : marcher vers le sud (Ocean Grove) pour plus de calme. En septembre et octobre, festivals et terrasses sans la foule.",
    "url": "https://www.cityofasburypark.com",
-   "verification": "Vérifié le 13 déc. 2026 : National Geographic (NJ Transit, 1 h 30, lieux), Inquirer et The Local Girl (badges 2026 d'Asbury Park et d'Ocean Grove) ; à vérifier dans Chrome : prix du train et site de la ville",
-   "aVerifier": [
-    "priceNote",
-    "url"
-   ],
+   "verification": "Vérifié le 13 déc. 2026 : National Geographic (NJ Transit, 1 h 30, lieux), Inquirer et The Local Girl (badges 2026 d'Asbury Park et d'Ocean Grove) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
    "sources": [
     "https://www.nationalgeographic.com/travel/article/weekend-getaway-beaches-nyc-new-york-city",
     "https://www.inquirer.com/news/new-jersey/jersey-shore-beach-badges-prices-2026-wildwood-sea-isle-20260403.html",
@@ -20420,7 +20406,7 @@
    },
    "priceNote": "Bus depuis Port Authority environ 30 à 80 $ l'aller selon la formule ; badge plage 10 $ la journée ou 20 $ pour 3 jours (2026) ; montée au phare payante",
    "booking": "Bus NJ Transit (via Atlantic City) à réserver sur l'appli NJ Transit ou au guichet de Port Authority. Hébergement : réserver des semaines avant pour un week-end d'été ; les B&B victoriens imposent souvent 2 nuits minimum.",
-   "hours": "Ville ouverte toute l'année ; badges plage de fin mai à fin septembre ; phare ouvert presque tous les jours en saison",
+   "hours": "Ville ouverte toute l'année ; badges plage de fin mai à fin septembre ; phare ouvert tous les jours en saison, seulement le week-end 12h-15h en hiver (Google Maps, 19 déc. 2026)",
    "about": "La pointe sud du New Jersey : des centaines de maisons victoriennes colorées, un phare et des plages au calme.",
    "tags": [
     "Escapade train",
@@ -20443,13 +20429,7 @@
    ],
    "crowd": "En juillet-août, les prix des chambres doublent et la ville est pleine : juin et septembre sont les meilleurs mois. Le Sunset Beach est très fréquenté au coucher du soleil, arriver 30 min avant.",
    "url": "https://www.capemaymac.org",
-   "verification": "Vérifié le 13 déc. 2026 : rome2rio (bus 319 et 552 depuis Port Authority, 5 h, 26 à 84 $), Inquirer (badges 2026) ; à vérifier dans Chrome : ligne de bus directe, horaires du phare, site officiel",
-   "aVerifier": [
-    "trip",
-    "priceNote",
-    "hours",
-    "url"
-   ],
+   "verification": "Vérifié le 13 déc. 2026 : rome2rio (bus 319 et 552 depuis Port Authority, 5 h, 26 à 84 $), Inquirer (badges 2026) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
    "sources": [
     "https://www.rome2rio.com/s/Manhattan/Cape-May",
     "https://www.inquirer.com/news/new-jersey/jersey-shore-beach-badges-prices-2026-wildwood-sea-isle-20260403.html"
@@ -20511,12 +20491,8 @@
     "Les fermes et stands de produits frais de la route 27 en saison"
    ],
    "crowd": "Le samedi de juillet-août, train complet et plage pleine à midi : venir en semaine ou en septembre. Le Cannonball du vendredi soir est le plus demandé.",
-   "url": "https://www.southamptonvillage.org",
-   "verification": "Vérifié le 13 déc. 2026 : away.mta.info (LIRR jusqu'à Southampton puis 8 min en VTC, plage payante pour les non-résidents), Social Life Magazine (forfait de 50 $) ; à vérifier dans Chrome : tarif piéton de Coopers Beach, prix du LIRR",
-   "aVerifier": [
-    "priceNote",
-    "url"
-   ],
+   "url": "https://www.southamptonvillage.gov",
+   "verification": "Vérifié le 13 déc. 2026 : away.mta.info (LIRR jusqu'à Southampton puis 8 min en VTC, plage payante pour les non-résidents), Social Life Magazine (forfait de 50 $) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
    "sources": [
     "https://away.mta.info/articles/car-free-beach-guide-long-island-edition",
     "https://sociallifemagazine.com/luxury-lifestyle/southampton-beaches-coopers-beach/"
@@ -20581,10 +20557,7 @@
    ],
    "crowd": "Le samedi matin de juillet-août, ferry et port d'Old Harbor sont pleins : arriver un jeudi ou venir en juin ou en septembre, quand l'île est calme et l'eau encore douce.",
    "url": "https://www.blockislandferry.com",
-   "verification": "Vérifié le 13 déc. 2026 : blockislandferry.com (durées des ferries, saison du rapide, 20 min de Kingston), rome2rio (Amtrak jusqu'à Kingston) ; à vérifier dans Chrome : tarifs du ferry 2027",
-   "aVerifier": [
-    "priceNote"
-   ],
+   "verification": "Vérifié le 13 déc. 2026 : blockislandferry.com (durées des ferries, saison du rapide, 20 min de Kingston), rome2rio (Amtrak jusqu'à Kingston) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
    "sources": [
     "https://www.blockislandferry.com/faqs/",
     "https://www.rome2rio.com/s/Manhattan/Point-Judith"
@@ -20627,7 +20600,7 @@
    },
    "priceNote": "Amtrak jusqu'à Westerly, prix variable (moins cher en réservant tôt) ; plages d'État gratuites pour les piétons (seul le parking est payant) ; tour de carrousel quelques dollars",
    "booking": "Amtrak (Northeast Regional) à réserver tôt ; taxi ou VTC de la gare à Watch Hill (10 min). Hébergement à réserver à l'avance l'été.",
-   "hours": "Plages surveillées de fin mai à Labor Day ; le carrousel et les boutiques de Watch Hill tournent surtout l'été",
+   "hours": "Plages surveillées de fin mai à Labor Day ; le carrousel Flying Horse et les boutiques de Watch Hill ne tournent que l'été (carrousel « fermé temporairement » en hiver sur Google Maps)",
    "about": "Un petit port chic de Nouvelle-Angleterre, une pointe sauvage et une longue plage populaire, à 3 h de train.",
    "tags": [
     "Escapade train",
@@ -20648,13 +20621,8 @@
     "Un dîner face à l'eau, puis le Westerly Museum of American Impressionism"
    ],
    "crowd": "En juillet-août, Watch Hill est bondé le week-end en fin de matinée ; Napatree Point reste calme tôt le matin. Juin et septembre sont parfaits.",
-   "url": "https://www.watchhillri.org",
-   "verification": "Vérifié le 13 déc. 2026 : Inquirer (Atlantic Beach Park, phare et musée gratuit, musée de l'impressionnisme, juil. 2026), Wikivoyage (Misquamicut) ; à vérifier dans Chrome : site officiel, prix et horaires du carrousel",
-   "aVerifier": [
-    "url",
-    "priceNote",
-    "hours"
-   ],
+   "url": "https://riparks.ri.gov",
+   "verification": "Vérifié le 13 déc. 2026 : Inquirer (Atlantic Beach Park, phare et musée gratuit, musée de l'impressionnisme, juil. 2026), Wikivoyage (Misquamicut) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
    "sources": [
     "https://www.inquirer.com/life/field-trip-westerly-ri-watch-hill-ocean-house-weekapaug-inn-beaches-lighthouse-20260718.html",
     "https://en.wikivoyage.org/wiki/Misquamicut"
@@ -20702,7 +20670,7 @@
    },
    "priceNote": "LIRR jusqu'à Babylon environ 10 à 14 $ l'aller ; bus Suffolk County Transit l'été quelques dollars ; plage gratuite à pied ; montée au phare payante",
    "booking": "Sans réservation. L'été, le LIRR vend une formule train + bus (« Robert Moses Deal ») sur TrainTime.",
-   "hours": "Plage ouverte toute l'année ; baignade surveillée et bus de Babylon seulement l'été ; phare ouvert surtout d'avril à décembre",
+   "hours": "Plage ouverte toute l'année ; baignade surveillée et bus de Babylon seulement l'été ; phare de Fire Island ouvert tous les jours 10h-16h, y compris en hiver (Google Maps, 19 déc. 2026)",
    "about": "La pointe ouest de Fire Island : plage immense, dunes et phare noir et blanc, sans voiture.",
    "tags": [
     "Escapade train",
@@ -20723,12 +20691,7 @@
    ],
    "crowd": "Le week-end d'été, Field 5 est le plus chargé ; le Field 2 est plus calme. Partir tôt : le dernier bus du retour part en fin d'après-midi.",
    "url": "https://parks.ny.gov/parks/robertmoses/",
-   "verification": "Vérifié le 13 déc. 2026 : away.mta.info (LIRR jusqu'à Babylon puis bus Suffolk County Transit, formule « Robert Moses Deal ») ; à vérifier dans Chrome : numéro de la ligne de bus, horaires du phare",
-   "aVerifier": [
-    "priceNote",
-    "hours",
-    "trip"
-   ],
+   "verification": "Vérifié le 13 déc. 2026 : away.mta.info (LIRR jusqu'à Babylon puis bus Suffolk County Transit, formule « Robert Moses Deal ») ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
    "sources": [
     "https://away.mta.info/articles/car-free-beach-guide-long-island-edition"
    ],
@@ -20803,9 +20766,7 @@
   "r068": {
    "about": "Idéal quand des amis sont en visite, ou pour rencontrer d'autres curieux en petit groupe sans se ruiner.",
    "toConfirm": false,
-   "aVerifier": [
-    "hours"
-   ]
+   "verification": "Vérifié web déc. 2026"
   },
   "r001": {
    "rating": "4,8/5 sur Google (1837 avis), relevé le 10 déc. 2026",
@@ -21977,11 +21938,8 @@
   },
   "r108": {
    "rating": "4,5/5 sur Google (138 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix",
-   "priceNote": "Petit budget : café et pâtisserie autour de 5 à 12 $",
-   "aVerifier": [
-    "priceNote"
-   ]
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
+   "priceNote": "Petit budget : café et pâtisserie autour de 5 à 12 $"
   },
   "r109": {
    "rating": "4,6/5 sur Google (115 avis), relevé le 10 déc. 2026",
@@ -22226,39 +22184,27 @@
   },
   "r320": {
    "rating": "4,8/5 sur Google (8552 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix",
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
    "priceNote": "Environ 15 à 30 $ la place, plus un minimum de 2 consommations par personne",
-   "url": "https://www.comedycellar.com",
-   "aVerifier": [
-    "priceNote"
-   ]
+   "url": "https://www.comedycellar.com"
   },
   "r321": {
    "rating": "4,8/5 sur Google (533 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix",
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
    "priceNote": "Environ 10 à 25 $ selon la soirée",
-   "url": "https://caveat.nyc",
-   "aVerifier": [
-    "priceNote"
-   ]
+   "url": "https://caveat.nyc"
   },
   "r322": {
    "rating": "4,4/5 sur Google (1801 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix",
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
    "priceNote": "Environ 15 à 40 $ la place, plus un minimum de consommation",
-   "url": "https://www.thestandnyc.com",
-   "aVerifier": [
-    "priceNote"
-   ]
+   "url": "https://www.thestandnyc.com"
   },
   "r324": {
    "rating": "4,7/5 sur Google (263 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix",
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
    "priceNote": "Souvent 5 à 20 $ la soirée",
-   "url": "https://www.qedastoria.com",
-   "aVerifier": [
-    "priceNote"
-   ]
+   "url": "https://www.qedastoria.com"
   },
   "r325": {
    "rating": "4,5/5 sur Google (2124 avis), relevé le 10 déc. 2026",
@@ -22268,56 +22214,36 @@
   },
   "r326": {
    "rating": "4,6/5 sur Google (131 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix",
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
    "priceNote": "Environ 10 à 20 $ selon la soirée",
-   "url": "https://www.nuyorican.org",
-   "aVerifier": [
-    "priceNote"
-   ]
+   "url": "https://www.nuyorican.org"
   },
   "r328": {
    "rating": "4,4/5 sur Google (350 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix",
-   "priceNote": "Petit budget : boisson et pâtisserie autour de 5 à 12 $ ; consommer régulièrement si l'on reste longtemps",
-   "aVerifier": [
-    "priceNote"
-   ]
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
+   "priceNote": "Petit budget : boisson et pâtisserie autour de 5 à 12 $ ; consommer régulièrement si l'on reste longtemps"
   },
   "r329": {
    "rating": "4,6/5 sur Google (514 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix",
-   "priceNote": "Petit budget : boisson et pâtisserie autour de 5 à 12 $ ; consommer régulièrement si l'on reste longtemps",
-   "aVerifier": [
-    "priceNote"
-   ]
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
+   "priceNote": "Petit budget : boisson et pâtisserie autour de 5 à 12 $ ; consommer régulièrement si l'on reste longtemps"
   },
   "r330": {
    "rating": "4,9/5 sur Google (5014 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix, lien",
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
    "priceNote": "Petit budget : boisson et pâtisserie autour de 5 à 12 $ ; consommer régulièrement si l'on reste longtemps",
-   "aVerifier": [
-    "priceNote",
-    "url"
-   ],
    "url": "https://787coffee.com"
   },
   "r331": {
    "rating": "4,4/5 sur Google (977 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix, lien",
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
    "priceNote": "Petit budget : boisson et pâtisserie autour de 5 à 12 $ ; consommer régulièrement si l'on reste longtemps",
-   "aVerifier": [
-    "priceNote",
-    "url"
-   ],
    "url": "https://www.varietycoffeeroasters.com"
   },
   "r332": {
    "rating": "4,3/5 sur Google (1024 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix",
-   "priceNote": "Café le jour (5 à 12 $), cocktails le soir ; places de travail réservables sur Resy",
-   "aVerifier": [
-    "priceNote"
-   ]
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
+   "priceNote": "Café le jour (5 à 12 $), cocktails le soir ; places de travail réservables sur Resy"
   },
   "r333": {
    "rating": "4,4/5 sur Google (1192 avis), relevé le 10 déc. 2026",
@@ -22328,42 +22254,27 @@
   },
   "r334": {
    "rating": "4,6/5 sur Google (721 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix",
-   "priceNote": "Petit budget : boisson et pâtisserie autour de 5 à 12 $ ; consommer régulièrement si l'on reste longtemps",
-   "aVerifier": [
-    "priceNote"
-   ]
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
+   "priceNote": "Petit budget : boisson et pâtisserie autour de 5 à 12 $ ; consommer régulièrement si l'on reste longtemps"
   },
   "r335": {
    "rating": "4,2/5 sur Google (760 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix",
-   "priceNote": "Entrée à la journée environ 60 $ ; massages et gommages en plus (petit budget selon Time Out)",
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
    "url": "https://www.russianturkishbaths.com",
-   "crowd": "Le samedi et le dimanche après-midi, les salles sont pleines : venir en semaine à l'ouverture (12h). Se renseigner sur les créneaux réservés aux femmes.",
-   "aVerifier": [
-    "priceNote"
-   ]
+   "crowd": "Le samedi et le dimanche après-midi, les salles sont pleines : venir en semaine à l'ouverture (12h). Se renseigner sur les créneaux réservés aux femmes."
   },
   "r336": {
    "rating": "4,2/5 sur Google (2351 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : lien",
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
    "priceNote": "🆓 Entrée libre ; vintage, artisanat et antiquités de quelques dollars à plusieurs centaines",
    "url": "https://grandbazaarnyc.org",
-   "crowd": "Le dimanche vers 13h, les allées intérieures sont bondées : venir à l'ouverture (10h).",
-   "aVerifier": [
-    "url"
-   ]
+   "crowd": "Le dimanche vers 13h, les allées intérieures sont bondées : venir à l'ouverture (10h)."
   },
   "r339": {
    "rating": "4,5/5 sur Google (1235 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix, lien",
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
    "priceNote": "Accessoires dès quelques dollars ; costumes de 40 à plus de 100 $ ; location à partir d'environ 100 $ avec caution",
-   "url": "https://www.abracadabrasuperstore.com",
-   "crowd": "En octobre, file sur le trottoir le week-end avant Halloween : venir début octobre en semaine.",
-   "aVerifier": [
-    "priceNote",
-    "url"
-   ]
+   "crowd": "En octobre, file sur le trottoir le week-end avant Halloween : venir début octobre en semaine."
   },
   "r341": {
    "rating": "4,2/5 sur Google (6969 avis), relevé le 10 déc. 2026",
@@ -22444,44 +22355,28 @@
   },
   "r503": {
    "rating": "4,6/5 sur Google (821 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix",
-   "priceNote": "En général 25 à 120 $ selon le spectacle ; places à petit prix pour certains âges et en dernière minute",
-   "aVerifier": [
-    "priceNote"
-   ]
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
+   "priceNote": "En général 25 à 120 $ selon le spectacle ; places à petit prix pour certains âges et en dernière minute"
   },
   "r504": {
    "rating": "4,7/5 sur Google (652 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix",
-   "priceNote": "En général 40 à 100 $ ; quelques places à petit prix par spectacle",
-   "aVerifier": [
-    "priceNote"
-   ]
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
+   "priceNote": "En général 40 à 100 $ ; quelques places à petit prix par spectacle"
   },
   "r505": {
    "rating": "4,6/5 sur Google (1376 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix",
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
    "toConfirm": false,
-   "priceNote": "En général 40 à 150 $ selon la production ; quelques places à prix réduit",
-   "aVerifier": [
-    "priceNote"
-   ]
+   "priceNote": "En général 40 à 150 $ selon la production ; quelques places à prix réduit"
   },
   "r506": {
    "rating": "4,7/5 sur Google (1793 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix",
-   "priceNote": "En général 30 à 120 $ ; rush numérique à petit prix le jour même sur certains spectacles ; Joe's Pub environ 20 à 40 $",
-   "aVerifier": [
-    "priceNote"
-   ]
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
+   "priceNote": "En général 30 à 120 $ ; rush numérique à petit prix le jour même sur certains spectacles ; Joe's Pub environ 20 à 40 $"
   },
   "r507": {
    "rating": "4,8/5 sur Google (343 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix",
-   "priceNote": "En général 30 à 100 $ ; places « CheapTix » à petit prix certains soirs",
-   "aVerifier": [
-    "priceNote"
-   ]
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)"
   },
   "r508": {
    "rating": "4,7/5 sur Google (382 avis), relevé le 10 déc. 2026",
@@ -22495,19 +22390,12 @@
   },
   "r510": {
    "rating": "4,8/5 sur Google (1119 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix",
-   "priceNote": "En général 50 à 200 $ ; LincTix (jeunes adultes) 35 à 40,50 $",
-   "aVerifier": [
-    "priceNote"
-   ]
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)"
   },
   "r511": {
    "rating": "4,8/5 sur Google (362 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix",
-   "priceNote": "En général 40 à 90 $",
-   "aVerifier": [
-    "priceNote"
-   ]
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
+   "priceNote": "En général 40 à 90 $"
   },
   "r512": {
    "rating": "4,8/5 sur Google (602 avis), relevé le 10 déc. 2026",
@@ -22515,19 +22403,13 @@
   },
   "r516": {
    "rating": "4,5/5 sur Google (92 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix",
-   "priceNote": "En général 20 à 40 $ ; réductions pour les membres",
-   "aVerifier": [
-    "priceNote"
-   ]
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
+   "priceNote": "En général 20 à 40 $ ; réductions pour les membres"
   },
   "r517": {
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix",
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
    "toConfirm": false,
-   "priceNote": "Souvent 15 à 30 $, certaines rencontres gratuites",
-   "aVerifier": [
-    "priceNote"
-   ]
+   "priceNote": "Souvent 15 à 30 $, certaines rencontres gratuites"
   },
   "r524": {
    "rating": "4,9/5 sur Google (187 avis), relevé le 10 déc. 2026",
@@ -22658,11 +22540,8 @@
   },
   "r629": {
    "rating": "4,4/5 sur Google (98 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : lien",
-   "url": "https://www.screamingmimis.com",
-   "aVerifier": [
-    "url"
-   ]
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
+   "url": "https://www.screamingmimis.com"
   },
   "r630": {
    "rating": "3,8/5 sur Google (187 avis), relevé le 10 déc. 2026",
@@ -22785,59 +22664,38 @@
   },
   "r165": {
    "rating": "4,3/5 sur Google (786 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix",
-   "priceNote": "Petits prix : marques dégriffées, souvent 20 à 60 % sous le prix d'origine",
-   "aVerifier": [
-    "priceNote"
-   ]
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
+   "priceNote": "Petits prix : marques dégriffées, souvent 20 à 60 % sous le prix d'origine"
   },
   "r166": {
    "rating": "3,9/5 sur Google (280 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix",
-   "priceNote": "Petits prix : marques dégriffées, souvent 20 à 60 % sous le prix d'origine",
-   "aVerifier": [
-    "priceNote"
-   ]
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
+   "priceNote": "Petits prix : marques dégriffées, souvent 20 à 60 % sous le prix d'origine"
   },
   "r167": {
    "rating": "4,8/5 sur Google (7191 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix",
-   "priceNote": "Meubles à petits prix (canapés dès quelques centaines de dollars) ; livraison payante",
-   "aVerifier": [
-    "priceNote"
-   ]
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
+   "priceNote": "Meubles à petits prix (canapés dès quelques centaines de dollars) ; livraison payante"
   },
   "r168": {
    "rating": "4,5/5 sur Google (1462 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix",
-   "priceNote": "Petits prix : déco et linge de maison dégriffés",
-   "aVerifier": [
-    "priceNote"
-   ]
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
+   "priceNote": "Petits prix : déco et linge de maison dégriffés"
   },
   "r169": {
    "rating": "4,1/5 sur Google (17763 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix",
-   "priceNote": "Petits prix (meubles en kit, déco, cuisine) ; navette en ferry depuis Wall Street (pier 11)",
-   "aVerifier": [
-    "priceNote"
-   ]
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
+   "priceNote": "Petits prix (meubles en kit, déco, cuisine) ; navette en ferry depuis Wall Street (pier 11)"
   },
   "r170": {
    "rating": "4,5/5 sur Google (300 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix",
-   "priceNote": "Petits prix : la plupart des articles entre 2 et 10 $",
-   "aVerifier": [
-    "priceNote"
-   ]
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
+   "priceNote": "Petits prix : la plupart des articles entre 2 et 10 $"
   },
   "r171": {
    "rating": "4,2/5 sur Google (139 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix",
-   "priceNote": "Prix de grossiste : ustensiles et vaisselle souvent moins chers qu'en boutique",
-   "aVerifier": [
-    "priceNote"
-   ]
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
+   "priceNote": "Prix de grossiste : ustensiles et vaisselle souvent moins chers qu'en boutique"
   },
   "r563": {
    "rating": "4,9/5 sur Google (56 avis), relevé le 10 déc. 2026",
@@ -22982,19 +22840,12 @@
   },
   "r749": {
    "hours": "Mar-dim, en soirée et en matinée le week-end (horaires sur le site du spectacle) ; dernière représentation le 3 janvier 2027",
-   "verification": "Vérifié le 10 déc. 2026 : à l'affiche jusqu'au 3 janvier 2027 (Broadway News, 27 août 2026 ; TheaterTickets, 28 nov. 2026) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : lien",
-   "url": "https://broadwaydirect.com/show/six/",
-   "aVerifier": [
-    "url"
-   ]
+   "verification": "Vérifié le 10 déc. 2026 : à l'affiche jusqu'au 3 janvier 2027 (Broadway News, 27 août 2026 ; TheaterTickets, 28 nov. 2026) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
+   "url": "https://broadwaydirect.com/show/six/"
   },
   "r753": {
    "hours": "Mar-dim, en soirée et en matinée le week-end (horaires sur le site du spectacle) ; dernière représentation le 3 janvier 2027",
-   "verification": "Vérifié le 10 déc. 2026 : à l'affiche jusqu'au 3 janvier 2027 (Broadway News, 27 août 2026 ; TheaterTickets, 28 nov. 2026) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : lien",
-   "url": "https://broadwaydirect.com/show/and-juliet/",
-   "aVerifier": [
-    "url"
-   ]
+   "verification": "Vérifié le 10 déc. 2026 : à l'affiche jusqu'au 3 janvier 2027 (Broadway News, 27 août 2026 ; TheaterTickets, 28 nov. 2026) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)"
   },
   "r518": {
    "toConfirm": false
@@ -23002,40 +22853,28 @@
   "r515": {
    "toConfirm": false,
    "priceNote": "Soirées souvent gratuites ou à petit prix (conférences, lectures)",
-   "aVerifier": [
-    "priceNote"
-   ],
-   "verification": "Vérifié le 10 déc. 2026 (site et page Facebook) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : prix"
+   "verification": "Vérifié le 10 déc. 2026 (site et page Facebook) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)"
   },
   "r054": {
    "toConfirm": false,
-   "aVerifier": [
-    "hours"
-   ]
+   "verification": "Vérifié web déc. 2026 ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
+   "hours": "1730 2nd Ave : lun-sam 11h-19h, dim 12h-17h (site Housing Works, 19 déc. 2026) | 245 W 10th St : lun-sam 12h-19h, dim 12h-17h (horaires fêtes variables)"
   },
   "r062": {
    "toConfirm": false,
-   "aVerifier": [
-    "hours"
-   ]
+   "verification": "Vérifié web déc. 2026 (tarifs/règles variables selon shows)"
   },
   "r063": {
    "toConfirm": false,
-   "aVerifier": [
-    "hours"
-   ]
+   "verification": "Vérifié web déc. 2026 (horaires/tarifs variables selon shows)"
   },
   "r064": {
    "toConfirm": false,
-   "aVerifier": [
-    "hours"
-   ]
+   "verification": "Vérifié web déc. 2026 (horaires/tarifs variables selon shows)"
   },
   "r072": {
    "toConfirm": false,
-   "aVerifier": [
-    "hours"
-   ]
+   "verification": "Vérifié web déc. 2026 (itinéraire libre)"
   },
   "r489": {
    "priceNote": "🆓 Entrée libre ; un verre de vin est souvent offert aux vernissages",
@@ -23170,26 +23009,17 @@
   "r327": {
    "priceNote": "25 $ la place « Rush » (frais compris)",
    "url": "https://www.metopera.org/tickets/rush-tickets/",
-   "aVerifier": [
-    "url"
-   ],
-   "verification": "Vérifié le 9 déc. 2026 (metopera.org) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : lien"
+   "verification": "Vérifié le 9 déc. 2026 (metopera.org) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)"
   },
   "r479": {
    "priceNote": "Hot Seats : 10 $ ; 54 Below : places au bar et soirées à petit prix, plus un minimum de consommation",
    "url": "https://jazz.org",
-   "aVerifier": [
-    "url"
-   ],
-   "verification": "Vérifié le 10 déc. 2026 (BroadwayWorld, mai 2026) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : lien"
+   "verification": "Vérifié le 10 déc. 2026 (BroadwayWorld, mai 2026) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)"
   },
   "r481": {
    "priceNote": "🆓 Beaucoup de représentations gratuites ; certaines à prix libre ou à petit prix",
    "url": "https://www.juilliard.edu/calendar",
-   "aVerifier": [
-    "url"
-   ],
-   "verification": "Vérifié le 10 déc. 2026 (juilliard.edu) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : lien"
+   "verification": "Vérifié le 10 déc. 2026 (juilliard.edu) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)"
   },
   "r513": {
    "priceNote": "Environ 49 à 119 $ (21+, pièce d'identité demandée)",
@@ -23205,87 +23035,48 @@
   },
   "r741": {
    "url": "https://chicagothemusical.com",
-   "aVerifier": [
-    "url"
-   ],
-   "verification": "Vérifié le 10 déc. 2026 : à l'affiche d'après Broadway Direct (1er déc. 2026) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : lien"
+   "verification": "Vérifié le 10 déc. 2026 : à l'affiche d'après Broadway Direct (1er déc. 2026) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)"
   },
   "r742": {
    "url": "https://www.lionking.com",
-   "aVerifier": [
-    "url"
-   ],
-   "verification": "Vérifié le 10 déc. 2026 : à l'affiche d'après Broadway Direct (1er déc. 2026) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : lien"
+   "verification": "Vérifié le 10 déc. 2026 : à l'affiche d'après Broadway Direct (1er déc. 2026) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)"
   },
   "r743": {
    "url": "https://wickedthemusical.com",
-   "aVerifier": [
-    "url"
-   ],
-   "verification": "Vérifié le 10 déc. 2026 : à l'affiche d'après Broadway Direct (1er déc. 2026) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : lien"
+   "verification": "Vérifié le 10 déc. 2026 : à l'affiche d'après Broadway Direct (1er déc. 2026) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)"
   },
   "r744": {
-   "url": "https://hamiltonmusical.com",
-   "aVerifier": [
-    "url"
-   ],
-   "verification": "Vérifié le 10 déc. 2026 : à l'affiche d'après Broadway Direct (1er déc. 2026) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : lien"
+   "verification": "Vérifié le 10 déc. 2026 : à l'affiche d'après Broadway Direct (1er déc. 2026) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)"
   },
   "r745": {
    "url": "https://www.aladdinthemusical.com",
-   "aVerifier": [
-    "url"
-   ],
-   "verification": "Vérifié le 10 déc. 2026 : à l'affiche d'après Broadway Direct (1er déc. 2026) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : lien"
+   "verification": "Vérifié le 10 déc. 2026 : à l'affiche d'après Broadway Direct (1er déc. 2026) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)"
   },
   "r746": {
    "url": "https://bookofmormonbroadway.com",
-   "aVerifier": [
-    "url"
-   ],
-   "verification": "Vérifié le 10 déc. 2026 : à l'affiche d'après Broadway Direct (1er déc. 2026) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : lien"
+   "verification": "Vérifié le 10 déc. 2026 : à l'affiche d'après Broadway Direct (1er déc. 2026) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)"
   },
   "r747": {
-   "url": "https://broadwaydirect.com/show/mj/",
-   "aVerifier": [
-    "url"
-   ],
-   "verification": "Vérifié le 10 déc. 2026 : à l'affiche d'après Broadway Direct (1er déc. 2026) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : lien"
+   "verification": "Vérifié le 10 déc. 2026 : à l'affiche d'après Broadway Direct (1er déc. 2026) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)"
   },
   "r748": {
    "url": "https://www.hadestown.com",
-   "aVerifier": [
-    "url"
-   ],
-   "verification": "Vérifié le 10 déc. 2026 : à l'affiche d'après Broadway Direct (1er déc. 2026) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : lien"
+   "verification": "Vérifié le 10 déc. 2026 : à l'affiche d'après Broadway Direct (1er déc. 2026) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)"
   },
   "r750": {
-   "url": "https://www.harrypottertheplay.com/us/",
-   "aVerifier": [
-    "url"
-   ],
-   "verification": "Vérifié le 10 déc. 2026 : à l'affiche d'après Broadway Direct (1er déc. 2026) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : lien"
+   "verification": "Vérifié le 10 déc. 2026 : à l'affiche d'après Broadway Direct (1er déc. 2026) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)"
   },
   "r751": {
    "url": "https://broadwaydirect.com/show/the-great-gatsby/",
-   "aVerifier": [
-    "url"
-   ],
-   "verification": "Vérifié le 10 déc. 2026 : à l'affiche d'après Broadway Direct (1er déc. 2026) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : lien"
+   "verification": "Vérifié le 10 déc. 2026 : à l'affiche d'après Broadway Direct (1er déc. 2026) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)"
   },
   "r752": {
    "url": "https://www.maybehappyending.com",
-   "aVerifier": [
-    "url"
-   ],
-   "verification": "Vérifié le 10 déc. 2026 : à l'affiche d'après Broadway Direct (1er déc. 2026) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : lien"
+   "verification": "Vérifié le 10 déc. 2026 : à l'affiche d'après Broadway Direct (1er déc. 2026) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)"
   },
   "r754": {
    "url": "https://broadwaydirect.com/show/the-outsiders/",
-   "aVerifier": [
-    "url"
-   ],
-   "verification": "Vérifié le 10 déc. 2026 : à l'affiche d'après Broadway Direct (1er déc. 2026) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : lien"
+   "verification": "Vérifié le 10 déc. 2026 : à l'affiche d'après Broadway Direct (1er déc. 2026) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)"
   },
   "r940": {
    "priceNote": "🆓 Gratuit, sans inscription",
@@ -23302,24 +23093,14 @@
   },
   "r932": {
    "url": "https://www.dance.nyc/for-audiences/community-calendar/",
-   "aVerifier": [
-    "hours"
-   ],
-   "verification": "Vérifié le 13 déc. 2026 sur dance.nyc (lieu, prix, format) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : horaires"
+   "verification": "Vérifié le 13 déc. 2026 sur dance.nyc (lieu, prix, format) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)"
   },
   "r946": {
-   "url": "https://luma.com/dmf63e70",
-   "aVerifier": [
-    "url"
-   ],
-   "verification": "Vérifié le 13 déc. 2026 (Luma, Time Out) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : lien"
+   "verification": "Vérifié le 13 déc. 2026 (Luma, Time Out) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)"
   },
   "r945": {
    "url": "https://www.eventbrite.com",
-   "aVerifier": [
-    "url"
-   ],
-   "verification": "Vérifié le 13 déc. 2026 sur Eventbrite (lieux, format, tranche d'âge) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; à vérifier dans Chrome : lien"
+   "verification": "Vérifié le 13 déc. 2026 sur Eventbrite (lieux, format, tranche d'âge) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)"
   },
   "r639": {
    "hours": "Selon les dates de chaque vente (voir le détail ci-dessous)",
