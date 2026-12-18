@@ -538,6 +538,12 @@
       tint: "#FCEEEE",
       svg: `<rect width="30" height="20" fill="#fff"/><g fill="#ED0000"><rect width="30" height="4"/><rect y="8" width="30" height="4"/><rect y="16" width="30" height="4"/></g><path d="M0 0 15 10 0 20z" fill="#0050F0"/><path d="M5 7.6l.6 1.8h1.9l-1.5 1.1.6 1.8L5 11.2l-1.6 1.1.6-1.8-1.5-1.1h1.9z" fill="#fff"/>`
     },
+    CZ: {
+      name: "Tch\xE9quie",
+      stripe: ["#FFFFFF", "#D7141A", "#11457E"],
+      tint: "#EEF2F8",
+      svg: `<rect width="30" height="20" fill="#fff"/><rect y="10" width="30" height="10" fill="#D7141A"/><path d="M0 0 15 10 0 20z" fill="#11457E"/>`
+    },
     JM: {
       name: "Jama\xEFque",
       stripe: ["#009B3A", "#FED100", "#000000"],

@@ -1,5 +1,13 @@
 # Journal des mises à jour
 
+## 19 décembre 2026 (v2.40.0 : 2e lot de perles cachées)
+- Demande de Julie : d'autres perles, avec une attention particulière à la sécurité. Règle : « tout ce qui passe le test » des zones à éviter le soir.
+- Test : chaque adresse passée dans zoneAt (js/zones.js). Aucune à moins de 50 m d'une zone ; Bill's Place à environ 180 m (conseil d'accès le soir ajouté), CUP @ Africa Center à 100 m et Mushtari à 150 m (cafés de jour).
+- 14 fiches existantes taguées « Perle cachée » : Marjorie Eliot, Bill's Place, Barbès, LunÀtico, Terraza 7, Arthur's Tavern, Cha-An, CUP @ Africa Center, Mushtari, Greenacre Park, Roxy Cinema, Silent Book Club, vernissages de Chelsea, Russian & Turkish Baths.
+- r968-r977 : Lexington Candy Shop, The Chipped Cup, Housing Works Bookstore Café, Cafe con Libros, Hibiscus Brew, Milk & Roses, Palenque (arepas sans gluten), Pete's Candy Store, Cellar Dog, Bohemian Hall & Beer Garden. Drapeau Tchéquie ajouté. Coordonnées approchées à un pâté de maisons près.
+- Écartés : The Owl Music Parlor (fermé fin 2025), Sunny's Bar (Red Hook, isolé le soir), Rue B (fermé), Jalopy (statut non confirmé).
+- Script : tools/perles_2026_12_19b.py (relançable, après perles_2026_12_19.py, avant build.py).
+
 ## 19 décembre 2026 (v2.39.0 : 14 perles cozy, bohèmes et cafés pour télétravailler)
 - Demande de Julie : des « perles » pas chères, originales, cozy, pour un café ou télétravailler, sans gluten si possible ; pas de lieux chics ni de spots à influenceurs. Toutes choisies par Julie.
 - r954-r967 : Ginjan Cafe (East Harlem), Postcrypt Coffeehouse (folk gratuit, Columbia), Hungarian Pastry Shop, église des marins norvégiens, église de Suède, Book Club Bar, The Uncommons, Caffe Reggio, Crossroads Cafe, Cafe Erzulie (sur événements seulement), Ngatso Cafe, Mya Coffee (sans gluten), Reforesters Laboratory (sans gluten), Root Hill Cafe (carte sans gluten). Silvana (r210) déjà présente : marquée « Perle cachée ».
