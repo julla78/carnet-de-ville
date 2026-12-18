@@ -637,7 +637,7 @@ body::before{height:calc(6px + var(--safe-top));border-radius:0 0 12px 12px}
 .flip__cue{margin:auto 0 0;padding-top:10px;font:600 .82rem/1.3 var(--sans);color:var(--jade);text-align:right}
 .flip-actions{display:none;gap:10px;margin:0 0 6px}.flip-actions .btn{flex:1}
 .has-flipped>.flip-actions{display:flex}
-.has-flipped>.flip-hint{display:none}
+.flip-hint{display:none;margin:0 0 6px}.has-flipped>.flip-hint{display:block}
 .en-day{padding:14px 16px}
 .en-day .linkish{margin-top:2px}
 @media (prefers-reduced-motion: reduce){.flip__inner{transition:none}}
@@ -872,3 +872,35 @@ dialog:not([open]){display:none}
 dialog.dialog--modal{position:fixed;left:0;right:0;bottom:0;z-index:1000;box-shadow:0 0 0 100vmax rgba(28,28,28,.45);overflow:auto}
 html.has-dialog{overflow:hidden}
 .favs__go{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 4px}
+
+/* ---------- v2.32 : le titre I ♥ NY ramène à l'accueil ---------- */
+.masthead__home{color:inherit;text-decoration:none;display:inline-block;border-radius:6px;-webkit-tap-highlight-color:transparent}
+.masthead__home:hover .heart{transform:scale(1.12)}
+.masthead__home .heart{display:inline-block;transition:transform .15s ease}
+.masthead__home:active{opacity:.75}
+.masthead__home:focus-visible{outline:3px solid #0B6E4F;outline-offset:4px}
+@media (prefers-reduced-motion:reduce){.masthead__home .heart{transition:none}.masthead__home:hover .heart{transform:none}}
+
+/* Boost du jour : affiches illustrées (v2.34) */
+.boost__poster { margin: 10px auto 6px; max-width: 340px; }
+.boost__poster img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 4; border-radius: 12px; background: rgba(255,255,255,.12); box-shadow: 0 6px 18px rgba(0,0,0,.25); }
+.boost__poster-alt { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.boost__poster.is-broken img { display: none; }
+.boost__poster.is-broken .boost__poster-alt { position: static; width: auto; height: auto; overflow: visible; clip: auto; white-space: normal; font: 600 1.2rem/1.4 var(--serif); color: inherit; }
+
+/* ---- v2.35 : aide juste-à-temps (js/hints.js) et questions fréquentes ---- */
+/* Une rangée qui défile de côté s'estompe à droite tant qu'il reste des boutons cachés. */
+.has-more{-webkit-mask-image:linear-gradient(to right,#000 calc(100% - 44px),transparent);mask-image:linear-gradient(to right,#000 calc(100% - 44px),transparent)}
+/* Un choix allumé porte une petite croix : on voit qu'on peut le retirer. */
+.chip[data-multi][aria-pressed="true"]::after,.chip[data-quick][aria-pressed="true"]::after{content:"×";margin-left:6px;font-weight:800;opacity:.85}
+/* Rappel du jour à l'accueil (sauvegarde ou installation). */
+.tip{margin:10px 0 14px;padding:12px 14px;border:2px solid var(--hibiscus,#B3135F);border-radius:14px;background:#FFF0F5}
+.tip p{margin:0 0 8px;line-height:1.45}
+.tip__actions{display:flex;gap:14px;align-items:center}
+/* Questions fréquentes */
+.help__group{margin:18px 0 4px;font:700 .78rem/1.2 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--jade,#0B6E4F)}
+.help__block summary{cursor:pointer;padding:10px 30px 10px 0;list-style:none;position:relative}
+.help__block summary::-webkit-details-marker{display:none}
+.help__block summary::after{content:"+";position:absolute;right:4px;top:8px;font-size:1.3rem;font-weight:700;color:var(--hibiscus,#B3135F)}
+.help__block[open]>summary::after{content:"−"}
+.help__block p{margin:4px 0 8px}
