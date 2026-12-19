@@ -12416,7 +12416,6 @@
     polyline(route, { color: "#B3135F", weight: 5, lineCap: "round", lineJoin: "round", interactive: false }).addTo(walkM);
     (walk3.pauses || []).forEach((p) => {
       if (!p.lat) return;
-      bounds.push([p.lat, p.lng]);
       marker([p.lat, p.lng], {
         icon: divIcon({ className: "pin", html: `<span class="pin__pause" aria-hidden="true">${PAUSE_ICON[p.moment] || "\u2615"}</span>`, iconSize: [28, 28], iconAnchor: [14, 14] }),
         keyboard: false
