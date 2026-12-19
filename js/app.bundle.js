@@ -13249,10 +13249,10 @@ Ce qui n'y figure pas sera perdu.`)) return;
   </a>`;
   function renderYoga() {
     const y = ref.yoga;
-    if (!y) return `<h2 class="section-title">Yoga</h2><p class="lede">Contenu indisponible.</p>`;
+    if (!y) return `<h2 class="section-title">Yoga et sport \xE0 la maison</h2><p class="lede">Contenu indisponible.</p>`;
     const mine = myVideos();
     return `
-    <h2 class="section-title">Yoga</h2>
+    <h2 class="section-title">Yoga et sport \xE0 la maison</h2>
     <nav class="yoga-nav" aria-label="Types de yoga">${y.groups.map((g) => `
       <button type="button" data-yoga-jump="${esc(g.id)}" style="--c:${esc(g.color)}">${esc(g.title)}</button>`).join("")}
     </nav>
@@ -13475,6 +13475,10 @@ Ce qui n'y figure pas sera perdu.`)) return;
     ${q(
     "Voir ce qu'il y a autour de moi sur une carte ?",
     `<p>Touchez \xAB Carte \xBB dans la barre du bas : tout ce qui est autour de vous, vos c\u0153urs, les zones \xE0 \xE9viter et \xAB \u25CE Me situer \xBB. Deux boutons : \xAB Tout autour de moi \xBB ou \xAB \u2665 Mes favoris \xBB, et \xAB Ouvert maintenant \xBB.</p><p>Pour une carte filtr\xE9e (brunch, gratuit, un quartier\u2026), cherchez dans Chercher puis touchez \xAB Carte \xBB juste au-dessus des r\xE9sultats : elle suit les filtres en direct.</p>`
+  )}
+    ${q(
+    "O\xF9 sont le yoga et les s\xE9ances \xE0 la maison ?",
+    `<p>Touchez \xAB Bouger \xBB dans la barre du bas : la page \xAB Yoga et sport \xE0 la maison \xBB regroupe les s\xE9ances \xE0 faire chez soi.</p>`
   )}
     ${q(
     "O\xF9 est pass\xE9 l'Agenda ?",

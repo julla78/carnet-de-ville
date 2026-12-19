@@ -27,10 +27,10 @@ const card = (c) => `
 
 export function renderYoga() {
   const y = ref.yoga;
-  if (!y) return `<h2 class="section-title">Yoga</h2><p class="lede">Contenu indisponible.</p>`;
+  if (!y) return `<h2 class="section-title">Yoga et sport à la maison</h2><p class="lede">Contenu indisponible.</p>`;
   const mine = myVideos();
   return `
-    <h2 class="section-title">Yoga</h2>
+    <h2 class="section-title">Yoga et sport à la maison</h2>
     <nav class="yoga-nav" aria-label="Types de yoga">${y.groups.map((g) => `
       <button type="button" data-yoga-jump="${esc(g.id)}" style="--c:${esc(g.color)}">${esc(g.title)}</button>`).join("")}
     </nav>

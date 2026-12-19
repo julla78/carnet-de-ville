@@ -203,6 +203,7 @@ details summary { min-height: var(--tap); display: flex; align-items: center; fo
   background: var(--ink);
   padding-bottom: var(--safe-bottom);
 }
+.tabbar__item span { white-space: nowrap; }
 .tabbar__item { min-height: var(--tabbar-h); border: 0; background: none; display: grid; justify-items: center; align-content: center; gap: 3px; font-size: .68rem; font-weight: 500; color: #E9DCCB; padding: 6px 2px; }
 .tabbar__item svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linejoin: round; stroke-linecap: round; }
 .tabbar__item[aria-current="page"] { color: var(--marigold); font-weight: 700; }
