@@ -150,24 +150,24 @@
   },
   {
    "day": 7,
-   "title": "Harlem et les universités (idéalement un dimanche)",
-   "morning": "Un culte gospel à Harlem (arriver tôt, tenue correcte, rester jusqu'à la fin).",
-   "afternoon": "Columbia et la cathédrale Saint-Jean-le-Divin, puis City College (CUNY) et les brownstones de Hamilton Heights.",
-   "evening": "Soul food chez Sylvia's et jazz à Harlem.",
+   "title": "Harlem et Sugar Hill (un dimanche)",
+   "morning": "Un culte gospel à Mount Neboh (arriver tôt, tenue correcte, rester jusqu'à la fin), puis le brunch jazz du dimanche au Red Rooster.",
+   "afternoon": "Les brownstones de Mount Morris Park, puis la ligne C jusqu'à Sugar Hill : Sylvan Terrace, le manoir Morris-Jumel et le jazz gratuit chez Marjorie Eliot à 15h30.",
+   "evening": "Soul food chez Sylvia's (en taxi), et un cocktail à Harlem pour les courageux.",
    "walks": [
-    "w61",
-    "w24",
-    "w11"
+    "w21",
+    "w25"
    ],
    "places": [
     "r315",
-    "r714",
-    "r728",
-    "r715",
-    "r344"
+    "r978",
+    "r922",
+    "r344",
+    "r864",
+    "r995"
    ],
    "events": [],
-   "tip": "Visite guidée de Columbia : réserver deux semaines avant. Plusieurs rues de Harlem sont « sûres de jour mais moins le soir » : rentrer en taxi."
+   "tip": "Tout du sud au nord, sans revenir en arrière. Réserver le Red Rooster et Sylvia's. Éviter Adam Clayton Powell Jr Blvd entre la 114e et la 121e rue et Lenox Ave au nord de la 126e : rester sur Frederick Douglass Blvd, et rentrer en taxi le soir."
   },
   {
    "day": 8,
@@ -214,11 +214,12 @@
    "day": 10,
    "title": "Au choix, selon les envies",
    "morning": "Les Cloîtres et Fort Tryon Park, ou le Muséum d'histoire naturelle.",
-   "afternoon": "Le téléphérique de Roosevelt Island, le Bronx (jardin botanique, Arthur Avenue) ou un match. Autres idées : la visite guidée de l'ONU, le porte-avions Intrepid ou le Bronx Zoo.",
+   "afternoon": "Le téléphérique de Roosevelt Island, le Bronx (jardin botanique, Arthur Avenue), Morningside Heights (la cathédrale, Columbia, Riverside Church) ou un match. Autres idées : la visite guidée de l'ONU, le porte-avions Intrepid ou le Bronx Zoo.",
    "evening": "Le dernier soir : une vue depuis Brooklyn Bridge Park ou le One World Observatory.",
    "walks": [
     "w26",
-    "w43"
+    "w43",
+    "w61"
    ],
    "places": [
     "r310",
@@ -228,7 +229,10 @@
     "r426",
     "r731",
     "r733",
-    "r739"
+    "r739",
+    "r728",
+    "r740",
+    "r714"
    ],
    "events": [],
    "tip": "Regarder l'agenda du guide : un marché, une fête ou un concert gratuit tombe peut-être pendant le séjour."
@@ -1308,5 +1312,33 @@
   "w43",
   "w65"
  ],
- "archiLede": "Les balades à faire avec des amis de passage : les grands monuments d'abord, puis les quartiers les plus photogéniques. Chacune a son café en route et l'avis sécurité (données NYPD 2026)."
+ "archiLede": "Les balades à faire avec des amis de passage : les grands monuments d'abord, puis les quartiers les plus photogéniques. Chacune a son café en route et l'avis sécurité (données NYPD 2026).",
+ "brownstones": {
+  "lede": "Les maisons de grès brun (brownstones) sont l'image du New York résidentiel. Voici où voir les plus belles. Les premières sont sûres de jour comme le soir ; celles de Harlem et Bed-Stuy sont à faire de jour.",
+  "groups": [
+   {
+    "t": "Sûres de jour comme le soir",
+    "walks": [
+     "w07",
+     "w45",
+     "w69",
+     "w48",
+     "w80",
+     "w13",
+     "w70",
+     "w50",
+     "w27"
+    ]
+   },
+   {
+    "t": "De jour seulement",
+    "walks": [
+     "w21",
+     "w23",
+     "w24",
+     "w52"
+    ]
+   }
+  ]
+ }
 }

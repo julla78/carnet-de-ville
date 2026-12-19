@@ -126,3 +126,21 @@ html.has-map-full, html.has-map-full body { overflow: hidden; }
 .btn { border-radius: 999px; }
 .before, .stop { border-radius: 22px; }
 .reserve { border-radius: 18px; }
+
+/* v2.54 : bandeau pratique, histoire, avis franc, pauses en chemin, plan B, séjours courts, brownstones. */
+.dayinfo { list-style: none; margin: 0 4px 10px; padding: 0; font-size: .92rem; }
+.dayinfo li { margin: 2px 0; }
+.story { background: #eef5fa; border-radius: 12px; padding: 8px 14px; margin: 0 0 10px; }
+.story summary { font-weight: 700; color: var(--blue); cursor: pointer; }
+.story p { margin: 6px 0; }
+.fact { font-style: italic; }
+.verdict { margin-left: auto; font-size: .78rem; font-weight: 700; padding: 2px 8px; border-radius: 99px; white-space: nowrap; }
+.verdict--in { background: #e3f3e6; color: #1f6b33; }
+.verdict--out { background: #f1eee9; color: #6b5a3e; }
+.pauses { background: #fff; border: 1px dashed #c9b8a6; border-radius: 12px; padding: 10px 14px; margin: 12px 0; }
+.pauses ul { margin: 6px 0 0; padding-left: 18px; }
+.pauses li { margin: 6px 0; font-size: .92rem; }
+.planb { background: #eef1f6; border-radius: 12px; padding: 10px 14px; margin: 0 0 12px; font-size: .95rem; }
+.short li { margin: 4px 0; }
+#brownstones h4 { margin: 14px 0 4px; color: var(--blue); }
+.gpin--cafe { background: #fff !important; color: #6b4a2b !important; border: 2px solid #6b4a2b; font-size: 13px; }

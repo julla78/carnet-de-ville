@@ -23871,6 +23871,130 @@
    ],
    "access": "Arriver par le métro B ou D à 167 St (sur le Grand Concourse), puis 5 min à pied vers le sud sur le Grand Concourse : trajet sans zone à éviter ; Éviter la station 170 St et les rues à l'est du Grand Concourse autour de la 166th St, signalées le soir ; Venir de jour (musée ouvert jusqu'à 18h) ; en hiver, il fait nuit vers 16h30 : repartir tôt ou en taxi",
    "trip": "B ou D jusqu'à 167 St puis 5 min à pied"
+  },
+  {
+   "id": "r995",
+   "name": "Lee Lee's Baked Goods (rugelach, Harlem)",
+   "category": "Restaurants & Cafés",
+   "zone": "Harlem & Bronx",
+   "address": "283 W 118th St (entre Frederick Douglass Blvd et St Nicholas Ave), New York, NY 10026",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "hours": "Lun-sam 11h-19h ; dim 12h-17h (Restaurantji, relevé le 19 déc. 2026)",
+   "booking": "Sans réservation. Comptoir à emporter.",
+   "about": "La petite boutique d'Alvin Lee Smalls, célèbre pour ses rugelach (petits croissants fourrés) au beurre, abricot ou chocolat, et ses gâteaux maison.",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "gfNote": "Pâtisseries au blé uniquement : pour les amis.",
+   "tags": [
+    "Perle cachée",
+    "Goûter",
+    "Pas cher",
+    "Harlem"
+   ],
+   "url": "",
+   "rating": "4,7/5 sur Restaurantji (234 avis, relevé le 19 déc. 2026)",
+   "verification": "Vérifié le 19 déc. 2026 : NYC Tourism (adresse), Restaurantji (horaires, note), Afar et Forward (spécialité) ; trajet depuis le métro contrôlé contre les zones",
+   "access": "Venir par le métro B ou C à 116th St (Frederick Douglass Blvd), puis Frederick Douglass Blvd jusqu'à la 118e rue et à gauche (5 min).",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "_enrich": [
+    "Pâtisserie",
+    "Boulangerie & pâtisserie",
+    null,
+    [
+     40.80541,
+     -73.95367
+    ]
+   ]
+  },
+  {
+   "id": "r996",
+   "name": "Bo's Bagels (bagels faits main, Harlem)",
+   "category": "Restaurants & Cafés",
+   "zone": "Harlem & Bronx",
+   "address": "235 W 116th St (entre Frederick Douglass Blvd et Adam Clayton Powell Jr Blvd), New York, NY 10026",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "hours": "Tous les jours 8h-15h (Time Out, relevé le 19 déc. 2026)",
+   "booking": "Sans réservation. File rapide, quelques places assises.",
+   "about": "Bagels roulés à la main et bouillis avant cuisson, bialys et cream cheese maison aux parfums originaux (tofu-ciboule, érable-noix). Ouvert depuis 2017.",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "gfNote": "Bagels au blé : pour les amis.",
+   "tags": [
+    "Perle cachée",
+    "Brunch",
+    "Pas cher",
+    "Harlem"
+   ],
+   "url": "",
+   "rating": "Parmi les meilleurs bagels de la ville selon Time Out (relevé le 19 déc. 2026)",
+   "verification": "Vérifié le 19 déc. 2026 : Time Out (adresse, horaires), Toast (commande en ligne active), Amsterdam News (ouverture en 2017) ; trajet depuis le métro contrôlé contre les zones",
+   "access": "Venir par le métro B ou C à 116th St (Frederick Douglass Blvd), puis 1 min vers l'est sur la 116e rue ; ne pas continuer jusqu'à Adam Clayton Powell Jr Blvd (secteur à éviter le soir).",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "Fermé l'après-midi : y aller le matin.",
+   "_enrich": [
+    "Bagels",
+    "Boulangerie & pâtisserie",
+    null,
+    [
+     40.80403,
+     -73.95445
+    ]
+   ]
+  },
+  {
+   "id": "r740",
+   "name": "Riverside Church (la plus haute église des États-Unis, Morningside)",
+   "category": "Monuments & Visites",
+   "zone": "Harlem & Bronx",
+   "address": "490 Riverside Dr (entre 120th et 122nd St), New York, NY 10027",
+   "price": "Gratuit (tour : 20 $, 25 $ le dimanche)",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 2
+   },
+   "hours": "Nef ouverte au public le dimanche 9h-15h, hors culte (10h30-12h30). Visite de la tour mer-sam à 11h et 14h, dim à 13h30 (site officiel, relevé le 19 déc. 2026)",
+   "booking": "Visite de la tour : billet en ligne sur trcnyc.org/tour, places limitées (12 ans minimum, environ 145 marches).",
+   "crowd": "Calme, sauf à la sortie du culte du dimanche.",
+   "about": "Église néogothique inspirée de la cathédrale de Chartres, financée par John D. Rockefeller Jr. et ouverte en 1930. Son carillon de 74 cloches est l'un des plus grands du monde ; Martin Luther King y a prononcé en 1967 son discours contre la guerre du Vietnam.",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "tags": [
+    "Incontournable",
+    "Amis en visite",
+    "Architecture",
+    "Pluie",
+    "Gratuit"
+   ],
+   "url": "https://www.trcnyc.org/tour",
+   "rating": "",
+   "verification": "Vérifié le 19 déc. 2026 : site officiel trcnyc.org (tour, nef, horaires, prix) ; à plus de 1 km de toute zone à éviter",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "_enrich": [
+    null,
+    "Lieu de culte",
+    null,
+    [
+     40.81179,
+     -73.96314
+    ]
+   ]
   }
  ],
  "patches": {
