@@ -19,6 +19,8 @@ function blank() {
     moods: null,  // null = humeurs par défaut ; sinon copie modifiée
     myQuotes: [], // citations ajoutées localement
     friends: [],  // sélection « Amis de passage » (ids de lieux)
+    heartsOffered: [], // lieux déjà proposés en favori d'office (une seule fois chacun)
+    heartsAuto: [],    // cœurs posés d'office et jamais touchés depuis (retirables proprement)
     updatedAt: null,
   };
 }
@@ -78,6 +80,8 @@ export function sanitizeCarnet(raw) {
   out.myQuotes = (Array.isArray(c.myQuotes) ? c.myQuotes : []).map(obj).filter((q) => q.text)
     .map((q) => ({ text: str(q.text), author: str(q.author, 300) }));
   out.friends = strList(c.friends);
+  out.heartsOffered = strList(c.heartsOffered).filter((id) => SAFE_ID.test(id));
+  out.heartsAuto = strList(c.heartsAuto).filter((id) => SAFE_ID.test(id));
   if ("eventWishes" in c) out.eventWishes = strList(c.eventWishes);
   if ("hiddenQuotes" in c) out.hiddenQuotes = strList(c.hiddenQuotes);
   if ("boost" in c) out.boost = sanitizeBoost(c.boost);
@@ -182,13 +186,48 @@ export const isFav = (placeId) => carnet.places[placeId]?.fav === true;
 export function toggleFav(placeId) {
   const e = entry(placeId);
   e.fav = !e.fav;
+  // Touché à la main : ce cœur est désormais le sien, un retrait groupé futur ne le concernera pas.
+  if (carnet.heartsAuto?.length) carnet.heartsAuto = carnet.heartsAuto.filter((id) => id !== placeId);
   save();
   return e.fav;
 }
 
+/* Cœurs proposés (v2.41) : il n'y a plus de « perles » à part. Les lieux bohèmes et
+   originaux sélectionnés (tag interne PRE_FAV des données) arrivent en favori
+   d'office, UNE seule fois par lieu : on note l'id dans heartsOffered, si bien qu'un
+   cœur retiré n'est jamais remis, et les cœurs déjà posés ne sont jamais touchés. */
+export const PRE_FAV = "Perle cachée";
+export function offerHearts(places) {
+  const done = new Set(carnet.heartsOffered || []);
+  let added = 0;
+  const auto = [...(carnet.heartsAuto || [])];
+  for (const p of places) {
+    if (!(p.tags || []).includes(PRE_FAV) || done.has(p.id)) continue;
+    done.add(p.id);
+    const e = entry(p.id);
+    if (!e.fav) { e.fav = true; added++; auto.push(p.id); }
+  }
+  if (done.size !== (carnet.heartsOffered || []).length) { carnet.heartsOffered = [...done]; carnet.heartsAuto = auto; save(); }
+  return added;
+}
+
+/** Retrait groupé (à appeler dans une future version) : ôte les cœurs posés d'office
+    pour ces lieux, sauf ceux touchés à la main depuis. */
+export function withdrawHearts(ids) {
+  const out = new Set(ids);
+  let n = 0;
+  for (const id of carnet.heartsAuto || []) if (out.has(id) && carnet.places[id]?.fav) { carnet.places[id].fav = false; n++; }
+  carnet.heartsAuto = (carnet.heartsAuto || []).filter((id) => !out.has(id));
+  if (n) save();
+  return n;
+}
+
 export function replaceAll(data) {
+  const offered = carnet.heartsOffered || [];
   Object.keys(carnet).forEach((k) => delete carnet[k]);
   Object.assign(carnet, sanitizeCarnet(data));
+  // Une vieille sauvegarde ne doit pas faire revenir des cœurs déjà proposés (et peut-être retirés).
+  carnet.heartsOffered = [...new Set([...(carnet.heartsOffered || []), ...offered])];
   save();
 }
 

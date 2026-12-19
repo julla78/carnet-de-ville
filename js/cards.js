@@ -4,7 +4,7 @@
 import { hoodLabel } from "./hoods.js";
 import { GF, SHELTER, findPlace } from "./data.js";
 import { isOpenNow, nyClock } from "./hours.js";
-import { carnet, peek, entry, save, photos, isSafeImage, isFav, toggleFav } from "./store.js";
+import { carnet, peek, entry, save, photos, isSafeImage, isFav, toggleFav, PRE_FAV } from "./store.js";
 import { addPhoto, removePhoto } from "./photos.js";
 import { esc, bullets, safeUrl, mapsUrl, shareText, toast } from "./util.js";
 import { openForm } from "./form.js";
@@ -31,6 +31,7 @@ function badges(p, mine) {
     gfBadge(p),
     p.price ? `<span class="badge">${esc(p.price)}</span>` : "",
     p.seasons?.length ? `<span class="badge">${esc(p.seasons.join(" · "))}</span>` : "",
+    p.access ? `<span class="badge badge--access">⚠ Chemin à lire</span>` : "",
     p.toConfirm && !p.isMine ? `<span class="badge badge--confirm">Infos à reconfirmer</span>` : "",
     p.isMine ? `<span class="badge badge--mine">Ajoutée par moi</span>` : "",
     mine?.done ? `<span class="badge badge--done">✓ Déjà fait</span>` : "",
@@ -124,6 +125,7 @@ export async function openDetail(id, onChange) {
       ${cuisineLine(p, true)}
       ${p.desc || p.about ? `<p class="sheet__desc">${esc(p.desc || p.about)}</p>` : ""}
       <div class="badges">${badges(p, mine)}</div>
+      ${p.access ? `<div class="access-warn" role="note"><div class="access-warn__t">⚠ Attention, zone à éviter : comment y aller</div>${bullets(p.access)}</div>` : ""}
       ${p.pins?.length ? `<div class="minimap" id="minimap" role="img" aria-label="Carte : emplacement de ${esc(p.name)}"></div>` : ""}
 
       <div class="btn-row">
@@ -172,7 +174,7 @@ export async function openDetail(id, onChange) {
         ${fact("Quand c'est très fréquenté", bullets(p.crowd || ""))}
         ${fact("Budget", [esc(p.price), p.priceNote ? bullets(p.priceNote) : ""].filter(Boolean).join(p.priceNote?.includes(";") ? "" : " · "))}
         ${fact("Sans gluten", gfText)}
-        ${fact("Occasions", esc((p.tags || []).join(" · ")))}
+        ${fact("Occasions", esc((p.tags || []).filter((t) => t !== PRE_FAV).join(" · ")))}
         ${url ? fact("Site", `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(url.replace(/^https?:\/\//, ""))}</a>`) : ""}
         ${fact("Vérification", bullets(p.verification))}
         ${fact("Point de vigilance", esc(p.auditNote), "fact--audit")}

@@ -14,7 +14,8 @@ import { openForm } from "./form.js";
 import { renderBoost, bindBoost } from "./quotes.js";
 import { renderCarnet, bindCarnet, checkQuota } from "./carnet.js";
 import { renderYoga, bindYoga } from "./moods.js";
-import { esc } from "./util.js";
+import { esc, toast } from "./util.js";
+import { offerHearts } from "./store.js";
 import { renderMapView } from "./map.js";
 import { renderEnvies, bindEnvies, renderIntro } from "./envies.js";
 import { renderWalks, handleWalkClick, openWalk } from "./walks.js";
@@ -327,7 +328,9 @@ main.addEventListener("input", (e) => {
     main.innerHTML = `<p class="empty">Impossible de charger le guide. Vérifiez la connexion pour le premier lancement.</p>`;
     return;
   }
+  const hearts = offerHearts(ref.places);
   render(location.hash.slice(1) || "accueil");
+  if (hearts) toast(`♥ ${hearts} lieux bohèmes et originaux ajoutés à vos favoris. Un cœur en trop ? Touchez-le sur la fiche pour le retirer.`, 7000);
   checkQuota();
   // Le service worker n'existe qu'en http(s) : ignoré quand on ouvre le fichier en local.
   setupUpdates();
