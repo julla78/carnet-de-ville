@@ -8,7 +8,7 @@
    Le carnet personnel (localStorage / IndexedDB) n'est jamais touché ici.
    Incrémenter VERSION à chaque publication.
    ========================================================================== */
-const VERSION = "v2.41.0";
+const VERSION = "v2.41.1";
 const CACHE = `iloveny-${VERSION}`;
 const NETWORK_TIMEOUT_MS = 3500;
 
@@ -64,7 +64,8 @@ function networkFirst(request) {
     const timer = setTimeout(() => {
       fromCache().then((hit) => { if (hit && !settled) { settled = true; resolve(hit); } });
     }, NETWORK_TIMEOUT_MS);
-    fetch(request)
+    // no-cache : on revalide auprès du serveur, sinon le cache HTTP (10 min sur GitHub Pages) resservait l'ancienne version.
+    fetch(request, { cache: "no-cache" })
       .then((res) => { clearTimeout(timer); store(request, res); if (!settled) { settled = true; resolve(res); } })
       .catch(() => {
         clearTimeout(timer);
