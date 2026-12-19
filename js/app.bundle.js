@@ -2136,8 +2136,7 @@
       if (f.country && f.country !== "all" && !filterCountries(p.country).some(([c]) => c === f.country)) return false;
       if (f.walk !== "all" && !(p.walk103 != null && p.walk103 <= Number(f.walk))) return false;
       if (f.season !== "all" && p.seasons?.length && !p.seasons.includes(f.season)) return false;
-      if (f.fav && !isFav(p.id)) return false;
-      if (f.wish && !isWish(p.id)) return false;
+      if ((f.fav || f.wish) && !(f.fav && isFav(p.id) || f.wish && isWish(p.id))) return false;
       if (f.rain && p.shelter !== "abri") return false;
       if (f.free && !isFree(p)) return false;
       if (f.canEat && !canEat(p)) return false;
@@ -2309,8 +2308,8 @@
     return `
     <div class="seg seg--full" role="group" aria-label="Que montrer sur la carte ?">
       ${seg(`data-action="carte-all"`, "Tout autour de moi", !f.fav && !f.wish)}
-      ${seg(`data-action="wish-map"`, "\u2661 Mes envies", !!f.wish)}
-      ${seg(`data-action="fav-map"`, "\u2665 Mes favoris", !!f.fav)}
+      ${seg(`data-action="wish-map"`, "\u2661 Envies", !!f.wish)}
+      ${seg(`data-action="fav-map"`, "\u2665 Favoris", !!f.fav)}
     </div>
     <div class="chips carte-chips">
       <button class="chip" data-quick="openNow" aria-pressed="${!!f.openNow}">Ouvert maintenant</button>
@@ -14084,6 +14083,8 @@
   async function openDetail(id, onChange3) {
     const p = findPlace(id);
     if (!p) return;
+    const prev = sheet4().open && sheet4().dataset.place === p.id && sheet4().querySelector('[data-act="wish"]') ? sheet4().querySelector(".sheet__inner")?.scrollTop || 0 : 0;
+    sheet4().dataset.place = p.id;
     const mine2 = entry(p.id);
     const url = safeUrl(p.url);
     const gfText = p.gf === "na" ? "" : [GF[p.gf] ? esc(GF[p.gf]) : "", p.gfNote ? bullets(p.gfNote) : ""].filter(Boolean).join(p.gfNote && p.gfNote.includes(";") ? "" : " : ");
@@ -14171,6 +14172,15 @@
     renderPhotos(p.id);
     bindDetail(p, mine2, onChange3);
     if (!sheet4().open) sheet4().showModal();
+    if (prev) {
+      const inner = sheet4().querySelector(".sheet__inner");
+      if (inner) {
+        inner.scrollTop = prev;
+        requestAnimationFrame(() => {
+          inner.scrollTop = prev;
+        });
+      }
+    }
     if (p.pins?.length) miniMap(document.getElementById("minimap"), p);
   }
   function aroundBlock(p) {
@@ -15010,7 +15020,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
   )}
     ${q(
     "Voir ce qu'il y a autour de moi sur une carte ?",
-    `<p>Touchez \xAB Carte \xBB dans la barre du bas : tout ce qui est autour de vous, vos c\u0153urs, les zones \xE0 \xE9viter et \xAB \u25CE Me situer \xBB. Trois boutons : \xAB Tout autour de moi \xBB, \xAB \u2661 Mes envies \xBB (c\u0153urs bleus) ou \xAB \u2665 Mes favoris \xBB (c\u0153urs rouges), et \xAB Ouvert maintenant \xBB.</p><p>Pour une carte filtr\xE9e (brunch, gratuit, un quartier\u2026), cherchez dans Chercher puis touchez \xAB Carte \xBB juste au-dessus des r\xE9sultats : elle suit les filtres en direct.</p>`
+    `<p>Touchez \xAB Carte \xBB dans la barre du bas : tout ce qui est autour de vous, vos c\u0153urs, les zones \xE0 \xE9viter et \xAB \u25CE Me situer \xBB. \xAB Tout autour de moi \xBB, ou les bascules \xAB \u2661 Envies \xBB (c\u0153urs bleus) et \xAB \u2665 Favoris \xBB (c\u0153urs rouges) : l'une, l'autre ou les deux ensemble. Les m\xEAmes bascules existent dans Chercher et dans chaque rubrique (\xAB \u2661 Mes envies \xBB, \xAB \u2665 Mes favoris \xBB), en liste comme en carte.</p><p>Pour une carte filtr\xE9e (brunch, gratuit, un quartier\u2026), cherchez dans Chercher puis touchez \xAB Carte \xBB juste au-dessus des r\xE9sultats : elle suit les filtres en direct.</p>`
   )}
     ${q(
     "O\xF9 sont le yoga et les s\xE9ances \xE0 la maison ?",
@@ -16679,7 +16689,23 @@ Ce qui n'y figure pas sera perdu.`)) return;
   var main = document.getElementById("main");
   var filtersOf = (route) => filters[route] ||= route === "carte" ? { ...initialFilters(), view: "map" } : initialFilters();
   var tabPlaces = (c) => allPlaces().filter(c.match);
+  function focusKey(el) {
+    if (!el || el === document.body || !main.contains(el)) return null;
+    for (const a of el.attributes) if (a.name.startsWith("data-") || a.name === "id") return `[${a.name}="${CSS.escape(a.value)}"]`;
+    return null;
+  }
   function render(route = current2) {
+    const same = (OLD[route] || route) === current2;
+    const y = window.scrollY, key = same ? focusKey(document.activeElement) : null;
+    renderPage(route);
+    if (!same) return;
+    window.scrollTo(0, y);
+    requestAnimationFrame(() => {
+      window.scrollTo(0, y);
+      if (key) main.querySelector(key)?.focus({ preventScroll: true });
+    });
+  }
+  function renderPage(route = current2) {
     if (OLD[route]) route = OLD[route];
     if (route.startsWith("r-") && MERGED[route.slice(2)]) {
       const from = route.slice(2);
@@ -16824,6 +16850,10 @@ Ce qui n'y figure pas sera perdu.`)) return;
     renderExtra(f.q);
     const results2 = document.getElementById("results");
     if (f.view === "map") {
+      if (f.fav && f.wish && !list2.length) {
+        results2.innerHTML = `<p class="empty">Ni envie ni favori ici pour l'instant : touchez \xAB \u2661 Envie de tester \xBB ou \xAB \u2665 Favori \xBB sur une fiche.</p>`;
+        return;
+      }
       if (f.fav && !list2.length) {
         results2.innerHTML = `<p class="empty">Aucun favori ici pour l'instant. Un lieu devient favori (c\u0153ur rouge) quand vous le notez 4 ou 5 \xE9toiles apr\xE8s \xAB J'y suis all\xE9e \xBB, ou avec \xAB \u2665 Favori \xBB sur sa fiche.</p>`;
         return;
@@ -16839,7 +16869,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
       });
       if (cfg.mapOnly) {
         const n = list2.length, s = n > 1 ? "s" : "";
-        count.textContent = f.openNow ? `${n} lieu${n > 1 ? "x" : ""} ouvert${s} maintenant${f.fav ? " parmi vos favoris" : f.wish ? " parmi vos envies" : ""} (seuls ceux aux horaires connus)` : f.fav ? `${n} favori${s}` : f.wish ? `${n} envie${s}` : "";
+        count.textContent = f.openNow ? `${n} lieu${n > 1 ? "x" : ""} ouvert${s} maintenant${f.fav && f.wish ? " parmi vos envies et favoris" : f.fav ? " parmi vos favoris" : f.wish ? " parmi vos envies" : ""} (seuls ceux aux horaires connus)` : f.fav && f.wish ? `${n} envie${s} et favori${s}` : f.fav ? `${n} favori${s}` : f.wish ? `${n} envie${s}` : "";
       }
       const off2 = list2.length - list2.filter((p) => p.pins?.length).length;
       if (off2) count.textContent += `${count.textContent ? " \xB7 " : ""}${off2} sans adresse fixe (en ligne ou lieu variable)${cfg.mapOnly ? ", \xE0 retrouver dans Chercher" : `, visible${off2 > 1 ? "s" : ""} en mode Liste`}`;
@@ -16882,8 +16912,12 @@ Ce qui n'y figure pas sera perdu.`)) return;
     renderResults();
   }
   function onChange2() {
-    if (current2 === "carnet") render("carnet");
-    else if (cfg?.match) renderResults();
+    if (current2 === "carnet") return render("carnet");
+    if (!cfg?.match) return;
+    const y = window.scrollY;
+    renderResults();
+    window.scrollTo(0, y);
+    requestAnimationFrame(() => window.scrollTo(0, y));
   }
   function openRitual(id) {
     const sheet6 = document.getElementById("sheet");
@@ -16998,15 +17032,14 @@ Ce qui n'y figure pas sera perdu.`)) return;
       case "view-map":
         f.view = "map";
         return refreshFilters();
+      // v2.60.1 : Envies et Favoris sont des bascules indépendantes (l'un, l'autre ou les deux).
       case "fav-map":
         f.view = "map";
-        f.fav = true;
-        f.wish = false;
+        f.fav = !f.fav;
         return refreshFilters();
       case "wish-map":
         f.view = "map";
-        f.wish = true;
-        f.fav = false;
+        f.wish = !f.wish;
         return refreshFilters();
       case "carte-all":
         f.fav = false;

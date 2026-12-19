@@ -55,7 +55,26 @@ const filtersOf = (route) => (filters[route] ||= route === "carte" ? { ...initia
 const tabPlaces = (c) => allPlaces().filter(c.match);
 
 /* ---------- Rendu ---------- */
+/* v2.60.1 (Julie : « la page remonte en haut quand je note un lieu ») : quand on redessine
+   la MÊME page (noter, cocher, ouvrir un encadré…), on garde la position de défilement et,
+   si possible, l'élément qui avait le focus. Changer de page remonte toujours en haut (go). */
+function focusKey(el) {
+  if (!el || el === document.body || !main.contains(el)) return null;
+  for (const a of el.attributes) if (a.name.startsWith("data-") || a.name === "id") return `[${a.name}="${CSS.escape(a.value)}"]`;
+  return null;
+}
 function render(route = current) {
+  const same = (OLD[route] || route) === current;
+  const y = window.scrollY, key = same ? focusKey(document.activeElement) : null;
+  renderPage(route);
+  if (!same) return;
+  window.scrollTo(0, y);
+  requestAnimationFrame(() => {
+    window.scrollTo(0, y); // une 2e fois : images et cartes ont pu changer la hauteur
+    if (key) main.querySelector(key)?.focus({ preventScroll: true });
+  });
+}
+function renderPage(route = current) {
   if (OLD[route]) route = OLD[route];
   if (route.startsWith("r-") && MERGED[route.slice(2)]) {
     const from = route.slice(2);
@@ -190,6 +209,10 @@ function renderResults() {
   renderExtra(f.q);
   const results = document.getElementById("results");
   if (f.view === "map") {
+    if (f.fav && f.wish && !list.length) {
+      results.innerHTML = `<p class="empty">Ni envie ni favori ici pour l'instant : touchez « ♡ Envie de tester » ou « ♥ Favori » sur une fiche.</p>`;
+      return;
+    }
     if (f.fav && !list.length) {
       results.innerHTML = `<p class="empty">Aucun favori ici pour l'instant. Un lieu devient favori (cœur rouge) quand vous le notez 4 ou 5 étoiles après « J'y suis allée », ou avec « ♥ Favori » sur sa fiche.</p>`;
       return;
@@ -205,7 +228,7 @@ function renderResults() {
     });
     if (cfg.mapOnly) {
       const n = list.length, s = n > 1 ? "s" : "";
-      count.textContent = f.openNow ? `${n} lieu${n > 1 ? "x" : ""} ouvert${s} maintenant${f.fav ? " parmi vos favoris" : f.wish ? " parmi vos envies" : ""} (seuls ceux aux horaires connus)` : f.fav ? `${n} favori${s}` : f.wish ? `${n} envie${s}` : "";
+      count.textContent = f.openNow ? `${n} lieu${n > 1 ? "x" : ""} ouvert${s} maintenant${f.fav && f.wish ? " parmi vos envies et favoris" : f.fav ? " parmi vos favoris" : f.wish ? " parmi vos envies" : ""} (seuls ceux aux horaires connus)` : f.fav && f.wish ? `${n} envie${s} et favori${s}` : f.fav ? `${n} favori${s}` : f.wish ? `${n} envie${s}` : "";
     }
     const off = list.length - list.filter((p) => p.pins?.length).length;
     if (off) count.textContent += `${count.textContent ? " · " : ""}${off} sans adresse fixe (en ligne ou lieu variable)${cfg.mapOnly ? ", à retrouver dans Chercher" : `, visible${off > 1 ? "s" : ""} en mode Liste`}`;
@@ -257,7 +280,11 @@ function refreshFilters() {
 
 /** Après une modification du carnet : on rafraîchit la vue courante. */
 function onChange() {
-  if (current === "carnet") render("carnet"); else if (cfg?.match) renderResults();
+  if (current === "carnet") return render("carnet");
+  if (!cfg?.match) return;
+  const y = window.scrollY;
+  renderResults();
+  window.scrollTo(0, y); requestAnimationFrame(() => window.scrollTo(0, y));
 }
 
 /** Fiche d'un rituel, dans la feuille de détail. */
@@ -353,8 +380,9 @@ main.addEventListener("click", (e) => {
   switch (t.dataset.action) {
     case "view-list": f.view = "list"; return refreshFilters();
     case "view-map": f.view = "map"; return refreshFilters();
-    case "fav-map": f.view = "map"; f.fav = true; f.wish = false; return refreshFilters();
-    case "wish-map": f.view = "map"; f.wish = true; f.fav = false; return refreshFilters();
+    // v2.60.1 : Envies et Favoris sont des bascules indépendantes (l'un, l'autre ou les deux).
+    case "fav-map": f.view = "map"; f.fav = !f.fav; return refreshFilters();
+    case "wish-map": f.view = "map"; f.wish = !f.wish; return refreshFilters();
     case "carte-all": f.fav = false; f.wish = false; return refreshFilters();
     case "carte-to-search": // on emporte le choix (favoris, ouvert maintenant) dans Chercher, vue Carte
       filters.chercher = { ...initialFilters(), view: "map", fav: f.fav, wish: f.wish, openNow: f.openNow };
