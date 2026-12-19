@@ -82,6 +82,6 @@ plan (Masicampo et Baumeister 2011), entrelacement (Brunmair et Richter 2019).
 Peu prouvé : Eisenhower (grille non testée ; effet d'urgence prouvé, Zhu et coll. 2018),
 Pareto, « eat the frog », loi de Parkinson (échéances : non répliqué, Hyndman et Bisin,
 Psychol Sci 2026), deux minutes, deep work, 
-Zeigarnik (mémoire : pas d'avantage, méta-analyse 2025).
-Retirés à la demande de Julie (19 déc.) : Pomodoro (Smits et coll. 2025 : le découpage fixe ne fait pas mieux, fatigue plus rapide) et styles d'apprentissage (Pashler et coll. 2008, réfuté).
+
+Retirés à la demande de Julie (19 déc.) : Pomodoro (Smits et coll. 2025 : le découpage fixe ne fait pas mieux, fatigue plus rapide) styles d'apprentissage (Pashler et coll. 2008, réfuté) et effet Zeigarnik (mémoire : pas d'avantage, méta-analyse 2025). Le bilan de fin de journée reste, appuyé sur Masicampo et Baumeister 2011.
 Livres jeunesse par âge : déplacés de Lire (Ricochet, BnF CNLJ).
