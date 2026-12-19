@@ -95,7 +95,7 @@ function backupLine() {
 
 /* ---------- Mes favoris ----------
    v2.31 : plus de seconde carte ici (doublon de Chercher, retour de Julie).
-   Deux boutons ouvrent Chercher filtré sur les favoris, en carte ou en liste :
+   Deux boutons : la carte (onglet Carte, mode favoris) ou la liste (Chercher filtré sur les favoris) :
    on y garde tous les filtres (Quoi ? Où ? Quand ?…). */
 function renderFavs() {
   const n = allPlaces().filter((p) => carnet.places[p.id]?.fav === true).length;
@@ -106,7 +106,7 @@ function renderFavs() {
           <button class="btn btn--primary" data-fav-go="map">Voir sur la carte</button>
           <button class="btn" data-fav-go="list">Voir la liste</button>
         </div>
-        <p class="hint">Ils s'ouvrent dans Chercher : vous pouvez y ajouter un quartier, une envie, un jour…</p>`
+        <p class="hint">La carte s'ouvre dans l'onglet Carte ; la liste dans Chercher, où vous pouvez ajouter un quartier, une envie, un jour…</p>`
       : `<p class="hint">Touchez « ♡ Ajouter aux favoris » sur une fiche : le lieu apparaît ici, et en cœur sur toutes les cartes.</p>`}
     </section>`;
 }

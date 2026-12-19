@@ -1,13 +1,14 @@
 /* ==========================================================================
    Point d'entrée : onglets, rubriques, rendu et navigation.
-   - Barre du bas : Accueil · Chercher · Agenda · Yoga · Mon Carnet.
+   - Barre du bas : Accueil · Chercher · Carte · Yoga · Mon Carnet (v2.51).
+   - L'Agenda (#agenda) n'est plus un onglet : on l'ouvre depuis « Bientôt à New York » (Accueil).
    - Accueil : Quoi de neuf, Boost, grille des rubriques, Envie de quoi ?
    - Rubrique (#r-<id>) : rangée des rubriques collée en haut, puis la liste.
    Les rubriques se règlent dans js/rubriques.js.
    ========================================================================== */
 import "./compat.js"; // en premier : fonctions absentes de Safari 15.0-15.3
 import { loadReference, allPlaces, ref } from "./data.js";
-import { initialFilters, applyFilters, renderFilters, renderResultsBar } from "./filters.js";
+import { initialFilters, applyFilters, renderFilters, renderResultsBar, renderCarteBar } from "./filters.js";
 import { extrasFor, walkCard, eventCard } from "./extras.js";
 import { renderFilmSites } from "./films.js";
 import { renderCards, openDetail, hydrateThumbs } from "./cards.js";
@@ -34,8 +35,13 @@ import { RUBRIQUES, rubrique, renderGrid, renderRubStrip, revealCurrent, renderR
 
 const ALL_GROUPS = ["what", "when", "service", "gf", "cuisine", "placeType", "country", "walk", "zone", "price", "trip", "inout", "who", "category", "season", "status"];
 const SEARCH = { title: "Chercher", lede: "", groups: ALL_GROUPS, match: () => true };
-const TABS = ["accueil", "chercher", "agenda", "yoga", "carnet"];
-// v2.31 : plus d'onglet Carte (doublon de Chercher, retour de Julie) : la carte est la vue « Carte » de Chercher.
+const TABS = ["accueil", "chercher", "carte", "yoga", "carnet"];
+// v2.51 : l'onglet Carte revient à la place de l'Agenda (choix de Julie, 19 déc.). Pour ne pas doubler
+// Chercher, il reste simple : tout autour de moi, ou mes favoris, ou ouvert maintenant, avec Me situer
+// et les zones ; les filtres fins (brunch, gratuit, quartier…) se font dans Chercher, vue Carte.
+const CARTE = { title: "Carte", groups: [], match: () => true, mapOnly: true };
+/** Pages hors barre du bas : quel onglet allumer. */
+const PARENT = { agenda: "accueil" };
 /** Anciennes adresses (#explorer, #theatre…) : on les redirige. */
 const OLD = { explorer: "accueil", theatre: "r-spectacles", balades: "r-balades", local: "r-quartier" };
 
@@ -44,18 +50,15 @@ let current = "accueil";
 let cfg = null; // configuration de la liste affichée (rubrique ou recherche)
 const main = document.getElementById("main");
 
-const filtersOf = (route) => (filters[route] ||= initialFilters());
+const filtersOf = (route) => (filters[route] ||= route === "carte" ? { ...initialFilters(), view: "map" } : initialFilters());
 const tabPlaces = (c) => allPlaces().filter(c.match);
 
 /* ---------- Rendu ---------- */
 function render(route = current) {
   if (OLD[route]) route = OLD[route];
-  if (route === "carte") { // ancien onglet Carte (v2.29-v2.30) : Chercher en vue carte
-    filtersOf("chercher").view = "map"; history.replaceState(null, "", "#chercher"); route = "chercher";
-  }
-  if (!TABS.includes(route) && !(route.startsWith("r-") && rubrique(route.slice(2)))) route = "accueil";
+  if (!TABS.includes(route) && !PARENT[route] && !(route.startsWith("r-") && rubrique(route.slice(2)))) route = "accueil";
   current = route;
-  const tab = route.startsWith("r-") ? "accueil" : route;
+  const tab = route.startsWith("r-") ? "accueil" : PARENT[route] || route;
   document.querySelectorAll(".tabbar__item").forEach((b) => {
     if (b.dataset.tab === tab) b.setAttribute("aria-current", "page"); else b.removeAttribute("aria-current");
   });
@@ -66,8 +69,10 @@ function render(route = current) {
   if (route === "carnet") {
     main.innerHTML = renderCarnet(); bindCarnet(main, () => render("carnet")); hydrateThumbs(main);
     // « Mes favoris » : Chercher, filtré sur les favoris (carte ou liste).
+    // « Mes favoris » : la carte → onglet Carte en mode favoris ; la liste → Chercher, filtré sur les favoris.
     main.querySelectorAll("[data-fav-go]").forEach((b) => b.onclick = () => {
-      filters.chercher = { ...initialFilters(), fav: true, view: b.dataset.favGo };
+      if (b.dataset.favGo === "map") { filters.carte = { ...initialFilters(), view: "map", fav: true }; return go("carte"); }
+      filters.chercher = { ...initialFilters(), fav: true, view: "list" };
       go("chercher");
     });
     return;
@@ -86,7 +91,7 @@ function render(route = current) {
     return;
   }
 
-  cfg = route === "chercher" ? SEARCH : rubrique(route.slice(2));
+  cfg = route === "chercher" ? SEARCH : route === "carte" ? CARTE : rubrique(route.slice(2));
   const isRub = route.startsWith("r-");
   if (cfg.english) {
     const draw = () => { main.innerHTML = `${renderRubStrip(cfg.id)}${renderEnglish()}`; revealCurrent(main); };
@@ -102,6 +107,17 @@ function render(route = current) {
   if (cfg.visite) {
     main.innerHTML = `${renderRubStrip(cfg.id)}<h2 class="section-title">${esc(cfg.title)}</h2>${cfg.lede ? `<p class="lede">${esc(cfg.lede)}</p>` : ""}${renderVisite(cfg.visite)}`;
     revealCurrent(main);
+    return;
+  }
+  if (cfg.mapOnly) {
+    main.innerHTML = `
+      <h2 class="section-title">Carte</h2>
+      <p class="lede">Ce qu'il y a autour de vous. Les cœurs sont vos favoris ; le rouge, les rues à éviter le soir.</p>
+      <div id="resbar" class="resbar"></div>
+      <div id="results"></div>
+      <p class="result-count" id="count" aria-live="polite"></p>
+      <p class="hint carte-more">Un brunch, un lieu gratuit, un quartier précis ? <button class="linklike" data-action="carte-to-search">Filtrer dans Chercher</button>, la carte suit les filtres.</p>`;
+    renderResults();
     return;
   }
   main.innerHTML = `
@@ -132,7 +148,8 @@ function renderResults() {
   let list = k === "all" || k === "places" ? allPlacesHere : [];
   const walks = k === "all" || k === "walks" ? ex.walks : [];
   const evs = k === "all" || k === "events" ? ex.events : [];
-  document.getElementById("resbar").innerHTML = renderResultsBar(f, counts);
+  if (cfg.mapOnly) f.view = "map";
+  document.getElementById("resbar").innerHTML = cfg.mapOnly ? renderCarteBar(f) : renderResultsBar(f, counts);
   const total = list.length + walks.length + evs.length;
   const sum = document.getElementById("sumcount");
   if (sum) sum.textContent = `${total} résultat${total > 1 ? "s" : ""}`;
@@ -166,11 +183,15 @@ function renderResults() {
     }
     results.innerHTML = `<div class="bigmap" id="bigmap"></div>`;
     renderMapView(document.getElementById("bigmap"), list, (id) => openDetail(id, onChange), {
-      // Chercher sans aucun filtre : on cadre sur le quartier, pas sur toute la ville.
-      aroundHome: current === "chercher" && !f.fav && list.length === tabPlaces(cfg).length,
+      // Carte, ou Chercher sans aucun filtre : on cadre sur le quartier, pas sur toute la ville.
+      aroundHome: (current === "chercher" || current === "carte") && !f.fav && (cfg.mapOnly || list.length === tabPlaces(cfg).length),
     });
+    if (cfg.mapOnly) {
+      const n = list.length, s = n > 1 ? "s" : "";
+      count.textContent = f.openNow ? `${n} lieu${n > 1 ? "x" : ""} ouvert${s} maintenant${f.fav ? " parmi vos favoris" : ""} (seuls ceux aux horaires connus)` : f.fav ? `${n} favori${s}` : "";
+    }
     const off = list.length - list.filter((p) => p.pins?.length).length;
-    if (off) count.textContent += `${count.textContent ? " · " : ""}${off} sans adresse fixe (en ligne ou lieu variable)${`, visible${off > 1 ? "s" : ""} en mode Liste`}`;
+    if (off) count.textContent += `${count.textContent ? " · " : ""}${off} sans adresse fixe (en ligne ou lieu variable)${cfg.mapOnly ? ", à retrouver dans Chercher" : `, visible${off > 1 ? "s" : ""} en mode Liste`}`;
     return;
   }
   results.innerHTML = `<p class="add-hint">Une adresse manque ? <button class="linklike" data-action="add-place">L'ajouter</button></p>`;
@@ -212,7 +233,8 @@ function renderExtra(q) {
 }
 
 function refreshFilters() {
-  document.getElementById("filter-zone").innerHTML = renderFilters(filtersOf(current), cfg.groups, tabPlaces(cfg));
+  const zone = document.getElementById("filter-zone");
+  if (zone) zone.innerHTML = renderFilters(filtersOf(current), cfg.groups, tabPlaces(cfg));
   renderResults();
 }
 
@@ -313,8 +335,12 @@ main.addEventListener("click", (e) => {
   if (t.dataset.multi) { const k = t.dataset.multi; f.whats = (f.whats || []).includes(k) ? f.whats.filter((x) => x !== k) : [...(f.whats || []), k]; return refreshFilters(); }
   switch (t.dataset.action) {
     case "view-list": f.view = "list"; return refreshFilters();
-    case "view-map": f.view = "map"; f.fav = false; return refreshFilters();
+    case "view-map": f.view = "map"; return refreshFilters();
     case "fav-map": f.view = "map"; f.fav = true; return refreshFilters();
+    case "carte-all": f.fav = false; return refreshFilters();
+    case "carte-to-search": // on emporte le choix (favoris, ouvert maintenant) dans Chercher, vue Carte
+      filters.chercher = { ...initialFilters(), view: "map", fav: f.fav, openNow: f.openNow };
+      return go("chercher");
     case "toggle-filters": f.open = !f.open; return refreshFilters();
     case "reset-filters": Object.assign(f, initialFilters(), { panel: f.panel, view: f.view }); return refreshFilters();
   }

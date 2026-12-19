@@ -34,12 +34,14 @@ const HELP = `
       `<p>Touchez « Sans gluten sûr » (sous « Pratique »). Éteint, tout reste visible, y compris les bonnes tables pour les amis.</p>`)}
     ${q("Voir tous les films qui passent en ce moment ?",
       `<p>En haut de la rubrique Cinéma (ou dans Chercher, avec « Cinéma » sous « Quoi ? »), deux sites : <strong>CinemaClock</strong> pour tous les films de toutes les salles, <strong>Screen Slate</strong> pour les séances rares (classiques, musées, petits lieux). Touchez-en un pour l'ouvrir.</p>`)}
-    ${q("Voir les résultats sur une carte ?",
-      `<p>Juste au-dessus des résultats, touchez « Carte ». Elle suit la recherche et les filtres en direct.</p>`)}
+    ${q("Voir ce qu'il y a autour de moi sur une carte ?",
+      `<p>Touchez « Carte » dans la barre du bas : tout ce qui est autour de vous, vos cœurs, les zones à éviter et « ◎ Me situer ». Deux boutons : « Tout autour de moi » ou « ♥ Mes favoris », et « Ouvert maintenant ».</p><p>Pour une carte filtrée (brunch, gratuit, un quartier…), cherchez dans Chercher puis touchez « Carte » juste au-dessus des résultats : elle suit les filtres en direct.</p>`)}
+    ${q("Où est passé l'Agenda ?",
+      `<p>À l'Accueil, sous « Bientôt à New York », touchez « 📅 Tout l'agenda de l'année ». Les événements apparaissent aussi dans Chercher (bouton « Événements » au-dessus des résultats).</p>`)}
     ${q("Trouver un musée gratuit, ou un petit musée secret ?",
       `<p>Ouvrez la rubrique « Musées & art » et touchez « Gratuit » (sous « Pratique ») : il ne reste que les musées gratuits, au moins certains jours. Les petits musées secrets (maisons-musées, livres rares, affiches) arrivent avec un cœur : vous les retrouvez dans Mon Carnet › « ♥ Mes favoris ».</p>`)}
     ${q("Aller danser sur du hip-hop ou du R&B ?",
-      `<p>Ouvrez la rubrique « Hip-hop & R&B » : soirées où l'on danse, battles à regarder et cours pour adultes (intermédiaire ou tous niveaux). Les grandes fêtes et battles de l'année sont dans l'Agenda.</p>`)}
+      `<p>Ouvrez la rubrique « Hip-hop & R&B » : soirées où l'on danse, battles à regarder et cours pour adultes (intermédiaire ou tous niveaux). Les grandes fêtes et battles de l'année sont dans l'agenda (Accueil › « Tout l'agenda de l'année »).</p>`)}
     ${q("Voir les expositions du moment d'un musée ?",
       `<p>Sur la fiche du musée, l'encadré « 🖼 Expositions en cours » ouvre directement la page du musée qui liste ce qui est exposé en ce moment, toujours à jour.</p>`)}
     ${q("Savoir où partir en voyage selon la météo ?",

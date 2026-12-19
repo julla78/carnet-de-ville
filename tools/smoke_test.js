@@ -41,6 +41,11 @@ const OLD = () => { delete Object.hasOwn; delete Array.prototype.at; delete Stri
     await step("vue Carte de Chercher", async () => { await pg.click('[data-action="view-map"]', T); await pg.waitForTimeout(800); p0 = await pins(); return p0 > 100; });
     await step("la carte suit les filtres", async () => { await pg.click('[data-multi="brunch"]', T); await pg.waitForTimeout(800); const p1 = await pins(); await pg.click('[data-action="reset-filters"]', T); await pg.click('[data-action="view-list"]', T); await pg.waitForTimeout(300); return p1 > 0 && p1 < p0; });
     await step("ouvrir une fiche", async () => { await pg.click("#results .card", T); await pg.waitForTimeout(500); return pg.$eval("#sheet", (d) => d.hasAttribute("open")); });
+    // v2.51 : onglet Carte (à la place de l'Agenda) ; #agenda reste ouvrable depuis l'Accueil.
+    await step("onglet Carte", async () => { await pg.keyboard.press("Escape"); await pg.click('.tabbar [data-tab="carte"]', T); await pg.waitForTimeout(900); return (await pins()) > 50 && (await pg.$(".zone-legend, .leaflet-control .legend, [class*=legend]")) !== null; });
+    await step("Carte › Ouvert maintenant", async () => { await pg.click('[data-quick="openNow"]', T); await pg.waitForTimeout(600); const n = await pins(); await pg.click('[data-quick="openNow"]', T); return n < p0; });
+    await step("ancienne adresse #agenda", async () => { await pg.goto(url.replace("#chercher", "#agenda")); await pg.waitForTimeout(800); return (await pg.$$("#agenda-page .agenda-item")).length > 5; });
+    await step("lien « Tout l'agenda » à l'accueil", async () => { await pg.goto(url.replace("#chercher", "#accueil")); await pg.waitForTimeout(800); return (await pg.$('a.agenda-all[href="#agenda"]')) !== null; });
     check("aucune erreur JavaScript", !errs.length); if (errs.length) console.log("   ", [...new Set(errs)].join(" | "));
     await ctx.close();
   }
