@@ -100,6 +100,14 @@ function openLine(p) {
   return o == null ? "" : `<br><span class="hint">${o ? "Ouvert" : "Fermé"} en ce moment : il est ${nyClock()} à New York</span>`;
 }
 
+/* Liens directs vers les expositions du moment (champ expos des musées). */
+function exposBlock(p) {
+  const links = (Array.isArray(p.expos) ? p.expos : []).map((l) => ({ label: l.label, url: safeUrl(l.url) })).filter((l) => l.url);
+  if (!links.length) return "";
+  return `<div class="expos"><div class="expos__t">🖼 Expositions en cours</div>${links.map((l) =>
+    `<a class="expos__a" href="${esc(l.url)}" target="_blank" rel="noopener noreferrer">${esc(l.label || "Voir ce qui est exposé en ce moment")} ↗</a>`).join("")}</div>`;
+}
+
 /* ---------- Feuille de détail ---------- */
 const sheet = () => document.getElementById("sheet");
 
@@ -126,6 +134,7 @@ export async function openDetail(id, onChange) {
       ${p.desc || p.about ? `<p class="sheet__desc">${esc(p.desc || p.about)}</p>` : ""}
       <div class="badges">${badges(p, mine)}</div>
       ${p.access ? `<div class="access-warn" role="note"><div class="access-warn__t">⚠ Attention, zone à éviter : comment y aller</div>${bullets(p.access)}</div>` : ""}
+      ${exposBlock(p)}
       ${p.pins?.length ? `<div class="minimap" id="minimap" role="img" aria-label="Carte : emplacement de ${esc(p.name)}"></div>` : ""}
 
       <div class="btn-row">

@@ -12469,6 +12469,11 @@
     const o = isOpenNow(p);
     return o == null ? "" : `<br><span class="hint">${o ? "Ouvert" : "Ferm\xE9"} en ce moment : il est ${nyClock()} \xE0 New York</span>`;
   }
+  function exposBlock(p) {
+    const links = (Array.isArray(p.expos) ? p.expos : []).map((l) => ({ label: l.label, url: safeUrl(l.url) })).filter((l) => l.url);
+    if (!links.length) return "";
+    return `<div class="expos"><div class="expos__t">\u{1F5BC} Expositions en cours</div>${links.map((l) => `<a class="expos__a" href="${esc(l.url)}" target="_blank" rel="noopener noreferrer">${esc(l.label || "Voir ce qui est expos\xE9 en ce moment")} \u2197</a>`).join("")}</div>`;
+  }
   var sheet4 = () => document.getElementById("sheet");
   function fact2(label, value, extra = "") {
     return value ? `<div class="fact ${extra}"><div class="fact__label">${esc(label)}</div>${value}</div>` : "";
@@ -12490,6 +12495,7 @@
       ${p.desc || p.about ? `<p class="sheet__desc">${esc(p.desc || p.about)}</p>` : ""}
       <div class="badges">${badges(p, mine)}</div>
       ${p.access ? `<div class="access-warn" role="note"><div class="access-warn__t">\u26A0 Attention, zone \xE0 \xE9viter : comment y aller</div>${bullets(p.access)}</div>` : ""}
+      ${exposBlock(p)}
       ${p.pins?.length ? `<div class="minimap" id="minimap" role="img" aria-label="Carte : emplacement de ${esc(p.name)}"></div>` : ""}
 
       <div class="btn-row">
@@ -13335,6 +13341,10 @@ Ce qui n'y figure pas sera perdu.`)) return;
     ${q(
     "Voir les r\xE9sultats sur une carte ?",
     `<p>Juste au-dessus des r\xE9sultats, touchez \xAB Carte \xBB. Elle suit la recherche et les filtres en direct.</p>`
+  )}
+    ${q(
+    "Voir les expositions du moment d'un mus\xE9e ?",
+    `<p>Sur la fiche du mus\xE9e, l'encadr\xE9 \xAB \u{1F5BC} Expositions en cours \xBB ouvre directement la page du mus\xE9e qui liste ce qui est expos\xE9 en ce moment, toujours \xE0 jour.</p>`
   )}
     ${q(
     "Retirer un filtre, ou tout remettre \xE0 z\xE9ro ?",
