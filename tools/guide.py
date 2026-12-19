@@ -19,7 +19,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 e = lambda s: html.escape(s or "", quote=True)
 
 UI = {
-    "title": ("New York en 10 jours", "New York in 10 days"),
+    "title": ("Programme clé en main : New York en 3, 5, 7 ou 10 jours", ""),
     "sub": ("Le guide pratique pour les amis de passage", "A practical guide for friends visiting"),
     "how": ("Un jour par section, les étapes dans l'ordre. Chaque lieu a son adresse, ses horaires, ses prix, ce qu'il faut réserver et les heures à éviter. Le bouton « Itinéraire » ouvre Google Maps depuis l'endroit où vous êtes.",
             "One section per day, stops in order. Each place has its address, opening hours, prices, what to book and the times to avoid. The “Directions” button opens Google Maps from wherever you are."),
@@ -40,7 +40,7 @@ UI = {
     "story": ("Un peu d'histoire", "A little history"), "fact": ("Le saviez-vous ?", "Did you know?"),
     "planb": ("S'il pleut", "If it rains"), "pauses": ("Pauses en chemin", "Breaks along the way"),
     "v_in": ("Vaut l'entrée", "Worth going in"), "v_out": ("De l'extérieur suffit", "Outside is enough"),
-    "short": ("Vous n'avez que 1, 2 ou 3 jours ?", "Only 1, 2 or 3 days?"),
+    "short": ("En 3, 5, 7 ou 10 jours : quels jours garder", ""),
     "brown": ("Les plus belles brownstones", "The finest brownstones"),
     "checked": ("Infos vérifiées en décembre 2026 : les horaires changent, un coup d'œil au site officiel la veille ne fait pas de mal.",
                 "Information checked in December 2026: hours change, so a quick look at the official site the day before is a good idea."),
@@ -305,7 +305,7 @@ def main():
   <meta name="robots" content="noindex, nofollow">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://server.arcgisonline.com https://*.tile.openstreetmap.fr; font-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
   <meta name="theme-color" content="#0B5C8C">
-  <title>New York en 10 jours</title>
+  <title>Programme clé en main : New York en 3, 5, 7 ou 10 jours</title>
   <!-- Fichier généré par tools/guide.py à partir de tools/guide.json : ne pas modifier à la main. -->
   <link rel="icon" href="icons/icon-192.png">
   <link rel="stylesheet" href="css/fonts.css">

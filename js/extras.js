@@ -45,7 +45,7 @@ export function extrasFor(f) {
 export function walkCard(w) {
   return `<li><button class="card card--walk" data-walk-open="${esc(w.id)}">
     <span class="card__body">
-      <span class="kicker kicker--walk">Balade · ${w.audience === "decouverte" ? "Première visite" : "Le vrai New York"} · ${esc(durLabel(w.duration))} · ${esc(w.theme)}</span>
+      <span class="kicker kicker--walk">Balade · ${w.audience === "decouverte" ? "Première fois à NY" : "Le vrai New York"} · ${esc(durLabel(w.duration))} · ${esc(w.theme)}</span>
       <h3 class="card__title">${esc(w.title)}</h3>
       <span class="card__meta">${esc(w.area)}</span>
       ${w.desc ? `<p class="card__about">${esc(w.desc)}</p>` : ""}

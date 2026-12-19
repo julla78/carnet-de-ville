@@ -14,7 +14,7 @@ const state = { aud: "habitue", dur: "all", theme: "all", zone: "all" };
 /* Deux familles (19 déc. 2026) : authentique pour qui connaît déjà la ville ; incontournables pour une première visite. */
 const AUD = {
   habitue: { label: "Le vrai New York", lede: "Pour soi et les amis qui connaissent déjà la ville : rues de quartier, maisons, jardins, peu de touristes." },
-  decouverte: { label: "Première visite", lede: "Pour les amis qui découvrent New York : les incontournables et les décors de films, avec le bon chemin et les bonnes pauses." },
+  decouverte: { label: "Première fois à NY", lede: "Incontournables pour une première fois à New York : les grands monuments et les décors de films, avec le bon chemin et les bonnes pauses." },
 };
 const audOf = (w) => (w.audience === "decouverte" ? "decouverte" : "habitue");
 const sheet = () => document.getElementById("sheet");

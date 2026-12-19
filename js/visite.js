@@ -1,6 +1,6 @@
 /* ==========================================================================
    « Faire visiter New York » : rubriques pour les amis de passage, à part des
-   rubriques de tous les jours. Programme de dix jours, quartiers, balades
+   rubriques de tous les jours. Programme clé en main (3, 5, 7 ou 10 jours), quartiers, balades
    architecturales et saisons (data/visite.json, construit par tools/build.py).
    ========================================================================== */
 import { ref, findPlace } from "./data.js";
@@ -48,11 +48,11 @@ const guideBox = () => `
     </div>`;
 document.addEventListener("click", (e) => {
   if (!e.target.closest("[data-guide-share]")) return;
-  shareText({ title: "New York en 10 jours", text: "Le guide pratique pour votre séjour :", url: GUIDE_URL() });
+  shareText({ title: "Programme clé en main : New York en 3, 5, 7 ou 10 jours", text: "Le guide pratique pour votre séjour :", url: GUIDE_URL() });
 });
 
 function programme(v) {
-  return `${renderPartbar([["part-programme", "Le programme, jour par jour"], ["selon-saison", "Selon la saison"], ["part-amis", "Bons plans pour eux"]], "Parties de la page")}<div id="part-programme">${guideBox()}</div><ol class="visit-days">${v.programme.map((d) => `
+  return `${renderPartbar([["part-programme", "Le programme, jour par jour"], ["selon-saison", "Selon la saison"], ["part-amis", "Bons plans pour eux"]], "Parties de la page")}<div id="part-programme">${v.short ? `<div class="visit-card"><h3 class="visit-card__title">En 3, 5, 7 ou 10 jours</h3><ul class="visit-see">${v.short.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></div>` : ""}${guideBox()}</div><ol class="visit-days">${v.programme.map((d) => `
     <li class="visit-card">
       <span class="kicker">Programme · jour ${d.day}</span>
       <h3 class="visit-card__title">${esc(d.title)}</h3>
@@ -80,7 +80,7 @@ function forFriends() {
       <div class="visit-list">${list.map((p) => placePick(p.id)).join("")}</div>
       <p>Composez aussi votre propre sélection : sur une fiche, « ☆ Pour les amis de passage », puis partagez-la.</p>
       <div class="btn-row"><button class="btn btn--primary btn--small" data-friends-open>Ma sélection à partager</button>
-        <a class="btn btn--ghost btn--small" href="#r-balades">Balades : Le vrai NY et Première visite</a></div>
+        <a class="btn btn--ghost btn--small" href="#r-balades">Balades : Le vrai NY et Première fois à NY</a></div>
     </div>`;
 }
 document.addEventListener("click", (e) => { if (e.target.closest("[data-friends-open]")) openFriends(); });

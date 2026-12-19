@@ -1562,7 +1562,7 @@
        Fusionnées : « Au fil des saisons » et « À conseiller aux amis » dans le programme,
        « Balades architecturales » dans les quartiers, les comédies musicales dans Spectacles,
        les marchés fermiers dans Vivre ici. Anciennes adresses : voir MERGED. */
-    { id: "dix-jours", fam: "visite", title: "Dix jours \xE0 New York", lede: "Un programme type pour des amis qui d\xE9couvrent la ville : un quartier par jour, ce qu'il faut r\xE9server et les heures o\xF9 c'est tr\xE8s fr\xE9quent\xE9. En dessous : quoi faire selon la saison du s\xE9jour, et les bons plans pour eux.", visite: "programme" },
+    { id: "dix-jours", fam: "visite", title: "Programme cl\xE9 en main", lede: "Un programme tout pr\xEAt pour des amis qui d\xE9couvrent la ville, \xE0 faire en 3, 5, 7 ou 10 jours : un quartier par jour, ce qu'il faut r\xE9server et les heures o\xF9 c'est tr\xE8s fr\xE9quent\xE9. En dessous : quoi faire selon la saison du s\xE9jour, et les bons plans pour eux.", visite: "programme" },
     {
       id: "monuments",
       fam: "visite",
@@ -1571,7 +1571,7 @@
       groups: ["placeType", "zone", "country", "status"],
       match: (p) => has2(p, "Incontournable") && !cat(p, "Restaurants & Caf\xE9s", "Sport") && !type(p, "Com\xE9die musicale", "March\xE9 fermier", "March\xE9 couvert", "March\xE9 & \xE9picerie", "March\xE9 aux puces", "Billets & loteries", "\xC9picerie fine")
     },
-    { id: "quartiers", fam: "visite", title: "Quartiers & balades", lede: "Les quartiers \xE0 montrer en dix jours, d'apr\xE8s Lonely Planet et le Routard, puis les balades \xE0 faire avec eux.", visite: "quartiers" }
+    { id: "quartiers", fam: "visite", title: "Quartiers & balades", lede: "Les quartiers \xE0 montrer pendant leur s\xE9jour, d'apr\xE8s Lonely Planet et le Routard, puis les balades \xE0 faire avec eux.", visite: "quartiers" }
   ];
   for (const r of RUBRIQUES) {
     if (!r.match || r.fam === "visite") continue;
@@ -1612,7 +1612,7 @@
     rencontres: ["\u{1F91D}", "Amiti\xE9s, langues, lecture ; amour \xE0 part"],
     cours: ["\u{1F3A8}", "Course, boxe, danse, th\xE9\xE2tre, art"],
     shopping: ["\u{1F6CD}\uFE0F", "Friperies, librairies, d\xE9co"],
-    "dix-jours": ["\u{1F5D3}\uFE0F", "Le programme type, jour par jour"],
+    "dix-jours": ["\u{1F5D3}\uFE0F", "En 3, 5, 7 ou 10 jours"],
     monuments: ["\u{1F3D9}\uFE0F", "Prix, r\xE9servations, heures creuses"],
     quartiers: ["\u{1F9ED}", "Les quartiers, puis les balades"]
   };
@@ -2340,7 +2340,7 @@
   function walkCard(w) {
     return `<li><button class="card card--walk" data-walk-open="${esc(w.id)}">
     <span class="card__body">
-      <span class="kicker kicker--walk">Balade \xB7 ${w.audience === "decouverte" ? "Premi\xE8re visite" : "Le vrai New York"} \xB7 ${esc(durLabel(w.duration))} \xB7 ${esc(w.theme)}</span>
+      <span class="kicker kicker--walk">Balade \xB7 ${w.audience === "decouverte" ? "Premi\xE8re fois \xE0 NY" : "Le vrai New York"} \xB7 ${esc(durLabel(w.duration))} \xB7 ${esc(w.theme)}</span>
       <h3 class="card__title">${esc(w.title)}</h3>
       <span class="card__meta">${esc(w.area)}</span>
       ${w.desc ? `<p class="card__about">${esc(w.desc)}</p>` : ""}
@@ -14622,7 +14622,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
   var state = { aud: "habitue", dur: "all", theme: "all", zone: "all" };
   var AUD = {
     habitue: { label: "Le vrai New York", lede: "Pour soi et les amis qui connaissent d\xE9j\xE0 la ville : rues de quartier, maisons, jardins, peu de touristes." },
-    decouverte: { label: "Premi\xE8re visite", lede: "Pour les amis qui d\xE9couvrent New York : les incontournables et les d\xE9cors de films, avec le bon chemin et les bonnes pauses." }
+    decouverte: { label: "Premi\xE8re fois \xE0 NY", lede: "Incontournables pour une premi\xE8re fois \xE0 New York : les grands monuments et les d\xE9cors de films, avec le bon chemin et les bonnes pauses." }
   };
   var audOf = (w) => w.audience === "decouverte" ? "decouverte" : "habitue";
   var sheet5 = () => document.getElementById("sheet");
@@ -14828,7 +14828,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
   )}
     ${q(
     "Aller vite \xE0 une partie d'une page ?",
-    `<p>En haut des pages \xE0 plusieurs parties (Ma s\xE9ance, Balades, Agenda de l'ann\xE9e, Dix jours, Quartiers & balades, Mon Carnet), une rang\xE9e de pastilles d\xE9file au doigt : touchez-en une pour y aller.</p>`
+    `<p>En haut des pages \xE0 plusieurs parties (Ma s\xE9ance, Balades, Agenda de l'ann\xE9e, Programme cl\xE9 en main, Quartiers & balades, Mon Carnet), une rang\xE9e de pastilles d\xE9file au doigt : touchez-en une pour y aller.</p>`
   )}
     ${q(
     "O\xF9 est pass\xE9 l'Agenda ?",
@@ -14900,7 +14900,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
       <p class="hint">Touchez une zone pour savoir pourquoi. \xAB \u2922 Agrandir \xBB met la carte en plein \xE9cran, la l\xE9gende reste en bas.</p>`)}
     ${q(
     "Choisir une balade, pour moi ou pour des amis ?",
-    `<ul><li><strong>Le vrai New York</strong> : rues de quartier, maisons, jardins, peu de touristes. Pour soi et pour les amis qui connaissent d\xE9j\xE0 la ville.</li><li><strong>Premi\xE8re visite</strong> : les grands monuments et les d\xE9cors de films, pour les amis qui d\xE9couvrent New York.</li></ul><p>Les deux sont dans le bandeau en haut de la rubrique Balades ; les filtres Quartier, Dur\xE9e et Th\xE8me s'appliquent ensuite.</p><p>Juste en dessous, l'encadr\xE9 <strong>O\xF9 voir les plus beaux brownstones</strong> liste les plus belles rues de maisons de gr\xE8s de Manhattan et de Brooklyn, toutes dans des secteurs s\xFBrs, chacune reli\xE9e \xE0 sa balade.</p>`
+    `<ul><li><strong>Le vrai New York</strong> : rues de quartier, maisons, jardins, peu de touristes. Pour soi et pour les amis qui connaissent d\xE9j\xE0 la ville.</li><li><strong>Premi\xE8re fois \xE0 NY</strong> : les grands monuments et les d\xE9cors de films, pour les amis qui d\xE9couvrent New York.</li></ul><p>Les deux sont dans le bandeau en haut de la rubrique Balades ; les filtres Quartier, Dur\xE9e et Th\xE8me s'appliquent ensuite.</p><p>Juste en dessous, l'encadr\xE9 <strong>O\xF9 voir les plus beaux brownstones</strong> liste les plus belles rues de maisons de gr\xE8s de Manhattan et de Brooklyn, toutes dans des secteurs s\xFBrs, chacune reli\xE9e \xE0 sa balade.</p>`
   )}
     ${q("Suivre une balade sur sa carte ?", `
       <svg class="help__mapdemo" viewBox="0 0 300 110" role="img" aria-label="Exemple : un carr\xE9 noir M pour le m\xE9tro, un pointill\xE9 jusqu'\xE0 l'\xE9tape 1, puis un trait rose plein qui passe par les \xE9tapes 1, 2 et 3, avec une tasse de caf\xE9 et une assiette pos\xE9es le long du trait.">
@@ -14945,11 +14945,11 @@ Ce qui n'y figure pas sera perdu.`)) return;
   )}
     ${q(
     "Que trouve-t-on dans \xAB J'ai de la visite \xBB ?",
-    `<p>Tout ce qui sert quand des amis viennent : \xAB Dix jours \xE0 New York \xBB (le programme, le guide \xE0 leur envoyer, quoi faire selon la saison, les bons plans pour eux), \xAB Monuments & visites \xBB et \xAB Quartiers & balades \xBB. Chaque carte porte une pastille qui dit ce que c'est (Quartier, Balade, Saison, \xC9v\xE9nement\u2026) ; dans \xAB Quartiers & balades \xBB, triez avec Quoi ?, O\xF9 ? et Dur\xE9e.</p>`
+    `<p>Tout ce qui sert quand des amis viennent : \xAB Programme cl\xE9 en main \xBB (le programme, le guide \xE0 leur envoyer, quoi faire selon la saison, les bons plans pour eux), \xAB Monuments & visites \xBB et \xAB Quartiers & balades \xBB. Chaque carte porte une pastille qui dit ce que c'est (Quartier, Balade, Saison, \xC9v\xE9nement\u2026) ; dans \xAB Quartiers & balades \xBB, triez avec Quoi ?, O\xF9 ? et Dur\xE9e.</p>`
   )}
     ${q(
     "Pr\xE9parer la venue d'amis ?",
-    `<p>En bas de l'accueil, dans les rubriques \xAB J'ai de la visite \xBB : dans \xAB Dix jours \xE0 New York \xBB, \xAB Envoyer le guide \xBB : ils re\xE7oivent un lien vers une page en fran\xE7ais, sans rien \xE0 installer. Pour chaque jour, le guide donne la station de d\xE9part et d'arriv\xE9e, les kilom\xE8tres \xE0 pied, un peu d'histoire, les pauses caf\xE9 en chemin, quoi faire s'il pleut et un avis franc (\xAB vaut l'entr\xE9e \xBB ou \xAB de l'ext\xE9rieur suffit \xBB) ; en t\xEAte, quels jours garder pour un s\xE9jour de 1, 2 ou 3 jours, et \xE0 la fin, o\xF9 voir les plus belles brownstones.</p>`
+    `<p>En bas de l'accueil, dans les rubriques \xAB J'ai de la visite \xBB : dans \xAB Programme cl\xE9 en main \xBB, \xAB Envoyer le guide \xBB : ils re\xE7oivent un lien vers une page en fran\xE7ais, sans rien \xE0 installer. Pour chaque jour, le guide donne la station de d\xE9part et d'arriv\xE9e, les kilom\xE8tres \xE0 pied, un peu d'histoire, les pauses caf\xE9 en chemin, quoi faire s'il pleut et un avis franc (\xAB vaut l'entr\xE9e \xBB ou \xAB de l'ext\xE9rieur suffit \xBB) ; en t\xEAte, quels jours garder pour un s\xE9jour de 3, 5, 7 ou 10 jours, et \xE0 la fin, o\xF9 voir les plus belles brownstones.</p>`
   )}
     ${q(
     "Comment marchent les cartes d'anglais ?",
@@ -15648,10 +15648,10 @@ Ce qui n'y figure pas sera perdu.`)) return;
     </div>`;
   document.addEventListener("click", (e) => {
     if (!e.target.closest("[data-guide-share]")) return;
-    shareText({ title: "New York en 10 jours", text: "Le guide pratique pour votre s\xE9jour :", url: GUIDE_URL() });
+    shareText({ title: "Programme cl\xE9 en main : New York en 3, 5, 7 ou 10 jours", text: "Le guide pratique pour votre s\xE9jour :", url: GUIDE_URL() });
   });
   function programme(v) {
-    return `${renderPartbar([["part-programme", "Le programme, jour par jour"], ["selon-saison", "Selon la saison"], ["part-amis", "Bons plans pour eux"]], "Parties de la page")}<div id="part-programme">${guideBox()}</div><ol class="visit-days">${v.programme.map((d) => `
+    return `${renderPartbar([["part-programme", "Le programme, jour par jour"], ["selon-saison", "Selon la saison"], ["part-amis", "Bons plans pour eux"]], "Parties de la page")}<div id="part-programme">${v.short ? `<div class="visit-card"><h3 class="visit-card__title">En 3, 5, 7 ou 10 jours</h3><ul class="visit-see">${v.short.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></div>` : ""}${guideBox()}</div><ol class="visit-days">${v.programme.map((d) => `
     <li class="visit-card">
       <span class="kicker">Programme \xB7 jour ${d.day}</span>
       <h3 class="visit-card__title">${esc(d.title)}</h3>
@@ -15677,7 +15677,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
       <div class="visit-list">${list2.map((p) => placePick(p.id)).join("")}</div>
       <p>Composez aussi votre propre s\xE9lection : sur une fiche, \xAB \u2606 Pour les amis de passage \xBB, puis partagez-la.</p>
       <div class="btn-row"><button class="btn btn--primary btn--small" data-friends-open>Ma s\xE9lection \xE0 partager</button>
-        <a class="btn btn--ghost btn--small" href="#r-balades">Balades : Le vrai NY et Premi\xE8re visite</a></div>
+        <a class="btn btn--ghost btn--small" href="#r-balades">Balades : Le vrai NY et Premi\xE8re fois \xE0 NY</a></div>
     </div>`;
   }
   document.addEventListener("click", (e) => {

@@ -39,7 +39,7 @@ const HELP = `
     ${q("Où sont le yoga et les séances à la maison ?",
       `<p>Touchez « Ma séance » dans la barre du bas : la page « Yoga et sport à la maison » regroupe les séances à faire chez soi. Le sport dehors (course en groupe, boxe, danse…) est dans la rubrique « Sport et activités ».</p>`)}
     ${q("Aller vite à une partie d'une page ?",
-      `<p>En haut des pages à plusieurs parties (Ma séance, Balades, Agenda de l'année, Dix jours, Quartiers & balades, Mon Carnet), une rangée de pastilles défile au doigt : touchez-en une pour y aller.</p>`)}
+      `<p>En haut des pages à plusieurs parties (Ma séance, Balades, Agenda de l'année, Programme clé en main, Quartiers & balades, Mon Carnet), une rangée de pastilles défile au doigt : touchez-en une pour y aller.</p>`)}
     ${q("Où est passé l'Agenda ?",
       `<p>À l'Accueil, touchez « Cette semaine » (les 7 jours) ou « À venir » (les semaines suivantes), puis « 📅 Tout l'agenda de l'année ». Les événements apparaissent aussi dans Chercher (bouton « Événements » au-dessus des résultats).</p>`)}
     ${q("Trouver un musée gratuit, ou un petit musée secret ?",
@@ -87,7 +87,7 @@ const HELP = `
       <div class="map-legend">${LEGEND}</div>
       <p class="hint">Touchez une zone pour savoir pourquoi. « ⤢ Agrandir » met la carte en plein écran, la légende reste en bas.</p>`)}
     ${q("Choisir une balade, pour moi ou pour des amis ?",
-      `<ul><li><strong>Le vrai New York</strong> : rues de quartier, maisons, jardins, peu de touristes. Pour soi et pour les amis qui connaissent déjà la ville.</li><li><strong>Première visite</strong> : les grands monuments et les décors de films, pour les amis qui découvrent New York.</li></ul><p>Les deux sont dans le bandeau en haut de la rubrique Balades ; les filtres Quartier, Durée et Thème s'appliquent ensuite.</p><p>Juste en dessous, l'encadré <strong>Où voir les plus beaux brownstones</strong> liste les plus belles rues de maisons de grès de Manhattan et de Brooklyn, toutes dans des secteurs sûrs, chacune reliée à sa balade.</p>`)}
+      `<ul><li><strong>Le vrai New York</strong> : rues de quartier, maisons, jardins, peu de touristes. Pour soi et pour les amis qui connaissent déjà la ville.</li><li><strong>Première fois à NY</strong> : les grands monuments et les décors de films, pour les amis qui découvrent New York.</li></ul><p>Les deux sont dans le bandeau en haut de la rubrique Balades ; les filtres Quartier, Durée et Thème s'appliquent ensuite.</p><p>Juste en dessous, l'encadré <strong>Où voir les plus beaux brownstones</strong> liste les plus belles rues de maisons de grès de Manhattan et de Brooklyn, toutes dans des secteurs sûrs, chacune reliée à sa balade.</p>`)}
     ${q("Suivre une balade sur sa carte ?", `
       <svg class="help__mapdemo" viewBox="0 0 300 110" role="img" aria-label="Exemple : un carré noir M pour le métro, un pointillé jusqu'à l'étape 1, puis un trait rose plein qui passe par les étapes 1, 2 et 3, avec une tasse de café et une assiette posées le long du trait.">
         <rect width="300" height="110" rx="10" fill="#F4EFE6"/>
@@ -120,9 +120,9 @@ const HELP = `
     ${q("Où sont passées les comédies musicales, les marchés, le sport ?",
       `<ul><li><strong>Comédies musicales</strong> : dans Spectacles (filtre « Comédie musicale »).</li><li><strong>Marchés fermiers</strong> et <strong>Shopping</strong>, <strong>Fêtes & rituels</strong> : dans Vivre ici.</li><li><strong>Voir un match</strong> : dans Sortir.</li><li><strong>Sport et activités</strong> (course en groupe, boxe, danse, théâtre, art…) : dans Prendre soin de moi.</li><li>Le yoga et les séances à la maison : « Ma séance », dans la barre du bas.</li></ul>`)}
     ${q("Que trouve-t-on dans « J'ai de la visite » ?",
-      `<p>Tout ce qui sert quand des amis viennent : « Dix jours à New York » (le programme, le guide à leur envoyer, quoi faire selon la saison, les bons plans pour eux), « Monuments & visites » et « Quartiers & balades ». Chaque carte porte une pastille qui dit ce que c'est (Quartier, Balade, Saison, Événement…) ; dans « Quartiers & balades », triez avec Quoi ?, Où ? et Durée.</p>`)}
+      `<p>Tout ce qui sert quand des amis viennent : « Programme clé en main » (le programme, le guide à leur envoyer, quoi faire selon la saison, les bons plans pour eux), « Monuments & visites » et « Quartiers & balades ». Chaque carte porte une pastille qui dit ce que c'est (Quartier, Balade, Saison, Événement…) ; dans « Quartiers & balades », triez avec Quoi ?, Où ? et Durée.</p>`)}
     ${q("Préparer la venue d'amis ?",
-      `<p>En bas de l'accueil, dans les rubriques « J'ai de la visite » : dans « Dix jours à New York », « Envoyer le guide » : ils reçoivent un lien vers une page en français, sans rien à installer. Pour chaque jour, le guide donne la station de départ et d'arrivée, les kilomètres à pied, un peu d'histoire, les pauses café en chemin, quoi faire s'il pleut et un avis franc (« vaut l'entrée » ou « de l'extérieur suffit ») ; en tête, quels jours garder pour un séjour de 1, 2 ou 3 jours, et à la fin, où voir les plus belles brownstones.</p>`)}
+      `<p>En bas de l'accueil, dans les rubriques « J'ai de la visite » : dans « Programme clé en main », « Envoyer le guide » : ils reçoivent un lien vers une page en français, sans rien à installer. Pour chaque jour, le guide donne la station de départ et d'arrivée, les kilomètres à pied, un peu d'histoire, les pauses café en chemin, quoi faire s'il pleut et un avis franc (« vaut l'entrée » ou « de l'extérieur suffit ») ; en tête, quels jours garder pour un séjour de 3, 5, 7 ou 10 jours, et à la fin, où voir les plus belles brownstones.</p>`)}
     ${q("Comment marchent les cartes d'anglais ?",
       `<p>Touchez la carte pour la retourner, puis choisissez « Facile » (elle reviendra dans quelques jours) ou « Difficile » (elle revient demain).</p>`)}
 
