@@ -78,7 +78,7 @@ export const RUBRIQUES = [
      Fusionnées : « Au fil des saisons » et « À conseiller aux amis » dans le programme,
      « Balades architecturales » dans les quartiers, les comédies musicales dans Spectacles,
      les marchés fermiers dans Vivre ici. Anciennes adresses : voir MERGED. */
-  { id: "dix-jours", fam: "visite", title: "Programme clé en main", lede: "Un programme tout prêt pour des amis qui découvrent la ville, à faire en 3, 5, 7 ou 10 jours : un quartier par jour, ce qu'il faut réserver et les heures où c'est très fréquenté. En dessous : quoi faire selon la saison du séjour, et les bons plans pour eux.", visite: "programme" },
+  { id: "dix-jours", fam: "visite", title: "Guide des visiteurs", lede: "Cochez ce qui vous plaît, monuments, musées, activités, quartiers ou balades : tout s'ajoute au guide des visiteurs, avec la durée totale, la carte des quartiers couverts et le métro. Puis partagez-le.", visite: "programme" },
   { id: "monuments", fam: "visite", title: "Monuments & visites", lede: "Gratte-ciel, observatoires, ponts, musées, cathédrales et universités : prix, réservations et heures creuses.",
     groups: ["placeType", "zone", "country", "status"], match: (p) => has(p, "Incontournable") && !cat(p, "Restaurants & Cafés", "Sport") && !type(p, "Comédie musicale", "Marché fermier", "Marché couvert", "Marché & épicerie", "Marché aux puces", "Billets & loteries", "Épicerie fine") },
   { id: "quartiers", fam: "visite", title: "Quartiers & balades", lede: "Les quartiers à montrer pendant leur séjour, d'après Lonely Planet et le Routard, puis les balades à faire avec eux.", visite: "quartiers" },
@@ -136,7 +136,7 @@ const LOOK = {
   rencontres: ["🤝", "Amitiés, langues, lecture ; amour à part"],
   cours: ["🎨", "Course, boxe, danse, théâtre, art"],
   shopping: ["🛍️", "Friperies, librairies, déco"],
-  "dix-jours": ["🗓️", "En 3, 5, 7 ou 10 jours"],
+  "dix-jours": ["🗺️", "Cochez, le guide se compose"],
   monuments: ["🏙️", "Prix, réservations, heures creuses"],
   quartiers: ["🧭", "Les quartiers, puis les balades"],
 };

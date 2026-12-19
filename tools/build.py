@@ -121,8 +121,7 @@ build_visite()
 import english
 english.main()  # cartes de la rubrique « Anglais » (tools/english.txt)
 
-import guide
-guide.main()  # guide pratique bilingue pour les amis de passage (guide.html, tools/guide.json)
+# guide.html : simple redirection vers le guide des visiteurs de l'appli (19 déc. 2026).
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent / "voyage"))
 import build_voyage

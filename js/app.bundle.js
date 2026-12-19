@@ -1566,7 +1566,7 @@
        Fusionnées : « Au fil des saisons » et « À conseiller aux amis » dans le programme,
        « Balades architecturales » dans les quartiers, les comédies musicales dans Spectacles,
        les marchés fermiers dans Vivre ici. Anciennes adresses : voir MERGED. */
-    { id: "dix-jours", fam: "visite", title: "Programme cl\xE9 en main", lede: "Un programme tout pr\xEAt pour des amis qui d\xE9couvrent la ville, \xE0 faire en 3, 5, 7 ou 10 jours : un quartier par jour, ce qu'il faut r\xE9server et les heures o\xF9 c'est tr\xE8s fr\xE9quent\xE9. En dessous : quoi faire selon la saison du s\xE9jour, et les bons plans pour eux.", visite: "programme" },
+    { id: "dix-jours", fam: "visite", title: "Guide des visiteurs", lede: "Cochez ce qui vous pla\xEEt, monuments, mus\xE9es, activit\xE9s, quartiers ou balades : tout s'ajoute au guide des visiteurs, avec la dur\xE9e totale, la carte des quartiers couverts et le m\xE9tro. Puis partagez-le.", visite: "programme" },
     {
       id: "monuments",
       fam: "visite",
@@ -1617,7 +1617,7 @@
     rencontres: ["\u{1F91D}", "Amiti\xE9s, langues, lecture ; amour \xE0 part"],
     cours: ["\u{1F3A8}", "Course, boxe, danse, th\xE9\xE2tre, art"],
     shopping: ["\u{1F6CD}\uFE0F", "Friperies, librairies, d\xE9co"],
-    "dix-jours": ["\u{1F5D3}\uFE0F", "En 3, 5, 7 ou 10 jours"],
+    "dix-jours": ["\u{1F5FA}\uFE0F", "Cochez, le guide se compose"],
     monuments: ["\u{1F3D9}\uFE0F", "Prix, r\xE9servations, heures creuses"],
     quartiers: ["\u{1F9ED}", "Les quartiers, puis les balades"]
   };
@@ -13752,6 +13752,37 @@
       walkM.fitBounds(bounds, { padding: [26, 26], maxZoom: 17 });
     });
   }
+  var visitM;
+  var visitLayer;
+  function visitMap(el, shapes, lit, pins) {
+    if (!el) return;
+    if (!visitM || visitM.getContainer() !== el) {
+      if (visitM) visitM.remove();
+      visitM = baseMap(el, { scrollWheelZoom: false, dragging: !Browser.mobile, tap: false });
+      visitLayer = null;
+      visitM._fitted = false;
+    }
+    if (visitLayer) visitLayer.remove();
+    visitLayer = layerGroup().addTo(visitM);
+    const pane = visitM.getPane("litPane") || visitM.createPane("litPane");
+    pane.style.zIndex = 380;
+    const pts = [];
+    for (const h of lit) {
+      for (const ring of shapes[h] || []) {
+        polygon(ring, { pane, color: "#0B6E4F", weight: 2, fillColor: "#0B6E4F", fillOpacity: 0.35, interactive: true }).bindTooltip(esc(h)).addTo(visitLayer);
+        pts.push(...ring);
+      }
+    }
+    for (const p of pins) {
+      circleMarker([p.lat, p.lng], { radius: 6, color: "#fff", weight: 2, fillColor: "#C8102E", fillOpacity: 1 }).bindTooltip(esc(p.name)).addTo(visitLayer);
+      pts.push([p.lat, p.lng]);
+    }
+    requestAnimationFrame(() => {
+      visitM.invalidateSize();
+      if (pts.length) visitM.fitBounds(pts, { padding: [18, 18], maxZoom: 14 });
+      else visitM.setView([40.735, -73.96], 11);
+    });
+  }
 
   // js/cards.js
   function gfBadge2(p) {
@@ -14804,7 +14835,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
   )}
     ${q(
     "Aller vite \xE0 une partie d'une page ?",
-    `<p>En haut des pages \xE0 plusieurs parties (Yoga et sport \xE0 la maison, Balades, Agenda de l'ann\xE9e, Programme cl\xE9 en main, Quartiers & balades, Mon Carnet), une rang\xE9e de pastilles d\xE9file au doigt : touchez-en une pour y aller.</p>`
+    `<p>En haut des pages \xE0 plusieurs parties (Yoga et sport \xE0 la maison, Balades, Agenda de l'ann\xE9e, Quartiers & balades, Mon Carnet), une rang\xE9e de pastilles d\xE9file au doigt : touchez-en une pour y aller.</p>`
   )}
     ${q(
     "O\xF9 est pass\xE9 l'Agenda ?",
@@ -14921,11 +14952,11 @@ Ce qui n'y figure pas sera perdu.`)) return;
   )}
     ${q(
     "Que trouve-t-on dans \xAB J'ai de la visite \xBB ?",
-    `<p>Tout ce qui sert quand des amis viennent : \xAB Programme cl\xE9 en main \xBB (le programme, le guide \xE0 leur envoyer, quoi faire selon la saison, les bons plans pour eux), \xAB Monuments & visites \xBB et \xAB Quartiers & balades \xBB. Chaque carte porte une pastille qui dit ce que c'est (Quartier, Balade, Saison, \xC9v\xE9nement\u2026) ; dans \xAB Quartiers & balades \xBB, triez avec Quoi ?, O\xF9 ? et Dur\xE9e.</p>`
+    `<p>Tout ce qui sert quand des amis viennent : \xAB Guide des visiteurs \xBB (cochez ce qu'ils veulent voir, puis partagez ; quoi faire selon la saison, les bons plans pour eux), \xAB Monuments & visites \xBB et \xAB Quartiers & balades \xBB. Chaque carte porte une pastille qui dit ce que c'est (Quartier, Balade, Saison, \xC9v\xE9nement\u2026) ; dans \xAB Quartiers & balades \xBB, triez avec Quoi ?, O\xF9 ? et Dur\xE9e.</p>`
   )}
     ${q(
     "Pr\xE9parer la venue d'amis ?",
-    `<p>En bas de l'accueil, dans les rubriques \xAB J'ai de la visite \xBB : dans \xAB Programme cl\xE9 en main \xBB, \xAB Envoyer le guide \xBB : ils re\xE7oivent un lien vers une page en fran\xE7ais, sans rien \xE0 installer. Pour chaque jour, le guide donne la station de d\xE9part et d'arriv\xE9e, les kilom\xE8tres \xE0 pied, un peu d'histoire, les pauses caf\xE9 en chemin, quoi faire s'il pleut et un avis franc (\xAB vaut l'entr\xE9e \xBB ou \xAB de l'ext\xE9rieur suffit \xBB) . En haut, quatre boutons (3, 5, 7 ou 10 jours) changent le programme : chaque dur\xE9e a ses propres journ\xE9es. Choisissez la dur\xE9e avant d'envoyer, le lien s'ouvre d\xE9j\xE0 r\xE9gl\xE9. Le bouton \xAB Programme personnalis\xE9 : ma liste d'envies \xBB laisse vos amis cocher les monuments, quartiers, balades et \xE9v\xE9nements qui leur plaisent : le guide les regroupe par journ\xE9e, dans l'ordre du trajet, avec un caf\xE9 \xE0 c\xF4t\xE9 et ce qu'il faut r\xE9server. Leurs choix restent sur leur t\xE9l\xE9phone, et \xAB Partager mon programme \xBB vous les envoie. \xC0 la fin, o\xF9 voir les plus belles brownstones.</p>`
+    `<ul><li>Ouvrez \xAB Guide des visiteurs \xBB, dans \xAB J'ai de la visite \xBB en bas de l'accueil.</li><li>Choisissez un onglet : \xAB Incontournables de NY \xBB ou \xAB Balades tranquilles \xBB. Triez avec Quoi ?, Type, Quartier et Dur\xE9e.</li><li>Cochez la case de ce qui vous pla\xEEt : la barre du bas additionne les dur\xE9es (sans les trajets) et dit \xE0 combien de journ\xE9es cela correspond, sur la base de 6 h de visite par jour. D\xE9cochez, le total baisse.</li><li>La carte en haut allume en vert les quartiers couverts.</li><li>\xAB Voir le guide \xBB regroupe vos choix par borough, avec ce qu'il faut r\xE9server, le plan du m\xE9tro et l'appli officielle de la MTA.</li><li>\xAB Partager \xBB envoie un lien : il ouvre l'appli sur ce guide, cases d\xE9j\xE0 coch\xE9es. Vos amis peuvent cocher ou d\xE9cocher \xE0 leur tour, sans rien installer.</li></ul>`
   )}
     ${q(
     "Comment marchent les cartes d'anglais ?",
@@ -15606,69 +15637,394 @@ Ce qui n'y figure pas sera perdu.`)) return;
     return e ? `<button class="pick" data-event="${esc(e.id)}"><span class="pick__name">${esc(e.name)}</span><span class="pick__meta"><span class="vtype vtype--event">\xC9v\xE9nement</span> ${esc(e.kind)}</span></button>` : "";
   };
   var picks = (it) => [...(it.walks || []).map(walkPick), ...(it.places || []).map(placePick), ...(it.events || []).map(eventPick)].join("");
-  var GUIDE_URL = () => new URL("guide.html", location.href).href;
-  var guideBox = () => `
-    <div class="visit-card visit-guide">
-      <h3 class="visit-card__title">Le guide \xE0 envoyer aux amis</h3>
-      <p>Une page en fran\xE7ais, \xE0 ouvrir sur n'importe quel t\xE9l\xE9phone, sans rien installer :</p>
-      <ul>
-        <li>chaque jour, les \xE9tapes dans l'ordre avec une heure conseill\xE9e ;</li>
-        <li>pour chaque lieu : adresse, horaires, prix, r\xE9servation, heures \xE0 \xE9viter ;</li>
-        <li>un bouton \xAB Itin\xE9raire \xBB vers Google Maps et une carte par jour ;</li>
-        <li>en t\xEAte, tout ce qu'il faut r\xE9server avant de partir.</li>
-      </ul>
-      <div class="btn-row">
-        <button class="btn btn--primary btn--small" data-guide-share>Envoyer le guide</button>
-        <a class="btn btn--ghost btn--small" href="guide.html" target="_blank" rel="noopener" data-guide-open>Ouvrir le guide</a>
-      </div>
-    </div>`;
-  document.addEventListener("click", (e) => {
-    if (!e.target.closest("[data-guide-share]")) return;
-    const u = new URL(GUIDE_URL());
-    u.searchParams.set("jours", FORM);
-    shareText({ title: `Programme cl\xE9 en main : New York en ${FORM} jours`, text: "Le guide pratique pour votre s\xE9jour :", url: u.href });
-  });
-  var FORM = "10";
-  function dayCard(d, n) {
-    return `
-    <li class="visit-card">
-      <span class="kicker">Programme \xB7 jour ${n}</span>
-      <h3 class="visit-card__title">${esc(d.title)}</h3>
-      <dl class="visit-day">
-        <dt>Matin</dt><dd>${esc(d.morning)}</dd>
-        <dt>Apr\xE8s-midi</dt><dd>${esc(d.afternoon)}</dd>
-        <dt>Soir</dt><dd>${esc(d.evening)}</dd>
-      </dl>
-      ${d.tip ? `<p class="visit-tip">${esc(d.tip)}</p>` : ""}
-      <details class="visit-more"><summary>Balades et adresses du jour</summary>${picks(d)}</details>
-    </li>`;
+  var VG_KEY = "visit-guide";
+  var DUR2 = {
+    // minutes de visite (sans le trajet)
+    r011: 30,
+    r021: 45,
+    r043: 60,
+    r046: 90,
+    r050: 120,
+    r051: 180,
+    r075: 240,
+    r076: 60,
+    r079: 240,
+    r098: 300,
+    r304: 60,
+    r306: 60,
+    r307: 60,
+    r308: 60,
+    r310: 150,
+    r311: 60,
+    r314: 45,
+    r315: 120,
+    r337: 45,
+    r340: 60,
+    r342: 45,
+    r344: 75,
+    r426: 210,
+    r638: 75,
+    r472: 120,
+    r473: 150,
+    r474: 180,
+    r475: 90,
+    r486: 60,
+    r497: 60,
+    r581: 120,
+    r701: 240,
+    r702: 120,
+    r703: 75,
+    r704: 20,
+    r705: 40,
+    r706: 60,
+    r708: 45,
+    r710: 30,
+    r711: 45,
+    r712: 75,
+    r713: 45,
+    r714: 60,
+    r715: 45,
+    r716: 30,
+    r717: 75,
+    r718: 15,
+    r719: 60,
+    r721: 90,
+    r722: 75,
+    r723: 90,
+    r724: 40,
+    r725: 20,
+    r726: 60,
+    r727: 30,
+    r728: 45,
+    r729: 60,
+    r730: 45,
+    r731: 75,
+    r732: 120,
+    r733: 150,
+    r734: 60,
+    r735: 120,
+    r736: 30,
+    r737: 90,
+    r738: 120,
+    r739: 240,
+    r740: 45
+  };
+  var SKIP2 = /* @__PURE__ */ new Set(["r301", "r065"]);
+  var PTYPE = (p) => {
+    const c = p.category, t = p.placeType || "";
+    if (c === "Mus\xE9es & Art") return "Culture";
+    if (/Théâtre|Danse/.test(c)) return "Spectacles";
+    if (/Restaurants|Courses/.test(c) || /Marché/.test(t)) return "Food";
+    if (t === "Point de vue") return "Vues";
+    if (/Parc|Plage|Pique|Central Park|Balade/.test(t) || c === "Balades & Plages") return "Nature";
+    if (t === "Quartier & rue") return "Fl\xE2nerie";
+    if (/Monument|Lieu de culte|Université/.test(t)) return "Architecture";
+    return "Culture";
+  };
+  var WTYPE = {
+    Fl\u00E2nerie: "Fl\xE2nerie",
+    Architecture: "Architecture",
+    Nature: "Nature",
+    Plage: "Nature",
+    Films: "Culture",
+    Art: "Culture",
+    Culture: "Culture",
+    Universit\u00E9s: "Culture",
+    Histoire: "Histoire",
+    Femmes: "Histoire",
+    Cuisine: "Food",
+    Spectacles: "Spectacles",
+    "NYC insolite": "Insolite",
+    Saisons: "Fl\xE2nerie"
+  };
+  var PKIND = (p) => p.category === "Monuments & Visites" ? "monument" : p.category === "Mus\xE9es & Art" ? "musee" : "activite";
+  var KIND_L = { monument: "Monument", musee: "Mus\xE9e", activite: "Activit\xE9", quartier: "Quartier", balade: "Balade" };
+  var NEEDS_BOOK = (b) => b && !/^(accès libre|entrée libre|pas de réservation|sans réservation|gratuit)/i.test(b.trim());
+  var VG_ITEMS = null;
+  function vgItems() {
+    if (VG_ITEMS) return VG_ITEMS;
+    const out = [];
+    for (const p of ref.places) {
+      if (!(p.tags || []).includes("Incontournable") || SKIP2.has(p.id) || (p.tags || []).includes("Pour les amis")) continue;
+      const pin = (p.pins || [])[0];
+      out.push({
+        id: `p.${p.id}`,
+        tab: "inc",
+        kind: PKIND(p),
+        type: PTYPE(p),
+        dur: DUR2[p.id] || (p.category === "Mus\xE9es & Art" ? 150 : 60),
+        name: p.name,
+        hoods: hoodsOf(p),
+        pin,
+        book: NEEDS_BOOK(p.booking) ? p.booking : "",
+        open: `data-open="${esc(p.id)}"`
+      });
+    }
+    for (const q2 of ref.visite?.quartiers || []) {
+      const hs = /* @__PURE__ */ new Map();
+      for (const w of q2.walks || []) {
+        const x = walk2(w);
+        if (x) hoodsOf(x, "walk").forEach((h) => hs.set(h[0], h));
+      }
+      for (const id of q2.places || []) {
+        const x = findPlace(id);
+        if (x) hoodsOf(x).forEach((h) => hs.set(h[0], h));
+      }
+      const w0 = walk2((q2.walks || [])[0]);
+      const p0 = findPlace((q2.places || [])[0]);
+      const pin = w0?.stops?.[0] || p0?.pins?.[0];
+      out.push({
+        id: `q.${q2.id}`,
+        tab: "inc",
+        kind: "quartier",
+        type: "Fl\xE2nerie",
+        dur: 120,
+        name: q2.name,
+        hoods: [...hs.values()].filter(([h]) => h),
+        borough: q2.borough,
+        pin,
+        q: q2
+      });
+    }
+    for (const w of ref.walks || []) {
+      const pin = (w.stops || [])[0];
+      out.push({
+        id: `w.${w.id}`,
+        tab: w.audience === "decouverte" ? "inc" : "calme",
+        kind: "balade",
+        type: WTYPE[w.theme] || "Fl\xE2nerie",
+        dur: Number(w.duration) || 60,
+        name: w.title,
+        hoods: hoodsOf(w, "walk"),
+        pin,
+        day: w.safety?.level === "jour",
+        open: `data-walk-open="${esc(w.id)}"`
+      });
+    }
+    for (const it of out) if (!it.borough) it.borough = (it.hoods[0] || [])[1] || "Manhattan";
+    VG_ITEMS = out;
+    return out;
   }
-  function formDays(v) {
-    const f = (v.formulas || {})[FORM];
-    const byNum = Object.fromEntries(v.programme.map((d) => [d.day, d]));
-    const list2 = f ? f.days.map((d) => typeof d === "number" ? byNum[d] : d) : v.programme;
-    return `${f ? `<p class="lede visit-form-lede">${esc(f.lede)}</p>` : ""}<ol class="visit-days">${list2.map((d, i) => dayCard(d, i + 1)).join("")}</ol>
-    ${list2.some((d) => /Harlem/.test(d.title)) ? `<p class="hint">Le jour de Harlem tombe id\xE9alement un dimanche (gospel).</p>` : ""}`;
+  var vgById = () => Object.fromEntries(vgItems().map((x) => [x.id, x]));
+  var VG_SEL = /* @__PURE__ */ new Set();
+  try {
+    VG_SEL = new Set(JSON.parse(localStorage.getItem(VG_KEY) || "[]"));
+  } catch {
+    VG_SEL = /* @__PURE__ */ new Set();
   }
-  function formBar(v) {
-    const keys = Object.keys(v.formulas || {});
-    if (!keys.length) return "";
-    return `<div class="chips visit-forms" role="group" aria-label="Dur\xE9e du s\xE9jour">${keys.map((k) => `<button class="chip" data-vform="${esc(k)}" aria-pressed="${FORM === k}">${esc(v.formulas[k].label)}</button>`).join("")}
-    <a class="chip" href="guide.html?jours=envies" target="_blank" rel="noopener">Programme personnalis\xE9 : ma liste d'envies</a></div>`;
+  var vgSave = () => {
+    try {
+      localStorage.setItem(VG_KEY, JSON.stringify([...VG_SEL]));
+    } catch {
+    }
+  };
+  var VG = { tab: "inc", kind: "all", type: "all", hood: "all", dur: "all", night: false, view: "pick" };
+  (() => {
+    const u = new URL(location.href);
+    const g = u.searchParams.get("g");
+    if (g === null) return;
+    VG_SEL = new Set(g.split(",").filter(Boolean));
+    vgSave();
+    VG.view = "guide";
+    u.searchParams.delete("g");
+    history.replaceState(null, "", u.pathname + u.search + u.hash);
+  })();
+  var hm = (m) => {
+    const h = Math.floor(m / 60), r = m % 60;
+    return h ? `${h} h${r ? ` ${String(r).padStart(2, "0")}` : ""}` : `${r} min`;
+  };
+  function daysLabel(m) {
+    if (!m) return "";
+    if (m <= 180) return "\u2248 \xBD journ\xE9e";
+    if (m <= 360) return "\u2248 1 journ\xE9e";
+    const d = Math.ceil(m / 360 * 2) / 2;
+    return `\u2248 ${String(d).replace(".5", " \xBD")} jours`;
+  }
+  var vgChosen = () => {
+    const by = vgById();
+    return [...VG_SEL].map((id) => by[id]).filter(Boolean);
+  };
+  function vgMatch(it) {
+    if (it.tab !== VG.tab) return false;
+    if (VG.kind !== "all" && it.kind !== VG.kind) return false;
+    if (VG.type !== "all" && it.type !== VG.type) return false;
+    if (VG.hood !== "all") {
+      if (VG.hood.startsWith("b:") ? !(it.borough === VG.hood.slice(2) || it.hoods.some(([, b]) => b === VG.hood.slice(2))) : !it.hoods.some(([h]) => h === VG.hood.slice(2))) return false;
+    }
+    if (VG.dur === "court" && it.dur > 60) return false;
+    if (VG.dur === "moyen" && (it.dur <= 60 || it.dur > 120)) return false;
+    if (VG.dur === "long" && it.dur <= 120) return false;
+    if (VG.night && it.day) return false;
+    return true;
+  }
+  var chipRow = (key, label, opts) => `<div class="vf__row"><span class="vf__label">${label}</span><div class="chips">${opts.map(([val, l]) => `<button class="chip" data-vg="${key}" data-val="${esc(val)}" aria-pressed="${String(VG[key]) === val}">${esc(l)}</button>`).join("")}</div></div>`;
+  function vgFilters() {
+    const items = vgItems().filter((x) => x.tab === VG.tab);
+    const types = [...new Set(items.map((x) => x.type))].sort((a, b) => a.localeCompare(b, "fr"));
+    const boros = BOROS.filter((b) => items.some((x) => x.borough === b || x.hoods.some(([, bb]) => bb === b)));
+    const hoodsBy = Object.fromEntries(boros.map((b) => [b, [...new Set(items.flatMap((x) => x.hoods.filter(([h, bb]) => h && bb === b).map(([h]) => h)))].sort((a, c) => a.localeCompare(c, "fr"))]));
+    const sel = `<div class="vf__row"><span class="vf__label">Quartier</span><select class="vg-hood" data-vg-select aria-label="Quartier">
+    <option value="all">Partout</option>${boros.map((b) => `<optgroup label="${esc(b)}"><option value="b:${esc(b)}"${VG.hood === `b:${b}` ? " selected" : ""}>Tout ${esc(b)}</option>${hoodsBy[b].map((h) => `<option value="h:${esc(h)}"${VG.hood === `h:${h}` ? " selected" : ""}>${esc(h)}</option>`).join("")}</optgroup>`).join("")}</select></div>`;
+    return `<div class="vf">
+    ${VG.tab === "inc" ? chipRow("kind", "Quoi ?", [["all", "Tout"], ["monument", "Monuments"], ["musee", "Mus\xE9es"], ["activite", "Activit\xE9s"], ["quartier", "Quartiers"], ["balade", "Balades"]]) : ""}
+    ${chipRow("type", "Type", [["all", "Tous"], ...types.map((t) => [t, t])])}
+    ${sel}
+    ${chipRow("dur", "Dur\xE9e", [["all", "Toutes"], ["court", "1 h ou moins"], ["moyen", "1 \xE0 2 h"], ["long", "Plus de 2 h"]])}
+    ${VG.tab === "calme" ? `<div class="vf__row"><span class="vf__label">Le soir</span><div class="chips"><button class="chip" data-vg-night aria-pressed="${VG.night}">S\xFBres aussi le soir</button></div></div>` : ""}
+  </div>`;
+  }
+  function vgCard(it) {
+    const on2 = VG_SEL.has(it.id);
+    const where = it.hoods.map(([h]) => h).filter(Boolean).slice(0, 2).join(" \xB7 ") || it.borough;
+    const more = it.q ? `<details class="visit-more"><summary>Ce qu'on y voit</summary><p>${esc(it.q.why)}</p><ul class="visit-see">${it.q.see.map((s) => `<li>${esc(s)}</li>`).join("")}</ul>${picks(it.q)}</details>` : "";
+    return `<li class="vg-card${on2 ? " is-on" : ""}">
+    <button class="vg-box" data-vg-toggle="${esc(it.id)}" aria-pressed="${on2}" aria-label="${on2 ? "Retirer du guide" : "Ajouter au guide"} : ${esc(it.name)}">${on2 ? "\u2713" : ""}</button>
+    <div class="vg-body">
+      ${it.open ? `<button class="vg-name" ${it.open}>${esc(it.name)}</button>` : `<span class="vg-name">${esc(it.name)}</span>`}
+      <span class="vg-meta"><span class="vtype vtype--${it.kind === "balade" ? "balade" : it.kind === "quartier" ? "quartier" : "lieu"}">${KIND_L[it.kind]}</span> <span class="vtype">${esc(it.type)}</span> ${esc(where)}${it.day ? " \xB7 de jour" : ""}</span>
+      ${more}
+    </div>
+    <span class="vg-dur">${hm(it.dur)}</span>
+  </li>`;
+  }
+  function vgList() {
+    const list2 = vgItems().filter(vgMatch);
+    return `<p class="hint" aria-live="polite">${list2.length} \xE9l\xE9ment${list2.length > 1 ? "s" : ""}</p><ul class="vg-list">${list2.map(vgCard).join("")}</ul>`;
+  }
+  function vgBar() {
+    const ch = vgChosen();
+    const m = ch.reduce((s, x) => s + x.dur, 0);
+    return `<div class="vg-bar" role="status">
+    <div><b>Guide des visiteurs : ${ch.length} choix</b><small>${ch.length ? `${hm(m)} de visite, sans les trajets \xB7 ${daysLabel(m)}` : "Cochez ce qui vous pla\xEEt"}</small></div>
+    ${VG.view === "pick" ? `<button class="btn btn--primary btn--small" data-vg-view="guide"${ch.length ? "" : " disabled"}>Voir le guide \u203A</button>` : `<button class="btn btn--primary btn--small" data-vg-share${ch.length ? "" : " disabled"}>Partager \u203A</button>`}
+  </div>`;
+  }
+  var METRO = `<div class="visit-card vg-metro"><h3 class="visit-card__title">\u{1F687} Se d\xE9placer</h3>
+  <p>Le plan officiel du m\xE9tro, et l'appli officielle de la MTA (sortie en mars 2026) pour calculer chaque trajet en temps r\xE9el, avec les retards et les travaux du week-end.</p>
+  <div class="btn-row"><a class="btn btn--ghost btn--small" href="https://www.mta.info/maps/subway" target="_blank" rel="noopener noreferrer">Plan du m\xE9tro</a>
+  <a class="btn btn--ghost btn--small" href="https://map.mta.info/" target="_blank" rel="noopener noreferrer">Plan en direct</a>
+  <a class="btn btn--ghost btn--small" href="https://apps.apple.com/us/app/id1297605670" target="_blank" rel="noopener noreferrer">Appli MTA (iPhone)</a>
+  <a class="btn btn--ghost btn--small" href="https://www.mta.info/apps" target="_blank" rel="noopener noreferrer">Appli MTA (Android)</a></div>
+  <p class="hint">On paie en touchant la borne OMNY avec sa carte bancaire ou son t\xE9l\xE9phone : au-del\xE0 de 12 trajets en 7 jours, les suivants sont gratuits.</p></div>`;
+  function vgGuide() {
+    const ch = vgChosen();
+    if (!ch.length) return `<p class="empty">Rien de coch\xE9 pour l'instant. <button class="btn btn--ghost btn--small" data-vg-view="pick">Choisir</button></p>`;
+    const byB = /* @__PURE__ */ new Map();
+    for (const it of ch) {
+      const k = it.borough;
+      if (!byB.has(k)) byB.set(k, []);
+      byB.get(k).push(it);
+    }
+    const book = ch.filter((x) => x.book);
+    return `<p class="lede">D\xE9cochez un \xE9l\xE9ment : le total et la carte se mettent \xE0 jour. Regroupez dans une m\xEAme journ\xE9e ce qui est dans le m\xEAme quartier.</p>
+    ${[...byB].map(([b, list2]) => `<h3 class="visit-borough">${esc(b)} \xB7 ${hm(list2.reduce((s, x) => s + x.dur, 0))}</h3><ul class="vg-list">${list2.map(vgCard).join("")}</ul>`).join("")}
+    ${book.length ? `<div class="visit-card vg-book"><h3 class="visit-card__title">\xC0 r\xE9server avant de partir</h3><ul>${book.map((x) => `<li><strong>${esc(x.name)}</strong> : ${esc(x.book)}</li>`).join("")}</ul></div>` : ""}
+    ${METRO}
+    <div class="btn-row"><button class="btn btn--ghost btn--small" data-vg-view="pick">\u2039 Ajouter d'autres choses</button><button class="btn btn--ghost btn--small" data-vg-clear>Tout d\xE9cocher</button></div>`;
+  }
+  function vgMapData() {
+    const ch = vgChosen();
+    const lit = [...new Set(ch.flatMap((x) => x.hoods.map(([h]) => h)).filter(Boolean))];
+    const pins = ch.filter((x) => x.pin).map((x) => ({ lat: x.pin.lat, lng: x.pin.lng, name: x.name }));
+    return [lit, pins];
+  }
+  function vgDrawMap() {
+    const el = document.getElementById("vg-map");
+    if (!el) return;
+    const [lit, pins] = vgMapData();
+    visitMap(el, window.ILNY_DATA?.hoodshapes || {}, lit, pins);
+    const n = document.getElementById("vg-map-n");
+    if (n) n.textContent = lit.length ? `${lit.length} quartier${lit.length > 1 ? "s" : ""} couvert${lit.length > 1 ? "s" : ""} : ${lit.join(", ")}` : "Les quartiers s'allumeront ici d\xE8s que vous cocherez quelque chose.";
+  }
+  function vgBody() {
+    return VG.view === "guide" ? vgGuide() : `<div class="seg vg-tabs" role="tablist">
+      <button class="seg__btn" role="tab" data-vg-tab="inc" aria-pressed="${VG.tab === "inc"}">Incontournables de NY</button>
+      <button class="seg__btn" role="tab" data-vg-tab="calme" aria-pressed="${VG.tab === "calme"}">Balades tranquilles</button></div>
+    <p class="hint">${VG.tab === "inc" ? "Monuments, mus\xE9es, activit\xE9s, quartiers et balades pour une premi\xE8re fois \xE0 New York." : "Rues de quartier, belles maisons, caf\xE9s : le New York des habitants, peu de touristes."}</p>
+    ${vgFilters()}<div id="vg-list">${vgList()}</div>`;
+  }
+  function vgRefresh(all = true) {
+    const root = document.getElementById("vg-root");
+    if (!root) return;
+    if (all) document.getElementById("vg-body").innerHTML = vgBody();
+    document.getElementById("vg-bar").innerHTML = vgBar();
+    vgDrawMap();
   }
   function programme(v) {
-    return `${renderPartbar([["part-programme", "Le programme, jour par jour"], ["selon-saison", "Selon la saison"], ["part-amis", "Bons plans pour eux"]], "Parties de la page")}<div id="part-programme">${formBar(v)}${guideBox()}</div><div id="visit-form-days">${formDays(v)}</div>
-    <h3 class="section-title visit-sub" id="selon-saison">Selon la saison du s\xE9jour</h3>
-    ${saisons(v)}
-    ${forFriends()}`;
+    return `<div id="vg-root" class="vg">
+    <div id="vg-map" class="vg-map" aria-label="Carte des quartiers couverts"></div>
+    <p class="hint" id="vg-map-n"></p>
+    <div id="vg-body">${vgBody()}</div>
+    <div id="vg-bar" class="vg-bar-wrap">${vgBar()}</div>
+  </div>
+  <details class="visit-card visit-season-wrap"><summary class="visit-card__title">Selon la saison du s\xE9jour</summary>${saisons(v)}</details>
+  ${forFriends()}`;
+  }
+  function bindVisite() {
+    if (document.getElementById("vg-root")) vgDrawMap();
   }
   document.addEventListener("click", (e) => {
-    const b = e.target.closest("[data-vform]");
-    if (!b) return;
-    FORM = b.dataset.vform;
-    document.querySelectorAll("[data-vform]").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
-    const box = document.getElementById("visit-form-days");
-    if (box) box.innerHTML = formDays(ref.visite);
+    const t = e.target;
+    const tog = t.closest("[data-vg-toggle]");
+    if (tog) {
+      const id = tog.dataset.vgToggle;
+      if (VG_SEL.has(id)) VG_SEL.delete(id);
+      else VG_SEL.add(id);
+      vgSave();
+      const on2 = VG_SEL.has(id);
+      document.querySelectorAll(`[data-vg-toggle="${id}"]`).forEach((b) => {
+        b.setAttribute("aria-pressed", on2);
+        b.textContent = on2 ? "\u2713" : "";
+        b.closest(".vg-card")?.classList.toggle("is-on", on2);
+      });
+      vgRefresh(VG.view === "guide");
+      return;
+    }
+    const f = t.closest("[data-vg]");
+    if (f) {
+      VG[f.dataset.vg] = f.dataset.val;
+      vgRefresh();
+      return;
+    }
+    const tab = t.closest("[data-vg-tab]");
+    if (tab) {
+      Object.assign(VG, { tab: tab.dataset.vgTab, kind: "all", type: "all", hood: "all", dur: "all", night: false });
+      vgRefresh();
+      return;
+    }
+    if (t.closest("[data-vg-night]")) {
+      VG.night = !VG.night;
+      vgRefresh();
+      return;
+    }
+    const view2 = t.closest("[data-vg-view]");
+    if (view2) {
+      VG.view = view2.dataset.vgView;
+      vgRefresh();
+      document.getElementById("vg-root")?.scrollIntoView({ block: "start" });
+      return;
+    }
+    if (t.closest("[data-vg-clear]")) {
+      VG_SEL.clear();
+      vgSave();
+      vgRefresh();
+      return;
+    }
+    if (t.closest("[data-vg-share]")) {
+      const u = new URL("index.html", location.href);
+      u.searchParams.set("g", [...VG_SEL].join(","));
+      u.hash = "r-dix-jours";
+      const ch = vgChosen();
+      const m = ch.reduce((s, x) => s + x.dur, 0);
+      shareText({ title: "Guide des visiteurs : New York", text: `${ch.length} choix, ${hm(m)} de visite (${daysLabel(m)}) :`, url: u.href });
+    }
+  });
+  document.addEventListener("change", (e) => {
+    const s = e.target.closest("[data-vg-select]");
+    if (s) {
+      VG.hood = s.value;
+      vgRefresh();
+    }
   });
   function forFriends() {
     const list2 = ref.places.filter((p) => (p.tags || []).includes("Pour les amis"));
@@ -16584,6 +16940,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
       main.innerHTML = `${renderRubStrip(cfg.id)}<h2 class="section-title">${esc(cfg.title)}</h2>${cfg.lede ? `<p class="lede">${esc(cfg.lede)}</p>` : ""}${renderVisite(cfg.visite)}`;
       revealCurrent(main);
       applyVf(main);
+      bindVisite();
       return;
     }
     if (cfg.mapOnly) {

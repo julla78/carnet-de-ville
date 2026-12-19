@@ -1,6 +1,6 @@
 /* ==========================================================================
    Zones à éviter le soir et la nuit (données : js/zones.js), communes à
-   l'appli (js/map.js) et au guide des amis (js/guide.js).
+   l'appli (js/map.js).
    Deux codes visuels qui ne se ressemblent jamais :
    - DANGER (le soir et la nuit) : hachures rouges en diagonale, contour
      rouge plein et triangle « ! ». Les zones suivent les rues et les blocs
