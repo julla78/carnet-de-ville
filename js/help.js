@@ -32,8 +32,12 @@ const HELP = `
       `<p>Dans Chercher, choisissez le jour et le moment sous « Quand ? », puis « Brunch » sous « Quoi ? ». Il ne reste que les lieux ouverts à ce moment-là, heure de New York.</p>`)}
     ${q("Ne voir que les endroits où je peux manger ?",
       `<p>Touchez « Sans gluten sûr » (sous « Pratique »). Éteint, tout reste visible, y compris les bonnes tables pour les amis.</p>`)}
+    ${q("Voir tous les films qui passent en ce moment ?",
+      `<p>En haut de la rubrique Cinéma (ou dans Chercher, avec « Cinéma » sous « Quoi ? »), deux sites : <strong>CinemaClock</strong> pour tous les films de toutes les salles, <strong>Screen Slate</strong> pour les séances rares (classiques, musées, petits lieux). Touchez-en un pour l'ouvrir.</p>`)}
     ${q("Voir les résultats sur une carte ?",
       `<p>Juste au-dessus des résultats, touchez « Carte ». Elle suit la recherche et les filtres en direct.</p>`)}
+    ${q("Voir les expositions du moment d'un musée ?",
+      `<p>Sur la fiche du musée, l'encadré « 🖼 Expositions en cours » ouvre directement la page du musée qui liste ce qui est exposé en ce moment, toujours à jour.</p>`)}
     ${q("Retirer un filtre, ou tout remettre à zéro ?",
       `<p>Touchez à nouveau un bouton allumé (marqué ×) pour le retirer. « Tout effacer », dans la barre collée en haut, retire tout.</p>`)}
     ${q("« Ouvert à ce moment-là » ou « Sans doute ouvert » ?",

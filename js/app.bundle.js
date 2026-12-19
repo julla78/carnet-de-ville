@@ -2336,6 +2336,53 @@
     </span></button></li>`;
   }
 
+  // js/films.js
+  var SITES = [
+    {
+      id: "cinemaclock",
+      name: "CinemaClock",
+      tag: "Tous les films, toutes les salles",
+      url: "https://www.cinemaclock.com/new-york-city-ny/movies-now-playing",
+      tone: "jade",
+      short: "Toutes les salles",
+      points: [
+        "Pr\xE8s de 200 films en ce moment, des AMC et Regal jusqu'\xE0 Film Forum, Metrograph, IFC Center, Angelika, Quad, BAM, Nitehawk, MoMA et Museum of the Moving Image.",
+        "Par film (o\xF9 et \xE0 quelle heure) ou par salle.",
+        "En anglais, avec de la publicit\xE9."
+      ]
+    },
+    {
+      id: "screenslate",
+      name: "Screen Slate",
+      tag: "Les s\xE9ances rares, chaque jour",
+      url: "https://www.screenslate.com/",
+      tone: "hibiscus",
+      short: "S\xE9ances rares",
+      points: [
+        "Classiques en 35 mm, r\xE9trospectives, avant-premi\xE8res avec l'\xE9quipe du film, projections dans les mus\xE9es, les galeries et les petits lieux associatifs.",
+        "Le programme du jour, salle par salle, et une lettre d'info gratuite chaque matin.",
+        "Les films qui passent dans plusieurs salles n'y sont pas : ils sont sur CinemaClock."
+      ]
+    }
+  ];
+  var card = (s, compact) => `
+  <a class="film-site film-site--${s.tone}" href="${s.url}" target="_blank" rel="noopener noreferrer">
+    <span class="film-site__strip" aria-hidden="true"></span>
+    <span class="film-site__body">
+      <span class="film-site__tag">${compact ? s.short : s.tag}</span>
+      <span class="film-site__name">${s.name}</span>
+      ${compact ? "" : `<ul class="film-site__points">${s.points.map((p) => `<li>${p}</li>`).join("")}</ul>`}
+      <span class="film-site__go">Ouvrir le site \u2197</span>
+    </span>
+  </a>`;
+  function renderFilmSites(compact = false) {
+    return `<section class="film-sites${compact ? " film-sites--compact" : ""}" aria-labelledby="film-sites-title">
+    <h3 class="film-sites__title" id="film-sites-title">Tous les films \xE0 l'affiche</h3>
+    ${compact ? "" : `<p class="film-sites__lede">Deux sites qui se compl\xE8tent : le premier couvre toutes les salles, le second les s\xE9ances uniques que le premier ne voit pas.</p>`}
+    <div class="film-sites__row">${SITES.map((s) => card(s, compact)).join("")}</div>
+  </section>`;
+  }
+
   // js/photos.js
   var MAX_WIDTH = 800;
   var TARGET_BYTES = 220 * 1024;
@@ -12484,6 +12531,11 @@
     const o = isOpenNow(p);
     return o == null ? "" : `<br><span class="hint">${o ? "Ouvert" : "Ferm\xE9"} en ce moment : il est ${nyClock()} \xE0 New York</span>`;
   }
+  function exposBlock(p) {
+    const links = (Array.isArray(p.expos) ? p.expos : []).map((l) => ({ label: l.label, url: safeUrl(l.url) })).filter((l) => l.url);
+    if (!links.length) return "";
+    return `<div class="expos"><div class="expos__t">\u{1F5BC} Expositions en cours</div>${links.map((l) => `<a class="expos__a" href="${esc(l.url)}" target="_blank" rel="noopener noreferrer">${esc(l.label || "Voir ce qui est expos\xE9 en ce moment")} \u2197</a>`).join("")}</div>`;
+  }
   var sheet4 = () => document.getElementById("sheet");
   function fact2(label, value, extra = "") {
     return value ? `<div class="fact ${extra}"><div class="fact__label">${esc(label)}</div>${value}</div>` : "";
@@ -12505,6 +12557,7 @@
       ${p.desc || p.about ? `<p class="sheet__desc">${esc(p.desc || p.about)}</p>` : ""}
       <div class="badges">${badges(p, mine)}</div>
       ${p.access ? `<div class="access-warn" role="note"><div class="access-warn__t">\u26A0 Attention, zone \xE0 \xE9viter : comment y aller</div>${bullets(p.access)}</div>` : ""}
+      ${exposBlock(p)}
       ${p.pins?.length ? `<div class="minimap" id="minimap" role="img" aria-label="Carte : emplacement de ${esc(p.name)}"></div>` : ""}
 
       <div class="btn-row">
@@ -13121,7 +13174,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
     }
     return carnet.myVideos;
   }
-  var card = (c) => `
+  var card2 = (c) => `
   <a class="yoga-card" href="${esc(safeUrl(c.url))}" target="_blank" rel="noopener noreferrer">
     <span class="yoga-card__top"><span class="yoga-card__style">${esc(c.style)}</span><span class="yoga-card__lang">${esc(c.lang)}</span></span>
     <span class="yoga-card__name">${esc(c.name)}</span>${c.subs ? `
@@ -13144,7 +13197,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
           <h3 id="yoga-h-${esc(g.id)}" tabindex="-1">${esc(g.title)}</h3>
           <p>${esc(g.intro)}</p>
         </header>
-        <div class="yoga-grid">${g.channels.map(card).join("")}</div>
+        <div class="yoga-grid">${g.channels.map(card2).join("")}</div>
       </section>`).join("")}
     <section class="panel">
       <h3>Mes vid\xE9os</h3>
@@ -13348,8 +13401,16 @@ Ce qui n'y figure pas sera perdu.`)) return;
     `<p>Touchez \xAB Sans gluten s\xFBr \xBB (sous \xAB Pratique \xBB). \xC9teint, tout reste visible, y compris les bonnes tables pour les amis.</p>`
   )}
     ${q(
+    "Voir tous les films qui passent en ce moment ?",
+    `<p>En haut de la rubrique Cin\xE9ma (ou dans Chercher, avec \xAB Cin\xE9ma \xBB sous \xAB Quoi ? \xBB), deux sites : <strong>CinemaClock</strong> pour tous les films de toutes les salles, <strong>Screen Slate</strong> pour les s\xE9ances rares (classiques, mus\xE9es, petits lieux). Touchez-en un pour l'ouvrir.</p>`
+  )}
+    ${q(
     "Voir les r\xE9sultats sur une carte ?",
     `<p>Juste au-dessus des r\xE9sultats, touchez \xAB Carte \xBB. Elle suit la recherche et les filtres en direct.</p>`
+  )}
+    ${q(
+    "Voir les expositions du moment d'un mus\xE9e ?",
+    `<p>Sur la fiche du mus\xE9e, l'encadr\xE9 \xAB \u{1F5BC} Expositions en cours \xBB ouvre directement la page du mus\xE9e qui liste ce qui est expos\xE9 en ce moment, toujours \xE0 jour.</p>`
   )}
     ${q(
     "Retirer un filtre, ou tout remettre \xE0 z\xE9ro ?",
@@ -14226,6 +14287,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
     main.innerHTML = `
     ${isRub ? renderRubStrip(cfg.id) : ""}
     ${cfg.walks ? `<div id="walks-zone">${renderWalks()}</div>` : `<h2 class="section-title">${esc(cfg.title)}</h2>${cfg.lede ? `<p class="lede">${esc(cfg.lede)}</p>` : ""}`}
+    ${cfg.id === "cinema" ? renderFilmSites() : ""}
     ${cfg.rituals ? renderRituals() : ""}
     ${cfg.match ? `
       <div id="filter-zone">${renderFilters(filtersOf(route), cfg.groups, tabPlaces(cfg))}</div>
@@ -14296,6 +14358,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
     } : null) : "");
     if (walkFirst) results.insertAdjacentHTML("afterbegin", exHtml(walks.map(walkCard)));
     results.insertAdjacentHTML("afterbegin", exHtml(evs.map((e) => eventCard(e, f.day))));
+    if (current === "chercher" && (f.whats || []).includes("cinema")) results.insertAdjacentHTML("afterbegin", renderFilmSites(true));
     hydrateThumbs(results);
   }
   var norm5 = (s) => String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
