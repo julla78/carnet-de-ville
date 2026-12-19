@@ -52,6 +52,7 @@ const HELP = `
         <li><strong>Hachures rouges et « ! »</strong> : à éviter le soir et la nuit. De jour, on y passe normalement.</li>
         <li><strong>Jaune</strong> : rue ou place très fréquentée, sans danger.</li>
         <li><strong>Badge violet sur un pin</strong> : lieu très fréquenté ; la fiche donne les heures creuses.</li>
+        <li><strong>« ⚠ Chemin à lire »</strong> : une zone à éviter est proche du chemin ; la fiche dit par quelle station arriver, quelles rues éviter et quand prendre un taxi.</li>
       </ul>
       <p class="hint">Touchez une zone pour savoir pourquoi. La légende est sous chaque carte.</p>`)}
     ${q("Que veut dire le petit drapeau d'une fiche ?",

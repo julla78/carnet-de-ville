@@ -764,6 +764,12 @@ html:has(dialog[open]){overflow:hidden}
 .fav-btn{margin:2px 0 8px;border:2px solid #B3135F;color:#B3135F;background:#fff}
 .fav-btn[aria-pressed="true"]{background:#B3135F;color:#fff}
 .badge--fav{background:#FFE1EE;color:#B3135F;border-color:#B3135F}
+/* v2.41 : chemin conseillé quand l'accès frôle une zone à éviter le soir */
+.access-warn{margin:10px 0 12px;padding:10px 12px;border:2px solid #B42318;border-left-width:6px;border-radius:10px;background:#FFF1EF;color:#5C1610}
+.access-warn__t{font-weight:800;color:#B42318;margin-bottom:4px}
+.access-warn ul{margin:0;padding-left:1.1em}
+.access-warn li{margin:2px 0}
+.badge--access{background:#FFF1EF;color:#B42318;border-color:#B42318}
 .pin--fav{background:none;border:0}
 .pin__heart{display:block;filter:drop-shadow(0 2px 2px rgba(0,0,0,.3))}
 .fav-dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:middle;border:1px solid #1E1A1D}

@@ -12404,6 +12404,7 @@
       gfBadge2(p),
       p.price ? `<span class="badge">${esc(p.price)}</span>` : "",
       p.seasons?.length ? `<span class="badge">${esc(p.seasons.join(" \xB7 "))}</span>` : "",
+      p.access ? `<span class="badge badge--access">\u26A0 Chemin \xE0 lire</span>` : "",
       p.toConfirm && !p.isMine ? `<span class="badge badge--confirm">Infos \xE0 reconfirmer</span>` : "",
       p.isMine ? `<span class="badge badge--mine">Ajout\xE9e par moi</span>` : "",
       mine?.done ? `<span class="badge badge--done">\u2713 D\xE9j\xE0 fait</span>` : "",
@@ -12484,6 +12485,7 @@
       ${cuisineLine(p, true)}
       ${p.desc || p.about ? `<p class="sheet__desc">${esc(p.desc || p.about)}</p>` : ""}
       <div class="badges">${badges(p, mine)}</div>
+      ${p.access ? `<div class="access-warn" role="note"><div class="access-warn__t">\u26A0 Attention, zone \xE0 \xE9viter : comment y aller</div>${bullets(p.access)}</div>` : ""}
       ${p.pins?.length ? `<div class="minimap" id="minimap" role="img" aria-label="Carte : emplacement de ${esc(p.name)}"></div>` : ""}
 
       <div class="btn-row">
@@ -13355,6 +13357,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
         <li><strong>Hachures rouges et \xAB ! \xBB</strong> : \xE0 \xE9viter le soir et la nuit. De jour, on y passe normalement.</li>
         <li><strong>Jaune</strong> : rue ou place tr\xE8s fr\xE9quent\xE9e, sans danger.</li>
         <li><strong>Badge violet sur un pin</strong> : lieu tr\xE8s fr\xE9quent\xE9 ; la fiche donne les heures creuses.</li>
+        <li><strong>\xAB \u26A0 Chemin \xE0 lire \xBB</strong> : une zone \xE0 \xE9viter est proche du chemin ; la fiche dit par quelle station arriver, quelles rues \xE9viter et quand prendre un taxi.</li>
       </ul>
       <p class="hint">Touchez une zone pour savoir pourquoi. La l\xE9gende est sous chaque carte.</p>`)}
     ${q(
