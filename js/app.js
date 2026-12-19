@@ -9,6 +9,7 @@ import "./compat.js"; // en premier : fonctions absentes de Safari 15.0-15.3
 import { loadReference, allPlaces, ref } from "./data.js";
 import { initialFilters, applyFilters, renderFilters, renderResultsBar } from "./filters.js";
 import { extrasFor, walkCard, eventCard } from "./extras.js";
+import { renderFilmSites } from "./films.js";
 import { renderCards, openDetail, hydrateThumbs } from "./cards.js";
 import { openForm } from "./form.js";
 import { renderBoost, bindBoost } from "./quotes.js";
@@ -100,6 +101,7 @@ function render(route = current) {
   main.innerHTML = `
     ${isRub ? renderRubStrip(cfg.id) : ""}
     ${cfg.walks ? `<div id="walks-zone">${renderWalks()}</div>` : `<h2 class="section-title">${esc(cfg.title)}</h2>${cfg.lede ? `<p class="lede">${esc(cfg.lede)}</p>` : ""}`}
+    ${cfg.id === "cinema" ? renderFilmSites() : ""}
     ${cfg.rituals ? renderRituals() : ""}
     ${cfg.match ? `
       <div id="filter-zone">${renderFilters(filtersOf(route), cfg.groups, tabPlaces(cfg))}</div>
@@ -178,6 +180,8 @@ function renderResults() {
   } : null) : "");
   if (walkFirst) results.insertAdjacentHTML("afterbegin", exHtml(walks.map(walkCard)));
   results.insertAdjacentHTML("afterbegin", exHtml(evs.map((e) => eventCard(e, f.day))));
+  // « Cinéma » coché dans Chercher : les deux sites qui listent tous les films, en tête.
+  if (current === "chercher" && (f.whats || []).includes("cinema")) results.insertAdjacentHTML("afterbegin", renderFilmSites(true));
   hydrateThumbs(results);
 }
 
