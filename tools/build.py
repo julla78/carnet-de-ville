@@ -122,8 +122,12 @@ english.main()  # cartes de la rubrique « Anglais » (tools/english.txt)
 import guide
 guide.main()  # guide pratique bilingue pour les amis de passage (guide.html, tools/guide.json)
 
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent / "voyage"))
+import build_voyage
+build_voyage.main()  # rubrique Voyage : destinations, normales climatiques, avis de sécurité, visas
+
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-for name in ("places", "quotes", "moods", "walks", "events", "rituals", "english", "visite"):
+for name in ("places", "quotes", "moods", "walks", "events", "rituals", "english", "visite", "voyage", "visas"):
     data = json.loads((ROOT / "data" / f"{name}.json").read_text(encoding="utf-8"))
     js = ("/* Fichier généré par tools/build.py à partir de data/%s.json : ne pas modifier à la main. */\n"
           "window.ILNY_DATA = window.ILNY_DATA || {};\nwindow.ILNY_DATA.%s = %s;\n"

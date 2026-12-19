@@ -42,6 +42,8 @@ const HELP = `
       `<p>Ouvrez la rubrique « Hip-hop & R&B » : soirées où l'on danse, battles à regarder et cours pour adultes (intermédiaire ou tous niveaux). Les grandes fêtes et battles de l'année sont dans l'Agenda.</p>`)}
     ${q("Voir les expositions du moment d'un musée ?",
       `<p>Sur la fiche du musée, l'encadré « 🖼 Expositions en cours » ouvre directement la page du musée qui liste ce qui est exposé en ce moment, toujours à jour.</p>`)}
+    ${q("Savoir où partir en voyage selon la météo ?",
+      `<p>Rubrique « Voyage » (famille Découvrir) : entrez vos dates, choisissez le temps voulu, la durée de vol, la zone et le budget. Les destinations au bon climat s'affichent d'abord ; celles en niveau 4 de sécurité sont regroupées tout en bas, avec un bandeau rouge. L'onglet « Ma valise » est une liste à cocher, modifiable, gardée sur ce téléphone.</p>`)}
     ${q("Retirer un filtre, ou tout remettre à zéro ?",
       `<p>Touchez à nouveau un bouton allumé (marqué ×) pour le retirer. « Tout effacer », dans la barre collée en haut, retire tout.</p>`)}
     ${q("« Ouvert à ce moment-là » ou « Sans doute ouvert » ?",
