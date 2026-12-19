@@ -165,7 +165,7 @@ export function renderFilters(f, groups, places = []) {
   const title = (t, k) => `<h3 class="sect__t">${t}${k ? ` <span class="sect__n">${k}</span>` : ""}</h3>`;
   return `
     <label class="visually-hidden" for="search">Rechercher</label>
-    <input id="search" class="search" type="search" placeholder="${hasWhat ? "Un nom, un quartier, une envie (tacos, jazz…)" : "Chercher dans cette rubrique…"}" value="${esc(f.q)}" autocomplete="off">
+    <input id="search" class="search" type="search" placeholder="${hasWhat ? "Nom, quartier, envie (tacos, jazz…)" : "Chercher dans cette rubrique…"}" value="${esc(f.q)}" autocomplete="off">
     <div class="sumbar" ${n || f.q ? "" : "hidden"}>
       <button class="sumbar__count" data-goto-results><span id="sumcount"></span> ↓</button>
       <button class="sumbar__reset" data-action="reset-filters">Tout effacer${n ? ` (${n})` : ""}</button>

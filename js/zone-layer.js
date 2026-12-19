@@ -103,7 +103,9 @@ export function drawZones(map, lang = "fr") {
   map.whenReady(sync);
 }
 
-/** Légende SOUS la carte (hors de la carte, pour ne rien cacher), toujours visible. */
+/** Légende SOUS la carte (hors de la carte, pour ne rien cacher), toujours visible.
+    Un élément par ligne, pastille à gauche : jamais de retour à la ligne au milieu
+    d'un élément sur iPhone étroit (styles : fin de css/styles.css, « Cartes v2.42 »). */
 export function addLegend(map, { lang = "fr" } = {}) {
   const el = map.getContainer();
   const prev = el.nextElementSibling;
@@ -112,7 +114,7 @@ export function addLegend(map, { lang = "fr" } = {}) {
   box.className = "map-legend";
   box.innerHTML = `<span class="map-legend__item"><span class="map-legend__danger" aria-hidden="true"><b>!</b></span><span>${tr(lang, "<strong>À éviter</strong> le soir et la nuit", "<strong>Avoid</strong> in the evening and at night")}</span></span>
     <span class="map-legend__item"><span class="map-legend__crowd" aria-hidden="true"></span><span>${tr(lang, "<strong>Zone très fréquentée</strong>, sans danger", "<strong>Very busy</strong>, safe")}</span></span>
-    ${lang === "fr" ? `<span class="map-legend__item"><span class="map-legend__badge" aria-hidden="true">${CROWD_SVG}</span><span><strong>Lieu très fréquenté</strong> (badge sur le pin)</span></span>` : ""}`;
+    ${lang === "fr" ? `<span class="map-legend__item"><span class="map-legend__badge" aria-hidden="true">${CROWD_SVG}</span><span><strong>Lieu très fréquenté</strong> (sur le pin)</span></span>` : ""}`;
   el.insertAdjacentElement("afterend", box);
   map.on("unload", () => box.remove());
   addFullscreen(map, box, lang);
@@ -134,6 +136,10 @@ function addFullscreen(map, legend, lang) {
     const set = (full) => {
       el.classList.toggle("map-full", full);
       legend.classList.toggle("map-legend--full", full);
+      // La carte s'arrête pile au-dessus de la légende, quelle que soit sa hauteur
+      // (deux ou trois lignes selon la carte et la largeur de l'écran).
+      if (full) el.style.setProperty("--legend-h", `${legend.offsetHeight}px`);
+      else el.style.removeProperty("--legend-h");
       document.documentElement.classList.toggle("has-map-full", full);
       label(full);
       setTimeout(() => map.invalidateSize(), 60);

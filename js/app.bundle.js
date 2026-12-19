@@ -2154,7 +2154,7 @@
     const title = (t, k) => `<h3 class="sect__t">${t}${k ? ` <span class="sect__n">${k}</span>` : ""}</h3>`;
     return `
     <label class="visually-hidden" for="search">Rechercher</label>
-    <input id="search" class="search" type="search" placeholder="${hasWhat ? "Un nom, un quartier, une envie (tacos, jazz\u2026)" : "Chercher dans cette rubrique\u2026"}" value="${esc(f.q)}" autocomplete="off">
+    <input id="search" class="search" type="search" placeholder="${hasWhat ? "Nom, quartier, envie (tacos, jazz\u2026)" : "Chercher dans cette rubrique\u2026"}" value="${esc(f.q)}" autocomplete="off">
     <div class="sumbar" ${n || f.q ? "" : "hidden"}>
       <button class="sumbar__count" data-goto-results><span id="sumcount"></span> \u2193</button>
       <button class="sumbar__reset" data-action="reset-filters">Tout effacer${n ? ` (${n})` : ""}</button>
@@ -12143,7 +12143,7 @@
     box.className = "map-legend";
     box.innerHTML = `<span class="map-legend__item"><span class="map-legend__danger" aria-hidden="true"><b>!</b></span><span>${tr(lang, "<strong>\xC0 \xE9viter</strong> le soir et la nuit", "<strong>Avoid</strong> in the evening and at night")}</span></span>
     <span class="map-legend__item"><span class="map-legend__crowd" aria-hidden="true"></span><span>${tr(lang, "<strong>Zone tr\xE8s fr\xE9quent\xE9e</strong>, sans danger", "<strong>Very busy</strong>, safe")}</span></span>
-    ${lang === "fr" ? `<span class="map-legend__item"><span class="map-legend__badge" aria-hidden="true">${CROWD_SVG}</span><span><strong>Lieu tr\xE8s fr\xE9quent\xE9</strong> (badge sur le pin)</span></span>` : ""}`;
+    ${lang === "fr" ? `<span class="map-legend__item"><span class="map-legend__badge" aria-hidden="true">${CROWD_SVG}</span><span><strong>Lieu tr\xE8s fr\xE9quent\xE9</strong> (sur le pin)</span></span>` : ""}`;
     el.insertAdjacentElement("afterend", box);
     map.on("unload", () => box.remove());
     addFullscreen(map, box, lang);
@@ -12162,6 +12162,8 @@
       const set = (full) => {
         el.classList.toggle("map-full", full);
         legend.classList.toggle("map-legend--full", full);
+        if (full) el.style.setProperty("--legend-h", `${legend.offsetHeight}px`);
+        else el.style.removeProperty("--legend-h");
         document.documentElement.classList.toggle("has-map-full", full);
         label(full);
         setTimeout(() => map.invalidateSize(), 60);
@@ -13272,7 +13274,8 @@ Ce qui n'y figure pas sera perdu.`)) return;
 
   // js/help.js
   var isInstalled = () => window.matchMedia?.("(display-mode: standalone)").matches || navigator.standalone === true;
-  var q = (summary, body, extra = "") => `<details class="help__block${extra}"><summary>${summary}</summary>${body}</details>`;
+  var nb = (t) => t.replace(/ ([?!:;»])/g, "\xA0$1").replace(/« /g, "\xAB\xA0");
+  var q = (summary, body, extra = "") => `<details class="help__block${extra}"><summary>${nb(summary)}</summary>${body}</details>`;
   var HELP = `
   <div class="sheet__inner help">
     <button class="sheet__close" data-close aria-label="Fermer">\xD7</button>

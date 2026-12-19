@@ -11,7 +11,9 @@ import { toast } from "./util.js";
 
 export const isInstalled = () => window.matchMedia?.("(display-mode: standalone)").matches || navigator.standalone === true;
 
-const q = (summary, body, extra = "") => `<details class="help__block${extra}"><summary>${summary}</summary>${body}</details>`;
+// Espace insécable avant « ? ! : ; » et à l'intérieur des guillemets : le « ? » ne part jamais seul à la ligne.
+const nb = (t) => t.replace(/ ([?!:;»])/g, "\u00a0$1").replace(/« /g, "«\u00a0");
+const q = (summary, body, extra = "") => `<details class="help__block${extra}"><summary>${nb(summary)}</summary>${body}</details>`;
 
 const HELP = `
   <div class="sheet__inner help">

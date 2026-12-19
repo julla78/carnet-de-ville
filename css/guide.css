@@ -87,3 +87,42 @@ main { max-width: 720px; margin: 0 auto; padding: 0 12px 40px; }
 .map-full { position: fixed !important; top: 0; left: 0; right: 0; bottom: 44px; width: auto !important; height: auto !important; max-height: none !important; z-index: 3000; border-radius: 0 !important; border: 0 !important; margin: 0 !important; bottom: calc(62px + env(safe-area-inset-bottom, 0px)) !important; }
 .map-legend--full { position: fixed; left: 0; right: 0; bottom: 0; height: calc(62px + env(safe-area-inset-bottom, 0px)); box-sizing: border-box; margin: 0; padding: 4px 12px env(safe-area-inset-bottom, 0px); font-size: .74rem; gap: 2px 12px; background: #fff; border-top: 2px solid #1B1B1B; z-index: 3001; justify-content: center; }
 html.has-map-full, html.has-map-full body { overflow: hidden; }
+
+/* Même charte de cartes que l'appli (copie de la fin de css/styles.css, couleurs du guide). */
+/* ---------- Cartes v2.42 : une seule charte pour toutes les cartes (Chercher, fiches, balades, carnet, guide) ----------
+   Cadre : coins arrondis 22px et filet encre 2px, comme les cartes du Boost et de l'anglais.
+   Boutons sur la carte (+/−, Agrandir, Me situer) : pilules blanches à filet encre, comme .btn--ghost.
+   Légende : un encadré blanc à filet rose (comme les puces), un élément par ligne, pastilles alignées.
+   Les codes de sens ne bougent pas : danger = rouge hachuré, zone très fréquentée = jaune pointillé,
+   lieu très fréquenté = badge violet. Aucune règle ne touche la position des icônes Leaflet. */
+.daymap { border: 2px solid var(--ink); border-radius: 22px; overflow: hidden; }
+.leaflet-container { font: 400 .85rem/1.35 "Plus Jakarta Sans", sans-serif; }
+.leaflet-touch .leaflet-bar, .leaflet-bar { border: 2px solid var(--ink); border-radius: 18px; overflow: hidden; box-shadow: none; background: #fff; }
+.leaflet-bar a, .leaflet-touch .leaflet-bar a { width: 36px; height: 36px; line-height: 34px; font: 700 1.2rem/34px "Plus Jakarta Sans", sans-serif; color: var(--ink); background: #fff; border-bottom: 1px solid #cfe0ea; }
+.leaflet-bar a:first-child, .leaflet-touch .leaflet-bar a:first-child { border-radius: 0; }
+.leaflet-bar a:last-child, .leaflet-touch .leaflet-bar a:last-child { border-radius: 0; border-bottom: 0; }
+.leaflet-bar a:hover { background: var(--line); }
+.map-full-btn { display: inline-flex; align-items: center; gap: 6px; min-height: 36px; padding: 6px 14px; border: 2px solid var(--ink); border-radius: 999px; background: #fff; color: var(--ink); font: 700 .82rem/1 "Plus Jakarta Sans", sans-serif; box-shadow: none; white-space: nowrap; }
+.map-full-btn:hover { background: var(--line); }
+.leaflet-top.leaflet-right .map-full-btn + .map-full-btn, .leaflet-top.leaflet-right .leaflet-control + .leaflet-control { margin-top: 8px; }
+.leaflet-popup-content-wrapper { border-radius: 16px; border: 2px solid var(--ink); box-shadow: 0 4px 14px rgba(30,26,29,.18); }
+.leaflet-popup-tip { border: 2px solid var(--ink); }
+.leaflet-control-attribution { font: 400 .66rem/1.4 "Plus Jakarta Sans", sans-serif; border-radius: 10px 0 0 0; }
+
+.map-legend { display: grid; grid-template-columns: 1fr; gap: 6px; margin: 8px 0 0; padding: 10px 12px; background: #fff; border: 2px solid #cfe0ea; border-radius: 18px; font: 400 .8rem/1.3 "Plus Jakarta Sans", sans-serif; color: var(--ink); }
+.map-legend strong { font-weight: 700; }
+.map-legend__item { display: grid; grid-template-columns: 30px 1fr; gap: 10px; align-items: center; min-width: 0; }
+.map-legend__item > span:last-child { min-width: 0; }
+.map-legend__danger, .map-legend__crowd, .map-legend__badge { width: 30px !important; height: 20px !important; flex: none !important; box-sizing: border-box; border-radius: 6px; display: grid; place-items: center; overflow: hidden; }
+.map-legend__badge { border-radius: 0; overflow: visible !important; }
+.map-legend__badge svg { width: 10px; height: 10px; padding: 3px; }
+.map-legend__danger b { transform: none; width: 15px; height: 13px; font-size: 9px; padding-bottom: 1px; }
+@media (min-width: 560px) { .map-legend { grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); column-gap: 18px; } }
+
+/* Plein écran : la carte s'arrête au-dessus de la légende, quelle que soit sa hauteur (js/zone-layer.js pose --legend-h). */
+.map-full { border: 0 !important; border-radius: 0 !important; bottom: var(--legend-h, calc(84px + env(safe-area-inset-bottom, 0px))) !important; }
+.map-legend--full { height: auto; margin: 0; padding: 10px 16px calc(10px + env(safe-area-inset-bottom, 0px)); border: 0; border-top: 2px solid var(--ink); border-radius: 0; font-size: .8rem; gap: 6px; justify-content: stretch; box-shadow: 0 -4px 14px rgba(30,26,29,.12); }
+/* Même vocabulaire que l'appli : boutons en pilule, encadrés aux coins arrondis 18-22px. */
+.btn { border-radius: 999px; }
+.before, .stop { border-radius: 22px; }
+.reserve { border-radius: 18px; }
