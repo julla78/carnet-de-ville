@@ -1353,3 +1353,24 @@ details.passport > summary { cursor: pointer; font: 700 .92rem/1.3 var(--sans); 
 .walk-goodies__list li { padding: 8px 0; border-top: 1px solid #f6e3eb; display: flex; flex-wrap: wrap; gap: 2px 6px; align-items: baseline; }
 .walk-goodies__list .stop__note { flex-basis: 100%; }
 
+
+/* v2.65 : guide des visiteurs (js/visite.js, vg*) */
+.vg-map{height:230px;border-radius:14px;overflow:hidden;margin:6px 0 4px;background:#DCE9F2}
+.vg-tabs{display:flex;margin:10px 0 4px}.vg-tabs .seg__btn{flex:1;font-weight:700}
+.vg-hood{min-height:40px;border:2px solid #F3C6D8;border-radius:999px;padding:4px 12px;font:inherit;font-weight:600;background:#fff;max-width:100%}
+.vg-list{list-style:none;margin:6px 0;padding:0}
+.vg-card{display:flex;gap:10px;align-items:flex-start;background:#fff;border-radius:14px;padding:10px 12px;margin:8px 0;box-shadow:0 1px 3px rgba(0,0,0,.12)}
+.vg-card.is-on{box-shadow:0 0 0 2px #0B6E4F}
+.vg-box{flex:0 0 30px;width:30px;height:30px;border:2px solid #0B6E4F;border-radius:7px;background:#fff;color:#fff;font-size:18px;font-weight:700;line-height:1;padding:0;margin-top:1px}
+.vg-box[aria-pressed="true"]{background:#0B6E4F}
+.vg-body{flex:1;min-width:0}
+.vg-name{display:block;text-align:left;background:none;border:0;padding:0;font:inherit;font-weight:700;font-size:1rem;color:inherit}
+button.vg-name{text-decoration:underline;text-decoration-color:#F3C6D8;text-underline-offset:3px}
+.vg-meta{display:block;font-size:.82rem;color:#555;margin-top:3px}
+.vg-dur{font-weight:700;color:#0B5C8C;white-space:nowrap;font-size:.92rem}
+.vg-bar-wrap{position:sticky;bottom:calc(64px + env(safe-area-inset-bottom));z-index:20;margin-top:10px}
+.vg-bar{display:flex;align-items:center;gap:10px;background:#1E1A1D;color:#fff;border-radius:14px;padding:10px 12px}
+.vg-bar b{display:block;font-size:.95rem}.vg-bar small{display:block;font-size:.78rem;opacity:.85}
+.vg-bar .btn{margin-left:auto;white-space:nowrap}
+.vg-book ul{margin:6px 0;padding-left:18px}.vg-book li{margin:4px 0}
+.visit-season-wrap summary{cursor:pointer}

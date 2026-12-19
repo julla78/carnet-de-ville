@@ -226,3 +226,38 @@ export function walkMap(el, walk) {
   });
   requestAnimationFrame(() => { walkM.invalidateSize(); walkM.fitBounds(bounds, { padding: [26, 26], maxZoom: 17 }); });
 }
+
+/* v2.65 : carte du guide des visiteurs. Les quartiers des éléments cochés s'allument en vert
+   (contours data/hoodshapes.js) et restent allumés tant qu'un élément du quartier est coché. */
+let visitM, visitLayer;
+export function visitMap(el, shapes, lit, pins) {
+  if (!el) return;
+  if (!visitM || visitM.getContainer() !== el) {
+    if (visitM) visitM.remove();
+    visitM = baseMap(el, { scrollWheelZoom: false, dragging: !L.Browser.mobile, tap: false });
+    visitLayer = null;
+    visitM._fitted = false;
+  }
+  if (visitLayer) visitLayer.remove();
+  visitLayer = L.layerGroup().addTo(visitM);
+  const pane = visitM.getPane("litPane") || visitM.createPane("litPane");
+  pane.style.zIndex = 380;
+  const pts = [];
+  for (const h of lit) {
+    for (const ring of shapes[h] || []) {
+      L.polygon(ring, { pane, color: "#0B6E4F", weight: 2, fillColor: "#0B6E4F", fillOpacity: 0.35, interactive: true })
+        .bindTooltip(esc(h)).addTo(visitLayer);
+      pts.push(...ring);
+    }
+  }
+  for (const p of pins) {
+    L.circleMarker([p.lat, p.lng], { radius: 6, color: "#fff", weight: 2, fillColor: "#C8102E", fillOpacity: 1 })
+      .bindTooltip(esc(p.name)).addTo(visitLayer);
+    pts.push([p.lat, p.lng]);
+  }
+  requestAnimationFrame(() => {
+    visitM.invalidateSize();
+    if (pts.length) visitM.fitBounds(pts, { padding: [18, 18], maxZoom: 14 });
+    else visitM.setView([40.735, -73.96], 11);
+  });
+}
