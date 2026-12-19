@@ -693,15 +693,9 @@ const TRAVAIL = [
     html: () => `
       ${LEGENDE}
       ${cartes([
-        { t: "L'effet Zeigarnik", lvl: "peu",
-          idea: "On se souviendrait mieux des tâches inachevées que des tâches finies.",
-          why: "une méta-analyse de 2025 ne trouve pas cet avantage de mémoire. En revanche, elle confirme qu'on a tendance à reprendre une tâche interrompue (l'effet Ovsiankina).",
-          tip: "ne pas compter sur sa mémoire pour les tâches en cours : les écrire.",
-          defi: "laisser une tâche en cours avec une note « où j'en suis » et voir si la reprise est plus facile.",
-          src: [ZEIG] },
         { t: "Reprendre une tâche interrompue", lvl: "prouve",
           idea: "Une tâche laissée en plan nous attire : on a envie de la terminer.",
-          why: "c'est l'autre moitié de la même méta-analyse, et elle tient : la tendance à reprendre est générale.",
+          why: "une méta-analyse de 2025 confirme cette tendance à reprendre ce qui a été interrompu (l'effet Ovsiankina).",
           tip: "s'arrêter le soir au milieu d'une étape facile : le lendemain, on s'y remet sans effort.",
           defi: "finir la journée en laissant une phrase à moitié écrite.",
           src: [ZEIG] },

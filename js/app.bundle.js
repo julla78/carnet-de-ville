@@ -3721,19 +3721,10 @@
       ${LEGENDE}
       ${cartes([
         {
-          t: "L'effet Zeigarnik",
-          lvl: "peu",
-          idea: "On se souviendrait mieux des t\xE2ches inachev\xE9es que des t\xE2ches finies.",
-          why: "une m\xE9ta-analyse de 2025 ne trouve pas cet avantage de m\xE9moire. En revanche, elle confirme qu'on a tendance \xE0 reprendre une t\xE2che interrompue (l'effet Ovsiankina).",
-          tip: "ne pas compter sur sa m\xE9moire pour les t\xE2ches en cours : les \xE9crire.",
-          defi: "laisser une t\xE2che en cours avec une note \xAB o\xF9 j'en suis \xBB et voir si la reprise est plus facile.",
-          src: [ZEIG]
-        },
-        {
           t: "Reprendre une t\xE2che interrompue",
           lvl: "prouve",
           idea: "Une t\xE2che laiss\xE9e en plan nous attire : on a envie de la terminer.",
-          why: "c'est l'autre moiti\xE9 de la m\xEAme m\xE9ta-analyse, et elle tient : la tendance \xE0 reprendre est g\xE9n\xE9rale.",
+          why: "une m\xE9ta-analyse de 2025 confirme cette tendance \xE0 reprendre ce qui a \xE9t\xE9 interrompu (l'effet Ovsiankina).",
           tip: "s'arr\xEAter le soir au milieu d'une \xE9tape facile : le lendemain, on s'y remet sans effort.",
           defi: "finir la journ\xE9e en laissant une phrase \xE0 moiti\xE9 \xE9crite.",
           src: [ZEIG]
