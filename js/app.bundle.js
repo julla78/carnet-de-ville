@@ -1704,7 +1704,7 @@
     const s = currentSeason();
     const list2 = allPlaces().filter((p) => !p.isMine && !SKIP.has(p.placeType) && !(p.tags || []).includes("Pour les amis") && (p.seasons?.includes(s) || !p.seasons?.length && SEASON_TYPES[s].includes(p.placeType)));
     const strict = list2.filter((p) => p.seasons?.includes(s));
-    return { s, list: [...shuffle(strict), ...shuffle(list2.filter((p) => !strict.includes(p)))].slice(0, 10) };
+    return { s, list: [...shuffle(strict), ...shuffle(list2.filter((p) => !strict.includes(p)))].slice(0, Math.max(20, strict.length)) };
   }
   function renderIntro(d = /* @__PURE__ */ new Date()) {
     let date;
@@ -1776,7 +1776,7 @@
     }
     if (id === "soon") {
       const evs = soon.filter((x) => inDays(x) > 7);
-      return `<div class="strip" role="list" aria-label="\xC9v\xE9nements des semaines qui viennent">${evs.slice(0, 6).map(eventChip).join("") || `<p class="hint">Rien d'annonc\xE9 dans les semaines qui viennent : l'agenda de l'ann\xE9e montre la suite.</p>`}</div>
+      return `<div class="strip" role="list" aria-label="\xC9v\xE9nements des semaines qui viennent">${evs.map(eventChip).join("") || `<p class="hint">Rien d'annonc\xE9 dans les semaines qui viennent : l'agenda de l'ann\xE9e montre la suite.</p>`}</div>
       `;
     }
     const { s, list: list2 } = seasonal();
@@ -1793,12 +1793,12 @@
   ];
   function renderShortcuts() {
     return `
-    <section class="homeshort" aria-label="Raccourcis">
-      <div class="envies__grid" role="tablist" aria-label="Que faire ?">
+    <section class="homeshort" id="homeshort" aria-label="Raccourcis">
+      <div class="envies__grid envies__grid--three" role="tablist" aria-label="Que faire ?">
         ${SHORTCUTS.map(([id, t, sub, c]) => `<button class="envie envie--${c}" role="tab" id="hs-${id}" aria-controls="hs-panel" aria-selected="${id === agTab}" tabindex="${id === agTab ? 0 : -1}" data-agtab="${id}"><span class="envie__t">${esc(t)}</span><span class="envie__s">${esc(sub)}</span></button>`).join("")}
-        <button class="envie envie--indigo envie--go" data-jump="fam-visite"><span class="envie__t">J'ai de la visite <span aria-hidden="true">\u2197</span></span><span class="envie__s">Programme, monuments, quartiers</span></button>
       </div>
       <div class="homeshort__panel homeshort__panel--${(SHORTCUTS.find(([id]) => id === agTab) || SHORTCUTS[0])[3]}" id="hs-panel" role="tabpanel" aria-labelledby="hs-${agTab}">${panelHtml(agTab)}</div>
+      <button type="button" class="linklike homeshort__up" data-part="homeshort">\u2191 Revenir aux encadr\xE9s</button>
       <a class="btn agenda-all" href="#agenda">\u{1F4C5} Tout l'agenda de l'ann\xE9e <span aria-hidden="true">\u2192</span></a>
     </section>`;
   }
@@ -15132,7 +15132,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
   )}
     ${q(
     "Pr\xE9parer la venue d'amis ?",
-    `<p>\xC0 l'accueil, touchez \xAB J'ai de la visite \xBB : vous arrivez aux rubriques pour les invit\xE9s. Dans \xAB Dix jours \xE0 New York \xBB, \xAB Envoyer le guide \xBB : ils re\xE7oivent un lien vers une page en fran\xE7ais, sans rien \xE0 installer. Pour chaque jour, le guide donne la station de d\xE9part et d'arriv\xE9e, les kilom\xE8tres \xE0 pied, un peu d'histoire, les pauses caf\xE9 en chemin, quoi faire s'il pleut et un avis franc (\xAB vaut l'entr\xE9e \xBB ou \xAB de l'ext\xE9rieur suffit \xBB) ; en t\xEAte, quels jours garder pour un s\xE9jour de 1, 2 ou 3 jours, et \xE0 la fin, o\xF9 voir les plus belles brownstones.</p>`
+    `<p>En bas de l'accueil, dans les rubriques \xAB J'ai de la visite \xBB : dans \xAB Dix jours \xE0 New York \xBB, \xAB Envoyer le guide \xBB : ils re\xE7oivent un lien vers une page en fran\xE7ais, sans rien \xE0 installer. Pour chaque jour, le guide donne la station de d\xE9part et d'arriv\xE9e, les kilom\xE8tres \xE0 pied, un peu d'histoire, les pauses caf\xE9 en chemin, quoi faire s'il pleut et un avis franc (\xAB vaut l'entr\xE9e \xBB ou \xAB de l'ext\xE9rieur suffit \xBB) ; en t\xEAte, quels jours garder pour un s\xE9jour de 1, 2 ou 3 jours, et \xE0 la fin, o\xF9 voir les plus belles brownstones.</p>`
   )}
     ${q(
     "Comment marchent les cartes d'anglais ?",
