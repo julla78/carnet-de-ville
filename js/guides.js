@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Rubriques-guides : « Dormir et apaiser le stress », « Lire », « Cuisiner ».
+   Rubriques-guides : « Dormir et apaiser le stress », « Lire », « Ma boussole », « Productivité ».
    Des encadrés de sites vérifiés, rangés en sous-parties ; un bandeau
    glissant de boutons montre une sous-partie à la fois.
    - Tout le texte est fixe (aucune donnée extérieure injectée en HTML).
@@ -253,101 +253,6 @@ const LIRE = [
         ${fiche("r100", "Albertine Books", "Livres en français et traductions, Upper East Side")}
       </div>
       <p class="gmore">Lire avec d'autres : ${rub("rencontres", "Rencontres")} (lectures partagées) · Librairies : ${rub("shopping", "Shopping")}</p>`,
-  },
-];
-
-/* ==========================================================================
-   3. Cuisiner
-   ========================================================================== */
-const CUISINER = [
-  {
-    id: "francaise", label: "Cuisine française",
-    html: () => `
-      ${intro("Les classiques, la cuisine de tous les jours et les desserts, par des sites qui testent leurs recettes.")}
-      ${sites([
-        { name: "Marmiton", tag: "La plus grande base de recettes en français", lang: "en français", url: "https://www.marmiton.org/", tone: "hibiscus",
-          points: ["Des dizaines de milliers de recettes notées par les lecteurs : prendre celles qui ont beaucoup d'avis."] },
-        { name: "Ricardo", tag: "Le chef québécois, recettes testées", lang: "français et anglais", url: "https://www.ricardocuisine.com/", tone: "jade",
-          points: ["Ingrédients et mesures d'Amérique du Nord : tout se trouve au supermarché d'ici.", "Une catégorie « 30 minutes » pour les soirs de semaine."] },
-        { name: "Chocolate & Zucchini", tag: "Une cuisinière parisienne, depuis 2003", lang: "français et anglais", url: "https://cnz.to/vf/", tone: "marigold",
-          points: ["Cuisine de marché, simple et de saison, chaque recette dans les deux langues."] },
-        { name: "David Lebovitz", tag: "Un pâtissier américain installé à Paris", lang: "en anglais", url: "https://www.davidlebovitz.com/", tone: "indigo",
-          points: ["Pâtisseries et plats français expliqués avec les mesures et les ingrédients américains."] },
-        { name: "Jacques Pépin : Cooking at Home", tag: "Le grand chef, en vidéos courtes et gratuites", lang: "en anglais", url: "https://jp.foundation/video-series/jacques-at-home-2020", tone: "hibiscus",
-          points: ["Omelette, poulet rôti, tartes : les gestes de base de la cuisine française, filmés dans sa cuisine américaine."] },
-      ])}`,
-  },
-  {
-    id: "vite", label: "Vite fait",
-    html: () => `
-      ${intro("Des dîners prêts en 15 à 30 minutes, avec des recettes fiables.")}
-      ${sites([
-        { name: "Ricardo : recettes en 30 minutes", tag: "Les soirs de semaine", lang: "français et anglais", url: "https://www.ricardocuisine.com/en/articles/recipes/2285-10-ricardo-staff-approved-dinners-you-can-make-in-30-minutes-or-less", tone: "jade",
-          points: ["Les dîners préférés de l'équipe, prêts en 30 minutes ou moins."] },
-        { name: "RecipeTin Eats", tag: "Plus de 1 500 recettes gratuites, cuisines du monde", lang: "en anglais", url: "https://www.recipetineats.com/", tone: "marigold",
-          points: ["Rubriques « Quick & Easy » et repas en 15 minutes ; thaï, vietnamien, japonais, français, italien, mexicain…"] },
-        { name: "Just One Cookbook", tag: "La cuisine japonaise de tous les jours", lang: "en anglais", url: "https://www.justonecookbook.com/", tone: "indigo",
-          points: ["Une rubrique « moins de 30 minutes », avec photos de chaque étape et vidéos."] },
-      ])}`,
-  },
-  {
-    id: "ingredients", label: "Ingrédients d'ici",
-    html: () => `
-      ${intro("Faire une recette européenne avec ce qu'on trouve dans un supermarché new-yorkais.")}
-      ${tips({
-        title: "Les équivalences",
-        items: [
-          "<strong>Farine T45 ou T55</strong> : la farine européenne est plus fine et moins riche en protéines, plus proche de la <em>cake flour</em> ou de la <em>pastry flour</em>. L'<em>all-purpose flour (unbleached)</em> convient à presque tout ; la pâte est juste un peu plus ferme. La T65 correspond à l'<em>all-purpose</em>.",
-          "<strong>Beurre</strong> : le beurre américain est un peu moins gras. Pour les pâtisseries et les sauces, prendre un <em>European-style butter</em> (souvent baratté à partir de crème maturée).",
-          "<strong>Crème liquide entière</strong> : <em>heavy cream</em>, plus riche (environ 36 % contre 30 %), elle monte très bien en chantilly.",
-          "<strong>Crème fraîche</strong> : vendue telle quelle chez les fromagers et chez Whole Foods. Sinon, la faire : de la <em>heavy cream</em> avec une cuillère de <em>buttermilk</em>, couverte, 12 à 24 heures à température ambiante.",
-          "<strong>Fromage blanc</strong> : <em>fromage blanc</em> de Vermont Creamery, ou un yaourt grec nature. <strong>Lait ribot</strong> : <em>buttermilk</em>.",
-          "<strong>Levure chimique</strong> : <em>baking powder</em>. <strong>Bicarbonate</strong> : <em>baking soda</em>. <strong>Maïzena</strong> : <em>cornstarch</em>. <strong>Sucre glace</strong> : <em>powdered</em> ou <em>confectioners' sugar</em>. <strong>Cassonade</strong> : <em>light brown sugar</em>, le plus proche.",
-          "<strong>Mesures</strong> : les recettes d'ici comptent en <em>cups</em> ; le tableau de King Arthur donne le poids en grammes de chaque ingrédient. Four : 180 °C = 350 °F, 200 °C = 400 °F, 220 °C = 425 °F.",
-        ],
-        src: `<a href="https://www.davidlebovitz.com/american-baking/" target="_blank" rel="noopener noreferrer">David Lebovitz</a>, <a href="https://murrayscheese.com/dp/vermont-creamery-creme-fraiche" target="_blank" rel="noopener noreferrer">Murray's Cheese</a>, <a href="https://smittenkitchen.com/2010/04/make-your-own-creme-fraiche/" target="_blank" rel="noopener noreferrer">Smitten Kitchen</a>.`,
-      })}
-      ${sites([
-        { name: "King Arthur : poids des ingrédients", tag: "Cups et cuillères converties en grammes", lang: "en anglais", url: "https://www.kingarthurbaking.com/learn/ingredient-weight-chart", tone: "jade",
-          points: ["Le tableau de référence du plus ancien meunier américain."] },
-      ])}
-      <h4 class="gsub">Où les trouver</h4>
-      <div class="gpicks">
-        ${fiche("r154", "Fairway Market (86th St)", "Grand supermarché, fromages et épicerie fine")}
-        ${fiche("r096", "Kalustyan's", "Épices, farines, produits de 80 pays")}
-      </div>
-      <p class="gmore">Plus d'adresses : ${rub("courses", "Courses & marchés")}</p>`,
-  },
-  {
-    id: "epices", label: "Épices du monde",
-    html: () => `
-      ${intro("Cuisiner avec des épices : les meilleurs sites par cuisine, et où acheter à New York.")}
-      ${sites([
-        { name: "Ottolenghi", tag: "Moyen-Orient, légumes et épices", lang: "en anglais", url: "https://ottolenghi.co.uk/blogs/stories/ottolenghi-pantry", tone: "hibiscus",
-          points: ["Des recettes autour des épices et condiments du chef (sumac, za'atar, harissa…), et beaucoup de légumes."] },
-        { name: "Hot Thai Kitchen", tag: "Cuisine thaïe, par la cheffe Pailin", lang: "en anglais", url: "https://hot-thai-kitchen.com/", tone: "jade",
-          points: ["Currys, nouilles, salades, avec une vidéo pour chaque recette."] },
-        { name: "The Woks of Life", tag: "Cuisine chinoise, recettes d'une famille", lang: "en anglais", url: "https://thewoksoflife.com/", tone: "marigold",
-          points: ["Sautés, raviolis, sauces : recettes testées, ingrédients expliqués."] },
-        { name: "Maangchi", tag: "Cuisine coréenne", lang: "en anglais", url: "https://www.maangchi.com/", tone: "indigo",
-          points: ["Kimchi, japchae, tteokbokki, avec vidéos."] },
-        { name: "RecipeTin Eats", tag: "Thaï, vietnamien, indien, mexicain…", lang: "en anglais", url: "https://www.recipetineats.com/", tone: "hibiscus",
-          points: ["Recettes du monde entier, testées, faciles à suivre."] },
-        { name: "Burlap & Barrel", tag: "Épices d'origine unique, maison new-yorkaise", lang: "en anglais", url: "https://www.burlapandbarrel.com", tone: "jade",
-          points: ["Achetées directement aux producteurs, livrées à domicile."] },
-      ])}
-      <div class="gpicks">${fiche("r096", "Kalustyan's (Murray Hill)", "La caverne aux épices de New York, depuis 1944")}</div>`,
-  },
-  {
-    id: "sans-gluten", label: "Sans gluten",
-    html: () => `
-      ${intro("Si besoin : des recettes sans gluten testées.")}
-      ${sites([
-        { name: "King Arthur : recettes sans gluten", tag: "Pain, gâteaux, pâtes à tarte", lang: "en anglais", url: "https://www.kingarthurbaking.com/search?query=gluten-free", tone: "jade",
-          points: ["Recettes testées avec leur propre mélange de farines sans gluten, ou d'autres."] },
-        { name: "Ricardo : sans gluten", tag: "Des plats de tous les jours", lang: "français et anglais", url: "https://www.ricardocuisine.com/", tone: "marigold",
-          points: ["Chercher « sans gluten » dans le site : plats, desserts et pains."] },
-      ])}`,
   },
 ];
 
@@ -753,7 +658,7 @@ const TRAVAIL = [
   },
 ];
 
-const GUIDES = { dormir: DORMIR, lire: LIRE, cuisiner: CUISINER, boussole: [...BOUSSOLE_TOP, ...OSER], travail: TRAVAIL };
+const GUIDES = { dormir: DORMIR, lire: LIRE, boussole: [...BOUSSOLE_TOP, ...OSER], travail: TRAVAIL };
 const current = {}; // sous-partie ouverte, par rubrique (le temps de la session)
 
 /* ---------- Mes repères (rythme) ---------- */
