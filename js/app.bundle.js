@@ -16708,7 +16708,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
     if (cfg.mapOnly) {
       main.innerHTML = `
       <h2 class="section-title">Carte</h2>
-      <p class="lede">Ce qu'il y a autour de vous. Les c\u0153urs sont vos favoris ; le rouge, les rues \xE0 \xE9viter le soir.</p>
+      <p class="lede">Ce qu'il y a autour de vous. C\u0153ur bleu vide : vos envies ; c\u0153ur rouge plein : vos favoris ; hachures rouges : les rues \xE0 \xE9viter le soir.</p>
       <div id="resbar" class="resbar"></div>
       <div id="results"></div>
       <p class="result-count" id="count" aria-live="polite"></p>

@@ -125,7 +125,7 @@ function render(route = current) {
   if (cfg.mapOnly) {
     main.innerHTML = `
       <h2 class="section-title">Carte</h2>
-      <p class="lede">Ce qu'il y a autour de vous. Les cœurs sont vos favoris ; le rouge, les rues à éviter le soir.</p>
+      <p class="lede">Ce qu'il y a autour de vous. Cœur bleu vide : vos envies ; cœur rouge plein : vos favoris ; hachures rouges : les rues à éviter le soir.</p>
       <div id="resbar" class="resbar"></div>
       <div id="results"></div>
       <p class="result-count" id="count" aria-live="polite"></p>
