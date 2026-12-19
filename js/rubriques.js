@@ -31,7 +31,7 @@ export const RUBRIQUES = [
     groups: FOOD, match: (p) => cat(p, "Restaurants & Cafés") || type(p, "Café", "Boulangerie & pâtisserie") },
   { id: "soir", fam: "sortir", title: "Sortir le soir", lede: "Bars musicaux, salsa, jazz, stand-up et scènes ouvertes.",
     groups: ["placeType", "zone", "country", "status"], match: (p) => (cat(p, "Danse & Musique") && !type(p, "Gospel (culte du dimanche)")) || type(p, "Bar musical", "Bar à cocktails", "Bar", "Bar à vin", "Stand-up & comédie", "Scène ouverte & récits") },
-  { id: "hiphop", fam: "sortir", title: "Hip-hop & R&B", lede: "Pour danser soi-même (soirées R&B, roller, happy hours dansants), voir danser (battles, Amateur Night) et prendre des cours de hip-hop pour adultes, de l'initiation au niveau confirmé. Les fêtes et battles de l'année sont dans l'Agenda de l'année.",
+  { id: "hiphop", fam: "sortir", title: "Hip-hop & R&B", lede: "Pour danser soi-même (soirées R&B, roller, happy hours dansants), voir danser (battles, Amateur Night) et prendre des cours de hip-hop pour adultes, niveau intermédiaire ou tous niveaux. Les fêtes et battles de l'année sont dans l'Agenda de l'année.",
     groups: ["placeType", "zone", "country", "status"], match: (p) => has(p, "Hip-hop & R&B") },
   { id: "spectacles", fam: "sortir", title: "Spectacles", lede: "Théâtre, stand-up, opéra, comédies musicales, et les loteries et places « rush » pour payer moins : cocher les loteries le matin, tenter TKTS l'après-midi.",
     groups: ["placeType", "zone", "country", "status"], match: (p) => cat(p, "Théâtre & Spectacles") },
