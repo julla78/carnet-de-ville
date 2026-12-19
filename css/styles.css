@@ -1088,3 +1088,9 @@ html.has-dialog{overflow:hidden}
 .vy-tab,.vy-badge,.vy-bx,.vy-links a,.vy-dates input,.vy-select select,.vy-add input,.vy-add select{border-radius:999px}
 .vy-addbtn{border-radius:26px}
 .vy-safe,.vy-alert{display:block}
+
+/* v2.51 : onglet Carte (à la place de l'Agenda) et lien « Tout l'agenda » sous « Bientôt à New York » */
+.agenda-all { color: var(--ink); display: flex; justify-content: center; align-items: center; gap: 6px; width: 100%; margin: 10px 0 4px; font-weight: 700; text-decoration: none; }
+.agenda-back { display: inline-block; margin: 6px 0 2px; font-weight: 600; }
+.carte-chips { margin: 8px 0 10px; }
+.carte-more { margin-top: 10px; }

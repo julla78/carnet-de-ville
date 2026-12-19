@@ -61,13 +61,10 @@ export function renderAgendaStrip() {
   const now = today();
   const soon = events().map((e) => ({ e, n: nextEdition(e, now) }))
     .filter(({ n }) => n.confirmed && (n.ongoing || (n.sort - now) / 86400000 <= 45))
-    .sort((a, b) => a.n.sort - b.n.sort).slice(0, 10);
+    .sort((a, b) => a.n.sort - b.n.sort).slice(0, 4); // 4 au plus : la suite est dans « Tout l'agenda »
   if (!events().length) return "";
   return `
-    <div class="agenda-head">
-      <h3 class="strip__title">Bientôt à New York</h3>
-      <a class="btn btn--ghost btn--small" href="#agenda">Agenda de l'année</a>
-    </div>
+    <h3 class="strip__title">Bientôt à New York</h3>
     <div class="strip" role="list">
       ${soon.map(({ e, n }) => `
         <button class="strip__item event-chip" role="listitem" data-event="${esc(e.id)}">
@@ -75,7 +72,8 @@ export function renderAgendaStrip() {
           <span class="strip__name">${esc(e.name)}</span>
           <span class="strip__meta">${esc([SHORT[e.kind] || e.kind, e.free ? "Gratuit" : ""].filter(Boolean).join(" · "))}</span>
         </button>`).join("") || `<p class="hint">Rien d'annoncé dans les semaines qui viennent : l'agenda de l'année montre la suite.</p>`}
-    </div>`;
+    </div>
+    <a class="btn agenda-all" href="#agenda">📅 Tout l'agenda de l'année <span aria-hidden="true">→</span></a>`;
 }
 const MON = ["janv.", "févr.", "mars", "avr.", "mai", "juin", "juil.", "août", "sept.", "oct.", "nov.", "déc."];
 const shortDate = (s) => { const d = day(s); return `${d.getDate()} ${MON[d.getMonth()]}`; };
@@ -131,11 +129,12 @@ function agendaBlocks(filter) {
 }
 
 
-/** Onglet Agenda : les mêmes 12 mois, dans la page. */
+/** Page Agenda (#agenda, ouverte depuis l'Accueil) : les mêmes 12 mois, dans la page. */
 let pageFilter = "all";
 export function renderAgendaPage() {
   return `
-    <h2 class="section-title">Agenda</h2>
+    <a class="linkish agenda-back" href="#accueil">← Accueil</a>
+    <h2 class="section-title">Agenda de l'année</h2>
     <p class="lede">Festivals, fêtes de rue et traditions qui reviennent chaque année, mois par mois. Quand la date n'est pas encore annoncée, c'est la dernière édition qui est indiquée.</p>
     <div id="agenda-page">${agendaBlocks(pageFilter)}</div>`;
 }
