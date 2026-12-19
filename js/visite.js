@@ -11,17 +11,20 @@ const walk = (id) => (ref.walks || []).find((w) => w.id === id);
 const event = (id) => (ref.events || []).find((e) => e.id === id);
 const durLabel = (d) => (d >= 120 ? `${d / 60} h` : d === 60 ? "1 h" : `${d} min`);
 
+/* Arrondissement d'une balade, déduit de son quartier (pour le filtre « Où ? » de Quartiers & balades). */
+const BK = ["Brooklyn", "Dumbo", "Williamsburg", "Coney Island", "Ditmas", "Park Slope", "Bushwick", "Greenpoint"];
+const boroughOf = (w) => (BK.some((b) => (w.area || "").includes(b)) ? "Brooklyn" : /Roosevelt|Governors|Staten/.test(w.area || "") ? "Îles" : /Bronx/.test(w.area || "") ? "Bronx" : /Queens|Astoria|Flushing/.test(w.area || "") ? "Queens" : "Manhattan");
 const walkPick = (id) => {
   const w = walk(id);
-  return w ? `<button class="pick" data-walk-open="${esc(w.id)}"><span class="pick__name">${esc(w.title)}</span><span class="pick__meta">Balade · ${esc(durLabel(w.duration))} · ${esc(w.area)}</span></button>` : "";
+  return w ? `<button class="pick" data-walk-open="${esc(w.id)}" data-vf-kind="balade" data-vf-borough="${esc(boroughOf(w))}" data-vf-dur="${w.duration > 60 ? "long" : "court"}"><span class="pick__name">${esc(w.title)}</span><span class="pick__meta"><span class="vtype vtype--balade">Balade</span> ${esc(durLabel(w.duration))} · ${esc(w.area)}${w.theme ? ` · ${esc(w.theme)}` : ""}</span></button>` : "";
 };
 const placePick = (id) => {
   const p = findPlace(id);
-  return p ? `<button class="pick" data-open="${esc(p.id)}"><span class="pick__name">${esc(p.name)}</span><span class="pick__meta">${esc(p.placeType || p.category)}${p.crowd ? " · heures creuses" : ""}</span></button>` : "";
+  return p ? `<button class="pick" data-open="${esc(p.id)}"><span class="pick__name">${esc(p.name)}</span><span class="pick__meta"><span class="vtype">${esc(p.placeType || p.category)}</span>${p.crowd ? " heures creuses indiquées" : ""}</span></button>` : "";
 };
 const eventPick = (id) => {
   const e = event(id);
-  return e ? `<button class="pick" data-event="${esc(e.id)}"><span class="pick__name">${esc(e.name)}</span><span class="pick__meta">Agenda · ${esc(e.kind)}</span></button>` : "";
+  return e ? `<button class="pick" data-event="${esc(e.id)}"><span class="pick__name">${esc(e.name)}</span><span class="pick__meta"><span class="vtype vtype--event">Événement</span> ${esc(e.kind)}</span></button>` : "";
 };
 const picks = (it) => [...(it.walks || []).map(walkPick), ...(it.places || []).map(placePick), ...(it.events || []).map(eventPick)].join("");
 
@@ -50,7 +53,7 @@ document.addEventListener("click", (e) => {
 function programme(v) {
   return `${guideBox()}<ol class="visit-days">${v.programme.map((d) => `
     <li class="visit-card">
-      <span class="kicker">Jour ${d.day}</span>
+      <span class="kicker">Programme · jour ${d.day}</span>
       <h3 class="visit-card__title">${esc(d.title)}</h3>
       <dl class="visit-day">
         <dt>Matin</dt><dd>${esc(d.morning)}</dd>
@@ -81,29 +84,64 @@ function forFriends() {
 }
 document.addEventListener("click", (e) => { if (e.target.closest("[data-friends-open]")) openFriends(); });
 
+/* v2.52 (Julie : « aucun filtre, on ne sait pas ce que c'est ») : chaque carte dit son type,
+   et une barre de filtres Quoi / Où / Durée trie les quartiers et les balades. */
+const VF = { kind: "all", borough: "all", dur: "all" };
+function vfBar(v) {
+  const boroughs = [...new Set(v.quartiers.map((q) => q.borough))];
+  const row = (key, label, opts) => `<div class="vf__row"><span class="vf__label">${label}</span><div class="chips">${opts.map(([val, l]) =>
+    `<button class="chip" data-vf="${key}" data-val="${esc(val)}" aria-pressed="${VF[key] === val}">${esc(l)}</button>`).join("")}</div></div>`;
+  return `<div class="vf" aria-label="Filtrer les quartiers et les balades">
+    ${row("kind", "Quoi ?", [["all", "Tout"], ["quartier", "Quartiers"], ["balade", "Balades"]])}
+    ${row("borough", "Où ?", [["all", "Partout"], ...boroughs.map((b) => [b, b])])}
+    ${row("dur", "Durée", [["all", "Toutes"], ["court", "1 h ou moins"], ["long", "2 h"]])}
+    <p class="hint vf__count" aria-live="polite"></p>
+  </div>`;
+}
+function applyVf(root) {
+  let nq = 0, nb = 0;
+  root.querySelectorAll("[data-vf-kind]").forEach((el) => {
+    const k = el.dataset.vfKind;
+    const ok = (VF.kind === "all" || VF.kind === k) && (VF.borough === "all" || el.dataset.vfBorough === VF.borough) &&
+      (VF.dur === "all" || k !== "balade" || el.dataset.vfDur === VF.dur) && !(VF.dur !== "all" && k === "quartier");
+    el.hidden = !ok;
+    if (ok) (k === "quartier" ? nq++ : nb++);
+  });
+  root.querySelectorAll("[data-vf-head]").forEach((h) => { h.hidden = !root.querySelector(`[data-vf-kind="quartier"][data-vf-borough="${h.dataset.vfHead}"]:not([hidden])`); });
+  const bh = root.querySelector("#balades-a-faire"); if (bh) bh.hidden = !nb;
+  const c = root.querySelector(".vf__count"); if (c) c.textContent = `${nq} quartier${nq > 1 ? "s" : ""} · ${nb} balade${nb > 1 ? "s" : ""}`;
+}
+document.addEventListener("click", (e) => {
+  const b = e.target.closest("[data-vf]"); if (!b) return;
+  VF[b.dataset.vf] = b.dataset.val;
+  b.parentElement.querySelectorAll("[data-vf]").forEach((x) => x.setAttribute("aria-pressed", x === b));
+  applyVf(document.getElementById("main"));
+});
+
 function quartiers(v) {
   const src = (keys) => keys.map((k) => v.sources[k]).filter(Boolean)
     .map((s) => `<a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.label)}</a>`).join(", ");
   let last = "";
-  return v.quartiers.map((q) => {
-    const head = q.borough !== last ? `<h3 class="visit-borough">${esc(q.borough)}</h3>` : "";
+  return vfBar(v) + v.quartiers.map((q) => {
+    const head = q.borough !== last ? `<h3 class="visit-borough" data-vf-head="${esc(q.borough)}">${esc(q.borough)}</h3>` : "";
     last = q.borough;
     return `${head}
-    <article class="visit-card">
+    <article class="visit-card" data-vf-kind="quartier" data-vf-borough="${esc(q.borough)}">
+      <span class="kicker"><span class="vtype vtype--quartier">Quartier</span> ${esc(q.borough)}</span>
       <h4 class="visit-card__title">${esc(q.name)}</h4>
       <p>${esc(q.why)}</p>
       <ul class="visit-see">${q.see.map((s) => `<li>${esc(s)}</li>`).join("")}</ul>
       ${q.tip ? `<p class="visit-tip">${esc(q.tip)}</p>` : ""}
-      <details class="visit-more"><summary>Balades et adresses</summary>${picks(q)}</details>
+      <details class="visit-more"><summary>Balades et adresses du quartier</summary>${picks(q).replace(/ data-vf-kind="balade"/g, "")}</details>
       ${q.src.length ? `<p class="hint">Recommandé par : ${src(q.src)}</p>` : ""}
     </article>`;
   }).join("");
 }
 
 function archi(v) {
-  return `<h3 class="section-title visit-sub" id="balades-a-faire">Les balades à faire avec eux</h3>
+  return `<section id="balades-a-faire"><h3 class="section-title visit-sub">Les balades à faire avec eux</h3>
     <p class="lede">${esc(v.archiLede)}</p><div class="visit-list">${v.archi.map(walkPick).join("")}</div>
-    <p class="hint">Toutes les balades, y compris « Le vrai New York » (rues de quartier, peu de touristes), sont dans la rubrique <a href="#r-balades">Balades</a>.</p>`;
+    <p class="hint">Toutes les balades, y compris « Le vrai New York » (rues de quartier, peu de touristes), sont dans la rubrique <a href="#r-balades">Balades</a>.</p></section>`;
 }
 
 function saisons(v) {
@@ -112,12 +150,13 @@ function saisons(v) {
   const order = [...v.saisons].sort((a, b) => (b.months.includes(m) ? 1 : 0) - (a.months.includes(m) ? 1 : 0));
   return order.map((s) => `
     <details class="visit-card visit-season-card" ${s.months.includes(m) ? "open" : ""}>
-      <summary><span class="visit-card__title">${esc(s.name)}</span>${s.months.includes(m) ? ` <span class="kicker">En ce moment</span>` : ""}</summary>
+      <summary><span class="vtype vtype--saison">Saison</span> <span class="visit-card__title">${esc(s.name)}</span>${s.months.includes(m) ? ` <span class="kicker">En ce moment</span>` : ""}</summary>
       <p>${esc(s.lede)}</p>
       <ul class="visit-season">${s.items.map((it) => `<li><span>${esc(it.text)}</span>${picks(it)}</li>`).join("")}</ul>
     </details>`).join("");
 }
 
+export { applyVf };
 export function renderVisite(kind) {
   const v = ref.visite;
   if (!v) return `<p class="empty">Contenu indisponible : recharger la page.</p>`;

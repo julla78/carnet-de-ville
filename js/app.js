@@ -29,7 +29,7 @@ import { isOpenNow } from "./hours.js";
 import { availabilityOn, momentNow, eventsOn, wantsWalks, nextDays, MOMENTS } from "./quand.js";
 import { travel } from "./trajet.js";
 import { renderEnglish, bindEnglish, renderDayCard, searchCards, focusCard } from "./anglais.js";
-import { renderVisite } from "./visite.js";
+import { renderVisite, applyVf } from "./visite.js";
 import { renderVoyage, bindVoyage } from "./voyage.js";
 import { RUBRIQUES, MERGED, rubrique, renderGrid, renderRubStrip, revealCurrent, renderRituals, ritualSheet } from "./rubriques.js";
 
@@ -111,6 +111,7 @@ function render(route = current) {
   if (cfg.visite) {
     main.innerHTML = `${renderRubStrip(cfg.id)}<h2 class="section-title">${esc(cfg.title)}</h2>${cfg.lede ? `<p class="lede">${esc(cfg.lede)}</p>` : ""}${renderVisite(cfg.visite)}`;
     revealCurrent(main);
+    applyVf(main);
     return;
   }
   if (cfg.mapOnly) {

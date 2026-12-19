@@ -106,7 +106,7 @@ const LOOK = {
   manger: ["🍜", "Restos, cafés, brunchs, sans gluten"],
   soir: ["🎷", "Jazz, salsa, bars musicaux"],
   hiphop: ["🎤", "Danser, battles, cours adultes"],
-  spectacles: ["🎭", "Théâtre, opéra, loteries et places rush"],
+  spectacles: ["🎭", "Théâtre, comédies musicales, opéra, loteries"],
   cinema: ["🎬", "Salles de quartier, 35 mm, festivals"],
   sport: ["🏀", "Basket, baseball, places pas chères"],
   musees: ["🖼️", "Musées, galeries, carte IDNYC"],
@@ -131,7 +131,7 @@ const LOOK = {
 };
 
 export function renderGrid() {
-  // v2.52 : grille compacte (icône + nom), une famille par bandeau ; le détail est dans chaque rubrique.
+  // v2.52 : grille compacte (icône, nom, et une ligne qui dit ce qu'on y trouve : Julie, « avec seulement le titre on ne sait pas »).
   return `
     <section class="rublist" aria-labelledby="rublist-title">
       <h2 class="section-title" id="rublist-title">Mes rubriques</h2>
@@ -141,9 +141,9 @@ export function renderGrid() {
           <div class="homegrid">
           ${RUBRIQUES.filter((r) => r.fam === f.id).map((r) => {
             const [icon, short] = LOOK[r.id] || ["•", ""];
-            return `<a class="hometile" href="#r-${r.id}" data-rub="${r.id}" ${short ? `title="${esc(short)}"` : ""}>
+            return `<a class="hometile" href="#r-${r.id}" data-rub="${r.id}" ${short ? `` : ""}>
               <span class="hometile__icon" aria-hidden="true">${icon}</span>
-              <span class="hometile__name">${esc(r.title)}</span>
+              <span class="hometile__name">${esc(r.title)}</span>${short ? `<span class="hometile__short">${esc(short)}</span>` : ""}
             </a>`;
           }).join("")}
           </div>

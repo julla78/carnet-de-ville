@@ -183,10 +183,10 @@ export function openFriends() {
   openSheet(`<span class="kicker">Amis de passage</span>
     <h2 id="sheet-title">La sélection à partager</h2>
     <p class="hint">Ajoutez un lieu depuis sa fiche (« Pour les amis de passage ») ou ci-dessous.</p>
-    <ul class="link-list">${chosen.map((p) => `<li><span>${esc(p.name)}</span><button class="btn btn--ghost btn--small" data-del="${esc(p.id)}" aria-label="Retirer">×</button></li>`).join("") || `<li class="hint">Sélection vide pour l'instant.</li>`}</ul>
+    <ul class="link-list">${chosen.map((p) => `<li><span>${esc(p.name)}<small class="hint"> · ${esc(p.placeType || p.category)}${hoodLabel(p) ? ` · ${esc(hoodLabel(p))}` : ""}</small></span><button class="btn btn--ghost btn--small" data-del="${esc(p.id)}" aria-label="Retirer">×</button></li>`).join("") || `<li class="hint">Sélection vide pour l'instant.</li>`}</ul>
     ${chosen.length ? `<div class="btn-row"><button class="btn btn--primary btn--small" data-share>Partager la sélection</button><button class="btn btn--ghost btn--small" data-copy>Copier le texte</button></div>` : ""}
     <h3 class="strip__title">Idées qui plaisent aux visiteurs</h3>
-    <div class="choices">${ideas.map((p) => `<button class="choice choice--small" data-add="${esc(p.id)}">+ ${esc(p.name)}</button>`).join("")}</div>`,
+    <div class="choices">${ideas.map((p) => `<button class="choice choice--small" data-add="${esc(p.id)}">+ ${esc(p.name)}<small class="hint"> · ${esc(p.placeType || p.category)}${hoodLabel(p) ? ` · ${esc(hoodLabel(p))}` : ""}</small></button>`).join("")}</div>`,
   (e) => {
     const add = e.target.closest("[data-add]"), del = e.target.closest("[data-del]");
     if (add || del) { toggleFriendPick((add || del).dataset.add || (add || del).dataset.del); return openFriends(); }
