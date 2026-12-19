@@ -1763,7 +1763,7 @@
     const p = allPlaces().find((x) => x.id === id);
     if (p) openPlan({ id: p.id, name: p.name, address: p.address, hours: p.hours, details: [p.hours, p.booking].filter(Boolean).join(" \xB7 ") });
   }
-  var agTab = "week";
+  var agTab = null;
   var DAY = 864e5;
   function panelHtml(id) {
     const { now, soon } = agendaLists();
@@ -1791,29 +1791,27 @@
     ["soon", "\xC0 venir", "Les prochaines semaines", "hibiscus"],
     ["season", "De saison", "Ce qui se vit maintenant", "jade"]
   ];
+  var panelInner = () => agTab ? `${panelHtml(agTab)}
+      <button type="button" class="linklike homeshort__up" data-part="homeshort">\u2191 Revenir aux encadr\xE9s</button>` : "";
   function renderShortcuts() {
     return `
-    <section class="homeshort" id="homeshort" aria-label="Raccourcis">
-      <div class="envies__grid envies__grid--three" role="tablist" aria-label="Que faire ?">
-        ${SHORTCUTS.map(([id, t, sub, c]) => `<button class="envie envie--${c}" role="tab" id="hs-${id}" aria-controls="hs-panel" aria-selected="${id === agTab}" tabindex="${id === agTab ? 0 : -1}" data-agtab="${id}"><span class="envie__t">${esc(t)}</span><span class="envie__s">${esc(sub)}</span></button>`).join("")}
+    <section class="homeshort ${agTab ? "is-open" : ""}" id="homeshort" aria-label="Raccourcis">
+      <div class="envies__grid">
+        ${SHORTCUTS.map(([id, t, sub, c]) => `<button class="envie envie--${c}" aria-expanded="${id === agTab}" aria-controls="hs-panel" data-agtab="${id}"><span class="envie__t">${esc(t)}</span><span class="envie__s">${esc(sub)}</span></button>`).join("")}
+        <button class="envie envie--indigo envie--go" data-part="rublist-title"><span class="envie__t">Rubriques <span aria-hidden="true">\u2193</span></span><span class="envie__s">Toutes les rubriques, plus bas</span></button>
       </div>
-      <div class="homeshort__panel homeshort__panel--${(SHORTCUTS.find(([id]) => id === agTab) || SHORTCUTS[0])[3]}" id="hs-panel" role="tabpanel" aria-labelledby="hs-${agTab}">${panelHtml(agTab)}</div>
-      <button type="button" class="linklike homeshort__up" data-part="homeshort">\u2191 Revenir aux encadr\xE9s</button>
+      <div class="homeshort__panel ${agTab ? `homeshort__panel--${SHORTCUTS.find(([x]) => x === agTab)[3]}` : ""}" id="hs-panel" ${agTab ? "" : "hidden"}>${panelInner()}</div>
       <a class="btn agenda-all" href="#agenda">\u{1F4C5} Tout l'agenda de l'ann\xE9e <span aria-hidden="true">\u2192</span></a>
     </section>`;
   }
-  function selectTab(root, id, focus) {
-    agTab = id;
-    root.querySelectorAll("[data-agtab]").forEach((t) => {
-      const on2 = t.dataset.agtab === id;
-      t.setAttribute("aria-selected", on2);
-      t.tabIndex = on2 ? 0 : -1;
-      if (on2 && focus) t.focus();
-    });
+  function selectTab(root, id) {
+    agTab = agTab === id ? null : id;
+    root.classList.toggle("is-open", Boolean(agTab));
+    root.querySelectorAll("[data-agtab]").forEach((t) => t.setAttribute("aria-expanded", t.dataset.agtab === agTab));
     const panel = root.querySelector("#hs-panel");
-    panel.setAttribute("aria-labelledby", `hs-${id}`);
-    panel.className = `homeshort__panel homeshort__panel--${SHORTCUTS.find(([x]) => x === id)[3]}`;
-    panel.innerHTML = panelHtml(id);
+    panel.hidden = !agTab;
+    panel.className = `homeshort__panel ${agTab ? `homeshort__panel--${SHORTCUTS.find(([x]) => x === agTab)[3]}` : ""}`;
+    panel.innerHTML = panelInner();
     bindAgenda(root);
   }
   function openSheet2(html, bind2) {
@@ -1898,14 +1896,6 @@
         weekShift += 1;
         box.querySelector("#week").outerHTML = renderWeek();
       }
-    });
-    box.addEventListener("keydown", (e) => {
-      const t = e.target.closest("[data-agtab]");
-      if (!t || !["ArrowLeft", "ArrowRight"].includes(e.key)) return;
-      const all = [...box.querySelectorAll("[data-agtab]")];
-      const k = (all.indexOf(t) + (e.key === "ArrowRight" ? 1 : all.length - 1)) % all.length;
-      selectTab(box, all[k].dataset.agtab, true);
-      e.preventDefault();
     });
   }
 

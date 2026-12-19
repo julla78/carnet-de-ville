@@ -101,11 +101,11 @@ function plan(id) {
   if (p) openPlan({ id: p.id, name: p.name, address: p.address, hours: p.hours, details: [p.hours, p.booking].filter(Boolean).join(" · ") });
 }
 
-/* ---------- Quatre raccourcis colorés + la liste qui s'ouvre dessous (v2.52) ----------
-   Choix de Julie : Cette semaine, À venir, De saison (J'ai de la visite retiré en v2.57.1).
-   Les trois premiers ouvrent leur liste juste en dessous (pas de doublon avec un
-   bandeau Agenda). */
-let agTab = "week";
+/* ---------- Encadrés colorés de l'accueil (v2.52, revus v2.59.3 selon Julie) ----------
+   Cette semaine, À venir, De saison : tous FERMÉS au départ ; toucher un encadré ouvre sa
+   liste juste en dessous (en colonne), le retoucher la referme. 4e encadré « Rubriques ↓ » :
+   descend à la grille des rubriques. */
+let agTab = null;
 const DAY = 86400000;
 function panelHtml(id) {
   const { now, soon } = agendaLists();
@@ -132,28 +132,27 @@ const SHORTCUTS = [
   ["soon", "À venir", "Les prochaines semaines", "hibiscus"],
   ["season", "De saison", "Ce qui se vit maintenant", "jade"],
 ];
+const panelInner = () => (agTab ? `${panelHtml(agTab)}
+      <button type="button" class="linklike homeshort__up" data-part="homeshort">↑ Revenir aux encadrés</button>` : "");
 export function renderShortcuts() {
   return `
-    <section class="homeshort" id="homeshort" aria-label="Raccourcis">
-      <div class="envies__grid envies__grid--three" role="tablist" aria-label="Que faire ?">
-        ${SHORTCUTS.map(([id, t, sub, c]) => `<button class="envie envie--${c}" role="tab" id="hs-${id}" aria-controls="hs-panel" aria-selected="${id === agTab}" tabindex="${id === agTab ? 0 : -1}" data-agtab="${id}"><span class="envie__t">${esc(t)}</span><span class="envie__s">${esc(sub)}</span></button>`).join("")}
+    <section class="homeshort ${agTab ? "is-open" : ""}" id="homeshort" aria-label="Raccourcis">
+      <div class="envies__grid">
+        ${SHORTCUTS.map(([id, t, sub, c]) => `<button class="envie envie--${c}" aria-expanded="${id === agTab}" aria-controls="hs-panel" data-agtab="${id}"><span class="envie__t">${esc(t)}</span><span class="envie__s">${esc(sub)}</span></button>`).join("")}
+        <button class="envie envie--indigo envie--go" data-part="rublist-title"><span class="envie__t">Rubriques <span aria-hidden="true">↓</span></span><span class="envie__s">Toutes les rubriques, plus bas</span></button>
       </div>
-      <div class="homeshort__panel homeshort__panel--${(SHORTCUTS.find(([id]) => id === agTab) || SHORTCUTS[0])[3]}" id="hs-panel" role="tabpanel" aria-labelledby="hs-${agTab}">${panelHtml(agTab)}</div>
-      <button type="button" class="linklike homeshort__up" data-part="homeshort">↑ Revenir aux encadrés</button>
+      <div class="homeshort__panel ${agTab ? `homeshort__panel--${SHORTCUTS.find(([x]) => x === agTab)[3]}` : ""}" id="hs-panel" ${agTab ? "" : "hidden"}>${panelInner()}</div>
       <a class="btn agenda-all" href="#agenda">📅 Tout l'agenda de l'année <span aria-hidden="true">→</span></a>
     </section>`;
 }
-function selectTab(root, id, focus) {
-  agTab = id;
-  root.querySelectorAll("[data-agtab]").forEach((t) => {
-    const on = t.dataset.agtab === id;
-    t.setAttribute("aria-selected", on); t.tabIndex = on ? 0 : -1;
-    if (on && focus) t.focus();
-  });
+function selectTab(root, id) {
+  agTab = agTab === id ? null : id; // retoucher l'encadré ouvert le referme
+  root.classList.toggle("is-open", Boolean(agTab));
+  root.querySelectorAll("[data-agtab]").forEach((t) => t.setAttribute("aria-expanded", t.dataset.agtab === agTab));
   const panel = root.querySelector("#hs-panel");
-  panel.setAttribute("aria-labelledby", `hs-${id}`);
-  panel.className = `homeshort__panel homeshort__panel--${SHORTCUTS.find(([x]) => x === id)[3]}`;
-  panel.innerHTML = panelHtml(id);
+  panel.hidden = !agTab;
+  panel.className = `homeshort__panel ${agTab ? `homeshort__panel--${SHORTCUTS.find(([x]) => x === agTab)[3]}` : ""}`;
+  panel.innerHTML = panelInner();
   bindAgenda(root);
 }
 
@@ -234,12 +233,5 @@ export function bindEnvies(root) {
     const t = e.target.closest("[data-agtab]"); if (t) return selectTab(box, t.dataset.agtab);
     const pl = e.target.closest("[data-plan]"); if (pl) return plan(pl.dataset.plan);
     if (e.target.closest("[data-week-again]")) { weekShift += 1; box.querySelector("#week").outerHTML = renderWeek(); }
-  });
-  // Flèches gauche/droite entre les trois raccourcis (motif ARIA des onglets).
-  box.addEventListener("keydown", (e) => {
-    const t = e.target.closest("[data-agtab]"); if (!t || !["ArrowLeft", "ArrowRight"].includes(e.key)) return;
-    const all = [...box.querySelectorAll("[data-agtab]")];
-    const k = (all.indexOf(t) + (e.key === "ArrowRight" ? 1 : all.length - 1)) % all.length;
-    selectTab(box, all[k].dataset.agtab, true); e.preventDefault();
   });
 }
