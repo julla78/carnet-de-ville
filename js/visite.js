@@ -43,18 +43,22 @@ const guideBox = () => `
       </ul>
       <div class="btn-row">
         <button class="btn btn--primary btn--small" data-guide-share>Envoyer le guide</button>
-        <a class="btn btn--ghost btn--small" href="guide.html" target="_blank" rel="noopener">Ouvrir le guide</a>
+        <a class="btn btn--ghost btn--small" href="guide.html" target="_blank" rel="noopener" data-guide-open>Ouvrir le guide</a>
       </div>
     </div>`;
 document.addEventListener("click", (e) => {
   if (!e.target.closest("[data-guide-share]")) return;
-  shareText({ title: "Programme clé en main : New York en 3, 5, 7 ou 10 jours", text: "Le guide pratique pour votre séjour :", url: GUIDE_URL() });
+  const u = new URL(GUIDE_URL()); u.searchParams.set("jours", FORM);
+  shareText({ title: `Programme clé en main : New York en ${FORM} jours`, text: "Le guide pratique pour votre séjour :", url: u.href });
 });
 
-function programme(v) {
-  return `${renderPartbar([["part-programme", "Le programme, jour par jour"], ["selon-saison", "Selon la saison"], ["part-amis", "Bons plans pour eux"]], "Parties de la page")}<div id="part-programme">${v.short ? `<div class="visit-card"><h3 class="visit-card__title">En 3, 5, 7 ou 10 jours</h3><ul class="visit-see">${v.short.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></div>` : ""}${guideBox()}</div><ol class="visit-days">${v.programme.map((d) => `
+/* Programme clé en main (19 déc. 2026) : quatre boutons 3, 5, 7, 10 jours ; chaque durée a son propre programme
+   (journées recomposées pour 3 et 5 jours). Le 5e bouton ouvre le guide en mode « ma liste d'envies ». */
+let FORM = "10";
+function dayCard(d, n) {
+  return `
     <li class="visit-card">
-      <span class="kicker">Programme · jour ${d.day}</span>
+      <span class="kicker">Programme · jour ${n}</span>
       <h3 class="visit-card__title">${esc(d.title)}</h3>
       <dl class="visit-day">
         <dt>Matin</dt><dd>${esc(d.morning)}</dd>
@@ -63,12 +67,35 @@ function programme(v) {
       </dl>
       ${d.tip ? `<p class="visit-tip">${esc(d.tip)}</p>` : ""}
       <details class="visit-more"><summary>Balades et adresses du jour</summary>${picks(d)}</details>
-    </li>`).join("")}</ol>
-    <p class="hint">Le jour 7 tombe idéalement un dimanche (gospel).</p>
+    </li>`;
+}
+function formDays(v) {
+  const f = (v.formulas || {})[FORM];
+  const byNum = Object.fromEntries(v.programme.map((d) => [d.day, d]));
+  const list = f ? f.days.map((d) => (typeof d === "number" ? byNum[d] : d)) : v.programme;
+  return `${f ? `<p class="lede visit-form-lede">${esc(f.lede)}</p>` : ""}<ol class="visit-days">${list.map((d, i) => dayCard(d, i + 1)).join("")}</ol>
+    ${list.some((d) => /Harlem/.test(d.title)) ? `<p class="hint">Le jour de Harlem tombe idéalement un dimanche (gospel).</p>` : ""}`;
+}
+function formBar(v) {
+  const keys = Object.keys(v.formulas || {});
+  if (!keys.length) return "";
+  return `<div class="chips visit-forms" role="group" aria-label="Durée du séjour">${keys.map((k) =>
+    `<button class="chip" data-vform="${esc(k)}" aria-pressed="${FORM === k}">${esc(v.formulas[k].label)}</button>`).join("")}
+    <a class="chip" href="guide.html?jours=envies" target="_blank" rel="noopener">Programme personnalisé : ma liste d'envies</a></div>`;
+}
+function programme(v) {
+  return `${renderPartbar([["part-programme", "Le programme, jour par jour"], ["selon-saison", "Selon la saison"], ["part-amis", "Bons plans pour eux"]], "Parties de la page")}<div id="part-programme">${formBar(v)}${guideBox()}</div><div id="visit-form-days">${formDays(v)}</div>
     <h3 class="section-title visit-sub" id="selon-saison">Selon la saison du séjour</h3>
     ${saisons(v)}
     ${forFriends()}`;
 }
+document.addEventListener("click", (e) => {
+  const b = e.target.closest("[data-vform]"); if (!b) return;
+  FORM = b.dataset.vform;
+  document.querySelectorAll("[data-vform]").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+  const box = document.getElementById("visit-form-days");
+  if (box) box.innerHTML = formDays(ref.visite);
+});
 
 /* v2.52 : ex-rubrique « À conseiller aux amis » + la sélection à partager (ex-raccourci de l'accueil). */
 function forFriends() {

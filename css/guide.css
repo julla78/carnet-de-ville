@@ -140,3 +140,21 @@ html.has-map-full, html.has-map-full body { overflow: hidden; }
 .short li { margin: 4px 0; }
 #brownstones h4 { margin: 14px 0 4px; color: var(--blue); }
 .gpin--cafe { background: #fff !important; color: #6b4a2b !important; border: 2px solid #6b4a2b; font-size: 13px; }
+
+/* Durée du séjour et liste d'envies (v2.63) */
+.fpicker { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 10px; }
+.fpick { flex: 1 1 22%; text-align: center; padding: 10px 8px; border-radius: 12px; border: 2px solid var(--blue); color: var(--blue); background: #fff; font-weight: 700; text-decoration: none; }
+.fpick[data-f="envies"] { flex-basis: 100%; }
+.fpick[aria-pressed="true"] { background: var(--blue); color: #fff; }
+.flede { margin: 0 4px 10px; font-weight: 600; }
+[hidden] { display: none !important; }
+.egroup { background: #fff; border-radius: 12px; padding: 8px 12px; margin: 0 0 8px; border: 1px solid var(--line); }
+.egroup summary { font-weight: 700; color: var(--blue); cursor: pointer; }
+.elist { list-style: none; margin: 6px 0 0; padding: 0; max-height: 360px; overflow: auto; }
+.elist li { margin: 6px 0; }
+.elist label { display: flex; gap: 10px; align-items: flex-start; }
+.elist input { width: 22px; height: 22px; flex: none; margin-top: 2px; }
+.envies-bar { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin: 10px 0; }
+.envies-bar input { width: 64px; font: inherit; padding: 6px; border-radius: 8px; border: 1px solid #c8d4dc; }
+#envies-out { margin-top: 14px; }
+button.btn { border: 0; cursor: pointer; font: inherit; font-weight: 700; }

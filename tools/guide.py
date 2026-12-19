@@ -40,7 +40,6 @@ UI = {
     "story": ("Un peu d'histoire", "A little history"), "fact": ("Le saviez-vous ?", "Did you know?"),
     "planb": ("S'il pleut", "If it rains"), "pauses": ("Pauses en chemin", "Breaks along the way"),
     "v_in": ("Vaut l'entrée", "Worth going in"), "v_out": ("De l'extérieur suffit", "Outside is enough"),
-    "short": ("En 3, 5, 7 ou 10 jours : quels jours garder", ""),
     "brown": ("Les plus belles brownstones", "The finest brownstones"),
     "checked": ("Infos vérifiées en décembre 2026 : les horaires changent, un coup d'œil au site officiel la veille ne fait pas de mal.",
                 "Information checked in December 2026: hours change, so a quick look at the official site the day before is a good idea."),
@@ -97,6 +96,85 @@ def maps_route(points):
     if len(pts) > 2:
         q["waypoints"] = "|".join(pts[1:-1])
     return "https://www.google.com/maps/dir/?" + urllib.parse.urlencode(q, safe="|,")
+
+
+def envies_section(g, P, W, addr, pin):
+    """Programme personnalisé : catalogue de ce que les visiteurs peuvent cocher (le programme est composé par js/guide.js)."""
+    import datetime
+    v = json.loads((ROOT / "tools" / "visite.json").read_text(encoding="utf-8"))
+    E = {x["id"]: x for x in json.loads((ROOT / "data" / "events.json").read_text(encoding="utf-8"))["events"]}
+    today = datetime.date.today().isoformat()
+    def pl(pid, kind):
+        p = P[pid]; pt = pin(pid)
+        if not pt:
+            return None
+        return {"id": pid, "k": kind, "name": p["name"], "type": p.get("placeType") or p["category"], "addr": addr(pid),
+                "lat": pt[0], "lng": pt[1], "hours": p.get("hours") or "", "booking": p.get("booking") or "",
+                "price": p.get("priceNote") or p.get("price") or "", "access": p.get("access") or "", "crowd": p.get("crowd") or "", "url": p.get("url") or ""}
+    mon = [pl(p["id"], "m") for p in P.values() if p["category"] == "Monuments & Visites"
+           or ("Incontournable" in (p.get("tags") or []) and p["category"] in ("Musées & Art", "Balades & Plages"))]
+    mon = sorted([x for x in mon if x], key=lambda x: x["name"])
+    quart = []
+    for q in v["quartiers"]:
+        pt = None
+        if q.get("walks"):
+            st = W[q["walks"][0]]["stops"][0]; pt = (st["lat"], st["lng"])
+        elif q.get("places") and pin(q["places"][0]):
+            pt = pin(q["places"][0])
+        if pt:
+            quart.append({"id": q["id"], "k": "q", "name": q["name"], "type": "Quartier · " + q["borough"], "why": q["why"],
+                          "lat": pt[0], "lng": pt[1], "walk": (q.get("walks") or [None])[0]})
+    walks = []
+    for w in W.values():
+        if w.get("audience") != "decouverte":
+            continue
+        walks.append({"id": w["id"], "k": "w", "name": w["title"], "type": f"Balade · {w['duration'] // 60} h" if w["duration"] >= 60 else f"Balade · {w['duration']} min",
+                      "start": w["start"], "lat": w["stops"][0]["lat"], "lng": w["stops"][0]["lng"],
+                      "route": maps_route([(x["lat"], x["lng"]) for x in w["stops"]]), "day": (w.get("safety") or {}).get("level") == "jour"})
+    for q in quart:
+        if q["walk"] and q["walk"] in W:
+            w = W[q["walk"]]; q["route"] = maps_route([(x["lat"], x["lng"]) for x in w["stops"]]); q["start"] = w["start"]
+    evids = set()
+    for se in v["saisons"]:
+        for it in se["items"]:
+            evids |= set(it.get("events", []))
+    for d in v["programme"]:
+        evids |= set(d.get("events", []))
+    evs = []
+    for i in sorted(evids):
+        x = E.get(i)
+        if not x:
+            continue
+        dates = [d["label"] for d in x.get("dates", []) if d.get("end", d["start"]) >= today]
+        evs.append({"id": i, "k": "e", "name": x["name"], "type": "Événement · " + x.get("kind", ""), "where": x.get("where", ""),
+                    "when": ", ".join(dates) or x.get("pattern", ""), "price": x.get("price", ""), "addr": x.get("address", "")})
+    cafes, seen = [], set()
+    for d in g["days"]:
+        for c in d.get("pauses", []):
+            if c.get("p"):
+                pt = pin(c["p"]); nm = P[c["p"]]["name"]; a = addr(c["p"])
+            else:
+                pt = (c["lat"], c["lng"]); nm = c["name"]; a = c["addr"]
+            if pt and nm not in seen:
+                seen.add(nm); cafes.append({"name": nm, "addr": a, "lat": pt[0], "lng": pt[1], "note": c["fr"]})
+    for w in W.values():
+        for c in w.get("pauses") or []:
+            if c.get("moment") in ("matin", "gouter") and c.get("lat") and c["name"] not in seen:
+                seen.add(c["name"]); cafes.append({"name": c["name"], "addr": c.get("address", ""), "lat": c["lat"], "lng": c["lng"], "note": c.get("note") or c.get("rating") or ""})
+    data = {"groups": [["Monuments & visites", mon], ["Quartiers", quart], ["Balades « Première fois à NY »", walks], ["Événements de l'année", evs]], "cafes": cafes}
+    blob = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
+    return f'''<section id="envies" data-f-only="envies" hidden>
+  <h2>Programme personnalisé : ma liste d'envies</h2>
+  <p>Cochez ce qui vous fait envie, choisissez le nombre de jours, puis « Créer mon programme ». Les lieux sont regroupés par quartier, dans un ordre de trajet logique, avec une pause café par jour et ce qu'il faut réserver. Vos choix restent sur ce téléphone ; « Partager » envoie un lien qui les contient.</p>
+  <div id="envies-pick"></div>
+  <div class="envies-bar">
+    <label>Nombre de jours <input id="envies-n" type="number" min="1" max="14" value="3" inputmode="numeric"></label>
+    <span id="envies-count" class="hint" aria-live="polite"></span>
+  </div>
+  <div class="btns"><button type="button" class="btn" id="envies-go">Créer mon programme</button><button type="button" class="btn btn--light" id="envies-share">Partager mon programme</button><button type="button" class="btn btn--light" id="envies-clear">Tout décocher</button></div>
+  <div id="envies-out"></div>
+  <script type="application/json" id="envies-data">{blob}</script>
+</section>'''
 
 
 def main():
@@ -215,77 +293,92 @@ def main():
     def text_card(n, s):
         return f'''<li class="stop stop--text"><div class="stop__head">{time_html(s)}</div>{both(e(s['n']['fr']), e(s['n'].get('en', '')), 'p')}</li>'''
 
-    days_html, nav, all_reserve = [], [], []
-    for d in g["days"]:
-        num = d["day"]
-        nav.append(f'<a href="#j{num}">{num}</a>')
-        items, pins, route, n = [], [], [], 0
-        for s in d["steps"]:
-            if "h" in s:
-                items.append(f'<li class="sub">{both(e(s["h"]["fr"]), e(s["h"].get("en", "")), "h3")}</li>')
-                continue
-            if "p" in s:
-                if not s.get("o"):
-                    n += 1
-                items.append(place_card(n if not s.get("o") else 0, s))
-                pt = pin(s["p"])
-            elif "w" in s:
-                if not s.get("o"):
-                    n += 1
-                items.append(walk_card(n if not s.get("o") else 0, s))
-                w = W[s["w"]]["stops"][0]
-                pt = (w["lat"], w["lng"])
-            else:
-                items.append(text_card(0, s))
-                pt = None
-            if pt:
-                pins.append({"lat": pt[0], "lng": pt[1], "n": n if not s.get("o") else 0})
-                if not s.get("o"):
-                    route.append(pt)
-        res = ""
-        for r in d["reserve"]:
-            all_reserve.append((num, r))
-            res += f'<li>{both(e(r["fr"]), e(r.get("en", "")))}</li>'
-        res_html = (f'<div class="reserve"><b>{ui("book")}</b><ul>{res}</ul></div>' if res
-                    else f'<p class="reserve reserve--none">{ui("nothing")}</p>')
-        has_headers = any("h" in s for s in d["steps"])
-        daylink = "" if has_headers or len(route) < 2 else \
-            f'<a class="btn btn--light" href="{e(maps_route(route))}" target="_blank" rel="noopener noreferrer">{ui("daymap")}</a>'
-        info = ""
-        if d.get("start"):
-            km = km_on_foot(d)
-            mi = round(km / 1.609 * 2) / 2
-            kmtxt = both(f"environ {str(km).replace('.0', '').replace('.', ',')} km", f"about {str(mi).replace('.0', '')} miles") if km else ""
-            info = (f'<ul class="dayinfo"><li><b>{ui("start_st")}</b> {both(e(d["start"]["fr"]), e(d["start"].get("en", "")))}</li>'
-                    f'<li><b>{ui("end_st")}</b> {both(e(d["end"]["fr"]), e(d["end"].get("en", "")))}</li>'
-                    + (f'<li><b>{ui("onfoot")}</b> {kmtxt}</li>' if kmtxt and num != 10 else "") + '</ul>')
-        story = (f'<details class="story" open><summary>{ui("story")}</summary>{both(e(d["story"]["fr"]), e(d["story"].get("en", "")), "p")}'
-                 f'<p class="fact"><b>{ui("fact")}</b> {both(e(d["fact"]["fr"]), e(d["fact"].get("en", "")))}</p></details>') if d.get("story") else ""
-        pz = [pause_item(x) for x in d.get("pauses", [])]
-        for _, pt in pz:
-            if pt:
-                pins.append({"lat": pt[0], "lng": pt[1], "n": 0, "k": "c"})
-        pauses = f'<div class="pauses"><b>☕ {ui("pauses")}</b><ul>{"".join(li for li, _ in pz)}</ul></div>' if pz else ""
-        planb = f'<p class="planb"><b>☂ {ui("planb")}</b> {both(e(d["planb"]["fr"]), e(d["planb"].get("en", "")))}</p>' if d.get("planb") else ""
-        nxt = f'<a href="#j{num + 1}">{ui("next")} ›</a>' if num < len(g["days"]) else f'<a href="#top">{ui("top")} ↑</a>'
-        days_html.append(f'''<section class="day" id="j{num}">
-  <h2><span class="day__k">{ui('day')} {num}</span>{both(e(d['title']['fr']), e(d['title'].get('en', '')))}</h2>
-  <p class="day__when"><b>{ui('when')}</b> {both(e(d['when']['fr']), e(d['when'].get('en', '')))}</p>
-  {info}
-  {story}
-  {res_html}
-  <div class="daymap" data-pins='{e(json.dumps(pins))}'></div>
-  <div class="btns">{daylink}</div>
-  <ol class="stops">{''.join(items)}</ol>
-  {pauses}
-  {planb}
-  <p class="day__next">{nxt}</p>
-</section>''')
+    def render(key, dlist):
+        days_html, nav, all_reserve = [], [], []
+        for num, d in enumerate(dlist, 1):
+            aid = f"j{num}" if key == "10" else f"j{key}-{num}"
+            nav.append(f'<a href="#{aid}">{num}</a>')
+            items, pins, route, n = [], [], [], 0
+            for s in d["steps"]:
+                if "h" in s:
+                    items.append(f'<li class="sub">{both(e(s["h"]["fr"]), e(s["h"].get("en", "")), "h3")}</li>')
+                    continue
+                if "p" in s:
+                    if not s.get("o"):
+                        n += 1
+                    items.append(place_card(n if not s.get("o") else 0, s))
+                    pt = pin(s["p"])
+                elif "w" in s:
+                    if not s.get("o"):
+                        n += 1
+                    items.append(walk_card(n if not s.get("o") else 0, s))
+                    w = W[s["w"]]["stops"][0]
+                    pt = (w["lat"], w["lng"])
+                else:
+                    items.append(text_card(0, s))
+                    pt = None
+                if pt:
+                    pins.append({"lat": pt[0], "lng": pt[1], "n": n if not s.get("o") else 0})
+                    if not s.get("o"):
+                        route.append(pt)
+            res = ""
+            for r in d["reserve"]:
+                all_reserve.append((num, aid, r))
+                res += f'<li>{both(e(r["fr"]), e(r.get("en", "")))}</li>'
+            res_html = (f'<div class="reserve"><b>{ui("book")}</b><ul>{res}</ul></div>' if res
+                        else f'<p class="reserve reserve--none">{ui("nothing")}</p>')
+            has_headers = any("h" in s for s in d["steps"])
+            daylink = "" if has_headers or len(route) < 2 else \
+                f'<a class="btn btn--light" href="{e(maps_route(route))}" target="_blank" rel="noopener noreferrer">{ui("daymap")}</a>'
+            info = ""
+            if d.get("start"):
+                km = km_on_foot(d)
+                mi = round(km / 1.609 * 2) / 2
+                kmtxt = both(f"environ {str(km).replace('.0', '').replace('.', ',')} km", f"about {str(mi).replace('.0', '')} miles") if km else ""
+                info = (f'<ul class="dayinfo"><li><b>{ui("start_st")}</b> {both(e(d["start"]["fr"]), e(d["start"].get("en", "")))}</li>'
+                        f'<li><b>{ui("end_st")}</b> {both(e(d["end"]["fr"]), e(d["end"].get("en", "")))}</li>'
+                        + (f'<li><b>{ui("onfoot")}</b> {kmtxt}</li>' if kmtxt and not d.get("choice") else "") + '</ul>')
+            story = (f'<details class="story" open><summary>{ui("story")}</summary>{both(e(d["story"]["fr"]), e(d["story"].get("en", "")), "p")}'
+                     f'<p class="fact"><b>{ui("fact")}</b> {both(e(d["fact"]["fr"]), e(d["fact"].get("en", "")))}</p></details>') if d.get("story") else ""
+            pz = [pause_item(x) for x in d.get("pauses", [])]
+            for _, pt in pz:
+                if pt:
+                    pins.append({"lat": pt[0], "lng": pt[1], "n": 0, "k": "c"})
+            pauses = f'<div class="pauses"><b>☕ {ui("pauses")}</b><ul>{"".join(li for li, _ in pz)}</ul></div>' if pz else ""
+            planb = f'<p class="planb"><b>☂ {ui("planb")}</b> {both(e(d["planb"]["fr"]), e(d["planb"].get("en", "")))}</p>' if d.get("planb") else ""
+            nid = f"j{num + 1}" if key == "10" else f"j{key}-{num + 1}"
+            nxt = f'<a href="#{nid}">{ui("next")} ›</a>' if num < len(dlist) else f'<a href="#top">{ui("top")} ↑</a>'
+            days_html.append(f'''<section class="day" id="{aid}">
+      <h2><span class="day__k">{ui('day')} {num}</span>{both(e(d['title']['fr']), e(d['title'].get('en', '')))}</h2>
+      <p class="day__when"><b>{ui('when')}</b> {both(e(d['when']['fr']), e(d['when'].get('en', '')))}</p>
+      {info}
+      {story}
+      {res_html}
+      <div class="daymap" data-pins='{e(json.dumps(pins))}'></div>
+      <div class="btns">{daylink}</div>
+      <ol class="stops">{''.join(items)}</ol>
+      {pauses}
+      {planb}
+      <p class="day__next">{nxt}</p>
+    </section>''')
+        book = "".join(f'<li><a href="#{aid}">{ui("day")} {num}</a> · {both(e(r["fr"]))}</li>' for num, aid, r in all_reserve)
+        return "".join(days_html), nav, book
 
-    book_all = "".join(
-        f'<li><a href="#j{num}">{ui("day")} {num}</a> · {both(e(r["fr"]), e(r.get("en", "")))}</li>' for num, r in all_reserve)
+    for d in g["days"]:
+        d.setdefault("choice", d["day"] == 10)
+    forms = []
+    for key, f in g["formulas"].items():
+        dl = [g["days"][x - 1] if isinstance(x, int) else x for x in f["days"]]
+        html_days, nav, book = render(key, dl)
+        forms.append((key, f, html_days, nav, book))
+
     tips = "".join(f'<li>{both(e(fr), e(en))}</li>' for fr, en in TIPS)
-    short = "".join(f'<li>{both(e(x["fr"]), e(x.get("en", "")))}</li>' for x in g.get("short", []))
+    picker = "".join(f'<a class="fpick" href="?jours={k}" data-f="{k}" aria-pressed="{"true" if k == "10" else "false"}">{e(f["label"])}</a>' for k, f, *_ in forms)
+    picker += '<a class="fpick" href="?jours=envies" data-f="envies" aria-pressed="false">Programme personnalisé : ma liste d\'envies</a>'
+    navs = "".join(f'<nav class="daynav" data-f="{k}" aria-label="Jours"{"" if k == "10" else " hidden"}><a href="#avant">✓</a>{"".join(nav)}<a href="#brownstones" aria-label="Brownstones">🏠</a></nav>' for k, f, h, nav, b in forms)
+    books = "".join(f'<ul class="checklist" data-f="{k}"{"" if k == "10" else " hidden"}>{b}</ul>' for k, f, h, nav, b in forms)
+    ledes = "".join(f'<p class="flede" data-f="{k}"{"" if k == "10" else " hidden"}>{e(f["lede"])}</p>' for k, f, *_ in forms)
+    bodies = "".join(f'<div class="formula" data-f="{k}"{"" if k == "10" else " hidden"}>{h}</div>' for k, f, h, nav, b in forms)
     bs = g.get("brownstones")
     brown = ""
     if bs:
@@ -297,6 +390,7 @@ def main():
         brown = f'<section class="before" id="brownstones"><h2>{ui("brown")}</h2>{both(e(bs["lede"]["fr"]), e(bs["lede"].get("en", "")), "p")}{brown}</section>'
 
 
+    envies = envies_section(g, P, W, addr, pin)
     page = f'''<!DOCTYPE html>
 <html lang="fr">
 <head>
@@ -317,20 +411,21 @@ def main():
     {both(e(UI['title'][0]), e(UI['title'][1]), 'h1')}
     {both(e(UI['sub'][0]), e(UI['sub'][1]), 'p')}
   </header>
-  <nav class="daynav" aria-label="Jours"><a href="#avant">✓</a>{''.join(nav)}<a href="#brownstones" aria-label="Brownstones">🏠</a></nav>
+  {navs}
   <main>
-    <p class="how">{ui('how')}</p>
-    <section class="before" id="avant">
+    <div class="fpicker" role="group" aria-label="Durée du séjour">{picker}</div>
+    {ledes}
+    <p class="how" data-f-not="envies">{ui('how')}</p>
+    {envies}
+    <section class="before" id="avant" data-f-not="envies">
       <h2>{ui('before')}</h2>
-      <h3>{ui('short')}</h3>
-      <ul class="short">{short}</ul>
       <h3>{ui('book')}</h3>
-      <ul class="checklist">{book_all}</ul>
+      {books}
       <h3>{ui('tips')}</h3>
       <ul>{tips}</ul>
       <p class="hint">{ui('checked')}</p>
     </section>
-    {''.join(days_html)}
+    {bodies}
     {brown}
   </main>
   <script type="module" src="js/guide.js"></script>

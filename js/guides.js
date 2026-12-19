@@ -10,7 +10,8 @@
      pas de série : juste les sept derniers jours, pour voir.
    ========================================================================== */
 import { carnet, save } from "./store.js";
-import { esc } from "./util.js";
+import { esc, safeUrl } from "./util.js";
+import { ref } from "./data.js";
 import { renderHumeur, renderBoard, renderCreer, fillBoard, saveNote, onClick as bousClick, onChange as bousChange } from "./boussole.js";
 
 /* ---------- Briques d'affichage ---------- */
@@ -268,6 +269,22 @@ const BOUSSOLE_TOP = [
     id: "humeur", label: "Ma météo intérieure",
     html: () => `
       ${renderHumeur()}`,
+  },
+  {
+    // v2.62 : l'onglet du bas devient « Ma boussole » ; la séance de yoga reste visible ici, chaque jour.
+    id: "seance", label: "Ma séance du jour",
+    html: () => {
+      const gs = ref.yoga?.groups || [];
+      if (!gs.length) return `<p><a class="glink" href="#yoga">Yoga et sport à la maison ›</a></p>`;
+      const d = Math.floor((Date.now() - new Date().getTimezoneOffset() * 6e4) / 864e5);
+      const g = gs[d % gs.length], c = g.channels[Math.floor(d / gs.length) % g.channels.length];
+      return `
+      <div class="bous-seance" style="--c:${esc(g.color || "#0B6E4F")}">
+        <p class="bous-seance__kind">${esc(g.title)}</p>
+        <a class="bous-seance__link" href="${esc(safeUrl(c.url))}" target="_blank" rel="noopener noreferrer">▶ ${esc(c.name)} <span>${esc(c.style)} · ${esc(c.lang)}</span></a>
+        <a class="glink" href="#yoga">Toutes les séances : yoga et sport à la maison ›</a>
+      </div>`;
+    },
   },
   {
     id: "reves", label: "Mes objectifs (WOOP)",

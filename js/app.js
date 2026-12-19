@@ -1,6 +1,6 @@
 /* ==========================================================================
    Point d'entrée : onglets, rubriques, rendu et navigation.
-   - Barre du bas : Accueil · Chercher · Carte · Ma séance (#yoga, « Yoga et sport à la maison ») · Mon Carnet (v2.52).
+   - Barre du bas : Accueil · Chercher · Carte · Ma boussole (#r-boussole) · Mon Carnet (v2.62 ; #yoga = rubrique de Soin).
    - L'Agenda (#agenda) n'est plus un onglet : on l'ouvre depuis « Bientôt à New York » (Accueil).
    - Accueil : Quoi de neuf, Boost, anglais du jour, 4 raccourcis (Cette semaine, À venir, De saison, J'ai de la visite), grille des rubriques.
    - Rubrique (#r-<id>) : rangée des rubriques collée en haut, puis la liste.
@@ -36,15 +36,15 @@ import { RUBRIQUES, MERGED, rubrique, renderGrid, renderRubStrip, revealCurrent,
 
 const ALL_GROUPS = ["what", "when", "service", "gf", "cuisine", "placeType", "country", "walk", "zone", "price", "trip", "inout", "who", "category", "season", "status"];
 const SEARCH = { title: "Chercher", lede: "", groups: ALL_GROUPS, match: () => true };
-const TABS = ["accueil", "chercher", "carte", "yoga", "carnet"];
+const TABS = ["accueil", "chercher", "carte", "r-boussole", "carnet"];
 // v2.51 : l'onglet Carte revient à la place de l'Agenda (choix de Julie, 19 déc.). Pour ne pas doubler
 // Chercher, il reste simple : tout autour de moi, ou mes favoris, ou ouvert maintenant, avec Me situer
 // et les zones ; les filtres fins (brunch, gratuit, quartier…) se font dans Chercher, vue Carte.
 const CARTE = { title: "Carte", groups: [], match: () => true, mapOnly: true };
 /** Pages hors barre du bas : quel onglet allumer. */
-const PARENT = { agenda: "accueil" };
+const PARENT = { agenda: "accueil", yoga: "accueil" };
 /** Anciennes adresses (#explorer, #theatre…) : on les redirige. */
-const OLD = { explorer: "accueil", theatre: "r-spectacles", balades: "r-balades", local: "r-quartier", "r-cuisiner": "accueil" };
+const OLD = { explorer: "accueil", theatre: "r-spectacles", balades: "r-balades", local: "r-quartier", "r-cuisiner": "accueil", boussole: "r-boussole", "r-yoga": "yoga" };
 
 const filters = {};
 let current = "accueil";
@@ -85,14 +85,14 @@ function renderPage(route = current) {
   }
   if (!TABS.includes(route) && !PARENT[route] && !(route.startsWith("r-") && rubrique(route.slice(2)))) route = "accueil";
   current = route;
-  const tab = route.startsWith("r-") ? "accueil" : PARENT[route] || route;
+  const tab = TABS.includes(route) ? route : route.startsWith("r-") ? "accueil" : PARENT[route] || route;
   document.querySelectorAll(".tabbar__item").forEach((b) => {
     if (b.dataset.tab === tab) b.setAttribute("aria-current", "page"); else b.removeAttribute("aria-current");
   });
   cfg = null;
   main.onclick = main.oninput = main.onchange = main.onsubmit = null; // gestionnaires posés par la rubrique Anglais
 
-  if (route === "yoga") { main.innerHTML = renderYoga(); bindYoga(main, () => render("yoga")); return; }
+  if (route === "yoga") { main.innerHTML = renderRubStrip("yoga") + renderYoga(); revealCurrent(main); bindYoga(main, () => render("yoga")); return; }
   if (route === "carnet") {
     main.innerHTML = renderCarnet(); bindCarnet(main, () => render("carnet")); hydrateThumbs(main);
     // « Mes favoris » : Chercher, filtré sur les favoris (carte ou liste).
@@ -267,7 +267,7 @@ function renderExtra(q) {
   const cards = words.length ? searchCards(q).slice(0, 6) : [];
   const block = (title, items) => items ? `<div class="extra__block"><div class="filter-group__label">${title}</div><div class="extra__row">${items}</div></div>` : "";
   box.innerHTML =
-    block("Rubriques", rubs.map((r) => `<a class="chip" href="#r-${r.id}">${esc(r.title)}</a>`).join(" ")) +
+    block("Rubriques", rubs.map((r) => `<a class="chip" href="${r.href || `#r-${r.id}`}">${esc(r.title)}</a>`).join(" ")) +
     block("Anglais", cards.map((c) => `<button class="pick" data-en-open="${esc(c.id)}"><span class="pick__name">${esc(c.expr)}</span><span class="pick__meta">${esc(c.level)}</span></button>`).join("")) +
     block("Fêtes & rituels", rits.map((r) => `<button class="pick" data-ritual="${esc(r.id)}"><span class="pick__name">${esc(r.name)}</span><span class="pick__meta">${esc(r.when)}</span></button>`).join(""));
 }
@@ -304,10 +304,25 @@ function go(route) {
   if (location.hash.slice(1) === route) { render(route); window.scrollTo({ top: 0 }); }
   else location.hash = route; // déclenche hashchange (le bouton Retour fonctionne)
 }
+/* v2.62 : Julie (« la page est encore remontée quand j'ai cliqué sur Sortir ») : au retour en arrière,
+   on retrouve sa place sur la page précédente (ex. la famille Sortir de l'accueil) au lieu du haut.
+   On garde la position de chaque page visitée ; une nouvelle page commence en haut. */
+const trail = [{ r: location.hash.slice(1) || "accueil", y: 0 }];
 window.addEventListener("hashchange", () => {
   closeSheets(); // un lien vers une rubrique depuis une fiche ferme la fiche
-  render(location.hash.slice(1) || "accueil"); window.scrollTo({ top: 0 });
+  const r = location.hash.slice(1) || "accueil";
+  trail[trail.length - 1].y = lastY;
+  const back = trail.length > 1 && trail[trail.length - 2].r === r;
+  if (back) trail.pop(); else trail.push({ r, y: 0 });
+  if (trail.length > 30) trail.shift();
+  const y = back ? trail[trail.length - 1].y : 0;
+  renderPage(r);
+  window.scrollTo(0, y);
+  if (y) { requestAnimationFrame(() => window.scrollTo(0, y)); setTimeout(() => window.scrollTo(0, y), 250); }
 });
+// Position juste avant le changement d'adresse (au moment du hashchange, le navigateur peut déjà avoir bougé).
+let lastY = 0;
+window.addEventListener("scroll", () => { lastY = window.scrollY; }, { passive: true });
 
 /* ---------- Feuilles (fiches, balades, événements) : toujours un moyen de fermer ---------- */
 function closeSheets() { document.querySelectorAll("dialog[open]").forEach((d) => d.close()); }

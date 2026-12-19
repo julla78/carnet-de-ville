@@ -65,6 +65,8 @@ export const RUBRIQUES = [
     groups: ["placeType", "zone", "country", "status"], match: (p) => cat(p, "Rencontres") || has(p, "Rencontres") },
   { id: "bien-etre", fam: "soin", title: "Bien-être", lede: "Massages (dont massages des pieds), spas, bains, saunas et piscines, avec les bons plans pour payer moins cher.",
     groups: PLACES, match: (p) => cat(p, "Spas & Piscines") || type(p, "Appli bon plan") },
+  // v2.62 : la page Yoga quitte la barre du bas (remplacée par Ma boussole) et devient une rubrique de Soin.
+  { id: "yoga", fam: "soin", title: "Yoga et sport à la maison", href: "#yoga", lede: "Des chaînes YouTube choisies : yoga, pilates, cardio, étirements.", kw: "yoga pilates cardio sport maison séance vidéo étirements" },
   { id: "boussole", fam: "soin", title: "Ma boussole", lede: "Ma météo du jour, mon tableau de rêves, les pages du matin et les rendez-vous créatifs, puis s'affirmer, oser et se sentir bien, d'après des études publiées. Tout reste sur ce téléphone.", guide: "boussole", kw: "humeur météo émotions rêves objectifs woop tableau vision board pages du matin artist way artist date créativité écrire affirmation de soi confiance estime bonheur gratitude dire non oser" },
   { id: "lire", fam: "soin", title: "Lire", lede: "Des sites pour choisir un roman en anglais ou en français : les incontournables, les plus lus, les nouveautés, des livres jeunesse par âge et où emprunter à New York.", guide: "lire", kw: "livres roman lecture bibliothèque best-sellers jeunesse enfants littérature jeunesse" },
   { id: "dormir", fam: "soin", title: "Dormir et apaiser le stress", lede: "Un rythme régulier, un meilleur sommeil, la méditation et des exercices simples pour les pensées qui tournent, d'après des sources de santé publique et de recherche. Rien ici ne remplace un professionnel de santé.", guide: "dormir", kw: "sommeil méditation pleine conscience stress rythme horaires relaxation respiration" },
@@ -121,6 +123,7 @@ const LOOK = {
   lire: ["📚", "Romans en anglais et en français, jeunesse"],
   travail: ["🗂️", "S'organiser, se concentrer, retenir"],
   dormir: ["🌙", "Rythme, sommeil, méditation"],
+  yoga: ["🧘", "Yoga, pilates, cardio en vidéo"],
   boussole: ["🧭", "S'affirmer, oser, petits bonheurs"],
   fetes: ["🎉", "Les fêtes américaines, mois par mois"],
   quartier: ["🏠", "Le quotidien autour de 103 St"],
@@ -149,7 +152,7 @@ export function renderGrid() {
           <div class="homegrid">
           ${RUBRIQUES.filter((r) => r.fam === f.id).map((r) => {
             const [icon, short] = LOOK[r.id] || ["•", ""];
-            return `<a class="hometile" href="#r-${r.id}" data-rub="${r.id}" ${short ? `` : ""}>
+            return `<a class="hometile" href="${r.href || `#r-${r.id}`}" data-rub="${r.id}" ${short ? `` : ""}>
               <span class="hometile__icon" aria-hidden="true">${icon}</span>
               <span class="hometile__name">${esc(r.title)}</span>${short ? `<span class="hometile__short">${esc(short)}</span>` : ""}
             </a>`;
@@ -174,7 +177,7 @@ document.addEventListener("click", (e) => {
 export function renderRubStrip(current) {
   return `<nav class="rubstrip" aria-label="Rubriques">
     <a class="rubstrip__home" href="#accueil" data-rub-home>← Accueil</a>
-    ${RUBRIQUES.map((r) => `<a class="chip rubstrip__chip" href="#r-${r.id}" data-rub="${r.id}" ${r.id === current ? 'aria-current="page"' : ""}>${esc(r.title)}</a>`).join("")}
+    ${RUBRIQUES.map((r) => `<a class="chip rubstrip__chip" href="${r.href || `#r-${r.id}`}" data-rub="${r.id}" ${r.id === current ? 'aria-current="page"' : ""}>${esc(r.title)}</a>`).join("")}
   </nav>`;
 }
 

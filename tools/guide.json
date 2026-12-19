@@ -1282,20 +1282,6 @@
    "addr": "555 Edgecombe Ave, apt 3F, New York, NY 10032"
   }
  },
- "short": [
-  {
-   "fr": "3 jours, les incontournables : le jour 1 (les gratte-ciel de Midtown), le jour 4 (Central Park et le Met) et le jour 2 (la statue de la Liberté et Lower Manhattan), en finissant à pied sur le pont de Brooklyn au coucher du soleil plutôt qu'en ferry."
-  },
-  {
-   "fr": "5 jours : les trois jours ci-dessus, plus le jour 5 (Chinatown, SoHo et le Village) et le jour 3 (le pont de Brooklyn, Dumbo et Williamsburg)."
-  },
-  {
-   "fr": "7 jours : les cinq jours ci-dessus, plus le jour 6 (la High Line et Broadway) et le jour 7 (Harlem et Sugar Hill, à garder pour le dimanche)."
-  },
-  {
-   "fr": "10 jours : tout le programme, avec en plus le jour 8 (Flatiron et Lower East Side), le jour 9 (Coney Island l'été, le Queens l'hiver) et le jour 10, au choix."
-  }
- ],
  "brownstones": {
   "lede": {
    "fr": "Les maisons de grès brun (brownstones) sont l'image du New York résidentiel. Voici où voir les plus belles. Les premières sont sûres de jour comme le soir ; celles de Harlem et Bed-Stuy sont à faire de jour."
@@ -1329,5 +1315,534 @@
     ]
    }
   ]
+ },
+ "formulas": {
+  "3": {
+   "label": "3 jours",
+   "lede": "L'essentiel sans courir : les gratte-ciel et Broadway, la statue et le pont de Brooklyn, Central Park, le Met et le Village.",
+   "days": [
+    {
+     "day": 1,
+     "title": {
+      "fr": "Midtown, des gratte-ciel à Broadway"
+     },
+     "when": {
+      "fr": "Du lundi au samedi (la salle de lecture de la bibliothèque est fermée le dimanche). Tout se fait à pied, environ 4 km, et le soir une comédie musicale."
+     },
+     "reserve": [
+      {
+       "p": "r722",
+       "fr": "Top of the Rock : billet horodaté au créneau du coucher du soleil, quelques jours avant (rockefellercenter.com)."
+      },
+      {
+       "p": "r744",
+       "fr": "La comédie musicale : des semaines avant pour Hamilton, Le Roi Lion ou Wicked ; sinon TKTS ou les loteries du jour."
+      }
+     ],
+     "steps": [
+      {
+       "t": "09:45",
+       "p": "r726",
+       "n": {
+        "fr": "Arriver avant 10 h : la salle de lecture Rose ne se visite librement que de 10 h à 10 h 50. Ensuite, Bryant Park juste derrière."
+       },
+       "v": "in"
+      },
+      {
+       "t": "11:15",
+       "p": "r724",
+       "n": {
+        "fr": "Le grand hall, le plafond étoilé et la galerie des murmures (devant l'Oyster Bar, au sous-sol)."
+       },
+       "v": "in"
+      },
+      {
+       "t": "12:00",
+       "p": "r725",
+       "n": {
+        "fr": "La plus belle vue sur la flèche : à l'angle de Lexington Avenue et de la 42e rue. Le hall Art déco se visite en semaine."
+       },
+       "v": "out"
+      },
+      {
+       "t": "12:45",
+       "p": "r138",
+       "n": {
+        "fr": "Déjeuner rapide (fermé le dimanche) : l'adresse de la 55e rue est sur le chemin de la cathédrale."
+       }
+      },
+      {
+       "t": "14:00",
+       "p": "r727",
+       "n": {
+        "fr": "Entrée libre, en silence pendant les messes."
+       },
+       "v": "in"
+      },
+      {
+       "t": "14:45",
+       "p": "r736",
+       "n": {
+        "fr": "En novembre et décembre seulement : les vitrines de Noël, juste en face du Rockefeller Center."
+       },
+       "o": true
+      },
+      {
+       "t": "15:00",
+       "p": "r722",
+       "n": {
+        "fr": "Flâner au Rockefeller Center (Channel Gardens, patinoire en hiver), puis monter au créneau réservé du coucher du soleil (vers 16 h 30 en décembre, 20 h en juin). Une seule vue suffit ce jour-là : on voit l'Empire State Building depuis ici."
+       },
+       "v": "in"
+      },
+      {
+       "t": "19:00",
+       "p": "r708",
+       "n": {
+        "fr": "Times Square quand les écrans s'allument, juste avant le spectacle. Sac fermé devant soi, et refuser les personnages costumés qui demandent de l'argent. Sans billet : le guichet TKTS sous les marches rouges vend les places du soir à prix réduit."
+       },
+       "v": "out"
+      },
+      {
+       "t": "20:00",
+       "p": "r744",
+       "n": {
+        "fr": "Une grande comédie musicale (au choix, ci-dessous)."
+       }
+      },
+      {
+       "t": "20:00",
+       "p": "r742",
+       "o": true
+      },
+      {
+       "t": "20:00",
+       "p": "r741",
+       "o": true
+      },
+      {
+       "t": "",
+       "p": "r721",
+       "o": true,
+       "n": {
+        "fr": "Autre possibilité : l'Empire State Building à la place du Top of the Rock, à l'ouverture ou après 21 h, après le spectacle."
+       }
+      }
+     ],
+     "start": {
+      "fr": "42 St–Bryant Park (lignes B, D, F, M) ou 5 Av (ligne 7)"
+     },
+     "end": {
+      "fr": "Times Sq–42 St (presque toutes les lignes), après le spectacle"
+     },
+     "story": {
+      "fr": "Entre 1929 et 1931, trois tours de Midtown se disputent le titre de plus haute du monde. L'Empire State Building l'emporte et le garde quarante ans. Toute la journée suit cette course au ciel, de la bibliothèque à Times Square."
+     },
+     "fact": {
+      "fr": "La flèche du Chrysler Building a été assemblée en secret à l'intérieur de la tour, puis hissée d'un seul coup en une heure et demie, en octobre 1929, pour dépasser sa rivale du 40 Wall Street."
+     },
+     "planb": {
+      "fr": "Tout est à l'abri sauf la marche entre les étapes, et le spectacle est en salle. S'il pleut, garder la bibliothèque, Grand Central et la cathédrale, et réserver l'observatoire pour un soir dégagé."
+     },
+     "pauses": [
+      {
+       "p": "r958",
+       "fr": "Cannelle, café et pain d'épices dans l'église suédoise, à deux rues de la cathédrale (mer-sam 12h-18h, dim 12h30-16h)."
+      },
+      {
+       "p": "r988",
+       "fr": "Le diner où les serveurs chantent Broadway, avant le spectacle."
+      }
+     ]
+    },
+    {
+     "day": 2,
+     "title": {
+      "fr": "La statue de la Liberté, Lower Manhattan et le pont de Brooklyn"
+     },
+     "when": {
+      "fr": "N'importe quel jour. Prévoir la matinée entière pour la statue (contrôle de sécurité comme à l'aéroport), puis traverser le pont en fin de journée : moins de monde qu'à midi, et Manhattan s'allume."
+     },
+     "reserve": [
+      {
+       "p": "r701",
+       "fr": "Ferry de la statue et d'Ellis Island, uniquement sur cityexperiences.com (couronne : plusieurs semaines avant)."
+      },
+      {
+       "p": "r702",
+       "fr": "Musée du 11 Septembre : billet horodaté sur 911memorial.org."
+      }
+     ],
+     "steps": [
+      {
+       "t": "08:30",
+       "p": "r701",
+       "n": {
+        "fr": "Prendre l'un des premiers ferries, à Battery Park. Ignorer les vendeurs de billets dans le parc. Retour vers 13 h."
+       },
+       "v": "in"
+      },
+      {
+       "t": "13:15",
+       "p": "r705",
+       "n": {
+        "fr": "Remonter Broadway : le Charging Bull, puis Wall Street, la Bourse et Federal Hall."
+       },
+       "v": "out"
+      },
+      {
+       "t": "14:00",
+       "p": "r120",
+       "n": {
+        "fr": "Déjeuner de pizza napolitaine (version sans gluten disponible)."
+       }
+      },
+      {
+       "t": "15:00",
+       "p": "r702",
+       "n": {
+        "fr": "Les deux bassins du mémorial (gratuit, 30 min). Le musée demande 2 h : seulement si vous avez réservé."
+       },
+       "v": "in"
+      },
+      {
+       "t": "17:15",
+       "p": "r704",
+       "n": {
+        "fr": "La gare-oiseau de Calatrava, juste à côté."
+       },
+       "v": "in"
+      },
+      {
+       "t": "16:30",
+       "p": "r706",
+       "n": {
+        "fr": "Rejoindre l'entrée du pont par City Hall Park (10 min à pied depuis l'Oculus) et traverser vers Brooklyn, environ 40 min en marchant tranquillement. En hiver, le soleil se couche vers 16 h 30 : la ville s'allume pendant la traversée."
+       }
+      },
+      {
+       "t": "17:30",
+       "p": "r311",
+       "n": {
+        "fr": "Descendre vers Dumbo : la photo du pont de Manhattan sur Washington Street, puis la vue sur la pointe de Manhattan illuminée depuis les pelouses du Pier 1."
+       }
+      },
+      {
+       "t": "19:00",
+       "n": {
+        "fr": "Dîner à Dumbo (la pizza au feu de charbon de Juliana's, 19 Old Fulton St, au pied du pont), puis retour par le métro F à York St ou A, C à High St."
+       }
+      }
+     ],
+     "start": {
+      "fr": "South Ferry (ligne 1) ou Bowling Green (lignes 4, 5)"
+     },
+     "end": {
+      "fr": "Dumbo : York St (ligne F) ou High St (lignes A, C)"
+     },
+     "story": {
+      "fr": "Lower Manhattan est le New York d'origine : le comptoir hollandais de La Nouvelle-Amsterdam, rebaptisé New York par les Anglais en 1664. Wall Street doit son nom à la palissade de bois qui fermait la petite ville au nord."
+     },
+     "fact": {
+      "fr": "Quand l'ingénieur Washington Roebling tomba malade, sa femme Emily fit le lien avec le chantier pendant des années. Elle fut la première à traverser le pont, un coq dans les bras, en signe de victoire."
+     },
+     "planb": {
+      "fr": "Le ferry part même sous la pluie, mais la brume cache la statue : échanger avec un autre jour. Par mauvais temps, remplacer le pont par le musée du 11 Septembre, à l'abri."
+     },
+     "pauses": [
+      {
+       "p": "r332",
+       "fr": "Grand café dans un ancien hall de banque, près de Wall Street."
+      },
+      {
+       "name": "La Colombe Coffee",
+       "addr": "67 Wall St, New York, NY 10005",
+       "lat": 40.70577,
+       "lng": -74.0085,
+       "fr": "Le café au lait « draft » glacé, sur Wall Street (4,5/5 sur Google)."
+      },
+      {
+       "name": "Jacques Torres Chocolate",
+       "addr": "66 Water St, Brooklyn, NY 11201",
+       "lat": 40.70323,
+       "lng": -73.99142,
+       "fr": "La chocolaterie historique de Dumbo : chocolat chaud épais et cookies."
+      }
+     ]
+    },
+    {
+     "day": 4,
+     "title": {
+      "fr": "Central Park, le Met et le Village"
+     },
+     "when": {
+      "fr": "Pas le mercredi (le Met est fermé), ni le lundi pour le petit-déjeuner chez Barney Greengrass. Un seul grand musée ce jour-là, puis le Village en fin de journée."
+     },
+     "reserve": [
+      {
+       "p": "r051",
+       "fr": "Le Met : billet en ligne conseillé pour éviter la file (sans créneau horaire)."
+      }
+     ],
+     "steps": [
+      {
+       "t": "08:30",
+       "p": "r343",
+       "n": {
+        "fr": "Petit-déjeuner new-yorkais : bagel, saumon fumé, esturgeon. Espèces seulement."
+       }
+      },
+      {
+       "t": "09:30",
+       "p": "r306",
+       "n": {
+        "fr": "Traverser le parc par la 81e rue : la terrasse et la fontaine de Bethesda, le Mall, Bow Bridge."
+       }
+      },
+      {
+       "t": "10:30",
+       "p": "r051",
+       "n": {
+        "fr": "Choisir trois ou quatre salles (Égypte et temple de Dendour, impressionnistes, armures), compter 3 h. Le toit-terrasse de mai à octobre."
+       },
+       "v": "in"
+      },
+      {
+       "t": "14:00",
+       "n": {
+        "fr": "Métro 4, 5 ou 6 à 86 St (Lexington Ave), à 10 min du Met, jusqu'à 14 St–Union Sq, puis 10 min à pied jusqu'à Washington Square."
+       }
+      },
+      {
+       "t": "15:00",
+       "p": "r713",
+       "n": {
+        "fr": "L'arche, la fontaine, les musiciens."
+       }
+      },
+      {
+       "t": "15:45",
+       "w": "w60",
+       "n": {
+        "fr": "La grande boucle du West Village (rues arborées, maisons de Friends et Sex and the City)."
+       }
+      },
+      {
+       "t": "19:00",
+       "p": "r144",
+       "n": {
+        "fr": "Dîner italien face à la Jefferson Market Library."
+       }
+      },
+      {
+       "t": "20:30",
+       "p": "r214",
+       "n": {
+        "fr": "Jazz et blues gratuits, une consommation par set."
+       },
+       "o": true
+      }
+     ],
+     "start": {
+      "fr": "86 St (ligne 1), pour le petit-déjeuner"
+     },
+     "end": {
+      "fr": "W 4 St–Washington Sq (lignes A, B, C, D, E, F, M)"
+     },
+     "story": {
+      "fr": "Rien n'est naturel dans Central Park : lacs, collines et rochers ont été mis en scène par Frederick Law Olmsted et Calvert Vaux à partir de 1858. Le Metropolitan Museum, fondé en 1870, s'est installé au bord du parc."
+     },
+     "fact": {
+      "fr": "L'arc de Washington Square a d'abord été construit en bois et en plâtre, pour le centenaire de l'investiture de George Washington, en 1889. Les New-Yorkais l'ont tant aimé qu'il a été refait en marbre."
+     },
+     "planb": {
+      "fr": "Rester plus longtemps au Met (le Guggenheim est à 6 rues), puis finir au Village dans un café plutôt que la boucle à pied."
+     },
+     "pauses": [
+      {
+       "p": "r130",
+       "fr": "Glaces artisanales sur Madison Avenue, à deux rues du Guggenheim."
+      },
+      {
+       "p": "r961",
+       "fr": "Le café de 1927 du Village, où serait né le cappuccino américain, ouvert jusque tard."
+      }
+     ]
+    }
+   ]
+  },
+  "5": {
+   "label": "5 jours",
+   "lede": "Les incontournables, plus Dumbo et Williamsburg, puis Chinatown, SoHo et le Village. Broadway se fait dès le premier soir.",
+   "days": [
+    {
+     "day": 1,
+     "title": {
+      "fr": "Midtown, des gratte-ciel à Broadway"
+     },
+     "when": {
+      "fr": "Du lundi au samedi (la salle de lecture de la bibliothèque est fermée le dimanche). Tout se fait à pied, environ 4 km, et le soir une comédie musicale."
+     },
+     "reserve": [
+      {
+       "p": "r722",
+       "fr": "Top of the Rock : billet horodaté au créneau du coucher du soleil, quelques jours avant (rockefellercenter.com)."
+      },
+      {
+       "p": "r744",
+       "fr": "La comédie musicale : des semaines avant pour Hamilton, Le Roi Lion ou Wicked ; sinon TKTS ou les loteries du jour."
+      }
+     ],
+     "steps": [
+      {
+       "t": "09:45",
+       "p": "r726",
+       "n": {
+        "fr": "Arriver avant 10 h : la salle de lecture Rose ne se visite librement que de 10 h à 10 h 50. Ensuite, Bryant Park juste derrière."
+       },
+       "v": "in"
+      },
+      {
+       "t": "11:15",
+       "p": "r724",
+       "n": {
+        "fr": "Le grand hall, le plafond étoilé et la galerie des murmures (devant l'Oyster Bar, au sous-sol)."
+       },
+       "v": "in"
+      },
+      {
+       "t": "12:00",
+       "p": "r725",
+       "n": {
+        "fr": "La plus belle vue sur la flèche : à l'angle de Lexington Avenue et de la 42e rue. Le hall Art déco se visite en semaine."
+       },
+       "v": "out"
+      },
+      {
+       "t": "12:45",
+       "p": "r138",
+       "n": {
+        "fr": "Déjeuner rapide (fermé le dimanche) : l'adresse de la 55e rue est sur le chemin de la cathédrale."
+       }
+      },
+      {
+       "t": "14:00",
+       "p": "r727",
+       "n": {
+        "fr": "Entrée libre, en silence pendant les messes."
+       },
+       "v": "in"
+      },
+      {
+       "t": "14:45",
+       "p": "r736",
+       "n": {
+        "fr": "En novembre et décembre seulement : les vitrines de Noël, juste en face du Rockefeller Center."
+       },
+       "o": true
+      },
+      {
+       "t": "15:00",
+       "p": "r722",
+       "n": {
+        "fr": "Flâner au Rockefeller Center (Channel Gardens, patinoire en hiver), puis monter au créneau réservé du coucher du soleil (vers 16 h 30 en décembre, 20 h en juin). Une seule vue suffit ce jour-là : on voit l'Empire State Building depuis ici."
+       },
+       "v": "in"
+      },
+      {
+       "t": "19:00",
+       "p": "r708",
+       "n": {
+        "fr": "Times Square quand les écrans s'allument, juste avant le spectacle. Sac fermé devant soi, et refuser les personnages costumés qui demandent de l'argent. Sans billet : le guichet TKTS sous les marches rouges vend les places du soir à prix réduit."
+       },
+       "v": "out"
+      },
+      {
+       "t": "20:00",
+       "p": "r744",
+       "n": {
+        "fr": "Une grande comédie musicale (au choix, ci-dessous)."
+       }
+      },
+      {
+       "t": "20:00",
+       "p": "r742",
+       "o": true
+      },
+      {
+       "t": "20:00",
+       "p": "r741",
+       "o": true
+      },
+      {
+       "t": "",
+       "p": "r721",
+       "o": true,
+       "n": {
+        "fr": "Autre possibilité : l'Empire State Building à la place du Top of the Rock, à l'ouverture ou après 21 h, après le spectacle."
+       }
+      }
+     ],
+     "start": {
+      "fr": "42 St–Bryant Park (lignes B, D, F, M) ou 5 Av (ligne 7)"
+     },
+     "end": {
+      "fr": "Times Sq–42 St (presque toutes les lignes), après le spectacle"
+     },
+     "story": {
+      "fr": "Entre 1929 et 1931, trois tours de Midtown se disputent le titre de plus haute du monde. L'Empire State Building l'emporte et le garde quarante ans. Toute la journée suit cette course au ciel, de la bibliothèque à Times Square."
+     },
+     "fact": {
+      "fr": "La flèche du Chrysler Building a été assemblée en secret à l'intérieur de la tour, puis hissée d'un seul coup en une heure et demie, en octobre 1929, pour dépasser sa rivale du 40 Wall Street."
+     },
+     "planb": {
+      "fr": "Tout est à l'abri sauf la marche entre les étapes, et le spectacle est en salle. S'il pleut, garder la bibliothèque, Grand Central et la cathédrale, et réserver l'observatoire pour un soir dégagé."
+     },
+     "pauses": [
+      {
+       "p": "r958",
+       "fr": "Cannelle, café et pain d'épices dans l'église suédoise, à deux rues de la cathédrale (mer-sam 12h-18h, dim 12h30-16h)."
+      },
+      {
+       "p": "r988",
+       "fr": "Le diner où les serveurs chantent Broadway, avant le spectacle."
+      }
+     ]
+    },
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  "7": {
+   "label": "7 jours",
+   "lede": "La High Line et Broadway ont leur journée, et Harlem un dimanche.",
+   "days": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  "10": {
+   "label": "10 jours",
+   "lede": "Le programme complet : un quartier par jour, avec le Lower East Side, Coney Island ou le Queens, et un jour au choix.",
+   "days": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ]
+  }
  }
 }

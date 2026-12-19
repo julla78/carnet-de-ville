@@ -1541,6 +1541,8 @@
       groups: PLACES,
       match: (p) => cat(p, "Spas & Piscines") || type(p, "Appli bon plan")
     },
+    // v2.62 : la page Yoga quitte la barre du bas (remplacée par Ma boussole) et devient une rubrique de Soin.
+    { id: "yoga", fam: "soin", title: "Yoga et sport \xE0 la maison", href: "#yoga", lede: "Des cha\xEEnes YouTube choisies : yoga, pilates, cardio, \xE9tirements.", kw: "yoga pilates cardio sport maison s\xE9ance vid\xE9o \xE9tirements" },
     { id: "boussole", fam: "soin", title: "Ma boussole", lede: "Ma m\xE9t\xE9o du jour, mon tableau de r\xEAves, les pages du matin et les rendez-vous cr\xE9atifs, puis s'affirmer, oser et se sentir bien, d'apr\xE8s des \xE9tudes publi\xE9es. Tout reste sur ce t\xE9l\xE9phone.", guide: "boussole", kw: "humeur m\xE9t\xE9o \xE9motions r\xEAves objectifs woop tableau vision board pages du matin artist way artist date cr\xE9ativit\xE9 \xE9crire affirmation de soi confiance estime bonheur gratitude dire non oser" },
     { id: "lire", fam: "soin", title: "Lire", lede: "Des sites pour choisir un roman en anglais ou en fran\xE7ais : les incontournables, les plus lus, les nouveaut\xE9s, des livres jeunesse par \xE2ge et o\xF9 emprunter \xE0 New York.", guide: "lire", kw: "livres roman lecture biblioth\xE8que best-sellers jeunesse enfants litt\xE9rature jeunesse" },
     { id: "dormir", fam: "soin", title: "Dormir et apaiser le stress", lede: "Un rythme r\xE9gulier, un meilleur sommeil, la m\xE9ditation et des exercices simples pour les pens\xE9es qui tournent, d'apr\xE8s des sources de sant\xE9 publique et de recherche. Rien ici ne remplace un professionnel de sant\xE9.", guide: "dormir", kw: "sommeil m\xE9ditation pleine conscience stress rythme horaires relaxation respiration" },
@@ -1602,6 +1604,7 @@
     lire: ["\u{1F4DA}", "Romans en anglais et en fran\xE7ais, jeunesse"],
     travail: ["\u{1F5C2}\uFE0F", "S'organiser, se concentrer, retenir"],
     dormir: ["\u{1F319}", "Rythme, sommeil, m\xE9ditation"],
+    yoga: ["\u{1F9D8}", "Yoga, pilates, cardio en vid\xE9o"],
     boussole: ["\u{1F9ED}", "S'affirmer, oser, petits bonheurs"],
     fetes: ["\u{1F389}", "Les f\xEAtes am\xE9ricaines, mois par mois"],
     quartier: ["\u{1F3E0}", "Le quotidien autour de 103 St"],
@@ -1628,7 +1631,7 @@
           <div class="homegrid">
           ${RUBRIQUES.filter((r) => r.fam === f.id).map((r) => {
       const [icon, short] = LOOK[r.id] || ["\u2022", ""];
-      return `<a class="hometile" href="#r-${r.id}" data-rub="${r.id}" ${short ? `` : ""}>
+      return `<a class="hometile" href="${r.href || `#r-${r.id}`}" data-rub="${r.id}" ${short ? `` : ""}>
               <span class="hometile__icon" aria-hidden="true">${icon}</span>
               <span class="hometile__name">${esc(r.title)}</span>${short ? `<span class="hometile__short">${esc(short)}</span>` : ""}
             </a>`;
@@ -1649,7 +1652,7 @@
   function renderRubStrip(current3) {
     return `<nav class="rubstrip" aria-label="Rubriques">
     <a class="rubstrip__home" href="#accueil" data-rub-home>\u2190 Accueil</a>
-    ${RUBRIQUES.map((r) => `<a class="chip rubstrip__chip" href="#r-${r.id}" data-rub="${r.id}" ${r.id === current3 ? 'aria-current="page"' : ""}>${esc(r.title)}</a>`).join("")}
+    ${RUBRIQUES.map((r) => `<a class="chip rubstrip__chip" href="${r.href || `#r-${r.id}`}" data-rub="${r.id}" ${r.id === current3 ? 'aria-current="page"' : ""}>${esc(r.title)}</a>`).join("")}
   </nav>`;
   }
   function revealCurrent(root) {
@@ -3101,6 +3104,23 @@
       label: "Ma m\xE9t\xE9o int\xE9rieure",
       html: () => `
       ${renderHumeur()}`
+    },
+    {
+      // v2.62 : l'onglet du bas devient « Ma boussole » ; la séance de yoga reste visible ici, chaque jour.
+      id: "seance",
+      label: "Ma s\xE9ance du jour",
+      html: () => {
+        const gs = ref.yoga?.groups || [];
+        if (!gs.length) return `<p><a class="glink" href="#yoga">Yoga et sport \xE0 la maison \u203A</a></p>`;
+        const d = Math.floor((Date.now() - (/* @__PURE__ */ new Date()).getTimezoneOffset() * 6e4) / 864e5);
+        const g = gs[d % gs.length], c = g.channels[Math.floor(d / gs.length) % g.channels.length];
+        return `
+      <div class="bous-seance" style="--c:${esc(g.color || "#0B6E4F")}">
+        <p class="bous-seance__kind">${esc(g.title)}</p>
+        <a class="bous-seance__link" href="${esc(safeUrl(c.url))}" target="_blank" rel="noopener noreferrer">\u25B6 ${esc(c.name)} <span>${esc(c.style)} \xB7 ${esc(c.lang)}</span></a>
+        <a class="glink" href="#yoga">Toutes les s\xE9ances : yoga et sport \xE0 la maison \u203A</a>
+      </div>`;
+      }
     },
     {
       id: "reves",
@@ -14762,11 +14782,15 @@ Ce qui n'y figure pas sera perdu.`)) return;
   )}
     ${q(
     "O\xF9 sont le yoga et les s\xE9ances \xE0 la maison ?",
-    `<p>Touchez \xAB Ma s\xE9ance \xBB dans la barre du bas : la page \xAB Yoga et sport \xE0 la maison \xBB regroupe les s\xE9ances \xE0 faire chez soi. Le sport dehors (course en groupe, boxe, danse\u2026) est dans la rubrique \xAB Sport et activit\xE9s \xBB.</p>`
+    `<p>Dans la rubrique \xAB Yoga et sport \xE0 la maison \xBB (famille Prendre soin de moi), avec les s\xE9ances \xE0 faire chez soi. Chaque jour, \xAB Ma boussole \xBB (barre du bas) en propose une sous la m\xE9t\xE9o int\xE9rieure : \xAB Ma s\xE9ance du jour \xBB. Le sport dehors (course en groupe, boxe, danse\u2026) est dans la rubrique \xAB Sport et activit\xE9s \xBB.</p>`
+  )}
+    ${q(
+    "Revenir en arri\xE8re sans perdre ma place ?",
+    `<p>Le bouton Retour (ou le geste de retour) vous ram\xE8ne l\xE0 o\xF9 vous \xE9tiez sur la page pr\xE9c\xE9dente, par exemple \xE0 la famille \xAB Sortir \xBB de l'accueil. Noter un lieu, poser un c\u0153ur, ouvrir un encadr\xE9 ou un filtre ne fait plus remonter la page. Seule l'ouverture d'une autre page commence en haut.</p>`
   )}
     ${q(
     "Aller vite \xE0 une partie d'une page ?",
-    `<p>En haut des pages \xE0 plusieurs parties (Ma s\xE9ance, Balades, Agenda de l'ann\xE9e, Programme cl\xE9 en main, Quartiers & balades, Mon Carnet), une rang\xE9e de pastilles d\xE9file au doigt : touchez-en une pour y aller.</p>`
+    `<p>En haut des pages \xE0 plusieurs parties (Yoga et sport \xE0 la maison, Balades, Agenda de l'ann\xE9e, Programme cl\xE9 en main, Quartiers & balades, Mon Carnet), une rang\xE9e de pastilles d\xE9file au doigt : touchez-en une pour y aller.</p>`
   )}
     ${q(
     "O\xF9 est pass\xE9 l'Agenda ?",
@@ -14798,7 +14822,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
   )}
     ${q(
     "Noter mon humeur, mon tableau de r\xEAves, les pages du matin ?",
-    `<p>Rubrique \xAB Ma boussole \xBB (famille Prendre soin de moi, juste apr\xE8s Bien-\xEAtre), sur une seule page. <strong>Ma m\xE9t\xE9o int\xE9rieure</strong> : le matin, le midi et le soir, toucher le temps qu'il fait en soi (de l'orage au grand soleil), plus un mot libre sur la journ\xE9e si on veut (enregistr\xE9 \xE0 chaque lettre) ; la semaine s'affiche avec les rep\xE8res de rythme, puis les cinq derni\xE8res semaines. Pas de score. <strong>Mes objectifs (WOOP)</strong> : des fiches simples, chacune avec son souhait, son r\xE9sultat, son obstacle et son plan \xAB si\u2026 alors\u2026 \xBB. <strong>The Artist's Way</strong> : la case \xAB Fait \xBB des pages du matin, et le jour (et le lieu) du prochain rendez-vous cr\xE9atif. Enfin, \xAB S'affirmer, oser, se sentir bien \xBB : trois boutons qui ouvrent chacun ses conseils. Tout reste sur ce t\xE9l\xE9phone et part dans la sauvegarde du carnet.</p>`
+    `<p>\xAB Ma boussole \xBB est dans la barre du bas, \xE0 la place de \xAB Ma s\xE9ance \xBB, et reste aussi dans la famille Prendre soin de moi. <strong>Ma m\xE9t\xE9o int\xE9rieure</strong> : le matin, le midi et le soir, toucher le temps qu'il fait en soi (de l'orage au grand soleil), plus un mot libre sur la journ\xE9e si on veut (enregistr\xE9 \xE0 chaque lettre) ; la semaine s'affiche en grille, puis les cinq derni\xE8res semaines en couleur du jour. Pas de score. <strong>Mes objectifs (WOOP)</strong> : des fiches simples, chacune avec son souhait, son r\xE9sultat, son obstacle et son plan \xAB si\u2026 alors\u2026 \xBB. <strong>The Artist's Way</strong> : la case \xAB Fait \xBB des pages du matin, et le jour (et le lieu) du prochain rendez-vous cr\xE9atif. Enfin, \xAB S'affirmer, oser, se sentir bien \xBB : trois boutons qui ouvrent chacun ses conseils. Tout reste sur ce t\xE9l\xE9phone et part dans la sauvegarde du carnet.</p>`
   )}
     ${q(
     "Mieux m'organiser, me concentrer, retenir ?",
@@ -14887,7 +14911,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
   )}
     ${q(
     "Pr\xE9parer la venue d'amis ?",
-    `<p>En bas de l'accueil, dans les rubriques \xAB J'ai de la visite \xBB : dans \xAB Programme cl\xE9 en main \xBB, \xAB Envoyer le guide \xBB : ils re\xE7oivent un lien vers une page en fran\xE7ais, sans rien \xE0 installer. Pour chaque jour, le guide donne la station de d\xE9part et d'arriv\xE9e, les kilom\xE8tres \xE0 pied, un peu d'histoire, les pauses caf\xE9 en chemin, quoi faire s'il pleut et un avis franc (\xAB vaut l'entr\xE9e \xBB ou \xAB de l'ext\xE9rieur suffit \xBB) ; en t\xEAte, quels jours garder pour un s\xE9jour de 3, 5, 7 ou 10 jours, et \xE0 la fin, o\xF9 voir les plus belles brownstones.</p>`
+    `<p>En bas de l'accueil, dans les rubriques \xAB J'ai de la visite \xBB : dans \xAB Programme cl\xE9 en main \xBB, \xAB Envoyer le guide \xBB : ils re\xE7oivent un lien vers une page en fran\xE7ais, sans rien \xE0 installer. Pour chaque jour, le guide donne la station de d\xE9part et d'arriv\xE9e, les kilom\xE8tres \xE0 pied, un peu d'histoire, les pauses caf\xE9 en chemin, quoi faire s'il pleut et un avis franc (\xAB vaut l'entr\xE9e \xBB ou \xAB de l'ext\xE9rieur suffit \xBB) . En haut, quatre boutons (3, 5, 7 ou 10 jours) changent le programme : chaque dur\xE9e a ses propres journ\xE9es. Choisissez la dur\xE9e avant d'envoyer, le lien s'ouvre d\xE9j\xE0 r\xE9gl\xE9. Le bouton \xAB Programme personnalis\xE9 : ma liste d'envies \xBB laisse vos amis cocher les monuments, quartiers, balades et \xE9v\xE9nements qui leur plaisent : le guide les regroupe par journ\xE9e, dans l'ordre du trajet, avec un caf\xE9 \xE0 c\xF4t\xE9 et ce qu'il faut r\xE9server. Leurs choix restent sur leur t\xE9l\xE9phone, et \xAB Partager mon programme \xBB vous les envoie. \xC0 la fin, o\xF9 voir les plus belles brownstones.</p>`
   )}
     ${q(
     "Comment marchent les cartes d'anglais ?",
@@ -15581,17 +15605,20 @@ Ce qui n'y figure pas sera perdu.`)) return;
       </ul>
       <div class="btn-row">
         <button class="btn btn--primary btn--small" data-guide-share>Envoyer le guide</button>
-        <a class="btn btn--ghost btn--small" href="guide.html" target="_blank" rel="noopener">Ouvrir le guide</a>
+        <a class="btn btn--ghost btn--small" href="guide.html" target="_blank" rel="noopener" data-guide-open>Ouvrir le guide</a>
       </div>
     </div>`;
   document.addEventListener("click", (e) => {
     if (!e.target.closest("[data-guide-share]")) return;
-    shareText({ title: "Programme cl\xE9 en main : New York en 3, 5, 7 ou 10 jours", text: "Le guide pratique pour votre s\xE9jour :", url: GUIDE_URL() });
+    const u = new URL(GUIDE_URL());
+    u.searchParams.set("jours", FORM);
+    shareText({ title: `Programme cl\xE9 en main : New York en ${FORM} jours`, text: "Le guide pratique pour votre s\xE9jour :", url: u.href });
   });
-  function programme(v) {
-    return `${renderPartbar([["part-programme", "Le programme, jour par jour"], ["selon-saison", "Selon la saison"], ["part-amis", "Bons plans pour eux"]], "Parties de la page")}<div id="part-programme">${v.short ? `<div class="visit-card"><h3 class="visit-card__title">En 3, 5, 7 ou 10 jours</h3><ul class="visit-see">${v.short.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></div>` : ""}${guideBox()}</div><ol class="visit-days">${v.programme.map((d) => `
+  var FORM = "10";
+  function dayCard(d, n) {
+    return `
     <li class="visit-card">
-      <span class="kicker">Programme \xB7 jour ${d.day}</span>
+      <span class="kicker">Programme \xB7 jour ${n}</span>
       <h3 class="visit-card__title">${esc(d.title)}</h3>
       <dl class="visit-day">
         <dt>Matin</dt><dd>${esc(d.morning)}</dd>
@@ -15600,12 +15627,35 @@ Ce qui n'y figure pas sera perdu.`)) return;
       </dl>
       ${d.tip ? `<p class="visit-tip">${esc(d.tip)}</p>` : ""}
       <details class="visit-more"><summary>Balades et adresses du jour</summary>${picks(d)}</details>
-    </li>`).join("")}</ol>
-    <p class="hint">Le jour 7 tombe id\xE9alement un dimanche (gospel).</p>
+    </li>`;
+  }
+  function formDays(v) {
+    const f = (v.formulas || {})[FORM];
+    const byNum = Object.fromEntries(v.programme.map((d) => [d.day, d]));
+    const list2 = f ? f.days.map((d) => typeof d === "number" ? byNum[d] : d) : v.programme;
+    return `${f ? `<p class="lede visit-form-lede">${esc(f.lede)}</p>` : ""}<ol class="visit-days">${list2.map((d, i) => dayCard(d, i + 1)).join("")}</ol>
+    ${list2.some((d) => /Harlem/.test(d.title)) ? `<p class="hint">Le jour de Harlem tombe id\xE9alement un dimanche (gospel).</p>` : ""}`;
+  }
+  function formBar(v) {
+    const keys = Object.keys(v.formulas || {});
+    if (!keys.length) return "";
+    return `<div class="chips visit-forms" role="group" aria-label="Dur\xE9e du s\xE9jour">${keys.map((k) => `<button class="chip" data-vform="${esc(k)}" aria-pressed="${FORM === k}">${esc(v.formulas[k].label)}</button>`).join("")}
+    <a class="chip" href="guide.html?jours=envies" target="_blank" rel="noopener">Programme personnalis\xE9 : ma liste d'envies</a></div>`;
+  }
+  function programme(v) {
+    return `${renderPartbar([["part-programme", "Le programme, jour par jour"], ["selon-saison", "Selon la saison"], ["part-amis", "Bons plans pour eux"]], "Parties de la page")}<div id="part-programme">${formBar(v)}${guideBox()}</div><div id="visit-form-days">${formDays(v)}</div>
     <h3 class="section-title visit-sub" id="selon-saison">Selon la saison du s\xE9jour</h3>
     ${saisons(v)}
     ${forFriends()}`;
   }
+  document.addEventListener("click", (e) => {
+    const b = e.target.closest("[data-vform]");
+    if (!b) return;
+    FORM = b.dataset.vform;
+    document.querySelectorAll("[data-vform]").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+    const box = document.getElementById("visit-form-days");
+    if (box) box.innerHTML = formDays(ref.visite);
+  });
   function forFriends() {
     const list2 = ref.places.filter((p) => (p.tags || []).includes("Pour les amis"));
     return `
@@ -16413,10 +16463,10 @@ Ce qui n'y figure pas sera perdu.`)) return;
   // js/app.js
   var ALL_GROUPS = ["what", "when", "service", "gf", "cuisine", "placeType", "country", "walk", "zone", "price", "trip", "inout", "who", "category", "season", "status"];
   var SEARCH = { title: "Chercher", lede: "", groups: ALL_GROUPS, match: () => true };
-  var TABS = ["accueil", "chercher", "carte", "yoga", "carnet"];
+  var TABS = ["accueil", "chercher", "carte", "r-boussole", "carnet"];
   var CARTE = { title: "Carte", groups: [], match: () => true, mapOnly: true };
-  var PARENT2 = { agenda: "accueil" };
-  var OLD = { explorer: "accueil", theatre: "r-spectacles", balades: "r-balades", local: "r-quartier", "r-cuisiner": "accueil" };
+  var PARENT2 = { agenda: "accueil", yoga: "accueil" };
+  var OLD = { explorer: "accueil", theatre: "r-spectacles", balades: "r-balades", local: "r-quartier", "r-cuisiner": "accueil", boussole: "r-boussole", "r-yoga": "yoga" };
   var filters = {};
   var current2 = "accueil";
   var cfg = null;
@@ -16449,7 +16499,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
     }
     if (!TABS.includes(route) && !PARENT2[route] && !(route.startsWith("r-") && rubrique(route.slice(2)))) route = "accueil";
     current2 = route;
-    const tab = route.startsWith("r-") ? "accueil" : PARENT2[route] || route;
+    const tab = TABS.includes(route) ? route : route.startsWith("r-") ? "accueil" : PARENT2[route] || route;
     document.querySelectorAll(".tabbar__item").forEach((b) => {
       if (b.dataset.tab === tab) b.setAttribute("aria-current", "page");
       else b.removeAttribute("aria-current");
@@ -16457,7 +16507,8 @@ Ce qui n'y figure pas sera perdu.`)) return;
     cfg = null;
     main.onclick = main.oninput = main.onchange = main.onsubmit = null;
     if (route === "yoga") {
-      main.innerHTML = renderYoga();
+      main.innerHTML = renderRubStrip("yoga") + renderYoga();
+      revealCurrent(main);
       bindYoga(main, () => render("yoga"));
       return;
     }
@@ -16638,7 +16689,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
     const rubs = words.length ? RUBRIQUES.filter((r) => hit(`${r.title} ${r.kw || ""}`)) : [];
     const cards2 = words.length ? searchCards(q2).slice(0, 6) : [];
     const block = (title, items) => items ? `<div class="extra__block"><div class="filter-group__label">${title}</div><div class="extra__row">${items}</div></div>` : "";
-    box.innerHTML = block("Rubriques", rubs.map((r) => `<a class="chip" href="#r-${r.id}">${esc(r.title)}</a>`).join(" ")) + block("Anglais", cards2.map((c) => `<button class="pick" data-en-open="${esc(c.id)}"><span class="pick__name">${esc(c.expr)}</span><span class="pick__meta">${esc(c.level)}</span></button>`).join("")) + block("F\xEAtes & rituels", rits.map((r) => `<button class="pick" data-ritual="${esc(r.id)}"><span class="pick__name">${esc(r.name)}</span><span class="pick__meta">${esc(r.when)}</span></button>`).join(""));
+    box.innerHTML = block("Rubriques", rubs.map((r) => `<a class="chip" href="${r.href || `#r-${r.id}`}">${esc(r.title)}</a>`).join(" ")) + block("Anglais", cards2.map((c) => `<button class="pick" data-en-open="${esc(c.id)}"><span class="pick__name">${esc(c.expr)}</span><span class="pick__meta">${esc(c.level)}</span></button>`).join("")) + block("F\xEAtes & rituels", rits.map((r) => `<button class="pick" data-ritual="${esc(r.id)}"><span class="pick__name">${esc(r.name)}</span><span class="pick__meta">${esc(r.when)}</span></button>`).join(""));
   }
   function refreshFilters() {
     const zone = document.getElementById("filter-zone");
@@ -16671,11 +16722,27 @@ Ce qui n'y figure pas sera perdu.`)) return;
       window.scrollTo({ top: 0 });
     } else location.hash = route;
   }
+  var trail = [{ r: location.hash.slice(1) || "accueil", y: 0 }];
   window.addEventListener("hashchange", () => {
     closeSheets();
-    render(location.hash.slice(1) || "accueil");
-    window.scrollTo({ top: 0 });
+    const r = location.hash.slice(1) || "accueil";
+    trail[trail.length - 1].y = lastY;
+    const back2 = trail.length > 1 && trail[trail.length - 2].r === r;
+    if (back2) trail.pop();
+    else trail.push({ r, y: 0 });
+    if (trail.length > 30) trail.shift();
+    const y = back2 ? trail[trail.length - 1].y : 0;
+    renderPage(r);
+    window.scrollTo(0, y);
+    if (y) {
+      requestAnimationFrame(() => window.scrollTo(0, y));
+      setTimeout(() => window.scrollTo(0, y), 250);
+    }
   });
+  var lastY = 0;
+  window.addEventListener("scroll", () => {
+    lastY = window.scrollY;
+  }, { passive: true });
   function closeSheets() {
     document.querySelectorAll("dialog[open]").forEach((d) => d.close());
   }
