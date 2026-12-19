@@ -255,14 +255,13 @@ export function bindAgenda(root) {
 
 /* ---------- Mon Carnet : événements notés ---------- */
 export function renderEventWishes() {
+  // v2.52 : dans la section « ♥ Mes envies » de Mon Carnet, sous les lieux favoris.
   const list = events().filter((e) => wished(e.id)).map((e) => ({ e, n: nextEdition(e) })).sort((a, b) => a.n.sort - b.n.sort);
   return `
-    <section class="panel">
-      <h3>Mes envies d'événements</h3>
+      <h4 class="carnet__sub">Événements notés${list.length ? ` (${list.length})` : ""}</h4>
       ${list.length ? `<ul class="agenda-list">${list.map(({ e, n }) => `<li><button class="agenda-item" data-event="${esc(e.id)}">
         <span class="agenda-item__when">${esc(whenLine(e, n))}</span><span class="pick__name">${esc(e.name)}</span></button></li>`).join("")}</ul>`
-        : `<p class="hint">Touchez « J'ai envie d'y aller » sur un événement (Accueil : Cette semaine, À venir) pour le retrouver ici.</p>`}
-    </section>`;
+        : `<p class="hint">Touchez « J'ai envie d'y aller » sur un événement (Accueil : Cette semaine, À venir) pour le retrouver ici.</p>`}`;
 }
 export function bindEventWishes(root, rerender) {
   root.querySelectorAll(".agenda-list [data-event]").forEach((b) => b.onclick = () => openEvent(b.dataset.event));

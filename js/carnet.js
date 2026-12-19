@@ -1,6 +1,7 @@
 /* ==========================================================================
-   Onglet « Mon Carnet » : bilan, adresses ajoutées, citations,
-   sauvegarde / restauration JSON et espace local utilisé.
+   Onglet « Mon Carnet » (v2.52, 4 sections) : ♥ Mes envies (lieux favoris +
+   événements notés), Ce que j'ai vécu (souvenirs + passeport replié),
+   Ce que j'ai ajouté (adresses, citations), Sauvegarde.
    ========================================================================== */
 import { hoodLabel } from "./hoods.js";
 import { ref, findPlace, allPlaces } from "./data.js";
@@ -15,35 +16,30 @@ const WARN_RATIO = 0.8;               // alerte douce à 80 % du quota
 const LOCALSTORAGE_SOFT_LIMIT = 4.5e6; // Safari limite localStorage à ~5 Mo
 
 export function renderCarnet() {
-  const entries = Object.values(carnet.places);
-  const done = entries.filter((e) => e.done).length;
-  const five = entries.filter((e) => e.rating === 5).length;
-  const total = ref.places.length + carnet.custom.length;
+  // v2.52 (Julie : « je m'y perds ») : 4 sections, sans doublon.
   return `
     <h2 class="section-title">Mon Carnet</h2>
     <p class="lede">Tout ce qui est ici reste sur ce téléphone. Rien n'est envoyé ailleurs.</p>
 
-    <section class="panel stats" aria-label="Bilan">
-      <div><div class="stat__n">${done}</div><div class="stat__l">déjà faits sur ${total}</div></div>
-      <div><div class="stat__n">${five}</div><div class="stat__l">notés ★★★★★</div></div>
-      <div><div class="stat__n">${carnet.custom.length}</div><div class="stat__l">adresses ajoutées</div></div>
+    <section class="panel carnet__sec" aria-labelledby="envies-c-title">
+      <h3 id="envies-c-title">♥ Mes envies</h3>
+      ${renderFavs()}
+      ${renderEventWishes()}
     </section>
 
-    ${renderFavs()}
+    <section class="panel carnet__sec souvenirs" aria-labelledby="souvenirs-title">
+      <h3 id="souvenirs-title">Ce que j'ai vécu</h3>
+      ${renderSouvenirs()}
+      ${renderPassport()}
+    </section>
 
-    ${renderSouvenirs()}
-
-    ${renderPassport()}
-
-    ${renderEventWishes()}
-
-    <section class="panel">
-      <h3>Mes adresses</h3>
+    <section class="panel carnet__sec" aria-labelledby="ajouts-title">
+      <h3 id="ajouts-title">Ce que j'ai ajouté</h3>
+      <h4 class="carnet__sub">Mes adresses${carnet.custom.length ? ` (${carnet.custom.length})` : ""}</h4>
       <div class="btn-row"><button class="btn btn--primary btn--small" data-action="add-place">+ Ajouter une adresse</button></div>
       ${carnet.custom.length ? renderCards(carnet.custom.map((p) => ({ ...p, isMine: true }))) : `<p class="hint">Les adresses que vous ajoutez apparaîtront ici et dans tous les onglets.</p>`}
+      ${renderMyQuotes()}
     </section>
-
-    ${renderMyQuotes()}
 
     <section class="panel" aria-labelledby="backup-title">
       <h3 id="backup-title">Sauvegarde</h3>
@@ -64,9 +60,12 @@ export function renderCarnet() {
 /** « Mes souvenirs » : tous les passages notés (« J'y suis allée »), du plus récent au plus ancien, par mois. */
 function renderSouvenirs() {
   const all = [];
+  const undated = [];
   for (const [id, e] of Object.entries(carnet.places)) {
-    const p = (e.visits || []).length ? findPlace(id) : null;
-    if (p) for (const v of e.visits) all.push({ ...v, id, name: p.name, zone: hoodLabel(p) });
+    const p = (e.visits || []).length || e.done ? findPlace(id) : null;
+    if (!p) continue;
+    if ((e.visits || []).length) for (const v of e.visits) all.push({ ...v, id, name: p.name, zone: hoodLabel(p) });
+    else undated.push(p); // cochés « Déjà fait » avant v2.52
   }
   all.sort((a, b) => b.date.localeCompare(a.date));
   const months = new Map();
@@ -76,15 +75,15 @@ function renderSouvenirs() {
     if (!months.has(key)) months.set(key, []);
     months.get(key).push(v);
   }
+  const n = new Set([...all.map((v) => v.id), ...undated.map((p) => p.id)]).size;
+  if (!n) return `<p class="hint">Sur la fiche d'un lieu, touchez « J'y suis allée » : la date et un petit mot s'ajoutent ici, pour garder une trace de votre année à New York.</p>`;
   return `
-    <section class="panel souvenirs" aria-labelledby="souvenirs-title">
-      <h3 id="souvenirs-title">Mes souvenirs</h3>
-      ${all.length ? [...months].map(([month, list]) => `
+      <p class="hint">${n} lieu${n > 1 ? "x" : ""} découvert${n > 1 ? "s" : ""}.</p>
+      ${[...months].map(([month, list]) => `
         <h4>${esc(month.charAt(0).toUpperCase() + month.slice(1))}</h4>
         ${list.map((v) => `<button class="souvenir" data-open="${esc(v.id)}"><strong>${esc(v.name)}</strong>
-          <span class="hint">${esc(frenchDate(v.date))} · ${esc(v.zone || "")}${v.note ? ` · ${esc(v.note)}` : ""}</span></button>`).join("")}`).join("")
-      : `<p class="hint">Sur la fiche d'un lieu, touchez « J'y suis allée » : la date et un petit mot s'ajoutent ici, pour garder une trace de votre année à New York.</p>`}
-    </section>`;
+          <span class="hint">${esc(frenchDate(v.date))} · ${esc(v.zone || "")}${v.note ? ` · ${esc(v.note)}` : ""}</span></button>`).join("")}`).join("")}
+      ${undated.length ? `<h4>Sans date</h4>${undated.map((p) => `<button class="souvenir" data-open="${esc(p.id)}"><strong>${esc(p.name)}</strong><span class="hint">${esc(hoodLabel(p) || "")}</span></button>`).join("")}` : ""}`;
 }
 
 function backupLine() {
@@ -100,15 +99,15 @@ function backupLine() {
 function renderFavs() {
   const n = allPlaces().filter((p) => carnet.places[p.id]?.fav === true).length;
   return `
-    <section class="panel favs" aria-labelledby="favs-title">
-      <h3 id="favs-title">♥ Mes favoris${n ? ` (${n})` : ""}</h3>
+    <div class="favs">
+      <h4 class="carnet__sub">Lieux favoris${n ? ` (${n})` : ""}</h4>
       ${n ? `<div class="favs__go">
           <button class="btn btn--primary" data-fav-go="map">Voir sur la carte</button>
           <button class="btn" data-fav-go="list">Voir la liste</button>
         </div>
         <p class="hint">La carte s'ouvre dans l'onglet Carte ; la liste dans Chercher, où vous pouvez ajouter un quartier, une envie, un jour…</p>`
       : `<p class="hint">Touchez « ♡ Ajouter aux favoris » sur une fiche : le lieu apparaît ici, et en cœur sur toutes les cartes.</p>`}
-    </section>`;
+    </div>`;
 }
 
 export function bindCarnet(root, rerender) {

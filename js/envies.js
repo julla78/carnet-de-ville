@@ -214,14 +214,17 @@ export function renderPassport() {
     const got = doneList.some((p) => codesOf(p).includes(c));
     return `<span class="passport__flag ${got ? "is-inked" : ""}" >${flagSvg(c)}<small>${esc(COUNTRIES[c]?.name || c)}</small></span>`;
   }).join("");
+  const zonesDone = ZONES.filter((z) => doneList.some((p) => p.zone === z)).length;
+  const flagsDone = countries.filter((c) => doneList.some((p) => codesOf(p).includes(c))).length;
+  // v2.52 : replié par défaut, dans « Ce que j'ai vécu ».
   return `
-    <section class="panel passport">
-      <h3>Passeport de New York</h3>
-      <p class="hint">Un tampon s'imprime quand une adresse du quartier est marquée « déjà fait ».</p>
+    <details class="passport">
+      <summary>Passeport de New York · ${zonesDone} quartier${zonesDone > 1 ? "s" : ""} sur ${ZONES.length}, ${flagsDone} pays à table</summary>
+      <p class="hint">Un tampon s'imprime quand vous notez « J'y suis allée » sur une adresse du quartier.</p>
       <div class="stamps">${stamps}</div>
       <h3>Le tour du monde à table</h3>
       <div class="passport__flags">${flags}</div>
-    </section>`;
+    </details>`;
 }
 /* ---------- Liaison ---------- */
 export function bindEnvies(root) {

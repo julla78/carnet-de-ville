@@ -1254,11 +1254,9 @@
   function renderEventWishes() {
     const list2 = events().filter((e) => wished(e.id)).map((e) => ({ e, n: nextEdition(e) })).sort((a, b) => a.n.sort - b.n.sort);
     return `
-    <section class="panel">
-      <h3>Mes envies d'\xE9v\xE9nements</h3>
+      <h4 class="carnet__sub">\xC9v\xE9nements not\xE9s${list2.length ? ` (${list2.length})` : ""}</h4>
       ${list2.length ? `<ul class="agenda-list">${list2.map(({ e, n }) => `<li><button class="agenda-item" data-event="${esc(e.id)}">
-        <span class="agenda-item__when">${esc(whenLine(e, n))}</span><span class="pick__name">${esc(e.name)}</span></button></li>`).join("")}</ul>` : `<p class="hint">Touchez \xAB J'ai envie d'y aller \xBB sur un \xE9v\xE9nement (Accueil : Cette semaine, \xC0 venir) pour le retrouver ici.</p>`}
-    </section>`;
+        <span class="agenda-item__when">${esc(whenLine(e, n))}</span><span class="pick__name">${esc(e.name)}</span></button></li>`).join("")}</ul>` : `<p class="hint">Touchez \xAB J'ai envie d'y aller \xBB sur un \xE9v\xE9nement (Accueil : Cette semaine, \xC0 venir) pour le retrouver ici.</p>`}`;
   }
   function bindEventWishes(root, rerender) {
     root.querySelectorAll(".agenda-list [data-event]").forEach((b) => b.onclick = () => openEvent(b.dataset.event));
@@ -1738,14 +1736,16 @@
       const got = doneList.some((p) => codesOf(p).includes(c));
       return `<span class="passport__flag ${got ? "is-inked" : ""}" >${flagSvg(c)}<small>${esc(COUNTRIES[c]?.name || c)}</small></span>`;
     }).join("");
+    const zonesDone = ZONES.filter((z) => doneList.some((p) => p.zone === z)).length;
+    const flagsDone = countries.filter((c) => doneList.some((p) => codesOf(p).includes(c))).length;
     return `
-    <section class="panel passport">
-      <h3>Passeport de New York</h3>
-      <p class="hint">Un tampon s'imprime quand une adresse du quartier est marqu\xE9e \xAB d\xE9j\xE0 fait \xBB.</p>
+    <details class="passport">
+      <summary>Passeport de New York \xB7 ${zonesDone} quartier${zonesDone > 1 ? "s" : ""} sur ${ZONES.length}, ${flagsDone} pays \xE0 table</summary>
+      <p class="hint">Un tampon s'imprime quand vous notez \xAB J'y suis all\xE9e \xBB sur une adresse du quartier.</p>
       <div class="stamps">${stamps}</div>
       <h3>Le tour du monde \xE0 table</h3>
       <div class="passport__flags">${flags}</div>
-    </section>`;
+    </details>`;
   }
   function bindEnvies(root) {
     bindAgenda(root);
@@ -12504,7 +12504,7 @@
       </div>
 
       <section class="mine" aria-label="Mon carnet pour ce lieu">
-        <label class="check"><input type="checkbox" data-act="done" ${mine.done ? "checked" : ""}> D\xE9j\xE0 fait</label>
+        ${mine.done && !mine.visits.length ? `<p class="hint visit-legacy">\u2713 D\xE9j\xE0 fait (sans date) \xB7 <button class="linklike" data-act="undone">Retirer</button></p>` : ""}
         <div class="visit">
           <button class="btn btn--primary btn--small" data-act="visit-open">\u2713 J'y suis all\xE9e</button>
           <form class="visit-form" hidden>
@@ -12609,6 +12609,7 @@
       }
       if (t.dataset.delVisit != null) {
         mine.visits.splice(Number(t.dataset.delVisit), 1);
+        if (!mine.visits.length) mine.done = false;
         save();
         onChange2();
         return openDetail(p.id, onChange2);
@@ -12627,6 +12628,11 @@
           return;
         }
         case "visit-cancel":
+          return openDetail(p.id, onChange2);
+        case "undone":
+          mine.done = false;
+          save();
+          onChange2();
           return openDetail(p.id, onChange2);
         case "fav":
           toast(toggleFav(p.id) ? "Ajout\xE9 aux favoris : un c\u0153ur sur toutes les cartes" : "Retir\xE9 des favoris");
@@ -12659,11 +12665,6 @@
           root.close();
           toast("Adresse supprim\xE9e");
       }
-    };
-    root.querySelector('[data-act="done"]').onchange = (e) => {
-      mine.done = e.target.checked;
-      save();
-      onChange2();
     };
     root.querySelector(".visit-form").onsubmit = (e) => {
       e.preventDefault();
@@ -12922,35 +12923,29 @@
   var WARN_RATIO = 0.8;
   var LOCALSTORAGE_SOFT_LIMIT = 45e5;
   function renderCarnet() {
-    const entries = Object.values(carnet.places);
-    const done2 = entries.filter((e) => e.done).length;
-    const five = entries.filter((e) => e.rating === 5).length;
-    const total = ref.places.length + carnet.custom.length;
     return `
     <h2 class="section-title">Mon Carnet</h2>
     <p class="lede">Tout ce qui est ici reste sur ce t\xE9l\xE9phone. Rien n'est envoy\xE9 ailleurs.</p>
 
-    <section class="panel stats" aria-label="Bilan">
-      <div><div class="stat__n">${done2}</div><div class="stat__l">d\xE9j\xE0 faits sur ${total}</div></div>
-      <div><div class="stat__n">${five}</div><div class="stat__l">not\xE9s \u2605\u2605\u2605\u2605\u2605</div></div>
-      <div><div class="stat__n">${carnet.custom.length}</div><div class="stat__l">adresses ajout\xE9es</div></div>
+    <section class="panel carnet__sec" aria-labelledby="envies-c-title">
+      <h3 id="envies-c-title">\u2665 Mes envies</h3>
+      ${renderFavs()}
+      ${renderEventWishes()}
     </section>
 
-    ${renderFavs()}
+    <section class="panel carnet__sec souvenirs" aria-labelledby="souvenirs-title">
+      <h3 id="souvenirs-title">Ce que j'ai v\xE9cu</h3>
+      ${renderSouvenirs()}
+      ${renderPassport()}
+    </section>
 
-    ${renderSouvenirs()}
-
-    ${renderPassport()}
-
-    ${renderEventWishes()}
-
-    <section class="panel">
-      <h3>Mes adresses</h3>
+    <section class="panel carnet__sec" aria-labelledby="ajouts-title">
+      <h3 id="ajouts-title">Ce que j'ai ajout\xE9</h3>
+      <h4 class="carnet__sub">Mes adresses${carnet.custom.length ? ` (${carnet.custom.length})` : ""}</h4>
       <div class="btn-row"><button class="btn btn--primary btn--small" data-action="add-place">+ Ajouter une adresse</button></div>
       ${carnet.custom.length ? renderCards(carnet.custom.map((p) => ({ ...p, isMine: true }))) : `<p class="hint">Les adresses que vous ajoutez appara\xEEtront ici et dans tous les onglets.</p>`}
+      ${renderMyQuotes()}
     </section>
-
-    ${renderMyQuotes()}
 
     <section class="panel" aria-labelledby="backup-title">
       <h3 id="backup-title">Sauvegarde</h3>
@@ -12969,9 +12964,12 @@
   }
   function renderSouvenirs() {
     const all = [];
+    const undated = [];
     for (const [id, e] of Object.entries(carnet.places)) {
-      const p = (e.visits || []).length ? findPlace(id) : null;
-      if (p) for (const v of e.visits) all.push({ ...v, id, name: p.name, zone: hoodLabel(p) });
+      const p = (e.visits || []).length || e.done ? findPlace(id) : null;
+      if (!p) continue;
+      if ((e.visits || []).length) for (const v of e.visits) all.push({ ...v, id, name: p.name, zone: hoodLabel(p) });
+      else undated.push(p);
     }
     all.sort((a, b) => b.date.localeCompare(a.date));
     const months = /* @__PURE__ */ new Map();
@@ -12981,14 +12979,15 @@
       if (!months.has(key)) months.set(key, []);
       months.get(key).push(v);
     }
+    const n = (/* @__PURE__ */ new Set([...all.map((v) => v.id), ...undated.map((p) => p.id)])).size;
+    if (!n) return `<p class="hint">Sur la fiche d'un lieu, touchez \xAB J'y suis all\xE9e \xBB : la date et un petit mot s'ajoutent ici, pour garder une trace de votre ann\xE9e \xE0 New York.</p>`;
     return `
-    <section class="panel souvenirs" aria-labelledby="souvenirs-title">
-      <h3 id="souvenirs-title">Mes souvenirs</h3>
-      ${all.length ? [...months].map(([month, list2]) => `
+      <p class="hint">${n} lieu${n > 1 ? "x" : ""} d\xE9couvert${n > 1 ? "s" : ""}.</p>
+      ${[...months].map(([month, list2]) => `
         <h4>${esc(month.charAt(0).toUpperCase() + month.slice(1))}</h4>
         ${list2.map((v) => `<button class="souvenir" data-open="${esc(v.id)}"><strong>${esc(v.name)}</strong>
-          <span class="hint">${esc(frenchDate(v.date))} \xB7 ${esc(v.zone || "")}${v.note ? ` \xB7 ${esc(v.note)}` : ""}</span></button>`).join("")}`).join("") : `<p class="hint">Sur la fiche d'un lieu, touchez \xAB J'y suis all\xE9e \xBB : la date et un petit mot s'ajoutent ici, pour garder une trace de votre ann\xE9e \xE0 New York.</p>`}
-    </section>`;
+          <span class="hint">${esc(frenchDate(v.date))} \xB7 ${esc(v.zone || "")}${v.note ? ` \xB7 ${esc(v.note)}` : ""}</span></button>`).join("")}`).join("")}
+      ${undated.length ? `<h4>Sans date</h4>${undated.map((p) => `<button class="souvenir" data-open="${esc(p.id)}"><strong>${esc(p.name)}</strong><span class="hint">${esc(hoodLabel(p) || "")}</span></button>`).join("")}` : ""}`;
   }
   function backupLine() {
     const d = lastBackup();
@@ -12997,14 +12996,14 @@
   function renderFavs() {
     const n = allPlaces().filter((p) => carnet.places[p.id]?.fav === true).length;
     return `
-    <section class="panel favs" aria-labelledby="favs-title">
-      <h3 id="favs-title">\u2665 Mes favoris${n ? ` (${n})` : ""}</h3>
+    <div class="favs">
+      <h4 class="carnet__sub">Lieux favoris${n ? ` (${n})` : ""}</h4>
       ${n ? `<div class="favs__go">
           <button class="btn btn--primary" data-fav-go="map">Voir sur la carte</button>
           <button class="btn" data-fav-go="list">Voir la liste</button>
         </div>
         <p class="hint">La carte s'ouvre dans l'onglet Carte ; la liste dans Chercher, o\xF9 vous pouvez ajouter un quartier, une envie, un jour\u2026</p>` : `<p class="hint">Touchez \xAB \u2661 Ajouter aux favoris \xBB sur une fiche : le lieu appara\xEEt ici, et en c\u0153ur sur toutes les cartes.</p>`}
-    </section>`;
+    </div>`;
   }
   function bindCarnet(root, rerender) {
     bindMyQuotes(root, rerender);
@@ -13328,7 +13327,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
     <h3 class="help__group">Trouver une sortie</h3>
     ${q(
     "Trouver une id\xE9e pour ce soir ou ce week-end ?",
-    `<p>\xC0 l'accueil, touchez \xAB Ce soir \xB7 ce week-end \xBB : trois questions, trois id\xE9es. Ou dans Chercher, touchez \xAB Maintenant \xBB.</p>`
+    `<p>\xC0 l'accueil, touchez \xAB Cette semaine \xBB : ce qui se passe dans les 7 jours et trois id\xE9es (apprendre, sortir, manger) \xE0 caler. Ou dans Chercher, touchez \xAB Maintenant \xBB.</p>`
   )}
     ${q(
     "Trouver un brunch dimanche midi (ou autre chose, un autre jour) ?",
@@ -13348,11 +13347,11 @@ Ce qui n'y figure pas sera perdu.`)) return;
   )}
     ${q(
     "O\xF9 est pass\xE9 l'Agenda ?",
-    `<p>\xC0 l'Accueil, sous \xAB Bient\xF4t \xE0 New York \xBB, touchez \xAB \u{1F4C5} Tout l'agenda de l'ann\xE9e \xBB. Les \xE9v\xE9nements apparaissent aussi dans Chercher (bouton \xAB \xC9v\xE9nements \xBB au-dessus des r\xE9sultats).</p>`
+    `<p>\xC0 l'Accueil, touchez \xAB Cette semaine \xBB (les 7 jours) ou \xAB \xC0 venir \xBB (les semaines suivantes), puis \xAB \u{1F4C5} Tout l'agenda de l'ann\xE9e \xBB. Les \xE9v\xE9nements apparaissent aussi dans Chercher (bouton \xAB \xC9v\xE9nements \xBB au-dessus des r\xE9sultats).</p>`
   )}
     ${q(
     "Trouver un mus\xE9e gratuit, ou un petit mus\xE9e secret ?",
-    `<p>Ouvrez la rubrique \xAB Mus\xE9es & art \xBB et touchez \xAB Gratuit \xBB (sous \xAB Pratique \xBB) : il ne reste que les mus\xE9es gratuits, au moins certains jours. Les petits mus\xE9es secrets (maisons-mus\xE9es, livres rares, affiches) arrivent avec un c\u0153ur : vous les retrouvez dans Mon Carnet \u203A \xAB \u2665 Mes favoris \xBB.</p>`
+    `<p>Ouvrez la rubrique \xAB Mus\xE9es & art \xBB et touchez \xAB Gratuit \xBB (sous \xAB Pratique \xBB) : il ne reste que les mus\xE9es gratuits, au moins certains jours. Les petits mus\xE9es secrets (maisons-mus\xE9es, livres rares, affiches) arrivent avec un c\u0153ur : vous les retrouvez dans Mon Carnet \u203A \xAB \u2665 Mes envies \xBB.</p>`
   )}
     ${q(
     "Aller danser sur du hip-hop ou du R&B ?",
@@ -13433,7 +13432,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
   )}
     ${q(
     "Garder un lieu pour plus tard ?",
-    `<p>Sur la fiche, touchez \xAB \u2661 Ajouter aux favoris \xBB. Vous les retrouvez dans Mon Carnet \u203A \xAB \u2665 Mes favoris \xBB, en liste ou sur la carte, et avec \xAB \u2665 Favoris \xBB sous \xAB Pratique \xBB.</p><p>Des lieux boh\xE8mes et originaux sont d\xE9j\xE0 en favoris : touchez le c\u0153ur de la fiche pour en retirer un, il ne reviendra pas.</p>`
+    `<p>Sur la fiche, touchez \xAB \u2661 Ajouter aux favoris \xBB. Vous les retrouvez dans Mon Carnet \u203A \xAB \u2665 Mes envies \xBB, en liste ou sur la carte, et avec \xAB \u2665 Favoris \xBB sous \xAB Pratique \xBB.</p><p>Des lieux boh\xE8mes et originaux sont d\xE9j\xE0 en favoris : touchez le c\u0153ur de la fiche pour en retirer un, il ne reviendra pas.</p>`
   )}
     ${q(
     "Corriger une info fausse, ou ajouter une adresse ?",
@@ -13441,7 +13440,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
   )}
     ${q(
     "Pr\xE9parer la venue d'amis ?",
-    `<p>Rubrique \xAB Dix jours \xE0 New York \xBB \u203A \xAB Envoyer le guide \xBB : ils re\xE7oivent un lien en fran\xE7ais et en anglais, sans rien \xE0 installer.</p>`
+    `<p>\xC0 l'accueil, touchez \xAB J'ai de la visite \xBB : vous arrivez aux rubriques pour les invit\xE9s. Dans \xAB Dix jours \xE0 New York \xBB, \xAB Envoyer le guide \xBB : ils re\xE7oivent un lien en fran\xE7ais et en anglais, sans rien \xE0 installer.</p>`
   )}
     ${q(
     "Comment marchent les cartes d'anglais ?",
@@ -13449,6 +13448,10 @@ Ce qui n'y figure pas sera perdu.`)) return;
   )}
 
     <h3 class="help__group">Mon carnet et l'appli</h3>
+    ${q(
+    "Noter un lieu o\xF9 je suis all\xE9e ?",
+    `<p>Sur la fiche, touchez \xAB \u2713 J'y suis all\xE9e \xBB : la date et un petit mot (facultatif) s'ajoutent \xE0 Mon Carnet \u203A \xAB Ce que j'ai v\xE9cu \xBB, et le passeport se tamponne. Pour effacer, touchez \xD7 \xE0 c\xF4t\xE9 du passage.</p>`
+  )}
     ${q("Ne pas perdre mon carnet ?", `
       <p>Il n'existe que sur ce t\xE9l\xE9phone. Une fois par mois, exportez une sauvegarde et rangez-la dans Fichiers \u203A iCloud Drive. Pour la retrouver : Mon Carnet \u203A \xAB Importer une sauvegarde \xBB.</p>
       <p class="hint" data-help="last-backup"></p>

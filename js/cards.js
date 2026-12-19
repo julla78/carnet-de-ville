@@ -145,7 +145,7 @@ export async function openDetail(id, onChange) {
       </div>
 
       <section class="mine" aria-label="Mon carnet pour ce lieu">
-        <label class="check"><input type="checkbox" data-act="done" ${mine.done ? "checked" : ""}> Déjà fait</label>
+        ${mine.done && !mine.visits.length ? `<p class="hint visit-legacy">✓ Déjà fait (sans date) · <button class="linklike" data-act="undone">Retirer</button></p>` : ""}
         <div class="visit">
           <button class="btn btn--primary btn--small" data-act="visit-open">✓ J'y suis allée</button>
           <form class="visit-form" hidden>
@@ -250,6 +250,7 @@ function bindDetail(p, mine, onChange) {
     }
     if (t.dataset.delVisit != null) {
       mine.visits.splice(Number(t.dataset.delVisit), 1);
+      if (!mine.visits.length) mine.done = false; // v2.52 : « J'y suis allée » est le seul geste
       save(); onChange(); return openDetail(p.id, onChange);
     }
     if (t.dataset.delPhoto) {
@@ -263,6 +264,7 @@ function bindDetail(p, mine, onChange) {
         return;
       }
       case "visit-cancel": return openDetail(p.id, onChange);
+      case "undone": mine.done = false; save(); onChange(); return openDetail(p.id, onChange);
       case "fav":
         toast(toggleFav(p.id) ? "Ajouté aux favoris : un cœur sur toutes les cartes" : "Retiré des favoris");
         onChange(); return openDetail(p.id, onChange);
@@ -283,7 +285,6 @@ function bindDetail(p, mine, onChange) {
         save(); onChange(); root.close(); toast("Adresse supprimée");
     }
   };
-  root.querySelector('[data-act="done"]').onchange = (e) => { mine.done = e.target.checked; save(); onChange(); };
   root.querySelector(".visit-form").onsubmit = (e) => {
     e.preventDefault();
     const fd = new FormData(e.target);
