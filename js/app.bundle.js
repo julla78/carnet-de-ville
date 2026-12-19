@@ -1480,7 +1480,6 @@
       match: (p) => cat(p, "Escapades d'un jour")
     },
     { id: "voyage", fam: "decouvrir", title: "Voyage", lede: "O\xF9 partir selon la m\xE9t\xE9o, au d\xE9part de New York, et la checklist pour ne rien oublier.", voyage: true },
-    { id: "lire", fam: "decouvrir", title: "Lire", lede: "Des sites pour choisir un roman en anglais ou en fran\xE7ais : les incontournables, les plus lus, les nouveaut\xE9s, des livres jeunesse par \xE2ge et o\xF9 emprunter \xE0 New York.", guide: "lire", kw: "livres roman lecture biblioth\xE8que best-sellers jeunesse enfants litt\xE9rature jeunesse" },
     {
       id: "quartier",
       fam: "vivre",
@@ -1525,6 +1524,14 @@
     },
     { id: "anglais", fam: "vivre", title: "Anglais", lede: "Flashcards B2 \xE0 C2 : phrasal verbs, idioms, proverbes et collocations, en situation \xE0 New York.", english: true },
     {
+      id: "rencontres",
+      fam: "vivre",
+      title: "Rencontres",
+      lede: "Se faire des amies : \xE9changes de langues, lectures partag\xE9es, chorale, course en groupe, b\xE9n\xE9volat. Et, \xE0 part et clairement signal\xE9es, des soir\xE9es pour les rencontres amoureuses (tag \xAB Rencontres amoureuses \xBB).",
+      groups: ["placeType", "zone", "country", "status"],
+      match: (p) => cat(p, "Rencontres") || has2(p, "Rencontres")
+    },
+    {
       id: "bien-etre",
       fam: "soin",
       title: "Bien-\xEAtre",
@@ -1533,6 +1540,7 @@
       match: (p) => cat(p, "Spas & Piscines") || type(p, "Appli bon plan")
     },
     { id: "boussole", fam: "soin", title: "Ma boussole", lede: "Ma m\xE9t\xE9o du jour, mon tableau de r\xEAves, les pages du matin et les rendez-vous cr\xE9atifs, puis s'affirmer, oser et se sentir bien, d'apr\xE8s des \xE9tudes publi\xE9es. Tout reste sur ce t\xE9l\xE9phone.", guide: "boussole", kw: "humeur m\xE9t\xE9o \xE9motions r\xEAves objectifs woop tableau vision board pages du matin artist way artist date cr\xE9ativit\xE9 \xE9crire affirmation de soi confiance estime bonheur gratitude dire non oser" },
+    { id: "lire", fam: "soin", title: "Lire", lede: "Des sites pour choisir un roman en anglais ou en fran\xE7ais : les incontournables, les plus lus, les nouveaut\xE9s, des livres jeunesse par \xE2ge et o\xF9 emprunter \xE0 New York.", guide: "lire", kw: "livres roman lecture biblioth\xE8que best-sellers jeunesse enfants litt\xE9rature jeunesse" },
     { id: "dormir", fam: "soin", title: "Dormir et apaiser le stress", lede: "Un rythme r\xE9gulier, un meilleur sommeil, la m\xE9ditation et des exercices simples pour les pens\xE9es qui tournent, d'apr\xE8s des sources de sant\xE9 publique et de recherche. Rien ici ne remplace un professionnel de sant\xE9.", guide: "dormir", kw: "sommeil m\xE9ditation pleine conscience stress rythme horaires relaxation respiration" },
     {
       id: "beaute",
@@ -1549,14 +1557,6 @@
       lede: "Bouger et apprendre : course en groupe, boxe, self-d\xE9fense, danse (salsa, tango, capoeira, afro), musique et chant, \xE9criture, photo, cuisine, poterie, dessin, gravure, sculpture, boxe, self-d\xE9fense, burlesque, th\xE9\xE2tre pour com\xE9diens confirm\xE9s, italien et portugais, bricolage, prise de parole, plus des lieux insolites autour du f\xE9minisme et de l'histoire des femmes : prix, format et niveau pour chaque cours. Les cours \xAB En s\xE9rie \xBB retrouvent le m\xEAme groupe chaque semaine : c'est l\xE0 que naissent les amiti\xE9s.",
       groups: PLACES,
       match: (p) => cat(p, "Cours & Ateliers") || type(p, "Corps & f\xE9minisme", "Histoire des femmes", "Course \xE0 pied")
-    },
-    {
-      id: "rencontres",
-      fam: "soin",
-      title: "Rencontres",
-      lede: "Se faire des amies : \xE9changes de langues, lectures partag\xE9es, chorale, course en groupe, b\xE9n\xE9volat. Et, \xE0 part et clairement signal\xE9es, des soir\xE9es pour les rencontres amoureuses (tag \xAB Rencontres amoureuses \xBB).",
-      groups: ["placeType", "zone", "country", "status"],
-      match: (p) => cat(p, "Rencontres") || has2(p, "Rencontres")
     },
     /* ---- J'ai de la visite : pour les amis de passage (tools/visite.json), 3 rubriques (v2.52) ----
        Fusionnées : « Au fil des saisons » et « À conseiller aux amis » dans le programme,
@@ -14852,7 +14852,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
   )}
     ${q(
     "Trouver un livre \xE0 lire, en anglais ou en fran\xE7ais ?",
-    `<p>Rubrique \xAB Lire \xBB (famille D\xE9couvrir). Le bandeau en haut change de partie : <strong>Incontournables</strong>, <strong>Les plus lus</strong>, <strong>Nouveaut\xE9s</strong>, <strong>Livres jeunesse par \xE2ge</strong> (des livres en fran\xE7ais pour enfants et ados) et <strong>Emprunter \xE0 NY</strong> (carte gratuite de la biblioth\xE8que, livres num\xE9riques). Touchez un site pour l'ouvrir.</p>`
+    `<p>Rubrique \xAB Lire \xBB (famille Prendre soin de moi). Le bandeau en haut change de partie : <strong>Incontournables</strong>, <strong>Les plus lus</strong>, <strong>Nouveaut\xE9s</strong>, <strong>Livres jeunesse par \xE2ge</strong> (des livres en fran\xE7ais pour enfants et ados) et <strong>Emprunter \xE0 NY</strong> (carte gratuite de la biblioth\xE8que, livres num\xE9riques). Touchez un site pour l'ouvrir.</p>`
   )}
     ${q(
     "Mieux dormir, m\xE9diter, garder un rythme r\xE9gulier ?",
