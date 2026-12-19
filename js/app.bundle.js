@@ -3504,17 +3504,20 @@
     const [lvl, cls] = LVL[c.lvl];
     return `
   <article class="gcard">
-    <button class="gcard__front" data-flip="${id}" aria-expanded="false" aria-controls="${id}">
-      <span class="lvl ${cls}">${lvl}</span>
-      <span class="gcard__title">${c.t}</span>
-      <span class="gcard__idea">${c.idea}</span>
-      <span class="gcard__turn" aria-hidden="true">Retourner \u21BB</span>
-    </button>
-    <div class="gcard__back" id="${id}" hidden>
-      <p class="gcard__why"><strong>Ce qu'on sait</strong> : ${c.why}</p>
-      <p class="gcard__tip"><strong>L'astuce</strong> : ${c.tip}</p>
-      <p class="gcard__defi"><strong>Mini-d\xE9fi</strong> : ${c.defi}</p>
-      <p class="gtips__src">Sources : ${src(c.src)}.</p>
+    <div class="gcard__inner">
+      <button class="gcard__face gcard__front" data-flip="${id}" aria-expanded="false" aria-controls="${id}">
+        <span class="lvl ${cls}">${lvl}</span>
+        <span class="gcard__title">${c.t}</span>
+        <span class="gcard__idea">${c.idea}</span>
+        <span class="gcard__turn" aria-hidden="true">Retourner \u21BB</span>
+      </button>
+      <div class="gcard__face gcard__back" id="${id}" aria-hidden="true">
+        <p class="gcard__why"><strong>Ce qu'on sait</strong> : ${c.why}</p>
+        <p class="gcard__tip"><strong>L'astuce</strong> : ${c.tip}</p>
+        <p class="gcard__defi"><strong>Mini-d\xE9fi</strong> : ${c.defi}</p>
+        <p class="gtips__src">Sources : ${src(c.src)}.</p>
+        <button class="gcard__turn gcard__turnback" data-flip="${id}" tabindex="-1">\u21BA Retourner</button>
+      </div>
     </div>
   </article>`;
   };
@@ -3852,11 +3855,17 @@
       if (active === "boussole" && onClick(e, root)) return;
       const f = e.target.closest("[data-flip]");
       if (f) {
-        const back2 = root.querySelector(`#${f.dataset.flip}`);
-        const open = f.getAttribute("aria-expanded") !== "true";
-        f.setAttribute("aria-expanded", open);
-        f.closest(".gcard").classList.toggle("is-flipped", open);
-        if (back2) back2.hidden = !open;
+        const card4 = f.closest(".gcard");
+        const open = !card4.classList.contains("is-flipped");
+        card4.classList.toggle("is-flipped", open);
+        const front2 = card4.querySelector(".gcard__front"), back2 = card4.querySelector(".gcard__back");
+        front2.setAttribute("aria-expanded", open);
+        front2.tabIndex = open ? -1 : 0;
+        back2.setAttribute("aria-hidden", !open);
+        back2.querySelectorAll("a, button").forEach((x) => {
+          x.tabIndex = open ? 0 : -1;
+        });
+        (open ? back2.querySelector(".gcard__turnback") : front2).focus({ preventScroll: true });
         return;
       }
       const b = e.target.closest("[data-gpart]");
