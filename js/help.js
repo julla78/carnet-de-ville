@@ -54,6 +54,7 @@ const HELP = `
         <li><strong>Hachures rouges et « ! »</strong> : à éviter le soir et la nuit. De jour, on y passe normalement.</li>
         <li><strong>Jaune</strong> : rue ou place très fréquentée, sans danger.</li>
         <li><strong>Badge violet sur un pin</strong> : lieu très fréquenté ; la fiche donne les heures creuses.</li>
+        <li><strong>« ⚠ Chemin à lire »</strong> : une zone à éviter est proche du chemin ; la fiche dit par quelle station arriver, quelles rues éviter et quand prendre un taxi.</li>
       </ul>
       <p class="hint">Touchez une zone pour savoir pourquoi. La légende est sous chaque carte.</p>`)}
     ${q("Que veut dire le petit drapeau d'une fiche ?",
@@ -61,7 +62,7 @@ const HELP = `
     ${q("Mettre une sortie dans mon agenda ?",
       `<p>Sur la fiche, touchez « 📅 Je le cale », choisissez le jour, l'heure de début et de fin, puis « Ajouter à mon agenda ». Rien n'est envoyé.</p>`)}
     ${q("Garder un lieu pour plus tard ?",
-      `<p>Sur la fiche, touchez « ♡ Ajouter aux favoris ». Vous les retrouvez dans Mon Carnet › « ♥ Mes favoris », en liste ou sur la carte.</p>`)}
+      `<p>Sur la fiche, touchez « ♡ Ajouter aux favoris ». Vous les retrouvez dans Mon Carnet › « ♥ Mes favoris », en liste ou sur la carte, et avec « ♥ Favoris » sous « Pratique ».</p><p>Des lieux bohèmes et originaux sont déjà en favoris : touchez le cœur de la fiche pour en retirer un, il ne reviendra pas.</p>`)}
     ${q("Corriger une info fausse, ou ajouter une adresse ?",
       `<ul><li>Corriger : « Corriger une info », en bas de la fiche (« Revenir aux infos d'origine » annule).</li><li>Ajouter : Mon Carnet › « + Ajouter une adresse ».</li></ul>`)}
     ${q("Préparer la venue d'amis ?",

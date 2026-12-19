@@ -4,7 +4,7 @@
    ========================================================================== */
 import { ZONES, CATEGORIES, SEASONS, SERVICES, ref } from "./data.js";
 import { flagSvg, filterCountries } from "./flags.js";
-import { peek, isFav } from "./store.js";
+import { peek, isFav, PRE_FAV } from "./store.js";
 import { isOpenNow } from "./hours.js";
 import { esc } from "./util.js";
 import { BOROS, OUTSIDE, matchHood, hoodCounts, hoodValueLabel, hoodLabel } from "./hoods.js";
@@ -108,7 +108,7 @@ export function applyFilters(places, f) {
       case "photo": if (!mine?.photos?.length) return false; break;
     }
     if (q) {
-      const hay = norm([p.name, p.zone, hoodLabel(p), p.category, (p.services || []).join(" "), p.cuisine, p.placeType, p.address, p.about, p.desc, (p.tags || []).join(" "), (p.plan || []).join(" "), mine?.note].join(" "));
+      const hay = norm([p.name, p.zone, hoodLabel(p), p.category, (p.services || []).join(" "), p.cuisine, p.placeType, p.address, p.about, p.desc, (p.tags || []).filter((t) => t !== PRE_FAV).join(" "), (p.plan || []).join(" "), mine?.note].join(" "));
       if (!q.split(/\s+/).every((w) => hay.includes(w))) return false;
     }
     return true;

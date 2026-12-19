@@ -21427,7 +21427,6 @@
    "gfNote": "Pâtisseries et gaufres au blé ; rien de sans gluten signalé.",
    "priceNote": "Petit budget",
    "tags": [
-    "Perle cachée",
     "Café cozy",
     "Télétravail",
     "Jardin",
@@ -21842,7 +21841,8 @@
    "gf": "peu",
    "gfLabel": "Peu d'options GF",
    "gfNote": "Café dans une boutique de plantes et de déco : aucune pâtisserie sans gluten signalée (site, avis Google). Boissons sans souci.",
-   "toConfirm": false
+   "toConfirm": false,
+   "access": "Secteur à éviter le soir à 150 m au nord : de 127th à 131st St, autour de Lenox Ave ; venir par le métro 2/3 à 125th St (Lenox Ave) ou 4/5/6 à 125th St (Lexington Ave), longer 125th St (rue commerçante, très animée) puis tourner sur 126th St ; ne pas remonter au nord de 126th St ; café ouvert 8h-17h : y aller de jour"
   },
   "r004": {
    "tags_add": [
@@ -22138,7 +22138,10 @@
   "r041": {
    "rating": "4,7/5 sur Google (948 avis), relevé le 10 déc. 2026",
    "hours": "201 Bleecker St : Lun-ven 8h-19h ; sam 9h-19h ; dim 10h-18h ; autres adresses : voir Google Maps (Google Maps, 9 déc. 2026)",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
+   "tags_add": [
+    "Perle cachée"
+   ]
   },
   "r042": {
    "rating": "4,6/5 sur Google (3765 avis), relevé le 9 déc. 2026",
@@ -22420,7 +22423,11 @@
    "rating": "4,7/5 sur Google (75 avis), relevé le 10 déc. 2026",
    "hours": "Lun fermé ; mar-dim 12h-20h (Google Maps, 10 déc. 2026)",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
-   "toConfirm": false
+   "toConfirm": false,
+   "tags_add": [
+    "Perle cachée"
+   ],
+   "access": "Secteur à éviter le soir à 330 m à l'est : à l'est d'Essex St, entre Grand St et Rivington St (Norfolk, Suffolk et Clinton St) ; éviter la station Delancey St-Essex St (F, J, M, Z) ; venir par le métro B ou D à Grand St (Chrystie St), puis Grand St vers l'est jusqu'à Orchard St (environ 5 min), ou par le J ou Z à Bowery"
   },
   "r061": {
    "rating": "4,9/5 sur Google (492 avis), relevé le 10 déc. 2026",
@@ -22523,9 +22530,13 @@
     "Cours de langues",
     "Italien",
     "Portugais",
-    "Librairie"
+    "Librairie",
+    "Perle cachée"
    ],
-   "toConfirm": false
+   "toConfirm": false,
+   "tags_add": [
+    "Perle cachée"
+   ]
   },
   "r065": {
    "hours": "Times Square (Broadway et W 47th St) : lun, mar, ven 15h-20h ; mer, jeu, sam, dim 11h-20h. Lincoln Center (61 W 62nd St) : mar-sam 11h-18h, fermé dim-lun (tdf.org, 10 déc. 2026)",
@@ -22565,7 +22576,11 @@
    "priceNote": "Tarif du cours affiché sur le lien de réservation de chaque séance (forronewyork.com)",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
    "rating": "4,5/5 sur Google (155 avis), relevé le 10 déc. 2026",
-   "toConfirm": false
+   "toConfirm": false,
+   "tags_add": [
+    "Perle cachée"
+   ],
+   "access": "La salle (107 Suffolk St) est en bordure d'un secteur à éviter le soir : à l'est d'Essex St, entre Grand St et Rivington St ; venir et repartir en taxi ou VTC jusqu'à la porte, surtout le soir ; éviter la station Delancey St-Essex St"
   },
   "r093": {
    "address": "204 Varick St, New York, NY 10014 (S.O.B.'s)",
@@ -22682,7 +22697,10 @@
    "address": "City Island Ave, Bronx, NY 10464 : métro 6 jusqu'au terminus Pelham Bay Park, puis bus Bx29 jusqu'à City Island Ave et Kilroe St (NYC Tourism)",
    "verification": "Vérifié le 10 déc. 2026 : accès en transports (NYC Tourism) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
    "toConfirm": false,
-   "booking": "Sans réservation."
+   "booking": "Sans réservation.",
+   "tags_add": [
+    "Perle cachée"
+   ]
   },
   "r473": {
    "tags_add": [
@@ -23046,7 +23064,8 @@
    "priceNote": "Petit budget : café et pâtisserie autour de 5 à 12 $",
    "tags_add": [
     "Perle cachée"
-   ]
+   ],
+   "access": "Le café est cerné par deux secteurs à éviter le soir : au sud-est, Madison et Park Ave de 102nd à 110th St ; au nord-ouest, de 111th à 116th St entre Adam Clayton Powell Jr. Blvd et Madison Ave ; café ouvert en journée (8h-16h, fermé le lundi) : y aller de jour, en arrivant par la 5e Avenue côté Central Park ; ne pas couper par Madison ni Park Ave ; en cas de doute, taxi ou VTC jusqu'à la porte"
   },
   "r109": {
    "rating": "4,6/5 sur Google (115 avis), relevé le 10 déc. 2026",
@@ -23114,7 +23133,10 @@
   },
   "r125": {
    "rating": "4,6/5 sur Google (2157 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
+   "tags_add": [
+    "Perle cachée"
+   ]
   },
   "r126": {
    "rating": "4,2/5 sur Google (1336 avis), relevé le 10 déc. 2026",
@@ -23133,7 +23155,11 @@
   },
   "r129": {
    "rating": "4,5/5 sur Google (2369 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
+   "tags_add": [
+    "Perle cachée"
+   ],
+   "access": "Secteur à éviter le soir à l'est d'Utica Ave, entre Fulton St et Atlantic Ave (autour de Herkimer St) ; venir par le métro C à Kingston-Throop Avs, puis Fulton St vers l'est jusqu'à Lewis Ave et Lewis Ave vers le nord jusqu'à Halsey St (environ 8 min) ; le soir, ne pas aller au sud de Fulton St ni à l'est d'Utica Ave"
   },
   "r130": {
    "rating": "4,2/5 sur Google (851 avis), relevé le 10 déc. 2026",
@@ -23206,7 +23232,10 @@
   },
   "r148": {
    "rating": "4,6/5 sur Google (3478 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
+   "tags_add": [
+    "Perle cachée"
+   ]
   },
   "r149": {
    "rating": "4,4/5 sur Google (4144 avis), relevé le 10 déc. 2026",
@@ -23234,7 +23263,10 @@
   },
   "r204": {
    "rating": "4,3/5 sur Google (1388 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
+   "tags_add": [
+    "Perle cachée"
+   ]
   },
   "r205": {
    "rating": "4,5/5 sur Google (912 avis), relevé le 10 déc. 2026",
@@ -23249,22 +23281,32 @@
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
    "tags_add": [
     "Perle cachée"
-   ]
+   ],
+   "access": "Secteur à éviter le soir à l'est d'Utica Ave, entre Fulton St et Atlantic Ave (autour de Herkimer St) ; venir par le métro C à Kingston-Throop Avs, puis Fulton St vers l'est et Lewis Ave vers le nord jusqu'à Halsey St (environ 9 min) ; concerts le soir : repartir par le même chemin, ou en taxi ou VTC"
   },
   "r209": {
    "rating": "4,4/5 sur Google (925 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
+   "tags_add": [
+    "Perle cachée"
+   ]
   },
   "r210": {
    "rating": "4,4/5 sur Google (1556 avis), relevé le 10 déc. 2026",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
    "tags_add": [
     "Perle cachée"
-   ]
+   ],
+   "access": "Secteur à éviter le soir à 140 m au sud : de 111th à 116th St, entre Adam Clayton Powell Jr. Blvd et Madison Ave (autour de West 112th St) ; venir par le métro B ou C à 116th St (Frederick Douglass Blvd), Silvana est au coin, à 1 minute ; ne pas descendre au sud de 116th St ; le soir et la nuit (ouvert tard) : taxi ou VTC conseillé au retour"
   },
   "r211": {
    "rating": "4,5/5 sur Google (2047 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
+   "tags_add": [
+    "Perle cachée"
+   ],
+   "auditNote": "",
+   "access": "Secteur à éviter le soir juste au nord-est : de 135th à 141st St, entre Frederick Douglass Blvd et la 5e Avenue (autour d'Adam Clayton Powell Jr. Blvd et de Lenox Ave) ; ne pas prendre le métro 2/3 à 135th St (Lenox Ave) ; venir par le métro A, B, C ou D à 125th St (St Nicholas Ave) : 125th St vers l'est jusqu'à Adam Clayton Powell Jr. Blvd, puis le remonter jusqu'à 134th St (environ 12 min), sans dépasser 135th St ; Shrine ouvre à 18h30 : taxi ou VTC jusqu'à la porte conseillé, surtout au retour"
   },
   "r212": {
    "rating": "4,5/5 sur Google (1047 avis), relevé le 10 déc. 2026",
@@ -23293,7 +23335,8 @@
    "tags_add": [
     "Perle cachée"
    ],
-   "auditNote": "Le soir : arriver et repartir par Malcolm X Blvd (Lenox Ave, avenue animée, métro 2/3 à 135th St) ou en taxi ; un secteur à éviter le soir se trouve à environ 200 m."
+   "auditNote": "",
+   "access": "Deux secteurs à éviter le soir tout près : au nord-est, de 135th à 141st St autour d'Adam Clayton Powell Jr. Blvd et de Lenox Ave ; au sud-est, de 127th à 131st St autour de Lenox Ave ; ne pas prendre le métro 2/3 (Lenox Ave, à 125th ou 135th St) ; venir par le métro A, B, C ou D à 125th St (St Nicholas Ave), remonter Frederick Douglass Blvd jusqu'à 133rd St, puis 133rd St vers l'est jusqu'au n° 148 ; concerts le soir : taxi ou VTC conseillé au retour"
   },
   "r316": {
    "rating": "4,4/5 sur Google (510 avis), relevé le 10 déc. 2026",
@@ -23339,13 +23382,19 @@
    "rating": "4,5/5 sur Google (2124 avis), relevé le 10 déc. 2026",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
    "priceNote": "Environ 20 $ la soirée (billets en ligne)",
-   "url": "https://themoth.org/events"
+   "url": "https://themoth.org/events",
+   "tags_add": [
+    "Perle cachée"
+   ]
   },
   "r326": {
    "rating": "4,6/5 sur Google (131 avis), relevé le 10 déc. 2026",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
    "priceNote": "Environ 10 à 20 $ selon la soirée",
-   "url": "https://www.nuyorican.org"
+   "url": "https://www.nuyorican.org",
+   "tags_add": [
+    "Perle cachée"
+   ]
   },
   "r328": {
    "rating": "4,4/5 sur Google (350 avis), relevé le 10 déc. 2026",
@@ -23400,7 +23449,10 @@
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
    "priceNote": "🆓 Entrée libre ; vintage, artisanat et antiquités de quelques dollars à plusieurs centaines",
    "url": "https://grandbazaarnyc.org",
-   "crowd": "Le dimanche vers 13h, les allées intérieures sont bondées : venir à l'ouverture (10h)."
+   "crowd": "Le dimanche vers 13h, les allées intérieures sont bondées : venir à l'ouverture (10h).",
+   "tags_add": [
+    "Perle cachée"
+   ]
   },
   "r339": {
    "rating": "4,5/5 sur Google (1235 avis), relevé le 10 déc. 2026",
@@ -23435,7 +23487,11 @@
   },
   "r349": {
    "rating": "4,5/5 sur Google (1590 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
+   "tags_add": [
+    "Perle cachée"
+   ],
+   "access": "Venir par le métro A, B, C ou D à 135th St (St Nicholas Ave) ; ne pas venir depuis 145th St par Adam Clayton Powell Jr. Blvd ni Lenox Ave : secteur à éviter le soir de 135th à 141st St entre Frederick Douglass Blvd et la 5e Avenue"
   },
   "r350": {
    "rating": "4,4/5 sur Google (1235 avis), relevé le 10 déc. 2026",
@@ -23443,7 +23499,10 @@
   },
   "r401": {
    "rating": "4,7/5 sur Google (1282 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
+   "tags_add": [
+    "Perle cachée"
+   ]
   },
   "r402": {
    "rating": "4,6/5 sur Google (1568 avis), relevé le 10 déc. 2026",
@@ -23463,7 +23522,10 @@
   },
   "r406": {
    "rating": "4,6/5 sur Google (2033 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
+   "tags_add": [
+    "Perle cachée"
+   ]
   },
   "r407": {
    "rating": "4,6/5 sur Google (56 avis), relevé le 10 déc. 2026",
@@ -23516,7 +23578,10 @@
   "r508": {
    "rating": "4,7/5 sur Google (382 avis), relevé le 10 déc. 2026",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
-   "priceNote": "Souvent 20 à 40 $"
+   "priceNote": "Souvent 20 à 40 $",
+   "tags_add": [
+    "Perle cachée"
+   ]
   },
   "r509": {
    "rating": "4,7/5 sur Google (1055 avis), relevé le 10 déc. 2026",
@@ -23671,12 +23736,18 @@
   },
   "r628": {
    "rating": "4,8/5 sur Google (169 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
+   "tags_add": [
+    "Perle cachée"
+   ]
   },
   "r629": {
    "rating": "4,4/5 sur Google (98 avis), relevé le 10 déc. 2026",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
-   "url": "https://www.screamingmimis.com"
+   "url": "https://www.screamingmimis.com",
+   "tags_add": [
+    "Perle cachée"
+   ]
   },
   "r630": {
    "rating": "3,8/5 sur Google (187 avis), relevé le 10 déc. 2026",
@@ -23688,11 +23759,17 @@
   },
   "r632": {
    "rating": "4,3/5 sur Google (309 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
+   "tags_add": [
+    "Perle cachée"
+   ]
   },
   "r633": {
    "rating": "4,4/5 sur Google (30 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
+   "tags_add": [
+    "Perle cachée"
+   ]
   },
   "r634": {
    "rating": "4,3/5 sur Google (38 avis), relevé le 10 déc. 2026",
@@ -23719,7 +23796,11 @@
   },
   "r490": {
    "rating": "4,4/5 sur Google (888 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
+   "tags_add": [
+    "Perle cachée"
+   ],
+   "access": "Secteur à éviter le soir à 270 m à l'est : à l'est d'Essex St, entre Grand St et Rivington St (Norfolk, Suffolk et Clinton St) ; éviter la station Delancey St-Essex St (F, J, M, Z) ; venir par le métro B ou D à Grand St (Chrystie St), puis Grand St vers l'est et Orchard St jusqu'à Broome St (environ 6 min), ou par le J ou Z à Bowery ; le soir, repartir par le même chemin ou en taxi"
   },
   "r491": {
    "rating": "4,7/5 sur Google (652 avis), relevé le 10 déc. 2026",
@@ -24081,7 +24162,10 @@
    "priceNote": "🆓 Gratuit (kayak, pagaie et gilet fournis)",
    "url": "https://www.downtownboathouse.org",
    "crowd": "Le samedi et le dimanche de juillet, file d'attente d'une heure vers midi : venir à l'ouverture ou un soir de semaine.",
-   "verification": "Vérifié le 9 déc. 2026 : fermé pour la saison, réouverture 2027 annoncée (Hudson River Park) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)"
+   "verification": "Vérifié le 9 déc. 2026 : fermé pour la saison, réouverture 2027 annoncée (Hudson River Park) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
+   "tags_add": [
+    "Perle cachée"
+   ]
   },
   "r587": {
    "crowd": "Groupes limités : réserver une semaine avant pour le week-end.",
@@ -24237,7 +24321,11 @@
    "verification": "Vérifié le 13 déc. 2026 sur dance.nyc (lieu, prix, format) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)"
   },
   "r946": {
-   "verification": "Vérifié le 13 déc. 2026 (Luma, Time Out) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)"
+   "verification": "Vérifié le 13 déc. 2026 (Luma, Time Out) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
+   "tags_add": [
+    "Perle cachée"
+   ],
+   "access": "Lieu différent à chaque séance : vérifier l'adresse sur l'invitation, la chercher dans l'appli (vue Carte de Chercher, zones rouges) avant d'y aller ; séances le soir : si l'adresse est près d'une zone rouge, taxi ou VTC"
   },
   "r945": {
    "url": "https://www.eventbrite.com",
@@ -24255,7 +24343,32 @@
   "r411": {
    "tags_add": [
     "Perle cachée"
-   ]
+   ],
+   "access": "Lieu différent à chaque séance : vérifier l'adresse sur l'invitation, la chercher dans l'appli (vue Carte de Chercher, zones rouges) avant d'y aller ; si elle est près d'une zone rouge, y aller de jour ou en taxi"
+  },
+  "r902": {
+   "tags_add": [
+    "Perle cachée"
+   ],
+   "access": "Secteur à éviter le soir à 230 m à l'ouest : de 112th à 117th St, entre Park Ave et la 3e Avenue ; ne pas prendre le métro 6 à 116th St (Lexington Ave) ; venir par le métro 4, 5 ou 6 à 125th St (Lexington Ave), 125th St vers l'est jusqu'à la 2e Avenue, la descendre jusqu'à 117th St, puis 117th St vers l'ouest jusqu'au n° 209 ; dîner le soir : taxi ou VTC conseillé"
+  },
+  "r969": {
+   "tags_add": [
+    "Perle cachée"
+   ],
+   "access": "Secteur à éviter le soir sur Broadway, de 141st à 145th St ; ne pas prendre le métro 1 à 145th St ; venir par le métro 1 à 157th St et descendre Broadway jusqu'à 148th St (environ 7 min), ou par le métro C à 155th St (St Nicholas Ave) ; café ouvert en journée (fermeture 17h)"
+  },
+  "r959": {
+   "access": "Venir par le métro F à 2 Av (Houston St) ; éviter la station Delancey St-Essex St et les rues à l'est d'Essex St entre Grand St et Rivington St (secteur à éviter le soir)"
+  },
+  "r963": {
+   "access": "Venir par le métro J ou M à Myrtle Av (Broadway) ; ne pas venir depuis Flushing Av : secteur à éviter le soir côté Bedford-Stuyvesant, autour de Marcus Garvey Blvd"
+  },
+  "r972": {
+   "access": "Venir par le métro B ou Q à Prospect Park ; ne pas venir à pied depuis Parkside Av : secteur à éviter le soir côté Flatbush, autour de Woodruff Ave"
+  },
+  "r954": {
+   "access": "Venir par le métro 2/3 à 125th St (Lenox Ave) ; le soir, éviter Lenox Ave au nord de 126th St (secteur à éviter de 127th à 131st St)"
   }
  }
 }
