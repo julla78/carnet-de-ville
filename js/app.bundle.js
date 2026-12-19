@@ -145,6 +145,8 @@
       // sélection « Amis de passage » (ids de lieux)
       heartsOffered: [],
       // lieux déjà proposés en favori d'office (une seule fois chacun)
+      heartsAuto: [],
+      // cœurs posés d'office et jamais touchés depuis (retirables proprement)
       updatedAt: null
     };
   }
@@ -193,6 +195,7 @@
     out.myQuotes = (Array.isArray(c.myQuotes) ? c.myQuotes : []).map(obj).filter((q2) => q2.text).map((q2) => ({ text: str(q2.text), author: str(q2.author, 300) }));
     out.friends = strList(c.friends);
     out.heartsOffered = strList(c.heartsOffered).filter((id) => SAFE_ID.test(id));
+    out.heartsAuto = strList(c.heartsAuto).filter((id) => SAFE_ID.test(id));
     if ("eventWishes" in c) out.eventWishes = strList(c.eventWishes);
     if ("hiddenQuotes" in c) out.hiddenQuotes = strList(c.hiddenQuotes);
     if ("boost" in c) out.boost = sanitizeBoost(c.boost);
@@ -277,6 +280,7 @@
   function toggleFav(placeId) {
     const e = entry(placeId);
     e.fav = !e.fav;
+    if (carnet.heartsAuto?.length) carnet.heartsAuto = carnet.heartsAuto.filter((id) => id !== placeId);
     save();
     return e.fav;
   }
@@ -284,6 +288,7 @@
   function offerHearts(places) {
     const done2 = new Set(carnet.heartsOffered || []);
     let added = 0;
+    const auto = [...carnet.heartsAuto || []];
     for (const p of places) {
       if (!(p.tags || []).includes(PRE_FAV) || done2.has(p.id)) continue;
       done2.add(p.id);
@@ -291,10 +296,12 @@
       if (!e.fav) {
         e.fav = true;
         added++;
+        auto.push(p.id);
       }
     }
     if (done2.size !== (carnet.heartsOffered || []).length) {
       carnet.heartsOffered = [...done2];
+      carnet.heartsAuto = auto;
       save();
     }
     return added;

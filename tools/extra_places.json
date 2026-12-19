@@ -22138,7 +22138,10 @@
   "r041": {
    "rating": "4,7/5 sur Google (948 avis), relevé le 10 déc. 2026",
    "hours": "201 Bleecker St : Lun-ven 8h-19h ; sam 9h-19h ; dim 10h-18h ; autres adresses : voir Google Maps (Google Maps, 9 déc. 2026)",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
+   "tags_add": [
+    "Perle cachée"
+   ]
   },
   "r042": {
    "rating": "4,6/5 sur Google (3765 avis), relevé le 9 déc. 2026",
@@ -22420,7 +22423,10 @@
    "rating": "4,7/5 sur Google (75 avis), relevé le 10 déc. 2026",
    "hours": "Lun fermé ; mar-dim 12h-20h (Google Maps, 10 déc. 2026)",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
-   "toConfirm": false
+   "toConfirm": false,
+   "tags_add": [
+    "Perle cachée"
+   ]
   },
   "r061": {
    "rating": "4,9/5 sur Google (492 avis), relevé le 10 déc. 2026",
@@ -22523,9 +22529,13 @@
     "Cours de langues",
     "Italien",
     "Portugais",
-    "Librairie"
+    "Librairie",
+    "Perle cachée"
    ],
-   "toConfirm": false
+   "toConfirm": false,
+   "tags_add": [
+    "Perle cachée"
+   ]
   },
   "r065": {
    "hours": "Times Square (Broadway et W 47th St) : lun, mar, ven 15h-20h ; mer, jeu, sam, dim 11h-20h. Lincoln Center (61 W 62nd St) : mar-sam 11h-18h, fermé dim-lun (tdf.org, 10 déc. 2026)",
@@ -22565,7 +22575,10 @@
    "priceNote": "Tarif du cours affiché sur le lien de réservation de chaque séance (forronewyork.com)",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
    "rating": "4,5/5 sur Google (155 avis), relevé le 10 déc. 2026",
-   "toConfirm": false
+   "toConfirm": false,
+   "tags_add": [
+    "Perle cachée"
+   ]
   },
   "r093": {
    "address": "204 Varick St, New York, NY 10014 (S.O.B.'s)",
@@ -22682,7 +22695,10 @@
    "address": "City Island Ave, Bronx, NY 10464 : métro 6 jusqu'au terminus Pelham Bay Park, puis bus Bx29 jusqu'à City Island Ave et Kilroe St (NYC Tourism)",
    "verification": "Vérifié le 10 déc. 2026 : accès en transports (NYC Tourism) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
    "toConfirm": false,
-   "booking": "Sans réservation."
+   "booking": "Sans réservation.",
+   "tags_add": [
+    "Perle cachée"
+   ]
   },
   "r473": {
    "tags_add": [
@@ -23114,7 +23130,10 @@
   },
   "r125": {
    "rating": "4,6/5 sur Google (2157 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
+   "tags_add": [
+    "Perle cachée"
+   ]
   },
   "r126": {
    "rating": "4,2/5 sur Google (1336 avis), relevé le 10 déc. 2026",
@@ -23133,7 +23152,10 @@
   },
   "r129": {
    "rating": "4,5/5 sur Google (2369 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
+   "tags_add": [
+    "Perle cachée"
+   ]
   },
   "r130": {
    "rating": "4,2/5 sur Google (851 avis), relevé le 10 déc. 2026",
@@ -23206,7 +23228,10 @@
   },
   "r148": {
    "rating": "4,6/5 sur Google (3478 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
+   "tags_add": [
+    "Perle cachée"
+   ]
   },
   "r149": {
    "rating": "4,4/5 sur Google (4144 avis), relevé le 10 déc. 2026",
@@ -23234,7 +23259,10 @@
   },
   "r204": {
    "rating": "4,3/5 sur Google (1388 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
+   "tags_add": [
+    "Perle cachée"
+   ]
   },
   "r205": {
    "rating": "4,5/5 sur Google (912 avis), relevé le 10 déc. 2026",
@@ -23253,7 +23281,10 @@
   },
   "r209": {
    "rating": "4,4/5 sur Google (925 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
+   "tags_add": [
+    "Perle cachée"
+   ]
   },
   "r210": {
    "rating": "4,4/5 sur Google (1556 avis), relevé le 10 déc. 2026",
@@ -23264,7 +23295,11 @@
   },
   "r211": {
    "rating": "4,5/5 sur Google (2047 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
+   "tags_add": [
+    "Perle cachée"
+   ],
+   "auditNote": "Le soir : venir et repartir en taxi ou VTC jusqu'à la porte ; un secteur à éviter le soir se trouve à environ 250 m (l'avenue en direction de 130th St et de 140th St en fait partie)."
   },
   "r212": {
    "rating": "4,5/5 sur Google (1047 avis), relevé le 10 déc. 2026",
@@ -23339,13 +23374,19 @@
    "rating": "4,5/5 sur Google (2124 avis), relevé le 10 déc. 2026",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
    "priceNote": "Environ 20 $ la soirée (billets en ligne)",
-   "url": "https://themoth.org/events"
+   "url": "https://themoth.org/events",
+   "tags_add": [
+    "Perle cachée"
+   ]
   },
   "r326": {
    "rating": "4,6/5 sur Google (131 avis), relevé le 10 déc. 2026",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
    "priceNote": "Environ 10 à 20 $ selon la soirée",
-   "url": "https://www.nuyorican.org"
+   "url": "https://www.nuyorican.org",
+   "tags_add": [
+    "Perle cachée"
+   ]
   },
   "r328": {
    "rating": "4,4/5 sur Google (350 avis), relevé le 10 déc. 2026",
@@ -23400,7 +23441,10 @@
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
    "priceNote": "🆓 Entrée libre ; vintage, artisanat et antiquités de quelques dollars à plusieurs centaines",
    "url": "https://grandbazaarnyc.org",
-   "crowd": "Le dimanche vers 13h, les allées intérieures sont bondées : venir à l'ouverture (10h)."
+   "crowd": "Le dimanche vers 13h, les allées intérieures sont bondées : venir à l'ouverture (10h).",
+   "tags_add": [
+    "Perle cachée"
+   ]
   },
   "r339": {
    "rating": "4,5/5 sur Google (1235 avis), relevé le 10 déc. 2026",
@@ -23435,7 +23479,10 @@
   },
   "r349": {
    "rating": "4,5/5 sur Google (1590 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
+   "tags_add": [
+    "Perle cachée"
+   ]
   },
   "r350": {
    "rating": "4,4/5 sur Google (1235 avis), relevé le 10 déc. 2026",
@@ -23443,7 +23490,10 @@
   },
   "r401": {
    "rating": "4,7/5 sur Google (1282 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
+   "tags_add": [
+    "Perle cachée"
+   ]
   },
   "r402": {
    "rating": "4,6/5 sur Google (1568 avis), relevé le 10 déc. 2026",
@@ -23463,7 +23513,10 @@
   },
   "r406": {
    "rating": "4,6/5 sur Google (2033 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
+   "tags_add": [
+    "Perle cachée"
+   ]
   },
   "r407": {
    "rating": "4,6/5 sur Google (56 avis), relevé le 10 déc. 2026",
@@ -23516,7 +23569,10 @@
   "r508": {
    "rating": "4,7/5 sur Google (382 avis), relevé le 10 déc. 2026",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
-   "priceNote": "Souvent 20 à 40 $"
+   "priceNote": "Souvent 20 à 40 $",
+   "tags_add": [
+    "Perle cachée"
+   ]
   },
   "r509": {
    "rating": "4,7/5 sur Google (1055 avis), relevé le 10 déc. 2026",
@@ -23671,12 +23727,18 @@
   },
   "r628": {
    "rating": "4,8/5 sur Google (169 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
+   "tags_add": [
+    "Perle cachée"
+   ]
   },
   "r629": {
    "rating": "4,4/5 sur Google (98 avis), relevé le 10 déc. 2026",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
-   "url": "https://www.screamingmimis.com"
+   "url": "https://www.screamingmimis.com",
+   "tags_add": [
+    "Perle cachée"
+   ]
   },
   "r630": {
    "rating": "3,8/5 sur Google (187 avis), relevé le 10 déc. 2026",
@@ -23688,11 +23750,17 @@
   },
   "r632": {
    "rating": "4,3/5 sur Google (309 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
+   "tags_add": [
+    "Perle cachée"
+   ]
   },
   "r633": {
    "rating": "4,4/5 sur Google (30 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
+   "tags_add": [
+    "Perle cachée"
+   ]
   },
   "r634": {
    "rating": "4,3/5 sur Google (38 avis), relevé le 10 déc. 2026",
@@ -23719,7 +23787,10 @@
   },
   "r490": {
    "rating": "4,4/5 sur Google (888 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
+   "tags_add": [
+    "Perle cachée"
+   ]
   },
   "r491": {
    "rating": "4,7/5 sur Google (652 avis), relevé le 10 déc. 2026",
@@ -24081,7 +24152,10 @@
    "priceNote": "🆓 Gratuit (kayak, pagaie et gilet fournis)",
    "url": "https://www.downtownboathouse.org",
    "crowd": "Le samedi et le dimanche de juillet, file d'attente d'une heure vers midi : venir à l'ouverture ou un soir de semaine.",
-   "verification": "Vérifié le 9 déc. 2026 : fermé pour la saison, réouverture 2027 annoncée (Hudson River Park) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)"
+   "verification": "Vérifié le 9 déc. 2026 : fermé pour la saison, réouverture 2027 annoncée (Hudson River Park) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
+   "tags_add": [
+    "Perle cachée"
+   ]
   },
   "r587": {
    "crowd": "Groupes limités : réserver une semaine avant pour le week-end.",
@@ -24237,7 +24311,10 @@
    "verification": "Vérifié le 13 déc. 2026 sur dance.nyc (lieu, prix, format) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)"
   },
   "r946": {
-   "verification": "Vérifié le 13 déc. 2026 (Luma, Time Out) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)"
+   "verification": "Vérifié le 13 déc. 2026 (Luma, Time Out) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
+   "tags_add": [
+    "Perle cachée"
+   ]
   },
   "r945": {
    "url": "https://www.eventbrite.com",
@@ -24253,6 +24330,11 @@
    ]
   },
   "r411": {
+   "tags_add": [
+    "Perle cachée"
+   ]
+  },
+  "r902": {
    "tags_add": [
     "Perle cachée"
    ]
