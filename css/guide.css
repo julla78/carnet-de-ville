@@ -3,15 +3,11 @@
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: 56px; }
 body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.5 "Plus Jakarta Sans", -apple-system, "Segoe UI", Roboto, sans-serif; }
-html[data-lang="fr"] [lang="en"], html[data-lang="en"] [lang="fr"] { display: none !important; }
 h1, h2 { font-family: "Unbounded", sans-serif; letter-spacing: -.01em; }
 a { color: var(--blue); }
 .hero { background: var(--blue); color: #fff; padding: 20px 16px 18px; position: relative; }
 .hero h1 { margin: 0 0 4px; font-size: 1.5rem; padding-right: 96px; }
 .hero p { margin: 0; opacity: .9; }
-.lang { position: absolute; top: 16px; right: 16px; display: flex; border: 1.5px solid #fff; border-radius: 999px; overflow: hidden; }
-.lang button { background: transparent; color: #fff; border: 0; padding: 6px 12px; font: 700 .85rem/1 inherit; cursor: pointer; }
-.lang button[aria-pressed="true"] { background: #fff; color: var(--blue); }
 .daynav { position: sticky; top: 0; z-index: 1000; display: flex; gap: 6px; overflow-x: auto; padding: 8px 12px; background: rgba(255,247,243,.96); border-bottom: 1px solid var(--line); }
 .daynav a { flex: 0 0 auto; min-width: 36px; text-align: center; padding: 6px 10px; border-radius: 999px; background: #fff; border: 1px solid var(--line); text-decoration: none; font-weight: 700; }
 main { max-width: 720px; margin: 0 auto; padding: 0 12px 40px; }
@@ -59,7 +55,7 @@ main { max-width: 720px; margin: 0 auto; padding: 0 12px 40px; }
 .gpin--opt { background: #fff; color: var(--blue); border-color: var(--blue); }
 .map-offline { position: absolute; inset: auto 8px 8px; z-index: 500; background: #fff; padding: 6px 8px; border-radius: 8px; font-size: .8rem; }
 @media print {
-  .daynav, .lang, .daymap, .btns, .day__next { display: none !important; }
+  .daynav, .daymap, .btns, .day__next { display: none !important; }
   body { background: #fff; font-size: 11pt; }
   .hero { background: none; color: #000; padding: 0; }
   .day { break-before: page; }
