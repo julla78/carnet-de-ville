@@ -163,6 +163,7 @@ export function openWalk(id, openPlace) {
             </span>
           </li>${(w.pauses || []).filter((p) => p.after === i + 1).map(pauseItem).join("")}`).join("")}
       </ol>
+      ${goodiesBlock(w)}
       <p class="hint">Marche effective ≈ ${w.walkMinutes} min ; le reste du temps est pour regarder. Le tracé suit les rues et contourne les secteurs à éviter ; Google Maps peut proposer un autre chemin : suivez plutôt le tracé rose.</p>
       <div class="btn-row">
         <button class="btn btn--accent btn--small" data-plan-walk>📅 Je le cale</button>
@@ -177,6 +178,22 @@ export function openWalk(id, openPlace) {
   };
   if (!sheet().open) sheet().showModal();
   walkMap(document.getElementById("walkmap"), w);
+}
+
+/** Bons plans en chemin (v2.64) : restos, cafés et bars du guide à deux pas du tracé,
+    rangés par étape la plus proche ; chaque nom ouvre sa fiche. */
+function goodiesBlock(w) {
+  const g = (w.goodies || []).map((x) => ({ ...x, p: ref.places.find((p) => p.id === x.place) })).filter((x) => x.p);
+  if (!g.length) return "";
+  return `
+      <section class="walk-goodies">
+        <h3 class="walk-goodies__title">Bons plans en chemin</h3>
+        <p class="hint">En plus des pauses : les adresses du guide à deux pas du tracé.</p>
+        <ul class="walk-goodies__list">${g.map((x) => `
+          <li><button class="stop__name stop__name--link" data-open="${esc(x.place)}">${esc(x.name)}</button>${isFav(x.place) ? `<span class="pause-tag pause-tag--fav">♥ dans mes favoris</span>` : ""}${GF_TAG[x.p.gf] ? `<span class="pause-tag">${esc(GF_TAG[x.p.gf])}</span>` : ""}
+            <span class="stop__note">Près de l'étape ${x.near}, à ${Math.max(1, Math.round(x.d / 80))} min du tracé${x.p.placeType ? ` · ${esc(x.p.placeType)}` : ""}${x.p.about ? ` · ${esc(x.p.about)}` : ""}</span></li>`).join("")}
+        </ul>
+      </section>`;
 }
 
 /** Gère les clics de la section ; renvoie true si l'événement a été traité. */

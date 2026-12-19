@@ -54,6 +54,7 @@
      "after": 2
     }
    ],
+   "goodies": [],
    "walkMinutes": 5,
    "desc": "Trente minutes sur le Museum Mile, en arrivant par Central Park North (110 St) : on longe El Museo del Barrio et le Museum of the City of New York, puis on entre au Conservatory Garden par ses grilles de 1894. Idéal pour une pause entre deux rendez-vous, sans billet à acheter."
   },
@@ -144,6 +145,44 @@
      "rating": "4,4/5 (1632 avis Google)"
     }
    ],
+   "goodies": [
+    {
+     "place": "r961",
+     "near": 3,
+     "d": 17,
+     "name": "Caffe Reggio"
+    },
+    {
+     "place": "r041",
+     "near": 3,
+     "d": 35,
+     "name": "Porto Rico Importing Co."
+    },
+    {
+     "place": "r209",
+     "near": 3,
+     "d": 120,
+     "name": "Zinc Bar"
+    },
+    {
+     "place": "r960",
+     "near": 3,
+     "d": 155,
+     "name": "The Uncommons"
+    },
+    {
+     "place": "r214",
+     "near": 4,
+     "d": 193,
+     "name": "Arthur's Tavern"
+    },
+    {
+     "place": "r330",
+     "near": 5,
+     "d": 180,
+     "name": "787 Coffee"
+    }
+   ],
    "walkMinutes": 21,
    "desc": "Deux heures dans Greenwich Village sur les pas des femmes qui l'ont marqué : l'incendie de la Triangle Shirtwaist, l'immeuble d'Eleanor Roosevelt sur Washington Square, Café Reggio, la maison étroite d'Edna St. Vincent Millay et celle de Jane Jacobs sur Hudson Street. Une balade d'histoire et d'engagement."
   },
@@ -218,6 +257,44 @@
      "rating": "4,6/5 (1282 avis Google)"
     }
    ],
+   "goodies": [
+    {
+     "place": "r976",
+     "near": 1,
+     "d": 8,
+     "name": "Cellar Dog"
+    },
+    {
+     "place": "r214",
+     "near": 1,
+     "d": 17,
+     "name": "Arthur's Tavern"
+    },
+    {
+     "place": "r961",
+     "near": 3,
+     "d": 19,
+     "name": "Caffe Reggio"
+    },
+    {
+     "place": "r209",
+     "near": 3,
+     "d": 62,
+     "name": "Zinc Bar"
+    },
+    {
+     "place": "r345",
+     "near": 3,
+     "d": 83,
+     "name": "Joe's Pizza"
+    },
+    {
+     "place": "r041",
+     "near": 3,
+     "d": 89,
+     "name": "Porto Rico Importing Co."
+    }
+   ],
    "walkMinutes": 19,
    "desc": "Une heure dans les rues du Village vues au cinéma et à la télévision : l'immeuble de Friends, le perron de Carrie Bradshaw, Café Reggio et Washington Square Park. Ludique à faire avec des amis de passage."
   },
@@ -289,6 +366,7 @@
      "after": 5
     }
    ],
+   "goodies": [],
    "walkMinutes": 34,
    "desc": "Deux heures entre maisons de brique et vues spectaculaires : Brooklyn Heights, la Promenade face à Manhattan, Brooklyn Bridge Park, le carrousel de Jane et la rue pavée de DUMBO cadrée par le Manhattan Bridge. Superbe en fin de journée."
   },
@@ -364,6 +442,7 @@
      "rating": "4,4/5 (262 avis Google)"
     }
    ],
+   "goodies": [],
    "walkMinutes": 41,
    "desc": "Deux heures gourmandes à Brooklyn, des deux boulangeries sans gluten de Gowanus (Sixteen Mill et Everybody Eats) au canal, puis Carroll Gardens et Smith Street, jusqu'à l'épicerie Sahadi's. Prévoir un sac pour les courses."
   },
@@ -436,6 +515,26 @@
      "name": "Shu Jiao Fu Zhou",
      "address": "295 Grand St (entre Eldridge et Allen St), Lower East Side",
      "rating": "4,6/5 (3415 avis Google)"
+    }
+   ],
+   "goodies": [
+    {
+     "place": "r885",
+     "near": 3,
+     "d": 57,
+     "name": "Chicha San Chen"
+    },
+    {
+     "place": "r109",
+     "near": 4,
+     "d": 21,
+     "name": "KIMMI"
+    },
+    {
+     "place": "r347",
+     "near": 4,
+     "d": 191,
+     "name": "Shu Jiao Fu Zhou"
     }
    ],
    "walkMinutes": 16,
@@ -523,6 +622,38 @@
      "rating": "4,5/5 (3 422 avis Google)"
     }
    ],
+   "goodies": [
+    {
+     "place": "r911",
+     "near": 1,
+     "d": 11,
+     "name": "Saigon Social"
+    },
+    {
+     "place": "r490",
+     "near": 3,
+     "d": 44,
+     "name": "The Ten Bells"
+    },
+    {
+     "place": "r347",
+     "near": 3,
+     "d": 150,
+     "name": "Shu Jiao Fu Zhou"
+    },
+    {
+     "place": "r882",
+     "near": 3,
+     "d": 150,
+     "name": "Petee's Pie Company"
+    },
+    {
+     "place": "r868",
+     "near": 3,
+     "d": 170,
+     "name": "Wayla"
+    }
+   ],
    "walkMinutes": 11,
    "desc": "Une heure gourmande dans le Lower East Side : Russ & Daughters, le Tenement Museum, le lieu créatif LAAMS et le marché couvert Essex Market. On goûte, on chine, on comprend l'histoire des immigrés du quartier."
   },
@@ -580,6 +711,7 @@
      "address": "310 Malcolm X Blvd (Lenox Ave, entre 125th et 126th St)"
     }
    ],
+   "goodies": [],
    "walkMinutes": 8,
    "desc": "Trente minutes au cœur musical de Harlem : l'Apollo Theater, le speakeasy Sugar Monk et l'ancien Hotel Theresa. À faire en début de soirée, avant un concert ou un verre."
   },
@@ -666,6 +798,44 @@
      "rating": "4,9/5 (1476 avis Google)"
     }
    ],
+   "goodies": [
+    {
+     "place": "r345",
+     "near": 2,
+     "d": 191,
+     "name": "Joe's Pizza"
+    },
+    {
+     "place": "r892",
+     "near": 3,
+     "d": 67,
+     "name": "Breakfast by Salt's Cure"
+    },
+    {
+     "place": "r030",
+     "near": 3,
+     "d": 152,
+     "name": "Nami Nori"
+    },
+    {
+     "place": "r039",
+     "near": 4,
+     "d": 145,
+     "name": "Hudson Clearwater"
+    },
+    {
+     "place": "r214",
+     "near": 5,
+     "d": 45,
+     "name": "Arthur's Tavern"
+    },
+    {
+     "place": "r976",
+     "near": 5,
+     "d": 91,
+     "name": "Cellar Dog"
+    }
+   ],
    "walkMinutes": 20,
    "desc": "Une heure de flânerie dans les plus jolies rues du West Village : Grove Court, la maison Twin Peaks, Commerce Street, St. Luke's Place, Bleecker Street et les rues Perry et Charles. Pour les photos et les cafés."
   },
@@ -728,6 +898,7 @@
      "after": 3
     }
    ],
+   "goodies": [],
    "walkMinutes": 32,
    "desc": "Une heure dans Park Slope, de Grand Army Plaza aux brownstones de Montgomery Place et Carroll Street, puis la 7e Avenue et la grande pelouse de Prospect Park."
   },
@@ -811,6 +982,7 @@
      "address": "148 W 67th St (entre Broadway et Amsterdam Ave)"
     }
    ],
+   "goodies": [],
    "walkMinutes": 29,
    "desc": "Deux heures dans l'Upper West Side des comédies romantiques : le Café Luxembourg de « Quand Harry rencontre Sally », Verdi Square et Zabar's de « Vous avez un message », l'immeuble d'« Only Murders in the Building », la maison de Kathleen Kelly et le jardin fleuri de Riverside Park de la scène finale."
   },
@@ -888,6 +1060,7 @@
      "rating": "4,7/5 (1779 avis Google)"
     }
    ],
+   "goodies": [],
    "walkMinutes": 32,
    "desc": "Une heure dans Central Park de décor en décor : le Dakota, Bethesda Terrace, Bow Bridge, le Loeb Boathouse de Sally et de Carrie, l'allée des ormes, la patinoire de « Serendipity » et le Gapstow Bridge."
   },
@@ -962,6 +1135,38 @@
      "rating": "4,7/5 (5 978 avis Google)"
     }
    ],
+   "goodies": [
+    {
+     "place": "r960",
+     "near": 1,
+     "d": 181,
+     "name": "The Uncommons"
+    },
+    {
+     "place": "r209",
+     "near": 1,
+     "d": 196,
+     "name": "Zinc Bar"
+    },
+    {
+     "place": "r891",
+     "near": 4,
+     "d": 82,
+     "name": "Bungalow"
+    },
+    {
+     "place": "r875",
+     "near": 4,
+     "d": 90,
+     "name": "Kisa"
+    },
+    {
+     "place": "r911",
+     "near": 4,
+     "d": 113,
+     "name": "Saigon Social"
+    }
+   ],
    "walkMinutes": 22,
    "desc": "Une heure sur les pas de Harry et Sally à Downtown : l'arche de Washington Square, le Puck Building de la fête du Nouvel An, puis Katz's et sa table culte."
   },
@@ -1026,6 +1231,20 @@
      "name": "Wild",
      "address": "535 Hudson St, West Village",
      "rating": "4,6/5 (3194 avis Google)"
+    }
+   ],
+   "goodies": [
+    {
+     "place": "r144",
+     "near": 1,
+     "d": 8,
+     "name": "Rosemary's West Village"
+    },
+    {
+     "place": "r330",
+     "near": 2,
+     "d": 169,
+     "name": "787 Coffee"
     }
    ],
    "walkMinutes": 17,
@@ -1099,6 +1318,7 @@
      "rating": "4,7/5 (67 avis Google)"
     }
    ],
+   "goodies": [],
    "walkMinutes": 13,
    "desc": "Une heure de comédie romantique côté East Side : Bloomingdale's (« Serendipity », « Manhattan »), le salon de thé Serendipity 3, le téléphérique de Roosevelt Island et la vue sur le Queensboro Bridge de l'affiche de « Manhattan » de Woody Allen."
   },
@@ -1155,6 +1375,7 @@
      "after": 1
     }
    ],
+   "goodies": [],
    "walkMinutes": 11,
    "desc": "Trente minutes dans les rues pavées de Tribeca : la caserne de « S.O.S. Fantômes », la ruelle de Staple Street et sa passerelle, les maisons fédérales de Harrison Street et le petit Duane Park. Calme, photogénique, parfait en fin d'après-midi."
   },
@@ -1239,6 +1460,14 @@
      "detour": 3,
      "name": "Joe Junior",
      "address": "167 3rd Ave (angle E 16th St)"
+    }
+   ],
+   "goodies": [
+    {
+     "place": "r127",
+     "near": 5,
+     "d": 30,
+     "name": "Cosme"
     }
    ],
    "walkMinutes": 17,
@@ -1333,6 +1562,32 @@
      "rating": "4,6/5 (238 avis Google)"
     }
    ],
+   "goodies": [
+    {
+     "place": "r980",
+     "near": 1,
+     "d": 88,
+     "name": "Harlem Shake"
+    },
+    {
+     "place": "r978",
+     "near": 1,
+     "d": 199,
+     "name": "Red Rooster"
+    },
+    {
+     "place": "r994",
+     "near": 2,
+     "d": 9,
+     "name": "Harlemite Peruvian Cuisine"
+    },
+    {
+     "place": "r328",
+     "near": 5,
+     "d": 121,
+     "name": "Kaafi"
+    }
+   ],
    "walkMinutes": 17,
    "desc": "Une heure de brownstones et de perrons autour de Marcus Garvey Park : Lenox Avenue entre 122e et 123e, West 122nd Street, Mount Morris Park West, Tour de guet de Marcus Garvey Park et West 120th Street."
   },
@@ -1415,6 +1670,7 @@
      "rating": "4,5/5 (1590 avis Google)"
     }
    ],
+   "goodies": [],
    "walkMinutes": 11,
    "desc": "Une heure dans les trois rues de Strivers' Row, façade par façade : West 137th Street, West 138th Street, côté sud, Ruelle de Strivers' Row, West 139th Street, côté nord et St. Nicholas Park."
   },
@@ -1488,6 +1744,14 @@
      "after": 4
     }
    ],
+   "goodies": [
+    {
+     "place": "r349",
+     "near": 2,
+     "d": 197,
+     "name": "The Edge Harlem"
+    }
+   ],
    "walkMinutes": 23,
    "desc": "Une heure sur la colline de Sugar Hill, entre maisons à tourelles et campus gothique : City College (Shepard Hall), Hamilton Grange, Convent Avenue entre 141e et 145e, Hamilton Terrace, West 147th Street (n° 401-409) et 409 Edgecombe Avenue."
   },
@@ -1549,6 +1813,7 @@
      "detour": 4
     }
    ],
+   "goodies": [],
    "walkMinutes": 2,
    "desc": "Trente minutes hors du temps à Washington Heights : Sylvan Terrace, Morris-Jumel Mansion, Jumel Terrace et Roger Morris Park."
   },
@@ -1620,6 +1885,7 @@
      "after": 2
     }
    ],
+   "goodies": [],
    "walkMinutes": 23,
    "desc": "Une heure de jardins et de vues sur l'Hudson tout au nord de Manhattan : Margaret Corbin Circle, Heather Garden, Linden Terrace et The Met Cloisters."
   },
@@ -1693,6 +1959,14 @@
      "lng": -73.9809,
      "after": 3,
      "detour": 4
+    }
+   ],
+   "goodies": [
+    {
+     "place": "r026",
+     "near": 2,
+     "d": 107,
+     "name": "TAP NYC"
     }
    ],
    "walkMinutes": 17,
@@ -1783,6 +2057,7 @@
      "rating": "4,5/5 (558 avis Google)"
     }
    ],
+   "goodies": [],
    "walkMinutes": 20,
    "desc": "Une heure entre un village anglais caché et les hôtels particuliers de Riverside Drive : Pomander Walk, Statue de Jeanne d'Arc, Riverside Drive vers la 100e, Riverside Drive et West 105th Street et Straus Park."
   },
@@ -1846,6 +2121,7 @@
      "detour": 7
     }
    ],
+   "goodies": [],
    "walkMinutes": 10,
    "desc": "Une heure au bord de l'East River, côté Yorkville : Henderson Place, Carl Schurz Park, John Finley Walk, Gracie Mansion et East End Avenue."
   },
@@ -1912,6 +2188,7 @@
      "rating": "4,3/5 (934 avis Google)"
     }
    ],
+   "goodies": [],
    "walkMinutes": 20,
    "desc": "Une heure dans les rues résidentielles les plus élégantes de l'Upper East Side : East 69th Street, Remises de East 73rd Street, East 78th Street, Madison Avenue et Rhinelander Mansion."
   },
@@ -2001,6 +2278,14 @@
      "rating": "4,6/5 (1249 avis Google)"
     }
    ],
+   "goodies": [
+    {
+     "place": "r862",
+     "near": 1,
+     "d": 175,
+     "name": "Il Laboratorio del Gelato"
+    }
+   ],
    "walkMinutes": 30,
    "desc": "Une heure dans les enclaves résidentielles cachées de Midtown East : Treadwell Farm (East 61st et 62nd), Sutton Square, Sutton Place Park, Beekman Place et Turtle Bay Gardens."
   },
@@ -2071,6 +2356,7 @@
      "rating": "4,8/5 (413 avis Google)"
     }
    ],
+   "goodies": [],
    "walkMinutes": 18,
    "desc": "Trente minutes de recoins cachés à deux pas de Grand Central : Tudor City, Tudor City Greens, Sniffen Court et The Morgan Library & Museum."
   },
@@ -2134,6 +2420,14 @@
      "lng": -74.00055,
      "after": 4,
      "detour": 5
+    }
+   ],
+   "goodies": [
+    {
+     "place": "r491",
+     "near": 5,
+     "d": 26,
+     "name": "The Mermaid Inn"
     }
    ],
    "walkMinutes": 13,
@@ -2207,6 +2501,7 @@
      "rating": "4,5/5 (3546 avis Google)"
     }
    ],
+   "goodies": [],
    "walkMinutes": 14,
    "desc": "Une heure de ruelles pavées et d'impasses cachées autour de Washington Square : Washington Mews, MacDougal Alley, West 10th Street entre 5e et 6e, Patchin Place, Jefferson Market Library et West 11th Street entre 5e et 6e."
   },
@@ -2290,6 +2585,26 @@
      "rating": "4,8/5 (94 avis Google)"
     }
    ],
+   "goodies": [
+    {
+     "place": "r119",
+     "near": 3,
+     "d": 72,
+     "name": "Sushi Counter"
+    },
+    {
+     "place": "r122",
+     "near": 4,
+     "d": 15,
+     "name": "Wild"
+    },
+    {
+     "place": "r330",
+     "near": 4,
+     "d": 189,
+     "name": "787 Coffee"
+    }
+   ],
    "walkMinutes": 20,
    "desc": "Une heure dans le Village le plus calme, jusqu'au coucher de soleil sur l'Hudson : Abingdon Square, Bank Street, Jardin de St. Luke in the Fields, 121 Charles Street, Weehawken Street et Hudson River Park, Pier 45."
   },
@@ -2365,6 +2680,14 @@
      "name": "Eileen's Special Cheesecake",
      "address": "17 Cleveland Pl (Kenmare St), Nolita",
      "rating": "4,6/5 (3547 avis Google)"
+    }
+   ],
+   "goodies": [
+    {
+     "place": "r201",
+     "near": 5,
+     "d": 184,
+     "name": "Gonzalez y Gonzalez"
     }
    ],
    "walkMinutes": 20,
@@ -2443,6 +2766,32 @@
      "rating": "4,6/5 (434 avis Google)"
     }
    ],
+   "goodies": [
+    {
+     "place": "r348",
+     "near": 1,
+     "d": 86,
+     "name": "The Butcher's Daughter"
+    },
+    {
+     "place": "r881",
+     "near": 1,
+     "d": 150,
+     "name": "Eileen's Special Cheesecake"
+    },
+    {
+     "place": "r032",
+     "near": 3,
+     "d": 90,
+     "name": "Rubirosa"
+    },
+    {
+     "place": "r873",
+     "near": 5,
+     "d": 5,
+     "name": "Bánh Mì Saigon"
+    }
+   ],
    "walkMinutes": 11,
    "desc": "Une heure dans les petites rues de Nolita et de Little Italy : Elizabeth Street Garden, Mott Street, Basilique Old St. Patrick's, Prince Street et Mulberry Street (Little Italy)."
   },
@@ -2511,6 +2860,14 @@
      "address": "171 Sullivan St",
      "name": "Senza Gluten by Jemiko Cafe & Bakery",
      "rating": "4,6/5 (424 avis Google)"
+    }
+   ],
+   "goodies": [
+    {
+     "place": "r982",
+     "near": 4,
+     "d": 191,
+     "name": "The Ear Inn"
     }
    ],
    "walkMinutes": 10,
@@ -2604,6 +2961,32 @@
      "after": 3
     }
    ],
+   "goodies": [
+    {
+     "place": "r880",
+     "near": 2,
+     "d": 67,
+     "name": "Veniero's"
+    },
+    {
+     "place": "r202",
+     "near": 3,
+     "d": 60,
+     "name": "Solas"
+    },
+    {
+     "place": "r984",
+     "near": 4,
+     "d": 122,
+     "name": "11th St. Bar"
+    },
+    {
+     "place": "r117",
+     "near": 5,
+     "d": 139,
+     "name": "Crepe Master & Align Coffee"
+    }
+   ],
    "walkMinutes": 16,
    "desc": "Une heure dans l'East Village historique, du vieux Stuyvesant au parc de quartier : Stuyvesant Street et Renwick Triangle, St. Mark's Church in-the-Bowery, Ottendorfer Library, East 10th Street face au parc, Tompkins Square Park et Maison de Charlie Parker."
   },
@@ -2679,6 +3062,14 @@
      "name": "Odo East Village",
      "address": "536 E 5th St (entre Ave A et Ave B), East Village",
      "rating": "4,6/5 (50 avis Google)"
+    }
+   ],
+   "goodies": [
+    {
+     "place": "r878",
+     "near": 2,
+     "d": 114,
+     "name": "Secchu Yokota"
     }
    ],
    "walkMinutes": 17,
@@ -2766,6 +3157,26 @@
      "rating": "4,4/5 (888 avis Google)"
     }
    ],
+   "goodies": [
+    {
+     "place": "r109",
+     "near": 2,
+     "d": 70,
+     "name": "KIMMI"
+    },
+    {
+     "place": "r492",
+     "near": 2,
+     "d": 84,
+     "name": "Bar Belly"
+    },
+    {
+     "place": "r347",
+     "near": 3,
+     "d": 26,
+     "name": "Shu Jiao Fu Zhou"
+    }
+   ],
    "walkMinutes": 21,
    "desc": "Une heure dans le Chinatown des habitants, idéalement avant 10 h : Sara D. Roosevelt Park, jardin aux oiseaux, Museum at Eldridge Street, Grand Street et Seward Park."
   },
@@ -2841,6 +3252,7 @@
      "rating": "4,3/5 (55 avis Google)"
     }
    ],
+   "goodies": [],
    "walkMinutes": 13,
    "desc": "Une heure dans le New York du XVIIIe siècle, au pied des tours : Elizabeth Seton Shrine, Bowling Green, Fraunces Tavern, Stone Street et Hanover Square."
   },
@@ -2893,6 +3305,7 @@
      "after": 3
     }
    ],
+   "goodies": [],
    "walkMinutes": 40,
    "desc": "Une heure sur l'île au milieu de l'East River, en téléphérique : Renwick Ruin, Four Freedoms Park, Blackwell House et Phare de Roosevelt Island."
   },
@@ -2945,6 +3358,7 @@
      "detour": 6
     }
    ],
+   "goodies": [],
    "walkMinutes": 6,
    "desc": "Trente minutes au milieu des maisons les plus illuminées de New York : 84th Street et 11th Avenue, 84th Street entre 11th et 12th Avenue, 83rd Street et 85th et 86th Street vers la 13th Avenue."
   },
@@ -3034,6 +3448,7 @@
      "after": 2
     }
    ],
+   "goodies": [],
    "walkMinutes": 20,
    "desc": "Une heure dans les allées secrètes de Cobble Hill : Warren Place Mews, Strong Place, Tompkins Place, Cobble Hill Park, Verandah Place et Clinton Street."
   },
@@ -3119,6 +3534,7 @@
      "detour": 4
     }
    ],
+   "goodies": [],
    "walkMinutes": 17,
    "desc": "Une heure dans le quartier italien des jardins de devant : Carroll Street, President Street, Carroll Park, Court Street et 1st Place et 2nd Place."
   },
@@ -3191,6 +3607,7 @@
      "after": 3
     }
    ],
+   "goodies": [],
    "walkMinutes": 13,
    "desc": "Une heure dans les plus vieilles rues de Brooklyn Heights : Middagh Street, Cranberry Street, Willow Street, Grace Court Alley et Remsen Street et Montague Terrace."
   },
@@ -3281,6 +3698,7 @@
      "address": "328 DeKalb Ave (angle St James Pl), Brooklyn"
     }
    ],
+   "goodies": [],
    "walkMinutes": 35,
    "desc": "Une heure sous les platanes de Fort Greene puis parmi les hôtels particuliers de Clinton Hill : South Portland Avenue, South Oxford Street, Fort Greene Park, Washington Park (DeKalb Ave), Clinton Avenue et Pratt Institute."
   },
@@ -3363,6 +3781,7 @@
      "after": 0
     }
    ],
+   "goodies": [],
    "walkMinutes": 34,
    "desc": "Une heure parmi les grandes maisons victoriennes en bois de Flatbush : Argyle Road, Albemarle Road, Marlborough Road, Ditmas Avenue et Cortelyou Road."
   },
@@ -3424,6 +3843,14 @@
      "lng": -73.95969,
      "after": 3,
      "detour": 5
+    }
+   ],
+   "goodies": [
+    {
+     "place": "r972",
+     "near": 5,
+     "d": 21,
+     "name": "Hibiscus Brew"
     }
    ],
    "walkMinutes": 17,
@@ -3511,6 +3938,7 @@
      "rating": "4,5/5 (2584 avis Google)"
     }
    ],
+   "goodies": [],
    "walkMinutes": 20,
    "desc": "Une heure dans le Greenpoint polonais, jusqu'au fleuve : Milton Street, Franklin Street, Kent Street, WNYC Transmitter Park et Manhattan Avenue."
   },
@@ -3595,6 +4023,14 @@
      "rating": "4,5/5 (2369 avis Google)"
     }
    ],
+   "goodies": [
+    {
+     "place": "r208",
+     "near": 4,
+     "d": 45,
+     "name": "LunÀtico"
+    }
+   ],
    "walkMinutes": 22,
    "desc": "Une heure dans le Bed-Stuy des brownstones, jusqu'au quartier historique de Stuyvesant Heights : Jefferson Avenue, Hancock Street, Halsey Street, la bibliothèque Carnegie de Macon Street, MacDonough et Decatur Street. L'une des plus grandes collections de maisons victoriennes du pays."
   },
@@ -3656,6 +4092,7 @@
      "detour": 3
     }
    ],
+   "goodies": [],
    "walkMinutes": 11,
    "desc": "Trente minutes dans le port de Red Hook, face à la Statue de la Liberté : Van Brunt Street, Pioneer Works, Valentino Pier et Louis Valentino Jr. Park."
   },
@@ -3728,6 +4165,14 @@
      "rating": "4,6/5 (1434 avis Google)"
     }
    ],
+   "goodies": [
+    {
+     "place": "r112",
+     "near": 1,
+     "d": 169,
+     "name": "Birria-Landia"
+    }
+   ],
    "walkMinutes": 22,
    "desc": "Une heure dans l'un des quartiers les plus divers du monde : Diversity Plaza, Hawthorne Court, Paseo Park (34th Avenue), The Towers et Travers Park."
   },
@@ -3790,6 +4235,7 @@
      "detour": 15
     }
    ],
+   "goodies": [],
    "walkMinutes": 12,
    "desc": "Trente minutes dans un village anglais du Queens : Station Square, Greenway Terrace et Austin Street."
   },
@@ -3852,6 +4298,7 @@
      "detour": 7
     }
    ],
+   "goodies": [],
    "walkMinutes": 27,
    "desc": "Une heure dans le Ridgewood des maisons en brique jaune : Stockholm Street, Église St. Aloysius, Woodward Avenue et Linden Street et Myrtle Avenue."
   },
@@ -3926,6 +4373,7 @@
      "after": 1
     }
    ],
+   "goodies": [],
    "walkMinutes": 28,
    "desc": "Une heure entre maisons de 1870 et parcs au bord de l'eau : 45th Avenue, Vernon Boulevard, Gantry Plaza State Park et Hunters Point South Park."
   },
@@ -3999,6 +4447,7 @@
      "address": "29-19 24th Ave (entre 29th et 31st St), Astoria"
     }
    ],
+   "goodies": [],
    "walkMinutes": 21,
    "desc": "Une heure entre tavernes grecques et grands ponts : Ditmars Boulevard, Astoria Park, Hell Gate Bridge et Shore Boulevard."
   },
@@ -4056,6 +4505,7 @@
      "detour": 8
     }
    ],
+   "goodies": [],
    "walkMinutes": 24,
    "desc": "Une heure dans une cité-jardin des années 1920 : Skillman Avenue, Sunnyside Gardens Historic District, Sunnyside Gardens Park et Arche de Sunnyside."
   },
@@ -4140,6 +4590,44 @@
      "rating": "4,4/5 (1260 avis Google)"
     }
    ],
+   "goodies": [
+    {
+     "place": "r144",
+     "near": 1,
+     "d": 92,
+     "name": "Rosemary's West Village"
+    },
+    {
+     "place": "r214",
+     "near": 2,
+     "d": 20,
+     "name": "Arthur's Tavern"
+    },
+    {
+     "place": "r976",
+     "near": 2,
+     "d": 21,
+     "name": "Cellar Dog"
+    },
+    {
+     "place": "r330",
+     "near": 3,
+     "d": 87,
+     "name": "787 Coffee"
+    },
+    {
+     "place": "r119",
+     "near": 7,
+     "d": 180,
+     "name": "Sushi Counter"
+    },
+    {
+     "place": "r892",
+     "near": 8,
+     "d": 156,
+     "name": "Breakfast by Salt's Cure"
+    }
+   ],
    "walkMinutes": 24,
    "desc": "Deux heures dans le West Village, de rue en rue : West 8th Street, Christopher Street, West 4th Street, West 12th Street, West 11th Street, Bank Street, Barrow Street et Commerce Street."
   },
@@ -4204,6 +4692,7 @@
      "detour": 6
     }
    ],
+   "goodies": [],
    "walkMinutes": 22,
    "desc": "Une heure autour de Columbia, de la pâtisserie hongroise aux paons de la cathédrale : Hungarian Pastry Shop, Cathédrale St. John the Divine, Campus de Columbia, Riverside Church et Sakura Park et Grant's Tomb."
   },
@@ -4274,6 +4763,7 @@
      "rating": "4,5/5 (138 avis Google)"
     }
    ],
+   "goodies": [],
    "walkMinutes": 22,
    "desc": "Une heure dans le coin le plus sauvage de Central Park, ruisseau, cascades et forêt : The Pool, Glen Span Arch, The Ravine et The Loch, Huddlestone Arch et Harlem Meer."
   },
@@ -4363,6 +4853,7 @@
      "rating": "4,6/5 (866 avis Google)"
     }
    ],
+   "goodies": [],
    "walkMinutes": 13,
    "desc": "Une heure dans Carnegie Hill, entre maisons en bois et hôtels particuliers : 120 et 122 East 92nd Street, East 93rd Street, Church of the Heavenly Rest, Cooper Hewitt et son jardin et Madison Avenue vers la 90e."
   },
@@ -4436,6 +4927,7 @@
      "rating": "4,7/5 (2478 avis Google)"
     }
    ],
+   "goodies": [],
    "walkMinutes": 13,
    "desc": "Une demi-heure dans le Hell's Kitchen des habitants, jardins partagés et rues gourmandes : Clinton Community Garden, Ninth Avenue, Restaurant Row (West 46th Street) et Theatre Row (West 42nd Street)."
   },
@@ -4501,6 +4993,32 @@
      "name": "Chama Mama",
      "address": "149 W 14th St (entre 6th et 7th Ave), Chelsea",
      "rating": "4,6/5 (2780 avis Google)"
+    }
+   ],
+   "goodies": [
+    {
+     "place": "r040",
+     "near": 3,
+     "d": 126,
+     "name": "Hungry Llama"
+    },
+    {
+     "place": "r139",
+     "near": 4,
+     "d": 104,
+     "name": "Ciccio Cincin"
+    },
+    {
+     "place": "r122",
+     "near": 4,
+     "d": 114,
+     "name": "Wild"
+    },
+    {
+     "place": "r144",
+     "near": 5,
+     "d": 16,
+     "name": "Rosemary's West Village"
     }
    ],
    "walkMinutes": 50,
@@ -4580,6 +5098,44 @@
      "address": "33 Carmine St",
      "name": "Nami Nori",
      "rating": "4,4/5 (1941 avis Google)"
+    }
+   ],
+   "goodies": [
+    {
+     "place": "r041",
+     "near": 2,
+     "d": 26,
+     "name": "Porto Rico Importing Co."
+    },
+    {
+     "place": "r027",
+     "near": 2,
+     "d": 141,
+     "name": "Senza Gluten"
+    },
+    {
+     "place": "r209",
+     "near": 2,
+     "d": 186,
+     "name": "Zinc Bar"
+    },
+    {
+     "place": "r345",
+     "near": 3,
+     "d": 25,
+     "name": "Joe's Pizza"
+    },
+    {
+     "place": "r031",
+     "near": 4,
+     "d": 58,
+     "name": "Palma"
+    },
+    {
+     "place": "r892",
+     "near": 5,
+     "d": 89,
+     "name": "Breakfast by Salt's Cure"
     }
    ],
    "walkMinutes": 6,
@@ -4671,6 +5227,20 @@
      "rating": "4,4/5 (553 avis Google)"
     }
    ],
+   "goodies": [
+    {
+     "place": "r875",
+     "near": 4,
+     "d": 176,
+     "name": "Kisa"
+    },
+    {
+     "place": "r490",
+     "near": 5,
+     "d": 147,
+     "name": "The Ten Bells"
+    }
+   ],
    "walkMinutes": 18,
    "desc": "Une heure dans le Lower East Side des graffitis, des galeries et des escaliers de secours : New Museum, Freeman Alley, Rivington Street, Ludlow Street et Orchard Street."
   },
@@ -4729,6 +5299,7 @@
      "detour": 2
     }
    ],
+   "goodies": [],
    "walkMinutes": 27,
    "desc": "Une heure dans le sud de Brooklyn Heights, ruelles calmes et rues pavées jusqu'au fleuve : Garden Place, Sidney Place, Joralemon Street pavée, Brooklyn Bridge Park, Pier 6 et Atlantic Avenue."
   },
@@ -4785,6 +5356,7 @@
      "after": 2
     }
    ],
+   "goodies": [],
    "walkMinutes": 24,
    "desc": "Une heure dans les rues de brownstones de Boerum Hill : Bergen Street, Wyckoff Street, State Street et Smith Street."
   },
@@ -4850,6 +5422,7 @@
      "detour": 6
     }
    ],
+   "goodies": [],
    "walkMinutes": 20,
    "desc": "Une heure dans les ruelles cachées du nord de Park Slope : Garfield Place, Polhemus Place, Fiske Place, Prospect Park West et Montauk Club."
   },
@@ -4918,6 +5491,7 @@
      "detour": 6
     }
    ],
+   "goodies": [],
    "walkMinutes": 19,
    "desc": "Une heure dans Green-Wood, cimetière-jardin du XIXe siècle et plus haut point de Brooklyn : Grande porte gothique, Valley Water, Chapelle de Green-Wood et Battle Hill."
   },
@@ -5008,6 +5582,14 @@
      "rating": "4,7/5 (92 avis Google)"
     }
    ],
+   "goodies": [
+    {
+     "place": "r030",
+     "near": 5,
+     "d": 4,
+     "name": "Nami Nori"
+    }
+   ],
    "walkMinutes": 25,
    "desc": "Une heure à Williamsburg, des parcs au bord de l'eau aux cafés du quartier : Domino Park, Grand Ferry Park, Wythe Avenue, Café Colette et McCarren Park."
   },
@@ -5071,6 +5653,7 @@
      "rating": "4,6/5 (721 avis Google)"
     }
    ],
+   "goodies": [],
    "walkMinutes": 24,
    "desc": "Une heure au milieu des fresques géantes de Bushwick : Troutman Street, St. Nicholas Avenue, Maria Hernandez Park et Starr Street."
   },
@@ -5134,6 +5717,7 @@
      "detour": 7
     }
    ],
+   "goodies": [],
    "walkMinutes": 33,
    "desc": "Une heure à Bay Ridge, entre promenade face à la baie et maison de conte de fées : American Veterans Memorial Pier, Narrows Botanical Garden, Shore Road, Gingerbread House et 3rd Avenue."
   },
@@ -5193,6 +5777,7 @@
      "detour": 2
     }
    ],
+   "goodies": [],
    "walkMinutes": 13,
    "desc": "Une demi-heure dans l'Astoria des artistes, des fresques au jardin Noguchi : Welling Court Mural Project, Hallets Cove, Socrates Sculpture Park et Noguchi Museum."
   },
@@ -5246,6 +5831,7 @@
      "detour": 5
     }
    ],
+   "goodies": [],
    "walkMinutes": 42,
    "desc": "Deux heures à Riverdale, dans les jardins et villas au-dessus de l'Hudson : Wave Hill, Independence Avenue, Villas de Palisade Avenue et Henry Hudson Park."
   },
@@ -5316,6 +5902,7 @@
      "rating": "4,5/5 (3357 avis Google)"
     }
    ],
+   "goodies": [],
    "walkMinutes": 10,
    "desc": "Une demi-heure au marché aux fleurs du petit matin, puis à Koreatown : West 28th Street, marché aux fleurs, Sixth Avenue et Koreatown (West 32nd Street)."
   },
@@ -5379,6 +5966,7 @@
      "detour": 2
     }
    ],
+   "goodies": [],
    "walkMinutes": 19,
    "desc": "Une heure le long de l'Hudson à Battery Park City, parcs cachés et esplanade : Rockefeller Park, Teardrop Park, Irish Hunger Memorial, North Cove et Esplanade vers Battery Park."
   },
@@ -5468,6 +6056,7 @@
      "after": 3
     }
    ],
+   "goodies": [],
    "walkMinutes": 35,
    "desc": "Une heure dans les rues de brownstones de Prospect Heights, entre Grand Army Plaza et Eastern Parkway : Park Place, Sterling Place, Vanderbilt Avenue, puis le Brooklyn Museum et le Jardin botanique."
   },
@@ -5528,6 +6117,7 @@
      "after": 3
     }
    ],
+   "goodies": [],
    "walkMinutes": 36,
    "desc": "Une heure sur City Island, village de bateaux et de maisons de bois au bout du Bronx : Pont de City Island, City Island Nautical Museum, City Island Avenue et Belden Point."
   },
@@ -5595,6 +6185,7 @@
      "after": 1
     }
    ],
+   "goodies": [],
    "walkMinutes": 13,
    "desc": "Une demi-heure dans Kew Gardens, petit village anglais du Queens : Lefferts Boulevard, le cinéma Kew Gardens Cinemas, les maisons de Grosvenor Road et d'Abingdon Road, puis Forest Park."
   },
@@ -5648,6 +6239,7 @@
      "detour": 13
     }
    ],
+   "goodies": [],
    "walkMinutes": 35,
    "desc": "Une heure dans Douglas Manor, quartier historique au bord de Little Neck Bay : Gare de Douglaston, Douglas Manor, Shore Road et Zion Episcopal Church."
   },
@@ -5699,6 +6291,7 @@
      "after": 1
     }
    ],
+   "goodies": [],
    "walkMinutes": 40,
    "desc": "Une heure de l'autre côté du ferry gratuit, jusqu'aux jardins de Snug Harbor : arrivée à St. George, le St. George Theatre, Richmond Terrace au bord de l'eau et Snug Harbor."
   },
@@ -5763,6 +6356,7 @@
      "rating": "4,8/5 (418 avis Google)"
     }
    ],
+   "goodies": [],
    "walkMinutes": 21,
    "desc": "Une heure dans la partie la plus sauvage de Prospect Park : Lefferts Historic House, Boathouse et Lullwater, The Ravine et Long Meadow."
   },
@@ -5822,6 +6416,7 @@
      "detour": 16
     }
    ],
+   "goodies": [],
    "walkMinutes": 21,
    "desc": "Une heure sur Governors Island, entre maisons d'officiers, hamacs et vue sur la Statue de la Liberté : Nolan Park, Fort Jay, Colonels Row, Hammock Grove et Outlook Hill."
   },
@@ -5874,6 +6469,7 @@
      "after": 3
     }
    ],
+   "goodies": [],
    "walkMinutes": 71,
    "desc": "Deux heures à Bayside, d'un fort au bord de l'eau à la rue commerçante : Fort Totten Park, Officers' Club, Little Bay Park et Bell Boulevard."
   },
@@ -5973,6 +6569,38 @@
      "after": 2
     }
    ],
+   "goodies": [
+    {
+     "place": "r333",
+     "near": 2,
+     "d": 54,
+     "name": "Stavros Niarchos Foundation Library"
+    },
+    {
+     "place": "r138",
+     "near": 3,
+     "d": 169,
+     "name": "Kati Shop"
+    },
+    {
+     "place": "r119",
+     "near": 5,
+     "d": 22,
+     "name": "Sushi Counter"
+    },
+    {
+     "place": "r207",
+     "near": 5,
+     "d": 31,
+     "name": "Baretto chez Fasano"
+    },
+    {
+     "place": "r877",
+     "near": 6,
+     "d": 194,
+     "name": "Katsu-Hama"
+    }
+   ],
    "walkMinutes": 36,
    "desc": "Deux heures pour les grands classiques de Midtown : l'Empire State Building, la bibliothèque aux lions, le plafond étoilé de Grand Central, la flèche du Chrysler Building, la cathédrale Saint-Patrick et le Rockefeller Center. À finir au Top of the Rock au coucher du soleil."
   },
@@ -6068,6 +6696,14 @@
      "rating": "4,3/5 (3194 avis Google)"
     }
    ],
+   "goodies": [
+    {
+     "place": "r123",
+     "near": 1,
+     "d": 58,
+     "name": "COQODAQ"
+    }
+   ],
    "walkMinutes": 16,
    "desc": "Une heure autour du Flatiron Building : Eataly en face, Madison Square Park et le premier Shake Shack, la tour-horloge de MetLife, la maison natale de Theodore Roosevelt et le marché d'Union Square."
   },
@@ -6154,6 +6790,7 @@
      "detour": 4
     }
    ],
+   "goodies": [],
    "walkMinutes": 27,
    "desc": "De la pointe de Manhattan au One World Trade Center : Battery Park et les ferries de la statue, le Charging Bull, la Bourse, Federal Hall, Trinity Church, St. Paul's Chapel, l'Oculus et les bassins du mémorial."
   },
@@ -6242,6 +6879,7 @@
      "rating": "4,6/5 (1196 avis Google)"
     }
    ],
+   "goodies": [],
    "walkMinutes": 41,
    "desc": "La traversée à pied du pont de Brooklyn depuis City Hall, puis Dumbo : le cadrage du Manhattan Bridge sur Washington Street, la plage de galets et les pelouses de Pier 1 face à la skyline."
   },
@@ -6331,6 +6969,44 @@
      "rating": "4,5/5 (1352 avis Google)"
     }
    ],
+   "goodies": [
+    {
+     "place": "r889",
+     "near": 4,
+     "d": 12,
+     "name": "Deux Luxe"
+    },
+    {
+     "place": "r867",
+     "near": 4,
+     "d": 64,
+     "name": "Thai Diner"
+    },
+    {
+     "place": "r348",
+     "near": 4,
+     "d": 161,
+     "name": "The Butcher's Daughter"
+    },
+    {
+     "place": "r347",
+     "near": 4,
+     "d": 428,
+     "name": "Shu Jiao Fu Zhou"
+    },
+    {
+     "place": "r032",
+     "near": 5,
+     "d": 15,
+     "name": "Rubirosa"
+    },
+    {
+     "place": "r881",
+     "near": 5,
+     "d": 75,
+     "name": "Eileen's Special Cheesecake"
+    }
+   ],
    "walkMinutes": 19,
    "desc": "De Columbus Park à Nolita : les ruelles de Chinatown, Doyers Street et Mott Street, puis Mulberry Street et ce qui reste de Little Italy, jusqu'aux boutiques de Nolita."
   },
@@ -6405,6 +7081,14 @@
      "name": "Don Antonio",
      "address": "309 W 50th St (8th-9th Ave), Hell's Kitchen",
      "rating": "4,6/5 (2418 avis Google)"
+    }
+   ],
+   "goodies": [
+    {
+     "place": "r888",
+     "near": 3,
+     "d": 24,
+     "name": "Jack's All Day"
     }
    ],
    "walkMinutes": 13,
@@ -6492,6 +7176,7 @@
      "rating": "4,7/5 (652 avis Google)"
     }
    ],
+   "goodies": [],
    "walkMinutes": 36,
    "desc": "Little Island, le Whitney, Chelsea Market, puis la High Line vers le nord jusqu'au Vessel et à la plateforme Edge de Hudson Yards : deux heures entre jardins suspendus et architecture contemporaine."
   },
@@ -6577,6 +7262,32 @@
      "name": "Bánh Anh Em",
      "address": "99 3rd Ave (entre 12th et 13th St), East Village",
      "rating": "4,3/5 (595 avis Google)"
+    }
+   ],
+   "goodies": [
+    {
+     "place": "r209",
+     "near": 2,
+     "d": 33,
+     "name": "Zinc Bar"
+    },
+    {
+     "place": "r960",
+     "near": 2,
+     "d": 38,
+     "name": "The Uncommons"
+    },
+    {
+     "place": "r027",
+     "near": 2,
+     "d": 120,
+     "name": "Senza Gluten"
+    },
+    {
+     "place": "r961",
+     "near": 2,
+     "d": 161,
+     "name": "Caffe Reggio"
     }
    ],
    "walkMinutes": 21,
@@ -6667,6 +7378,7 @@
      "after": 1
     }
    ],
+   "goodies": [],
    "walkMinutes": 32,
    "desc": "Coney Island à pied : le hot-dog de Nathan's, le Cyclone de 1927, la Wonder Wheel, le boardwalk jusqu'à Brighton Beach et ses épiceries russes."
   },
@@ -6738,6 +7450,14 @@
      "rating": "4,3/5 (547 avis Google)"
     }
    ],
+   "goodies": [
+    {
+     "place": "r865",
+     "near": 4,
+     "d": 182,
+     "name": "Lady M"
+    }
+   ],
    "walkMinutes": 28,
    "desc": "La 5e Avenue des grandes fortunes, de l'hôtel Plaza au Met : le Temple Emanu-El, la Frick Collection et ses Vermeer, puis les marches du Metropolitan Museum."
   },
@@ -6802,6 +7522,7 @@
      "detour": 9
     }
    ],
+   "goodies": [],
    "walkMinutes": 26,
    "desc": "Une heure au bord de l'eau, loin des foules de Coney Island : les bateaux de pêche de Sheepshead Bay, la passerelle en bois d'Ocean Avenue, puis les rues tranquilles de Manhattan Beach et sa petite plage de quartier."
   },
@@ -6865,6 +7586,7 @@
      "detour": 5
     }
    ],
+   "goodies": [],
    "walkMinutes": 22,
    "desc": "Une heure dans un Queens que personne ne connaît : les grandes maisons victoriennes en bois de Richmond Hill, à tourelles et vérandas, entre Forest Park et l'église de pierre de 1874."
   },
@@ -6922,6 +7644,7 @@
      "after": 1
     }
    ],
+   "goodies": [],
    "walkMinutes": 28,
    "desc": "Deux heures dans l'un des plus beaux jardins du monde, à 20 minutes de Grand Central : la grande serre victorienne, la bibliothèque, le jardin de rocaille, la forêt d'origine de New York et la roseraie."
   },
@@ -6979,6 +7702,7 @@
      "after": 1
     }
    ],
+   "goodies": [],
    "walkMinutes": 26,
    "desc": "Une journée hors du temps à Staten Island : un village-musée de maisons du XVIIe au XIXe siècle, la plus ancienne école du pays, une église de 1708, puis un petit temple tibétain en haut de la colline. Ferry gratuit à l'aller."
   }
