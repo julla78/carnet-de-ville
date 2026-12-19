@@ -21858,14 +21858,18 @@
    "gfLabel": "Options GF",
    "gfNote": "Muffins et cookies sans gluten (avis Google, 2023-2025), mais posés à côté des autres pâtisseries : contact croisé possible.",
    "priceNote": "Petit budget (« $ » sur Google, 4,4/5 sur 510 avis) ; ouvert lun-ven 7h-17h, sam-dim 8h-16h (Wanderlog, d'après Google)",
-   "toConfirm": false
+   "toConfirm": false,
+   "access": "Lieu en bordure d'un secteur à éviter le soir (E 102nd St, de Lexington à 1st Ave) ; y aller de jour ; le soir, taxi ou VTC jusqu'à la porte"
   },
   "r052": {
    "tags_add": [
     "Travailler"
    ],
    "crowd": "Les réservations Culture Pass des grands musées (Guggenheim, MoMA) partent vite : réserver dès la mise en ligne, le matin.",
-   "verification": "Vérifié web déc. 2026 | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)"
+   "verification": "Vérifié web déc. 2026 | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
+   "trip": "≈ 9 min : ligne 6 jusqu'à 110th St, puis 2 min à pied",
+   "access": "Venir par le métro 6 à 110th St (Lexington Ave), puis 2 min à pied ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (East Harlem (South) (autour d'E 102nd St))",
+   "_noWalk103": true
   },
   "r068": {
    "about": "Idéal quand des amis sont en visite, ou pour rencontrer d'autres curieux en petit groupe sans se ruiner.",
@@ -21880,7 +21884,10 @@
    "gfNote": "Atly (« Accommodating ») : pad thaï sans gluten et nombreux plats GF selon les avis ; la plupart des plats sont adaptables. Cuisine partagée : préciser l'intolérance stricte.",
    "toConfirm": false,
    "priceNote": "20-30 $ par personne (Google Maps, 9 déc. 2026)",
-   "booking": "Téléphone 929-635-2456 ; réservations acceptées et vente à emporter (Google Maps)."
+   "booking": "Téléphone 929-635-2456 ; réservations acceptées et vente à emporter (Google Maps).",
+   "trip": "≈ 12 min : ligne 6 jusqu'à 96th St, puis 5 min à pied",
+   "access": "Venir par le métro 6 à 96th St (Lexington Ave), puis 5 min à pied par Lexington Ave ; ne pas venir à pied depuis le métro 6 à 103rd St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (E 102nd St, de Lexington à 1st Ave)",
+   "_noWalk103": true
   },
   "r002": {
    "rating": "4,8/5 sur Google (336 avis), relevé le 10 déc. 2026",
@@ -21888,7 +21895,10 @@
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
    "gf": "options",
    "gfLabel": "Options GF",
-   "gfNote": "« Beaucoup d'options sans gluten » selon un avis Google ; feijoada (haricots noirs, sans gluten par nature) au brunch du week-end. Le redire en commandant."
+   "gfNote": "« Beaucoup d'options sans gluten » selon un avis Google ; feijoada (haricots noirs, sans gluten par nature) au brunch du week-end. Le redire en commandant.",
+   "trip": "≈ 12 min : ligne 6 jusqu'à 96th St, puis 5 min à pied",
+   "access": "Venir par le métro 6 à 96th St (Lexington Ave), puis 5 min à pied ; ne pas venir à pied depuis le métro 6 à 103rd St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (E 102nd St, de Lexington à 1st Ave)",
+   "_noWalk103": true
   },
   "r003": {
    "rating": "4,9/5 sur Google (77 avis), relevé le 10 déc. 2026",
@@ -21896,7 +21906,10 @@
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
    "gf": "options",
    "gfLabel": "Options GF",
-   "gfNote": "Options sans gluten signalées par NYC Tourism (rubrique régimes) ; carte de trattoria classique, donc le dire en commandant."
+   "gfNote": "Options sans gluten signalées par NYC Tourism (rubrique régimes) ; carte de trattoria classique, donc le dire en commandant.",
+   "trip": "≈ 11 min : ligne 6 jusqu'à 96th St, puis 4 min à pied",
+   "access": "Venir par le métro 6 à 96th St (Lexington Ave), puis 4 min à pied ; ne pas venir à pied depuis le métro 6 à 103rd St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (E 102nd St, de Lexington à 1st Ave)",
+   "_noWalk103": true
   },
   "r005": {
    "rating": "4,8/5 sur Google (672 avis), relevé le 10 déc. 2026",
@@ -21914,7 +21927,10 @@
    "gfLabel": "Peu d'options GF",
    "gfNote": "Aucun plat signalé sans gluten (NYC Tourism, avis Google). La cuisine thaïe utilise beaucoup de sauce soja et d'huître : demander une version sans.",
    "priceNote": "Pad Thai à 15,95 $ (carte relevée en ligne)",
-   "booking": "Téléphone (646) 429-8128 ; à emporter ou en livraison via les applis."
+   "booking": "Téléphone (646) 429-8128 ; à emporter ou en livraison via les applis.",
+   "trip": "≈ 16 min : ligne 6 jusqu'à 110th St, puis 9 min à pied",
+   "access": "Venir par le métro 6 à 110th St (Lexington Ave), puis 9 min à pied par Lexington Ave, E 110th St ; ne pas venir à pied depuis le métro 6 à 103rd St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (Washington Houses, E 97th à E 104th St, entre 2nd et 3rd Ave)",
+   "_noWalk103": true
   },
   "r007": {
    "rating": "4,7/5 sur Google (220 avis), relevé le 10 déc. 2026",
@@ -21948,7 +21964,10 @@
    "gf": "options",
    "gfLabel": "Options GF",
    "gfNote": "Options sans gluten, végétariennes et vegan signalées (NYC Tourism) ; cuisine mexicaine à base de maïs. Préciser l'intolérance stricte.",
-   "priceNote": "Tacos dès 5,50 $, burritos dès 18 $, plats 18-26 $ (carte sur MenuPages)"
+   "priceNote": "Tacos dès 5,50 $, burritos dès 18 $, plats 18-26 $ (carte sur MenuPages)",
+   "trip": "≈ 15 min : ligne 6 jusqu'à 110th St, puis 8 min à pied",
+   "access": "Venir par le métro 6 à 110th St (Lexington Ave), puis 8 min à pied par Lexington Ave, E 110th St, E 108th St ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (Washington Houses, E 97th à E 104th St, entre 2nd et 3rd Ave)",
+   "_noWalk103": true
   },
   "r010": {
    "rating": "4,8/5 sur Google (362 avis), relevé le 10 déc. 2026",
@@ -21964,7 +21983,10 @@
    "rating": "4,2/5 sur Google (1939 avis), relevé le 10 déc. 2026",
    "hours": "Lun-jeu 11h-2h ; ven-sam 10h-5h ; dim 11h-3h30 (Google Maps, 9 déc. 2026)",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
-   "toConfirm": false
+   "toConfirm": false,
+   "trip": "≈ 24 min : ligne 6 jusqu'à 125th St, puis 13 min à pied",
+   "access": "Venir par le métro 4, 5 ou 6 à 125th St (Lexington Ave), puis 13 min à pied par E 123rd St, E 122nd St, 3rd Ave ; ne pas venir à pied depuis le métro 6 à 116th St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (East Harlem (North))",
+   "_noWalk103": true
   },
   "r013": {
    "rating": "4,5/5 sur Google (1625 avis), relevé le 10 déc. 2026",
@@ -21974,13 +21996,19 @@
    ],
    "hours": "Lun-jeu 15h-23h ; ven 15h-2h ; sam 13h-2h ; dim 13h-23h (Google Maps, 9 déc. 2026)",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
-   "toConfirm": false
+   "toConfirm": false,
+   "trip": "≈ 25 min : ligne 6 jusqu'à 125th St, puis 14 min à pied",
+   "access": "Venir par le métro 4, 5 ou 6 à 125th St (Lexington Ave), puis 14 min à pied par E 123rd St, E 122nd St, 3rd Ave ; ne pas venir à pied depuis le métro 6 à 116th St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (East Harlem (North))",
+   "_noWalk103": true
   },
   "r014": {
    "rating": "4,5/5 sur Google (424 avis), relevé le 10 déc. 2026",
    "hours": "Lun fermé ; mar-ven 15h-22h ; sam 15h-23h ; dim fermé (Google Maps, 9 déc. 2026)",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
-   "toConfirm": false
+   "toConfirm": false,
+   "trip": "≈ 24 min : ligne 6 jusqu'à 125th St, puis 13 min à pied",
+   "access": "Venir par le métro 4, 5 ou 6 à 125th St (Lexington Ave), puis 13 min à pied par E 123rd St, E 122nd St, 3rd Ave ; ne pas venir à pied depuis le métro 6 à 116th St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (East Harlem (North))",
+   "_noWalk103": true
   },
   "r015": {
    "rating": "4,4/5 sur Google (3759 avis), relevé le 10 déc. 2026",
@@ -21989,29 +22017,40 @@
    "gf": "peu",
    "gfLabel": "Peu d'options GF",
    "gfNote": "Pâte à pizza sans gluten saluée par d'anciens avis, mais un avis Google (2022) dit qu'elle n'était pas proposée malgré le site : demander avant de s'installer.",
-   "priceNote": "Pizza nature entière (8 parts) autour de 12 $ ; parts au comptoir, payées en espèces (Wanderlog, avis Google)"
+   "priceNote": "Pizza nature entière (8 parts) autour de 12 $ ; parts au comptoir, payées en espèces (Wanderlog, avis Google)",
+   "access": "Venir par le métro 4, 5 ou 6 à 125th St (Lexington Ave), puis 15 min à pied par 3rd Ave, E 124th St ; ne pas venir à pied depuis le métro 6 à 116th St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (East Harlem (North))"
   },
   "r017": {
    "rating": "4,7/5 sur Google (186 avis), relevé le 10 déc. 2026",
    "hours": "Lun-mar fermé ; mer-jeu 14h-22h ; ven 14h-23h ; sam 12h-23h ; dim 12h-22h (Google Maps, 9 déc. 2026)",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
-   "toConfirm": false
+   "toConfirm": false,
+   "access": "Venir par le métro 4, 5 ou 6 à 125th St (Lexington Ave), puis 16 min à pied par 3rd Ave, E 124th St ; ne pas venir à pied depuis le métro 6 à 116th St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (East Harlem (North))"
   },
   "r018": {
    "rating": "4,8/5 sur Google (484 avis), relevé le 10 déc. 2026",
    "hours": "Lun-jeu 17h-0h ; ven 17h-1h ; sam 11h-1h ; dim 11h-23h (Google Maps, 9 déc. 2026)",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
-   "toConfirm": false
+   "toConfirm": false,
+   "trip": "≈ 19 min : ligne 6 jusqu'à 125th St, puis 8 min à pied",
+   "access": "Venir par le métro 4, 5 ou 6 à 125th St (Lexington Ave), puis 8 min à pied par Lexington Ave, Park Ave ; ne pas venir à pied depuis le métro 6 à 116th St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (East Harlem (North))",
+   "_noWalk103": true
   },
   "r019": {
    "rating": "4,5/5 sur Google (421 avis), relevé le 10 déc. 2026",
    "hours": "Tous les jours 8h-23h30 (Google Maps, 9 déc. 2026)",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
-   "toConfirm": false
+   "toConfirm": false,
+   "trip": "≈ 8 min : ligne 6 jusqu'à 96th St, puis 1 min à pied",
+   "access": "Venir par le métro 6 à 96th St (Lexington Ave), puis 1 min à pied ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (E 102nd St, de Lexington à 1st Ave)",
+   "_noWalk103": true
   },
   "r020": {
    "rating": "4,6/5 sur Google (866 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
+   "trip": "≈ 10 min : ligne 6 jusqu'à 96th St, puis 3 min à pied",
+   "access": "Venir par le métro 6 à 96th St (Lexington Ave), puis 3 min à pied ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (E 102nd St, de Lexington à 1st Ave)",
+   "_noWalk103": true
   },
   "r022": {
    "rating": "3,3/5 sur Google (964 avis) : SOUS LE SEUIL de 4/5, retrait à valider, relevé le 7 déc. 2026 ; retirée le 7 déc. 2026 sur décision de Julie",
@@ -22028,7 +22067,10 @@
    "rating": "4,5/5 sur Google (480 avis), relevé le 10 déc. 2026",
    "hours": "Tous les jours 8h-18h (Google Maps, 9 déc. 2026)",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
-   "category": "Restaurants & Cafés"
+   "category": "Restaurants & Cafés",
+   "trip": "≈ 11 min : ligne 6 jusqu'à 86th St, puis 2 min à pied",
+   "access": "Venir par le métro 4, 5 ou 6 à 86th St (Lexington Ave), puis 2 min à pied par Lexington Ave ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (E 102nd St, de Lexington à 1st Ave)",
+   "_noWalk103": true
   },
   "r025": {
    "rating": "4,3/5 sur Google (958 avis), relevé le 10 déc. 2026",
@@ -22118,7 +22160,8 @@
    "gf": "peu",
    "gfLabel": "Peu d'options GF",
    "gfNote": "Carte du soir surtout servie avec baguette (planches, bœuf bourguignon) ; brochettes d'agneau, ailes de poulet et mezze sans pain possibles : demander.",
-   "toConfirm": false
+   "toConfirm": false,
+   "_remove": true
   },
   "r039": {
    "rating": "4,4/5 sur Google (1260 avis), relevé le 10 déc. 2026",
@@ -22165,12 +22208,16 @@
    "gfNote": "Fonio, farine de manioc/attiéké, ignames, patates douces, arachides, bissap, gingembre et plats sénégalais chez Ponty Bistro.",
    "rating": "Ponty Bistro 4,4/5 sur Google (1237 avis) ; Pikine fermé définitivement, relevé le 7 déc. 2026",
    "hours": "Chaque restaurant et épicerie a ses horaires (voir Google Maps) ; la rue est animée de midi au soir",
-   "verification": "Vérifié le 10 déc. 2026 (NYC Tourism)"
+   "verification": "Vérifié le 10 déc. 2026 (NYC Tourism)",
+   "access": "Lieu en bordure d'un secteur à éviter le soir (Harlem, de 111th à 116th St autour de W 112th St) ; y aller de jour ; le soir, taxi ou VTC jusqu'à la porte"
   },
   "r104": {
    "tags_add": [],
    "rating": "4,9/5 sur Google (209 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
+   "trip": "≈ 11 min : ligne 6 jusqu'à 110th St, puis 4 min à pied",
+   "access": "Venir par le métro 6 à 110th St (Lexington Ave), puis 4 min à pied par Lexington Ave ; ne pas venir à pied depuis le métro 6 à 103rd St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (East Harlem (South) (autour d'E 102nd St))",
+   "_noWalk103": true
   },
   "r080": {
    "category": "Escapades d'un jour",
@@ -22229,7 +22276,8 @@
    ],
    "toConfirm": false,
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
-   "rating": "4,3/5 sur Google (1955 avis), relevé le 10 déc. 2026"
+   "rating": "4,3/5 sur Google (1955 avis), relevé le 10 déc. 2026",
+   "access": "Venir par le métro 4, 5 ou 6 à 125th St (Lexington Ave), puis 16 min à pied par 3rd Ave, E 124th St ; ne pas venir à pied depuis le métro 6 à 116th St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (East Harlem (North))"
   },
   "r086": {
    "format": "Céramique pour débutantes « Handbuilding and Wheel (Beginner) » : 6 séances de 3 h pour 495 $ (mercredi soir dès le 13 janvier, jeudi soir dès le 14, samedi après-midi dès le 16), ou 5 lundis soir pour 425 $. Peinture acrylique pour grandes débutantes : 6 séances pour 350 $ (soir) ou 420 $ (journée).",
@@ -22247,7 +22295,10 @@
    "gfNote": "Pas de café-restaurant indiqué pour les ateliers : prévoir son en-cas.",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
    "rating": "4,1/5 sur Google (291 avis), relevé le 10 déc. 2026",
-   "toConfirm": false
+   "toConfirm": false,
+   "trip": "≈ 11 min : ligne 6 jusqu'à 96th St, puis 4 min à pied",
+   "access": "Venir par le métro 6 à 96th St (Lexington Ave), puis 4 min à pied par Lexington Ave ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (E 102nd St, de Lexington à 1st Ave)",
+   "_noWalk103": true
   },
   "r087": {
    "placeType": "Poterie & céramique",
@@ -22302,7 +22353,8 @@
    "gfNote": "Marché couvert : selon les stands présents (cuisine portoricaine, cafés, boulangerie), rien n'est étiqueté sans gluten. Riz, haricots et bananes plantain sont les choix sans gluten par nature.",
    "tags_add": [
     "Incontournable"
-   ]
+   ],
+   "access": "Lieu en bordure d'un secteur à éviter le soir (East Harlem, autour de Park Ave et de la 116th St) ; y aller de jour ; le soir, taxi ou VTC jusqu'à la porte"
   },
   "r045": {
    "rating": "4,4/5 sur Google (974 avis), relevé le 10 déc. 2026",
@@ -22312,7 +22364,8 @@
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "El Café toujours annoncé « bientôt ouvert » (elmuseo.org, déc. 2026) : prévoir son en-cas.",
-   "toConfirm": false
+   "toConfirm": false,
+   "access": "Venir par le métro 2 ou 3 à 110th St (Lenox Ave), puis environ 11 min à pied le long de la 110th St (Central Park North) et de la 5e Avenue ; ne pas venir à pied depuis le métro 6 à 103rd St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (Carver Houses, E 99th à E 106th St entre Madison et Park Ave)"
   },
   "r046": {
    "rating": "4,5/5 sur Google (6554 avis), relevé le 10 déc. 2026",
@@ -22321,7 +22374,8 @@
    "tags_add": [
     "Incontournable"
    ],
-   "crowd": "Le mercredi gratuit (jusqu'à 21h) attire du monde en fin d'après-midi ; en semaine le matin, le musée est presque vide."
+   "crowd": "Le mercredi gratuit (jusqu'à 21h) attire du monde en fin d'après-midi ; en semaine le matin, le musée est presque vide.",
+   "access": "Venir par le métro 2 ou 3 à 110th St (Lenox Ave), puis environ 12 min à pied le long de la 110th St (Central Park North) et de la 5e Avenue ; ne pas venir à pied depuis le métro 6 à 103rd St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (Carver Houses, E 99th à E 106th St entre Madison et Park Ave)"
   },
   "r047": {
    "rating": "4,4/5 sur Google (3192 avis), relevé le 10 déc. 2026",
@@ -22330,7 +22384,10 @@
    "gf": "peu",
    "gfLabel": "Peu d'options GF",
    "gfNote": "Café tenu par Tarallucci e Vino, tous les jours 10h-18h (site du musée) : pâtisseries italiennes, salades, soupes et panini ; aucun plat signalé sans gluten. Pas de nourriture dans les salles.",
-   "toConfirm": false
+   "toConfirm": false,
+   "trip": "≈ 17 min : ligne 6 jusqu'à 96th St, puis 10 min à pied",
+   "access": "Venir par le métro 6 à 96th St (Lexington Ave), puis 10 min à pied par Lexington Ave, E 92nd St, Park Ave ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (Carver Houses, E 99th à E 106th St, entre Madison et Park Ave)",
+   "_noWalk103": true
   },
   "r048": {
    "rating": "4,4/5 sur Google (1915 avis), relevé le 10 déc. 2026",
@@ -22339,7 +22396,10 @@
    "gf": "options",
    "gfLabel": "Options GF",
    "gfNote": "Le restaurant « Lox at the Jewish Museum » sert du pain sans gluten sur demande (carte officielle) ; salades et harengs sont sans gluten par nature.",
-   "toConfirm": false
+   "toConfirm": false,
+   "trip": "≈ 17 min : ligne 6 jusqu'à 96th St, puis 10 min à pied",
+   "access": "Venir par le métro 6 à 96th St (Lexington Ave), puis 10 min à pied par Lexington Ave, E 92nd St, Park Ave ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (Carver Houses, E 99th à E 106th St, entre Madison et Park Ave)",
+   "_noWalk103": true
   },
   "r049": {
    "rating": "4,3/5 sur Google (1312 avis), relevé le 10 déc. 2026",
@@ -22457,7 +22517,8 @@
    "tags_add": [
     "Incontournable"
    ],
-   "crowd": "Le jardin est fermé le lundi ; Arthur Avenue est plus animée le samedi matin (marché couvert)."
+   "crowd": "Le jardin est fermé le lundi ; Arthur Avenue est plus animée le samedi matin (marché couvert).",
+   "access": "Jardin botanique : train Metro-North (Harlem Line) jusqu'à Botanical Garden, en face de l'entrée ; Arthur Avenue : y aller à pied depuis le jardin (environ 21 min par E Fordham Rd et Hoffman St) ; ne pas venir à pied depuis le métro B ou D à Fordham Rd : le chemin traverse un secteur à éviter le soir (Belmont, autour de Webster Ave)"
   },
   "r073": {
    "name": "Riverdale Stables (Cours d'équitation dans le Bronx - accessible en métro !)",
@@ -22596,7 +22657,10 @@
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : piscine fermée hors saison (normal en hiver), note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
    "rating": "4,1/5 sur Google (235 avis), relevé le 10 déc. 2026",
    "toConfirm": false,
-   "crowd": "Le samedi de canicule, file avant l'ouverture (11h) : y aller en semaine ou après la pause de 15h-16h."
+   "crowd": "Le samedi de canicule, file avant l'ouverture (11h) : y aller en semaine ou après la pause de 15h-16h.",
+   "trip": "≈ 18 min : ligne 6 jusqu'à 110th St, puis 11 min à pied",
+   "access": "Venir par le métro 6 à 110th St (Lexington Ave), puis 11 min à pied ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (Washington Houses, E 97th à E 104th St, entre 2nd et 3rd Ave)",
+   "_noWalk103": true
   },
   "r098": {
    "address": "Rockaway Beach & Boardwalk, Queens : métro A direction Far Rockaway jusqu'à Beach 67 St (plages de surf) ou A puis navette S jusqu'à Beach 90/98 St ; NYC Ferry depuis Wall St/Pier 11 (moins d'une heure, 5 $)",
@@ -22624,7 +22688,10 @@
    "hours": "Books of Wonder : tous les jours 11h-19h (site officiel) ; The Corner Bookstore (1313 Madison Ave) : 10h-18h (Shopkeepers)",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
    "rating": "4,8/5 sur Google (584 avis), relevé le 10 déc. 2026",
-   "toConfirm": false
+   "toConfirm": false,
+   "trip": "≈ 15 min : ligne 6 jusqu'à 96th St, puis 8 min à pied",
+   "access": "Venir par le métro 6 à 96th St (Lexington Ave), puis 8 min à pied par Lexington Ave ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (Carver Houses, E 99th à E 106th St, entre Madison et Park Ave)",
+   "_noWalk103": true
   },
   "r102": {
    "priceNote": "Entrée libre ; papeterie japonaise de quelques dollars (stylos, carnets) à beaucoup plus",
@@ -22820,7 +22887,8 @@
    ],
    "crowd": "Brunch gospel du dimanche très demandé : réserver.",
    "rating": "4,3/5 sur Google (9214 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
+   "access": "Brunch et déjeuner : de jour ; le soir, taxi ou VTC jusqu'à la porte et au retour"
   },
   "r315": {
    "tags_add": [
@@ -22828,7 +22896,8 @@
    ],
    "crowd": "Arriver 30 min avant l'office, s'habiller correctement et rester jusqu'à la fin : c'est un culte, pas un spectacle.",
    "rating": "4,4/5 sur Google (212 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
+   "access": "Lieu en bordure d'un secteur à éviter le soir (Harlem, de 111th à 116th St autour de W 112th St) ; y aller de jour ; le soir, taxi ou VTC jusqu'à la porte"
   },
   "r581": {
    "tags_add": [
@@ -22884,7 +22953,8 @@
    ],
    "rating": "4,8/5 sur Google (2994 avis), relevé le 10 déc. 2026",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
-   "crowd": "Le samedi de printemps, séances photo de mariages et de quinceañeras : venir en semaine ou tôt le matin pour le calme."
+   "crowd": "Le samedi de printemps, séances photo de mariages et de quinceañeras : venir en semaine ou tôt le matin pour le calme.",
+   "access": "Venir par le métro 2 ou 3 à 110th St (Lenox Ave), puis environ 11 min à pied le long de la 110th St (Central Park North) et de la 5e Avenue ; ne pas venir à pied depuis le métro 6 à 103rd St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (Carver Houses, E 99th à E 106th St entre Madison et Park Ave)"
   },
   "r497": {
    "tags_add": [
@@ -23005,7 +23075,10 @@
   },
   "r681": {
    "rating": "4,9/5 sur Google (2277 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
+   "trip": "≈ 10 min : ligne 6 jusqu'à 110th St, puis 3 min à pied",
+   "access": "Venir par le métro 6 à 110th St (Lexington Ave), puis 3 min à pied par Lexington Ave, E 110th St ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (East Harlem (South) (autour d'E 102nd St))",
+   "_noWalk103": true
   },
   "r682": {
    "rating": "4,9/5 sur Google (145 avis), relevé le 10 déc. 2026",
@@ -23025,7 +23098,10 @@
   },
   "r686": {
    "rating": "4,9/5 sur Google (1345 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
+   "trip": "≈ 17 min : ligne 6 jusqu'à 96th St, puis 10 min à pied",
+   "access": "Venir par le métro Q à 96th St (2nd Ave), puis 6 min à pied par E 96th St, 2nd Ave (ou le métro 6 à 96th St (Lexington Ave), puis 10 min à pied) ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (Washington Houses, E 97th à E 104th St, entre 2nd et 3rd Ave)",
+   "_noWalk103": true
   },
   "r687": {
    "rating": "5,0/5 sur Google (41 avis), relevé le 10 déc. 2026",
@@ -23047,16 +23123,23 @@
   },
   "r105": {
    "rating": "4,7/5 sur Google (290 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
+   "access": "Venir par le métro 6 à 110th St (Lexington Ave), puis 6 min à pied par Lexington Ave ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (Washington Houses, E 97th à E 104th St, entre 2nd et 3rd Ave)"
   },
   "r106": {
    "rating": "4,6/5 sur Google (541 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
+   "trip": "≈ 19 min : ligne 6 jusqu'à 125th St, puis 8 min à pied",
+   "access": "Venir par le métro 4, 5 ou 6 à 125th St (Lexington Ave), puis 8 min à pied par E 123rd St, E 122nd St, 3rd Ave ; ne pas venir à pied depuis le métro 6 à 116th St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (East Harlem (North))",
+   "_noWalk103": true
   },
   "r107": {
    "rating": "4,2/5 sur Google (159 avis), relevé le 10 déc. 2026",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
-   "priceNote": "🆓 Gratuit (wifi et prises)"
+   "priceNote": "🆓 Gratuit (wifi et prises)",
+   "trip": "≈ 9 min : ligne 6 jusqu'à 96th St, puis 2 min à pied",
+   "access": "Venir par le métro 6 à 96th St (Lexington Ave), puis 2 min à pied ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (E 102nd St, de Lexington à 1st Ave)",
+   "_noWalk103": true
   },
   "r108": {
    "rating": "4,5/5 sur Google (138 avis), relevé le 10 déc. 2026",
@@ -23163,7 +23246,10 @@
   },
   "r130": {
    "rating": "4,2/5 sur Google (851 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
+   "trip": "≈ 17 min : ligne 6 jusqu'à 86th St, puis 8 min à pied",
+   "access": "Venir par le métro 4, 5 ou 6 à 86th St (Lexington Ave), puis 8 min à pied par E 86th St, Madison Ave ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (Carver Houses, E 99th à E 106th St, entre Madison et Park Ave)",
+   "_noWalk103": true
   },
   "r131": {
    "rating": "4,3/5 sur Google (812 avis), relevé le 10 déc. 2026",
@@ -23204,7 +23290,10 @@
   "r141": {
    "rating": "3,3/5 sur Google (964 avis), relevé le 10 déc. 2026",
    "auditNote": "Note Google : 3,3/5 (964 avis, relevé le 10 déc. 2026).",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
+   "trip": "≈ 18 min : ligne 6 jusqu'à 86th St, puis 9 min à pied",
+   "access": "Venir par le métro 4, 5 ou 6 à 86th St (Lexington Ave), puis 9 min à pied par E 86th St, E 89th St, E 90th St ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (Carver Houses, E 99th à E 106th St, entre Madison et Park Ave)",
+   "_noWalk103": true
   },
   "r142": {
    "rating": "4,3/5 sur Google (2140 avis), relevé le 10 déc. 2026",
@@ -23340,7 +23429,8 @@
   },
   "r316": {
    "rating": "4,4/5 sur Google (510 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
+   "_remove": true
   },
   "r317": {
    "rating": "4,4/5 sur Google (507 avis), relevé le 10 déc. 2026",
@@ -23348,7 +23438,8 @@
   },
   "r318": {
    "rating": "4,5/5 sur Google (1436 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
+   "access": "Venir par le métro 4, 5 ou 6 à 125th St (Lexington Ave), puis 9 min à pied par E 122nd St, E 121st St ; ne pas venir à pied depuis le métro 6 à 116th St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (East Harlem (North))"
   },
   "r319": {
    "rating": "4,8/5 sur Google (2905 avis), relevé le 10 déc. 2026",
@@ -23364,7 +23455,8 @@
    "rating": "4,8/5 sur Google (533 avis), relevé le 10 déc. 2026",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
    "priceNote": "Environ 10 à 25 $ selon la soirée",
-   "url": "https://caveat.nyc"
+   "url": "https://caveat.nyc",
+   "access": "Venir par le métro F à 2 Av (Houston St), puis 9 min à pied par East Houston St, 1st Ave, Allen St ; ne pas venir à pied depuis le métro F, J, M ou Z à Delancey St-Essex St : le plus court chemin traverse un secteur à éviter le soir (Lower East Side)"
   },
   "r322": {
    "rating": "4,4/5 sur Google (1801 avis), relevé le 10 déc. 2026",
@@ -23466,7 +23558,8 @@
   },
   "r343": {
    "rating": "4,4/5 sur Google (1721 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
+   "access": "Ouvert le matin et le midi : y aller de jour, par Broadway puis la 86th ou la 87th St"
   },
   "r345": {
    "rating": "4,4/5 sur Google (10856 avis), relevé le 10 déc. 2026",
@@ -23529,7 +23622,8 @@
   },
   "r407": {
    "rating": "4,6/5 sur Google (56 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
+   "_remove": true
   },
   "r408": {
    "rating": "4,6/5 sur Google (4507 avis), relevé le 10 déc. 2026",
@@ -23615,7 +23709,8 @@
    "rating": "4,9/5 sur Google (187 avis), relevé le 10 déc. 2026",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
    "toConfirm": false,
-   "priceNote": "Don suggéré de 5 $"
+   "priceNote": "Don suggéré de 5 $",
+   "_remove": true
   },
   "r527": {
    "rating": "4,7/5 sur Google (38 avis), relevé le 10 déc. 2026",
@@ -23636,7 +23731,10 @@
   "r531": {
    "rating": "4,3/5 sur Google (169 avis), relevé le 10 déc. 2026",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
-   "toConfirm": false
+   "toConfirm": false,
+   "trip": "≈ 11 min : ligne 6 jusqu'à 96th St, puis 4 min à pied",
+   "access": "Venir par le métro 6 à 96th St (Lexington Ave), puis 4 min à pied ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (E 102nd St, de Lexington à 1st Ave)",
+   "_noWalk103": true
   },
   "r429": {
    "rating": "4,4/5 sur Google (9229 avis), relevé le 10 déc. 2026",
@@ -23664,7 +23762,8 @@
   },
   "r436": {
    "rating": "4,4/5 sur Google (93 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
+   "access": "Lieu en bordure d'un secteur à éviter le soir (E 102nd St, de Lexington à 1st Ave) ; y aller de jour ; le soir, taxi ou VTC jusqu'à la porte"
   },
   "r437": {
    "rating": "4,9/5 sur Google (389 avis), relevé le 10 déc. 2026",
@@ -23832,7 +23931,10 @@
   },
   "r153": {
    "rating": "4,2/5 sur Google (727 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
+   "trip": "≈ 14 min : ligne 6 jusqu'à 110th St, puis 7 min à pied",
+   "access": "Venir par le métro 6 à 110th St (Lexington Ave), puis 7 min à pied par Lexington Ave, E 110th St ; ne pas venir à pied depuis le métro 6 à 103rd St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (Washington Houses, E 97th à E 104th St, entre 2nd et 3rd Ave)",
+   "_noWalk103": true
   },
   "r154": {
    "rating": "4,1/5 sur Google (2433 avis), relevé le 10 déc. 2026",
@@ -23844,7 +23946,10 @@
   },
   "r156": {
    "rating": "3,8/5 sur Google (327 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
+   "trip": "≈ 10 min : ligne 6 jusqu'à 86th St, puis 1 min à pied",
+   "access": "Venir par le métro 4, 5 ou 6 à 86th St (Lexington Ave), puis 1 min à pied par Lexington Ave ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (E 102nd St, de Lexington à 1st Ave)",
+   "_noWalk103": true
   },
   "r157": {
    "rating": "4,5/5 sur Google (649 avis), relevé le 10 déc. 2026",
@@ -23852,19 +23957,45 @@
   },
   "r158": {
    "rating": "4,4/5 sur Google (5833 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
+   "access": "Venir par le métro 4, 5 ou 6 à 125th St (Lexington Ave), puis 15 min à pied par 3rd Ave, E 124th St ; ne pas venir à pied depuis le métro 6 à 116th St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (East Harlem (North))"
   },
   "r159": {
    "rating": "4,0/5 sur Google (3134 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
+   "trip": "≈ 12 min : ligne 6 jusqu'à 86th St, puis 3 min à pied",
+   "access": "Venir par le métro 4, 5 ou 6 à 86th St (Lexington Ave), puis 3 min à pied par E 86th St ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (E 102nd St, de Lexington à 1st Ave)",
+   "_noWalk103": true
   },
   "r160": {
    "rating": "4,8/5 sur Google (98 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
+   "trip": "≈ 13 min : ligne 6 jusqu'à 96th St, puis 6 min à pied",
+   "access": "Venir par le métro 6 à 96th St (Lexington Ave), puis 6 min à pied par 3rd Ave ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (E 102nd St, de Lexington à 1st Ave)",
+   "_noWalk103": true
   },
   "r161": {
    "rating": "2,6/5 sur Google (126 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
+   "pins": [
+    [
+     40.78602,
+     -73.95081,
+     "Lexington & 96th"
+    ],
+    [
+     40.78209,
+     -73.9512,
+     "3rd Ave & 92nd"
+    ],
+    [
+     40.8081,
+     -73.9464,
+     "125th St"
+    ]
+   ],
+   "address": "1500 Lexington Ave (96th-97th St), NY 10029 | 1622 3rd Ave (91st-92nd St), NY 10128 | 115 W 125th St, NY 10027",
+   "access": "Magasins de Lexington Ave (96th St) et de la 3rd Ave (92nd St) : venir par le métro 6 à 96th St (Lexington Ave) ; ne pas descendre à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (E 102nd St, de Lexington à 1st Ave) ; magasin de 125th St : métro 2 ou 3 à 125th St (Lenox Ave), à 2 min"
   },
   "r162": {
    "rating": "3,0/5 sur Google (106 avis), relevé le 10 déc. 2026",
@@ -23881,17 +24012,20 @@
   "r165": {
    "rating": "4,3/5 sur Google (786 avis), relevé le 10 déc. 2026",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
-   "priceNote": "Petits prix : marques dégriffées, souvent 20 à 60 % sous le prix d'origine"
+   "priceNote": "Petits prix : marques dégriffées, souvent 20 à 60 % sous le prix d'origine",
+   "access": "Venir par le métro 4, 5 ou 6 à 125th St (Lexington Ave), puis 16 min à pied par 3rd Ave, E 124th St ; ne pas venir à pied depuis le métro 6 à 116th St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (East Harlem (North))"
   },
   "r166": {
    "rating": "3,9/5 sur Google (280 avis), relevé le 10 déc. 2026",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
-   "priceNote": "Petits prix : marques dégriffées, souvent 20 à 60 % sous le prix d'origine"
+   "priceNote": "Petits prix : marques dégriffées, souvent 20 à 60 % sous le prix d'origine",
+   "access": "Venir par le métro 4, 5 ou 6 à 125th St (Lexington Ave), puis 16 min à pied par 3rd Ave, E 124th St ; ne pas venir à pied depuis le métro 6 à 116th St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (East Harlem (North))"
   },
   "r167": {
    "rating": "4,8/5 sur Google (7191 avis), relevé le 10 déc. 2026",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
-   "priceNote": "Meubles à petits prix (canapés dès quelques centaines de dollars) ; livraison payante"
+   "priceNote": "Meubles à petits prix (canapés dès quelques centaines de dollars) ; livraison payante",
+   "access": "Venir par le métro 4, 5 ou 6 à 125th St (Lexington Ave), puis 16 min à pied par 3rd Ave, E 124th St ; ne pas venir à pied depuis le métro 6 à 116th St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (East Harlem (North))"
   },
   "r168": {
    "rating": "4,5/5 sur Google (1462 avis), relevé le 10 déc. 2026",
@@ -23935,7 +24069,8 @@
   },
   "r571": {
    "rating": "5,0/5 sur Google (16 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
+   "access": "Lieu en bordure d'un secteur à éviter le soir (Washington Houses, E 97th à E 104th St entre 2nd et 3rd Ave) ; y aller de jour ; le soir, taxi ou VTC jusqu'à la porte"
   },
   "r572": {
    "rating": "4,7/5 sur Google (26 avis), relevé le 10 déc. 2026",
@@ -24040,7 +24175,8 @@
   },
   "r733": {
    "rating": "4,7/5 sur Google (47967 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
+   "access": "Lieu en bordure d'un secteur à éviter le soir (Hell's Kitchen, côté 11th Ave) ; y aller de jour ; le soir, taxi ou VTC jusqu'à la porte"
   },
   "r735": {
    "rating": "4,7/5 sur Google (15609 avis), relevé le 10 déc. 2026",
@@ -24052,7 +24188,8 @@
   },
   "r739": {
    "rating": "4,6/5 sur Google (40369 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
+   "access": "Venir par le métro 2 ou 5 à E 180 St (Boston Road), puis 18 min à pied par Boston Road ; ne pas venir à pied depuis le métro 2 ou 5 à West Farms Sq-E Tremont Av (Boston Road) : le plus court chemin traverse un secteur à éviter le soir (West Farms (autour de Boston Road))"
   },
   "r749": {
    "hours": "Mar-dim, en soirée et en matinée le week-end (horaires sur le site du spectacle) ; dernière représentation le 3 janvier 2027",
@@ -24074,7 +24211,10 @@
   "r054": {
    "toConfirm": false,
    "verification": "Vérifié web déc. 2026 ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
-   "hours": "1730 2nd Ave : lun-sam 11h-19h, dim 12h-17h (site Housing Works, 19 déc. 2026) | 245 W 10th St : lun-sam 12h-19h, dim 12h-17h (horaires fêtes variables)"
+   "hours": "1730 2nd Ave : lun-sam 11h-19h, dim 12h-17h (site Housing Works, 19 déc. 2026) | 245 W 10th St : lun-sam 12h-19h, dim 12h-17h (horaires fêtes variables)",
+   "trip": "≈ 18 min : ligne 6 jusqu'à 86th St, puis 9 min à pied",
+   "access": "Venir par le métro Q à 86th St (2nd Ave), puis 4 min à pied par 2nd Ave (ou le métro 4, 5 ou 6 à 86th St (Lexington Ave), puis 9 min à pied) ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (Washington Houses, E 97th à E 104th St, entre 2nd et 3rd Ave)",
+   "_noWalk103": true
   },
   "r062": {
    "toConfirm": false,
@@ -24112,7 +24252,8 @@
   "r302": {
    "url": "https://daviscenter.centralparknyc.org",
    "priceNote": "Parc gratuit ; patinoire du Davis Center payante l'hiver (location de patins 10 $), piscine gratuite l'été",
-   "verification": "Vérifié le 9 déc. 2026 : patinoire Gottesman ouverte depuis nov. 2025 (Central Park Conservancy) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)"
+   "verification": "Vérifié le 9 déc. 2026 : patinoire Gottesman ouverte depuis nov. 2025 (Central Park Conservancy) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
+   "access": "Venir par le métro 2 ou 3 à 110th St (Lenox Ave), puis 7 min à pied par Malcolm X Blvd ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (Carver Houses, E 99th à E 106th St, entre Madison et Park Ave)"
   },
   "r303": {
    "url": "https://www.centralparknyc.org/locations/jacqueline-kennedy-onassis-reservoir",
@@ -24350,7 +24491,9 @@
    "tags_add": [
     "Perle cachée"
    ],
-   "access": "Secteur à éviter le soir à 230 m à l'ouest : de 112th à 117th St, entre Park Ave et la 3e Avenue ; ne pas prendre le métro 6 à 116th St (Lexington Ave) ; venir par le métro 4, 5 ou 6 à 125th St (Lexington Ave), 125th St vers l'est jusqu'à la 2e Avenue, la descendre jusqu'à 117th St, puis 117th St vers l'ouest jusqu'au n° 209 ; dîner le soir : taxi ou VTC conseillé"
+   "access": "Secteur à éviter le soir à 230 m à l'ouest : de 112th à 117th St, entre Park Ave et la 3e Avenue ; ne pas prendre le métro 6 à 116th St (Lexington Ave) ; venir par le métro 4, 5 ou 6 à 125th St (Lexington Ave), 125th St vers l'est jusqu'à la 2e Avenue, la descendre jusqu'à 117th St, puis 117th St vers l'ouest jusqu'au n° 209 ; dîner le soir : taxi ou VTC conseillé",
+   "trip": "≈ 23 min : ligne 6 jusqu'à 125th St, puis 12 min à pied",
+   "_noWalk103": true
   },
   "r969": {
    "tags_add": [
@@ -24369,6 +24512,66 @@
   },
   "r954": {
    "access": "Venir par le métro 2/3 à 125th St (Lenox Ave) ; le soir, éviter Lenox Ave au nord de 126th St (secteur à éviter de 127th à 131st St)"
+  },
+  "r423": {
+   "access": "Venir par le métro 3 à Harlem-148 St, puis 16 min à pied par Adam Clayton Powell Jr. Blvd, Harlem River Drive, Frederick Douglass Blvd ; ne pas venir à pied depuis le métro B ou D à 155th St : le plus court chemin traverse un secteur à éviter le soir (Harlem (North) (autour de W 155th St))"
+  },
+  "r575": {
+   "access": "Venir par le métro A à 190th St (Fort Washington Ave), puis 11 min à pied par Fort Washington Ave, Margaret Corbin Plaza, Margaret Corbin Drive ; ne pas venir à pied depuis le métro A à Dyckman St (Fort Washington Ave) : le plus court chemin traverse un secteur à éviter le soir (Inwood)"
+  },
+  "r586": {
+   "trip": "≈ 11 min : ligne 6 jusqu'à 96th St, puis 4 min à pied",
+   "access": "Venir par le métro 6 à 96th St (Lexington Ave), puis 4 min à pied ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (E 102nd St, de Lexington à 1st Ave)",
+   "_noWalk103": true
+  },
+  "r766": {
+   "trip": "≈ 19 min : ligne 6 jusqu'à 96th St, puis 12 min à pied",
+   "access": "Venir par le métro Q à 86th St (2nd Ave), puis 8 min à pied par E 86th St (ou le métro 6 à 96th St (Lexington Ave), puis 12 min à pied) ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (Washington Houses, E 97th à E 104th St, entre 2nd et 3rd Ave)",
+   "_noWalk103": true
+  },
+  "r767": {
+   "access": "Venir par le métro 1 à 215th St, puis 8 min à pied par W 215th St, Park Terrace West, Cooper St ; ne pas venir à pied depuis le métro A à Inwood-207 St (Fort Washington Ave) : le plus court chemin traverse un secteur à éviter le soir (Inwood (autour de Broadway))"
+  },
+  "r900": {
+   "trip": "≈ 12 min : ligne 6 jusqu'à 96th St, puis 5 min à pied",
+   "access": "Venir par le métro 6 à 96th St (Lexington Ave), puis 5 min à pied par Lexington Ave ; ne pas venir à pied depuis le métro 6 à 103rd St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (E 102nd St, de Lexington à 1st Ave)",
+   "_noWalk103": true
+  },
+  "r901": {
+   "trip": "≈ 21 min : ligne 6 jusqu'à 125th St, puis 10 min à pied",
+   "access": "Venir par le métro 4, 5 ou 6 à 125th St (Lexington Ave), puis 10 min à pied par Lexington Ave, Park Ave ; ne pas venir à pied depuis le métro 6 à 116th St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (East Harlem (North))",
+   "_noWalk103": true
+  },
+  "r903": {
+   "trip": "≈ 13 min : ligne 6 jusqu'à 110th St, puis 6 min à pied",
+   "access": "Venir par le métro 6 à 110th St (Lexington Ave), puis 6 min à pied par Lexington Ave, E 110th St ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (Washington Houses, E 97th à E 104th St, entre 2nd et 3rd Ave)",
+   "_noWalk103": true
+  },
+  "r904": {
+   "trip": "≈ 12 min : ligne 6 jusqu'à 110th St, puis 5 min à pied",
+   "access": "Venir par le métro 6 à 110th St (Lexington Ave), puis 5 min à pied par Lexington Ave ; ne pas venir à pied depuis le métro 6 à 103rd St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (East Harlem (South) (autour d'E 102nd St))",
+   "_noWalk103": true
+  },
+  "r905": {
+   "trip": "≈ 22 min : ligne 6 jusqu'à 125th St, puis 11 min à pied",
+   "access": "Venir par le métro 4, 5 ou 6 à 125th St (Lexington Ave), puis 11 min à pied par E 123rd St, E 122nd St ; ne pas venir à pied depuis le métro 6 à 116th St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (East Harlem (North))",
+   "_noWalk103": true
+  },
+  "r907": {
+   "trip": "≈ 24 min : ligne 6 jusqu'à 125th St, puis 13 min à pied",
+   "access": "Venir par le métro 4, 5 ou 6 à 125th St (Lexington Ave), puis 13 min à pied par E 123rd St, E 122nd St, 3rd Ave ; ne pas venir à pied depuis le métro 6 à 116th St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (East Harlem (North))",
+   "_noWalk103": true
+  },
+  "r924": {
+   "access": "Venir par le métro 4, 5 ou 6 à 125th St (Lexington Ave), puis 11 min à pied par Lexington Ave, E 126th St, Park Ave ; ne pas venir à pied depuis le métro 2 ou 3 à 125th St (Lenox Ave) : le plus court chemin traverse un secteur à éviter le soir (Harlem (North))"
+  },
+  "r930": {
+   "access": "Venir par le métro B ou C à 86th St (Central Park West), puis 7 min à pied par Central Park West ; ne pas venir à pied depuis le métro 1 à 86th St (Broadway) : le plus court chemin traverse un secteur à éviter le soir (Upper West Side (Central) (autour d'Amsterdam Ave))"
+  },
+  "r938": {
+   "trip": "≈ 11 min : ligne 6 jusqu'à 96th St, puis 4 min à pied",
+   "access": "Venir par le métro 6 à 96th St (Lexington Ave), puis 4 min à pied par Lexington Ave ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (E 102nd St, de Lexington à 1st Ave)",
+   "_noWalk103": true
   }
  }
 }

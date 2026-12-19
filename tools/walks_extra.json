@@ -1,6 +1,11 @@
 {
  "_source": "Sécurité : agressions (vols avec violence, agressions graves, viols) signalées à la NYPD de janvier à septembre 2026 à moins de 200 m de chaque étape (NYC Open Data 5uac-w243), relevé le 10 déc. 2026. Cafés : note Google relevée le 10 déc. 2026 (ou fiche du guide).",
- "removed": [],
+ "removed": [
+  "w02",
+  "w03",
+  "w04",
+  "w22"
+ ],
  "safety": {
   "w02": "jour",
   "w03": "jour",
@@ -32,7 +37,10 @@
   "w105": "soir",
   "w106": "soir",
   "w108": "soir",
-  "w109": "jour"
+  "w109": "jour",
+  "w01": "jour",
+  "w26": "jour",
+  "w14": "jour"
  },
  "safetyText": {
   "jour": "Sûre de jour mais moins le soir : le quartier compte plus d'agressions signalées que la plupart des balades du guide. Le soir, restez sur les avenues animées et rentrez en taxi ou en métro.",
@@ -43,7 +51,11 @@
   "w62": "Parc calme et fréquenté de jour. Après la nuit tombée, évitez les allées boisées et sortez par les grandes entrées.",
   "w85": "Parc calme et fréquenté de jour. Après la nuit tombée, évitez les allées boisées et sortez par les grandes entrées.",
   "w106": "Très fréquenté jusque tard dans la nuit. Garder son sac fermé devant soi, refuser les personnages costumés qui réclament de l'argent après une photo, et rentrer par les avenues éclairées.",
-  "w109": "Sûre de jour mais moins le soir : hors saison et après la fermeture des manèges, le boardwalk se vide. Y aller de jour et rentrer avant la nuit."
+  "w109": "Sûre de jour mais moins le soir : hors saison et après la fermeture des manèges, le boardwalk se vide. Y aller de jour et rentrer avant la nuit.",
+  "w01": "Ne pas venir à pied depuis 103 St (ligne 6) : le chemin coupe par Carver Houses, entre Madison et Park Ave (secteur à éviter le soir). Retour par le même chemin, ou en bus M1, M2, M3 ou M4 sur la 5e Avenue.",
+  "w26": "Parc calme de jour. Pour repartir des Cloîtres, revenir à 190 St (ligne A) par le parc ou prendre le bus M4 devant l'entrée ; ne pas descendre à pied vers Dyckman St (secteur à éviter le soir côté Inwood).",
+  "w52": "Sûre de jour. Rester sur Hancock St, Jefferson Ave et Halsey St ; ne pas monter vers Herbert Von King Park ni Marcus Garvey Blvd (secteur à éviter le soir).",
+  "w14": "Rester sur Broadway, Columbus Ave et Riverside Drive ; le soir, éviter Amsterdam Ave entre la 84th et la 91st St (secteur à éviter)."
  },
  "cafes": {
   "w01": {
