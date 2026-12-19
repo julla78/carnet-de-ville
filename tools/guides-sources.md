@@ -81,7 +81,7 @@ notifications (Kushlev et coll. 2016 ; Mark et coll. 2008), découper, se pardon
 plan (Masicampo et Baumeister 2011), entrelacement (Brunmair et Richter 2019).
 Peu prouvé : Eisenhower (grille non testée ; effet d'urgence prouvé, Zhu et coll. 2018),
 Pareto, « eat the frog », loi de Parkinson (échéances : non répliqué, Hyndman et Bisin,
-Psychol Sci 2026), deux minutes, deep work, Pomodoro (Smits et coll., Behav Sci 2025),
+Psychol Sci 2026), deux minutes, deep work, 
 Zeigarnik (mémoire : pas d'avantage, méta-analyse 2025).
-Réfuté : styles d'apprentissage (Pashler et coll. 2008).
+Retirés à la demande de Julie (19 déc.) : Pomodoro (Smits et coll. 2025 : le découpage fixe ne fait pas mieux, fatigue plus rapide) et styles d'apprentissage (Pashler et coll. 2008, réfuté).
 Livres jeunesse par âge : déplacés de Lire (Ricochet, BnF CNLJ).
