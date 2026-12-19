@@ -527,38 +527,47 @@ const OSER = [
      peu      = idée populaire sans preuve directe, ou non répliquée
      refute   = contredit par les études
    ========================================================================== */
+/* Deux badges (choix de Julie, 19 déc.) : prouvé et probable = « Validé par la
+   recherche » ; peu prouvé = « À tester sur soi », avec un essai de 3 jours et
+   une case locale « Je la garde » (carnet.garde). Les cartes validées d'abord. */
 const LVL = {
-  prouve: ["Prouvé", "lvl--prouve"],
-  probable: ["Probable", "lvl--probable"],
-  peu: ["Peu prouvé", "lvl--peu"],
-  refute: ["Réfuté", "lvl--refute"],
+  prouve: ["🔬 Validé par la recherche", "lvl--prouve"],
+  probable: ["🔬 Validé par la recherche", "lvl--prouve"],
+  peu: ["🧪 À tester sur soi", "lvl--peu"],
 };
 const src = (list) => list.map(([u, l]) => PUB(u, l)).join(", ");
+const slug = (t) => t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 60);
 let cardN = 0;
 const carte = (c) => {
   const id = `gc${++cardN}`;
   const [lvl, cls] = LVL[c.lvl];
+  const test = c.lvl === "peu", key = slug(c.t);
+  const kept = (carnet.garde || []).includes(key);
   return `
-  <article class="gcard">
+  <article class="gcard${kept ? " is-kept" : ""}">
     <div class="gcard__inner">
       <button class="gcard__face gcard__front" data-flip="${id}" aria-expanded="false" aria-controls="${id}">
         <span class="lvl ${cls}">${lvl}</span>
         <span class="gcard__title">${c.t}</span>
         <span class="gcard__idea">${c.idea}</span>
+        ${kept ? `<span class="gcard__kept">✓ Je la garde</span>` : ""}
         <span class="gcard__turn" aria-hidden="true">Retourner ↻</span>
       </button>
       <div class="gcard__face gcard__back" id="${id}" aria-hidden="true">
         <p class="gcard__why"><strong>Ce qu'on sait</strong> : ${c.why}</p>
         <p class="gcard__tip"><strong>L'astuce</strong> : ${c.tip}</p>
         <p class="gcard__defi"><strong>Mini-défi</strong> : ${c.defi}</p>
+        ${test ? `<p class="gcard__essai">🧪 Essaie-la 3 jours, garde-la si ça marche pour toi.</p>
+        <label class="gcard__garde"><input type="checkbox" data-garde="${key}" tabindex="-1" ${kept ? "checked" : ""}> Je la garde</label>` : ""}
         <p class="gtips__src">Sources : ${src(c.src)}.</p>
         <button class="gcard__turn gcard__turnback" data-flip="${id}" tabindex="-1">↺ Retourner</button>
       </div>
     </div>
   </article>`;
 };
-const cartes = (list) => `<div class="gcards">${list.map(carte).join("")}</div>`;
-const LEGENDE = `<p class="glegend"><span class="lvl lvl--prouve">Prouvé</span> <span class="lvl lvl--probable">Probable</span> <span class="lvl lvl--peu">Peu prouvé</span> : le niveau de preuve de chaque théorie. Touchez une carte pour la retourner.</p>`;
+const RANK = { prouve: 0, probable: 0, peu: 1 };
+const cartes = (list) => `<div class="gcards">${list.map((c, i) => [c, i]).sort((a, b) => RANK[a[0].lvl] - RANK[b[0].lvl] || a[1] - b[1]).map(([c]) => carte(c)).join("")}</div>`;
+const LEGENDE = `<p class="glegend"><span class="lvl lvl--prouve">🔬 Validé par la recherche</span> : des études solides montrent que ça aide. <span class="lvl lvl--peu">🧪 À tester sur soi</span> : une méthode connue, pas encore vérifiée par la recherche ; on l'essaie trois jours et on la garde si elle marche. Touchez une carte pour la retourner.</p>`;
 
 const APA = ["https://www.apa.org/topics/research/multitasking", "American Psychological Association"];
 const MONSELL = ["https://pubmed.ncbi.nlm.nih.gov/12639695/", "Monsell, Trends in Cognitive Sciences, 2003"];
@@ -570,7 +579,7 @@ const TRAVAIL = [
   {
     id: "organiser", label: "S'organiser",
     html: () => `
-      ${intro("Les grandes théories pour choisir quoi faire et quand. Certaines sont prouvées, d'autres sont surtout des repères pratiques : c'est indiqué sur chaque carte.")}
+      ${intro("Les grandes théories pour choisir quoi faire et quand. D'abord celles que la recherche valide, puis celles à tester sur soi.")}
       ${LEGENDE}
       ${cartes([
         { t: "La matrice d'Eisenhower", lvl: "peu",
@@ -827,7 +836,9 @@ export function bindGuide(root, id) {
       front.setAttribute("aria-expanded", open);
       front.tabIndex = open ? -1 : 0;
       back.setAttribute("aria-hidden", !open);
-      back.querySelectorAll("a, button").forEach((x) => { x.tabIndex = open ? 0 : -1; });
+      const inner = card.querySelector(".gcard__inner");
+      inner.style.minHeight = open ? `${back.offsetHeight}px` : "";
+      back.querySelectorAll("a, button, input").forEach((x) => { x.tabIndex = open ? 0 : -1; });
       (open ? back.querySelector(".gcard__turnback") : front).focus({ preventScroll: true });
       return;
     }
@@ -844,6 +855,18 @@ export function bindGuide(root, id) {
   root.addEventListener("change", (e) => {
     const t = e.target;
     if (active === "boussole" && t.closest(".bous")) { bousChange(e, root); return; }
+    if (t.matches("[data-garde]")) {
+      const set = new Set(carnet.garde || []);
+      t.checked ? set.add(t.dataset.garde) : set.delete(t.dataset.garde);
+      carnet.garde = [...set];
+      save();
+      const card = t.closest(".gcard");
+      card.classList.toggle("is-kept", t.checked);
+      const front = card.querySelector(".gcard__front"), tag = front.querySelector(".gcard__kept");
+      if (t.checked && !tag) front.querySelector(".gcard__turn").insertAdjacentHTML("beforebegin", `<span class="gcard__kept">✓ Je la garde</span>`);
+      if (!t.checked && tag) tag.remove();
+      return;
+    }
     if (t.matches("[data-rep-time]")) {
       const r = R();
       if (/^\d{2}:\d{2}$/.test(t.value)) r.t[t.dataset.repTime] = t.value; else delete r.t[t.dataset.repTime];

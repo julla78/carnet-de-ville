@@ -208,6 +208,7 @@
     if ("voyage" in c) out.voyage = sanitizeVoyage(c.voyage);
     if ("reperes" in c) out.reperes = sanitizeReperes(c.reperes);
     if ("boussole" in c) out.boussole = sanitizeBoussole(c.boussole);
+    if ("garde" in c) out.garde = strList(c.garde).filter((id) => SAFE_ID.test(id)).slice(0, 100);
     out.updatedAt = typeof c.updatedAt === "string" && !Number.isNaN(Date.parse(c.updatedAt)) ? c.updatedAt : null;
     return out;
   }
@@ -1514,7 +1515,7 @@
     },
     { id: "fetes", fam: "vivre", title: "F\xEAtes & rituels", lede: "Les f\xEAtes que vivent les Am\xE9ricains, et comment les New-Yorkais les c\xE9l\xE8brent.", rituals: true },
     { id: "cuisiner", fam: "vivre", title: "Cuisiner", lede: "Des sites de recettes fiables : cuisine fran\xE7aise, d\xEEners rapides, \xE9quivalences avec les ingr\xE9dients d'ici, \xE9pices du monde et, si besoin, sans gluten.", guide: "cuisiner", kw: "cuisine recettes \xE9pices farine cr\xE8me sans gluten" },
-    { id: "travail", fam: "vivre", title: "Productivit\xE9", lede: "Les th\xE9ories pour s'organiser, se concentrer, passer \xE0 l'action, finir sa journ\xE9e et apprendre, chacune avec son niveau de preuve, en cartes \xE0 retourner.", guide: "travail", kw: "productivit\xE9 travail organisation eisenhower pareto concentration procrastination m\xE9moire r\xE9vision" },
+    { id: "travail", fam: "vivre", title: "Productivit\xE9", lede: "Les th\xE9ories pour s'organiser, se concentrer, passer \xE0 l'action, finir sa journ\xE9e et apprendre, en cartes \xE0 retourner : d'abord ce que la recherche valide, puis des m\xE9thodes \xE0 tester sur soi.", guide: "travail", kw: "productivit\xE9 travail organisation eisenhower pareto concentration procrastination m\xE9moire r\xE9vision" },
     {
       id: "travailler",
       fam: "vivre",
@@ -3492,37 +3493,43 @@
     }
   ];
   var LVL = {
-    prouve: ["Prouv\xE9", "lvl--prouve"],
-    probable: ["Probable", "lvl--probable"],
-    peu: ["Peu prouv\xE9", "lvl--peu"],
-    refute: ["R\xE9fut\xE9", "lvl--refute"]
+    prouve: ["\u{1F52C} Valid\xE9 par la recherche", "lvl--prouve"],
+    probable: ["\u{1F52C} Valid\xE9 par la recherche", "lvl--prouve"],
+    peu: ["\u{1F9EA} \xC0 tester sur soi", "lvl--peu"]
   };
   var src = (list2) => list2.map(([u, l]) => PUB(u, l)).join(", ");
+  var slug = (t) => t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 60);
   var cardN = 0;
   var carte = (c) => {
     const id = `gc${++cardN}`;
     const [lvl, cls] = LVL[c.lvl];
+    const test = c.lvl === "peu", key = slug(c.t);
+    const kept = (carnet.garde || []).includes(key);
     return `
-  <article class="gcard">
+  <article class="gcard${kept ? " is-kept" : ""}">
     <div class="gcard__inner">
       <button class="gcard__face gcard__front" data-flip="${id}" aria-expanded="false" aria-controls="${id}">
         <span class="lvl ${cls}">${lvl}</span>
         <span class="gcard__title">${c.t}</span>
         <span class="gcard__idea">${c.idea}</span>
+        ${kept ? `<span class="gcard__kept">\u2713 Je la garde</span>` : ""}
         <span class="gcard__turn" aria-hidden="true">Retourner \u21BB</span>
       </button>
       <div class="gcard__face gcard__back" id="${id}" aria-hidden="true">
         <p class="gcard__why"><strong>Ce qu'on sait</strong> : ${c.why}</p>
         <p class="gcard__tip"><strong>L'astuce</strong> : ${c.tip}</p>
         <p class="gcard__defi"><strong>Mini-d\xE9fi</strong> : ${c.defi}</p>
+        ${test ? `<p class="gcard__essai">\u{1F9EA} Essaie-la 3 jours, garde-la si \xE7a marche pour toi.</p>
+        <label class="gcard__garde"><input type="checkbox" data-garde="${key}" tabindex="-1" ${kept ? "checked" : ""}> Je la garde</label>` : ""}
         <p class="gtips__src">Sources : ${src(c.src)}.</p>
         <button class="gcard__turn gcard__turnback" data-flip="${id}" tabindex="-1">\u21BA Retourner</button>
       </div>
     </div>
   </article>`;
   };
-  var cartes = (list2) => `<div class="gcards">${list2.map(carte).join("")}</div>`;
-  var LEGENDE = `<p class="glegend"><span class="lvl lvl--prouve">Prouv\xE9</span> <span class="lvl lvl--probable">Probable</span> <span class="lvl lvl--peu">Peu prouv\xE9</span> : le niveau de preuve de chaque th\xE9orie. Touchez une carte pour la retourner.</p>`;
+  var RANK2 = { prouve: 0, probable: 0, peu: 1 };
+  var cartes = (list2) => `<div class="gcards">${list2.map((c, i) => [c, i]).sort((a, b) => RANK2[a[0].lvl] - RANK2[b[0].lvl] || a[1] - b[1]).map(([c]) => carte(c)).join("")}</div>`;
+  var LEGENDE = `<p class="glegend"><span class="lvl lvl--prouve">\u{1F52C} Valid\xE9 par la recherche</span> : des \xE9tudes solides montrent que \xE7a aide. <span class="lvl lvl--peu">\u{1F9EA} \xC0 tester sur soi</span> : une m\xE9thode connue, pas encore v\xE9rifi\xE9e par la recherche ; on l'essaie trois jours et on la garde si elle marche. Touchez une carte pour la retourner.</p>`;
   var APA = ["https://www.apa.org/topics/research/multitasking", "American Psychological Association"];
   var MONSELL = ["https://pubmed.ncbi.nlm.nih.gov/12639695/", "Monsell, Trends in Cognitive Sciences, 2003"];
   var GOLLW = ["https://kops.uni-konstanz.de/entities/publication/2e749bfb-8533-437c-8203-7e788c910c5f", "Gollwitzer et Sheeran, 2006 (94 \xE9tudes)"];
@@ -3533,7 +3540,7 @@
       id: "organiser",
       label: "S'organiser",
       html: () => `
-      ${intro("Les grandes th\xE9ories pour choisir quoi faire et quand. Certaines sont prouv\xE9es, d'autres sont surtout des rep\xE8res pratiques : c'est indiqu\xE9 sur chaque carte.")}
+      ${intro("Les grandes th\xE9ories pour choisir quoi faire et quand. D'abord celles que la recherche valide, puis celles \xE0 tester sur soi.")}
       ${LEGENDE}
       ${cartes([
         {
@@ -3862,7 +3869,9 @@
         front2.setAttribute("aria-expanded", open);
         front2.tabIndex = open ? -1 : 0;
         back2.setAttribute("aria-hidden", !open);
-        back2.querySelectorAll("a, button").forEach((x) => {
+        const inner = card4.querySelector(".gcard__inner");
+        inner.style.minHeight = open ? `${back2.offsetHeight}px` : "";
+        back2.querySelectorAll("a, button, input").forEach((x) => {
           x.tabIndex = open ? 0 : -1;
         });
         (open ? back2.querySelector(".gcard__turnback") : front2).focus({ preventScroll: true });
@@ -3882,6 +3891,18 @@
       const t = e.target;
       if (active === "boussole" && t.closest(".bous")) {
         onChange(e, root);
+        return;
+      }
+      if (t.matches("[data-garde]")) {
+        const set = new Set(carnet.garde || []);
+        t.checked ? set.add(t.dataset.garde) : set.delete(t.dataset.garde);
+        carnet.garde = [...set];
+        save();
+        const card4 = t.closest(".gcard");
+        card4.classList.toggle("is-kept", t.checked);
+        const front2 = card4.querySelector(".gcard__front"), tag = front2.querySelector(".gcard__kept");
+        if (t.checked && !tag) front2.querySelector(".gcard__turn").insertAdjacentHTML("beforebegin", `<span class="gcard__kept">\u2713 Je la garde</span>`);
+        if (!t.checked && tag) tag.remove();
         return;
       }
       if (t.matches("[data-rep-time]")) {
@@ -15037,7 +15058,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
   )}
     ${q(
     "Mieux m'organiser, me concentrer, retenir ?",
-    `<p>Rubrique \xAB Productivit\xE9 \xBB (famille Vivre ici) : des cartes \xE0 retourner, une par th\xE9orie (Eisenhower, Pareto, \xAB si\u2026 alors\u2026 \xBB, pratique espac\xE9e\u2026). Chacune porte son niveau de preuve : <strong>Prouv\xE9</strong>, <strong>Probable</strong> ou <strong>Peu prouv\xE9</strong>. Au dos : ce qu'on sait, une astuce et un mini-d\xE9fi.</p>`
+    `<p>Rubrique \xAB Productivit\xE9 \xBB (famille Vivre ici) : des cartes \xE0 retourner, une par th\xE9orie (Eisenhower, Pareto, \xAB si\u2026 alors\u2026 \xBB, pratique espac\xE9e\u2026). Chacune porte un badge : <strong>\u{1F52C} Valid\xE9 par la recherche</strong> (en premier) ou <strong>\u{1F9EA} \xC0 tester sur soi</strong>. Au dos : ce qu'on sait, une astuce et un mini-d\xE9fi ; pour les cartes \xE0 tester, un essai de trois jours et une case \xAB Je la garde \xBB (gard\xE9e sur ce t\xE9l\xE9phone).</p>`
   )}
     ${q(
     "Retirer un filtre, ou tout remettre \xE0 z\xE9ro ?",
