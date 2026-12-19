@@ -89,6 +89,7 @@ export function sanitizeCarnet(raw) {
     .map((v) => ({ title: str(v.title, 300), url: str(v.url, 1000) })).filter((v) => v.url);
   if ("english" in c) out.english = sanitizeEnglish(c.english);
   if ("voyage" in c) out.voyage = sanitizeVoyage(c.voyage);
+  if ("reperes" in c) out.reperes = sanitizeReperes(c.reperes);
   out.updatedAt = typeof c.updatedAt === "string" && !Number.isNaN(Date.parse(c.updatedAt)) ? c.updatedAt : null;
   return out;
 }
@@ -109,6 +110,18 @@ function sanitizeVoyage(v) {
     .map((c) => ({ id: c.id, text: str(c.text, 120), sec: str(c.sec, 60) })).slice(0, 300);
   out.valise = { done, where, hidden: strList(va.hidden).filter((id) => SAFE_ID.test(id)), custom };
   return out;
+}
+
+/** Mes repères (rubrique Dormir) : heures visées et repères tenus par jour (30 derniers jours). */
+const REPERE_KEYS = ["lever", "contact", "debut", "diner", "coucher"];
+const HHMM = /^\d{2}:\d{2}$/;
+function sanitizeReperes(v) {
+  const x = obj(v), t = {}, d = {};
+  for (const k of REPERE_KEYS) if (typeof obj(x.t)[k] === "string" && HHMM.test(x.t[k])) t[k] = x.t[k];
+  for (const [day, list] of Object.entries(obj(x.d)).slice(-60)) {
+    if (ISO_DAY.test(day) && Array.isArray(list)) d[day] = REPERE_KEYS.filter((k) => list.includes(k));
+  }
+  return { t, d };
 }
 
 /** Révisions d'anglais : { c: { id: [boîte 1-5, "AAAA-MM-JJ"] }, rev: booléen }. */

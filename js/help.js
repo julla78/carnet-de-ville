@@ -46,6 +46,12 @@ const HELP = `
       `<p>Sur la fiche du musée, l'encadré « 🖼 Expositions en cours » ouvre directement la page du musée qui liste ce qui est exposé en ce moment, toujours à jour.</p>`)}
     ${q("Savoir où partir en voyage selon la météo ?",
       `<p>Rubrique « Voyage » (famille Découvrir) : entrez vos dates, choisissez le temps voulu, la durée de vol, la zone et le budget. Les destinations au bon climat s'affichent d'abord ; celles en niveau 4 de sécurité sont regroupées tout en bas, avec un bandeau rouge. L'onglet « Ma valise » est une liste à cocher, modifiable, gardée sur ce téléphone.</p>`)}
+    ${q("Trouver un livre à lire, en anglais ou en français ?",
+      `<p>Rubrique « Lire » (famille Découvrir). Le bandeau en haut change de partie : <strong>Incontournables</strong>, <strong>Les plus lus</strong>, <strong>Nouveautés</strong>, <strong>Jeunesse</strong> (livres en français classés par âge) et <strong>Emprunter à NY</strong> (carte gratuite de la bibliothèque, livres numériques). Touchez un site pour l'ouvrir.</p>`)}
+    ${q("Trouver une recette rapide, ou remplacer un ingrédient introuvable ?",
+      `<p>Rubrique « Cuisiner » (famille Vivre ici) : <strong>Vite fait</strong> pour les dîners en 30 minutes, <strong>Ingrédients d'ici</strong> pour les équivalences (farine, beurre, crème, levure, mesures en <em>cups</em>, degrés du four) et les adresses où les trouver, <strong>Épices du monde</strong> pour les cuisines thaïe, chinoise, coréenne, du Moyen-Orient…</p>`)}
+    ${q("Mieux dormir, méditer, garder un rythme régulier ?",
+      `<p>Rubrique « Dormir et apaiser le stress » (famille Prendre soin de moi) : un rythme régulier, mieux dormir, méditer (un centre à Midtown et des cours gratuits en ligne) et des exercices pour apaiser les pensées qui tournent. Chaque conseil cite sa source officielle.</p><p>« Mes repères » : choisissez une heure pour le lever, le premier échange avec quelqu'un, le début de journée, le dîner et le coucher, puis cochez le soir ceux qui ont été tenus. Les points des sept derniers jours restent sur ce téléphone (et dans la sauvegarde), sans score.</p>`)}
     ${q("Retirer un filtre, ou tout remettre à zéro ?",
       `<p>Touchez à nouveau un bouton allumé (marqué ×) pour le retirer. « Tout effacer », dans la barre collée en haut, retire tout.</p>`)}
     ${q("« Ouvert à ce moment-là » ou « Sans doute ouvert » ?",

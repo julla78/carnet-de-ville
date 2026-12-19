@@ -203,6 +203,7 @@
     if ("myVideos" in c) out.myVideos = (Array.isArray(c.myVideos) ? c.myVideos : []).map(obj).map((v) => ({ title: str(v.title, 300), url: str(v.url, 1e3) })).filter((v) => v.url);
     if ("english" in c) out.english = sanitizeEnglish(c.english);
     if ("voyage" in c) out.voyage = sanitizeVoyage(c.voyage);
+    if ("reperes" in c) out.reperes = sanitizeReperes(c.reperes);
     out.updatedAt = typeof c.updatedAt === "string" && !Number.isNaN(Date.parse(c.updatedAt)) ? c.updatedAt : null;
     return out;
   }
@@ -219,6 +220,16 @@
     const custom = (Array.isArray(va.custom) ? va.custom : []).map(obj).filter((c) => SAFE_ID.test(String(c.id)) && typeof c.text === "string" && c.text.trim()).map((c) => ({ id: c.id, text: str(c.text, 120), sec: str(c.sec, 60) })).slice(0, 300);
     out.valise = { done: done2, where, hidden: strList(va.hidden).filter((id) => SAFE_ID.test(id)), custom };
     return out;
+  }
+  var REPERE_KEYS = ["lever", "contact", "debut", "diner", "coucher"];
+  var HHMM = /^\d{2}:\d{2}$/;
+  function sanitizeReperes(v) {
+    const x = obj(v), t = {}, d = {};
+    for (const k of REPERE_KEYS) if (typeof obj(x.t)[k] === "string" && HHMM.test(x.t[k])) t[k] = x.t[k];
+    for (const [day2, list2] of Object.entries(obj(x.d)).slice(-60)) {
+      if (ISO_DAY.test(day2) && Array.isArray(list2)) d[day2] = REPERE_KEYS.filter((k) => list2.includes(k));
+    }
+    return { t, d };
   }
   function sanitizeEnglish(v) {
     const x = obj(v), c = {};
@@ -1003,8 +1014,8 @@
     start2.setHours(h, m, 0, 0);
     const dur = (toMin(endHHMM) - toMin(hhmm) + 1440) % 1440 || 1440;
     const end = new Date(start2.getTime() + dur * 6e4);
-    const pad3 = (n) => String(n).padStart(2, "0");
-    const stamp2 = (x) => `${x.getFullYear()}${pad3(x.getMonth() + 1)}${pad3(x.getDate())}T${pad3(x.getHours())}${pad3(x.getMinutes())}00`;
+    const pad4 = (n) => String(n).padStart(2, "0");
+    const stamp2 = (x) => `${x.getFullYear()}${pad4(x.getMonth() + 1)}${pad4(x.getDate())}T${pad4(x.getHours())}${pad4(x.getMinutes())}00`;
     const txt = (s) => String(s || "").replace(/[\;,]/g, (c) => "\\" + c).replace(/\n/g, "\\n");
     const where = item.address || "";
     const ics = [
@@ -1370,6 +1381,7 @@
       match: (p) => cat(p, "Escapades d'un jour")
     },
     { id: "voyage", fam: "decouvrir", title: "Voyage", lede: "O\xF9 partir selon la m\xE9t\xE9o, au d\xE9part de New York, et la checklist pour ne rien oublier.", voyage: true },
+    { id: "lire", fam: "decouvrir", title: "Lire", lede: "Des sites pour choisir un roman en anglais ou en fran\xE7ais : les incontournables, les plus lus, les nouveaut\xE9s, la jeunesse par \xE2ge, et o\xF9 emprunter \xE0 New York.", guide: "lire", kw: "livres roman lecture biblioth\xE8que best-sellers jeunesse" },
     { id: "fetes", fam: "decouvrir", title: "F\xEAtes & rituels", lede: "Les f\xEAtes que vivent les Am\xE9ricains, et comment les New-Yorkais les c\xE9l\xE8brent.", rituals: true },
     {
       id: "quartier",
@@ -1388,6 +1400,7 @@
       match: (p) => cat(p, "Courses & Monde") && !type(p, "Grand magasin", "D\xE9co & maison", "Ustensiles de cuisine") || type(p, "March\xE9 & \xE9picerie", "\xC9picerie fine", "Supermarch\xE9", "March\xE9 fermier", "March\xE9 couvert")
     },
     { id: "anglais", fam: "vivre", title: "Anglais", lede: "Flashcards B2 \xE0 C2 : phrasal verbs, idioms, proverbes et collocations, en situation \xE0 New York.", english: true },
+    { id: "cuisiner", fam: "vivre", title: "Cuisiner", lede: "Des sites de recettes fiables : cuisine fran\xE7aise, d\xEEners rapides, \xE9quivalences avec les ingr\xE9dients d'ici, \xE9pices du monde et, si besoin, sans gluten.", guide: "cuisiner", kw: "cuisine recettes \xE9pices farine cr\xE8me sans gluten" },
     {
       id: "travailler",
       fam: "vivre",
@@ -1404,6 +1417,7 @@
       groups: PLACES,
       match: (p) => cat(p, "Spas & Piscines") || type(p, "Appli bon plan")
     },
+    { id: "dormir", fam: "soin", title: "Dormir et apaiser le stress", lede: "Un rythme r\xE9gulier, un meilleur sommeil, la m\xE9ditation et des exercices simples pour les pens\xE9es qui tournent, d'apr\xE8s des sources de sant\xE9 publique et de recherche. Rien ici ne remplace un professionnel de sant\xE9.", guide: "dormir", kw: "sommeil m\xE9ditation pleine conscience stress rythme horaires relaxation respiration" },
     {
       id: "beaute",
       fam: "soin",
@@ -1497,6 +1511,9 @@
     parcs: ["\u{1F333}", "Central Park, jardins, plages"],
     escapades: ["\u{1F686}", "En train ou en bus, sans voiture"],
     voyage: ["\u2708\uFE0F", "O\xF9 partir au soleil, ma valise"],
+    lire: ["\u{1F4DA}", "Romans en anglais et en fran\xE7ais, jeunesse"],
+    cuisiner: ["\u{1F373}", "Recettes rapides, fran\xE7aises, \xE9pices"],
+    dormir: ["\u{1F319}", "Rythme, sommeil, m\xE9ditation"],
     fetes: ["\u{1F389}", "Les f\xEAtes am\xE9ricaines, mois par mois"],
     quartier: ["\u{1F3E0}", "Le quotidien autour de 103 St"],
     courses: ["\u{1F6D2}", "Supermarch\xE9s, pharmacies, \xE9piceries"],
@@ -1546,10 +1563,10 @@
     target.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
     target.querySelector(".rubrow")?.focus({ preventScroll: true });
   });
-  function renderRubStrip(current2) {
+  function renderRubStrip(current3) {
     return `<nav class="rubstrip" aria-label="Rubriques">
     <a class="rubstrip__home" href="#accueil" data-rub-home>\u2190 Accueil</a>
-    ${RUBRIQUES.map((r) => `<a class="chip rubstrip__chip" href="#r-${r.id}" data-rub="${r.id}" ${r.id === current2 ? 'aria-current="page"' : ""}>${esc(r.title)}</a>`).join("")}
+    ${RUBRIQUES.map((r) => `<a class="chip rubstrip__chip" href="#r-${r.id}" data-rub="${r.id}" ${r.id === current3 ? 'aria-current="page"' : ""}>${esc(r.title)}</a>`).join("")}
   </nav>`;
   }
   function revealCurrent(root) {
@@ -2409,6 +2426,666 @@
   </section>`;
   }
 
+  // js/guides.js
+  var site = (s) => `
+  <a class="gsite gsite--${s.tone || "jade"}" href="${s.url}" target="_blank" rel="noopener noreferrer">
+    <span class="gsite__strip" aria-hidden="true"></span>
+    <span class="gsite__body">
+      <span class="gsite__tag">${s.tag}${s.lang ? ` <span class="gsite__lang">${s.lang}</span>` : ""}</span>
+      <span class="gsite__name">${s.name}</span>
+      ${s.points?.length ? `<ul class="gsite__points">${s.points.map((p) => `<li>${p}</li>`).join("")}</ul>` : ""}
+      <span class="gsite__go">Ouvrir \u2197</span>
+    </span>
+  </a>`;
+  var tips = (t) => `
+  <div class="gtips">
+    <h4 class="gtips__title">${t.title}</h4>
+    <ul class="gtips__list">${t.items.map((i) => `<li>${i}</li>`).join("")}</ul>
+    ${t.src ? `<p class="gtips__src">Sources : ${t.src}</p>` : ""}
+  </div>`;
+  var fiche = (id, label, meta2) => `<button class="pick" data-open="${id}"><span class="pick__name">${label}</span><span class="pick__meta">${meta2}</span></button>`;
+  var rub = (id, label) => `<a class="glink" href="#r-${id}">${label} \u203A</a>`;
+  var lieu = (l) => `
+  <div class="glieu">
+    <h4 class="glieu__name">${l.name}</h4>
+    <p class="glieu__addr">${l.addr}</p>
+    <ul class="gsite__points">${l.points.map((p) => `<li>${p}</li>`).join("")}</ul>
+    <p class="glieu__links"><a href="${l.url}" target="_blank" rel="noopener noreferrer">Site \u2197</a> \xB7 <a href="https://www.google.com/maps/dir/?api=1&amp;travelmode=transit&amp;destination=${encodeURIComponent(l.dest)}" target="_blank" rel="noopener noreferrer">Itin\xE9raire \u2197</a></p>
+  </div>`;
+  var sites = (list2) => `<div class="gsites">${list2.map(site).join("")}</div>`;
+  var intro = (t) => `<p class="gintro">${t}</p>`;
+  var DORMIR = [
+    {
+      id: "rythme",
+      label: "Un rythme r\xE9gulier",
+      html: () => `
+      ${intro("Le corps a une horloge interne. Ce qui la r\xE8gle le mieux, c'est la lumi\xE8re du jour et la r\xE9gularit\xE9 des journ\xE9es : se lever, voir quelqu'un, commencer sa journ\xE9e, d\xEEner et se coucher \xE0 peu pr\xE8s aux m\xEAmes heures, tous les jours.")}
+      ${tips({
+        title: "Cinq rep\xE8res par jour",
+        items: [
+          "<strong>Le lever</strong> : la m\xEAme heure tous les jours, week-end compris, m\xEAme apr\xE8s une nuit courte. C'est le rep\xE8re le plus important.",
+          "<strong>Le premier \xE9change avec quelqu'un</strong> : un caf\xE9 avec une coll\xE8gue, un appel, un message vocal. Le voir chaque jour vers la m\xEAme heure aide l'horloge.",
+          "<strong>Le d\xE9but de la journ\xE9e active</strong> : travail, cours, sport, rendez-vous.",
+          "<strong>Le d\xEEner</strong> : \xE0 heure fixe, plut\xF4t l\xE9ger le soir.",
+          "<strong>Le coucher</strong> : \xE0 la m\xEAme heure, quand le sommeil vient.",
+          "Viser chaque rep\xE8re \xE0 trois quarts d'heure pr\xE8s. Une soir\xE9e qui finit tard ? On garde au moins l'heure du lever, et on reprend ses rep\xE8res le lendemain."
+        ],
+        src: `<a href="https://www.cdc.gov/sleep/about/" target="_blank" rel="noopener noreferrer">CDC</a>, <a href="https://www.sante.fr/node/1487889" target="_blank" rel="noopener noreferrer">Sant\xE9.fr (R\xE9seau Morph\xE9e)</a>, <a href="https://nigms.nih.gov/education/fact-sheets/Pages/Circadian-Rhythms.aspx" target="_blank" rel="noopener noreferrer">NIH</a>.`
+      })}
+      ${tips({
+        title: "Lumi\xE8re, activit\xE9, repas",
+        items: [
+          "Sortir \xE0 la lumi\xE8re du jour le matin, m\xEAme par temps gris : la lumi\xE8re naturelle r\xE8gle l'horloge bien mieux qu'une lampe. Une balade, le trajet \xE0 pied jusqu'au m\xE9tro, un caf\xE9 en terrasse.",
+          "Le soir, baisser les lumi\xE8res et poser les \xE9crans 30 minutes \xE0 1 heure avant de dormir : leur lumi\xE8re retarde l'endormissement.",
+          "Bouger chaque jour : au moins 150 minutes d'activit\xE9 mod\xE9r\xE9e par semaine, soit 30 minutes de marche rapide cinq jours sur sept. Plut\xF4t le matin ou l'apr\xE8s-midi, pas tard le soir.",
+          "Pas de caf\xE9, de th\xE9 ni de soda \xE0 partir de 16 h ; peu d'alcool le soir.",
+          "Garder des rendez-vous fixes dans la semaine (un cours, une chorale, un caf\xE9 avec une amie) : ils servent aussi de rep\xE8res."
+        ],
+        src: `<a href="https://presse.inserm.fr/en/privilegier-la-lumiere-naturelle-pour-eviter-les-troubles-du-sommeil-lies-a-lage/68153/" target="_blank" rel="noopener noreferrer">Inserm</a>, <a href="https://www.who.int/news-room/fact-sheets/detail/physical-activity" target="_blank" rel="noopener noreferrer">OMS</a>, <a href="https://www.sante.fr/insomnie" target="_blank" rel="noopener noreferrer">Sant\xE9.fr</a>, <a href="https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/how-to-fall-asleep-faster-and-sleep-better/" target="_blank" rel="noopener noreferrer">NHS</a>.`
+      })}
+      <p class="gmore">Pour bouger : ${rub("balades", "Balades")} \xB7 <a class="glink" href="#yoga">Bouger \u203A</a> \xB7 ${rub("cours", "Cours & ateliers")}</p>
+      ${renderReperes()}`
+    },
+    {
+      id: "dormir",
+      label: "Mieux dormir",
+      html: () => `
+      ${intro("Les conseils sur lesquels les services de sant\xE9 publique s'accordent. Un adulte a besoin d'au moins 7 heures de sommeil par nuit.")}
+      ${tips({
+        title: "Ce qui aide le plus",
+        items: [
+          "Se coucher et se lever \xE0 heures fixes, tous les jours.",
+          "Une chambre calme, sombre et fra\xEEche (18 \xE0 20 \xB0C) ; bouchons d'oreilles ou bruit blanc contre le bruit de la rue.",
+          "Un rituel calme avant de dormir : lecture, musique douce, respiration lente.",
+          "Noter avant de se coucher ce qu'il faut faire demain : la t\xEAte n'a plus \xE0 s'en souvenir.",
+          "Pas sommeil au bout de 20 \xE0 30 minutes ? Se lever, faire quelque chose de calme dans la p\xE9nombre, revenir quand le sommeil arrive.",
+          "Une sieste, si besoin : 20 minutes au plus, en d\xE9but d'apr\xE8s-midi.",
+          "D\xEEner l\xE9ger ; \xE9viter caf\xE9, alcool et gros repas le soir."
+        ],
+        src: `<a href="https://www.cdc.gov/sleep/about/" target="_blank" rel="noopener noreferrer">CDC</a>, <a href="https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/how-to-fall-asleep-faster-and-sleep-better/" target="_blank" rel="noopener noreferrer">NHS</a>, <a href="https://www.sante.fr/insomnie" target="_blank" rel="noopener noreferrer">Sant\xE9.fr</a>.`
+      })}
+      ${sites([
+        {
+          name: "Sant\xE9.fr : bien dormir",
+          tag: "Le site public d'information sant\xE9",
+          lang: "en fran\xE7ais",
+          url: "https://www.sante.fr/insomnie",
+          tone: "indigo",
+          points: ["Les conseils du quotidien, expliqu\xE9s simplement, mis \xE0 jour en ao\xFBt 2026."]
+        },
+        {
+          name: "NHS : s'endormir plus vite",
+          tag: "Le service public de sant\xE9 britannique",
+          lang: "en anglais",
+          url: "https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/how-to-fall-asleep-faster-and-sleep-better/",
+          tone: "jade",
+          points: ["Six conseils courts, avec des exercices de respiration."]
+        },
+        {
+          name: "Insomnia Coach",
+          tag: "Appli gratuite d'un organisme public am\xE9ricain",
+          lang: "en anglais",
+          url: "https://apps.apple.com/us/app/insomnia-coach/id1341944736",
+          tone: "marigold",
+          points: ["Un programme guid\xE9 de 5 semaines pour retrouver un bon sommeil, avec un agenda du sommeil et 17 petits outils.", "Cr\xE9\xE9e par les services de sant\xE9 des anciens combattants (VA), sans publicit\xE9 ni compte.", "Elle ne remplace pas l'avis d'un m\xE9decin."]
+        }
+      ])}`
+    },
+    {
+      id: "mediter",
+      label: "M\xE9diter",
+      html: () => `
+      ${intro("La m\xE9ditation de pleine conscience s'apprend comme un sport : quelques minutes par jour suffisent pour commencer. Les programmes de huit semaines r\xE9duisent nettement le stress chez les adultes en bonne sant\xE9 (m\xE9ta-analyse de 29 \xE9tudes, Khoury et coll., Journal of Psychosomatic Research, 2015).")}
+      <h4 class="gsub">Sur place, \xE0 New York</h4>
+      ${lieu({
+        name: "New York Insight Meditation Center",
+        addr: "115 W 29th St, 12e \xE9tage (entre 6th et 7th Ave) \xB7 m\xE9tro 28 St (1) ou 34 St-Herald Sq (Q depuis 96 St)",
+        url: "https://www.nyimc.org/",
+        dest: "New York Insight Meditation Center, 115 W 29th St, New York, NY",
+        points: [
+          "Mercredi 18h30-20h30 : m\xE9ditation guid\xE9e et causerie, sur place ou en ligne. Don sugg\xE9r\xE9 20 $.",
+          "Jeudi 13h-14h : m\xE9ditation libre, sur place ou en ligne. Don sugg\xE9r\xE9 15 $.",
+          "Premier dimanche du mois, 10h-12h. Ouvert \xE0 tous, d\xE9butants bienvenus."
+        ]
+      })}
+      <h4 class="gsub">En ligne, gratuit</h4>
+      ${sites([
+        {
+          name: "Shambhala New York : apprendre \xE0 m\xE9diter",
+          tag: "Cours pour d\xE9butants, chaque mardi",
+          lang: "en anglais",
+          url: "https://ny.shambhala.org/?p=588",
+          tone: "indigo",
+          points: ["Le mardi \xE0 18h (heure de New York), 45 minutes, gratuit, en visio, \xE0 refaire autant de fois qu'on veut."]
+        },
+        {
+          name: "Palouse Mindfulness",
+          tag: "Le programme de huit semaines, en entier",
+          lang: "anglais, italien, portugais",
+          url: "https://palousemindfulness.com/MBSR/",
+          tone: "jade",
+          points: ["Le programme de r\xE9duction du stress par la pleine conscience cr\xE9\xE9 \xE0 l'universit\xE9 du Massachusetts, enti\xE8rement gratuit, \xE0 son rythme.", "Vid\xE9os, m\xE9ditations guid\xE9es et cahier d'exercices."]
+        },
+        {
+          name: "UCLA Mindful",
+          tag: "Appli gratuite de l'universit\xE9 UCLA",
+          lang: "19 langues",
+          url: "https://www.uclahealth.org/programs/uclamindful/free-guided-meditations/weekly-meditations-talks/download-ucla-mindful-app",
+          tone: "marigold",
+          points: ["M\xE9ditations courtes pour d\xE9buter, minuteur, et chaque semaine une s\xE9ance de 30 minutes enregistr\xE9e au Hammer Museum."]
+        },
+        {
+          name: "Rubin Museum : m\xE9ditation guid\xE9e",
+          tag: "Podcast gratuit",
+          lang: "en anglais",
+          url: "https://podcasts.apple.com/us/podcast/mindfulness-meditation-podcast/id1032846074",
+          tone: "hibiscus",
+          points: ["Les s\xE9ances de m\xE9ditation du mus\xE9e new-yorkais d'art himalayen, enregistr\xE9es, \xE0 \xE9couter quand on veut."]
+        }
+      ])}`
+    },
+    {
+      id: "pensees",
+      label: "Apaiser les pens\xE9es",
+      html: () => `
+      ${intro("Des exercices simples, issus de m\xE9thodes que la recherche a valid\xE9es, pour les pens\xE9es qui tournent en boucle, les soucis du soir et les journ\xE9es charg\xE9es.")}
+      ${tips({
+        title: "Trois gestes",
+        items: [
+          "<strong>Rep\xE9rer, v\xE9rifier, remplacer</strong> : rep\xE9rer une pens\xE9e qui p\xE8se (\xAB \xE7a va mal se passer \xBB), v\xE9rifier ce qui la confirme ou non, et la remplacer par une pens\xE9e plus juste. Se demander : que dirais-je \xE0 une amie \xE0 ma place ?",
+          "<strong>Le quart d'heure des soucis</strong> : noter les soucis quand ils arrivent, puis leur donner un rendez-vous fixe, en fin d'apr\xE8s-midi. Pour chacun : est-ce que je peux agir ? Si oui, quel petit pas ; sinon, le laisser passer.",
+          "<strong>Revenir au corps</strong> : quelques minutes de respiration lente, ou nommer cinq choses que l'on voit, quatre que l'on entend, trois que l'on touche."
+        ],
+        src: `<a href="https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/self-help-cbt-techniques/reframing-unhelpful-thoughts" target="_blank" rel="noopener noreferrer">NHS</a>, <a href="https://www.who.int/publications/i/item/9789240003927" target="_blank" rel="noopener noreferrer">OMS</a>, <a href="https://www.sante.fr/node/6918885" target="_blank" rel="noopener noreferrer">Psycom</a>.`
+      })}
+      ${sites([
+        {
+          name: "Faire face au stress : le guide illustr\xE9 de l'OMS",
+          tag: "Livret et exercices audio, gratuits",
+          lang: "en fran\xE7ais",
+          url: "https://www.who.int/publications/i/item/9789240003927",
+          tone: "indigo",
+          points: ["Cinq techniques de quelques minutes par jour, avec des dessins et des audios en fran\xE7ais.", "Licence libre, \xE0 t\xE9l\xE9charger sur le site de l'OMS."]
+        },
+        {
+          name: "S'aider soi-m\xEAme, des outils pour tous",
+          tag: "Psycom, organisme public d'information",
+          lang: "en fran\xE7ais",
+          url: "https://www.sante.fr/node/6918885",
+          tone: "jade",
+          points: ["Une s\xE9lection d'applis et de sites s\xE9rieux : m\xE9ditation, sommeil, respiration, journal de gratitude.", "Avec une mise en garde utile contre les programmes de \xAB d\xE9veloppement personnel \xBB douteux."]
+        },
+        {
+          name: "NHS : changer une pens\xE9e qui p\xE8se",
+          tag: "Exercice pas \xE0 pas",
+          lang: "en anglais",
+          url: "https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/self-help-cbt-techniques/reframing-unhelpful-thoughts",
+          tone: "marigold",
+          points: ["Les trois \xE9tapes \xAB rep\xE9rer, v\xE9rifier, remplacer \xBB, avec des exemples."]
+        }
+      ])}
+      <p class="gnote">Ces outils accompagnent ; ils ne remplacent pas un professionnel de sant\xE9.</p>
+      ${TALK}`
+    }
+  ];
+  var TALK = `<p class="gtalk"><strong>Besoin de parler \xE0 quelqu'un ?</strong> \xC0 New York, le <a href="https://www.nyc.gov/site/doh/health/health-topics/988.page" target="_blank" rel="noopener noreferrer">988</a> r\xE9pond jour et nuit, gratuitement et en toute confidentialit\xE9, par appel, SMS ou chat, aussi quand on est simplement stress\xE9e ou d\xE9bord\xE9e. Au t\xE9l\xE9phone, plus de 200 langues.</p>`;
+  var LIRE = [
+    {
+      id: "classiques",
+      label: "Incontournables",
+      html: () => `
+      ${intro("Les listes de r\xE9f\xE9rence pour choisir un grand roman, en anglais comme en fran\xE7ais.")}
+      ${sites([
+        {
+          name: "Prix Pulitzer de la fiction",
+          tag: "Le grand prix am\xE9ricain, depuis 1918",
+          lang: "en anglais",
+          url: "https://www.pulitzer.org/prize-winners-by-category/219",
+          tone: "indigo",
+          points: ["Tous les laur\xE9ats et finalistes, ann\xE9e par ann\xE9e."]
+        },
+        {
+          name: "Booker Prize",
+          tag: "Le grand prix du roman en anglais",
+          lang: "en anglais",
+          url: "https://thebookerprizes.com/the-booker-library/prize-years",
+          tone: "jade",
+          points: ["Les laur\xE9ats et les listes de finalistes depuis 1969, avec un extrait de chaque livre."]
+        },
+        {
+          name: "Les 100 livres du si\xE8cle",
+          tag: "Le palmar\xE8s des lecteurs du Monde (1999)",
+          lang: "en fran\xE7ais",
+          url: "https://en.wikipedia.org/wiki/Le_Monde%27s_100_Books_of_the_Century",
+          tone: "marigold",
+          points: ["De Camus \xE0 Proust, de Steinbeck \xE0 Kafka : cent classiques du XXe si\xE8cle, toutes langues."]
+        },
+        {
+          name: "Les 50 meilleurs livres de langue fran\xE7aise",
+          tag: "La s\xE9lection du Temps, de 1900 \xE0 aujourd'hui",
+          lang: "en fran\xE7ais",
+          url: "https://www.letemps.ch/culture/livres/50-meilleurs-livres-langue-francaise-1900-aujourdhui",
+          tone: "hibiscus",
+          points: ["Romans, r\xE9cits et po\xE9sie, avec un mot sur chaque livre."]
+        }
+      ])}`
+    },
+    {
+      id: "plus-lus",
+      label: "Les plus lus",
+      html: () => `
+      ${intro("Ce qui se vend et ce que les lecteurs aiment, chaque semaine.")}
+      ${sites([
+        {
+          name: "New York Times Best Sellers",
+          tag: "Les meilleures ventes, chaque semaine",
+          lang: "en anglais",
+          url: "https://www.nytimes.com/books/best-sellers/",
+          tone: "indigo",
+          points: ["La liste que tout New York regarde : fiction, poche, essais. Consultable sans abonnement."]
+        },
+        {
+          name: "Goodreads Choice Awards 2026",
+          tag: "Les livres pr\xE9f\xE9r\xE9s des lecteurs, par vote",
+          lang: "en anglais",
+          url: "https://www.goodreads.com/choiceawards/best-books-2026",
+          tone: "jade",
+          points: ["Un gagnant par genre : roman, polar, fantasy, romance, premier roman\u2026"]
+        },
+        {
+          name: "ActuaLitt\xE9 : meilleures ventes",
+          tag: "Le classement Edistat, chaque semaine",
+          lang: "en fran\xE7ais",
+          url: "https://actualitte.com/thematique/70/meilleures-ventes",
+          tone: "marigold",
+          points: ["Les ventes de livres de la semaine, comment\xE9es."]
+        },
+        {
+          name: "Babelio",
+          tag: "Le r\xE9seau des lecteurs en fran\xE7ais",
+          lang: "en fran\xE7ais",
+          url: "https://www.babelio.com/",
+          tone: "hibiscus",
+          points: ["Critiques de lecteurs, \xAB les livres les plus populaires de l'ann\xE9e \xBB, listes par th\xE8me et prix Babelio."]
+        }
+      ])}`
+    },
+    {
+      id: "nouveautes",
+      label: "Nouveaut\xE9s",
+      html: () => `
+      ${intro("Les sorties r\xE9centes qui valent le d\xE9tour.")}
+      ${sites([
+        {
+          name: "NYPL : les meilleurs livres de 2026",
+          tag: "La s\xE9lection des biblioth\xE9caires de New York",
+          lang: "en anglais",
+          url: "https://www.nypl.org/spotlight/best-books-2026",
+          tone: "indigo",
+          points: ["Plus de 150 livres de l'ann\xE9e, empruntables en livre num\xE9rique sans attente sur l'appli Libby jusqu'au 31 d\xE9cembre 2026."]
+        },
+        {
+          name: "Goodreads : les livres de 2026",
+          tag: "Les parutions de l'ann\xE9e les plus lues",
+          lang: "en anglais",
+          url: "https://www.goodreads.com/book/popular_by_date",
+          tone: "jade",
+          points: ["Class\xE9es selon le nombre de lecteurs qui les ajoutent \xE0 leurs \xE9tag\xE8res, mis \xE0 jour chaque semaine."]
+        },
+        {
+          name: "Babelio : calendrier des sorties",
+          tag: "Les parutions \xE0 venir",
+          lang: "en fran\xE7ais",
+          url: "https://www.babelio.com/",
+          tone: "marigold",
+          points: ["La rentr\xE9e litt\xE9raire, les nouveaut\xE9s de la semaine et les critiques presse."]
+        },
+        {
+          name: "Livres Hebdo",
+          tag: "Le magazine des professionnels du livre",
+          lang: "en fran\xE7ais",
+          url: "https://www.livreshebdo.fr/",
+          tone: "hibiscus",
+          points: ["Les nouveaut\xE9s \xE0 ne pas manquer et les palmar\xE8s des prix litt\xE9raires."]
+        }
+      ])}`
+    },
+    {
+      id: "jeunesse",
+      label: "Jeunesse",
+      html: () => `
+      ${intro("Des livres pour enfants et ados en fran\xE7ais, class\xE9s par \xE2ge.")}
+      ${sites([
+        {
+          name: "Ricochet",
+          tag: "La base de la litt\xE9rature jeunesse en fran\xE7ais",
+          lang: "en fran\xE7ais",
+          url: "https://ricochet-jeunes.org/recherche",
+          tone: "indigo",
+          points: ["Gratuite, tenue par l'Institut suisse Jeunesse et M\xE9dias.", "Chaque livre a un \xE2ge conseill\xE9 : on filtre par \xE2ge, par th\xE8me ou par prix."]
+        },
+        {
+          name: "BnF : la s\xE9lection annuelle jeunesse",
+          tag: "Centre national de la litt\xE9rature pour la jeunesse",
+          lang: "en fran\xE7ais",
+          url: "https://cnlj.bnf.fr/sites/default/files/flash_2024-2025.pdf",
+          tone: "jade",
+          points: ["Les meilleurs livres de l'ann\xE9e choisis par les biblioth\xE9caires de la BnF, de l'album au roman ado."]
+        }
+      ])}`
+    },
+    {
+      id: "emprunter",
+      label: "Emprunter \xE0 NY",
+      html: () => `
+      ${intro("Lire gratuitement \xE0 New York, et trouver des livres en fran\xE7ais.")}
+      ${sites([
+        {
+          name: "Carte de la New York Public Library",
+          tag: "Gratuite pour qui vit ou travaille dans l'\xC9tat",
+          lang: "en anglais",
+          url: "https://nypl.org/library-card",
+          tone: "indigo",
+          points: ["Demande en ligne ; la carte num\xE9rique donne acc\xE8s aux livres num\xE9riques et audio (appli Libby), la carte physique s'obtient en biblioth\xE8que."]
+        }
+      ])}
+      <div class="gpicks">
+        ${fiche("r107", "96th Street Library", "La biblioth\xE8que NYPL du quartier")}
+        ${fiche("r100", "Albertine Books", "Livres en fran\xE7ais et traductions, Upper East Side")}
+      </div>
+      <p class="gmore">Lire avec d'autres : ${rub("rencontres", "Rencontres")} (lectures partag\xE9es) \xB7 Librairies : ${rub("shopping", "Shopping")}</p>`
+    }
+  ];
+  var CUISINER = [
+    {
+      id: "francaise",
+      label: "Cuisine fran\xE7aise",
+      html: () => `
+      ${intro("Les classiques, la cuisine de tous les jours et les desserts, par des sites qui testent leurs recettes.")}
+      ${sites([
+        {
+          name: "Marmiton",
+          tag: "La plus grande base de recettes en fran\xE7ais",
+          lang: "en fran\xE7ais",
+          url: "https://www.marmiton.org/",
+          tone: "hibiscus",
+          points: ["Des dizaines de milliers de recettes not\xE9es par les lecteurs : prendre celles qui ont beaucoup d'avis."]
+        },
+        {
+          name: "Ricardo",
+          tag: "Le chef qu\xE9b\xE9cois, recettes test\xE9es",
+          lang: "fran\xE7ais et anglais",
+          url: "https://www.ricardocuisine.com/",
+          tone: "jade",
+          points: ["Ingr\xE9dients et mesures d'Am\xE9rique du Nord : tout se trouve au supermarch\xE9 d'ici.", "Une cat\xE9gorie \xAB 30 minutes \xBB pour les soirs de semaine."]
+        },
+        {
+          name: "Chocolate & Zucchini",
+          tag: "Une cuisini\xE8re parisienne, depuis 2003",
+          lang: "fran\xE7ais et anglais",
+          url: "https://cnz.to/vf/",
+          tone: "marigold",
+          points: ["Cuisine de march\xE9, simple et de saison, chaque recette dans les deux langues."]
+        },
+        {
+          name: "David Lebovitz",
+          tag: "Un p\xE2tissier am\xE9ricain install\xE9 \xE0 Paris",
+          lang: "en anglais",
+          url: "https://www.davidlebovitz.com/",
+          tone: "indigo",
+          points: ["P\xE2tisseries et plats fran\xE7ais expliqu\xE9s avec les mesures et les ingr\xE9dients am\xE9ricains."]
+        },
+        {
+          name: "Jacques P\xE9pin : Cooking at Home",
+          tag: "Le grand chef, en vid\xE9os courtes et gratuites",
+          lang: "en anglais",
+          url: "https://jp.foundation/video-series/jacques-at-home-2020",
+          tone: "hibiscus",
+          points: ["Omelette, poulet r\xF4ti, tartes : les gestes de base de la cuisine fran\xE7aise, film\xE9s dans sa cuisine am\xE9ricaine."]
+        }
+      ])}`
+    },
+    {
+      id: "vite",
+      label: "Vite fait",
+      html: () => `
+      ${intro("Des d\xEEners pr\xEAts en 15 \xE0 30 minutes, avec des recettes fiables.")}
+      ${sites([
+        {
+          name: "Ricardo : recettes en 30 minutes",
+          tag: "Les soirs de semaine",
+          lang: "fran\xE7ais et anglais",
+          url: "https://www.ricardocuisine.com/en/articles/recipes/2285-10-ricardo-staff-approved-dinners-you-can-make-in-30-minutes-or-less",
+          tone: "jade",
+          points: ["Les d\xEEners pr\xE9f\xE9r\xE9s de l'\xE9quipe, pr\xEAts en 30 minutes ou moins."]
+        },
+        {
+          name: "RecipeTin Eats",
+          tag: "Plus de 1 500 recettes gratuites, cuisines du monde",
+          lang: "en anglais",
+          url: "https://www.recipetineats.com/",
+          tone: "marigold",
+          points: ["Rubriques \xAB Quick & Easy \xBB et repas en 15 minutes ; tha\xEF, vietnamien, japonais, fran\xE7ais, italien, mexicain\u2026"]
+        },
+        {
+          name: "Just One Cookbook",
+          tag: "La cuisine japonaise de tous les jours",
+          lang: "en anglais",
+          url: "https://www.justonecookbook.com/",
+          tone: "indigo",
+          points: ["Une rubrique \xAB moins de 30 minutes \xBB, avec photos de chaque \xE9tape et vid\xE9os."]
+        }
+      ])}`
+    },
+    {
+      id: "ingredients",
+      label: "Ingr\xE9dients d'ici",
+      html: () => `
+      ${intro("Faire une recette europ\xE9enne avec ce qu'on trouve dans un supermarch\xE9 new-yorkais.")}
+      ${tips({
+        title: "Les \xE9quivalences",
+        items: [
+          "<strong>Farine T45 ou T55</strong> : la farine europ\xE9enne est plus fine et moins riche en prot\xE9ines, plus proche de la <em>cake flour</em> ou de la <em>pastry flour</em>. L'<em>all-purpose flour (unbleached)</em> convient \xE0 presque tout ; la p\xE2te est juste un peu plus ferme. La T65 correspond \xE0 l'<em>all-purpose</em>.",
+          "<strong>Beurre</strong> : le beurre am\xE9ricain est un peu moins gras. Pour les p\xE2tisseries et les sauces, prendre un <em>European-style butter</em> (souvent baratt\xE9 \xE0 partir de cr\xE8me matur\xE9e).",
+          "<strong>Cr\xE8me liquide enti\xE8re</strong> : <em>heavy cream</em>, plus riche (environ 36 % contre 30 %), elle monte tr\xE8s bien en chantilly.",
+          "<strong>Cr\xE8me fra\xEEche</strong> : vendue telle quelle chez les fromagers et chez Whole Foods. Sinon, la faire : de la <em>heavy cream</em> avec une cuill\xE8re de <em>buttermilk</em>, couverte, 12 \xE0 24 heures \xE0 temp\xE9rature ambiante.",
+          "<strong>Fromage blanc</strong> : <em>fromage blanc</em> de Vermont Creamery, ou un yaourt grec nature. <strong>Lait ribot</strong> : <em>buttermilk</em>.",
+          "<strong>Levure chimique</strong> : <em>baking powder</em>. <strong>Bicarbonate</strong> : <em>baking soda</em>. <strong>Ma\xEFzena</strong> : <em>cornstarch</em>. <strong>Sucre glace</strong> : <em>powdered</em> ou <em>confectioners' sugar</em>. <strong>Cassonade</strong> : <em>light brown sugar</em>, le plus proche.",
+          "<strong>Mesures</strong> : les recettes d'ici comptent en <em>cups</em> ; le tableau de King Arthur donne le poids en grammes de chaque ingr\xE9dient. Four : 180 \xB0C = 350 \xB0F, 200 \xB0C = 400 \xB0F, 220 \xB0C = 425 \xB0F."
+        ],
+        src: `<a href="https://www.davidlebovitz.com/american-baking/" target="_blank" rel="noopener noreferrer">David Lebovitz</a>, <a href="https://murrayscheese.com/dp/vermont-creamery-creme-fraiche" target="_blank" rel="noopener noreferrer">Murray's Cheese</a>, <a href="https://smittenkitchen.com/2010/04/make-your-own-creme-fraiche/" target="_blank" rel="noopener noreferrer">Smitten Kitchen</a>.`
+      })}
+      ${sites([
+        {
+          name: "King Arthur : poids des ingr\xE9dients",
+          tag: "Cups et cuill\xE8res converties en grammes",
+          lang: "en anglais",
+          url: "https://www.kingarthurbaking.com/learn/ingredient-weight-chart",
+          tone: "jade",
+          points: ["Le tableau de r\xE9f\xE9rence du plus ancien meunier am\xE9ricain."]
+        }
+      ])}
+      <h4 class="gsub">O\xF9 les trouver</h4>
+      <div class="gpicks">
+        ${fiche("r154", "Fairway Market (86th St)", "Grand supermarch\xE9, fromages et \xE9picerie fine")}
+        ${fiche("r096", "Kalustyan's", "\xC9pices, farines, produits de 80 pays")}
+      </div>
+      <p class="gmore">Plus d'adresses : ${rub("courses", "Courses & march\xE9s")}</p>`
+    },
+    {
+      id: "epices",
+      label: "\xC9pices du monde",
+      html: () => `
+      ${intro("Cuisiner avec des \xE9pices : les meilleurs sites par cuisine, et o\xF9 acheter \xE0 New York.")}
+      ${sites([
+        {
+          name: "Ottolenghi",
+          tag: "Moyen-Orient, l\xE9gumes et \xE9pices",
+          lang: "en anglais",
+          url: "https://ottolenghi.co.uk/blogs/stories/ottolenghi-pantry",
+          tone: "hibiscus",
+          points: ["Des recettes autour des \xE9pices et condiments du chef (sumac, za'atar, harissa\u2026), et beaucoup de l\xE9gumes."]
+        },
+        {
+          name: "Hot Thai Kitchen",
+          tag: "Cuisine tha\xEFe, par la cheffe Pailin",
+          lang: "en anglais",
+          url: "https://hot-thai-kitchen.com/",
+          tone: "jade",
+          points: ["Currys, nouilles, salades, avec une vid\xE9o pour chaque recette."]
+        },
+        {
+          name: "The Woks of Life",
+          tag: "Cuisine chinoise, recettes d'une famille",
+          lang: "en anglais",
+          url: "https://thewoksoflife.com/",
+          tone: "marigold",
+          points: ["Saut\xE9s, raviolis, sauces : recettes test\xE9es, ingr\xE9dients expliqu\xE9s."]
+        },
+        {
+          name: "Maangchi",
+          tag: "Cuisine cor\xE9enne",
+          lang: "en anglais",
+          url: "https://www.maangchi.com/",
+          tone: "indigo",
+          points: ["Kimchi, japchae, tteokbokki, avec vid\xE9os."]
+        },
+        {
+          name: "RecipeTin Eats",
+          tag: "Tha\xEF, vietnamien, indien, mexicain\u2026",
+          lang: "en anglais",
+          url: "https://www.recipetineats.com/",
+          tone: "hibiscus",
+          points: ["Recettes du monde entier, test\xE9es, faciles \xE0 suivre."]
+        },
+        {
+          name: "Burlap & Barrel",
+          tag: "\xC9pices d'origine unique, maison new-yorkaise",
+          lang: "en anglais",
+          url: "https://www.burlapandbarrel.com",
+          tone: "jade",
+          points: ["Achet\xE9es directement aux producteurs, livr\xE9es \xE0 domicile."]
+        }
+      ])}
+      <div class="gpicks">${fiche("r096", "Kalustyan's (Murray Hill)", "La caverne aux \xE9pices de New York, depuis 1944")}</div>`
+    },
+    {
+      id: "sans-gluten",
+      label: "Sans gluten",
+      html: () => `
+      ${intro("Si besoin : des recettes sans gluten test\xE9es.")}
+      ${sites([
+        {
+          name: "King Arthur : recettes sans gluten",
+          tag: "Pain, g\xE2teaux, p\xE2tes \xE0 tarte",
+          lang: "en anglais",
+          url: "https://www.kingarthurbaking.com/search?query=gluten-free",
+          tone: "jade",
+          points: ["Recettes test\xE9es avec leur propre m\xE9lange de farines sans gluten, ou d'autres."]
+        },
+        {
+          name: "Ricardo : sans gluten",
+          tag: "Des plats de tous les jours",
+          lang: "fran\xE7ais et anglais",
+          url: "https://www.ricardocuisine.com/",
+          tone: "marigold",
+          points: ["Chercher \xAB sans gluten \xBB dans le site : plats, desserts et pains."]
+        }
+      ])}`
+    }
+  ];
+  var GUIDES = { dormir: DORMIR, lire: LIRE, cuisiner: CUISINER };
+  var current = {};
+  var REPERES = [
+    ["lever", "Lever"],
+    ["contact", "Premier \xE9change"],
+    ["debut", "D\xE9but de journ\xE9e"],
+    ["diner", "D\xEEner"],
+    ["coucher", "Coucher"]
+  ];
+  var pad = (n) => String(n).padStart(2, "0");
+  var dayKey = (d) => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
+  var R = () => carnet.reperes ||= { t: {}, d: {} };
+  function renderReperes() {
+    const r = R(), today3 = dayKey(/* @__PURE__ */ new Date());
+    const done2 = r.d[today3] || [];
+    const days = [...Array(7)].map((_, i) => {
+      const d = /* @__PURE__ */ new Date();
+      d.setDate(d.getDate() - 6 + i);
+      return d;
+    });
+    const fmt = new Intl.DateTimeFormat("fr-FR", { weekday: "narrow" });
+    return `
+    <section class="reperes" aria-labelledby="reperes-t">
+      <h4 class="gtips__title" id="reperes-t">Mes rep\xE8res</h4>
+      <p class="reperes__lede">Choisis l'heure vis\xE9e pour chaque rep\xE8re, puis coche le soir ceux qui ont \xE9t\xE9 tenus \xE0 trois quarts d'heure pr\xE8s. Tout reste sur ce t\xE9l\xE9phone.</p>
+      <ul class="reperes__list">
+        ${REPERES.map(([k, label]) => `
+          <li class="reperes__row">
+            <label class="reperes__check"><input type="checkbox" data-rep-done="${k}" ${done2.includes(k) ? "checked" : ""}> ${label}</label>
+            <input class="reperes__time" type="time" data-rep-time="${k}" value="${esc(r.t[k] || "")}" aria-label="Heure vis\xE9e : ${label}">
+          </li>`).join("")}
+      </ul>
+      <div class="reperes__week" aria-label="Les sept derniers jours">
+        ${days.map((d) => {
+      const n = (r.d[dayKey(d)] || []).length;
+      return `<span class="reperes__day"><span class="reperes__dots" aria-label="${n} rep\xE8re${n > 1 ? "s" : ""} sur 5">${REPERES.map((_, i) => `<i class="${i < n ? "on" : ""}"></i>`).join("")}</span>${fmt.format(d)}</span>`;
+    }).join("")}
+      </div>
+    </section>`;
+  }
+  function keepRecent(r) {
+    const limit = /* @__PURE__ */ new Date();
+    limit.setDate(limit.getDate() - 30);
+    const min = dayKey(limit);
+    for (const k of Object.keys(r.d)) if (k < min) delete r.d[k];
+  }
+  function renderGuide(id) {
+    const parts = GUIDES[id];
+    if (!parts) return "";
+    const cur = parts.find((p) => p.id === current[id]) || parts[0];
+    return `
+    <nav class="gtabs" aria-label="Sous-parties">
+      ${parts.map((p) => `<button class="chip gtabs__chip" data-gpart="${p.id}" aria-pressed="${p.id === cur.id}">${p.label}</button>`).join("")}
+    </nav>
+    <div class="gbody" id="gbody">${cur.html()}</div>`;
+  }
+  var active = null;
+  var bound = /* @__PURE__ */ new WeakSet();
+  function bindGuide(root, id) {
+    active = id;
+    if (bound.has(root)) return;
+    bound.add(root);
+    root.addEventListener("click", (e) => {
+      const b = e.target.closest("[data-gpart]");
+      if (!b || !GUIDES[active]) return;
+      const id2 = active;
+      current[id2] = b.dataset.gpart;
+      const part = GUIDES[id2].find((p) => p.id === b.dataset.gpart);
+      root.querySelector("#gbody").innerHTML = part.html();
+      root.querySelectorAll("[data-gpart]").forEach((x) => x.setAttribute("aria-pressed", x === b));
+      b.scrollIntoView({ block: "nearest", inline: "center" });
+    });
+    root.addEventListener("change", (e) => {
+      const t = e.target;
+      if (t.matches("[data-rep-time]")) {
+        const r = R();
+        if (/^\d{2}:\d{2}$/.test(t.value)) r.t[t.dataset.repTime] = t.value;
+        else delete r.t[t.dataset.repTime];
+        save();
+      } else if (t.matches("[data-rep-done]")) {
+        const r = R(), today3 = dayKey(/* @__PURE__ */ new Date());
+        const set = new Set(r.d[today3] || []);
+        t.checked ? set.add(t.dataset.repDone) : set.delete(t.dataset.repDone);
+        r.d[today3] = REPERES.map(([k]) => k).filter((k) => set.has(k));
+        keepRecent(r);
+        save();
+        const week = root.querySelector(".reperes");
+        if (week) week.outerHTML = renderReperes();
+      }
+    });
+  }
+
   // js/photos.js
   var MAX_WIDTH = 800;
   var TARGET_BYTES = 220 * 1024;
@@ -2461,17 +3138,17 @@
   var PRICES2 = ["\u{1F193}", "$", "$$", "$$$", "$$$$"];
   var GF_CHOICES = [["na", "Sans objet"], ["100", "100 % GF"], ["options", "Options GF s\xFBres"], ["confirmer", "\xC0 confirmer"], ["peu", "Peu d'options GF"]];
   var OTHER = "__autre";
-  var options2 = (list2, current2) => list2.map((v) => {
+  var options2 = (list2, current3) => list2.map((v) => {
     const [value, label] = Array.isArray(v) ? v : [v, v];
-    return `<option value="${esc(value)}" ${value === current2 ? "selected" : ""}>${esc(label)}</option>`;
+    return `<option value="${esc(value)}" ${value === current3 ? "selected" : ""}>${esc(label)}</option>`;
   }).join("");
-  function selectOther(name, label, list2, current2) {
+  function selectOther(name, label, list2, current3) {
     const values = list2.map((v) => Array.isArray(v) ? v[0] : v);
-    const isOther = Boolean(current2) && !values.includes(current2);
+    const isOther = Boolean(current3) && !values.includes(current3);
     return `<div class="field-other">
-    <label>${esc(label)} <select name="${name}" data-other="${name}">${options2(list2, isOther ? "" : current2)}
+    <label>${esc(label)} <select name="${name}" data-other="${name}">${options2(list2, isOther ? "" : current3)}
       <option value="${OTHER}" ${isOther ? "selected" : ""}>Autre\u2026</option></select></label>
-    <label class="field-other__free" ${isOther ? "" : "hidden"}>Pr\xE9cisez <input type="text" name="${name}Other" maxlength="80" value="${esc(isOther ? current2 : "")}"></label>
+    <label class="field-other__free" ${isOther ? "" : "hidden"}>Pr\xE9cisez <input type="text" name="${name}Other" maxlength="80" value="${esc(isOther ? current3 : "")}"></label>
   </div>`;
   }
   function readOther(fd, name) {
@@ -2479,9 +3156,9 @@
     return v === OTHER ? (fd.get(name + "Other") || "").trim() : v;
   }
   var distinct = (key) => [...new Set(ref.places.map((p) => p[key]).filter(Boolean))].sort((a, b) => a.localeCompare(b, "fr"));
-  function priceChoices(current2) {
+  function priceChoices(current3) {
     const list2 = ["", ...PRICES2];
-    if (current2 && !list2.includes(current2)) list2.splice(1, 0, current2);
+    if (current3 && !list2.includes(current3)) list2.splice(1, 0, current3);
     return list2.map((v) => [v, v || "Non pr\xE9cis\xE9"]);
   }
   function openForm(place, onChange2) {
@@ -13497,6 +14174,18 @@ Ce qui n'y figure pas sera perdu.`)) return;
     `<p>Rubrique \xAB Voyage \xBB (famille D\xE9couvrir) : entrez vos dates, choisissez le temps voulu, la dur\xE9e de vol, la zone et le budget. Les destinations au bon climat s'affichent d'abord ; celles en niveau 4 de s\xE9curit\xE9 sont regroup\xE9es tout en bas, avec un bandeau rouge. L'onglet \xAB Ma valise \xBB est une liste \xE0 cocher, modifiable, gard\xE9e sur ce t\xE9l\xE9phone.</p>`
   )}
     ${q(
+    "Trouver un livre \xE0 lire, en anglais ou en fran\xE7ais ?",
+    `<p>Rubrique \xAB Lire \xBB (famille D\xE9couvrir). Le bandeau en haut change de partie : <strong>Incontournables</strong>, <strong>Les plus lus</strong>, <strong>Nouveaut\xE9s</strong>, <strong>Jeunesse</strong> (livres en fran\xE7ais class\xE9s par \xE2ge) et <strong>Emprunter \xE0 NY</strong> (carte gratuite de la biblioth\xE8que, livres num\xE9riques). Touchez un site pour l'ouvrir.</p>`
+  )}
+    ${q(
+    "Trouver une recette rapide, ou remplacer un ingr\xE9dient introuvable ?",
+    `<p>Rubrique \xAB Cuisiner \xBB (famille Vivre ici) : <strong>Vite fait</strong> pour les d\xEEners en 30 minutes, <strong>Ingr\xE9dients d'ici</strong> pour les \xE9quivalences (farine, beurre, cr\xE8me, levure, mesures en <em>cups</em>, degr\xE9s du four) et les adresses o\xF9 les trouver, <strong>\xC9pices du monde</strong> pour les cuisines tha\xEFe, chinoise, cor\xE9enne, du Moyen-Orient\u2026</p>`
+  )}
+    ${q(
+    "Mieux dormir, m\xE9diter, garder un rythme r\xE9gulier ?",
+    `<p>Rubrique \xAB Dormir et apaiser le stress \xBB (famille Prendre soin de moi) : un rythme r\xE9gulier, mieux dormir, m\xE9diter (un centre \xE0 Midtown et des cours gratuits en ligne) et des exercices pour apaiser les pens\xE9es qui tournent. Chaque conseil cite sa source officielle.</p><p>\xAB Mes rep\xE8res \xBB : choisissez une heure pour le lever, le premier \xE9change avec quelqu'un, le d\xE9but de journ\xE9e, le d\xEEner et le coucher, puis cochez le soir ceux qui ont \xE9t\xE9 tenus. Les points des sept derniers jours restent sur ce t\xE9l\xE9phone (et dans la sauvegarde), sans score.</p>`
+  )}
+    ${q(
     "Retirer un filtre, ou tout remettre \xE0 z\xE9ro ?",
     `<p>Touchez \xE0 nouveau un bouton allum\xE9 (marqu\xE9 \xD7) pour le retirer. \xAB Tout effacer \xBB, dans la barre coll\xE9e en haut, retire tout.</p>`
   )}
@@ -13888,8 +14577,8 @@ Ce qui n'y figure pas sera perdu.`)) return;
     e.c ||= {};
     return e;
   };
-  var pad = (n) => String(n).padStart(2, "0");
-  var dayStr = (d = /* @__PURE__ */ new Date()) => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
+  var pad2 = (n) => String(n).padStart(2, "0");
+  var dayStr = (d = /* @__PURE__ */ new Date()) => `${d.getFullYear()}-${pad2(d.getMonth() + 1)}-${pad2(d.getDate())}`;
   var addDays = (n) => {
     const d = /* @__PURE__ */ new Date();
     d.setDate(d.getDate() + n);
@@ -14346,8 +15035,8 @@ Ce qui n'y figure pas sera perdu.`)) return;
   }
   var V = () => window.ILNY_DATA.voyage;
   var VISAS = () => window.ILNY_DATA.visas;
-  var pad2 = (n) => String(n).padStart(2, "0");
-  var iso = (d) => `${d.getFullYear()}-${pad2(d.getMonth() + 1)}-${pad2(d.getDate())}`;
+  var pad3 = (n) => String(n).padStart(2, "0");
+  var iso = (d) => `${d.getFullYear()}-${pad3(d.getMonth() + 1)}-${pad3(d.getDate())}`;
   var parse = (s) => {
     const [y, m, d] = String(s).split("-").map(Number);
     return new Date(y, (m || 1) - 1, d || 1);
@@ -14431,17 +15120,17 @@ Ce qui n'y figure pas sera perdu.`)) return;
   var rdEff = (c) => Math.min(c.rd, c.rr / 8 / 30.4);
   function scoreFor(envie, c) {
     const rdE = rdEff(c);
-    const R = 1 - clamp((rdE - 0.12) / 0.43);
+    const R2 = 1 - clamp((rdE - 0.12) / 0.43);
     const sunN = clamp((c.sun - 3) / 5);
     const muggy = band(c.td, -40, 17, -60, 23);
     const windy = band(c.ws, 0, 24, 0, 40);
     switch (envie) {
       case "plage":
-        return 100 * band(c.tx, 25, 32, 21, 36) * R * (0.55 + 0.45 * sunN) * (c.sst == null ? 0.85 : 0.55 + 0.45 * band(c.sst, 25, 30, 19, 32)) * (0.75 + 0.25 * windy) * (0.8 + 0.2 * band(c.td, -40, 22, -60, 26));
+        return 100 * band(c.tx, 25, 32, 21, 36) * R2 * (0.55 + 0.45 * sunN) * (c.sst == null ? 0.85 : 0.55 + 0.45 * band(c.sst, 25, 30, 19, 32)) * (0.75 + 0.25 * windy) * (0.8 + 0.2 * band(c.td, -40, 22, -60, 26));
       case "doux":
-        return 100 * band(c.tx, 19, 26, 12, 31) * R * (0.8 + 0.2 * sunN) * muggy;
+        return 100 * band(c.tx, 19, 26, 12, 31) * R2 * (0.8 + 0.2 * sunN) * muggy;
       case "rando":
-        return 100 * band(c.tx, 12, 24, 6, 29) * R * muggy * windy * (1 - clamp(c.sn / 0.12)) * band(c.tn, 0, 40, -6, 60);
+        return 100 * band(c.tx, 12, 24, 6, 29) * R2 * muggy * windy * (1 - clamp(c.sn / 0.12)) * band(c.tn, 0, 40, -6, 60);
       case "nature":
         return 100 * band(c.tx, 12, 30, 5, 35) * (1 - clamp((c.rd - 0.2) / 0.5)) * (0.7 + 0.3 * windy);
       case "neige":
@@ -14466,7 +15155,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
   var round = (x) => Math.round(x);
   function flightTxt(d) {
     const h = Math.floor(d.fly / 60), m = d.fly % 60;
-    return `\u2248 ${h} h${m ? ` ${pad2(m)}` : ""}${d.direct ? ", vol direct" : ", avec escale"}`;
+    return `\u2248 ${h} h${m ? ` ${pad3(m)}` : ""}${d.direct ? ", vol direct" : ", avec escale"}`;
   }
   var fmtKm = (n) => n.toLocaleString("fr-FR").replace(/\u202f|\s/g, "\xA0");
   var fmtDate = (s) => {
@@ -14706,7 +15395,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
     ["O\xF9 et Quand", "note du mois, en fran\xE7ais", "ou-et-quand.net"],
     ["weather2travel", "soleil, mer et pluie par mois", "weather2travel.com"]
   ];
-  var searchUrl = (site, q2) => `https://www.google.com/search?q=${encodeURIComponent(`${site} ${q2}`)}`;
+  var searchUrl = (site2, q2) => `https://www.google.com/search?q=${encodeURIComponent(`${site2} ${q2}`)}`;
   function renderDetail(id) {
     const d = V().dest.find((x2) => x2.id === id);
     if (!d) {
@@ -15040,15 +15729,15 @@ Ce qui n'y figure pas sera perdu.`)) return;
   var PARENT2 = { agenda: "accueil" };
   var OLD = { explorer: "accueil", theatre: "r-spectacles", balades: "r-balades", local: "r-quartier" };
   var filters = {};
-  var current = "accueil";
+  var current2 = "accueil";
   var cfg = null;
   var main = document.getElementById("main");
   var filtersOf = (route) => filters[route] ||= route === "carte" ? { ...initialFilters(), view: "map" } : initialFilters();
   var tabPlaces = (c) => allPlaces().filter(c.match);
-  function render(route = current) {
+  function render(route = current2) {
     if (OLD[route]) route = OLD[route];
     if (!TABS.includes(route) && !PARENT2[route] && !(route.startsWith("r-") && rubrique(route.slice(2)))) route = "accueil";
-    current = route;
+    current2 = route;
     const tab = route.startsWith("r-") ? "accueil" : PARENT2[route] || route;
     document.querySelectorAll(".tabbar__item").forEach((b) => {
       if (b.dataset.tab === tab) b.setAttribute("aria-current", "page");
@@ -15111,6 +15800,12 @@ Ce qui n'y figure pas sera perdu.`)) return;
       draw2();
       return;
     }
+    if (cfg.guide) {
+      main.innerHTML = `${renderRubStrip(cfg.id)}<h2 class="section-title">${esc(cfg.title)}</h2>${cfg.lede ? `<p class="lede">${esc(cfg.lede)}</p>` : ""}${renderGuide(cfg.guide)}`;
+      revealCurrent(main);
+      bindGuide(main, cfg.guide);
+      return;
+    }
     if (cfg.visite) {
       main.innerHTML = `${renderRubStrip(cfg.id)}<h2 class="section-title">${esc(cfg.title)}</h2>${cfg.lede ? `<p class="lede">${esc(cfg.lede)}</p>` : ""}${renderVisite(cfg.visite)}`;
       revealCurrent(main);
@@ -15143,10 +15838,10 @@ Ce qui n'y figure pas sera perdu.`)) return;
   }
   function renderResults() {
     if (!cfg?.match) return;
-    const f = filtersOf(current);
+    const f = filtersOf(current2);
     const allPlacesHere = applyFilters(tabPlaces(cfg), f);
-    const ex = current === "chercher" ? extrasFor(f) : { walks: [], events: [] };
-    const counts = current === "chercher" ? { places: allPlacesHere.length, walks: ex.walks.length, events: ex.events.length } : null;
+    const ex = current2 === "chercher" ? extrasFor(f) : { walks: [], events: [] };
+    const counts = current2 === "chercher" ? { places: allPlacesHere.length, walks: ex.walks.length, events: ex.events.length } : null;
     if (counts) counts.all = counts.places + counts.walks + counts.events;
     const k = f.kind || "all";
     let list2 = k === "all" || k === "places" ? allPlacesHere : [];
@@ -15186,7 +15881,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
       results2.innerHTML = `<div class="bigmap" id="bigmap"></div>`;
       renderMapView(document.getElementById("bigmap"), list2, (id) => openDetail(id, onChange), {
         // Carte, ou Chercher sans aucun filtre : on cadre sur le quartier, pas sur toute la ville.
-        aroundHome: (current === "chercher" || current === "carte") && !f.fav && (cfg.mapOnly || list2.length === tabPlaces(cfg).length)
+        aroundHome: (current2 === "chercher" || current2 === "carte") && !f.fav && (cfg.mapOnly || list2.length === tabPlaces(cfg).length)
       });
       if (cfg.mapOnly) {
         const n = list2.length, s = n > 1 ? "s" : "";
@@ -15206,7 +15901,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
     } : null) : "");
     if (walkFirst) results2.insertAdjacentHTML("afterbegin", exHtml(walks.map(walkCard)));
     results2.insertAdjacentHTML("afterbegin", exHtml(evs.map((e) => eventCard(e, f.day))));
-    if (current === "chercher" && (f.whats || []).includes("cinema")) results2.insertAdjacentHTML("afterbegin", renderFilmSites(true));
+    if (current2 === "chercher" && (f.whats || []).includes("cinema")) results2.insertAdjacentHTML("afterbegin", renderFilmSites(true));
     hydrateThumbs(results2);
   }
   var norm5 = (s) => String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
@@ -15214,26 +15909,26 @@ Ce qui n'y figure pas sera perdu.`)) return;
     const box = document.getElementById("extra");
     if (!box) return;
     const words = norm5(q2).split(/\s+/).filter(Boolean);
-    const f = filtersOf(current);
+    const f = filtersOf(current2);
     const day2 = f.day && f.day !== "all";
-    if (current !== "chercher" || !words.length) {
+    if (current2 !== "chercher" || !words.length) {
       box.innerHTML = "";
       return;
     }
     const hit = (txt) => words.every((w) => norm5(txt).includes(w));
     const rits = words.length ? (ref.rituals || []).filter((r) => hit([r.name, r.desc].join(" "))).slice(0, 4) : [];
-    const rubs = words.length ? RUBRIQUES.filter((r) => hit(r.title)) : [];
+    const rubs = words.length ? RUBRIQUES.filter((r) => hit(`${r.title} ${r.kw || ""}`)) : [];
     const cards2 = words.length ? searchCards(q2).slice(0, 6) : [];
     const block = (title, items) => items ? `<div class="extra__block"><div class="filter-group__label">${title}</div><div class="extra__row">${items}</div></div>` : "";
     box.innerHTML = block("Rubriques", rubs.map((r) => `<a class="chip" href="#r-${r.id}">${esc(r.title)}</a>`).join(" ")) + block("Anglais", cards2.map((c) => `<button class="pick" data-en-open="${esc(c.id)}"><span class="pick__name">${esc(c.expr)}</span><span class="pick__meta">${esc(c.level)}</span></button>`).join("")) + block("F\xEAtes & rituels", rits.map((r) => `<button class="pick" data-ritual="${esc(r.id)}"><span class="pick__name">${esc(r.name)}</span><span class="pick__meta">${esc(r.when)}</span></button>`).join(""));
   }
   function refreshFilters() {
     const zone = document.getElementById("filter-zone");
-    if (zone) zone.innerHTML = renderFilters(filtersOf(current), cfg.groups, tabPlaces(cfg));
+    if (zone) zone.innerHTML = renderFilters(filtersOf(current2), cfg.groups, tabPlaces(cfg));
     renderResults();
   }
   function onChange() {
-    if (current === "carnet") render("carnet");
+    if (current2 === "carnet") render("carnet");
     else if (cfg?.match) renderResults();
   }
   function openRitual(id) {
@@ -15288,7 +15983,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
   main.addEventListener("click", (e) => {
     const mf = e.target.closest("[data-more-filters]");
     if (mf && cfg?.match) {
-      filtersOf(current).moreOpen = !mf.parentElement.open;
+      filtersOf(current2).moreOpen = !mf.parentElement.open;
       return;
     }
     const t = e.target.closest("button");
@@ -15300,7 +15995,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
       return go("r-anglais");
     }
     if (t.dataset.walkOpen) return openWalk(t.dataset.walkOpen, (id) => openDetail(id, onChange));
-    if (t.dataset.event && (current === "chercher" || cfg?.visite)) return openEvent(t.dataset.event);
+    if (t.dataset.event && (current2 === "chercher" || cfg?.visite)) return openEvent(t.dataset.event);
     if (t.dataset.action === "add-place") return openForm(null, (id) => {
       onChange();
       if (id) openDetail(id, onChange);
@@ -15309,7 +16004,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
       document.getElementById("walks-zone").innerHTML = renderWalks();
     }, (id) => openDetail(id, onChange))) return;
     if (!cfg?.match) return;
-    const f = filtersOf(current);
+    const f = filtersOf(current2);
     if (t.dataset.filter) {
       const g = t.dataset.filter, v = t.dataset.value;
       f[g] = f[g] === v && v !== "all" ? t.dataset.off || "all" : v;
@@ -15369,13 +16064,13 @@ Ce qui n'y figure pas sera perdu.`)) return;
   });
   main.addEventListener("change", (e) => {
     if (e.target.matches("[data-unsure]") && cfg?.match) {
-      filtersOf(current).unsure = e.target.checked;
+      filtersOf(current2).unsure = e.target.checked;
       refreshFilters();
     }
   });
   main.addEventListener("input", (e) => {
     if (e.target.id === "search" && cfg?.match) {
-      filtersOf(current).q = e.target.value;
+      filtersOf(current2).q = e.target.value;
       renderResults();
     }
   });
