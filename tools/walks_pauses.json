@@ -1,7 +1,17 @@
 {
  "_source": "Pauses des balades (19 déc. 2026) : une adresse par moment (matin, midi, goûter, soir), à moins de 300 m du tracé (400 m pour un cœur, un peu plus quand la note le dit), jamais deux fois la même adresse dans tout le guide, ni une adresse qui est déjà une étape. Ordre de priorité : cœurs, fiches du guide (vérifiées sur Google Maps), cafés relevés le 10 déc. 2026, puis adresses reconnues ajoutées le 19 déc. (présentes et ouvertes dans Overture Maps, version du 16 déc. 2026). Pas de pause du soir sur les balades « sûres de jour ». Contrôle des zones : épingle à plus de 50 m d'une zone et chemin depuis le tracé sans zone. after = numéro de l'étape après laquelle on passe devant (0 = avant la première).",
  "pauses": {
-  "w01": [],
+  "w01": [
+   {
+    "moment": "midi",
+    "name": "Chalsty's Cafe (Amy's Bread)",
+    "address": "1220 5th Ave, dans le Museum of the City of New York",
+    "note": "Le café du musée de la Ville, tenu par la boulangerie Amy's Bread. Mêmes horaires que le musée (jusqu'à 19 h 30 le mercredi).",
+    "lat": 40.79251,
+    "lng": -73.95192,
+    "after": 2
+   }
+  ],
   "w05": [
    {
     "moment": "matin",
@@ -908,8 +918,16 @@
     "rating": "4,9/5 (207 avis Google)",
     "lat": 40.68118,
     "lng": -73.94625,
-    "after": 0,
+    "after": 2,
     "detour": 3
+   },
+   {
+    "moment": "midi",
+    "place": "r129",
+    "gf": "options",
+    "lat": 40.6837,
+    "lng": -73.9354,
+    "after": 3
    }
   ],
   "w53": [
@@ -1733,6 +1751,52 @@
     "lng": -73.9683,
     "after": 2,
     "detour": 4
+   }
+  ],
+  "w88": [
+   {
+    "moment": "midi",
+    "name": "Roll N Roaster",
+    "address": "2901 Emmons Ave, Sheepshead Bay",
+    "note": "Une institution du quartier depuis les années 1970 : sandwichs de rôti, frites au fromage, ambiance diner.",
+    "lat": 40.58408,
+    "lng": -73.93965,
+    "after": 1,
+    "detour": 9
+   }
+  ],
+  "w89": [
+   {
+    "moment": "matin",
+    "name": "Roast & Co",
+    "address": "82-60 Austin St, Kew Gardens",
+    "note": "Café de quartier près de la gare de Kew Gardens, pâtisseries et sandwichs.",
+    "lat": 40.70961,
+    "lng": -73.83038,
+    "after": 1,
+    "detour": 5
+   }
+  ],
+  "w90": [
+   {
+    "moment": "midi",
+    "name": "Pine Tree Café",
+    "address": "Jardin botanique de New York, près de l'entrée principale",
+    "note": "Le café du jardin, sous les pins, près de l'entrée ; sandwichs, soupes et chocolat chaud.",
+    "lat": 40.86555,
+    "lng": -73.8813,
+    "after": 1
+   }
+  ],
+  "w91": [
+   {
+    "moment": "gouter",
+    "name": "Egger's Ice Cream Parlor",
+    "address": "441 Clarke Ave, Staten Island",
+    "note": "Le glacier à l'ancienne de Staten Island, à deux pas du village : coupes, milk-shakes et bonbons.",
+    "lat": 40.57119,
+    "lng": -74.14588,
+    "after": 1
    }
   ]
  }
