@@ -1,21 +1,18 @@
 {
- "_doc": "Guide pratique bilingue pour les amis de passage (page guide.html, construite par tools/guide.py). Étapes ordonnées par jour ; places.en = traduction des fiches ; places.fr = corrections pour des visiteurs ; addr = adresse propre pour l'affichage et Google Maps.",
+ "_doc": "Guide pratique pour les amis de passage, en français (page guide.html, construite par tools/guide.py ; version anglaise retirée le 19 déc. 2026 à la demande de Julie). Étapes ordonnées par jour ; places.fr = corrections pour des visiteurs ; addr = adresse propre pour l'affichage et Google Maps.",
  "days": [
   {
    "day": 1,
    "title": {
-    "fr": "Les gratte-ciel de Midtown",
-    "en": "Midtown skyscrapers"
+    "fr": "Les gratte-ciel de Midtown"
    },
    "when": {
-    "fr": "Du lundi au samedi (la salle de lecture de la bibliothèque est fermée le dimanche). Tout se fait à pied, environ 4 km.",
-    "en": "Monday to Saturday (the library reading room is closed on Sundays). All on foot, about 2.5 miles."
+    "fr": "Du lundi au samedi (la salle de lecture de la bibliothèque est fermée le dimanche). Tout se fait à pied, environ 4 km."
    },
    "reserve": [
     {
      "p": "r722",
-     "fr": "Top of the Rock : billet horodaté au créneau du coucher du soleil, quelques jours avant (rockefellercenter.com).",
-     "en": "Top of the Rock: timed ticket for the sunset slot, a few days ahead (rockefellercenter.com)."
+     "fr": "Top of the Rock : billet horodaté au créneau du coucher du soleil, quelques jours avant (rockefellercenter.com)."
     }
    ],
    "steps": [
@@ -23,8 +20,7 @@
      "t": "09:45",
      "p": "r726",
      "n": {
-      "fr": "Arriver avant 10 h : la salle de lecture Rose ne se visite librement que de 10 h à 10 h 50. Ensuite, Bryant Park juste derrière.",
-      "en": "Be there before 10 am: the Rose Main Reading Room is open to walk-in visitors only from 10 to 10:50 am. Then Bryant Park, right behind."
+      "fr": "Arriver avant 10 h : la salle de lecture Rose ne se visite librement que de 10 h à 10 h 50. Ensuite, Bryant Park juste derrière."
      },
      "v": "in"
     },
@@ -32,8 +28,7 @@
      "t": "11:15",
      "p": "r724",
      "n": {
-      "fr": "Le grand hall, le plafond étoilé et la galerie des murmures (devant l'Oyster Bar, au sous-sol).",
-      "en": "The main concourse, the starry ceiling and the Whispering Gallery (outside the Oyster Bar, lower level)."
+      "fr": "Le grand hall, le plafond étoilé et la galerie des murmures (devant l'Oyster Bar, au sous-sol)."
      },
      "v": "in"
     },
@@ -41,8 +36,7 @@
      "t": "12:00",
      "p": "r725",
      "n": {
-      "fr": "La plus belle vue sur la flèche : à l'angle de Lexington Avenue et de la 42e rue. Le hall Art déco se visite en semaine.",
-      "en": "Best view of the spire: corner of Lexington Avenue and 42nd Street. The Art Deco lobby is open on weekdays."
+      "fr": "La plus belle vue sur la flèche : à l'angle de Lexington Avenue et de la 42e rue. Le hall Art déco se visite en semaine."
      },
      "v": "out"
     },
@@ -50,16 +44,14 @@
      "t": "12:45",
      "p": "r138",
      "n": {
-      "fr": "Déjeuner rapide (fermé le dimanche) : l'adresse de la 55e rue est sur le chemin de la cathédrale.",
-      "en": "Quick lunch (closed Sundays): the 55th Street location is on the way to the cathedral."
+      "fr": "Déjeuner rapide (fermé le dimanche) : l'adresse de la 55e rue est sur le chemin de la cathédrale."
      }
     },
     {
      "t": "14:00",
      "p": "r727",
      "n": {
-      "fr": "Entrée libre, en silence pendant les messes.",
-      "en": "Free entry; keep quiet during Mass."
+      "fr": "Entrée libre, en silence pendant les messes."
      },
      "v": "in"
     },
@@ -67,8 +59,7 @@
      "t": "14:45",
      "p": "r736",
      "n": {
-      "fr": "En novembre et décembre seulement : les vitrines de Noël, juste en face du Rockefeller Center.",
-      "en": "November and December only: the holiday windows, right across from Rockefeller Center."
+      "fr": "En novembre et décembre seulement : les vitrines de Noël, juste en face du Rockefeller Center."
      },
      "o": true
     },
@@ -76,8 +67,7 @@
      "t": "15:00",
      "p": "r722",
      "n": {
-      "fr": "Flâner au Rockefeller Center (Channel Gardens, patinoire en hiver), puis monter au créneau réservé du coucher du soleil (vers 16 h 30 en décembre, 20 h en juin). Une seule vue suffit ce jour-là : on voit l'Empire State Building depuis ici.",
-      "en": "Stroll around Rockefeller Center (Channel Gardens, winter rink), then go up at your booked sunset slot (around 4:30 pm in December, 8 pm in June). One view is enough today: you see the Empire State Building from here."
+      "fr": "Flâner au Rockefeller Center (Channel Gardens, patinoire en hiver), puis monter au créneau réservé du coucher du soleil (vers 16 h 30 en décembre, 20 h en juin). Une seule vue suffit ce jour-là : on voit l'Empire State Building depuis ici."
      },
      "v": "in"
     },
@@ -85,8 +75,7 @@
      "t": "18:30",
      "p": "r732",
      "n": {
-      "fr": "Option de novembre à début janvier : le spectacle de Noël des Rockettes, à deux rues.",
-      "en": "Option from November to early January: the Rockettes' Christmas show, two blocks away."
+      "fr": "Option de novembre à début janvier : le spectacle de Noël des Rockettes, à deux rues."
      },
      "o": true
     },
@@ -94,8 +83,7 @@
      "t": "19:30",
      "p": "r708",
      "n": {
-      "fr": "Times Square quand les écrans s'allument. Sac fermé devant soi, et refuser les personnages costumés qui demandent de l'argent.",
-      "en": "Times Square when the screens light up. Keep your bag closed in front of you and say no to costumed characters asking for money."
+      "fr": "Times Square quand les écrans s'allument. Sac fermé devant soi, et refuser les personnages costumés qui demandent de l'argent."
      },
      "v": "out"
     },
@@ -103,61 +91,49 @@
      "t": "",
      "p": "r721",
      "n": {
-      "fr": "Autre possibilité : l'Empire State Building à la place du Top of the Rock, à l'ouverture ou après 21 h (moins de file).",
-      "en": "Alternative: the Empire State Building instead of Top of the Rock, at opening time or after 9 pm (shorter lines)."
+      "fr": "Autre possibilité : l'Empire State Building à la place du Top of the Rock, à l'ouverture ou après 21 h (moins de file)."
      },
      "o": true
     }
    ],
    "start": {
-    "fr": "42 St–Bryant Park (lignes B, D, F, M) ou 5 Av (ligne 7)",
-    "en": "42 St–Bryant Park (B, D, F, M trains) or 5 Av (7 train)"
+    "fr": "42 St–Bryant Park (lignes B, D, F, M) ou 5 Av (ligne 7)"
    },
    "end": {
-    "fr": "Times Sq–42 St (presque toutes les lignes)",
-    "en": "Times Sq–42 St (most lines)"
+    "fr": "Times Sq–42 St (presque toutes les lignes)"
    },
    "story": {
-    "fr": "Entre 1929 et 1931, trois tours de Midtown se disputent le titre de plus haute du monde. L'Empire State Building l'emporte et le garde quarante ans. Toute la journée suit cette course au ciel, de la bibliothèque à Times Square.",
-    "en": "Between 1929 and 1931, three Midtown towers raced for the title of world's tallest. The Empire State Building won and kept it for forty years. The whole day follows that race to the sky, from the library to Times Square."
+    "fr": "Entre 1929 et 1931, trois tours de Midtown se disputent le titre de plus haute du monde. L'Empire State Building l'emporte et le garde quarante ans. Toute la journée suit cette course au ciel, de la bibliothèque à Times Square."
    },
    "fact": {
-    "fr": "La flèche du Chrysler Building a été assemblée en secret à l'intérieur de la tour, puis hissée d'un seul coup en une heure et demie, en octobre 1929, pour dépasser sa rivale du 40 Wall Street.",
-    "en": "The Chrysler Building's spire was assembled in secret inside the tower, then hoisted in one go in about ninety minutes in October 1929, to beat its rival at 40 Wall Street."
+    "fr": "La flèche du Chrysler Building a été assemblée en secret à l'intérieur de la tour, puis hissée d'un seul coup en une heure et demie, en octobre 1929, pour dépasser sa rivale du 40 Wall Street."
    },
    "planb": {
-    "fr": "Tout est à l'abri sauf la marche entre les étapes. S'il pleut, garder la bibliothèque, Grand Central et la cathédrale, et réserver l'observatoire pour un soir dégagé (choisir le créneau la veille, d'après la météo).",
-    "en": "Everything is indoors except the walk between stops. If it rains, keep the library, Grand Central and the cathedral, and save the observation deck for a clear evening (pick the slot the day before, based on the forecast)."
+    "fr": "Tout est à l'abri sauf la marche entre les étapes. S'il pleut, garder la bibliothèque, Grand Central et la cathédrale, et réserver l'observatoire pour un soir dégagé (choisir le créneau la veille, d'après la météo)."
    },
    "pauses": [
     {
      "p": "r958",
-     "en": "Swedish Church café (hidden Swedish café near Rockefeller Center)",
-     "fr": "Cannelle, café et pain d'épices dans l'église suédoise, à deux rues de la cathédrale (mer-sam 12h-18h, dim 12h30-16h).",
-     "en_n": "Cinnamon buns, coffee and gingerbread inside the Swedish church, two blocks from the cathedral (Wed-Sat noon-6 pm, Sun 12:30-4 pm)."
+     "fr": "Cannelle, café et pain d'épices dans l'église suédoise, à deux rues de la cathédrale (mer-sam 12h-18h, dim 12h30-16h)."
     }
    ]
   },
   {
    "day": 2,
    "title": {
-    "fr": "Statue de la Liberté et Lower Manhattan",
-    "en": "Statue of Liberty and Lower Manhattan"
+    "fr": "Statue de la Liberté et Lower Manhattan"
    },
    "when": {
-    "fr": "N'importe quel jour. Prévoir la matinée entière pour la statue (contrôle de sécurité comme à l'aéroport).",
-    "en": "Any day. Allow the whole morning for the statue (airport-style security check)."
+    "fr": "N'importe quel jour. Prévoir la matinée entière pour la statue (contrôle de sécurité comme à l'aéroport)."
    },
    "reserve": [
     {
      "p": "r701",
-     "fr": "Ferry de la statue et d'Ellis Island, uniquement sur cityexperiences.com (couronne : plusieurs semaines avant).",
-     "en": "Statue and Ellis Island ferry, only on cityexperiences.com (crown access: several weeks ahead)."
+     "fr": "Ferry de la statue et d'Ellis Island, uniquement sur cityexperiences.com (couronne : plusieurs semaines avant)."
     },
     {
      "p": "r702",
-     "fr": "Musée du 11 Septembre : billet horodaté sur 911memorial.org.",
-     "en": "9/11 Museum: timed ticket on 911memorial.org."
+     "fr": "Musée du 11 Septembre : billet horodaté sur 911memorial.org."
     }
    ],
    "steps": [
@@ -165,8 +141,7 @@
      "t": "08:30",
      "p": "r701",
      "n": {
-      "fr": "Prendre l'un des premiers ferries, à Battery Park. Ignorer les vendeurs de billets dans le parc. Retour vers 13 h.",
-      "en": "Take one of the first ferries from Battery Park. Ignore ticket sellers in the park. Back around 1 pm."
+      "fr": "Prendre l'un des premiers ferries, à Battery Park. Ignorer les vendeurs de billets dans le parc. Retour vers 13 h."
      },
      "v": "in"
     },
@@ -174,8 +149,7 @@
      "t": "13:15",
      "p": "r705",
      "n": {
-      "fr": "Remonter Broadway : le Charging Bull, puis Wall Street, la Bourse et Federal Hall.",
-      "en": "Walk up Broadway: the Charging Bull, then Wall Street, the Stock Exchange and Federal Hall."
+      "fr": "Remonter Broadway : le Charging Bull, puis Wall Street, la Bourse et Federal Hall."
      },
      "v": "out"
     },
@@ -183,16 +157,14 @@
      "t": "14:00",
      "p": "r120",
      "n": {
-      "fr": "Déjeuner de pizza napolitaine (version sans gluten disponible).",
-      "en": "Neapolitan pizza lunch (gluten-free option)."
+      "fr": "Déjeuner de pizza napolitaine (version sans gluten disponible)."
      }
     },
     {
      "t": "15:00",
      "p": "r702",
      "n": {
-      "fr": "Les deux bassins du mémorial, puis le musée (compter 2 h).",
-      "en": "The two memorial pools, then the museum (allow 2 hours)."
+      "fr": "Les deux bassins du mémorial, puis le musée (compter 2 h)."
      },
      "v": "in"
     },
@@ -200,8 +172,7 @@
      "t": "17:15",
      "p": "r704",
      "n": {
-      "fr": "La gare-oiseau de Calatrava, juste à côté.",
-      "en": "Calatrava's bird-shaped station, next door."
+      "fr": "La gare-oiseau de Calatrava, juste à côté."
      },
      "v": "in"
     },
@@ -209,8 +180,7 @@
      "t": "",
      "p": "r703",
      "n": {
-      "fr": "Option : la vue du One World Trade Center, si vous n'êtes pas monté ailleurs (dernière montée vers 18 h 30).",
-      "en": "Option: the One World Trade Center view, if you haven't been up elsewhere (last ascent around 6:30 pm)."
+      "fr": "Option : la vue du One World Trade Center, si vous n'êtes pas monté ailleurs (dernière montée vers 18 h 30)."
      },
      "o": true
     },
@@ -218,66 +188,54 @@
      "t": "18:00",
      "p": "r486",
      "n": {
-      "fr": "Le ferry gratuit de Staten Island, aller-retour, côté droit à l'aller pour voir la statue.",
-      "en": "The free Staten Island Ferry, round trip; stand on the right side going out to see the statue."
+      "fr": "Le ferry gratuit de Staten Island, aller-retour, côté droit à l'aller pour voir la statue."
      }
     },
     {
      "t": "",
      "p": "r734",
      "n": {
-      "fr": "Ou bien : un verre sur les quais pavés du Seaport, face au pont de Brooklyn.",
-      "en": "Or: a drink on the cobbled Seaport piers, facing the Brooklyn Bridge."
+      "fr": "Ou bien : un verre sur les quais pavés du Seaport, face au pont de Brooklyn."
      },
      "o": true
     }
    ],
    "start": {
-    "fr": "South Ferry (ligne 1) ou Bowling Green (lignes 4, 5)",
-    "en": "South Ferry (1 train) or Bowling Green (4, 5 trains)"
+    "fr": "South Ferry (ligne 1) ou Bowling Green (lignes 4, 5)"
    },
    "end": {
-    "fr": "Terminal du ferry de Staten Island, Whitehall St (lignes R, W) ou South Ferry (ligne 1)",
-    "en": "Staten Island Ferry terminal, Whitehall St (R, W trains) or South Ferry (1 train)"
+    "fr": "Terminal du ferry de Staten Island, Whitehall St (lignes R, W) ou South Ferry (ligne 1)"
    },
    "story": {
-    "fr": "Lower Manhattan est le New York d'origine : le comptoir hollandais de La Nouvelle-Amsterdam, rebaptisé New York par les Anglais en 1664. Wall Street doit son nom à la palissade de bois qui fermait la petite ville au nord.",
-    "en": "Lower Manhattan is the original New York: the Dutch trading post of New Amsterdam, renamed New York by the English in 1664. Wall Street takes its name from the wooden wall that closed off the little town to the north."
+    "fr": "Lower Manhattan est le New York d'origine : le comptoir hollandais de La Nouvelle-Amsterdam, rebaptisé New York par les Anglais en 1664. Wall Street doit son nom à la palissade de bois qui fermait la petite ville au nord."
    },
    "fact": {
-    "fr": "Entre 1892 et 1954, environ 12 millions d'immigrants sont passés par Ellis Island. On estime qu'à peu près 4 Américains sur 10 ont un ancêtre qui y a débarqué.",
-    "en": "Between 1892 and 1954, about 12 million immigrants came through Ellis Island. Roughly 4 in 10 Americans are thought to have an ancestor who landed there."
+    "fr": "Entre 1892 et 1954, environ 12 millions d'immigrants sont passés par Ellis Island. On estime qu'à peu près 4 Américains sur 10 ont un ancêtre qui y a débarqué."
    },
    "planb": {
-    "fr": "Le ferry part même sous la pluie, mais la brume cache la statue : échanger avec un autre jour. Le musée du 11 Septembre et l'Oculus sont à l'abri.",
-    "en": "The ferry runs in the rain, but fog hides the statue: swap with another day. The 9/11 Museum and the Oculus are indoors."
+    "fr": "Le ferry part même sous la pluie, mais la brume cache la statue : échanger avec un autre jour. Le musée du 11 Septembre et l'Oculus sont à l'abri."
    },
    "pauses": [
     {
      "p": "r332",
-     "en": "Conwell Coffee & Cocktail Hall (Financial District)",
-     "fr": "Grand café dans un ancien hall de banque, près de Wall Street.",
-     "en_n": "A big café in a former banking hall, near Wall Street."
+     "fr": "Grand café dans un ancien hall de banque, près de Wall Street."
     },
     {
      "name": "La Colombe Coffee",
      "addr": "67 Wall St, New York, NY 10005",
      "lat": 40.70577,
      "lng": -74.0085,
-     "fr": "Le café au lait « draft » glacé, sur Wall Street (4,5/5 sur Google).",
-     "en_n": "The iced “draft latte”, right on Wall Street (4.5/5 on Google)."
+     "fr": "Le café au lait « draft » glacé, sur Wall Street (4,5/5 sur Google)."
     }
    ]
   },
   {
    "day": 3,
    "title": {
-    "fr": "Le pont de Brooklyn, Dumbo et Williamsburg",
-    "en": "Brooklyn Bridge, Dumbo and Williamsburg"
+    "fr": "Le pont de Brooklyn, Dumbo et Williamsburg"
    },
    "when": {
-    "fr": "De préférence en semaine (le pont est bondé le week-end). Rien à réserver.",
-    "en": "Preferably a weekday (the bridge is packed at weekends). Nothing to book."
+    "fr": "De préférence en semaine (le pont est bondé le week-end). Rien à réserver."
    },
    "reserve": [],
    "steps": [
@@ -285,40 +243,35 @@
      "t": "08:00",
      "p": "r706",
      "n": {
-      "fr": "Traverser tôt, avant 10 h. Métro jusqu'à Brooklyn Bridge–City Hall (lignes 4, 5, 6).",
-      "en": "Cross early, before 10 am. Subway to Brooklyn Bridge–City Hall (lines 4, 5, 6)."
+      "fr": "Traverser tôt, avant 10 h. Métro jusqu'à Brooklyn Bridge–City Hall (lignes 4, 5, 6)."
      }
     },
     {
      "t": "09:00",
      "p": "r311",
      "n": {
-      "fr": "Descendre vers Dumbo : la photo du pont de Manhattan sur Washington Street, puis les pelouses du Pier 1.",
-      "en": "Walk down to Dumbo: the Manhattan Bridge photo on Washington Street, then the Pier 1 lawns."
+      "fr": "Descendre vers Dumbo : la photo du pont de Manhattan sur Washington Street, puis les pelouses du Pier 1."
      }
     },
     {
      "t": "10:30",
      "w": "w07",
      "n": {
-      "fr": "Monter sur la Promenade de Brooklyn Heights et ses maisons de grès.",
-      "en": "Up to the Brooklyn Heights Promenade and its brownstones."
+      "fr": "Monter sur la Promenade de Brooklyn Heights et ses maisons de grès."
      }
     },
     {
      "t": "12:30",
      "p": "r346",
      "n": {
-      "fr": "Déjeuner et la part de cheesecake de référence.",
-      "en": "Lunch and the benchmark cheesecake."
+      "fr": "Déjeuner et la part de cheesecake de référence."
      }
     },
     {
      "t": "12:30",
      "p": "r737",
      "n": {
-      "fr": "Le samedi d'avril à octobre : le marché gourmand Smorgasburg à Williamsburg, à la place de Junior's.",
-      "en": "Saturdays from April to October: the Smorgasburg food market in Williamsburg, instead of Junior's."
+      "fr": "Le samedi d'avril à octobre : le marché gourmand Smorgasburg à Williamsburg, à la place de Junior's."
      },
      "o": true
     },
@@ -326,46 +279,38 @@
      "t": "14:30",
      "p": "r314",
      "n": {
-      "fr": "Métro jusqu'à Williamsburg (ligne L, Bedford Av), puis le parc au bord de l'eau.",
-      "en": "Subway to Williamsburg (L train, Bedford Av), then the waterfront park."
+      "fr": "Métro jusqu'à Williamsburg (ligne L, Bedford Av), puis le parc au bord de l'eau."
      }
     },
     {
      "t": "15:30",
      "w": "w72",
      "n": {
-      "fr": "Les rues de Williamsburg : boutiques, friperies, cafés.",
-      "en": "Williamsburg streets: shops, vintage stores, cafés."
+      "fr": "Les rues de Williamsburg : boutiques, friperies, cafés."
      }
     },
     {
      "t": "19:00",
      "p": "r148",
      "n": {
-      "fr": "Dîner marocain, puis retour par la ligne L.",
-      "en": "Moroccan dinner, then back on the L train."
+      "fr": "Dîner marocain, puis retour par la ligne L."
      }
     }
    ],
    "start": {
-    "fr": "Brooklyn Bridge–City Hall (lignes 4, 5, 6)",
-    "en": "Brooklyn Bridge–City Hall (4, 5, 6 trains)"
+    "fr": "Brooklyn Bridge–City Hall (lignes 4, 5, 6)"
    },
    "end": {
-    "fr": "Bedford Av (ligne L)",
-    "en": "Bedford Av (L train)"
+    "fr": "Bedford Av (ligne L)"
    },
    "story": {
-    "fr": "Ouvert en 1883, le pont de Brooklyn fut le plus long pont suspendu du monde. Brooklyn était alors une grande ville à part, rattachée à New York en 1898 seulement.",
-    "en": "Opened in 1883, the Brooklyn Bridge was the longest suspension bridge in the world. Brooklyn was then a large city of its own, only joined to New York in 1898."
+    "fr": "Ouvert en 1883, le pont de Brooklyn fut le plus long pont suspendu du monde. Brooklyn était alors une grande ville à part, rattachée à New York en 1898 seulement."
    },
    "fact": {
-    "fr": "Quand l'ingénieur Washington Roebling tomba malade, sa femme Emily fit le lien avec le chantier pendant des années. Elle fut la première à traverser le pont, un coq dans les bras, en signe de victoire.",
-    "en": "When engineer Washington Roebling fell ill, his wife Emily relayed his instructions to the site for years. She was the first to cross the bridge, holding a rooster as a sign of victory."
+    "fr": "Quand l'ingénieur Washington Roebling tomba malade, sa femme Emily fit le lien avec le chantier pendant des années. Elle fut la première à traverser le pont, un coq dans les bras, en signe de victoire."
    },
    "planb": {
-    "fr": "Ce jour se passe dehors : s'il pleut, l'échanger avec le jour 4 ou le jour 6.",
-    "en": "This day is outdoors: if it rains, swap it with day 4 or day 6."
+    "fr": "Ce jour se passe dehors : s'il pleut, l'échanger avec le jour 4 ou le jour 6."
    },
    "pauses": [
     {
@@ -373,32 +318,26 @@
      "addr": "66 Water St, Brooklyn, NY 11201",
      "lat": 40.70323,
      "lng": -73.99142,
-     "fr": "La chocolaterie historique de Dumbo : chocolat chaud épais et cookies.",
-     "en_n": "Dumbo's historic chocolate shop: thick hot chocolate and cookies."
+     "fr": "La chocolaterie historique de Dumbo : chocolat chaud épais et cookies."
     },
     {
      "p": "r965",
-     "en": "Mya Coffee, Bakery & Wine Bar (Williamsburg)",
-     "fr": "Café et viennoiseries à Williamsburg, avant la balade.",
-     "en_n": "Coffee and pastries in Williamsburg, before the walk."
+     "fr": "Café et viennoiseries à Williamsburg, avant la balade."
     }
    ]
   },
   {
    "day": 4,
    "title": {
-    "fr": "Central Park et les grands musées",
-    "en": "Central Park and the great museums"
+    "fr": "Central Park et les grands musées"
    },
    "when": {
-    "fr": "Pas le mercredi (le Met est fermé), ni le lundi pour le petit-déjeuner chez Barney Greengrass.",
-    "en": "Not on Wednesday (the Met is closed), nor Monday for breakfast at Barney Greengrass."
+    "fr": "Pas le mercredi (le Met est fermé), ni le lundi pour le petit-déjeuner chez Barney Greengrass."
    },
    "reserve": [
     {
      "p": "r051",
-     "fr": "Le Met : billet en ligne conseillé pour éviter la file (sans créneau horaire).",
-     "en": "The Met: online ticket recommended to skip the line (no time slot)."
+     "fr": "Le Met : billet en ligne conseillé pour éviter la file (sans créneau horaire)."
     }
    ],
    "steps": [
@@ -406,24 +345,21 @@
      "t": "08:30",
      "p": "r343",
      "n": {
-      "fr": "Petit-déjeuner new-yorkais : bagel, saumon fumé, esturgeon. Espèces seulement.",
-      "en": "New York breakfast: bagel, lox, sturgeon. Cash only."
+      "fr": "Petit-déjeuner new-yorkais : bagel, saumon fumé, esturgeon. Espèces seulement."
      }
     },
     {
      "t": "09:30",
      "p": "r306",
      "n": {
-      "fr": "Traverser le parc par la 81e rue : la terrasse et la fontaine de Bethesda, le Mall, Bow Bridge.",
-      "en": "Cross the park at 81st Street: Bethesda Terrace and Fountain, the Mall, Bow Bridge."
+      "fr": "Traverser le parc par la 81e rue : la terrasse et la fontaine de Bethesda, le Mall, Bow Bridge."
      }
     },
     {
      "t": "10:30",
      "p": "r051",
      "n": {
-      "fr": "Choisir trois ou quatre salles (Égypte et temple de Dendour, impressionnistes, armures). Le toit-terrasse de mai à octobre.",
-      "en": "Pick three or four galleries (Egypt and the Temple of Dendur, Impressionists, arms and armor). Roof garden from May to October."
+      "fr": "Choisir trois ou quatre salles (Égypte et temple de Dendour, impressionnistes, armures). Le toit-terrasse de mai à octobre."
      },
      "v": "in"
     },
@@ -431,16 +367,14 @@
      "t": "14:30",
      "p": "r050",
      "n": {
-      "fr": "Remonter la 5e Avenue jusqu'à la spirale de Frank Lloyd Wright.",
-      "en": "Walk up Fifth Avenue to Frank Lloyd Wright's spiral."
+      "fr": "Remonter la 5e Avenue jusqu'à la spirale de Frank Lloyd Wright."
      }
     },
     {
      "t": "14:30",
      "w": "w110",
      "n": {
-      "fr": "Ou bien, sans deuxième musée : la 5e Avenue de la Plaza au Met.",
-      "en": "Or, without a second museum: Fifth Avenue from the Plaza to the Met."
+      "fr": "Ou bien, sans deuxième musée : la 5e Avenue de la Plaza au Met."
      },
      "o": true
     },
@@ -448,70 +382,56 @@
      "t": "18:00",
      "p": "r341",
      "n": {
-      "fr": "Dîner rapide côté Upper West Side : le hot-dog new-yorkais.",
-      "en": "Quick Upper West Side dinner: the New York hot dog."
+      "fr": "Dîner rapide côté Upper West Side : le hot-dog new-yorkais."
      }
     },
     {
      "t": "19:30",
      "p": "r479",
      "n": {
-      "fr": "Un concert à Jazz at Lincoln Center (places à 10 $ le mercredi précédent, au guichet).",
-      "en": "A concert at Jazz at Lincoln Center ($10 seats sold at the box office the Wednesday before)."
+      "fr": "Un concert à Jazz at Lincoln Center (places à 10 $ le mercredi précédent, au guichet)."
      },
      "o": true
     }
    ],
    "start": {
-    "fr": "86 St (ligne 1), pour le petit-déjeuner",
-    "en": "86 St (1 train), for breakfast"
+    "fr": "86 St (ligne 1), pour le petit-déjeuner"
    },
    "end": {
-    "fr": "66 St–Lincoln Center (ligne 1)",
-    "en": "66 St–Lincoln Center (1 train)"
+    "fr": "66 St–Lincoln Center (ligne 1)"
    },
    "story": {
-    "fr": "Rien n'est naturel dans Central Park : lacs, collines et rochers ont été mis en scène par Frederick Law Olmsted et Calvert Vaux à partir de 1858. Le Metropolitan Museum, fondé en 1870, s'est installé au bord du parc.",
-    "en": "Nothing in Central Park is natural: lakes, hills and rocks were staged by Frederick Law Olmsted and Calvert Vaux from 1858. The Metropolitan Museum, founded in 1870, settled on the park's edge."
+    "fr": "Rien n'est naturel dans Central Park : lacs, collines et rochers ont été mis en scène par Frederick Law Olmsted et Calvert Vaux à partir de 1858. Le Metropolitan Museum, fondé en 1870, s'est installé au bord du parc."
    },
    "fact": {
-    "fr": "Le temple de Dendour, au Met, est un vrai temple égyptien : l'Égypte l'a offert aux États-Unis pour les remercier d'avoir aidé à sauver les monuments de Nubie menacés par le barrage d'Assouan.",
-    "en": "The Temple of Dendur at the Met is a real Egyptian temple: Egypt gave it to the United States in thanks for helping save the Nubian monuments threatened by the Aswan Dam."
+    "fr": "Le temple de Dendour, au Met, est un vrai temple égyptien : l'Égypte l'a offert aux États-Unis pour les remercier d'avoir aidé à sauver les monuments de Nubie menacés par le barrage d'Assouan."
    },
    "planb": {
-    "fr": "Rester au Met et au Guggenheim, et traverser le parc en bus (ligne M79, par la 79e et la 81e rue).",
-    "en": "Stay in the Met and the Guggenheim, and cross the park by bus (M79, via 79th and 81st Streets)."
+    "fr": "Rester au Met et au Guggenheim, et traverser le parc en bus (ligne M79, par la 79e et la 81e rue)."
    },
    "pauses": [
     {
      "p": "r130",
-     "en": "Glace (ice cream, Madison Avenue)",
-     "fr": "Glaces artisanales sur Madison Avenue, à deux rues du Guggenheim.",
-     "en_n": "Artisan ice cream on Madison Avenue, two blocks from the Guggenheim."
+     "fr": "Glaces artisanales sur Madison Avenue, à deux rues du Guggenheim."
     },
     {
      "p": "r116",
-     "en": "Posh Pop Bakeshop (Upper West Side)",
-     "fr": "Pâtisserie de l'Upper West Side, sur le chemin du dîner.",
-     "en_n": "Upper West Side bakery, on the way to dinner."
+     "fr": "Pâtisserie de l'Upper West Side, sur le chemin du dîner."
     }
    ]
   },
   {
    "day": 5,
    "title": {
-    "fr": "Chinatown, Little Italy, SoHo et le Village",
-    "en": "Chinatown, Little Italy, SoHo and the Village"
+    "fr": "Chinatown, Little Italy, SoHo et le Village"
    },
    "when": {
-    "fr": "De préférence en semaine (SoHo est saturé le samedi après-midi). Prévoir du liquide.",
-    "en": "Preferably a weekday (SoHo is packed on Saturday afternoons). Bring some cash."
+    "fr": "De préférence en semaine (SoHo est saturé le samedi après-midi). Prévoir du liquide."
    },
    "reserve": [
     {
      "p": "r032",
-     "fr": "Rubirosa : table sur Resy quelques jours avant.",
-     "en": "Rubirosa: table on Resy a few days ahead."
+     "fr": "Rubirosa : table sur Resy quelques jours avant."
     }
    ],
    "steps": [
@@ -519,24 +439,21 @@
      "t": "09:30",
      "p": "r711",
      "n": {
-      "fr": "Mott Street et Doyers Street, les épiceries et Columbus Park.",
-      "en": "Mott Street and Doyers Street, the grocers and Columbus Park."
+      "fr": "Mott Street et Doyers Street, les épiceries et Columbus Park."
      }
     },
     {
      "t": "10:30",
      "p": "r347",
      "n": {
-      "fr": "En-cas de raviolis faits main pour quelques dollars.",
-      "en": "Handmade dumplings for a few dollars."
+      "fr": "En-cas de raviolis faits main pour quelques dollars."
      }
     },
     {
      "t": "11:30",
      "p": "r710",
      "n": {
-      "fr": "Flâner sur Mulberry Street, sans s'attabler (rabatteurs).",
-      "en": "Stroll along Mulberry Street, but don't sit down there (touts)."
+      "fr": "Flâner sur Mulberry Street, sans s'attabler (rabatteurs)."
      },
      "v": "out"
     },
@@ -544,107 +461,87 @@
      "t": "12:30",
      "p": "r032",
      "n": {
-      "fr": "Déjeuner à Nolita : pizza fine et pâtes.",
-      "en": "Lunch in Nolita: thin-crust pizza and pasta."
+      "fr": "Déjeuner à Nolita : pizza fine et pâtes."
      }
     },
     {
      "t": "14:00",
      "w": "w36",
      "n": {
-      "fr": "Les façades en fonte de SoHo.",
-      "en": "SoHo's cast-iron façades."
+      "fr": "Les façades en fonte de SoHo."
      }
     },
     {
      "t": "15:30",
      "p": "r713",
      "n": {
-      "fr": "L'arche, la fontaine, les musiciens.",
-      "en": "The arch, the fountain, the musicians."
+      "fr": "L'arche, la fontaine, les musiciens."
      }
     },
     {
      "t": "16:30",
      "w": "w60",
      "n": {
-      "fr": "La grande boucle du West Village (rues arborées, maisons de Friends et Sex and the City).",
-      "en": "The big West Village loop (leafy streets, the Friends and Sex and the City houses)."
+      "fr": "La grande boucle du West Village (rues arborées, maisons de Friends et Sex and the City)."
      }
     },
     {
      "t": "19:30",
      "p": "r144",
      "n": {
-      "fr": "Dîner italien face à la Jefferson Market Library.",
-      "en": "Italian dinner facing the Jefferson Market Library."
+      "fr": "Dîner italien face à la Jefferson Market Library."
      }
     },
     {
      "t": "21:00",
      "p": "r214",
      "n": {
-      "fr": "Jazz et blues gratuits, une consommation par set.",
-      "en": "Free jazz and blues, one drink per set."
+      "fr": "Jazz et blues gratuits, une consommation par set."
      }
     }
    ],
    "start": {
-    "fr": "Canal St (lignes J, N, Q, R, W, Z, 6)",
-    "en": "Canal St (J, N, Q, R, W, Z, 6 trains)"
+    "fr": "Canal St (lignes J, N, Q, R, W, Z, 6)"
    },
    "end": {
-    "fr": "W 4 St–Washington Sq (lignes A, B, C, D, E, F, M)",
-    "en": "W 4 St–Washington Sq (A, B, C, D, E, F, M trains)"
+    "fr": "W 4 St–Washington Sq (lignes A, B, C, D, E, F, M)"
    },
    "story": {
-    "fr": "Au XIXe siècle, SoHo était un quartier d'entrepôts et d'ateliers : les façades en fonte se commandaient sur catalogue, comme des pièces détachées. Dans les années 1960, le quartier a failli disparaître sous une autoroute urbaine, abandonnée après la mobilisation des habitants.",
-    "en": "In the 19th century SoHo was a district of warehouses and workshops: the cast-iron façades were ordered from catalogues, like spare parts. In the 1960s the area nearly vanished under an urban expressway, dropped after residents fought it."
+    "fr": "Au XIXe siècle, SoHo était un quartier d'entrepôts et d'ateliers : les façades en fonte se commandaient sur catalogue, comme des pièces détachées. Dans les années 1960, le quartier a failli disparaître sous une autoroute urbaine, abandonnée après la mobilisation des habitants."
    },
    "fact": {
-    "fr": "L'arc de Washington Square a d'abord été construit en bois et en plâtre, pour le centenaire de l'investiture de George Washington, en 1889. Les New-Yorkais l'ont tant aimé qu'il a été refait en marbre.",
-    "en": "The Washington Square arch was first built of wood and plaster, for the centennial of George Washington's inauguration in 1889. New Yorkers loved it so much that it was rebuilt in marble."
+    "fr": "L'arc de Washington Square a d'abord été construit en bois et en plâtre, pour le centenaire de l'investiture de George Washington, en 1889. Les New-Yorkais l'ont tant aimé qu'il a été refait en marbre."
    },
    "planb": {
-    "fr": "Chinatown et SoHo se font en partie à l'abri (épiceries, boutiques). Remplacer la boucle du West Village par un café du Village.",
-    "en": "Chinatown and SoHo can be done partly indoors (grocers, shops). Replace the West Village loop with a Village café."
+    "fr": "Chinatown et SoHo se font en partie à l'abri (épiceries, boutiques). Remplacer la boucle du West Village par un café du Village."
    },
    "pauses": [
     {
      "p": "r961",
-     "en": "Caffe Reggio (the 1927 café, Greenwich Village)",
-     "fr": "Le café de 1927 du Village, où serait né le cappuccino américain, ouvert jusque tard.",
-     "en_n": "The Village's 1927 café, said to have served America's first cappuccino, open late."
+     "fr": "Le café de 1927 du Village, où serait né le cappuccino américain, ouvert jusque tard."
     },
     {
      "p": "r885",
-     "en": "Chicha San Chen (Taiwanese bubble tea, Chinatown)",
-     "fr": "Thé taïwanais infusé à la minute, à Chinatown.",
-     "en_n": "Taiwanese tea brewed to order, in Chinatown."
+     "fr": "Thé taïwanais infusé à la minute, à Chinatown."
     },
     {
      "p": "r881",
-     "en": "Eileen's Special Cheesecake (Nolita)",
-     "fr": "Petits cheesecakes légers, en passant par Nolita.",
-     "en_n": "Light little cheesecakes, on the way through Nolita."
+     "fr": "Petits cheesecakes légers, en passant par Nolita."
     }
    ]
   },
   {
    "day": 6,
    "title": {
-    "fr": "Chelsea, la High Line et Broadway",
-    "en": "Chelsea, the High Line and Broadway"
+    "fr": "Chelsea, la High Line et Broadway"
    },
    "when": {
-    "fr": "Pas le mardi (le Whitney est fermé). La High Line ferme à 20 h en hiver.",
-    "en": "Not on Tuesday (the Whitney is closed). The High Line closes at 8 pm in winter."
+    "fr": "Pas le mardi (le Whitney est fermé). La High Line ferme à 20 h en hiver."
    },
    "reserve": [
     {
      "p": "r744",
-     "fr": "La comédie musicale : des semaines avant pour Hamilton, Le Roi Lion ou Wicked ; sinon TKTS ou les loteries du jour.",
-     "en": "The musical: weeks ahead for Hamilton, The Lion King or Wicked; otherwise TKTS or same-day lotteries."
+     "fr": "La comédie musicale : des semaines avant pour Hamilton, Le Roi Lion ou Wicked ; sinon TKTS ou les loteries du jour."
     }
    ],
    "steps": [
@@ -652,16 +549,14 @@
      "t": "10:00",
      "p": "r716",
      "n": {
-      "fr": "Le jardin sur pilotis au-dessus de l'Hudson.",
-      "en": "The garden on stilts above the Hudson."
+      "fr": "Le jardin sur pilotis au-dessus de l'Hudson."
      }
     },
     {
      "t": "10:45",
      "p": "r472",
      "n": {
-      "fr": "L'art américain et les terrasses sur le fleuve.",
-      "en": "American art and terraces over the river."
+      "fr": "L'art américain et les terrasses sur le fleuve."
      },
      "v": "in"
     },
@@ -669,24 +564,21 @@
      "t": "13:00",
      "p": "r729",
      "n": {
-      "fr": "Déjeuner dans la halle : des dizaines de comptoirs.",
-      "en": "Lunch in the food hall: dozens of counters."
+      "fr": "Déjeuner dans la halle : des dizaines de comptoirs."
      }
     },
     {
      "t": "14:30",
      "p": "r043",
      "n": {
-      "fr": "Marcher vers le nord jusqu'à Hudson Yards (2,3 km).",
-      "en": "Walk north to Hudson Yards (1.5 miles)."
+      "fr": "Marcher vers le nord jusqu'à Hudson Yards (2,3 km)."
      }
     },
     {
      "t": "16:00",
      "p": "r717",
      "n": {
-      "fr": "Option : la terrasse vitrée d'Edge au coucher du soleil.",
-      "en": "Option: the Edge glass terrace at sunset."
+      "fr": "Option : la terrasse vitrée d'Edge au coucher du soleil."
      },
      "o": true
     },
@@ -694,16 +586,14 @@
      "t": "19:00",
      "p": "r708",
      "n": {
-      "fr": "Si vous n'avez pas de billet : le guichet TKTS sous les marches rouges vend les places du soir à prix réduit.",
-      "en": "No ticket yet? The TKTS booth under the red steps sells same-night seats at a discount."
+      "fr": "Si vous n'avez pas de billet : le guichet TKTS sous les marches rouges vend les places du soir à prix réduit."
      }
     },
     {
      "t": "20:00",
      "p": "r744",
      "n": {
-      "fr": "Une grande comédie musicale (au choix, ci-dessous).",
-      "en": "A big Broadway musical (pick one below)."
+      "fr": "Une grande comédie musicale (au choix, ci-dessous)."
      }
     },
     {
@@ -718,54 +608,43 @@
     }
    ],
    "start": {
-    "fr": "14 St (lignes A, C, E) ou 8 Av (ligne L), pour l'entrée de Gansevoort St",
-    "en": "14 St (A, C, E trains) or 8 Av (L train), for the Gansevoort St entrance"
+    "fr": "14 St (lignes A, C, E) ou 8 Av (ligne L), pour l'entrée de Gansevoort St"
    },
    "end": {
-    "fr": "Times Sq–42 St (presque toutes les lignes)",
-    "en": "Times Sq–42 St (most lines)"
+    "fr": "Times Sq–42 St (presque toutes les lignes)"
    },
    "story": {
-    "fr": "La High Line est une ancienne voie ferrée de marchandises suspendue, construite dans les années 1930 pour sortir les trains des rues. Abandonnée en 1980, la voie a été sauvée par deux habitants du quartier et transformée en jardin, ouvert en 2009.",
-    "en": "The High Line is a former elevated freight railway, built in the 1930s to take trains off the streets. Abandoned in 1980, it was saved by two neighbours and turned into a garden, opened in 2009."
+    "fr": "La High Line est une ancienne voie ferrée de marchandises suspendue, construite dans les années 1930 pour sortir les trains des rues. Abandonnée en 1980, la voie a été sauvée par deux habitants du quartier et transformée en jardin, ouvert en 2009."
    },
    "fact": {
-    "fr": "« Broadway », c'est une quarantaine de grandes salles, presque toutes dans les rues autour de Times Square : on dit Broadway même quand le théâtre est sur la 45e rue.",
-    "en": "“Broadway” means some forty large theatres, almost all on the side streets around Times Square: it's still Broadway when the theatre is on 45th Street."
+    "fr": "« Broadway », c'est une quarantaine de grandes salles, presque toutes dans les rues autour de Times Square : on dit Broadway même quand le théâtre est sur la 45e rue."
    },
    "planb": {
-    "fr": "La High Line est à ciel ouvert : commencer par le Whitney et Chelsea Market, à l'abri.",
-    "en": "The High Line is open-air: start with the Whitney and Chelsea Market, which are indoors."
+    "fr": "La High Line est à ciel ouvert : commencer par le Whitney et Chelsea Market, à l'abri."
    },
    "pauses": [
     {
      "p": "r988",
-     "en": "Ellen's Stardust Diner (singing waiters)",
-     "fr": "Le diner où les serveurs chantent Broadway, avant le spectacle.",
-     "en_n": "The diner where the waiters sing Broadway, before the show."
+     "fr": "Le diner où les serveurs chantent Broadway, avant le spectacle."
     }
    ]
   },
   {
    "day": 7,
    "title": {
-    "fr": "Harlem et Sugar Hill, un dimanche",
-    "en": "Harlem and Sugar Hill on a Sunday"
+    "fr": "Harlem et Sugar Hill, un dimanche"
    },
    "when": {
-    "fr": "Un dimanche : gospel le matin, jazz l'après-midi chez Marjorie Eliot. Tout se fait de jour, du sud au nord, sans revenir en arrière ; le soir, rentrer en taxi.",
-    "en": "A Sunday: gospel in the morning, jazz in the afternoon at Marjorie Eliot's. All by day, from south to north with no backtracking; take a taxi back in the evening."
+    "fr": "Un dimanche : gospel le matin, jazz l'après-midi chez Marjorie Eliot. Tout se fait de jour, du sud au nord, sans revenir en arrière ; le soir, rentrer en taxi."
    },
    "reserve": [
     {
      "p": "r978",
-     "fr": "Red Rooster : table pour le brunch jazz du dimanche, sur OpenTable (le jazz commence à midi).",
-     "en": "Red Rooster: table for Sunday jazz brunch on OpenTable (jazz starts at noon)."
+     "fr": "Red Rooster : table pour le brunch jazz du dimanche, sur OpenTable (le jazz commence à midi)."
     },
     {
      "p": "r344",
-     "fr": "Sylvia's : table pour le dîner du dimanche.",
-     "en": "Sylvia's: table for Sunday dinner."
+     "fr": "Sylvia's : table pour le dîner du dimanche."
     }
    ],
    "steps": [
@@ -774,31 +653,27 @@
      "p": "r315",
      "v": "in",
      "n": {
-      "fr": "Arriver 30 min avant le culte de 9h30, tenue soignée, rester jusqu'à la fin, pas de photos. Depuis le métro 116 St : descendre Frederick Douglass Blvd jusqu'à la 114e rue, puis à gauche (6 min).",
-      "en": "Arrive 30 minutes before the 9:30 am service, dress smartly, stay until the end, no photos. From 116 St station: walk down Frederick Douglass Blvd to 114th Street, then left (6 minutes)."
+      "fr": "Arriver 30 min avant le culte de 9h30, tenue soignée, rester jusqu'à la fin, pas de photos. Depuis le métro 116 St : descendre Frederick Douglass Blvd jusqu'à la 114e rue, puis à gauche (6 min)."
      }
     },
     {
      "t": "11:45",
      "p": "r978",
      "n": {
-      "fr": "Brunch du dimanche en musique : le jazz commence à midi. Pour y aller, remonter Frederick Douglass Blvd jusqu'à la 124e rue, puis à droite jusqu'à Lenox Ave (20 min, en passant devant Levain). Éviter Adam Clayton Powell Jr Blvd entre la 114e et la 121e rue.",
-      "en": "Sunday brunch with live music: jazz starts at noon. To get there, walk up Frederick Douglass Blvd to 124th Street, then right to Lenox Ave (20 minutes, past Levain). Avoid Adam Clayton Powell Jr Blvd between 114th and 121st Streets."
+      "fr": "Brunch du dimanche en musique : le jazz commence à midi. Pour y aller, remonter Frederick Douglass Blvd jusqu'à la 124e rue, puis à droite jusqu'à Lenox Ave (20 min, en passant devant Levain). Éviter Adam Clayton Powell Jr Blvd entre la 114e et la 121e rue."
      }
     },
     {
      "t": "13:30",
      "w": "w21",
      "n": {
-      "fr": "Les plus belles maisons de Harlem : la rangée de style Queen Anne de la 122e rue, juste à l'ouest de Lenox, les brownstones de Mount Morris Park West et la tour de guet du parc. Ne pas remonter Lenox au nord de la 126e rue.",
-      "en": "Harlem's finest houses: the Queen Anne row on 122nd Street just west of Lenox, the Mount Morris Park West brownstones and the park's watchtower. Don't go up Lenox north of 126th Street."
+      "fr": "Les plus belles maisons de Harlem : la rangée de style Queen Anne de la 122e rue, juste à l'ouest de Lenox, les brownstones de Mount Morris Park West et la tour de guet du parc. Ne pas remonter Lenox au nord de la 126e rue."
      }
     },
     {
      "t": "14:30",
      "n": {
-      "fr": "Rejoindre le métro 125 St (St Nicholas Ave) par la 121e rue et Frederick Douglass Blvd (15 min), puis la ligne C jusqu'à 163 St–Amsterdam Av (le A ne s'y arrête pas).",
-      "en": "Walk to 125 St station (St Nicholas Ave) via 121st Street and Frederick Douglass Blvd (15 minutes), then take the C train to 163 St–Amsterdam Av (the A doesn't stop there)."
+      "fr": "Rejoindre le métro 125 St (St Nicholas Ave) par la 121e rue et Frederick Douglass Blvd (15 min), puis la ligne C jusqu'à 163 St–Amsterdam Av (le A ne s'y arrête pas)."
      }
     },
     {
@@ -806,8 +681,7 @@
      "w": "w25",
      "v": "out",
      "n": {
-      "fr": "Sylvan Terrace, ruelle pavée de maisons en bois de 1882, et le manoir Morris-Jumel, quartier général de George Washington à l'automne 1776. L'intérieur du manoir est fermé aux visites pour l'instant : le parc (10h-17h) et les façades suffisent.",
-      "en": "Sylvan Terrace, a cobbled lane of 1882 wooden houses, and the Morris-Jumel Mansion, George Washington's headquarters in autumn 1776. The mansion's interior is closed to visitors for now: the park (10 am-5 pm) and the façades are enough."
+      "fr": "Sylvan Terrace, ruelle pavée de maisons en bois de 1882, et le manoir Morris-Jumel, quartier général de George Washington à l'automne 1776. L'intérieur du manoir est fermé aux visites pour l'instant : le parc (10h-17h) et les façades suffisent."
      }
     },
     {
@@ -815,16 +689,14 @@
      "p": "r922",
      "v": "in",
      "n": {
-      "fr": "Au 3e étage du 555 Edgecombe Ave, à deux rues : Marjorie Eliot ouvre son salon tous les dimanches depuis plus de trente ans. Gratuit, places limitées : arriver un peu avant. On écoute en silence ; un don est bienvenu.",
-      "en": "On the 3rd floor of 555 Edgecombe Ave, two blocks away: Marjorie Eliot has opened her living room every Sunday for over thirty years. Free, limited seats: arrive a little early. Listen quietly; a donation is welcome."
+      "fr": "Au 3e étage du 555 Edgecombe Ave, à deux rues : Marjorie Eliot ouvre son salon tous les dimanches depuis plus de trente ans. Gratuit, places limitées : arriver un peu avant. On écoute en silence ; un don est bienvenu."
      }
     },
     {
      "t": "18:00",
      "p": "r344",
      "n": {
-      "fr": "Dîner de soul food (le dimanche, fermeture à 20h). Y aller en taxi depuis Sugar Hill (10 min).",
-      "en": "Soul food dinner (closes at 8 pm on Sundays). Take a taxi from Sugar Hill (10 minutes)."
+      "fr": "Dîner de soul food (le dimanche, fermeture à 20h). Y aller en taxi depuis Sugar Hill (10 min)."
      }
     },
     {
@@ -832,75 +704,59 @@
      "p": "r036",
      "o": true,
      "n": {
-      "fr": "Un cocktail dans un speakeasy de Harlem, puis taxi.",
-      "en": "A cocktail in a Harlem speakeasy, then a taxi home."
+      "fr": "Un cocktail dans un speakeasy de Harlem, puis taxi."
      }
     }
    ],
    "start": {
-    "fr": "116 St (lignes B, C), sur Frederick Douglass Blvd",
-    "en": "116 St (B, C trains), on Frederick Douglass Blvd"
+    "fr": "116 St (lignes B, C), sur Frederick Douglass Blvd"
    },
    "end": {
-    "fr": "Taxi depuis Sugar Hill ou Sylvia's, ou 163 St–Amsterdam Av (ligne C) avant la nuit",
-    "en": "Taxi from Sugar Hill or Sylvia's, or 163 St–Amsterdam Av (C train) before dark"
+    "fr": "Taxi depuis Sugar Hill ou Sylvia's, ou 163 St–Amsterdam Av (ligne C) avant la nuit"
    },
    "story": {
-    "fr": "Harlem a été bâti dans les années 1880 pour une bourgeoisie qui attendait le métro aérien. On a trop construit, les loyers se sont effondrés vers 1904 et des familles afro-américaines s'y sont installées. Dans les années 1920, Harlem devient la capitale de la culture noire américaine : c'est la Renaissance de Harlem.",
-    "en": "Harlem was built in the 1880s for a middle class waiting for the elevated train. Too much was built, rents collapsed around 1904 and African American families moved in. In the 1920s Harlem became the capital of Black American culture: the Harlem Renaissance."
+    "fr": "Harlem a été bâti dans les années 1880 pour une bourgeoisie qui attendait le métro aérien. On a trop construit, les loyers se sont effondrés vers 1904 et des familles afro-américaines s'y sont installées. Dans les années 1920, Harlem devient la capitale de la culture noire américaine : c'est la Renaissance de Harlem."
    },
    "fact": {
-    "fr": "Dans Marcus Garvey Park, la tour de guet en fonte de 1856 servait à repérer les incendies. C'est la dernière de ce type à New York ; restaurée, la tour a retrouvé sa colline en 2019.",
-    "en": "In Marcus Garvey Park, the 1856 cast-iron watchtower was used to spot fires. It is the last one of its kind in New York; restored, it returned to its hilltop in 2019."
+    "fr": "Dans Marcus Garvey Park, la tour de guet en fonte de 1856 servait à repérer les incendies. C'est la dernière de ce type à New York ; restaurée, la tour a retrouvé sa colline en 2019."
    },
    "planb": {
-    "fr": "Remplacer la balade de Mount Morris par le Studio Museum, sur la 125e rue, à côté du Red Rooster (mercredi-dimanche 11h-18h).",
-    "en": "Replace the Mount Morris walk with the Studio Museum on 125th Street, next to Red Rooster (Wednesday-Sunday 11 am-6 pm)."
+    "fr": "Remplacer la balade de Mount Morris par le Studio Museum, sur la 125e rue, à côté du Red Rooster (mercredi-dimanche 11h-18h)."
    },
    "pauses": [
     {
      "p": "r864",
-     "en": "Levain Bakery (Harlem)",
-     "fr": "Les gros cookies de Levain, sur Frederick Douglass Blvd, entre l'église et le brunch.",
-     "en_n": "Levain's giant cookies on Frederick Douglass Blvd, between church and brunch."
+     "fr": "Les gros cookies de Levain, sur Frederick Douglass Blvd, entre l'église et le brunch."
     },
     {
      "p": "r995",
-     "en": "Lee Lee's Baked Goods (rugelach)",
-     "fr": "Les rugelach de Lee Lee's, à deux rues (dim 12h-17h) : en emporter pour le goûter.",
-     "en_n": "Lee Lee's rugelach, two blocks away (Sun noon-5 pm): take some for later."
+     "fr": "Les rugelach de Lee Lee's, à deux rues (dim 12h-17h) : en emporter pour le goûter."
     },
     {
      "p": "r996",
-     "en": "Bo's Bagels (hand-rolled bagels)",
-     "fr": "Un bagel avant le culte, à 1 min du métro 116 St (8h-15h).",
-     "en_n": "A bagel before church, 1 minute from 116 St station (8 am-3 pm)."
+     "fr": "Un bagel avant le culte, à 1 min du métro 116 St (8h-15h)."
     },
     {
      "name": "Duaa's Cafe",
      "addr": "500 W 162nd St, New York, NY 10032",
      "lat": 40.83643,
      "lng": -73.94046,
-     "fr": "Café à côté de Sylvan Terrace, avant le concert (4,8/5 sur Google).",
-     "en_n": "Café next to Sylvan Terrace, before the concert (4.8/5 on Google)."
+     "fr": "Café à côté de Sylvan Terrace, avant le concert (4,8/5 sur Google)."
     }
    ]
   },
   {
    "day": 8,
    "title": {
-    "fr": "Flatiron, Union Square et Lower East Side",
-    "en": "Flatiron, Union Square and the Lower East Side"
+    "fr": "Flatiron, Union Square et Lower East Side"
    },
    "when": {
-    "fr": "Un lundi, mercredi, vendredi ou samedi (jours du marché d'Union Square).",
-    "en": "A Monday, Wednesday, Friday or Saturday (Union Square market days)."
+    "fr": "Un lundi, mercredi, vendredi ou samedi (jours du marché d'Union Square)."
    },
    "reserve": [
     {
      "p": "r712",
-     "fr": "Tenement Museum : visite guidée horodatée sur tenement.org.",
-     "en": "Tenement Museum: timed guided tour on tenement.org."
+     "fr": "Tenement Museum : visite guidée horodatée sur tenement.org."
     }
    ],
    "steps": [
@@ -908,16 +764,14 @@
      "t": "09:00",
      "p": "r337",
      "n": {
-      "fr": "Le marché des producteurs : cidre chaud, pommes, pains.",
-      "en": "The farmers market: hot cider, apples, bread."
+      "fr": "Le marché des producteurs : cidre chaud, pommes, pains."
      }
     },
     {
      "t": "10:15",
      "p": "r718",
      "n": {
-      "fr": "La photo depuis la place piétonne au nord (Broadway et 23e rue).",
-      "en": "The photo from the pedestrian plaza to the north (Broadway and 23rd St)."
+      "fr": "La photo depuis la place piétonne au nord (Broadway et 23e rue)."
      },
      "v": "out"
     },
@@ -925,24 +779,21 @@
      "t": "10:45",
      "p": "r719",
      "n": {
-      "fr": "Un café et l'épicerie italienne, juste en face.",
-      "en": "Coffee and the Italian market, right across the street."
+      "fr": "Un café et l'épicerie italienne, juste en face."
      }
     },
     {
      "t": "12:30",
      "p": "r340",
      "n": {
-      "fr": "Métro F jusqu'à 2 Av. Le sandwich au pastrami ; garder le ticket remis à l'entrée.",
-      "en": "F train to 2 Av. The pastrami sandwich; keep the ticket you get at the door."
+      "fr": "Métro F jusqu'à 2 Av. Le sandwich au pastrami ; garder le ticket remis à l'entrée."
      }
     },
     {
      "t": "14:00",
      "p": "r712",
      "n": {
-      "fr": "La visite guidée des appartements d'immigrants (1 h).",
-      "en": "The guided tour of the immigrant apartments (1 hour)."
+      "fr": "La visite guidée des appartements d'immigrants (1 h)."
      },
      "v": "in"
     },
@@ -950,167 +801,138 @@
      "t": "15:30",
      "w": "w67",
      "n": {
-      "fr": "Freeman Alley, les fresques et les boutiques du Lower East Side.",
-      "en": "Freeman Alley, murals and Lower East Side shops."
+      "fr": "Freeman Alley, les fresques et les boutiques du Lower East Side."
      }
     },
     {
      "t": "16:30",
      "p": "r730",
      "n": {
-      "fr": "Le marché couvert, pour un dessert ou des souvenirs gourmands.",
-      "en": "The covered market, for dessert or edible souvenirs."
+      "fr": "Le marché couvert, pour un dessert ou des souvenirs gourmands."
      }
     },
     {
      "t": "18:00",
      "p": "r490",
      "n": {
-      "fr": "Huîtres à 1 $ jusqu'à 19 h, à la bougie.",
-      "en": "$1 oysters until 7 pm, by candlelight."
+      "fr": "Huîtres à 1 $ jusqu'à 19 h, à la bougie."
      }
     }
    ],
    "start": {
-    "fr": "14 St–Union Sq (lignes 4, 5, 6, L, N, Q, R, W)",
-    "en": "14 St–Union Sq (4, 5, 6, L, N, Q, R, W trains)"
+    "fr": "14 St–Union Sq (lignes 4, 5, 6, L, N, Q, R, W)"
    },
    "end": {
-    "fr": "Delancey St–Essex St (lignes F, J, M, Z)",
-    "en": "Delancey St–Essex St (F, J, M, Z trains)"
+    "fr": "Delancey St–Essex St (lignes F, J, M, Z)"
    },
    "story": {
-    "fr": "Le Flatiron, achevé en 1902, est l'un des premiers gratte-ciel de la ville. Un peu plus au sud, le Lower East Side a accueilli des générations d'immigrants, entassés dans des immeubles sans eau courante : les « tenements ».",
-    "en": "The Flatiron, finished in 1902, is one of the city's first skyscrapers. Further south, the Lower East Side took in generations of immigrants, crowded into buildings without running water: the tenements."
+    "fr": "Le Flatiron, achevé en 1902, est l'un des premiers gratte-ciel de la ville. Un peu plus au sud, le Lower East Side a accueilli des générations d'immigrants, entassés dans des immeubles sans eau courante : les « tenements »."
    },
    "fact": {
-    "fr": "La légende raconte que les policiers chassaient les curieux qui guettaient, au pied du Flatiron, les jupes soulevées par les rafales de vent. D'où l'expression « 23 skidoo » : filez de la 23e rue.",
-    "en": "Legend has it that police shooed away the onlookers who waited at the foot of the Flatiron for gusts of wind to lift skirts. Hence the phrase “23 skidoo”: get off 23rd Street."
+    "fr": "La légende raconte que les policiers chassaient les curieux qui guettaient, au pied du Flatiron, les jupes soulevées par les rafales de vent. D'où l'expression « 23 skidoo » : filez de la 23e rue."
    },
    "planb": {
-    "fr": "Le Tenement Museum et l'Essex Market sont à l'abri ; le marché d'Union Square se tient aussi sous la pluie, avec moins d'étals.",
-    "en": "The Tenement Museum and Essex Market are indoors; the Union Square market also runs in the rain, with fewer stalls."
+    "fr": "Le Tenement Museum et l'Essex Market sont à l'abri ; le marché d'Union Square se tient aussi sous la pluie, avec moins d'étals."
    },
    "pauses": [
     {
      "p": "r042",
-     "en": "Russ & Daughters Cafe (Lower East Side)",
-     "fr": "Le café de Russ & Daughters, au 127 Orchard St, à deux pas du Tenement Museum : bagel au saumon fumé ou chocolat chaud.",
-     "en_n": "The Russ & Daughters café at 127 Orchard St, steps from the Tenement Museum: smoked salmon bagel or hot chocolate."
+     "fr": "Le café de Russ & Daughters, au 127 Orchard St, à deux pas du Tenement Museum : bagel au saumon fumé ou chocolat chaud."
     },
     {
      "p": "r882",
-     "en": "Petee's Pie Company (pecan pie)",
-     "fr": "Tartes américaines (noix de pécan, pommes), près d'Essex Market.",
-     "en_n": "American pies (pecan, apple), near Essex Market."
+     "fr": "Tartes américaines (noix de pécan, pommes), près d'Essex Market."
     }
    ]
   },
   {
    "day": 9,
    "title": {
-    "fr": "Coney Island l'été, Queens l'hiver",
-    "en": "Coney Island in summer, Queens in winter"
+    "fr": "Coney Island l'été, Queens l'hiver"
    },
    "when": {
-    "fr": "Choisir la version selon la saison.",
-    "en": "Pick the version that fits the season."
+    "fr": "Choisir la version selon la saison."
    },
    "reserve": [
     {
      "p": "r723",
-     "fr": "L'hiver, Summit One Vanderbilt : billet horodaté sur summitov.com.",
-     "en": "In winter, Summit One Vanderbilt: timed ticket on summitov.com."
+     "fr": "L'hiver, Summit One Vanderbilt : billet horodaté sur summitov.com."
     }
    ],
    "steps": [
     {
      "h": {
-      "fr": "L'été (fin mars à octobre)",
-      "en": "Summer (late March to October)"
+      "fr": "L'été (fin mars à octobre)"
      }
     },
     {
      "t": "11:00",
      "p": "r075",
      "n": {
-      "fr": "Métro D, F, N ou Q jusqu'au terminus (1 h depuis Midtown). La plage, les manèges, la promenade jusqu'à Brighton Beach.",
-      "en": "D, F, N or Q train to the last stop (1 hour from Midtown). The beach, the rides, the boardwalk to Brighton Beach."
+      "fr": "Métro D, F, N ou Q jusqu'au terminus (1 h depuis Midtown). La plage, les manèges, la promenade jusqu'à Brighton Beach."
      }
     },
     {
      "t": "13:00",
      "p": "r342",
      "n": {
-      "fr": "Le hot-dog originel, face à la plage.",
-      "en": "The original hot dog, facing the beach."
+      "fr": "Le hot-dog originel, face à la plage."
      }
     },
     {
      "t": "21:30",
      "n": {
-      "fr": "Le vendredi soir en été : feu d'artifice sur la plage.",
-      "en": "Friday nights in summer: fireworks on the beach."
+      "fr": "Le vendredi soir en été : feu d'artifice sur la plage."
      }
     },
     {
      "h": {
-      "fr": "L'hiver (novembre à mars)",
-      "en": "Winter (November to March)"
+      "fr": "L'hiver (novembre à mars)"
      }
     },
     {
      "t": "11:00",
      "w": "w57",
      "n": {
-      "fr": "Long Island City : la vue sur Manhattan depuis Gantry Plaza (métro 7, Vernon Blvd).",
-      "en": "Long Island City: the Manhattan view from Gantry Plaza (7 train, Vernon Blvd)."
+      "fr": "Long Island City : la vue sur Manhattan depuis Gantry Plaza (métro 7, Vernon Blvd)."
      }
     },
     {
      "t": "13:00",
      "w": "w54",
      "n": {
-      "fr": "Jackson Heights et ses cuisines du monde (métro 7 jusqu'à 74 St).",
-      "en": "Jackson Heights and its world cuisines (7 train to 74 St)."
+      "fr": "Jackson Heights et ses cuisines du monde (métro 7 jusqu'à 74 St)."
      }
     },
     {
      "t": "13:30",
      "p": "r124",
      "n": {
-      "fr": "Déjeuner colombien : l'arepa de maïs au fromage.",
-      "en": "Colombian lunch: the sweet-corn cheese arepa."
+      "fr": "Déjeuner colombien : l'arepa de maïs au fromage."
      }
     },
     {
      "t": "18:00",
      "p": "r723",
      "n": {
-      "fr": "Retour en métro 7 jusqu'à Grand Central, puis l'observatoire tout en miroirs, de nuit.",
-      "en": "Back on the 7 train to Grand Central, then the all-mirror observatory at night."
+      "fr": "Retour en métro 7 jusqu'à Grand Central, puis l'observatoire tout en miroirs, de nuit."
      }
     }
    ],
    "start": {
-    "fr": "L'été : Coney Island–Stillwell Av (lignes D, F, N, Q). L'hiver : Vernon Blvd–Jackson Av (ligne 7)",
-    "en": "Summer: Coney Island–Stillwell Av (D, F, N, Q trains). Winter: Vernon Blvd–Jackson Av (7 train)"
+    "fr": "L'été : Coney Island–Stillwell Av (lignes D, F, N, Q). L'hiver : Vernon Blvd–Jackson Av (ligne 7)"
    },
    "end": {
-    "fr": "L'été : Coney Island–Stillwell Av. L'hiver : Grand Central–42 St (ligne 7)",
-    "en": "Summer: Coney Island–Stillwell Av. Winter: Grand Central–42 St (7 train)"
+    "fr": "L'été : Coney Island–Stillwell Av. L'hiver : Grand Central–42 St (ligne 7)"
    },
    "story": {
-    "fr": "Coney Island est la plage populaire des New-Yorkais depuis plus d'un siècle, au bout de quatre lignes de métro. Le Queens, lui, est l'un des endroits du monde où l'on parle le plus de langues.",
-    "en": "Coney Island has been New Yorkers' everyday beach for over a century, at the end of four subway lines. Queens is one of the places in the world where the most languages are spoken."
+    "fr": "Coney Island est la plage populaire des New-Yorkais depuis plus d'un siècle, au bout de quatre lignes de métro. Le Queens, lui, est l'un des endroits du monde où l'on parle le plus de langues."
    },
    "fact": {
-    "fr": "Nathan's a ouvert en 1916 en vendant son hot-dog 5 cents, moitié moins cher que la concurrence. Chaque 4 juillet, on y organise un concours de mangeurs de hot-dogs.",
-    "en": "Nathan's opened in 1916 selling its hot dog for 5 cents, half the competition's price. Every Fourth of July it hosts a hot-dog eating contest."
+    "fr": "Nathan's a ouvert en 1916 en vendant son hot-dog 5 cents, moitié moins cher que la concurrence. Chaque 4 juillet, on y organise un concours de mangeurs de hot-dogs."
    },
    "planb": {
-    "fr": "Prendre la version d'hiver : tout se fait en métro, avec des arrêts au chaud.",
-    "en": "Take the winter version: it is all by subway, with warm stops."
+    "fr": "Prendre la version d'hiver : tout se fait en métro, avec des arrêts au chaud."
    },
    "pauses": [
     {
@@ -1118,480 +940,204 @@
      "addr": "81-17 37th Ave, Jackson Heights, NY 11372",
      "lat": 40.74965,
      "lng": -73.88544,
-     "fr": "L'hiver, café colombien à Jackson Heights (4,7/5 sur Google).",
-     "en_n": "In winter, a Colombian café in Jackson Heights (4.7/5 on Google)."
+     "fr": "L'hiver, café colombien à Jackson Heights (4,7/5 sur Google)."
     }
    ]
   },
   {
    "day": 10,
    "title": {
-    "fr": "Au choix, selon les envies",
-    "en": "Your choice"
+    "fr": "Au choix, selon les envies"
    },
    "when": {
-    "fr": "Choisir une idée par moment de la journée. Vérifier les jours de fermeture indiqués.",
-    "en": "Pick one idea per part of the day. Check the closing days listed."
+    "fr": "Choisir une idée par moment de la journée. Vérifier les jours de fermeture indiqués."
    },
    "reserve": [
     {
      "p": "r731",
-     "fr": "ONU : visite guidée sur un.org, passeport obligatoire.",
-     "en": "United Nations: guided tour on un.org, passport required."
+     "fr": "ONU : visite guidée sur un.org, passeport obligatoire."
     },
     {
      "p": "r740",
-     "fr": "Riverside Church : la visite de la tour, sur trcnyc.org/tour (places limitées).",
-     "en": "Riverside Church: the tower tour, on trcnyc.org/tour (limited places)."
+     "fr": "Riverside Church : la visite de la tour, sur trcnyc.org/tour (places limitées)."
     }
    ],
    "steps": [
     {
      "h": {
-      "fr": "Le matin, au choix",
-      "en": "Morning, pick one"
+      "fr": "Le matin, au choix"
      }
     },
     {
      "t": "10:00",
      "p": "r310",
      "n": {
-      "fr": "Métro A jusqu'à 190 St : le parc sur les falaises et le cloître médiéval (fermé le mercredi).",
-      "en": "A train to 190 St: the clifftop park and the medieval cloister (closed Wednesdays)."
+      "fr": "Métro A jusqu'à 190 St : le parc sur les falaises et le cloître médiéval (fermé le mercredi)."
      }
     },
     {
      "t": "10:00",
      "p": "r474",
      "n": {
-      "fr": "Dinosaures et baleine bleue, à l'ouverture.",
-      "en": "Dinosaurs and the blue whale, at opening time."
+      "fr": "Dinosaures et baleine bleue, à l'ouverture."
      }
     },
     {
      "t": "10:00",
      "p": "r733",
      "n": {
-      "fr": "Le porte-avions, la navette spatiale et le sous-marin.",
-      "en": "The aircraft carrier, the space shuttle and the submarine."
+      "fr": "Le porte-avions, la navette spatiale et le sous-marin."
      }
     },
     {
      "t": "10:00",
      "p": "r731",
      "n": {
-      "fr": "La visite guidée du siège de l'ONU, en semaine.",
-      "en": "The guided tour of UN headquarters, on weekdays."
+      "fr": "La visite guidée du siège de l'ONU, en semaine."
      }
     },
     {
      "h": {
-      "fr": "L'après-midi, au choix",
-      "en": "Afternoon, pick one"
+      "fr": "L'après-midi, au choix"
      }
     },
     {
      "t": "14:00",
      "p": "r076",
      "n": {
-      "fr": "Le téléphérique au-dessus de l'East River, pour le prix d'un ticket de métro.",
-      "en": "The cable car over the East River, for the price of a subway ride."
+      "fr": "Le téléphérique au-dessus de l'East River, pour le prix d'un ticket de métro."
      }
     },
     {
      "t": "14:00",
      "p": "r079",
      "n": {
-      "fr": "Le jardin botanique (fermé le lundi) et la « vraie Little Italy » d'Arthur Avenue.",
-      "en": "The botanical garden (closed Mondays) and Arthur Avenue, the 'real Little Italy'."
+      "fr": "Le jardin botanique (fermé le lundi) et la « vraie Little Italy » d'Arthur Avenue."
      }
     },
     {
      "t": "14:00",
      "p": "r739",
      "n": {
-      "fr": "Le zoo du Bronx (l'hiver, fermeture à 16 h 30).",
-      "en": "The Bronx Zoo (closes at 4:30 pm in winter)."
+      "fr": "Le zoo du Bronx (l'hiver, fermeture à 16 h 30)."
      }
     },
     {
      "t": "14:00",
      "w": "w61",
      "n": {
-      "fr": "Morningside Heights (ligne 1 jusqu'à Cathedral Pkwy–110 St) : la cathédrale inachevée, le campus de Columbia, la pâtisserie hongroise et Riverside Church, dont on monte la tour du mercredi au samedi (11h et 14h, 20 $, à réserver).",
-      "en": "Morningside Heights (1 train to Cathedral Pkwy–110 St): the unfinished cathedral, the Columbia campus, the Hungarian pastry shop and Riverside Church, whose tower you can climb Wednesday to Saturday (11 am and 2 pm, $20, book ahead)."
+      "fr": "Morningside Heights (ligne 1 jusqu'à Cathedral Pkwy–110 St) : la cathédrale inachevée, le campus de Columbia, la pâtisserie hongroise et Riverside Church, dont on monte la tour du mercredi au samedi (11h et 14h, 20 $, à réserver)."
      }
     },
     {
      "h": {
-      "fr": "Le dernier soir",
-      "en": "Last evening"
+      "fr": "Le dernier soir"
      }
     },
     {
      "t": "",
      "p": "r311",
      "n": {
-      "fr": "La skyline au coucher du soleil depuis les pelouses de Brooklyn.",
-      "en": "The skyline at sunset from the Brooklyn lawns."
+      "fr": "La skyline au coucher du soleil depuis les pelouses de Brooklyn."
      }
     },
     {
      "t": "",
      "p": "r703",
      "n": {
-      "fr": "Ou la vue d'en haut, au One World Observatory.",
-      "en": "Or the view from the top, at One World Observatory."
+      "fr": "Ou la vue d'en haut, au One World Observatory."
      }
     }
    ],
    "start": {
-    "fr": "Selon le choix du jour",
-    "en": "Depends on what you choose"
+    "fr": "Selon le choix du jour"
    },
    "end": {
-    "fr": "Selon le choix du jour",
-    "en": "Depends on what you choose"
+    "fr": "Selon le choix du jour"
    },
    "story": {
-    "fr": "Un jour pour souffler et choisir : un musée, un borough moins connu, ou une dernière vue.",
-    "en": "A day to slow down and choose: a museum, a lesser-known borough, or one last view."
+    "fr": "Un jour pour souffler et choisir : un musée, un borough moins connu, ou une dernière vue."
    },
    "fact": {
-    "fr": "Les Cloîtres sont faits de morceaux de vrais cloîtres et chapelles du Moyen Âge, surtout français, démontés puis remontés au-dessus de l'Hudson. John D. Rockefeller Jr. a aussi acheté la rive d'en face pour que la vue reste sauvage.",
-    "en": "The Cloisters are made of pieces of real medieval cloisters and chapels, mostly French, taken apart and rebuilt above the Hudson. John D. Rockefeller Jr. also bought the opposite shore so the view would stay wild."
+    "fr": "Les Cloîtres sont faits de morceaux de vrais cloîtres et chapelles du Moyen Âge, surtout français, démontés puis remontés au-dessus de l'Hudson. John D. Rockefeller Jr. a aussi acheté la rive d'en face pour que la vue reste sauvage."
    },
    "planb": {
-    "fr": "Le Muséum d'histoire naturelle, l'Intrepid ou la visite de l'ONU se font à l'abri.",
-    "en": "The Natural History Museum, the Intrepid or the UN tour are all indoors."
+    "fr": "Le Muséum d'histoire naturelle, l'Intrepid ou la visite de l'ONU se font à l'abri."
    },
    "pauses": [
     {
      "p": "r956",
-     "en": "The Hungarian Pastry Shop (Morningside)",
-     "fr": "Le café des étudiants et des écrivains, face à la cathédrale, si vous choisissez Morningside.",
-     "en_n": "The students' and writers' café, facing the cathedral, if you choose Morningside."
+     "fr": "Le café des étudiants et des écrivains, face à la cathédrale, si vous choisissez Morningside."
     },
     {
      "name": "Buunni Coffee",
      "addr": "213 Pinehurst Ave, New York, NY 10033",
      "lat": 40.85519,
      "lng": -73.93781,
-     "fr": "Café éthiopien, sur le chemin des Cloîtres (4,7/5 sur Google).",
-     "en_n": "Ethiopian coffee, on the way to the Cloisters (4.7/5 on Google)."
+     "fr": "Café éthiopien, sur le chemin des Cloîtres (4,7/5 sur Google)."
     }
    ]
   }
  ],
  "places": {
   "r726": {
-   "en": {
-    "name": "New York Public Library and Bryant Park",
-    "type": "Landmark",
-    "hours": "Rose Main Reading Room: walk-in visits Mon-Sat 10-11 am (last entry 10:50)",
-    "price": "Free; free guided tours",
-    "booking": "Free guided tours Mon-Sat: the building at 11 am and 2 pm (1 hour, 20 people, online booking opens on Sunday for the week); the Rose Room at 11:20 am, 1:30 pm and 3 pm (15 min, sign up on the 3rd floor 30 min before).",
-    "crowd": "The Rose Room is open to walk-ins only one hour a day: be there before 10 am. In winter, Bryant Park's Winter Village is packed in the evening.",
-    "about": "The Beaux-Arts library guarded by the lions Patience and Fortitude, and the park around it."
-   },
    "addr": "476 5th Ave, New York, NY 10018"
   },
-  "r724": {
-   "en": {
-    "name": "Grand Central Terminal",
-    "type": "Landmark",
-    "hours": "Daily 5:15 am-2 am",
-    "price": "Free; official guided tour (1.5 hours) from $35",
-    "booking": "Concourse open to all; book guided tours on grandcentralterminal.com.",
-    "crowd": "Rush hours (8-9:30 am, 5-7 pm): thousands of commuters cross the hall, a show in itself. For photos, come mid-morning.",
-    "about": "The 1913 Beaux-Arts station with its starry ceiling and Whispering Gallery."
-   }
-  },
-  "r725": {
-   "en": {
-    "name": "Chrysler Building",
-    "type": "Landmark",
-    "hours": "Façade any time; Art Deco lobby open on weekdays, 8 am-6 pm",
-    "price": "Free",
-    "booking": "No access to the upper floors. A major renovation was announced in October 2026: lobby access may change.",
-    "crowd": "The lobby is small: a few minutes on a weekday is enough. Best view of the spire: corner of Lexington Ave and 42nd St, or from above at Summit.",
-    "about": "The stainless-steel Art Deco spire, the most elegant in the skyline."
-   }
-  },
+  "r724": {},
+  "r725": {},
   "r138": {
-   "en": {
-    "name": "Kati Shop",
-    "type": "Quick Thai counter",
-    "hours": "E 55th St: Mon-Fri 11 am-8:30 pm, Sat noon-8:30 pm, closed Sun",
-    "price": "$10-20 per person",
-    "booking": "No reservations; eat in or take away.",
-    "about": "Fast Thai canteen in Midtown: build-your-own rice bowls and curries, all gluten-free."
-   },
    "fr": {
     "about": "Cantine thaïe rapide de Midtown : bols de riz et currys à composer, tout est sans gluten."
    },
    "addr": "162 E 55th St, New York, NY 10022"
   },
   "r727": {
-   "en": {
-    "name": "St. Patrick's Cathedral",
-    "type": "Place of worship",
-    "hours": "Daily 6:45 am-8:45 pm",
-    "price": "Free; paid official audio guide",
-    "booking": "Free entry; be respectful during services (three to eight Masses a day, times on the cathedral's website).",
-    "crowd": "Weekday early afternoons, between Masses, are the most peaceful.",
-    "about": "The neo-Gothic cathedral on Fifth Avenue, across from Rockefeller Center."
-   },
    "addr": "5th Ave & 50th St, New York, NY 10022"
   },
   "r736": {
-   "en": {
-    "name": "Saks Fifth Avenue holiday windows and light show",
-    "type": "Street",
-    "hours": "Façade light show every evening from Nov 23, 2026 to early January 2027",
-    "price": "Free, from the sidewalk",
-    "booking": "Nothing to book.",
-    "crowd": "In the evening, the Rockefeller tree crowd spills onto Fifth Avenue: see the windows early on a weekday morning and the light show early on a weekday evening. Avoid the two weekends before Christmas.",
-    "about": "Saks' façade lit up to music and its animated windows, facing the Rockefeller Center tree."
-   },
    "addr": "611 5th Ave, New York, NY 10022"
   },
   "r722": {
-   "en": {
-    "name": "Top of the Rock and Rockefeller Center",
-    "type": "Viewpoint",
-    "hours": "Daily 8 am-midnight, last entry 11:10 pm",
-    "price": "From $42 (timed ticket); with The Beam and Skylift from $82",
-    "booking": "Timed ticket online at rockefellercenter.com.",
-    "crowd": "Sunset slots sell out: book a few days ahead. In December the tree and the rink draw huge crowds: come early morning or late evening on a weekday.",
-    "about": "The 70th-floor terrace, with the Empire State Building and all of Central Park in view."
-   },
    "addr": "30 Rockefeller Plaza, New York, NY 10112"
   },
-  "r721": {
-   "en": {
-    "name": "Empire State Building",
-    "type": "Viewpoint",
-    "hours": "Daily, opens 9 or 10 am depending on the day, closes 10 pm in December 2026 (daily hours on esbnyc.com)",
-    "price": "86th floor from $46; 86th + 102nd floors from $81",
-    "booking": "Dated ticket online at esbnyc.com; the Express option skips lines on busy days.",
-    "crowd": "Longest lines 4-9 pm (sunset) and at weekends: come at opening or after 9 pm. The 86th-floor deck is open-air, magical at night.",
-    "about": "The 1931 Art Deco skyscraper and its 86th and 102nd-floor observatories."
-   }
-  },
-  "r732": {
-   "en": {
-    "name": "Radio City Music Hall and the Rockettes",
-    "type": "Landmark",
-    "hours": "Christmas Spectacular from Nov 4, 2026 to Jan 4, 2027",
-    "price": "Christmas Spectacular from $50 at the box office, $55 online",
-    "booking": "Show tickets on rockettes.com or at the box office (6th Ave and 50th St); weekday shows in November or early December are cheaper.",
-    "crowd": "Shows on the two weekends before Christmas are the priciest and fullest.",
-    "about": "The 1932 Art Deco hall and the Rockettes' Christmas show, a New York tradition since 1933."
-   }
-  },
+  "r721": {},
+  "r732": {},
   "r708": {
-   "en": {
-    "name": "Times Square and Broadway",
-    "type": "Street",
-    "hours": "24/7",
-    "price": "Free",
-    "booking": "Open to all. Discounted same-day show tickets at the TKTS booth, under the red steps.",
-    "crowd": "At night, when the screens light up, the effect is at its peak, and so are the crowds; early morning it is almost empty. Say no to costumed characters asking for money after a photo, and keep your bag closed in front of you.",
-    "about": "Giant screens, the red steps and the Broadway theaters all around."
-   },
    "addr": "Times Square, New York, NY 10036"
   },
   "r701": {
-   "en": {
-    "name": "Statue of Liberty and Ellis Island",
-    "type": "Landmark",
-    "hours": "Daily (ferry times on the Statue City Cruises website)",
-    "price": "$26 per adult (ferry, Liberty Island and Ellis Island); $26.30 with pedestal or crown",
-    "booking": "Tickets only on the Statue City Cruises website (cityexperiences.com), the only official seller: ignore resellers approaching people around Battery Park. The crown (162 steps, no elevator) has very limited quotas: book several weeks ahead.",
-    "crowd": "Take one of the first morning ferries: the airport-style security check can take over an hour in summer, at weekends and on holidays, and your ticket time is when you join the line, not the departure. Allow half a day for both islands.",
-    "about": "Bartholdi's statue and the Ellis Island immigration museum, by ferry from the tip of Manhattan."
-   },
    "addr": "Castle Clinton, Battery Park, New York, NY 10004"
   },
   "r705": {
-   "en": {
-    "name": "Wall Street, the Stock Exchange and Federal Hall",
-    "type": "Street",
-    "hours": "Streets open at all times; Federal Hall hours on nps.gov/feha",
-    "price": "Free (Federal Hall: free entry)",
-    "booking": "The New York Stock Exchange is not open to visitors.",
-    "crowd": "Charging Bull at Bowling Green: before 9 am or after 7 pm for a photo without a line. Weekdays around noon the area is full of office workers; at weekends it is almost deserted.",
-    "about": "The financial district: the Stock Exchange façade, the Charging Bull and George Washington's statue."
-   },
    "addr": "Wall St & Broad St, New York, NY 10005"
   },
   "r120": {
-   "en": {
-    "name": "Kesté Pizza e Vino",
-    "type": "Restaurant",
-    "hours": "Daily 11 am-10 pm",
-    "price": "$20-30 per person",
-    "booking": "Online reservations available.",
-    "about": "Wood-fired Neapolitan pizza among the city's most acclaimed, with a gluten-free version that holds its own."
-   },
    "addr": "77 Fulton St, New York, NY 10038"
   },
-  "r702": {
-   "en": {
-    "name": "9/11 Memorial and Museum",
-    "type": "Landmark",
-    "hours": "Memorial: daily 8 am-8 pm. Museum: Wed-Mon 9 am-7 pm (also open on Tuesdays in December 2026)",
-    "price": "Memorial (the pools) free; museum $24-36 depending on ticket; free on Mondays 5:30-7 pm (tickets released online Monday at 7 am)",
-    "booking": "Museum: timed ticket online at 911memorial.org. Memorial open to all.",
-    "crowd": "Museum: weekdays at opening. Free Monday tickets go in minutes. The memorial is most peaceful early in the morning.",
-    "about": "The two pools in the footprints of the Twin Towers and the underground museum, at the foot of One World Trade Center."
-   }
-  },
-  "r704": {
-   "en": {
-    "name": "The Oculus, Santiago Calatrava's station",
-    "type": "Landmark",
-    "hours": "Open daily (station and mall)",
-    "price": "Free",
-    "booking": "Open to all.",
-    "crowd": "It's a station: at rush hour (8-9:30 am, 5-7 pm) commuters take over; mid-morning is best for photos.",
-    "about": "An all-white station shaped like a bird with spread wings, at the heart of the World Trade Center."
-   }
-  },
-  "r703": {
-   "en": {
-    "name": "One World Observatory (One World Trade Center)",
-    "type": "Viewpoint",
-    "hours": "Daily, about 9 am-8 pm, last ascent around 6:30 pm (seasonal hours on oneworldobservatory.com)",
-    "price": "From $44 (standard adult ticket)",
-    "booking": "Dated ticket online: cheaper and no line at the box office.",
-    "crowd": "The calmest of the big observatories: weekdays late morning. On cloudy days the view disappears: check the weather before buying.",
-    "about": "The top of the tallest tower in the Western Hemisphere (1,776 ft), overlooking the harbor and the statue."
-   }
-  },
-  "r486": {
-   "en": {
-    "name": "Staten Island Ferry, the free New York cruise",
-    "type": "Free tip",
-    "hours": "24/7",
-    "price": "Free",
-    "booking": "Free, no booking; departures every 15 to 30 minutes.",
-    "crowd": "Boats are packed late afternoon in summer: stand on the right (starboard) going out to see the statue, and take the same boat back if you have nothing to do on the island.",
-    "about": "A free 25-minute crossing past the Statue of Liberty, perfect at sunset."
-   }
-  },
+  "r702": {},
+  "r704": {},
+  "r703": {},
+  "r486": {},
   "r734": {
-   "en": {
-    "name": "South Street Seaport and its maritime museum",
-    "type": "Street",
-    "hours": "Museum: Wed-Thu time slots 1-3 pm and 3-5 pm (booking required, closes 3 days before); Fri-Sun 11 am-5 pm without booking. Closed Dec 25 and Jan 1.",
-    "price": "Streets and piers free. Museum and ships: $18 adult, $15 senior and student, $5 child",
-    "booking": "Book for Wednesday and Thursday; Friday to Sunday, just walk in.",
-    "crowd": "Summer weekends, Pier 17 and Fulton Street are lively; weekday mornings the cobbled streets are quiet.",
-    "about": "Manhattan's old port: cobbled streets, 19th-century warehouses, the tall ship Wavertree and the Brooklyn Bridge view."
-   },
    "addr": "12 Fulton St, New York, NY 10038"
   },
   "r706": {
-   "en": {
-    "name": "Walking the Brooklyn Bridge",
-    "type": "Landmark",
-    "hours": "24/7",
-    "price": "Free",
-    "booking": "Open to all; about 1.3 miles, 30-40 minutes without photo stops. Stay on the pedestrian side: bikes have their own lane.",
-    "crowd": "Come at sunrise or early on a weekday morning: from 10 am to sunset the walkway is packed. Tip: cross from Brooklyn to Manhattan (A or C train to High St) to face the skyline.",
-    "about": "The 1883 suspension bridge and its wooden walkway above the traffic, between Manhattan and Dumbo."
-   },
    "addr": "Brooklyn Bridge Pedestrian Walkway, Centre St, New York, NY 10007"
   },
-  "r311": {
-   "en": {
-    "name": "Brooklyn Bridge Park (lawns facing the skyline)",
-    "type": "Park",
-    "hours": "Daily 6 am-1 am",
-    "price": "Free",
-    "booking": "Open to all.",
-    "crowd": "Sunset is the busiest (and most beautiful) time; mornings are almost empty.",
-    "about": "Picnic on the Pier 1 lawns with Manhattan and the Brooklyn Bridge in front of you."
-   }
-  },
-  "r346": {
-   "en": {
-    "name": "Junior's (Brooklyn's cheesecake)",
-    "type": "Restaurant",
-    "hours": "Sun-Thu 7 am-11 pm, Fri-Sat 7 am-midnight",
-    "price": "$$",
-    "booking": "No reservations.",
-    "about": "The benchmark New York cheesecake, in a 1950 diner in Downtown Brooklyn."
-   }
-  },
-  "r314": {
-   "en": {
-    "name": "Domino Park (Williamsburg waterfront)",
-    "type": "Park",
-    "hours": "Daily 6 am-11 pm",
-    "price": "Free",
-    "booking": "Open to all.",
-    "crowd": "Summer weekends the lawns are packed; weekdays are very quiet.",
-    "about": "A park built in the old Domino sugar refinery, facing the Williamsburg Bridge."
-   }
-  },
+  "r311": {},
+  "r346": {},
+  "r314": {},
   "r148": {
-   "en": {
-    "name": "Cafe Mogador (Williamsburg)",
-    "type": "Restaurant",
-    "hours": "Mon-Thu 10 am-11 pm, Fri 10 am-midnight, Sat 9:30 am-midnight, Sun 9:30 am-11 pm",
-    "price": "$20-60 per person",
-    "booking": "Online reservations; walk-ins possible.",
-    "about": "A beloved Moroccan café (born in the East Village) with a covered, heated back garden."
-   },
    "addr": "133 Wythe Ave, Brooklyn, NY 11249"
   },
   "r737": {
-   "en": {
-    "name": "Smorgasburg (the big weekend food market)",
-    "type": "Street food",
-    "hours": "April to October, 11 am-6 pm: Saturdays in Williamsburg, Sundays in Prospect Park. Closed in winter",
-    "price": "Free entry; pay per stall ($10-20 a dish)",
-    "booking": "Nothing to book.",
-    "crowd": "12:30-3 pm, long lines at the star stalls: arrive at 11 am. Little shade in Williamsburg on hot days.",
-    "about": "70+ street-food stalls every weekend from April to October, facing the skyline or in Prospect Park."
-   },
    "addr": "Marsha P. Johnson State Park, 90 Kent Ave, Brooklyn, NY 11249"
   },
   "r343": {
-   "en": {
-    "name": "Barney Greengrass (\"The Sturgeon King\", Upper West Side)",
-    "type": "Restaurant",
-    "hours": "Tue-Fri 8:30 am-4 pm, Sat-Sun 8:30 am-5 pm, closed Monday",
-    "price": "$$",
-    "booking": "No reservations; cash only.",
-    "about": "The 1908 Jewish deli for smoked salmon and sturgeon, decor unchanged."
-   },
    "addr": "541 Amsterdam Ave, New York, NY 10024"
   },
-  "r306": {
-   "en": {
-    "name": "Central Park: Bethesda Terrace, the Mall and the skating circle",
-    "type": "Park",
-    "hours": "Daily 6 am-1 am",
-    "price": "Free",
-    "booking": "Open to all.",
-    "crowd": "Bethesda Terrace is the most photographed spot in the park: early morning for photos without crowds.",
-    "about": "Bethesda Fountain, Literary Walk and free roller disco: New Yorkers' weekend Central Park."
-   }
-  },
+  "r306": {},
   "r051": {
-   "en": {
-    "name": "The Metropolitan Museum of Art (The Met)",
-    "type": "Museum",
-    "hours": "Sun, Mon, Tue, Thu 10 am-5 pm; Fri-Sat 10 am-9 pm; closed Wednesday",
-    "price": "Adults $30, seniors $22, students $17, children 12 and under free",
-    "booking": "No time slot; buy online at metmuseum.org or on site.",
-    "crowd": "Quietest on weekdays at opening (10 am). Late openings Friday and Saturday until 9 pm, calmer late in the evening. Closed Wednesday.",
-    "about": "One of the world's great museums. Tip: skip the main hall and go straight up to the roof garden (May to October) for a panorama over Central Park."
-   },
    "fr": {
     "price": "Adultes 30 $, seniors 22 $, étudiants 17 $, gratuit jusqu'à 12 ans",
     "about": "L'un des plus grands musées du monde. Astuce : éviter le hall principal et monter directement au toit-terrasse (mai à octobre) pour la vue sur Central Park."
@@ -1599,29 +1145,12 @@
    "addr": "1000 5th Ave, New York, NY 10028"
   },
   "r050": {
-   "en": {
-    "name": "Solomon R. Guggenheim Museum",
-    "type": "Museum",
-    "hours": "Daily 10:30 am-5:30 pm",
-    "price": "Adults $30, students/seniors $19, under 12 free; pay what you wish Tue and Sun 4-5:30 pm",
-    "booking": "Online booking recommended on guggenheim.org (tickets also on site).",
-    "crowd": "Come at opening: the ramp fills up in the afternoon and at weekends.",
-    "about": "Frank Lloyd Wright's iconic spiral."
-   },
    "fr": {
     "price": "Adultes 30 $, étudiants et seniors 19 $, gratuit avant 12 ans ; prix libre le mardi et le dimanche de 16h à 17h30"
    },
    "addr": "1071 5th Ave, New York, NY 10128"
   },
   "r479": {
-   "en": {
-    "name": "Jazz at Lincoln Center Hot Seats",
-    "type": "Concert",
-    "hours": "Depending on the program",
-    "price": "$10 seats",
-    "booking": "Hot Seats: $10, in person at the box office, on sale the Wednesday before the concert (2 max).",
-    "about": "Jazz concerts overlooking Central Park for $10."
-   },
    "fr": {
     "name": "Jazz at Lincoln Center : les places Hot Seats",
     "price": "Places à 10 $",
@@ -1631,115 +1160,27 @@
    "addr": "Jazz at Lincoln Center, 10 Columbus Circle, New York, NY 10019"
   },
   "r341": {
-   "en": {
-    "name": "Gray's Papaya (hot dog and papaya juice, Upper West Side)",
-    "type": "Street food",
-    "hours": "Daily 8 am-11 pm",
-    "price": "$",
-    "booking": "No reservations, standing counter.",
-    "about": "The quintessential New York hot dog, since the 1970s."
-   },
    "addr": "2090 Broadway, New York, NY 10023"
   },
   "r711": {
-   "en": {
-    "name": "Chinatown (Mott Street and Doyers Street)",
-    "type": "Street",
-    "hours": "Streets open at all times; dim sum mostly mornings and lunchtime",
-    "price": "Free",
-    "booking": "Bring cash: many small places don't take cards.",
-    "crowd": "Dim sum is a morning thing, from 9-10 am, before the weekend rush. Canal Street is very crowded in the afternoon.",
-    "about": "One of the largest Chinatowns in America: dim sum, grocers, temples and alleys."
-   },
    "addr": "Mott St & Doyers St, New York, NY 10013"
   },
-  "r347": {
-   "en": {
-    "name": "Shu Jiao Fu Zhou (cheap dumplings, Eldridge St)",
-    "type": "Restaurant",
-    "hours": "Daily 8 am-8 pm",
-    "price": "$",
-    "booking": "No reservations; cash recommended.",
-    "about": "Handmade Fujian dumplings for a few dollars, in a no-frills Chinatown canteen."
-   }
-  },
+  "r347": {},
   "r710": {
-   "en": {
-    "name": "Little Italy (Mulberry Street)",
-    "type": "Street",
-    "hours": "Street open at all times; restaurants mostly lunch and dinner",
-    "price": "Free",
-    "booking": "Open to all.",
-    "crowd": "The street has become a tourist set and restaurant touts are pushy: stroll, but eat elsewhere (Arthur Avenue in the Bronx is the 'real Little Italy'). Late September, the San Gennaro feast draws crowds.",
-    "about": "What's left of the Italian neighborhood: a few streets of checkered tablecloths, cannoli and string lights."
-   },
    "addr": "Mulberry St & Grand St, New York, NY 10013"
   },
   "r032": {
-   "en": {
-    "name": "Rubirosa",
-    "type": "Restaurant",
-    "hours": "Daily 11 am-11 pm",
-    "price": "$$-$$$: thin-crust pizza, pasta, Italian-American classics",
-    "booking": "Book ahead on Resy (or try walking in right at opening).",
-    "about": "The essential food stop between Little Italy, SoHo and Nolita."
-   },
    "addr": "235 Mulberry St, New York, NY 10012"
   },
   "r713": {
-   "en": {
-    "name": "Washington Square Park and the NYU campus",
-    "type": "Park",
-    "hours": "Daily 6 am-midnight",
-    "price": "Free",
-    "booking": "Open to all; NYU buildings are for students only.",
-    "crowd": "Weekend afternoons: musicians, acrobats, a happy crowd. For calm, early morning.",
-    "about": "The marble arch, the fountain and the musicians at the heart of Greenwich Village and NYU."
-   },
    "addr": "Washington Square Park, New York, NY 10012"
   },
   "r144": {
-   "en": {
-    "name": "Rosemary's West Village",
-    "type": "Restaurant",
-    "hours": "Mon-Wed 11:30 am-10 pm, Thu-Fri 11:30 am-11 pm, Sat 10 am-11 pm, Sun 10 am-10 pm",
-    "price": "$30-90 per person",
-    "booking": "Online reservations; walk-ins possible early at brunch.",
-    "about": "Bright West Village Italian with a rooftop garden, facing the Jefferson Market Library tower."
-   },
    "addr": "18 Greenwich Ave, New York, NY 10011"
   },
-  "r214": {
-   "en": {
-    "name": "Arthur's Tavern (jazz and blues, West Village)",
-    "type": "Music bar",
-    "hours": "Sun 2 pm-2 am; Mon-Tue 5 pm-midnight; Wed-Thu 5 pm-2 am; Fri-Sat 5 pm-4 am",
-    "price": "No cover; one-drink minimum per set",
-    "booking": "No reservations.",
-    "about": "A 1937 tavern where Charlie Parker often played: free jazz, blues and soul seven nights a week."
-   }
-  },
-  "r716": {
-   "en": {
-    "name": "Little Island",
-    "type": "Park",
-    "hours": "Daily from 6 am; closes between 11 pm and midnight depending on the season",
-    "price": "Free; amphitheater shows are paid",
-    "booking": "Free entry, no ticket.",
-    "crowd": "Summer weekends, a line forms on the south walkway at peak times: come in the morning or on a weekday. Sunset over the Hudson is popular.",
-    "about": "A garden raised on tulip-shaped pillars above the Hudson."
-   }
-  },
+  "r214": {},
+  "r716": {},
   "r472": {
-   "en": {
-    "name": "Whitney Museum of American Art",
-    "type": "Museum",
-    "hours": "Mon, Wed, Thu, Sat, Sun 10:30 am-6 pm; Fri 10:30 am-10 pm; closed Tuesday",
-    "price": "Adults $30; free on Friday evenings (5-10 pm, book online)",
-    "booking": "Ticket online at whitney.org.",
-    "crowd": "Free Friday evening = long line: arrive before 5 pm or come another day.",
-    "about": "Contemporary American art and terraces overlooking the Hudson."
-   },
    "fr": {
     "name": "Whitney Museum of American Art",
     "hours": "Lun, mer, jeu, sam et dim 10h30-18h ; ven 10h30-22h ; fermé le mardi (whitney.org, 10 déc. 2026)",
@@ -1749,285 +1190,49 @@
    }
   },
   "r729": {
-   "en": {
-    "name": "Chelsea Market",
-    "type": "Food hall",
-    "hours": "Daily 7 am-10 pm (closed Dec 25)",
-    "price": "$$",
-    "booking": "Open to all.",
-    "crowd": "Weekends 11 am-3 pm are very crowded; weekdays before 11 am or after 8 pm are pleasant.",
-    "about": "The food hall in the old Nabisco factory, at the foot of the High Line."
-   },
    "addr": "75 9th Ave, New York, NY 10011"
   },
   "r043": {
-   "en": {
-    "name": "The High Line",
-    "type": "Park",
-    "hours": "Daily: 7 am-8 pm from December 1 to March 31, 7 am-10 pm April to November",
-    "price": "Free",
-    "booking": "Free entry.",
-    "crowd": "Weekday mornings it's a stroll; weekends 11 am-5 pm you shuffle along. Quietest entrance: Gansevoort Street, at opening.",
-    "about": "The elevated park built on an old freight railway, from the Meatpacking District to Hudson Yards."
-   },
    "addr": "The High Line, Gansevoort St & Washington St, New York, NY 10014"
   },
   "r717": {
-   "en": {
-    "name": "Hudson Yards: Vessel and Edge",
-    "type": "Viewpoint",
-    "hours": "Edge: daily 8 am-11 pm (last ascent 10:10 pm). Vessel: daily 11 am-7 pm",
-    "price": "Edge from $41 (adult). Vessel: online ticket",
-    "booking": "Vessel: tickets on vesselnyc.com. Edge: dated ticket online.",
-    "crowd": "Edge: sunset is the most requested slot; mornings are easy. Vessel: 2,500 steps, wear good shoes.",
-    "about": "Thomas Heatherwick's staircase sculpture and the glass terrace hanging off the 100th floor."
-   },
    "addr": "20 Hudson Yards, New York, NY 10001"
   },
-  "r741": {
-   "en": {
-    "name": "Chicago (Ambassador Theatre)",
-    "type": "Musical",
-    "hours": "Tue-Sun, evenings, plus weekend matinees (times on the show's website)",
-    "price": "Prices vary by date and seat; cheaper via lottery, TKTS or TodayTix",
-    "booking": "Daily lottery or rush seats for most big shows: see TodayTix and Broadway Direct. Discounted same-day seats at the Times Square TKTS booth.",
-    "crowd": "Seats often available at the last minute: TKTS or lottery.",
-    "about": "Kander and Ebb's musical, jazz and 1920s cabaret, running since 1996."
-   }
-  },
-  "r742": {
-   "en": {
-    "name": "The Lion King (Minskoff Theatre)",
-    "type": "Musical",
-    "hours": "Tue-Sun, evenings, plus weekend matinees (times on the show's website)",
-    "price": "Prices vary by date and seat; cheaper via lottery, TKTS or TodayTix",
-    "booking": "Book weeks ahead, especially during school holidays.",
-    "crowd": "Full almost every night; the holiday season is mobbed.",
-    "about": "Julie Taymor's show of masks and giant puppets, running since 1997."
-   }
-  },
-  "r744": {
-   "en": {
-    "name": "Hamilton (Richard Rodgers Theatre)",
-    "type": "Musical",
-    "hours": "Tue-Sun, evenings, plus weekend matinees (times on the show's website)",
-    "price": "Prices vary by date and seat; cheaper via lottery, TKTS or TodayTix",
-    "booking": "$10 lottery on the official Hamilton app.",
-    "crowd": "The hardest to get: book weeks ahead, or try the lottery every day.",
-    "about": "Lin-Manuel Miranda's hip-hop musical about a Founding Father."
-   }
-  },
+  "r741": {},
+  "r742": {},
+  "r744": {},
   "r315": {
-   "en": {
-    "name": "Mount Neboh Baptist Church (Harlem gospel, no tour groups)",
-    "type": "Gospel (Sunday service)",
-    "hours": "Sunday service at 9:30 am (Sunday school 8:30 am)",
-    "price": "Free",
-    "booking": "No reservations. Stay for the whole service (often 2 hours), dress smartly (no shorts or caps), no photos or videos, a small donation at the collection.",
-    "crowd": "Arrive 30 minutes early, dress appropriately and stay until the end: it's a service, not a show.",
-    "about": "A neighborhood church with the Mount Neboh Mass Choir, recommended by locals for its welcome."
-   },
    "addr": "1883 Adam Clayton Powell Jr Blvd, New York, NY 10026"
   },
-  "r349": {
-   "en": {
-    "name": "The Edge Harlem (British-Jamaican brunch, Hamilton Heights)",
-    "type": "Restaurant",
-    "hours": "Tue-Sun 11 am-10 pm, closed Monday",
-    "price": "$$",
-    "booking": "Online reservations available.",
-    "about": "Two British-Jamaican sisters' little restaurant: brunch every day, like at a friend's."
-   }
-  },
-  "r715": {
-   "en": {
-    "name": "City College of New York (CUNY), the Gothic campus",
-    "type": "University",
-    "hours": "Campus open on weekdays; Shepard Hall can be seen from Convent Avenue",
-    "price": "Free",
-    "booking": "No regular public tours; buildings open during Open House New York in October.",
-    "crowd": "Always calm. Go by day: Hamilton Heights is 'safe by day, less so at night' according to 2026 NYPD data.",
-    "about": "America's first free public college (1847) and its neo-Gothic campus of dark schist."
-   }
-  },
+  "r349": {},
+  "r715": {},
   "r714": {
-   "en": {
-    "name": "Columbia University (Morningside campus)",
-    "type": "University",
-    "hours": "Outdoor areas open; visitor center (213 Low Library) Mon-Fri 9 am-5 pm",
-    "price": "Free; free guided tours",
-    "booking": "Free guided tour in English: book at least two weeks ahead (212-854-4900). At weekends a university ID is required to enter buildings, except St. Paul's Chapel.",
-    "crowd": "Quiet during university breaks. The university may restrict campus access depending on events: check publicsafety.columbia.edu before going.",
-    "about": "The Ivy League's Beaux-Arts campus: Low Library, Alma Mater and College Walk."
-   },
    "addr": "Columbia University, 116th St & Broadway, New York, NY 10027"
   },
-  "r728": {
-   "en": {
-    "name": "Cathedral of St. John the Divine",
-    "type": "Place of worship",
-    "hours": "Mon-Sat 9:30 am-5 pm, Sun noon-5 pm",
-    "price": "$15 (adult sightseeing), $10 students; free to pray",
-    "booking": "Timed tickets recommended online at stjohndivine.org.",
-    "crowd": "Rarely crowded: a haven of calm two blocks from Columbia.",
-    "about": "One of the largest cathedrals in the world, still unfinished since 1892."
-   }
-  },
-  "r344": {
-   "en": {
-    "name": "Sylvia's (the queen of soul food, Harlem)",
-    "type": "Restaurant",
-    "hours": "Sun-Tue 11 am-8 pm, Wed-Sat 11 am-10 pm",
-    "price": "$$",
-    "booking": "Reservation recommended on Sundays (gospel brunch).",
-    "crowd": "Sunday gospel brunch is in high demand: book.",
-    "about": "Harlem's iconic restaurant since 1962: fried chicken, collard greens and a family atmosphere."
-   }
-  },
+  "r728": {},
+  "r344": {},
   "r036": {
-   "en": {
-    "name": "Sugar Monk",
-    "type": "Cocktail bar",
-    "hours": "Mon-Tue 5 pm-midnight; Wed-Thu 5 pm-1 am; Fri-Sat 5 pm-1:30 am; Sun 5 pm-midnight",
-    "price": "Creative cocktails ~$18-22; jazz on Tuesdays ($10 suggested)",
-    "booking": "Reservations recommended on sugarmonklounge.com or (917) 409-0028.",
-    "about": "A hushed, arty speakeasy in Harlem. Live jazz on Tuesday nights."
-   },
    "addr": "2292 Frederick Douglass Blvd, New York, NY 10027"
   },
-  "r337": {
-   "en": {
-    "name": "Union Square Greenmarket",
-    "type": "Farmers market",
-    "hours": "Mon, Wed, Fri, Sat 8 am-6 pm; closed Tue, Thu, Sun",
-    "price": "Free entry",
-    "booking": "Open to all.",
-    "about": "The region's big farmers market, four days a week, where chefs do their shopping."
-   }
-  },
-  "r718": {
-   "en": {
-    "name": "Flatiron Building",
-    "type": "Landmark",
-    "hours": "Exterior any time; residential building, no visits",
-    "price": "Free",
-    "booking": "No access inside: 36 apartments since the 2026 renovation.",
-    "crowd": "Photo from the pedestrian plaza to the north (Broadway and 23rd St) early in the morning, before the groups.",
-    "about": "The 1902 'flat iron' building at the point where Broadway meets Fifth Avenue."
-   }
-  },
-  "r719": {
-   "en": {
-    "name": "Eataly Flatiron",
-    "type": "Italian market",
-    "hours": "Market: daily 7 am-11 pm; restaurants about 11 am-10:30 pm",
-    "price": "$$",
-    "booking": "Market open to all; book a table (OpenTable) for the restaurants at weekends.",
-    "crowd": "Saturday and Sunday lunchtime: very crowded. Weekdays around 3 pm: calm.",
-    "about": "The big Italian market facing the Flatiron Building: counters, grocery and a rooftop."
-   }
-  },
-  "r340": {
-   "en": {
-    "name": "Katz's Delicatessen (pastrami)",
-    "type": "Restaurant",
-    "hours": "Mon-Thu 8 am-11 pm, Fri 8 am-11:30 pm, Sat 24 hours, Sun midnight-11 pm",
-    "price": "$$",
-    "booking": "No reservations; keep the ticket you get at the door (hand it back when you leave).",
-    "crowd": "Very long line at weekend lunchtime: come mid-afternoon on a weekday, or late at night.",
-    "about": "The 1888 deli and its giant pastrami sandwich."
-   }
-  },
-  "r712": {
-   "en": {
-    "name": "Tenement Museum (Lower East Side)",
-    "type": "Museum",
-    "hours": "Guided tours only, times on tenement.org",
-    "price": "$30 per guided tour (apartments or neighborhood)",
-    "booking": "Timed ticket required, book online at tenement.org.",
-    "crowd": "Book several days ahead for weekends; weekdays are easier.",
-    "about": "Recreated apartments of an immigrant tenement building on the Lower East Side."
-   }
-  },
-  "r730": {
-   "en": {
-    "name": "Essex Market (Lower East Side)",
-    "type": "Food hall",
-    "hours": "Mon-Wed 8 am-8 pm, Thu-Sat 8 am-9 pm, Sun 10 am-6 pm",
-    "price": "$",
-    "booking": "Open to all.",
-    "crowd": "Saturday lunchtime the counters are mobbed; weekday mornings are relaxed.",
-    "about": "The Lower East Side's covered market since 1940: produce, butchers, cheese and food stalls."
-   }
-  },
-  "r490": {
-   "en": {
-    "name": "The Ten Bells ($1 oysters until 7 pm, Lower East Side)",
-    "type": "Wine bar",
-    "hours": "Daily, happy hour until 7 pm",
-    "price": "$",
-    "booking": "No reservations at the bar.",
-    "about": "A candlelit natural-wine bar with $1 oysters every day until 7 pm."
-   }
-  },
+  "r337": {},
+  "r718": {},
+  "r719": {},
+  "r340": {},
+  "r712": {},
+  "r730": {},
+  "r490": {},
   "r075": {
-   "en": {
-    "name": "Coney Island and Brighton Beach",
-    "type": "Beach",
-    "hours": "Beach and boardwalk open all year; lifeguards late May to mid-September; Luna Park and the Wonder Wheel open late March to October",
-    "price": "Beach and boardwalk free; rides and food paid",
-    "booking": "Free access to the beach and boardwalk; tickets per ride.",
-    "crowd": "Summer weekends the beach and the subway are packed: go on a weekday or early.",
-    "about": "Walk the wooden boardwalk to Brighton Beach for a Russian seaside atmosphere, even off-season."
-   },
    "fr": {
     "about": "Marcher sur la promenade en bois jusqu'à Brighton Beach, pour l'ambiance russe au bord de l'océan, même hors saison."
    },
    "addr": "Coney Island Boardwalk, Brooklyn, NY 11224"
   },
-  "r342": {
-   "en": {
-    "name": "Nathan's Famous (the original Coney Island hot dog)",
-    "type": "Street food",
-    "hours": "Sun-Thu 10 am-11 pm, Fri-Sat 10 am-midnight",
-    "price": "$",
-    "booking": "No reservations.",
-    "crowd": "Long line on summer weekends; on July 4, the hot-dog eating contest and huge crowds.",
-    "about": "The 1916 stand facing the beach."
-   }
-  },
-  "r124": {
-   "en": {
-    "name": "Arepa Lady",
-    "type": "Restaurant",
-    "hours": "Mon-Thu noon-10 pm; Fri noon-11 pm; Sat 11 am-11 pm; Sun 11 am-10 pm",
-    "price": "$20-30 per person",
-    "booking": "No reservations.",
-    "about": "Jackson Heights' Colombian institution: melting sweet-corn arepa with cheese."
-   }
-  },
+  "r342": {},
+  "r124": {},
   "r723": {
-   "en": {
-    "name": "Summit One Vanderbilt",
-    "type": "Viewpoint",
-    "hours": "Daily 9 am-midnight, last entry 10:30 pm",
-    "price": "$43 Mon-Thu, $49 Fri-Sun (adult); $10 more for the sunset slot",
-    "booking": "Timed ticket online at summitov.com.",
-    "crowd": "The mirror rooms fill up at sunset; weekday mornings are easy. Mirrored floors: trousers are more comfortable than a skirt.",
-    "about": "The all-mirror observatory above Grand Central, looking onto the Chrysler Building."
-   },
    "addr": "45 E 42nd St, New York, NY 10017"
   },
   "r310": {
-   "en": {
-    "name": "Fort Tryon Park and The Met Cloisters",
-    "type": "Park and museum",
-    "hours": "Park 6 am-1 am; Cloisters 10 am-4:30 pm, closed Wednesday",
-    "price": "Park free; Cloisters $30 (adult)",
-    "booking": "Park open to all; Cloisters ticket online at metmuseum.org or on site.",
-    "crowd": "Calm on weekdays; autumn foliage and weekends draw more people.",
-    "about": "Manhattan's most beautiful park: heather garden, cliffs over the Hudson and a medieval cloister."
-   },
    "fr": {
     "name": "Fort Tryon Park et The Met Cloisters",
     "price": "Parc gratuit ; Cloisters 30 $ (adulte)",
@@ -2036,15 +1241,6 @@
    "addr": "The Met Cloisters, 99 Margaret Corbin Dr, New York, NY 10040"
   },
   "r474": {
-   "en": {
-    "name": "American Museum of Natural History",
-    "type": "Museum",
-    "hours": "Daily 10 am-5:30 pm; until 8 pm on some days in December and January",
-    "price": "General admission $37 (adult)",
-    "booking": "Ticket online at amnh.org or on site; special exhibitions extra.",
-    "crowd": "Packed with families at weekends and during school holidays: come on a weekday at opening.",
-    "about": "The dinosaurs and the blue whale."
-   },
    "fr": {
     "name": "American Museum of Natural History",
     "price": "Entrée générale 37 $ adulte (amnh.org, 10 déc. 2026)",
@@ -2054,152 +1250,60 @@
    }
   },
   "r076": {
-   "en": {
-    "name": "Roosevelt Island Tramway and Four Freedoms Park",
-    "type": "Outing",
-    "hours": "Tram: Sun-Thu 6 am-2 am, Fri-Sat 6 am-3:30 am; Four Freedoms Park: 9 am-5 pm, closed Tuesday",
-    "price": "Tram: one subway fare (tap your contactless card); park free",
-    "booking": "Nothing to book.",
-    "crowd": "Avoid rush hours (8-9:30 am, 5-7 pm) when residents commute.",
-    "about": "A spectacular view for the price of a subway ride, ideal at sunset."
-   },
    "addr": "Roosevelt Island Tramway, E 59th St & 2nd Ave, New York, NY 10022"
   },
   "r079": {
-   "en": {
-    "name": "New York Botanical Garden and Arthur Avenue (the Bronx's 'Real Little Italy')",
-    "type": "Garden",
-    "hours": "Tue-Sun 10 am-6 pm; closed Monday",
-    "price": "All-Garden Pass $35 weekdays, $39 weekends (adult); free for everyone 10-11 am on Wednesdays",
-    "booking": "Online tickets recommended on nybg.org.",
-    "crowd": "The garden is closed on Mondays; Arthur Avenue is liveliest on Saturday mornings (covered market).",
-    "about": "Combine the botanical garden with the real Italian neighborhood of Arthur Avenue, a 10-minute walk away."
-   },
    "fr": {
     "price": "All-Garden Pass 35 $ en semaine, 39 $ le week-end (adulte) ; gratuit pour tous le mercredi de 10h à 11h"
    },
    "addr": "New York Botanical Garden, 2900 Southern Blvd, Bronx, NY 10458"
   },
   "r739": {
-   "en": {
-    "name": "Bronx Zoo",
-    "type": "Zoo",
-    "hours": "Nov 1, 2026 to Mar 25, 2027: daily 10 am-4:30 pm. Then 10 am-5 pm weekdays, 10 am-5:30 pm weekends",
-    "price": "Winter: $28.95 adult; free on Wednesdays with booking",
-    "booking": "Ticket online at bronxzoo.com.",
-    "crowd": "Free Wednesdays and weekends draw families: come at opening on a weekday. The zoo is huge: pick 3 or 4 areas (Congo Gorilla Forest, JungleWorld, Wild Asia).",
-    "about": "One of the world's largest city zoos (265 acres), with gorillas, tigers and the indoor JungleWorld rainforest."
-   },
    "fr": {
     "price": "Hiver : 28,95 $ adulte ; gratuit le mercredi sur réservation"
    }
   },
   "r731": {
-   "en": {
-    "name": "United Nations Headquarters",
-    "type": "Landmark",
-    "hours": "Guided tours on weekdays per the un.org calendar; closed during special sessions",
-    "price": "Guided tour: $29 adult, $21 student and senior, $18 ages 5-12; card only",
-    "booking": "Book the tour online at un.org (limited slots, non-refundable). Passport required for foreign visitors. No children under 5.",
-    "crowd": "Arrive at least 45 minutes early: airport-style security. In September (General Assembly), tours are very limited: avoid.",
-    "about": "A one-hour guided tour of UN headquarters: General Assembly Hall, Security Council and gifts from member states."
-   },
    "addr": "1st Ave & E 46th St, New York, NY 10017"
   },
   "r733": {
-   "en": {
-    "name": "Intrepid Museum (aircraft carrier, space shuttle, submarine)",
-    "type": "Museum",
-    "hours": "Oct-Mar: daily 10 am-5 pm (last entry 4 pm). Apr-Sep: 10 am-5 pm weekdays, 10 am-6 pm weekends",
-    "price": "$38 adult, $36 senior and student, $28 ages 5-12",
-    "booking": "Timed ticket online (30-minute slot).",
-    "crowd": "Weekends and school holidays bring many families: weekdays at opening. The Growler submarine line sometimes closes early: visit it first.",
-    "about": "A real aircraft carrier moored on the Hudson, with its planes, the Space Shuttle Enterprise and a submarine."
-   },
    "addr": "Pier 86, W 46th St & 12th Ave, New York, NY 10036"
   },
   "r978": {
-   "en": {
-    "name": "Red Rooster (soul food and live music, Harlem)",
-    "type": "Restaurant",
-    "hours": "Dining room: Mon-Thu noon-9:30 pm, Fri noon-10:30 pm, Sat 11 am-10:30 pm, Sun 10 am-9:30 pm",
-    "price": "$$$ (chef's restaurant; gospel brunch $95 per person)",
-    "booking": "Book on OpenTable (required for the gospel brunch).",
-    "crowd": "Sunday brunch is very popular: book a few days ahead.",
-    "about": "Marcus Samuelsson's restaurant on Lenox Ave: updated soul food, live music most nights, jazz at Sunday lunch and a gospel brunch in Ginny's Supper Club, the hidden club downstairs."
-   },
    "fr": {
     "crowd": "Le brunch du dimanche est très demandé : réserver quelques jours avant."
    },
    "addr": "310 Malcolm X Blvd (Lenox Ave), New York, NY 10027"
   },
   "r922": {
-   "en": {
-    "name": "Marjorie Eliot's Parlor Jazz (free jazz in a Sugar Hill living room)",
-    "type": "Live music",
-    "hours": "Sundays 3:30-5:30 pm",
-    "price": "Free; a donation is welcome",
-    "booking": "No booking; arrive early, the room fills up fast.",
-    "about": "For more than three decades Marjorie Eliot has opened her living room to free jazz concerts: a moment out of time."
-   },
    "fr": {
     "hours": "Le dimanche 15h30-17h30"
    },
    "addr": "555 Edgecombe Ave, apt 3F, New York, NY 10032"
   }
  },
- "walks_en": {
-  "w07": "Brooklyn Heights, bridges and promenade",
-  "w72": "Williamsburg waterfront",
-  "w110": "Fifth Avenue, from the Plaza to the Met",
-  "w36": "SoHo's cast-iron façades",
-  "w60": "The big West Village loop",
-  "w24": "Hamilton Heights and Sugar Hill",
-  "w67": "Freeman Alley and the creative Lower East Side",
-  "w57": "Hunters Point, Long Island City",
-  "w54": "Jackson Heights, hidden gardens and Paseo Park",
-  "w21": "Mount Morris Park, Harlem's brownstones",
-  "w25": "Sylvan Terrace and the Morris-Jumel Mansion",
-  "w61": "Morningside Heights, from the cathedral to the Hungarian pastry shop",
-  "w45": "Cobble Hill, mews and hidden houses",
-  "w69": "Boerum Hill, Bergen Street and Smith Street",
-  "w48": "Fort Greene and Clinton Hill",
-  "w80": "Prospect Heights, Park Place and Vanderbilt Avenue",
-  "w13": "A stroll through Park Slope",
-  "w70": "North Park Slope, Polhemus and Fiske",
-  "w50": "Prospect Lefferts Gardens",
-  "w27": "Upper West Side brownstones",
-  "w23": "Strivers' Row, street by street",
-  "w52": "Bed-Stuy, Hancock Street and Jefferson Avenue"
- },
  "short": [
   {
-   "fr": "1 jour : le jour 1 (Midtown), en terminant par le pont de Brooklyn au coucher du soleil si vous avez encore des jambes (métro 4, 5 ou 6 jusqu'à Brooklyn Bridge–City Hall).",
-   "en": "1 day: day 1 (Midtown), ending on the Brooklyn Bridge at sunset if your legs still work (4, 5 or 6 train to Brooklyn Bridge–City Hall)."
+   "fr": "1 jour : le jour 1 (Midtown), en terminant par le pont de Brooklyn au coucher du soleil si vous avez encore des jambes (métro 4, 5 ou 6 jusqu'à Brooklyn Bridge–City Hall)."
   },
   {
-   "fr": "2 jours : ajouter le jour 4 (Central Park et le Met).",
-   "en": "2 days: add day 4 (Central Park and the Met)."
+   "fr": "2 jours : ajouter le jour 4 (Central Park et le Met)."
   },
   {
-   "fr": "3 jours : ajouter le jour 2 (la statue de la Liberté et Lower Manhattan), en finissant à pied sur le pont de Brooklyn plutôt qu'en ferry.",
-   "en": "3 days: add day 2 (the Statue of Liberty and Lower Manhattan), finishing on foot across the Brooklyn Bridge instead of the ferry."
+   "fr": "3 jours : ajouter le jour 2 (la statue de la Liberté et Lower Manhattan), en finissant à pied sur le pont de Brooklyn plutôt qu'en ferry."
   },
   {
-   "fr": "4 ou 5 jours : ajouter le jour 5 (Chinatown, SoHo, le Village) puis le jour 3 (Dumbo et Williamsburg). Si un dimanche tombe pendant le séjour, gardez-le pour le jour 7 (Harlem).",
-   "en": "4 or 5 days: add day 5 (Chinatown, SoHo, the Village), then day 3 (Dumbo and Williamsburg). If a Sunday falls during your stay, keep it for day 7 (Harlem)."
+   "fr": "4 ou 5 jours : ajouter le jour 5 (Chinatown, SoHo, le Village) puis le jour 3 (Dumbo et Williamsburg). Si un dimanche tombe pendant le séjour, gardez-le pour le jour 7 (Harlem)."
   }
  ],
  "brownstones": {
   "lede": {
-   "fr": "Les maisons de grès brun (brownstones) sont l'image du New York résidentiel. Voici où voir les plus belles. Les premières sont sûres de jour comme le soir ; celles de Harlem et Bed-Stuy sont à faire de jour.",
-   "en": "Brownstone row houses are the image of residential New York. Here is where to see the finest. The first ones are safe by day and in the evening; the Harlem and Bed-Stuy ones are for daytime."
+   "fr": "Les maisons de grès brun (brownstones) sont l'image du New York résidentiel. Voici où voir les plus belles. Les premières sont sûres de jour comme le soir ; celles de Harlem et Bed-Stuy sont à faire de jour."
   },
   "groups": [
    {
     "t": {
-     "fr": "Sûres de jour comme le soir",
-     "en": "Safe by day and in the evening"
+     "fr": "Sûres de jour comme le soir"
     },
     "walks": [
      "w07",
@@ -2215,8 +1319,7 @@
    },
    {
     "t": {
-     "fr": "De jour seulement",
-     "en": "Daytime only"
+     "fr": "De jour seulement"
     },
     "walks": [
      "w21",
