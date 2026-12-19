@@ -34,7 +34,7 @@ const GUIDE_URL = () => new URL("guide.html", location.href).href;
 const guideBox = () => `
     <div class="visit-card visit-guide">
       <h3 class="visit-card__title">Le guide à envoyer aux amis</h3>
-      <p>Une page en français et en anglais, à ouvrir sur n'importe quel téléphone, sans rien installer :</p>
+      <p>Une page en français, à ouvrir sur n'importe quel téléphone, sans rien installer :</p>
       <ul>
         <li>chaque jour, les étapes dans l'ordre avec une heure conseillée ;</li>
         <li>pour chaque lieu : adresse, horaires, prix, réservation, heures à éviter ;</li>
@@ -48,7 +48,7 @@ const guideBox = () => `
     </div>`;
 document.addEventListener("click", (e) => {
   if (!e.target.closest("[data-guide-share]")) return;
-  shareText({ title: "New York en 10 jours · New York in 10 days", text: "Le guide pratique pour votre séjour (français / English) :", url: GUIDE_URL() });
+  shareText({ title: "New York en 10 jours", text: "Le guide pratique pour votre séjour :", url: GUIDE_URL() });
 });
 
 function programme(v) {

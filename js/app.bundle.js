@@ -14813,6 +14813,40 @@ Ce qui n'y figure pas sera perdu.`)) return;
   function chips(key, options3) {
     return options3.map(([v, l]) => `<button class="chip" data-walk-f="${key}" data-value="${esc(v)}" aria-pressed="${state[key] === v}">${esc(l)}</button>`).join("");
   }
+  var BROWNSTONES = [
+    ["Manhattan", [
+      ["Upper West Side", "West 71st, 74th et 76th Street, entre Central Park West et Columbus ; West 76th jusqu'\xE0 Riverside Drive", "w27"],
+      ["West Village", "Bank Street et Perry Street entre Greenwich Avenue et Hudson Street ; St. Luke's Place, une rang\xE9e intacte des ann\xE9es 1850", "w12"],
+      ["Chelsea", "Cushman Row, West 20th Street entre 9th et 10th Avenue, face au s\xE9minaire", "w33"],
+      ["Gramercy", "\xAB Block Beautiful \xBB, East 19th Street entre Irving Place et 3rd Avenue", "w20"],
+      ["Upper East Side", "East 69th, 73rd et 78th Street, entre Madison et Lexington : maisons de ville et anciennes remises \xE0 cal\xE8ches", "w30"],
+      ["Harlem (de jour)", "Mount Morris Park West et West 122nd Street, entre Lenox et le parc", "w21"]
+    ]],
+    ["Brooklyn", [
+      ["Brooklyn Heights", "Willow Street (entre Pierrepont et Middagh), Pierrepont et Remsen Street entre Hicks et Clinton", "w47"],
+      ["Cobble Hill", "Strong Place et Tompkins Place, entre Kane et Degraw Street", "w45"],
+      ["Carroll Gardens", "Carroll Street et President Street entre Henry et Smith Street, avec leurs jardins de devant", "w46"],
+      ["Park Slope", "Montgomery Place et Carroll Street entre 8th Avenue et Prospect Park West", "w13"],
+      ["Park Slope nord", "Polhemus Place et Fiske Place, deux ruelles cach\xE9es", "w70"],
+      ["Fort Greene et Clinton Hill", "South Portland Avenue et South Oxford Street entre DeKalb et Lafayette ; Clinton Avenue entre Myrtle et Lafayette, les h\xF4tels particuliers", "w48"],
+      ["Prospect Heights", "Park Place et Sterling Place entre Vanderbilt et Underhill Avenue", "w80"],
+      ["Bed-Stuy (de jour)", "Hancock Street, MacDonough Street et Decatur Street, entre Tompkins et Stuyvesant Avenue", "w52"],
+      ["Prospect Lefferts Gardens", "Midwood Street et Rutland Road entre Bedford et Rogers Avenue", "w50"]
+    ]]
+  ];
+  function brownstonesBox() {
+    const ids = new Set(ref.walks.map((w) => w.id));
+    return `
+      <details class="walk-brown">
+        <summary><b>O\xF9 voir les plus beaux brownstones</b> <span>Manhattan et Brooklyn, rue par rue</span></summary>
+        <p class="walk-brown__lede">Les rang\xE9es de maisons de gr\xE8s les mieux conserv\xE9es, dans des rues contr\xF4l\xE9es depuis le m\xE9tro. Touchez une rue pour ouvrir la balade qui y passe.</p>
+        ${BROWNSTONES.map(([boro, rows]) => `
+        <h3 class="walk-brown__boro">${esc(boro)}</h3>
+        <ul class="walk-brown__list">${rows.map(([hood, streets, wid]) => `
+          <li>${ids.has(wid) ? `<button class="walk-brown__go" data-walk="${esc(wid)}">` : "<span>"}<b>${esc(hood)}</b> ${esc(streets)}${ids.has(wid) ? " \u203A</button>" : "</span>"}</li>`).join("")}
+        </ul>`).join("")}
+      </details>`;
+  }
   function renderWalks() {
     if (!ref.walks?.length) return "";
     const fam = ref.walks.filter((w) => audOf(w) === state.aud);
@@ -14824,6 +14858,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
       <p class="lede">Un d\xE9part en m\xE9tro, un trac\xE9 rue par rue, des \xE9tapes dans l'ordre et des pauses choisies selon l'heure : caf\xE9, d\xE9jeuner, go\xFBter ou verre du soir.</p>
       <div class="partbar walk-aud" role="group" aria-label="Pour qui ?">${Object.entries(AUD).map(([k, a]) => `<button class="partbar__btn walk-aud__btn" data-walk-f="aud" data-value="${k}" aria-pressed="${state.aud === k}">${esc(a.label)} <b>${ref.walks.filter((w) => audOf(w) === k).length}</b></button>`).join("")}</div>
       <p class="walk-aud__lede">${esc(AUD[state.aud].lede)}</p>
+      ${brownstonesBox()}
       <div class="filter-group"><div class="filter-group__label">Quartier</div><div class="chips">${chips("zone", [["all", "Partout"], ...BOROS.filter((b) => fam.some((w) => hoodsOf(w, "walk").some(([, x]) => x === b))).map((b) => [b, b])])}</div></div>
       <div class="filter-group"><div class="filter-group__label">Dur\xE9e</div><div class="chips">${chips("dur", DUR)}</div></div>
       <div class="filter-group"><div class="filter-group__label">Th\xE8me</div><div class="chips">${chips("theme", [["all", "Tous"], ...themes.map((t) => [t, t])])}</div></div>
@@ -15048,7 +15083,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
       <p class="hint">Touchez une zone pour savoir pourquoi. \xAB \u2922 Agrandir \xBB met la carte en plein \xE9cran, la l\xE9gende reste en bas.</p>`)}
     ${q(
     "Choisir une balade, pour moi ou pour des amis ?",
-    `<ul><li><strong>Le vrai New York</strong> : rues de quartier, maisons, jardins, peu de touristes. Pour soi et pour les amis qui connaissent d\xE9j\xE0 la ville.</li><li><strong>Premi\xE8re visite</strong> : les grands monuments et les d\xE9cors de films, pour les amis qui d\xE9couvrent New York.</li></ul><p>Les deux sont dans le bandeau en haut de la rubrique Balades ; les filtres Quartier, Dur\xE9e et Th\xE8me s'appliquent ensuite.</p>`
+    `<ul><li><strong>Le vrai New York</strong> : rues de quartier, maisons, jardins, peu de touristes. Pour soi et pour les amis qui connaissent d\xE9j\xE0 la ville.</li><li><strong>Premi\xE8re visite</strong> : les grands monuments et les d\xE9cors de films, pour les amis qui d\xE9couvrent New York.</li></ul><p>Les deux sont dans le bandeau en haut de la rubrique Balades ; les filtres Quartier, Dur\xE9e et Th\xE8me s'appliquent ensuite.</p><p>Juste en dessous, l'encadr\xE9 <strong>O\xF9 voir les plus beaux brownstones</strong> liste les plus belles rues de maisons de gr\xE8s de Manhattan et de Brooklyn, toutes dans des secteurs s\xFBrs, chacune reli\xE9e \xE0 sa balade.</p>`
   )}
     ${q("Suivre une balade sur sa carte ?", `
       <svg class="help__mapdemo" viewBox="0 0 300 110" role="img" aria-label="Exemple : un carr\xE9 noir M pour le m\xE9tro, un pointill\xE9 jusqu'\xE0 l'\xE9tape 1, puis un trait rose plein qui passe par les \xE9tapes 1, 2 et 3, avec une tasse de caf\xE9 et une assiette pos\xE9es le long du trait.">
@@ -15097,7 +15132,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
   )}
     ${q(
     "Pr\xE9parer la venue d'amis ?",
-    `<p>\xC0 l'accueil, touchez \xAB J'ai de la visite \xBB : vous arrivez aux rubriques pour les invit\xE9s. Dans \xAB Dix jours \xE0 New York \xBB, \xAB Envoyer le guide \xBB : ils re\xE7oivent un lien en fran\xE7ais et en anglais, sans rien \xE0 installer. Pour chaque jour, le guide donne la station de d\xE9part et d'arriv\xE9e, les kilom\xE8tres \xE0 pied, un peu d'histoire, les pauses caf\xE9 en chemin, quoi faire s'il pleut et un avis franc (\xAB vaut l'entr\xE9e \xBB ou \xAB de l'ext\xE9rieur suffit \xBB) ; en t\xEAte, quels jours garder pour un s\xE9jour de 1, 2 ou 3 jours, et \xE0 la fin, o\xF9 voir les plus belles brownstones.</p>`
+    `<p>\xC0 l'accueil, touchez \xAB J'ai de la visite \xBB : vous arrivez aux rubriques pour les invit\xE9s. Dans \xAB Dix jours \xE0 New York \xBB, \xAB Envoyer le guide \xBB : ils re\xE7oivent un lien vers une page en fran\xE7ais, sans rien \xE0 installer. Pour chaque jour, le guide donne la station de d\xE9part et d'arriv\xE9e, les kilom\xE8tres \xE0 pied, un peu d'histoire, les pauses caf\xE9 en chemin, quoi faire s'il pleut et un avis franc (\xAB vaut l'entr\xE9e \xBB ou \xAB de l'ext\xE9rieur suffit \xBB) ; en t\xEAte, quels jours garder pour un s\xE9jour de 1, 2 ou 3 jours, et \xE0 la fin, o\xF9 voir les plus belles brownstones.</p>`
   )}
     ${q(
     "Comment marchent les cartes d'anglais ?",
@@ -15782,7 +15817,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
   var guideBox = () => `
     <div class="visit-card visit-guide">
       <h3 class="visit-card__title">Le guide \xE0 envoyer aux amis</h3>
-      <p>Une page en fran\xE7ais et en anglais, \xE0 ouvrir sur n'importe quel t\xE9l\xE9phone, sans rien installer :</p>
+      <p>Une page en fran\xE7ais, \xE0 ouvrir sur n'importe quel t\xE9l\xE9phone, sans rien installer :</p>
       <ul>
         <li>chaque jour, les \xE9tapes dans l'ordre avec une heure conseill\xE9e ;</li>
         <li>pour chaque lieu : adresse, horaires, prix, r\xE9servation, heures \xE0 \xE9viter ;</li>
@@ -15796,7 +15831,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
     </div>`;
   document.addEventListener("click", (e) => {
     if (!e.target.closest("[data-guide-share]")) return;
-    shareText({ title: "New York en 10 jours \xB7 New York in 10 days", text: "Le guide pratique pour votre s\xE9jour (fran\xE7ais / English) :", url: GUIDE_URL() });
+    shareText({ title: "New York en 10 jours", text: "Le guide pratique pour votre s\xE9jour :", url: GUIDE_URL() });
   });
   function programme(v) {
     return `${renderPartbar([["part-programme", "Le programme, jour par jour"], ["selon-saison", "Selon la saison"], ["part-amis", "Bons plans pour eux"]], "Parties de la page")}<div id="part-programme">${guideBox()}</div><ol class="visit-days">${v.programme.map((d) => `
