@@ -267,13 +267,11 @@ const BOUSSOLE_TOP = [
   {
     id: "humeur", label: "Ma météo intérieure",
     html: () => `
-      ${intro("Trois gestes par jour, le matin, le midi et le soir : choisir le temps qu'il fait en soi. Avec les semaines, on voit ce qui va avec les beaux moments, et on peut en prévoir davantage.")}
       ${renderHumeur()}`,
   },
   {
     id: "reves", label: "Mes objectifs (WOOP)",
     html: () => `
-      ${intro("Pour chaque objectif : le souhait, le meilleur résultat, l'obstacle intérieur le plus probable, puis le plan « si [l'obstacle] arrive, alors je… ».")}
       ${renderBoard()}
       <p class="gtips__src">La recherche : ${PUB("https://pmc.ncbi.nlm.nih.gov/articles/PMC8149892", "méta-analyse de Wang et coll., Frontiers in Psychology, 2021")}, d'après les travaux de Gabriele Oettingen sur le « mental contrasting » (${PUB("https://woopmylife.org/", "woopmylife.org")}).</p>`
   },
@@ -663,10 +661,14 @@ export function renderGuide(id) {
   if (id === "boussole") return `
     <div class="gbody bous-page" id="gbody">
       ${BOUSSOLE_TOP.map((p) => `<h3 class="bous__h">${p.label}</h3>${p.html()}`).join("")}
-      <details class="bous__more">
-        <summary>Plus de conseils : s'affirmer, oser, se sentir bien</summary>
-        ${OSER.map((p) => `<h3 class="bous__h">${p.label}</h3>${p.html()}`).join("")}
-      </details>
+      <h3 class="bous__h">S'affirmer, oser, se sentir bien</h3>
+      <div class="bmore">
+        <span class="bmore__icon" aria-hidden="true">🌱</span>
+        <div class="bmore__pills" role="group" aria-label="Choisir une partie">
+          ${OSER.map((p) => `<button class="bmore__pill" data-bmore="${p.id}" aria-pressed="false" aria-controls="bmore-body">${p.label}</button>`).join("")}
+        </div>
+      </div>
+      <div id="bmore-body"></div>
     </div>`;
   const cur = parts.find((p) => p.id === current[id]) || parts[0];
   return `
@@ -686,6 +688,14 @@ export function bindGuide(root, id) {
   bound.add(root);
   root.addEventListener("click", (e) => {
     if (active === "boussole" && bousClick(e, root)) return;
+    const pill = e.target.closest("[data-bmore]");
+    if (pill) {
+      const open = pill.getAttribute("aria-pressed") !== "true";
+      root.querySelectorAll("[data-bmore]").forEach((x) => x.setAttribute("aria-pressed", x === pill && open));
+      const body = root.querySelector("#bmore-body");
+      body.innerHTML = open ? OSER.find((p) => p.id === pill.dataset.bmore).html() : "";
+      return;
+    }
     const f = e.target.closest("[data-flip]");
     if (f) {
       const card = f.closest(".gcard");
