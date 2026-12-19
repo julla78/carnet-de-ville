@@ -142,6 +142,8 @@ function quartiers(v) {
 function archi(v) {
   return `<section id="balades-a-faire"><h3 class="section-title visit-sub">Les balades à faire avec eux</h3>
     <p class="lede">${esc(v.archiLede)}</p><div class="visit-list">${v.archi.map(walkPick).join("")}</div>
+    ${v.brownstones ? `<h3 class="section-title visit-sub" id="brownstones">Les plus belles brownstones</h3><p class="lede">${esc(v.brownstones.lede)}</p>
+      ${v.brownstones.groups.map((g) => `<h4 class="visit-borough">${esc(g.t)}</h4><div class="visit-list">${g.walks.map(walkPick).join("")}</div>`).join("")}` : ""}
     <p class="hint">Toutes les balades, y compris « Le vrai New York » (rues de quartier, peu de touristes), sont dans la rubrique <a href="#r-balades">Balades</a>.</p></section>`;
 }
 
