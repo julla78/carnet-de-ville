@@ -85,7 +85,7 @@ const HELP = `
       <div class="map-legend">${LEGEND}</div>
       <p class="hint">Touchez une zone pour savoir pourquoi. « ⤢ Agrandir » met la carte en plein écran, la légende reste en bas.</p>`)}
     ${q("Choisir une balade, pour moi ou pour des amis ?",
-      `<ul><li><strong>Le vrai New York</strong> : rues de quartier, maisons, jardins, peu de touristes. Pour soi et pour les amis qui connaissent déjà la ville.</li><li><strong>Première visite</strong> : les incontournables et les décors de films, pour les amis qui découvrent New York.</li></ul><p>Le bouton est en haut de la rubrique Balades ; les filtres Quartier, Durée et Thème s'appliquent ensuite.</p>`)}
+      `<ul><li><strong>Le vrai New York</strong> : rues de quartier, maisons, jardins, peu de touristes. Pour soi et pour les amis qui connaissent déjà la ville.</li><li><strong>Première visite</strong> : les grands monuments et les décors de films, pour les amis qui découvrent New York.</li></ul><p>Les deux sont dans le bandeau en haut de la rubrique Balades ; les filtres Quartier, Durée et Thème s'appliquent ensuite.</p>`)}
     ${q("Suivre une balade sur sa carte ?", `
       <svg class="help__mapdemo" viewBox="0 0 300 110" role="img" aria-label="Exemple : un carré noir M pour le métro, un pointillé jusqu'à l'étape 1, puis un trait rose plein qui passe par les étapes 1, 2 et 3, avec une tasse de café et une assiette posées le long du trait.">
         <rect width="300" height="110" rx="10" fill="#F4EFE6"/>
@@ -112,9 +112,13 @@ const HELP = `
     ${q("Mettre une sortie dans mon agenda ?",
       `<p>Sur la fiche, touchez « 📅 Je le cale », choisissez le jour, l'heure de début et de fin, puis « Ajouter à mon agenda ». Rien n'est envoyé.</p>`)}
     ${q("Garder un lieu pour plus tard ?",
-      `<p>Sur la fiche, touchez « ♡ Ajouter aux favoris ». Vous les retrouvez dans Mon Carnet › « ♥ Mes envies », en liste ou sur la carte, et avec « ♥ Favoris » sous « Pratique ».</p><p>Des lieux bohèmes et originaux sont déjà en favoris : touchez le cœur de la fiche pour en retirer un, il ne reviendra pas.</p>`)}
+      `<p>Sur la fiche, touchez « ♡ Ajouter aux favoris ». Vous les retrouvez dans Mon Carnet › « ♥ Mes envies », en liste ou sur la carte, et avec « ♥ Favoris » sous « Pratique ».</p><p>Certains lieux ont déjà un cœur : touchez-le sur la fiche pour le retirer, il ne reviendra pas.</p>`)}
     ${q("Corriger une info fausse, ou ajouter une adresse ?",
       `<ul><li>Corriger : « Corriger une info », en bas de la fiche (« Revenir aux infos d'origine » annule).</li><li>Ajouter : Mon Carnet › « + Ajouter une adresse ».</li></ul>`)}
+    ${q("Où sont passées les comédies musicales, les marchés, le sport ?",
+      `<ul><li><strong>Comédies musicales</strong> : dans Spectacles (filtre « Comédie musicale »).</li><li><strong>Marchés fermiers</strong> et <strong>Shopping</strong>, <strong>Fêtes & rituels</strong> : dans Vivre ici.</li><li><strong>Voir un match</strong> : dans Sortir.</li><li><strong>Sport et activités</strong> (course en groupe, boxe, danse, théâtre, art…) : dans Prendre soin de moi.</li><li>Le yoga et les séances à la maison : « Ma séance », dans la barre du bas.</li></ul>`)}
+    ${q("Que trouve-t-on dans « J'ai de la visite » ?",
+      `<p>Tout ce qui sert quand des amis viennent : « Dix jours à New York » (le programme, le guide à leur envoyer, quoi faire selon la saison, les bons plans pour eux), « Monuments & visites » et « Quartiers & balades ». Chaque carte porte une pastille qui dit ce que c'est (Quartier, Balade, Saison, Événement…) ; dans « Quartiers & balades », triez avec Quoi ?, Où ? et Durée.</p>`)}
     ${q("Préparer la venue d'amis ?",
       `<p>À l'accueil, touchez « J'ai de la visite » : vous arrivez aux rubriques pour les invités. Dans « Dix jours à New York », « Envoyer le guide » : ils reçoivent un lien en français et en anglais, sans rien à installer.</p>`)}
     ${q("Comment marchent les cartes d'anglais ?",

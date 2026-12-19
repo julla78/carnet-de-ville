@@ -14160,7 +14160,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
       <p class="hint">Touchez une zone pour savoir pourquoi. \xAB \u2922 Agrandir \xBB met la carte en plein \xE9cran, la l\xE9gende reste en bas.</p>`)}
     ${q(
     "Choisir une balade, pour moi ou pour des amis ?",
-    `<ul><li><strong>Le vrai New York</strong> : rues de quartier, maisons, jardins, peu de touristes. Pour soi et pour les amis qui connaissent d\xE9j\xE0 la ville.</li><li><strong>Premi\xE8re visite</strong> : les incontournables et les d\xE9cors de films, pour les amis qui d\xE9couvrent New York.</li></ul><p>Le bouton est en haut de la rubrique Balades ; les filtres Quartier, Dur\xE9e et Th\xE8me s'appliquent ensuite.</p>`
+    `<ul><li><strong>Le vrai New York</strong> : rues de quartier, maisons, jardins, peu de touristes. Pour soi et pour les amis qui connaissent d\xE9j\xE0 la ville.</li><li><strong>Premi\xE8re visite</strong> : les grands monuments et les d\xE9cors de films, pour les amis qui d\xE9couvrent New York.</li></ul><p>Les deux sont dans le bandeau en haut de la rubrique Balades ; les filtres Quartier, Dur\xE9e et Th\xE8me s'appliquent ensuite.</p>`
   )}
     ${q("Suivre une balade sur sa carte ?", `
       <svg class="help__mapdemo" viewBox="0 0 300 110" role="img" aria-label="Exemple : un carr\xE9 noir M pour le m\xE9tro, un pointill\xE9 jusqu'\xE0 l'\xE9tape 1, puis un trait rose plein qui passe par les \xE9tapes 1, 2 et 3, avec une tasse de caf\xE9 et une assiette pos\xE9es le long du trait.">
@@ -14193,11 +14193,19 @@ Ce qui n'y figure pas sera perdu.`)) return;
   )}
     ${q(
     "Garder un lieu pour plus tard ?",
-    `<p>Sur la fiche, touchez \xAB \u2661 Ajouter aux favoris \xBB. Vous les retrouvez dans Mon Carnet \u203A \xAB \u2665 Mes envies \xBB, en liste ou sur la carte, et avec \xAB \u2665 Favoris \xBB sous \xAB Pratique \xBB.</p><p>Des lieux boh\xE8mes et originaux sont d\xE9j\xE0 en favoris : touchez le c\u0153ur de la fiche pour en retirer un, il ne reviendra pas.</p>`
+    `<p>Sur la fiche, touchez \xAB \u2661 Ajouter aux favoris \xBB. Vous les retrouvez dans Mon Carnet \u203A \xAB \u2665 Mes envies \xBB, en liste ou sur la carte, et avec \xAB \u2665 Favoris \xBB sous \xAB Pratique \xBB.</p><p>Certains lieux ont d\xE9j\xE0 un c\u0153ur : touchez-le sur la fiche pour le retirer, il ne reviendra pas.</p>`
   )}
     ${q(
     "Corriger une info fausse, ou ajouter une adresse ?",
     `<ul><li>Corriger : \xAB Corriger une info \xBB, en bas de la fiche (\xAB Revenir aux infos d'origine \xBB annule).</li><li>Ajouter : Mon Carnet \u203A \xAB + Ajouter une adresse \xBB.</li></ul>`
+  )}
+    ${q(
+    "O\xF9 sont pass\xE9es les com\xE9dies musicales, les march\xE9s, le sport ?",
+    `<ul><li><strong>Com\xE9dies musicales</strong> : dans Spectacles (filtre \xAB Com\xE9die musicale \xBB).</li><li><strong>March\xE9s fermiers</strong> et <strong>Shopping</strong>, <strong>F\xEAtes & rituels</strong> : dans Vivre ici.</li><li><strong>Voir un match</strong> : dans Sortir.</li><li><strong>Sport et activit\xE9s</strong> (course en groupe, boxe, danse, th\xE9\xE2tre, art\u2026) : dans Prendre soin de moi.</li><li>Le yoga et les s\xE9ances \xE0 la maison : \xAB Ma s\xE9ance \xBB, dans la barre du bas.</li></ul>`
+  )}
+    ${q(
+    "Que trouve-t-on dans \xAB J'ai de la visite \xBB ?",
+    `<p>Tout ce qui sert quand des amis viennent : \xAB Dix jours \xE0 New York \xBB (le programme, le guide \xE0 leur envoyer, quoi faire selon la saison, les bons plans pour eux), \xAB Monuments & visites \xBB et \xAB Quartiers & balades \xBB. Chaque carte porte une pastille qui dit ce que c'est (Quartier, Balade, Saison, \xC9v\xE9nement\u2026) ; dans \xAB Quartiers & balades \xBB, triez avec Quoi ?, O\xF9 ? et Dur\xE9e.</p>`
   )}
     ${q(
     "Pr\xE9parer la venue d'amis ?",
@@ -16090,7 +16098,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
     }
     const hearts = offerHearts(ref.places);
     render(location.hash.slice(1) || "accueil");
-    if (hearts) toast(`\u2665 ${hearts} lieux boh\xE8mes et originaux ajout\xE9s \xE0 vos favoris. Un c\u0153ur en trop ? Touchez-le sur la fiche pour le retirer.`, 7e3);
+    void hearts;
     checkQuota();
     setupUpdates();
   })();
