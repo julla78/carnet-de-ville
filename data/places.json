@@ -1,6 +1,6 @@
 {
  "source": "xlsx",
- "count": 588,
+ "count": 594,
  "places": [
   {
    "id": "r001",
@@ -41,12 +41,14 @@
      "lng": -73.94876
     }
    ],
-   "walk103": 3,
+   "walk103": null,
    "rating": "4,8/5 sur Google (1837 avis), relevé le 10 déc. 2026",
    "desc": "Petite salle thaïe moderne au calme, à 5 minutes de la station. Les habitués viennent pour le khao soi au steak (nouilles au curry jaune), les drunken noodles et le canard. Côté sans gluten, le pad thaï est adaptable : le demander en précisant l'intolérance. Parfait pour un dîner en semaine, entre 20 et 30 $ par personne.",
    "services": [
     "Resto"
    ],
+   "trip": "≈ 12 min : ligne 6 jusqu'à 96th St, puis 5 min à pied",
+   "access": "Venir par le métro 6 à 96th St (Lexington Ave), puis 5 min à pied par Lexington Ave ; ne pas venir à pied depuis le métro 6 à 103rd St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (E 102nd St, de Lexington à 1st Ave)",
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -161,12 +163,14 @@
      "lng": -73.94914
     }
    ],
-   "walk103": 4,
+   "walk103": null,
    "rating": "4,8/5 sur Google (336 avis), relevé le 10 déc. 2026",
    "desc": "Bar brésilien au décor soigné, dédié aux artistes brésiliennes. On y boit des caïpirinhas et le cocktail Pineapple da Goyana, et on y mange des petites assiettes, avec une feijoada (ragoût de haricots noirs) que les avis adorent le week-end. Rien n'est signalé sans gluten : à demander sur place. Réserver le vendredi et le samedi.",
    "services": [
     "Bar"
    ],
+   "trip": "≈ 12 min : ligne 6 jusqu'à 96th St, puis 5 min à pied",
+   "access": "Venir par le métro 6 à 96th St (Lexington Ave), puis 5 min à pied ; ne pas venir à pied depuis le métro 6 à 103rd St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (E 102nd St, de Lexington à 1st Ave)",
    "shelter": "abri",
    "openHours": {
     "1": [
@@ -246,12 +250,14 @@
      "lng": -73.94922
     }
    ],
-   "walk103": 4,
+   "walk103": null,
    "rating": "4,9/5 sur Google (77 avis), relevé le 10 déc. 2026",
    "desc": "La trattoria voisine de Bar Goyana, tenue par le même couple, dans la même adresse. Rigatoni bolognaise, poulet à la française, arancini et quelques clins d'œil brésiliens comme les coxinhas ou la feijoada. Service à table posé, idéal pour un vrai dîner en semaine. Pâtes classiques : demander s'il existe des options sans gluten.",
    "services": [
     "Resto"
    ],
+   "trip": "≈ 11 min : ligne 6 jusqu'à 96th St, puis 4 min à pied",
+   "access": "Venir par le métro 6 à 96th St (Lexington Ave), puis 4 min à pied ; ne pas venir à pied depuis le métro 6 à 103rd St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (E 102nd St, de Lexington à 1st Ave)",
    "shelter": "abri"
   },
   {
@@ -303,6 +309,7 @@
     "Brunch",
     "Café"
    ],
+   "access": "Lieu en bordure d'un secteur à éviter le soir (E 102nd St, de Lexington à 1st Ave) ; y aller de jour ; le soir, taxi ou VTC jusqu'à la porte",
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -473,12 +480,14 @@
      "lng": -73.94276
     }
    ],
-   "walk103": 7,
+   "walk103": null,
    "rating": "4,7/5 sur Google (325 avis), relevé le 10 déc. 2026",
    "desc": "Thaï de quartier sans chichis, en salle simple ou à emporter. Les avis citent la salade de papaye, les nouilles « morning market » et le poulet frit au tamarin. Pratique les soirs de fatigue. Côté sans gluten, rien n'est signalé.",
    "services": [
     "Resto"
    ],
+   "trip": "≈ 16 min : ligne 6 jusqu'à 110th St, puis 9 min à pied",
+   "access": "Venir par le métro 6 à 110th St (Lexington Ave), puis 9 min à pied par Lexington Ave, E 110th St ; ne pas venir à pied depuis le métro 6 à 103rd St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (Washington Houses, E 97th à E 104th St, entre 2nd et 3rd Ave)",
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -751,13 +760,15 @@
      "lng": -73.94023
     }
    ],
-   "walk103": 11,
+   "walk103": null,
    "rating": "4,2/5 sur Google (535 avis), relevé le 10 déc. 2026",
    "desc": "Petit mexicain coloré et familial près de Thomas Jefferson Park. On y commande les cemitas (sandwichs de Puebla), les nachos maison, les quesatacos de birria et une margarita, ou l'horchata maison. Beaucoup de plats à base de maïs : préciser l'intolérance stricte.",
    "services": [
     "Brunch",
     "Resto"
    ],
+   "trip": "≈ 15 min : ligne 6 jusqu'à 110th St, puis 8 min à pied",
+   "access": "Venir par le métro 6 à 110th St (Lexington Ave), puis 8 min à pied par Lexington Ave, E 110th St, E 108th St ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (Washington Houses, E 97th à E 104th St, entre 2nd et 3rd Ave)",
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -938,6 +949,7 @@
    "walk103": 14,
    "desc": "Marché couvert historique d'East Harlem, sous les voies du train de banlieue sur Park Avenue. On y trouve des stands latino-caribéens, des produits locaux et, aux beaux jours, des après-midi salsa et de la musique live sur la place. Entrée libre ; le sans gluten dépend des stands.",
    "rating": "4,3/5 sur Google (544 avis), relevé le 10 déc. 2026",
+   "access": "Lieu en bordure d'un secteur à éviter le soir (East Harlem, autour de Park Ave et de la 116th St) ; y aller de jour ; le soir, taxi ou VTC jusqu'à la porte",
    "shelter": "abri",
    "openHours": {
     "1": [
@@ -1017,12 +1029,14 @@
      "lng": -73.93877
     }
    ],
-   "walk103": 16,
+   "walk103": null,
    "rating": "4,2/5 sur Google (1939 avis), relevé le 10 déc. 2026",
    "desc": "Le comptoir à tacos d'East Harlem, ouvert tard. On commande au comptoir des tacos al pastor coupés à la broche, de la birria, du suadero ou de la tinga, sur petites tortillas de maïs. Quelques dollars le taco, ambiance de quartier et pas de réservation.",
    "services": [
     "Resto"
    ],
+   "trip": "≈ 24 min : ligne 6 jusqu'à 125th St, puis 13 min à pied",
+   "access": "Venir par le métro 4, 5 ou 6 à 125th St (Lexington Ave), puis 13 min à pied par E 123rd St, E 122nd St, 3rd Ave ; ne pas venir à pied depuis le métro 6 à 116th St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (East Harlem (North))",
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -1110,7 +1124,7 @@
      "lng": -73.93668
     }
    ],
-   "walk103": 19,
+   "walk103": null,
    "rating": "4,5/5 sur Google (1625 avis), relevé le 10 déc. 2026",
    "desc": "Restaurant dominicain festif avec un patio-biergarten à l'arrière. Au menu : queue de bœuf, aubergines mijotées, empanadas au fromage, riz et plantains, mimosas au brunch et happy hour animé. Viandes grillées, riz et haricots conviennent souvent sans gluten : vérifier l'huile de friture.",
    "services": [
@@ -1118,6 +1132,8 @@
     "Resto",
     "Bar"
    ],
+   "trip": "≈ 25 min : ligne 6 jusqu'à 125th St, puis 14 min à pied",
+   "access": "Venir par le métro 4, 5 ou 6 à 125th St (Lexington Ave), puis 14 min à pied par E 123rd St, E 122nd St, 3rd Ave ; ne pas venir à pied depuis le métro 6 à 116th St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (East Harlem (North))",
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -1202,12 +1218,14 @@
      "lng": -73.93886
     }
    ],
-   "walk103": 16,
+   "walk103": null,
    "rating": "4,5/5 sur Google (424 avis), relevé le 10 déc. 2026",
    "desc": "Italien rustique avec patio, à l'ambiance de trattoria familiale. Les avis citent les boulettes en sauce, le pesto, la carbonara, les gnocchis, les arancini et le tiramisu. Pâtes sans gluten disponibles sur demande. Réserver le vendredi et le samedi soir.",
    "services": [
     "Resto"
    ],
+   "trip": "≈ 24 min : ligne 6 jusqu'à 125th St, puis 13 min à pied",
+   "access": "Venir par le métro 4, 5 ou 6 à 125th St (Lexington Ave), puis 13 min à pied par E 123rd St, E 122nd St, 3rd Ave ; ne pas venir à pied depuis le métro 6 à 116th St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (East Harlem (North))",
    "shelter": "abri",
    "openHours": {
     "1": [
@@ -1286,6 +1304,7 @@
    "services": [
     "Resto"
    ],
+   "access": "Venir par le métro 4, 5 ou 6 à 125th St (Lexington Ave), puis 15 min à pied par 3rd Ave, E 124th St ; ne pas venir à pied depuis le métro 6 à 116th St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (East Harlem (North))",
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -1375,6 +1394,7 @@
    "walk103": 24,
    "desc": "Supermarché discount au centre commercial East River Plaza, à côté du Costco : produits de base, fruits, viande, laitages, conserves et surgelés à petits prix ($), avec la marque maison sans gluten liveGfree (pains, pâtes, snacks), au choix plus limité qu'ailleurs. Ouvert tous les jours 8h30-21h. Livraison via Instacart. Y aller en bus M15 ou en 15 à 18 minutes à pied.",
    "rating": "4,3/5 sur Google (1955 avis), relevé le 10 déc. 2026",
+   "access": "Venir par le métro 4, 5 ou 6 à 125th St (Lexington Ave), puis 16 min à pied par 3rd Ave, E 124th St ; ne pas venir à pied depuis le métro 6 à 116th St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (East Harlem (North))",
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -1468,6 +1488,7 @@
     "Resto",
     "Bar"
    ],
+   "access": "Venir par le métro 4, 5 ou 6 à 125th St (Lexington Ave), puis 16 min à pied par 3rd Ave, E 124th St ; ne pas venir à pied depuis le métro 6 à 116th St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (East Harlem (North))",
    "shelter": "abri",
    "openHours": {
     "2": [
@@ -1541,13 +1562,15 @@
      "lng": -73.94186
     }
    ],
-   "walk103": 17,
+   "walk103": null,
    "rating": "4,8/5 sur Google (484 avis), relevé le 10 déc. 2026",
    "desc": "Bistrot caribéen et haïtien chaleureux, avec de la musique et un grand bar. À goûter : champignons jerk, beignets de morue, choux de Bruxelles, bar poêlé et riz aux haricots rouges. Beaucoup de plats sont naturellement sans gluten : le signaler en commandant. Réserver le week-end et pour le brunch.",
    "services": [
     "Brunch",
     "Resto"
    ],
+   "trip": "≈ 19 min : ligne 6 jusqu'à 125th St, puis 8 min à pied",
+   "access": "Venir par le métro 4, 5 ou 6 à 125th St (Lexington Ave), puis 8 min à pied par Lexington Ave, Park Ave ; ne pas venir à pied depuis le métro 6 à 116th St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (East Harlem (North))",
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -1633,12 +1656,14 @@
      "lng": -73.95056
     }
    ],
-   "walk103": 7,
+   "walk103": null,
    "rating": "4,5/5 sur Google (421 avis), relevé le 10 déc. 2026",
    "desc": "Taqueria familiale généreuse, simple et authentique. On y va pour les tacos « con todo » au steak, les burritos, le pozole, les tamales et la salsa verde maison. Tortillas de maïs et tamales à la masa conviennent souvent sans gluten. Sans réservation.",
    "services": [
     "Resto"
    ],
+   "trip": "≈ 8 min : ligne 6 jusqu'à 96th St, puis 1 min à pied",
+   "access": "Venir par le métro 6 à 96th St (Lexington Ave), puis 1 min à pied ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (E 102nd St, de Lexington à 1st Ave)",
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -1723,12 +1748,14 @@
      "lng": -73.95214
     }
    ],
-   "walk103": 9,
+   "walk103": null,
    "rating": "4,6/5 sur Google (866 avis), relevé le 10 déc. 2026",
    "desc": "Minuscule bar de quartier dédié à la bière et au fromage, très serré au comptoir. Spécialités : le beer cheese, le mac and cheese, le grilled cheese au cheddar de l'État de New York. Presque tout est à base de pain : y aller pour un verre de vin ou un cidre et l'ambiance.",
    "services": [
     "Bar"
    ],
+   "trip": "≈ 10 min : ligne 6 jusqu'à 96th St, puis 3 min à pied",
+   "access": "Venir par le métro 6 à 96th St (Lexington Ave), puis 3 min à pied ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (E 102nd St, de Lexington à 1st Ave)",
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -1820,6 +1847,7 @@
    "desc": "Le seul jardin classique de Central Park, caché derrière les grilles de la 105e rue sur la 5e Avenue. Trois jardins (italien, français, anglais), des tulipes au printemps et des chrysanthèmes à l'automne, des bancs à l'ombre et très peu de monde. Gratuit, idéal pour lire au calme.",
    "rating": "4,8/5 sur Google (2994 avis), relevé le 10 déc. 2026",
    "crowd": "Le samedi de printemps, séances photo de mariages et de quinceañeras : venir en semaine ou tôt le matin pour le calme.",
+   "access": "Venir par le métro 2 ou 3 à 110th St (Lenox Ave), puis environ 11 min à pied le long de la 110th St (Central Park North) et de la 5e Avenue ; ne pas venir à pied depuis le métro 6 à 103rd St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (Carver Houses, E 99th à E 106th St entre Madison et Park Ave)",
    "shelter": "dehors"
   },
   {
@@ -1926,12 +1954,14 @@
      "lng": -73.95654
     }
    ],
-   "walk103": 20,
+   "walk103": null,
    "rating": "4,5/5 sur Google (480 avis), relevé le 10 déc. 2026",
    "desc": "Pâtisserie 100 % sans gluten et sans produits laitiers, d'esprit fait maison. Les avis citent le whoopie pie, les cookies aux amandes, les brownies et les mini gâteaux, dont beaucoup sont véganes. Parfait pour acheter un gâteau d'anniversaire ou une boîte de biscuits à offrir.",
    "services": [
     "Café"
    ],
+   "trip": "≈ 11 min : ligne 6 jusqu'à 86th St, puis 2 min à pied",
+   "access": "Venir par le métro 4, 5 ou 6 à 86th St (Lexington Ave), puis 2 min à pied par Lexington Ave ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (E 102nd St, de Lexington à 1st Ave)",
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -2839,33 +2869,34 @@
   },
   {
    "id": "r036",
-   "name": "Sugar Monk",
+   "name": "Sugar Monk (speakeasy de Harlem, jazz le mardi)",
    "category": "Danse & Musique",
    "zone": "Harlem & Bronx",
-   "address": "2292 Frederick Douglass Blvd (125th St), Harlem, NY 10027 (tél. 917-409-0028)",
-   "mapsQuery": "Sugar Monk, 2292 Frederick Douglass Blvd, Harlem, NY 10027",
+   "address": "2292 Frederick Douglass Blvd (entre 122nd et 123rd St), Harlem, NY 10027 (tél. 917-409-0028)",
+   "mapsQuery": "Sugar Monk (speakeasy de Harlem, jazz le mardi), 2292 Frederick Douglass Blvd",
    "price": "$$$",
    "priceFlags": {
     "free": false,
     "min": 3,
     "max": 3
    },
-   "priceNote": "Cocktails créatifs ~18-22 $ ; jazz le mardi (10 $ suggérés)",
+   "priceNote": "Cocktails créatifs ~18-22 $ ; jazz le mardi sans entrée (don libre aux musiciens, 10 $ suggérés)",
    "gf": "peu",
    "gfLabel": "Peu d'options GF",
    "gfNote": "Bar à cocktails avec quelques en-cas ; un avis Google salue un service attentif au sans gluten.",
    "booking": "Réservation conseillée sur sugarmonklounge.com ou tél. (917) 409-0028.",
    "hours": "Lun, mar et dim 17h-minuit, mer et jeu 17h-1h, ven et sam 17h-1h30 (Google Maps, 10 déc. 2026)",
-   "about": "Speakeasy artistique feutré à Harlem. Jazz live le mardi soir.",
+   "about": "Speakeasy feutré de Harlem, entrée discrète gardée par un portier : cocktails créatifs et petit concert de jazz chaque mardi soir, sans entrée obligatoire.",
    "tags": [
     "Jazz",
     "Cocktails",
-    "Soirée"
+    "Soirée",
+    "Perle cachée"
    ],
    "seasons": [],
    "url": "https://sugarmonklounge.com/",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
-   "toConfirm": true,
+   "verification": "Vérifié le 19 déc. 2026 : site officiel (adresse, jazz le mardi avec le trio de Max Bessesen, pas d'entrée obligatoire, don suggéré) ; trajet à pied depuis le métro contrôlé contre les zones à éviter le soir",
+   "toConfirm": false,
    "auditNote": "",
    "cuisine": null,
    "placeType": "Bar à cocktails",
@@ -2878,10 +2909,15 @@
    ],
    "walk103": null,
    "rating": "4,7/5 sur Google (534 avis), relevé le 10 déc. 2026",
-   "desc": "Speakeasy feutré de Harlem aux cocktails créatifs (18 à 22 $), dans une lumière tamisée. Le mardi soir, jazz live (participation suggérée autour de 10 $). Réserver pour être sûre d'avoir une place.",
+   "desc": "Un speakeasy feutré de Harlem, sur Frederick Douglass Blvd : on entre par une porte discrète gardée par un portier, puis on s'installe dans une salle tamisée aux cocktails créatifs (18 à 22 $). Le mardi soir, petit concert de jazz avec le trio du saxophoniste Max Bessesen : pas d'entrée obligatoire, on laisse ce qu'on veut aux musiciens (10 $ suggérés). Réserver sur Resy pour être sûre d'avoir une place.",
    "services": [
     "Bar"
    ],
+   "sources": [
+    "https://sugarmonklounge.com/",
+    "https://jazzgeneration.org/events/2025/5/9/tuesday-night-jazz-sugar-monk-with-max-bessesen-harlem"
+   ],
+   "access": "Venir par le métro A, B, C ou D à 125th St (St Nicholas Ave), puis Frederick Douglass Blvd vers le sud (4 min) ; ou par le métro B ou C à 116th St (Frederick Douglass Blvd) ; ne pas venir à pied depuis la station 116th St de Lenox Ave (2/3) : le chemin traverse un secteur à éviter le soir autour de 116th St",
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -3022,125 +3058,6 @@
      [
       480,
       1020
-     ]
-    ]
-   }
-  },
-  {
-   "id": "r038",
-   "name": "Musette Wine Bar",
-   "category": "Restaurants & Cafés",
-   "zone": "Harlem & Bronx",
-   "address": "420 Malcolm X Blvd, Central Harlem, NY 10037 (tél. 646-707-3271)",
-   "mapsQuery": "Musette Wine Bar, 420 Malcolm X Blvd, Central Harlem, NY 10037",
-   "price": "$$",
-   "priceFlags": {
-    "free": false,
-    "min": 2,
-    "max": 2
-   },
-   "priceNote": "Café le jour, vins naturels et assiettes le soir",
-   "gf": "peu",
-   "gfLabel": "Peu d'options GF",
-   "gfNote": "Carte du soir surtout servie avec baguette (planches, bœuf bourguignon) ; brochettes d'agneau, ailes de poulet et mezze sans pain possibles : demander.",
-   "booking": "Réservation conseillée en soirée ; tél. (646) 707-3271 / contact@musettewinebar.com.",
-   "hours": "Lun-jeu et dim 8h-15h et 17h-23h, ven et sam 8h-15h et 17h-minuit (Google Maps, 10 déc. 2026)",
-   "about": "Hybride café de quartier le jour / bar à vins naturels convivial le soir.",
-   "tags": [
-    "Travailler",
-    "Verre entre amies"
-   ],
-   "seasons": [],
-   "url": "https://www.musettewinebar.com/",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
-   "toConfirm": false,
-   "auditNote": "",
-   "cuisine": null,
-   "placeType": "Bar à vin",
-   "country": null,
-   "pins": [
-    {
-     "lat": 40.8118,
-     "lng": -73.9426
-    }
-   ],
-   "walk103": null,
-   "rating": "4,7/5 sur Google (273 avis), relevé le 10 déc. 2026",
-   "desc": "Café le jour, bar à vins naturels le soir, à Harlem. On y goûte des vins au verre ou en dégustation avec un barman de bon conseil, et une crème brûlée aux myrtilles en dessert. Ambiance de quartier conviviale ; réserver le soir.",
-   "services": [
-    "Café",
-    "Bar"
-   ],
-   "shelter": "abri",
-   "openHours": {
-    "0": [
-     [
-      480,
-      900
-     ],
-     [
-      1020,
-      1380
-     ]
-    ],
-    "1": [
-     [
-      480,
-      900
-     ],
-     [
-      1020,
-      1380
-     ]
-    ],
-    "2": [
-     [
-      480,
-      900
-     ],
-     [
-      1020,
-      1380
-     ]
-    ],
-    "3": [
-     [
-      480,
-      900
-     ],
-     [
-      1020,
-      1380
-     ]
-    ],
-    "4": [
-     [
-      480,
-      900
-     ],
-     [
-      1020,
-      1440
-     ]
-    ],
-    "5": [
-     [
-      480,
-      900
-     ],
-     [
-      1020,
-      1440
-     ]
-    ],
-    "6": [
-     [
-      480,
-      900
-     ],
-     [
-      1020,
-      1380
      ]
     ]
    }
@@ -3657,6 +3574,7 @@
    "walk103": 6,
    "desc": "Le musée de l'art latino-américain et caribéen, fondé en 1969 par des artistes portoricains d'East Harlem. Expositions vivantes et engagées, une collection de santos et d'objets taïnos, une boutique et une cour. Entrée au prix que l'on veut (9 $ suggérés), qui donne aussi accès au MCNY voisin.",
    "rating": "4,4/5 sur Google (974 avis), relevé le 10 déc. 2026",
+   "access": "Venir par le métro 2 ou 3 à 110th St (Lenox Ave), puis environ 11 min à pied le long de la 110th St (Central Park North) et de la 5e Avenue ; ne pas venir à pied depuis le métro 6 à 103rd St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (Carver Houses, E 99th à E 106th St entre Madison et Park Ave)",
    "shelter": "abri",
    "openHours": {
     "3": [
@@ -3730,6 +3648,7 @@
    "desc": "Le musée de l'histoire de New York, à l'angle de la 103e rue et de la 5e Avenue. L'exposition permanente « New York at Its Core » raconte la ville en 400 ans, et les expositions temporaires parlent de mode, de hip-hop ou d'activisme. Gratuit le mercredi en nocturne jusqu'à 21 h.",
    "rating": "4,5/5 sur Google (6554 avis), relevé le 10 déc. 2026",
    "crowd": "Le mercredi gratuit (jusqu'à 21h) attire du monde en fin d'après-midi ; en semaine le matin, le musée est presque vide.",
+   "access": "Venir par le métro 2 ou 3 à 110th St (Lenox Ave), puis environ 12 min à pied le long de la 110th St (Central Park North) et de la 5e Avenue ; ne pas venir à pied depuis le métro 6 à 103rd St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (Carver Houses, E 99th à E 106th St entre Madison et Park Ave)",
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -3816,9 +3735,11 @@
      "lng": -73.95769
     }
    ],
-   "walk103": 18,
+   "walk103": null,
    "desc": "Le musée national du design, installé dans l'hôtel particulier d'Andrew Carnegie. Avec le stylo interactif remis à l'entrée, on collectionne les objets et on dessine ses propres motifs sur les tables numériques. Le jardin est un havre de calme. Prix libre tous les jours de 17 h à 18 h.",
    "rating": "4,4/5 sur Google (3192 avis), relevé le 10 déc. 2026",
+   "trip": "≈ 17 min : ligne 6 jusqu'à 96th St, puis 10 min à pied",
+   "access": "Venir par le métro 6 à 96th St (Lexington Ave), puis 10 min à pied par Lexington Ave, E 92nd St, Park Ave ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (Carver Houses, E 99th à E 106th St, entre Madison et Park Ave)",
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -3904,9 +3825,11 @@
      "lng": -73.95744
     }
    ],
-   "walk103": 17,
+   "walk103": null,
    "desc": "Musée de l'art et de la culture juive dans un manoir néogothique de la 5e Avenue. Expositions d'art moderne et contemporain, objets rituels sur 4 000 ans d'histoire, avec un audioguide excellent. Gratuit le samedi toute la journée et le 3e jeudi du mois en soirée.",
    "rating": "4,4/5 sur Google (1915 avis), relevé le 10 déc. 2026",
+   "trip": "≈ 17 min : ligne 6 jusqu'à 96th St, puis 10 min à pied",
+   "access": "Venir par le métro 6 à 96th St (Lexington Ave), puis 10 min à pied par Lexington Ave, E 92nd St, Park Ave ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (Carver Houses, E 99th à E 106th St, entre Madison et Park Ave)",
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -4248,9 +4171,11 @@
      "lng": -73.9433
     }
    ],
-   "walk103": 8,
+   "walk103": null,
    "desc": "Avec une carte complète de bibliothèque new-yorkaise (NYPL, BPL ou QPL), Culture Pass donne des entrées gratuites pour plus de 100 musées et jardins, souvent avec des accompagnants. On obtient la carte en bibliothèque avec un justificatif d'adresse, puis on réserve sur culturepass.nyc. La bibliothèque Aguilar est la plus proche d'East Harlem.",
    "crowd": "Les réservations Culture Pass des grands musées (Guggenheim, MoMA) partent vite : réserver dès la mise en ligne, le matin.",
+   "trip": "≈ 9 min : ligne 6 jusqu'à 110th St, puis 2 min à pied",
+   "access": "Venir par le métro 6 à 110th St (Lexington Ave), puis 2 min à pied ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (East Harlem (South) (autour d'E 102nd St))",
    "shelter": "abri"
   },
   {
@@ -4350,9 +4275,11 @@
      "label": "West Village"
     }
    ],
-   "walk103": 18,
+   "walk103": null,
    "desc": "Friperie solidaire dont les bénéfices soutiennent la lutte contre le VIH et le sans-abrisme. Sur 2nd Avenue, on trouve des pièces de créateurs, des manteaux, de la vaisselle et des livres à petits prix ; l'adresse du West Village est une autre pépite. Les arrivages changent tous les jours.",
    "aVerifier": [],
+   "trip": "≈ 18 min : ligne 6 jusqu'à 86th St, puis 9 min à pied",
+   "access": "Venir par le métro Q à 86th St (2nd Ave), puis 4 min à pied par 2nd Ave (ou le métro 4, 5 ou 6 à 86th St (Lexington Ave), puis 9 min à pied) ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (Washington Houses, E 97th à E 104th St, entre 2nd et 3rd Ave)",
    "shelter": "abri"
   },
   {
@@ -5768,6 +5695,7 @@
    "desc": "Le jardin botanique de New York : forêt ancienne, roseraie, grande serre victorienne et expositions saisonnières. À 10 minutes à pied, Arthur Avenue, le vrai quartier italien du Bronx, avec son marché couvert, ses épiceries et des pâtes sans gluten chez Zero Otto Nove ou Roberto's. Billets et gratuités sur nybg.org.",
    "rating": "4,7/5 sur Google (13323 avis), relevé le 10 déc. 2026",
    "crowd": "Le jardin est fermé le lundi ; Arthur Avenue est plus animée le samedi matin (marché couvert).",
+   "access": "Jardin botanique : train Metro-North (Harlem Line) jusqu'à Botanical Garden, en face de l'entrée ; Arthur Avenue : y aller à pied depuis le jardin (environ 21 min par E Fordham Rd et Hoffman St) ; ne pas venir à pied depuis le métro B ou D à Fordham Rd : le chemin traverse un secteur à éviter le soir (Belmont, autour de Webster Ave)",
    "shelter": "mixte",
    "openHours": {
     "1": [
@@ -6079,7 +6007,7 @@
      "lng": -73.95288
     }
    ],
-   "walk103": 12,
+   "walk103": null,
    "desc": "Centre culturel historique de Lexington Avenue, avec un grand atelier de céramique et des cours de bijouterie, de peinture, de photographie et de danse pour adultes. Ambiance intergénérationnelle et cultivée, sans snobisme. Inscription en ligne, à la session. Son centre sportif, avec piscine, a sa propre fiche (92NY May Center).",
    "format": "Céramique pour débutantes « Handbuilding and Wheel (Beginner) » : 6 séances de 3 h pour 495 $ (mercredi soir dès le 13 janvier, jeudi soir dès le 14, samedi après-midi dès le 16), ou 5 lundis soir pour 425 $. Peinture acrylique pour grandes débutantes : 6 séances pour 350 $ (soir) ou 420 $ (journée).",
    "sources": [
@@ -6087,6 +6015,8 @@
     "https://www.92ny.org/class/acrylic-painting-for-absolute-beginners"
    ],
    "rating": "4,1/5 sur Google (291 avis), relevé le 10 déc. 2026",
+   "trip": "≈ 11 min : ligne 6 jusqu'à 96th St, puis 4 min à pied",
+   "access": "Venir par le métro 6 à 96th St (Lexington Ave), puis 4 min à pied par Lexington Ave ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (E 102nd St, de Lexington à 1st Ave)",
    "shelter": "abri"
   },
   {
@@ -6382,9 +6312,7 @@
     "Samba",
     "Danse africaine",
     "Salsa débutant",
-    "Drop-in",
-    "Hip-hop & R&B",
-    "Hip-hop"
+    "Drop-in"
    ],
    "seasons": [],
    "url": "https://www.aileyextension.com",
@@ -6401,9 +6329,8 @@
     }
    ],
    "walk103": null,
-   "desc": "L'école ouverte au public de la compagnie Alvin Ailey : samba, danse ouest-africaine, afrobeat, salsa, technique Horton, étirements. On réserve un cours à l'unité quand on veut, sans abonnement, dans des studios de professionnels. Débutantes bienvenues. Aussi du hip-hop à tous les niveaux, dont un cours Absolute Beginner le samedi après-midi, de la house et du heels.",
+   "desc": "L'école ouverte au public de la compagnie Alvin Ailey : samba, danse ouest-africaine, afrobeat, salsa, technique Horton, étirements. On réserve un cours à l'unité quand on veut, sans abonnement, dans des studios de professionnels. Débutantes bienvenues.",
    "rating": "4,5/5 sur Google (307 avis), relevé le 10 déc. 2026",
-   "format": "Hip-hop de l'Intro à l'avancé : Absolute Beginner le samedi 15h30-17h (Robin Dunn), Beginner le samedi 14h-15h30 (Jonathan Lee) ; aussi house et heels (calendrier ailey.org, 19 déc. 2026).",
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -6474,9 +6401,7 @@
     "Brésil",
     "Afrobeat",
     "Musique live",
-    "Soirée",
-    "Hip-hop & R&B",
-    "Danser"
+    "Soirée"
    ],
    "seasons": [],
    "url": "https://sobs.com",
@@ -6618,6 +6543,7 @@
    "walk103": 25,
    "rating": "Ponty Bistro 4,4/5 sur Google (1237 avis) ; Pikine fermé définitivement, relevé le 7 déc. 2026",
    "desc": "Sur la 116e rue Ouest, le Petit Sénégal rassemble épiceries, tailleurs et restaurants d'Afrique de l'Ouest. On y achète fonio, attiéké, ignames, bissap ou gingembre, et l'on déjeune d'un thiéboudienne ou d'un yassa chez Ponty Bistro. Accessible en bus M116.",
+   "access": "Lieu en bordure d'un secteur à éviter le soir (Harlem, de 111th à 116th St autour de W 112th St) ; y aller de jour ; le soir, taxi ou VTC jusqu'à la porte",
    "shelter": "abri"
   },
   {
@@ -6714,10 +6640,12 @@
      "label": "Thomas Jefferson Pool"
     }
    ],
-   "walk103": 18,
+   "walk103": null,
    "desc": "Les piscines municipales extérieures sont gratuites en été. Thomas Jefferson Pool, à East Harlem, permet de nager en plein air près de chez soi ; Astoria Pool, dans le Queens, est l'une des plus grandes, avec vue sur les ponts. Venir avec un cadenas et vérifier le règlement (tenue, horaires) sur le site de NYC Parks.",
    "rating": "4,1/5 sur Google (235 avis), relevé le 10 déc. 2026",
    "crowd": "Le samedi de canicule, file avant l'ouverture (11h) : y aller en semaine ou après la pause de 15h-16h.",
+   "trip": "≈ 18 min : ligne 6 jusqu'à 110th St, puis 11 min à pied",
+   "access": "Venir par le métro 6 à 110th St (Lexington Ave), puis 11 min à pied ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (Washington Houses, E 97th à E 104th St, entre 2nd et 3rd Ave)",
    "shelter": "dehors"
   },
   {
@@ -6943,9 +6871,11 @@
      "label": "The Corner Bookstore"
     }
    ],
-   "walk103": 15,
+   "walk103": null,
    "desc": "Books of Wonder, près d'Union Square, est la plus ancienne librairie indépendante pour enfants de New York, avec des éditions illustrées et des dédicaces d'auteurs. The Corner Bookstore, sur Madison Avenue, est une librairie de quartier chaleureuse de l'Upper East Side. Deux mines pour des albums en anglais.",
    "rating": "4,8/5 sur Google (584 avis), relevé le 10 déc. 2026",
+   "trip": "≈ 15 min : ligne 6 jusqu'à 96th St, puis 8 min à pied",
+   "access": "Venir par le métro 6 à 96th St (Lexington Ave), puis 8 min à pied par Lexington Ave ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (Carver Houses, E 99th à E 106th St, entre Madison et Park Ave)",
    "shelter": "abri"
   },
   {
@@ -7082,6 +7012,8 @@
    },
    "seasons": [],
    "auditNote": "",
+   "trip": "≈ 11 min : ligne 6 jusqu'à 110th St, puis 4 min à pied",
+   "access": "Venir par le métro 6 à 110th St (Lexington Ave), puis 4 min à pied par Lexington Ave ; ne pas venir à pied depuis le métro 6 à 103rd St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (East Harlem (South) (autour d'E 102nd St))",
    "cuisine": null,
    "placeType": "Café",
    "country": null,
@@ -7091,7 +7023,7 @@
      "lng": -73.94615
     }
    ],
-   "walk103": 3,
+   "walk103": null,
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -7178,6 +7110,7 @@
    },
    "seasons": [],
    "auditNote": "",
+   "access": "Venir par le métro 6 à 110th St (Lexington Ave), puis 6 min à pied par Lexington Ave ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (Washington Houses, E 97th à E 104th St, entre 2nd et 3rd Ave)",
    "cuisine": "Café italien",
    "placeType": "Café",
    "country": "IT",
@@ -7273,6 +7206,8 @@
    },
    "seasons": [],
    "auditNote": "",
+   "trip": "≈ 19 min : ligne 6 jusqu'à 125th St, puis 8 min à pied",
+   "access": "Venir par le métro 4, 5 ou 6 à 125th St (Lexington Ave), puis 8 min à pied par E 123rd St, E 122nd St, 3rd Ave ; ne pas venir à pied depuis le métro 6 à 116th St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (East Harlem (North))",
    "cuisine": null,
    "placeType": "Café",
    "country": null,
@@ -7282,7 +7217,7 @@
      "lng": -73.9382
     }
    ],
-   "walk103": 18,
+   "walk103": null,
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -7369,6 +7304,8 @@
    "seasons": [],
    "auditNote": "",
    "rating": "4,2/5 sur Google (159 avis), relevé le 10 déc. 2026",
+   "trip": "≈ 9 min : ligne 6 jusqu'à 96th St, puis 2 min à pied",
+   "access": "Venir par le métro 6 à 96th St (Lexington Ave), puis 2 min à pied ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (E 102nd St, de Lexington à 1st Ave)",
    "cuisine": null,
    "placeType": "Bibliothèque",
    "country": null,
@@ -7378,7 +7315,7 @@
      "lng": -73.9523
     }
    ],
-   "walk103": 9,
+   "walk103": null,
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -9463,6 +9400,8 @@
    "priceNote": "",
    "seasons": [],
    "auditNote": "",
+   "trip": "≈ 17 min : ligne 6 jusqu'à 86th St, puis 8 min à pied",
+   "access": "Venir par le métro 4, 5 ou 6 à 86th St (Lexington Ave), puis 8 min à pied par E 86th St, Madison Ave ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (Carver Houses, E 99th à E 106th St, entre Madison et Park Ave)",
    "cuisine": "Glaces",
    "placeType": "Café",
    "country": null,
@@ -9472,7 +9411,7 @@
      "lng": -73.9569
     }
    ],
-   "walk103": 17,
+   "walk103": null,
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -10391,6 +10330,8 @@
    },
    "seasons": [],
    "auditNote": "Note Google : 3,3/5 (964 avis, relevé le 10 déc. 2026).",
+   "trip": "≈ 18 min : ligne 6 jusqu'à 86th St, puis 9 min à pied",
+   "access": "Venir par le métro 4, 5 ou 6 à 86th St (Lexington Ave), puis 9 min à pied par E 86th St, E 89th St, E 90th St ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (Carver Houses, E 99th à E 106th St, entre Madison et Park Ave)",
    "cuisine": "Française",
    "placeType": "Boulangerie & pâtisserie",
    "country": "FR",
@@ -10400,7 +10341,7 @@
      "lng": -73.956
     }
    ],
-   "walk103": 16,
+   "walk103": null,
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -12926,6 +12867,7 @@
    "url": "https://daviscenter.centralparknyc.org",
    "mapsQuery": "Central Park nord : Harlem Meer, patinoire du Davis Center et North Woods, Davis Center, 106-51 East Drive",
    "auditNote": "",
+   "access": "Venir par le métro 2 ou 3 à 110th St (Lenox Ave), puis 7 min à pied par Malcolm X Blvd ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (Carver Houses, E 99th à E 106th St, entre Madison et Park Ave)",
    "cuisine": null,
    "placeType": "Central Park",
    "country": null,
@@ -13587,7 +13529,7 @@
    "gfNote": "",
    "booking": "Sans réservation. Assister au culte en entier (souvent 2 h), tenue soignée (ni short ni casquette), pas de photos ni de vidéos, un petit don à la quête.",
    "hours": "Culte le dimanche à 9h30 (école du dimanche 8h30)",
-   "about": "Une église de quartier, chorale Mount Neboh Mass Choir, recommandée par les locaux pour son accueil.",
+   "about": "Taille : moyenne (ancienne synagogue, capacité non publiée). Une église de quartier, chorale Mount Neboh Mass Choir, recommandée par les locaux pour son accueil.",
    "tags": [
     "Gospel",
     "Dimanche",
@@ -13609,6 +13551,7 @@
    "mapsQuery": "Mount Neboh Baptist Church (gospel à Harlem, sans groupes de touristes), 1883 Adam Clayton Powell Jr Blvd",
    "auditNote": "",
    "crowd": "Arriver 30 min avant l'office, s'habiller correctement et rester jusqu'à la fin : c'est un culte, pas un spectacle.",
+   "access": "Lieu en bordure d'un secteur à éviter le soir (Harlem, de 111th à 116th St autour de W 112th St) ; y aller de jour ; le soir, taxi ou VTC jusqu'à la porte",
    "cuisine": null,
    "placeType": "Gospel (culte du dimanche)",
    "country": "US",
@@ -13621,56 +13564,6 @@
    "walk103": 23,
    "shelter": "abri",
    "desc": "Une congrégation baptiste de Harlem dont la chorale chante les grands classiques du gospel (« O Happy Day »). Ici, pas de bus de touristes : on vient prier avec la communauté, qui accueille volontiers les visiteurs respectueux (« Come as you are », dit l'église). Arriver 15 minutes avant, s'asseoir où l'on vous indique, rester jusqu'à la fin, prévoir un peu de monnaie : la quête peut passer deux fois."
-  },
-  {
-   "id": "r316",
-   "name": "Canaan Baptist Church of Christ (gospel, 116th St)",
-   "zone": "Harlem & Bronx",
-   "address": "132 W 116th St, New York, NY 10026",
-   "price": "Gratuit",
-   "priceFlags": {
-    "free": true,
-    "min": 0,
-    "max": 0
-   },
-   "priceNote": "",
-   "gf": "na",
-   "gfLabel": "Sans objet",
-   "gfNote": "",
-   "booking": "Sans réservation. Assister au culte en entier (souvent 2 h), tenue soignée (ni short ni casquette), pas de photos ni de vidéos, un petit don à la quête.",
-   "hours": "Dimanche 8h et 11h ; un seul culte à 10h l'été",
-   "about": "Une grande église historique de Harlem, moins connue des tour-opérateurs qu'Abyssinian.",
-   "tags": [
-    "Gospel",
-    "Dimanche",
-    "Harlem",
-    "Gratuit",
-    "Bon plan new-yorkais"
-   ],
-   "seasons": [],
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
-   "toConfirm": false,
-   "rating": "4,4/5 sur Google (510 avis), relevé le 10 déc. 2026",
-   "sources": [
-    "https://freetoursbyfoot.com/where-to-hear-gospel-music-in-new-york-city/",
-    "https://www.spottedbylocals.com/newyork/gospel-music"
-   ],
-   "category": "Danse & Musique",
-   "url": "",
-   "mapsQuery": "Canaan Baptist Church of Christ (gospel, 116th St), 132 W 116th St, New York, NY 10026",
-   "auditNote": "",
-   "cuisine": null,
-   "placeType": "Gospel (culte du dimanche)",
-   "country": "US",
-   "pins": [
-    {
-     "lat": 40.80248,
-     "lng": -73.95156
-    }
-   ],
-   "walk103": 24,
-   "shelter": "abri",
-   "desc": "Église baptiste où prêcha Wyatt Tee Walker, compagnon de Martin Luther King. Chorale et orgue puissants, sermon vivant, congrégation chaleureuse. Cultes le dimanche à 8h et 11h, et à 10h l'été (Free Tours by Foot, nov. 2026) ; le site de l'église n'affiche pas les horaires, le secrétariat les donne au 212 866 0301."
   },
   {
    "id": "r317",
@@ -13689,7 +13582,7 @@
    "gfNote": "",
    "booking": "Sans réservation. Assister au culte en entier (souvent 2 h), tenue soignée (ni short ni casquette), pas de photos ni de vidéos, un petit don à la quête.",
    "hours": "Culte le dimanche à 11h",
-   "about": "Un temple pentecôtiste à la louange très énergique, avec orchestre et chorale.",
+   "about": "Taille : grande (siège national d'une fédération de 450 églises ; chœur d'une soixantaine de voix ; capacité non publiée). Un temple pentecôtiste à la louange très énergique, avec orchestre et chorale.",
    "tags": [
     "Gospel",
     "Dimanche",
@@ -13739,7 +13632,7 @@
    "gfNote": "",
    "booking": "Sans réservation. Assister au culte en entier (souvent 2 h), tenue soignée (ni short ni casquette), pas de photos ni de vidéos, un petit don à la quête.",
    "hours": "Culte le dimanche à 10h15 (Free Tours by Foot, mis à jour le 19 nov. 2026) ; tenue correcte, pas de photos sans permission",
-   "about": "L'église gospel la plus proche de la 103 St, connue pour sa chorale et son accueil multiculturel.",
+   "about": "Taille : moyenne (installée dans une ancienne école ; capacité non publiée). L'église gospel la plus proche de la 103 St, connue pour sa chorale et son accueil multiculturel.",
    "tags": [
     "Gospel",
     "Dimanche",
@@ -13758,6 +13651,7 @@
    "url": "",
    "mapsQuery": "Bethel Gospel Assembly (East Harlem, 120th St), 2-26 E 120th St, New York, NY 10035",
    "auditNote": "",
+   "access": "Venir par le métro 4, 5 ou 6 à 125th St (Lexington Ave), puis 9 min à pied par E 122nd St, E 121st St ; ne pas venir à pied depuis le métro 6 à 116th St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (East Harlem (North))",
    "cuisine": null,
    "placeType": "Gospel (culte du dimanche)",
    "country": "US",
@@ -13788,7 +13682,7 @@
    "gfNote": "",
    "booking": "Sans réservation ; file d'attente possible aux cultes du matin. Assister au culte en entier (souvent 2 h), tenue soignée (ni short ni casquette), pas de photos ni de vidéos, un petit don à la quête.",
    "hours": "Dimanche 9h et 12h (en anglais), 15h (en espagnol) ; portes ouvertes une heure avant",
-   "about": "Une immense église interconfessionnelle dont le chœur de plusieurs centaines de voix est primé aux Grammy Awards.",
+   "about": "Taille : très grande (3 300 places, dans l'ancien cinéma Loew's Metropolitan). Une immense église interconfessionnelle dont le chœur de plusieurs centaines de voix est primé aux Grammy Awards.",
    "tags": [
     "Gospel",
     "Dimanche",
@@ -13904,6 +13798,7 @@
    "url": "https://caveat.nyc",
    "mapsQuery": "Caveat (stand-up « nerd », Lower East Side), 21 A Clinton St, New York, NY 10002",
    "auditNote": "",
+   "access": "Venir par le métro F à 2 Av (Houston St), puis 9 min à pied par East Houston St, 1st Ave, Allen St ; ne pas venir à pied depuis le métro F, J, M ou Z à Delancey St-Essex St : le plus court chemin traverse un secteur à éviter le soir (Lower East Side)",
    "cuisine": null,
    "placeType": "Stand-up & comédie",
    "country": null,
@@ -15610,6 +15505,7 @@
    "url": "",
    "mapsQuery": "Barney Greengrass (« The Sturgeon King », Upper West Side), 541 Amsterdam Ave",
    "auditNote": "",
+   "access": "Ouvert le matin et le midi : y aller de jour, par Broadway puis la 86th ou la 87th St",
    "cuisine": "Deli juive new-yorkaise",
    "placeType": "Restaurant",
    "country": "US",
@@ -15703,6 +15599,7 @@
    "mapsQuery": "Sylvia's (la reine de la soul food, Harlem), 328 Malcolm X Blvd, New York, NY 10027",
    "auditNote": "",
    "crowd": "Brunch gospel du dimanche très demandé : réserver.",
+   "access": "Brunch et déjeuner : de jour ; le soir, taxi ou VTC jusqu'à la porte et au retour",
    "cuisine": "Soul food",
    "placeType": "Restaurant",
    "country": "US",
@@ -16635,56 +16532,6 @@
    "walk103": null,
    "shelter": "abri",
    "desc": "On s'installe, on note sa commande sur un petit papier et le repas arrive pendant le film, sans bruit. Programmation mêlant sorties du moment, films cultes et séances à thème le week-end en matinée. Une sortie parfaite entre amies à Williamsburg."
-  },
-  {
-   "id": "r407",
-   "name": "Maysles Documentary Center (documentaires, Harlem)",
-   "zone": "Harlem & Bronx",
-   "address": "343 Malcolm X Blvd (Lenox Ave), New York, NY 10027",
-   "price": "$",
-   "priceFlags": {
-    "free": false,
-    "min": 1,
-    "max": 1
-   },
-   "priceNote": "Billets à petit prix sur maysles.org",
-   "gf": "na",
-   "gfLabel": "Sans objet",
-   "gfNote": "Sans objet.",
-   "booking": "Billets sur maysles.org ; petite salle.",
-   "hours": "Séances plusieurs soirs par semaine (programme sur maysles.org)",
-   "about": "Petit cinéma associatif consacré au documentaire, avec débats après les projections.",
-   "tags": [
-    "Cinéma",
-    "Pluie",
-    "Harlem",
-    "Rencontres",
-    "Dans le quartier"
-   ],
-   "seasons": [],
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
-   "toConfirm": false,
-   "rating": "4,6/5 sur Google (56 avis), relevé le 10 déc. 2026",
-   "sources": [
-    "https://maysles.org",
-    "https://www.timeout.com/newyork/movie-theaters/maysles-cinema"
-   ],
-   "category": "Cinéma",
-   "url": "https://maysles.org",
-   "mapsQuery": "Maysles Documentary Center (documentaires, Harlem), 343 Malcolm X Blvd",
-   "auditNote": "",
-   "cuisine": null,
-   "placeType": "Cinéma documentaire",
-   "country": null,
-   "pins": [
-    {
-     "lat": 40.80943,
-     "lng": -73.9447
-    }
-   ],
-   "walk103": null,
-   "shelter": "abri",
-   "desc": "Une petite salle de quartier fondée par le documentariste Albert Maysles, où chaque projection est suivie d'une discussion avec le public. Programmation engagée sur Harlem, la ville et le monde, avec parfois des cycles francophones. Tout près de chez soi, et une belle façon de rencontrer des gens du quartier."
   },
   {
    "id": "r408",
@@ -18289,65 +18136,6 @@
    "desc": "Plusieurs grands théâtres subventionnés ont un programme gratuit qui donne des places à prix fixe : Hiptix au Roundabout (30 $, de 18 à 40 inclus), LincTix au Lincoln Center Theater (35-40,50 $, de 18 à 35 inclus), MTC35 au Manhattan Theatre Club (35 $, 35 et moins) et New Deal à Theatre for a New Audience (20 $, 30 et moins ou étudiants). Inscription en ligne avec une pièce d'identité."
   },
   {
-   "id": "r524",
-   "name": "The Shakespeare Forum : atelier ouvert du mardi (East Harlem)",
-   "zone": "East Harlem & UES (103 St)",
-   "address": "El Barrio's Artspace PS109, 215 E 99th St, New York, NY 10029",
-   "price": "$",
-   "priceFlags": {
-    "free": false,
-    "min": 0,
-    "max": 1
-   },
-   "priceNote": "Don suggéré de 5 $",
-   "gf": "na",
-   "gfLabel": "Sans objet",
-   "gfNote": "Sans objet.",
-   "booking": "Sans réservation : on arrive, on joue ou on regarde. Don suggéré de 5 $.",
-   "hours": "Le mardi de 20h à 22h (vérifier la page Workshops avant de venir)",
-   "about": "Un atelier Shakespeare fréquenté par des comédiens professionnels : on travaille un monologue devant le groupe, avec des retours précis.",
-   "tags": [
-    "Cours",
-    "Shakespeare",
-    "Anglais",
-    "Rencontres",
-    "Dans le quartier",
-    "Bon plan",
-    "Niveau confirmé"
-   ],
-   "seasons": [],
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
-   "toConfirm": false,
-   "rating": "4,9/5 sur Google (187 avis), relevé le 10 déc. 2026",
-   "sources": [
-    "https://www.theshakespeareforum.org/workshops"
-   ],
-   "category": "Cours & Ateliers",
-   "url": "https://www.theshakespeareforum.org/workshops",
-   "mapsQuery": "The Shakespeare Forum : atelier ouvert du mardi (East Harlem), El Barrio's Artspace PS109, 215 E 99th St, New York, NY 10029",
-   "auditNote": "",
-   "cuisine": null,
-   "placeType": "Cours de théâtre & impro",
-   "country": "GB",
-   "pins": [
-    {
-     "lat": 40.78709,
-     "lng": -73.94668
-    }
-   ],
-   "walk103": 7,
-   "shelter": "abri",
-   "openHours": {
-    "1": [
-     [
-      1200,
-      1320
-     ]
-    ]
-   },
-   "desc": "Chaque mardi soir, The Shakespeare Forum tient un atelier ouvert dans l'ancienne école PS109 devenue résidence d'artistes, sur la 99e rue. Chacun peut présenter un monologue ou une scène et reçoit des retours bienveillants, ou simplement regarder. Pas de réservation, don suggéré de 5 $. À quelques minutes de la station 103 St."
-  },
-  {
    "id": "r527",
    "name": "T. Schreiber Studio : Advanced Scene Study (Chelsea)",
    "zone": "Midtown",
@@ -18668,6 +18456,8 @@
    "url": "https://92ny.org/maycenter/membership",
    "mapsQuery": "92NY May Center (piscine, salle de sport et cours collectifs), 1395 Lexington Ave",
    "auditNote": "",
+   "trip": "≈ 11 min : ligne 6 jusqu'à 96th St, puis 4 min à pied",
+   "access": "Venir par le métro 6 à 96th St (Lexington Ave), puis 4 min à pied ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (E 102nd St, de Lexington à 1st Ave)",
    "cuisine": null,
    "placeType": "Salle de sport & piscine",
    "country": null,
@@ -18677,7 +18467,7 @@
      "lng": -73.95253
     }
    ],
-   "walk103": 12,
+   "walk103": null,
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -18917,6 +18707,7 @@
    "url": "https://www.nycgovparks.org/parks/holcombe-rucker-park",
    "mapsQuery": "Rucker Park (le basket de rue légendaire de Harlem), 280 W 155th St, New York, NY 10039",
    "auditNote": "",
+   "access": "Venir par le métro 3 à Harlem-148 St, puis 16 min à pied par Adam Clayton Powell Jr. Blvd, Harlem River Drive, Frederick Douglass Blvd ; ne pas venir à pied depuis le métro B ou D à 155th St : le plus court chemin traverse un secteur à éviter le soir (Harlem (North) (autour de W 155th St))",
    "cuisine": null,
    "placeType": "Basket de rue",
    "country": "US",
@@ -19592,6 +19383,7 @@
    "url": "",
    "mapsQuery": "Sathi Nails (manucure de quartier, 104th St), 180 E 104th St, New York, NY 10029",
    "auditNote": "",
+   "access": "Lieu en bordure d'un secteur à éviter le soir (E 102nd St, de Lexington à 1st Ave) ; y aller de jour ; le soir, taxi ou VTC jusqu'à la porte",
    "cuisine": null,
    "placeType": "Manucure",
    "country": null,
@@ -23871,6 +23663,8 @@
     "max": 1
    },
    "auditNote": "",
+   "trip": "≈ 14 min : ligne 6 jusqu'à 110th St, puis 7 min à pied",
+   "access": "Venir par le métro 6 à 110th St (Lexington Ave), puis 7 min à pied par Lexington Ave, E 110th St ; ne pas venir à pied depuis le métro 6 à 103rd St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (Washington Houses, E 97th à E 104th St, entre 2nd et 3rd Ave)",
    "cuisine": null,
    "placeType": "Supermarché",
    "country": null,
@@ -23880,7 +23674,7 @@
      "lng": -73.94489
     }
    ],
-   "walk103": 4,
+   "walk103": null,
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -24150,6 +23944,8 @@
     "max": 1
    },
    "auditNote": "",
+   "trip": "≈ 10 min : ligne 6 jusqu'à 86th St, puis 1 min à pied",
+   "access": "Venir par le métro 4, 5 ou 6 à 86th St (Lexington Ave), puis 1 min à pied par Lexington Ave ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (E 102nd St, de Lexington à 1st Ave)",
    "cuisine": null,
    "placeType": "Supermarché",
    "country": null,
@@ -24159,7 +23955,7 @@
      "lng": -73.95464
     }
    ],
-   "walk103": 19,
+   "walk103": null,
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -24336,6 +24132,7 @@
     "max": 1
    },
    "auditNote": "",
+   "access": "Venir par le métro 4, 5 ou 6 à 125th St (Lexington Ave), puis 15 min à pied par 3rd Ave, E 124th St ; ne pas venir à pied depuis le métro 6 à 116th St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (East Harlem (North))",
    "cuisine": null,
    "placeType": "Supermarché pas cher",
    "country": null,
@@ -24428,6 +24225,8 @@
     "max": 1
    },
    "auditNote": "",
+   "trip": "≈ 12 min : ligne 6 jusqu'à 86th St, puis 3 min à pied",
+   "access": "Venir par le métro 4, 5 ou 6 à 86th St (Lexington Ave), puis 3 min à pied par E 86th St ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (E 102nd St, de Lexington à 1st Ave)",
    "cuisine": null,
    "placeType": "Supermarché bio",
    "country": null,
@@ -24437,7 +24236,7 @@
      "lng": -73.95301
     }
    ],
-   "walk103": 18,
+   "walk103": null,
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -24522,6 +24321,8 @@
     "max": 1
    },
    "auditNote": "",
+   "trip": "≈ 13 min : ligne 6 jusqu'à 96th St, puis 6 min à pied",
+   "access": "Venir par le métro 6 à 96th St (Lexington Ave), puis 6 min à pied par 3rd Ave ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (E 102nd St, de Lexington à 1st Ave)",
    "cuisine": null,
    "placeType": "Supermarché bio",
    "country": null,
@@ -24531,7 +24332,7 @@
      "lng": -73.95075
     }
    ],
-   "walk103": 14,
+   "walk103": null,
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -24583,7 +24384,7 @@
    "id": "r161",
    "name": "CVS (pharmacie et droguerie, autour du 103 St)",
    "zone": "East Harlem & UES (103 St)",
-   "address": "1500 Lexington Ave (96th-97th St), NY 10029 | 1622 3rd Ave (91st-92nd St), NY 10128 | 130 Lenox Ave (116th-117th St), NY 10026 | 115 W 125th St, NY 10027",
+   "address": "1500 Lexington Ave (96th-97th St), NY 10029 | 1622 3rd Ave (91st-92nd St), NY 10128 | 115 W 125th St, NY 10027",
    "price": "$",
    "gf": "options",
    "gfNote": "Rayon snacks et épicerie avec quelques produits étiquetés sans gluten.",
@@ -24614,6 +24415,7 @@
     "max": 1
    },
    "auditNote": "",
+   "access": "Magasins de Lexington Ave (96th St) et de la 3rd Ave (92nd St) : venir par le métro 6 à 96th St (Lexington Ave) ; ne pas descendre à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (E 102nd St, de Lexington à 1st Ave) ; magasin de 125th St : métro 2 ou 3 à 125th St (Lenox Ave), à 2 min",
    "cuisine": null,
    "placeType": "Pharmacie & droguerie",
    "country": null,
@@ -24627,11 +24429,6 @@
      "lat": 40.78209,
      "lng": -73.9512,
      "label": "3rd Ave & 92nd"
-    },
-    {
-     "lat": 40.80195,
-     "lng": -73.94995,
-     "label": "Lenox & 116th"
     },
     {
      "lat": 40.8081,
@@ -24955,6 +24752,7 @@
     "max": 1
    },
    "auditNote": "",
+   "access": "Venir par le métro 4, 5 ou 6 à 125th St (Lexington Ave), puis 16 min à pied par 3rd Ave, E 124th St ; ne pas venir à pied depuis le métro 6 à 116th St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (East Harlem (North))",
    "cuisine": null,
    "placeType": "Grand magasin",
    "country": null,
@@ -25008,6 +24806,7 @@
     "max": 1
    },
    "auditNote": "",
+   "access": "Venir par le métro 4, 5 ou 6 à 125th St (Lexington Ave), puis 16 min à pied par 3rd Ave, E 124th St ; ne pas venir à pied depuis le métro 6 à 116th St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (East Harlem (North))",
    "cuisine": null,
    "placeType": "Grand magasin",
    "country": null,
@@ -25099,6 +24898,7 @@
     "max": 1
    },
    "auditNote": "",
+   "access": "Venir par le métro 4, 5 ou 6 à 125th St (Lexington Ave), puis 16 min à pied par 3rd Ave, E 124th St ; ne pas venir à pied depuis le métro 6 à 116th St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (East Harlem (North))",
    "cuisine": null,
    "placeType": "Déco & maison",
    "country": null,
@@ -26161,6 +25961,7 @@
    "toConfirm": false,
    "mapsQuery": "Mila's Porcelain Bar : poterie à 5 minutes de 103 St, 1798 3rd Ave",
    "auditNote": "",
+   "access": "Lieu en bordure d'un secteur à éviter le soir (Washington Houses, E 97th à E 104th St entre 2nd et 3rd Ave) ; y aller de jour ; le soir, taxi ou VTC jusqu'à la porte",
    "cuisine": null,
    "placeType": "Poterie & céramique",
    "country": null,
@@ -26366,6 +26167,7 @@
    "toConfirm": false,
    "mapsQuery": "Drop-in Drawing au Met Cloisters (gratuit avec l'entrée), The Met Cloisters, 99 Margaret Corbin Dr, Fort Tryon Park, New York, NY 10040",
    "auditNote": "",
+   "access": "Venir par le métro A à 190th St (Fort Washington Ave), puis 11 min à pied par Fort Washington Ave, Margaret Corbin Plaza, Margaret Corbin Drive ; ne pas venir à pied depuis le métro A à Dyckman St (Fort Washington Ave) : le plus court chemin traverse un secteur à éviter le soir (Inwood)",
    "cuisine": null,
    "placeType": "Dessin & peinture",
    "country": null,
@@ -27021,6 +26823,8 @@
    "toConfirm": false,
    "mapsQuery": "East Side Toastmasters : club de prise de parole au 92NY, 92NY, salle M3, 1395 Lexington Ave",
    "auditNote": "",
+   "trip": "≈ 11 min : ligne 6 jusqu'à 96th St, puis 4 min à pied",
+   "access": "Venir par le métro 6 à 96th St (Lexington Ave), puis 4 min à pied ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (E 102nd St, de Lexington à 1st Ave)",
    "cuisine": null,
    "placeType": "Prise de parole & affirmation",
    "country": null,
@@ -27030,7 +26834,7 @@
      "lng": -73.95277
     }
    ],
-   "walk103": 12,
+   "walk103": null,
    "shelter": "abri",
    "desc": "Chaque réunion suit un rituel précis : une personne anime, d'autres prononcent des discours préparés selon un parcours progressif, puis vient l'exercice d'improvisation (« Table Topics »), où l'on répond à une question imprévue. Chaque prise de parole reçoit une évaluation écrite et orale, et on compte même les « euh ». C'est la manière la plus économique et la plus régulière de gagner en aisance, en voix et en affirmation."
   },
@@ -29796,6 +29600,8 @@
    "toConfirm": false,
    "mapsQuery": "Greenmarket de Ruppert Park, Ruppert Park, 2nd Ave et E 90th St, New York, NY 10128",
    "auditNote": "",
+   "trip": "≈ 19 min : ligne 6 jusqu'à 96th St, puis 12 min à pied",
+   "access": "Venir par le métro Q à 86th St (2nd Ave), puis 8 min à pied par E 86th St (ou le métro 6 à 96th St (Lexington Ave), puis 12 min à pied) ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (Washington Houses, E 97th à E 104th St, entre 2nd et 3rd Ave)",
    "cuisine": null,
    "placeType": "Marché fermier",
    "country": null,
@@ -29805,7 +29611,7 @@
      "lng": -73.948
     }
    ],
-   "walk103": 20,
+   "walk103": null,
    "shelter": "dehors",
    "openHours": {
     "6": [
@@ -29854,6 +29660,7 @@
    "toConfirm": false,
    "mapsQuery": "Greenmarket d'Inwood, Isham St, entre Seaman Ave et Cooper St, New York, NY 10034",
    "auditNote": "",
+   "access": "Venir par le métro 1 à 215th St, puis 8 min à pied par W 215th St, Park Terrace West, Cooper St ; ne pas venir à pied depuis le métro A à Inwood-207 St (Fort Washington Ave) : le plus court chemin traverse un secteur à éviter le soir (Inwood (autour de Broadway))",
    "cuisine": null,
    "placeType": "Marché fermier",
    "country": null,
@@ -31406,6 +31213,7 @@
    "toConfirm": false,
    "mapsQuery": "Intrepid Museum (porte-avions, navette spatiale, sous-marin), Pier 86, W 46th St et 12th Ave, New York, NY 10036",
    "auditNote": "",
+   "access": "Lieu en bordure d'un secteur à éviter le soir (Hell's Kitchen, côté 11th Ave) ; y aller de jour ; le soir, taxi ou VTC jusqu'à la porte",
    "cuisine": null,
    "placeType": "Musée & galerie",
    "country": null,
@@ -31724,6 +31532,7 @@
    "toConfirm": false,
    "mapsQuery": "Bronx Zoo, 2300 Southern Blvd, Bronx, NY 10460",
    "auditNote": "",
+   "access": "Venir par le métro 2 ou 5 à E 180 St (Boston Road), puis 18 min à pied par Boston Road ; ne pas venir à pied depuis le métro 2 ou 5 à West Farms Sq-E Tremont Av (Boston Road) : le plus court chemin traverse un secteur à éviter le soir (West Farms (autour de Boston Road))",
    "cuisine": null,
    "placeType": "Parc & jardin",
    "country": null,
@@ -31773,6 +31582,8 @@
    "url": "",
    "mapsQuery": "Waxing & Threading Spa (sourcils au fil, 108th St), 1719 Lexington Ave, New York, NY 10029",
    "auditNote": "",
+   "trip": "≈ 10 min : ligne 6 jusqu'à 110th St, puis 3 min à pied",
+   "access": "Venir par le métro 6 à 110th St (Lexington Ave), puis 3 min à pied par Lexington Ave, E 110th St ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (East Harlem (South) (autour d'E 102nd St))",
    "cuisine": null,
    "placeType": "Sourcils",
    "country": null,
@@ -31782,7 +31593,7 @@
      "lng": -73.9437
     }
    ],
-   "walk103": 7,
+   "walk103": null,
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -32227,6 +32038,8 @@
    "url": "",
    "mapsQuery": "Green Forest Foot & Body Work (pieds et réflexologie, 93rd St), 312 E 93rd St, New York, NY 10128",
    "auditNote": "",
+   "trip": "≈ 17 min : ligne 6 jusqu'à 96th St, puis 10 min à pied",
+   "access": "Venir par le métro Q à 96th St (2nd Ave), puis 6 min à pied par E 96th St, 2nd Ave (ou le métro 6 à 96th St (Lexington Ave), puis 10 min à pied) ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (Washington Houses, E 97th à E 104th St, entre 2nd et 3rd Ave)",
    "cuisine": null,
    "placeType": "Massage des pieds",
    "country": null,
@@ -32236,7 +32049,7 @@
      "lng": -73.9468
     }
    ],
-   "walk103": 18,
+   "walk103": null,
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -35266,6 +35079,8 @@
    "priceNote": "",
    "mapsQuery": "Café d'Anvers (bistrot et bar à vin, Lexington Ave), 1567 Lexington Ave",
    "auditNote": "",
+   "trip": "≈ 12 min : ligne 6 jusqu'à 96th St, puis 5 min à pied",
+   "access": "Venir par le métro 6 à 96th St (Lexington Ave), puis 5 min à pied par Lexington Ave ; ne pas venir à pied depuis le métro 6 à 103rd St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (E 102nd St, de Lexington à 1st Ave)",
    "cuisine": "Française",
    "placeType": "Restaurant",
    "country": "FR",
@@ -35275,7 +35090,7 @@
      "lng": -73.94876
     }
    ],
-   "walk103": 3,
+   "walk103": null,
    "shelter": "abri",
    "openHours": {
     "2": [
@@ -35352,6 +35167,8 @@
    "priceNote": "",
    "mapsQuery": "Sylla (cuisine ivoirienne, Park Ave), 1664 Park Ave",
    "auditNote": "",
+   "trip": "≈ 21 min : ligne 6 jusqu'à 125th St, puis 10 min à pied",
+   "access": "Venir par le métro 4, 5 ou 6 à 125th St (Lexington Ave), puis 10 min à pied par Lexington Ave, Park Ave ; ne pas venir à pied depuis le métro 6 à 116th St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (East Harlem (North))",
    "cuisine": "Ouest-africaine",
    "placeType": "Restaurant",
    "country": "CI",
@@ -35361,7 +35178,7 @@
      "lng": -73.94253
     }
    ],
-   "walk103": 16,
+   "walk103": null,
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -35451,6 +35268,7 @@
    "mapsQuery": "El Kallejon (cuisine mexicaine créative, 117th St), 209 E 117th St",
    "auditNote": "",
    "access": "Secteur à éviter le soir à 230 m à l'ouest : de 112th à 117th St, entre Park Ave et la 3e Avenue ; ne pas prendre le métro 6 à 116th St (Lexington Ave) ; venir par le métro 4, 5 ou 6 à 125th St (Lexington Ave), 125th St vers l'est jusqu'à la 2e Avenue, la descendre jusqu'à 117th St, puis 117th St vers l'ouest jusqu'au n° 209 ; dîner le soir : taxi ou VTC conseillé",
+   "trip": "≈ 23 min : ligne 6 jusqu'à 125th St, puis 12 min à pied",
    "cuisine": "Mexicaine",
    "placeType": "Restaurant",
    "country": "MX",
@@ -35460,7 +35278,7 @@
      "lng": -73.93832
     }
    ],
-   "walk103": 17,
+   "walk103": null,
    "shelter": "abri",
    "desc": "Mexicain inventif dans un sous-sol couvert d'art populaire, avec un patio aux beaux jours. À prendre : le ceviche, les tacos de poisson à la salsa orange-piment, le guacamole au crabe.",
    "services": [
@@ -35504,6 +35322,8 @@
    "priceNote": "",
    "mapsQuery": "Cocotazo (portoricain festif, 109th St), 349 E 109th St",
    "auditNote": "",
+   "trip": "≈ 13 min : ligne 6 jusqu'à 110th St, puis 6 min à pied",
+   "access": "Venir par le métro 6 à 110th St (Lexington Ave), puis 6 min à pied par Lexington Ave, E 110th St ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (Washington Houses, E 97th à E 104th St, entre 2nd et 3rd Ave)",
    "cuisine": "Portoricaine",
    "placeType": "Restaurant",
    "country": "PR",
@@ -35513,7 +35333,7 @@
      "lng": -73.93996
     }
    ],
-   "walk103": 12,
+   "walk103": null,
    "shelter": "abri",
    "openHours": {
     "2": [
@@ -35590,6 +35410,8 @@
    "priceNote": "",
    "mapsQuery": "La Fonda (portoricain, jazz latin le vendredi, 106th St), 169 E 106th St",
    "auditNote": "",
+   "trip": "≈ 12 min : ligne 6 jusqu'à 110th St, puis 5 min à pied",
+   "access": "Venir par le métro 6 à 110th St (Lexington Ave), puis 5 min à pied par Lexington Ave ; ne pas venir à pied depuis le métro 6 à 103rd St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (East Harlem (South) (autour d'E 102nd St))",
    "cuisine": "Portoricaine",
    "placeType": "Restaurant",
    "country": "PR",
@@ -35599,7 +35421,7 @@
      "lng": -73.94514
     }
    ],
-   "walk103": 4,
+   "walk103": null,
    "shelter": "abri",
    "desc": "Institution portoricaine à 5 minutes de 103 St. Mofongo aux crevettes, côtelettes frites ; jazz latin et salsa en live le vendredi, flamenco au brunch du week-end.",
    "services": [
@@ -35643,6 +35465,8 @@
    "priceNote": "",
    "mapsQuery": "Cuchifritos (comptoir portoricain, 116th St), 168 E 116th St",
    "auditNote": "",
+   "trip": "≈ 22 min : ligne 6 jusqu'à 125th St, puis 11 min à pied",
+   "access": "Venir par le métro 4, 5 ou 6 à 125th St (Lexington Ave), puis 11 min à pied par E 123rd St, E 122nd St ; ne pas venir à pied depuis le métro 6 à 116th St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (East Harlem (North))",
    "cuisine": "Portoricaine",
    "placeType": "Comptoir & street food",
    "country": "PR",
@@ -35652,7 +35476,7 @@
      "lng": -73.94067
     }
    ],
-   "walk103": 14,
+   "walk103": null,
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -35827,6 +35651,8 @@
    "priceNote": "",
    "mapsQuery": "Quesadillas Doña Maty (quesadillas faites main, 116th St), 228 E 116th St",
    "auditNote": "",
+   "trip": "≈ 24 min : ligne 6 jusqu'à 125th St, puis 13 min à pied",
+   "access": "Venir par le métro 4, 5 ou 6 à 125th St (Lexington Ave), puis 13 min à pied par E 123rd St, E 122nd St, 3rd Ave ; ne pas venir à pied depuis le métro 6 à 116th St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (East Harlem (North))",
    "cuisine": "Mexicaine",
    "placeType": "Comptoir & street food",
    "country": "MX",
@@ -35836,7 +35662,7 @@
      "lng": -73.93877
     }
    ],
-   "walk103": 16,
+   "walk103": null,
    "shelter": "abri",
    "desc": "Quesadillas de maïs faites à la main (tinga de poulet, bœuf aux pommes de terre). La 116e rue reste ouverte jusqu'à 6h du matin ; la 110e ferme à 22h.",
    "services": [
@@ -36222,8 +36048,7 @@
     "Spectacle",
     "Harlem",
     "Soirée",
-    "Entre amies",
-    "Hip-hop & R&B"
+    "Entre amies"
    ],
    "rating": "Institution ; fiche TDF « open run »",
    "verification": "Vérifié le 13 déc. 2026 (apollotheater.org, TDF)",
@@ -36415,6 +36240,7 @@
    "priceNote": "",
    "mapsQuery": "National Jazz Museum in Harlem (jam du lundi soir), 58 W 129th St",
    "auditNote": "",
+   "access": "Venir par le métro 4, 5 ou 6 à 125th St (Lexington Ave), puis 11 min à pied par Lexington Ave, E 126th St, Park Ave ; ne pas venir à pied depuis le métro 2 ou 3 à 125th St (Lenox Ave) : le plus court chemin traverse un secteur à éviter le soir (Harlem (North))",
    "cuisine": null,
    "placeType": "Musée & galerie",
    "country": "US",
@@ -36468,6 +36294,7 @@
    "toConfirm": false,
    "mapsQuery": "Ballet Hispánico : salsa, tango, hip-hop pour adultes (Upper West Side), 167 W 89th St",
    "auditNote": "",
+   "access": "Venir par le métro B ou C à 86th St (Central Park West), puis 7 min à pied par Central Park West ; ne pas venir à pied depuis le métro 1 à 86th St (Broadway) : le plus court chemin traverse un secteur à éviter le soir (Upper West Side (Central) (autour d'Amsterdam Ave))",
    "cuisine": null,
    "placeType": "Cours de danse",
    "country": "CU+AR+US",
@@ -36837,6 +36664,8 @@
    "toConfirm": false,
    "mapsQuery": "92NY : « Try it! Printmaking », gravure en une soirée, 92NY, 3e étage, 1395 Lexington Ave",
    "auditNote": "",
+   "trip": "≈ 11 min : ligne 6 jusqu'à 96th St, puis 4 min à pied",
+   "access": "Venir par le métro 6 à 96th St (Lexington Ave), puis 4 min à pied par Lexington Ave ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (E 102nd St, de Lexington à 1st Ave)",
    "cuisine": null,
    "placeType": "Dessin & peinture",
    "country": null,
@@ -36846,7 +36675,7 @@
      "lng": -73.95288
     }
    ],
-   "walk103": 12,
+   "walk103": null,
    "shelter": "abri",
    "desc": "Initiation à la gravure en une soirée de 3 h au 92NY, sans aucune expérience. 45 $."
   },
@@ -39404,8 +39233,7 @@
     "Musique live",
     "Danser",
     "Jardin",
-    "Soirée",
-    "Hip-hop & R&B"
+    "Soirée"
    ],
    "url": "https://www.cafeerzulie.com",
    "rating": "4,3/5 sur Google (417 avis), relevé le 19 déc. 2026",
@@ -40566,380 +40394,1175 @@
    ]
   },
   {
-   "gf": "na",
-   "gfLabel": "Sans objet",
-   "gfNote": "",
    "seasons": [],
    "toConfirm": false,
    "auditNote": "",
+   "booking": "Réservation conseillée sur OpenTable (obligatoire pour le brunch gospel).",
+   "price": "$$$",
+   "priceFlags": {
+    "free": false,
+    "min": 3,
+    "max": 3
+   },
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "id": "r978",
+   "name": "Red Rooster (soul food, live music, Ginny's Supper Club au sous-sol)",
+   "category": "Restaurants & Cafés",
+   "zone": "Harlem & Bronx",
+   "address": "310 Malcolm X Blvd (Lenox Ave, entre 125th et 126th St), New York, NY 10027",
+   "hours": "Salle : lun-jeu 12h-21h30 ; ven 12h-22h30 ; sam 11h-22h30 ; dim 10h-21h30. Bar jusqu'à 23h (minuit ven-sam) (site officiel, relevé le 19 déc. 2026)",
+   "about": "Le restaurant de Marcus Samuelsson sur Lenox Ave : soul food revisitée, musique live presque tous les soirs, jazz le dimanche midi et brunch gospel au Ginny's Supper Club, le club caché au sous-sol.",
+   "gfNote": "Carte sans gluten dédiée (Atly) : la demander en arrivant.",
+   "priceNote": "Restaurant de chef, prix élevés ; brunch gospel 95 $ par personne (site officiel, relevé le 19 déc. 2026)",
+   "tags": [
+    "Perle cachée",
+    "Soul food",
+    "Musique live",
+    "Jazz",
+    "Gospel",
+    "Harlem",
+    "Soirée"
+   ],
+   "url": "https://www.redroosterharlem.com",
+   "rating": "Institution de Harlem depuis 2010 (site officiel, The Infatuation, relevé le 19 déc. 2026)",
+   "verification": "Vérifié le 19 déc. 2026 : ouvert ; trajet à pied depuis le métro contrôlé contre les zones à éviter le soir ; site officiel (horaires, Jazzy Sunday, brunch gospel), ma.to (concerts de décembre), Atly (carte sans gluten)",
+   "sources": [
+    "https://www.redroosterharlem.com/rooster-sundays",
+    "https://ma.to/venue/roosterharlem",
+    "https://theinfatuation.com/new-york/reviews/ginnys-supper-club"
+   ],
+   "access": "Venir par le métro 2/3 à 125th St (Lenox Ave) : la sortie est devant la porte ; secteur à éviter le soir à 135 m au nord, sur Lenox Ave de 127th à 131st St : ne pas remonter Lenox Ave au-delà de 126th St ; ne pas venir depuis la station 135th St (Lenox Ave) : le chemin traverse ce secteur",
+   "mapsQuery": "Red Rooster (soul food, live music, Ginny's Supper Club au sous-sol), 310 Malcolm X Blvd",
+   "cuisine": "Américaine",
+   "placeType": "Restaurant",
+   "country": "US",
+   "pins": [
+    {
+     "lat": 40.80795,
+     "lng": -73.94527
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "La grande table de Harlem du chef Marcus Samuelsson : poulet frit, cornbread, crevettes et grits, dans une salle animée ouverte sur Lenox Ave. Un groupe joue presque tous les soirs au bar (programme sur le site). Le dimanche : « Jazzy Sunday » à partir de midi avec Nate Lucas et ses All Stars, et brunch gospel avec le chœur Sing Harlem à 11h et 13h15 (95 $ avec buffet). Au sous-sol, le Ginny's Supper Club, un club de jazz façon speakeasy, ouvre surtout le vendredi et le samedi soir.",
+   "services": [
+    "Resto"
+   ]
+  },
+  {
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "booking": "Sans réservation.",
    "price": "$$",
    "priceFlags": {
     "free": false,
     "min": 2,
     "max": 2
    },
-   "id": "r1001",
-   "name": "Brooklyn Bowl (concerts hip-hop et soirées R&B des années 90-2000, Williamsburg)",
-   "category": "Danse & Musique",
-   "zone": "Brooklyn",
-   "address": "61 Wythe Ave (entre N 11th et N 12th St), Brooklyn, NY 11249",
-   "hours": "Mer-ven 18h-tard ; sam-dim 11h-tard ; fermé lun et mar (site officiel, relevé le 19 déc. 2026)",
-   "about": "Bowling, scène et piste de danse dans un ancien entrepôt : légendes du hip-hop en concert et soirées où toute la salle danse sur les tubes R&B.",
-   "priceNote": "Billet selon la soirée (souvent 20 à 40 $) ; bowling en plus",
-   "booking": "Billets sur Ticketmaster depuis le site ; 21+ pour la plupart des soirées, pièce d'identité avec photo (passeport accepté, pas l'IDNYC).",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "id": "r979",
+   "name": "Sottocasa Pizzeria Harlem (pizza napolitaine, pâte sans gluten)",
+   "category": "Restaurants & Cafés",
+   "zone": "Harlem & Bronx",
+   "address": "227 Malcolm X Blvd (Lenox Ave, entre 121st et 122nd St), New York, NY 10027",
+   "hours": "Tous les jours 12h-22h (Franki, relevé le 19 déc. 2026)",
+   "about": "Pizzeria napolitaine de quartier sur Lenox Ave, avec terrasse : pâte à l'ancienne et pâte sans gluten très réussie.",
+   "gfNote": "Pâte à pizza sans gluten, jugée presque aussi bonne que la normale ; Atly la classe « adaptée aux cœliaques » (personnel formé, faible risque de contamination). Le dire en commandant.",
+   "priceNote": "Prix moyens (pizzeria)",
    "tags": [
-    "Hip-hop & R&B",
-    "Danser",
-    "Concert",
-    "Soirée",
-    "Williamsburg"
-   ],
-   "url": "https://brooklyn.brooklynbowl.com",
-   "rating": "Salle de référence du hip-hop live à Brooklyn (programme relevé sur le site officiel le 19 déc. 2026)",
-   "verification": "Vérifié le 19 déc. 2026 : en activité ; adresse et trajet à pied depuis le métro contrôlés contre les zones à éviter le soir (aucune à moins de 300 m) ; site officiel (horaires, âge, programme jusqu'en janv. 2027), Ticketmaster, ma.to (soirée Love in the Club du 5 sept. 2026)",
-   "sources": [
-    "https://brooklyn.brooklynbowl.com/faqs",
-    "https://brooklyn.brooklynbowl.com/",
-    "https://www.brooklynbowl.com/brooklyn/events/detail/ralph-mcdaniels-k7vgfbm5unxe_",
-    "https://ma.to/event/love-in-the-club-2000s-hip-hop-rb-party-05-sep-2026"
-   ],
-   "trip": "Métro 6 jusqu'à 14 St-Union Sq, puis L jusqu'à Bedford Av et 10 min à pied, environ 50 min",
-   "access": "Venir par le métro L à Bedford Av ou G à Nassau Av (rues animées, aucune zone à éviter sur le chemin) ; le soir tard, taxi ou VTC conseillé pour rentrer",
-   "mapsQuery": "Brooklyn Bowl (concerts hip-hop et soirées R&B des années 90-2000, Williamsburg), 61 Wythe Ave",
-   "cuisine": null,
-   "placeType": "Danse & musique live",
-   "country": "US",
-   "pins": [
-    {
-     "lat": 40.72193,
-     "lng": -73.95762
-    }
-   ],
-   "walk103": null,
-   "shelter": "abri",
-   "desc": "Un immense entrepôt de Williamsburg avec seize pistes de bowling, une vraie scène et une piste de danse devant. La programmation revient souvent au hip-hop et au R&B : soirée « Video Music Box » de Ralph McDaniels (le DJ-présentateur qui a fait connaître le rap new-yorkais à la télé), concert de Slick Rick le 15 janv. 2027, soirées « Love in the Club » sur les tubes des années 2000 (Beyoncé, Usher, Missy Elliott, Ashanti). Cuisine de Blue Ribbon sur place."
-  },
-  {
-   "gf": "na",
-   "gfLabel": "Sans objet",
-   "gfNote": "",
-   "seasons": [],
-   "toConfirm": false,
-   "auditNote": "",
-   "price": "$",
-   "priceFlags": {
-    "free": false,
-    "min": 1,
-    "max": 1
-   },
-   "id": "r1002",
-   "name": "Lot45 (soirées R&B, hip-hop et caribéennes, Bushwick)",
-   "category": "Danse & Musique",
-   "zone": "Brooklyn",
-   "address": "411 Troutman St (angle Jefferson St), Brooklyn, NY 11237",
-   "hours": "Soirées le vendredi et le samedi, 22h-4h (programme sur ma.to et DoNYC, relevé le 19 déc. 2026)",
-   "about": "Grand club de quartier avec une vraie piste et une cour : on vient pour danser sur du R&B, du hip-hop, des classiques et de la musique caribéenne.",
-   "priceNote": "Entrée 10 $ avant 22h30, environ 20 $ après (RSVP gratuit en ligne)",
-   "booking": "RSVP gratuit sur DoNYC ou ma.to, paiement à l'entrée ; 21+, pièce d'identité avec photo.",
-   "tags": [
-    "Hip-hop & R&B",
-    "Danser",
-    "Soirée",
-    "Tard",
-    "Bushwick"
-   ],
-   "url": "https://ma.to/venue/lot45bushwick",
-   "rating": "Soirées R&B régulières en 2026 (ma.to, DoNYC, relevé le 19 déc. 2026)",
-   "verification": "Vérifié le 19 déc. 2026 : en activité ; adresse et trajet à pied depuis le métro contrôlés contre les zones à éviter le soir (aucune à moins de 300 m) ; ma.to (programme de déc. 2026), DoNYC (RNB Nights, prix, âge)",
-   "sources": [
-    "https://ma.to/venue/lot45bushwick",
-    "https://donyc.com/events/2026/11/28/rnb-nights-tickets"
-   ],
-   "trip": "Métro 6 jusqu'à 14 St-Union Sq, puis L jusqu'à Jefferson St, environ 45 min",
-   "access": "Le club est à 1 minute du métro L (Jefferson St) ; soirée jusqu'à 4h : taxi ou VTC conseillé pour rentrer",
-   "mapsQuery": "Lot45 (soirées R&B, hip-hop et caribéennes, Bushwick), 411 Troutman St",
-   "cuisine": null,
-   "placeType": "Danse & musique live",
-   "country": "US",
-   "pins": [
-    {
-     "lat": 40.70695,
-     "lng": -73.92258
-    }
-   ],
-   "walk103": null,
-   "shelter": "abri",
-   "desc": "Un grand club de Bushwick, à une minute du métro Jefferson St : grande piste de danse, cour extérieure, DJ qui enchaînent R&B (slow jams, années 2000, nouveautés), hip-hop, afrobeats et musique caribéenne. Deux soirées reviennent souvent : « RNB Nights » et « Hip-Hop, R&B & Caribbean » (prochaine le samedi 19 déc. 2026). Public jeune et mélangé, on y danse vraiment."
-  },
-  {
-   "gf": "na",
-   "gfLabel": "Sans objet",
-   "gfNote": "",
-   "seasons": [],
-   "toConfirm": false,
-   "auditNote": "",
-   "price": "$",
-   "priceFlags": {
-    "free": false,
-    "min": 1,
-    "max": 1
-   },
-   "id": "r1003",
-   "name": "Xanadu Roller Arts (Grown Folks Adult Skate, R&B et hip-hop sur roulettes, Bushwick)",
-   "category": "Danse & Musique",
-   "zone": "Brooklyn",
-   "address": "262 Starr St (entre Wyckoff et St Nicholas Ave), Brooklyn, NY 11237",
-   "hours": "Soirées adultes en semaine à 20h, selon le programme (Discotech et DoNYC, relevé le 19 déc. 2026)",
-   "about": "La grande piste de roller en bois de Bushwick : les soirées « Grown Folks » réservées aux adultes tournent au R&B, au funk et au hip-hop.",
-   "priceNote": "Entrée à partir de 18 $ ; location de patins en plus",
-   "booking": "Billets sur Discotech, DICE ou DoNYC ; 21+ aux soirées adultes, pièce d'identité officielle (pas de photo de pièce).",
-   "tags": [
-    "Hip-hop & R&B",
-    "Danser",
-    "Roller",
-    "Soirée",
     "Perle cachée",
-    "Bushwick"
+    "Italien",
+    "Pizza",
+    "Sans gluten",
+    "Harlem"
    ],
-   "url": "https://dice.fm/venue/xanadu-5knl",
-   "rating": "Recommandé par Time Out ; soirées Grown Folks en nov. 2026 (Discotech, relevé le 19 déc. 2026)",
-   "verification": "Vérifié le 19 déc. 2026 : en activité ; adresse et trajet à pied depuis le métro contrôlés contre les zones à éviter le soir (aucune à moins de 300 m) ; Time Out (adresse, piste, prix), Discotech (soirées Grown Folks du 24 nov. 2026 et suivantes, âge, DJ)",
+   "url": "",
+   "rating": "Recommandée par Atly (« Celiac friendly »), 4,3/5 sur Franki (relevé le 19 déc. 2026)",
+   "verification": "Vérifié le 19 déc. 2026 : ouvert ; trajet à pied depuis le métro contrôlé contre les zones à éviter le soir ; Atly (adresse, sans gluten), Franki (horaires)",
    "sources": [
-    "https://timeout.com/newyork/things-to-do/xanadu-roller-arts",
-    "https://app.discotech.me/events/38305374-grown-folks-adult-skate-ft-dj-big-bob-and-donna-edwards-skate-at-xanadu",
-    "https://donyc.com/events/2026/11/6/adult-skate-night-ft-dj-suave-skate-tickets"
+    "https://www.atly.com/gluten-free/location/Sottocasa7",
+    "https://frankiapp.com/business/sottocasa-pizzeria-29062.md"
    ],
-   "trip": "Métro 6 jusqu'à 14 St-Union Sq, puis L jusqu'à Jefferson St et 3 min à pied, environ 45 min",
-   "access": "Venir par le métro L à Jefferson St, puis Starr St (2 rues) ; le soir, taxi ou VTC conseillé pour rentrer",
-   "mapsQuery": "Xanadu Roller Arts (Grown Folks Adult Skate, R&B et hip-hop sur roulettes, Bushwick), 262 Starr St",
-   "cuisine": null,
-   "placeType": "Danse & musique live",
-   "country": "US",
+   "mapsQuery": "Sottocasa Pizzeria Harlem (pizza napolitaine, pâte sans gluten), 227 Malcolm X Blvd",
+   "cuisine": "Italienne",
+   "placeType": "Restaurant",
+   "country": "IT",
    "pins": [
     {
-     "lat": 40.70645,
-     "lng": -73.92143
+     "lat": 40.80556,
+     "lng": -73.94701
     }
    ],
-   "walk103": null,
+   "walk103": 28,
    "shelter": "abri",
-   "desc": "Une piste de roller en parquet de 1 500 m², la première ouverte à New York depuis plus de dix ans, avec un bar au bord de la piste. Les soirées « Grown Folks Adult Skate » (réservées aux 21+) sont animées par DJ Big Bob : classiques R&B, funk, hip-hop et tubes de fête, on patine et on danse sur roulettes. D'autres soirées adultes ont lieu avec DJ Suave. Location de patins sur place."
+   "openHours": {
+    "0": [
+     [
+      720,
+      1320
+     ]
+    ],
+    "1": [
+     [
+      720,
+      1320
+     ]
+    ],
+    "2": [
+     [
+      720,
+      1320
+     ]
+    ],
+    "3": [
+     [
+      720,
+      1320
+     ]
+    ],
+    "4": [
+     [
+      720,
+      1320
+     ]
+    ],
+    "5": [
+     [
+      720,
+      1320
+     ]
+    ],
+    "6": [
+     [
+      720,
+      1320
+     ]
+    ]
+   },
+   "desc": "Une pizzeria napolitaine de quartier sur Lenox Ave, qui suit une technique centenaire avec des produits frais : pâte fine et moelleuse, garnitures classiques (margherita, marinara) et plus originales. Ambiance de quartier, terrasse aux beaux jours.",
+   "services": [
+    "Resto"
+   ]
   },
   {
-   "gf": "na",
-   "gfLabel": "Sans objet",
-   "gfNote": "",
    "seasons": [],
    "toConfirm": false,
    "auditNote": "",
+   "booking": "Sans réservation.",
    "price": "$",
    "priceFlags": {
     "free": false,
     "min": 1,
     "max": 1
    },
-   "id": "r1004",
-   "name": "Mark Morris Dance Center : hip-hop pour adultes (Fort Greene)",
-   "category": "Cours & Ateliers",
-   "zone": "Brooklyn",
-   "address": "3 Lafayette Ave (angle Flatbush Ave), Brooklyn, NY 11217",
-   "hours": "Hip-hop : lun 19h15-20h45 (tous niveaux) ; mer 19h30-21h (débutant) ; sam 11h30-13h (Hip-Hop Grooves) (planning 2026, relevé le 19 déc. 2026)",
-   "format": "Cours à l'unité de 1 h 30, sans engagement ; série « Intro » de 6 semaines pour démarrer de zéro ; même groupe d'habitués d'une semaine à l'autre.",
-   "about": "Le centre de danse d'une grande compagnie de Brooklyn, à côté de BAM : hip-hop pour adultes à petits prix, ambiance de quartier.",
-   "priceNote": "22 $ le cours (23 $ en 2027) ; carte 10 cours 205 $ ; forfait 8 cours par mois 152 $",
-   "booking": "Inscription en ligne sur markmorrisdancegroup.org (planning de la semaine et réservation).",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "id": "r980",
+   "name": "Harlem Shake (burgers et milkshakes, Lenox et 124th)",
+   "category": "Restaurants & Cafés",
+   "zone": "Harlem & Bronx",
+   "address": "100 W 124th St (angle Malcolm X Blvd), New York, NY 10027",
+   "hours": "Lun-jeu 11h-23h ; ven-sam 11h-2h (Time Out, relevé le 19 déc. 2026)",
+   "about": "Diner rétro chromé de Harlem : smash burgers, frites au suif et milkshakes réputés, dont le « Harlem Shake » au red velvet.",
+   "gfNote": "Pain à burger sans gluten proposé ; frites cuites dans la même friteuse que le reste (Find Me Gluten Free).",
+   "priceNote": "Burgers 7-9 $, milkshakes 4,50-6,25 $ (Time Out)",
    "tags": [
-    "Hip-hop & R&B",
-    "Cours",
-    "Danse",
-    "Débutante",
-    "Drop-in",
     "Perle cachée",
-    "Fort Greene"
+    "Burgers",
+    "Milkshakes",
+    "Diner",
+    "Harlem",
+    "Petit prix"
    ],
-   "url": "https://markmorrisdancegroup.org/dance-center/adult-classes/hip-hop",
-   "rating": "Centre de la Mark Morris Dance Group ; tarifs et planning relevés sur le site officiel le 19 déc. 2026",
-   "verification": "Vérifié le 19 déc. 2026 : en activité ; adresse et trajet à pied depuis le métro contrôlés contre les zones à éviter le soir (aucune à moins de 300 m) ; site officiel (tarifs 2026-2027, planning des cours adultes 2026, niveaux)",
+   "url": "",
+   "rating": "Recommandé par Time Out et NYC Tourism (relevé le 19 déc. 2026)",
+   "verification": "Vérifié le 19 déc. 2026 : ouvert ; trajet à pied depuis le métro contrôlé contre les zones à éviter le soir ; Time Out (adresse, horaires, carte, prix), Find Me Gluten Free (pain sans gluten)",
    "sources": [
-    "https://markmorrisdancegroup.org/dance-center/adult-classes/hip-hop",
-    "https://markmorrisdancegroup.org/dance-center/adult-classes/adult-class-policies/",
-    "https://markmorrisdancegroup.org/wp-content/uploads/2026/03/2026-Class-Schedule.pdf"
+    "https://www.timeout.com/newyork/restaurants/harlem-shake",
+    "https://findmeglutenfree.com/biz/harlem-shake/6729679445295104"
    ],
-   "trip": "Métro 4 ou 5 (depuis 86 St) jusqu'à Nevins St, puis 3 min à pied, environ 40 min",
-   "mapsQuery": "Mark Morris Dance Center : hip-hop pour adultes (Fort Greene), 3 Lafayette Ave",
-   "cuisine": null,
-   "placeType": "Cours de danse",
+   "mapsQuery": "Harlem Shake (burgers et milkshakes, Lenox et 124th), 100 W 124th St",
+   "cuisine": "Américaine",
+   "placeType": "Restaurant",
    "country": "US",
    "pins": [
     {
-     "lat": 40.68689,
-     "lng": -73.97886
+     "lat": 40.80707,
+     "lng": -73.94591
     }
    ],
-   "walk103": null,
+   "walk103": 30,
    "shelter": "abri",
-   "desc": "Les studios lumineux de la compagnie de Mark Morris, en face de BAM. Trois cours de hip-hop pour adultes chaque semaine : le lundi soir tous niveaux, le mercredi soir pour débutantes (après la série d'initiation ou avec un peu d'expérience), le samedi matin « Hip-Hop Grooves ». Le lundi, un cours de jazz funk au même horaire. Les cours d'à côté : danse ouest-africaine (mercredi et jeudi soir) et afro-caribéenne (samedi après-midi)."
+   "openHours": {
+    "0": [
+     [
+      660,
+      1380
+     ]
+    ],
+    "1": [
+     [
+      660,
+      1380
+     ]
+    ],
+    "2": [
+     [
+      660,
+      1380
+     ]
+    ],
+    "3": [
+     [
+      660,
+      1380
+     ]
+    ],
+    "4": [
+     [
+      660,
+      1560
+     ]
+    ],
+    "5": [
+     [
+      660,
+      1560
+     ]
+    ]
+   },
+   "desc": "Un petit diner rétro tout en chrome et néons, ouvert en 2013 et adopté par le quartier. On y va pour le Harlem Classic (smash burger au fromage, autour de 7 $), les frites jerk, le hot-dog Sonoran et surtout les milkshakes, réputés parmi les meilleurs de Harlem : le « Harlem Shake » au red velvet, vanille, chocolat ou cookies. Mur de photos de figures de Harlem.",
+   "services": [
+    "Resto"
+   ]
   },
   {
-   "gf": "na",
-   "gfLabel": "Sans objet",
-   "gfNote": "",
    "seasons": [],
    "toConfirm": false,
    "auditNote": "",
+   "booking": "Sans réservation.",
    "price": "$$",
    "priceFlags": {
     "free": false,
     "min": 2,
     "max": 2
    },
-   "id": "r1005",
-   "name": "Peridance : hip-hop débutant le samedi et le lundi soir (Union Square)",
-   "category": "Cours & Ateliers",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "id": "r981",
+   "name": "Dinosaur Bar-B-Que (travers de porc et musique live, West Harlem)",
+   "category": "Restaurants & Cafés",
+   "zone": "Harlem & Bronx",
+   "address": "700 W 125th St (angle 12th Ave), New York, NY 10027",
+   "hours": "Lun-mer 12h-21h ; jeu 12h-22h ; ven-sam 12h-23h ; dim 12h-21h (site officiel, relevé le 19 déc. 2026)",
+   "about": "Grand barbecue façon relais de bikers sous le viaduc de Riverside Drive : travers de porc fumés, ambiance blues, concerts certains soirs.",
+   "gfNote": "Options sans gluten à la carte : demander au serveur (site officiel).",
+   "priceNote": "Prix moyens (barbecue)",
+   "tags": [
+    "Perle cachée",
+    "Barbecue",
+    "Musique live",
+    "Harlem"
+   ],
+   "url": "https://dinosaurbarbque.com/locations/harlem",
+   "rating": "Institution de West Harlem, recommandée par Time Out (relevé le 19 déc. 2026)",
+   "verification": "Vérifié le 19 déc. 2026 : ouvert ; trajet à pied depuis le métro contrôlé contre les zones à éviter le soir ; site officiel (horaires, options sans gluten, concerts), Time Out",
+   "sources": [
+    "https://dinosaurbarbque.com/locations/harlem",
+    "https://www.timeout.com/newyork/restaurants/dinosaur-bar-b-que"
+   ],
+   "mapsQuery": "Dinosaur Bar-B-Que (travers de porc et musique live, West Harlem), 700 W 125th St",
+   "cuisine": "Américaine",
+   "placeType": "Restaurant",
+   "country": "US",
+   "pins": [
+    {
+     "lat": 40.81795,
+     "lng": -73.96042
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      720,
+      1260
+     ]
+    ],
+    "1": [
+     [
+      720,
+      1260
+     ]
+    ],
+    "2": [
+     [
+      720,
+      1260
+     ]
+    ],
+    "3": [
+     [
+      720,
+      1320
+     ]
+    ],
+    "4": [
+     [
+      720,
+      1380
+     ]
+    ],
+    "5": [
+     [
+      720,
+      1380
+     ]
+    ],
+    "6": [
+     [
+      720,
+      1260
+     ]
+    ]
+   },
+   "desc": "Un immense barbecue au pied du viaduc de Riverside Drive, en West Harlem : travers de porc fumés au bois, brisket, poulet, mac and cheese et cornbread, servis dans une ambiance bruyante et chaleureuse de relais blues. Des groupes de blues et de soul jouent certains soirs (programme « Harlem Events » sur le site), karaoké certains autres. À 5 minutes du métro 1 (125th St) et du quai de Harlem sur l'Hudson.",
+   "services": [
+    "Resto"
+   ]
+  },
+  {
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "booking": "Sans réservation.",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "id": "r982",
+   "name": "The Ear Inn (jazz gratuit le dimanche soir, maison de 1817)",
+   "category": "Danse & Musique",
    "zone": "Downtown",
-   "address": "126 E 13th St (entre 3rd et 4th Ave), New York, NY 10003",
-   "hours": "Hip-hop débutant : sam 16h30-18h ; lun 18h-19h30 et 19h-20h30 (CourseHorse, planning jusqu'en juin 2027, relevé le 19 déc. 2026)",
-   "format": "Cours à l'unité de 1 h 30, petits groupes, 18+ ; niveaux Intro (aucune expérience), Débutant, Débutant avancé.",
-   "about": "Grand centre de danse près d'Union Square : du hip-hop débutant en fin de semaine et le lundi soir, avec des profs de la scène street dance.",
-   "priceNote": "27 $ le cours ; carte 10 cours 250 $ (valable 4 mois)",
-   "booking": "Réservation sur peridance.com ou CourseHorse ; arriver 15 min avant (au-delà de 15 min de retard, la place peut être perdue).",
+   "address": "326 Spring St (entre Washington et Greenwich St), New York, NY 10013",
+   "hours": "Bar tous les jours 11h30-4h ; jazz le dimanche 20h-23h (site officiel, relevé le 19 déc. 2026)",
+   "about": "Un des plus vieux bars de New York, dans une maison de 1817 : chaque dimanche soir, jazz traditionnel gratuit avec les EarRegulars.",
+   "priceNote": "🆓 Pas d'entrée ; on paie ses verres",
    "tags": [
-    "Hip-hop & R&B",
-    "Cours",
-    "Danse",
-    "Débutante",
-    "Drop-in",
-    "Union Square"
+    "Perle cachée",
+    "Gratuit",
+    "Jazz",
+    "Musique live",
+    "Dimanche",
+    "Soirée"
    ],
-   "url": "https://www.peridance.com/open-classes",
-   "rating": "Centre de danse de référence à Manhattan ; tarifs relevés sur peridance.com le 19 déc. 2026",
-   "verification": "Vérifié le 19 déc. 2026 : en activité ; adresse et trajet à pied depuis le métro contrôlés contre les zones à éviter le soir (aucune à moins de 300 m) ; peridance.com (tarifs, niveaux, règles), CourseHorse (horaires des cours débutants jusqu'en juin 2027)",
+   "url": "https://earinn.com/music-schedule",
+   "rating": "Concerts du dimanche depuis 2007, salués par NPR (Fresh Air) (relevé le 19 déc. 2026)",
+   "verification": "Vérifié le 19 déc. 2026 : ouvert ; trajet à pied depuis le métro contrôlé contre les zones à éviter le soir ; site officiel (programme, horaires, pas d'entrée), Hudson Square BID (programme 2026)",
    "sources": [
-    "https://www.peridance.com/open-classes",
-    "https://coursehorse.com/nyc/classes/performing-arts/dance/hip-hop-dance/street-styles--beginner-hip-hop"
+    "https://earinn.com/music-schedule",
+    "https://hudsonsquarebid.org/neighborhood/event/ear-inn-the-earregulars-2/"
    ],
-   "trip": "Métro 6 jusqu'à 14 St-Union Sq, puis 6 min à pied, environ 25 min",
-   "mapsQuery": "Peridance : hip-hop débutant le samedi et le lundi soir (Union Square), 126 E 13th St",
+   "mapsQuery": "The Ear Inn (jazz gratuit le dimanche soir, maison de 1817), 326 Spring St",
    "cuisine": null,
-   "placeType": "Cours de danse",
-   "country": "US",
+   "placeType": "Bar musical",
+   "country": null,
    "pins": [
     {
-     "lat": 40.73288,
-     "lng": -73.98863
+     "lat": 40.72606,
+     "lng": -74.00967
     }
    ],
    "walk103": null,
    "shelter": "abri",
-   "desc": "Un des grands centres de danse de Manhattan, à quatre rues d'Union Square, avec des dizaines de cours ouverts chaque jour. Le hip-hop débutant a lieu le samedi en fin d'après-midi et le lundi soir (deux horaires), en petits groupes. L'accueil aide à choisir le niveau (frontdesk@peridance.com). Studios pros, vestiaires, et le reste du planning pour varier : house, heels, afro, contemporain."
+   "desc": "Une petite maison de briques de 1817, au bout de Spring St, devenue l'un des plus vieux bars de la ville : boiseries sombres et comptoir patiné. Tous les dimanches depuis 2007, de 20h à 23h, le trompettiste Jon-Erik Kellso et le guitariste Matt Munisteri (les EarRegulars) jouent du jazz de La Nouvelle-Orléans et de l'époque swing avec des invités, au milieu des clients. Entrée gratuite : arriver tôt pour avoir une place. Blues certains autres soirs.",
+   "services": [
+    "Bar"
+   ]
   },
   {
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "Programme non publié en ligne : la session du mardi tourne depuis 2007, la vérifier sur Google Maps avant d'y aller.",
+   "booking": "Sans réservation.",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "",
+   "id": "r983",
+   "name": "Mona's (hot jazz gratuit le mardi soir, East Village)",
+   "category": "Danse & Musique",
+   "zone": "Downtown",
+   "address": "224 Avenue B (entre 13th et 14th St), New York, NY 10009",
+   "hours": "Jazz le mardi de 21h jusque tard dans la nuit (relevé le 19 déc. 2026)",
+   "about": "Bar de quartier sans chichis où, chaque mardi depuis 2007, le Mona's Hot Four joue du jazz des années 1920 et invite les musiciens à le rejoindre.",
+   "priceNote": "🆓 Pas d'entrée ; verres bon marché pour Manhattan, pourboire aux musiciens",
+   "tags": [
+    "Perle cachée",
+    "Gratuit",
+    "Jazz",
+    "Musique live",
+    "Swing",
+    "Soirée"
+   ],
+   "url": "",
+   "rating": "Session du mardi depuis 2007 (Syncopated Times, Help New York, relevé le 19 déc. 2026)",
+   "verification": "Vérifié le 19 déc. 2026 : ouvert ; trajet à pied depuis le métro contrôlé contre les zones à éviter le soir ; Help New York (horaires, pas d'entrée), Syncopated Times et Jazz Generation (session du mardi)",
+   "sources": [
+    "https://helpnewyork.com/monas-tuesday-night-hot-jazz-east-village/",
+    "https://syncopatedtimes.com/tuesdays-at-monas/"
+   ],
+   "mapsQuery": "Mona's (hot jazz gratuit le mardi soir, East Village), 224 Avenue B",
+   "cuisine": null,
+   "placeType": "Bar musical",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.72907,
+     "lng": -73.97837
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Un bar de quartier un peu usé, avec billard au fond et un très bon juke-box. Chaque mardi depuis 2007, le clarinettiste Dennis Lichtman et le Mona's Hot Four jouent du jazz « hot » des années 1920 et 1930 ; au fil de la soirée, d'autres musiciens les rejoignent et des danseurs de swing se lancent entre les tables. Pas d'entrée : on laisse un pourboire aux musiciens. Mieux vaut y aller tôt (21h-23h) : c'est plus calme et le retour se fait à une heure raisonnable.",
+   "services": [
+    "Bar"
+   ]
+  },
+  {
    "seasons": [],
    "toConfirm": false,
    "auditNote": "",
+   "booking": "Sans réservation.",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "id": "r984",
+   "name": "11th St. Bar (jazz gratuit le lundi soir, pub irlandais)",
+   "category": "Danse & Musique",
+   "zone": "Downtown",
+   "address": "510 E 11th St (entre Avenue A et Avenue B), New York, NY 10009",
+   "hours": "Jazz le lundi 20h-23h (Jazz Generation, relevé le 19 déc. 2026)",
+   "about": "Pub irlandais de l'East Village : chaque lundi, le pianiste Richard Clements et son quintette jouent du jazz, sans entrée.",
+   "priceNote": "🆓 Pas d'entrée ; on consomme au bar",
+   "tags": [
+    "Perle cachée",
+    "Gratuit",
+    "Jazz",
+    "Musique live",
+    "Lundi",
+    "Soirée"
+   ],
+   "url": "",
+   "rating": "Session du lundi « Keyed Up! » (Jazz Generation, déc. 2025 ; relevé le 19 déc. 2026)",
+   "verification": "Vérifié le 19 déc. 2026 : ouvert ; trajet à pied depuis le métro contrôlé contre les zones à éviter le soir ; Jazz Generation (lundi 20h-23h, pas d'entrée, musiciens)",
+   "sources": [
+    "https://jazzgeneration.org/events/g4pgnycszfrhfsg",
+    "https://jazzgeneration.org/keyed-up-key-events/2025/12/15/richard-clements-11th-street-bar"
+   ],
+   "mapsQuery": "11th St. Bar (jazz gratuit le lundi soir, pub irlandais), 510 E 11th St",
+   "cuisine": null,
+   "placeType": "Bar musical",
+   "country": "IE",
+   "pins": [
+    {
+     "lat": 40.72796,
+     "lng": -73.98063
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Un pub irlandais chaleureux, tout en bois sombre, sur une rue calme de l'East Village. Le lundi soir de 20h à 23h, le pianiste Richard Clements (formé auprès de Barry Harris, passé par l'orchestre d'Archie Shepp à Paris) joue avec des pointures du jazz new-yorkais comme Joe Magnarelli ou Grant Stewart. Pas d'entrée : le bar demande seulement de consommer.",
+   "services": [
+    "Bar"
+   ]
+  },
+  {
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "booking": "Sans réservation.",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "id": "r985",
+   "name": "Bar Bayeux (jazz gratuit presque tous les soirs, Prospect Lefferts Gardens)",
+   "category": "Danse & Musique",
+   "zone": "Brooklyn",
+   "address": "1066 Nostrand Ave (entre Rutland Rd et Midwood St), Brooklyn, NY 11225",
+   "hours": "Concerts mar-sam : jam session le mardi 20h-23h ; mer, jeu et ven sets à 20h et 21h30 ; happy hour jazz jeu-ven vers 17h30 ; duos le samedi 18h-19h30 (programme ma.to, relevé le 19 déc. 2026)",
+   "about": "Petit bar de quartier de Brooklyn devenu une adresse des musiciens de jazz : concerts gratuits presque tous les soirs, jam le mardi.",
+   "priceNote": "🆓 Entrée gratuite ; un verre minimum demandé certains soirs",
+   "tags": [
+    "Perle cachée",
+    "Gratuit",
+    "Jazz",
+    "Musique live",
+    "Brooklyn",
+    "Soirée"
+   ],
+   "url": "",
+   "rating": "Programme 2026 relayé par The New York City Jazz Record (relevé le 19 déc. 2026)",
+   "verification": "Vérifié le 19 déc. 2026 : ouvert ; trajet à pied depuis le métro contrôlé contre les zones à éviter le soir ; ma.to (programme du 17 déc., entrée gratuite), The New York City Jazz Record (déc. 2025, soirées régulières)",
+   "sources": [
+    "https://ma.to/venue/barbayeux",
+    "https://nycjazzrecord.com/wp-content/uploads/2025/11/tnycjr202512.pdf"
+   ],
+   "mapsQuery": "Bar Bayeux (jazz gratuit presque tous les soirs, Prospect Lefferts Gardens), 1066 Nostrand Ave",
+   "cuisine": null,
+   "placeType": "Bar musical",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.65976,
+     "lng": -73.95053
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Un petit bar de quartier de Prospect Lefferts Gardens, où jouent presque chaque soir des musiciens de jazz très respectés (trios, quartettes, duos) tout près du public. Entrée gratuite, pas de billet. Jam session ouverte le mardi soir, happy hour en musique le jeudi et le vendredi en fin d'après-midi. Le public est surtout du quartier. Métro 2/5 à Sterling St ou Winthrop St, à 5 minutes.",
+   "services": [
+    "Bar"
+   ]
+  },
+  {
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "booking": "Sans réservation.",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "id": "r986",
+   "name": "American Legion Post 398 (jam de jazz gratuite le dimanche, Harlem)",
+   "category": "Danse & Musique",
+   "zone": "Harlem & Bronx",
+   "address": "248 W 132nd St (entre Adam Clayton Powell Jr. Blvd et Frederick Douglass Blvd), New York, NY 10027",
+   "hours": "Jam session le dimanche 18h-22h (Big Apple Jazz, nov. 2025 ; relevé le 19 déc. 2026)",
+   "about": "Le « secret le mieux gardé de Harlem » : le club des anciens combattants ouvre ses portes à une jam de jazz gratuite chaque dimanche soir, avec soul food à petit prix.",
+   "priceNote": "🆓 Entrée gratuite ; soul food et verres à petits prix",
+   "tags": [
+    "Perle cachée",
+    "Gratuit",
+    "Jazz",
+    "Musique live",
+    "Harlem",
+    "Dimanche",
+    "Soul food"
+   ],
+   "url": "",
+   "rating": "Recommandé par Time Out et Spotted by Locals ; session du dimanche confirmée par Big Apple Jazz (nov. 2025)",
+   "verification": "Vérifié le 19 déc. 2026 : ouvert ; trajet à pied depuis le métro contrôlé contre les zones à éviter le soir ; Big Apple Jazz (dimanche 18h-22h, ouvert à tous), Time Out (adresse, entrée gratuite, soul food)",
+   "sources": [
+    "https://bigapplejazz.com/2025/11/14/real-harlem-jazz-scene-update/",
+    "https://www.timeout.com/newyork/music/american-legion-colonel-charles-young-post-398"
+   ],
+   "access": "Venir par le métro A, B, C ou D à 125th St (St Nicholas Ave), puis St Nicholas Ave, W 129th St et Frederick Douglass Blvd jusqu'à 132nd St (environ 9 min), ou par le métro B ou C à 135th St (St Nicholas Ave) ; ne pas venir par Lenox Ave : secteur à éviter le soir de 127th à 131st St autour de Lenox Ave ; ne pas aller au nord de 134th St sur Adam Clayton Powell Jr. Blvd (secteur à éviter de 135th à 141st St) ; retour après 22h : taxi ou VTC conseillé",
+   "mapsQuery": "American Legion Post 398 (jam de jazz gratuite le dimanche, Harlem), 248 W 132nd St",
+   "cuisine": "Soul food",
+   "placeType": "Bar musical",
+   "country": "US",
+   "pins": [
+    {
+     "lat": 40.81406,
+     "lng": -73.9467
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Sur 132nd St, le foyer des anciens combattants du Colonel Charles Young Post 398 accueille depuis des années une jam session de jazz ouverte à tous le dimanche soir : un groupe maison et des musiciens de passage qui montent jouer un morceau. On s'installe avec les habitués, on commande un plat de soul food maison et un verre à petit prix. Entrée gratuite. Ambiance familiale, très peu de touristes.",
+   "services": [
+    "Bar"
+   ]
+  },
+  {
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "booking": "Sans réservation. Assister au culte en entier (souvent 2 h), tenue soignée (ni short ni casquette), pas de photos ni de vidéos, un petit don à la quête.",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "id": "r987",
+   "name": "Convent Avenue Baptist Church (gospel, Hamilton Heights)",
+   "category": "Danse & Musique",
+   "zone": "Harlem & Bronx",
+   "address": "420 W 145th St (angle Convent Ave), New York, NY 10031",
+   "hours": "Culte le dimanche matin (heure sur le calendrier du site ou au 212-234-6767) ; concert « All-Request » des Voices of Convent le 3e dimanche du mois (relevé le 19 déc. 2026)",
+   "about": "Taille : grande église néogothique (capacité non publiée), sept chœurs. Église de quartier de Hamilton Heights, loin des cars de touristes, réputée pour sa musique.",
+   "priceNote": "Gratuit (quête)",
+   "tags": [
+    "Perle cachée",
+    "Gospel",
+    "Dimanche",
+    "Chorale",
+    "Harlem",
+    "Gratuit"
+   ],
+   "url": "https://conventavenuebaptistchurch.snappages.site",
+   "rating": "Chœurs primés (site de l'église), cités par le New York Sun et Lonely Planet (relevé le 19 déc. 2026)",
+   "verification": "Vérifié le 19 déc. 2026 : ouvert ; trajet à pied depuis le métro contrôlé contre les zones à éviter le soir ; site de l'église (chœurs, Aretha Franklin, Carnegie Hall, Grammy), New York Sun (sept chœurs), Lonely Planet",
+   "sources": [
+    "https://conventavenuebaptistchurch.snappages.site/cabc-music-ministry",
+    "https://www.nysun.com/article/arts-lift-every-voice-sing"
+   ],
+   "access": "Venir par le métro A, B, C ou D à 145th St (St Nicholas Ave), puis 145th St vers l'ouest jusqu'à Convent Ave (3 min) ; ne pas prendre le métro 1 à 145th St (Broadway) : secteur à éviter le soir sur Broadway de 141st à 145th St",
+   "mapsQuery": "Convent Avenue Baptist Church (gospel, Hamilton Heights), 420 W 145th St",
+   "cuisine": null,
+   "placeType": "Gospel (culte du dimanche)",
+   "country": "US",
+   "pins": [
+    {
+     "lat": 40.82466,
+     "lng": -73.94622
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Une grande église néogothique de Sugar Hill, fondée en 1940, fréquentée par les familles du quartier plus que par les groupes de touristes, qui se concentrent autour de 125th St. Sa musique est réputée : le Sanctuary Choir a chanté avec Aretha Franklin et enregistré un disque nommé aux Grammy Awards avec la soprano Barbara Conrad ; les Voices of Convent, son chœur gospel, passent pour l'un des meilleurs de la ville ; l'Inspirational Ensemble a chanté à Carnegie Hall. Les offices du dimanche matin se suivent en tenue soignée."
+  },
+  {
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "booking": "Pas de réservation : file d'attente fréquente, surtout le soir et le week-end ; venir tôt le matin ou en milieu d'après-midi.",
    "price": "$$",
    "priceFlags": {
     "free": false,
     "min": 2,
     "max": 2
    },
-   "id": "r1006",
-   "name": "Broadway Dance Center : hip-hop tous niveaux et ateliers « Absolute Beginner » (Midtown)",
-   "category": "Cours & Ateliers",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "id": "r988",
+   "name": "Ellen's Stardust Diner (les serveurs chantent Broadway)",
+   "category": "Restaurants & Cafés",
    "zone": "Midtown",
-   "address": "322 W 45th St (entre 8th et 9th Ave), New York, NY 10036",
-   "hours": "Plus de 300 cours par semaine, tous les jours ; ateliers débutants de 6 semaines dès le 10 janv. 2027 (site officiel, relevé le 19 déc. 2026)",
-   "format": "Cours à l'unité, sans abonnement ; ou atelier « Absolute Beginner » de 4 à 6 semaines (1 h 30 par semaine, 18+), en hip-hop ou afro.",
-   "about": "Le grand centre de danse de Broadway : le plus de cours de hip-hop de la ville, à tous les niveaux, et des ateliers pour démarrer de zéro.",
-   "priceNote": "29 $ le cours ; 5 cours 120 $, 10 cours 230 $ (valables 2 mois)",
-   "booking": "Compte gratuit et réservation sur broadwaydancecenter.com ; sans réservation possible selon les places.",
+   "address": "1650 Broadway (angle 51st St), New York, NY 10019",
+   "hours": "Tous les jours 7h-minuit (site officiel, relevé le 19 déc. 2026)",
+   "about": "Diner rétro des années 1950 à Times Square, où les serveurs, futurs artistes de Broadway, chantent des airs de comédies musicales entre deux commandes.",
+   "gfNote": "Quelques plats « gluten-friendly », signalés sur la carte (site officiel).",
+   "priceNote": "Plats autour de 20-30 $ (prix de Times Square)",
    "tags": [
-    "Hip-hop & R&B",
-    "Cours",
-    "Danse",
-    "Débutante",
-    "En série",
-    "Drop-in",
-    "Times Square"
+    "Perle cachée",
+    "Diner",
+    "Comédie musicale",
+    "Insolite",
+    "Amis en visite"
    ],
-   "url": "https://broadwaydancecenter.com/abw",
-   "rating": "Centre de danse de référence ; tarifs et dates relevés sur broadwaydancecenter.com le 19 déc. 2026",
-   "verification": "Vérifié le 19 déc. 2026 : en activité ; adresse et trajet à pied depuis le métro contrôlés contre les zones à éviter le soir (aucune à moins de 300 m) ; site officiel (tarifs, dates des ateliers 2027, âge)",
+   "url": "https://ellensstardustdiner.com",
+   "rating": "Institution depuis 1987 (site officiel, Wikipedia, relevé le 19 déc. 2026)",
+   "verification": "Vérifié le 19 déc. 2026 : ouvert ; trajet à pied depuis le métro contrôlé contre les zones à éviter le soir ; site officiel (horaires, pas de réservation, sans gluten), NYC Tourism",
    "sources": [
-    "https://broadwaydancecenter.com/about/class-rates-policies",
-    "https://broadwaydancecenter.com/abw",
-    "https://www.timeout.com/newyork/dance/best-hip-hop-dance-classes-in-nyc"
+    "https://ellensstardustdiner.com/location/ellens-stardust-diner",
+    "https://en.wikipedia.org/wiki/Ellen%27s_Stardust_Diner"
    ],
-   "trip": "Métro 6 jusqu'à Grand Central, navette S jusqu'à Times Sq puis 8 min à pied, environ 35 min",
-   "mapsQuery": "Broadway Dance Center : hip-hop tous niveaux et ateliers « Absolute Beginner » (Midtown), 322 W 45th St",
-   "cuisine": null,
-   "placeType": "Cours de danse",
+   "mapsQuery": "Ellen's Stardust Diner (les serveurs chantent Broadway), 1650 Broadway",
+   "cuisine": "Américaine",
+   "placeType": "Restaurant",
    "country": "US",
    "pins": [
     {
-     "lat": 40.7595,
-     "lng": -73.98957
+     "lat": 40.76209,
+     "lng": -73.98368
     }
    ],
    "walk103": null,
    "shelter": "abri",
-   "desc": "Le centre de danse le plus fréquenté de Manhattan, près de Times Square, où passent danseurs pros et amateurs. On y trouve du hip-hop à tous les niveaux chaque jour, plus des ateliers « Absolute Beginner » de 6 semaines, sans aucune expérience (hip-hop ou afro, aussi heels et jazz) : sessions du 10 janv. au 18 févr. 2027, puis du 21 févr. au 1er avril. Arriver 45 min avant son premier cours pour créer son compte."
+   "openHours": {
+    "0": [
+     [
+      420,
+      1440
+     ]
+    ],
+    "1": [
+     [
+      420,
+      1440
+     ]
+    ],
+    "2": [
+     [
+      420,
+      1440
+     ]
+    ],
+    "3": [
+     [
+      420,
+      1440
+     ]
+    ],
+    "4": [
+     [
+      420,
+      1440
+     ]
+    ],
+    "5": [
+     [
+      420,
+      1440
+     ]
+    ],
+    "6": [
+     [
+      420,
+      1440
+     ]
+    ]
+   },
+   "desc": "Un diner au décor des années 1950 (banquettes, néons, souvenirs de Broadway) où les serveurs, les « Stardusters », sont des chanteurs qui préparent des auditions de Broadway : ils chantent à tour de rôle des airs de comédies musicales, debout sur les banquettes ou dans l'allée, de l'ouverture à la fermeture. La cuisine est celle d'un diner classique (burgers, pancakes, milkshakes) ; on y va pour le spectacle. Lieu touristique, mais à voir une fois.",
+   "services": [
+    "Resto"
+   ]
   },
   {
-   "gf": "na",
-   "gfLabel": "Sans objet",
-   "gfNote": "",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "Horaires précis non publiés par les guides : vérifier sur Google Maps (petit-déjeuner et déjeuner).",
+   "booking": "Sans réservation : file d'attente le week-end ; en semaine, c'est calme.",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "id": "r989",
+   "name": "Tom's Restaurant (diner de 1936, Prospect Heights)",
+   "category": "Restaurants & Cafés",
+   "zone": "Brooklyn",
+   "address": "782 Washington Ave (angle Sterling Pl), Brooklyn, NY 11238",
+   "hours": "Petit-déjeuner et déjeuner, tous les jours dès le matin (relevé le 19 déc. 2026)",
+   "about": "Diner familial ouvert en 1936, tenu par la troisième génération : banquettes, comptoir, pancakes à la ricotta et au citron, egg cream « exceptionnel ».",
+   "gfNote": "Carte de diner au blé ; œufs, omelettes et pommes de terre sans pain possibles.",
+   "priceNote": "Petit budget (diner de quartier)",
+   "tags": [
+    "Perle cachée",
+    "Diner",
+    "Institution",
+    "Petit-déjeuner",
+    "Brunch",
+    "Brooklyn"
+   ],
+   "url": "",
+   "rating": "Recommandé par The Infatuation (17 meilleurs diners de New York, sept. 2025) et Time Out",
+   "verification": "Vérifié le 19 déc. 2026 : ouvert ; trajet à pied depuis le métro contrôlé contre les zones à éviter le soir ; The Infatuation (plats, file), Wikipedia (1936, famille, adresse)",
+   "sources": [
+    "https://www.theinfatuation.com/new-york/guides/best-diners-nyc",
+    "https://en.wikipedia.org/wiki/Tom%27s_Restaurant_(Prospect_Heights)"
+   ],
+   "mapsQuery": "Tom's Restaurant (diner de 1936, Prospect Heights), 782 Washington Ave",
+   "cuisine": "Américaine",
+   "placeType": "Restaurant",
+   "country": "US",
+   "pins": [
+    {
+     "lat": 40.67457,
+     "lng": -73.96314
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Ouvert en 1936 et toujours tenu par la même famille (la troisième génération), ce diner de quartier de Prospect Heights a gardé son comptoir et ses banquettes. Les habitués y viennent pour les pancakes à la ricotta et au citron, le French toast, les œufs et l'egg cream, jugé exceptionnel par The Infatuation. À deux pas du Brooklyn Museum et du Jardin botanique.",
+   "services": [
+    "Resto"
+   ]
+  },
+  {
    "seasons": [],
    "toConfirm": false,
    "auditNote": "",
+   "booking": "Sans réservation.",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "id": "r990",
+   "name": "Mike's Coffee Shop (diner des années 1950, Clinton Hill)",
+   "category": "Restaurants & Cafés",
+   "zone": "Brooklyn",
+   "address": "328 DeKalb Ave (angle St James Pl), Brooklyn, NY 11205",
+   "hours": "Tous les jours 6h-16h (Time Out, relevé le 19 déc. 2026)",
+   "about": "Petit diner d'angle qui sert des petits-déjeuners depuis les années 1950, en bordure du campus de Pratt : banquettes en vitrine, café à volonté, espèces seulement.",
+   "gfNote": "Carte de diner au blé ; œufs et pommes de terre sans pain possibles.",
+   "priceNote": "Petit-déjeuner complet pour moins de 20 $ ; espèces seulement (Time Out)",
+   "tags": [
+    "Perle cachée",
+    "Diner",
+    "Petit-déjeuner",
+    "Petit prix",
+    "Brooklyn"
+   ],
+   "url": "",
+   "rating": "Recommandé par The Infatuation (meilleurs diners de New York, sept. 2025) et Time Out",
+   "verification": "Vérifié le 19 déc. 2026 : ouvert ; trajet à pied depuis le métro contrôlé contre les zones à éviter le soir ; Time Out (horaires, prix, espèces), The Infatuation (décor, plats)",
+   "sources": [
+    "https://timeout.com/newyork/restaurants/mikes-coffee-shop",
+    "https://www.theinfatuation.com/new-york/guides/best-diners-nyc"
+   ],
+   "mapsQuery": "Mike's Coffee Shop (diner des années 1950, Clinton Hill), 328 DeKalb Ave",
+   "cuisine": "Américaine",
+   "placeType": "Restaurant",
+   "country": "US",
+   "pins": [
+    {
+     "lat": 40.68978,
+     "lng": -73.96519
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      360,
+      960
+     ]
+    ],
+    "1": [
+     [
+      360,
+      960
+     ]
+    ],
+    "2": [
+     [
+      360,
+      960
+     ]
+    ],
+    "3": [
+     [
+      360,
+      960
+     ]
+    ],
+    "4": [
+     [
+      360,
+      960
+     ]
+    ],
+    "5": [
+     [
+      360,
+      960
+     ]
+    ],
+    "6": [
+     [
+      360,
+      960
+     ]
+    ]
+   },
+   "desc": "Un petit diner d'angle qui n'a presque pas changé depuis les années 1950 : banquettes le long des vitres, tabourets au comptoir, habitués du quartier et étudiants du Pratt Institute voisin. Sandwichs aux œufs à partir de 3,25 $, œufs et home fries, French toast, grits beurrés, café à volonté à 2,50 $. Espèces seulement.",
+   "services": [
+    "Resto"
+   ]
+  },
+  {
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "Horaires relevés par Time Out en 2017 : vérifier sur Google Maps.",
+   "booking": "Sans réservation.",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "id": "r991",
+   "name": "Joe Junior (le burger de diner, Gramercy)",
+   "category": "Restaurants & Cafés",
+   "zone": "Downtown",
+   "address": "167 3rd Ave (angle E 16th St), New York, NY 10003",
+   "hours": "Tous les jours tôt le matin jusqu'au soir (Time Out : 6h-23h30 ; relevé le 19 déc. 2026)",
+   "about": "Minuscule diner à l'ancienne : comptoir en Formica, banquettes usées, objets oubliés par les clients sur les murs, et l'un des meilleurs burgers sans chichis de la ville.",
+   "gfNote": "Carte de diner au blé ; rien de sans gluten signalé.",
+   "priceNote": "Burger autour de 7 $",
+   "tags": [
+    "Perle cachée",
+    "Diner",
+    "Burgers",
+    "Petit prix",
+    "Typique NY"
+   ],
+   "url": "",
+   "rating": "Recommandé par The Infatuation (meilleurs diners de New York, sept. 2025) et Time Out",
+   "verification": "Vérifié le 19 déc. 2026 : ouvert ; trajet à pied depuis le métro contrôlé contre les zones à éviter le soir ; The Infatuation (décor, burger, tuna melt), Time Out (horaires, prix)",
+   "sources": [
+    "https://www.theinfatuation.com/new-york/guides/best-diners-nyc",
+    "https://www.timeout.com/newyork/restaurants/joe-jr"
+   ],
+   "mapsQuery": "Joe Junior (le burger de diner, Gramercy), 167 3rd Ave",
+   "cuisine": "Américaine",
+   "placeType": "Restaurant",
+   "country": "US",
+   "pins": [
+    {
+     "lat": 40.73462,
+     "lng": -73.98622
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Un tout petit diner de Gramercy : long comptoir en Formica, banquettes usées, et sur les murs les objets oubliés par les clients (lunettes, clés). On y commande le cheeseburger (autour de 7 $), cité parmi les meilleurs burgers simples de New York, ou le tuna melt, encore plus apprécié par The Infatuation. Service rapide, habitués du quartier.",
+   "services": [
+    "Resto"
+   ]
+  },
+  {
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "Horaires précis non publiés par les guides : vérifier sur Google Maps.",
+   "booking": "Réservation possible sur Resy.",
    "price": "$$",
    "priceFlags": {
     "free": false,
     "min": 2,
     "max": 2
    },
-   "id": "r1007",
-   "name": "Steps on Broadway : atelier hip-hop pour adultes de 6 dimanches (Upper West Side)",
-   "category": "Cours & Ateliers",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "id": "r992",
+   "name": "Old John's Luncheonette (diner et glaces maison, près du Lincoln Center)",
+   "category": "Restaurants & Cafés",
    "zone": "Midtown",
-   "address": "2121 Broadway (angle 74th St), New York, NY 10023",
-   "hours": "Atelier hip-hop : le dimanche 16h-17h30, 6 semaines à partir du 10 janv. 2027 (site officiel, relevé le 19 déc. 2026)",
-   "format": "Série de 6 cours avec la même prof (Amy Mitchell) et le même groupe, 18+, pour adultes qui débutent ; ensuite, cours à l'unité.",
-   "about": "Le grand studio de l'Upper West Side : un atelier hip-hop du dimanche pour adultes, avec le même groupe pendant six semaines.",
-   "priceNote": "Atelier 180 $ les 6 cours ; ensuite 25 $ le cours (26 $ dès le 4 janv. 2027), 10 cours 220 $",
-   "booking": "Inscription en ligne sur stepsnyc.com (places limitées).",
+   "address": "148 W 67th St (entre Broadway et Amsterdam Ave), New York, NY 10023",
+   "hours": "Petit-déjeuner, déjeuner et dîner (relevé le 19 déc. 2026)",
+   "about": "Diner de quartier historique, rénové en 2021 : banquettes, enseigne « Ice Cream » en vitrail, glaces maison, burger épais, egg creams.",
+   "gfNote": "Rien de sans gluten signalé : demander.",
+   "priceNote": "Burger 16 $, tuna melt 14 $ (The Infatuation)",
    "tags": [
-    "Hip-hop & R&B",
-    "Cours",
-    "Danse",
-    "Débutante",
-    "En série",
-    "Upper West Side"
+    "Perle cachée",
+    "Diner",
+    "Glaces",
+    "Brunch",
+    "Lincoln Center"
    ],
-   "url": "https://www.stepsnyc.com/classes/workshops/ultimate-introductory-adult-dance-workshops/",
-   "rating": "Studio de référence ; dates et tarifs relevés sur stepsnyc.com le 19 déc. 2026",
-   "verification": "Vérifié le 19 déc. 2026 : en activité ; adresse et trajet à pied depuis le métro contrôlés contre les zones à éviter le soir (aucune à moins de 300 m) ; stepsnyc.com (atelier adultes 2027, tarifs 2026-2027, adresse)",
+   "url": "",
+   "rating": "Recommandé par The Infatuation (meilleurs diners de New York, sept. 2025) et Time Out",
+   "verification": "Vérifié le 19 déc. 2026 : ouvert ; trajet à pied depuis le métro contrôlé contre les zones à éviter le soir ; The Infatuation (décor, plats, prix, Resy), Time Out (réouverture 2021)",
    "sources": [
-    "https://www.stepsnyc.com/classes/workshops/ultimate-introductory-adult-dance-workshops/",
-    "https://www.stepsnyc.com/classes/rates-regulations/"
+    "https://www.theinfatuation.com:443/new-york/reviews/old-johns-diner",
+    "https://www.timeout.com/newyork/news/beloved-upper-west-side-diner-old-johns-has-reopened-with-a-fresh-new-look-062421"
    ],
-   "trip": "Métro 6 jusqu'à 96 St, bus M96 jusqu'à Broadway puis métro 1 jusqu'à 72 St, environ 35 min",
-   "mapsQuery": "Steps on Broadway : atelier hip-hop pour adultes de 6 dimanches (Upper West Side), 2121 Broadway",
-   "cuisine": null,
-   "placeType": "Cours de danse",
+   "mapsQuery": "Old John's Luncheonette (diner et glaces maison, près du Lincoln Center), 148 W 67th St",
+   "cuisine": "Américaine",
+   "placeType": "Restaurant",
    "country": "US",
    "pins": [
     {
-     "lat": 40.78067,
-     "lng": -73.9817
+     "lat": 40.77485,
+     "lng": -73.9826
     }
    ],
    "walk103": null,
    "shelter": "abri",
-   "desc": "Studio mythique de l'Upper West Side, au-dessus de Broadway. Son atelier « Ultimate Introductory Adult Workshop » de hip-hop réunit le même petit groupe d'adultes six dimanches de suite (16h-17h30, à partir du 10 janv. 2027), avec Amy Mitchell. Ensuite, cours débutant et débutant avancé à l'unité toute la semaine."
+   "desc": "Le diner du quartier du Lincoln Center, rouvert en 2021 avec un décor rafraîchi mais fidèle : banquettes, comptoir, enseigne « Ice Cream » en vitrail, jazz en fond sonore et serveurs là depuis des années. Burger épais au cheddar blanc (16 $), tuna melt, pain de viande, French toast à la challah, et surtout les glaces et sundaes maison. Pratique avant ou après un spectacle au Lincoln Center.",
+   "services": [
+    "Resto"
+   ]
+  },
+  {
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "booking": "Sans réservation.",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "id": "r993",
+   "name": "Brooklyn Farmacy & Soda Fountain (ancienne pharmacie, Carroll Gardens)",
+   "category": "Restaurants & Cafés",
+   "zone": "Brooklyn",
+   "address": "513 Henry St (angle Sackett St), Brooklyn, NY 11231",
+   "hours": "Lun-jeu 14h-22h ; ven 14h-23h ; sam 13h-23h ; dim 13h-22h (Time Out, relevé le 19 déc. 2026)",
+   "about": "Vraie pharmacie d'autrefois transformée en soda fountain : tiroirs d'apothicaire, comptoir d'époque, sundaes, floats et egg creams.",
+   "gfNote": "Glaces et egg creams sans pâte ; garnitures (brownies, biscuits) au blé.",
+   "priceNote": "Milkshakes et sundaes autour de 6-15 $",
+   "tags": [
+    "Perle cachée",
+    "Goûter",
+    "Glaces",
+    "Typique NY",
+    "Brooklyn"
+   ],
+   "url": "",
+   "rating": "Recommandé par Time Out et ABC7 (relevé le 19 déc. 2026)",
+   "verification": "Vérifié le 19 déc. 2026 : ouvert ; trajet à pied depuis le métro contrôlé contre les zones à éviter le soir ; Time Out (adresse, horaires, carte), ABC7 (egg cream, décor d'époque)",
+   "sources": [
+    "https://timeout.com/newyork/restaurants/brooklyn-farmacy-soda-fountain",
+    "https://abc7ny.com/videoClip/17295722/"
+   ],
+   "mapsQuery": "Brooklyn Farmacy & Soda Fountain (ancienne pharmacie, Carroll Gardens), 513 Henry St",
+   "cuisine": "Américaine",
+   "placeType": "Café",
+   "country": "US",
+   "pins": [
+    {
+     "lat": 40.68414,
+     "lng": -73.9994
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      840,
+      1320
+     ]
+    ],
+    "1": [
+     [
+      840,
+      1320
+     ]
+    ],
+    "2": [
+     [
+      840,
+      1320
+     ]
+    ],
+    "3": [
+     [
+      840,
+      1320
+     ]
+    ],
+    "4": [
+     [
+      840,
+      1380
+     ]
+    ],
+    "5": [
+     [
+      780,
+      1380
+     ]
+    ],
+    "6": [
+     [
+      780,
+      1320
+     ]
+    ]
+   },
+   "desc": "Dans une ancienne pharmacie de quartier, avec ses tiroirs d'apothicaire en bois et son comptoir d'origine, on sert des egg creams, des floats (une quinzaine de parfums, dont hibiscus et cherry cola), des milkshakes et des sundaes géants comme le Bandana Split. Ambiance de quartier, familles et voisins. Métro F ou G à Carroll St.",
+   "services": [
+    "Café"
+   ]
+  },
+  {
+   "id": "r994",
+   "name": "Harlemite Peruvian Cuisine (péruvien, jardin caché, Lenox Ave)",
+   "category": "Restaurants & Cafés",
+   "zone": "Harlem & Bronx",
+   "address": "231 Malcolm X Blvd (Lenox Ave, entre 121st et 122nd St), New York, NY 10027",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "hours": "Lun-mer 16h-22h ; jeu 16h-21h ; ven fermé ; sam 12h-22h ; dim 12h-21h (site officiel, relevé le 19 déc. 2026)",
+   "booking": "Réservation conseillée le week-end (site officiel).",
+   "about": "Restaurant péruvien de quartier sur Lenox Ave : quelques tables sur le perron et un jardin caché à l'arrière, sous les guirlandes et le lierre.",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "gfNote": "Ceviche, poulet rôti (pollo a la brasa) et poisson grillé souvent sans gluten par nature ; le lomo saltado contient de la sauce soja : le dire en commandant.",
+   "priceNote": "Prix de quartier ; happy hour en semaine (site officiel)",
+   "tags": [
+    "Perle cachée",
+    "Péruvien",
+    "Brunch",
+    "Jardin",
+    "Harlem"
+   ],
+   "url": "https://harlemiterestaurant.com",
+   "rating": "9,5 sur Atly ; 5/5 sur Tripadvisor (relevé le 19 déc. 2026)",
+   "verification": "Vérifié le 19 déc. 2026 : site officiel (adresse, horaires, jardin), Atly (patio et jardin), Tripadvisor (tables dehors) ; trajet à pied depuis le métro contrôlé contre les zones à éviter le soir",
+   "sources": [
+    "https://harlemiterestaurant.com/",
+    "https://harlemiterestaurant.com/story",
+    "https://www.atly.com/location/HarlemitePeruvianCuisine"
+   ],
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "Le jardin ouvre à la belle saison.",
+   "mapsQuery": "Harlemite Peruvian Cuisine (péruvien, jardin caché, Lenox Ave), 231 Malcolm X Blvd",
+   "cuisine": "Péruvienne",
+   "placeType": "Restaurant",
+   "country": "PE",
+   "pins": [
+    {
+     "lat": 40.80562,
+     "lng": -73.94697
+    }
+   ],
+   "walk103": 28,
+   "shelter": "abri",
+   "desc": "Un petit restaurant péruvien de Lenox Ave, à deux pas de 125th St : quelques tables sur le perron côté rue et, au fond, un jardin caché sous les guirlandes lumineuses et le lierre, ouvert à la belle saison. À la carte : ceviche, lomo saltado, jalea (assiette de fruits de mer frits), poisson entier frit à la sauce coco, pollo a la brasa, papa rellena, tallarín a la huancaína. Le samedi et le dimanche, ouverture dès midi pour un repas tardif du week-end. Happy hour en semaine.",
+   "services": [
+    "Resto"
+   ]
   }
  ]
 }

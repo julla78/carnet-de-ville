@@ -7,7 +7,7 @@
    "theme": "Culture",
    "duration": 30,
    "area": "East Harlem",
-   "start": "103 St (ligne 6), 5 min à pied jusqu'à la 5e Avenue",
+   "start": "110 St (lignes 2 et 3), Lenox Ave : 10 min à pied par la 110th St (Central Park North) jusqu'à la 5e Avenue",
    "stops": [
     {
      "name": "El Museo del Barrio",
@@ -32,6 +32,10 @@
     }
    ],
    "gf": "r004",
+   "safety": {
+    "level": "jour",
+    "text": "Ne pas venir à pied depuis 103 St (ligne 6) : le chemin coupe par Carver Houses, entre Madison et Park Ave (secteur à éviter le soir). Retour par le même chemin, ou en bus M1, M2, M3 ou M4 sur la 5e Avenue."
+   },
    "cafe": {
     "name": "The Townhouse Cafe",
     "address": "1669 Lexington Ave",
@@ -39,154 +43,6 @@
    },
    "walkMinutes": 4,
    "desc": "Trente minutes sur le Museum Mile, à deux pas de 103 St : on longe El Museo del Barrio et le Museum of the City of New York, puis on entre au Conservatory Garden par ses grilles de 1894. Idéal pour une pause entre deux rendez-vous, sans billet à acheter."
-  },
-  {
-   "id": "w02",
-   "zone": "Uptown",
-   "title": "East Harlem en couleurs",
-   "theme": "Art",
-   "duration": 60,
-   "area": "East Harlem",
-   "start": "103 St (ligne 6)",
-   "stops": [
-    {
-     "name": "Fresque « The Spirit of East Harlem »",
-     "lat": 40.7902,
-     "lng": -73.9464,
-     "note": "Lexington Ave et 104e rue : la grande fresque emblématique du quartier, portraits de ses habitants."
-    },
-    {
-     "name": "Julia de Burgos Latino Cultural Center",
-     "lat": 40.7919,
-     "lng": -73.9453,
-     "note": "Lexington Ave et 106e rue : centre culturel au nom de la poétesse portoricaine ; expos gratuites."
-    },
-    {
-     "name": "Graffiti Hall of Fame",
-     "lat": 40.7939,
-     "lng": -73.947,
-     "note": "Cour de l'école à Park Ave et 106e rue : un mur légendaire du graffiti depuis 1980 (visible depuis la rue)."
-    },
-    {
-     "name": "La Marqueta",
-     "lat": 40.7987,
-     "lng": -73.9451,
-     "note": "Sous les voies de Park Ave à la 115e : marché historique portoricain.",
-     "place": "r011"
-    }
-   ],
-   "gf": "r104",
-   "safety": {
-    "level": "jour",
-    "text": "Sûre de jour mais moins le soir : le quartier compte plus d'agressions signalées que la plupart des balades du guide. Le soir, restez sur les avenues animées et rentrez en taxi ou en métro."
-   },
-   "cafe": {
-    "place": "r104",
-    "name": "The Townhouse Cafe",
-    "address": "1669 Lexington Ave (105th St)",
-    "rating": "4,9/5 (209 avis Google)",
-    "note": ""
-   },
-   "walkMinutes": 17,
-   "desc": "Une heure pour voir East Harlem en couleurs : grandes fresques murales, le centre culturel Julia de Burgos, le Graffiti Hall of Fame et La Marqueta. Street art, histoire portoricaine et vie de quartier, à faire de jour."
-  },
-  {
-   "id": "w03",
-   "zone": "Uptown",
-   "title": "Renaissance de Harlem",
-   "theme": "Histoire afro-américaine",
-   "duration": 60,
-   "area": "Harlem",
-   "start": "135 St (lignes 2 et 3), Malcolm X Blvd",
-   "stops": [
-    {
-     "name": "Schomburg Center",
-     "lat": 40.8143,
-     "lng": -73.9408,
-     "note": "Centre de recherche de la NYPL sur la culture noire ; expos gratuites et cosmogramme de Langston Hughes dans le hall."
-    },
-    {
-     "name": "Abyssinian Baptist Church",
-     "lat": 40.8164,
-     "lng": -73.9403,
-     "note": "Une des grandes églises noires de New York (1808, bâtiment de 1923)."
-    },
-    {
-     "name": "Strivers' Row",
-     "lat": 40.8183,
-     "lng": -73.9444,
-     "note": "Rangées de maisons de 1891 sur les 138e et 139e rues ; panneaux « Walk your horses » encore visibles."
-    },
-    {
-     "name": "Apollo Theater",
-     "lat": 40.81,
-     "lng": -73.95,
-     "note": "125e rue : la scène d'Ella Fitzgerald et de l'Amateur Night."
-    },
-    {
-     "name": "Studio Museum in Harlem",
-     "lat": 40.8086,
-     "lng": -73.9478,
-     "note": "Musée des artistes d'ascendance africaine, rouvert fin 2025 dans un nouveau bâtiment."
-    }
-   ],
-   "gf": "r037",
-   "safety": {
-    "level": "jour",
-    "text": "Sûre de jour mais moins le soir : le quartier compte plus d'agressions signalées que la plupart des balades du guide. Le soir, restez sur les avenues animées et rentrez en taxi ou en métro."
-   },
-   "cafe": {
-    "place": "r329",
-    "name": "NBHD Brûlée",
-    "address": "2620 Frederick Douglass Blvd",
-    "rating": "4,6/5 (514 avis Google)",
-    "note": ""
-   },
-   "walkMinutes": 31,
-   "desc": "Une heure sur les traces de la Harlem Renaissance : le Schomburg Center, l'Abyssinian Baptist Church, les maisons de Strivers' Row, l'Apollo Theater et le Studio Museum. Architecture, musique et histoire afro-américaine en un seul parcours."
-  },
-  {
-   "id": "w04",
-   "zone": "Brooklyn",
-   "title": "Bed-Stuy et Weeksville",
-   "theme": "Histoire afro-américaine",
-   "duration": 60,
-   "area": "Brooklyn",
-   "start": "Utica Av (lignes A et C)",
-   "stops": [
-    {
-     "name": "Weeksville Heritage Center",
-     "lat": 40.6747,
-     "lng": -73.9258,
-     "note": "Maisons de l'une des premières communautés noires libres d'Amérique (1838)."
-    },
-    {
-     "name": "Stuyvesant Heights (MacDonough St)",
-     "lat": 40.6824,
-     "lng": -73.9342,
-     "note": "Brownstones parmi les plus beaux de Brooklyn ; rues calmes et arborées."
-    },
-    {
-     "name": "Restoration Plaza",
-     "lat": 40.68,
-     "lng": -73.9478,
-     "note": "Fulton St : premier projet de développement communautaire du pays (1967), aujourd'hui siège de Cumbe.",
-     "place": "r090"
-    }
-   ],
-   "gf": "r129",
-   "gfNote": "Pâte sans gluten sur demande, mais four à bois commun : le signaler. À 2 rues de MacDonough St.",
-   "safety": {
-    "level": "jour",
-    "text": "Sûre de jour mais moins le soir : le quartier compte plus d'agressions signalées que la plupart des balades du guide. Le soir, restez sur les avenues animées et rentrez en taxi ou en métro."
-   },
-   "cafe": {
-    "name": "Cafe Bossa",
-    "address": "925 Marcy Ave",
-    "rating": "4,9/5 (207 avis Google)"
-   },
-   "walkMinutes": 37,
-   "desc": "Une heure à Bed-Stuy, du Weeksville Heritage Center (l'une des premières communautés noires libres d'Amérique) aux rangées de brownstones de Stuyvesant Heights, jusqu'à Restoration Plaza. Pause pizza au feu de bois chez Saraghina."
   },
   {
    "id": "w05",
@@ -688,12 +544,6 @@
      "note": "Broadway et 80e rue : l'épicerie fine où Kathleen se trompe de file (« cash only ») dans « Vous avez un message ». Le Café Lalo de la 83e, autre décor du film, est fermé définitivement."
     },
     {
-     "name": "Barney Greengrass",
-     "lat": 40.7884,
-     "lng": -73.9749,
-     "note": "Amsterdam Ave entre 86e et 87e : le « roi de l'esturgeon » (1908), où Kathleen déjeune dans le film. Un vrai décor de quartier."
-    },
-    {
      "name": "The Belnord (l'Arconia)",
      "lat": 40.7885,
      "lng": -73.9764,
@@ -713,7 +563,11 @@
     }
    ],
    "gf": "r116",
-   "gfNote": "100 % sans gluten, Columbus Ave entre 83e et 84e : un pâté de maisons à l'est entre Zabar's et Barney Greengrass.",
+   "gfNote": "100 % sans gluten, Columbus Ave entre 83e et 84e : un pâté de maisons à l'est de Zabar's.",
+   "safety": {
+    "level": "jour",
+    "text": "Rester sur Broadway, Columbus Ave et Riverside Drive ; le soir, éviter Amsterdam Ave entre la 84th et la 91st St (secteur à éviter)."
+   },
    "cafe": {
     "place": "r026",
     "name": "TAP NYC",
@@ -721,7 +575,7 @@
     "rating": "4,7/5 (1779 avis Google)",
     "note": ""
    },
-   "walkMinutes": 35,
+   "walkMinutes": 32,
    "desc": "Deux heures dans l'Upper West Side des comédies romantiques : le Café Luxembourg de « Quand Harry rencontre Sally », Verdi Square, Zabar's et Barney Greengrass de « Vous avez un message », l'immeuble d'« Only Murders in the Building », la maison de Kathleen Kelly et le jardin fleuri de Riverside Park de la scène finale. Pause pâtisserie sans gluten chez Posh Pop."
   },
   {
@@ -1087,55 +941,6 @@
    "desc": "Une heure de brownstones et de perrons autour de Marcus Garvey Park : Lenox Avenue entre 122e et 123e, West 122nd Street, Mount Morris Park West, Tour de guet de Marcus Garvey Park et West 120th Street. Pause avec options sans gluten chez The Good Good."
   },
   {
-   "id": "w22",
-   "zone": "Uptown",
-   "title": "Astor Row et les rues colorées de Central Harlem",
-   "theme": "Flânerie",
-   "duration": 30,
-   "area": "Harlem",
-   "start": "125 St (lignes 2 et 3)",
-   "stops": [
-    {
-     "name": "West 127th Street",
-     "lat": 40.8082,
-     "lng": -73.94302,
-     "note": "Entre la 5e Avenue et Lenox : rangée de maisons de brique rouge sous les arbres, très calme."
-    },
-    {
-     "name": "Astor Row (West 130th Street)",
-     "lat": 40.80966,
-     "lng": -73.94062,
-     "note": "Entre la 5e Avenue et Lenox : maisons de 1880-1883 avec vérandas en bois et jardins devant, un air de Sud des États-Unis unique à Manhattan."
-    },
-    {
-     "name": "West 131st Street",
-     "lat": 40.81199,
-     "lng": -73.94417,
-     "note": "Entre Lenox et Adam Clayton Powell : brownstones de toutes les couleurs, dans le quartier historique des 130e-132e rues."
-    },
-    {
-     "name": "Schomburg Center",
-     "lat": 40.81465,
-     "lng": -73.94099,
-     "note": "Pour finir : expositions gratuites sur la culture noire, et l'œuvre « Rivers » de Langston Hughes au sol du hall."
-    }
-   ],
-   "gfNote": "Pas de pause 100 % sans gluten vérifiée sur ce trajet ; la plus proche est The Good Good (options), Park Ave et 119e rue.",
-   "safety": {
-    "level": "jour",
-    "text": "Sûre de jour mais moins le soir : le quartier compte plus d'agressions signalées que la plupart des balades du guide. Le soir, restez sur les avenues animées et rentrez en taxi ou en métro."
-   },
-   "cafe": {
-    "place": "r037",
-    "name": "Mushtari Cafe",
-    "address": "34 W 126th St, Harlem",
-    "rating": "4,6/5 (238 avis Google)",
-    "note": ""
-   },
-   "walkMinutes": 17,
-   "desc": "Trente minutes dans les rues les plus colorées de Central Harlem, jusqu'aux vérandas d'Astor Row : West 127th Street, Astor Row (West 130th Street), West 131st Street et Schomburg Center."
-  },
-  {
    "id": "w23",
    "zone": "Uptown",
    "title": "Strivers' Row, rue par rue",
@@ -1334,6 +1139,10 @@
    ],
    "gfNote": "Pas de pause sans gluten vérifiée : pique-nique conseillé.",
    "season": "Automne : les falaises des Palisades rougissent en octobre. Printemps : le Heather Garden en fleurs.",
+   "safety": {
+    "level": "jour",
+    "text": "Parc calme de jour. Pour repartir des Cloîtres, revenir à 190 St (ligne A) par le parc ou prendre le bus M4 devant l'entrée ; ne pas descendre à pied vers Dyckman St (secteur à éviter le soir côté Inwood)."
+   },
    "cafe": {
     "name": "Buunni Coffee",
     "address": "213 Pinehurst Ave",
@@ -2645,12 +2454,6 @@
      "note": "Façades en grès et perrons doubles, rue large et calme."
     },
     {
-     "name": "Herbert Von King Park",
-     "lat": 40.68978,
-     "lng": -73.94664,
-     "note": "Le parc du quartier, amphithéâtre et concerts l'été."
-    },
-    {
      "name": "Halsey Street",
      "lat": 40.68251,
      "lng": -73.94193,
@@ -2661,14 +2464,14 @@
    "gfNote": "Options sans gluten, 350 Lewis Ave (Saraghina) : pâte sans gluten sur demande, four commun.",
    "safety": {
     "level": "jour",
-    "text": "Sûre de jour mais moins le soir : le quartier compte plus d'agressions signalées que la plupart des balades du guide. Le soir, restez sur les avenues animées et rentrez en taxi ou en métro."
+    "text": "Sûre de jour. Rester sur Hancock St, Jefferson Ave et Halsey St ; ne pas monter vers Herbert Von King Park ni Marcus Garvey Blvd (secteur à éviter le soir)."
    },
    "cafe": {
     "name": "Cafe Bossa",
     "address": "925 Marcy Ave",
     "rating": "4,9/5 (207 avis Google)"
    },
-   "walkMinutes": 36,
+   "walkMinutes": 20,
    "desc": "Une heure parmi les plus beaux brownstones de Bed-Stuy : Hancock Street, Jefferson Avenue, Herbert Von King Park et Halsey Street. Pause avec options sans gluten chez Pizzeria Saraghina."
   },
   {

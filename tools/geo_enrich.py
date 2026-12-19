@@ -280,7 +280,7 @@ def main():
         if "placeType" in patch:
             cu, _, co, pn = E[pid]; E[pid] = (cu, patch.pop("placeType"), co, pn)
         if "pins" in patch:
-            cu, ty, co, _ = E[pid]; E[pid] = (cu, ty, co, [pin(ll) for ll in patch.pop("pins")])
+            cu, ty, co, _ = E[pid]; E[pid] = (cu, ty, co, [pin(ll[:2], ll[2] if len(ll) > 2 else None) for ll in patch.pop("pins")])
         if "address" in patch: pl["mapsQuery"] = maps_query(patch.get("name", pl["name"]), patch["address"])
         pl.update(patch)
     data["count"] = len(data["places"])
@@ -295,6 +295,8 @@ def main():
         if pins:
             m = min(walk_minutes(p) for p in pins)
             pl["walk103"] = m if m <= 30 else None
+        if pl.pop("_noWalk103", False):  # marche depuis 103 St qui traverse une zone à éviter (tools/acces_2026_12_19.py)
+            pl["walk103"] = None
     path.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"{len(data['places'])} fiches enrichies ; sans pin (en ligne ou lieux variables) : {', '.join(missing)}")
 

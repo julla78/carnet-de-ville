@@ -21816,350 +21816,799 @@
    ]
   },
   {
-   "gf": "na",
-   "gfLabel": "Sans objet",
-   "gfNote": "",
    "seasons": [],
    "toConfirm": false,
    "auditNote": "",
+   "booking": "Réservation conseillée sur OpenTable (obligatoire pour le brunch gospel).",
+   "price": "$$$",
+   "priceFlags": {
+    "free": false,
+    "min": 3,
+    "max": 3
+   },
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "id": "r978",
+   "name": "Red Rooster (soul food, live music, Ginny's Supper Club au sous-sol)",
+   "category": "Restaurants & Cafés",
+   "zone": "Harlem & Bronx",
+   "address": "310 Malcolm X Blvd (Lenox Ave, entre 125th et 126th St), New York, NY 10027",
+   "hours": "Salle : lun-jeu 12h-21h30 ; ven 12h-22h30 ; sam 11h-22h30 ; dim 10h-21h30. Bar jusqu'à 23h (minuit ven-sam) (site officiel, relevé le 19 déc. 2026)",
+   "about": "Le restaurant de Marcus Samuelsson sur Lenox Ave : soul food revisitée, musique live presque tous les soirs, jazz le dimanche midi et brunch gospel au Ginny's Supper Club, le club caché au sous-sol.",
+   "gfNote": "Carte sans gluten dédiée (Atly) : la demander en arrivant.",
+   "priceNote": "Restaurant de chef, prix élevés ; brunch gospel 95 $ par personne (site officiel, relevé le 19 déc. 2026)",
+   "tags": [
+    "Perle cachée",
+    "Soul food",
+    "Musique live",
+    "Jazz",
+    "Gospel",
+    "Harlem",
+    "Soirée"
+   ],
+   "url": "https://www.redroosterharlem.com",
+   "rating": "Institution de Harlem depuis 2010 (site officiel, The Infatuation, relevé le 19 déc. 2026)",
+   "verification": "Vérifié le 19 déc. 2026 : ouvert ; trajet à pied depuis le métro contrôlé contre les zones à éviter le soir ; site officiel (horaires, Jazzy Sunday, brunch gospel), ma.to (concerts de décembre), Atly (carte sans gluten)",
+   "sources": [
+    "https://www.redroosterharlem.com/rooster-sundays",
+    "https://ma.to/venue/roosterharlem",
+    "https://theinfatuation.com/new-york/reviews/ginnys-supper-club"
+   ],
+   "access": "Venir par le métro 2/3 à 125th St (Lenox Ave) : la sortie est devant la porte ; secteur à éviter le soir à 135 m au nord, sur Lenox Ave de 127th à 131st St : ne pas remonter Lenox Ave au-delà de 126th St ; ne pas venir depuis la station 135th St (Lenox Ave) : le chemin traverse ce secteur",
+   "_enrich": [
+    "Américaine",
+    "Restaurant",
+    "US",
+    [
+     40.80795,
+     -73.94527
+    ]
+   ]
+  },
+  {
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "booking": "Sans réservation.",
    "price": "$$",
    "priceFlags": {
     "free": false,
     "min": 2,
     "max": 2
    },
-   "id": "r1001",
-   "name": "Brooklyn Bowl (concerts hip-hop et soirées R&B des années 90-2000, Williamsburg)",
-   "category": "Danse & Musique",
-   "zone": "Brooklyn",
-   "address": "61 Wythe Ave (entre N 11th et N 12th St), Brooklyn, NY 11249",
-   "hours": "Mer-ven 18h-tard ; sam-dim 11h-tard ; fermé lun et mar (site officiel, relevé le 19 déc. 2026)",
-   "about": "Bowling, scène et piste de danse dans un ancien entrepôt : légendes du hip-hop en concert et soirées où toute la salle danse sur les tubes R&B.",
-   "priceNote": "Billet selon la soirée (souvent 20 à 40 $) ; bowling en plus",
-   "booking": "Billets sur Ticketmaster depuis le site ; 21+ pour la plupart des soirées, pièce d'identité avec photo (passeport accepté, pas l'IDNYC).",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "id": "r979",
+   "name": "Sottocasa Pizzeria Harlem (pizza napolitaine, pâte sans gluten)",
+   "category": "Restaurants & Cafés",
+   "zone": "Harlem & Bronx",
+   "address": "227 Malcolm X Blvd (Lenox Ave, entre 121st et 122nd St), New York, NY 10027",
+   "hours": "Tous les jours 12h-22h (Franki, relevé le 19 déc. 2026)",
+   "about": "Pizzeria napolitaine de quartier sur Lenox Ave, avec terrasse : pâte à l'ancienne et pâte sans gluten très réussie.",
+   "gfNote": "Pâte à pizza sans gluten, jugée presque aussi bonne que la normale ; Atly la classe « adaptée aux cœliaques » (personnel formé, faible risque de contamination). Le dire en commandant.",
+   "priceNote": "Prix moyens (pizzeria)",
    "tags": [
-    "Hip-hop & R&B",
-    "Danser",
-    "Concert",
-    "Soirée",
-    "Williamsburg"
-   ],
-   "url": "https://brooklyn.brooklynbowl.com",
-   "rating": "Salle de référence du hip-hop live à Brooklyn (programme relevé sur le site officiel le 19 déc. 2026)",
-   "verification": "Vérifié le 19 déc. 2026 : en activité ; adresse et trajet à pied depuis le métro contrôlés contre les zones à éviter le soir (aucune à moins de 300 m) ; site officiel (horaires, âge, programme jusqu'en janv. 2027), Ticketmaster, ma.to (soirée Love in the Club du 5 sept. 2026)",
-   "sources": [
-    "https://brooklyn.brooklynbowl.com/faqs",
-    "https://brooklyn.brooklynbowl.com/",
-    "https://www.brooklynbowl.com/brooklyn/events/detail/ralph-mcdaniels-k7vgfbm5unxe_",
-    "https://ma.to/event/love-in-the-club-2000s-hip-hop-rb-party-05-sep-2026"
-   ],
-   "trip": "Métro 6 jusqu'à 14 St-Union Sq, puis L jusqu'à Bedford Av et 10 min à pied, environ 50 min",
-   "access": "Venir par le métro L à Bedford Av ou G à Nassau Av (rues animées, aucune zone à éviter sur le chemin) ; le soir tard, taxi ou VTC conseillé pour rentrer",
-   "_enrich": [
-    null,
-    "Danse & musique live",
-    "US",
-    [
-     40.72193,
-     -73.95762
-    ]
-   ]
-  },
-  {
-   "gf": "na",
-   "gfLabel": "Sans objet",
-   "gfNote": "",
-   "seasons": [],
-   "toConfirm": false,
-   "auditNote": "",
-   "price": "$",
-   "priceFlags": {
-    "free": false,
-    "min": 1,
-    "max": 1
-   },
-   "id": "r1002",
-   "name": "Lot45 (soirées R&B, hip-hop et caribéennes, Bushwick)",
-   "category": "Danse & Musique",
-   "zone": "Brooklyn",
-   "address": "411 Troutman St (angle Jefferson St), Brooklyn, NY 11237",
-   "hours": "Soirées le vendredi et le samedi, 22h-4h (programme sur ma.to et DoNYC, relevé le 19 déc. 2026)",
-   "about": "Grand club de quartier avec une vraie piste et une cour : on vient pour danser sur du R&B, du hip-hop, des classiques et de la musique caribéenne.",
-   "priceNote": "Entrée 10 $ avant 22h30, environ 20 $ après (RSVP gratuit en ligne)",
-   "booking": "RSVP gratuit sur DoNYC ou ma.to, paiement à l'entrée ; 21+, pièce d'identité avec photo.",
-   "tags": [
-    "Hip-hop & R&B",
-    "Danser",
-    "Soirée",
-    "Tard",
-    "Bushwick"
-   ],
-   "url": "https://ma.to/venue/lot45bushwick",
-   "rating": "Soirées R&B régulières en 2026 (ma.to, DoNYC, relevé le 19 déc. 2026)",
-   "verification": "Vérifié le 19 déc. 2026 : en activité ; adresse et trajet à pied depuis le métro contrôlés contre les zones à éviter le soir (aucune à moins de 300 m) ; ma.to (programme de déc. 2026), DoNYC (RNB Nights, prix, âge)",
-   "sources": [
-    "https://ma.to/venue/lot45bushwick",
-    "https://donyc.com/events/2026/11/28/rnb-nights-tickets"
-   ],
-   "trip": "Métro 6 jusqu'à 14 St-Union Sq, puis L jusqu'à Jefferson St, environ 45 min",
-   "access": "Le club est à 1 minute du métro L (Jefferson St) ; soirée jusqu'à 4h : taxi ou VTC conseillé pour rentrer",
-   "_enrich": [
-    null,
-    "Danse & musique live",
-    "US",
-    [
-     40.70695,
-     -73.92258
-    ]
-   ]
-  },
-  {
-   "gf": "na",
-   "gfLabel": "Sans objet",
-   "gfNote": "",
-   "seasons": [],
-   "toConfirm": false,
-   "auditNote": "",
-   "price": "$",
-   "priceFlags": {
-    "free": false,
-    "min": 1,
-    "max": 1
-   },
-   "id": "r1003",
-   "name": "Xanadu Roller Arts (Grown Folks Adult Skate, R&B et hip-hop sur roulettes, Bushwick)",
-   "category": "Danse & Musique",
-   "zone": "Brooklyn",
-   "address": "262 Starr St (entre Wyckoff et St Nicholas Ave), Brooklyn, NY 11237",
-   "hours": "Soirées adultes en semaine à 20h, selon le programme (Discotech et DoNYC, relevé le 19 déc. 2026)",
-   "about": "La grande piste de roller en bois de Bushwick : les soirées « Grown Folks » réservées aux adultes tournent au R&B, au funk et au hip-hop.",
-   "priceNote": "Entrée à partir de 18 $ ; location de patins en plus",
-   "booking": "Billets sur Discotech, DICE ou DoNYC ; 21+ aux soirées adultes, pièce d'identité officielle (pas de photo de pièce).",
-   "tags": [
-    "Hip-hop & R&B",
-    "Danser",
-    "Roller",
-    "Soirée",
     "Perle cachée",
-    "Bushwick"
+    "Italien",
+    "Pizza",
+    "Sans gluten",
+    "Harlem"
    ],
-   "url": "https://dice.fm/venue/xanadu-5knl",
-   "rating": "Recommandé par Time Out ; soirées Grown Folks en nov. 2026 (Discotech, relevé le 19 déc. 2026)",
-   "verification": "Vérifié le 19 déc. 2026 : en activité ; adresse et trajet à pied depuis le métro contrôlés contre les zones à éviter le soir (aucune à moins de 300 m) ; Time Out (adresse, piste, prix), Discotech (soirées Grown Folks du 24 nov. 2026 et suivantes, âge, DJ)",
+   "url": "",
+   "rating": "Recommandée par Atly (« Celiac friendly »), 4,3/5 sur Franki (relevé le 19 déc. 2026)",
+   "verification": "Vérifié le 19 déc. 2026 : ouvert ; trajet à pied depuis le métro contrôlé contre les zones à éviter le soir ; Atly (adresse, sans gluten), Franki (horaires)",
    "sources": [
-    "https://timeout.com/newyork/things-to-do/xanadu-roller-arts",
-    "https://app.discotech.me/events/38305374-grown-folks-adult-skate-ft-dj-big-bob-and-donna-edwards-skate-at-xanadu",
-    "https://donyc.com/events/2026/11/6/adult-skate-night-ft-dj-suave-skate-tickets"
+    "https://www.atly.com/gluten-free/location/Sottocasa7",
+    "https://frankiapp.com/business/sottocasa-pizzeria-29062.md"
    ],
-   "trip": "Métro 6 jusqu'à 14 St-Union Sq, puis L jusqu'à Jefferson St et 3 min à pied, environ 45 min",
-   "access": "Venir par le métro L à Jefferson St, puis Starr St (2 rues) ; le soir, taxi ou VTC conseillé pour rentrer",
    "_enrich": [
-    null,
-    "Danse & musique live",
-    "US",
+    "Italienne",
+    "Restaurant",
+    "IT",
     [
-     40.70645,
-     -73.92143
+     40.80556,
+     -73.94701
     ]
    ]
   },
   {
-   "gf": "na",
-   "gfLabel": "Sans objet",
-   "gfNote": "",
    "seasons": [],
    "toConfirm": false,
    "auditNote": "",
+   "booking": "Sans réservation.",
    "price": "$",
    "priceFlags": {
     "free": false,
     "min": 1,
     "max": 1
    },
-   "id": "r1004",
-   "name": "Mark Morris Dance Center : hip-hop pour adultes (Fort Greene)",
-   "category": "Cours & Ateliers",
-   "zone": "Brooklyn",
-   "address": "3 Lafayette Ave (angle Flatbush Ave), Brooklyn, NY 11217",
-   "hours": "Hip-hop : lun 19h15-20h45 (tous niveaux) ; mer 19h30-21h (débutant) ; sam 11h30-13h (Hip-Hop Grooves) (planning 2026, relevé le 19 déc. 2026)",
-   "format": "Cours à l'unité de 1 h 30, sans engagement ; série « Intro » de 6 semaines pour démarrer de zéro ; même groupe d'habitués d'une semaine à l'autre.",
-   "about": "Le centre de danse d'une grande compagnie de Brooklyn, à côté de BAM : hip-hop pour adultes à petits prix, ambiance de quartier.",
-   "priceNote": "22 $ le cours (23 $ en 2027) ; carte 10 cours 205 $ ; forfait 8 cours par mois 152 $",
-   "booking": "Inscription en ligne sur markmorrisdancegroup.org (planning de la semaine et réservation).",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "id": "r980",
+   "name": "Harlem Shake (burgers et milkshakes, Lenox et 124th)",
+   "category": "Restaurants & Cafés",
+   "zone": "Harlem & Bronx",
+   "address": "100 W 124th St (angle Malcolm X Blvd), New York, NY 10027",
+   "hours": "Lun-jeu 11h-23h ; ven-sam 11h-2h (Time Out, relevé le 19 déc. 2026)",
+   "about": "Diner rétro chromé de Harlem : smash burgers, frites au suif et milkshakes réputés, dont le « Harlem Shake » au red velvet.",
+   "gfNote": "Pain à burger sans gluten proposé ; frites cuites dans la même friteuse que le reste (Find Me Gluten Free).",
+   "priceNote": "Burgers 7-9 $, milkshakes 4,50-6,25 $ (Time Out)",
    "tags": [
-    "Hip-hop & R&B",
-    "Cours",
-    "Danse",
-    "Débutante",
-    "Drop-in",
     "Perle cachée",
-    "Fort Greene"
+    "Burgers",
+    "Milkshakes",
+    "Diner",
+    "Harlem",
+    "Petit prix"
    ],
-   "url": "https://markmorrisdancegroup.org/dance-center/adult-classes/hip-hop",
-   "rating": "Centre de la Mark Morris Dance Group ; tarifs et planning relevés sur le site officiel le 19 déc. 2026",
-   "verification": "Vérifié le 19 déc. 2026 : en activité ; adresse et trajet à pied depuis le métro contrôlés contre les zones à éviter le soir (aucune à moins de 300 m) ; site officiel (tarifs 2026-2027, planning des cours adultes 2026, niveaux)",
+   "url": "",
+   "rating": "Recommandé par Time Out et NYC Tourism (relevé le 19 déc. 2026)",
+   "verification": "Vérifié le 19 déc. 2026 : ouvert ; trajet à pied depuis le métro contrôlé contre les zones à éviter le soir ; Time Out (adresse, horaires, carte, prix), Find Me Gluten Free (pain sans gluten)",
    "sources": [
-    "https://markmorrisdancegroup.org/dance-center/adult-classes/hip-hop",
-    "https://markmorrisdancegroup.org/dance-center/adult-classes/adult-class-policies/",
-    "https://markmorrisdancegroup.org/wp-content/uploads/2026/03/2026-Class-Schedule.pdf"
+    "https://www.timeout.com/newyork/restaurants/harlem-shake",
+    "https://findmeglutenfree.com/biz/harlem-shake/6729679445295104"
    ],
-   "trip": "Métro 4 ou 5 (depuis 86 St) jusqu'à Nevins St, puis 3 min à pied, environ 40 min",
    "_enrich": [
-    null,
-    "Cours de danse",
+    "Américaine",
+    "Restaurant",
     "US",
     [
-     40.68689,
-     -73.97886
+     40.80707,
+     -73.94591
     ]
    ]
   },
   {
-   "gf": "na",
-   "gfLabel": "Sans objet",
-   "gfNote": "",
    "seasons": [],
    "toConfirm": false,
    "auditNote": "",
+   "booking": "Sans réservation.",
    "price": "$$",
    "priceFlags": {
     "free": false,
     "min": 2,
     "max": 2
    },
-   "id": "r1005",
-   "name": "Peridance : hip-hop débutant le samedi et le lundi soir (Union Square)",
-   "category": "Cours & Ateliers",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "id": "r981",
+   "name": "Dinosaur Bar-B-Que (travers de porc et musique live, West Harlem)",
+   "category": "Restaurants & Cafés",
+   "zone": "Harlem & Bronx",
+   "address": "700 W 125th St (angle 12th Ave), New York, NY 10027",
+   "hours": "Lun-mer 12h-21h ; jeu 12h-22h ; ven-sam 12h-23h ; dim 12h-21h (site officiel, relevé le 19 déc. 2026)",
+   "about": "Grand barbecue façon relais de bikers sous le viaduc de Riverside Drive : travers de porc fumés, ambiance blues, concerts certains soirs.",
+   "gfNote": "Options sans gluten à la carte : demander au serveur (site officiel).",
+   "priceNote": "Prix moyens (barbecue)",
+   "tags": [
+    "Perle cachée",
+    "Barbecue",
+    "Musique live",
+    "Harlem"
+   ],
+   "url": "https://dinosaurbarbque.com/locations/harlem",
+   "rating": "Institution de West Harlem, recommandée par Time Out (relevé le 19 déc. 2026)",
+   "verification": "Vérifié le 19 déc. 2026 : ouvert ; trajet à pied depuis le métro contrôlé contre les zones à éviter le soir ; site officiel (horaires, options sans gluten, concerts), Time Out",
+   "sources": [
+    "https://dinosaurbarbque.com/locations/harlem",
+    "https://www.timeout.com/newyork/restaurants/dinosaur-bar-b-que"
+   ],
+   "_enrich": [
+    "Américaine",
+    "Restaurant",
+    "US",
+    [
+     40.81795,
+     -73.96042
+    ]
+   ]
+  },
+  {
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "booking": "Sans réservation.",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "id": "r982",
+   "name": "The Ear Inn (jazz gratuit le dimanche soir, maison de 1817)",
+   "category": "Danse & Musique",
    "zone": "Downtown",
-   "address": "126 E 13th St (entre 3rd et 4th Ave), New York, NY 10003",
-   "hours": "Hip-hop débutant : sam 16h30-18h ; lun 18h-19h30 et 19h-20h30 (CourseHorse, planning jusqu'en juin 2027, relevé le 19 déc. 2026)",
-   "format": "Cours à l'unité de 1 h 30, petits groupes, 18+ ; niveaux Intro (aucune expérience), Débutant, Débutant avancé.",
-   "about": "Grand centre de danse près d'Union Square : du hip-hop débutant en fin de semaine et le lundi soir, avec des profs de la scène street dance.",
-   "priceNote": "27 $ le cours ; carte 10 cours 250 $ (valable 4 mois)",
-   "booking": "Réservation sur peridance.com ou CourseHorse ; arriver 15 min avant (au-delà de 15 min de retard, la place peut être perdue).",
+   "address": "326 Spring St (entre Washington et Greenwich St), New York, NY 10013",
+   "hours": "Bar tous les jours 11h30-4h ; jazz le dimanche 20h-23h (site officiel, relevé le 19 déc. 2026)",
+   "about": "Un des plus vieux bars de New York, dans une maison de 1817 : chaque dimanche soir, jazz traditionnel gratuit avec les EarRegulars.",
+   "priceNote": "🆓 Pas d'entrée ; on paie ses verres",
    "tags": [
-    "Hip-hop & R&B",
-    "Cours",
-    "Danse",
-    "Débutante",
-    "Drop-in",
-    "Union Square"
+    "Perle cachée",
+    "Gratuit",
+    "Jazz",
+    "Musique live",
+    "Dimanche",
+    "Soirée"
    ],
-   "url": "https://www.peridance.com/open-classes",
-   "rating": "Centre de danse de référence à Manhattan ; tarifs relevés sur peridance.com le 19 déc. 2026",
-   "verification": "Vérifié le 19 déc. 2026 : en activité ; adresse et trajet à pied depuis le métro contrôlés contre les zones à éviter le soir (aucune à moins de 300 m) ; peridance.com (tarifs, niveaux, règles), CourseHorse (horaires des cours débutants jusqu'en juin 2027)",
+   "url": "https://earinn.com/music-schedule",
+   "rating": "Concerts du dimanche depuis 2007, salués par NPR (Fresh Air) (relevé le 19 déc. 2026)",
+   "verification": "Vérifié le 19 déc. 2026 : ouvert ; trajet à pied depuis le métro contrôlé contre les zones à éviter le soir ; site officiel (programme, horaires, pas d'entrée), Hudson Square BID (programme 2026)",
    "sources": [
-    "https://www.peridance.com/open-classes",
-    "https://coursehorse.com/nyc/classes/performing-arts/dance/hip-hop-dance/street-styles--beginner-hip-hop"
+    "https://earinn.com/music-schedule",
+    "https://hudsonsquarebid.org/neighborhood/event/ear-inn-the-earregulars-2/"
    ],
-   "trip": "Métro 6 jusqu'à 14 St-Union Sq, puis 6 min à pied, environ 25 min",
    "_enrich": [
     null,
-    "Cours de danse",
-    "US",
+    "Bar musical",
+    null,
     [
-     40.73288,
-     -73.98863
+     40.72606,
+     -74.00967
     ]
    ]
   },
   {
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "Programme non publié en ligne : la session du mardi tourne depuis 2007, la vérifier sur Google Maps avant d'y aller.",
+   "booking": "Sans réservation.",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "",
+   "id": "r983",
+   "name": "Mona's (hot jazz gratuit le mardi soir, East Village)",
+   "category": "Danse & Musique",
+   "zone": "Downtown",
+   "address": "224 Avenue B (entre 13th et 14th St), New York, NY 10009",
+   "hours": "Jazz le mardi de 21h jusque tard dans la nuit (relevé le 19 déc. 2026)",
+   "about": "Bar de quartier sans chichis où, chaque mardi depuis 2007, le Mona's Hot Four joue du jazz des années 1920 et invite les musiciens à le rejoindre.",
+   "priceNote": "🆓 Pas d'entrée ; verres bon marché pour Manhattan, pourboire aux musiciens",
+   "tags": [
+    "Perle cachée",
+    "Gratuit",
+    "Jazz",
+    "Musique live",
+    "Swing",
+    "Soirée"
+   ],
+   "url": "",
+   "rating": "Session du mardi depuis 2007 (Syncopated Times, Help New York, relevé le 19 déc. 2026)",
+   "verification": "Vérifié le 19 déc. 2026 : ouvert ; trajet à pied depuis le métro contrôlé contre les zones à éviter le soir ; Help New York (horaires, pas d'entrée), Syncopated Times et Jazz Generation (session du mardi)",
+   "sources": [
+    "https://helpnewyork.com/monas-tuesday-night-hot-jazz-east-village/",
+    "https://syncopatedtimes.com/tuesdays-at-monas/"
+   ],
+   "_enrich": [
+    null,
+    "Bar musical",
+    null,
+    [
+     40.72907,
+     -73.97837
+    ]
+   ]
+  },
+  {
    "seasons": [],
    "toConfirm": false,
    "auditNote": "",
+   "booking": "Sans réservation.",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "id": "r984",
+   "name": "11th St. Bar (jazz gratuit le lundi soir, pub irlandais)",
+   "category": "Danse & Musique",
+   "zone": "Downtown",
+   "address": "510 E 11th St (entre Avenue A et Avenue B), New York, NY 10009",
+   "hours": "Jazz le lundi 20h-23h (Jazz Generation, relevé le 19 déc. 2026)",
+   "about": "Pub irlandais de l'East Village : chaque lundi, le pianiste Richard Clements et son quintette jouent du jazz, sans entrée.",
+   "priceNote": "🆓 Pas d'entrée ; on consomme au bar",
+   "tags": [
+    "Perle cachée",
+    "Gratuit",
+    "Jazz",
+    "Musique live",
+    "Lundi",
+    "Soirée"
+   ],
+   "url": "",
+   "rating": "Session du lundi « Keyed Up! » (Jazz Generation, déc. 2025 ; relevé le 19 déc. 2026)",
+   "verification": "Vérifié le 19 déc. 2026 : ouvert ; trajet à pied depuis le métro contrôlé contre les zones à éviter le soir ; Jazz Generation (lundi 20h-23h, pas d'entrée, musiciens)",
+   "sources": [
+    "https://jazzgeneration.org/events/g4pgnycszfrhfsg",
+    "https://jazzgeneration.org/keyed-up-key-events/2025/12/15/richard-clements-11th-street-bar"
+   ],
+   "_enrich": [
+    null,
+    "Bar musical",
+    "IE",
+    [
+     40.72796,
+     -73.98063
+    ]
+   ]
+  },
+  {
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "booking": "Sans réservation.",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "id": "r985",
+   "name": "Bar Bayeux (jazz gratuit presque tous les soirs, Prospect Lefferts Gardens)",
+   "category": "Danse & Musique",
+   "zone": "Brooklyn",
+   "address": "1066 Nostrand Ave (entre Rutland Rd et Midwood St), Brooklyn, NY 11225",
+   "hours": "Concerts mar-sam : jam session le mardi 20h-23h ; mer, jeu et ven sets à 20h et 21h30 ; happy hour jazz jeu-ven vers 17h30 ; duos le samedi 18h-19h30 (programme ma.to, relevé le 19 déc. 2026)",
+   "about": "Petit bar de quartier de Brooklyn devenu une adresse des musiciens de jazz : concerts gratuits presque tous les soirs, jam le mardi.",
+   "priceNote": "🆓 Entrée gratuite ; un verre minimum demandé certains soirs",
+   "tags": [
+    "Perle cachée",
+    "Gratuit",
+    "Jazz",
+    "Musique live",
+    "Brooklyn",
+    "Soirée"
+   ],
+   "url": "",
+   "rating": "Programme 2026 relayé par The New York City Jazz Record (relevé le 19 déc. 2026)",
+   "verification": "Vérifié le 19 déc. 2026 : ouvert ; trajet à pied depuis le métro contrôlé contre les zones à éviter le soir ; ma.to (programme du 17 déc., entrée gratuite), The New York City Jazz Record (déc. 2025, soirées régulières)",
+   "sources": [
+    "https://ma.to/venue/barbayeux",
+    "https://nycjazzrecord.com/wp-content/uploads/2025/11/tnycjr202512.pdf"
+   ],
+   "_enrich": [
+    null,
+    "Bar musical",
+    null,
+    [
+     40.65976,
+     -73.95053
+    ]
+   ]
+  },
+  {
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "booking": "Sans réservation.",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "id": "r986",
+   "name": "American Legion Post 398 (jam de jazz gratuite le dimanche, Harlem)",
+   "category": "Danse & Musique",
+   "zone": "Harlem & Bronx",
+   "address": "248 W 132nd St (entre Adam Clayton Powell Jr. Blvd et Frederick Douglass Blvd), New York, NY 10027",
+   "hours": "Jam session le dimanche 18h-22h (Big Apple Jazz, nov. 2025 ; relevé le 19 déc. 2026)",
+   "about": "Le « secret le mieux gardé de Harlem » : le club des anciens combattants ouvre ses portes à une jam de jazz gratuite chaque dimanche soir, avec soul food à petit prix.",
+   "priceNote": "🆓 Entrée gratuite ; soul food et verres à petits prix",
+   "tags": [
+    "Perle cachée",
+    "Gratuit",
+    "Jazz",
+    "Musique live",
+    "Harlem",
+    "Dimanche",
+    "Soul food"
+   ],
+   "url": "",
+   "rating": "Recommandé par Time Out et Spotted by Locals ; session du dimanche confirmée par Big Apple Jazz (nov. 2025)",
+   "verification": "Vérifié le 19 déc. 2026 : ouvert ; trajet à pied depuis le métro contrôlé contre les zones à éviter le soir ; Big Apple Jazz (dimanche 18h-22h, ouvert à tous), Time Out (adresse, entrée gratuite, soul food)",
+   "sources": [
+    "https://bigapplejazz.com/2025/11/14/real-harlem-jazz-scene-update/",
+    "https://www.timeout.com/newyork/music/american-legion-colonel-charles-young-post-398"
+   ],
+   "access": "Venir par le métro A, B, C ou D à 125th St (St Nicholas Ave), puis St Nicholas Ave, W 129th St et Frederick Douglass Blvd jusqu'à 132nd St (environ 9 min), ou par le métro B ou C à 135th St (St Nicholas Ave) ; ne pas venir par Lenox Ave : secteur à éviter le soir de 127th à 131st St autour de Lenox Ave ; ne pas aller au nord de 134th St sur Adam Clayton Powell Jr. Blvd (secteur à éviter de 135th à 141st St) ; retour après 22h : taxi ou VTC conseillé",
+   "_enrich": [
+    "Soul food",
+    "Bar musical",
+    "US",
+    [
+     40.81406,
+     -73.9467
+    ]
+   ]
+  },
+  {
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "booking": "Sans réservation. Assister au culte en entier (souvent 2 h), tenue soignée (ni short ni casquette), pas de photos ni de vidéos, un petit don à la quête.",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "id": "r987",
+   "name": "Convent Avenue Baptist Church (gospel, Hamilton Heights)",
+   "category": "Danse & Musique",
+   "zone": "Harlem & Bronx",
+   "address": "420 W 145th St (angle Convent Ave), New York, NY 10031",
+   "hours": "Culte le dimanche matin (heure sur le calendrier du site ou au 212-234-6767) ; concert « All-Request » des Voices of Convent le 3e dimanche du mois (relevé le 19 déc. 2026)",
+   "about": "Taille : grande église néogothique (capacité non publiée), sept chœurs. Église de quartier de Hamilton Heights, loin des cars de touristes, réputée pour sa musique.",
+   "priceNote": "Gratuit (quête)",
+   "tags": [
+    "Perle cachée",
+    "Gospel",
+    "Dimanche",
+    "Chorale",
+    "Harlem",
+    "Gratuit"
+   ],
+   "url": "https://conventavenuebaptistchurch.snappages.site",
+   "rating": "Chœurs primés (site de l'église), cités par le New York Sun et Lonely Planet (relevé le 19 déc. 2026)",
+   "verification": "Vérifié le 19 déc. 2026 : ouvert ; trajet à pied depuis le métro contrôlé contre les zones à éviter le soir ; site de l'église (chœurs, Aretha Franklin, Carnegie Hall, Grammy), New York Sun (sept chœurs), Lonely Planet",
+   "sources": [
+    "https://conventavenuebaptistchurch.snappages.site/cabc-music-ministry",
+    "https://www.nysun.com/article/arts-lift-every-voice-sing"
+   ],
+   "access": "Venir par le métro A, B, C ou D à 145th St (St Nicholas Ave), puis 145th St vers l'ouest jusqu'à Convent Ave (3 min) ; ne pas prendre le métro 1 à 145th St (Broadway) : secteur à éviter le soir sur Broadway de 141st à 145th St",
+   "_enrich": [
+    null,
+    "Gospel (culte du dimanche)",
+    "US",
+    [
+     40.82466,
+     -73.94622
+    ]
+   ]
+  },
+  {
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "booking": "Pas de réservation : file d'attente fréquente, surtout le soir et le week-end ; venir tôt le matin ou en milieu d'après-midi.",
    "price": "$$",
    "priceFlags": {
     "free": false,
     "min": 2,
     "max": 2
    },
-   "id": "r1006",
-   "name": "Broadway Dance Center : hip-hop tous niveaux et ateliers « Absolute Beginner » (Midtown)",
-   "category": "Cours & Ateliers",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "id": "r988",
+   "name": "Ellen's Stardust Diner (les serveurs chantent Broadway)",
+   "category": "Restaurants & Cafés",
    "zone": "Midtown",
-   "address": "322 W 45th St (entre 8th et 9th Ave), New York, NY 10036",
-   "hours": "Plus de 300 cours par semaine, tous les jours ; ateliers débutants de 6 semaines dès le 10 janv. 2027 (site officiel, relevé le 19 déc. 2026)",
-   "format": "Cours à l'unité, sans abonnement ; ou atelier « Absolute Beginner » de 4 à 6 semaines (1 h 30 par semaine, 18+), en hip-hop ou afro.",
-   "about": "Le grand centre de danse de Broadway : le plus de cours de hip-hop de la ville, à tous les niveaux, et des ateliers pour démarrer de zéro.",
-   "priceNote": "29 $ le cours ; 5 cours 120 $, 10 cours 230 $ (valables 2 mois)",
-   "booking": "Compte gratuit et réservation sur broadwaydancecenter.com ; sans réservation possible selon les places.",
+   "address": "1650 Broadway (angle 51st St), New York, NY 10019",
+   "hours": "Tous les jours 7h-minuit (site officiel, relevé le 19 déc. 2026)",
+   "about": "Diner rétro des années 1950 à Times Square, où les serveurs, futurs artistes de Broadway, chantent des airs de comédies musicales entre deux commandes.",
+   "gfNote": "Quelques plats « gluten-friendly », signalés sur la carte (site officiel).",
+   "priceNote": "Plats autour de 20-30 $ (prix de Times Square)",
    "tags": [
-    "Hip-hop & R&B",
-    "Cours",
-    "Danse",
-    "Débutante",
-    "En série",
-    "Drop-in",
-    "Times Square"
+    "Perle cachée",
+    "Diner",
+    "Comédie musicale",
+    "Insolite",
+    "Amis en visite"
    ],
-   "url": "https://broadwaydancecenter.com/abw",
-   "rating": "Centre de danse de référence ; tarifs et dates relevés sur broadwaydancecenter.com le 19 déc. 2026",
-   "verification": "Vérifié le 19 déc. 2026 : en activité ; adresse et trajet à pied depuis le métro contrôlés contre les zones à éviter le soir (aucune à moins de 300 m) ; site officiel (tarifs, dates des ateliers 2027, âge)",
+   "url": "https://ellensstardustdiner.com",
+   "rating": "Institution depuis 1987 (site officiel, Wikipedia, relevé le 19 déc. 2026)",
+   "verification": "Vérifié le 19 déc. 2026 : ouvert ; trajet à pied depuis le métro contrôlé contre les zones à éviter le soir ; site officiel (horaires, pas de réservation, sans gluten), NYC Tourism",
    "sources": [
-    "https://broadwaydancecenter.com/about/class-rates-policies",
-    "https://broadwaydancecenter.com/abw",
-    "https://www.timeout.com/newyork/dance/best-hip-hop-dance-classes-in-nyc"
+    "https://ellensstardustdiner.com/location/ellens-stardust-diner",
+    "https://en.wikipedia.org/wiki/Ellen%27s_Stardust_Diner"
    ],
-   "trip": "Métro 6 jusqu'à Grand Central, navette S jusqu'à Times Sq puis 8 min à pied, environ 35 min",
    "_enrich": [
-    null,
-    "Cours de danse",
+    "Américaine",
+    "Restaurant",
     "US",
     [
-     40.7595,
-     -73.98957
+     40.76209,
+     -73.98368
     ]
    ]
   },
   {
-   "gf": "na",
-   "gfLabel": "Sans objet",
-   "gfNote": "",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "Horaires précis non publiés par les guides : vérifier sur Google Maps (petit-déjeuner et déjeuner).",
+   "booking": "Sans réservation : file d'attente le week-end ; en semaine, c'est calme.",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "id": "r989",
+   "name": "Tom's Restaurant (diner de 1936, Prospect Heights)",
+   "category": "Restaurants & Cafés",
+   "zone": "Brooklyn",
+   "address": "782 Washington Ave (angle Sterling Pl), Brooklyn, NY 11238",
+   "hours": "Petit-déjeuner et déjeuner, tous les jours dès le matin (relevé le 19 déc. 2026)",
+   "about": "Diner familial ouvert en 1936, tenu par la troisième génération : banquettes, comptoir, pancakes à la ricotta et au citron, egg cream « exceptionnel ».",
+   "gfNote": "Carte de diner au blé ; œufs, omelettes et pommes de terre sans pain possibles.",
+   "priceNote": "Petit budget (diner de quartier)",
+   "tags": [
+    "Perle cachée",
+    "Diner",
+    "Institution",
+    "Petit-déjeuner",
+    "Brunch",
+    "Brooklyn"
+   ],
+   "url": "",
+   "rating": "Recommandé par The Infatuation (17 meilleurs diners de New York, sept. 2025) et Time Out",
+   "verification": "Vérifié le 19 déc. 2026 : ouvert ; trajet à pied depuis le métro contrôlé contre les zones à éviter le soir ; The Infatuation (plats, file), Wikipedia (1936, famille, adresse)",
+   "sources": [
+    "https://www.theinfatuation.com/new-york/guides/best-diners-nyc",
+    "https://en.wikipedia.org/wiki/Tom%27s_Restaurant_(Prospect_Heights)"
+   ],
+   "_enrich": [
+    "Américaine",
+    "Restaurant",
+    "US",
+    [
+     40.67457,
+     -73.96314
+    ]
+   ]
+  },
+  {
    "seasons": [],
    "toConfirm": false,
    "auditNote": "",
+   "booking": "Sans réservation.",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "id": "r990",
+   "name": "Mike's Coffee Shop (diner des années 1950, Clinton Hill)",
+   "category": "Restaurants & Cafés",
+   "zone": "Brooklyn",
+   "address": "328 DeKalb Ave (angle St James Pl), Brooklyn, NY 11205",
+   "hours": "Tous les jours 6h-16h (Time Out, relevé le 19 déc. 2026)",
+   "about": "Petit diner d'angle qui sert des petits-déjeuners depuis les années 1950, en bordure du campus de Pratt : banquettes en vitrine, café à volonté, espèces seulement.",
+   "gfNote": "Carte de diner au blé ; œufs et pommes de terre sans pain possibles.",
+   "priceNote": "Petit-déjeuner complet pour moins de 20 $ ; espèces seulement (Time Out)",
+   "tags": [
+    "Perle cachée",
+    "Diner",
+    "Petit-déjeuner",
+    "Petit prix",
+    "Brooklyn"
+   ],
+   "url": "",
+   "rating": "Recommandé par The Infatuation (meilleurs diners de New York, sept. 2025) et Time Out",
+   "verification": "Vérifié le 19 déc. 2026 : ouvert ; trajet à pied depuis le métro contrôlé contre les zones à éviter le soir ; Time Out (horaires, prix, espèces), The Infatuation (décor, plats)",
+   "sources": [
+    "https://timeout.com/newyork/restaurants/mikes-coffee-shop",
+    "https://www.theinfatuation.com/new-york/guides/best-diners-nyc"
+   ],
+   "_enrich": [
+    "Américaine",
+    "Restaurant",
+    "US",
+    [
+     40.68978,
+     -73.96519
+    ]
+   ]
+  },
+  {
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "Horaires relevés par Time Out en 2017 : vérifier sur Google Maps.",
+   "booking": "Sans réservation.",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "id": "r991",
+   "name": "Joe Junior (le burger de diner, Gramercy)",
+   "category": "Restaurants & Cafés",
+   "zone": "Downtown",
+   "address": "167 3rd Ave (angle E 16th St), New York, NY 10003",
+   "hours": "Tous les jours tôt le matin jusqu'au soir (Time Out : 6h-23h30 ; relevé le 19 déc. 2026)",
+   "about": "Minuscule diner à l'ancienne : comptoir en Formica, banquettes usées, objets oubliés par les clients sur les murs, et l'un des meilleurs burgers sans chichis de la ville.",
+   "gfNote": "Carte de diner au blé ; rien de sans gluten signalé.",
+   "priceNote": "Burger autour de 7 $",
+   "tags": [
+    "Perle cachée",
+    "Diner",
+    "Burgers",
+    "Petit prix",
+    "Typique NY"
+   ],
+   "url": "",
+   "rating": "Recommandé par The Infatuation (meilleurs diners de New York, sept. 2025) et Time Out",
+   "verification": "Vérifié le 19 déc. 2026 : ouvert ; trajet à pied depuis le métro contrôlé contre les zones à éviter le soir ; The Infatuation (décor, burger, tuna melt), Time Out (horaires, prix)",
+   "sources": [
+    "https://www.theinfatuation.com/new-york/guides/best-diners-nyc",
+    "https://www.timeout.com/newyork/restaurants/joe-jr"
+   ],
+   "_enrich": [
+    "Américaine",
+    "Restaurant",
+    "US",
+    [
+     40.73462,
+     -73.98622
+    ]
+   ]
+  },
+  {
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "Horaires précis non publiés par les guides : vérifier sur Google Maps.",
+   "booking": "Réservation possible sur Resy.",
    "price": "$$",
    "priceFlags": {
     "free": false,
     "min": 2,
     "max": 2
    },
-   "id": "r1007",
-   "name": "Steps on Broadway : atelier hip-hop pour adultes de 6 dimanches (Upper West Side)",
-   "category": "Cours & Ateliers",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "id": "r992",
+   "name": "Old John's Luncheonette (diner et glaces maison, près du Lincoln Center)",
+   "category": "Restaurants & Cafés",
    "zone": "Midtown",
-   "address": "2121 Broadway (angle 74th St), New York, NY 10023",
-   "hours": "Atelier hip-hop : le dimanche 16h-17h30, 6 semaines à partir du 10 janv. 2027 (site officiel, relevé le 19 déc. 2026)",
-   "format": "Série de 6 cours avec la même prof (Amy Mitchell) et le même groupe, 18+, pour adultes qui débutent ; ensuite, cours à l'unité.",
-   "about": "Le grand studio de l'Upper West Side : un atelier hip-hop du dimanche pour adultes, avec le même groupe pendant six semaines.",
-   "priceNote": "Atelier 180 $ les 6 cours ; ensuite 25 $ le cours (26 $ dès le 4 janv. 2027), 10 cours 220 $",
-   "booking": "Inscription en ligne sur stepsnyc.com (places limitées).",
+   "address": "148 W 67th St (entre Broadway et Amsterdam Ave), New York, NY 10023",
+   "hours": "Petit-déjeuner, déjeuner et dîner (relevé le 19 déc. 2026)",
+   "about": "Diner de quartier historique, rénové en 2021 : banquettes, enseigne « Ice Cream » en vitrail, glaces maison, burger épais, egg creams.",
+   "gfNote": "Rien de sans gluten signalé : demander.",
+   "priceNote": "Burger 16 $, tuna melt 14 $ (The Infatuation)",
    "tags": [
-    "Hip-hop & R&B",
-    "Cours",
-    "Danse",
-    "Débutante",
-    "En série",
-    "Upper West Side"
+    "Perle cachée",
+    "Diner",
+    "Glaces",
+    "Brunch",
+    "Lincoln Center"
    ],
-   "url": "https://www.stepsnyc.com/classes/workshops/ultimate-introductory-adult-dance-workshops/",
-   "rating": "Studio de référence ; dates et tarifs relevés sur stepsnyc.com le 19 déc. 2026",
-   "verification": "Vérifié le 19 déc. 2026 : en activité ; adresse et trajet à pied depuis le métro contrôlés contre les zones à éviter le soir (aucune à moins de 300 m) ; stepsnyc.com (atelier adultes 2027, tarifs 2026-2027, adresse)",
+   "url": "",
+   "rating": "Recommandé par The Infatuation (meilleurs diners de New York, sept. 2025) et Time Out",
+   "verification": "Vérifié le 19 déc. 2026 : ouvert ; trajet à pied depuis le métro contrôlé contre les zones à éviter le soir ; The Infatuation (décor, plats, prix, Resy), Time Out (réouverture 2021)",
    "sources": [
-    "https://www.stepsnyc.com/classes/workshops/ultimate-introductory-adult-dance-workshops/",
-    "https://www.stepsnyc.com/classes/rates-regulations/"
+    "https://www.theinfatuation.com:443/new-york/reviews/old-johns-diner",
+    "https://www.timeout.com/newyork/news/beloved-upper-west-side-diner-old-johns-has-reopened-with-a-fresh-new-look-062421"
    ],
-   "trip": "Métro 6 jusqu'à 96 St, bus M96 jusqu'à Broadway puis métro 1 jusqu'à 72 St, environ 35 min",
    "_enrich": [
-    null,
-    "Cours de danse",
+    "Américaine",
+    "Restaurant",
     "US",
     [
-     40.78067,
-     -73.9817
+     40.77485,
+     -73.9826
+    ]
+   ]
+  },
+  {
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "booking": "Sans réservation.",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "id": "r993",
+   "name": "Brooklyn Farmacy & Soda Fountain (ancienne pharmacie, Carroll Gardens)",
+   "category": "Restaurants & Cafés",
+   "zone": "Brooklyn",
+   "address": "513 Henry St (angle Sackett St), Brooklyn, NY 11231",
+   "hours": "Lun-jeu 14h-22h ; ven 14h-23h ; sam 13h-23h ; dim 13h-22h (Time Out, relevé le 19 déc. 2026)",
+   "about": "Vraie pharmacie d'autrefois transformée en soda fountain : tiroirs d'apothicaire, comptoir d'époque, sundaes, floats et egg creams.",
+   "gfNote": "Glaces et egg creams sans pâte ; garnitures (brownies, biscuits) au blé.",
+   "priceNote": "Milkshakes et sundaes autour de 6-15 $",
+   "tags": [
+    "Perle cachée",
+    "Goûter",
+    "Glaces",
+    "Typique NY",
+    "Brooklyn"
+   ],
+   "url": "",
+   "rating": "Recommandé par Time Out et ABC7 (relevé le 19 déc. 2026)",
+   "verification": "Vérifié le 19 déc. 2026 : ouvert ; trajet à pied depuis le métro contrôlé contre les zones à éviter le soir ; Time Out (adresse, horaires, carte), ABC7 (egg cream, décor d'époque)",
+   "sources": [
+    "https://timeout.com/newyork/restaurants/brooklyn-farmacy-soda-fountain",
+    "https://abc7ny.com/videoClip/17295722/"
+   ],
+   "_enrich": [
+    "Américaine",
+    "Café",
+    "US",
+    [
+     40.68414,
+     -73.9994
+    ]
+   ]
+  },
+  {
+   "id": "r994",
+   "name": "Harlemite Peruvian Cuisine (péruvien, jardin caché, Lenox Ave)",
+   "category": "Restaurants & Cafés",
+   "zone": "Harlem & Bronx",
+   "address": "231 Malcolm X Blvd (Lenox Ave, entre 121st et 122nd St), New York, NY 10027",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "hours": "Lun-mer 16h-22h ; jeu 16h-21h ; ven fermé ; sam 12h-22h ; dim 12h-21h (site officiel, relevé le 19 déc. 2026)",
+   "booking": "Réservation conseillée le week-end (site officiel).",
+   "about": "Restaurant péruvien de quartier sur Lenox Ave : quelques tables sur le perron et un jardin caché à l'arrière, sous les guirlandes et le lierre.",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "gfNote": "Ceviche, poulet rôti (pollo a la brasa) et poisson grillé souvent sans gluten par nature ; le lomo saltado contient de la sauce soja : le dire en commandant.",
+   "priceNote": "Prix de quartier ; happy hour en semaine (site officiel)",
+   "tags": [
+    "Perle cachée",
+    "Péruvien",
+    "Brunch",
+    "Jardin",
+    "Harlem"
+   ],
+   "url": "https://harlemiterestaurant.com",
+   "rating": "9,5 sur Atly ; 5/5 sur Tripadvisor (relevé le 19 déc. 2026)",
+   "verification": "Vérifié le 19 déc. 2026 : site officiel (adresse, horaires, jardin), Atly (patio et jardin), Tripadvisor (tables dehors) ; trajet à pied depuis le métro contrôlé contre les zones à éviter le soir",
+   "sources": [
+    "https://harlemiterestaurant.com/",
+    "https://harlemiterestaurant.com/story",
+    "https://www.atly.com/location/HarlemitePeruvianCuisine"
+   ],
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "Le jardin ouvre à la belle saison.",
+   "_enrich": [
+    "Péruvienne",
+    "Restaurant",
+    "PE",
+    [
+     40.80562,
+     -73.94697
     ]
    ]
   }
@@ -22206,14 +22655,18 @@
    "gfLabel": "Options GF",
    "gfNote": "Muffins et cookies sans gluten (avis Google, 2023-2025), mais posés à côté des autres pâtisseries : contact croisé possible.",
    "priceNote": "Petit budget (« $ » sur Google, 4,4/5 sur 510 avis) ; ouvert lun-ven 7h-17h, sam-dim 8h-16h (Wanderlog, d'après Google)",
-   "toConfirm": false
+   "toConfirm": false,
+   "access": "Lieu en bordure d'un secteur à éviter le soir (E 102nd St, de Lexington à 1st Ave) ; y aller de jour ; le soir, taxi ou VTC jusqu'à la porte"
   },
   "r052": {
    "tags_add": [
     "Travailler"
    ],
    "crowd": "Les réservations Culture Pass des grands musées (Guggenheim, MoMA) partent vite : réserver dès la mise en ligne, le matin.",
-   "verification": "Vérifié web déc. 2026 | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)"
+   "verification": "Vérifié web déc. 2026 | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
+   "trip": "≈ 9 min : ligne 6 jusqu'à 110th St, puis 2 min à pied",
+   "access": "Venir par le métro 6 à 110th St (Lexington Ave), puis 2 min à pied ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (East Harlem (South) (autour d'E 102nd St))",
+   "_noWalk103": true
   },
   "r068": {
    "about": "Idéal quand des amis sont en visite, ou pour rencontrer d'autres curieux en petit groupe sans se ruiner.",
@@ -22228,7 +22681,10 @@
    "gfNote": "Atly (« Accommodating ») : pad thaï sans gluten et nombreux plats GF selon les avis ; la plupart des plats sont adaptables. Cuisine partagée : préciser l'intolérance stricte.",
    "toConfirm": false,
    "priceNote": "20-30 $ par personne (Google Maps, 9 déc. 2026)",
-   "booking": "Téléphone 929-635-2456 ; réservations acceptées et vente à emporter (Google Maps)."
+   "booking": "Téléphone 929-635-2456 ; réservations acceptées et vente à emporter (Google Maps).",
+   "trip": "≈ 12 min : ligne 6 jusqu'à 96th St, puis 5 min à pied",
+   "access": "Venir par le métro 6 à 96th St (Lexington Ave), puis 5 min à pied par Lexington Ave ; ne pas venir à pied depuis le métro 6 à 103rd St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (E 102nd St, de Lexington à 1st Ave)",
+   "_noWalk103": true
   },
   "r002": {
    "rating": "4,8/5 sur Google (336 avis), relevé le 10 déc. 2026",
@@ -22236,7 +22692,10 @@
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
    "gf": "options",
    "gfLabel": "Options GF",
-   "gfNote": "« Beaucoup d'options sans gluten » selon un avis Google ; feijoada (haricots noirs, sans gluten par nature) au brunch du week-end. Le redire en commandant."
+   "gfNote": "« Beaucoup d'options sans gluten » selon un avis Google ; feijoada (haricots noirs, sans gluten par nature) au brunch du week-end. Le redire en commandant.",
+   "trip": "≈ 12 min : ligne 6 jusqu'à 96th St, puis 5 min à pied",
+   "access": "Venir par le métro 6 à 96th St (Lexington Ave), puis 5 min à pied ; ne pas venir à pied depuis le métro 6 à 103rd St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (E 102nd St, de Lexington à 1st Ave)",
+   "_noWalk103": true
   },
   "r003": {
    "rating": "4,9/5 sur Google (77 avis), relevé le 10 déc. 2026",
@@ -22244,7 +22703,10 @@
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
    "gf": "options",
    "gfLabel": "Options GF",
-   "gfNote": "Options sans gluten signalées par NYC Tourism (rubrique régimes) ; carte de trattoria classique, donc le dire en commandant."
+   "gfNote": "Options sans gluten signalées par NYC Tourism (rubrique régimes) ; carte de trattoria classique, donc le dire en commandant.",
+   "trip": "≈ 11 min : ligne 6 jusqu'à 96th St, puis 4 min à pied",
+   "access": "Venir par le métro 6 à 96th St (Lexington Ave), puis 4 min à pied ; ne pas venir à pied depuis le métro 6 à 103rd St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (E 102nd St, de Lexington à 1st Ave)",
+   "_noWalk103": true
   },
   "r005": {
    "rating": "4,8/5 sur Google (672 avis), relevé le 10 déc. 2026",
@@ -22262,7 +22724,10 @@
    "gfLabel": "Peu d'options GF",
    "gfNote": "Aucun plat signalé sans gluten (NYC Tourism, avis Google). La cuisine thaïe utilise beaucoup de sauce soja et d'huître : demander une version sans.",
    "priceNote": "Pad Thai à 15,95 $ (carte relevée en ligne)",
-   "booking": "Téléphone (646) 429-8128 ; à emporter ou en livraison via les applis."
+   "booking": "Téléphone (646) 429-8128 ; à emporter ou en livraison via les applis.",
+   "trip": "≈ 16 min : ligne 6 jusqu'à 110th St, puis 9 min à pied",
+   "access": "Venir par le métro 6 à 110th St (Lexington Ave), puis 9 min à pied par Lexington Ave, E 110th St ; ne pas venir à pied depuis le métro 6 à 103rd St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (Washington Houses, E 97th à E 104th St, entre 2nd et 3rd Ave)",
+   "_noWalk103": true
   },
   "r007": {
    "rating": "4,7/5 sur Google (220 avis), relevé le 10 déc. 2026",
@@ -22296,7 +22761,10 @@
    "gf": "options",
    "gfLabel": "Options GF",
    "gfNote": "Options sans gluten, végétariennes et vegan signalées (NYC Tourism) ; cuisine mexicaine à base de maïs. Préciser l'intolérance stricte.",
-   "priceNote": "Tacos dès 5,50 $, burritos dès 18 $, plats 18-26 $ (carte sur MenuPages)"
+   "priceNote": "Tacos dès 5,50 $, burritos dès 18 $, plats 18-26 $ (carte sur MenuPages)",
+   "trip": "≈ 15 min : ligne 6 jusqu'à 110th St, puis 8 min à pied",
+   "access": "Venir par le métro 6 à 110th St (Lexington Ave), puis 8 min à pied par Lexington Ave, E 110th St, E 108th St ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (Washington Houses, E 97th à E 104th St, entre 2nd et 3rd Ave)",
+   "_noWalk103": true
   },
   "r010": {
    "rating": "4,8/5 sur Google (362 avis), relevé le 10 déc. 2026",
@@ -22312,7 +22780,10 @@
    "rating": "4,2/5 sur Google (1939 avis), relevé le 10 déc. 2026",
    "hours": "Lun-jeu 11h-2h ; ven-sam 10h-5h ; dim 11h-3h30 (Google Maps, 9 déc. 2026)",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
-   "toConfirm": false
+   "toConfirm": false,
+   "trip": "≈ 24 min : ligne 6 jusqu'à 125th St, puis 13 min à pied",
+   "access": "Venir par le métro 4, 5 ou 6 à 125th St (Lexington Ave), puis 13 min à pied par E 123rd St, E 122nd St, 3rd Ave ; ne pas venir à pied depuis le métro 6 à 116th St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (East Harlem (North))",
+   "_noWalk103": true
   },
   "r013": {
    "rating": "4,5/5 sur Google (1625 avis), relevé le 10 déc. 2026",
@@ -22322,13 +22793,19 @@
    ],
    "hours": "Lun-jeu 15h-23h ; ven 15h-2h ; sam 13h-2h ; dim 13h-23h (Google Maps, 9 déc. 2026)",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
-   "toConfirm": false
+   "toConfirm": false,
+   "trip": "≈ 25 min : ligne 6 jusqu'à 125th St, puis 14 min à pied",
+   "access": "Venir par le métro 4, 5 ou 6 à 125th St (Lexington Ave), puis 14 min à pied par E 123rd St, E 122nd St, 3rd Ave ; ne pas venir à pied depuis le métro 6 à 116th St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (East Harlem (North))",
+   "_noWalk103": true
   },
   "r014": {
    "rating": "4,5/5 sur Google (424 avis), relevé le 10 déc. 2026",
    "hours": "Lun fermé ; mar-ven 15h-22h ; sam 15h-23h ; dim fermé (Google Maps, 9 déc. 2026)",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
-   "toConfirm": false
+   "toConfirm": false,
+   "trip": "≈ 24 min : ligne 6 jusqu'à 125th St, puis 13 min à pied",
+   "access": "Venir par le métro 4, 5 ou 6 à 125th St (Lexington Ave), puis 13 min à pied par E 123rd St, E 122nd St, 3rd Ave ; ne pas venir à pied depuis le métro 6 à 116th St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (East Harlem (North))",
+   "_noWalk103": true
   },
   "r015": {
    "rating": "4,4/5 sur Google (3759 avis), relevé le 10 déc. 2026",
@@ -22337,29 +22814,40 @@
    "gf": "peu",
    "gfLabel": "Peu d'options GF",
    "gfNote": "Pâte à pizza sans gluten saluée par d'anciens avis, mais un avis Google (2022) dit qu'elle n'était pas proposée malgré le site : demander avant de s'installer.",
-   "priceNote": "Pizza nature entière (8 parts) autour de 12 $ ; parts au comptoir, payées en espèces (Wanderlog, avis Google)"
+   "priceNote": "Pizza nature entière (8 parts) autour de 12 $ ; parts au comptoir, payées en espèces (Wanderlog, avis Google)",
+   "access": "Venir par le métro 4, 5 ou 6 à 125th St (Lexington Ave), puis 15 min à pied par 3rd Ave, E 124th St ; ne pas venir à pied depuis le métro 6 à 116th St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (East Harlem (North))"
   },
   "r017": {
    "rating": "4,7/5 sur Google (186 avis), relevé le 10 déc. 2026",
    "hours": "Lun-mar fermé ; mer-jeu 14h-22h ; ven 14h-23h ; sam 12h-23h ; dim 12h-22h (Google Maps, 9 déc. 2026)",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
-   "toConfirm": false
+   "toConfirm": false,
+   "access": "Venir par le métro 4, 5 ou 6 à 125th St (Lexington Ave), puis 16 min à pied par 3rd Ave, E 124th St ; ne pas venir à pied depuis le métro 6 à 116th St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (East Harlem (North))"
   },
   "r018": {
    "rating": "4,8/5 sur Google (484 avis), relevé le 10 déc. 2026",
    "hours": "Lun-jeu 17h-0h ; ven 17h-1h ; sam 11h-1h ; dim 11h-23h (Google Maps, 9 déc. 2026)",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
-   "toConfirm": false
+   "toConfirm": false,
+   "trip": "≈ 19 min : ligne 6 jusqu'à 125th St, puis 8 min à pied",
+   "access": "Venir par le métro 4, 5 ou 6 à 125th St (Lexington Ave), puis 8 min à pied par Lexington Ave, Park Ave ; ne pas venir à pied depuis le métro 6 à 116th St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (East Harlem (North))",
+   "_noWalk103": true
   },
   "r019": {
    "rating": "4,5/5 sur Google (421 avis), relevé le 10 déc. 2026",
    "hours": "Tous les jours 8h-23h30 (Google Maps, 9 déc. 2026)",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
-   "toConfirm": false
+   "toConfirm": false,
+   "trip": "≈ 8 min : ligne 6 jusqu'à 96th St, puis 1 min à pied",
+   "access": "Venir par le métro 6 à 96th St (Lexington Ave), puis 1 min à pied ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (E 102nd St, de Lexington à 1st Ave)",
+   "_noWalk103": true
   },
   "r020": {
    "rating": "4,6/5 sur Google (866 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
+   "trip": "≈ 10 min : ligne 6 jusqu'à 96th St, puis 3 min à pied",
+   "access": "Venir par le métro 6 à 96th St (Lexington Ave), puis 3 min à pied ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (E 102nd St, de Lexington à 1st Ave)",
+   "_noWalk103": true
   },
   "r022": {
    "rating": "3,3/5 sur Google (964 avis) : SOUS LE SEUIL de 4/5, retrait à valider, relevé le 7 déc. 2026 ; retirée le 7 déc. 2026 sur décision de Julie",
@@ -22376,7 +22864,10 @@
    "rating": "4,5/5 sur Google (480 avis), relevé le 10 déc. 2026",
    "hours": "Tous les jours 8h-18h (Google Maps, 9 déc. 2026)",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
-   "category": "Restaurants & Cafés"
+   "category": "Restaurants & Cafés",
+   "trip": "≈ 11 min : ligne 6 jusqu'à 86th St, puis 2 min à pied",
+   "access": "Venir par le métro 4, 5 ou 6 à 86th St (Lexington Ave), puis 2 min à pied par Lexington Ave ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (E 102nd St, de Lexington à 1st Ave)",
+   "_noWalk103": true
   },
   "r025": {
    "rating": "4,3/5 sur Google (958 avis), relevé le 10 déc. 2026",
@@ -22454,10 +22945,23 @@
   "r036": {
    "rating": "4,7/5 sur Google (534 avis), relevé le 10 déc. 2026",
    "hours": "Lun-mar 17h-0h ; mer-jeu 17h-1h ; ven-sam 17h-1h30 ; dim 17h-0h (Google Maps, 9 déc. 2026)",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
+   "verification": "Vérifié le 19 déc. 2026 : site officiel (adresse, jazz le mardi avec le trio de Max Bessesen, pas d'entrée obligatoire, don suggéré) ; trajet à pied depuis le métro contrôlé contre les zones à éviter le soir",
    "gf": "peu",
    "gfLabel": "Peu d'options GF",
-   "gfNote": "Bar à cocktails avec quelques en-cas ; un avis Google salue un service attentif au sans gluten."
+   "gfNote": "Bar à cocktails avec quelques en-cas ; un avis Google salue un service attentif au sans gluten.",
+   "name": "Sugar Monk (speakeasy de Harlem, jazz le mardi)",
+   "address": "2292 Frederick Douglass Blvd (entre 122nd et 123rd St), Harlem, NY 10027 (tél. 917-409-0028)",
+   "about": "Speakeasy feutré de Harlem, entrée discrète gardée par un portier : cocktails créatifs et petit concert de jazz chaque mardi soir, sans entrée obligatoire.",
+   "priceNote": "Cocktails créatifs ~18-22 $ ; jazz le mardi sans entrée (don libre aux musiciens, 10 $ suggérés)",
+   "toConfirm": false,
+   "sources": [
+    "https://sugarmonklounge.com/",
+    "https://jazzgeneration.org/events/2025/5/9/tuesday-night-jazz-sugar-monk-with-max-bessesen-harlem"
+   ],
+   "access": "Venir par le métro A, B, C ou D à 125th St (St Nicholas Ave), puis Frederick Douglass Blvd vers le sud (4 min) ; ou par le métro B ou C à 116th St (Frederick Douglass Blvd) ; ne pas venir à pied depuis la station 116th St de Lenox Ave (2/3) : le chemin traverse un secteur à éviter le soir autour de 116th St",
+   "tags_add": [
+    "Perle cachée"
+   ]
   },
   "r038": {
    "rating": "4,7/5 sur Google (273 avis), relevé le 10 déc. 2026",
@@ -22466,7 +22970,8 @@
    "gf": "peu",
    "gfLabel": "Peu d'options GF",
    "gfNote": "Carte du soir surtout servie avec baguette (planches, bœuf bourguignon) ; brochettes d'agneau, ailes de poulet et mezze sans pain possibles : demander.",
-   "toConfirm": false
+   "toConfirm": false,
+   "_remove": true
   },
   "r039": {
    "rating": "4,4/5 sur Google (1260 avis), relevé le 10 déc. 2026",
@@ -22513,12 +23018,16 @@
    "gfNote": "Fonio, farine de manioc/attiéké, ignames, patates douces, arachides, bissap, gingembre et plats sénégalais chez Ponty Bistro.",
    "rating": "Ponty Bistro 4,4/5 sur Google (1237 avis) ; Pikine fermé définitivement, relevé le 7 déc. 2026",
    "hours": "Chaque restaurant et épicerie a ses horaires (voir Google Maps) ; la rue est animée de midi au soir",
-   "verification": "Vérifié le 10 déc. 2026 (NYC Tourism)"
+   "verification": "Vérifié le 10 déc. 2026 (NYC Tourism)",
+   "access": "Lieu en bordure d'un secteur à éviter le soir (Harlem, de 111th à 116th St autour de W 112th St) ; y aller de jour ; le soir, taxi ou VTC jusqu'à la porte"
   },
   "r104": {
    "tags_add": [],
    "rating": "4,9/5 sur Google (209 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
+   "trip": "≈ 11 min : ligne 6 jusqu'à 110th St, puis 4 min à pied",
+   "access": "Venir par le métro 6 à 110th St (Lexington Ave), puis 4 min à pied par Lexington Ave ; ne pas venir à pied depuis le métro 6 à 103rd St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (East Harlem (South) (autour d'E 102nd St))",
+   "_noWalk103": true
   },
   "r080": {
    "category": "Escapades d'un jour",
@@ -22577,7 +23086,8 @@
    ],
    "toConfirm": false,
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
-   "rating": "4,3/5 sur Google (1955 avis), relevé le 10 déc. 2026"
+   "rating": "4,3/5 sur Google (1955 avis), relevé le 10 déc. 2026",
+   "access": "Venir par le métro 4, 5 ou 6 à 125th St (Lexington Ave), puis 16 min à pied par 3rd Ave, E 124th St ; ne pas venir à pied depuis le métro 6 à 116th St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (East Harlem (North))"
   },
   "r086": {
    "format": "Céramique pour débutantes « Handbuilding and Wheel (Beginner) » : 6 séances de 3 h pour 495 $ (mercredi soir dès le 13 janvier, jeudi soir dès le 14, samedi après-midi dès le 16), ou 5 lundis soir pour 425 $. Peinture acrylique pour grandes débutantes : 6 séances pour 350 $ (soir) ou 420 $ (journée).",
@@ -22595,7 +23105,10 @@
    "gfNote": "Pas de café-restaurant indiqué pour les ateliers : prévoir son en-cas.",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
    "rating": "4,1/5 sur Google (291 avis), relevé le 10 déc. 2026",
-   "toConfirm": false
+   "toConfirm": false,
+   "trip": "≈ 11 min : ligne 6 jusqu'à 96th St, puis 4 min à pied",
+   "access": "Venir par le métro 6 à 96th St (Lexington Ave), puis 4 min à pied par Lexington Ave ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (E 102nd St, de Lexington à 1st Ave)",
+   "_noWalk103": true
   },
   "r087": {
    "placeType": "Poterie & céramique",
@@ -22650,7 +23163,8 @@
    "gfNote": "Marché couvert : selon les stands présents (cuisine portoricaine, cafés, boulangerie), rien n'est étiqueté sans gluten. Riz, haricots et bananes plantain sont les choix sans gluten par nature.",
    "tags_add": [
     "Incontournable"
-   ]
+   ],
+   "access": "Lieu en bordure d'un secteur à éviter le soir (East Harlem, autour de Park Ave et de la 116th St) ; y aller de jour ; le soir, taxi ou VTC jusqu'à la porte"
   },
   "r045": {
    "rating": "4,4/5 sur Google (974 avis), relevé le 10 déc. 2026",
@@ -22660,7 +23174,8 @@
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "El Café toujours annoncé « bientôt ouvert » (elmuseo.org, déc. 2026) : prévoir son en-cas.",
-   "toConfirm": false
+   "toConfirm": false,
+   "access": "Venir par le métro 2 ou 3 à 110th St (Lenox Ave), puis environ 11 min à pied le long de la 110th St (Central Park North) et de la 5e Avenue ; ne pas venir à pied depuis le métro 6 à 103rd St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (Carver Houses, E 99th à E 106th St entre Madison et Park Ave)"
   },
   "r046": {
    "rating": "4,5/5 sur Google (6554 avis), relevé le 10 déc. 2026",
@@ -22669,7 +23184,8 @@
    "tags_add": [
     "Incontournable"
    ],
-   "crowd": "Le mercredi gratuit (jusqu'à 21h) attire du monde en fin d'après-midi ; en semaine le matin, le musée est presque vide."
+   "crowd": "Le mercredi gratuit (jusqu'à 21h) attire du monde en fin d'après-midi ; en semaine le matin, le musée est presque vide.",
+   "access": "Venir par le métro 2 ou 3 à 110th St (Lenox Ave), puis environ 12 min à pied le long de la 110th St (Central Park North) et de la 5e Avenue ; ne pas venir à pied depuis le métro 6 à 103rd St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (Carver Houses, E 99th à E 106th St entre Madison et Park Ave)"
   },
   "r047": {
    "rating": "4,4/5 sur Google (3192 avis), relevé le 10 déc. 2026",
@@ -22678,7 +23194,10 @@
    "gf": "peu",
    "gfLabel": "Peu d'options GF",
    "gfNote": "Café tenu par Tarallucci e Vino, tous les jours 10h-18h (site du musée) : pâtisseries italiennes, salades, soupes et panini ; aucun plat signalé sans gluten. Pas de nourriture dans les salles.",
-   "toConfirm": false
+   "toConfirm": false,
+   "trip": "≈ 17 min : ligne 6 jusqu'à 96th St, puis 10 min à pied",
+   "access": "Venir par le métro 6 à 96th St (Lexington Ave), puis 10 min à pied par Lexington Ave, E 92nd St, Park Ave ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (Carver Houses, E 99th à E 106th St, entre Madison et Park Ave)",
+   "_noWalk103": true
   },
   "r048": {
    "rating": "4,4/5 sur Google (1915 avis), relevé le 10 déc. 2026",
@@ -22687,7 +23206,10 @@
    "gf": "options",
    "gfLabel": "Options GF",
    "gfNote": "Le restaurant « Lox at the Jewish Museum » sert du pain sans gluten sur demande (carte officielle) ; salades et harengs sont sans gluten par nature.",
-   "toConfirm": false
+   "toConfirm": false,
+   "trip": "≈ 17 min : ligne 6 jusqu'à 96th St, puis 10 min à pied",
+   "access": "Venir par le métro 6 à 96th St (Lexington Ave), puis 10 min à pied par Lexington Ave, E 92nd St, Park Ave ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (Carver Houses, E 99th à E 106th St, entre Madison et Park Ave)",
+   "_noWalk103": true
   },
   "r049": {
    "rating": "4,3/5 sur Google (1312 avis), relevé le 10 déc. 2026",
@@ -22805,7 +23327,8 @@
    "tags_add": [
     "Incontournable"
    ],
-   "crowd": "Le jardin est fermé le lundi ; Arthur Avenue est plus animée le samedi matin (marché couvert)."
+   "crowd": "Le jardin est fermé le lundi ; Arthur Avenue est plus animée le samedi matin (marché couvert).",
+   "access": "Jardin botanique : train Metro-North (Harlem Line) jusqu'à Botanical Garden, en face de l'entrée ; Arthur Avenue : y aller à pied depuis le jardin (environ 21 min par E Fordham Rd et Hoffman St) ; ne pas venir à pied depuis le métro B ou D à Fordham Rd : le chemin traverse un secteur à éviter le soir (Belmont, autour de Webster Ave)"
   },
   "r073": {
    "name": "Riverdale Stables (Cours d'équitation dans le Bronx - accessible en métro !)",
@@ -22859,12 +23382,7 @@
    "category": "Cours & Ateliers",
    "placeType": "Cours de danse",
    "rating": "4,5/5 sur Google (307 avis), relevé le 10 déc. 2026",
-   "toConfirm": false,
-   "tags_add": [
-    "Hip-hop & R&B",
-    "Hip-hop"
-   ],
-   "format": "Hip-hop de l'Intro à l'avancé : Absolute Beginner le samedi 15h30-17h (Robin Dunn), Beginner le samedi 14h-15h30 (Jonathan Lee) ; aussi house et heels (calendrier ailey.org, 19 déc. 2026)."
+   "toConfirm": false
   },
   "r099": {
    "priceNote": "Day pass à partir de 39 $ (Williamsburg et Flatiron), prix selon le jour et l'heure ; serviettes et produits fournis (bathhouse.com, 10 déc. 2026)",
@@ -22941,11 +23459,7 @@
    "priceNote": "Prix du billet selon le concert ; consommation minimum par personne pour avoir une table (sobs.com)",
    "hours": "Selon le programme du soir (calendrier sur sobs.com) ; cuisine jusqu'à 21h30",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
-   "rating": "3,7/5 sur Google (885 avis), relevé le 10 déc. 2026",
-   "tags_add": [
-    "Hip-hop & R&B",
-    "Danser"
-   ]
+   "rating": "3,7/5 sur Google (885 avis), relevé le 10 déc. 2026"
   },
   "r097": {
    "priceNote": "🆓 Gratuit et ouvert à tous ; apporter un cadenas solide pour le casier (NYC Parks)",
@@ -22953,7 +23467,10 @@
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : piscine fermée hors saison (normal en hiver), note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
    "rating": "4,1/5 sur Google (235 avis), relevé le 10 déc. 2026",
    "toConfirm": false,
-   "crowd": "Le samedi de canicule, file avant l'ouverture (11h) : y aller en semaine ou après la pause de 15h-16h."
+   "crowd": "Le samedi de canicule, file avant l'ouverture (11h) : y aller en semaine ou après la pause de 15h-16h.",
+   "trip": "≈ 18 min : ligne 6 jusqu'à 110th St, puis 11 min à pied",
+   "access": "Venir par le métro 6 à 110th St (Lexington Ave), puis 11 min à pied ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (Washington Houses, E 97th à E 104th St, entre 2nd et 3rd Ave)",
+   "_noWalk103": true
   },
   "r098": {
    "address": "Rockaway Beach & Boardwalk, Queens : métro A direction Far Rockaway jusqu'à Beach 67 St (plages de surf) ou A puis navette S jusqu'à Beach 90/98 St ; NYC Ferry depuis Wall St/Pier 11 (moins d'une heure, 5 $)",
@@ -22981,7 +23498,10 @@
    "hours": "Books of Wonder : tous les jours 11h-19h (site officiel) ; The Corner Bookstore (1313 Madison Ave) : 10h-18h (Shopkeepers)",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
    "rating": "4,8/5 sur Google (584 avis), relevé le 10 déc. 2026",
-   "toConfirm": false
+   "toConfirm": false,
+   "trip": "≈ 15 min : ligne 6 jusqu'à 96th St, puis 8 min à pied",
+   "access": "Venir par le métro 6 à 96th St (Lexington Ave), puis 8 min à pied par Lexington Ave ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (Carver Houses, E 99th à E 106th St, entre Madison et Park Ave)",
+   "_noWalk103": true
   },
   "r102": {
    "priceNote": "Entrée libre ; papeterie japonaise de quelques dollars (stylos, carnets) à beaucoup plus",
@@ -23177,7 +23697,8 @@
    ],
    "crowd": "Brunch gospel du dimanche très demandé : réserver.",
    "rating": "4,3/5 sur Google (9214 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
+   "access": "Brunch et déjeuner : de jour ; le soir, taxi ou VTC jusqu'à la porte et au retour"
   },
   "r315": {
    "tags_add": [
@@ -23185,7 +23706,9 @@
    ],
    "crowd": "Arriver 30 min avant l'office, s'habiller correctement et rester jusqu'à la fin : c'est un culte, pas un spectacle.",
    "rating": "4,4/5 sur Google (212 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
+   "access": "Lieu en bordure d'un secteur à éviter le soir (Harlem, de 111th à 116th St autour de W 112th St) ; y aller de jour ; le soir, taxi ou VTC jusqu'à la porte",
+   "about": "Taille : moyenne (ancienne synagogue, capacité non publiée). Une église de quartier, chorale Mount Neboh Mass Choir, recommandée par les locaux pour son accueil."
   },
   "r581": {
    "tags_add": [
@@ -23241,7 +23764,8 @@
    ],
    "rating": "4,8/5 sur Google (2994 avis), relevé le 10 déc. 2026",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
-   "crowd": "Le samedi de printemps, séances photo de mariages et de quinceañeras : venir en semaine ou tôt le matin pour le calme."
+   "crowd": "Le samedi de printemps, séances photo de mariages et de quinceañeras : venir en semaine ou tôt le matin pour le calme.",
+   "access": "Venir par le métro 2 ou 3 à 110th St (Lenox Ave), puis environ 11 min à pied le long de la 110th St (Central Park North) et de la 5e Avenue ; ne pas venir à pied depuis le métro 6 à 103rd St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (Carver Houses, E 99th à E 106th St entre Madison et Park Ave)"
   },
   "r497": {
    "tags_add": [
@@ -23362,7 +23886,10 @@
   },
   "r681": {
    "rating": "4,9/5 sur Google (2277 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
+   "trip": "≈ 10 min : ligne 6 jusqu'à 110th St, puis 3 min à pied",
+   "access": "Venir par le métro 6 à 110th St (Lexington Ave), puis 3 min à pied par Lexington Ave, E 110th St ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (East Harlem (South) (autour d'E 102nd St))",
+   "_noWalk103": true
   },
   "r682": {
    "rating": "4,9/5 sur Google (145 avis), relevé le 10 déc. 2026",
@@ -23382,7 +23909,10 @@
   },
   "r686": {
    "rating": "4,9/5 sur Google (1345 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
+   "trip": "≈ 17 min : ligne 6 jusqu'à 96th St, puis 10 min à pied",
+   "access": "Venir par le métro Q à 96th St (2nd Ave), puis 6 min à pied par E 96th St, 2nd Ave (ou le métro 6 à 96th St (Lexington Ave), puis 10 min à pied) ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (Washington Houses, E 97th à E 104th St, entre 2nd et 3rd Ave)",
+   "_noWalk103": true
   },
   "r687": {
    "rating": "5,0/5 sur Google (41 avis), relevé le 10 déc. 2026",
@@ -23404,16 +23934,23 @@
   },
   "r105": {
    "rating": "4,7/5 sur Google (290 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
+   "access": "Venir par le métro 6 à 110th St (Lexington Ave), puis 6 min à pied par Lexington Ave ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (Washington Houses, E 97th à E 104th St, entre 2nd et 3rd Ave)"
   },
   "r106": {
    "rating": "4,6/5 sur Google (541 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
+   "trip": "≈ 19 min : ligne 6 jusqu'à 125th St, puis 8 min à pied",
+   "access": "Venir par le métro 4, 5 ou 6 à 125th St (Lexington Ave), puis 8 min à pied par E 123rd St, E 122nd St, 3rd Ave ; ne pas venir à pied depuis le métro 6 à 116th St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (East Harlem (North))",
+   "_noWalk103": true
   },
   "r107": {
    "rating": "4,2/5 sur Google (159 avis), relevé le 10 déc. 2026",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
-   "priceNote": "🆓 Gratuit (wifi et prises)"
+   "priceNote": "🆓 Gratuit (wifi et prises)",
+   "trip": "≈ 9 min : ligne 6 jusqu'à 96th St, puis 2 min à pied",
+   "access": "Venir par le métro 6 à 96th St (Lexington Ave), puis 2 min à pied ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (E 102nd St, de Lexington à 1st Ave)",
+   "_noWalk103": true
   },
   "r108": {
    "rating": "4,5/5 sur Google (138 avis), relevé le 10 déc. 2026",
@@ -23520,7 +24057,10 @@
   },
   "r130": {
    "rating": "4,2/5 sur Google (851 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
+   "trip": "≈ 17 min : ligne 6 jusqu'à 86th St, puis 8 min à pied",
+   "access": "Venir par le métro 4, 5 ou 6 à 86th St (Lexington Ave), puis 8 min à pied par E 86th St, Madison Ave ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (Carver Houses, E 99th à E 106th St, entre Madison et Park Ave)",
+   "_noWalk103": true
   },
   "r131": {
    "rating": "4,3/5 sur Google (812 avis), relevé le 10 déc. 2026",
@@ -23561,7 +24101,10 @@
   "r141": {
    "rating": "3,3/5 sur Google (964 avis), relevé le 10 déc. 2026",
    "auditNote": "Note Google : 3,3/5 (964 avis, relevé le 10 déc. 2026).",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
+   "trip": "≈ 18 min : ligne 6 jusqu'à 86th St, puis 9 min à pied",
+   "access": "Venir par le métro 4, 5 ou 6 à 86th St (Lexington Ave), puis 9 min à pied par E 86th St, E 89th St, E 90th St ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (Carver Houses, E 99th à E 106th St, entre Madison et Park Ave)",
+   "_noWalk103": true
   },
   "r142": {
    "rating": "4,3/5 sur Google (2140 avis), relevé le 10 déc. 2026",
@@ -23697,19 +24240,24 @@
   },
   "r316": {
    "rating": "4,4/5 sur Google (510 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
+   "_remove": true
   },
   "r317": {
    "rating": "4,4/5 sur Google (507 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
+   "about": "Taille : grande (siège national d'une fédération de 450 églises ; chœur d'une soixantaine de voix ; capacité non publiée). Un temple pentecôtiste à la louange très énergique, avec orchestre et chorale."
   },
   "r318": {
    "rating": "4,5/5 sur Google (1436 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
+   "access": "Venir par le métro 4, 5 ou 6 à 125th St (Lexington Ave), puis 9 min à pied par E 122nd St, E 121st St ; ne pas venir à pied depuis le métro 6 à 116th St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (East Harlem (North))",
+   "about": "Taille : moyenne (installée dans une ancienne école ; capacité non publiée). L'église gospel la plus proche de la 103 St, connue pour sa chorale et son accueil multiculturel."
   },
   "r319": {
    "rating": "4,8/5 sur Google (2905 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
+   "about": "Taille : très grande (3 300 places, dans l'ancien cinéma Loew's Metropolitan). Une immense église interconfessionnelle dont le chœur de plusieurs centaines de voix est primé aux Grammy Awards."
   },
   "r320": {
    "rating": "4,8/5 sur Google (8552 avis), relevé le 10 déc. 2026",
@@ -23721,7 +24269,8 @@
    "rating": "4,8/5 sur Google (533 avis), relevé le 10 déc. 2026",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
    "priceNote": "Environ 10 à 25 $ selon la soirée",
-   "url": "https://caveat.nyc"
+   "url": "https://caveat.nyc",
+   "access": "Venir par le métro F à 2 Av (Houston St), puis 9 min à pied par East Houston St, 1st Ave, Allen St ; ne pas venir à pied depuis le métro F, J, M ou Z à Delancey St-Essex St : le plus court chemin traverse un secteur à éviter le soir (Lower East Side)"
   },
   "r322": {
    "rating": "4,4/5 sur Google (1801 avis), relevé le 10 déc. 2026",
@@ -23823,7 +24372,8 @@
   },
   "r343": {
    "rating": "4,4/5 sur Google (1721 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
+   "access": "Ouvert le matin et le midi : y aller de jour, par Broadway puis la 86th ou la 87th St"
   },
   "r345": {
    "rating": "4,4/5 sur Google (10856 avis), relevé le 10 déc. 2026",
@@ -23886,7 +24436,8 @@
   },
   "r407": {
    "rating": "4,6/5 sur Google (56 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
+   "_remove": true
   },
   "r408": {
    "rating": "4,6/5 sur Google (4507 avis), relevé le 10 déc. 2026",
@@ -23972,7 +24523,8 @@
    "rating": "4,9/5 sur Google (187 avis), relevé le 10 déc. 2026",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
    "toConfirm": false,
-   "priceNote": "Don suggéré de 5 $"
+   "priceNote": "Don suggéré de 5 $",
+   "_remove": true
   },
   "r527": {
    "rating": "4,7/5 sur Google (38 avis), relevé le 10 déc. 2026",
@@ -23993,7 +24545,10 @@
   "r531": {
    "rating": "4,3/5 sur Google (169 avis), relevé le 10 déc. 2026",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
-   "toConfirm": false
+   "toConfirm": false,
+   "trip": "≈ 11 min : ligne 6 jusqu'à 96th St, puis 4 min à pied",
+   "access": "Venir par le métro 6 à 96th St (Lexington Ave), puis 4 min à pied ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (E 102nd St, de Lexington à 1st Ave)",
+   "_noWalk103": true
   },
   "r429": {
    "rating": "4,4/5 sur Google (9229 avis), relevé le 10 déc. 2026",
@@ -24021,7 +24576,8 @@
   },
   "r436": {
    "rating": "4,4/5 sur Google (93 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
+   "access": "Lieu en bordure d'un secteur à éviter le soir (E 102nd St, de Lexington à 1st Ave) ; y aller de jour ; le soir, taxi ou VTC jusqu'à la porte"
   },
   "r437": {
    "rating": "4,9/5 sur Google (389 avis), relevé le 10 déc. 2026",
@@ -24189,7 +24745,10 @@
   },
   "r153": {
    "rating": "4,2/5 sur Google (727 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
+   "trip": "≈ 14 min : ligne 6 jusqu'à 110th St, puis 7 min à pied",
+   "access": "Venir par le métro 6 à 110th St (Lexington Ave), puis 7 min à pied par Lexington Ave, E 110th St ; ne pas venir à pied depuis le métro 6 à 103rd St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (Washington Houses, E 97th à E 104th St, entre 2nd et 3rd Ave)",
+   "_noWalk103": true
   },
   "r154": {
    "rating": "4,1/5 sur Google (2433 avis), relevé le 10 déc. 2026",
@@ -24201,7 +24760,10 @@
   },
   "r156": {
    "rating": "3,8/5 sur Google (327 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
+   "trip": "≈ 10 min : ligne 6 jusqu'à 86th St, puis 1 min à pied",
+   "access": "Venir par le métro 4, 5 ou 6 à 86th St (Lexington Ave), puis 1 min à pied par Lexington Ave ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (E 102nd St, de Lexington à 1st Ave)",
+   "_noWalk103": true
   },
   "r157": {
    "rating": "4,5/5 sur Google (649 avis), relevé le 10 déc. 2026",
@@ -24209,19 +24771,45 @@
   },
   "r158": {
    "rating": "4,4/5 sur Google (5833 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
+   "access": "Venir par le métro 4, 5 ou 6 à 125th St (Lexington Ave), puis 15 min à pied par 3rd Ave, E 124th St ; ne pas venir à pied depuis le métro 6 à 116th St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (East Harlem (North))"
   },
   "r159": {
    "rating": "4,0/5 sur Google (3134 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
+   "trip": "≈ 12 min : ligne 6 jusqu'à 86th St, puis 3 min à pied",
+   "access": "Venir par le métro 4, 5 ou 6 à 86th St (Lexington Ave), puis 3 min à pied par E 86th St ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (E 102nd St, de Lexington à 1st Ave)",
+   "_noWalk103": true
   },
   "r160": {
    "rating": "4,8/5 sur Google (98 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
+   "trip": "≈ 13 min : ligne 6 jusqu'à 96th St, puis 6 min à pied",
+   "access": "Venir par le métro 6 à 96th St (Lexington Ave), puis 6 min à pied par 3rd Ave ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (E 102nd St, de Lexington à 1st Ave)",
+   "_noWalk103": true
   },
   "r161": {
    "rating": "2,6/5 sur Google (126 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
+   "pins": [
+    [
+     40.78602,
+     -73.95081,
+     "Lexington & 96th"
+    ],
+    [
+     40.78209,
+     -73.9512,
+     "3rd Ave & 92nd"
+    ],
+    [
+     40.8081,
+     -73.9464,
+     "125th St"
+    ]
+   ],
+   "address": "1500 Lexington Ave (96th-97th St), NY 10029 | 1622 3rd Ave (91st-92nd St), NY 10128 | 115 W 125th St, NY 10027",
+   "access": "Magasins de Lexington Ave (96th St) et de la 3rd Ave (92nd St) : venir par le métro 6 à 96th St (Lexington Ave) ; ne pas descendre à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (E 102nd St, de Lexington à 1st Ave) ; magasin de 125th St : métro 2 ou 3 à 125th St (Lenox Ave), à 2 min"
   },
   "r162": {
    "rating": "3,0/5 sur Google (106 avis), relevé le 10 déc. 2026",
@@ -24238,17 +24826,20 @@
   "r165": {
    "rating": "4,3/5 sur Google (786 avis), relevé le 10 déc. 2026",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
-   "priceNote": "Petits prix : marques dégriffées, souvent 20 à 60 % sous le prix d'origine"
+   "priceNote": "Petits prix : marques dégriffées, souvent 20 à 60 % sous le prix d'origine",
+   "access": "Venir par le métro 4, 5 ou 6 à 125th St (Lexington Ave), puis 16 min à pied par 3rd Ave, E 124th St ; ne pas venir à pied depuis le métro 6 à 116th St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (East Harlem (North))"
   },
   "r166": {
    "rating": "3,9/5 sur Google (280 avis), relevé le 10 déc. 2026",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
-   "priceNote": "Petits prix : marques dégriffées, souvent 20 à 60 % sous le prix d'origine"
+   "priceNote": "Petits prix : marques dégriffées, souvent 20 à 60 % sous le prix d'origine",
+   "access": "Venir par le métro 4, 5 ou 6 à 125th St (Lexington Ave), puis 16 min à pied par 3rd Ave, E 124th St ; ne pas venir à pied depuis le métro 6 à 116th St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (East Harlem (North))"
   },
   "r167": {
    "rating": "4,8/5 sur Google (7191 avis), relevé le 10 déc. 2026",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
-   "priceNote": "Meubles à petits prix (canapés dès quelques centaines de dollars) ; livraison payante"
+   "priceNote": "Meubles à petits prix (canapés dès quelques centaines de dollars) ; livraison payante",
+   "access": "Venir par le métro 4, 5 ou 6 à 125th St (Lexington Ave), puis 16 min à pied par 3rd Ave, E 124th St ; ne pas venir à pied depuis le métro 6 à 116th St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (East Harlem (North))"
   },
   "r168": {
    "rating": "4,5/5 sur Google (1462 avis), relevé le 10 déc. 2026",
@@ -24292,7 +24883,8 @@
   },
   "r571": {
    "rating": "5,0/5 sur Google (16 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
+   "access": "Lieu en bordure d'un secteur à éviter le soir (Washington Houses, E 97th à E 104th St entre 2nd et 3rd Ave) ; y aller de jour ; le soir, taxi ou VTC jusqu'à la porte"
   },
   "r572": {
    "rating": "4,7/5 sur Google (26 avis), relevé le 10 déc. 2026",
@@ -24397,7 +24989,8 @@
   },
   "r733": {
    "rating": "4,7/5 sur Google (47967 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
+   "access": "Lieu en bordure d'un secteur à éviter le soir (Hell's Kitchen, côté 11th Ave) ; y aller de jour ; le soir, taxi ou VTC jusqu'à la porte"
   },
   "r735": {
    "rating": "4,7/5 sur Google (15609 avis), relevé le 10 déc. 2026",
@@ -24409,7 +25002,8 @@
   },
   "r739": {
    "rating": "4,6/5 sur Google (40369 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note"
+   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
+   "access": "Venir par le métro 2 ou 5 à E 180 St (Boston Road), puis 18 min à pied par Boston Road ; ne pas venir à pied depuis le métro 2 ou 5 à West Farms Sq-E Tremont Av (Boston Road) : le plus court chemin traverse un secteur à éviter le soir (West Farms (autour de Boston Road))"
   },
   "r749": {
    "hours": "Mar-dim, en soirée et en matinée le week-end (horaires sur le site du spectacle) ; dernière représentation le 3 janvier 2027",
@@ -24431,7 +25025,10 @@
   "r054": {
    "toConfirm": false,
    "verification": "Vérifié web déc. 2026 ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
-   "hours": "1730 2nd Ave : lun-sam 11h-19h, dim 12h-17h (site Housing Works, 19 déc. 2026) | 245 W 10th St : lun-sam 12h-19h, dim 12h-17h (horaires fêtes variables)"
+   "hours": "1730 2nd Ave : lun-sam 11h-19h, dim 12h-17h (site Housing Works, 19 déc. 2026) | 245 W 10th St : lun-sam 12h-19h, dim 12h-17h (horaires fêtes variables)",
+   "trip": "≈ 18 min : ligne 6 jusqu'à 86th St, puis 9 min à pied",
+   "access": "Venir par le métro Q à 86th St (2nd Ave), puis 4 min à pied par 2nd Ave (ou le métro 4, 5 ou 6 à 86th St (Lexington Ave), puis 9 min à pied) ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (Washington Houses, E 97th à E 104th St, entre 2nd et 3rd Ave)",
+   "_noWalk103": true
   },
   "r062": {
    "toConfirm": false,
@@ -24469,7 +25066,8 @@
   "r302": {
    "url": "https://daviscenter.centralparknyc.org",
    "priceNote": "Parc gratuit ; patinoire du Davis Center payante l'hiver (location de patins 10 $), piscine gratuite l'été",
-   "verification": "Vérifié le 9 déc. 2026 : patinoire Gottesman ouverte depuis nov. 2025 (Central Park Conservancy) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)"
+   "verification": "Vérifié le 9 déc. 2026 : patinoire Gottesman ouverte depuis nov. 2025 (Central Park Conservancy) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
+   "access": "Venir par le métro 2 ou 3 à 110th St (Lenox Ave), puis 7 min à pied par Malcolm X Blvd ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (Carver Houses, E 99th à E 106th St, entre Madison et Park Ave)"
   },
   "r303": {
    "url": "https://www.centralparknyc.org/locations/jacqueline-kennedy-onassis-reservoir",
@@ -24707,7 +25305,9 @@
    "tags_add": [
     "Perle cachée"
    ],
-   "access": "Secteur à éviter le soir à 230 m à l'ouest : de 112th à 117th St, entre Park Ave et la 3e Avenue ; ne pas prendre le métro 6 à 116th St (Lexington Ave) ; venir par le métro 4, 5 ou 6 à 125th St (Lexington Ave), 125th St vers l'est jusqu'à la 2e Avenue, la descendre jusqu'à 117th St, puis 117th St vers l'ouest jusqu'au n° 209 ; dîner le soir : taxi ou VTC conseillé"
+   "access": "Secteur à éviter le soir à 230 m à l'ouest : de 112th à 117th St, entre Park Ave et la 3e Avenue ; ne pas prendre le métro 6 à 116th St (Lexington Ave) ; venir par le métro 4, 5 ou 6 à 125th St (Lexington Ave), 125th St vers l'est jusqu'à la 2e Avenue, la descendre jusqu'à 117th St, puis 117th St vers l'ouest jusqu'au n° 209 ; dîner le soir : taxi ou VTC conseillé",
+   "trip": "≈ 23 min : ligne 6 jusqu'à 125th St, puis 12 min à pied",
+   "_noWalk103": true
   },
   "r969": {
    "tags_add": [
@@ -24719,10 +25319,7 @@
    "access": "Venir par le métro F à 2 Av (Houston St) ; éviter la station Delancey St-Essex St et les rues à l'est d'Essex St entre Grand St et Rivington St (secteur à éviter le soir)"
   },
   "r963": {
-   "access": "Venir par le métro J ou M à Myrtle Av (Broadway) ; ne pas venir depuis Flushing Av : secteur à éviter le soir côté Bedford-Stuyvesant, autour de Marcus Garvey Blvd",
-   "tags_add": [
-    "Hip-hop & R&B"
-   ]
+   "access": "Venir par le métro J ou M à Myrtle Av (Broadway) ; ne pas venir depuis Flushing Av : secteur à éviter le soir côté Bedford-Stuyvesant, autour de Marcus Garvey Blvd"
   },
   "r972": {
    "access": "Venir par le métro B ou Q à Prospect Park ; ne pas venir à pied depuis Parkside Av : secteur à éviter le soir côté Flatbush, autour de Woodruff Ave"
@@ -24730,10 +25327,65 @@
   "r954": {
    "access": "Venir par le métro 2/3 à 125th St (Lenox Ave) ; le soir, éviter Lenox Ave au nord de 126th St (secteur à éviter de 127th à 131st St)"
   },
-  "r921": {
-   "tags_add": [
-    "Hip-hop & R&B"
-   ]
+  "r423": {
+   "access": "Venir par le métro 3 à Harlem-148 St, puis 16 min à pied par Adam Clayton Powell Jr. Blvd, Harlem River Drive, Frederick Douglass Blvd ; ne pas venir à pied depuis le métro B ou D à 155th St : le plus court chemin traverse un secteur à éviter le soir (Harlem (North) (autour de W 155th St))"
+  },
+  "r575": {
+   "access": "Venir par le métro A à 190th St (Fort Washington Ave), puis 11 min à pied par Fort Washington Ave, Margaret Corbin Plaza, Margaret Corbin Drive ; ne pas venir à pied depuis le métro A à Dyckman St (Fort Washington Ave) : le plus court chemin traverse un secteur à éviter le soir (Inwood)"
+  },
+  "r586": {
+   "trip": "≈ 11 min : ligne 6 jusqu'à 96th St, puis 4 min à pied",
+   "access": "Venir par le métro 6 à 96th St (Lexington Ave), puis 4 min à pied ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (E 102nd St, de Lexington à 1st Ave)",
+   "_noWalk103": true
+  },
+  "r766": {
+   "trip": "≈ 19 min : ligne 6 jusqu'à 96th St, puis 12 min à pied",
+   "access": "Venir par le métro Q à 86th St (2nd Ave), puis 8 min à pied par E 86th St (ou le métro 6 à 96th St (Lexington Ave), puis 12 min à pied) ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (Washington Houses, E 97th à E 104th St, entre 2nd et 3rd Ave)",
+   "_noWalk103": true
+  },
+  "r767": {
+   "access": "Venir par le métro 1 à 215th St, puis 8 min à pied par W 215th St, Park Terrace West, Cooper St ; ne pas venir à pied depuis le métro A à Inwood-207 St (Fort Washington Ave) : le plus court chemin traverse un secteur à éviter le soir (Inwood (autour de Broadway))"
+  },
+  "r900": {
+   "trip": "≈ 12 min : ligne 6 jusqu'à 96th St, puis 5 min à pied",
+   "access": "Venir par le métro 6 à 96th St (Lexington Ave), puis 5 min à pied par Lexington Ave ; ne pas venir à pied depuis le métro 6 à 103rd St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (E 102nd St, de Lexington à 1st Ave)",
+   "_noWalk103": true
+  },
+  "r901": {
+   "trip": "≈ 21 min : ligne 6 jusqu'à 125th St, puis 10 min à pied",
+   "access": "Venir par le métro 4, 5 ou 6 à 125th St (Lexington Ave), puis 10 min à pied par Lexington Ave, Park Ave ; ne pas venir à pied depuis le métro 6 à 116th St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (East Harlem (North))",
+   "_noWalk103": true
+  },
+  "r903": {
+   "trip": "≈ 13 min : ligne 6 jusqu'à 110th St, puis 6 min à pied",
+   "access": "Venir par le métro 6 à 110th St (Lexington Ave), puis 6 min à pied par Lexington Ave, E 110th St ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (Washington Houses, E 97th à E 104th St, entre 2nd et 3rd Ave)",
+   "_noWalk103": true
+  },
+  "r904": {
+   "trip": "≈ 12 min : ligne 6 jusqu'à 110th St, puis 5 min à pied",
+   "access": "Venir par le métro 6 à 110th St (Lexington Ave), puis 5 min à pied par Lexington Ave ; ne pas venir à pied depuis le métro 6 à 103rd St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (East Harlem (South) (autour d'E 102nd St))",
+   "_noWalk103": true
+  },
+  "r905": {
+   "trip": "≈ 22 min : ligne 6 jusqu'à 125th St, puis 11 min à pied",
+   "access": "Venir par le métro 4, 5 ou 6 à 125th St (Lexington Ave), puis 11 min à pied par E 123rd St, E 122nd St ; ne pas venir à pied depuis le métro 6 à 116th St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (East Harlem (North))",
+   "_noWalk103": true
+  },
+  "r907": {
+   "trip": "≈ 24 min : ligne 6 jusqu'à 125th St, puis 13 min à pied",
+   "access": "Venir par le métro 4, 5 ou 6 à 125th St (Lexington Ave), puis 13 min à pied par E 123rd St, E 122nd St, 3rd Ave ; ne pas venir à pied depuis le métro 6 à 116th St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (East Harlem (North))",
+   "_noWalk103": true
+  },
+  "r924": {
+   "access": "Venir par le métro 4, 5 ou 6 à 125th St (Lexington Ave), puis 11 min à pied par Lexington Ave, E 126th St, Park Ave ; ne pas venir à pied depuis le métro 2 ou 3 à 125th St (Lenox Ave) : le plus court chemin traverse un secteur à éviter le soir (Harlem (North))"
+  },
+  "r930": {
+   "access": "Venir par le métro B ou C à 86th St (Central Park West), puis 7 min à pied par Central Park West ; ne pas venir à pied depuis le métro 1 à 86th St (Broadway) : le plus court chemin traverse un secteur à éviter le soir (Upper West Side (Central) (autour d'Amsterdam Ave))"
+  },
+  "r938": {
+   "trip": "≈ 11 min : ligne 6 jusqu'à 96th St, puis 4 min à pied",
+   "access": "Venir par le métro 6 à 96th St (Lexington Ave), puis 4 min à pied par Lexington Ave ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (E 102nd St, de Lexington à 1st Ave)",
+   "_noWalk103": true
   }
  }
 }

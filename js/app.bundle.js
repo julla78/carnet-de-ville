@@ -438,6 +438,12 @@
       tint: "#F3F4FA",
       svg: `<rect width="30" height="20" fill="#fff"/><path d="M11 10a4 4 0 0 1 8 0z" fill="#CD2E3A"/><path d="M11 10a4 4 0 0 0 8 0z" fill="#0047A0"/><g stroke="#000" stroke-width="1"><path d="M4 4l3 2M5 3l3 2M23 5l3-2M22 4l3-2M4 16l3-2M5 17l3-2M23 15l3 2M22 16l3 2"/></g>`
     },
+    PE: {
+      name: "P\xE9rou",
+      stripe: ["#D91023", "#FFFFFF", "#D91023"],
+      tint: "#FCEDEF",
+      svg: `<rect width="10" height="20" fill="#D91023"/><rect x="10" width="10" height="20" fill="#fff"/><rect x="20" width="10" height="20" fill="#D91023"/>`
+    },
     CO: {
       name: "Colombie",
       stripe: ["#FCD116", "#003893", "#CE1126"],
@@ -1285,14 +1291,6 @@
       match: (p) => cat(p, "Danse & Musique") && !type(p, "Gospel (culte du dimanche)") || type(p, "Bar musical", "Bar \xE0 cocktails", "Bar", "Bar \xE0 vin", "Stand-up & com\xE9die", "Sc\xE8ne ouverte & r\xE9cits")
     },
     {
-      id: "hiphop",
-      fam: "sortir",
-      title: "Hip-hop & R&B",
-      lede: "Pour danser soi-m\xEAme (soir\xE9es R&B, roller, happy hours dansants), voir danser (battles, Amateur Night) et prendre des cours de hip-hop pour adultes, de l'initiation au niveau confirm\xE9. Les f\xEAtes et battles de l'ann\xE9e sont dans l'Agenda de l'ann\xE9e.",
-      groups: ["placeType", "zone", "country", "status"],
-      match: (p) => has2(p, "Hip-hop & R&B")
-    },
-    {
       id: "spectacles",
       fam: "sortir",
       title: "Spectacles",
@@ -1467,7 +1465,6 @@
     "bons-plans": ["\u{1F5FD}", "Gospel, stand-up, petits secrets d'ici"],
     manger: ["\u{1F35C}", "Restos, caf\xE9s, brunchs, sans gluten"],
     soir: ["\u{1F3B7}", "Jazz, salsa, bars musicaux"],
-    hiphop: ["\u{1F3A4}", "Danser, battles, cours adultes"],
     spectacles: ["\u{1F3AD}", "Th\xE9\xE2tre, op\xE9ra, loteries et places rush"],
     cinema: ["\u{1F3AC}", "Salles de quartier, 35 mm, festivals"],
     sport: ["\u{1F3C0}", "Matchs pas chers, course en groupe"],
