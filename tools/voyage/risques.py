@@ -1,5 +1,6 @@
 # Avis aux voyageurs du Département d'État américain, relevés le 19 déc. 2026 sur
 # https://travel.state.gov/traveladvisories/advisory/ (niveau, date de l'avis, indicateurs de risque).
+# Revérifiés le 19 déc. 2026 vers 13 h UTC (liste complète + flux RSS) : aucun niveau changé, dernier avis = Trinité-et-Tobago du 18 déc.
 # Indicateurs : C criminalité, T terrorisme, K enlèvements, U troubles, H santé, N catastrophes naturelles,
 # D détention arbitraire, O autre. Pays absents de la liste (territoires américains) : None.
 DATE_AVIS = "2026-12-19"

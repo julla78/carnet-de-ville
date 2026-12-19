@@ -1612,9 +1612,10 @@
     },
     {
      "moment": "midi",
-     "name": "New Leaf Restaurant",
+     "name": "The Bonnefont",
      "address": "1 Margaret Corbin Dr, Fort Tryon Park",
-     "note": "Dans une maison de pierre de 1930 au cœur du parc ; brunch le week-end, terrasse aux beaux jours.",
+     "note": "Le restaurant du parc, dans une maison de pierre de 1930 ; ouvert dès 10 h (Google Maps, 19 déc. 2026), réservation sur Resy.",
+     "rating": "4,2/5 (252 avis Google)",
      "lat": 40.86082,
      "lng": -73.93276,
      "after": 2
@@ -6971,11 +6972,12 @@
    "pauses": [
     {
      "moment": "gouter",
-     "name": "Egger's Ice Cream Parlor",
-     "address": "441 Clarke Ave, Staten Island",
-     "note": "Le glacier à l'ancienne de Staten Island, à deux pas du village : coupes, milk-shakes et bonbons.",
-     "lat": 40.57119,
-     "lng": -74.14588,
+     "name": "Main Street Coffee",
+     "address": "3728 Richmond Rd, Staten Island",
+     "note": "Le café du village historique : cafés, smoothies, glaces et milk-shakes, sandwichs et pâtisseries.",
+     "rating": "4,0/5 (191 avis Google)",
+     "lat": 40.57194,
+     "lng": -74.14538,
      "after": 1
     }
    ],
