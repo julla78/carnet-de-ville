@@ -108,6 +108,7 @@
     if (n > 1073741824) return (n / 1073741824).toFixed(1) + " Go";
     return n > 1048576 ? (n / 1048576).toFixed(1) + " Mo" : Math.round(n / 1024) + " Ko";
   }
+  var nbsp = (html) => html.replace(/ ([:;?!»])/g, "\xA0$1").replace(/« /g, "\xAB\xA0");
   function bullets(value) {
     const s = String(value ?? "").trim();
     const parts = [];
@@ -122,8 +123,8 @@
     }
     parts.push(cur);
     const items = parts.map((x) => x.trim().replace(/\.$/, "")).filter(Boolean);
-    if (items.length < 2) return esc(s);
-    return `<ul class="bullets">${items.map((x) => `<li>${esc(x.charAt(0).toUpperCase() + x.slice(1))}</li>`).join("")}</ul>`;
+    if (items.length < 2) return nbsp(esc(s));
+    return `<ul class="bullets">${items.map((x) => `<li>${nbsp(esc(x.charAt(0).toUpperCase() + x.slice(1)))}</li>`).join("")}</ul>`;
   }
 
   // js/store.js
@@ -2185,7 +2186,7 @@
     const title = (t, k) => `<h3 class="sect__t">${t}${k ? ` <span class="sect__n">${k}</span>` : ""}</h3>`;
     return `
     <label class="visually-hidden" for="search">Rechercher</label>
-    <input id="search" class="search" type="search" placeholder="${hasWhat ? "Un nom, un quartier, une envie (tacos, jazz\u2026)" : "Chercher dans cette rubrique\u2026"}" value="${esc(f.q)}" autocomplete="off">
+    <input id="search" class="search" type="search" placeholder="${hasWhat ? "Nom, quartier, envie (tacos, jazz\u2026)" : "Chercher dans cette rubrique\u2026"}" value="${esc(f.q)}" autocomplete="off">
     <div class="sumbar" ${n || f.q ? "" : "hidden"}>
       <button class="sumbar__count" data-goto-results><span id="sumcount"></span> \u2193</button>
       <button class="sumbar__reset" data-action="reset-filters">Tout effacer${n ? ` (${n})` : ""}</button>
@@ -12166,15 +12167,16 @@
     map.on("zoomend", sync);
     map.whenReady(sync);
   }
+  var legendHTML = (lang = "fr") => `<span class="map-legend__item"><span class="map-legend__danger" aria-hidden="true"><b>!</b></span><span>${tr(lang, "<strong>\xC0 \xE9viter</strong> le soir et la nuit", "<strong>Avoid</strong> in the evening and at night")}</span></span>
+    <span class="map-legend__item"><span class="map-legend__crowd" aria-hidden="true"></span><span>${tr(lang, "<strong>Zone tr\xE8s fr\xE9quent\xE9e</strong>, sans danger", "<strong>Very busy</strong>, safe")}</span></span>
+    ${lang === "fr" ? `<span class="map-legend__item"><span class="map-legend__badge" aria-hidden="true">${CROWD_SVG}</span><span><strong>Lieu tr\xE8s fr\xE9quent\xE9</strong> (sur le pin)</span></span>` : ""}`;
   function addLegend(map, { lang = "fr" } = {}) {
     const el = map.getContainer();
     const prev = el.nextElementSibling;
     if (prev && prev.classList.contains("map-legend")) prev.remove();
     const box = document.createElement("div");
     box.className = "map-legend";
-    box.innerHTML = `<span class="map-legend__item"><span class="map-legend__danger" aria-hidden="true"><b>!</b></span><span>${tr(lang, "<strong>\xC0 \xE9viter</strong> le soir et la nuit", "<strong>Avoid</strong> in the evening and at night")}</span></span>
-    <span class="map-legend__item"><span class="map-legend__crowd" aria-hidden="true"></span><span>${tr(lang, "<strong>Zone tr\xE8s fr\xE9quent\xE9e</strong>, sans danger", "<strong>Very busy</strong>, safe")}</span></span>
-    ${lang === "fr" ? `<span class="map-legend__item"><span class="map-legend__badge" aria-hidden="true">${CROWD_SVG}</span><span><strong>Lieu tr\xE8s fr\xE9quent\xE9</strong> (badge sur le pin)</span></span>` : ""}`;
+    box.innerHTML = legendHTML(lang);
     el.insertAdjacentElement("afterend", box);
     map.on("unload", () => box.remove());
     addFullscreen(map, box, lang);
@@ -12193,6 +12195,8 @@
       const set = (full) => {
         el.classList.toggle("map-full", full);
         legend.classList.toggle("map-legend--full", full);
+        if (full) el.style.setProperty("--legend-h", `${legend.offsetHeight}px`);
+        else el.style.removeProperty("--legend-h");
         document.documentElement.classList.toggle("has-map-full", full);
         label(full);
         setTimeout(() => map.invalidateSize(), 60);
@@ -13304,8 +13308,10 @@ Ce qui n'y figure pas sera perdu.`)) return;
   }
 
   // js/help.js
+  var LEGEND = legendHTML("fr");
   var isInstalled = () => window.matchMedia?.("(display-mode: standalone)").matches || navigator.standalone === true;
-  var q = (summary, body, extra = "") => `<details class="help__block${extra}"><summary>${summary}</summary>${body}</details>`;
+  var nb = (t) => t.replace(/ ([?!:;»])/g, "\xA0$1").replace(/« /g, "\xAB\xA0");
+  var q = (summary, body, extra = "") => `<details class="help__block${extra}"><summary>${nb(summary)}</summary>${nb(body)}</details>`;
   var HELP = `
   <div class="sheet__inner help">
     <button class="sheet__close" data-close aria-label="Fermer">\xD7</button>
@@ -13357,9 +13363,11 @@ Ce qui n'y figure pas sera perdu.`)) return;
         <li><strong>Hachures rouges et \xAB ! \xBB</strong> : \xE0 \xE9viter le soir et la nuit. De jour, on y passe normalement.</li>
         <li><strong>Jaune</strong> : rue ou place tr\xE8s fr\xE9quent\xE9e, sans danger.</li>
         <li><strong>Badge violet sur un pin</strong> : lieu tr\xE8s fr\xE9quent\xE9 ; la fiche donne les heures creuses.</li>
-        <li><strong>\xAB \u26A0 Chemin \xE0 lire \xBB</strong> : une zone \xE0 \xE9viter est proche du chemin ; la fiche dit par quelle station arriver, quelles rues \xE9viter et quand prendre un taxi.</li>
+        <li><strong>\xAB \u26A0 Chemin \xE0 lire \xBB</strong> (sur la liste) : une zone \xE0 \xE9viter est proche du chemin. Sur la fiche, l'encadr\xE9 rouge \xAB \u26A0 Attention, zone \xE0 \xE9viter : comment y aller \xBB dit par quelle station arriver, quelles rues \xE9viter et quand prendre un taxi.</li>
       </ul>
-      <p class="hint">Touchez une zone pour savoir pourquoi. La l\xE9gende est sous chaque carte.</p>`)}
+      <p>La m\xEAme l\xE9gende est sous chaque carte :</p>
+      <div class="map-legend">${LEGEND}</div>
+      <p class="hint">Touchez une zone pour savoir pourquoi. \xAB \u2922 Agrandir \xBB met la carte en plein \xE9cran, la l\xE9gende reste en bas.</p>`)}
     ${q(
     "Que veut dire le petit drapeau d'une fiche ?",
     `<p>D'o\xF9 vient ce qu'on y trouve (cuisine, musique, th\xE9\xE2tre, langue). Plusieurs couleurs : plusieurs pays, nomm\xE9s sur la fiche.</p>`

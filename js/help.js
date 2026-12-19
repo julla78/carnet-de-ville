@@ -8,10 +8,15 @@
 import { exportBackup } from "./carnet.js";
 import { lastBackup } from "./store.js";
 import { toast } from "./util.js";
+import { legendHTML } from "./zone-layer.js";
+
+const LEGEND = legendHTML("fr");
 
 export const isInstalled = () => window.matchMedia?.("(display-mode: standalone)").matches || navigator.standalone === true;
 
-const q = (summary, body, extra = "") => `<details class="help__block${extra}"><summary>${summary}</summary>${body}</details>`;
+// Espace insécable avant « ? ! : ; » et à l'intérieur des guillemets : le « ? » ne part jamais seul à la ligne.
+const nb = (t) => t.replace(/ ([?!:;»])/g, "\u00a0$1").replace(/« /g, "«\u00a0");
+const q = (summary, body, extra = "") => `<details class="help__block${extra}"><summary>${nb(summary)}</summary>${nb(body)}</details>`;
 
 const HELP = `
   <div class="sheet__inner help">
@@ -52,9 +57,11 @@ const HELP = `
         <li><strong>Hachures rouges et « ! »</strong> : à éviter le soir et la nuit. De jour, on y passe normalement.</li>
         <li><strong>Jaune</strong> : rue ou place très fréquentée, sans danger.</li>
         <li><strong>Badge violet sur un pin</strong> : lieu très fréquenté ; la fiche donne les heures creuses.</li>
-        <li><strong>« ⚠ Chemin à lire »</strong> : une zone à éviter est proche du chemin ; la fiche dit par quelle station arriver, quelles rues éviter et quand prendre un taxi.</li>
+        <li><strong>« ⚠ Chemin à lire »</strong> (sur la liste) : une zone à éviter est proche du chemin. Sur la fiche, l'encadré rouge « ⚠ Attention, zone à éviter : comment y aller » dit par quelle station arriver, quelles rues éviter et quand prendre un taxi.</li>
       </ul>
-      <p class="hint">Touchez une zone pour savoir pourquoi. La légende est sous chaque carte.</p>`)}
+      <p>La même légende est sous chaque carte :</p>
+      <div class="map-legend">${LEGEND}</div>
+      <p class="hint">Touchez une zone pour savoir pourquoi. « ⤢ Agrandir » met la carte en plein écran, la légende reste en bas.</p>`)}
     ${q("Que veut dire le petit drapeau d'une fiche ?",
       `<p>D'où vient ce qu'on y trouve (cuisine, musique, théâtre, langue). Plusieurs couleurs : plusieurs pays, nommés sur la fiche.</p>`)}
     ${q("Mettre une sortie dans mon agenda ?",
