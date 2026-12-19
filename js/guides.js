@@ -11,7 +11,7 @@
    ========================================================================== */
 import { carnet, save } from "./store.js";
 import { esc } from "./util.js";
-import { renderHumeur, renderBoard, renderCreer, fillBoard, onClick as bousClick, onChange as bousChange } from "./boussole.js";
+import { renderHumeur, renderBoard, renderCreer, fillBoard, saveNote, onClick as bousClick, onChange as bousChange } from "./boussole.js";
 
 /* ---------- Briques d'affichage ---------- */
 /** Un site : { name, tag, url, lang, points[] }. */
@@ -268,21 +268,11 @@ const BOUSSOLE_TOP = [
     id: "humeur", label: "Ma météo intérieure",
     html: () => `
       ${intro("Trois gestes par jour, le matin, le midi et le soir : choisir le temps qu'il fait en soi. Avec les semaines, on voit ce qui va avec les beaux moments, et on peut en prévoir davantage.")}
-      ${renderHumeur()}
-      ${tips({
-        title: "Pourquoi ça aide",
-        items: [
-          "<strong>Mettre un mot sur ce qu'on ressent</strong> calme déjà un peu l'émotion : nommer, c'est prendre du recul.",
-          "<strong>Relier l'humeur à la journée</strong> (des gens, dehors, bouger, une nuit complète) montre ce qui fait du bien. On peut alors le remettre dans l'agenda, sans attendre d'en avoir envie.",
-          "Si plusieurs semaines restent grises, ou si ça pèse trop, en parler à un médecin ou à quelqu'un de confiance. Ce suivi ne remplace pas un professionnel.",
-        ],
-        src: PUB("https://pubmed.ncbi.nlm.nih.gov/17576282/", "Lieberman et coll., Psychological Science, 2007") + ", " + PUB("https://pmc.ncbi.nlm.nih.gov/articles/PMC2882847", "Mazzucchelli et coll., J. of Positive Psychology, 2010") + ".",
-      })}`,
+      ${renderHumeur()}`,
   },
   {
     id: "reves", label: "Mes rêves (WOOP)",
     html: () => `
-      ${intro("Un tableau de rêves qui marche : chaque image a son obstacle et son plan. Rêver seulement, sans penser aux obstacles, donne une sensation agréable mais fait baisser l'énergie pour agir. Le rêve suivi de l'obstacle, puis du plan, aide vraiment à avancer.")}
       ${tips({
         title: "La méthode WOOP, en quatre temps",
         items: [
@@ -298,34 +288,7 @@ const BOUSSOLE_TOP = [
   },
   {
     id: "creer", label: "The Artist's Way",
-    html: () => `
-      ${intro("Deux rituels du livre <cite>The Artist's Way</cite> de Julia Cameron, à lire en entier pour aller plus loin : un chapitre par semaine, pendant douze semaines.")}
-      ${tips({
-        title: "Les pages du matin",
-        items: [
-          "Au réveil, avant le reste, écrire trois pages à la main, sans s'arrêter, tout ce qui passe par la tête.",
-          "Ce n'est pas de l'écriture « réussie » : les petits soucis, les listes, les idées en vrac, tout y va.",
-          "Ne pas les relire au début, ni les montrer : elles servent à vider la tête pour faire de la place.",
-        ],
-      })}
-      ${tips({
-        title: "Le rendez-vous créatif (« artist date »)",
-        items: [
-          "Une fois par semaine, une à deux heures seule, pour quelque chose qui émerveille ou amuse : pas utile, pas un devoir.",
-          "Le prévoir à l'avance, comme un rendez-vous, et le protéger.",
-          "Idées : dessiner devant un tableau au musée, fouiller une friperie, une balade dans un quartier inconnu, un concert de jazz, un atelier de poterie, un film seule, une librairie.",
-        ],
-      })}
-      <p class="gmore">Des idées dans l'appli : ${rub("musees", "Musées & art")} · ${rub("balades", "Balades")} · ${rub("shopping", "Shopping")} · ${rub("cinema", "Cinéma")} · ${rub("soir", "Sortir le soir")} · ${rub("cours", "Sport et activités")} · ${rub("lire", "Lire")}</p>
-      ${renderCreer()}
-      ${tips({
-        title: "Ce qu'en dit la recherche",
-        items: [
-          "Les pages du matin elles-mêmes n'ont pas été testées en essai contrôlé : c'est un rituel d'artiste, à essayer pour voir.",
-          "Des idées voisines sont étudiées : écrire librement sur ce qu'on vit a un petit effet positif, et les jours où l'on fait quelque chose de créatif, on se sent plus en forme et plus épanouie le lendemain.",
-        ],
-        src: PUB("https://pubmed.ncbi.nlm.nih.gov/17073523/", "Frattaroli, méta-analyse, Psychological Bulletin, 2006") + ", " + PUB("https://www.tandfonline.com/doi/full/10.1080/17439760.2016.1257049", "Conner, DeYoung et Silvia, J. of Positive Psychology, 2018") + ", " + PUB("https://juliacameronlive.com/", "le site de Julia Cameron") + ".",
-      })}`,
+    html: () => renderCreer(),
   },
 ];
 const OSER = [
@@ -756,6 +719,9 @@ export function bindGuide(root, id) {
     if (id === "boussole") fillBoard(root);
     root.querySelectorAll("[data-gpart]").forEach((x) => x.setAttribute("aria-pressed", x === b));
     b.scrollIntoView({ block: "nearest", inline: "center" });
+  });
+  root.addEventListener("input", (e) => {
+    if (active === "boussole" && e.target.matches("[data-mnote]")) saveNote(e.target, root);
   });
   root.addEventListener("change", (e) => {
     const t = e.target;

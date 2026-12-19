@@ -1256,8 +1256,6 @@ details.passport > summary { cursor: pointer; font: 700 .92rem/1.3 var(--sans); 
 .bous__skybtn[aria-checked="true"] { border-color: var(--ink, #111); background: #FFF3C4; }
 .bous__label { display: block; margin: 10px 0 4px; font-weight: 600; font-size: .9rem; }
 .bous__label small { font-weight: 400; opacity: .7; }
-.bous__tags { display: flex; flex-wrap: wrap; gap: 6px; }
-.bous__tag[aria-pressed="true"] { background: var(--ink, #111); color: #fff; }
 .bous__note, .bous__in, .bous__card textarea { width: 100%; box-sizing: border-box; font: inherit; padding: 8px; border: 2px solid #EDE6DA; border-radius: 12px; margin-top: 4px; }
 .bous__week { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; margin: 6px 0; text-align: center; }
 .bous__day { display: flex; flex-direction: column; align-items: center; gap: 3px; padding: 4px 0; }
@@ -1266,6 +1264,19 @@ details.passport > summary { cursor: pointer; font: 700 .92rem/1.3 var(--sans); 
 .bous__e { font-size: 1.4rem; line-height: 1.2; min-height: 1.7rem; }
 .bous__month { display: grid; grid-template-columns: repeat(7, 1fr); gap: 3px; margin: 6px 0; }
 .bous__cell { border-radius: 8px; aspect-ratio: 1; display: flex; align-items: center; justify-content: center; background: #F4F1EA; font-size: 1.1rem; }
+.bous__grid { width: 100%; border-collapse: separate; border-spacing: 3px; table-layout: fixed; margin: 4px 0; }
+.bous__grid th { font: 600 .72rem/1.1 var(--sans); padding: 2px 0; text-align: center; }
+.bous__grid thead th:first-child, .bous__grid tbody th { width: 1.6rem; }
+.bous__grid tbody th { font-size: .95rem; }
+.bous__grid td { height: 2rem; text-align: center; vertical-align: middle; background: #F4F1EA; border-radius: 8px; font-size: 1.05rem; line-height: 1; padding: 0; }
+.bous__grid .is-today { background: #FFF3C4; }
+.bous__grid thead .is-today { background: none; color: var(--hibiscus); }
+.bous__date { margin: 0 0 4px; font-weight: 600; }
+.bous__date::first-letter { text-transform: uppercase; }
+.bous__saved { font-size: .8rem; color: #0B6E4F; font-weight: 600; min-height: 1em; margin: 4px 0 0; }
+.bous__notes { list-style: none; padding: 0; margin: 6px 0; font-size: .86rem; }
+.bous__notes li { padding: 4px 0; border-top: 1px solid #EDE6DA; }
+.bous__notes span { font-weight: 700; margin-right: 6px; }
 .bous__hint { font-size: .82rem; opacity: .8; margin: 6px 0; }
 .bous__board { display: grid; grid-template-columns: 1fr; gap: 12px; margin: 8px 0; }
 @media (min-width: 560px) { .bous__board { grid-template-columns: 1fr 1fr; } }

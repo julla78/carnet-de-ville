@@ -130,7 +130,7 @@ function sanitizeReperes(v) {
 }
 
 /** Ma boussole : météo intérieure { h: { jour: { a|b|c (matin, midi, soir): 1-5, t: [tags], n } } }, tableau de rêves b, pages du matin pm, rendez-vous créatifs ad. */
-const MOOD_TAGS = ["sommeil", "gens", "bouger", "dehors", "creer", "travail", "repas", "calme"];
+const MOOD_LABELS = [["sommeil", "sommeil"], ["gens", "des gens"], ["bouger", "bouger"], ["dehors", "dehors"], ["creer", "créer"], ["travail", "travail"], ["repas", "repas"], ["calme", "calme"]];
 function sanitizeBoussole(v) {
   const x = obj(v), h = {};
   for (const [day, e] of Object.entries(obj(x.h)).slice(-150)) {
@@ -139,8 +139,11 @@ function sanitizeBoussole(v) {
     const okMood = (v) => Number.isInteger(v) && v >= 1 && v <= 5;
     for (const k of ["a", "b", "c"]) if (okMood(Number(y[k]))) out[k] = Number(y[k]);
     if (!out.c && okMood(Number(y.m))) out.c = Number(y.m); // v2.54 : une seule humeur, rangée au soir
-    if (Array.isArray(y.t)) out.t = MOOD_TAGS.filter((k) => y.t.includes(k));
-    if (typeof y.n === "string" && y.n.trim()) out.n = str(y.n, 280);
+    // L'ancienne liste « Ce qui a compté » est fusionnée dans le petit mot (19 déc.).
+    const tags = Array.isArray(y.t) ? MOOD_LABELS.filter(([k]) => y.t.includes(k)).map(([, l]) => l) : [];
+    const note = typeof y.n === "string" ? y.n.trim() : "";
+    const merged = [tags.length ? `Ce qui a compté : ${tags.join(", ")}.` : "", note].filter(Boolean).join(" ");
+    if (merged) out.n = str(merged, 1000);
     h[day] = out;
   }
   const b = (Array.isArray(x.b) ? x.b : []).map(obj).filter((c) => SAFE_ID.test(String(c.id))).slice(0, 12)
