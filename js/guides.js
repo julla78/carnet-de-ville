@@ -11,6 +11,7 @@
    ========================================================================== */
 import { carnet, save } from "./store.js";
 import { esc } from "./util.js";
+import { renderHumeur, renderBoard, renderCreer, fillBoard, onClick as bousClick, onChange as bousChange } from "./boussole.js";
 
 /* ---------- Briques d'affichage ---------- */
 /** Un site : { name, tag, url, lang, points[] }. */
@@ -229,17 +230,6 @@ const LIRE = [
       ])}`,
   },
   {
-    id: "jeunesse", label: "Jeunesse",
-    html: () => `
-      ${intro("Des livres pour enfants et ados en français, classés par âge.")}
-      ${sites([
-        { name: "Ricochet", tag: "La base de la littérature jeunesse en français", lang: "en français", url: "https://ricochet-jeunes.org/recherche", tone: "indigo",
-          points: ["Gratuite, tenue par l'Institut suisse Jeunesse et Médias.", "Chaque livre a un âge conseillé : on filtre par âge, par thème ou par prix."] },
-        { name: "BnF : la sélection annuelle jeunesse", tag: "Centre national de la littérature pour la jeunesse", lang: "en français", url: "https://cnlj.bnf.fr/sites/default/files/flash_2024-2025.pdf", tone: "jade",
-          points: ["Les meilleurs livres de l'année choisis par les bibliothécaires de la BnF, de l'album au roman ado."] },
-      ])}`,
-  },
-  {
     id: "emprunter", label: "Emprunter à NY",
     html: () => `
       ${intro("Lire gratuitement à New York, et trouver des livres en français.")}
@@ -350,7 +340,426 @@ const CUISINER = [
   },
 ];
 
-const GUIDES = { dormir: DORMIR, lire: LIRE, cuisiner: CUISINER };
+/* ==========================================================================
+   4. Ma boussole : météo du jour, tableau de rêves (WOOP), pages du matin et
+   rendez-vous créatifs, puis s'affirmer, oser, se sentir bien
+   Seulement des pratiques évaluées par des essais contrôlés ou des
+   méta-analyses (voir tools/guides-sources.md). Effets modestes : le dire.
+   ========================================================================== */
+const PUB = (url, label) => `<a href="${url}" target="_blank" rel="noopener noreferrer">${label}</a>`;
+const BOUSSOLE_TOP = [
+  {
+    id: "humeur", label: "Ma météo",
+    html: () => `
+      ${intro("Chaque soir, un geste : choisir le temps qu'il a fait en soi aujourd'hui. Avec les semaines, on voit ce qui va avec les beaux jours, et on peut en prévoir davantage.")}
+      ${renderHumeur()}
+      ${tips({
+        title: "Pourquoi ça aide",
+        items: [
+          "<strong>Mettre un mot sur ce qu'on ressent</strong> calme déjà un peu l'émotion : nommer, c'est prendre du recul.",
+          "<strong>Relier l'humeur à la journée</strong> (des gens, dehors, bouger, une nuit complète) montre ce qui fait du bien. On peut alors le remettre dans l'agenda, sans attendre d'en avoir envie.",
+          "Si plusieurs semaines restent grises, ou si ça pèse trop, en parler à un médecin ou à quelqu'un de confiance. Ce suivi ne remplace pas un professionnel.",
+        ],
+        src: PUB("https://pubmed.ncbi.nlm.nih.gov/17576282/", "Lieberman et coll., Psychological Science, 2007") + ", " + PUB("https://pmc.ncbi.nlm.nih.gov/articles/PMC2882847", "Mazzucchelli et coll., J. of Positive Psychology, 2010") + ".",
+      })}`,
+  },
+  {
+    id: "reves", label: "Mes rêves",
+    html: () => `
+      ${intro("Un tableau de rêves qui marche : chaque image a son obstacle et son plan. Rêver seulement, sans penser aux obstacles, donne une sensation agréable mais fait baisser l'énergie pour agir. Le rêve suivi de l'obstacle, puis du plan, aide vraiment à avancer.")}
+      ${tips({
+        title: "La méthode WOOP, en quatre temps",
+        items: [
+          "<strong>Souhait</strong> : quelque chose qui compte et qui est possible, pour les semaines ou les mois qui viennent.",
+          "<strong>Résultat</strong> : imaginer, quelques instants, le meilleur résultat et ce qu'on ressentira.",
+          "<strong>Obstacle</strong> : chercher l'obstacle intérieur le plus probable (une peur, une habitude, la fatigue du soir), pas celui des autres.",
+          "<strong>Plan</strong> : « Si [l'obstacle] arrive, alors je [une action précise]. »",
+          "Le refaire de temps en temps : le tableau change avec nous.",
+        ],
+        src: PUB("https://pmc.ncbi.nlm.nih.gov/articles/PMC8149892", "Wang, Wang et Gai, méta-analyse, Frontiers in Psychology, 2021") + ", " + PUB("https://researchonline.lse.ac.uk/id/eprint/46284", "Kappes et Oettingen, J. of Experimental Social Psychology, 2011") + ", " + PUB("https://woopmylife.org/", "WOOP, le site de la chercheuse Gabriele Oettingen") + ".",
+      })}
+      ${renderBoard()}`,
+  },
+  {
+    id: "creer", label: "Créer",
+    html: () => `
+      ${intro("Deux rituels du livre <cite>The Artist's Way</cite> de Julia Cameron, à lire en entier pour aller plus loin : un chapitre par semaine, pendant douze semaines.")}
+      ${tips({
+        title: "Les pages du matin",
+        items: [
+          "Au réveil, avant le reste, écrire trois pages à la main, sans s'arrêter, tout ce qui passe par la tête.",
+          "Ce n'est pas de l'écriture « réussie » : les petits soucis, les listes, les idées en vrac, tout y va.",
+          "Ne pas les relire au début, ni les montrer : elles servent à vider la tête pour faire de la place.",
+        ],
+      })}
+      ${tips({
+        title: "Le rendez-vous créatif (« artist date »)",
+        items: [
+          "Une fois par semaine, une à deux heures seule, pour quelque chose qui émerveille ou amuse : pas utile, pas un devoir.",
+          "Le prévoir à l'avance, comme un rendez-vous, et le protéger.",
+          "Idées : dessiner devant un tableau au musée, fouiller une friperie, une balade dans un quartier inconnu, un concert de jazz, un atelier de poterie, un film seule, une librairie.",
+        ],
+      })}
+      <p class="gmore">Des idées dans l'appli : ${rub("musees", "Musées & art")} · ${rub("balades", "Balades")} · ${rub("shopping", "Shopping")} · ${rub("cinema", "Cinéma")} · ${rub("soir", "Sortir le soir")} · ${rub("cours", "Sport et activités")} · ${rub("lire", "Lire")}</p>
+      ${renderCreer()}
+      ${tips({
+        title: "Ce qu'en dit la recherche",
+        items: [
+          "Les pages du matin elles-mêmes n'ont pas été testées en essai contrôlé : c'est un rituel d'artiste, à essayer pour voir.",
+          "Des idées voisines sont étudiées : écrire librement sur ce qu'on vit a un petit effet positif, et les jours où l'on fait quelque chose de créatif, on se sent plus en forme et plus épanouie le lendemain.",
+        ],
+        src: PUB("https://pubmed.ncbi.nlm.nih.gov/17073523/", "Frattaroli, méta-analyse, Psychological Bulletin, 2006") + ", " + PUB("https://www.tandfonline.com/doi/full/10.1080/17439760.2016.1257049", "Conner, DeYoung et Silvia, J. of Positive Psychology, 2018") + ", " + PUB("https://juliacameronlive.com/", "le site de Julia Cameron") + ".",
+      })}`,
+  },
+];
+const OSER = [
+  {
+    id: "affirmer", label: "S'affirmer",
+    html: () => `
+      ${intro("S'affirmer, c'est dire ce qu'on pense et ce qu'on veut, calmement, en respectant l'autre et soi-même. Ça s'apprend comme une langue : quelques phrases types, puis de l'entraînement.")}
+      ${tips({
+        title: "Demander quelque chose, en quatre temps",
+        items: [
+          "<strong>Les faits</strong>, sans jugement : « Ça fait trois fois que la réunion déborde après 18 h. »",
+          "<strong>Ce que je ressens</strong> : « Je suis fatiguée et je rate mon cours. »",
+          "<strong>Ce dont j'ai besoin</strong> : « J'ai besoin de partir à l'heure. »",
+          "<strong>Une demande précise et faisable</strong> : « Est-ce qu'on peut finir à 18 h, et reporter le reste ? »",
+          "Parler en « je » plutôt qu'en « tu » : « je n'ai pas compris » passe mieux que « tu t'expliques mal ».",
+        ],
+        src: PUB("https://ehs.stonybrook.edu/commcms/psychology/_pdfs/faculty/Speed_et_al-2017-Clinical_Psychology__Science_and_Practice.pdf", "Speed, Goldstein et Goldfried, Clinical Psychology: Science and Practice, 2018") + " (revue des essais sur l'entraînement à l'affirmation de soi).",
+      })}
+      ${tips({
+        title: "Dire non",
+        items: [
+          "Court et poli : « Non, merci, ce ne sera pas possible. » Une raison suffit, pas besoin de se justifier longuement.",
+          "Si l'autre insiste, répéter la même phrase, calmement, sans monter le ton.",
+          "Proposer une autre solution seulement si on en a envie : « Pas ce soir, mais samedi, oui. »",
+          "Prendre le temps de répondre : « Je te redis demain » est une vraie réponse.",
+        ],
+      })}
+      ${tips({
+        title: "Critiques et compliments",
+        items: [
+          "Une critique : écouter jusqu'au bout, demander un exemple précis, reconnaître ce qui est juste, et dire tranquillement ce qui ne l'est pas.",
+          "Un compliment : répondre « merci, ça me fait plaisir », sans le minimiser.",
+          "Faire un compliment sincère et précis : « Ta façon de présenter le projet était très claire. »",
+        ],
+      })}
+      ${tips({
+        title: "S'entraîner par petits pas",
+        items: [
+          "Commencer par des situations faciles : demander un renseignement dans un magasin, renvoyer un plat froid, donner son avis dans un petit groupe.",
+          "Monter d'un cran quand ça devient facile. L'appréhension baisse à chaque essai.",
+          "Répéter la phrase à voix haute avant, comme une réplique.",
+        ],
+        src: PUB("https://ehs.stonybrook.edu/commcms/psychology/_pdfs/faculty/Speed_et_al-2017-Clinical_Psychology__Science_and_Practice.pdf", "Speed et coll., 2018") + ".",
+      })}
+      <p class="gmore">Pour pratiquer à l'oral : ${rub("cours", "Cours & ateliers")} (prise de parole, improvisation) · ${rub("rencontres", "Rencontres")}</p>`,
+  },
+  {
+    id: "oser", label: "Oser agir",
+    html: () => `
+      ${intro("La confiance vient souvent après l'action, pas avant : on ose un petit pas, il se passe mieux que prévu, et le suivant devient plus facile.")}
+      ${tips({
+        title: "Passer de l'envie à l'action",
+        items: [
+          "<strong>Transformer une plainte en objectif</strong> : « je ne vois personne » devient « aller à un atelier par semaine en janvier ».",
+          "<strong>Rêve, obstacle, plan</strong> : imaginer le résultat souhaité, puis l'obstacle le plus probable (en soi, pas chez les autres), puis la parade.",
+          "<strong>Le plan « si… alors… »</strong> : « Si c'est jeudi 18 h, alors je pars au cours directement depuis le bureau. » Décider à l'avance du quand et du où double presque les chances de passer à l'acte.",
+          "<strong>Découper</strong> : une première étape si petite qu'elle semble ridicule (regarder le site, réserver une séance d'essai).",
+          "<strong>Faire un bilan juste</strong> après : ce qui a marché, une chose à améliorer. Ne pas laisser un détail raté effacer le reste.",
+        ],
+        src: PUB("https://kops.uni-konstanz.de/entities/publication/2e749bfb-8533-437c-8203-7e788c910c5f", "Gollwitzer et Sheeran, méta-analyse de 94 études, Advances in Experimental Social Psychology, 2006") + ".",
+      })}
+      ${tips({
+        title: "Se parler comme à une amie",
+        items: [
+          "Après un échec ou une maladresse, se demander : que dirais-je à une amie dans la même situation ? Puis se le dire.",
+          "Se rappeler que tout le monde se trompe : ça fait partie de l'expérience commune, ce n'est pas une preuve qu'on est nulle.",
+          "Viser « assez bien » plutôt que parfait, surtout pour les premières fois.",
+        ],
+        src: PUB("https://link.springer.com/10.1007/s12671-019-01134-6", "Ferrari et coll., méta-analyse de 27 essais, Mindfulness, 2019") + ".",
+      })}`,
+  },
+  {
+    id: "bien", label: "Se sentir bien",
+    html: () => `
+      ${intro("Des petites habitudes qui augmentent le bien-être, testées dans des essais contrôlés. Leurs effets sont réels mais modestes : c'est leur répétition, et leur mélange, qui compte.")}
+      ${tips({
+        title: "Ce qui a fait ses preuves",
+        items: [
+          "<strong>Voir des gens</strong>, souvent : des liens réguliers comptent autant pour la santé que bouger ou bien manger. Un rendez-vous fixe chaque semaine (cours, chorale, café) est le plus simple.",
+          "<strong>Rendre service</strong> : faire quelques petits gestes gentils dans une même journée (un café offert, un coup de main, un mot de remerciement).",
+          "<strong>Remarquer le bon</strong> : le soir, noter trois choses qui se sont bien passées et pourquoi ; ou écrire à quelqu'un ce qu'on lui doit.",
+          "<strong>Imaginer son meilleur futur</strong> : écrire 15 minutes, quelques jours de suite, la vie qu'on aurait dans quelques années si tout se passait bien. Ça aide à voir l'avenir avec plus d'optimisme et à clarifier ce qu'on veut.",
+          "<strong>Prévoir des activités qui font du bien ou qui ont du sens</strong>, et les mettre dans l'agenda comme un rendez-vous : on n'attend pas d'en avoir envie.",
+          "<strong>Deux heures de nature par semaine</strong>, en une fois ou en plusieurs : parcs, berges, jardins.",
+        ],
+        src: [
+          PUB("https://journals.plos.org/plosmedicine/article/info:doi/10.1371/journal.pmed.1000316", "Holt-Lunstad et coll., PLoS Medicine, 2010"),
+          PUB("https://ora.ox.ac.uk/objects/uuid:4701365b-5760-4ece-a390-857a5f7b3c0c", "Curry et coll., J. of Experimental Social Psychology, 2018"),
+          PUB("https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6756746/", "Carrillo et coll., PLoS One, 2019"),
+          PUB("https://pmc.ncbi.nlm.nih.gov/articles/PMC2882847", "Mazzucchelli et coll., J. of Positive Psychology, 2010"),
+          PUB("https://ore.exeter.ac.uk/repository/handle/10871/37706", "White et coll., Scientific Reports, 2019"),
+          PUB("https://pubmed.ncbi.nlm.nih.gov/23390882/", "Bolier et coll., BMC Public Health, 2013"),
+        ].join(", ") + ".",
+      })}
+      <p class="gmore">Pour voir du monde : ${rub("rencontres", "Rencontres")} · ${rub("cours", "Cours & ateliers")} · Nature : ${rub("parcs", "Parcs & plages")} · ${rub("balades", "Balades")}</p>`,
+  },
+];
+
+/* ==========================================================================
+   5. Travail et productivité : des cartes à retourner. Chaque carte est une
+   « théorie » avec son niveau de preuve :
+     prouve   = méta-analyses ou nombreux essais concordants
+     probable = quelques études solides, ou un mécanisme prouvé
+     peu      = idée populaire sans preuve directe, ou non répliquée
+     refute   = contredit par les études
+   ========================================================================== */
+const LVL = {
+  prouve: ["Prouvé", "lvl--prouve"],
+  probable: ["Probable", "lvl--probable"],
+  peu: ["Peu prouvé", "lvl--peu"],
+  refute: ["Réfuté", "lvl--refute"],
+};
+const src = (list) => list.map(([u, l]) => PUB(u, l)).join(", ");
+let cardN = 0;
+const carte = (c) => {
+  const id = `gc${++cardN}`;
+  const [lvl, cls] = LVL[c.lvl];
+  return `
+  <article class="gcard">
+    <button class="gcard__front" data-flip="${id}" aria-expanded="false" aria-controls="${id}">
+      <span class="lvl ${cls}">${lvl}</span>
+      <span class="gcard__title">${c.t}</span>
+      <span class="gcard__idea">${c.idea}</span>
+      <span class="gcard__turn" aria-hidden="true">Retourner ↻</span>
+    </button>
+    <div class="gcard__back" id="${id}" hidden>
+      <p class="gcard__why"><strong>Ce qu'on sait</strong> : ${c.why}</p>
+      <p class="gcard__tip"><strong>L'astuce</strong> : ${c.tip}</p>
+      <p class="gcard__defi"><strong>Mini-défi</strong> : ${c.defi}</p>
+      <p class="gtips__src">Sources : ${src(c.src)}.</p>
+    </div>
+  </article>`;
+};
+const cartes = (list) => `<div class="gcards">${list.map(carte).join("")}</div>`;
+const LEGENDE = `<p class="glegend"><span class="lvl lvl--prouve">Prouvé</span> <span class="lvl lvl--probable">Probable</span> <span class="lvl lvl--peu">Peu prouvé</span> <span class="lvl lvl--refute">Réfuté</span> : le niveau de preuve de chaque théorie. Touchez une carte pour la retourner.</p>`;
+
+const APA = ["https://www.apa.org/topics/research/multitasking", "American Psychological Association"];
+const MONSELL = ["https://pubmed.ncbi.nlm.nih.gov/12639695/", "Monsell, Trends in Cognitive Sciences, 2003"];
+const GOLLW = ["https://kops.uni-konstanz.de/entities/publication/2e749bfb-8533-437c-8203-7e788c910c5f", "Gollwitzer et Sheeran, 2006 (94 études)"];
+const ZEIG = ["https://ideas.repec.org/a/pal/palcom/v12y2025i1d10.1057_s41599-025-05000-w.html", "Ghibellini et Meier, méta-analyse, 2025"];
+const DUNL = ["https://www.psychologicalscience.org/journals/pspi/1529100612453266/", "Dunlosky et coll., Psychological Science in the Public Interest, 2013"];
+
+const TRAVAIL = [
+  {
+    id: "organiser", label: "S'organiser",
+    html: () => `
+      ${intro("Les grandes théories pour choisir quoi faire et quand. Certaines sont prouvées, d'autres sont surtout des repères pratiques : c'est indiqué sur chaque carte.")}
+      ${LEGENDE}
+      ${cartes([
+        { t: "La matrice d'Eisenhower", lvl: "peu",
+          idea: "Trier ses tâches en quatre cases : urgent ou non, important ou non.",
+          why: "la grille elle-même n'a pas été testée. Mais le piège qu'elle vise est prouvé : face à deux tâches, on choisit la plus urgente même quand l'autre rapporte plus (« effet d'urgence »).",
+          tip: "chaque matin, se demander : quelle tâche importante n'a aucune échéance ? La placer en premier.",
+          defi: "aujourd'hui, faire 20 minutes d'une tâche « importante, pas urgente ».",
+          src: [["https://www.atticusli.com/blog/posts/mere-urgency-effect-zhu-yang-hsee-eisenhower-matrix/", "Zhu, Yang et Hsee, Journal of Consumer Research, 2018"]] },
+        { t: "La loi de Pareto (80/20)", lvl: "peu",
+          idea: "20 % des efforts produiraient 80 % des résultats.",
+          why: "c'est une observation d'économiste sur la répartition des richesses (1896), pas une loi du travail : les chiffres varient d'un domaine à l'autre et aucune étude ne valide « 80/20 » pour organiser sa journée.",
+          tip: "s'en servir comme question, pas comme règle : « quelles sont les deux ou trois tâches qui comptent vraiment cette semaine ? »",
+          defi: "entourer, sur la liste de la semaine, les trois tâches qui changent le plus les choses.",
+          src: [["https://en.wikipedia.org/wiki/Pareto_principle", "Principe de Pareto (synthèse)"]] },
+        { t: "« Eat the frog » : le plus dur d'abord", lvl: "peu",
+          idea: "Commencer la journée par la tâche la plus pénible.",
+          why: "aucune étude directe. L'idée qu'on aurait une réserve de volonté qui s'épuise dans la journée n'a pas été confirmée par les grandes réplications. Le bon moment dépend aussi de chacun : certains sont plus vifs le matin, d'autres l'après-midi.",
+          tip: "placer la tâche difficile au moment de la journée où l'on se sent le plus alerte, et la commencer avant d'ouvrir ses mails.",
+          defi: "repérer pendant trois jours l'heure où la concentration est la meilleure.",
+          src: [["https://www.apa.org/topics/research/multitasking", "APA"]] },
+        { t: "L'erreur de planification", lvl: "prouve",
+          idea: "On sous-estime presque toujours le temps qu'une tâche va prendre.",
+          why: "observé dans de nombreuses études, même quand on se souvient que les fois précédentes ont débordé.",
+          tip: "estimer, puis ajouter la moitié. Ou se demander combien de temps la même tâche a pris la dernière fois.",
+          defi: "noter l'estimation et le temps réel de trois tâches cette semaine.",
+          src: [["https://bear.warrington.ufl.edu/brenner/mar7588/Papers/buehler-et-al-1994.pdf", "Buehler, Griffin et Ross, Journal of Personality and Social Psychology, 1994"]] },
+        { t: "Les blocs de temps", lvl: "probable",
+          idea: "Réserver dans l'agenda un créneau pour chaque tâche importante, comme un rendez-vous.",
+          why: "peu d'essais sur la méthode elle-même, mais elle repose sur un mécanisme prouvé : décider à l'avance du quand et du où augmente beaucoup les chances de passer à l'acte.",
+          tip: "des blocs de 60 à 90 minutes pour le travail de fond, une marge entre deux blocs.",
+          defi: "bloquer demain un créneau d'une heure, sans réunion ni téléphone.",
+          src: [GOLLW] },
+        { t: "La loi de Parkinson", lvl: "peu",
+          idea: "« Le travail s'étale pour remplir le temps disponible. »",
+          why: "c'est une phrase d'un essai humoristique (1955). L'étude la plus citée sur les échéances qu'on se fixe soi-même n'a pas été répliquée en 2026.",
+          tip: "garder l'idée d'une échéance proche et réaliste pour les tâches sans date, sans en attendre de miracle.",
+          defi: "donner une date de fin à une tâche qui traîne.",
+          src: [["https://journals.sagepub.com/doi/full/10.1177/09567976261460772", "Hyndman et Bisin, Psychological Science, 2026"]] },
+        { t: "La règle des deux minutes", lvl: "peu",
+          idea: "Si une tâche prend moins de deux minutes, la faire tout de suite.",
+          why: "une règle de bon sens d'un livre de méthode (David Allen), jamais testée en tant que telle. Attention : appliquée à tout, elle multiplie les interruptions.",
+          tip: "la réserver aux moments entre deux blocs de travail, pas au milieu d'une tâche de fond.",
+          defi: "regrouper cinq petites tâches de deux minutes en un seul quart d'heure.",
+          src: [MONSELL] },
+      ])}`,
+  },
+  {
+    id: "concentrer", label: "Se concentrer",
+    html: () => `
+      ${LEGENDE}
+      ${cartes([
+        { t: "Une tâche à la fois", lvl: "prouve",
+          idea: "Le multitâche est en réalité un va-et-vient entre tâches, et chaque bascule coûte.",
+          why: "des dizaines d'expériences montrent qu'on est plus lent et qu'on fait plus d'erreurs en passant d'une tâche à l'autre qu'en les faisant à la suite.",
+          tip: "une seule fenêtre ouverte, une seule tâche, jusqu'à un point d'arrêt naturel.",
+          defi: "faire la prochaine tâche importante sans changer d'onglet.",
+          src: [MONSELL, APA] },
+        { t: "Le résidu d'attention", lvl: "probable",
+          idea: "Quand on quitte une tâche inachevée, une partie de l'esprit y reste.",
+          why: "montré dans des expériences en laboratoire ; il diminue quand on note où on en est avant de changer de tâche.",
+          tip: "avant de passer à autre chose, écrire en une ligne la prochaine étape de la tâche qu'on quitte.",
+          defi: "essayer la « ligne de reprise » trois fois aujourd'hui.",
+          src: [["https://ideas.repec.org/a/eee/jobhdp/v109y2009i2p168-181.html", "Leroy, Organizational Behavior and Human Decision Processes, 2009"]] },
+        { t: "Couper les notifications", lvl: "probable",
+          idea: "Chaque alerte casse la concentration, même si on ne la regarde pas.",
+          why: "dans une étude, une semaine avec les alertes coupées a réduit l'inattention ; les interruptions font travailler plus vite mais avec plus de stress.",
+          tip: "mode « Concentration » pendant les blocs de travail ; regarder ses messages à heures fixes.",
+          defi: "une matinée avec toutes les notifications coupées sauf les appels.",
+          src: [["https://www.interruptions.net/literature/Kushlev-CHI16.pdf", "Kushlev, Proulx et Dunn, CHI, 2016"], ["https://interruptions.net/literature/Mark-CHI08.pdf", "Mark, Gudith et Klocke, CHI, 2008"]] },
+        { t: "Le travail en profondeur (deep work)", lvl: "peu",
+          idea: "Protéger de longues plages sans interruption pour le travail difficile.",
+          why: "c'est un livre (Cal Newport, 2016), pas une étude. Il rassemble pourtant des résultats solides : coût des bascules, résidu d'attention, interruptions.",
+          tip: "deux ou trois plages par semaine, annoncées aux collègues, téléphone dans une autre pièce.",
+          defi: "une plage de 90 minutes cette semaine.",
+          src: [MONSELL, ["https://ideas.repec.org/a/eee/jobhdp/v109y2009i2p168-181.html", "Leroy, 2009"]] },
+        { t: "Les pauses courtes", lvl: "prouve",
+          idea: "Des pauses de quelques minutes redonnent de l'énergie et réduisent la fatigue.",
+          why: "méta-analyse de 22 groupes : effet net sur l'énergie et la fatigue ; sur la performance, l'effet est plus faible et dépend de la tâche ; les pauses un peu plus longues aident davantage.",
+          tip: "se lever, regarder au loin, marcher, boire un verre d'eau ; pas les réseaux sociaux.",
+          defi: "une pause de 5 minutes debout à chaque fin de bloc aujourd'hui.",
+          src: [["https://pmc.ncbi.nlm.nih.gov/articles/PMC9432722/", "Albulescu et coll., PLoS One, 2022"]] },
+        { t: "La technique Pomodoro", lvl: "peu",
+          idea: "25 minutes de travail, 5 minutes de pause, une pause longue toutes les quatre séries.",
+          why: "les pauses régulières sont utiles, mais le découpage strict en 25 minutes ne fait pas mieux que des pauses prises quand on en a besoin ; dans un essai de 2025, la fatigue montait même plus vite.",
+          tip: "garder l'idée du minuteur pour démarrer, puis choisir la durée qui convient à la tâche.",
+          defi: "tester une fois 25 minutes, une fois 50 minutes, et comparer.",
+          src: [["https://pmc.ncbi.nlm.nih.gov/articles/PMC12292963/", "Smits, Wenzel et de Bruin, Behavioral Sciences, 2025"]] },
+      ])}`,
+  },
+  {
+    id: "agir", label: "Passer à l'action",
+    html: () => `
+      ${LEGENDE}
+      ${cartes([
+        { t: "Le plan « si… alors… »", lvl: "prouve",
+          idea: "« Si c'est lundi 8 h 30, alors j'ouvre le dossier X avant mes mails. »",
+          why: "méta-analyse de 94 études : préciser le moment, le lieu et le geste aide nettement à passer de l'intention à l'action.",
+          tip: "un plan par tâche importante, écrit, avec une heure et un lieu précis.",
+          defi: "écrire trois plans « si… alors… » pour la semaine.",
+          src: [GOLLW] },
+        { t: "Des objectifs précis", lvl: "prouve",
+          idea: "« Finir le plan du rapport mardi » marche mieux que « avancer sur le rapport ».",
+          why: "des centaines d'études : un objectif précis et un peu difficile donne de meilleurs résultats qu'un vague « faire de son mieux ».",
+          tip: "un verbe d'action, un résultat visible, une date.",
+          defi: "réécrire la liste de demain avec des objectifs précis.",
+          src: [["https://goal-lab.psych.umn.edu/orgpsych/2020/readings/5.%20Motivation/Locke%20&%20Latham%20(2002).pdf", "Locke et Latham, American Psychologist, 2002"]] },
+        { t: "Découper en petites étapes", lvl: "probable",
+          idea: "Une grosse tâche fait peur ; une première étape de 10 minutes, beaucoup moins.",
+          why: "les sous-objectifs proches entretiennent la motivation dans plusieurs études ; c'est aussi ce qui rend un objectif précis.",
+          tip: "la première étape doit être concrète et courte : ouvrir le fichier, écrire le titre, trouver trois sources.",
+          defi: "découper la tâche qui traîne le plus en cinq étapes.",
+          src: [["https://goal-lab.psych.umn.edu/orgpsych/2020/readings/5.%20Motivation/Locke%20&%20Latham%20(2002).pdf", "Locke et Latham, 2002"]] },
+        { t: "Se pardonner d'avoir remis à plus tard", lvl: "probable",
+          idea: "Se reprocher sa procrastination la fait durer ; se pardonner aide à s'y remettre.",
+          why: "dans une étude auprès d'étudiants, ceux qui s'étaient pardonné d'avoir repoussé leurs révisions ont moins repoussé à l'examen suivant.",
+          tip: "remplacer « je suis nulle » par « c'est passé, quelle est la prochaine petite étape ? »",
+          defi: "la prochaine fois, noter la première étape au lieu du reproche.",
+          src: [["https://bps.org.uk/research-digest/cure-procrastination-forgive-yourself", "Wohl, Pychyl et Bennett, Personality and Individual Differences, 2010"]] },
+        { t: "Associer une corvée à un plaisir", lvl: "probable",
+          idea: "N'écouter son podcast préféré qu'en faisant la tâche qu'on repousse.",
+          why: "dans un essai, réserver des livres audio captivants à la salle de sport a augmenté la fréquentation, surtout au début.",
+          tip: "un plaisir réservé à une seule tâche : une playlist pour le tri des mails, un café spécial pour la compta.",
+          defi: "choisir un couple corvée et plaisir pour cette semaine.",
+          src: [["https://pubmed.ncbi.nlm.nih.gov/25843979/", "Milkman, Minson et Volpp, Management Science, 2014"]] },
+      ])}`,
+  },
+  {
+    id: "journee", label: "Finir sa journée",
+    html: () => `
+      ${LEGENDE}
+      ${cartes([
+        { t: "L'effet Zeigarnik", lvl: "peu",
+          idea: "On se souviendrait mieux des tâches inachevées que des tâches finies.",
+          why: "une méta-analyse de 2025 ne trouve pas cet avantage de mémoire. En revanche, elle confirme qu'on a tendance à reprendre une tâche interrompue (l'effet Ovsiankina).",
+          tip: "ne pas compter sur sa mémoire pour les tâches en cours : les écrire.",
+          defi: "laisser une tâche en cours avec une note « où j'en suis » et voir si la reprise est plus facile.",
+          src: [ZEIG] },
+        { t: "Reprendre une tâche interrompue", lvl: "prouve",
+          idea: "Une tâche laissée en plan nous attire : on a envie de la terminer.",
+          why: "c'est l'autre moitié de la même méta-analyse, et elle tient : la tendance à reprendre est générale.",
+          tip: "s'arrêter le soir au milieu d'une étape facile : le lendemain, on s'y remet sans effort.",
+          defi: "finir la journée en laissant une phrase à moitié écrite.",
+          src: [ZEIG] },
+        { t: "Le bilan de fin de journée", lvl: "probable",
+          idea: "Noter ce qu'on a fait, ce qui reste, et quand on le fera.",
+          why: "des expériences montrent que faire un plan précis pour une tâche inachevée fait taire les pensées qui y reviennent sans cesse. Ce n'est pas la liste seule qui aide, c'est le plan.",
+          tip: "cinq minutes en fin de journée : trois choses faites, les tâches qui restent, et pour chacune un moment dans l'agenda.",
+          defi: "faire ce bilan trois soirs de suite.",
+          src: [["https://pubmed.ncbi.nlm.nih.gov/21688924/", "Masicampo et Baumeister, Journal of Personality and Social Psychology, 2011"]] },
+      ])}
+      <p class="gmore">Pour la fin de journée et le sommeil : ${rub("dormir", "Dormir et apaiser le stress")}</p>`,
+  },
+  {
+    id: "apprendre", label: "Apprendre et retenir",
+    html: () => `
+      ${LEGENDE}
+      ${cartes([
+        { t: "La pratique espacée", lvl: "prouve",
+          idea: "Réviser en plusieurs fois, espacées, plutôt qu'en une longue séance.",
+          why: "plus de 300 expériences : on retient beaucoup mieux à long terme avec des révisions réparties dans le temps.",
+          tip: "revoir le lendemain, puis quelques jours après, puis une semaine après.",
+          defi: "programmer trois rappels pour une chose à retenir cette semaine.",
+          src: [["https://pubmed.ncbi.nlm.nih.gov/16719566/", "Cepeda et coll., Psychological Bulletin, 2006"], DUNL] },
+        { t: "Se tester plutôt que relire", lvl: "prouve",
+          idea: "Chercher la réponse de mémoire ancre bien mieux que relire.",
+          why: "l'une des deux techniques les mieux prouvées, avec la pratique espacée ; encore plus efficace avec la correction juste après.",
+          tip: "cacher la page et se réciter l'essentiel, ou faire des fiches question-réponse.",
+          defi: "après une lecture, écrire de mémoire les trois idées principales.",
+          src: [DUNL, ["https://fondation-lamap.org/sites/default/files/pdf/La%20re%CC%81cupe%CC%81ration%20en%20me%CC%81moire.pdf", "Fondation La main à la pâte, 2024"]] },
+        { t: "L'effet de génération", lvl: "prouve",
+          idea: "On retient mieux ce qu'on produit soi-même que ce qu'on lit.",
+          why: "méta-analyse de 86 études : compléter, deviner ou reformuler améliore la mémoire.",
+          tip: "reformuler avec ses mots, compléter un texte à trous, inventer ses propres exemples.",
+          defi: "expliquer à voix haute une notion du jour, sans notes.",
+          src: [["https://pubmed.ncbi.nlm.nih.gov/17645161/", "Bertsch et coll., Memory & Cognition, 2007"]] },
+        { t: "Mélanger les exercices", lvl: "probable",
+          idea: "Alterner des problèmes de types différents plutôt que de faire dix fois le même.",
+          why: "méta-analyse : utile surtout pour apprendre à distinguer des choses qui se ressemblent (styles de peintres, types de problèmes) ; moins pour des listes de mots.",
+          tip: "mélanger les exercices quand le plus dur est de savoir quelle méthode choisir.",
+          defi: "pour la prochaine révision, mélanger deux chapitres.",
+          src: [["https://pubmed.ncbi.nlm.nih.gov/31556629/", "Brunmair et Richter, Psychological Bulletin, 2019"]] },
+        { t: "Les styles d'apprentissage", lvl: "refute",
+          idea: "Chacun apprendrait mieux selon son style : visuel, auditif ou kinesthésique.",
+          why: "la grande revue sur le sujet ne trouve pas de preuve qu'adapter l'enseignement au « style » de chacun améliore l'apprentissage. Ce qui aide tout le monde : varier les supports selon le contenu.",
+          tip: "choisir le support selon ce qu'on apprend (une carte pour la géographie, l'oral pour une langue), pas selon un « style ».",
+          defi: "pour une même notion, essayer un schéma et une explication orale.",
+          src: [["https://pubmed.ncbi.nlm.nih.gov/26162104/", "Pashler et coll., Psychological Science in the Public Interest, 2008"]] },
+      ])}`,
+  },
+  {
+    id: "jeunesse", label: "Livres jeunesse par âge",
+    html: () => `
+      ${intro("Des livres pour enfants et ados en français, classés par âge.")}
+      ${sites([
+        { name: "Ricochet", tag: "La base de la littérature jeunesse en français", lang: "en français", url: "https://ricochet-jeunes.org/recherche", tone: "indigo",
+          points: ["Gratuite, tenue par l'Institut suisse Jeunesse et Médias.", "Chaque livre a un âge conseillé : on filtre par âge, par thème ou par prix."] },
+        { name: "BnF : la sélection annuelle jeunesse", tag: "Centre national de la littérature pour la jeunesse", lang: "en français", url: "https://cnlj.bnf.fr/sites/default/files/flash_2024-2025.pdf", tone: "jade",
+          points: ["Les meilleurs livres de l'année choisis par les bibliothécaires de la BnF, de l'album au roman ado."] },
+      ])}`,
+  },
+];
+
+const GUIDES = { dormir: DORMIR, lire: LIRE, cuisiner: CUISINER, boussole: [...BOUSSOLE_TOP, ...OSER], travail: TRAVAIL };
 const current = {}; // sous-partie ouverte, par rubrique (le temps de la session)
 
 /* ---------- Mes repères (rythme) ---------- */
@@ -381,6 +790,7 @@ function renderReperes() {
             <input class="reperes__time" type="time" data-rep-time="${k}" value="${esc(r.t[k] || "")}" aria-label="Heure visée : ${label}">
           </li>`).join("")}
       </ul>
+      <p class="reperes__lede">Noter aussi l'humeur du jour : <a class="glink" href="#r-boussole">Ma boussole ›</a></p>
       <div class="reperes__week" aria-label="Les sept derniers jours">
         ${days.map((d) => { const n = (r.d[dayKey(d)] || []).length; return `<span class="reperes__day"><span class="reperes__dots" aria-label="${n} repère${n > 1 ? "s" : ""} sur 5">${REPERES.map((_, i) => `<i class="${i < n ? "on" : ""}"></i>`).join("")}</span>${fmt.format(d)}</span>`; }).join("")}
       </div>
@@ -410,20 +820,33 @@ const bound = new WeakSet();
 /** Branche les événements une seule fois sur la zone principale (elle est réutilisée d'une page à l'autre). */
 export function bindGuide(root, id) {
   active = id;
+  if (id === "boussole") fillBoard(root);
   if (bound.has(root)) return;
   bound.add(root);
   root.addEventListener("click", (e) => {
+    if (active === "boussole" && bousClick(e, root)) return;
+    const f = e.target.closest("[data-flip]");
+    if (f) {
+      const back = root.querySelector(`#${f.dataset.flip}`);
+      const open = f.getAttribute("aria-expanded") !== "true";
+      f.setAttribute("aria-expanded", open);
+      f.closest(".gcard").classList.toggle("is-flipped", open);
+      if (back) back.hidden = !open;
+      return;
+    }
     const b = e.target.closest("[data-gpart]");
     if (!b || !GUIDES[active]) return;
     const id = active;
     current[id] = b.dataset.gpart;
     const part = GUIDES[id].find((p) => p.id === b.dataset.gpart);
     root.querySelector("#gbody").innerHTML = part.html();
+    if (id === "boussole") fillBoard(root);
     root.querySelectorAll("[data-gpart]").forEach((x) => x.setAttribute("aria-pressed", x === b));
     b.scrollIntoView({ block: "nearest", inline: "center" });
   });
   root.addEventListener("change", (e) => {
     const t = e.target;
+    if (active === "boussole" && t.closest(".bous")) { bousChange(e, root); return; }
     if (t.matches("[data-rep-time]")) {
       const r = R();
       if (/^\d{2}:\d{2}$/.test(t.value)) r.t[t.dataset.repTime] = t.value; else delete r.t[t.dataset.repTime];

@@ -90,6 +90,7 @@ export function sanitizeCarnet(raw) {
   if ("english" in c) out.english = sanitizeEnglish(c.english);
   if ("voyage" in c) out.voyage = sanitizeVoyage(c.voyage);
   if ("reperes" in c) out.reperes = sanitizeReperes(c.reperes);
+  if ("boussole" in c) out.boussole = sanitizeBoussole(c.boussole);
   out.updatedAt = typeof c.updatedAt === "string" && !Number.isNaN(Date.parse(c.updatedAt)) ? c.updatedAt : null;
   return out;
 }
@@ -122,6 +123,31 @@ function sanitizeReperes(v) {
     if (ISO_DAY.test(day) && Array.isArray(list)) d[day] = REPERE_KEYS.filter((k) => list.includes(k));
   }
   return { t, d };
+}
+
+/** Ma boussole : météo du jour { h: { jour: { m: 1-5, t: [tags], n } } }, tableau de rêves b, pages du matin pm, rendez-vous créatifs ad. */
+const MOOD_TAGS = ["sommeil", "gens", "bouger", "dehors", "creer", "travail", "repas", "calme"];
+function sanitizeBoussole(v) {
+  const x = obj(v), h = {};
+  for (const [day, e] of Object.entries(obj(x.h)).slice(-150)) {
+    if (!ISO_DAY.test(day)) continue;
+    const y = obj(e), out = {};
+    const m = Number(y.m);
+    if (Number.isInteger(m) && m >= 1 && m <= 5) out.m = m;
+    if (Array.isArray(y.t)) out.t = MOOD_TAGS.filter((k) => y.t.includes(k));
+    if (typeof y.n === "string" && y.n.trim()) out.n = str(y.n, 280);
+    h[day] = out;
+  }
+  const b = (Array.isArray(x.b) ? x.b : []).map(obj).filter((c) => SAFE_ID.test(String(c.id))).slice(0, 12)
+    .map((c) => ({ id: c.id, ph: SAFE_ID.test(String(c.ph)) ? c.ph : "", w: str(c.w, 200), o: str(c.o, 200), ob: str(c.ob, 200), p: str(c.p, 200) }));
+  const pm = strList(x.pm).filter((d) => ISO_DAY.test(d)).slice(-150);
+  const a = obj(x.ad), ad = { done: [] };
+  if (typeof a.idea === "string" && a.idea.trim()) ad.idea = str(a.idea, 120);
+  if (typeof a.date === "string" && ISO_DAY.test(a.date)) ad.date = a.date;
+  ad.done = (Array.isArray(a.done) ? a.done : []).map(obj)
+    .filter((d) => typeof d.idea === "string" && ISO_DAY.test(String(d.d)))
+    .map((d) => ({ d: d.d, idea: str(d.idea, 120) })).slice(-30);
+  return { h, b, pm, ad };
 }
 
 /** Révisions d'anglais : { c: { id: [boîte 1-5, "AAAA-MM-JJ"] }, rev: booléen }. */

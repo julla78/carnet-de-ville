@@ -1,5 +1,12 @@
 # Journal des mises à jour
 
+## 19 décembre 2026 (v2.55.0 : nouveaux quartiers, Bed-Stuy complétée, brownstones)
+- Demande de Julie : compléter Bed-Stuy, un café au Museum Mile, vérifier que tous les quartiers beaux et sûrs de New York sont couverts, dire où sont les plus beaux brownstones dans des zones sûres.
+- w52 « Bed-Stuy et Stuyvesant Heights, rue par rue » : 6 étapes (Jefferson, Hancock, Halsey, Macon et sa bibliothèque Carnegie, MacDonough, Decatur), 1 h, toujours « sûre de jour ». w80 : étape Brooklyn Botanic Garden. w01 : pause Chalsty's Cafe (Amy's Bread) au Museum of the City of New York.
+- Nouvelles balades « Le vrai New York » : w88 Sheepshead Bay et Manhattan Beach, w89 Richmond Hill (Queens victorien), w90 Jardin botanique de New York (Bronx), w91 Historic Richmond Town (Staten Island), chacune avec un café (Roll N Roaster, Roast & Co, Pine Tree Café, Egger's).
+- Écartés pour la sécurité (zones à moins de 300 m ou chemin depuis le métro) : Inwood, Belmont/Arthur Avenue, Crown Heights nord, Strivers' Row et Hamilton Terrace (proches d'une zone). Woodlawn reporté (points du cimetière non localisés).
+- Encadré « Où voir les plus beaux brownstones » en haut de la rubrique Balades : 15 secteurs de Manhattan et Brooklyn, rues précises, chacun relié à sa balade ; chaque tronçon recalculé sur le réseau des rues, aucun à moins de 500 m d’une zone, sauf Mount Morris Park West (370 m) ; Harlem et Bed-Stuy restent marqués « de jour ». FAQ « Choisir une balade » complétée.
+
 ## 19 décembre 2026 (v2.48.0 : balades tracées rue par rue, pauses selon l'heure)
 - Demande de Julie (appel) : un itinéraire clairement tracé sur la carte avec les arrêts marqués ; des adresses sans doublons qui valent le coup, ses cœurs d'abord, choisies selon le moment du passage ; des balades intéressantes aussi pour des gens de passage.
 - Tracés : plus court chemin piéton réel (Overture Maps du 16 déc. 2026) entre les étapes, sans aucun tronçon à moins de 25 m d'une zone de js/zones.js ; chemin depuis la station du départ (79 balades). Stocké dans tools/walks_routes.json (polyline), affiché en trait plein, métro en pointillé. Durée de marche recalculée sur le tracé.

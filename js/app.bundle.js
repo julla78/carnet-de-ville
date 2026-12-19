@@ -204,6 +204,7 @@
     if ("english" in c) out.english = sanitizeEnglish(c.english);
     if ("voyage" in c) out.voyage = sanitizeVoyage(c.voyage);
     if ("reperes" in c) out.reperes = sanitizeReperes(c.reperes);
+    if ("boussole" in c) out.boussole = sanitizeBoussole(c.boussole);
     out.updatedAt = typeof c.updatedAt === "string" && !Number.isNaN(Date.parse(c.updatedAt)) ? c.updatedAt : null;
     return out;
   }
@@ -230,6 +231,26 @@
       if (ISO_DAY.test(day2) && Array.isArray(list2)) d[day2] = REPERE_KEYS.filter((k) => list2.includes(k));
     }
     return { t, d };
+  }
+  var MOOD_TAGS = ["sommeil", "gens", "bouger", "dehors", "creer", "travail", "repas", "calme"];
+  function sanitizeBoussole(v) {
+    const x = obj(v), h = {};
+    for (const [day2, e] of Object.entries(obj(x.h)).slice(-150)) {
+      if (!ISO_DAY.test(day2)) continue;
+      const y = obj(e), out = {};
+      const m = Number(y.m);
+      if (Number.isInteger(m) && m >= 1 && m <= 5) out.m = m;
+      if (Array.isArray(y.t)) out.t = MOOD_TAGS.filter((k) => y.t.includes(k));
+      if (typeof y.n === "string" && y.n.trim()) out.n = str(y.n, 280);
+      h[day2] = out;
+    }
+    const b = (Array.isArray(x.b) ? x.b : []).map(obj).filter((c) => SAFE_ID.test(String(c.id))).slice(0, 12).map((c) => ({ id: c.id, ph: SAFE_ID.test(String(c.ph)) ? c.ph : "", w: str(c.w, 200), o: str(c.o, 200), ob: str(c.ob, 200), p: str(c.p, 200) }));
+    const pm = strList(x.pm).filter((d) => ISO_DAY.test(d)).slice(-150);
+    const a = obj(x.ad), ad = { done: [] };
+    if (typeof a.idea === "string" && a.idea.trim()) ad.idea = str(a.idea, 120);
+    if (typeof a.date === "string" && ISO_DAY.test(a.date)) ad.date = a.date;
+    ad.done = (Array.isArray(a.done) ? a.done : []).map(obj).filter((d) => typeof d.idea === "string" && ISO_DAY.test(String(d.d))).map((d) => ({ d: d.d, idea: str(d.idea, 120) })).slice(-30);
+    return { h, b, pm, ad };
   }
   function sanitizeEnglish(v) {
     const x = obj(v), c = {};
@@ -838,13 +859,13 @@
       }
       const seenB = /* @__PURE__ */ new Set();
       for (const [h, b] of hoodsOf(p)) {
-        const B = boros.get(b);
-        if (!B) continue;
+        const B2 = boros.get(b);
+        if (!B2) continue;
         if (!seenB.has(b)) {
-          B.n++;
+          B2.n++;
           seenB.add(b);
         }
-        if (h) B.hoods.set(h, (B.hoods.get(h) || 0) + 1);
+        if (h) B2.hoods.set(h, (B2.hoods.get(h) || 0) + 1);
       }
     }
     return { boros, outside };
@@ -1014,8 +1035,8 @@
     start2.setHours(h, m, 0, 0);
     const dur = (toMin(endHHMM) - toMin(hhmm) + 1440) % 1440 || 1440;
     const end = new Date(start2.getTime() + dur * 6e4);
-    const pad4 = (n) => String(n).padStart(2, "0");
-    const stamp2 = (x) => `${x.getFullYear()}${pad4(x.getMonth() + 1)}${pad4(x.getDate())}T${pad4(x.getHours())}${pad4(x.getMinutes())}00`;
+    const pad5 = (n) => String(n).padStart(2, "0");
+    const stamp2 = (x) => `${x.getFullYear()}${pad5(x.getMonth() + 1)}${pad5(x.getDate())}T${pad5(x.getHours())}${pad5(x.getMinutes())}00`;
     const txt = (s) => String(s || "").replace(/[\;,]/g, (c) => "\\" + c).replace(/\n/g, "\\n");
     const where = item.address || "";
     const ics = [
@@ -1290,9 +1311,9 @@
       ${list2.length ? `<ul class="agenda-list">${list2.map(({ e, n }) => `<li><button class="agenda-item" data-event="${esc(e.id)}">
         <span class="agenda-item__when">${esc(whenLine(e, n))}</span><span class="pick__name">${esc(e.name)}</span></button></li>`).join("")}</ul>` : `<p class="hint">Touchez \xAB J'ai envie d'y aller \xBB sur un \xE9v\xE9nement (Accueil : Cette semaine, \xC0 venir) pour le retrouver ici.</p>`}`;
   }
-  function bindEventWishes(root, rerender) {
+  function bindEventWishes(root, rerender2) {
     root.querySelectorAll(".agenda-list [data-event]").forEach((b) => b.onclick = () => openEvent(b.dataset.event));
-    onWishChange = rerender;
+    onWishChange = rerender2;
   }
 
   // js/rubriques.js
@@ -1399,7 +1420,7 @@
       match: (p) => cat(p, "Escapades d'un jour")
     },
     { id: "voyage", fam: "decouvrir", title: "Voyage", lede: "O\xF9 partir selon la m\xE9t\xE9o, au d\xE9part de New York, et la checklist pour ne rien oublier.", voyage: true },
-    { id: "lire", fam: "decouvrir", title: "Lire", lede: "Des sites pour choisir un roman en anglais ou en fran\xE7ais : les incontournables, les plus lus, les nouveaut\xE9s, la jeunesse par \xE2ge, et o\xF9 emprunter \xE0 New York.", guide: "lire", kw: "livres roman lecture biblioth\xE8que best-sellers jeunesse" },
+    { id: "lire", fam: "decouvrir", title: "Lire", lede: "Des sites pour choisir un roman en anglais ou en fran\xE7ais : les incontournables, les plus lus, les nouveaut\xE9s et o\xF9 emprunter \xE0 New York.", guide: "lire", kw: "livres roman lecture biblioth\xE8que best-sellers" },
     {
       id: "quartier",
       fam: "vivre",
@@ -1434,6 +1455,7 @@
     },
     { id: "fetes", fam: "vivre", title: "F\xEAtes & rituels", lede: "Les f\xEAtes que vivent les Am\xE9ricains, et comment les New-Yorkais les c\xE9l\xE8brent.", rituals: true },
     { id: "cuisiner", fam: "vivre", title: "Cuisiner", lede: "Des sites de recettes fiables : cuisine fran\xE7aise, d\xEEners rapides, \xE9quivalences avec les ingr\xE9dients d'ici, \xE9pices du monde et, si besoin, sans gluten.", guide: "cuisiner", kw: "cuisine recettes \xE9pices farine cr\xE8me sans gluten" },
+    { id: "travail", fam: "vivre", title: "Travail et productivit\xE9", lede: "Les th\xE9ories pour s'organiser, se concentrer, passer \xE0 l'action, finir sa journ\xE9e et apprendre, chacune avec son niveau de preuve, en cartes \xE0 retourner. Et des livres jeunesse par \xE2ge.", guide: "travail", kw: "productivit\xE9 organisation pomodoro eisenhower pareto concentration procrastination m\xE9moire r\xE9vision jeunesse livres enfants" },
     {
       id: "travailler",
       fam: "vivre",
@@ -1451,6 +1473,7 @@
       groups: PLACES,
       match: (p) => cat(p, "Spas & Piscines") || type(p, "Appli bon plan")
     },
+    { id: "boussole", fam: "soin", title: "Ma boussole", lede: "Ma m\xE9t\xE9o du jour, mon tableau de r\xEAves, les pages du matin et les rendez-vous cr\xE9atifs, puis s'affirmer, oser et se sentir bien, d'apr\xE8s des \xE9tudes publi\xE9es. Tout reste sur ce t\xE9l\xE9phone.", guide: "boussole", kw: "humeur m\xE9t\xE9o \xE9motions r\xEAves objectifs woop tableau vision board pages du matin artist way artist date cr\xE9ativit\xE9 \xE9crire affirmation de soi confiance estime bonheur gratitude dire non oser" },
     { id: "dormir", fam: "soin", title: "Dormir et apaiser le stress", lede: "Un rythme r\xE9gulier, un meilleur sommeil, la m\xE9ditation et des exercices simples pour les pens\xE9es qui tournent, d'apr\xE8s des sources de sant\xE9 publique et de recherche. Rien ici ne remplace un professionnel de sant\xE9.", guide: "dormir", kw: "sommeil m\xE9ditation pleine conscience stress rythme horaires relaxation respiration" },
     {
       id: "beaute",
@@ -1516,8 +1539,10 @@
     escapades: ["\u{1F686}", "En train ou en bus, sans voiture"],
     voyage: ["\u2708\uFE0F", "O\xF9 partir au soleil, ma valise"],
     lire: ["\u{1F4DA}", "Romans en anglais et en fran\xE7ais, jeunesse"],
+    travail: ["\u{1F5C2}\uFE0F", "S'organiser, se concentrer, retenir"],
     cuisiner: ["\u{1F373}", "Recettes rapides, fran\xE7aises, \xE9pices"],
     dormir: ["\u{1F319}", "Rythme, sommeil, m\xE9ditation"],
+    boussole: ["\u{1F9ED}", "S'affirmer, oser, petits bonheurs"],
     fetes: ["\u{1F389}", "Les f\xEAtes am\xE9ricaines, mois par mois"],
     quartier: ["\u{1F3E0}", "Le quotidien autour de 103 St"],
     courses: ["\u{1F6D2}", "Supermarch\xE9s, pharmacies, \xE9piceries"],
@@ -2186,19 +2211,19 @@
   function whereHtml(f, places, title) {
     const { boros, outside } = hoodCounts(places);
     const v = f.zone || "all";
-    const boroOn = v.startsWith("b:") ? v.slice(2) : v.startsWith("h:") ? [...boros].find(([, B2]) => B2.hoods.has(v.slice(2)))?.[0] : null;
+    const boroOn = v.startsWith("b:") ? v.slice(2) : v.startsWith("h:") ? [...boros].find(([, B3]) => B3.hoods.has(v.slice(2)))?.[0] : null;
     const num = (n) => ` <span class="chip__n">${n}</span>`;
     const btn = (val, label, n, on2, off2) => `<button class="chip" data-filter="zone" data-value="${esc(val)}"${off2 ? ` data-off="${esc(off2)}"` : ""} aria-pressed="${on2}">${esc(label)}${n != null ? num(n) : ""}</button>`;
-    const B = boroOn && boros.get(boroOn);
-    const hoods = B ? [...B.hoods].sort((a, b) => a[0].localeCompare(b[0], "fr")) : [];
+    const B2 = boroOn && boros.get(boroOn);
+    const hoods = B2 ? [...B2.hoods].sort((a, b) => a[0].localeCompare(b[0], "fr")) : [];
     return `<section class="sect">
-      ${title("O\xF9 ?", v !== "all" ? "1" : "")} <span class="hint sect__hint">${B ? "choisis un quartier" : "un borough, puis un quartier"}</span>
+      ${title("O\xF9 ?", v !== "all" ? "1" : "")} <span class="hint sect__hint">${B2 ? "choisis un quartier" : "un borough, puis un quartier"}</span>
       <div class="row">
         ${btn("all", "Partout", null, v === "all")}
         ${BOROS.filter((b) => boros.get(b).n).map((b) => btn(`b:${b}`, b, boros.get(b).n, boroOn === b)).join("")}
         ${outside ? btn("x", OUTSIDE, outside, v === "x") : ""}
       </div>
-      ${B && hoods.length ? `<div class="hoods">
+      ${B2 && hoods.length ? `<div class="hoods">
         ${btn(`b:${boroOn}`, `Tout ${boroOn}`, null, v === `b:${boroOn}`)}
         ${hoods.map(([h, n]) => btn(`h:${h}`, h, n, v === `h:${h}`, `b:${boroOn}`)).join("")}
       </div>` : ""}
@@ -2332,6 +2357,308 @@
     ${compact ? "" : `<p class="film-sites__lede">Deux sites qui se compl\xE8tent : le premier couvre toutes les salles, le second les s\xE9ances uniques que le premier ne voit pas.</p>`}
     <div class="film-sites__row">${SITES.map((s) => card(s, compact)).join("")}</div>
   </section>`;
+  }
+
+  // js/photos.js
+  var MAX_WIDTH = 800;
+  var TARGET_BYTES = 220 * 1024;
+  function loadImage(file) {
+    return new Promise((resolve, reject) => {
+      const url = URL.createObjectURL(file);
+      const img = new Image();
+      img.onload = () => {
+        URL.revokeObjectURL(url);
+        resolve(img);
+      };
+      img.onerror = () => {
+        URL.revokeObjectURL(url);
+        reject(new Error("Image illisible"));
+      };
+      img.src = url;
+    });
+  }
+  async function compress(file) {
+    const img = await loadImage(file);
+    const scale2 = Math.min(1, MAX_WIDTH / img.naturalWidth);
+    const canvas2 = document.createElement("canvas");
+    canvas2.width = Math.round(img.naturalWidth * scale2);
+    canvas2.height = Math.round(img.naturalHeight * scale2);
+    canvas2.getContext("2d").drawImage(img, 0, 0, canvas2.width, canvas2.height);
+    let quality = 0.78, dataUrl;
+    do {
+      dataUrl = canvas2.toDataURL("image/jpeg", quality);
+      quality -= 0.12;
+    } while (dataUrl.length * 0.75 > TARGET_BYTES && quality > 0.35);
+    return dataUrl;
+  }
+  async function addPhoto(placeId, file) {
+    const dataUrl = await compress(file);
+    const id = "p" + Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
+    await photos.put({ id, placeId, dataUrl, createdAt: (/* @__PURE__ */ new Date()).toISOString() });
+    entry(placeId).photos.push(id);
+    save();
+    return id;
+  }
+  async function removePhoto(placeId, photoId) {
+    await photos.delete(photoId);
+    const e = entry(placeId);
+    e.photos = e.photos.filter((p) => p !== photoId);
+    save();
+  }
+
+  // js/boussole.js
+  var METEO = [
+    [1, "\u26C8\uFE0F", "Orage"],
+    [2, "\u{1F327}\uFE0F", "Pluie"],
+    [3, "\u26C5", "Variable"],
+    [4, "\u{1F324}\uFE0F", "Belles \xE9claircies"],
+    [5, "\u2600\uFE0F", "Grand soleil"]
+  ];
+  var TAGS = [
+    ["sommeil", "\u{1F634} Sommeil"],
+    ["gens", "\u{1F46D} Des gens"],
+    ["bouger", "\u{1F3C3}\u200D\u2640\uFE0F Bouger"],
+    ["dehors", "\u{1F333} Dehors"],
+    ["creer", "\u{1F3A8} Cr\xE9er"],
+    ["travail", "\u{1F4BC} Travail"],
+    ["repas", "\u{1F37D}\uFE0F Repas"],
+    ["calme", "\u{1F9D8}\u200D\u2640\uFE0F Calme"]
+  ];
+  var MAX_BOARD = 12;
+  var pad = (n) => String(n).padStart(2, "0");
+  var dayKey = (d) => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
+  var daysBack = (n) => [...Array(n)].map((_, i) => {
+    const d = /* @__PURE__ */ new Date();
+    d.setDate(d.getDate() - (n - 1) + i);
+    return d;
+  });
+  var B = () => {
+    const b = carnet.boussole ||= {};
+    b.h ||= {};
+    b.b ||= [];
+    b.pm ||= [];
+    b.ad ||= {};
+    b.ad.done ||= [];
+    return b;
+  };
+  var prune = (b) => {
+    const lim = /* @__PURE__ */ new Date();
+    lim.setDate(lim.getDate() - 120);
+    const min = dayKey(lim);
+    for (const k of Object.keys(b.h)) if (k < min) delete b.h[k];
+    b.pm = b.pm.filter((k) => k >= min).sort();
+    b.ad.done = b.ad.done.slice(-30);
+  };
+  var frDay = (k) => {
+    const [y, m, d] = k.split("-").map(Number);
+    return new Intl.DateTimeFormat("fr-FR", { day: "numeric", month: "short" }).format(new Date(y, m - 1, d));
+  };
+  var sky = (m) => METEO.find(([v]) => v === m);
+  function renderHumeur() {
+    const b = B(), today3 = dayKey(/* @__PURE__ */ new Date());
+    const h = b.h[today3] || {};
+    const reps = carnet.reperes?.d || {};
+    const week = daysBack(7), month = daysBack(35);
+    const wd = new Intl.DateTimeFormat("fr-FR", { weekday: "short" });
+    return `
+  <section class="bous" id="bous-humeur" aria-labelledby="bh-t">
+    <h4 class="gtips__title" id="bh-t">Ma m\xE9t\xE9o d'aujourd'hui</h4>
+    <div class="bous__sky" role="radiogroup" aria-label="Mon humeur du jour">
+      ${METEO.map(([v, e, l]) => `<button class="bous__skybtn" role="radio" aria-checked="${h.m === v}" data-mood="${v}"><span aria-hidden="true">${e}</span><small>${l}</small></button>`).join("")}
+    </div>
+    <p class="bous__label">Ce qui a compt\xE9 aujourd'hui <small>(facultatif)</small></p>
+    <div class="bous__tags">
+      ${TAGS.map(([k, l]) => `<button class="chip bous__tag" data-mtag="${k}" aria-pressed="${(h.t || []).includes(k)}">${l}</button>`).join("")}
+    </div>
+    <label class="bous__label" for="bous-note">Un mot sur la journ\xE9e <small>(facultatif)</small></label>
+    <textarea id="bous-note" class="bous__note" data-mnote rows="2" maxlength="280" placeholder="Ex. : super cours de danse, un peu fatigu\xE9e le soir">${esc(h.n || "")}</textarea>
+
+    <h4 class="gtips__title">Ma semaine</h4>
+    <div class="bous__week">
+      ${week.map((d) => {
+      const k = dayKey(d), x = b.h[k], s = x && sky(x.m), n = (reps[k] || []).length;
+      return `<div class="bous__day${k === today3 ? " is-today" : ""}" title="${x?.n ? esc(x.n) : ""}">
+          <span class="bous__e" aria-label="${s ? s[2] : "pas not\xE9"}">${s ? s[1] : "\xB7"}</span>
+          <span class="reperes__dots" aria-label="${n} rep\xE8re${n > 1 ? "s" : ""} tenus">${[0, 1, 2, 3, 4].map((i) => `<i class="${i < n ? "on" : ""}"></i>`).join("")}</span>
+          <small>${wd.format(d)}</small></div>`;
+    }).join("")}
+    </div>
+    <p class="bous__hint">Les points sous chaque jour : <a class="glink" href="#r-dormir">mes rep\xE8res de rythme \u203A</a>. Au fil des semaines, on voit ce qui va avec les beaux jours (des gens, dehors, une nuit compl\xE8te\u2026).</p>
+
+    <h4 class="gtips__title">Mes cinq derni\xE8res semaines</h4>
+    <div class="bous__month" aria-label="M\xE9t\xE9o des 35 derniers jours">
+      ${month.map((d) => {
+      const x = b.h[dayKey(d)], s = x && sky(x.m);
+      return `<span class="bous__cell" aria-label="${d.getDate()} : ${s ? s[2] : "pas not\xE9"}">${s ? s[1] : ""}</span>`;
+    }).join("")}
+    </div>
+    <p class="bous__hint">Tout reste sur ce t\xE9l\xE9phone et part dans la sauvegarde du carnet. Ce n'est pas une note : un jour gris n'est pas un \xE9chec, c'est une information.</p>
+  </section>`;
+  }
+  function renderBoard() {
+    const b = B();
+    return `
+  <section class="bous" id="bous-board" aria-labelledby="bb-t">
+    <h4 class="gtips__title" id="bb-t">Mon tableau de r\xEAves</h4>
+    <div class="bous__board">
+      ${b.b.map((c) => `
+        <article class="bous__card" data-card="${esc(c.id)}">
+          <div class="bous__img" data-img="${esc(c.ph || "")}"><span>\u{1F5BC}\uFE0F</span></div>
+          <label>\u2728 Mon souhait<textarea rows="2" maxlength="160" data-wf="w" placeholder="Ex. : jouer dans une pi\xE8ce cette ann\xE9e">${esc(c.w || "")}</textarea></label>
+          <label>\u{1F308} Le meilleur r\xE9sultat<textarea rows="2" maxlength="200" data-wf="o" placeholder="Ce que je ressentirai, ce qui changera">${esc(c.o || "")}</textarea></label>
+          <label>\u{1FAA8} Mon obstacle<textarea rows="2" maxlength="200" data-wf="ob" placeholder="Ce qui, en moi, peut m'arr\xEAter">${esc(c.ob || "")}</textarea></label>
+          <label>\u{1F9ED} Mon plan si\u2026 alors\u2026<textarea rows="2" maxlength="200" data-wf="p" placeholder="Si \u2026 , alors je \u2026">${esc(c.p || "")}</textarea></label>
+          <button class="bous__del" data-wdel="${esc(c.id)}">Retirer cette image</button>
+        </article>`).join("")}
+    </div>
+    ${b.b.length < MAX_BOARD ? `<label class="btn bous__add">\uFF0B Ajouter une image<input type="file" accept="image/*" data-wadd hidden></label>` : `<p class="bous__hint">${MAX_BOARD} images au maximum : retirez-en une pour en ajouter une autre.</p>`}
+    <p class="bous__hint">Les images restent sur ce t\xE9l\xE9phone et partent dans la sauvegarde du carnet.</p>
+  </section>`;
+  }
+  async function fillBoard(root) {
+    for (const el of root.querySelectorAll("[data-img]")) {
+      const id = el.dataset.img;
+      if (!id) continue;
+      const p = await photos.get(id).catch(() => null);
+      if (p?.dataUrl) el.innerHTML = `<img src="${p.dataUrl}" alt="">`;
+    }
+  }
+  function renderCreer() {
+    const b = B(), today3 = dayKey(/* @__PURE__ */ new Date());
+    const week = daysBack(7), wd = new Intl.DateTimeFormat("fr-FR", { weekday: "short" });
+    const ad = b.ad;
+    return `
+  <section class="bous" id="bous-creer" aria-labelledby="bc-t">
+    <h4 class="gtips__title" id="bc-t">Mes pages du matin</h4>
+    <label class="reperes__check bous__pm"><input type="checkbox" data-pm ${b.pm.includes(today3) ? "checked" : ""}> J'ai \xE9crit mes trois pages ce matin</label>
+    <div class="bous__week">
+      ${week.map((d) => {
+      const on2 = b.pm.includes(dayKey(d));
+      return `<div class="bous__day"><span class="bous__e" aria-label="${on2 ? "\xE9crites" : "pas \xE9crites"}">${on2 ? "\u{1F4DD}" : "\xB7"}</span><small>${wd.format(d)}</small></div>`;
+    }).join("")}
+    </div>
+
+    <h4 class="gtips__title">Mon prochain rendez-vous cr\xE9atif</h4>
+    <label class="bous__label">L'id\xE9e<input class="bous__in" type="text" maxlength="120" data-ad="idea" value="${esc(ad.idea || "")}" placeholder="Ex. : dessiner au Met, une friperie, un concert de jazz"></label>
+    <label class="bous__label">Le jour<input class="bous__in" type="date" data-ad="date" value="${esc(ad.date || "")}"></label>
+    <button class="btn" data-addone>C'est fait \u2713</button>
+    ${ad.done.length ? `<p class="bous__label">Mes derniers rendez-vous</p><ul class="bous__done">${ad.done.slice(-6).reverse().map((x) => `<li><span>${esc(frDay(x.d))}</span> ${esc(x.idea)}</li>`).join("")}</ul>` : ""}
+  </section>`;
+  }
+  function rerender(root, id, html) {
+    const el = root.querySelector(`#${id}`);
+    if (el) el.outerHTML = html;
+  }
+  function onClick(e, root) {
+    const t = e.target;
+    const mood = t.closest("[data-mood]");
+    if (mood) {
+      const b = B(), k = dayKey(/* @__PURE__ */ new Date());
+      const v = Number(mood.dataset.mood);
+      b.h[k] = { ...b.h[k] || {}, m: v };
+      prune(b);
+      save();
+      rerender(root, "bous-humeur", renderHumeur());
+      return true;
+    }
+    const tag = t.closest("[data-mtag]");
+    if (tag) {
+      const b = B(), k = dayKey(/* @__PURE__ */ new Date());
+      const h = b.h[k] ||= {};
+      const set = new Set(h.t || []);
+      set.has(tag.dataset.mtag) ? set.delete(tag.dataset.mtag) : set.add(tag.dataset.mtag);
+      h.t = TAGS.map(([x]) => x).filter((x) => set.has(x));
+      save();
+      tag.setAttribute("aria-pressed", set.has(tag.dataset.mtag));
+      return true;
+    }
+    const del = t.closest("[data-wdel]");
+    if (del) {
+      const b = B();
+      const c = b.b.find((x) => x.id === del.dataset.wdel);
+      if (c?.ph) photos.delete(c.ph).catch(() => {
+      });
+      b.b = b.b.filter((x) => x !== c);
+      save();
+      rerender(root, "bous-board", renderBoard());
+      fillBoard(root);
+      return true;
+    }
+    if (t.closest("[data-addone]")) {
+      const ad = B().ad;
+      for (const el of root.querySelectorAll("[data-ad]")) {
+        const v = el.value.trim();
+        if (v) ad[el.dataset.ad] = v.slice(0, 120);
+      }
+      if (!ad.idea) {
+        toast("\xC9cris d'abord l'id\xE9e du rendez-vous.");
+        return true;
+      }
+      ad.done.push({ d: ad.date || dayKey(/* @__PURE__ */ new Date()), idea: ad.idea });
+      delete ad.idea;
+      delete ad.date;
+      prune(B());
+      save();
+      rerender(root, "bous-creer", renderCreer());
+      toast("Rendez-vous not\xE9. \xC0 la semaine prochaine !");
+      return true;
+    }
+    return false;
+  }
+  async function onChange(e, root) {
+    const t = e.target;
+    if (t.matches("[data-mnote]")) {
+      const b = B(), k = dayKey(/* @__PURE__ */ new Date());
+      const h = b.h[k] ||= {};
+      const v = t.value.trim().slice(0, 280);
+      if (v) h.n = v;
+      else delete h.n;
+      save();
+      return true;
+    }
+    if (t.matches("[data-wf]")) {
+      const c = B().b.find((x) => x.id === t.closest("[data-card]").dataset.card);
+      if (c) {
+        c[t.dataset.wf] = t.value.slice(0, 200);
+        save();
+      }
+      return true;
+    }
+    if (t.matches("[data-wadd]")) {
+      const file = t.files?.[0];
+      if (!file) return true;
+      try {
+        const dataUrl = await compress(file);
+        const ph = "w" + Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
+        await photos.put({ id: ph, placeId: "boussole", dataUrl, createdAt: (/* @__PURE__ */ new Date()).toISOString() });
+        const b = B();
+        b.b.push({ id: "c" + ph.slice(1), ph });
+        save();
+        rerender(root, "bous-board", renderBoard());
+        fillBoard(root);
+      } catch {
+        toast("Cette image n'a pas pu \xEAtre lue.");
+      }
+      return true;
+    }
+    if (t.matches("[data-pm]")) {
+      const b = B(), k = dayKey(/* @__PURE__ */ new Date());
+      b.pm = b.pm.filter((x) => x !== k);
+      if (t.checked) b.pm.push(k);
+      prune(b);
+      save();
+      rerender(root, "bous-creer", renderCreer());
+      return true;
+    }
+    if (t.matches("[data-ad]")) {
+      const ad = B().ad;
+      const v = t.value.trim();
+      if (v) ad[t.dataset.ad] = v.slice(0, 120);
+      else delete ad[t.dataset.ad];
+      save();
+      return true;
+    }
+    return false;
   }
 
   // js/guides.js
@@ -2686,30 +3013,6 @@
       ])}`
     },
     {
-      id: "jeunesse",
-      label: "Jeunesse",
-      html: () => `
-      ${intro("Des livres pour enfants et ados en fran\xE7ais, class\xE9s par \xE2ge.")}
-      ${sites([
-        {
-          name: "Ricochet",
-          tag: "La base de la litt\xE9rature jeunesse en fran\xE7ais",
-          lang: "en fran\xE7ais",
-          url: "https://ricochet-jeunes.org/recherche",
-          tone: "indigo",
-          points: ["Gratuite, tenue par l'Institut suisse Jeunesse et M\xE9dias.", "Chaque livre a un \xE2ge conseill\xE9 : on filtre par \xE2ge, par th\xE8me ou par prix."]
-        },
-        {
-          name: "BnF : la s\xE9lection annuelle jeunesse",
-          tag: "Centre national de la litt\xE9rature pour la jeunesse",
-          lang: "en fran\xE7ais",
-          url: "https://cnlj.bnf.fr/sites/default/files/flash_2024-2025.pdf",
-          tone: "jade",
-          points: ["Les meilleurs livres de l'ann\xE9e choisis par les biblioth\xE9caires de la BnF, de l'album au roman ado."]
-        }
-      ])}`
-    },
-    {
       id: "emprunter",
       label: "Emprunter \xE0 NY",
       html: () => `
@@ -2929,7 +3232,510 @@
       ])}`
     }
   ];
-  var GUIDES = { dormir: DORMIR, lire: LIRE, cuisiner: CUISINER };
+  var PUB = (url, label) => `<a href="${url}" target="_blank" rel="noopener noreferrer">${label}</a>`;
+  var BOUSSOLE_TOP = [
+    {
+      id: "humeur",
+      label: "Ma m\xE9t\xE9o",
+      html: () => `
+      ${intro("Chaque soir, un geste : choisir le temps qu'il a fait en soi aujourd'hui. Avec les semaines, on voit ce qui va avec les beaux jours, et on peut en pr\xE9voir davantage.")}
+      ${renderHumeur()}
+      ${tips({
+        title: "Pourquoi \xE7a aide",
+        items: [
+          "<strong>Mettre un mot sur ce qu'on ressent</strong> calme d\xE9j\xE0 un peu l'\xE9motion : nommer, c'est prendre du recul.",
+          "<strong>Relier l'humeur \xE0 la journ\xE9e</strong> (des gens, dehors, bouger, une nuit compl\xE8te) montre ce qui fait du bien. On peut alors le remettre dans l'agenda, sans attendre d'en avoir envie.",
+          "Si plusieurs semaines restent grises, ou si \xE7a p\xE8se trop, en parler \xE0 un m\xE9decin ou \xE0 quelqu'un de confiance. Ce suivi ne remplace pas un professionnel."
+        ],
+        src: PUB("https://pubmed.ncbi.nlm.nih.gov/17576282/", "Lieberman et coll., Psychological Science, 2007") + ", " + PUB("https://pmc.ncbi.nlm.nih.gov/articles/PMC2882847", "Mazzucchelli et coll., J. of Positive Psychology, 2010") + "."
+      })}`
+    },
+    {
+      id: "reves",
+      label: "Mes r\xEAves",
+      html: () => `
+      ${intro("Un tableau de r\xEAves qui marche : chaque image a son obstacle et son plan. R\xEAver seulement, sans penser aux obstacles, donne une sensation agr\xE9able mais fait baisser l'\xE9nergie pour agir. Le r\xEAve suivi de l'obstacle, puis du plan, aide vraiment \xE0 avancer.")}
+      ${tips({
+        title: "La m\xE9thode WOOP, en quatre temps",
+        items: [
+          "<strong>Souhait</strong> : quelque chose qui compte et qui est possible, pour les semaines ou les mois qui viennent.",
+          "<strong>R\xE9sultat</strong> : imaginer, quelques instants, le meilleur r\xE9sultat et ce qu'on ressentira.",
+          "<strong>Obstacle</strong> : chercher l'obstacle int\xE9rieur le plus probable (une peur, une habitude, la fatigue du soir), pas celui des autres.",
+          "<strong>Plan</strong> : \xAB Si [l'obstacle] arrive, alors je [une action pr\xE9cise]. \xBB",
+          "Le refaire de temps en temps : le tableau change avec nous."
+        ],
+        src: PUB("https://pmc.ncbi.nlm.nih.gov/articles/PMC8149892", "Wang, Wang et Gai, m\xE9ta-analyse, Frontiers in Psychology, 2021") + ", " + PUB("https://researchonline.lse.ac.uk/id/eprint/46284", "Kappes et Oettingen, J. of Experimental Social Psychology, 2011") + ", " + PUB("https://woopmylife.org/", "WOOP, le site de la chercheuse Gabriele Oettingen") + "."
+      })}
+      ${renderBoard()}`
+    },
+    {
+      id: "creer",
+      label: "Cr\xE9er",
+      html: () => `
+      ${intro("Deux rituels du livre <cite>The Artist's Way</cite> de Julia Cameron, \xE0 lire en entier pour aller plus loin : un chapitre par semaine, pendant douze semaines.")}
+      ${tips({
+        title: "Les pages du matin",
+        items: [
+          "Au r\xE9veil, avant le reste, \xE9crire trois pages \xE0 la main, sans s'arr\xEAter, tout ce qui passe par la t\xEAte.",
+          "Ce n'est pas de l'\xE9criture \xAB r\xE9ussie \xBB : les petits soucis, les listes, les id\xE9es en vrac, tout y va.",
+          "Ne pas les relire au d\xE9but, ni les montrer : elles servent \xE0 vider la t\xEAte pour faire de la place."
+        ]
+      })}
+      ${tips({
+        title: "Le rendez-vous cr\xE9atif (\xAB artist date \xBB)",
+        items: [
+          "Une fois par semaine, une \xE0 deux heures seule, pour quelque chose qui \xE9merveille ou amuse : pas utile, pas un devoir.",
+          "Le pr\xE9voir \xE0 l'avance, comme un rendez-vous, et le prot\xE9ger.",
+          "Id\xE9es : dessiner devant un tableau au mus\xE9e, fouiller une friperie, une balade dans un quartier inconnu, un concert de jazz, un atelier de poterie, un film seule, une librairie."
+        ]
+      })}
+      <p class="gmore">Des id\xE9es dans l'appli : ${rub("musees", "Mus\xE9es & art")} \xB7 ${rub("balades", "Balades")} \xB7 ${rub("shopping", "Shopping")} \xB7 ${rub("cinema", "Cin\xE9ma")} \xB7 ${rub("soir", "Sortir le soir")} \xB7 ${rub("cours", "Sport et activit\xE9s")} \xB7 ${rub("lire", "Lire")}</p>
+      ${renderCreer()}
+      ${tips({
+        title: "Ce qu'en dit la recherche",
+        items: [
+          "Les pages du matin elles-m\xEAmes n'ont pas \xE9t\xE9 test\xE9es en essai contr\xF4l\xE9 : c'est un rituel d'artiste, \xE0 essayer pour voir.",
+          "Des id\xE9es voisines sont \xE9tudi\xE9es : \xE9crire librement sur ce qu'on vit a un petit effet positif, et les jours o\xF9 l'on fait quelque chose de cr\xE9atif, on se sent plus en forme et plus \xE9panouie le lendemain."
+        ],
+        src: PUB("https://pubmed.ncbi.nlm.nih.gov/17073523/", "Frattaroli, m\xE9ta-analyse, Psychological Bulletin, 2006") + ", " + PUB("https://www.tandfonline.com/doi/full/10.1080/17439760.2016.1257049", "Conner, DeYoung et Silvia, J. of Positive Psychology, 2018") + ", " + PUB("https://juliacameronlive.com/", "le site de Julia Cameron") + "."
+      })}`
+    }
+  ];
+  var OSER = [
+    {
+      id: "affirmer",
+      label: "S'affirmer",
+      html: () => `
+      ${intro("S'affirmer, c'est dire ce qu'on pense et ce qu'on veut, calmement, en respectant l'autre et soi-m\xEAme. \xC7a s'apprend comme une langue : quelques phrases types, puis de l'entra\xEEnement.")}
+      ${tips({
+        title: "Demander quelque chose, en quatre temps",
+        items: [
+          "<strong>Les faits</strong>, sans jugement : \xAB \xC7a fait trois fois que la r\xE9union d\xE9borde apr\xE8s 18 h. \xBB",
+          "<strong>Ce que je ressens</strong> : \xAB Je suis fatigu\xE9e et je rate mon cours. \xBB",
+          "<strong>Ce dont j'ai besoin</strong> : \xAB J'ai besoin de partir \xE0 l'heure. \xBB",
+          "<strong>Une demande pr\xE9cise et faisable</strong> : \xAB Est-ce qu'on peut finir \xE0 18 h, et reporter le reste ? \xBB",
+          "Parler en \xAB je \xBB plut\xF4t qu'en \xAB tu \xBB : \xAB je n'ai pas compris \xBB passe mieux que \xAB tu t'expliques mal \xBB."
+        ],
+        src: PUB("https://ehs.stonybrook.edu/commcms/psychology/_pdfs/faculty/Speed_et_al-2017-Clinical_Psychology__Science_and_Practice.pdf", "Speed, Goldstein et Goldfried, Clinical Psychology: Science and Practice, 2018") + " (revue des essais sur l'entra\xEEnement \xE0 l'affirmation de soi)."
+      })}
+      ${tips({
+        title: "Dire non",
+        items: [
+          "Court et poli : \xAB Non, merci, ce ne sera pas possible. \xBB Une raison suffit, pas besoin de se justifier longuement.",
+          "Si l'autre insiste, r\xE9p\xE9ter la m\xEAme phrase, calmement, sans monter le ton.",
+          "Proposer une autre solution seulement si on en a envie : \xAB Pas ce soir, mais samedi, oui. \xBB",
+          "Prendre le temps de r\xE9pondre : \xAB Je te redis demain \xBB est une vraie r\xE9ponse."
+        ]
+      })}
+      ${tips({
+        title: "Critiques et compliments",
+        items: [
+          "Une critique : \xE9couter jusqu'au bout, demander un exemple pr\xE9cis, reconna\xEEtre ce qui est juste, et dire tranquillement ce qui ne l'est pas.",
+          "Un compliment : r\xE9pondre \xAB merci, \xE7a me fait plaisir \xBB, sans le minimiser.",
+          "Faire un compliment sinc\xE8re et pr\xE9cis : \xAB Ta fa\xE7on de pr\xE9senter le projet \xE9tait tr\xE8s claire. \xBB"
+        ]
+      })}
+      ${tips({
+        title: "S'entra\xEEner par petits pas",
+        items: [
+          "Commencer par des situations faciles : demander un renseignement dans un magasin, renvoyer un plat froid, donner son avis dans un petit groupe.",
+          "Monter d'un cran quand \xE7a devient facile. L'appr\xE9hension baisse \xE0 chaque essai.",
+          "R\xE9p\xE9ter la phrase \xE0 voix haute avant, comme une r\xE9plique."
+        ],
+        src: PUB("https://ehs.stonybrook.edu/commcms/psychology/_pdfs/faculty/Speed_et_al-2017-Clinical_Psychology__Science_and_Practice.pdf", "Speed et coll., 2018") + "."
+      })}
+      <p class="gmore">Pour pratiquer \xE0 l'oral : ${rub("cours", "Cours & ateliers")} (prise de parole, improvisation) \xB7 ${rub("rencontres", "Rencontres")}</p>`
+    },
+    {
+      id: "oser",
+      label: "Oser agir",
+      html: () => `
+      ${intro("La confiance vient souvent apr\xE8s l'action, pas avant : on ose un petit pas, il se passe mieux que pr\xE9vu, et le suivant devient plus facile.")}
+      ${tips({
+        title: "Passer de l'envie \xE0 l'action",
+        items: [
+          "<strong>Transformer une plainte en objectif</strong> : \xAB je ne vois personne \xBB devient \xAB aller \xE0 un atelier par semaine en janvier \xBB.",
+          "<strong>R\xEAve, obstacle, plan</strong> : imaginer le r\xE9sultat souhait\xE9, puis l'obstacle le plus probable (en soi, pas chez les autres), puis la parade.",
+          "<strong>Le plan \xAB si\u2026 alors\u2026 \xBB</strong> : \xAB Si c'est jeudi 18 h, alors je pars au cours directement depuis le bureau. \xBB D\xE9cider \xE0 l'avance du quand et du o\xF9 double presque les chances de passer \xE0 l'acte.",
+          "<strong>D\xE9couper</strong> : une premi\xE8re \xE9tape si petite qu'elle semble ridicule (regarder le site, r\xE9server une s\xE9ance d'essai).",
+          "<strong>Faire un bilan juste</strong> apr\xE8s : ce qui a march\xE9, une chose \xE0 am\xE9liorer. Ne pas laisser un d\xE9tail rat\xE9 effacer le reste."
+        ],
+        src: PUB("https://kops.uni-konstanz.de/entities/publication/2e749bfb-8533-437c-8203-7e788c910c5f", "Gollwitzer et Sheeran, m\xE9ta-analyse de 94 \xE9tudes, Advances in Experimental Social Psychology, 2006") + "."
+      })}
+      ${tips({
+        title: "Se parler comme \xE0 une amie",
+        items: [
+          "Apr\xE8s un \xE9chec ou une maladresse, se demander : que dirais-je \xE0 une amie dans la m\xEAme situation ? Puis se le dire.",
+          "Se rappeler que tout le monde se trompe : \xE7a fait partie de l'exp\xE9rience commune, ce n'est pas une preuve qu'on est nulle.",
+          "Viser \xAB assez bien \xBB plut\xF4t que parfait, surtout pour les premi\xE8res fois."
+        ],
+        src: PUB("https://link.springer.com/10.1007/s12671-019-01134-6", "Ferrari et coll., m\xE9ta-analyse de 27 essais, Mindfulness, 2019") + "."
+      })}`
+    },
+    {
+      id: "bien",
+      label: "Se sentir bien",
+      html: () => `
+      ${intro("Des petites habitudes qui augmentent le bien-\xEAtre, test\xE9es dans des essais contr\xF4l\xE9s. Leurs effets sont r\xE9els mais modestes : c'est leur r\xE9p\xE9tition, et leur m\xE9lange, qui compte.")}
+      ${tips({
+        title: "Ce qui a fait ses preuves",
+        items: [
+          "<strong>Voir des gens</strong>, souvent : des liens r\xE9guliers comptent autant pour la sant\xE9 que bouger ou bien manger. Un rendez-vous fixe chaque semaine (cours, chorale, caf\xE9) est le plus simple.",
+          "<strong>Rendre service</strong> : faire quelques petits gestes gentils dans une m\xEAme journ\xE9e (un caf\xE9 offert, un coup de main, un mot de remerciement).",
+          "<strong>Remarquer le bon</strong> : le soir, noter trois choses qui se sont bien pass\xE9es et pourquoi ; ou \xE9crire \xE0 quelqu'un ce qu'on lui doit.",
+          "<strong>Imaginer son meilleur futur</strong> : \xE9crire 15 minutes, quelques jours de suite, la vie qu'on aurait dans quelques ann\xE9es si tout se passait bien. \xC7a aide \xE0 voir l'avenir avec plus d'optimisme et \xE0 clarifier ce qu'on veut.",
+          "<strong>Pr\xE9voir des activit\xE9s qui font du bien ou qui ont du sens</strong>, et les mettre dans l'agenda comme un rendez-vous : on n'attend pas d'en avoir envie.",
+          "<strong>Deux heures de nature par semaine</strong>, en une fois ou en plusieurs : parcs, berges, jardins."
+        ],
+        src: [
+          PUB("https://journals.plos.org/plosmedicine/article/info:doi/10.1371/journal.pmed.1000316", "Holt-Lunstad et coll., PLoS Medicine, 2010"),
+          PUB("https://ora.ox.ac.uk/objects/uuid:4701365b-5760-4ece-a390-857a5f7b3c0c", "Curry et coll., J. of Experimental Social Psychology, 2018"),
+          PUB("https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6756746/", "Carrillo et coll., PLoS One, 2019"),
+          PUB("https://pmc.ncbi.nlm.nih.gov/articles/PMC2882847", "Mazzucchelli et coll., J. of Positive Psychology, 2010"),
+          PUB("https://ore.exeter.ac.uk/repository/handle/10871/37706", "White et coll., Scientific Reports, 2019"),
+          PUB("https://pubmed.ncbi.nlm.nih.gov/23390882/", "Bolier et coll., BMC Public Health, 2013")
+        ].join(", ") + "."
+      })}
+      <p class="gmore">Pour voir du monde : ${rub("rencontres", "Rencontres")} \xB7 ${rub("cours", "Cours & ateliers")} \xB7 Nature : ${rub("parcs", "Parcs & plages")} \xB7 ${rub("balades", "Balades")}</p>`
+    }
+  ];
+  var LVL = {
+    prouve: ["Prouv\xE9", "lvl--prouve"],
+    probable: ["Probable", "lvl--probable"],
+    peu: ["Peu prouv\xE9", "lvl--peu"],
+    refute: ["R\xE9fut\xE9", "lvl--refute"]
+  };
+  var src = (list2) => list2.map(([u, l]) => PUB(u, l)).join(", ");
+  var cardN = 0;
+  var carte = (c) => {
+    const id = `gc${++cardN}`;
+    const [lvl, cls] = LVL[c.lvl];
+    return `
+  <article class="gcard">
+    <button class="gcard__front" data-flip="${id}" aria-expanded="false" aria-controls="${id}">
+      <span class="lvl ${cls}">${lvl}</span>
+      <span class="gcard__title">${c.t}</span>
+      <span class="gcard__idea">${c.idea}</span>
+      <span class="gcard__turn" aria-hidden="true">Retourner \u21BB</span>
+    </button>
+    <div class="gcard__back" id="${id}" hidden>
+      <p class="gcard__why"><strong>Ce qu'on sait</strong> : ${c.why}</p>
+      <p class="gcard__tip"><strong>L'astuce</strong> : ${c.tip}</p>
+      <p class="gcard__defi"><strong>Mini-d\xE9fi</strong> : ${c.defi}</p>
+      <p class="gtips__src">Sources : ${src(c.src)}.</p>
+    </div>
+  </article>`;
+  };
+  var cartes = (list2) => `<div class="gcards">${list2.map(carte).join("")}</div>`;
+  var LEGENDE = `<p class="glegend"><span class="lvl lvl--prouve">Prouv\xE9</span> <span class="lvl lvl--probable">Probable</span> <span class="lvl lvl--peu">Peu prouv\xE9</span> <span class="lvl lvl--refute">R\xE9fut\xE9</span> : le niveau de preuve de chaque th\xE9orie. Touchez une carte pour la retourner.</p>`;
+  var APA = ["https://www.apa.org/topics/research/multitasking", "American Psychological Association"];
+  var MONSELL = ["https://pubmed.ncbi.nlm.nih.gov/12639695/", "Monsell, Trends in Cognitive Sciences, 2003"];
+  var GOLLW = ["https://kops.uni-konstanz.de/entities/publication/2e749bfb-8533-437c-8203-7e788c910c5f", "Gollwitzer et Sheeran, 2006 (94 \xE9tudes)"];
+  var ZEIG = ["https://ideas.repec.org/a/pal/palcom/v12y2025i1d10.1057_s41599-025-05000-w.html", "Ghibellini et Meier, m\xE9ta-analyse, 2025"];
+  var DUNL = ["https://www.psychologicalscience.org/journals/pspi/1529100612453266/", "Dunlosky et coll., Psychological Science in the Public Interest, 2013"];
+  var TRAVAIL = [
+    {
+      id: "organiser",
+      label: "S'organiser",
+      html: () => `
+      ${intro("Les grandes th\xE9ories pour choisir quoi faire et quand. Certaines sont prouv\xE9es, d'autres sont surtout des rep\xE8res pratiques : c'est indiqu\xE9 sur chaque carte.")}
+      ${LEGENDE}
+      ${cartes([
+        {
+          t: "La matrice d'Eisenhower",
+          lvl: "peu",
+          idea: "Trier ses t\xE2ches en quatre cases : urgent ou non, important ou non.",
+          why: "la grille elle-m\xEAme n'a pas \xE9t\xE9 test\xE9e. Mais le pi\xE8ge qu'elle vise est prouv\xE9 : face \xE0 deux t\xE2ches, on choisit la plus urgente m\xEAme quand l'autre rapporte plus (\xAB effet d'urgence \xBB).",
+          tip: "chaque matin, se demander : quelle t\xE2che importante n'a aucune \xE9ch\xE9ance ? La placer en premier.",
+          defi: "aujourd'hui, faire 20 minutes d'une t\xE2che \xAB importante, pas urgente \xBB.",
+          src: [["https://www.atticusli.com/blog/posts/mere-urgency-effect-zhu-yang-hsee-eisenhower-matrix/", "Zhu, Yang et Hsee, Journal of Consumer Research, 2018"]]
+        },
+        {
+          t: "La loi de Pareto (80/20)",
+          lvl: "peu",
+          idea: "20 % des efforts produiraient 80 % des r\xE9sultats.",
+          why: "c'est une observation d'\xE9conomiste sur la r\xE9partition des richesses (1896), pas une loi du travail : les chiffres varient d'un domaine \xE0 l'autre et aucune \xE9tude ne valide \xAB 80/20 \xBB pour organiser sa journ\xE9e.",
+          tip: "s'en servir comme question, pas comme r\xE8gle : \xAB quelles sont les deux ou trois t\xE2ches qui comptent vraiment cette semaine ? \xBB",
+          defi: "entourer, sur la liste de la semaine, les trois t\xE2ches qui changent le plus les choses.",
+          src: [["https://en.wikipedia.org/wiki/Pareto_principle", "Principe de Pareto (synth\xE8se)"]]
+        },
+        {
+          t: "\xAB Eat the frog \xBB : le plus dur d'abord",
+          lvl: "peu",
+          idea: "Commencer la journ\xE9e par la t\xE2che la plus p\xE9nible.",
+          why: "aucune \xE9tude directe. L'id\xE9e qu'on aurait une r\xE9serve de volont\xE9 qui s'\xE9puise dans la journ\xE9e n'a pas \xE9t\xE9 confirm\xE9e par les grandes r\xE9plications. Le bon moment d\xE9pend aussi de chacun : certains sont plus vifs le matin, d'autres l'apr\xE8s-midi.",
+          tip: "placer la t\xE2che difficile au moment de la journ\xE9e o\xF9 l'on se sent le plus alerte, et la commencer avant d'ouvrir ses mails.",
+          defi: "rep\xE9rer pendant trois jours l'heure o\xF9 la concentration est la meilleure.",
+          src: [["https://www.apa.org/topics/research/multitasking", "APA"]]
+        },
+        {
+          t: "L'erreur de planification",
+          lvl: "prouve",
+          idea: "On sous-estime presque toujours le temps qu'une t\xE2che va prendre.",
+          why: "observ\xE9 dans de nombreuses \xE9tudes, m\xEAme quand on se souvient que les fois pr\xE9c\xE9dentes ont d\xE9bord\xE9.",
+          tip: "estimer, puis ajouter la moiti\xE9. Ou se demander combien de temps la m\xEAme t\xE2che a pris la derni\xE8re fois.",
+          defi: "noter l'estimation et le temps r\xE9el de trois t\xE2ches cette semaine.",
+          src: [["https://bear.warrington.ufl.edu/brenner/mar7588/Papers/buehler-et-al-1994.pdf", "Buehler, Griffin et Ross, Journal of Personality and Social Psychology, 1994"]]
+        },
+        {
+          t: "Les blocs de temps",
+          lvl: "probable",
+          idea: "R\xE9server dans l'agenda un cr\xE9neau pour chaque t\xE2che importante, comme un rendez-vous.",
+          why: "peu d'essais sur la m\xE9thode elle-m\xEAme, mais elle repose sur un m\xE9canisme prouv\xE9 : d\xE9cider \xE0 l'avance du quand et du o\xF9 augmente beaucoup les chances de passer \xE0 l'acte.",
+          tip: "des blocs de 60 \xE0 90 minutes pour le travail de fond, une marge entre deux blocs.",
+          defi: "bloquer demain un cr\xE9neau d'une heure, sans r\xE9union ni t\xE9l\xE9phone.",
+          src: [GOLLW]
+        },
+        {
+          t: "La loi de Parkinson",
+          lvl: "peu",
+          idea: "\xAB Le travail s'\xE9tale pour remplir le temps disponible. \xBB",
+          why: "c'est une phrase d'un essai humoristique (1955). L'\xE9tude la plus cit\xE9e sur les \xE9ch\xE9ances qu'on se fixe soi-m\xEAme n'a pas \xE9t\xE9 r\xE9pliqu\xE9e en 2026.",
+          tip: "garder l'id\xE9e d'une \xE9ch\xE9ance proche et r\xE9aliste pour les t\xE2ches sans date, sans en attendre de miracle.",
+          defi: "donner une date de fin \xE0 une t\xE2che qui tra\xEEne.",
+          src: [["https://journals.sagepub.com/doi/full/10.1177/09567976261460772", "Hyndman et Bisin, Psychological Science, 2026"]]
+        },
+        {
+          t: "La r\xE8gle des deux minutes",
+          lvl: "peu",
+          idea: "Si une t\xE2che prend moins de deux minutes, la faire tout de suite.",
+          why: "une r\xE8gle de bon sens d'un livre de m\xE9thode (David Allen), jamais test\xE9e en tant que telle. Attention : appliqu\xE9e \xE0 tout, elle multiplie les interruptions.",
+          tip: "la r\xE9server aux moments entre deux blocs de travail, pas au milieu d'une t\xE2che de fond.",
+          defi: "regrouper cinq petites t\xE2ches de deux minutes en un seul quart d'heure.",
+          src: [MONSELL]
+        }
+      ])}`
+    },
+    {
+      id: "concentrer",
+      label: "Se concentrer",
+      html: () => `
+      ${LEGENDE}
+      ${cartes([
+        {
+          t: "Une t\xE2che \xE0 la fois",
+          lvl: "prouve",
+          idea: "Le multit\xE2che est en r\xE9alit\xE9 un va-et-vient entre t\xE2ches, et chaque bascule co\xFBte.",
+          why: "des dizaines d'exp\xE9riences montrent qu'on est plus lent et qu'on fait plus d'erreurs en passant d'une t\xE2che \xE0 l'autre qu'en les faisant \xE0 la suite.",
+          tip: "une seule fen\xEAtre ouverte, une seule t\xE2che, jusqu'\xE0 un point d'arr\xEAt naturel.",
+          defi: "faire la prochaine t\xE2che importante sans changer d'onglet.",
+          src: [MONSELL, APA]
+        },
+        {
+          t: "Le r\xE9sidu d'attention",
+          lvl: "probable",
+          idea: "Quand on quitte une t\xE2che inachev\xE9e, une partie de l'esprit y reste.",
+          why: "montr\xE9 dans des exp\xE9riences en laboratoire ; il diminue quand on note o\xF9 on en est avant de changer de t\xE2che.",
+          tip: "avant de passer \xE0 autre chose, \xE9crire en une ligne la prochaine \xE9tape de la t\xE2che qu'on quitte.",
+          defi: "essayer la \xAB ligne de reprise \xBB trois fois aujourd'hui.",
+          src: [["https://ideas.repec.org/a/eee/jobhdp/v109y2009i2p168-181.html", "Leroy, Organizational Behavior and Human Decision Processes, 2009"]]
+        },
+        {
+          t: "Couper les notifications",
+          lvl: "probable",
+          idea: "Chaque alerte casse la concentration, m\xEAme si on ne la regarde pas.",
+          why: "dans une \xE9tude, une semaine avec les alertes coup\xE9es a r\xE9duit l'inattention ; les interruptions font travailler plus vite mais avec plus de stress.",
+          tip: "mode \xAB Concentration \xBB pendant les blocs de travail ; regarder ses messages \xE0 heures fixes.",
+          defi: "une matin\xE9e avec toutes les notifications coup\xE9es sauf les appels.",
+          src: [["https://www.interruptions.net/literature/Kushlev-CHI16.pdf", "Kushlev, Proulx et Dunn, CHI, 2016"], ["https://interruptions.net/literature/Mark-CHI08.pdf", "Mark, Gudith et Klocke, CHI, 2008"]]
+        },
+        {
+          t: "Le travail en profondeur (deep work)",
+          lvl: "peu",
+          idea: "Prot\xE9ger de longues plages sans interruption pour le travail difficile.",
+          why: "c'est un livre (Cal Newport, 2016), pas une \xE9tude. Il rassemble pourtant des r\xE9sultats solides : co\xFBt des bascules, r\xE9sidu d'attention, interruptions.",
+          tip: "deux ou trois plages par semaine, annonc\xE9es aux coll\xE8gues, t\xE9l\xE9phone dans une autre pi\xE8ce.",
+          defi: "une plage de 90 minutes cette semaine.",
+          src: [MONSELL, ["https://ideas.repec.org/a/eee/jobhdp/v109y2009i2p168-181.html", "Leroy, 2009"]]
+        },
+        {
+          t: "Les pauses courtes",
+          lvl: "prouve",
+          idea: "Des pauses de quelques minutes redonnent de l'\xE9nergie et r\xE9duisent la fatigue.",
+          why: "m\xE9ta-analyse de 22 groupes : effet net sur l'\xE9nergie et la fatigue ; sur la performance, l'effet est plus faible et d\xE9pend de la t\xE2che ; les pauses un peu plus longues aident davantage.",
+          tip: "se lever, regarder au loin, marcher, boire un verre d'eau ; pas les r\xE9seaux sociaux.",
+          defi: "une pause de 5 minutes debout \xE0 chaque fin de bloc aujourd'hui.",
+          src: [["https://pmc.ncbi.nlm.nih.gov/articles/PMC9432722/", "Albulescu et coll., PLoS One, 2022"]]
+        },
+        {
+          t: "La technique Pomodoro",
+          lvl: "peu",
+          idea: "25 minutes de travail, 5 minutes de pause, une pause longue toutes les quatre s\xE9ries.",
+          why: "les pauses r\xE9guli\xE8res sont utiles, mais le d\xE9coupage strict en 25 minutes ne fait pas mieux que des pauses prises quand on en a besoin ; dans un essai de 2025, la fatigue montait m\xEAme plus vite.",
+          tip: "garder l'id\xE9e du minuteur pour d\xE9marrer, puis choisir la dur\xE9e qui convient \xE0 la t\xE2che.",
+          defi: "tester une fois 25 minutes, une fois 50 minutes, et comparer.",
+          src: [["https://pmc.ncbi.nlm.nih.gov/articles/PMC12292963/", "Smits, Wenzel et de Bruin, Behavioral Sciences, 2025"]]
+        }
+      ])}`
+    },
+    {
+      id: "agir",
+      label: "Passer \xE0 l'action",
+      html: () => `
+      ${LEGENDE}
+      ${cartes([
+        {
+          t: "Le plan \xAB si\u2026 alors\u2026 \xBB",
+          lvl: "prouve",
+          idea: "\xAB Si c'est lundi 8 h 30, alors j'ouvre le dossier X avant mes mails. \xBB",
+          why: "m\xE9ta-analyse de 94 \xE9tudes : pr\xE9ciser le moment, le lieu et le geste aide nettement \xE0 passer de l'intention \xE0 l'action.",
+          tip: "un plan par t\xE2che importante, \xE9crit, avec une heure et un lieu pr\xE9cis.",
+          defi: "\xE9crire trois plans \xAB si\u2026 alors\u2026 \xBB pour la semaine.",
+          src: [GOLLW]
+        },
+        {
+          t: "Des objectifs pr\xE9cis",
+          lvl: "prouve",
+          idea: "\xAB Finir le plan du rapport mardi \xBB marche mieux que \xAB avancer sur le rapport \xBB.",
+          why: "des centaines d'\xE9tudes : un objectif pr\xE9cis et un peu difficile donne de meilleurs r\xE9sultats qu'un vague \xAB faire de son mieux \xBB.",
+          tip: "un verbe d'action, un r\xE9sultat visible, une date.",
+          defi: "r\xE9\xE9crire la liste de demain avec des objectifs pr\xE9cis.",
+          src: [["https://goal-lab.psych.umn.edu/orgpsych/2020/readings/5.%20Motivation/Locke%20&%20Latham%20(2002).pdf", "Locke et Latham, American Psychologist, 2002"]]
+        },
+        {
+          t: "D\xE9couper en petites \xE9tapes",
+          lvl: "probable",
+          idea: "Une grosse t\xE2che fait peur ; une premi\xE8re \xE9tape de 10 minutes, beaucoup moins.",
+          why: "les sous-objectifs proches entretiennent la motivation dans plusieurs \xE9tudes ; c'est aussi ce qui rend un objectif pr\xE9cis.",
+          tip: "la premi\xE8re \xE9tape doit \xEAtre concr\xE8te et courte : ouvrir le fichier, \xE9crire le titre, trouver trois sources.",
+          defi: "d\xE9couper la t\xE2che qui tra\xEEne le plus en cinq \xE9tapes.",
+          src: [["https://goal-lab.psych.umn.edu/orgpsych/2020/readings/5.%20Motivation/Locke%20&%20Latham%20(2002).pdf", "Locke et Latham, 2002"]]
+        },
+        {
+          t: "Se pardonner d'avoir remis \xE0 plus tard",
+          lvl: "probable",
+          idea: "Se reprocher sa procrastination la fait durer ; se pardonner aide \xE0 s'y remettre.",
+          why: "dans une \xE9tude aupr\xE8s d'\xE9tudiants, ceux qui s'\xE9taient pardonn\xE9 d'avoir repouss\xE9 leurs r\xE9visions ont moins repouss\xE9 \xE0 l'examen suivant.",
+          tip: "remplacer \xAB je suis nulle \xBB par \xAB c'est pass\xE9, quelle est la prochaine petite \xE9tape ? \xBB",
+          defi: "la prochaine fois, noter la premi\xE8re \xE9tape au lieu du reproche.",
+          src: [["https://bps.org.uk/research-digest/cure-procrastination-forgive-yourself", "Wohl, Pychyl et Bennett, Personality and Individual Differences, 2010"]]
+        },
+        {
+          t: "Associer une corv\xE9e \xE0 un plaisir",
+          lvl: "probable",
+          idea: "N'\xE9couter son podcast pr\xE9f\xE9r\xE9 qu'en faisant la t\xE2che qu'on repousse.",
+          why: "dans un essai, r\xE9server des livres audio captivants \xE0 la salle de sport a augment\xE9 la fr\xE9quentation, surtout au d\xE9but.",
+          tip: "un plaisir r\xE9serv\xE9 \xE0 une seule t\xE2che : une playlist pour le tri des mails, un caf\xE9 sp\xE9cial pour la compta.",
+          defi: "choisir un couple corv\xE9e et plaisir pour cette semaine.",
+          src: [["https://pubmed.ncbi.nlm.nih.gov/25843979/", "Milkman, Minson et Volpp, Management Science, 2014"]]
+        }
+      ])}`
+    },
+    {
+      id: "journee",
+      label: "Finir sa journ\xE9e",
+      html: () => `
+      ${LEGENDE}
+      ${cartes([
+        {
+          t: "L'effet Zeigarnik",
+          lvl: "peu",
+          idea: "On se souviendrait mieux des t\xE2ches inachev\xE9es que des t\xE2ches finies.",
+          why: "une m\xE9ta-analyse de 2025 ne trouve pas cet avantage de m\xE9moire. En revanche, elle confirme qu'on a tendance \xE0 reprendre une t\xE2che interrompue (l'effet Ovsiankina).",
+          tip: "ne pas compter sur sa m\xE9moire pour les t\xE2ches en cours : les \xE9crire.",
+          defi: "laisser une t\xE2che en cours avec une note \xAB o\xF9 j'en suis \xBB et voir si la reprise est plus facile.",
+          src: [ZEIG]
+        },
+        {
+          t: "Reprendre une t\xE2che interrompue",
+          lvl: "prouve",
+          idea: "Une t\xE2che laiss\xE9e en plan nous attire : on a envie de la terminer.",
+          why: "c'est l'autre moiti\xE9 de la m\xEAme m\xE9ta-analyse, et elle tient : la tendance \xE0 reprendre est g\xE9n\xE9rale.",
+          tip: "s'arr\xEAter le soir au milieu d'une \xE9tape facile : le lendemain, on s'y remet sans effort.",
+          defi: "finir la journ\xE9e en laissant une phrase \xE0 moiti\xE9 \xE9crite.",
+          src: [ZEIG]
+        },
+        {
+          t: "Le bilan de fin de journ\xE9e",
+          lvl: "probable",
+          idea: "Noter ce qu'on a fait, ce qui reste, et quand on le fera.",
+          why: "des exp\xE9riences montrent que faire un plan pr\xE9cis pour une t\xE2che inachev\xE9e fait taire les pens\xE9es qui y reviennent sans cesse. Ce n'est pas la liste seule qui aide, c'est le plan.",
+          tip: "cinq minutes en fin de journ\xE9e : trois choses faites, les t\xE2ches qui restent, et pour chacune un moment dans l'agenda.",
+          defi: "faire ce bilan trois soirs de suite.",
+          src: [["https://pubmed.ncbi.nlm.nih.gov/21688924/", "Masicampo et Baumeister, Journal of Personality and Social Psychology, 2011"]]
+        }
+      ])}
+      <p class="gmore">Pour la fin de journ\xE9e et le sommeil : ${rub("dormir", "Dormir et apaiser le stress")}</p>`
+    },
+    {
+      id: "apprendre",
+      label: "Apprendre et retenir",
+      html: () => `
+      ${LEGENDE}
+      ${cartes([
+        {
+          t: "La pratique espac\xE9e",
+          lvl: "prouve",
+          idea: "R\xE9viser en plusieurs fois, espac\xE9es, plut\xF4t qu'en une longue s\xE9ance.",
+          why: "plus de 300 exp\xE9riences : on retient beaucoup mieux \xE0 long terme avec des r\xE9visions r\xE9parties dans le temps.",
+          tip: "revoir le lendemain, puis quelques jours apr\xE8s, puis une semaine apr\xE8s.",
+          defi: "programmer trois rappels pour une chose \xE0 retenir cette semaine.",
+          src: [["https://pubmed.ncbi.nlm.nih.gov/16719566/", "Cepeda et coll., Psychological Bulletin, 2006"], DUNL]
+        },
+        {
+          t: "Se tester plut\xF4t que relire",
+          lvl: "prouve",
+          idea: "Chercher la r\xE9ponse de m\xE9moire ancre bien mieux que relire.",
+          why: "l'une des deux techniques les mieux prouv\xE9es, avec la pratique espac\xE9e ; encore plus efficace avec la correction juste apr\xE8s.",
+          tip: "cacher la page et se r\xE9citer l'essentiel, ou faire des fiches question-r\xE9ponse.",
+          defi: "apr\xE8s une lecture, \xE9crire de m\xE9moire les trois id\xE9es principales.",
+          src: [DUNL, ["https://fondation-lamap.org/sites/default/files/pdf/La%20re%CC%81cupe%CC%81ration%20en%20me%CC%81moire.pdf", "Fondation La main \xE0 la p\xE2te, 2024"]]
+        },
+        {
+          t: "L'effet de g\xE9n\xE9ration",
+          lvl: "prouve",
+          idea: "On retient mieux ce qu'on produit soi-m\xEAme que ce qu'on lit.",
+          why: "m\xE9ta-analyse de 86 \xE9tudes : compl\xE9ter, deviner ou reformuler am\xE9liore la m\xE9moire.",
+          tip: "reformuler avec ses mots, compl\xE9ter un texte \xE0 trous, inventer ses propres exemples.",
+          defi: "expliquer \xE0 voix haute une notion du jour, sans notes.",
+          src: [["https://pubmed.ncbi.nlm.nih.gov/17645161/", "Bertsch et coll., Memory & Cognition, 2007"]]
+        },
+        {
+          t: "M\xE9langer les exercices",
+          lvl: "probable",
+          idea: "Alterner des probl\xE8mes de types diff\xE9rents plut\xF4t que de faire dix fois le m\xEAme.",
+          why: "m\xE9ta-analyse : utile surtout pour apprendre \xE0 distinguer des choses qui se ressemblent (styles de peintres, types de probl\xE8mes) ; moins pour des listes de mots.",
+          tip: "m\xE9langer les exercices quand le plus dur est de savoir quelle m\xE9thode choisir.",
+          defi: "pour la prochaine r\xE9vision, m\xE9langer deux chapitres.",
+          src: [["https://pubmed.ncbi.nlm.nih.gov/31556629/", "Brunmair et Richter, Psychological Bulletin, 2019"]]
+        },
+        {
+          t: "Les styles d'apprentissage",
+          lvl: "refute",
+          idea: "Chacun apprendrait mieux selon son style : visuel, auditif ou kinesth\xE9sique.",
+          why: "la grande revue sur le sujet ne trouve pas de preuve qu'adapter l'enseignement au \xAB style \xBB de chacun am\xE9liore l'apprentissage. Ce qui aide tout le monde : varier les supports selon le contenu.",
+          tip: "choisir le support selon ce qu'on apprend (une carte pour la g\xE9ographie, l'oral pour une langue), pas selon un \xAB style \xBB.",
+          defi: "pour une m\xEAme notion, essayer un sch\xE9ma et une explication orale.",
+          src: [["https://pubmed.ncbi.nlm.nih.gov/26162104/", "Pashler et coll., Psychological Science in the Public Interest, 2008"]]
+        }
+      ])}`
+    },
+    {
+      id: "jeunesse",
+      label: "Livres jeunesse par \xE2ge",
+      html: () => `
+      ${intro("Des livres pour enfants et ados en fran\xE7ais, class\xE9s par \xE2ge.")}
+      ${sites([
+        {
+          name: "Ricochet",
+          tag: "La base de la litt\xE9rature jeunesse en fran\xE7ais",
+          lang: "en fran\xE7ais",
+          url: "https://ricochet-jeunes.org/recherche",
+          tone: "indigo",
+          points: ["Gratuite, tenue par l'Institut suisse Jeunesse et M\xE9dias.", "Chaque livre a un \xE2ge conseill\xE9 : on filtre par \xE2ge, par th\xE8me ou par prix."]
+        },
+        {
+          name: "BnF : la s\xE9lection annuelle jeunesse",
+          tag: "Centre national de la litt\xE9rature pour la jeunesse",
+          lang: "en fran\xE7ais",
+          url: "https://cnlj.bnf.fr/sites/default/files/flash_2024-2025.pdf",
+          tone: "jade",
+          points: ["Les meilleurs livres de l'ann\xE9e choisis par les biblioth\xE9caires de la BnF, de l'album au roman ado."]
+        }
+      ])}`
+    }
+  ];
+  var GUIDES = { dormir: DORMIR, lire: LIRE, cuisiner: CUISINER, boussole: [...BOUSSOLE_TOP, ...OSER], travail: TRAVAIL };
   var current = {};
   var REPERES = [
     ["lever", "Lever"],
@@ -2938,11 +3744,11 @@
     ["diner", "D\xEEner"],
     ["coucher", "Coucher"]
   ];
-  var pad = (n) => String(n).padStart(2, "0");
-  var dayKey = (d) => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
+  var pad2 = (n) => String(n).padStart(2, "0");
+  var dayKey2 = (d) => `${d.getFullYear()}-${pad2(d.getMonth() + 1)}-${pad2(d.getDate())}`;
   var R = () => carnet.reperes ||= { t: {}, d: {} };
   function renderReperes() {
-    const r = R(), today3 = dayKey(/* @__PURE__ */ new Date());
+    const r = R(), today3 = dayKey2(/* @__PURE__ */ new Date());
     const done2 = r.d[today3] || [];
     const days = [...Array(7)].map((_, i) => {
       const d = /* @__PURE__ */ new Date();
@@ -2961,9 +3767,10 @@
             <input class="reperes__time" type="time" data-rep-time="${k}" value="${esc(r.t[k] || "")}" aria-label="Heure vis\xE9e : ${label}">
           </li>`).join("")}
       </ul>
+      <p class="reperes__lede">Noter aussi l'humeur du jour : <a class="glink" href="#r-boussole">Ma boussole \u203A</a></p>
       <div class="reperes__week" aria-label="Les sept derniers jours">
         ${days.map((d) => {
-      const n = (r.d[dayKey(d)] || []).length;
+      const n = (r.d[dayKey2(d)] || []).length;
       return `<span class="reperes__day"><span class="reperes__dots" aria-label="${n} rep\xE8re${n > 1 ? "s" : ""} sur 5">${REPERES.map((_, i) => `<i class="${i < n ? "on" : ""}"></i>`).join("")}</span>${fmt.format(d)}</span>`;
     }).join("")}
       </div>
@@ -2972,7 +3779,7 @@
   function keepRecent(r) {
     const limit = /* @__PURE__ */ new Date();
     limit.setDate(limit.getDate() - 30);
-    const min = dayKey(limit);
+    const min = dayKey2(limit);
     for (const k of Object.keys(r.d)) if (k < min) delete r.d[k];
   }
   function renderGuide(id) {
@@ -2989,27 +3796,43 @@
   var bound = /* @__PURE__ */ new WeakSet();
   function bindGuide(root, id) {
     active = id;
+    if (id === "boussole") fillBoard(root);
     if (bound.has(root)) return;
     bound.add(root);
     root.addEventListener("click", (e) => {
+      if (active === "boussole" && onClick(e, root)) return;
+      const f = e.target.closest("[data-flip]");
+      if (f) {
+        const back2 = root.querySelector(`#${f.dataset.flip}`);
+        const open = f.getAttribute("aria-expanded") !== "true";
+        f.setAttribute("aria-expanded", open);
+        f.closest(".gcard").classList.toggle("is-flipped", open);
+        if (back2) back2.hidden = !open;
+        return;
+      }
       const b = e.target.closest("[data-gpart]");
       if (!b || !GUIDES[active]) return;
       const id2 = active;
       current[id2] = b.dataset.gpart;
       const part = GUIDES[id2].find((p) => p.id === b.dataset.gpart);
       root.querySelector("#gbody").innerHTML = part.html();
+      if (id2 === "boussole") fillBoard(root);
       root.querySelectorAll("[data-gpart]").forEach((x) => x.setAttribute("aria-pressed", x === b));
       b.scrollIntoView({ block: "nearest", inline: "center" });
     });
     root.addEventListener("change", (e) => {
       const t = e.target;
+      if (active === "boussole" && t.closest(".bous")) {
+        onChange(e, root);
+        return;
+      }
       if (t.matches("[data-rep-time]")) {
         const r = R();
         if (/^\d{2}:\d{2}$/.test(t.value)) r.t[t.dataset.repTime] = t.value;
         else delete r.t[t.dataset.repTime];
         save();
       } else if (t.matches("[data-rep-done]")) {
-        const r = R(), today3 = dayKey(/* @__PURE__ */ new Date());
+        const r = R(), today3 = dayKey2(/* @__PURE__ */ new Date());
         const set = new Set(r.d[today3] || []);
         t.checked ? set.add(t.dataset.repDone) : set.delete(t.dataset.repDone);
         r.d[today3] = REPERES.map(([k]) => k).filter((k) => set.has(k));
@@ -3019,53 +3842,6 @@
         if (week) week.outerHTML = renderReperes();
       }
     });
-  }
-
-  // js/photos.js
-  var MAX_WIDTH = 800;
-  var TARGET_BYTES = 220 * 1024;
-  function loadImage(file) {
-    return new Promise((resolve, reject) => {
-      const url = URL.createObjectURL(file);
-      const img = new Image();
-      img.onload = () => {
-        URL.revokeObjectURL(url);
-        resolve(img);
-      };
-      img.onerror = () => {
-        URL.revokeObjectURL(url);
-        reject(new Error("Image illisible"));
-      };
-      img.src = url;
-    });
-  }
-  async function compress(file) {
-    const img = await loadImage(file);
-    const scale2 = Math.min(1, MAX_WIDTH / img.naturalWidth);
-    const canvas2 = document.createElement("canvas");
-    canvas2.width = Math.round(img.naturalWidth * scale2);
-    canvas2.height = Math.round(img.naturalHeight * scale2);
-    canvas2.getContext("2d").drawImage(img, 0, 0, canvas2.width, canvas2.height);
-    let quality = 0.78, dataUrl;
-    do {
-      dataUrl = canvas2.toDataURL("image/jpeg", quality);
-      quality -= 0.12;
-    } while (dataUrl.length * 0.75 > TARGET_BYTES && quality > 0.35);
-    return dataUrl;
-  }
-  async function addPhoto(placeId, file) {
-    const dataUrl = await compress(file);
-    const id = "p" + Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
-    await photos.put({ id, placeId, dataUrl, createdAt: (/* @__PURE__ */ new Date()).toISOString() });
-    entry(placeId).photos.push(id);
-    save();
-    return id;
-  }
-  async function removePhoto(placeId, photoId) {
-    await photos.delete(photoId);
-    const e = entry(placeId);
-    e.photos = e.photos.filter((p) => p !== photoId);
-    save();
   }
 
   // js/form.js
@@ -3096,7 +3872,7 @@
     if (current3 && !list2.includes(current3)) list2.splice(1, 0, current3);
     return list2.map((v) => [v, v || "Non pr\xE9cis\xE9"]);
   }
-  function openForm(place, onChange2) {
+  function openForm(place, onChange3) {
     const p = place || { seasons: [], tags: [] };
     const isNew = !place;
     dialog().innerHTML = `
@@ -3221,18 +3997,18 @@
       save();
       d.close();
       toast(isNew ? "Adresse ajout\xE9e \xE0 mon carnet" : "Modifications enregistr\xE9es");
-      onChange2(id);
+      onChange3(id);
     };
     d.showModal();
   }
 
   // js/vendor/leaflet.js
   function extend(dest) {
-    var i, j, len, src;
+    var i, j, len, src2;
     for (j = 1, len = arguments.length; j < len; j++) {
-      src = arguments[j];
-      for (i in src) {
-        dest[i] = src[i];
+      src2 = arguments[j];
+      for (i in src2) {
+        dest[i] = src2[i];
       }
     }
     return dest;
@@ -6070,15 +6846,15 @@
       }
     },
     _findEventTargets: function(e, type2) {
-      var targets = [], target, isHover = type2 === "mouseout" || type2 === "mouseover", src = e.target || e.srcElement, dragging = false;
-      while (src) {
-        target = this._targets[stamp(src)];
+      var targets = [], target, isHover = type2 === "mouseout" || type2 === "mouseover", src2 = e.target || e.srcElement, dragging = false;
+      while (src2) {
+        target = this._targets[stamp(src2)];
         if (target && (type2 === "click" || type2 === "preclick") && this._draggableMoved(target)) {
           dragging = true;
           break;
         }
         if (target && target.listens(type2, true)) {
-          if (isHover && !isExternalTarget(src, e)) {
+          if (isHover && !isExternalTarget(src2, e)) {
             break;
           }
           targets.push(target);
@@ -6086,10 +6862,10 @@
             break;
           }
         }
-        if (src === this._container) {
+        if (src2 === this._container) {
           break;
         }
-        src = src.parentNode;
+        src2 = src2.parentNode;
       }
       if (!targets.length && !dragging && !isHover && this.listens(type2, true)) {
         targets = [this];
@@ -7932,14 +8708,14 @@
       return this._createIcon("shadow", oldIcon);
     },
     _createIcon: function(name, oldIcon) {
-      var src = this._getIconUrl(name);
-      if (!src) {
+      var src2 = this._getIconUrl(name);
+      if (!src2) {
         if (name === "icon") {
           throw new Error("iconUrl not set in Icon options (see the docs).");
         }
         return null;
       }
-      var img = this._createImg(src, oldIcon && oldIcon.tagName === "IMG" ? oldIcon : null);
+      var img = this._createImg(src2, oldIcon && oldIcon.tagName === "IMG" ? oldIcon : null);
       this._setIconStyles(img, name);
       if (this.options.crossOrigin || this.options.crossOrigin === "") {
         img.crossOrigin = this.options.crossOrigin === true ? "" : this.options.crossOrigin;
@@ -7963,9 +8739,9 @@
         img.style.height = size.y + "px";
       }
     },
-    _createImg: function(src, el) {
+    _createImg: function(src2, el) {
       el = el || document.createElement("img");
-      el.src = src;
+      el.src = src2;
       return el;
     },
     _getIconUrl: function(name) {
@@ -13218,7 +13994,7 @@
   function fact2(label, value, extra = "") {
     return value ? `<div class="fact ${extra}"><div class="fact__label">${esc(label)}</div>${value}</div>` : "";
   }
-  async function openDetail(id, onChange2) {
+  async function openDetail(id, onChange3) {
     const p = findPlace(id);
     if (!p) return;
     const mine = entry(p.id);
@@ -13299,7 +14075,7 @@
       </div>
     </div>`;
     renderPhotos(p.id);
-    bindDetail(p, mine, onChange2);
+    bindDetail(p, mine, onChange3);
     if (!sheet4().open) sheet4().showModal();
     if (p.pins?.length) miniMap(document.getElementById("minimap"), p);
   }
@@ -13329,7 +14105,7 @@
     box.innerHTML = items.filter((ph) => ph && isSafeImage(ph.dataUrl)).map((ph) => `
     <div class="photo"><img src="${esc(ph.dataUrl)}" alt="Photo souvenir"><button data-del-photo="${esc(ph.id)}" aria-label="Supprimer la photo">\xD7</button></div>`).join("");
   }
-  function bindDetail(p, mine, onChange2) {
+  function bindDetail(p, mine, onChange3) {
     const root = sheet4();
     root.onclick = async (ev) => {
       const t = ev.target.closest("button, [data-close]");
@@ -13340,25 +14116,25 @@
       if (t.hasAttribute("data-close")) return root.close();
       if (t.dataset.near) {
         root.querySelector(".sheet__inner")?.scrollTo(0, 0);
-        return openDetail(t.dataset.near, onChange2);
+        return openDetail(t.dataset.near, onChange3);
       }
       if (t.dataset.star) {
         const n = Number(t.dataset.star);
         mine.rating = mine.rating === n ? 0 : n;
         save();
-        onChange2();
-        return openDetail(p.id, onChange2);
+        onChange3();
+        return openDetail(p.id, onChange3);
       }
       if (t.dataset.delVisit != null) {
         mine.visits.splice(Number(t.dataset.delVisit), 1);
         if (!mine.visits.length) mine.done = false;
         save();
-        onChange2();
-        return openDetail(p.id, onChange2);
+        onChange3();
+        return openDetail(p.id, onChange3);
       }
       if (t.dataset.delPhoto) {
         await removePhoto(p.id, t.dataset.delPhoto);
-        onChange2();
+        onChange3();
         return renderPhotos(p.id);
       }
       switch (t.dataset.act) {
@@ -13370,40 +14146,40 @@
           return;
         }
         case "visit-cancel":
-          return openDetail(p.id, onChange2);
+          return openDetail(p.id, onChange3);
         case "undone":
           mine.done = false;
           save();
-          onChange2();
-          return openDetail(p.id, onChange2);
+          onChange3();
+          return openDetail(p.id, onChange3);
         case "fav":
           toast(toggleFav(p.id) ? "Ajout\xE9 aux favoris : un c\u0153ur sur toutes les cartes" : "Retir\xE9 des favoris");
-          onChange2();
-          return openDetail(p.id, onChange2);
+          onChange3();
+          return openDetail(p.id, onChange3);
         case "friend":
           toggleFriendPick(p.id);
           toast(isFriendPick(p.id) ? "Ajout\xE9 \xE0 la s\xE9lection amis" : "Retir\xE9 de la s\xE9lection amis");
-          return openDetail(p.id, onChange2);
+          return openDetail(p.id, onChange3);
         case "plan":
-          return openPlan({ id: p.id, name: p.name, address: p.address, hours: p.hours, details: [p.hours, p.booking].filter(Boolean).join(" \xB7 ") }, { back: () => openDetail(p.id, onChange2) });
+          return openPlan({ id: p.id, name: p.name, address: p.address, hours: p.hours, details: [p.hours, p.booking].filter(Boolean).join(" \xB7 ") }, { back: () => openDetail(p.id, onChange3) });
         case "share":
           return shareText({ title: p.name, text: [p.address, p.desc || p.about].filter(Boolean).join("\n"), url: safeUrl(p.url) || mapsUrl(p.mapsQuery || p.name) });
         case "edit":
           root.close();
-          return openForm(p, onChange2);
+          return openForm(p, onChange3);
         case "reset":
           mine.edits = {};
           save();
-          onChange2();
+          onChange3();
           toast("Infos d'origine r\xE9tablies");
-          return openDetail(p.id, onChange2);
+          return openDetail(p.id, onChange3);
         case "delete":
           if (!confirm(`Supprimer \xAB ${p.name} \xBB de mon carnet ?`)) return;
           for (const ph of mine.photos) await photos.delete(ph);
           carnet.custom = carnet.custom.filter((c) => c.id !== p.id);
           delete carnet.places[p.id];
           save();
-          onChange2();
+          onChange3();
           root.close();
           toast("Adresse supprim\xE9e");
       }
@@ -13419,9 +14195,9 @@
       mine.visits.push({ date, note: String(fd.get("note") || "").trim().slice(0, 300) });
       mine.done = true;
       save();
-      onChange2();
+      onChange3();
       toast("Souvenir ajout\xE9 au carnet");
-      openDetail(p.id, onChange2);
+      openDetail(p.id, onChange3);
     };
     root.querySelector("#note").oninput = (e) => {
       mine.note = e.target.value;
@@ -13434,7 +14210,7 @@
         await addPhoto(p.id, file);
         toast("Photo ajout\xE9e");
         renderPhotos(p.id);
-        onChange2();
+        onChange3();
       } catch {
         toast("Cette photo n'a pas pu \xEAtre lue.");
       }
@@ -13636,7 +14412,7 @@
       </form>
     </details>`;
   }
-  function bindMyQuotes(root, rerender) {
+  function bindMyQuotes(root, rerender2) {
     const form = root.querySelector('[data-form="quote"]');
     form.onsubmit = (e) => {
       e.preventDefault();
@@ -13646,18 +14422,18 @@
       carnet.myQuotes.push({ text, author: fd.get("author").trim() });
       save();
       toast("Citation ajout\xE9e au tirage");
-      rerender();
+      rerender2();
     };
     root.querySelectorAll("[data-unhide]").forEach((b) => b.onclick = () => {
       hidden().splice(Number(b.dataset.unhide), 1);
       save();
       toast("Remise dans le tirage");
-      rerender();
+      rerender2();
     });
     root.querySelectorAll("[data-del-quote]").forEach((b) => b.onclick = () => {
       carnet.myQuotes.splice(Number(b.dataset.delQuote), 1);
       save();
-      rerender();
+      rerender2();
     });
   }
 
@@ -13748,11 +14524,11 @@
         <p class="hint">La carte s'ouvre dans l'onglet Carte ; la liste dans Chercher, o\xF9 vous pouvez ajouter un quartier, une envie, un jour\u2026</p>` : `<p class="hint">Touchez \xAB \u2661 Ajouter aux favoris \xBB sur une fiche : le lieu appara\xEEt ici, et en c\u0153ur sur toutes les cartes.</p>`}
     </div>`;
   }
-  function bindCarnet(root, rerender) {
-    bindMyQuotes(root, rerender);
-    bindEventWishes(root, rerender);
+  function bindCarnet(root, rerender2) {
+    bindMyQuotes(root, rerender2);
+    bindEventWishes(root, rerender2);
     root.querySelector('[data-action="export"]').onclick = exportBackup;
-    root.querySelector('[data-action="import"]').onchange = (e) => importBackup(e.target.files[0], rerender);
+    root.querySelector('[data-action="import"]').onchange = (e) => importBackup(e.target.files[0], rerender2);
     updateMeter();
   }
   async function updateMeter() {
@@ -13814,7 +14590,7 @@
     if (el) el.textContent = backupLine().replace(/&#39;/g, "'");
   }
   var MAX_BACKUP_BYTES = 200 * 1024 * 1024;
-  async function importBackup(file, rerender) {
+  async function importBackup(file, rerender2) {
     if (!file) return;
     if (file.size > MAX_BACKUP_BYTES) {
       toast("Ce fichier est trop volumineux pour \xEAtre une sauvegarde I \u2665 NY.");
@@ -13837,7 +14613,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
       await photos.clear();
       for (const p of list2) await photos.put(p);
       toast("Sauvegarde restaur\xE9e");
-      rerender();
+      rerender2();
     } catch {
       toast("La restauration a \xE9chou\xE9 : la m\xE9moire du t\xE9l\xE9phone est peut-\xEAtre pleine.", 5e3);
     }
@@ -13888,7 +14664,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
       </form>
     </section>`;
   }
-  function bindYoga(root, rerender) {
+  function bindYoga(root, rerender2) {
     root.querySelectorAll("[data-yoga-jump]").forEach((b) => b.onclick = () => {
       const t = root.querySelector(`#yoga-${b.dataset.yogaJump}`);
       if (t) {
@@ -13908,12 +14684,12 @@ Ce qui n'y figure pas sera perdu.`)) return;
       myVideos().push({ title: fd.get("title").trim(), url });
       save();
       toast("Vid\xE9o ajout\xE9e");
-      rerender();
+      rerender2();
     };
     root.querySelectorAll("[data-del-video]").forEach((b) => b.onclick = () => {
       myVideos().splice(Number(b.dataset.delVideo), 1);
       save();
-      rerender();
+      rerender2();
     });
   }
 
@@ -13933,6 +14709,40 @@ Ce qui n'y figure pas sera perdu.`)) return;
   function chips(key, options3) {
     return options3.map(([v, l]) => `<button class="chip" data-walk-f="${key}" data-value="${esc(v)}" aria-pressed="${state[key] === v}">${esc(l)}</button>`).join("");
   }
+  var BROWNSTONES = [
+    ["Manhattan", [
+      ["Upper West Side", "West 71st, 74th et 76th Street, entre Central Park West et Columbus ; West 76th jusqu'\xE0 Riverside Drive", "w27"],
+      ["West Village", "Bank Street et Perry Street entre Greenwich Avenue et Hudson Street ; St. Luke's Place, une rang\xE9e intacte des ann\xE9es 1850", "w12"],
+      ["Chelsea", "Cushman Row, West 20th Street entre 9th et 10th Avenue, face au s\xE9minaire", "w33"],
+      ["Gramercy", "\xAB Block Beautiful \xBB, East 19th Street entre Irving Place et 3rd Avenue", "w20"],
+      ["Upper East Side", "East 69th, 73rd et 78th Street, entre Madison et Lexington : maisons de ville et anciennes remises \xE0 cal\xE8ches", "w30"],
+      ["Harlem (de jour)", "Mount Morris Park West et West 122nd Street, entre Lenox et le parc", "w21"]
+    ]],
+    ["Brooklyn", [
+      ["Brooklyn Heights", "Willow Street (entre Pierrepont et Middagh), Pierrepont et Remsen Street entre Hicks et Clinton", "w47"],
+      ["Cobble Hill", "Strong Place et Tompkins Place, entre Kane et Degraw Street", "w45"],
+      ["Carroll Gardens", "Carroll Street et President Street entre Henry et Smith Street, avec leurs jardins de devant", "w46"],
+      ["Park Slope", "Montgomery Place et Carroll Street entre 8th Avenue et Prospect Park West", "w13"],
+      ["Park Slope nord", "Polhemus Place et Fiske Place, deux ruelles cach\xE9es", "w70"],
+      ["Fort Greene et Clinton Hill", "South Portland Avenue et South Oxford Street entre DeKalb et Lafayette ; Clinton Avenue entre Myrtle et Lafayette, les h\xF4tels particuliers", "w48"],
+      ["Prospect Heights", "Park Place et Sterling Place entre Vanderbilt et Underhill Avenue", "w80"],
+      ["Bed-Stuy (de jour)", "Hancock Street, MacDonough Street et Decatur Street, entre Tompkins et Stuyvesant Avenue", "w52"],
+      ["Prospect Lefferts Gardens", "Midwood Street et Rutland Road entre Bedford et Rogers Avenue", "w50"]
+    ]]
+  ];
+  function brownstonesBox() {
+    const ids = new Set(ref.walks.map((w) => w.id));
+    return `
+      <details class="walk-brown">
+        <summary><b>O\xF9 voir les plus beaux brownstones</b> <span>Manhattan et Brooklyn, rue par rue</span></summary>
+        <p class="walk-brown__lede">Les rang\xE9es de maisons de gr\xE8s les mieux conserv\xE9es, dans des rues contr\xF4l\xE9es depuis le m\xE9tro. Touchez une rue pour ouvrir la balade qui y passe.</p>
+        ${BROWNSTONES.map(([boro, rows]) => `
+        <h3 class="walk-brown__boro">${esc(boro)}</h3>
+        <ul class="walk-brown__list">${rows.map(([hood, streets, wid]) => `
+          <li>${ids.has(wid) ? `<button class="walk-brown__go" data-walk="${esc(wid)}">` : "<span>"}<b>${esc(hood)}</b> ${esc(streets)}${ids.has(wid) ? " \u203A</button>" : "</span>"}</li>`).join("")}
+        </ul>`).join("")}
+      </details>`;
+  }
   function renderWalks() {
     if (!ref.walks?.length) return "";
     const fam = ref.walks.filter((w) => audOf(w) === state.aud);
@@ -13944,6 +14754,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
       <p class="lede">Un d\xE9part en m\xE9tro, un trac\xE9 rue par rue, des \xE9tapes dans l'ordre et des pauses choisies selon l'heure : caf\xE9, d\xE9jeuner, go\xFBter ou verre du soir.</p>
       <div class="partbar walk-aud" role="group" aria-label="Pour qui ?">${Object.entries(AUD).map(([k, a]) => `<button class="partbar__btn walk-aud__btn" data-walk-f="aud" data-value="${k}" aria-pressed="${state.aud === k}">${esc(a.label)} <b>${ref.walks.filter((w) => audOf(w) === k).length}</b></button>`).join("")}</div>
       <p class="walk-aud__lede">${esc(AUD[state.aud].lede)}</p>
+      ${brownstonesBox()}
       <div class="filter-group"><div class="filter-group__label">Quartier</div><div class="chips">${chips("zone", [["all", "Partout"], ...BOROS.filter((b) => fam.some((w) => hoodsOf(w, "walk").some(([, x]) => x === b))).map((b) => [b, b])])}</div></div>
       <div class="filter-group"><div class="filter-group__label">Dur\xE9e</div><div class="chips">${chips("dur", DUR)}</div></div>
       <div class="filter-group"><div class="filter-group__label">Th\xE8me</div><div class="chips">${chips("theme", [["all", "Tous"], ...themes.map((t) => [t, t])])}</div></div>
@@ -14031,14 +14842,14 @@ Ce qui n'y figure pas sera perdu.`)) return;
     if (!sheet5().open) sheet5().showModal();
     walkMap(document.getElementById("walkmap"), w);
   }
-  function handleWalkClick(t, rerender, openPlace) {
+  function handleWalkClick(t, rerender2, openPlace) {
     if (t.dataset.walkF) {
       state[t.dataset.walkF] = t.dataset.value;
       if (t.dataset.walkF === "aud") {
         state.theme = "all";
         state.zone = "all";
       }
-      rerender();
+      rerender2();
       return true;
     }
     if (t.dataset.walk) {
@@ -14116,7 +14927,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
   )}
     ${q(
     "Trouver un livre \xE0 lire, en anglais ou en fran\xE7ais ?",
-    `<p>Rubrique \xAB Lire \xBB (famille D\xE9couvrir). Le bandeau en haut change de partie : <strong>Incontournables</strong>, <strong>Les plus lus</strong>, <strong>Nouveaut\xE9s</strong>, <strong>Jeunesse</strong> (livres en fran\xE7ais class\xE9s par \xE2ge) et <strong>Emprunter \xE0 NY</strong> (carte gratuite de la biblioth\xE8que, livres num\xE9riques). Touchez un site pour l'ouvrir.</p>`
+    `<p>Rubrique \xAB Lire \xBB (famille D\xE9couvrir). Le bandeau en haut change de partie : <strong>Incontournables</strong>, <strong>Les plus lus</strong>, <strong>Nouveaut\xE9s</strong> et <strong>Emprunter \xE0 NY</strong> (carte gratuite de la biblioth\xE8que, livres num\xE9riques). Touchez un site pour l'ouvrir.</p>`
   )}
     ${q(
     "Trouver une recette rapide, ou remplacer un ingr\xE9dient introuvable ?",
@@ -14125,6 +14936,14 @@ Ce qui n'y figure pas sera perdu.`)) return;
     ${q(
     "Mieux dormir, m\xE9diter, garder un rythme r\xE9gulier ?",
     `<p>Rubrique \xAB Dormir et apaiser le stress \xBB (famille Prendre soin de moi) : un rythme r\xE9gulier, mieux dormir, m\xE9diter (un centre \xE0 Midtown et des cours gratuits en ligne) et des exercices pour apaiser les pens\xE9es qui tournent. Chaque conseil cite sa source officielle.</p><p>\xAB Mes rep\xE8res \xBB : choisissez une heure pour le lever, le premier \xE9change avec quelqu'un, le d\xE9but de journ\xE9e, le d\xEEner et le coucher, puis cochez le soir ceux qui ont \xE9t\xE9 tenus. Les points des sept derniers jours restent sur ce t\xE9l\xE9phone (et dans la sauvegarde), sans score.</p>`
+  )}
+    ${q(
+    "Noter mon humeur, mon tableau de r\xEAves, les pages du matin ?",
+    `<p>Rubrique \xAB Ma boussole \xBB (famille Prendre soin de moi, juste apr\xE8s Bien-\xEAtre). <strong>Ma m\xE9t\xE9o</strong> : chaque soir, toucher le temps qu'il a fait en soi (de l'orage au grand soleil), ce qui a compt\xE9 et un mot si on veut ; la semaine s'affiche avec les rep\xE8res de rythme, puis les cinq derni\xE8res semaines. Pas de score. <strong>Mes r\xEAves</strong> : un tableau d'images, chacune avec son souhait, son obstacle et son plan \xAB si\u2026 alors\u2026 \xBB (m\xE9thode WOOP). <strong>Cr\xE9er</strong> : la case des pages du matin et le rendez-vous cr\xE9atif de la semaine. Puis <strong>S'affirmer</strong>, <strong>Oser agir</strong> et <strong>Se sentir bien</strong>. Tout reste sur ce t\xE9l\xE9phone et part dans la sauvegarde du carnet.</p>`
+  )}
+    ${q(
+    "Mieux m'organiser au travail ? Trouver des livres jeunesse par \xE2ge ?",
+    `<p>Rubrique \xAB Travail et productivit\xE9 \xBB (famille Vivre ici) : des cartes \xE0 retourner, une par th\xE9orie (Eisenhower, Pareto, Pomodoro, \xAB si\u2026 alors\u2026 \xBB, pratique espac\xE9e\u2026). Chacune porte son niveau de preuve : <strong>Prouv\xE9</strong>, <strong>Probable</strong>, <strong>Peu prouv\xE9</strong> ou <strong>R\xE9fut\xE9</strong>. Au dos : ce qu'on sait, une astuce et un mini-d\xE9fi. La derni\xE8re partie, <strong>Livres jeunesse par \xE2ge</strong>, donne les sites pour choisir des livres en fran\xE7ais selon l'\xE2ge.</p>`
   )}
     ${q(
     "Retirer un filtre, ou tout remettre \xE0 z\xE9ro ?",
@@ -14160,7 +14979,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
       <p class="hint">Touchez une zone pour savoir pourquoi. \xAB \u2922 Agrandir \xBB met la carte en plein \xE9cran, la l\xE9gende reste en bas.</p>`)}
     ${q(
     "Choisir une balade, pour moi ou pour des amis ?",
-    `<ul><li><strong>Le vrai New York</strong> : rues de quartier, maisons, jardins, peu de touristes. Pour soi et pour les amis qui connaissent d\xE9j\xE0 la ville.</li><li><strong>Premi\xE8re visite</strong> : les grands monuments et les d\xE9cors de films, pour les amis qui d\xE9couvrent New York.</li></ul><p>Les deux sont dans le bandeau en haut de la rubrique Balades ; les filtres Quartier, Dur\xE9e et Th\xE8me s'appliquent ensuite.</p>`
+    `<ul><li><strong>Le vrai New York</strong> : rues de quartier, maisons, jardins, peu de touristes. Pour soi et pour les amis qui connaissent d\xE9j\xE0 la ville.</li><li><strong>Premi\xE8re visite</strong> : les grands monuments et les d\xE9cors de films, pour les amis qui d\xE9couvrent New York.</li></ul><p>Les deux sont dans le bandeau en haut de la rubrique Balades ; les filtres Quartier, Dur\xE9e et Th\xE8me s'appliquent ensuite.</p><p>Juste en dessous, l'encadr\xE9 <strong>O\xF9 voir les plus beaux brownstones</strong> liste les plus belles rues de maisons de gr\xE8s de Manhattan et de Brooklyn, toutes dans des secteurs s\xFBrs, chacune reli\xE9e \xE0 sa balade.</p>`
   )}
     ${q("Suivre une balade sur sa carte ?", `
       <svg class="help__mapdemo" viewBox="0 0 300 110" role="img" aria-label="Exemple : un carr\xE9 noir M pour le m\xE9tro, un pointill\xE9 jusqu'\xE0 l'\xE9tape 1, puis un trait rose plein qui passe par les \xE9tapes 1, 2 et 3, avec une tasse de caf\xE9 et une assiette pos\xE9es le long du trait.">
@@ -14530,8 +15349,8 @@ Ce qui n'y figure pas sera perdu.`)) return;
     e.c ||= {};
     return e;
   };
-  var pad2 = (n) => String(n).padStart(2, "0");
-  var dayStr = (d = /* @__PURE__ */ new Date()) => `${d.getFullYear()}-${pad2(d.getMonth() + 1)}-${pad2(d.getDate())}`;
+  var pad3 = (n) => String(n).padStart(2, "0");
+  var dayStr = (d = /* @__PURE__ */ new Date()) => `${d.getFullYear()}-${pad3(d.getMonth() + 1)}-${pad3(d.getDate())}`;
   var addDays = (n) => {
     const d = /* @__PURE__ */ new Date();
     d.setDate(d.getDate() + n);
@@ -14817,7 +15636,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
     }
     return a;
   }
-  function bindEnglish(root, rerender) {
+  function bindEnglish(root, rerender2) {
     root.onchange = (e) => {
       if (e.target.dataset.en === "rev") {
         st().rev = e.target.checked;
@@ -14836,20 +15655,20 @@ Ce qui n'y figure pas sera perdu.`)) return;
       if (t.dataset.enFilter) {
         ui[t.dataset.enFilter] = t.dataset.value;
         ui.focus = null;
-        return rerender();
+        return rerender2();
       }
       const s = ui.session;
       switch (t.dataset.en) {
         case "view-review":
           ui.view = "review";
-          return rerender();
+          return rerender2();
         case "view-browse":
           ui.view = "browse";
-          return rerender();
+          return rerender2();
         case "start": {
           const { due, fresh } = dueCards();
           ui.session = { queue: [...shuffle2(due.map((c) => c.id)), ...shuffle2(fresh.map((c) => c.id)).slice(0, NEW_PER_SESSION)], i: 0, retried: /* @__PURE__ */ new Set() };
-          return rerender();
+          return rerender2();
         }
         case "got":
         case "again": {
@@ -14860,13 +15679,13 @@ Ce qui n'y figure pas sera perdu.`)) return;
             s.queue.push(id);
           }
           s.i += 1;
-          rerender();
+          rerender2();
           root.querySelector(".en-review, .en-start")?.scrollIntoView({ block: "nearest" });
           return;
         }
         case "stop":
           s.i = s.queue.length;
-          return rerender();
+          return rerender2();
       }
     };
   }
@@ -14978,7 +15797,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
     applyVf(document.getElementById("main"));
   });
   function quartiers(v) {
-    const src = (keys) => keys.map((k) => v.sources[k]).filter(Boolean).map((s) => `<a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.label)}</a>`).join(", ");
+    const src2 = (keys) => keys.map((k) => v.sources[k]).filter(Boolean).map((s) => `<a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.label)}</a>`).join(", ");
     let last = "";
     return renderPartbar([["part-quartiers", "Quartiers"], ["balades-a-faire", "Balades \xE0 faire avec eux"]], "Parties de la page") + vfBar(v) + `<span id="part-quartiers"></span>` + v.quartiers.map((q2) => {
       const head = q2.borough !== last ? `<h3 class="visit-borough" data-vf-head="${esc(q2.borough)}">${esc(q2.borough)}</h3>` : "";
@@ -14991,7 +15810,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
       <ul class="visit-see">${q2.see.map((s) => `<li>${esc(s)}</li>`).join("")}</ul>
       ${q2.tip ? `<p class="visit-tip">${esc(q2.tip)}</p>` : ""}
       <details class="visit-more"><summary>Balades et adresses du quartier</summary>${picks(q2).replace(/ data-vf-kind="balade"/g, "")}</details>
-      ${q2.src.length ? `<p class="hint">Recommand\xE9 par : ${src(q2.src)}</p>` : ""}
+      ${q2.src.length ? `<p class="hint">Recommand\xE9 par : ${src2(q2.src)}</p>` : ""}
     </article>`;
     }).join("");
   }
@@ -15019,10 +15838,10 @@ Ce qui n'y figure pas sera perdu.`)) return;
 
   // js/voyage.js
   var loading = null;
-  function loadScript(src) {
+  function loadScript(src2) {
     return new Promise((ok, ko) => {
       const s = document.createElement("script");
-      s.src = src;
+      s.src = src2;
       s.onload = ok;
       s.onerror = ko;
       document.body.append(s);
@@ -15044,8 +15863,8 @@ Ce qui n'y figure pas sera perdu.`)) return;
   }
   var V = () => window.ILNY_DATA.voyage;
   var VISAS = () => window.ILNY_DATA.visas;
-  var pad3 = (n) => String(n).padStart(2, "0");
-  var iso = (d) => `${d.getFullYear()}-${pad3(d.getMonth() + 1)}-${pad3(d.getDate())}`;
+  var pad4 = (n) => String(n).padStart(2, "0");
+  var iso = (d) => `${d.getFullYear()}-${pad4(d.getMonth() + 1)}-${pad4(d.getDate())}`;
   var parse = (s) => {
     const [y, m, d] = String(s).split("-").map(Number);
     return new Date(y, (m || 1) - 1, d || 1);
@@ -15164,7 +15983,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
   var round = (x) => Math.round(x);
   function flightTxt(d) {
     const h = Math.floor(d.fly / 60), m = d.fly % 60;
-    return `\u2248 ${h} h${m ? ` ${pad3(m)}` : ""}${d.direct ? ", vol direct" : ", avec escale"}`;
+    return `\u2248 ${h} h${m ? ` ${pad4(m)}` : ""}${d.direct ? ", vol direct" : ", avec escale"}`;
   }
   var fmtKm = (n) => n.toLocaleString("fr-FR").replace(/\u202f|\s/g, "\xA0");
   var fmtDate = (s) => {
@@ -15244,11 +16063,11 @@ Ce qui n'y figure pas sera perdu.`)) return;
     const { lvl, note, us } = levelOf(d);
     if (!us && !lvl) return d.cc === "US" ? "" : `<span class="vy-safe">Territoire des \xC9tats-Unis : pas d'avis aux voyageurs.</span>`;
     const why = us?.why ? [...us.why].map((k) => RISK[k]).filter(Boolean).join(", ") : "";
-    const src = us ? `\xC9tat US, ${fmtUsDate(us.date)}` : "\xC9tat US";
-    if (lvl >= 4) return `<span class="vy-alert vy-alert--red">\u26D4 Niveau 4 : \xAB ne pas y aller \xBB. ${esc(note || (why ? `Risques : ${why}.` : ""))} <small>(${esc(src)})</small></span>`;
-    if (lvl === 3) return `<span class="vy-alert vy-alert--orange">\u26A0 Attention, niveau 3 : voyage \xE0 reconsid\xE9rer. ${esc(note || (why ? `Risques : ${why}.` : ""))} <small>(${esc(src)})</small></span>`;
-    if (lvl === 2) return `<span class="vy-safe">S\xE9curit\xE9 : niveau 2, prudence accrue${why ? ` (${esc(why)})` : ""}. <small>${esc(src)}</small></span>`;
-    return `<span class="vy-safe">S\xE9curit\xE9 : niveau 1, pr\xE9cautions normales${note ? `. ${esc(note)}` : ""}. <small>${esc(src)}</small></span>`;
+    const src2 = us ? `\xC9tat US, ${fmtUsDate(us.date)}` : "\xC9tat US";
+    if (lvl >= 4) return `<span class="vy-alert vy-alert--red">\u26D4 Niveau 4 : \xAB ne pas y aller \xBB. ${esc(note || (why ? `Risques : ${why}.` : ""))} <small>(${esc(src2)})</small></span>`;
+    if (lvl === 3) return `<span class="vy-alert vy-alert--orange">\u26A0 Attention, niveau 3 : voyage \xE0 reconsid\xE9rer. ${esc(note || (why ? `Risques : ${why}.` : ""))} <small>(${esc(src2)})</small></span>`;
+    if (lvl === 2) return `<span class="vy-safe">S\xE9curit\xE9 : niveau 2, prudence accrue${why ? ` (${esc(why)})` : ""}. <small>${esc(src2)}</small></span>`;
+    return `<span class="vy-safe">S\xE9curit\xE9 : niveau 1, pr\xE9cautions normales${note ? `. ${esc(note)}` : ""}. <small>${esc(src2)}</small></span>`;
   }
   function card3(x) {
     const { d, c } = x;
@@ -15892,7 +16711,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
         return;
       }
       results2.innerHTML = `<div class="bigmap" id="bigmap"></div>`;
-      renderMapView(document.getElementById("bigmap"), list2, (id) => openDetail(id, onChange), {
+      renderMapView(document.getElementById("bigmap"), list2, (id) => openDetail(id, onChange2), {
         // Carte, ou Chercher sans aucun filtre : on cadre sur le quartier, pas sur toute la ville.
         aroundHome: (current2 === "chercher" || current2 === "carte") && !f.fav && (cfg.mapOnly || list2.length === tabPlaces(cfg).length)
       });
@@ -15940,7 +16759,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
     if (zone) zone.innerHTML = renderFilters(filtersOf(current2), cfg.groups, tabPlaces(cfg));
     renderResults();
   }
-  function onChange() {
+  function onChange2() {
     if (current2 === "carnet") render("carnet");
     else if (cfg?.match) renderResults();
   }
@@ -15952,7 +16771,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
       const ev = e.target.closest("[data-event]");
       if (ev) return openEvent(ev.dataset.event, () => openRitual(id));
       const pl = e.target.closest("[data-open]");
-      if (pl) return openDetail(pl.dataset.open, onChange);
+      if (pl) return openDetail(pl.dataset.open, onChange2);
     };
     if (!sheet6.open) sheet6.showModal();
   }
@@ -16001,21 +16820,21 @@ Ce qui n'y figure pas sera perdu.`)) return;
     }
     const t = e.target.closest("button");
     if (!t) return;
-    if (t.dataset.open) return openDetail(t.dataset.open, onChange);
+    if (t.dataset.open) return openDetail(t.dataset.open, onChange2);
     if (t.dataset.ritual) return openRitual(t.dataset.ritual);
     if (t.dataset.enOpen) {
       focusCard(t.dataset.enOpen);
       return go("r-anglais");
     }
-    if (t.dataset.walkOpen) return openWalk(t.dataset.walkOpen, (id) => openDetail(id, onChange));
+    if (t.dataset.walkOpen) return openWalk(t.dataset.walkOpen, (id) => openDetail(id, onChange2));
     if (t.dataset.event && (current2 === "chercher" || cfg?.visite)) return openEvent(t.dataset.event);
     if (t.dataset.action === "add-place") return openForm(null, (id) => {
-      onChange();
-      if (id) openDetail(id, onChange);
+      onChange2();
+      if (id) openDetail(id, onChange2);
     });
     if (handleWalkClick(t, () => {
       document.getElementById("walks-zone").innerHTML = renderWalks();
-    }, (id) => openDetail(id, onChange))) return;
+    }, (id) => openDetail(id, onChange2))) return;
     if (!cfg?.match) return;
     const f = filtersOf(current2);
     if (t.dataset.filter) {
