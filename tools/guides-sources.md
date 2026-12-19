@@ -25,7 +25,6 @@ officiels, universitaires ou de référence. Liens qui demandent un contrôle an
   (PMID 25818837).
 - Pensées : NHS « Reframing unhelpful thoughts » ; OMS « Doing What Matters in Times of
   Stress » (version et audios en français) ; Psycom sur Santé.fr « S'aider soi-même ».
-- 988 : NYC Health Department, page 988 (gratuit, 24 h/24, appel, SMS, chat).
 - Contrôle d'accès : NYIMC et stations 28 St / 34 St-Herald Sq à plus de 1,5 km de
   toute zone de js/zones.js ; départ conseillé par 96 St (règle du 19 déc.).
 

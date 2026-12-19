@@ -174,13 +174,10 @@ const DORMIR = [
         { name: "NHS : changer une pensée qui pèse", tag: "Exercice pas à pas", lang: "en anglais", url: "https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/self-help-cbt-techniques/reframing-unhelpful-thoughts", tone: "marigold",
           points: ["Les trois étapes « repérer, vérifier, remplacer », avec des exemples."] },
       ])}
-      <p class="gnote">Ces outils accompagnent ; ils ne remplacent pas un professionnel de santé.</p>
-      ${TALK}`,
+      <p class="gnote">Ces outils accompagnent ; ils ne remplacent pas un professionnel de santé.</p>`,
   },
 ];
 
-/* Ligne discrète « Besoin de parler » (à confirmer par Julie : mettre TALK = "" pour la retirer). */
-const TALK = `<p class="gtalk"><strong>Besoin de parler à quelqu'un ?</strong> À New York, le <a href="https://www.nyc.gov/site/doh/health/health-topics/988.page" target="_blank" rel="noopener noreferrer">988</a> répond jour et nuit, gratuitement et en toute confidentialité, par appel, SMS ou chat, aussi quand on est simplement stressée ou débordée. Au téléphone, plus de 200 langues.</p>`;
 
 /* ==========================================================================
    2. Lire

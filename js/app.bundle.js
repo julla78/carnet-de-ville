@@ -2653,11 +2653,9 @@
           points: ["Les trois \xE9tapes \xAB rep\xE9rer, v\xE9rifier, remplacer \xBB, avec des exemples."]
         }
       ])}
-      <p class="gnote">Ces outils accompagnent ; ils ne remplacent pas un professionnel de sant\xE9.</p>
-      ${TALK}`
+      <p class="gnote">Ces outils accompagnent ; ils ne remplacent pas un professionnel de sant\xE9.</p>`
     }
   ];
-  var TALK = `<p class="gtalk"><strong>Besoin de parler \xE0 quelqu'un ?</strong> \xC0 New York, le <a href="https://www.nyc.gov/site/doh/health/health-topics/988.page" target="_blank" rel="noopener noreferrer">988</a> r\xE9pond jour et nuit, gratuitement et en toute confidentialit\xE9, par appel, SMS ou chat, aussi quand on est simplement stress\xE9e ou d\xE9bord\xE9e. Au t\xE9l\xE9phone, plus de 200 langues.</p>`;
   var LIRE = [
     {
       id: "classiques",
