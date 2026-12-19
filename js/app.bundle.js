@@ -143,6 +143,8 @@
       // citations ajoutées localement
       friends: [],
       // sélection « Amis de passage » (ids de lieux)
+      heartsOffered: [],
+      // lieux déjà proposés en favori d'office (une seule fois chacun)
       updatedAt: null
     };
   }
@@ -190,6 +192,7 @@
     out.moods = c.moods ?? null;
     out.myQuotes = (Array.isArray(c.myQuotes) ? c.myQuotes : []).map(obj).filter((q2) => q2.text).map((q2) => ({ text: str(q2.text), author: str(q2.author, 300) }));
     out.friends = strList(c.friends);
+    out.heartsOffered = strList(c.heartsOffered).filter((id) => SAFE_ID.test(id));
     if ("eventWishes" in c) out.eventWishes = strList(c.eventWishes);
     if ("hiddenQuotes" in c) out.hiddenQuotes = strList(c.hiddenQuotes);
     if ("boost" in c) out.boost = sanitizeBoost(c.boost);
@@ -277,9 +280,30 @@
     save();
     return e.fav;
   }
+  var PRE_FAV = "Perle cach\xE9e";
+  function offerHearts(places) {
+    const done2 = new Set(carnet.heartsOffered || []);
+    let added = 0;
+    for (const p of places) {
+      if (!(p.tags || []).includes(PRE_FAV) || done2.has(p.id)) continue;
+      done2.add(p.id);
+      const e = entry(p.id);
+      if (!e.fav) {
+        e.fav = true;
+        added++;
+      }
+    }
+    if (done2.size !== (carnet.heartsOffered || []).length) {
+      carnet.heartsOffered = [...done2];
+      save();
+    }
+    return added;
+  }
   function replaceAll(data) {
+    const offered = carnet.heartsOffered || [];
     Object.keys(carnet).forEach((k) => delete carnet[k]);
     Object.assign(carnet, sanitizeCarnet(data));
+    carnet.heartsOffered = [.../* @__PURE__ */ new Set([...carnet.heartsOffered || [], ...offered])];
     save();
   }
   var BACKUP_KEY = "iloveny.lastBackup";
@@ -2105,7 +2129,7 @@
           break;
       }
       if (q2) {
-        const hay = norm([p.name, p.zone, hoodLabel(p), p.category, (p.services || []).join(" "), p.cuisine, p.placeType, p.address, p.about, p.desc, (p.tags || []).join(" "), (p.plan || []).join(" "), mine?.note].join(" "));
+        const hay = norm([p.name, p.zone, hoodLabel(p), p.category, (p.services || []).join(" "), p.cuisine, p.placeType, p.address, p.about, p.desc, (p.tags || []).filter((t) => t !== PRE_FAV).join(" "), (p.plan || []).join(" "), mine?.note].join(" "));
         if (!q2.split(/\s+/).every((w) => hay.includes(w))) return false;
       }
       return true;
@@ -12500,7 +12524,7 @@
         ${fact2("Quand c'est tr\xE8s fr\xE9quent\xE9", bullets(p.crowd || ""))}
         ${fact2("Budget", [esc(p.price), p.priceNote ? bullets(p.priceNote) : ""].filter(Boolean).join(p.priceNote?.includes(";") ? "" : " \xB7 "))}
         ${fact2("Sans gluten", gfText)}
-        ${fact2("Occasions", esc((p.tags || []).join(" \xB7 ")))}
+        ${fact2("Occasions", esc((p.tags || []).filter((t) => t !== PRE_FAV).join(" \xB7 ")))}
         ${url ? fact2("Site", `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(url.replace(/^https?:\/\//, ""))}</a>`) : ""}
         ${fact2("V\xE9rification", bullets(p.verification))}
         ${fact2("Point de vigilance", esc(p.auditNote), "fact--audit")}
@@ -13336,7 +13360,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
   )}
     ${q(
     "Garder un lieu pour plus tard ?",
-    `<p>Sur la fiche, touchez \xAB \u2661 Ajouter aux favoris \xBB. Vous les retrouvez dans Mon Carnet \u203A \xAB \u2665 Mes favoris \xBB, en liste ou sur la carte.</p>`
+    `<p>Sur la fiche, touchez \xAB \u2661 Ajouter aux favoris \xBB. Vous les retrouvez dans Mon Carnet \u203A \xAB \u2665 Mes favoris \xBB, en liste ou sur la carte, et avec \xAB \u2665 Favoris \xBB sous \xAB Pratique \xBB.</p><p>Des lieux boh\xE8mes et originaux sont d\xE9j\xE0 en favoris : touchez le c\u0153ur de la fiche pour en retirer un, il ne reviendra pas.</p>`
   )}
     ${q(
     "Corriger une info fausse, ou ajouter une adresse ?",
@@ -14414,7 +14438,9 @@ Ce qui n'y figure pas sera perdu.`)) return;
       main.innerHTML = `<p class="empty">Impossible de charger le guide. V\xE9rifiez la connexion pour le premier lancement.</p>`;
       return;
     }
+    const hearts = offerHearts(ref.places);
     render(location.hash.slice(1) || "accueil");
+    if (hearts) toast(`\u2665 ${hearts} lieux boh\xE8mes et originaux ajout\xE9s \xE0 vos favoris. Un c\u0153ur en trop ? Touchez-le sur la fiche pour le retirer.`, 7e3);
     checkQuota();
     setupUpdates();
   })();

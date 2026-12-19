@@ -1,5 +1,11 @@
 # Journal des mises à jour
 
+## 19 décembre 2026 (v2.41.0 : plus de perles à part, des cœurs)
+- Demande de Julie : les perles ne doivent pas être une catégorie à part ; un seul geste personnel, le cœur.
+- Les 39 lieux tagués « Perle cachée » (PR #70 et #71) arrivent en favoris d'office au premier lancement de la v2.41, une seule fois par lieu (liste heartsOffered du carnet) : les cœurs déjà posés ne sont pas touchés, un cœur retiré ne revient jamais, même après import d'une ancienne sauvegarde.
+- Le tag « Perle cachée » reste dans les données comme marqueur interne (store.js PRE_FAV) : il n'est plus affiché ni cherché. Toute nouvelle fiche taguée ainsi sera proposée en cœur une fois.
+- FAQ « Garder un lieu pour plus tard ? » complétée.
+
 ## 19 décembre 2026 (v2.40.0 : 2e lot de perles cachées)
 - Demande de Julie : d'autres perles, avec une attention particulière à la sécurité. Règle : « tout ce qui passe le test » des zones à éviter le soir.
 - Test : chaque adresse passée dans zoneAt (js/zones.js). Aucune à moins de 50 m d'une zone ; Bill's Place à environ 180 m (conseil d'accès le soir ajouté), CUP @ Africa Center à 100 m et Mushtari à 150 m (cafés de jour).

@@ -59,7 +59,7 @@ const HELP = `
     ${q("Mettre une sortie dans mon agenda ?",
       `<p>Sur la fiche, touchez « 📅 Je le cale », choisissez le jour, l'heure de début et de fin, puis « Ajouter à mon agenda ». Rien n'est envoyé.</p>`)}
     ${q("Garder un lieu pour plus tard ?",
-      `<p>Sur la fiche, touchez « ♡ Ajouter aux favoris ». Vous les retrouvez dans Mon Carnet › « ♥ Mes favoris », en liste ou sur la carte.</p>`)}
+      `<p>Sur la fiche, touchez « ♡ Ajouter aux favoris ». Vous les retrouvez dans Mon Carnet › « ♥ Mes favoris », en liste ou sur la carte, et avec « ♥ Favoris » sous « Pratique ».</p><p>Des lieux bohèmes et originaux sont déjà en favoris : touchez le cœur de la fiche pour en retirer un, il ne reviendra pas.</p>`)}
     ${q("Corriger une info fausse, ou ajouter une adresse ?",
       `<ul><li>Corriger : « Corriger une info », en bas de la fiche (« Revenir aux infos d'origine » annule).</li><li>Ajouter : Mon Carnet › « + Ajouter une adresse ».</li></ul>`)}
     ${q("Préparer la venue d'amis ?",
