@@ -242,7 +242,7 @@ function groupsHtml(f, gs, places) {
     </div>`).join("");
 }
 
-/** Barre au-dessus des fiches : Type (Chercher) avec les nombres, puis Liste / Carte / Carte des favoris. */
+/** Barre au-dessus des fiches : Type (Chercher) avec les nombres, puis Liste / Carte (les favoris : filtre « ♥ Favoris » ou onglet Carte). */
 export function renderResultsBar(f, counts) {
   const seg = (attrs, label, on) => `<button class="seg__btn" ${attrs} aria-pressed="${on}">${label}</button>`;
   return `
@@ -254,7 +254,19 @@ export function renderResultsBar(f, counts) {
     </div>` : ""}
     <div class="seg seg--full" role="group" aria-label="Affichage">
       ${seg(`data-action="view-list"`, "Liste", f.view === "list")}
-      ${seg(`data-action="view-map"`, "Carte", f.view === "map" && !f.fav)}
-      ${seg(`data-action="fav-map"`, "♥ Favoris", f.view === "map" && f.fav)}
+      ${seg(`data-action="view-map"`, "Carte", f.view === "map")}
+    </div>`;
+}
+
+/** Onglet Carte (v2.51) : trois boutons seulement, pour ne pas refaire Chercher. */
+export function renderCarteBar(f) {
+  const seg = (attrs, label, on) => `<button class="seg__btn" ${attrs} aria-pressed="${on}">${label}</button>`;
+  return `
+    <div class="seg seg--full" role="group" aria-label="Que montrer sur la carte ?">
+      ${seg(`data-action="carte-all"`, "Tout autour de moi", !f.fav)}
+      ${seg(`data-action="fav-map"`, "♥ Mes favoris", !!f.fav)}
+    </div>
+    <div class="chips carte-chips">
+      <button class="chip" data-quick="openNow" aria-pressed="${!!f.openNow}">Ouvert maintenant</button>
     </div>`;
 }
