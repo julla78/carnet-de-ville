@@ -1,5 +1,23 @@
 # Journal des mises à jour
 
+## 19 décembre 2026 (v2.44.0 : Harlem, jazz gratuit, gospel et diners, avec cœur au départ)
+- Demandes de Julie (appel) : Sugar Monk, Red Rooster, deux italiens de Harlem, Harlem Shake, Dinosaur Bar-B-Que, des jazz gratuits, du gospel bien accueilli et de bonne qualité musicale, des diners au vrai décor et des cafés originaux (Ellen's Stardust Diner demandé nommément). Tous reçoivent le marqueur « Perle cachée » (cœur proposé une fois).
+- Sugar Monk (r036) complété : jazz le mardi sans entrée obligatoire (don suggéré), accès conseillé.
+- r978-r993 : Red Rooster, Sottocasa Harlem, Harlem Shake, Dinosaur Bar-B-Que, The Ear Inn, Mona's, 11th St. Bar, Bar Bayeux, American Legion Post 398, Convent Avenue Baptist Church, Ellen's Stardust Diner, Tom's Restaurant, Mike's Coffee Shop, Joe Junior, Old John's Luncheonette, Brooklyn Farmacy & Soda Fountain.
+- Gospel : taille indiquée en tête de « En bref » (Mount Neboh, Greater Refuge Temple, Bethel, Brooklyn Tabernacle, Convent Avenue).
+- Accès : graphe piéton Overture + stations MTA, plus court chemin depuis chaque station proche (moins de 25 m d'une zone = traverse). Encadré « comment y aller » sur Sugar Monk, Red Rooster, Post 398, Convent Avenue.
+- Écartés : Pastitalia (fermé), Mount Zion AME et First Corinthian (accès par une zone), Jackson Hole Astoria (1,5 km du métro par une zone), Room 623 (payant). Campus Columbia, City College et NYU déjà présents (r713-r715), accès sûrs.
+- Script : tools/coeurs_2026_12_19c.py (relançable, avant build.py).
+
+## 19 décembre 2026 (v2.43.0 : accès sûrs à tous les lieux)
+- Consigne de Julie : aucun trajet à pied qui traverse une zone à éviter, sur toutes les fiches, balades et événements.
+- Contrôle : plus court chemin piéton réel (plan Overture Maps / OpenStreetMap du 16 déc. 2026) depuis les stations de métro (MTA) jusqu'à chaque adresse, comparé aux zones de js/zones.js (dedans ou à moins de 25 m = traverse, 25-50 m = frôle). Rapport validé par Julie le 19 déc.
+- Retirées (dans une zone) : Musette Wine Bar (r038), Canaan Baptist Church (r316), Maysles Documentary Center (r407), Shakespeare Forum (r524) ; magasin CVS de Lenox Ave retiré de r161.
+- Au bord d'une zone, gardées de jour (« taxi le soir ») : r004, r011, r095, r315, r343, r344, r436, r571, r733.
+- 65 fiches reçoivent un « access » (station et rues à prendre, station à éviter) ; quand la marche depuis 103 St traverse une zone, la fiche n'annonce plus « à pied » mais un trajet par la ligne 6 (champ trip, walk103 vidé). Script : tools/acces_2026_12_19.py + tools/acces_2026_12_19.json (relançable, avant build.py ; ne remplace pas les « access » écrits à la main).
+- Balades retirées : w02, w03, w04, w22. Étapes retirées : Barney Greengrass (w14), Herbert Von King Park (w52). Départ de w01 par 110 St (2/3) ; retour de w26 par 190 St ou le bus M4.
+- Événements : conseil d'accès ajouté à e007, e022, e032, e104, e106.
+
 ## 19 décembre 2026 (v2.41.0 : plus de perles à part, des cœurs)
 - Demande de Julie : les perles ne doivent pas être une catégorie à part ; un seul geste personnel, le cœur.
 - Les 39 lieux tagués « Perle cachée » (PR #70 et #71) arrivent en favoris d'office au premier lancement de la v2.41, une seule fois par lieu (liste heartsOffered du carnet) : les cœurs déjà posés ne sont pas touchés, un cœur retiré ne revient jamais, même après import d'une ancienne sauvegarde.
