@@ -1,6 +1,6 @@
 {
  "source": "xlsx",
- "count": 577,
+ "count": 593,
  "places": [
   {
    "id": "r001",
@@ -2869,33 +2869,34 @@
   },
   {
    "id": "r036",
-   "name": "Sugar Monk",
+   "name": "Sugar Monk (speakeasy de Harlem, jazz le mardi)",
    "category": "Danse & Musique",
    "zone": "Harlem & Bronx",
-   "address": "2292 Frederick Douglass Blvd (125th St), Harlem, NY 10027 (tél. 917-409-0028)",
-   "mapsQuery": "Sugar Monk, 2292 Frederick Douglass Blvd, Harlem, NY 10027",
+   "address": "2292 Frederick Douglass Blvd (entre 122nd et 123rd St), Harlem, NY 10027 (tél. 917-409-0028)",
+   "mapsQuery": "Sugar Monk (speakeasy de Harlem, jazz le mardi), 2292 Frederick Douglass Blvd",
    "price": "$$$",
    "priceFlags": {
     "free": false,
     "min": 3,
     "max": 3
    },
-   "priceNote": "Cocktails créatifs ~18-22 $ ; jazz le mardi (10 $ suggérés)",
+   "priceNote": "Cocktails créatifs ~18-22 $ ; jazz le mardi sans entrée (don libre aux musiciens, 10 $ suggérés)",
    "gf": "peu",
    "gfLabel": "Peu d'options GF",
    "gfNote": "Bar à cocktails avec quelques en-cas ; un avis Google salue un service attentif au sans gluten.",
    "booking": "Réservation conseillée sur sugarmonklounge.com ou tél. (917) 409-0028.",
    "hours": "Lun, mar et dim 17h-minuit, mer et jeu 17h-1h, ven et sam 17h-1h30 (Google Maps, 10 déc. 2026)",
-   "about": "Speakeasy artistique feutré à Harlem. Jazz live le mardi soir.",
+   "about": "Speakeasy feutré de Harlem, entrée discrète gardée par un portier : cocktails créatifs et petit concert de jazz chaque mardi soir, sans entrée obligatoire.",
    "tags": [
     "Jazz",
     "Cocktails",
-    "Soirée"
+    "Soirée",
+    "Perle cachée"
    ],
    "seasons": [],
    "url": "https://sugarmonklounge.com/",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
-   "toConfirm": true,
+   "verification": "Vérifié le 19 déc. 2026 : site officiel (adresse, jazz le mardi avec le trio de Max Bessesen, pas d'entrée obligatoire, don suggéré) ; trajet à pied depuis le métro contrôlé contre les zones à éviter le soir",
+   "toConfirm": false,
    "auditNote": "",
    "cuisine": null,
    "placeType": "Bar à cocktails",
@@ -2908,10 +2909,15 @@
    ],
    "walk103": null,
    "rating": "4,7/5 sur Google (534 avis), relevé le 10 déc. 2026",
-   "desc": "Speakeasy feutré de Harlem aux cocktails créatifs (18 à 22 $), dans une lumière tamisée. Le mardi soir, jazz live (participation suggérée autour de 10 $). Réserver pour être sûre d'avoir une place.",
+   "desc": "Un speakeasy feutré de Harlem, sur Frederick Douglass Blvd : on entre par une porte discrète gardée par un portier, puis on s'installe dans une salle tamisée aux cocktails créatifs (18 à 22 $). Le mardi soir, petit concert de jazz avec le trio du saxophoniste Max Bessesen : pas d'entrée obligatoire, on laisse ce qu'on veut aux musiciens (10 $ suggérés). Réserver sur Resy pour être sûre d'avoir une place.",
    "services": [
     "Bar"
    ],
+   "sources": [
+    "https://sugarmonklounge.com/",
+    "https://jazzgeneration.org/events/2025/5/9/tuesday-night-jazz-sugar-monk-with-max-bessesen-harlem"
+   ],
+   "access": "Venir par le métro A, B, C ou D à 125th St (St Nicholas Ave), puis Frederick Douglass Blvd vers le sud (4 min) ; ou par le métro B ou C à 116th St (Frederick Douglass Blvd) ; ne pas venir à pied depuis la station 116th St de Lenox Ave (2/3) : le chemin traverse un secteur à éviter le soir autour de 116th St",
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -13523,7 +13529,7 @@
    "gfNote": "",
    "booking": "Sans réservation. Assister au culte en entier (souvent 2 h), tenue soignée (ni short ni casquette), pas de photos ni de vidéos, un petit don à la quête.",
    "hours": "Culte le dimanche à 9h30 (école du dimanche 8h30)",
-   "about": "Une église de quartier, chorale Mount Neboh Mass Choir, recommandée par les locaux pour son accueil.",
+   "about": "Taille : moyenne (ancienne synagogue, capacité non publiée). Une église de quartier, chorale Mount Neboh Mass Choir, recommandée par les locaux pour son accueil.",
    "tags": [
     "Gospel",
     "Dimanche",
@@ -13576,7 +13582,7 @@
    "gfNote": "",
    "booking": "Sans réservation. Assister au culte en entier (souvent 2 h), tenue soignée (ni short ni casquette), pas de photos ni de vidéos, un petit don à la quête.",
    "hours": "Culte le dimanche à 11h",
-   "about": "Un temple pentecôtiste à la louange très énergique, avec orchestre et chorale.",
+   "about": "Taille : grande (siège national d'une fédération de 450 églises ; chœur d'une soixantaine de voix ; capacité non publiée). Un temple pentecôtiste à la louange très énergique, avec orchestre et chorale.",
    "tags": [
     "Gospel",
     "Dimanche",
@@ -13626,7 +13632,7 @@
    "gfNote": "",
    "booking": "Sans réservation. Assister au culte en entier (souvent 2 h), tenue soignée (ni short ni casquette), pas de photos ni de vidéos, un petit don à la quête.",
    "hours": "Culte le dimanche à 10h15 (Free Tours by Foot, mis à jour le 19 nov. 2026) ; tenue correcte, pas de photos sans permission",
-   "about": "L'église gospel la plus proche de la 103 St, connue pour sa chorale et son accueil multiculturel.",
+   "about": "Taille : moyenne (installée dans une ancienne école ; capacité non publiée). L'église gospel la plus proche de la 103 St, connue pour sa chorale et son accueil multiculturel.",
    "tags": [
     "Gospel",
     "Dimanche",
@@ -13676,7 +13682,7 @@
    "gfNote": "",
    "booking": "Sans réservation ; file d'attente possible aux cultes du matin. Assister au culte en entier (souvent 2 h), tenue soignée (ni short ni casquette), pas de photos ni de vidéos, un petit don à la quête.",
    "hours": "Dimanche 9h et 12h (en anglais), 15h (en espagnol) ; portes ouvertes une heure avant",
-   "about": "Une immense église interconfessionnelle dont le chœur de plusieurs centaines de voix est primé aux Grammy Awards.",
+   "about": "Taille : très grande (3 300 places, dans l'ancien cinéma Loew's Metropolitan). Une immense église interconfessionnelle dont le chœur de plusieurs centaines de voix est primé aux Grammy Awards.",
    "tags": [
     "Gospel",
     "Dimanche",
@@ -40385,6 +40391,1123 @@
    "desc": "Fondée en 1910 par des immigrés tchèques et slovaques, toujours tenue par leur association : un grand jardin sous les arbres avec de longues tables où l'on s'assoit avec des inconnus, des bières tchèques à la pression et des assiettes de saucisses, goulasch et knedlíky. Ouvert toute l'année (salle intérieure l'hiver), le plus beau moment reste l'été. Métro N ou W à Astoria Blvd.",
    "services": [
     "Bar"
+   ]
+  },
+  {
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "booking": "Réservation conseillée sur OpenTable (obligatoire pour le brunch gospel).",
+   "price": "$$$",
+   "priceFlags": {
+    "free": false,
+    "min": 3,
+    "max": 3
+   },
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "id": "r978",
+   "name": "Red Rooster (soul food, live music, Ginny's Supper Club au sous-sol)",
+   "category": "Restaurants & Cafés",
+   "zone": "Harlem & Bronx",
+   "address": "310 Malcolm X Blvd (Lenox Ave, entre 125th et 126th St), New York, NY 10027",
+   "hours": "Salle : lun-jeu 12h-21h30 ; ven 12h-22h30 ; sam 11h-22h30 ; dim 10h-21h30. Bar jusqu'à 23h (minuit ven-sam) (site officiel, relevé le 19 déc. 2026)",
+   "about": "Le restaurant de Marcus Samuelsson sur Lenox Ave : soul food revisitée, musique live presque tous les soirs, jazz le dimanche midi et brunch gospel au Ginny's Supper Club, le club caché au sous-sol.",
+   "gfNote": "Carte sans gluten dédiée (Atly) : la demander en arrivant.",
+   "priceNote": "Restaurant de chef, prix élevés ; brunch gospel 95 $ par personne (site officiel, relevé le 19 déc. 2026)",
+   "tags": [
+    "Perle cachée",
+    "Soul food",
+    "Musique live",
+    "Jazz",
+    "Gospel",
+    "Harlem",
+    "Soirée"
+   ],
+   "url": "https://www.redroosterharlem.com",
+   "rating": "Institution de Harlem depuis 2010 (site officiel, The Infatuation, relevé le 19 déc. 2026)",
+   "verification": "Vérifié le 19 déc. 2026 : ouvert ; trajet à pied depuis le métro contrôlé contre les zones à éviter le soir ; site officiel (horaires, Jazzy Sunday, brunch gospel), ma.to (concerts de décembre), Atly (carte sans gluten)",
+   "sources": [
+    "https://www.redroosterharlem.com/rooster-sundays",
+    "https://ma.to/venue/roosterharlem",
+    "https://theinfatuation.com/new-york/reviews/ginnys-supper-club"
+   ],
+   "access": "Venir par le métro 2/3 à 125th St (Lenox Ave) : la sortie est devant la porte ; secteur à éviter le soir à 135 m au nord, sur Lenox Ave de 127th à 131st St : ne pas remonter Lenox Ave au-delà de 126th St ; ne pas venir depuis la station 135th St (Lenox Ave) : le chemin traverse ce secteur",
+   "mapsQuery": "Red Rooster (soul food, live music, Ginny's Supper Club au sous-sol), 310 Malcolm X Blvd",
+   "cuisine": "Américaine",
+   "placeType": "Restaurant",
+   "country": "US",
+   "pins": [
+    {
+     "lat": 40.80795,
+     "lng": -73.94527
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "La grande table de Harlem du chef Marcus Samuelsson : poulet frit, cornbread, crevettes et grits, dans une salle animée ouverte sur Lenox Ave. Un groupe joue presque tous les soirs au bar (programme sur le site). Le dimanche : « Jazzy Sunday » à partir de midi avec Nate Lucas et ses All Stars, et brunch gospel avec le chœur Sing Harlem à 11h et 13h15 (95 $ avec buffet). Au sous-sol, le Ginny's Supper Club, un club de jazz façon speakeasy, ouvre surtout le vendredi et le samedi soir.",
+   "services": [
+    "Resto"
+   ]
+  },
+  {
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "booking": "Sans réservation.",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "id": "r979",
+   "name": "Sottocasa Pizzeria Harlem (pizza napolitaine, pâte sans gluten)",
+   "category": "Restaurants & Cafés",
+   "zone": "Harlem & Bronx",
+   "address": "227 Malcolm X Blvd (Lenox Ave, entre 121st et 122nd St), New York, NY 10027",
+   "hours": "Tous les jours 12h-22h (Franki, relevé le 19 déc. 2026)",
+   "about": "Pizzeria napolitaine de quartier sur Lenox Ave, avec terrasse : pâte à l'ancienne et pâte sans gluten très réussie.",
+   "gfNote": "Pâte à pizza sans gluten, jugée presque aussi bonne que la normale ; Atly la classe « adaptée aux cœliaques » (personnel formé, faible risque de contamination). Le dire en commandant.",
+   "priceNote": "Prix moyens (pizzeria)",
+   "tags": [
+    "Perle cachée",
+    "Italien",
+    "Pizza",
+    "Sans gluten",
+    "Harlem"
+   ],
+   "url": "",
+   "rating": "Recommandée par Atly (« Celiac friendly »), 4,3/5 sur Franki (relevé le 19 déc. 2026)",
+   "verification": "Vérifié le 19 déc. 2026 : ouvert ; trajet à pied depuis le métro contrôlé contre les zones à éviter le soir ; Atly (adresse, sans gluten), Franki (horaires)",
+   "sources": [
+    "https://www.atly.com/gluten-free/location/Sottocasa7",
+    "https://frankiapp.com/business/sottocasa-pizzeria-29062.md"
+   ],
+   "mapsQuery": "Sottocasa Pizzeria Harlem (pizza napolitaine, pâte sans gluten), 227 Malcolm X Blvd",
+   "cuisine": "Italienne",
+   "placeType": "Restaurant",
+   "country": "IT",
+   "pins": [
+    {
+     "lat": 40.80556,
+     "lng": -73.94701
+    }
+   ],
+   "walk103": 28,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      720,
+      1320
+     ]
+    ],
+    "1": [
+     [
+      720,
+      1320
+     ]
+    ],
+    "2": [
+     [
+      720,
+      1320
+     ]
+    ],
+    "3": [
+     [
+      720,
+      1320
+     ]
+    ],
+    "4": [
+     [
+      720,
+      1320
+     ]
+    ],
+    "5": [
+     [
+      720,
+      1320
+     ]
+    ],
+    "6": [
+     [
+      720,
+      1320
+     ]
+    ]
+   },
+   "desc": "Une pizzeria napolitaine de quartier sur Lenox Ave, qui suit une technique centenaire avec des produits frais : pâte fine et moelleuse, garnitures classiques (margherita, marinara) et plus originales. Ambiance de quartier, terrasse aux beaux jours.",
+   "services": [
+    "Resto"
+   ]
+  },
+  {
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "booking": "Sans réservation.",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "id": "r980",
+   "name": "Harlem Shake (burgers et milkshakes, Lenox et 124th)",
+   "category": "Restaurants & Cafés",
+   "zone": "Harlem & Bronx",
+   "address": "100 W 124th St (angle Malcolm X Blvd), New York, NY 10027",
+   "hours": "Lun-jeu 11h-23h ; ven-sam 11h-2h (Time Out, relevé le 19 déc. 2026)",
+   "about": "Diner rétro chromé de Harlem : smash burgers, frites au suif et milkshakes réputés, dont le « Harlem Shake » au red velvet.",
+   "gfNote": "Pain à burger sans gluten proposé ; frites cuites dans la même friteuse que le reste (Find Me Gluten Free).",
+   "priceNote": "Burgers 7-9 $, milkshakes 4,50-6,25 $ (Time Out)",
+   "tags": [
+    "Perle cachée",
+    "Burgers",
+    "Milkshakes",
+    "Diner",
+    "Harlem",
+    "Petit prix"
+   ],
+   "url": "",
+   "rating": "Recommandé par Time Out et NYC Tourism (relevé le 19 déc. 2026)",
+   "verification": "Vérifié le 19 déc. 2026 : ouvert ; trajet à pied depuis le métro contrôlé contre les zones à éviter le soir ; Time Out (adresse, horaires, carte, prix), Find Me Gluten Free (pain sans gluten)",
+   "sources": [
+    "https://www.timeout.com/newyork/restaurants/harlem-shake",
+    "https://findmeglutenfree.com/biz/harlem-shake/6729679445295104"
+   ],
+   "mapsQuery": "Harlem Shake (burgers et milkshakes, Lenox et 124th), 100 W 124th St",
+   "cuisine": "Américaine",
+   "placeType": "Restaurant",
+   "country": "US",
+   "pins": [
+    {
+     "lat": 40.80707,
+     "lng": -73.94591
+    }
+   ],
+   "walk103": 30,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      660,
+      1380
+     ]
+    ],
+    "1": [
+     [
+      660,
+      1380
+     ]
+    ],
+    "2": [
+     [
+      660,
+      1380
+     ]
+    ],
+    "3": [
+     [
+      660,
+      1380
+     ]
+    ],
+    "4": [
+     [
+      660,
+      1560
+     ]
+    ],
+    "5": [
+     [
+      660,
+      1560
+     ]
+    ]
+   },
+   "desc": "Un petit diner rétro tout en chrome et néons, ouvert en 2013 et adopté par le quartier. On y va pour le Harlem Classic (smash burger au fromage, autour de 7 $), les frites jerk, le hot-dog Sonoran et surtout les milkshakes, réputés parmi les meilleurs de Harlem : le « Harlem Shake » au red velvet, vanille, chocolat ou cookies. Mur de photos de figures de Harlem.",
+   "services": [
+    "Resto"
+   ]
+  },
+  {
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "booking": "Sans réservation.",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "id": "r981",
+   "name": "Dinosaur Bar-B-Que (travers de porc et musique live, West Harlem)",
+   "category": "Restaurants & Cafés",
+   "zone": "Harlem & Bronx",
+   "address": "700 W 125th St (angle 12th Ave), New York, NY 10027",
+   "hours": "Lun-mer 12h-21h ; jeu 12h-22h ; ven-sam 12h-23h ; dim 12h-21h (site officiel, relevé le 19 déc. 2026)",
+   "about": "Grand barbecue façon relais de bikers sous le viaduc de Riverside Drive : travers de porc fumés, ambiance blues, concerts certains soirs.",
+   "gfNote": "Options sans gluten à la carte : demander au serveur (site officiel).",
+   "priceNote": "Prix moyens (barbecue)",
+   "tags": [
+    "Perle cachée",
+    "Barbecue",
+    "Musique live",
+    "Harlem"
+   ],
+   "url": "https://dinosaurbarbque.com/locations/harlem",
+   "rating": "Institution de West Harlem, recommandée par Time Out (relevé le 19 déc. 2026)",
+   "verification": "Vérifié le 19 déc. 2026 : ouvert ; trajet à pied depuis le métro contrôlé contre les zones à éviter le soir ; site officiel (horaires, options sans gluten, concerts), Time Out",
+   "sources": [
+    "https://dinosaurbarbque.com/locations/harlem",
+    "https://www.timeout.com/newyork/restaurants/dinosaur-bar-b-que"
+   ],
+   "mapsQuery": "Dinosaur Bar-B-Que (travers de porc et musique live, West Harlem), 700 W 125th St",
+   "cuisine": "Américaine",
+   "placeType": "Restaurant",
+   "country": "US",
+   "pins": [
+    {
+     "lat": 40.81795,
+     "lng": -73.96042
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      720,
+      1260
+     ]
+    ],
+    "1": [
+     [
+      720,
+      1260
+     ]
+    ],
+    "2": [
+     [
+      720,
+      1260
+     ]
+    ],
+    "3": [
+     [
+      720,
+      1320
+     ]
+    ],
+    "4": [
+     [
+      720,
+      1380
+     ]
+    ],
+    "5": [
+     [
+      720,
+      1380
+     ]
+    ],
+    "6": [
+     [
+      720,
+      1260
+     ]
+    ]
+   },
+   "desc": "Un immense barbecue au pied du viaduc de Riverside Drive, en West Harlem : travers de porc fumés au bois, brisket, poulet, mac and cheese et cornbread, servis dans une ambiance bruyante et chaleureuse de relais blues. Des groupes de blues et de soul jouent certains soirs (programme « Harlem Events » sur le site), karaoké certains autres. À 5 minutes du métro 1 (125th St) et du quai de Harlem sur l'Hudson.",
+   "services": [
+    "Resto"
+   ]
+  },
+  {
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "booking": "Sans réservation.",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "id": "r982",
+   "name": "The Ear Inn (jazz gratuit le dimanche soir, maison de 1817)",
+   "category": "Danse & Musique",
+   "zone": "Downtown",
+   "address": "326 Spring St (entre Washington et Greenwich St), New York, NY 10013",
+   "hours": "Bar tous les jours 11h30-4h ; jazz le dimanche 20h-23h (site officiel, relevé le 19 déc. 2026)",
+   "about": "Un des plus vieux bars de New York, dans une maison de 1817 : chaque dimanche soir, jazz traditionnel gratuit avec les EarRegulars.",
+   "priceNote": "🆓 Pas d'entrée ; on paie ses verres",
+   "tags": [
+    "Perle cachée",
+    "Gratuit",
+    "Jazz",
+    "Musique live",
+    "Dimanche",
+    "Soirée"
+   ],
+   "url": "https://earinn.com/music-schedule",
+   "rating": "Concerts du dimanche depuis 2007, salués par NPR (Fresh Air) (relevé le 19 déc. 2026)",
+   "verification": "Vérifié le 19 déc. 2026 : ouvert ; trajet à pied depuis le métro contrôlé contre les zones à éviter le soir ; site officiel (programme, horaires, pas d'entrée), Hudson Square BID (programme 2026)",
+   "sources": [
+    "https://earinn.com/music-schedule",
+    "https://hudsonsquarebid.org/neighborhood/event/ear-inn-the-earregulars-2/"
+   ],
+   "mapsQuery": "The Ear Inn (jazz gratuit le dimanche soir, maison de 1817), 326 Spring St",
+   "cuisine": null,
+   "placeType": "Bar musical",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.72606,
+     "lng": -74.00967
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Une petite maison de briques de 1817, au bout de Spring St, devenue l'un des plus vieux bars de la ville : boiseries sombres et comptoir patiné. Tous les dimanches depuis 2007, de 20h à 23h, le trompettiste Jon-Erik Kellso et le guitariste Matt Munisteri (les EarRegulars) jouent du jazz de La Nouvelle-Orléans et de l'époque swing avec des invités, au milieu des clients. Entrée gratuite : arriver tôt pour avoir une place. Blues certains autres soirs.",
+   "services": [
+    "Bar"
+   ]
+  },
+  {
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "Programme non publié en ligne : la session du mardi tourne depuis 2007, la vérifier sur Google Maps avant d'y aller.",
+   "booking": "Sans réservation.",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "id": "r983",
+   "name": "Mona's (hot jazz gratuit le mardi soir, East Village)",
+   "category": "Danse & Musique",
+   "zone": "Downtown",
+   "address": "224 Avenue B (entre 13th et 14th St), New York, NY 10009",
+   "hours": "Jazz le mardi de 21h jusque tard dans la nuit (relevé le 19 déc. 2026)",
+   "about": "Bar de quartier sans chichis où, chaque mardi depuis 2007, le Mona's Hot Four joue du jazz des années 1920 et invite les musiciens à le rejoindre.",
+   "priceNote": "🆓 Pas d'entrée ; verres bon marché pour Manhattan, pourboire aux musiciens",
+   "tags": [
+    "Perle cachée",
+    "Gratuit",
+    "Jazz",
+    "Musique live",
+    "Swing",
+    "Soirée"
+   ],
+   "url": "",
+   "rating": "Session du mardi depuis 2007 (Syncopated Times, Help New York, relevé le 19 déc. 2026)",
+   "verification": "Vérifié le 19 déc. 2026 : ouvert ; trajet à pied depuis le métro contrôlé contre les zones à éviter le soir ; Help New York (horaires, pas d'entrée), Syncopated Times et Jazz Generation (session du mardi)",
+   "sources": [
+    "https://helpnewyork.com/monas-tuesday-night-hot-jazz-east-village/",
+    "https://syncopatedtimes.com/tuesdays-at-monas/"
+   ],
+   "mapsQuery": "Mona's (hot jazz gratuit le mardi soir, East Village), 224 Avenue B",
+   "cuisine": null,
+   "placeType": "Bar musical",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.72907,
+     "lng": -73.97837
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Un bar de quartier un peu usé, avec billard au fond et un très bon juke-box. Chaque mardi depuis 2007, le clarinettiste Dennis Lichtman et le Mona's Hot Four jouent du jazz « hot » des années 1920 et 1930 ; au fil de la soirée, d'autres musiciens les rejoignent et des danseurs de swing se lancent entre les tables. Pas d'entrée : on laisse un pourboire aux musiciens. Mieux vaut y aller tôt (21h-23h) : c'est plus calme et le retour se fait à une heure raisonnable.",
+   "services": [
+    "Bar"
+   ]
+  },
+  {
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "booking": "Sans réservation.",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "id": "r984",
+   "name": "11th St. Bar (jazz gratuit le lundi soir, pub irlandais)",
+   "category": "Danse & Musique",
+   "zone": "Downtown",
+   "address": "510 E 11th St (entre Avenue A et Avenue B), New York, NY 10009",
+   "hours": "Jazz le lundi 20h-23h (Jazz Generation, relevé le 19 déc. 2026)",
+   "about": "Pub irlandais de l'East Village : chaque lundi, le pianiste Richard Clements et son quintette jouent du jazz, sans entrée.",
+   "priceNote": "🆓 Pas d'entrée ; on consomme au bar",
+   "tags": [
+    "Perle cachée",
+    "Gratuit",
+    "Jazz",
+    "Musique live",
+    "Lundi",
+    "Soirée"
+   ],
+   "url": "",
+   "rating": "Session du lundi « Keyed Up! » (Jazz Generation, déc. 2025 ; relevé le 19 déc. 2026)",
+   "verification": "Vérifié le 19 déc. 2026 : ouvert ; trajet à pied depuis le métro contrôlé contre les zones à éviter le soir ; Jazz Generation (lundi 20h-23h, pas d'entrée, musiciens)",
+   "sources": [
+    "https://jazzgeneration.org/events/g4pgnycszfrhfsg",
+    "https://jazzgeneration.org/keyed-up-key-events/2025/12/15/richard-clements-11th-street-bar"
+   ],
+   "mapsQuery": "11th St. Bar (jazz gratuit le lundi soir, pub irlandais), 510 E 11th St",
+   "cuisine": null,
+   "placeType": "Bar musical",
+   "country": "IE",
+   "pins": [
+    {
+     "lat": 40.72796,
+     "lng": -73.98063
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Un pub irlandais chaleureux, tout en bois sombre, sur une rue calme de l'East Village. Le lundi soir de 20h à 23h, le pianiste Richard Clements (formé auprès de Barry Harris, passé par l'orchestre d'Archie Shepp à Paris) joue avec des pointures du jazz new-yorkais comme Joe Magnarelli ou Grant Stewart. Pas d'entrée : le bar demande seulement de consommer.",
+   "services": [
+    "Bar"
+   ]
+  },
+  {
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "booking": "Sans réservation.",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "id": "r985",
+   "name": "Bar Bayeux (jazz gratuit presque tous les soirs, Prospect Lefferts Gardens)",
+   "category": "Danse & Musique",
+   "zone": "Brooklyn",
+   "address": "1066 Nostrand Ave (entre Rutland Rd et Midwood St), Brooklyn, NY 11225",
+   "hours": "Concerts mar-sam : jam session le mardi 20h-23h ; mer, jeu et ven sets à 20h et 21h30 ; happy hour jazz jeu-ven vers 17h30 ; duos le samedi 18h-19h30 (programme ma.to, relevé le 19 déc. 2026)",
+   "about": "Petit bar de quartier de Brooklyn devenu une adresse des musiciens de jazz : concerts gratuits presque tous les soirs, jam le mardi.",
+   "priceNote": "🆓 Entrée gratuite ; un verre minimum demandé certains soirs",
+   "tags": [
+    "Perle cachée",
+    "Gratuit",
+    "Jazz",
+    "Musique live",
+    "Brooklyn",
+    "Soirée"
+   ],
+   "url": "",
+   "rating": "Programme 2026 relayé par The New York City Jazz Record (relevé le 19 déc. 2026)",
+   "verification": "Vérifié le 19 déc. 2026 : ouvert ; trajet à pied depuis le métro contrôlé contre les zones à éviter le soir ; ma.to (programme du 17 déc., entrée gratuite), The New York City Jazz Record (déc. 2025, soirées régulières)",
+   "sources": [
+    "https://ma.to/venue/barbayeux",
+    "https://nycjazzrecord.com/wp-content/uploads/2025/11/tnycjr202512.pdf"
+   ],
+   "mapsQuery": "Bar Bayeux (jazz gratuit presque tous les soirs, Prospect Lefferts Gardens), 1066 Nostrand Ave",
+   "cuisine": null,
+   "placeType": "Bar musical",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.65976,
+     "lng": -73.95053
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Un petit bar de quartier de Prospect Lefferts Gardens, où jouent presque chaque soir des musiciens de jazz très respectés (trios, quartettes, duos) tout près du public. Entrée gratuite, pas de billet. Jam session ouverte le mardi soir, happy hour en musique le jeudi et le vendredi en fin d'après-midi. Le public est surtout du quartier. Métro 2/5 à Sterling St ou Winthrop St, à 5 minutes.",
+   "services": [
+    "Bar"
+   ]
+  },
+  {
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "booking": "Sans réservation.",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "id": "r986",
+   "name": "American Legion Post 398 (jam de jazz gratuite le dimanche, Harlem)",
+   "category": "Danse & Musique",
+   "zone": "Harlem & Bronx",
+   "address": "248 W 132nd St (entre Adam Clayton Powell Jr. Blvd et Frederick Douglass Blvd), New York, NY 10027",
+   "hours": "Jam session le dimanche 18h-22h (Big Apple Jazz, nov. 2025 ; relevé le 19 déc. 2026)",
+   "about": "Le « secret le mieux gardé de Harlem » : le club des anciens combattants ouvre ses portes à une jam de jazz gratuite chaque dimanche soir, avec soul food à petit prix.",
+   "priceNote": "🆓 Entrée gratuite ; soul food et verres à petits prix",
+   "tags": [
+    "Perle cachée",
+    "Gratuit",
+    "Jazz",
+    "Musique live",
+    "Harlem",
+    "Dimanche",
+    "Soul food"
+   ],
+   "url": "",
+   "rating": "Recommandé par Time Out et Spotted by Locals ; session du dimanche confirmée par Big Apple Jazz (nov. 2025)",
+   "verification": "Vérifié le 19 déc. 2026 : ouvert ; trajet à pied depuis le métro contrôlé contre les zones à éviter le soir ; Big Apple Jazz (dimanche 18h-22h, ouvert à tous), Time Out (adresse, entrée gratuite, soul food)",
+   "sources": [
+    "https://bigapplejazz.com/2025/11/14/real-harlem-jazz-scene-update/",
+    "https://www.timeout.com/newyork/music/american-legion-colonel-charles-young-post-398"
+   ],
+   "access": "Venir par le métro A, B, C ou D à 125th St (St Nicholas Ave), puis St Nicholas Ave, W 129th St et Frederick Douglass Blvd jusqu'à 132nd St (environ 9 min), ou par le métro B ou C à 135th St (St Nicholas Ave) ; ne pas venir par Lenox Ave : secteur à éviter le soir de 127th à 131st St autour de Lenox Ave ; ne pas aller au nord de 134th St sur Adam Clayton Powell Jr. Blvd (secteur à éviter de 135th à 141st St) ; retour après 22h : taxi ou VTC conseillé",
+   "mapsQuery": "American Legion Post 398 (jam de jazz gratuite le dimanche, Harlem), 248 W 132nd St",
+   "cuisine": "Soul food",
+   "placeType": "Bar musical",
+   "country": "US",
+   "pins": [
+    {
+     "lat": 40.81406,
+     "lng": -73.9467
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Sur 132nd St, le foyer des anciens combattants du Colonel Charles Young Post 398 accueille depuis des années une jam session de jazz ouverte à tous le dimanche soir : un groupe maison et des musiciens de passage qui montent jouer un morceau. On s'installe avec les habitués, on commande un plat de soul food maison et un verre à petit prix. Entrée gratuite. Ambiance familiale, très peu de touristes.",
+   "services": [
+    "Bar"
+   ]
+  },
+  {
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "booking": "Sans réservation. Assister au culte en entier (souvent 2 h), tenue soignée (ni short ni casquette), pas de photos ni de vidéos, un petit don à la quête.",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "id": "r987",
+   "name": "Convent Avenue Baptist Church (gospel, Hamilton Heights)",
+   "category": "Danse & Musique",
+   "zone": "Harlem & Bronx",
+   "address": "420 W 145th St (angle Convent Ave), New York, NY 10031",
+   "hours": "Culte le dimanche matin (heure sur le calendrier du site ou au 212-234-6767) ; concert « All-Request » des Voices of Convent le 3e dimanche du mois (relevé le 19 déc. 2026)",
+   "about": "Taille : grande église néogothique (capacité non publiée), sept chœurs. Église de quartier de Hamilton Heights, loin des cars de touristes, réputée pour sa musique.",
+   "priceNote": "Gratuit (quête)",
+   "tags": [
+    "Perle cachée",
+    "Gospel",
+    "Dimanche",
+    "Chorale",
+    "Harlem",
+    "Gratuit"
+   ],
+   "url": "https://conventavenuebaptistchurch.snappages.site",
+   "rating": "Chœurs primés (site de l'église), cités par le New York Sun et Lonely Planet (relevé le 19 déc. 2026)",
+   "verification": "Vérifié le 19 déc. 2026 : ouvert ; trajet à pied depuis le métro contrôlé contre les zones à éviter le soir ; site de l'église (chœurs, Aretha Franklin, Carnegie Hall, Grammy), New York Sun (sept chœurs), Lonely Planet",
+   "sources": [
+    "https://conventavenuebaptistchurch.snappages.site/cabc-music-ministry",
+    "https://www.nysun.com/article/arts-lift-every-voice-sing"
+   ],
+   "access": "Venir par le métro A, B, C ou D à 145th St (St Nicholas Ave), puis 145th St vers l'ouest jusqu'à Convent Ave (3 min) ; ne pas prendre le métro 1 à 145th St (Broadway) : secteur à éviter le soir sur Broadway de 141st à 145th St",
+   "mapsQuery": "Convent Avenue Baptist Church (gospel, Hamilton Heights), 420 W 145th St",
+   "cuisine": null,
+   "placeType": "Gospel (culte du dimanche)",
+   "country": "US",
+   "pins": [
+    {
+     "lat": 40.82466,
+     "lng": -73.94622
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Une grande église néogothique de Sugar Hill, fondée en 1940, fréquentée par les familles du quartier plus que par les groupes de touristes, qui se concentrent autour de 125th St. Sa musique est réputée : le Sanctuary Choir a chanté avec Aretha Franklin et enregistré un disque nommé aux Grammy Awards avec la soprano Barbara Conrad ; les Voices of Convent, son chœur gospel, passent pour l'un des meilleurs de la ville ; l'Inspirational Ensemble a chanté à Carnegie Hall. Les offices du dimanche matin se suivent en tenue soignée."
+  },
+  {
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "booking": "Pas de réservation : file d'attente fréquente, surtout le soir et le week-end ; venir tôt le matin ou en milieu d'après-midi.",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "id": "r988",
+   "name": "Ellen's Stardust Diner (les serveurs chantent Broadway)",
+   "category": "Restaurants & Cafés",
+   "zone": "Midtown",
+   "address": "1650 Broadway (angle 51st St), New York, NY 10019",
+   "hours": "Tous les jours 7h-minuit (site officiel, relevé le 19 déc. 2026)",
+   "about": "Diner rétro des années 1950 à Times Square, où les serveurs, futurs artistes de Broadway, chantent des airs de comédies musicales entre deux commandes.",
+   "gfNote": "Quelques plats « gluten-friendly », signalés sur la carte (site officiel).",
+   "priceNote": "Plats autour de 20-30 $ (prix de Times Square)",
+   "tags": [
+    "Perle cachée",
+    "Diner",
+    "Comédie musicale",
+    "Insolite",
+    "Amis en visite"
+   ],
+   "url": "https://ellensstardustdiner.com",
+   "rating": "Institution depuis 1987 (site officiel, Wikipedia, relevé le 19 déc. 2026)",
+   "verification": "Vérifié le 19 déc. 2026 : ouvert ; trajet à pied depuis le métro contrôlé contre les zones à éviter le soir ; site officiel (horaires, pas de réservation, sans gluten), NYC Tourism",
+   "sources": [
+    "https://ellensstardustdiner.com/location/ellens-stardust-diner",
+    "https://en.wikipedia.org/wiki/Ellen%27s_Stardust_Diner"
+   ],
+   "mapsQuery": "Ellen's Stardust Diner (les serveurs chantent Broadway), 1650 Broadway",
+   "cuisine": "Américaine",
+   "placeType": "Restaurant",
+   "country": "US",
+   "pins": [
+    {
+     "lat": 40.76209,
+     "lng": -73.98368
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      420,
+      1440
+     ]
+    ],
+    "1": [
+     [
+      420,
+      1440
+     ]
+    ],
+    "2": [
+     [
+      420,
+      1440
+     ]
+    ],
+    "3": [
+     [
+      420,
+      1440
+     ]
+    ],
+    "4": [
+     [
+      420,
+      1440
+     ]
+    ],
+    "5": [
+     [
+      420,
+      1440
+     ]
+    ],
+    "6": [
+     [
+      420,
+      1440
+     ]
+    ]
+   },
+   "desc": "Un diner au décor des années 1950 (banquettes, néons, souvenirs de Broadway) où les serveurs, les « Stardusters », sont des chanteurs qui préparent des auditions de Broadway : ils chantent à tour de rôle des airs de comédies musicales, debout sur les banquettes ou dans l'allée, de l'ouverture à la fermeture. La cuisine est celle d'un diner classique (burgers, pancakes, milkshakes) ; on y va pour le spectacle. Lieu touristique, mais à voir une fois.",
+   "services": [
+    "Resto"
+   ]
+  },
+  {
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "Horaires précis non publiés par les guides : vérifier sur Google Maps (petit-déjeuner et déjeuner).",
+   "booking": "Sans réservation : file d'attente le week-end ; en semaine, c'est calme.",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "id": "r989",
+   "name": "Tom's Restaurant (diner de 1936, Prospect Heights)",
+   "category": "Restaurants & Cafés",
+   "zone": "Brooklyn",
+   "address": "782 Washington Ave (angle Sterling Pl), Brooklyn, NY 11238",
+   "hours": "Petit-déjeuner et déjeuner, tous les jours dès le matin (relevé le 19 déc. 2026)",
+   "about": "Diner familial ouvert en 1936, tenu par la troisième génération : banquettes, comptoir, pancakes à la ricotta et au citron, egg cream « exceptionnel ».",
+   "gfNote": "Carte de diner au blé ; œufs, omelettes et pommes de terre sans pain possibles.",
+   "priceNote": "Petit budget (diner de quartier)",
+   "tags": [
+    "Perle cachée",
+    "Diner",
+    "Institution",
+    "Petit-déjeuner",
+    "Brunch",
+    "Brooklyn"
+   ],
+   "url": "",
+   "rating": "Recommandé par The Infatuation (17 meilleurs diners de New York, sept. 2025) et Time Out",
+   "verification": "Vérifié le 19 déc. 2026 : ouvert ; trajet à pied depuis le métro contrôlé contre les zones à éviter le soir ; The Infatuation (plats, file), Wikipedia (1936, famille, adresse)",
+   "sources": [
+    "https://www.theinfatuation.com/new-york/guides/best-diners-nyc",
+    "https://en.wikipedia.org/wiki/Tom%27s_Restaurant_(Prospect_Heights)"
+   ],
+   "mapsQuery": "Tom's Restaurant (diner de 1936, Prospect Heights), 782 Washington Ave",
+   "cuisine": "Américaine",
+   "placeType": "Restaurant",
+   "country": "US",
+   "pins": [
+    {
+     "lat": 40.67457,
+     "lng": -73.96314
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Ouvert en 1936 et toujours tenu par la même famille (la troisième génération), ce diner de quartier de Prospect Heights a gardé son comptoir et ses banquettes. Les habitués y viennent pour les pancakes à la ricotta et au citron, le French toast, les œufs et l'egg cream, jugé exceptionnel par The Infatuation. À deux pas du Brooklyn Museum et du Jardin botanique.",
+   "services": [
+    "Resto"
+   ]
+  },
+  {
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "booking": "Sans réservation.",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "id": "r990",
+   "name": "Mike's Coffee Shop (diner des années 1950, Clinton Hill)",
+   "category": "Restaurants & Cafés",
+   "zone": "Brooklyn",
+   "address": "328 DeKalb Ave (angle St James Pl), Brooklyn, NY 11205",
+   "hours": "Tous les jours 6h-16h (Time Out, relevé le 19 déc. 2026)",
+   "about": "Petit diner d'angle qui sert des petits-déjeuners depuis les années 1950, en bordure du campus de Pratt : banquettes en vitrine, café à volonté, espèces seulement.",
+   "gfNote": "Carte de diner au blé ; œufs et pommes de terre sans pain possibles.",
+   "priceNote": "Petit-déjeuner complet pour moins de 20 $ ; espèces seulement (Time Out)",
+   "tags": [
+    "Perle cachée",
+    "Diner",
+    "Petit-déjeuner",
+    "Petit prix",
+    "Brooklyn"
+   ],
+   "url": "",
+   "rating": "Recommandé par The Infatuation (meilleurs diners de New York, sept. 2025) et Time Out",
+   "verification": "Vérifié le 19 déc. 2026 : ouvert ; trajet à pied depuis le métro contrôlé contre les zones à éviter le soir ; Time Out (horaires, prix, espèces), The Infatuation (décor, plats)",
+   "sources": [
+    "https://timeout.com/newyork/restaurants/mikes-coffee-shop",
+    "https://www.theinfatuation.com/new-york/guides/best-diners-nyc"
+   ],
+   "mapsQuery": "Mike's Coffee Shop (diner des années 1950, Clinton Hill), 328 DeKalb Ave",
+   "cuisine": "Américaine",
+   "placeType": "Restaurant",
+   "country": "US",
+   "pins": [
+    {
+     "lat": 40.68978,
+     "lng": -73.96519
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      360,
+      960
+     ]
+    ],
+    "1": [
+     [
+      360,
+      960
+     ]
+    ],
+    "2": [
+     [
+      360,
+      960
+     ]
+    ],
+    "3": [
+     [
+      360,
+      960
+     ]
+    ],
+    "4": [
+     [
+      360,
+      960
+     ]
+    ],
+    "5": [
+     [
+      360,
+      960
+     ]
+    ],
+    "6": [
+     [
+      360,
+      960
+     ]
+    ]
+   },
+   "desc": "Un petit diner d'angle qui n'a presque pas changé depuis les années 1950 : banquettes le long des vitres, tabourets au comptoir, habitués du quartier et étudiants du Pratt Institute voisin. Sandwichs aux œufs à partir de 3,25 $, œufs et home fries, French toast, grits beurrés, café à volonté à 2,50 $. Espèces seulement.",
+   "services": [
+    "Resto"
+   ]
+  },
+  {
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "Horaires relevés par Time Out en 2017 : vérifier sur Google Maps.",
+   "booking": "Sans réservation.",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "id": "r991",
+   "name": "Joe Junior (le burger de diner, Gramercy)",
+   "category": "Restaurants & Cafés",
+   "zone": "Downtown",
+   "address": "167 3rd Ave (angle E 16th St), New York, NY 10003",
+   "hours": "Tous les jours tôt le matin jusqu'au soir (Time Out : 6h-23h30 ; relevé le 19 déc. 2026)",
+   "about": "Minuscule diner à l'ancienne : comptoir en Formica, banquettes usées, objets oubliés par les clients sur les murs, et l'un des meilleurs burgers sans chichis de la ville.",
+   "gfNote": "Carte de diner au blé ; rien de sans gluten signalé.",
+   "priceNote": "Burger autour de 7 $",
+   "tags": [
+    "Perle cachée",
+    "Diner",
+    "Burgers",
+    "Petit prix",
+    "Typique NY"
+   ],
+   "url": "",
+   "rating": "Recommandé par The Infatuation (meilleurs diners de New York, sept. 2025) et Time Out",
+   "verification": "Vérifié le 19 déc. 2026 : ouvert ; trajet à pied depuis le métro contrôlé contre les zones à éviter le soir ; The Infatuation (décor, burger, tuna melt), Time Out (horaires, prix)",
+   "sources": [
+    "https://www.theinfatuation.com/new-york/guides/best-diners-nyc",
+    "https://www.timeout.com/newyork/restaurants/joe-jr"
+   ],
+   "mapsQuery": "Joe Junior (le burger de diner, Gramercy), 167 3rd Ave",
+   "cuisine": "Américaine",
+   "placeType": "Restaurant",
+   "country": "US",
+   "pins": [
+    {
+     "lat": 40.73462,
+     "lng": -73.98622
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Un tout petit diner de Gramercy : long comptoir en Formica, banquettes usées, et sur les murs les objets oubliés par les clients (lunettes, clés). On y commande le cheeseburger (autour de 7 $), cité parmi les meilleurs burgers simples de New York, ou le tuna melt, encore plus apprécié par The Infatuation. Service rapide, habitués du quartier.",
+   "services": [
+    "Resto"
+   ]
+  },
+  {
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "Horaires précis non publiés par les guides : vérifier sur Google Maps.",
+   "booking": "Réservation possible sur Resy.",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "id": "r992",
+   "name": "Old John's Luncheonette (diner et glaces maison, près du Lincoln Center)",
+   "category": "Restaurants & Cafés",
+   "zone": "Midtown",
+   "address": "148 W 67th St (entre Broadway et Amsterdam Ave), New York, NY 10023",
+   "hours": "Petit-déjeuner, déjeuner et dîner (relevé le 19 déc. 2026)",
+   "about": "Diner de quartier historique, rénové en 2021 : banquettes, enseigne « Ice Cream » en vitrail, glaces maison, burger épais, egg creams.",
+   "gfNote": "Rien de sans gluten signalé : demander.",
+   "priceNote": "Burger 16 $, tuna melt 14 $ (The Infatuation)",
+   "tags": [
+    "Perle cachée",
+    "Diner",
+    "Glaces",
+    "Brunch",
+    "Lincoln Center"
+   ],
+   "url": "",
+   "rating": "Recommandé par The Infatuation (meilleurs diners de New York, sept. 2025) et Time Out",
+   "verification": "Vérifié le 19 déc. 2026 : ouvert ; trajet à pied depuis le métro contrôlé contre les zones à éviter le soir ; The Infatuation (décor, plats, prix, Resy), Time Out (réouverture 2021)",
+   "sources": [
+    "https://www.theinfatuation.com:443/new-york/reviews/old-johns-diner",
+    "https://www.timeout.com/newyork/news/beloved-upper-west-side-diner-old-johns-has-reopened-with-a-fresh-new-look-062421"
+   ],
+   "mapsQuery": "Old John's Luncheonette (diner et glaces maison, près du Lincoln Center), 148 W 67th St",
+   "cuisine": "Américaine",
+   "placeType": "Restaurant",
+   "country": "US",
+   "pins": [
+    {
+     "lat": 40.77485,
+     "lng": -73.9826
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Le diner du quartier du Lincoln Center, rouvert en 2021 avec un décor rafraîchi mais fidèle : banquettes, comptoir, enseigne « Ice Cream » en vitrail, jazz en fond sonore et serveurs là depuis des années. Burger épais au cheddar blanc (16 $), tuna melt, pain de viande, French toast à la challah, et surtout les glaces et sundaes maison. Pratique avant ou après un spectacle au Lincoln Center.",
+   "services": [
+    "Resto"
+   ]
+  },
+  {
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "booking": "Sans réservation.",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "id": "r993",
+   "name": "Brooklyn Farmacy & Soda Fountain (ancienne pharmacie, Carroll Gardens)",
+   "category": "Restaurants & Cafés",
+   "zone": "Brooklyn",
+   "address": "513 Henry St (angle Sackett St), Brooklyn, NY 11231",
+   "hours": "Lun-jeu 14h-22h ; ven 14h-23h ; sam 13h-23h ; dim 13h-22h (Time Out, relevé le 19 déc. 2026)",
+   "about": "Vraie pharmacie d'autrefois transformée en soda fountain : tiroirs d'apothicaire, comptoir d'époque, sundaes, floats et egg creams.",
+   "gfNote": "Glaces et egg creams sans pâte ; garnitures (brownies, biscuits) au blé.",
+   "priceNote": "Milkshakes et sundaes autour de 6-15 $",
+   "tags": [
+    "Perle cachée",
+    "Goûter",
+    "Glaces",
+    "Typique NY",
+    "Brooklyn"
+   ],
+   "url": "",
+   "rating": "Recommandé par Time Out et ABC7 (relevé le 19 déc. 2026)",
+   "verification": "Vérifié le 19 déc. 2026 : ouvert ; trajet à pied depuis le métro contrôlé contre les zones à éviter le soir ; Time Out (adresse, horaires, carte), ABC7 (egg cream, décor d'époque)",
+   "sources": [
+    "https://timeout.com/newyork/restaurants/brooklyn-farmacy-soda-fountain",
+    "https://abc7ny.com/videoClip/17295722/"
+   ],
+   "mapsQuery": "Brooklyn Farmacy & Soda Fountain (ancienne pharmacie, Carroll Gardens), 513 Henry St",
+   "cuisine": "Américaine",
+   "placeType": "Café",
+   "country": "US",
+   "pins": [
+    {
+     "lat": 40.68414,
+     "lng": -73.9994
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      840,
+      1320
+     ]
+    ],
+    "1": [
+     [
+      840,
+      1320
+     ]
+    ],
+    "2": [
+     [
+      840,
+      1320
+     ]
+    ],
+    "3": [
+     [
+      840,
+      1320
+     ]
+    ],
+    "4": [
+     [
+      840,
+      1380
+     ]
+    ],
+    "5": [
+     [
+      780,
+      1380
+     ]
+    ],
+    "6": [
+     [
+      780,
+      1320
+     ]
+    ]
+   },
+   "desc": "Dans une ancienne pharmacie de quartier, avec ses tiroirs d'apothicaire en bois et son comptoir d'origine, on sert des egg creams, des floats (une quinzaine de parfums, dont hibiscus et cherry cola), des milkshakes et des sundaes géants comme le Bandana Split. Ambiance de quartier, familles et voisins. Métro F ou G à Carroll St.",
+   "services": [
+    "Café"
    ]
   }
  ]
