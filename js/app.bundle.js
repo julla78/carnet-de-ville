@@ -14710,6 +14710,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
             </span>
           </li>${(w.pauses || []).filter((p) => p.after === i + 1).map(pauseItem).join("")}`).join("")}
       </ol>
+      ${goodiesBlock(w)}
       <p class="hint">Marche effective \u2248 ${w.walkMinutes} min ; le reste du temps est pour regarder. Le trac\xE9 suit les rues et contourne les secteurs \xE0 \xE9viter ; Google Maps peut proposer un autre chemin : suivez plut\xF4t le trac\xE9 rose.</p>
       <div class="btn-row">
         <button class="btn btn--accent btn--small" data-plan-walk>\u{1F4C5} Je le cale</button>
@@ -14724,6 +14725,19 @@ Ce qui n'y figure pas sera perdu.`)) return;
     };
     if (!sheet5().open) sheet5().showModal();
     walkMap(document.getElementById("walkmap"), w);
+  }
+  function goodiesBlock(w) {
+    const g = (w.goodies || []).map((x) => ({ ...x, p: ref.places.find((p) => p.id === x.place) })).filter((x) => x.p);
+    if (!g.length) return "";
+    return `
+      <section class="walk-goodies">
+        <h3 class="walk-goodies__title">Bons plans en chemin</h3>
+        <p class="hint">En plus des pauses : les adresses du guide \xE0 deux pas du trac\xE9.</p>
+        <ul class="walk-goodies__list">${g.map((x) => `
+          <li><button class="stop__name stop__name--link" data-open="${esc(x.place)}">${esc(x.name)}</button>${isFav(x.place) ? `<span class="pause-tag pause-tag--fav">\u2665 dans mes favoris</span>` : ""}${GF_TAG[x.p.gf] ? `<span class="pause-tag">${esc(GF_TAG[x.p.gf])}</span>` : ""}
+            <span class="stop__note">Pr\xE8s de l'\xE9tape ${x.near}, \xE0 ${Math.max(1, Math.round(x.d / 80))} min du trac\xE9${x.p.placeType ? ` \xB7 ${esc(x.p.placeType)}` : ""}${x.p.about ? ` \xB7 ${esc(x.p.about)}` : ""}</span></li>`).join("")}
+        </ul>
+      </section>`;
   }
   function handleWalkClick(t, rerender2, openPlace) {
     if (t.dataset.walkF) {

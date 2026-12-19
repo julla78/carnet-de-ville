@@ -1,5 +1,10 @@
 # Journal des mises à jour
 
+## 19 décembre 2026 (v2.64.0 : bons plans en chemin dans les balades)
+- Demande de Julie : croiser les restos et cafés du guide avec les balades (ex. Shu Jiao Fu Zhou à Chinatown).
+- Chaque fiche de balade a un bloc « Bons plans en chemin » : fiches restos, cafés et bars du guide à moins de 200 m du tracé, hors pauses et étapes, pin à plus de 50 m (100 m au-delà de 60 m du tracé) d'une zone ; 6 au plus, cœurs, Sélection gourmande et Bons plans new-yorkais d'abord ; étape la plus proche et minutes depuis le tracé. Shu Jiao Fu Zhou (r347) ajouté d'office aux balades de Chinatown (w09, w105 ; déjà sur w10 et w41). 99 bons plans sur 34 balades (tools/walks_bonsplans.json, champ goodies).
+- Organisation des pages Balades et visiteurs : reprise par la future page visiteurs (autre chantier).
+
 ## 19 décembre 2026 (v2.63.2 : lieux fermés et niveaux de sécurité Voyage)
 - Demande de Julie : faire tout de suite les deux contrôles de la mise à jour bimensuelle.
 - Fermetures : listes mensuelles WhatNow de janvier à décembre 2026 (dont « 10 Beloved New York Restaurants That Closed Their Doors in 2026 », 17 déc.) croisées avec toutes les fiches, les balades et les pauses : aucune fiche concernée (Dinosaur Bar-B-Que fermé à Brooklyn en mai, celui de Harlem est ouvert). Statut Google Maps relu le 19 déc. pour 544 fiches et 82 pauses de balade : aucune fiche fermée définitivement ; Kimberly Spa (r689) toujours « fermé temporairement » (déjà signalé).

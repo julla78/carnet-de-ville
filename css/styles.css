@@ -1344,3 +1344,12 @@ details.passport > summary { cursor: pointer; font: 700 .92rem/1.3 var(--sans); 
 .bous-seance__link { display: block; font-weight: 700; color: var(--ink); text-decoration: none; margin-bottom: 8px; }
 .bous-seance__link span { display: block; font-weight: 400; font-size: .85rem; opacity: .75; }
 .visit-forms{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}.visit-forms a.chip{text-decoration:none;color:inherit;display:inline-flex;align-items:center}
+
+/* v2.64 : bons plans en chemin (fiche d'une balade) */
+.walk-goodies { margin: 14px 0 6px; padding: 12px 14px; border: 1.5px solid #F3C6D8; border-radius: 18px; background: #fff; }
+.walk-goodies__title { margin: 0 0 2px; font-size: 1rem; }
+.walk-goodies__title::before { content: "★ "; color: #B5175E; }
+.walk-goodies__list { list-style: none; margin: 6px 0 0; padding: 0; }
+.walk-goodies__list li { padding: 8px 0; border-top: 1px solid #f6e3eb; display: flex; flex-wrap: wrap; gap: 2px 6px; align-items: baseline; }
+.walk-goodies__list .stop__note { flex-basis: 100%; }
+

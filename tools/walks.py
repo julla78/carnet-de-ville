@@ -760,6 +760,7 @@ def main():
     ex, places = extras()
     routes = {k: v for k, v in json.loads((ROOT / "tools" / "walks_routes.json").read_text(encoding="utf-8")).items() if not k.startswith("_")}
     pauses = json.loads((ROOT / "tools" / "walks_pauses.json").read_text(encoding="utf-8"))["pauses"]
+    bonsplans = json.loads((ROOT / "tools" / "walks_bonsplans.json").read_text(encoding="utf-8"))["bonsplans"]
     for w in WALKS:
         if w["id"] in ex["removed"]:
             continue
@@ -775,6 +776,8 @@ def main():
             if rt.get("approach"):
                 w["approach"] = {k: rt["approach"][k] for k in ("station", "lat", "lng", "path")}
         w["pauses"] = [pause_for(x, places) for x in pauses.get(w["id"], [])]
+        # Bons plans en chemin : fiches du guide près du tracé (tools/walks_bonsplans.json, v2.64).
+        w["goodies"] = [dict(x, name=places[x["place"]]["name"].split(" (")[0]) for x in sorted(bonsplans.get(w["id"], []), key=lambda x: (x["near"], x["d"])) if x["place"] in places]
         legs = [walk_min(w["stops"][i], w["stops"][i + 1]) for i in range(len(w["stops"]) - 1)]
         # Marche réelle : longueur du tracé rue par rue (80 m/min), sinon estimation à vol d'oiseau x 1,3.
         w["walkMinutes"] = round(rt["m"] / 80) if rt else round(sum(legs))
