@@ -10,6 +10,8 @@ import { esc } from "./util.js";
 export const COUNTRIES = {
   KR: { name: "Corée du Sud", stripe: ["#FFFFFF", "#CD2E3A", "#0047A0"], tint: "#F3F4FA",
     svg: `<rect width="30" height="20" fill="#fff"/><path d="M11 10a4 4 0 0 1 8 0z" fill="#CD2E3A"/><path d="M11 10a4 4 0 0 0 8 0z" fill="#0047A0"/><g stroke="#000" stroke-width="1"><path d="M4 4l3 2M5 3l3 2M23 5l3-2M22 4l3-2M4 16l3-2M5 17l3-2M23 15l3 2M22 16l3 2"/></g>` },
+  PE: { name: "Pérou", stripe: ["#D91023", "#FFFFFF", "#D91023"], tint: "#FCEDEF",
+    svg: `<rect width="10" height="20" fill="#D91023"/><rect x="10" width="10" height="20" fill="#fff"/><rect x="20" width="10" height="20" fill="#D91023"/>` },
   CO: { name: "Colombie", stripe: ["#FCD116", "#003893", "#CE1126"], tint: "#FDF8E6",
     svg: `<rect width="30" height="10" fill="#FCD116"/><rect y="10" width="30" height="5" fill="#003893"/><rect y="15" width="30" height="5" fill="#CE1126"/>` },
   IN: { name: "Inde", stripe: ["#FF9933", "#FFFFFF", "#138808"], tint: "#FFF4EA",
