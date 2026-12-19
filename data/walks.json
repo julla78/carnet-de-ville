@@ -35,6 +35,7 @@
     "level": "jour",
     "text": "Ne pas venir à pied depuis 103 St (ligne 6) : le chemin coupe par Carver Houses, entre Madison et Park Ave (secteur à éviter le soir). Retour par le même chemin, ou en bus M1, M2, M3 ou M4 sur la 5e Avenue."
    },
+   "audience": "decouverte",
    "route": "on~wF`tjbM|B|Ar@d@BGBKDK?CENCJCFs@e@Qh@mBqAQh@eBmAGRPRF`@EZUP",
    "approach": {
     "station": "Central Park North (110 St)",
@@ -90,6 +91,7 @@
     "level": "soir",
     "text": "Très fréquenté de jour comme le soir. La nuit, restez sur les rues passantes et éclairées."
    },
+   "audience": "habitue",
    "route": "ubrwFvisbMC\\DDgAtC_@j@g@Ca@`@Gl@Rn@uBfGHFKXrBbBhBrADI??FDHF??DKhA~@uBfFGn@d@|B_Bx@FVOFzAhHkOhHLpAkPwABP",
    "approach": {
     "station": "W 4 St-Wash Sq",
@@ -173,6 +175,7 @@
     "level": "soir",
     "text": "Très fréquenté de jour comme le soir. La nuit, restez sur les rues passantes et éclairées."
    },
+   "audience": "decouverte",
    "route": "sprwFtdubMeCiLaCkAcJfBAKtIeBPQVLPS??HFrIkHLYdBfAnCuGFDHF??DKQOz@_CeBsA@a@MIdAoC_@y@a@_@D_@M[",
    "approach": {
     "station": "Christopher St-Sheridan Sq",
@@ -254,6 +257,7 @@
      "note": "Le cadrage le plus célèbre du Manhattan Bridge."
     }
    ],
+   "audience": "decouverte",
    "route": "qzjwFddrbM@WuAl@Mn@ODMl@gEdAcAzFo@dDER?Bg@zC??gAa@@MJe@l@HQG[AKd@CVpAf@yAfIF@eA|GCH??MES\\sKyDAF_WkJk@zBHPIzAdAh@IVFBNv@cAy@EWo@UQqBK]KEC_@c@UHgAiAsA[AoA{BGy@HkBY_AKDqAA?Q~@Ml@}@Fa@HcDJ]lBDFiE",
    "pauses": [
     {
@@ -328,6 +332,7 @@
      "place": "r096"
     }
    ],
+   "audience": "habitue",
    "route": "oghwFvpqbMhCcJzJbGmAjEc@W\\RDB??_CxIeBpFgBeACCGC??`AcDaAbDCHiDrLVNkDdLCHjAp@CNFFdCzAKIyBqAGGBOiAo@AABI??uCkBiNiIqCeBkF{COOEAoEzO}B}@GPME??ERoAc@eBfJgCaAIXOAiBu@u@fE",
    "approach": {
     "station": "Union St",
@@ -391,6 +396,7 @@
     "level": "soir",
     "text": "Très fréquenté de jour comme le soir. La nuit, restez sur les rues passantes et éclairées."
    },
+   "audience": "habitue",
    "route": "cxowFjntbMlB|A|@cCFFtAkDlAoD`Af@DKHDFUv@d@Xo@TBNc@wAo@fAuEfB`AP?~@eI_BcAFSqAq@m@u@aB{@Tg@d@sB?SGABk@Oi@La@Ma@a@Q@I}@U",
    "approach": {
     "station": "Canal St",
@@ -465,6 +471,7 @@
     "level": "soir",
     "text": "Très fréquenté de jour comme le soir. La nuit, restez sur les rues passantes et éclairées."
    },
+   "audience": "habitue",
    "route": "cspwFfxqbMbVvJS`A??zCnAVmAGEKE??BIgCgAf@iCQIBK[Ob@{BKGEA`@uB",
    "approach": {
     "station": "2 Av",
@@ -542,6 +549,7 @@
     "level": "jour",
     "text": "Sûre de jour mais moins le soir. Pour le jazz après la nuit tombée : restez sur Lenox Avenue et Frederick Douglass Boulevard, animés, et rentrez en taxi."
    },
+   "audience": "decouverte",
    "route": "gwaxFpkjbMk@]y@jC`G|DfC`BHW{FwDhB{F",
    "approach": {
     "station": "125 St",
@@ -615,6 +623,7 @@
     "level": "soir",
     "text": "Très fréquenté de jour comme le soir. La nuit, restez sur les rues passantes et éclairées."
    },
+   "audience": "habitue",
    "route": "yvrwFz~tbMJ_@vAu@xAtGpBcADPLG^bBLGFPh@Ue@yBfCmAtBdAJ@tCpA@L@Z@j@Ak@A[AM??aDsAuDmBgGuCmHhDm@cHaGjA",
    "approach": {
     "station": "Christopher St-Sheridan Sq",
@@ -690,6 +699,7 @@
      "note": "La plus longue prairie urbaine des États-Unis pour finir allongée dans l'herbe."
     }
    ],
+   "audience": "habitue",
    "route": "ucgwFpinbMHOj@IL]vC]b@QHdBO`BJPE\\sCzJhC|AGPzBvAw@vCjDnCDBHFmCdHII}C_CCCQI_CuAeBeAKIMG}BsA|FjDI`@LNlBdAlDrC[v@g@_@f@^Zw@HSFO@CfAuC|@_CFMrAqDrEsL@ATm@LmAn@o@fB~AdAb@nAT@cA",
    "approach": {
     "station": "Grand Army Plaza",
@@ -761,6 +771,7 @@
     "level": "jour",
     "text": "Rester sur Broadway, Columbus Ave et Riverside Drive ; le soir, éviter Amsterdam Ave entre la 84th et la 91st St (secteur à éviter)."
    },
+   "audience": "habitue",
    "route": "uj{wFxypbMKGd@}A_BgAH]uCkB]fAUCABEH_M{BgG{AuCgAeG_EGRyJyGFSyKqI}AbF_CyAABGR??qBsAKVgCaByCnJg@d@Nf@qAy@i@bB_Ak@WJOZ{A_B?QWK",
    "approach": {
     "station": "72 St",
@@ -845,6 +856,7 @@
      "note": "Le petit pont de pierre face aux tours de Central Park South : « Maman, j'ai encore raté l'avion », « Le Diable s'habille en Prada »."
     }
    ],
+   "audience": "decouverte",
    "route": "ie{wFlnobMDB\\TvAgENQf@Ob@]b@_AtA[l@e@b@qAx@eBr@s@Xy@BiCEoARuBg@MKSDW??b@Js@WWb@U@YPUFuAOS@y@fAa@XzAaB|ANJAJAHEXQSSG]Ng@VIEk@U{@k@iAGwAEU_@}@m@sAlApCLlBN`@Zf@HVJb@DP?XTJJV@LAJ??NJfXvH@Xb@Z@j@`@ZjA_@v@RVL?JXCrBXE^F|@z@KRHT`A?V?K?KQcArAy@NBf@W\\Z",
    "approach": {
     "station": "72 St",
@@ -908,6 +920,7 @@
     "level": "soir",
     "text": "Très fréquenté de jour comme le soir. La nuit, restez sur les rues passantes et éclairées."
    },
+   "audience": "decouverte",
    "route": "airwF`psbMRVH^^_@f@BNa@d@YvAYHKx@ELYHHtEqLHFPa@tBbBxAsD`CzAJS~B~AHQ|DvCRu@_B{@`@NFBl@aCNDnB{HxFcXXGFWNBjAsF",
    "approach": {
     "station": "W 4 St-Wash Sq",
@@ -983,6 +996,7 @@
      "place": "r043"
     }
    ],
+   "audience": "decouverte",
    "route": "w_swFj~sbMTjDcFfCdAfOKBj@pHmB^?JSDeCb@o@z@IGq@XwD_@ATiGk@@rA]hAZL@zHFd@ILcAC",
    "approach": {
     "station": "Christopher St-Sheridan Sq",
@@ -1041,6 +1055,7 @@
      "note": "Le cadrage de l'affiche de « Manhattan » (1979), Isaac et Mary assis face au Queensboro Bridge : la petite place au bout de la 58e rue, à l'aube ou au coucher du soleil."
     }
    ],
+   "audience": "decouverte",
    "route": "uhxwFvvmbMr@yBqBqATs@UOzFyQVJpBcG|A`AxEoNfC`Bl@kBw@m@",
    "approach": {
     "station": "Lexington Av/59 St",
@@ -1111,6 +1126,7 @@
      "note": "Le petit triangle arboré entouré d'anciens entrepôts de beurre et d'œufs."
     }
    ],
+   "audience": "habitue",
    "route": "u_pwFdjubM~@n@MdB[vHATpCXKdB~B\\ABKjBI~@kBOYEAA???B?@KX?P@KAEBKFM?EfCVVoDJ@JBLoBt@HHUbAL",
    "approach": {
     "station": "Franklin St",
@@ -1172,6 +1188,7 @@
      "note": "Le « fer à repasser » de 1902 et le parc où se poser sur un banc."
     }
    ],
+   "audience": "habitue",
    "route": "emswFjfrbMOObFcPqIwFJa@zAwEd@Ze@[{AvESOGP]YSf@WN[`Am@c@gGpROCY`@gCQCAI?A??A]hA{@k@",
    "approach": {
     "station": "14 St-Union Sq",
@@ -1262,6 +1279,7 @@
     "level": "jour",
     "text": "Sûre de jour mais moins le soir : le quartier compte plus d'agressions signalées que la plupart des balades du guide. Le soir, restez sur les avenues animées et rentrez en taxi ou en métro."
    },
+   "audience": "habitue",
    "route": "{~`xF`tibMdBfAHKxFrDpBqG??@EHWh@gBQKUO@q@Oa@QUeAk@CICKCOM][_@HYi@i@@SBGBGSWAMIy@IWJMLYFAJ@DD\\b@^VZAT^^@G?WAEQOMMAMBMMQIc@i@S?Yf@DLBHJfARVIb@h@h@IXZ^FPDJBNBJBHdAj@??PTHPDN@b@CLf@Zs@~BRP",
    "approach": {
     "station": "125 St",
@@ -1353,6 +1371,7 @@
     "level": "jour",
     "text": "Sûre de jour mais moins le soir : le quartier compte plus d'agressions signalées que la plupart des balades du guide. Le soir, restez sur les avenues animées et rentrez en taxi ou en métro."
    },
+   "audience": "habitue",
    "route": "kccxFdbibMUOUQGE??bAcDuC`JuA}@tA|@}@tCdBjAk@hBJHqA`EfFfDFJ]pAVL",
    "approach": {
     "station": "135 St",
@@ -1440,6 +1459,7 @@
     "level": "jour",
     "text": "Sûre de jour mais moins le soir : le quartier compte plus d'agressions signalées que la plupart des balades du guide. Le soir, restez sur les avenues animées et rentrez en taxi ou en métro."
    },
+   "audience": "habitue",
    "route": "wtcxFhhjbMFQ{CqBDOmFoD`A_DD?TDBHFDJOGLC@KOUEQ@MIeAfDgBeAELyFsDNc@mGcEfByFmGaEJ_@}B_BFQaUeOz@{@TT",
    "approach": {
     "station": "137 St-City College",
@@ -1499,6 +1519,7 @@
     "level": "jour",
     "text": "Sûre de jour mais moins le soir : le quartier compte plus d'agressions signalées que la plupart des balades du guide. Le soir, restez sur les avenues animées et rentrez en taxi ou en métro."
    },
+   "audience": "habitue",
    "route": "eofxFzehbMHKIEJYTLNGHeAG~@ADEDI@EAOKKXDKDMWO@k@",
    "approach": {
     "station": "163 St-Amsterdam Av",
@@ -1526,7 +1547,7 @@
    "zone": "Uptown",
    "title": "Fort Tryon Park et les Cloîtres",
    "theme": "Nature",
-   "duration": 30,
+   "duration": 60,
    "area": "Hudson Heights",
    "start": "190 St (ligne A), sortie par l'ascenseur côté Fort Washington Ave",
    "stops": [
@@ -1560,6 +1581,7 @@
     "level": "jour",
     "text": "Parc calme de jour. Pour repartir des Cloîtres, revenir à 190 St (ligne A) par le parc ou prendre le bus M4 devant l'entrée ; ne pas descendre à pied vers Dyckman St (secteur à éviter le soir côté Inwood)."
    },
+   "audience": "habitue",
    "route": "exjxFxkgbMEHs@a@]Fg@fC_HqEqB_ADq@g@SBMKE[y@K}@Sm@[]y@WcCwAwA@D`@?L?@Ab@?F@d@DDXN??XPGXIJMB??eAYi@Cm@ZOC??E^?BJBDYB[FEB@HIEUDJ?HIHKBCZA?CXKCDc@??NBl@[JA\\DdAX??LCHKFYYQ??EQESJm@a@AY?mADkEz@c@CmAi@mGuHa@Mo@AAl@~@?VV?b@OTe@C",
    "approach": {
     "station": "190 St",
@@ -1589,7 +1611,7 @@
     }
    ],
    "walkMinutes": 23,
-   "desc": "Trente minutes de jardins et de vues sur l'Hudson tout au nord de Manhattan : Margaret Corbin Circle, Heather Garden, Linden Terrace et The Met Cloisters."
+   "desc": "Une heure de jardins et de vues sur l'Hudson tout au nord de Manhattan : Margaret Corbin Circle, Heather Garden, Linden Terrace et The Met Cloisters."
   },
   {
    "id": "w27",
@@ -1632,6 +1654,7 @@
     }
    ],
    "season": "Halloween : West 69th Street est la rue la plus décorée de l'Upper West Side, foule le soir du 31.",
+   "audience": "habitue",
    "route": "_wzwFbvobMgK_HyEbOsNgJdDmKKGeDjKyF{D",
    "approach": {
     "station": "72 St",
@@ -1706,6 +1729,7 @@
     }
    ],
    "season": "Printemps : les cerisiers de Riverside Park (Cherry Walk, à partir de la 100e) en avril.",
+   "audience": "habitue",
    "route": "ep~wF`}nbMFFi@dBxB~AqC`JBLGTOFuAIu@SAUw@]m@i@?QaF_JiBkAqEs@oAk@aFuFsL_I@C@E@CCHABuA}@nBiGOIJ_@m@a@PQ",
    "approach": {
     "station": "96 St",
@@ -1792,6 +1816,7 @@
      "note": "Grands immeubles d'avant-guerre et petites boutiques de quartier."
     }
    ],
+   "audience": "habitue",
    "route": "i|zwFnlibM^iATs@PLHWw@e@Eo@RKJYCcAHGJON[FSJ]QM?APLc@nA[XyBuA]AeA~@Sg@Jb@FBMl@vBtAIVHHGXpBrAPL|BxA",
    "approach": {
     "station": "86 St",
@@ -1855,6 +1880,7 @@
     }
    ],
    "season": "Halloween : East 78th Street et les rues entre la 5e et Madison (67e-74e) sont très décorées.",
+   "audience": "habitue",
    "route": "ipywFl|lbMM@a@nAiWuPGPqBqAIPUMoBdGgFiD_@nAnJnGkB`GpBtAQj@JF??Pk@xGjE",
    "approach": {
     "station": "68 St-Hunter College",
@@ -1919,6 +1945,7 @@
      "note": "Entre la 2e et la 3e Avenue : maisons qui partagent un jardin intérieur à l'italienne ; Katharine Hepburn vivait au 244 East 49th."
     }
    ],
+   "audience": "habitue",
    "route": "cqxwFjfmbM|EmOtBrAV@HWdAr@l@CrAgEtBrAxEoNnGbETw@Uv@tJrGCd@DJhBnAO`AqC|I??nFlDlB{FxBtAiB`GRNGTXRj@l@d@^HJmEfN",
    "approach": {
     "station": "Lexington Av/63 St",
@@ -2002,6 +2029,7 @@
     }
    ],
    "season": "Fin mai et mi-juillet : depuis le pont de Tudor City, le soleil couchant s'aligne dans la 42e rue (Manhattanhenge).",
+   "audience": "habitue",
    "route": "i{uwF~hnbMnCfBKZC@BAJ[r@f@PX{BlHlBnAK\\IV??`G|DbBhAgBtFD@WnA]hAxBxAUt@JFsBnGKGIVIGgGnRcBgA",
    "approach": {
     "station": "Grand Central-42 St",
@@ -2078,6 +2106,7 @@
     }
    ],
    "season": "Halloween : West 21st et 22nd Streets entre la 8e et la 10e Avenue sont très décorées.",
+   "audience": "habitue",
    "route": "y|twFz{tbM[bAHYPLB@??~AgF}AcALa@WOM^yE{CaFtOIGUp@gC_Bc@rA??m@a@@IZVJDpBpANJDJCDq@a@",
    "approach": {
     "station": "23 St",
@@ -2147,6 +2176,7 @@
     }
    ],
    "season": "Halloween : West 10th et West 11th Streets entre la 5e et la 6e Avenue rivalisent de décorations, et la grande parade du Village remonte la 6e Avenue le soir du 31.",
+   "audience": "habitue",
    "route": "ymrwF|gsbM}DdM`Ax@CHcAw@CJ??IGsBtGs@Ty@DeBv@KqA??GBEe@??I@HADd@FC??BADCCWBVEBC@??K}ADEJ{@SMxFuQaBgA",
    "approach": {
     "station": "W 4 St-Wash Sq",
@@ -2216,6 +2246,7 @@
      "note": "La jetée des couchers de soleil, pelouses et bancs face au New Jersey."
     }
    ],
+   "audience": "habitue",
    "route": "gpswFvbubM?gFhC_@G@j@rHv@OJnBnAJ@NxKbADZTDhFb@aBOgCSaD[RjC@F@R??bDh@BTtB\\jAfNKtBSr@",
    "approach": {
     "station": "14 St / 8 Av",
@@ -2292,6 +2323,7 @@
      "note": "Rue pavée et plus calme ; au 126, la librairie-café Housing Works, tenue par des bénévoles."
     }
    ],
+   "audience": "habitue",
    "route": "izpwFfetbMOOMT}EyD_AzBABCF??QOAFABgEeDdEdDBC@G??PNdAgC??|ExDFKDIpFhEhCuGTe@JH??x@cCJHoSiP",
    "approach": {
     "station": "Canal St",
@@ -2369,6 +2401,7 @@
     }
    ],
    "season": "Septembre : la fête de San Gennaro sur Mulberry Street (11 jours). Décembre : guirlandes sur Mott et Elizabeth.",
+   "audience": "habitue",
    "route": "kppwFdbsbMIj@KFEV}C{@IVDKBKt@_CnCv@UbBKFCRABrSfGs@dDhBp@",
    "approach": {
     "station": "Spring St",
@@ -2437,6 +2470,7 @@
      "note": "On descend Hudson Street jusqu'à Lindens pour la pause."
     }
    ],
+   "audience": "habitue",
    "route": "cpqwFvdubM`@qJqBk@pBj@nC|@a@dJb@TpBPALJ@MnCN@OzC`CV",
    "approach": {
     "station": "Houston St",
@@ -2518,6 +2552,7 @@
      "note": "La maison du saxophoniste (1950-1954), face au parc."
     }
    ],
+   "audience": "habitue",
    "route": "carwFv{qbMIqDOe@n@uBy@g@l@^JFJFrBvAUO}AgAPo@IIpDcLIGlEmN`C~A\\gAz@Cf@]GgA[o@tAiEKGL_@aBeA",
    "approach": {
     "station": "Astor Pl",
@@ -2603,6 +2638,7 @@
     }
    ],
    "season": "Les jardins ouvrent surtout le week-end, d'avril à octobre (horaires affichés à chaque grille).",
+   "audience": "habitue",
    "route": "wipwFnlpbMGNeFaD_E`MIGENu@e@Uv@MGLFTw@y@k@L]yByAnA}DFD^I?E@EAJg@BfBsFeJcG[~@IGGP??JFKGj@gBDOfFdD",
    "approach": {
     "station": "2 Av",
@@ -2676,6 +2712,7 @@
     "level": "soir",
     "text": "Très fréquenté de jour comme le soir. La nuit, restez sur les rues passantes et éclairées."
    },
+   "audience": "habitue",
    "route": "i`pwF|qrbMl@mC|PbHDI~KfECuAi@O^NH???C}@GGiR{HH_@\\J@GpEhB|BuKRFNi@d@Pj@sC`@P",
    "approach": {
     "station": "Grand St",
@@ -2762,6 +2799,7 @@
      "note": "Le petit square de l'ancien port, sous les tours."
     }
    ],
+   "audience": "habitue",
    "route": "yulwF|xvbMF?gApAiAd@qGo@?iAWAA?A?]I?OMOSBEN@GBGDCL?HFBF?N`@HB@H?H???BiA|AOHc@nAOFyH`@Bi@cDGIGDQ[gAt@_@mAqAuBWwA",
    "approach": {
     "station": "Bowling Green",
@@ -2832,6 +2870,7 @@
     }
    ],
    "season": "Printemps : les cerisiers de la promenade ouest fleurissent en avril, souvent plus tôt qu'à Central Park.",
+   "audience": "habitue",
    "route": "qevwFnflbM\\ZSb@KR??FDJJKKGE]r@iCiCWJ[Ai@c@wAU_A_@oCuC{P_ODc@o@s@eD{By@WeC{B}@aBgB}AsBoCSe@KsAM@Kk@_FyHoFaCDUe@]yCqEsQuOSi@UsCOe@kGaGuDwFwAuAIg@OYkDaCiBEkAr@iBg@e@AId@WG",
    "pauses": [
     {
@@ -2882,6 +2921,7 @@
     }
    ],
    "season": "De Thanksgiving au 1er janvier, de 17 h à 21 h environ ; éviter les samedis soir, très bondés.",
+   "audience": "habitue",
    "route": "e}{vFj`wbMBBLL@@AAQQBCFMyA}ADO|HhI`CsE",
    "pauses": [
     {
@@ -2944,6 +2984,7 @@
      "note": "La grande rue résidentielle, brownstones et magnolias au printemps."
     }
    ],
+   "audience": "habitue",
    "route": "}xiwFpzsbMHBn@qCFBBMlBt@??DMTJ|@wDvIdD~CyPiI_DGR??yFyB_C|JMCuAi@q@tC?AGCQGCIBICHBHXLn@oC@EbBl@ADbCz@",
    "approach": {
     "station": "Bergen St",
@@ -3027,6 +3068,7 @@
     }
    ],
    "season": "Halloween : Carroll Gardens est l'un des quartiers les plus décorés de Brooklyn. Décembre : crèches et guirlandes dans les jardins.",
+   "audience": "habitue",
    "route": "qehwFptrbM|CuKgC_BcDbLVNmDpLQLw@pCXP?VHHGTFUDBDALMZLu@xDTHAP|Bz@ETlDrAcBjJFB",
    "approach": {
     "station": "Carroll St",
@@ -3111,6 +3153,7 @@
     }
    ],
    "season": "Décembre : couronnes et guirlandes sur toutes les portes ; Halloween très fêté sur Willow et Pierrepont.",
+   "audience": "habitue",
    "route": "cjlwFp~rbMlBt@EVRJnFrBNDDInBr@DKLDh@mCvJpDHWP@rBt@VJlBr@hBp@DByAk@CLUIuArH",
    "approach": {
     "station": "Clark St",
@@ -3187,6 +3230,7 @@
      "note": "Le campus et son jardin de sculptures, ouvert aux promeneurs."
     }
    ],
+   "audience": "habitue",
    "route": "yfiwFzdobMi@FDx@@DmANSoDAO??SeD?K??D?rEi@eFj@Sa@{AhFuTlCWRi@Bi@jCc@x@e@TY@a@MS[MHs@v@M@c@GJq@GZCTb@FLAVSZc@LIIkA^{A~@cBxAL\\aBDwAMo@l@_ABi@NCN{JLATmQ[wE??KBO@??AM_AmPqBVu@u@M}BG@gAcB",
    "approach": {
     "station": "Lafayette Av",
@@ -3271,6 +3315,7 @@
     }
    ],
    "season": "Halloween : la maison à l'angle d'Argyle et Albemarle et tout le quartier entre Albemarle et Cortelyou sont spectaculaires.",
+   "audience": "habitue",
    "route": "gl`wFltmbMmANEMS?oAoDO@mAiDaSvB]D}LrApMwAOuCLC`k@mGxC|HB?VAoLnAWFBJkJdAfA~C",
    "approach": {
     "station": "Cortelyou Rd",
@@ -3351,6 +3396,7 @@
      "note": "Une des plus jolies rues du quartier, arbres et perrons."
     }
    ],
+   "audience": "habitue",
    "route": "mfewF`ambMh@@`@ZNMFQAw@a@oAtE{CrM}HhBKAq@jBGi@cUrBMjCMVC@@yG\\ECkCR",
    "approach": {
     "station": "Prospect Park",
@@ -3413,6 +3459,7 @@
      "note": "La rue polonaise : boulangeries, épiceries et charcuteries."
     }
    ],
+   "audience": "habitue",
    "route": "qyqwFjgkbMp@nOgGl@sCTv@nQ\\TD[j@A?SHG^JVIu@cQ{@yR~B{@?a@xBs@rCuA",
    "approach": {
     "station": "Greenpoint Av",
@@ -3489,6 +3536,7 @@
     "level": "jour",
     "text": "Sûre de jour. Rester sur Hancock St, Jefferson Ave et Halsey St ; ne pas monter vers Herbert Von King Park ni Marcus Garvey Blvd (secteur à éviter le soir)."
    },
+   "audience": "habitue",
    "route": "{zhwFjuibM??B^dAnR??@D@`@qC\\vBWXEkE}v@pC_@",
    "approach": {
     "station": "Nostrand Av",
@@ -3545,6 +3593,7 @@
      "note": "Pelouse au bord de l'eau, kayaks gratuits l'été."
     }
    ],
+   "audience": "habitue",
    "route": "i|gwF~ovbMuAeBcBpCGIMP??IK??HJa@r@FFGJ~DdFGJPV{DrGjEnFGJ`BnBCHCB??HHaAfB}@DMNS@?b@",
    "pauses": [
     {
@@ -3615,6 +3664,7 @@
     "level": "jour",
     "text": "Sûre de jour mais moins le soir : le quartier compte plus d'agressions signalées que la plupart des balades du guide. Le soir, restez sur les avenues animées et rentrez en taxi ou en métro."
    },
+   "audience": "habitue",
    "route": "gmuwFt`_bM]yGyEf@?KwAP]Me@mJQIQiDwVfCAGY?IwBMqAI@SmDmGn@QcDPbDUD@P]Db@pIxAMFN~BYF~@",
    "pauses": [
     {
@@ -3671,6 +3721,7 @@
     }
    ],
    "season": "Printemps et automne, quand les jardins et les haies sont au plus beau.",
+   "audience": "habitue",
    "route": "ggpwFnruaMjAn@`@uAlAj@cA|DxBlAT[VD@FDB??Xo@fAc@pAMa@Ho@BcA^CBCBEBCFGRCJM`@UMUZyAw@YOOGsCzKl@\\a@xAWC",
    "approach": {
     "station": "Forest Hills-71 Av",
@@ -3741,6 +3792,7 @@
     "level": "jour",
     "text": "Sûre de jour mais moins le soir : le quartier compte plus d'agressions signalées que la plupart des balades du guide. Le soir, restez sur les avenues animées et rentrez en taxi ou en métro."
    },
+   "audience": "habitue",
    "route": "c_nwFlccbMlKnKdAuBNFtAqCfElE~A_DvEvEtI}PFFxAsCJJDMxKvKk@gLJQeAqRyD{DfA{B",
    "approach": {
     "station": "Seneca Av",
@@ -3798,6 +3850,7 @@
      "note": "Pelouses, jetée et vue sur tout Midtown."
     }
    ],
+   "audience": "habitue",
    "route": "omuwF|zibMvNhDlC|GdEdJhA`DtCvGv@rA}Cm@y@VKCCToBe@aApIMCOzAuCq@CL{FsAs@hGMI]lBAz@Nj@d@j@d@JD`@f@Dh@IzA\\x@SPDl@f@|AnCNU|@bA|B|@p@LPBL@F@PQTD",
    "approach": {
     "station": "Vernon Blvd-Jackson Av",
@@ -3872,6 +3925,7 @@
     }
    ],
    "season": "Été : la grande piscine publique d'Astoria Park (1936), gratuite.",
+   "audience": "habitue",
    "route": "cyzwFj~bbMlA|A}_@xm@\\n@Cn@Mj@gA`AUr@QlBb@HT@T@??Hp@N\\|@nALNX`@??BEiB{BCEKWIq@UAUAc@Ie@Ji@_@[h@lGjI",
    "pauses": [
     {
@@ -3943,6 +3997,7 @@
      "note": "L'enseigne lumineuse sous le métro aérien."
     }
    ],
+   "audience": "habitue",
    "route": "giuwFnhdbMmQuBQqA\\G|AuX?AeBS??OnCNkC?C??dBRZHp`@vEv@tDPBRdAGlAAR??ZPd@jB]lG",
    "approach": {
     "station": "46 St-Bliss St",
@@ -4024,6 +4079,7 @@
     }
    ],
    "season": "Halloween : Bank, Perry et West 11th Streets sont très décorées. Décembre : couronnes sur toutes les portes et sapins vendus sur les trottoirs.",
+   "audience": "habitue",
    "route": "iwrwFx_tbMk@d@{@Nj@lH\\rAOf@VvCGCc@f@uAZ@J}NpCiCb@E?E?AlC@mCJ?hCc@`Ce@I@AIAI??G@oB\\nB]FA??@HzMkC|HvDvBvJ_@cBx@a@",
    "approach": {
     "station": "W 4 St-Wash Sq",
@@ -4089,6 +4145,7 @@
     }
    ],
    "season": "Avril : les cerisiers de Sakura Park et de Riverside Park. Décembre : le grand concert du Nouvel An à la cathédrale.",
+   "audience": "habitue",
    "route": "um`xFd_mbMIGHWIGFY}B{Ag@]????nAaEO`@s@~BGPCL??{@k@KXKIIViCcB_AvCoG{Dg@zAOKOKMKQKCACC??Sp@a@WAQ@PM`@OIq@rB[EOd@iBmAYz@iBiAGROKgAxCsA}@mApDSMQM??EJoCiBMJa@{@k@a@FQgDyB^}@",
    "approach": {
     "station": "Cathedral Pkwy (110 St)",
@@ -4156,6 +4213,7 @@
     "level": "soir",
     "text": "Parc calme et fréquenté de jour. Après la nuit tombée, évitez les allées boisées et sortez par les grandes entrées."
    },
+   "audience": "habitue",
    "route": "mr~wFfrkbM]`@w@Ci@^Ep@t@bAb@hAVXKj@QRKzAe@jBA~@Qf@[Pa@GaBcCaAc@GmAO[YIk@l@k@E@u@k@yA~@yAKwBTKjAZd@\\d@?`@iBMi@A?UKOMGEUa@AW?N@FJTHJ\\THM?]YMc@_B]Es@e@LSq@y@Uu@SHGcAiAj@u@Iy@i@q@kAPe@Bw@v@cEt@mBPaBXDBYTB",
    "approach": {
     "station": "Central Park North (110 St)",
@@ -4222,6 +4280,7 @@
     }
    ],
    "season": "Décembre : les sapins illuminés des terre-pleins de Park Avenue.",
+   "audience": "habitue",
    "route": "un|wF||jbMuBvG}BuAOb@UOIRJFmBdGJFQh@xFtDfBlATNuBvGIGsBsAfBhAtBuG",
    "approach": {
     "station": "96 St",
@@ -4306,6 +4365,7 @@
     "level": "soir",
     "text": "Très fréquenté de jour comme le soir. La nuit, restez sur les rues passantes et éclairées."
    },
+   "audience": "habitue",
    "route": "_kxwFtdrbMTq@vFrDxEaOfBjAwE~NvFvDIVrCnBKXPL",
    "approach": {
     "station": "50 St",
@@ -4382,6 +4442,7 @@
     }
    ],
    "season": "Automne : le lierre de la 11e rue et les arbres de la Greenway, de mi-octobre à mi-novembre.",
+   "audience": "decouverte",
    "route": "u}vwF`iubM`ElCfA^vSvFr@KL|A~AUvAN|Aw@RUFFJ_@pQfBdGx@f@DDGhEb@RNlBTJDeAfDt@f@lA^XGpAaEtC^jAz@dEtA|Pj@FWZINLFXdDJdADpAHd@B?NGvD??HBNKYF??FwD?OwBMeAEGw@DiBsB_XK?_Ck[D[dJuEAo@|@g@CI",
    "approach": {
     "station": "34 St-Hudson Yards",
@@ -4450,6 +4511,7 @@
     "level": "soir",
     "text": "Très fréquenté de jour comme le soir. La nuit, restez sur les rues passantes et éclairées."
    },
+   "audience": "habitue",
    "route": "e`rwF`otbMJJe@}BcA{@y@~Bd@lCKFDT@B?@kCnAbD}ABAZ|A",
    "approach": {
     "station": "W 4 St-Wash Sq",
@@ -4528,6 +4590,7 @@
     "level": "soir",
     "text": "Très fréquenté de jour comme le soir. La nuit, restez sur les rues passantes et éclairées."
    },
+   "audience": "habitue",
    "route": "uqpwFxwrbMlCr@pEaUp@{Cd@aCFWf@cCJk@d@yBp@eD?CDQ@C_BxHqEiB??s@lDpEjBHDGV|ErBe@zB",
    "approach": {
     "station": "Bowery",
@@ -4613,6 +4676,7 @@
      "place": "r096"
     }
    ],
+   "audience": "habitue",
    "route": "{{jwFbjsbM|@uJxIdD{EnXNGFWTBh@[b@Gb@i@@TQd@Y|ASbACNU\\@RIZCPQ~@GX?LOl@gAfC}AjC@z@KJQJCF?XAF@a@BG\\WA{@x@qAb@y@l@kAX{@Nm@f@uC@GCKLMFO@G@Gl@aDHUFOAUbHw_@",
    "pauses": [
     {
@@ -4663,6 +4727,7 @@
      "note": "La rue des cafés : bistrot français Bar Tabac, et la librairie Books Are Magic un peu plus bas."
     }
    ],
+   "audience": "habitue",
    "route": "gmiwFtyqbMAHfBdACRrC~AiDrLKAcErNq@WGNQCsBbJ_PcGiCeAbBiJdBl@BQ~Bz@JMpBt@jBuGJ?dBgGFB",
    "approach": {
     "station": "Bergen St",
@@ -4725,6 +4790,7 @@
     }
    ],
    "season": "Halloween : les perrons des rues entre la 7e Avenue et Prospect Park West se couvrent de citrouilles et de décors.",
+   "audience": "habitue",
    "route": "{agwF~kobMxBpA`DbC`AiCeDiCbAoDrDpCxHgSFaATYe@m@c@[_C]k@}@c@Ug@o@s@Y[c@gAQU|@YLk@pAsAz@gAd@eAPgCGGP_AWYvA",
    "approach": {
     "station": "7 Av",
@@ -4783,6 +4849,7 @@
     }
    ],
    "season": "Ouvert tous les jours, gratuit ; en hiver, de 8 h à 17 h (portes fermées pile à l'heure). Printemps : magnolias et cerisiers.",
+   "audience": "habitue",
    "route": "yadwFfbsbMz@Sf@SBHh@MlACpAi@FVg@l@Qf@Gn@P@d@~@PX??JWVDFIV{AOhAGPGHM@IGKVw@yAwAIg@c@SYM[CIcBf@iCvD}EkFrFuKIIBQqAeBzFaLII",
    "approach": {
     "station": "25 St",
@@ -4856,6 +4923,7 @@
      "note": "Le grand parc des habitants : joggeurs, chiens et marché fermier le samedi."
     }
    ],
+   "audience": "habitue",
    "route": "o~nwFz|mbMHi@aIsCoBoBETUOIL_@@l@oAtBaLoCwCkCwCBIKO_PiQ~CaGQUFMyAaBFMmBsBtCuFSSFK{EoFCe@_@kA{CsCl@c@Ro@EA",
    "approach": {
     "station": "Bedford Av",
@@ -4942,6 +5010,7 @@
     "level": "jour",
     "text": "Sûre de jour mais moins le soir : le quartier compte plus d'agressions signalées que la plupart des balades du guide. Le soir, restez sur les avenues animées et rentrez en taxi ou en métro."
    },
+   "audience": "habitue",
    "route": "{`mwF~jdbMIKFMsEwEbJ{QvEzEPREHjAhAGLlEhEqAvCFJsArCHHsIzQ~@bGPHCVM@IOqEEeJ}IMVKI",
    "approach": {
     "station": "Jefferson St",
@@ -5006,6 +5075,7 @@
      "note": "La rue commerçante : épiceries italiennes et pâtisseries libanaises."
     }
    ],
+   "audience": "habitue",
    "route": "_l`wFbr{bM`B{HRK\\cBvBVJj@bAp@|GbCbAPjAt@bB?bAx@Nd@Z\\zIfDhA@f@LnBtAhAf@jCh@l@f@fAb@p@K\\y@tDu@BUr@ElALhAqHX?NeAlBkMBQ??lBj@FOJ?tBkNFBDUnBl@DQlErAtBkN",
    "approach": {
     "station": "Bay Ridge Av",
@@ -5063,6 +5133,7 @@
     }
    ],
    "season": "Été : cinéma en plein air gratuit à Socrates Sculpture Park.",
+   "audience": "habitue",
    "route": "}gzwF~{fbM]v@BhBINR`BTl@TXXL^H??Ml@CBPq@F@H@tD~@fCzAzClDvF`@Tn@SZq@p@dAmARB`ApDNBDPBD|BhAK`@o@o@",
    "approach": {
     "station": "Astoria Blvd",
@@ -5121,6 +5192,7 @@
     }
    ],
    "season": "Printemps et automne pour les jardins ; en hiver, les serres de Wave Hill restent chaudes et fleuries.",
+   "audience": "habitue",
    "route": "y~rxFv}bbMmAECGLuBVcAaGw@PcAQbA~G|@hF|@hC~@zDNRm@j@FJR|AiApB?`FbAnCRj@PLXJDpJjCrSlBp@b@pAzAlH~JGnAh@Zj@Fx@l@fAVlJfEbGfHl@`BC|Bd@fDLpBIv@c@f@QBAQj@_@J_AMkBg@cDH`Ee@_Ba@]a@A",
    "pauses": [
     {
@@ -5171,6 +5243,7 @@
     "level": "soir",
     "text": "Très fréquenté de jour comme le soir. La nuit, restez sur les rues passantes et éclairées."
    },
+   "audience": "habitue",
    "route": "qluwF~xrbMpFyPsJmGrDuLGETq@UQ",
    "approach": {
     "station": "28 St",
@@ -5247,6 +5320,7 @@
      "note": "La promenade face à la Statue de la Liberté, jusqu'au sud de Manhattan."
     }
    ],
+   "audience": "habitue",
    "route": "moowFtkwbMQMFg@i@S@k@BGHD`@mAx@s@TBhAv@Z}@`@RxDnC]~@XRd@oAj@^N?FO@G??|B|Ap@yB~@NXb@\\Pn@B\\Kh@g@VJ`@MNYA_@d@UvKzCtFhDLS|@j@x@ThB~@lA|@ED",
    "approach": {
     "station": "Chambers St",
@@ -5310,6 +5384,7 @@
     }
    ],
    "season": "Avril : les cerisiers du Jardin botanique voisin. Décembre : grand sapin et illuminations sur Grand Army Plaza.",
+   "audience": "habitue",
    "route": "iigwFtlnbMuCjBSSgCdB]`BcB`G??B@HDFDqC}Aj@eDqDaABOuCu@zBkQ??tQtE^y@r@{@x@o@bAc@zB]jDTP{DHQHu@JB~@kHLs@jAiFBK??NLj@@XXdCn@NARUd@_DaB_@BSEA",
    "approach": {
     "station": "Grand Army Plaza",
@@ -5386,6 +5461,7 @@
     }
    ],
    "season": "Été : bateaux, terrasses et coucher de soleil sur l'eau. Hiver : l'île est calme, beaucoup de restaurants réduisent leurs horaires.",
+   "audience": "habitue",
    "route": "mtjxFhqkaMf@oBp@{@`c@qXdCw@_ByKAI??HC|AnKtBk@BR~EqADVNjAxAa@yA`@UcBzC}@`s@iRXnAdDy@VW",
    "pauses": [
     {
@@ -5445,6 +5521,7 @@
     }
    ],
    "season": "Automne : les chênes de Forest Park changent de couleur fin octobre.",
+   "audience": "habitue",
    "route": "m_nwFl`saM|@CLQcB{CHIvAhCt@j@AL`Cv@lDnCeBhJe@|@e@VN~@b@t@fBnAENJHCFhH}BXhB",
    "approach": {
     "station": "Kew Gardens-Union Tpke",
@@ -5511,6 +5588,7 @@
     }
    ],
    "season": "Fin d'après-midi : le coucher de soleil sur Little Neck Bay.",
+   "audience": "habitue",
    "route": "iqywFfccaMe@k@GFGIaF|Cm@VkJ~CSw@E@i@sDaD~@gCtAsCv@kBRqG|Bv@dIhCI`@tEzBo@@Ht@k@h@q@PcAJ_Cf@Il@HBMhAXn@IxCqCZy@TuBdKoDlFmKp@k@hEyBj@g@~@wBhAkBe@qIt@Mn@k@",
    "pauses": [
     {
@@ -5563,6 +5641,7 @@
     }
    ],
    "season": "Été : concerts en plein air à Snug Harbor. Toute l'année : le coucher de soleil sur le ferry du retour.",
+   "audience": "decouverte",
    "route": "igawFnlbcMzBdHtAjBF`AYRL`@`AjC^W~B|GgAt@BNGD@NMF\\jDaLdIN`Fc@XDLID?@HG`IlZbC\\WjEm@Cj@vCCRgAb@_BdB{E|A~BvNo@LBN??sAXA@IBxAnJd@nF\\lH\\tSeBjM",
    "pauses": [
     {
@@ -5617,6 +5696,7 @@
     "level": "soir",
     "text": "Parc calme et fréquenté de jour. Après la nuit tombée, évitez les allées boisées et sortez par les grandes entrées."
    },
+   "audience": "habitue",
    "route": "mfewF`ambMh@@`@ZV_@j@b@Lb@hAfAlAV^T|@|Aj@`@j@z@NB??TIJMXq@JMz@a@o@TKJKLKXMVa@VI|B`@nBcCrF]Zc@FaAv@eBUgCgBeA~B]@Yj@c@k@k@Kc@HY^qAVo@p@q@jBw@LcAlA]dA}@rEm@`@k@BSvB",
    "approach": {
     "station": "Prospect Park",
@@ -5682,6 +5762,7 @@
     }
    ],
    "season": "L'île est ouverte toute l'année ; d'avril à octobre, hamacs, vélos et food trucks.",
+   "audience": "habitue",
    "route": "mkiwF~subMWg@dA{@jHjNcAhAf@g@rAaBj@Rv@HX{BXc@hPdSNt@Ef@eD`Gi@l@c@EMdA}BjCYi@xGjMZt@MR",
    "pauses": [
     {
@@ -5734,6 +5815,7 @@
     }
    ],
    "season": "Été et automne : coucher de soleil sur la baie depuis les remparts.",
+   "audience": "habitue",
    "route": "yk~wFp{haM|@MNcAb@qCBKRMdD}BeD|Bm@nFLhEd@vArCxBrCdDy@fDv@`B~@hCf@fD`@hGNbIGdD`@AnAVX~CVhA`AbBUxCh@p@r@w@?q@{AwDo@aCk@_E[sEIiGH_HMiF@sA@i@@K@M??lD~@FSVDlCyHnAyAhA}@vZiS`JqFfAe@jBIzGfBh@B`v@}JlCe@nDsAl[}M",
    "pauses": [
     {
@@ -5806,6 +5888,7 @@
     "level": "soir",
     "text": "Très fréquenté de jour comme le soir. La nuit, restez sur les rues passantes et éclairées."
    },
+   "audience": "decouverte",
    "route": "iquwF`fqbMy]mUCFMIA@ABK\\AFABBK@AH[BE{BeBvCoJQMfAiDCQsAeAn@oB|@l@`@T`CoHt@cC?Ae@|AaCyAEPcFeDIPWOkArDgBeAe@|A_@KaBeAM`@UOGT{FuD_ClHeFcDeCbIbBjAwAnEVRGRrA|@",
    "approach": {
     "station": "34 St-Herald Sq",
@@ -5897,6 +5980,7 @@
      "place": "r337"
     }
    ],
+   "audience": "decouverte",
    "route": "kgtwFrbrbMkC{A?BQd@j@kBd@HCg@HE_@aAQAE]ICHB@CBELCLuAb@}@nCfB{A~E~GvAlA}D??\\R]S??mA|DGLfPzC",
    "approach": {
     "station": "23 St",
@@ -6005,6 +6089,7 @@
      "place": "r702"
     }
    ],
+   "audience": "decouverte",
    "route": "wzlwF`nwbMZe@Bs@Oe@WSHa@s@QAwB_@{As@{@EWUBMu@u@AMu@qBu@a@a@I]aA[KIT?u@c@BIwDoC|AwEeAk@AF@GgB}@DIIIDGyAyAkChFjA|@Od@GECNAADMFDJ[@E@CqFcEqCeC}EqDmBlFTNMj@tAv@m@rBJFk@nBzBh@Ut@_@UaAzC",
    "approach": {
     "station": "Bowling Green",
@@ -6069,6 +6154,7 @@
      "place": "r311"
     }
    ],
+   "audience": "decouverte",
    "route": "_unwF`iubMJH~@wBQ{@a@aAvD}EtXi_@p@oALArNsRzAwBDQb@a@zIqLrIyLwOa@CQoBG@wFQzLHTQhAC|BDTIvHTp@R\\BD^h@DHZ@hArAIfAb@TB^JDJ\\PpBn@TDVbAx@",
    "approach": {
     "station": "Brooklyn Bridge-City Hall / Chambers St",
@@ -6159,6 +6245,7 @@
     "level": "soir",
     "text": "Très fréquenté de jour comme le soir. La nuit, restez sur les rues passantes et éclairées."
    },
+   "audience": "decouverte",
    "route": "yfowFratbMwAo@fAuEfB`AP?`AmHKKAAeAo@??o@jC_FgCIRUKo@dCSIGTsDoBo@hC{BiAeC_AwWyH",
    "approach": {
     "station": "Canal St",
@@ -6242,6 +6329,7 @@
     "level": "soir",
     "text": "Très fréquenté jusque tard dans la nuit. Garder son sac fermé devant soi, refuser les personnages costumés qui réclament de l'argent après une photo, et rentrer par les avenues éclairées."
    },
+   "audience": "decouverte",
    "route": "cuwwFpfqbMKf@JB]bA~BzAi@bBJF??dBjAeBkAaCpHqAy@IVk@_@MZIGm@jBKIl@kByFsDTy@cBgAKGtAiE",
    "approach": {
     "station": "Times Sq-42 St",
@@ -6328,6 +6416,7 @@
      "place": "r717"
     }
    ],
+   "audience": "decouverte",
    "route": "gltwFpbvbMH`@QLVJVCrAeEg@GL}BHBBMdCj@FSL@`A_DdDJD????B?J@`@k@Cj@BAm@Gi@?qG??u@]qGcEiFmDIE??cFzOjCfBGXsGiECImAy@GDoReMc@rAm@a@@IeB}@QWkBoAg@M{L}Hg@Mu@@}BlAwDsCYv@Jz@",
    "approach": {
     "station": "14 St / 8 Av",
@@ -6412,6 +6501,7 @@
     "level": "soir",
     "text": "Très fréquenté de jour comme le soir. La nuit, restez sur les rues passantes et éclairées."
    },
+   "audience": "decouverte",
    "route": "airwF`psbMRVH^RPCZHVXJTQ`@^^x@EL~BfBFUcBwAhAwCUSMXy@c@w@NSUWG]FSXI_@GOKG??AAQEaBcAIQ}@g@pBuGQOBMkEsDUSDO{AoAjD_LvBXbAaDLBJ]`CPDM~GvA",
    "approach": {
     "station": "W 4 St-Wash Sq",
@@ -6494,6 +6584,7 @@
     "level": "jour",
     "text": "Sûre de jour mais moins le soir : hors saison et après la fermeture des manèges, le boardwalk se vide. Y aller de jour et rentrer avant la nuit."
    },
+   "audience": "decouverte",
    "route": "i{svFrppbM@eLN}HYC@S@S?O???NzHb@RXnAD??HvAo@Bn@C??TnEoCuh@uAoPkB{Nc@AANuF{@CYYIqGsg@",
    "approach": {
     "station": "Coney Island-Stillwell Av",
@@ -6570,6 +6661,7 @@
      "place": "r051"
     }
    ],
+   "audience": "decouverte",
    "route": "iyxwFh_obMeCwAAy@cDgB_AA_CnAcDb@y@?yAS{@S@O}@]q@cAY{CY][I?m@a@i@Jm@O}@e@iAi@a@]wAs@eAe@gAb@MTa@}AcA|@cDq@tB_[kSILqKeHURGC{FwD",
    "approach": {
     "station": "5 Av/59 St",

@@ -203,7 +203,7 @@ WALKS = [
              S('Morris-Jumel Mansion', 40.83443, -73.93858, "La plus vieille maison de Manhattan (1765), QG de Washington en 1776 ; Lin-Manuel Miranda y a écrit deux chansons d'« Hamilton ». Le jardin est gratuit."),
              S('Jumel Terrace', 40.83468, -73.93886, 'La petite rue de maisons en brique qui longe le parc du manoir.'),
              S('Roger Morris Park', 40.83466, -73.93839, 'Le jardin en terrasse du manoir, avec vue vers la Harlem River.')], gfNote='Pas de pause sans gluten vérifiée dans le quartier.'),
- dict(id='w26', zone='Uptown', title='Fort Tryon Park et les Cloîtres', theme='Nature', duration=30, area='Hudson Heights',
+ dict(id='w26', zone='Uptown', title='Fort Tryon Park et les Cloîtres', theme='Nature', duration=60, area='Hudson Heights',
       start="190 St (ligne A), sortie par l'ascenseur côté Fort Washington Ave",
       stops=[S('Margaret Corbin Circle', 40.85660, -73.93430, "L'entrée du parc, à deux pas du métro."),
              S('Heather Garden', 40.85970, -73.93270, "Un grand jardin de bruyères et de vivaces en terrasse au-dessus de l'Hudson, en accès libre."),
@@ -731,6 +731,7 @@ def main():
         lvl = ex["safety"].get(w["id"])
         if lvl:
             w["safety"] = {"level": lvl, "text": ex["safetyText"][lvl] if w["id"] not in ex["safetyNote"] else ex["safetyNote"][w["id"]]}
+        w["audience"] = "decouverte" if w["id"] in ex.get("audience", {}).get("decouverte", []) else "habitue"
         for k in ("gf", "gfNote"):
             w.pop(k, None)
         rt = routes.get(w["id"])

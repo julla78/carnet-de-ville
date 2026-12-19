@@ -2300,7 +2300,7 @@
   function walkCard(w) {
     return `<li><button class="card card--walk" data-walk-open="${esc(w.id)}">
     <span class="card__body">
-      <span class="kicker kicker--walk">Balade du guide \xB7 ${esc(durLabel(w.duration))} \xB7 ${esc(w.theme)}</span>
+      <span class="kicker kicker--walk">Balade \xB7 ${w.audience === "decouverte" ? "Premi\xE8re visite" : "Le vrai New York"} \xB7 ${esc(durLabel(w.duration))} \xB7 ${esc(w.theme)}</span>
       <h3 class="card__title">${esc(w.title)}</h3>
       <span class="card__meta">${esc(w.area)}</span>
       ${w.desc ? `<p class="card__about">${esc(w.desc)}</p>` : ""}
@@ -13214,25 +13214,33 @@ Ce qui n'y figure pas sera perdu.`)) return;
   }
 
   // js/walks.js
-  var state = { dur: "all", theme: "all", zone: "all" };
+  var state = { aud: "habitue", dur: "all", theme: "all", zone: "all" };
+  var AUD = {
+    habitue: { label: "Le vrai New York", lede: "Pour soi et les amis qui connaissent d\xE9j\xE0 la ville : rues de quartier, maisons, jardins, peu de touristes." },
+    decouverte: { label: "Premi\xE8re visite", lede: "Pour les amis qui d\xE9couvrent New York : les incontournables et les d\xE9cors de films, avec le bon chemin et les bonnes pauses." }
+  };
+  var audOf = (w) => w.audience === "decouverte" ? "decouverte" : "habitue";
   var sheet5 = () => document.getElementById("sheet");
   var DUR = [["all", "Toutes"], ["30", "30 min"], ["60", "1 h"], ["120", "2 h"]];
   var durLabel2 = (d) => d >= 120 ? `${d / 60} h` : d === 60 ? "1 h" : `${d} min`;
   function list() {
-    return ref.walks.filter((w) => (state.dur === "all" || String(w.duration) === state.dur) && (state.theme === "all" || w.theme === state.theme) && (state.zone === "all" || hoodsOf(w, "walk").some(([, b]) => b === state.zone)));
+    return ref.walks.filter((w) => audOf(w) === state.aud && (state.dur === "all" || String(w.duration) === state.dur) && (state.theme === "all" || w.theme === state.theme) && (state.zone === "all" || hoodsOf(w, "walk").some(([, b]) => b === state.zone)));
   }
   function chips(key, options3) {
     return options3.map(([v, l]) => `<button class="chip" data-walk-f="${key}" data-value="${esc(v)}" aria-pressed="${state[key] === v}">${esc(l)}</button>`).join("");
   }
   function renderWalks() {
     if (!ref.walks?.length) return "";
-    const themes = [...new Set(ref.walks.map((w) => w.theme))].sort((a, b) => a.localeCompare(b, "fr"));
+    const fam = ref.walks.filter((w) => audOf(w) === state.aud);
+    const themes = [...new Set(fam.map((w) => w.theme))].sort((a, b) => a.localeCompare(b, "fr"));
     const items = list();
     return `
     <section class="walks" aria-labelledby="walks-title">
       <h2 class="section-title" id="walks-title">Balades \xE0 th\xE8me</h2>
       <p class="lede">Un d\xE9part en m\xE9tro, un trac\xE9 rue par rue, des \xE9tapes dans l'ordre et des pauses choisies selon l'heure : caf\xE9, d\xE9jeuner, go\xFBter ou verre du soir.</p>
-      <div class="filter-group"><div class="filter-group__label">Quartier</div><div class="chips">${chips("zone", [["all", "Partout"], ...BOROS.filter((b) => ref.walks.some((w) => hoodsOf(w, "walk").some(([, x]) => x === b))).map((b) => [b, b])])}</div></div>
+      <div class="walk-aud" role="group" aria-label="Pour qui ?">${Object.entries(AUD).map(([k, a]) => `<button class="walk-aud__btn" data-walk-f="aud" data-value="${k}" aria-pressed="${state.aud === k}">${esc(a.label)} <b>${ref.walks.filter((w) => audOf(w) === k).length}</b></button>`).join("")}</div>
+      <p class="walk-aud__lede">${esc(AUD[state.aud].lede)}</p>
+      <div class="filter-group"><div class="filter-group__label">Quartier</div><div class="chips">${chips("zone", [["all", "Partout"], ...BOROS.filter((b) => fam.some((w) => hoodsOf(w, "walk").some(([, x]) => x === b))).map((b) => [b, b])])}</div></div>
       <div class="filter-group"><div class="filter-group__label">Dur\xE9e</div><div class="chips">${chips("dur", DUR)}</div></div>
       <div class="filter-group"><div class="filter-group__label">Th\xE8me</div><div class="chips">${chips("theme", [["all", "Tous"], ...themes.map((t) => [t, t])])}</div></div>
       <div class="walk-list">
@@ -13284,7 +13292,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
     sheet5().innerHTML = `
     <div class="sheet__inner">
       <button class="sheet__close" data-close aria-label="Fermer">\xD7</button>
-      <span class="kicker">${esc(w.theme)} \xB7 ${esc(durLabel2(w.duration))} \xB7 ${esc(w.area)}</span>
+      <span class="kicker">${esc(AUD[audOf(w)].label)} \xB7 ${esc(w.theme)} \xB7 ${esc(durLabel2(w.duration))} \xB7 ${esc(w.area)}</span>
       <h2 id="sheet-title">${esc(w.title)}</h2>
       ${w.desc ? `<p class="sheet__desc">${esc(w.desc)}</p>` : ""}
       <div class="walk-start"><b>D\xE9part</b> ${bullets(w.start)}</div>
@@ -13322,6 +13330,10 @@ Ce qui n'y figure pas sera perdu.`)) return;
   function handleWalkClick(t, rerender, openPlace2) {
     if (t.dataset.walkF) {
       state[t.dataset.walkF] = t.dataset.value;
+      if (t.dataset.walkF === "aud") {
+        state.theme = "all";
+        state.zone = "all";
+      }
       rerender();
       return true;
     }
@@ -13398,6 +13410,10 @@ Ce qui n'y figure pas sera perdu.`)) return;
       <p>La m\xEAme l\xE9gende est sous chaque carte :</p>
       <div class="map-legend">${LEGEND}</div>
       <p class="hint">Touchez une zone pour savoir pourquoi. \xAB \u2922 Agrandir \xBB met la carte en plein \xE9cran, la l\xE9gende reste en bas.</p>`)}
+    ${q(
+    "Choisir une balade, pour moi ou pour des amis ?",
+    `<ul><li><strong>Le vrai New York</strong> : rues de quartier, maisons, jardins, peu de touristes. Pour soi et pour les amis qui connaissent d\xE9j\xE0 la ville.</li><li><strong>Premi\xE8re visite</strong> : les incontournables et les d\xE9cors de films, pour les amis qui d\xE9couvrent New York.</li></ul><p>Le bouton est en haut de la rubrique Balades ; les filtres Quartier, Dur\xE9e et Th\xE8me s'appliquent ensuite.</p>`
+  )}
     ${q("Suivre une balade sur sa carte ?", `
       <svg class="help__mapdemo" viewBox="0 0 300 110" role="img" aria-label="Exemple : un carr\xE9 noir M pour le m\xE9tro, un pointill\xE9 jusqu'\xE0 l'\xE9tape 1, puis un trait rose plein qui passe par les \xE9tapes 1, 2 et 3, avec une tasse de caf\xE9 et une assiette pos\xE9es le long du trait.">
         <rect width="300" height="110" rx="10" fill="#F4EFE6"/>

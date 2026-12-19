@@ -10,13 +10,19 @@ import { isFav } from "./store.js";
 import { zoneAt } from "./zones.js";
 import { openPlan } from "./plan.js";
 
-const state = { dur: "all", theme: "all", zone: "all" };
+const state = { aud: "habitue", dur: "all", theme: "all", zone: "all" };
+/* Deux familles (19 déc. 2026) : authentique pour qui connaît déjà la ville ; incontournables pour une première visite. */
+const AUD = {
+  habitue: { label: "Le vrai New York", lede: "Pour soi et les amis qui connaissent déjà la ville : rues de quartier, maisons, jardins, peu de touristes." },
+  decouverte: { label: "Première visite", lede: "Pour les amis qui découvrent New York : les incontournables et les décors de films, avec le bon chemin et les bonnes pauses." },
+};
+const audOf = (w) => (w.audience === "decouverte" ? "decouverte" : "habitue");
 const sheet = () => document.getElementById("sheet");
 const DUR = [["all", "Toutes"], ["30", "30 min"], ["60", "1 h"], ["120", "2 h"]];
 const durLabel = (d) => (d >= 120 ? `${d / 60} h` : d === 60 ? "1 h" : `${d} min`);
 
 function list() {
-  return ref.walks.filter((w) => (state.dur === "all" || String(w.duration) === state.dur) && (state.theme === "all" || w.theme === state.theme) && (state.zone === "all" || hoodsOf(w, "walk").some(([, b]) => b === state.zone)));
+  return ref.walks.filter((w) => audOf(w) === state.aud && (state.dur === "all" || String(w.duration) === state.dur) && (state.theme === "all" || w.theme === state.theme) && (state.zone === "all" || hoodsOf(w, "walk").some(([, b]) => b === state.zone)));
 }
 
 function chips(key, options) {
@@ -25,13 +31,16 @@ function chips(key, options) {
 
 export function renderWalks() {
   if (!ref.walks?.length) return "";
-  const themes = [...new Set(ref.walks.map((w) => w.theme))].sort((a, b) => a.localeCompare(b, "fr"));
+  const fam = ref.walks.filter((w) => audOf(w) === state.aud);
+  const themes = [...new Set(fam.map((w) => w.theme))].sort((a, b) => a.localeCompare(b, "fr"));
   const items = list();
   return `
     <section class="walks" aria-labelledby="walks-title">
       <h2 class="section-title" id="walks-title">Balades à thème</h2>
       <p class="lede">Un départ en métro, un tracé rue par rue, des étapes dans l'ordre et des pauses choisies selon l'heure : café, déjeuner, goûter ou verre du soir.</p>
-      <div class="filter-group"><div class="filter-group__label">Quartier</div><div class="chips">${chips("zone", [["all", "Partout"], ...BOROS.filter((b) => ref.walks.some((w) => hoodsOf(w, "walk").some(([, x]) => x === b))).map((b) => [b, b])])}</div></div>
+      <div class="walk-aud" role="group" aria-label="Pour qui ?">${Object.entries(AUD).map(([k, a]) => `<button class="walk-aud__btn" data-walk-f="aud" data-value="${k}" aria-pressed="${state.aud === k}">${esc(a.label)} <b>${ref.walks.filter((w) => audOf(w) === k).length}</b></button>`).join("")}</div>
+      <p class="walk-aud__lede">${esc(AUD[state.aud].lede)}</p>
+      <div class="filter-group"><div class="filter-group__label">Quartier</div><div class="chips">${chips("zone", [["all", "Partout"], ...BOROS.filter((b) => fam.some((w) => hoodsOf(w, "walk").some(([, x]) => x === b))).map((b) => [b, b])])}</div></div>
       <div class="filter-group"><div class="filter-group__label">Durée</div><div class="chips">${chips("dur", DUR)}</div></div>
       <div class="filter-group"><div class="filter-group__label">Thème</div><div class="chips">${chips("theme", [["all", "Tous"], ...themes.map((t) => [t, t])])}</div></div>
       <div class="walk-list">
@@ -93,7 +102,7 @@ export function openWalk(id, openPlace) {
   sheet().innerHTML = `
     <div class="sheet__inner">
       <button class="sheet__close" data-close aria-label="Fermer">×</button>
-      <span class="kicker">${esc(w.theme)} · ${esc(durLabel(w.duration))} · ${esc(w.area)}</span>
+      <span class="kicker">${esc(AUD[audOf(w)].label)} · ${esc(w.theme)} · ${esc(durLabel(w.duration))} · ${esc(w.area)}</span>
       <h2 id="sheet-title">${esc(w.title)}</h2>
       ${w.desc ? `<p class="sheet__desc">${esc(w.desc)}</p>` : ""}
       <div class="walk-start"><b>Départ</b> ${bullets(w.start)}</div>
@@ -131,7 +140,7 @@ export function openWalk(id, openPlace) {
 
 /** Gère les clics de la section ; renvoie true si l'événement a été traité. */
 export function handleWalkClick(t, rerender, openPlace) {
-  if (t.dataset.walkF) { state[t.dataset.walkF] = t.dataset.value; rerender(); return true; }
+  if (t.dataset.walkF) { state[t.dataset.walkF] = t.dataset.value; if (t.dataset.walkF === "aud") { state.theme = "all"; state.zone = "all"; } rerender(); return true; }
   if (t.dataset.walk) { openWalk(t.dataset.walk, openPlace); return true; }
   return false;
 }

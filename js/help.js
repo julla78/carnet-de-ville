@@ -62,6 +62,8 @@ const HELP = `
       <p>La même légende est sous chaque carte :</p>
       <div class="map-legend">${LEGEND}</div>
       <p class="hint">Touchez une zone pour savoir pourquoi. « ⤢ Agrandir » met la carte en plein écran, la légende reste en bas.</p>`)}
+    ${q("Choisir une balade, pour moi ou pour des amis ?",
+      `<ul><li><strong>Le vrai New York</strong> : rues de quartier, maisons, jardins, peu de touristes. Pour soi et pour les amis qui connaissent déjà la ville.</li><li><strong>Première visite</strong> : les incontournables et les décors de films, pour les amis qui découvrent New York.</li></ul><p>Le bouton est en haut de la rubrique Balades ; les filtres Quartier, Durée et Thème s'appliquent ensuite.</p>`)}
     ${q("Suivre une balade sur sa carte ?", `
       <svg class="help__mapdemo" viewBox="0 0 300 110" role="img" aria-label="Exemple : un carré noir M pour le métro, un pointillé jusqu'à l'étape 1, puis un trait rose plein qui passe par les étapes 1, 2 et 3, avec une tasse de café et une assiette posées le long du trait.">
         <rect width="300" height="110" rx="10" fill="#F4EFE6"/>
