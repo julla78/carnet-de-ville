@@ -154,7 +154,6 @@
    "afternoon": "Columbia et la cathédrale Saint-Jean-le-Divin, puis City College (CUNY) et les brownstones de Hamilton Heights.",
    "evening": "Soul food chez Sylvia's et jazz à Harlem.",
    "walks": [
-    "w03",
     "w61",
     "w24",
     "w11"
@@ -707,10 +706,8 @@
     "Sylvia's et la soul food"
    ],
    "walks": [
-    "w03",
     "w11",
     "w21",
-    "w22",
     "w23",
     "w24"
    ],
@@ -1301,7 +1298,6 @@
   "w61",
   "w24",
   "w15",
-  "w03",
   "w72",
   "w47",
   "w26",
