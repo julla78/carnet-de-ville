@@ -1,6 +1,6 @@
 /* ==========================================================================
-   Onglet « Mon Carnet » (v2.52, 4 sections) : ♥ Mes envies (lieux favoris +
-   événements notés), Ce que j'ai vécu (souvenirs + passeport replié),
+   Onglet « Mon Carnet » (v2.54, 5 sections) : ♡ Mes envies (cœurs bleus +
+   événements notés), ♥ Mes favoris (cœurs rouges), Ce que j'ai vécu (souvenirs + passeport replié),
    Ce que j'ai ajouté (adresses, citations), Sauvegarde.
    ========================================================================== */
 import { hoodLabel } from "./hoods.js";
@@ -21,12 +21,17 @@ export function renderCarnet() {
   return `
     <h2 class="section-title">Mon Carnet</h2>
     <p class="lede">Tout ce qui est ici reste sur ce téléphone. Rien n'est envoyé ailleurs.</p>
-    ${renderPartbar([["envies-c-title", "♥ Mes envies"], ["souvenirs-title", "Ce que j'ai vécu"], ["ajouts-title", "Ce que j'ai ajouté"], ["backup-title", "Sauvegarde"]], "Parties du carnet")}
+    ${renderPartbar([["envies-c-title", "♡ Mes envies"], ["favs-c-title", "♥ Mes favoris"], ["souvenirs-title", "Ce que j'ai vécu"], ["ajouts-title", "Ce que j'ai ajouté"], ["backup-title", "Sauvegarde"]], "Parties du carnet")}
 
-    <section class="panel carnet__sec" aria-labelledby="envies-c-title">
-      <h3 id="envies-c-title">♥ Mes envies</h3>
-      ${renderFavs()}
+    <section class="panel carnet__sec carnet__sec--wish" aria-labelledby="envies-c-title">
+      <h3 id="envies-c-title"><span class="heart-wish" aria-hidden="true">♡</span> Mes envies</h3>
+      ${renderFavs("wish")}
       ${renderEventWishes()}
+    </section>
+
+    <section class="panel carnet__sec carnet__sec--fav" aria-labelledby="favs-c-title">
+      <h3 id="favs-c-title"><span class="heart-fav" aria-hidden="true">♥</span> Mes favoris</h3>
+      ${renderFavs("fav")}
     </section>
 
     <section class="panel carnet__sec souvenirs" aria-labelledby="souvenirs-title">
@@ -98,17 +103,19 @@ function backupLine() {
    v2.31 : plus de seconde carte ici (doublon de Chercher, retour de Julie).
    Deux boutons : la carte (onglet Carte, mode favoris) ou la liste (Chercher filtré sur les favoris) :
    on y garde tous les filtres (Quoi ? Où ? Quand ?…). */
-function renderFavs() {
-  const n = allPlaces().filter((p) => carnet.places[p.id]?.fav === true).length;
+function renderFavs(kind) {
+  // v2.54 : envies = cœur bleu (« je veux tester ») ; favoris = cœur rouge (« j'y suis allée et j'ai adoré »).
+  const wish = kind === "wish";
+  const n = allPlaces().filter((p) => carnet.places[p.id]?.[wish ? "wish" : "fav"] === true).length;
   return `
-    <div class="favs">
-      <h4 class="carnet__sub">Lieux favoris${n ? ` (${n})` : ""}</h4>
+    <div class="favs favs--${kind}">
+      <h4 class="carnet__sub">${wish ? "Lieux à tester" : "Lieux adorés"}${n ? ` (${n})` : ""}</h4>
       ${n ? `<div class="favs__go">
-          <button class="btn btn--primary" data-fav-go="map">Voir sur la carte</button>
-          <button class="btn" data-fav-go="list">Voir la liste</button>
-        </div>
-        <p class="hint">La carte s'ouvre dans l'onglet Carte ; la liste dans Chercher, où vous pouvez ajouter un quartier, une envie, un jour…</p>`
-      : `<p class="hint">Touchez « ♡ Ajouter aux favoris » sur une fiche : le lieu apparaît ici, et en cœur sur toutes les cartes.</p>`}
+          <button class="btn btn--primary" data-fav-go="map" data-fav-kind="${kind}">Voir sur la carte</button>
+          <button class="btn" data-fav-go="list" data-fav-kind="${kind}">Voir la liste</button>
+        </div>`
+      : `<p class="hint">${wish ? "Touchez « ♡ Envie de tester » sur une fiche : un cœur bleu apparaît ici et sur toutes les cartes."
+        : "Après « J'y suis allée », une note de 4 ou 5 étoiles met le lieu ici, en cœur rouge. Vous pouvez aussi toucher « ♥ Favori » sur une fiche."}</p>`}
     </div>`;
 }
 

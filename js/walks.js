@@ -6,7 +6,7 @@ import { BOROS, hoodsOf } from "./hoods.js";
 import { ref } from "./data.js";
 import { esc, bullets } from "./util.js";
 import { walkMap, PAUSE_ICON } from "./map.js";
-import { isFav } from "./store.js";
+import { isFav, isWish } from "./store.js";
 import { zoneAt } from "./zones.js";
 import { openPlan } from "./plan.js";
 
@@ -123,7 +123,7 @@ function pauseSummary(w) {
 /** Une pause, glissée dans la liste des étapes là où le tracé passe devant. */
 function pauseItem(p) {
   const name = p.place ? `<button class="stop__name stop__name--link" data-open="${esc(p.place)}">${esc(p.name)}</button>` : `<span class="stop__name">${esc(p.name)}</span>`;
-  const tags = [p.place && isFav(p.place) ? `<span class="pause-tag pause-tag--fav">♥ dans mes favoris</span>` : "", GF_TAG[p.gf] ? `<span class="pause-tag">${esc(GF_TAG[p.gf])}</span>` : ""].join("");
+  const tags = [p.place && isFav(p.place) ? `<span class="pause-tag pause-tag--fav">♥ dans mes favoris</span>` : p.place && isWish(p.place) ? `<span class="pause-tag pause-tag--wish">♡ dans mes envies</span>` : "", GF_TAG[p.gf] ? `<span class="pause-tag">${esc(GF_TAG[p.gf])}</span>` : ""].join("");
   const line = [p.address, p.rating, p.detour ? `à ${p.detour} min du tracé` : ""].filter(Boolean).join(" · ");
   return `
           <li class="stop stop--pause">

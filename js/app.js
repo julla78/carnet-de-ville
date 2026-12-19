@@ -18,7 +18,7 @@ import { renderBoost, bindBoost } from "./quotes.js";
 import { renderCarnet, bindCarnet, checkQuota } from "./carnet.js";
 import { renderYoga, bindYoga } from "./moods.js";
 import { esc, toast } from "./util.js";
-import { offerHearts } from "./store.js";
+import { offerHearts, migrateHearts } from "./store.js";
 import { renderMapView } from "./map.js";
 import { renderShortcuts, bindEnvies, renderIntro } from "./envies.js";
 import { renderWalks, handleWalkClick, openWalk } from "./walks.js";
@@ -79,8 +79,9 @@ function render(route = current) {
     // « Mes favoris » : Chercher, filtré sur les favoris (carte ou liste).
     // « Mes favoris » : la carte → onglet Carte en mode favoris ; la liste → Chercher, filtré sur les favoris.
     main.querySelectorAll("[data-fav-go]").forEach((b) => b.onclick = () => {
-      if (b.dataset.favGo === "map") { filters.carte = { ...initialFilters(), view: "map", fav: true }; return go("carte"); }
-      filters.chercher = { ...initialFilters(), fav: true, view: "list" };
+      const key = b.dataset.favKind === "wish" ? "wish" : "fav"; // v2.54 : envies (bleu) ou favoris (rouge)
+      if (b.dataset.favGo === "map") { filters.carte = { ...initialFilters(), view: "map", [key]: true }; return go("carte"); }
+      filters.chercher = { ...initialFilters(), [key]: true, view: "list" };
       go("chercher");
     });
     return;
@@ -124,7 +125,7 @@ function render(route = current) {
   if (cfg.mapOnly) {
     main.innerHTML = `
       <h2 class="section-title">Carte</h2>
-      <p class="lede">Ce qu'il y a autour de vous. Les cœurs sont vos favoris ; le rouge, les rues à éviter le soir.</p>
+      <p class="lede">Ce qu'il y a autour de vous. Cœur bleu vide : vos envies ; cœur rouge plein : vos favoris ; hachures rouges : les rues à éviter le soir.</p>
       <div id="resbar" class="resbar"></div>
       <div id="results"></div>
       <p class="result-count" id="count" aria-live="polite"></p>
@@ -190,17 +191,21 @@ function renderResults() {
   const results = document.getElementById("results");
   if (f.view === "map") {
     if (f.fav && !list.length) {
-      results.innerHTML = `<p class="empty">Aucun favori ici pour l'instant. Ouvrez une fiche et touchez « ♡ Ajouter aux favoris » : son pin apparaîtra sur cette carte.</p>`;
+      results.innerHTML = `<p class="empty">Aucun favori ici pour l'instant. Un lieu devient favori (cœur rouge) quand vous le notez 4 ou 5 étoiles après « J'y suis allée », ou avec « ♥ Favori » sur sa fiche.</p>`;
+      return;
+    }
+    if (f.wish && !list.length) {
+      results.innerHTML = `<p class="empty">Aucune envie ici pour l'instant. Ouvrez une fiche et touchez « ♡ Envie de tester » : un cœur bleu apparaîtra sur cette carte.</p>`;
       return;
     }
     results.innerHTML = `<div class="bigmap" id="bigmap"></div>`;
     renderMapView(document.getElementById("bigmap"), list, (id) => openDetail(id, onChange), {
       // Carte, ou Chercher sans aucun filtre : on cadre sur le quartier, pas sur toute la ville.
-      aroundHome: (current === "chercher" || current === "carte") && !f.fav && (cfg.mapOnly || list.length === tabPlaces(cfg).length),
+      aroundHome: (current === "chercher" || current === "carte") && !f.fav && !f.wish && (cfg.mapOnly || list.length === tabPlaces(cfg).length),
     });
     if (cfg.mapOnly) {
       const n = list.length, s = n > 1 ? "s" : "";
-      count.textContent = f.openNow ? `${n} lieu${n > 1 ? "x" : ""} ouvert${s} maintenant${f.fav ? " parmi vos favoris" : ""} (seuls ceux aux horaires connus)` : f.fav ? `${n} favori${s}` : "";
+      count.textContent = f.openNow ? `${n} lieu${n > 1 ? "x" : ""} ouvert${s} maintenant${f.fav ? " parmi vos favoris" : f.wish ? " parmi vos envies" : ""} (seuls ceux aux horaires connus)` : f.fav ? `${n} favori${s}` : f.wish ? `${n} envie${s}` : "";
     }
     const off = list.length - list.filter((p) => p.pins?.length).length;
     if (off) count.textContent += `${count.textContent ? " · " : ""}${off} sans adresse fixe (en ligne ou lieu variable)${cfg.mapOnly ? ", à retrouver dans Chercher" : `, visible${off > 1 ? "s" : ""} en mode Liste`}`;
@@ -348,10 +353,11 @@ main.addEventListener("click", (e) => {
   switch (t.dataset.action) {
     case "view-list": f.view = "list"; return refreshFilters();
     case "view-map": f.view = "map"; return refreshFilters();
-    case "fav-map": f.view = "map"; f.fav = true; return refreshFilters();
-    case "carte-all": f.fav = false; return refreshFilters();
+    case "fav-map": f.view = "map"; f.fav = true; f.wish = false; return refreshFilters();
+    case "wish-map": f.view = "map"; f.wish = true; f.fav = false; return refreshFilters();
+    case "carte-all": f.fav = false; f.wish = false; return refreshFilters();
     case "carte-to-search": // on emporte le choix (favoris, ouvert maintenant) dans Chercher, vue Carte
-      filters.chercher = { ...initialFilters(), view: "map", fav: f.fav, openNow: f.openNow };
+      filters.chercher = { ...initialFilters(), view: "map", fav: f.fav, wish: f.wish, openNow: f.openNow };
       return go("chercher");
     case "toggle-filters": f.open = !f.open; return refreshFilters();
     case "reset-filters": Object.assign(f, initialFilters(), { panel: f.panel, view: f.view }); return refreshFilters();
@@ -376,6 +382,7 @@ main.addEventListener("input", (e) => {
     main.innerHTML = `<p class="empty">Impossible de charger le guide. Vérifiez la connexion pour le premier lancement.</p>`;
     return;
   }
+  migrateHearts(); // v2.54 : cœur bleu = envie, cœur rouge = favori (une seule fois)
   const hearts = offerHearts(ref.places);
   render(location.hash.slice(1) || "accueil");
   // v2.52.1 : plus de message noir à l'ouverture (Julie l'expliquera elle-même) ; les cœurs sont posés sans rien dire.

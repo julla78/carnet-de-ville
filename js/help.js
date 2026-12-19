@@ -35,7 +35,7 @@ const HELP = `
     ${q("Voir tous les films qui passent en ce moment ?",
       `<p>En haut de la rubrique Cinéma (ou dans Chercher, avec « Cinéma » sous « Quoi ? »), deux sites : <strong>CinemaClock</strong> pour tous les films de toutes les salles, <strong>Screen Slate</strong> pour les séances rares (classiques, musées, petits lieux). Touchez-en un pour l'ouvrir.</p>`)}
     ${q("Voir ce qu'il y a autour de moi sur une carte ?",
-      `<p>Touchez « Carte » dans la barre du bas : tout ce qui est autour de vous, vos cœurs, les zones à éviter et « ◎ Me situer ». Deux boutons : « Tout autour de moi » ou « ♥ Mes favoris », et « Ouvert maintenant ».</p><p>Pour une carte filtrée (brunch, gratuit, un quartier…), cherchez dans Chercher puis touchez « Carte » juste au-dessus des résultats : elle suit les filtres en direct.</p>`)}
+      `<p>Touchez « Carte » dans la barre du bas : tout ce qui est autour de vous, vos cœurs, les zones à éviter et « ◎ Me situer ». Trois boutons : « Tout autour de moi », « ♡ Mes envies » (cœurs bleus) ou « ♥ Mes favoris » (cœurs rouges), et « Ouvert maintenant ».</p><p>Pour une carte filtrée (brunch, gratuit, un quartier…), cherchez dans Chercher puis touchez « Carte » juste au-dessus des résultats : elle suit les filtres en direct.</p>`)}
     ${q("Où sont le yoga et les séances à la maison ?",
       `<p>Touchez « Ma séance » dans la barre du bas : la page « Yoga et sport à la maison » regroupe les séances à faire chez soi. Le sport dehors (course en groupe, boxe, danse…) est dans la rubrique « Sport et activités ».</p>`)}
     ${q("Aller vite à une partie d'une page ?",
@@ -43,7 +43,7 @@ const HELP = `
     ${q("Où est passé l'Agenda ?",
       `<p>À l'Accueil, touchez « Cette semaine » (les 7 jours) ou « À venir » (les semaines suivantes), puis « 📅 Tout l'agenda de l'année ». Les événements apparaissent aussi dans Chercher (bouton « Événements » au-dessus des résultats).</p>`)}
     ${q("Trouver un musée gratuit, ou un petit musée secret ?",
-      `<p>Ouvrez la rubrique « Musées & art » et touchez « Gratuit » (sous « Pratique ») : il ne reste que les musées gratuits, au moins certains jours. Les petits musées secrets (maisons-musées, livres rares, affiches) arrivent avec un cœur : vous les retrouvez dans Mon Carnet › « ♥ Mes envies ».</p>`)}
+      `<p>Ouvrez la rubrique « Musées & art » et touchez « Gratuit » (sous « Pratique ») : il ne reste que les musées gratuits, au moins certains jours. Les petits musées secrets (maisons-musées, livres rares, affiches) arrivent avec un cœur bleu : vous les retrouvez dans Mon Carnet › « ♡ Mes envies ».</p>`)}
     ${q("Aller danser sur du hip-hop ou du R&B ?",
       `<p>Ouvrez la rubrique « Hip-hop & R&B » : soirées où l'on danse, battles à regarder et cours pour adultes (intermédiaire ou tous niveaux). Les grandes fêtes et battles de l'année sont dans l'agenda (Accueil › « Tout l'agenda de l'année »).</p>`)}
     ${q("Voir les expositions du moment d'un musée ?",
@@ -108,15 +108,15 @@ const HELP = `
       <ul>
         <li><strong>Trait rose plein</strong> : le chemin conseillé, rue par rue, qui contourne les secteurs à éviter. Les cercles numérotés sont les étapes.</li>
         <li><strong>Pointillé noir et carré « M »</strong> : le chemin depuis la station de métro du départ.</li>
-        <li><strong>☕ 🍽 🍰 🍷</strong> : une adresse par moment de la journée (café le matin, déjeuner ou brunch à midi, goûter l'après-midi, un verre le soir), rangée dans la liste des étapes à l'endroit où l'on passe devant. Choisissez celle qui tombe à votre heure. Vos favoris sont signalés d'un ♥.</li>
+        <li><strong>☕ 🍽 🍰 🍷</strong> : une adresse par moment de la journée (café le matin, déjeuner ou brunch à midi, goûter l'après-midi, un verre le soir), rangée dans la liste des étapes à l'endroit où l'on passe devant. Choisissez celle qui tombe à votre heure. Vos favoris sont signalés d'un ♥, vos envies d'un ♡.</li>
       </ul>
       <p class="hint">Google Maps peut proposer un autre chemin : suivez plutôt le trait rose.</p>`)}
     ${q("Que veut dire le petit drapeau d'une fiche ?",
       `<p>D'où vient ce qu'on y trouve (cuisine, musique, théâtre, langue). Plusieurs couleurs : plusieurs pays, nommés sur la fiche.</p>`)}
     ${q("Mettre une sortie dans mon agenda ?",
       `<p>Sur la fiche, touchez « 📅 Je le cale », choisissez le jour, l'heure de début et de fin, puis « Ajouter à mon agenda ». Rien n'est envoyé.</p>`)}
-    ${q("Garder un lieu pour plus tard ?",
-      `<p>Sur la fiche, touchez « ♡ Ajouter aux favoris ». Vous les retrouvez dans Mon Carnet › « ♥ Mes envies », en liste ou sur la carte, et avec « ♥ Favoris » sous « Pratique ».</p><p>Certains lieux ont déjà un cœur : touchez-le sur la fiche pour le retirer, il ne reviendra pas.</p>`)}
+    ${q("Cœur bleu ou cœur rouge : quelle différence ?",
+      `<ul><li><strong>♡ Cœur bleu vide = envie</strong> : un lieu que vous voulez tester. Sur la fiche, touchez « ♡ Envie de tester ».</li><li><strong>♥ Cœur rouge plein = favori</strong> : un lieu où vous êtes allée et que vous avez adoré. Il apparaît tout seul quand vous notez le lieu 4 ou 5 étoiles ; vous pouvez aussi toucher « ♥ Favori ».</li></ul><p>Après « J'y suis allée » avec une note de 1 à 3, le lieu quitte vos envies et reste dans « Ce que j'ai vécu ». Les deux listes sont en haut de Mon Carnet, en liste ou sur la carte, et dans Chercher (« ♡ Envies », « ♥ Favoris » sous « Pratique »).</p><p>Certains lieux ont déjà un cœur bleu : touchez-le sur la fiche pour le retirer, il ne reviendra pas.</p>`)}
     ${q("Corriger une info fausse, ou ajouter une adresse ?",
       `<ul><li>Corriger : « Corriger une info », en bas de la fiche (« Revenir aux infos d'origine » annule).</li><li>Ajouter : Mon Carnet › « + Ajouter une adresse ».</li></ul>`)}
     ${q("Où sont passées les comédies musicales, les marchés, le sport ?",
@@ -124,13 +124,13 @@ const HELP = `
     ${q("Que trouve-t-on dans « J'ai de la visite » ?",
       `<p>Tout ce qui sert quand des amis viennent : « Dix jours à New York » (le programme, le guide à leur envoyer, quoi faire selon la saison, les bons plans pour eux), « Monuments & visites » et « Quartiers & balades ». Chaque carte porte une pastille qui dit ce que c'est (Quartier, Balade, Saison, Événement…) ; dans « Quartiers & balades », triez avec Quoi ?, Où ? et Durée.</p>`)}
     ${q("Préparer la venue d'amis ?",
-      `<p>À l'accueil, touchez « J'ai de la visite » : vous arrivez aux rubriques pour les invités. Dans « Dix jours à New York », « Envoyer le guide » : ils reçoivent un lien en français et en anglais, sans rien à installer.</p>`)}
+      `<p>À l'accueil, touchez « J'ai de la visite » : vous arrivez aux rubriques pour les invités. Dans « Dix jours à New York », « Envoyer le guide » : ils reçoivent un lien en français et en anglais, sans rien à installer. Pour chaque jour, le guide donne la station de départ et d'arrivée, les kilomètres à pied, un peu d'histoire, les pauses café en chemin, quoi faire s'il pleut et un avis franc (« vaut l'entrée » ou « de l'extérieur suffit ») ; en tête, quels jours garder pour un séjour de 1, 2 ou 3 jours, et à la fin, où voir les plus belles brownstones.</p>`)}
     ${q("Comment marchent les cartes d'anglais ?",
       `<p>Touchez la carte pour la retourner, puis choisissez « Facile » (elle reviendra dans quelques jours) ou « Difficile » (elle revient demain).</p>`)}
 
     <h3 class="help__group">Mon carnet et l'appli</h3>
     ${q("Noter un lieu où je suis allée ?",
-      `<p>Sur la fiche, touchez « ✓ J'y suis allée » : la date et un petit mot (facultatif) s'ajoutent à Mon Carnet › « Ce que j'ai vécu », et le passeport se tamponne. Pour effacer, touchez × à côté du passage.</p>`)}
+      `<p>Sur la fiche, touchez « ✓ J'y suis allée » : la date, une note de 1 à 5 étoiles et un petit mot (tous deux facultatifs) s'ajoutent à Mon Carnet › « Ce que j'ai vécu », et le passeport se tamponne. 4 ou 5 étoiles : le lieu devient un favori ♥. Pour effacer, touchez × à côté du passage.</p>`)}
     ${q("Ne pas perdre mon carnet ?", `
       <p>Il n'existe que sur ce téléphone. Une fois par mois, exportez une sauvegarde et rangez-la dans Fichiers › iCloud Drive. Pour la retrouver : Mon Carnet › « Importer une sauvegarde ».</p>
       <p class="hint" data-help="last-backup"></p>

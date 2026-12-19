@@ -1,6 +1,6 @@
 # Journal des mises à jour
 
-## 19 décembre 2026 (v2.55.0 : nouveaux quartiers, Bed-Stuy complétée, brownstones)
+## 19 décembre 2026 (v2.57.0 : nouveaux quartiers, Bed-Stuy complétée, brownstones)
 - Demande de Julie : compléter Bed-Stuy, un café au Museum Mile, vérifier que tous les quartiers beaux et sûrs de New York sont couverts, dire où sont les plus beaux brownstones dans des zones sûres.
 - w52 « Bed-Stuy et Stuyvesant Heights, rue par rue » : 6 étapes (Jefferson, Hancock, Halsey, Macon et sa bibliothèque Carnegie, MacDonough, Decatur), 1 h, toujours « sûre de jour ». w80 : étape Brooklyn Botanic Garden. w01 : pause Chalsty's Cafe (Amy's Bread) au Museum of the City of New York.
 - Nouvelles balades « Le vrai New York » : w88 Sheepshead Bay et Manhattan Beach, w89 Richmond Hill (Queens victorien), w90 Jardin botanique de New York (Bronx), w91 Historic Richmond Town (Staten Island), chacune avec un café (Roll N Roaster, Roast & Co, Pine Tree Café, Egger's).

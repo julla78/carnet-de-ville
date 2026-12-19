@@ -106,7 +106,9 @@ export function drawZones(map, lang = "fr") {
 /** Contenu de la légende (aussi repris tel quel dans la FAQ, js/help.js). */
 export const legendHTML = (lang = "fr") => `<span class="map-legend__item"><span class="map-legend__danger" aria-hidden="true"><b>!</b></span><span>${tr(lang, "<strong>À éviter</strong> le soir et la nuit", "<strong>Avoid</strong> in the evening and at night")}</span></span>
     <span class="map-legend__item"><span class="map-legend__crowd" aria-hidden="true"></span><span>${tr(lang, "<strong>Zone très fréquentée</strong>, sans danger", "<strong>Very busy</strong>, safe")}</span></span>
-    ${lang === "fr" ? `<span class="map-legend__item"><span class="map-legend__badge" aria-hidden="true">${CROWD_SVG}</span><span><strong>Lieu très fréquenté</strong> (sur le pin)</span></span>` : ""}`;
+    ${lang === "fr" ? `<span class="map-legend__item"><span class="map-legend__badge" aria-hidden="true">${CROWD_SVG}</span><span><strong>Lieu très fréquenté</strong> (sur le pin)</span></span>
+    <span class="map-legend__item"><span class="map-legend__heart" aria-hidden="true"><svg viewBox="0 0 32 30" width="22" height="20"><path d="M16 28.5S2 20 2 10.2C2 5.6 5.5 2 9.8 2c2.7 0 4.9 1.4 6.2 3.5C17.3 3.4 19.5 2 22.2 2 26.5 2 30 5.6 30 10.2 30 20 16 28.5 16 28.5z" fill="#FFFFFF" stroke="#1D5FB4" stroke-width="3.4" stroke-linejoin="round"/></svg></span><span><strong>Envie</strong> : cœur bleu vide</span></span>
+    <span class="map-legend__item"><span class="map-legend__heart" aria-hidden="true"><svg viewBox="0 0 32 30" width="22" height="20"><path d="M16 28.5S2 20 2 10.2C2 5.6 5.5 2 9.8 2c2.7 0 4.9 1.4 6.2 3.5C17.3 3.4 19.5 2 22.2 2 26.5 2 30 5.6 30 10.2 30 20 16 28.5 16 28.5z" fill="#B3135F" stroke="#1E1A1D" stroke-width="2.2" stroke-linejoin="round"/></svg></span><span><strong>Favori</strong> : cœur rouge plein</span></span>` : ""}`;
 
 /** Légende SOUS la carte (hors de la carte, pour ne rien cacher), toujours visible.
     Un élément par ligne, pastille à gauche : jamais de retour à la ligne au milieu

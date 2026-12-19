@@ -111,6 +111,8 @@ def build_visite():
     for q in v["quartiers"]:
         for s in q["src"]: assert s in v["sources"], ("visite", s)
     for x in v["archi"]: assert x in wk, ("visite archi", x)
+    for grp in v.get("brownstones", {}).get("groups", []):
+        for x in grp["walks"]: assert x in wk, ("visite brownstones", x)
     out = {k: val for k, val in v.items() if k != "_doc"}
     (root / "data" / "visite.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"data/visite.json : {len(v['quartiers'])} quartiers, {len(v['programme'])} jours")

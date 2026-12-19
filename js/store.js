@@ -66,6 +66,8 @@ export function sanitizeCarnet(raw) {
       ...x,
       done: x.done === true,
       fav: x.fav === true,
+      wish: x.wish === true,
+      favAuto: x.favAuto === true,
       rating: Math.max(0, Math.min(5, Math.round(Number(x.rating) || 0))),
       note: str(x.note),
       photos: strList(x.photos).filter((p) => SAFE_ID.test(p)),
@@ -82,6 +84,7 @@ export function sanitizeCarnet(raw) {
   out.friends = strList(c.friends);
   out.heartsOffered = strList(c.heartsOffered).filter((id) => SAFE_ID.test(id));
   out.heartsAuto = strList(c.heartsAuto).filter((id) => SAFE_ID.test(id));
+  if (c.hearts2 === true) out.hearts2 = true;
   if ("eventWishes" in c) out.eventWishes = strList(c.eventWishes);
   if ("hiddenQuotes" in c) out.hiddenQuotes = strList(c.hiddenQuotes);
   if ("boost" in c) out.boost = sanitizeBoost(c.boost);
@@ -239,15 +242,54 @@ export function peek(placeId) {
   return carnet.places[placeId] || null;
 }
 
-/* Favoris (v2.22) : un cœur sur la fiche, comme les listes enregistrées de Google Maps. */
+/* Deux cœurs (v2.54, demande de Julie) :
+   - cœur BLEU vide = envie (« je veux essayer ») ;
+   - cœur ROUGE plein = favori (« j'y suis allée et j'ai adoré »).
+   Un lieu a l'un OU l'autre. Noter un lieu 4 ou 5 étoiles le passe en favori tout seul
+   (favAuto) ; une note qui redescend sous 4 lui retire ce favori automatique, jamais
+   un favori posé à la main. Après un passage noté sous 4, il quitte les envies. */
 export const isFav = (placeId) => carnet.places[placeId]?.fav === true;
+export const isWish = (placeId) => carnet.places[placeId]?.wish === true;
+const mine = (placeId) => { if (carnet.heartsAuto?.length) carnet.heartsAuto = carnet.heartsAuto.filter((id) => id !== placeId); };
 export function toggleFav(placeId) {
   const e = entry(placeId);
-  e.fav = !e.fav;
-  // Touché à la main : ce cœur est désormais le sien, un retrait groupé futur ne le concernera pas.
-  if (carnet.heartsAuto?.length) carnet.heartsAuto = carnet.heartsAuto.filter((id) => id !== placeId);
+  e.fav = !e.fav; e.favAuto = false;
+  if (e.fav) e.wish = false;
+  mine(placeId); // touché à la main : un retrait groupé futur ne le concernera pas
   save();
   return e.fav;
+}
+export function toggleWish(placeId) {
+  const e = entry(placeId);
+  e.wish = !e.wish;
+  if (e.wish) { e.fav = false; e.favAuto = false; }
+  mine(placeId);
+  save();
+  return e.wish;
+}
+/** Après une note (étoiles) ou un passage : 4-5 étoiles = favori, sinon plus d'envie. */
+export function applyRating(e, visited) {
+  if (e.rating >= 4) { if (!e.fav) { e.fav = true; e.favAuto = true; } e.wish = false; }
+  else {
+    if (e.fav && e.favAuto) { e.fav = false; e.favAuto = false; }
+    if (visited) e.wish = false;
+  }
+}
+
+/** Migration v2.54, une seule fois : les anciens cœurs (posés d'office ou à la main)
+    deviennent des envies bleues, sauf les lieux déjà vécus et notés 4 ou 5, qui restent
+    favoris rouges. Un lieu vécu noté 4 ou 5 sans cœur devient favori. Rien n'est effacé. */
+export function migrateHearts() {
+  if (carnet.hearts2) return 0;
+  let n = 0;
+  for (const e of Object.values(carnet.places)) {
+    const lived = e.done || (e.visits || []).length;
+    if (lived && e.rating >= 4) { if (!e.fav) { e.fav = true; e.favAuto = true; n++; } e.wish = false; }
+    else if (e.fav) { e.fav = false; e.wish = true; n++; }
+  }
+  carnet.hearts2 = true;
+  save();
+  return n;
 }
 
 /* Cœurs proposés (v2.41) : il n'y a plus de « perles » à part. Les lieux bohèmes et
@@ -263,7 +305,7 @@ export function offerHearts(places) {
     if (!(p.tags || []).includes(PRE_FAV) || done.has(p.id)) continue;
     done.add(p.id);
     const e = entry(p.id);
-    if (!e.fav) { e.fav = true; added++; auto.push(p.id); }
+    if (!e.fav && !e.wish) { e.wish = true; added++; auto.push(p.id); } // v2.54 : envie bleue, pas favori
   }
   if (done.size !== (carnet.heartsOffered || []).length) { carnet.heartsOffered = [...done]; carnet.heartsAuto = auto; save(); }
   return added;
@@ -274,7 +316,7 @@ export function offerHearts(places) {
 export function withdrawHearts(ids) {
   const out = new Set(ids);
   let n = 0;
-  for (const id of carnet.heartsAuto || []) if (out.has(id) && carnet.places[id]?.fav) { carnet.places[id].fav = false; n++; }
+  for (const id of carnet.heartsAuto || []) if (out.has(id) && carnet.places[id]?.wish) { carnet.places[id].wish = false; n++; }
   carnet.heartsAuto = (carnet.heartsAuto || []).filter((id) => !out.has(id));
   if (n) save();
   return n;
@@ -287,6 +329,7 @@ export function replaceAll(data) {
   // Une vieille sauvegarde ne doit pas faire revenir des cœurs déjà proposés (et peut-être retirés).
   carnet.heartsOffered = [...new Set([...(carnet.heartsOffered || []), ...offered])];
   save();
+  migrateHearts(); // une sauvegarde d'avant v2.54 : ses cœurs passent en envies (rien n'est perdu)
 }
 
 /* Date de la dernière sauvegarde exportée (rappel doux, pas de compteur). */

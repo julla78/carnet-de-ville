@@ -184,6 +184,8 @@
         ...x,
         done: x.done === true,
         fav: x.fav === true,
+        wish: x.wish === true,
+        favAuto: x.favAuto === true,
         rating: Math.max(0, Math.min(5, Math.round(Number(x.rating) || 0))),
         note: str(x.note),
         photos: strList(x.photos).filter((p) => SAFE_ID.test(p)),
@@ -197,6 +199,7 @@
     out.friends = strList(c.friends);
     out.heartsOffered = strList(c.heartsOffered).filter((id) => SAFE_ID.test(id));
     out.heartsAuto = strList(c.heartsAuto).filter((id) => SAFE_ID.test(id));
+    if (c.hearts2 === true) out.hearts2 = true;
     if ("eventWishes" in c) out.eventWishes = strList(c.eventWishes);
     if ("hiddenQuotes" in c) out.hiddenQuotes = strList(c.hiddenQuotes);
     if ("boost" in c) out.boost = sanitizeBoost(c.boost);
@@ -325,12 +328,66 @@
     return carnet.places[placeId] || null;
   }
   var isFav = (placeId) => carnet.places[placeId]?.fav === true;
+  var isWish = (placeId) => carnet.places[placeId]?.wish === true;
+  var mine = (placeId) => {
+    if (carnet.heartsAuto?.length) carnet.heartsAuto = carnet.heartsAuto.filter((id) => id !== placeId);
+  };
   function toggleFav(placeId) {
     const e = entry(placeId);
     e.fav = !e.fav;
-    if (carnet.heartsAuto?.length) carnet.heartsAuto = carnet.heartsAuto.filter((id) => id !== placeId);
+    e.favAuto = false;
+    if (e.fav) e.wish = false;
+    mine(placeId);
     save();
     return e.fav;
+  }
+  function toggleWish(placeId) {
+    const e = entry(placeId);
+    e.wish = !e.wish;
+    if (e.wish) {
+      e.fav = false;
+      e.favAuto = false;
+    }
+    mine(placeId);
+    save();
+    return e.wish;
+  }
+  function applyRating(e, visited) {
+    if (e.rating >= 4) {
+      if (!e.fav) {
+        e.fav = true;
+        e.favAuto = true;
+      }
+      e.wish = false;
+    } else {
+      if (e.fav && e.favAuto) {
+        e.fav = false;
+        e.favAuto = false;
+      }
+      if (visited) e.wish = false;
+    }
+  }
+  function migrateHearts() {
+    if (carnet.hearts2) return 0;
+    let n = 0;
+    for (const e of Object.values(carnet.places)) {
+      const lived = e.done || (e.visits || []).length;
+      if (lived && e.rating >= 4) {
+        if (!e.fav) {
+          e.fav = true;
+          e.favAuto = true;
+          n++;
+        }
+        e.wish = false;
+      } else if (e.fav) {
+        e.fav = false;
+        e.wish = true;
+        n++;
+      }
+    }
+    carnet.hearts2 = true;
+    save();
+    return n;
   }
   var PRE_FAV = "Perle cach\xE9e";
   function offerHearts(places) {
@@ -341,8 +398,8 @@
       if (!(p.tags || []).includes(PRE_FAV) || done2.has(p.id)) continue;
       done2.add(p.id);
       const e = entry(p.id);
-      if (!e.fav) {
-        e.fav = true;
+      if (!e.fav && !e.wish) {
+        e.wish = true;
         added++;
         auto.push(p.id);
       }
@@ -360,6 +417,7 @@
     Object.assign(carnet, sanitizeCarnet(data));
     carnet.heartsOffered = [.../* @__PURE__ */ new Set([...carnet.heartsOffered || [], ...offered])];
     save();
+    migrateHearts();
   }
   var BACKUP_KEY = "iloveny.lastBackup";
   function lastBackup() {
@@ -459,8 +517,8 @@
     na: ""
   };
   function view(place) {
-    const mine = peek(place.id);
-    const edits = mine?.edits || {};
+    const mine2 = peek(place.id);
+    const edits = mine2?.edits || {};
     const merged = { ...place, ...edits };
     if (edits.address) merged.mapsQuery = `${merged.name}, ${edits.address}`;
     if (edits.hours != null && edits.hours !== place.hours) delete merged.openHours;
@@ -1713,17 +1771,15 @@
     const inDays = ({ n }) => (n.sort - t0) / DAY;
     if (id === "week") {
       const evs = [...now, ...soon.filter((x) => inDays(x) <= 7)];
-      return `${evs.length ? `<h3 class="strip__title">\xC0 l'agenda cette semaine</h3><div class="strip" role="list">${evs.map(eventChip).join("")}</div>` : ""}${renderWeek()}`;
+      return `${evs.length ? `<div class="strip" role="list" aria-label="\xC9v\xE9nements de la semaine">${evs.map(eventChip).join("")}</div>` : ""}${renderWeek()}`;
     }
     if (id === "soon") {
       const evs = soon.filter((x) => inDays(x) > 7);
-      return `<h3 class="strip__title">Dans les semaines qui viennent</h3>
-      <div class="strip" role="list">${evs.slice(0, 6).map(eventChip).join("") || `<p class="hint">Rien d'annonc\xE9 dans les semaines qui viennent : l'agenda de l'ann\xE9e montre la suite.</p>`}</div>
+      return `<div class="strip" role="list" aria-label="\xC9v\xE9nements des semaines qui viennent">${evs.slice(0, 6).map(eventChip).join("") || `<p class="hint">Rien d'annonc\xE9 dans les semaines qui viennent : l'agenda de l'ann\xE9e montre la suite.</p>`}</div>
       `;
     }
     const { s, list: list2 } = seasonal();
-    return `<h3 class="strip__title">De saison \xB7 ${esc(s.toLowerCase())}</h3>
-    <div class="strip" role="list">${list2.map((p) => `
+    return `<div class="strip" role="list" aria-label="De saison, ${esc(s.toLowerCase())}">${list2.map((p) => `
       <button class="strip__item" role="listitem" data-open="${esc(p.id)}">
         <span class="strip__name">${esc(p.name)}</span>
         <span class="strip__meta">${p.country ? flagSvg(p.country, "flag flag--chip") : ""}${esc(p.cuisine || p.placeType || p.category)}</span>
@@ -1739,9 +1795,9 @@
     <section class="homeshort" aria-label="Raccourcis">
       <div class="envies__grid" role="tablist" aria-label="Que faire ?">
         ${SHORTCUTS.map(([id, t, sub, c]) => `<button class="envie envie--${c}" role="tab" id="hs-${id}" aria-controls="hs-panel" aria-selected="${id === agTab}" tabindex="${id === agTab ? 0 : -1}" data-agtab="${id}"><span class="envie__t">${esc(t)}</span><span class="envie__s">${esc(sub)}</span></button>`).join("")}
-        <button class="envie envie--indigo" data-jump="fam-visite"><span class="envie__t">J'ai de la visite</span><span class="envie__s">Programme, monuments, quartiers</span></button>
+        <button class="envie envie--indigo envie--go" data-jump="fam-visite"><span class="envie__t">J'ai de la visite <span aria-hidden="true">\u2197</span></span><span class="envie__s">Programme, monuments, quartiers</span></button>
       </div>
-      <div class="homeshort__panel" id="hs-panel" role="tabpanel" aria-labelledby="hs-${agTab}">${panelHtml(agTab)}</div>
+      <div class="homeshort__panel homeshort__panel--${(SHORTCUTS.find(([id]) => id === agTab) || SHORTCUTS[0])[3]}" id="hs-panel" role="tabpanel" aria-labelledby="hs-${agTab}">${panelHtml(agTab)}</div>
       <a class="btn agenda-all" href="#agenda">\u{1F4C5} Tout l'agenda de l'ann\xE9e <span aria-hidden="true">\u2192</span></a>
     </section>`;
   }
@@ -1755,6 +1811,7 @@
     });
     const panel = root.querySelector("#hs-panel");
     panel.setAttribute("aria-labelledby", `hs-${id}`);
+    panel.className = `homeshort__panel homeshort__panel--${SHORTCUTS.find(([x]) => x === id)[3]}`;
     panel.innerHTML = panelHtml(id);
     bindAgenda(root);
   }
@@ -2046,7 +2103,7 @@
     who: { label: "Avec qui", options: [["all", "Peu importe"], ["solo", "Seule"], ["friends", "Avec des amis"]] },
     status: {
       label: "Mon carnet",
-      options: [["all", "Tous"], ["todo", "\xC0 faire"], ["done", "D\xE9j\xE0 fait"], ["five", "5 \xE9toiles"], ["mine", "Ajout\xE9es par moi"], ["photo", "Avec photo"]]
+      options: [["all", "Tous"], ["todo", "\xC0 faire"], ["done", "J'y suis all\xE9e"], ["five", "5 \xE9toiles"], ["mine", "Ajout\xE9es par moi"], ["photo", "Avec photo"]]
     }
   };
   var canEat = (p) => p.gf === "100" || p.gf === "options";
@@ -2071,13 +2128,13 @@
     return [["all", "Tous"], ...sorted.map(([v]) => [v, v, def.dynamic === "cuisine" ? flagOf.get(v) : null])];
   }
   function initialFilters() {
-    return { q: "", service: "all", gf: "all", zone: "all", category: "all", cuisine: "all", placeType: "all", country: "all", walk: "all", season: "all", status: "all", kind: "all", day: "all", mom: "all", whats: [], price: "all", trip: "all", inout: "all", who: "all", nobook: false, unsure: false, fav: false, rain: false, openNow: false, free: false, canEat: false, open: false, view: "list" };
+    return { q: "", service: "all", gf: "all", zone: "all", category: "all", cuisine: "all", placeType: "all", country: "all", walk: "all", season: "all", status: "all", kind: "all", day: "all", mom: "all", whats: [], price: "all", trip: "all", inout: "all", who: "all", nobook: false, unsure: false, fav: false, wish: false, rain: false, openNow: false, free: false, canEat: false, open: false, view: "list" };
   }
   var norm = (s) => String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
   function applyFilters(places, f) {
     const q2 = norm(f.q);
     return places.filter((p) => {
-      const mine = peek(p.id);
+      const mine2 = peek(p.id);
       if (f.service && f.service !== "all" && !(p.services || []).includes(f.service)) return false;
       if (f.gf !== "all" && p.gf !== f.gf) return false;
       if (f.zone !== "all" && !matchHood(p, f.zone)) return false;
@@ -2088,6 +2145,7 @@
       if (f.walk !== "all" && !(p.walk103 != null && p.walk103 <= Number(f.walk))) return false;
       if (f.season !== "all" && p.seasons?.length && !p.seasons.includes(f.season)) return false;
       if (f.fav && !isFav(p.id)) return false;
+      if (f.wish && !isWish(p.id)) return false;
       if (f.rain && p.shelter !== "abri") return false;
       if (f.free && !isFree(p)) return false;
       if (f.canEat && !canEat(p)) return false;
@@ -2102,23 +2160,23 @@
       }
       switch (f.status) {
         case "todo":
-          if (mine?.done) return false;
+          if (mine2?.done) return false;
           break;
         case "done":
-          if (!mine?.done) return false;
+          if (!mine2?.done) return false;
           break;
         case "five":
-          if (mine?.rating !== 5) return false;
+          if (mine2?.rating !== 5) return false;
           break;
         case "mine":
           if (!p.isMine) return false;
           break;
         case "photo":
-          if (!mine?.photos?.length) return false;
+          if (!mine2?.photos?.length) return false;
           break;
       }
       if (q2) {
-        const hay = norm([p.name, p.zone, hoodLabel(p), p.category, (p.services || []).join(" "), p.cuisine, p.placeType, p.address, p.about, p.desc, (p.tags || []).filter((t) => t !== PRE_FAV).join(" "), (p.plan || []).join(" "), mine?.note].join(" "));
+        const hay = norm([p.name, p.zone, hoodLabel(p), p.category, (p.services || []).join(" "), p.cuisine, p.placeType, p.address, p.about, p.desc, (p.tags || []).filter((t) => t !== PRE_FAV).join(" "), (p.plan || []).join(" "), mine2?.note].join(" "));
         if (!q2.split(/\s+/).every((w) => hay.includes(w))) return false;
       }
       return true;
@@ -2128,6 +2186,7 @@
     ["free", "Gratuit"],
     ["nobook", "Sans r\xE9servation"],
     ["canEat", "Sans gluten s\xFBr"],
+    ["wish", "\u2661 Envies"],
     ["fav", "\u2665 Favoris"]
   ];
   var PAIRS = { inout: [["in", "\u2602 Dedans"], ["out", "\u2600 Dehors"]], who: [["solo", "Seule"], ["friends", "Avec des amis"]] };
@@ -2257,7 +2316,8 @@
     const seg = (attrs, label, on2) => `<button class="seg__btn" ${attrs} aria-pressed="${on2}">${label}</button>`;
     return `
     <div class="seg seg--full" role="group" aria-label="Que montrer sur la carte ?">
-      ${seg(`data-action="carte-all"`, "Tout autour de moi", !f.fav)}
+      ${seg(`data-action="carte-all"`, "Tout autour de moi", !f.fav && !f.wish)}
+      ${seg(`data-action="wish-map"`, "\u2661 Mes envies", !!f.wish)}
       ${seg(`data-action="fav-map"`, "\u2665 Mes favoris", !!f.fav)}
     </div>
     <div class="chips carte-chips">
@@ -13645,7 +13705,9 @@
   }
   var legendHTML = (lang = "fr") => `<span class="map-legend__item"><span class="map-legend__danger" aria-hidden="true"><b>!</b></span><span>${tr(lang, "<strong>\xC0 \xE9viter</strong> le soir et la nuit", "<strong>Avoid</strong> in the evening and at night")}</span></span>
     <span class="map-legend__item"><span class="map-legend__crowd" aria-hidden="true"></span><span>${tr(lang, "<strong>Zone tr\xE8s fr\xE9quent\xE9e</strong>, sans danger", "<strong>Very busy</strong>, safe")}</span></span>
-    ${lang === "fr" ? `<span class="map-legend__item"><span class="map-legend__badge" aria-hidden="true">${CROWD_SVG}</span><span><strong>Lieu tr\xE8s fr\xE9quent\xE9</strong> (sur le pin)</span></span>` : ""}`;
+    ${lang === "fr" ? `<span class="map-legend__item"><span class="map-legend__badge" aria-hidden="true">${CROWD_SVG}</span><span><strong>Lieu tr\xE8s fr\xE9quent\xE9</strong> (sur le pin)</span></span>
+    <span class="map-legend__item"><span class="map-legend__heart" aria-hidden="true"><svg viewBox="0 0 32 30" width="22" height="20"><path d="M16 28.5S2 20 2 10.2C2 5.6 5.5 2 9.8 2c2.7 0 4.9 1.4 6.2 3.5C17.3 3.4 19.5 2 22.2 2 26.5 2 30 5.6 30 10.2 30 20 16 28.5 16 28.5z" fill="#FFFFFF" stroke="#1D5FB4" stroke-width="3.4" stroke-linejoin="round"/></svg></span><span><strong>Envie</strong> : c\u0153ur bleu vide</span></span>
+    <span class="map-legend__item"><span class="map-legend__heart" aria-hidden="true"><svg viewBox="0 0 32 30" width="22" height="20"><path d="M16 28.5S2 20 2 10.2C2 5.6 5.5 2 9.8 2c2.7 0 4.9 1.4 6.2 3.5C17.3 3.4 19.5 2 22.2 2 26.5 2 30 5.6 30 10.2 30 20 16 28.5 16 28.5z" fill="#B3135F" stroke="#1E1A1D" stroke-width="2.2" stroke-linejoin="round"/></svg></span><span><strong>Favori</strong> : c\u0153ur rouge plein</span></span>` : ""}`;
   function addLegend(map, { lang = "fr" } = {}) {
     const el = map.getContainer();
     const prev = el.nextElementSibling;
@@ -13713,12 +13775,17 @@
     }
   ];
   var HOME2 = [40.7906, -73.9475];
-  var HEART = (fill) => `<svg class="pin__heart" viewBox="0 0 32 30" width="30" height="28" aria-hidden="true"><path d="M16 28.5S2 20 2 10.2C2 5.6 5.5 2 9.8 2c2.7 0 4.9 1.4 6.2 3.5C17.3 3.4 19.5 2 22.2 2 26.5 2 30 5.6 30 10.2 30 20 16 28.5 16 28.5z" fill="${fill}" stroke="#1E1A1D" stroke-width="2.2" stroke-linejoin="round"/></svg>`;
+  var HEART = (fill, stroke = "#1E1A1D", w = 2.2) => `<svg class="pin__heart" viewBox="0 0 32 30" width="30" height="28" aria-hidden="true"><path d="M16 28.5S2 20 2 10.2C2 5.6 5.5 2 9.8 2c2.7 0 4.9 1.4 6.2 3.5C17.3 3.4 19.5 2 22.2 2 26.5 2 30 5.6 30 10.2 30 20 16 28.5 16 28.5z" fill="${fill}" stroke="${stroke}" stroke-width="${w}" stroke-linejoin="round"/></svg>`;
+  var WISH_HEART = () => HEART("#FFFFFF", "#1D5FB4", 3.4);
   function heartIcon(fill = "#B3135F") {
     return divIcon({ className: "pin pin--fav", html: HEART(fill), iconSize: [30, 28], iconAnchor: [15, 27], popupAnchor: [0, -24] });
   }
+  function wishIcon() {
+    return divIcon({ className: "pin pin--wish", html: WISH_HEART(), iconSize: [30, 28], iconAnchor: [15, 27], popupAnchor: [0, -24] });
+  }
   function pinIcon(p) {
     if (isFav(p.id)) return heartIcon();
+    if (isWish(p.id)) return wishIcon();
     const c = country(shownCode(p.country));
     const fill = c ? c.stripe.find((x) => x.toUpperCase() !== "#FFFFFF") : "#B3135F";
     const crowd = p.crowd ? `<span class="pin__crowd" title="Lieu tr\xE8s fr\xE9quent\xE9">${CROWD_SVG}</span>` : "";
@@ -13829,7 +13896,7 @@
       for (const x of p.pins || []) {
         pts.push([x.lat, x.lng]);
         const label = `<strong>${esc(p.name)}</strong>${x.label ? `<br>${esc(x.label)}` : ""}${p.cuisine ? `<br>${esc(p.cuisine)}` : ""}`;
-        marker([x.lat, x.lng], { icon: isFav(p.id) ? heartIcon() : pinIcon(p), title: p.name, zIndexOffset: isFav(p.id) ? 500 : 0 }).addTo(big).bindPopup(`${label}<br><button class="btn btn--primary btn--small" data-open-map="${esc(p.id)}">Voir la fiche</button>`);
+        marker([x.lat, x.lng], { icon: pinIcon(p), title: p.name, zIndexOffset: isFav(p.id) ? 500 : isWish(p.id) ? 400 : 0 }).addTo(big).bindPopup(`${label}<br><button class="btn btn--primary btn--small" data-open-map="${esc(p.id)}">Voir la fiche</button>`);
       }
     }
     circleMarker(HOME2, { radius: 7, color: "#0B6E4F", weight: 3, fillColor: "#FFF7F3", fillOpacity: 1 }).addTo(big).bindTooltip("103 St (ligne 6)");
@@ -13918,7 +13985,7 @@
     return "";
   }
   var servicesLine = (p) => p.services?.length ? `<span class="badge badge--service">${esc(p.services.join(" \xB7 "))}</span>` : "";
-  function badges(p, mine) {
+  function badges(p, mine2) {
     return [
       servicesLine(p),
       gfBadge2(p),
@@ -13927,8 +13994,9 @@
       p.access ? `<span class="badge badge--access">\u26A0 Chemin \xE0 lire</span>` : "",
       p.toConfirm && !p.isMine ? `<span class="badge badge--confirm">Infos \xE0 reconfirmer</span>` : "",
       p.isMine ? `<span class="badge badge--mine">Ajout\xE9e par moi</span>` : "",
-      mine?.done ? `<span class="badge badge--done">\u2713 D\xE9j\xE0 fait</span>` : "",
-      mine?.fav ? `<span class="badge badge--fav">\u2665 Favori</span>` : ""
+      mine2?.done ? `<span class="badge badge--done">\u2713 J'y suis all\xE9e</span>` : "",
+      mine2?.fav ? `<span class="badge badge--fav">\u2665 Favori</span>` : "",
+      mine2?.wish ? `<span class="badge badge--wish">\u2661 Envie</span>` : ""
     ].join("");
   }
   function cuisineLine(p, full = false) {
@@ -13956,18 +14024,18 @@
   function renderCards(list2, note = null) {
     if (!list2.length) return `<p class="empty">Aucune adresse ne correspond. \xC9largissez un filtre, New York fera le reste.</p>`;
     return `<ul class="cards">${list2.map((p) => {
-      const mine = peek(p.id);
-      const thumb = mine?.photos?.[0];
+      const mine2 = peek(p.id);
+      const thumb = mine2?.photos?.[0];
       return `<li>
-      <button class="card ${mine?.done ? "is-done" : ""} ${shownCode(p.country) ? "card--flag" : ""}" data-open="${esc(p.id)}" style="${flagStyle(p.country)}">
+      <button class="card ${mine2?.done ? "is-done" : ""} ${shownCode(p.country) ? "card--flag" : ""}" data-open="${esc(p.id)}" style="${flagStyle(p.country)}">
         ${thumb ? `<img class="card__thumb" alt="" data-photo="${esc(thumb)}">` : ""}
         <span class="card__body">
           <span class="kicker">${kickerOf(p)}</span>
           <h3 class="card__title">${esc(p.name)}</h3>
           ${cuisineLine(p)}
-          <span class="card__meta">${esc(hoodLabel(p))}${walk(p) || (travel(p) ? ` \xB7 ${esc(travelLabel(travel(p)))}` : "")} ${stars(mine?.rating)}</span>
+          <span class="card__meta">${esc(hoodLabel(p))}${walk(p) || (travel(p) ? ` \xB7 ${esc(travelLabel(travel(p)))}` : "")} ${stars(mine2?.rating)}</span>
           ${p.desc || p.about ? `<p class="card__about">${esc(p.desc || p.about)}</p>` : ""}
-          <span class="badges">${note ? note(p) : ""}${badges(p, mine)}</span>
+          <span class="badges">${note ? note(p) : ""}${badges(p, mine2)}</span>
         </span>
       </button>
     </li>`;
@@ -13997,7 +14065,7 @@
   async function openDetail(id, onChange3) {
     const p = findPlace(id);
     if (!p) return;
-    const mine = entry(p.id);
+    const mine2 = entry(p.id);
     const url = safeUrl(p.url);
     const gfText = p.gf === "na" ? "" : [GF[p.gf] ? esc(GF[p.gf]) : "", p.gfNote ? bullets(p.gfNote) : ""].filter(Boolean).join(p.gfNote && p.gfNote.includes(";") ? "" : " : ");
     const brief = p.gf === "na" && p.gfNote && !/^sans objet/i.test(p.gfNote) ? esc(p.gfNote) : "";
@@ -14006,10 +14074,13 @@
       <button class="sheet__close" data-close aria-label="Fermer">\xD7</button>
       <span class="kicker">${kickerOf(p)} \xB7 ${esc(hoodLabel(p))}</span>
       <h2 id="sheet-title">${esc(p.name)}</h2>
-      <button class="btn btn--small fav-btn" data-act="fav" aria-pressed="${isFav(p.id)}">${isFav(p.id) ? "\u2665 Dans mes favoris" : "\u2661 Ajouter aux favoris"}</button>
+      <div class="hearts" role="group" aria-label="Mes c\u0153urs">
+        <button class="btn btn--small wish-btn" data-act="wish" aria-pressed="${isWish(p.id)}">${isWish(p.id) ? "\u2661 Dans mes envies" : "\u2661 Envie de tester"}</button>
+        <button class="btn btn--small fav-btn" data-act="fav" aria-pressed="${isFav(p.id)}">${isFav(p.id) ? "\u2665 Dans mes favoris" : "\u2665 Favori"}</button>
+      </div>
       ${cuisineLine(p, true)}
       ${p.desc || p.about ? `<p class="sheet__desc">${esc(p.desc || p.about)}</p>` : ""}
-      <div class="badges">${badges(p, mine)}</div>
+      <div class="badges">${badges(p, mine2)}</div>
       ${p.access ? `<div class="access-warn" role="note"><div class="access-warn__t">\u26A0 Attention, zone \xE0 \xE9viter : comment y aller</div>${bullets(p.access)}</div>` : ""}
       ${exposBlock(p)}
       ${p.pins?.length ? `<div class="minimap" id="minimap" role="img" aria-label="Carte : emplacement de ${esc(p.name)}"></div>` : ""}
@@ -14022,24 +14093,28 @@
       </div>
 
       <section class="mine" aria-label="Mon carnet pour ce lieu">
-        ${mine.done && !mine.visits.length ? `<p class="hint visit-legacy">\u2713 D\xE9j\xE0 fait (sans date) \xB7 <button class="linklike" data-act="undone">Retirer</button></p>` : ""}
+        ${mine2.done && !mine2.visits.length ? `<p class="hint visit-legacy">\u2713 D\xE9j\xE0 fait (sans date) \xB7 <button class="linklike" data-act="undone">Retirer</button></p>` : ""}
         <div class="visit">
           <button class="btn btn--primary btn--small" data-act="visit-open">\u2713 J'y suis all\xE9e</button>
           <form class="visit-form" hidden>
             <label>Quand <input type="date" name="date" value="${today2()}" max="${today2()}" required></label>
+            <fieldset class="visit-stars"><legend>Ma note (facultatif) : 4 ou 5 \xE9toiles, et le lieu passe en favori \u2665</legend>
+              <input type="hidden" name="stars" value="${mine2.rating || 0}">
+              <span class="stars">${[1, 2, 3, 4, 5].map((n) => `<button type="button" class="star" data-vstar="${n}" aria-pressed="${n <= mine2.rating}" aria-label="${n} \xE9toile${n > 1 ? "s" : ""}">\u2605</button>`).join("")}</span>
+            </fieldset>
             <label>Un mot pour m'en souvenir (facultatif) <input type="text" name="note" maxlength="300" placeholder="Avec qui, ce que j'ai pris, l'ambiance\u2026"></label>
             <div class="btn-row"><button type="submit" class="btn btn--primary btn--small">Enregistrer</button>
               <button type="button" class="btn btn--ghost btn--small" data-act="visit-cancel">Annuler</button></div>
           </form>
-          ${mine.visits.length ? `<ul class="visits" aria-label="Mes passages">${[...mine.visits].map((v, i) => [v, i]).sort((a, b) => b[0].date.localeCompare(a[0].date)).map(([v, i]) => `
+          ${mine2.visits.length ? `<ul class="visits" aria-label="Mes passages">${[...mine2.visits].map((v, i) => [v, i]).sort((a, b) => b[0].date.localeCompare(a[0].date)).map(([v, i]) => `
             <li><time datetime="${esc(v.date)}">${esc(frenchDate(v.date))}</time><span>${esc(v.note)}</span>
               <button class="btn btn--ghost btn--small link" data-del-visit="${i}" aria-label="Effacer ce passage du ${esc(frenchDate(v.date))}">\xD7</button></li>`).join("")}</ul>` : ""}
         </div>
         <div class="stars" role="group" aria-label="Ma note">
-          ${[1, 2, 3, 4, 5].map((n) => `<button class="star" data-star="${n}" aria-pressed="${n <= mine.rating}" aria-label="${n} \xE9toile${n > 1 ? "s" : ""}">\u2605</button>`).join("")}
+          ${[1, 2, 3, 4, 5].map((n) => `<button class="star" data-star="${n}" aria-pressed="${n <= mine2.rating}" aria-label="${n} \xE9toile${n > 1 ? "s" : ""}">\u2605</button>`).join("")}
         </div>
         <label for="note" class="fact__label">Mon appr\xE9ciation</label>
-        <textarea id="note" placeholder="Ce que j'ai aim\xE9, avec qui y retourner, le plat \xE0 recommander\u2026">${esc(mine.note)}</textarea>
+        <textarea id="note" placeholder="Ce que j'ai aim\xE9, avec qui y retourner, le plat \xE0 recommander\u2026">${esc(mine2.note)}</textarea>
         <div class="photos" id="photos"></div>
         <label class="btn btn--ghost btn--small">
           + Ajouter une photo
@@ -14075,7 +14150,7 @@
       </div>
     </div>`;
     renderPhotos(p.id);
-    bindDetail(p, mine, onChange3);
+    bindDetail(p, mine2, onChange3);
     if (!sheet4().open) sheet4().showModal();
     if (p.pins?.length) miniMap(document.getElementById("minimap"), p);
   }
@@ -14105,7 +14180,7 @@
     box.innerHTML = items.filter((ph) => ph && isSafeImage(ph.dataUrl)).map((ph) => `
     <div class="photo"><img src="${esc(ph.dataUrl)}" alt="Photo souvenir"><button data-del-photo="${esc(ph.id)}" aria-label="Supprimer la photo">\xD7</button></div>`).join("");
   }
-  function bindDetail(p, mine, onChange3) {
+  function bindDetail(p, mine2, onChange3) {
     const root = sheet4();
     root.onclick = async (ev) => {
       const t = ev.target.closest("button, [data-close]");
@@ -14118,16 +14193,25 @@
         root.querySelector(".sheet__inner")?.scrollTo(0, 0);
         return openDetail(t.dataset.near, onChange3);
       }
+      if (t.dataset.vstar) {
+        const f = t.closest("form"), cur = Number(f.stars.value), n = Number(t.dataset.vstar);
+        f.stars.value = cur === n ? 0 : n;
+        f.querySelectorAll("[data-vstar]").forEach((b) => b.setAttribute("aria-pressed", Number(b.dataset.vstar) <= Number(f.stars.value)));
+        return;
+      }
       if (t.dataset.star) {
         const n = Number(t.dataset.star);
-        mine.rating = mine.rating === n ? 0 : n;
+        mine2.rating = mine2.rating === n ? 0 : n;
+        const wasFav = mine2.fav;
+        applyRating(mine2, mine2.done || mine2.visits.length > 0);
         save();
         onChange3();
+        if (mine2.fav && !wasFav) toast("4 \xE9toiles ou plus : le lieu passe en favori \u2665");
         return openDetail(p.id, onChange3);
       }
       if (t.dataset.delVisit != null) {
-        mine.visits.splice(Number(t.dataset.delVisit), 1);
-        if (!mine.visits.length) mine.done = false;
+        mine2.visits.splice(Number(t.dataset.delVisit), 1);
+        if (!mine2.visits.length) mine2.done = false;
         save();
         onChange3();
         return openDetail(p.id, onChange3);
@@ -14148,12 +14232,16 @@
         case "visit-cancel":
           return openDetail(p.id, onChange3);
         case "undone":
-          mine.done = false;
+          mine2.done = false;
           save();
           onChange3();
           return openDetail(p.id, onChange3);
         case "fav":
-          toast(toggleFav(p.id) ? "Ajout\xE9 aux favoris : un c\u0153ur sur toutes les cartes" : "Retir\xE9 des favoris");
+          toast(toggleFav(p.id) ? "Ajout\xE9 aux favoris : un c\u0153ur rouge sur toutes les cartes" : "Retir\xE9 des favoris");
+          onChange3();
+          return openDetail(p.id, onChange3);
+        case "wish":
+          toast(toggleWish(p.id) ? "Ajout\xE9 \xE0 mes envies : un c\u0153ur bleu sur toutes les cartes" : "Retir\xE9 de mes envies");
           onChange3();
           return openDetail(p.id, onChange3);
         case "friend":
@@ -14168,14 +14256,14 @@
           root.close();
           return openForm(p, onChange3);
         case "reset":
-          mine.edits = {};
+          mine2.edits = {};
           save();
           onChange3();
           toast("Infos d'origine r\xE9tablies");
           return openDetail(p.id, onChange3);
         case "delete":
           if (!confirm(`Supprimer \xAB ${p.name} \xBB de mon carnet ?`)) return;
-          for (const ph of mine.photos) await photos.delete(ph);
+          for (const ph of mine2.photos) await photos.delete(ph);
           carnet.custom = carnet.custom.filter((c) => c.id !== p.id);
           delete carnet.places[p.id];
           save();
@@ -14192,15 +14280,18 @@
         toast("Choisissez une date");
         return;
       }
-      mine.visits.push({ date, note: String(fd.get("note") || "").trim().slice(0, 300) });
-      mine.done = true;
+      mine2.visits.push({ date, note: String(fd.get("note") || "").trim().slice(0, 300) });
+      mine2.done = true;
+      const r = Number(fd.get("stars") || 0);
+      if (r >= 1 && r <= 5) mine2.rating = r;
+      applyRating(mine2, true);
       save();
       onChange3();
-      toast("Souvenir ajout\xE9 au carnet");
+      toast(mine2.fav ? "Souvenir ajout\xE9, et le lieu passe en favori \u2665" : "Souvenir ajout\xE9 au carnet");
       openDetail(p.id, onChange3);
     };
     root.querySelector("#note").oninput = (e) => {
-      mine.note = e.target.value;
+      mine2.note = e.target.value;
       save();
     };
     root.querySelector('[data-act="photo"]').onchange = async (e) => {
@@ -14444,12 +14535,17 @@
     return `
     <h2 class="section-title">Mon Carnet</h2>
     <p class="lede">Tout ce qui est ici reste sur ce t\xE9l\xE9phone. Rien n'est envoy\xE9 ailleurs.</p>
-    ${renderPartbar([["envies-c-title", "\u2665 Mes envies"], ["souvenirs-title", "Ce que j'ai v\xE9cu"], ["ajouts-title", "Ce que j'ai ajout\xE9"], ["backup-title", "Sauvegarde"]], "Parties du carnet")}
+    ${renderPartbar([["envies-c-title", "\u2661 Mes envies"], ["favs-c-title", "\u2665 Mes favoris"], ["souvenirs-title", "Ce que j'ai v\xE9cu"], ["ajouts-title", "Ce que j'ai ajout\xE9"], ["backup-title", "Sauvegarde"]], "Parties du carnet")}
 
-    <section class="panel carnet__sec" aria-labelledby="envies-c-title">
-      <h3 id="envies-c-title">\u2665 Mes envies</h3>
-      ${renderFavs()}
+    <section class="panel carnet__sec carnet__sec--wish" aria-labelledby="envies-c-title">
+      <h3 id="envies-c-title"><span class="heart-wish" aria-hidden="true">\u2661</span> Mes envies</h3>
+      ${renderFavs("wish")}
       ${renderEventWishes()}
+    </section>
+
+    <section class="panel carnet__sec carnet__sec--fav" aria-labelledby="favs-c-title">
+      <h3 id="favs-c-title"><span class="heart-fav" aria-hidden="true">\u2665</span> Mes favoris</h3>
+      ${renderFavs("fav")}
     </section>
 
     <section class="panel carnet__sec souvenirs" aria-labelledby="souvenirs-title">
@@ -14512,16 +14608,16 @@
     const d = lastBackup();
     return d ? `Derni\xE8re sauvegarde export\xE9e depuis ce t\xE9l\xE9phone : ${esc(d.toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric" }))}.` : "Aucune sauvegarde export\xE9e depuis ce t\xE9l\xE9phone pour l'instant.";
   }
-  function renderFavs() {
-    const n = allPlaces().filter((p) => carnet.places[p.id]?.fav === true).length;
+  function renderFavs(kind2) {
+    const wish = kind2 === "wish";
+    const n = allPlaces().filter((p) => carnet.places[p.id]?.[wish ? "wish" : "fav"] === true).length;
     return `
-    <div class="favs">
-      <h4 class="carnet__sub">Lieux favoris${n ? ` (${n})` : ""}</h4>
+    <div class="favs favs--${kind2}">
+      <h4 class="carnet__sub">${wish ? "Lieux \xE0 tester" : "Lieux ador\xE9s"}${n ? ` (${n})` : ""}</h4>
       ${n ? `<div class="favs__go">
-          <button class="btn btn--primary" data-fav-go="map">Voir sur la carte</button>
-          <button class="btn" data-fav-go="list">Voir la liste</button>
-        </div>
-        <p class="hint">La carte s'ouvre dans l'onglet Carte ; la liste dans Chercher, o\xF9 vous pouvez ajouter un quartier, une envie, un jour\u2026</p>` : `<p class="hint">Touchez \xAB \u2661 Ajouter aux favoris \xBB sur une fiche : le lieu appara\xEEt ici, et en c\u0153ur sur toutes les cartes.</p>`}
+          <button class="btn btn--primary" data-fav-go="map" data-fav-kind="${kind2}">Voir sur la carte</button>
+          <button class="btn" data-fav-go="list" data-fav-kind="${kind2}">Voir la liste</button>
+        </div>` : `<p class="hint">${wish ? "Touchez \xAB \u2661 Envie de tester \xBB sur une fiche : un c\u0153ur bleu appara\xEEt ici et sur toutes les cartes." : "Apr\xE8s \xAB J'y suis all\xE9e \xBB, une note de 4 ou 5 \xE9toiles met le lieu ici, en c\u0153ur rouge. Vous pouvez aussi toucher \xAB \u2665 Favori \xBB sur une fiche."}</p>`}
     </div>`;
   }
   function bindCarnet(root, rerender2) {
@@ -14638,7 +14734,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
   function renderYoga() {
     const y = ref.yoga;
     if (!y) return `<h2 class="section-title">Yoga et sport \xE0 la maison</h2><p class="lede">Contenu indisponible.</p>`;
-    const mine = myVideos();
+    const mine2 = myVideos();
     return `
     <h2 class="section-title">Yoga et sport \xE0 la maison</h2>
     ${renderPartbar(y.groups.map((g) => [`yoga-${g.id}`, g.title, g.color]), "Types de s\xE9ances")}
@@ -14653,7 +14749,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
       </section>`).join("")}
     <section class="panel">
       <h3>Mes vid\xE9os</h3>
-      <ul class="link-list">${mine.map((l, i) => `
+      <ul class="link-list">${mine2.map((l, i) => `
         <li><a href="${esc(safeUrl(l.url))}" target="_blank" rel="noopener noreferrer">${esc(l.title || l.url)}</a>
           <button class="btn btn--ghost btn--small" data-del-video="${i}" aria-label="Supprimer">\xD7</button></li>`).join("") || `<li class="hint">Les vid\xE9os que vous ajoutez restent sur ce t\xE9l\xE9phone.</li>`}
       </ul>
@@ -14788,7 +14884,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
   }
   function pauseItem(p) {
     const name = p.place ? `<button class="stop__name stop__name--link" data-open="${esc(p.place)}">${esc(p.name)}</button>` : `<span class="stop__name">${esc(p.name)}</span>`;
-    const tags = [p.place && isFav(p.place) ? `<span class="pause-tag pause-tag--fav">\u2665 dans mes favoris</span>` : "", GF_TAG[p.gf] ? `<span class="pause-tag">${esc(GF_TAG[p.gf])}</span>` : ""].join("");
+    const tags = [p.place && isFav(p.place) ? `<span class="pause-tag pause-tag--fav">\u2665 dans mes favoris</span>` : p.place && isWish(p.place) ? `<span class="pause-tag pause-tag--wish">\u2661 dans mes envies</span>` : "", GF_TAG[p.gf] ? `<span class="pause-tag">${esc(GF_TAG[p.gf])}</span>` : ""].join("");
     const line = [p.address, p.rating, p.detour ? `\xE0 ${p.detour} min du trac\xE9` : ""].filter(Boolean).join(" \xB7 ");
     return `
           <li class="stop stop--pause">
@@ -14895,7 +14991,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
   )}
     ${q(
     "Voir ce qu'il y a autour de moi sur une carte ?",
-    `<p>Touchez \xAB Carte \xBB dans la barre du bas : tout ce qui est autour de vous, vos c\u0153urs, les zones \xE0 \xE9viter et \xAB \u25CE Me situer \xBB. Deux boutons : \xAB Tout autour de moi \xBB ou \xAB \u2665 Mes favoris \xBB, et \xAB Ouvert maintenant \xBB.</p><p>Pour une carte filtr\xE9e (brunch, gratuit, un quartier\u2026), cherchez dans Chercher puis touchez \xAB Carte \xBB juste au-dessus des r\xE9sultats : elle suit les filtres en direct.</p>`
+    `<p>Touchez \xAB Carte \xBB dans la barre du bas : tout ce qui est autour de vous, vos c\u0153urs, les zones \xE0 \xE9viter et \xAB \u25CE Me situer \xBB. Trois boutons : \xAB Tout autour de moi \xBB, \xAB \u2661 Mes envies \xBB (c\u0153urs bleus) ou \xAB \u2665 Mes favoris \xBB (c\u0153urs rouges), et \xAB Ouvert maintenant \xBB.</p><p>Pour une carte filtr\xE9e (brunch, gratuit, un quartier\u2026), cherchez dans Chercher puis touchez \xAB Carte \xBB juste au-dessus des r\xE9sultats : elle suit les filtres en direct.</p>`
   )}
     ${q(
     "O\xF9 sont le yoga et les s\xE9ances \xE0 la maison ?",
@@ -14911,7 +15007,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
   )}
     ${q(
     "Trouver un mus\xE9e gratuit, ou un petit mus\xE9e secret ?",
-    `<p>Ouvrez la rubrique \xAB Mus\xE9es & art \xBB et touchez \xAB Gratuit \xBB (sous \xAB Pratique \xBB) : il ne reste que les mus\xE9es gratuits, au moins certains jours. Les petits mus\xE9es secrets (maisons-mus\xE9es, livres rares, affiches) arrivent avec un c\u0153ur : vous les retrouvez dans Mon Carnet \u203A \xAB \u2665 Mes envies \xBB.</p>`
+    `<p>Ouvrez la rubrique \xAB Mus\xE9es & art \xBB et touchez \xAB Gratuit \xBB (sous \xAB Pratique \xBB) : il ne reste que les mus\xE9es gratuits, au moins certains jours. Les petits mus\xE9es secrets (maisons-mus\xE9es, livres rares, affiches) arrivent avec un c\u0153ur bleu : vous les retrouvez dans Mon Carnet \u203A \xAB \u2661 Mes envies \xBB.</p>`
   )}
     ${q(
     "Aller danser sur du hip-hop ou du R&B ?",
@@ -14999,7 +15095,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
       <ul>
         <li><strong>Trait rose plein</strong> : le chemin conseill\xE9, rue par rue, qui contourne les secteurs \xE0 \xE9viter. Les cercles num\xE9rot\xE9s sont les \xE9tapes.</li>
         <li><strong>Pointill\xE9 noir et carr\xE9 \xAB M \xBB</strong> : le chemin depuis la station de m\xE9tro du d\xE9part.</li>
-        <li><strong>\u2615 \u{1F37D} \u{1F370} \u{1F377}</strong> : une adresse par moment de la journ\xE9e (caf\xE9 le matin, d\xE9jeuner ou brunch \xE0 midi, go\xFBter l'apr\xE8s-midi, un verre le soir), rang\xE9e dans la liste des \xE9tapes \xE0 l'endroit o\xF9 l'on passe devant. Choisissez celle qui tombe \xE0 votre heure. Vos favoris sont signal\xE9s d'un \u2665.</li>
+        <li><strong>\u2615 \u{1F37D} \u{1F370} \u{1F377}</strong> : une adresse par moment de la journ\xE9e (caf\xE9 le matin, d\xE9jeuner ou brunch \xE0 midi, go\xFBter l'apr\xE8s-midi, un verre le soir), rang\xE9e dans la liste des \xE9tapes \xE0 l'endroit o\xF9 l'on passe devant. Choisissez celle qui tombe \xE0 votre heure. Vos favoris sont signal\xE9s d'un \u2665, vos envies d'un \u2661.</li>
       </ul>
       <p class="hint">Google Maps peut proposer un autre chemin : suivez plut\xF4t le trait rose.</p>`)}
     ${q(
@@ -15011,8 +15107,8 @@ Ce qui n'y figure pas sera perdu.`)) return;
     `<p>Sur la fiche, touchez \xAB \u{1F4C5} Je le cale \xBB, choisissez le jour, l'heure de d\xE9but et de fin, puis \xAB Ajouter \xE0 mon agenda \xBB. Rien n'est envoy\xE9.</p>`
   )}
     ${q(
-    "Garder un lieu pour plus tard ?",
-    `<p>Sur la fiche, touchez \xAB \u2661 Ajouter aux favoris \xBB. Vous les retrouvez dans Mon Carnet \u203A \xAB \u2665 Mes envies \xBB, en liste ou sur la carte, et avec \xAB \u2665 Favoris \xBB sous \xAB Pratique \xBB.</p><p>Certains lieux ont d\xE9j\xE0 un c\u0153ur : touchez-le sur la fiche pour le retirer, il ne reviendra pas.</p>`
+    "C\u0153ur bleu ou c\u0153ur rouge : quelle diff\xE9rence ?",
+    `<ul><li><strong>\u2661 C\u0153ur bleu vide = envie</strong> : un lieu que vous voulez tester. Sur la fiche, touchez \xAB \u2661 Envie de tester \xBB.</li><li><strong>\u2665 C\u0153ur rouge plein = favori</strong> : un lieu o\xF9 vous \xEAtes all\xE9e et que vous avez ador\xE9. Il appara\xEEt tout seul quand vous notez le lieu 4 ou 5 \xE9toiles ; vous pouvez aussi toucher \xAB \u2665 Favori \xBB.</li></ul><p>Apr\xE8s \xAB J'y suis all\xE9e \xBB avec une note de 1 \xE0 3, le lieu quitte vos envies et reste dans \xAB Ce que j'ai v\xE9cu \xBB. Les deux listes sont en haut de Mon Carnet, en liste ou sur la carte, et dans Chercher (\xAB \u2661 Envies \xBB, \xAB \u2665 Favoris \xBB sous \xAB Pratique \xBB).</p><p>Certains lieux ont d\xE9j\xE0 un c\u0153ur bleu : touchez-le sur la fiche pour le retirer, il ne reviendra pas.</p>`
   )}
     ${q(
     "Corriger une info fausse, ou ajouter une adresse ?",
@@ -15028,7 +15124,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
   )}
     ${q(
     "Pr\xE9parer la venue d'amis ?",
-    `<p>\xC0 l'accueil, touchez \xAB J'ai de la visite \xBB : vous arrivez aux rubriques pour les invit\xE9s. Dans \xAB Dix jours \xE0 New York \xBB, \xAB Envoyer le guide \xBB : ils re\xE7oivent un lien en fran\xE7ais et en anglais, sans rien \xE0 installer.</p>`
+    `<p>\xC0 l'accueil, touchez \xAB J'ai de la visite \xBB : vous arrivez aux rubriques pour les invit\xE9s. Dans \xAB Dix jours \xE0 New York \xBB, \xAB Envoyer le guide \xBB : ils re\xE7oivent un lien en fran\xE7ais et en anglais, sans rien \xE0 installer. Pour chaque jour, le guide donne la station de d\xE9part et d'arriv\xE9e, les kilom\xE8tres \xE0 pied, un peu d'histoire, les pauses caf\xE9 en chemin, quoi faire s'il pleut et un avis franc (\xAB vaut l'entr\xE9e \xBB ou \xAB de l'ext\xE9rieur suffit \xBB) ; en t\xEAte, quels jours garder pour un s\xE9jour de 1, 2 ou 3 jours, et \xE0 la fin, o\xF9 voir les plus belles brownstones.</p>`
   )}
     ${q(
     "Comment marchent les cartes d'anglais ?",
@@ -15038,7 +15134,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
     <h3 class="help__group">Mon carnet et l'appli</h3>
     ${q(
     "Noter un lieu o\xF9 je suis all\xE9e ?",
-    `<p>Sur la fiche, touchez \xAB \u2713 J'y suis all\xE9e \xBB : la date et un petit mot (facultatif) s'ajoutent \xE0 Mon Carnet \u203A \xAB Ce que j'ai v\xE9cu \xBB, et le passeport se tamponne. Pour effacer, touchez \xD7 \xE0 c\xF4t\xE9 du passage.</p>`
+    `<p>Sur la fiche, touchez \xAB \u2713 J'y suis all\xE9e \xBB : la date, une note de 1 \xE0 5 \xE9toiles et un petit mot (tous deux facultatifs) s'ajoutent \xE0 Mon Carnet \u203A \xAB Ce que j'ai v\xE9cu \xBB, et le passeport se tamponne. 4 ou 5 \xE9toiles : le lieu devient un favori \u2665. Pour effacer, touchez \xD7 \xE0 c\xF4t\xE9 du passage.</p>`
   )}
     ${q("Ne pas perdre mon carnet ?", `
       <p>Il n'existe que sur ce t\xE9l\xE9phone. Une fois par mois, exportez une sauvegarde et rangez-la dans Fichiers \u203A iCloud Drive. Pour la retrouver : Mon Carnet \u203A \xAB Importer une sauvegarde \xBB.</p>
@@ -15817,6 +15913,8 @@ Ce qui n'y figure pas sera perdu.`)) return;
   function archi(v) {
     return `<section id="balades-a-faire"><h3 class="section-title visit-sub">Les balades \xE0 faire avec eux</h3>
     <p class="lede">${esc(v.archiLede)}</p><div class="visit-list">${v.archi.map(walkPick).join("")}</div>
+    ${v.brownstones ? `<h3 class="section-title visit-sub" id="brownstones">Les plus belles brownstones</h3><p class="lede">${esc(v.brownstones.lede)}</p>
+      ${v.brownstones.groups.map((g) => `<h4 class="visit-borough">${esc(g.t)}</h4><div class="visit-list">${g.walks.map(walkPick).join("")}</div>`).join("")}` : ""}
     <p class="hint">Toutes les balades, y compris \xAB Le vrai New York \xBB (rues de quartier, peu de touristes), sont dans la rubrique <a href="#r-balades">Balades</a>.</p></section>`;
   }
   function saisons(v) {
@@ -16589,11 +16687,12 @@ Ce qui n'y figure pas sera perdu.`)) return;
       bindCarnet(main, () => render("carnet"));
       hydrateThumbs(main);
       main.querySelectorAll("[data-fav-go]").forEach((b) => b.onclick = () => {
+        const key = b.dataset.favKind === "wish" ? "wish" : "fav";
         if (b.dataset.favGo === "map") {
-          filters.carte = { ...initialFilters(), view: "map", fav: true };
+          filters.carte = { ...initialFilters(), view: "map", [key]: true };
           return go("carte");
         }
-        filters.chercher = { ...initialFilters(), fav: true, view: "list" };
+        filters.chercher = { ...initialFilters(), [key]: true, view: "list" };
         go("chercher");
       });
       return;
@@ -16646,7 +16745,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
     if (cfg.mapOnly) {
       main.innerHTML = `
       <h2 class="section-title">Carte</h2>
-      <p class="lede">Ce qu'il y a autour de vous. Les c\u0153urs sont vos favoris ; le rouge, les rues \xE0 \xE9viter le soir.</p>
+      <p class="lede">Ce qu'il y a autour de vous. C\u0153ur bleu vide : vos envies ; c\u0153ur rouge plein : vos favoris ; hachures rouges : les rues \xE0 \xE9viter le soir.</p>
       <div id="resbar" class="resbar"></div>
       <div id="results"></div>
       <p class="result-count" id="count" aria-live="polite"></p>
@@ -16707,17 +16806,21 @@ Ce qui n'y figure pas sera perdu.`)) return;
     const results2 = document.getElementById("results");
     if (f.view === "map") {
       if (f.fav && !list2.length) {
-        results2.innerHTML = `<p class="empty">Aucun favori ici pour l'instant. Ouvrez une fiche et touchez \xAB \u2661 Ajouter aux favoris \xBB : son pin appara\xEEtra sur cette carte.</p>`;
+        results2.innerHTML = `<p class="empty">Aucun favori ici pour l'instant. Un lieu devient favori (c\u0153ur rouge) quand vous le notez 4 ou 5 \xE9toiles apr\xE8s \xAB J'y suis all\xE9e \xBB, ou avec \xAB \u2665 Favori \xBB sur sa fiche.</p>`;
+        return;
+      }
+      if (f.wish && !list2.length) {
+        results2.innerHTML = `<p class="empty">Aucune envie ici pour l'instant. Ouvrez une fiche et touchez \xAB \u2661 Envie de tester \xBB : un c\u0153ur bleu appara\xEEtra sur cette carte.</p>`;
         return;
       }
       results2.innerHTML = `<div class="bigmap" id="bigmap"></div>`;
       renderMapView(document.getElementById("bigmap"), list2, (id) => openDetail(id, onChange2), {
         // Carte, ou Chercher sans aucun filtre : on cadre sur le quartier, pas sur toute la ville.
-        aroundHome: (current2 === "chercher" || current2 === "carte") && !f.fav && (cfg.mapOnly || list2.length === tabPlaces(cfg).length)
+        aroundHome: (current2 === "chercher" || current2 === "carte") && !f.fav && !f.wish && (cfg.mapOnly || list2.length === tabPlaces(cfg).length)
       });
       if (cfg.mapOnly) {
         const n = list2.length, s = n > 1 ? "s" : "";
-        count.textContent = f.openNow ? `${n} lieu${n > 1 ? "x" : ""} ouvert${s} maintenant${f.fav ? " parmi vos favoris" : ""} (seuls ceux aux horaires connus)` : f.fav ? `${n} favori${s}` : "";
+        count.textContent = f.openNow ? `${n} lieu${n > 1 ? "x" : ""} ouvert${s} maintenant${f.fav ? " parmi vos favoris" : f.wish ? " parmi vos envies" : ""} (seuls ceux aux horaires connus)` : f.fav ? `${n} favori${s}` : f.wish ? `${n} envie${s}` : "";
       }
       const off2 = list2.length - list2.filter((p) => p.pins?.length).length;
       if (off2) count.textContent += `${count.textContent ? " \xB7 " : ""}${off2} sans adresse fixe (en ligne ou lieu variable)${cfg.mapOnly ? ", \xE0 retrouver dans Chercher" : `, visible${off2 > 1 ? "s" : ""} en mode Liste`}`;
@@ -16879,12 +16982,19 @@ Ce qui n'y figure pas sera perdu.`)) return;
       case "fav-map":
         f.view = "map";
         f.fav = true;
+        f.wish = false;
+        return refreshFilters();
+      case "wish-map":
+        f.view = "map";
+        f.wish = true;
+        f.fav = false;
         return refreshFilters();
       case "carte-all":
         f.fav = false;
+        f.wish = false;
         return refreshFilters();
       case "carte-to-search":
-        filters.chercher = { ...initialFilters(), view: "map", fav: f.fav, openNow: f.openNow };
+        filters.chercher = { ...initialFilters(), view: "map", fav: f.fav, wish: f.wish, openNow: f.openNow };
         return go("chercher");
       case "toggle-filters":
         f.open = !f.open;
@@ -16915,6 +17025,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
       main.innerHTML = `<p class="empty">Impossible de charger le guide. V\xE9rifiez la connexion pour le premier lancement.</p>`;
       return;
     }
+    migrateHearts();
     const hearts = offerHearts(ref.places);
     render(location.hash.slice(1) || "accueil");
     void hearts;
