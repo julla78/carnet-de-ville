@@ -1142,3 +1142,50 @@ details.passport > summary { cursor: pointer; font: 700 .92rem/1.3 var(--sans); 
 .partbar__btn:focus-visible { outline: 3px solid #FF8A3D; outline-offset: 2px; }
 .partbar__btn b { font-weight: 800; opacity: .8; }
 [id^="part-"], .yoga-group, .agenda-month { scroll-margin-top: 72px; }
+
+/* ---------- Rubriques-guides : Dormir, Lire, Cuisiner (js/guides.js) ---------- */
+.gtabs { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; margin: 4px -16px 14px; padding: 2px 16px 6px; }
+.gtabs::-webkit-scrollbar { display: none; }
+.gtabs__chip[aria-pressed="true"] { background: var(--ink); color: #fff; border-color: var(--ink); }
+.gintro { font-size: .95rem; line-height: 1.5; margin: 0 0 12px; }
+.gsub { font: 800 1rem/1.2 var(--sans); margin: 18px 0 8px; }
+.gsites { display: grid; grid-template-columns: 1fr; gap: 10px; margin: 0 0 14px; }
+@media (min-width: 560px) { .gsites { grid-template-columns: 1fr 1fr; } }
+.gsite { --tone: var(--jade); display: grid; grid-template-columns: 22px 1fr; border-radius: 26px; overflow: hidden; background: #fff; color: var(--ink); text-decoration: none; box-shadow: 0 1px 0 rgba(30,26,29,.06), 0 10px 24px -12px rgba(179,19,95,.35); }
+.gsite:hover, .gsite:focus-visible { background: var(--hibiscus-tint, #FBE3EC); }
+.gsite__strip { background: var(--tone) repeating-linear-gradient(180deg, transparent 0 8px, #fff 8px 15px, transparent 15px 22px) center / 9px 100% no-repeat; }
+.gsite--jade { --tone: var(--jade); }
+.gsite--hibiscus { --tone: var(--hibiscus); }
+.gsite--marigold { --tone: #B7791F; }
+.gsite--indigo { --tone: #3B4BA8; }
+.gsite__body { display: grid; gap: 4px; padding: 12px 14px; min-width: 0; }
+.gsite__tag { font: 700 .68rem/1.3 var(--sans); letter-spacing: .08em; text-transform: uppercase; color: var(--tone); }
+.gsite__lang { display: inline-block; margin-left: 4px; padding: 1px 7px; border-radius: 999px; background: #F4EFE6; color: var(--ink); letter-spacing: 0; text-transform: none; font-weight: 600; }
+.gsite__name { font: 800 1.12rem/1.2 var(--sans); }
+.gsite__points { margin: 2px 0 0; padding-left: 1.1em; font-size: .86rem; line-height: 1.4; color: var(--ink-soft); }
+.gsite__points li { margin: 3px 0; }
+.gsite__go { justify-self: start; margin-top: 6px; padding: 6px 14px; border: 2px solid var(--ink); border-radius: 999px; background: #fff; font: 700 .82rem/1.2 var(--sans); }
+.gtips, .glieu, .reperes { background: #fff; border-radius: 20px; padding: 14px 16px; margin: 0 0 14px; box-shadow: 0 1px 0 rgba(30,26,29,.06), 0 8px 20px -14px rgba(30,26,29,.3); }
+.gtips__title, .glieu__name { font: 800 1.02rem/1.2 var(--sans); margin: 0 0 8px; }
+.gtips__list { margin: 0; padding-left: 1.1em; font-size: .9rem; line-height: 1.45; }
+.gtips__list li { margin: 6px 0; }
+.gtips__src { margin: 10px 0 0; font-size: .78rem; color: var(--ink-soft); }
+.gtips__src a, .glieu__links a, .gtalk a { color: inherit; text-decoration: underline; }
+.glieu__addr { margin: 0 0 6px; font-size: .86rem; color: var(--ink-soft); }
+.glieu__links { margin: 8px 0 0; font-weight: 700; font-size: .88rem; }
+.gpicks { display: grid; gap: 8px; margin: 0 0 12px; }
+.gmore { font-size: .88rem; margin: 4px 0 14px; }
+.glink { font-weight: 700; color: var(--hibiscus); text-decoration: none; }
+.gnote { font-size: .82rem; color: var(--ink-soft); margin: 6px 0 10px; }
+.gtalk { font-size: .82rem; color: var(--ink-soft); border-top: 1px solid rgba(0,0,0,.08); padding-top: 10px; margin: 8px 0 14px; }
+.reperes__lede { font-size: .84rem; color: var(--ink-soft); margin: 0 0 8px; }
+.reperes__list { list-style: none; margin: 0; padding: 0; }
+.reperes__row { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 6px 0; border-bottom: 1px solid rgba(0,0,0,.06); }
+.reperes__check { display: flex; align-items: center; gap: 8px; font-weight: 600; font-size: .92rem; min-height: 36px; }
+.reperes__check input { width: 22px; height: 22px; accent-color: var(--jade); }
+.reperes__time { font: inherit; font-size: .9rem; padding: 4px 6px; border: 2px solid #F3C6D8; border-radius: 10px; background: #fff; min-height: 36px; }
+.reperes__week { display: flex; justify-content: space-between; margin-top: 12px; }
+.reperes__day { display: grid; justify-items: center; gap: 4px; font-size: .72rem; color: var(--ink-soft); text-transform: uppercase; }
+.reperes__dots { display: grid; gap: 2px; }
+.reperes__dots i { display: block; width: 8px; height: 8px; border-radius: 50%; background: #EDE6DA; }
+.reperes__dots i.on { background: var(--jade); }

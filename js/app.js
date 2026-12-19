@@ -11,6 +11,7 @@ import { loadReference, allPlaces, ref } from "./data.js";
 import { initialFilters, applyFilters, renderFilters, renderResultsBar, renderCarteBar } from "./filters.js";
 import { extrasFor, walkCard, eventCard } from "./extras.js";
 import { renderFilmSites } from "./films.js";
+import { renderGuide, bindGuide } from "./guides.js";
 import { renderCards, openDetail, hydrateThumbs } from "./cards.js";
 import { openForm } from "./form.js";
 import { renderBoost, bindBoost } from "./quotes.js";
@@ -106,6 +107,12 @@ function render(route = current) {
   if (cfg.voyage) {
     const draw = () => { main.innerHTML = `${renderRubStrip(cfg.id)}${renderVoyage()}`; revealCurrent(main); bindVoyage(main, draw); };
     draw();
+    return;
+  }
+  if (cfg.guide) {
+    main.innerHTML = `${renderRubStrip(cfg.id)}<h2 class="section-title">${esc(cfg.title)}</h2>${cfg.lede ? `<p class="lede">${esc(cfg.lede)}</p>` : ""}${renderGuide(cfg.guide)}`;
+    revealCurrent(main);
+    bindGuide(main, cfg.guide);
     return;
   }
   if (cfg.visite) {
@@ -228,7 +235,7 @@ function renderExtra(q) {
   if (current !== "chercher" || !words.length) { box.innerHTML = ""; return; }
   const hit = (txt) => words.every((w) => norm(txt).includes(w));
   const rits = words.length ? (ref.rituals || []).filter((r) => hit([r.name, r.desc].join(" "))).slice(0, 4) : [];
-  const rubs = words.length ? RUBRIQUES.filter((r) => hit(r.title)) : [];
+  const rubs = words.length ? RUBRIQUES.filter((r) => hit(`${r.title} ${r.kw || ""}`)) : [];
   const cards = words.length ? searchCards(q).slice(0, 6) : [];
   const block = (title, items) => items ? `<div class="extra__block"><div class="filter-group__label">${title}</div><div class="extra__row">${items}</div></div>` : "";
   box.innerHTML =
