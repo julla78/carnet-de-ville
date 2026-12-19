@@ -241,8 +241,9 @@
     for (const [day2, e] of Object.entries(obj(x.h)).slice(-150)) {
       if (!ISO_DAY.test(day2)) continue;
       const y = obj(e), out = {};
-      const m = Number(y.m);
-      if (Number.isInteger(m) && m >= 1 && m <= 5) out.m = m;
+      const okMood = (v2) => Number.isInteger(v2) && v2 >= 1 && v2 <= 5;
+      for (const k of ["a", "b", "c"]) if (okMood(Number(y[k]))) out[k] = Number(y[k]);
+      if (!out.c && okMood(Number(y.m))) out.c = Number(y.m);
       if (Array.isArray(y.t)) out.t = MOOD_TAGS.filter((k) => y.t.includes(k));
       if (typeof y.n === "string" && y.n.trim()) out.n = str(y.n, 280);
       h[day2] = out;
@@ -1478,7 +1479,7 @@
       match: (p) => cat(p, "Escapades d'un jour")
     },
     { id: "voyage", fam: "decouvrir", title: "Voyage", lede: "O\xF9 partir selon la m\xE9t\xE9o, au d\xE9part de New York, et la checklist pour ne rien oublier.", voyage: true },
-    { id: "lire", fam: "decouvrir", title: "Lire", lede: "Des sites pour choisir un roman en anglais ou en fran\xE7ais : les incontournables, les plus lus, les nouveaut\xE9s et o\xF9 emprunter \xE0 New York.", guide: "lire", kw: "livres roman lecture biblioth\xE8que best-sellers" },
+    { id: "lire", fam: "decouvrir", title: "Lire", lede: "Des sites pour choisir un roman en anglais ou en fran\xE7ais : les incontournables, les plus lus, les nouveaut\xE9s, des livres jeunesse par \xE2ge et o\xF9 emprunter \xE0 New York.", guide: "lire", kw: "livres roman lecture biblioth\xE8que best-sellers jeunesse enfants litt\xE9rature jeunesse" },
     {
       id: "quartier",
       fam: "vivre",
@@ -1513,7 +1514,7 @@
     },
     { id: "fetes", fam: "vivre", title: "F\xEAtes & rituels", lede: "Les f\xEAtes que vivent les Am\xE9ricains, et comment les New-Yorkais les c\xE9l\xE8brent.", rituals: true },
     { id: "cuisiner", fam: "vivre", title: "Cuisiner", lede: "Des sites de recettes fiables : cuisine fran\xE7aise, d\xEEners rapides, \xE9quivalences avec les ingr\xE9dients d'ici, \xE9pices du monde et, si besoin, sans gluten.", guide: "cuisiner", kw: "cuisine recettes \xE9pices farine cr\xE8me sans gluten" },
-    { id: "travail", fam: "vivre", title: "Travail et productivit\xE9", lede: "Les th\xE9ories pour s'organiser, se concentrer, passer \xE0 l'action, finir sa journ\xE9e et apprendre, chacune avec son niveau de preuve, en cartes \xE0 retourner. Et des livres jeunesse par \xE2ge.", guide: "travail", kw: "productivit\xE9 organisation pomodoro eisenhower pareto concentration procrastination m\xE9moire r\xE9vision jeunesse livres enfants" },
+    { id: "travail", fam: "vivre", title: "Productivit\xE9", lede: "Les th\xE9ories pour s'organiser, se concentrer, passer \xE0 l'action, finir sa journ\xE9e et apprendre, chacune avec son niveau de preuve, en cartes \xE0 retourner.", guide: "travail", kw: "productivit\xE9 travail organisation eisenhower pareto concentration procrastination m\xE9moire r\xE9vision" },
     {
       id: "travailler",
       fam: "vivre",
@@ -2514,18 +2515,32 @@
     return new Intl.DateTimeFormat("fr-FR", { day: "numeric", month: "short" }).format(new Date(y, m - 1, d));
   };
   var sky = (m) => METEO.find(([v]) => v === m);
+  var MOMENTS2 = [["a", "\u{1F305}", "Ce matin"], ["b", "\u2600\uFE0F", "Ce midi"], ["c", "\u{1F319}", "Ce soir"]];
+  var nowMoment = () => {
+    const h = (/* @__PURE__ */ new Date()).getHours();
+    return h < 11 ? "a" : h < 17 ? "b" : "c";
+  };
+  var trio = (x) => MOMENTS2.map(([k]) => {
+    const s = x && sky(x[k]);
+    return `<span aria-label="${s ? s[2] : "pas not\xE9"}">${s ? s[1] : "\xB7"}</span>`;
+  }).join("");
   function renderHumeur() {
     const b = B(), today3 = dayKey(/* @__PURE__ */ new Date());
-    const h = b.h[today3] || {};
+    const h = b.h[today3] || {}, cur = nowMoment();
     const reps = carnet.reperes?.d || {};
     const week = daysBack(7), month = daysBack(35);
     const wd = new Intl.DateTimeFormat("fr-FR", { weekday: "short" });
     return `
   <section class="bous" id="bous-humeur" aria-labelledby="bh-t">
     <h4 class="gtips__title" id="bh-t">Ma m\xE9t\xE9o d'aujourd'hui</h4>
-    <div class="bous__sky" role="radiogroup" aria-label="Mon humeur du jour">
-      ${METEO.map(([v, e, l]) => `<button class="bous__skybtn" role="radio" aria-checked="${h.m === v}" data-mood="${v}"><span aria-hidden="true">${e}</span><small>${l}</small></button>`).join("")}
-    </div>
+    <p class="bous__legend">${METEO.map(([, e, l]) => `${e} ${l.toLowerCase()}`).join(" \xB7 ")}</p>
+    ${MOMENTS2.map(([k, ic, label]) => `
+      <div class="bous__moment${k === cur ? " is-now" : ""}">
+        <span class="bous__mlabel">${ic} ${label}</span>
+        <div class="bous__sky" role="radiogroup" aria-label="Mon humeur : ${label.toLowerCase()}">
+          ${METEO.map(([v, e, l]) => `<button class="bous__skybtn" role="radio" aria-checked="${h[k] === v}" aria-label="${l}" title="${l}" data-mood="${v}" data-moment="${k}"><span aria-hidden="true">${e}</span></button>`).join("")}
+        </div>
+      </div>`).join("")}
     <p class="bous__label">Ce qui a compt\xE9 aujourd'hui <small>(facultatif)</small></p>
     <div class="bous__tags">
       ${TAGS.map(([k, l]) => `<button class="chip bous__tag" data-mtag="${k}" aria-pressed="${(h.t || []).includes(k)}">${l}</button>`).join("")}
@@ -2533,12 +2548,12 @@
     <label class="bous__label" for="bous-note">Un mot sur la journ\xE9e <small>(facultatif)</small></label>
     <textarea id="bous-note" class="bous__note" data-mnote rows="2" maxlength="280" placeholder="Ex. : super cours de danse, un peu fatigu\xE9e le soir">${esc(h.n || "")}</textarea>
 
-    <h4 class="gtips__title">Ma semaine</h4>
+    <h4 class="gtips__title">Ma semaine <small class="bous__sub">matin, midi, soir</small></h4>
     <div class="bous__week">
       ${week.map((d) => {
-      const k = dayKey(d), x = b.h[k], s = x && sky(x.m), n = (reps[k] || []).length;
+      const k = dayKey(d), x = b.h[k], n = (reps[k] || []).length;
       return `<div class="bous__day${k === today3 ? " is-today" : ""}" title="${x?.n ? esc(x.n) : ""}">
-          <span class="bous__e" aria-label="${s ? s[2] : "pas not\xE9"}">${s ? s[1] : "\xB7"}</span>
+          <span class="bous__trio">${trio(x)}</span>
           <span class="reperes__dots" aria-label="${n} rep\xE8re${n > 1 ? "s" : ""} tenus">${[0, 1, 2, 3, 4].map((i) => `<i class="${i < n ? "on" : ""}"></i>`).join("")}</span>
           <small>${wd.format(d)}</small></div>`;
     }).join("")}
@@ -2548,11 +2563,11 @@
     <h4 class="gtips__title">Mes cinq derni\xE8res semaines</h4>
     <div class="bous__month" aria-label="M\xE9t\xE9o des 35 derniers jours">
       ${month.map((d) => {
-      const x = b.h[dayKey(d)], s = x && sky(x.m);
-      return `<span class="bous__cell" aria-label="${d.getDate()} : ${s ? s[2] : "pas not\xE9"}">${s ? s[1] : ""}</span>`;
+      const x = b.h[dayKey(d)];
+      return `<span class="bous__cell" title="${d.getDate()}">${x && MOMENTS2.some(([k]) => x[k]) ? `<span class="bous__mini">${trio(x)}</span>` : ""}</span>`;
     }).join("")}
     </div>
-    <p class="bous__hint">Tout reste sur ce t\xE9l\xE9phone et part dans la sauvegarde du carnet. Ce n'est pas une note : un jour gris n'est pas un \xE9chec, c'est une information.</p>
+    <p class="bous__hint">Tout reste sur ce t\xE9l\xE9phone et part dans la sauvegarde du carnet. Ce n'est pas une note : un moment gris n'est pas un \xE9chec, c'est une information.</p>
   </section>`;
   }
   function renderBoard() {
@@ -2614,8 +2629,11 @@
     const mood = t.closest("[data-mood]");
     if (mood) {
       const b = B(), k = dayKey(/* @__PURE__ */ new Date());
-      const v = Number(mood.dataset.mood);
-      b.h[k] = { ...b.h[k] || {}, m: v };
+      const v = Number(mood.dataset.mood), mo = mood.dataset.moment;
+      if (!["a", "b", "c"].includes(mo)) return true;
+      const h = b.h[k] ||= {};
+      if (h[mo] === v) delete h[mo];
+      else h[mo] = v;
       prune(b);
       save();
       rerender(root, "bous-humeur", renderHumeur());
@@ -3073,6 +3091,30 @@
       ])}`
     },
     {
+      id: "jeunesse",
+      label: "Livres jeunesse par \xE2ge",
+      html: () => `
+      ${intro("Des livres pour enfants et ados en fran\xE7ais, class\xE9s par \xE2ge.")}
+      ${sites([
+        {
+          name: "Ricochet",
+          tag: "La base de la litt\xE9rature jeunesse en fran\xE7ais",
+          lang: "en fran\xE7ais",
+          url: "https://ricochet-jeunes.org/recherche",
+          tone: "indigo",
+          points: ["Gratuite, tenue par l'Institut suisse Jeunesse et M\xE9dias.", "Chaque livre a un \xE2ge conseill\xE9 : on filtre par \xE2ge, par th\xE8me ou par prix."]
+        },
+        {
+          name: "BnF : la s\xE9lection annuelle jeunesse",
+          tag: "Centre national de la litt\xE9rature pour la jeunesse",
+          lang: "en fran\xE7ais",
+          url: "https://cnlj.bnf.fr/sites/default/files/flash_2024-2025.pdf",
+          tone: "jade",
+          points: ["Les meilleurs livres de l'ann\xE9e choisis par les biblioth\xE9caires de la BnF, de l'album au roman ado."]
+        }
+      ])}`
+    },
+    {
       id: "emprunter",
       label: "Emprunter \xE0 NY",
       html: () => `
@@ -3296,9 +3338,9 @@
   var BOUSSOLE_TOP = [
     {
       id: "humeur",
-      label: "Ma m\xE9t\xE9o",
+      label: "Ma m\xE9t\xE9o int\xE9rieure",
       html: () => `
-      ${intro("Chaque soir, un geste : choisir le temps qu'il a fait en soi aujourd'hui. Avec les semaines, on voit ce qui va avec les beaux jours, et on peut en pr\xE9voir davantage.")}
+      ${intro("Trois gestes par jour, le matin, le midi et le soir : choisir le temps qu'il fait en soi. Avec les semaines, on voit ce qui va avec les beaux moments, et on peut en pr\xE9voir davantage.")}
       ${renderHumeur()}
       ${tips({
         title: "Pourquoi \xE7a aide",
@@ -3312,7 +3354,7 @@
     },
     {
       id: "reves",
-      label: "Mes r\xEAves",
+      label: "Mes r\xEAves (WOOP)",
       html: () => `
       ${intro("Un tableau de r\xEAves qui marche : chaque image a son obstacle et son plan. R\xEAver seulement, sans penser aux obstacles, donne une sensation agr\xE9able mais fait baisser l'\xE9nergie pour agir. Le r\xEAve suivi de l'obstacle, puis du plan, aide vraiment \xE0 avancer.")}
       ${tips({
@@ -3330,7 +3372,7 @@
     },
     {
       id: "creer",
-      label: "Cr\xE9er",
+      label: "The Artist's Way",
       html: () => `
       ${intro("Deux rituels du livre <cite>The Artist's Way</cite> de Julia Cameron, \xE0 lire en entier pour aller plus loin : un chapitre par semaine, pendant douze semaines.")}
       ${tips({
@@ -3487,7 +3529,7 @@
   </article>`;
   };
   var cartes = (list2) => `<div class="gcards">${list2.map(carte).join("")}</div>`;
-  var LEGENDE = `<p class="glegend"><span class="lvl lvl--prouve">Prouv\xE9</span> <span class="lvl lvl--probable">Probable</span> <span class="lvl lvl--peu">Peu prouv\xE9</span> <span class="lvl lvl--refute">R\xE9fut\xE9</span> : le niveau de preuve de chaque th\xE9orie. Touchez une carte pour la retourner.</p>`;
+  var LEGENDE = `<p class="glegend"><span class="lvl lvl--prouve">Prouv\xE9</span> <span class="lvl lvl--probable">Probable</span> <span class="lvl lvl--peu">Peu prouv\xE9</span> : le niveau de preuve de chaque th\xE9orie. Touchez une carte pour la retourner.</p>`;
   var APA = ["https://www.apa.org/topics/research/multitasking", "American Psychological Association"];
   var MONSELL = ["https://pubmed.ncbi.nlm.nih.gov/12639695/", "Monsell, Trends in Cognitive Sciences, 2003"];
   var GOLLW = ["https://kops.uni-konstanz.de/entities/publication/2e749bfb-8533-437c-8203-7e788c910c5f", "Gollwitzer et Sheeran, 2006 (94 \xE9tudes)"];
@@ -3616,15 +3658,6 @@
           tip: "se lever, regarder au loin, marcher, boire un verre d'eau ; pas les r\xE9seaux sociaux.",
           defi: "une pause de 5 minutes debout \xE0 chaque fin de bloc aujourd'hui.",
           src: [["https://pmc.ncbi.nlm.nih.gov/articles/PMC9432722/", "Albulescu et coll., PLoS One, 2022"]]
-        },
-        {
-          t: "La technique Pomodoro",
-          lvl: "peu",
-          idea: "25 minutes de travail, 5 minutes de pause, une pause longue toutes les quatre s\xE9ries.",
-          why: "les pauses r\xE9guli\xE8res sont utiles, mais le d\xE9coupage strict en 25 minutes ne fait pas mieux que des pauses prises quand on en a besoin ; dans un essai de 2025, la fatigue montait m\xEAme plus vite.",
-          tip: "garder l'id\xE9e du minuteur pour d\xE9marrer, puis choisir la dur\xE9e qui convient \xE0 la t\xE2che.",
-          defi: "tester une fois 25 minutes, une fois 50 minutes, et comparer.",
-          src: [["https://pmc.ncbi.nlm.nih.gov/articles/PMC12292963/", "Smits, Wenzel et de Bruin, Behavioral Sciences, 2025"]]
         }
       ])}`
     },
@@ -3758,39 +3791,6 @@
           tip: "m\xE9langer les exercices quand le plus dur est de savoir quelle m\xE9thode choisir.",
           defi: "pour la prochaine r\xE9vision, m\xE9langer deux chapitres.",
           src: [["https://pubmed.ncbi.nlm.nih.gov/31556629/", "Brunmair et Richter, Psychological Bulletin, 2019"]]
-        },
-        {
-          t: "Les styles d'apprentissage",
-          lvl: "refute",
-          idea: "Chacun apprendrait mieux selon son style : visuel, auditif ou kinesth\xE9sique.",
-          why: "la grande revue sur le sujet ne trouve pas de preuve qu'adapter l'enseignement au \xAB style \xBB de chacun am\xE9liore l'apprentissage. Ce qui aide tout le monde : varier les supports selon le contenu.",
-          tip: "choisir le support selon ce qu'on apprend (une carte pour la g\xE9ographie, l'oral pour une langue), pas selon un \xAB style \xBB.",
-          defi: "pour une m\xEAme notion, essayer un sch\xE9ma et une explication orale.",
-          src: [["https://pubmed.ncbi.nlm.nih.gov/26162104/", "Pashler et coll., Psychological Science in the Public Interest, 2008"]]
-        }
-      ])}`
-    },
-    {
-      id: "jeunesse",
-      label: "Livres jeunesse par \xE2ge",
-      html: () => `
-      ${intro("Des livres pour enfants et ados en fran\xE7ais, class\xE9s par \xE2ge.")}
-      ${sites([
-        {
-          name: "Ricochet",
-          tag: "La base de la litt\xE9rature jeunesse en fran\xE7ais",
-          lang: "en fran\xE7ais",
-          url: "https://ricochet-jeunes.org/recherche",
-          tone: "indigo",
-          points: ["Gratuite, tenue par l'Institut suisse Jeunesse et M\xE9dias.", "Chaque livre a un \xE2ge conseill\xE9 : on filtre par \xE2ge, par th\xE8me ou par prix."]
-        },
-        {
-          name: "BnF : la s\xE9lection annuelle jeunesse",
-          tag: "Centre national de la litt\xE9rature pour la jeunesse",
-          lang: "en fran\xE7ais",
-          url: "https://cnlj.bnf.fr/sites/default/files/flash_2024-2025.pdf",
-          tone: "jade",
-          points: ["Les meilleurs livres de l'ann\xE9e choisis par les biblioth\xE9caires de la BnF, de l'album au roman ado."]
         }
       ])}`
     }
@@ -3845,6 +3845,14 @@
   function renderGuide(id) {
     const parts = GUIDES[id];
     if (!parts) return "";
+    if (id === "boussole") return `
+    <div class="gbody bous-page" id="gbody">
+      ${BOUSSOLE_TOP.map((p) => `<h3 class="bous__h">${p.label}</h3>${p.html()}`).join("")}
+      <details class="bous__more">
+        <summary>Plus de conseils : s'affirmer, oser, se sentir bien</summary>
+        ${OSER.map((p) => `<h3 class="bous__h">${p.label}</h3>${p.html()}`).join("")}
+      </details>
+    </div>`;
     const cur = parts.find((p) => p.id === current[id]) || parts[0];
     return `
     <nav class="gtabs" aria-label="Sous-parties">
@@ -14988,7 +14996,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
   )}
     ${q(
     "Trouver un livre \xE0 lire, en anglais ou en fran\xE7ais ?",
-    `<p>Rubrique \xAB Lire \xBB (famille D\xE9couvrir). Le bandeau en haut change de partie : <strong>Incontournables</strong>, <strong>Les plus lus</strong>, <strong>Nouveaut\xE9s</strong> et <strong>Emprunter \xE0 NY</strong> (carte gratuite de la biblioth\xE8que, livres num\xE9riques). Touchez un site pour l'ouvrir.</p>`
+    `<p>Rubrique \xAB Lire \xBB (famille D\xE9couvrir). Le bandeau en haut change de partie : <strong>Incontournables</strong>, <strong>Les plus lus</strong>, <strong>Nouveaut\xE9s</strong>, <strong>Livres jeunesse par \xE2ge</strong> (des livres en fran\xE7ais pour enfants et ados) et <strong>Emprunter \xE0 NY</strong> (carte gratuite de la biblioth\xE8que, livres num\xE9riques). Touchez un site pour l'ouvrir.</p>`
   )}
     ${q(
     "Trouver une recette rapide, ou remplacer un ingr\xE9dient introuvable ?",
@@ -15000,11 +15008,11 @@ Ce qui n'y figure pas sera perdu.`)) return;
   )}
     ${q(
     "Noter mon humeur, mon tableau de r\xEAves, les pages du matin ?",
-    `<p>Rubrique \xAB Ma boussole \xBB (famille Prendre soin de moi, juste apr\xE8s Bien-\xEAtre). <strong>Ma m\xE9t\xE9o</strong> : chaque soir, toucher le temps qu'il a fait en soi (de l'orage au grand soleil), ce qui a compt\xE9 et un mot si on veut ; la semaine s'affiche avec les rep\xE8res de rythme, puis les cinq derni\xE8res semaines. Pas de score. <strong>Mes r\xEAves</strong> : un tableau d'images, chacune avec son souhait, son obstacle et son plan \xAB si\u2026 alors\u2026 \xBB (m\xE9thode WOOP). <strong>Cr\xE9er</strong> : la case des pages du matin et le rendez-vous cr\xE9atif de la semaine. Puis <strong>S'affirmer</strong>, <strong>Oser agir</strong> et <strong>Se sentir bien</strong>. Tout reste sur ce t\xE9l\xE9phone et part dans la sauvegarde du carnet.</p>`
+    `<p>Rubrique \xAB Ma boussole \xBB (famille Prendre soin de moi, juste apr\xE8s Bien-\xEAtre), sur une seule page. <strong>Ma m\xE9t\xE9o int\xE9rieure</strong> : le matin, le midi et le soir, toucher le temps qu'il fait en soi (de l'orage au grand soleil), plus ce qui a compt\xE9 et un mot si on veut ; la semaine s'affiche avec les rep\xE8res de rythme, puis les cinq derni\xE8res semaines. Pas de score. <strong>Mes r\xEAves (WOOP)</strong> : un tableau d'images, chacune avec son souhait, son obstacle et son plan \xAB si\u2026 alors\u2026 \xBB. <strong>The Artist's Way</strong> : la case des pages du matin et le rendez-vous cr\xE9atif de la semaine. En bas, repli\xE9 : s'affirmer, oser, se sentir bien. Tout reste sur ce t\xE9l\xE9phone et part dans la sauvegarde du carnet.</p>`
   )}
     ${q(
-    "Mieux m'organiser au travail ? Trouver des livres jeunesse par \xE2ge ?",
-    `<p>Rubrique \xAB Travail et productivit\xE9 \xBB (famille Vivre ici) : des cartes \xE0 retourner, une par th\xE9orie (Eisenhower, Pareto, Pomodoro, \xAB si\u2026 alors\u2026 \xBB, pratique espac\xE9e\u2026). Chacune porte son niveau de preuve : <strong>Prouv\xE9</strong>, <strong>Probable</strong>, <strong>Peu prouv\xE9</strong> ou <strong>R\xE9fut\xE9</strong>. Au dos : ce qu'on sait, une astuce et un mini-d\xE9fi. La derni\xE8re partie, <strong>Livres jeunesse par \xE2ge</strong>, donne les sites pour choisir des livres en fran\xE7ais selon l'\xE2ge.</p>`
+    "Mieux m'organiser, me concentrer, retenir ?",
+    `<p>Rubrique \xAB Productivit\xE9 \xBB (famille Vivre ici) : des cartes \xE0 retourner, une par th\xE9orie (Eisenhower, Pareto, \xAB si\u2026 alors\u2026 \xBB, pratique espac\xE9e\u2026). Chacune porte son niveau de preuve : <strong>Prouv\xE9</strong>, <strong>Probable</strong> ou <strong>Peu prouv\xE9</strong>. Au dos : ce qu'on sait, une astuce et un mini-d\xE9fi.</p>`
   )}
     ${q(
     "Retirer un filtre, ou tout remettre \xE0 z\xE9ro ?",

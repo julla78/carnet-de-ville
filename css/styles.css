@@ -1214,8 +1214,18 @@ details.passport > summary { cursor: pointer; font: 700 .92rem/1.3 var(--sans); 
 
 /* ---------- Ma boussole (météo du jour, tableau de rêves, créer) ---------- */
 .bous { background: #fff; border-radius: 20px; padding: 14px 16px; margin: 0 0 14px; box-shadow: 0 1px 0 rgba(30,26,29,.06), 0 8px 20px -14px rgba(30,26,29,.3); }
-.bous__sky { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; margin: 6px 0 12px; }
-.bous__skybtn { display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 8px 2px; border: 2px solid #EDE6DA; background: #fff; border-radius: 14px; font: inherit; cursor: pointer; }
+.bous__sky { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; margin: 4px 0 10px; }
+.bous__legend { font-size: .78rem; opacity: .75; margin: 0 0 8px; }
+.bous__moment { padding: 6px 8px 0; border-radius: 14px; }
+.bous__moment.is-now { background: #FFF7E0; }
+.bous__mlabel { font-weight: 700; font-size: .9rem; }
+.bous__sub { font-weight: 400; font-size: .75rem; opacity: .7; }
+.bous__trio { display: flex; flex-direction: column; font-size: 1.05rem; line-height: 1.25; }
+.bous__mini { display: flex; font-size: .62rem; letter-spacing: -1px; }
+.bous__h { font-size: 1.15rem; margin: 22px 0 8px; }
+.bous__more { margin: 18px 0; }
+.bous__more > summary { cursor: pointer; font-weight: 700; padding: 12px 14px; background: #fff; border-radius: 16px; box-shadow: 0 1px 0 rgba(30,26,29,.06); }
+.bous__skybtn { display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 6px 2px; border: 2px solid #EDE6DA; background: #fff; border-radius: 14px; font: inherit; cursor: pointer; }
 .bous__skybtn span { font-size: 1.7rem; line-height: 1; }
 .bous__skybtn small { font-size: .68rem; text-align: center; line-height: 1.15; }
 .bous__skybtn[aria-checked="true"] { border-color: var(--ink, #111); background: #FFF3C4; }

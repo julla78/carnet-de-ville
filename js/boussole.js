@@ -1,6 +1,6 @@
 /* Ma boussole (rubrique de « Prendre soin de moi ») : outils personnels.
-   - Météo du jour : une humeur par jour (5 temps, du ciel d'orage au grand
-     soleil), ce qui a compté (facultatif) et une note courte. Pas de score,
+   - Météo intérieure : une humeur le matin, le midi et le soir (5 temps, de
+     l'orage au grand soleil), ce qui a compté (facultatif) et une note courte. Pas de score,
      pas de moyenne : seulement une vue des derniers jours.
    - Tableau de rêves (méthode WOOP) : une image, un souhait, l'obstacle,
      le plan « si… alors… ». Les images restent dans ce téléphone (IndexedDB,
@@ -50,19 +50,28 @@ const prune = (b) => {
 const frDay = (k) => { const [y, m, d] = k.split("-").map(Number); return new Intl.DateTimeFormat("fr-FR", { day: "numeric", month: "short" }).format(new Date(y, m - 1, d)); };
 const sky = (m) => METEO.find(([v]) => v === m);
 
-/* ---------- Météo du jour ---------- */
+/* ---------- Météo intérieure : matin, midi, soir ---------- */
+export const MOMENTS = [["a", "🌅", "Ce matin"], ["b", "☀️", "Ce midi"], ["c", "🌙", "Ce soir"]];
+const nowMoment = () => { const h = new Date().getHours(); return h < 11 ? "a" : h < 17 ? "b" : "c"; };
+const trio = (x) => MOMENTS.map(([k]) => { const s = x && sky(x[k]); return `<span aria-label="${s ? s[2] : "pas noté"}">${s ? s[1] : "·"}</span>`; }).join("");
+
 export function renderHumeur() {
   const b = B(), today = dayKey(new Date());
-  const h = b.h[today] || {};
+  const h = b.h[today] || {}, cur = nowMoment();
   const reps = carnet.reperes?.d || {};
   const week = daysBack(7), month = daysBack(35);
   const wd = new Intl.DateTimeFormat("fr-FR", { weekday: "short" });
   return `
   <section class="bous" id="bous-humeur" aria-labelledby="bh-t">
     <h4 class="gtips__title" id="bh-t">Ma météo d'aujourd'hui</h4>
-    <div class="bous__sky" role="radiogroup" aria-label="Mon humeur du jour">
-      ${METEO.map(([v, e, l]) => `<button class="bous__skybtn" role="radio" aria-checked="${h.m === v}" data-mood="${v}"><span aria-hidden="true">${e}</span><small>${l}</small></button>`).join("")}
-    </div>
+    <p class="bous__legend">${METEO.map(([, e, l]) => `${e} ${l.toLowerCase()}`).join(" · ")}</p>
+    ${MOMENTS.map(([k, ic, label]) => `
+      <div class="bous__moment${k === cur ? " is-now" : ""}">
+        <span class="bous__mlabel">${ic} ${label}</span>
+        <div class="bous__sky" role="radiogroup" aria-label="Mon humeur : ${label.toLowerCase()}">
+          ${METEO.map(([v, e, l]) => `<button class="bous__skybtn" role="radio" aria-checked="${h[k] === v}" aria-label="${l}" title="${l}" data-mood="${v}" data-moment="${k}"><span aria-hidden="true">${e}</span></button>`).join("")}
+        </div>
+      </div>`).join("")}
     <p class="bous__label">Ce qui a compté aujourd'hui <small>(facultatif)</small></p>
     <div class="bous__tags">
       ${TAGS.map(([k, l]) => `<button class="chip bous__tag" data-mtag="${k}" aria-pressed="${(h.t || []).includes(k)}">${l}</button>`).join("")}
@@ -70,11 +79,11 @@ export function renderHumeur() {
     <label class="bous__label" for="bous-note">Un mot sur la journée <small>(facultatif)</small></label>
     <textarea id="bous-note" class="bous__note" data-mnote rows="2" maxlength="280" placeholder="Ex. : super cours de danse, un peu fatiguée le soir">${esc(h.n || "")}</textarea>
 
-    <h4 class="gtips__title">Ma semaine</h4>
+    <h4 class="gtips__title">Ma semaine <small class="bous__sub">matin, midi, soir</small></h4>
     <div class="bous__week">
-      ${week.map((d) => { const k = dayKey(d), x = b.h[k], s = x && sky(x.m), n = (reps[k] || []).length;
+      ${week.map((d) => { const k = dayKey(d), x = b.h[k], n = (reps[k] || []).length;
         return `<div class="bous__day${k === today ? " is-today" : ""}" title="${x?.n ? esc(x.n) : ""}">
-          <span class="bous__e" aria-label="${s ? s[2] : "pas noté"}">${s ? s[1] : "·"}</span>
+          <span class="bous__trio">${trio(x)}</span>
           <span class="reperes__dots" aria-label="${n} repère${n > 1 ? "s" : ""} tenus">${[0, 1, 2, 3, 4].map((i) => `<i class="${i < n ? "on" : ""}"></i>`).join("")}</span>
           <small>${wd.format(d)}</small></div>`; }).join("")}
     </div>
@@ -82,9 +91,9 @@ export function renderHumeur() {
 
     <h4 class="gtips__title">Mes cinq dernières semaines</h4>
     <div class="bous__month" aria-label="Météo des 35 derniers jours">
-      ${month.map((d) => { const x = b.h[dayKey(d)], s = x && sky(x.m); return `<span class="bous__cell" aria-label="${d.getDate()} : ${s ? s[2] : "pas noté"}">${s ? s[1] : ""}</span>`; }).join("")}
+      ${month.map((d) => { const x = b.h[dayKey(d)]; return `<span class="bous__cell" title="${d.getDate()}">${x && MOMENTS.some(([k]) => x[k]) ? `<span class="bous__mini">${trio(x)}</span>` : ""}</span>`; }).join("")}
     </div>
-    <p class="bous__hint">Tout reste sur ce téléphone et part dans la sauvegarde du carnet. Ce n'est pas une note : un jour gris n'est pas un échec, c'est une information.</p>
+    <p class="bous__hint">Tout reste sur ce téléphone et part dans la sauvegarde du carnet. Ce n'est pas une note : un moment gris n'est pas un échec, c'est une information.</p>
   </section>`;
 }
 
@@ -152,8 +161,10 @@ export function onClick(e, root) {
   const mood = t.closest("[data-mood]");
   if (mood) {
     const b = B(), k = dayKey(new Date());
-    const v = Number(mood.dataset.mood);
-    b.h[k] = { ...(b.h[k] || {}), m: v };
+    const v = Number(mood.dataset.mood), mo = mood.dataset.moment;
+    if (!["a", "b", "c"].includes(mo)) return true;
+    const h = (b.h[k] ||= {});
+    if (h[mo] === v) delete h[mo]; else h[mo] = v;
     prune(b); save();
     rerender(root, "bous-humeur", renderHumeur());
     return true;

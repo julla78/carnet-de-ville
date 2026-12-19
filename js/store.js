@@ -128,15 +128,16 @@ function sanitizeReperes(v) {
   return { t, d };
 }
 
-/** Ma boussole : météo du jour { h: { jour: { m: 1-5, t: [tags], n } } }, tableau de rêves b, pages du matin pm, rendez-vous créatifs ad. */
+/** Ma boussole : météo intérieure { h: { jour: { a|b|c (matin, midi, soir): 1-5, t: [tags], n } } }, tableau de rêves b, pages du matin pm, rendez-vous créatifs ad. */
 const MOOD_TAGS = ["sommeil", "gens", "bouger", "dehors", "creer", "travail", "repas", "calme"];
 function sanitizeBoussole(v) {
   const x = obj(v), h = {};
   for (const [day, e] of Object.entries(obj(x.h)).slice(-150)) {
     if (!ISO_DAY.test(day)) continue;
     const y = obj(e), out = {};
-    const m = Number(y.m);
-    if (Number.isInteger(m) && m >= 1 && m <= 5) out.m = m;
+    const okMood = (v) => Number.isInteger(v) && v >= 1 && v <= 5;
+    for (const k of ["a", "b", "c"]) if (okMood(Number(y[k]))) out[k] = Number(y[k]);
+    if (!out.c && okMood(Number(y.m))) out.c = Number(y.m); // v2.54 : une seule humeur, rangée au soir
     if (Array.isArray(y.t)) out.t = MOOD_TAGS.filter((k) => y.t.includes(k));
     if (typeof y.n === "string" && y.n.trim()) out.n = str(y.n, 280);
     h[day] = out;
