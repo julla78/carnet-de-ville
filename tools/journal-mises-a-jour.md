@@ -1,11 +1,20 @@
 # Journal des mises à jour
 
-## 19 décembre 2026 (v2.44.0 : balades tracées rue par rue, pauses selon l'heure)
+## 19 décembre 2026 (v2.46.0 : balades tracées rue par rue, pauses selon l'heure)
 - Demande de Julie (appel) : un itinéraire clairement tracé sur la carte avec les arrêts marqués ; des adresses sans doublons qui valent le coup, ses cœurs d'abord, choisies selon le moment du passage ; des balades intéressantes aussi pour des gens de passage.
 - Tracés : plus court chemin piéton réel (Overture Maps du 16 déc. 2026) entre les étapes, sans aucun tronçon à moins de 25 m d'une zone de js/zones.js ; chemin depuis la station du départ (79 balades). Stocké dans tools/walks_routes.json (polyline), affiché en trait plein, métro en pointillé. Durée de marche recalculée sur le tracé.
 - Pauses : tools/walks_pauses.json, une adresse par moment (☕ matin, 🍽 midi, 🍰 goûter, 🍷 soir), placée dans la liste après l'étape devant laquelle on passe ; aucune adresse deux fois dans le guide, aucune qui soit déjà une étape ; pas de pause du soir sur les balades « sûres de jour ». 168 pauses : 15 cœurs, 87 fiches du guide, les cafés relevés le 10 déc., 35 adresses reconnues ajoutées (ouvertes dans Overture Maps du 16 déc.). Écartés : Devoción (spot à influenceurs), The Townhouse Cafe pour w01 (chemin par Carver Houses), Americano Cafe (pas près du ferry), Sylvia's et Barney Greengrass (au bord d'une zone).
 - Données corrigées : étape 1 de w21 (placée à la 116e au lieu de Lenox entre 122e et 123e), Hell Gate Bridge de w58 (point inaccessible). Descriptions : phrases « Pause … chez … » retirées (les pauses sont dans la liste), Barney Greengrass et Herbert Von King Park retirés des textes de w14 et w52.
 - FAQ : « Suivre une balade sur sa carte ? », illustrée.
+
+## 19 décembre 2026 (v2.44.0 : Harlem, jazz gratuit, gospel et diners, avec cœur au départ)
+- Demandes de Julie (appel) : Sugar Monk, Red Rooster, deux italiens de Harlem, Harlem Shake, Dinosaur Bar-B-Que, des jazz gratuits, du gospel bien accueilli et de bonne qualité musicale, des diners au vrai décor et des cafés originaux (Ellen's Stardust Diner demandé nommément). Tous reçoivent le marqueur « Perle cachée » (cœur proposé une fois).
+- Sugar Monk (r036) complété : jazz le mardi sans entrée obligatoire (don suggéré), accès conseillé.
+- r978-r993 : Red Rooster, Sottocasa Harlem, Harlem Shake, Dinosaur Bar-B-Que, The Ear Inn, Mona's, 11th St. Bar, Bar Bayeux, American Legion Post 398, Convent Avenue Baptist Church, Ellen's Stardust Diner, Tom's Restaurant, Mike's Coffee Shop, Joe Junior, Old John's Luncheonette, Brooklyn Farmacy & Soda Fountain.
+- Gospel : taille indiquée en tête de « En bref » (Mount Neboh, Greater Refuge Temple, Bethel, Brooklyn Tabernacle, Convent Avenue).
+- Accès : graphe piéton Overture + stations MTA, plus court chemin depuis chaque station proche (moins de 25 m d'une zone = traverse). Encadré « comment y aller » sur Sugar Monk, Red Rooster, Post 398, Convent Avenue.
+- Écartés : Pastitalia (fermé), Mount Zion AME et First Corinthian (accès par une zone), Jackson Hole Astoria (1,5 km du métro par une zone), Room 623 (payant). Campus Columbia, City College et NYU déjà présents (r713-r715), accès sûrs.
+- Script : tools/coeurs_2026_12_19c.py (relançable, avant build.py).
 
 ## 19 décembre 2026 (v2.43.0 : accès sûrs à tous les lieux)
 - Consigne de Julie : aucun trajet à pied qui traverse une zone à éviter, sur toutes les fiches, balades et événements.

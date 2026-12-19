@@ -552,13 +552,14 @@
    "pauses": [
     {
      "moment": "midi",
-     "name": "Red Rooster",
-     "address": "310 Lenox Ave, Harlem",
-     "note": "La table de Marcus Samuelsson, cuisine du Sud revisitée ; musique live au sous-sol (Ginny's).",
-     "lat": 40.80812,
-     "lng": -73.94488,
+     "place": "r978",
+     "gf": "options",
+     "lat": 40.80795,
+     "lng": -73.94527,
      "after": 3,
-     "detour": 7
+     "detour": 7,
+     "name": "Red Rooster",
+     "address": "310 Malcolm X Blvd (Lenox Ave, entre 125th et 126th St)"
     }
    ],
    "walkMinutes": 8,
@@ -779,22 +780,14 @@
     },
     {
      "moment": "midi",
-     "name": "Salumeria Rosi",
-     "address": "283 Amsterdam Ave (73rd St)",
-     "note": "Petites assiettes italiennes et charcuteries, comptoir chaleureux.",
-     "lat": 40.77932,
-     "lng": -73.9809,
-     "after": 2
-    },
-    {
-     "moment": "gouter",
-     "name": "Levain Bakery",
-     "address": "351 Amsterdam Ave (77th St)",
-     "note": "Les gros cookies tièdes qui ont fait la réputation de l'Upper West Side.",
-     "lat": 40.78152,
-     "lng": -73.97929,
-     "after": 2,
-     "detour": 3
+     "place": "r992",
+     "gf": "peu",
+     "lat": 40.77485,
+     "lng": -73.9826,
+     "after": 1,
+     "detour": 5,
+     "name": "Old John's Luncheonette",
+     "address": "148 W 67th St (entre Broadway et Amsterdam Ave)"
     }
    ],
    "walkMinutes": 29,
@@ -1211,15 +1204,14 @@
     },
     {
      "moment": "soir",
-     "place": "r890",
-     "gf": "options",
-     "lat": 40.7401,
-     "lng": -73.9926,
-     "after": 4,
-     "detour": 4,
-     "name": "Opto",
-     "address": "35 W 20th St (entre 5th et 6th Ave), Flatiron",
-     "rating": "4,6/5 (240 avis Google)"
+     "place": "r991",
+     "gf": "peu",
+     "lat": 40.73462,
+     "lng": -73.98622,
+     "after": 1,
+     "detour": 3,
+     "name": "Joe Junior",
+     "address": "167 3rd Ave (angle E 16th St)"
     }
    ],
    "walkMinutes": 17,
@@ -1291,13 +1283,23 @@
      "rating": "4,8/5 (701 avis Google)"
     },
     {
+     "moment": "midi",
+     "place": "r979",
+     "gf": "options",
+     "lat": 40.80556,
+     "lng": -73.94701,
+     "after": 2,
+     "name": "Sottocasa Pizzeria Harlem",
+     "address": "227 Malcolm X Blvd (Lenox Ave, entre 121st et 122nd St)"
+    },
+    {
      "moment": "gouter",
      "place": "r037",
      "gf": "peu",
      "lat": 40.8077,
      "lng": -73.9439,
      "after": 1,
-     "detour": 5,
+     "detour": 4,
      "name": "Mushtari Cafe",
      "address": "34 W 126th St, Harlem",
      "rating": "4,6/5 (238 avis Google)"
@@ -1648,6 +1650,16 @@
      "address": "472 Columbus Ave",
      "name": "Modern Bread & Bagel",
      "rating": "4,1/5 (287 avis Google)"
+    },
+    {
+     "moment": "midi",
+     "name": "Salumeria Rosi",
+     "address": "283 Amsterdam Ave (73rd St)",
+     "note": "Petites assiettes italiennes et charcuteries, comptoir chaleureux.",
+     "lat": 40.77932,
+     "lng": -73.9809,
+     "after": 3,
+     "detour": 4
     }
    ],
    "walkMinutes": 17,
@@ -2941,6 +2953,17 @@
    },
    "pauses": [
     {
+     "moment": "matin",
+     "place": "r993",
+     "gf": "peu",
+     "lat": 40.68414,
+     "lng": -73.9994,
+     "after": 2,
+     "detour": 2,
+     "name": "Brooklyn Farmacy & Soda Fountain",
+     "address": "513 Henry St (angle Sackett St), Brooklyn"
+    },
+    {
      "moment": "midi",
      "name": "Ferdinando's Focacceria",
      "address": "151 Union St, Carroll Gardens",
@@ -3184,15 +3207,6 @@
     },
     {
      "moment": "midi",
-     "name": "Walter's",
-     "address": "166 DeKalb Ave, Fort Greene",
-     "note": "Brasserie de quartier en face de Fort Greene Park.",
-     "lat": 40.68956,
-     "lng": -73.97323,
-     "after": 3
-    },
-    {
-     "moment": "soir",
      "place": "r134",
      "gf": "options",
      "lat": 40.6897,
@@ -3201,6 +3215,16 @@
      "name": "Colonia Verde",
      "address": "219 DeKalb Ave, Fort Greene, Brooklyn",
      "rating": "4,6/5 (1060 avis Google)"
+    },
+    {
+     "moment": "soir",
+     "place": "r990",
+     "gf": "peu",
+     "lat": 40.68978,
+     "lng": -73.96519,
+     "after": 5,
+     "name": "Mike's Coffee Shop",
+     "address": "328 DeKalb Ave (angle St James Pl), Brooklyn"
     }
    ],
    "walkMinutes": 35,
@@ -4292,6 +4316,17 @@
    "pauses": [
     {
      "moment": "midi",
+     "place": "r888",
+     "gf": "options",
+     "lat": 40.7598,
+     "lng": -73.9877,
+     "after": 3,
+     "name": "Jack's All Day",
+     "address": "731 8th Ave (angle 46th St), Theater District",
+     "rating": "4,8/5 (685 avis Google)"
+    },
+    {
+     "moment": "soir",
      "place": "r132",
      "gf": "options",
      "lat": 40.76,
@@ -4300,18 +4335,6 @@
      "name": "Nizza",
      "address": "630 9th Ave (44th-45th St), Hell's Kitchen",
      "rating": "4,7/5 (2478 avis Google)"
-    },
-    {
-     "moment": "gouter",
-     "place": "r116",
-     "gf": "100",
-     "lat": 40.7562,
-     "lng": -73.9925,
-     "after": 4,
-     "detour": 4,
-     "address": "315 W 39th St",
-     "name": "Posh Pop Bakeshop",
-     "rating": "4,9/5 (392 avis Google)"
     }
    ],
    "walkMinutes": 13,
@@ -5306,13 +5329,14 @@
     },
     {
      "moment": "midi",
-     "name": "Tom's Restaurant",
-     "address": "782 Washington Ave, Prospect Heights",
-     "note": "Le diner de 1936 et ses pancakes ; file le week-end, ouvert le matin et à midi seulement.",
-     "lat": 40.6745,
-     "lng": -73.96338,
+     "place": "r989",
+     "gf": "peu",
+     "lat": 40.67457,
+     "lng": -73.96314,
      "after": 4,
-     "detour": 5
+     "detour": 5,
+     "name": "Tom's Restaurant",
+     "address": "782 Washington Ave (angle Sterling Pl), Brooklyn"
     },
     {
      "moment": "gouter",
@@ -6228,6 +6252,17 @@
    "pauses": [
     {
      "moment": "midi",
+     "place": "r988",
+     "gf": "peu",
+     "lat": 40.76209,
+     "lng": -73.98368,
+     "after": 4,
+     "detour": 3,
+     "name": "Ellen's Stardust Diner",
+     "address": "1650 Broadway (angle 51st St)"
+    },
+    {
+     "moment": "soir",
      "place": "r121",
      "gf": "options",
      "lat": 40.7627,
@@ -6237,17 +6272,6 @@
      "name": "Don Antonio",
      "address": "309 W 50th St (8th-9th Ave), Hell's Kitchen",
      "rating": "4,6/5 (2418 avis Google)"
-    },
-    {
-     "moment": "soir",
-     "place": "r888",
-     "gf": "options",
-     "lat": 40.7598,
-     "lng": -73.9877,
-     "after": 2,
-     "name": "Jack's All Day",
-     "address": "731 8th Ave (angle 46th St), Theater District",
-     "rating": "4,8/5 (685 avis Google)"
     }
    ],
    "walkMinutes": 13,

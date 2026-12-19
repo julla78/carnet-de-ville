@@ -130,11 +130,10 @@
   "w11": [
    {
     "moment": "midi",
-    "name": "Red Rooster",
-    "address": "310 Lenox Ave, Harlem",
-    "note": "La table de Marcus Samuelsson, cuisine du Sud revisitée ; musique live au sous-sol (Ginny's).",
-    "lat": 40.80812,
-    "lng": -73.94488,
+    "place": "r978",
+    "gf": "options",
+    "lat": 40.80795,
+    "lng": -73.94527,
     "after": 3,
     "detour": 7
    }
@@ -182,22 +181,12 @@
    },
    {
     "moment": "midi",
-    "name": "Salumeria Rosi",
-    "address": "283 Amsterdam Ave (73rd St)",
-    "note": "Petites assiettes italiennes et charcuteries, comptoir chaleureux.",
-    "lat": 40.77932,
-    "lng": -73.9809,
-    "after": 2
-   },
-   {
-    "moment": "gouter",
-    "name": "Levain Bakery",
-    "address": "351 Amsterdam Ave (77th St)",
-    "note": "Les gros cookies tièdes qui ont fait la réputation de l'Upper West Side.",
-    "lat": 40.78152,
-    "lng": -73.97929,
-    "after": 2,
-    "detour": 3
+    "place": "r992",
+    "gf": "peu",
+    "lat": 40.77485,
+    "lng": -73.9826,
+    "after": 1,
+    "detour": 5
    }
   ],
   "w15": [
@@ -291,12 +280,12 @@
    },
    {
     "moment": "soir",
-    "place": "r890",
-    "gf": "options",
-    "lat": 40.7401,
-    "lng": -73.9926,
-    "after": 4,
-    "detour": 4
+    "place": "r991",
+    "gf": "peu",
+    "lat": 40.73462,
+    "lng": -73.98622,
+    "after": 1,
+    "detour": 3
    }
   ],
   "w21": [
@@ -310,13 +299,21 @@
     "detour": 5
    },
    {
+    "moment": "midi",
+    "place": "r979",
+    "gf": "options",
+    "lat": 40.80556,
+    "lng": -73.94701,
+    "after": 2
+   },
+   {
     "moment": "gouter",
     "place": "r037",
     "gf": "peu",
     "lat": 40.8077,
     "lng": -73.9439,
     "after": 1,
-    "detour": 5
+    "detour": 4
    }
   ],
   "w23": [
@@ -392,6 +389,16 @@
     "lng": -73.9764,
     "after": 5,
     "address": "472 Columbus Ave"
+   },
+   {
+    "moment": "midi",
+    "name": "Salumeria Rosi",
+    "address": "283 Amsterdam Ave (73rd St)",
+    "note": "Petites assiettes italiennes et charcuteries, comptoir chaleureux.",
+    "lat": 40.77932,
+    "lng": -73.9809,
+    "after": 3,
+    "detour": 4
    }
   ],
   "w28": [
@@ -717,6 +724,15 @@
   ],
   "w45": [
    {
+    "moment": "matin",
+    "place": "r993",
+    "gf": "peu",
+    "lat": 40.68414,
+    "lng": -73.9994,
+    "after": 2,
+    "detour": 2
+   },
+   {
     "moment": "midi",
     "name": "Ferdinando's Focacceria",
     "address": "151 Union St, Carroll Gardens",
@@ -799,20 +815,19 @@
    },
    {
     "moment": "midi",
-    "name": "Walter's",
-    "address": "166 DeKalb Ave, Fort Greene",
-    "note": "Brasserie de quartier en face de Fort Greene Park.",
-    "lat": 40.68956,
-    "lng": -73.97323,
-    "after": 3
-   },
-   {
-    "moment": "soir",
     "place": "r134",
     "gf": "options",
     "lat": 40.6897,
     "lng": -73.9707,
     "after": 4
+   },
+   {
+    "moment": "soir",
+    "place": "r990",
+    "gf": "peu",
+    "lat": 40.68978,
+    "lng": -73.96519,
+    "after": 5
    }
   ],
   "w49": [
@@ -1110,21 +1125,19 @@
   "w64": [
    {
     "moment": "midi",
+    "place": "r888",
+    "gf": "options",
+    "lat": 40.7598,
+    "lng": -73.9877,
+    "after": 3
+   },
+   {
+    "moment": "soir",
     "place": "r132",
     "gf": "options",
     "lat": 40.76,
     "lng": -73.9912,
     "after": 3
-   },
-   {
-    "moment": "gouter",
-    "place": "r116",
-    "gf": "100",
-    "lat": 40.7562,
-    "lng": -73.9925,
-    "after": 4,
-    "detour": 4,
-    "address": "315 W 39th St"
    }
   ],
   "w65": [
@@ -1365,11 +1378,10 @@
    },
    {
     "moment": "midi",
-    "name": "Tom's Restaurant",
-    "address": "782 Washington Ave, Prospect Heights",
-    "note": "Le diner de 1936 et ses pancakes ; file le week-end, ouvert le matin et à midi seulement.",
-    "lat": 40.6745,
-    "lng": -73.96338,
+    "place": "r989",
+    "gf": "peu",
+    "lat": 40.67457,
+    "lng": -73.96314,
     "after": 4,
     "detour": 5
    },
@@ -1613,20 +1625,21 @@
   "w106": [
    {
     "moment": "midi",
+    "place": "r988",
+    "gf": "peu",
+    "lat": 40.76209,
+    "lng": -73.98368,
+    "after": 4,
+    "detour": 3
+   },
+   {
+    "moment": "soir",
     "place": "r121",
     "gf": "options",
     "lat": 40.7627,
     "lng": -73.9867,
     "after": 3,
     "detour": 2
-   },
-   {
-    "moment": "soir",
-    "place": "r888",
-    "gf": "options",
-    "lat": 40.7598,
-    "lng": -73.9877,
-    "after": 2
    }
   ],
   "w107": [
