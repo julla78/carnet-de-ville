@@ -15124,7 +15124,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
   )}
     ${q(
     "Pr\xE9parer la venue d'amis ?",
-    `<p>En bas de l'accueil, dans les rubriques \xAB J'ai de la visite \xBB : dans \xAB Dix jours \xE0 New York \xBB, \xAB Envoyer le guide \xBB : ils re\xE7oivent un lien en fran\xE7ais et en anglais, sans rien \xE0 installer. Pour chaque jour, le guide donne la station de d\xE9part et d'arriv\xE9e, les kilom\xE8tres \xE0 pied, un peu d'histoire, les pauses caf\xE9 en chemin, quoi faire s'il pleut et un avis franc (\xAB vaut l'entr\xE9e \xBB ou \xAB de l'ext\xE9rieur suffit \xBB) ; en t\xEAte, quels jours garder pour un s\xE9jour de 1, 2 ou 3 jours, et \xE0 la fin, o\xF9 voir les plus belles brownstones.</p>`
+    `<p>En bas de l'accueil, dans les rubriques \xAB J'ai de la visite \xBB : dans \xAB Dix jours \xE0 New York \xBB, \xAB Envoyer le guide \xBB : ils re\xE7oivent un lien vers une page en fran\xE7ais, sans rien \xE0 installer. Pour chaque jour, le guide donne la station de d\xE9part et d'arriv\xE9e, les kilom\xE8tres \xE0 pied, un peu d'histoire, les pauses caf\xE9 en chemin, quoi faire s'il pleut et un avis franc (\xAB vaut l'entr\xE9e \xBB ou \xAB de l'ext\xE9rieur suffit \xBB) ; en t\xEAte, quels jours garder pour un s\xE9jour de 1, 2 ou 3 jours, et \xE0 la fin, o\xF9 voir les plus belles brownstones.</p>`
   )}
     ${q(
     "Comment marchent les cartes d'anglais ?",
@@ -15809,7 +15809,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
   var guideBox = () => `
     <div class="visit-card visit-guide">
       <h3 class="visit-card__title">Le guide \xE0 envoyer aux amis</h3>
-      <p>Une page en fran\xE7ais et en anglais, \xE0 ouvrir sur n'importe quel t\xE9l\xE9phone, sans rien installer :</p>
+      <p>Une page en fran\xE7ais, \xE0 ouvrir sur n'importe quel t\xE9l\xE9phone, sans rien installer :</p>
       <ul>
         <li>chaque jour, les \xE9tapes dans l'ordre avec une heure conseill\xE9e ;</li>
         <li>pour chaque lieu : adresse, horaires, prix, r\xE9servation, heures \xE0 \xE9viter ;</li>
@@ -15823,7 +15823,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
     </div>`;
   document.addEventListener("click", (e) => {
     if (!e.target.closest("[data-guide-share]")) return;
-    shareText({ title: "New York en 10 jours \xB7 New York in 10 days", text: "Le guide pratique pour votre s\xE9jour (fran\xE7ais / English) :", url: GUIDE_URL() });
+    shareText({ title: "New York en 10 jours", text: "Le guide pratique pour votre s\xE9jour :", url: GUIDE_URL() });
   });
   function programme(v) {
     return `${renderPartbar([["part-programme", "Le programme, jour par jour"], ["selon-saison", "Selon la saison"], ["part-amis", "Bons plans pour eux"]], "Parties de la page")}<div id="part-programme">${guideBox()}</div><ol class="visit-days">${v.programme.map((d) => `

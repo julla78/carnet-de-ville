@@ -1,25 +1,15 @@
 /* ==========================================================================
-   Guide pratique pour les amis de passage (guide.html) : bascule FR / EN et
+   Guide pratique pour les amis de passage (guide.html), en français :
    carte de chaque jour (Leaflet, pins numérotés). La page se lit sans ce
-   script ; il n'enregistre rien d'autre que la langue choisie.
+   script ; il n'enregistre rien.
    ========================================================================== */
 import * as L from "./vendor/leaflet.js";
 import { drawZones, addLegend } from "./zone-layer.js";
 
-/* ---- Langue : ?lang=en, sinon le choix précédent, sinon la langue du téléphone. */
-const root = document.documentElement;
-function setLang(l) {
-  root.dataset.lang = l;
-  root.lang = l;
-  document.querySelectorAll("[data-set-lang]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.setLang === l)));
-  try { localStorage.setItem("guide-lang", l); } catch (_) { /* navigation privée */ }
+/* ---- Le guide est en français seulement (19 déc. 2026) : l'ancien lien ?lang=en mène à la même page, sans le paramètre. */
+if (location.search && /[?&]lang=/.test(location.search) && history.replaceState) {
+  history.replaceState(null, "", location.pathname + location.hash);
 }
-const asked = new URLSearchParams(location.search).get("lang");
-let saved = null;
-try { saved = localStorage.getItem("guide-lang"); } catch (_) { /* navigation privée */ }
-const device = (navigator.language || "fr").toLowerCase().startsWith("fr") ? "fr" : "en";
-setLang(asked === "en" || asked === "fr" ? asked : saved === "en" || saved === "fr" ? saved : device);
-document.querySelectorAll("[data-set-lang]").forEach((b) => b.addEventListener("click", () => setLang(b.dataset.setLang)));
 
 /* ---- Cartes : fond Esri sans clé, secours OSM France (comme dans l'appli). */
 const PROVIDERS = [
@@ -30,7 +20,7 @@ const PROVIDERS = [
 ];
 function tiles(map, el, i) {
   const pr = PROVIDERS[i];
-  if (!pr) { el.insertAdjacentHTML("beforeend", '<div class="map-offline">Carte indisponible hors connexion · Map unavailable offline</div>'); return; }
+  if (!pr) { el.insertAdjacentHTML("beforeend", '<div class="map-offline">Carte indisponible hors connexion</div>'); return; }
   const layer = L.tileLayer(pr.url, { attribution: pr.attribution, maxZoom: 19, referrerPolicy: "no-referrer" });
   let loaded = 0, errors = 0;
   layer.on("tileload", () => { loaded++; });
@@ -43,9 +33,9 @@ function draw(el) {
   const map = L.map(el, { scrollWheelZoom: false, dragging: !L.Browser.mobile, tap: false });
   map.attributionControl.setPrefix(false);
   tiles(map, el, 0);
-  // Zones à éviter le soir (hachures rouges) et zones très fréquentées (jaune), comme dans l'appli, textes FR et EN.
-  drawZones(map, "both");
-  addLegend(map, { lang: "both" });
+  // Zones à éviter le soir (hachures rouges) et zones très fréquentées (jaune), comme dans l'appli.
+  drawZones(map, "fr");
+  addLegend(map, { lang: "fr" });
   pins.forEach((p) => L.marker([p.lat, p.lng], {
     keyboard: false,
     icon: L.divIcon({ className: "", html: p.k === "c" ? '<span class="gpin gpin--cafe" aria-label="Pause café">☕</span>' : `<span class="gpin${p.n ? "" : " gpin--opt"}">${p.n || "+"}</span>`, iconSize: [24, 24], iconAnchor: [12, 12] }),
