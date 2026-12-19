@@ -5,8 +5,9 @@
 - Les 39 lieux tagués « Perle cachée » (PR #70 et #71) arrivent en favoris d'office au premier lancement de la v2.41, une seule fois par lieu (liste heartsOffered du carnet) : les cœurs déjà posés ne sont pas touchés, un cœur retiré ne revient jamais, même après import d'une ancienne sauvegarde.
 - Le tag « Perle cachée » reste dans les données comme marqueur interne (store.js PRE_FAV) : il n'est plus affiché ni cherché. Toute nouvelle fiche taguée ainsi sera proposée en cœur une fois.
 - FAQ « Garder un lieu pour plus tard ? » complétée.
-- Julie (pour tester) : 26 fiches existantes de plus reçoivent le marqueur, soit 65 cœurs au départ (tools/coeurs_2026_12_19.py, liste LOT_3). Elle demandera plus tard de les retirer : carnet.heartsAuto garde les cœurs posés d'office et jamais touchés depuis ; withdrawHearts(ids) (store.js) les retire sans toucher à ceux touchés à la main.
-- Zones testées pour le lot 3 : aucune à moins de 150 m ; Shrine (r211) à environ 260 m, conseil taxi le soir. Écartés : Musette, Petit Sénégal, Maysles, Caveat, National Jazz Museum, Earl's.
+- Julie (pour tester) : 26 fiches existantes de plus reçoivent le marqueur (tools/coeurs_2026_12_19.py, liste LOT_3). Elle demandera plus tard de les retirer : carnet.heartsAuto garde les cœurs posés d'office et jamais touchés depuis ; withdrawHearts(ids) (store.js) les retire sans toucher à ceux touchés à la main.
+- Consigne de sécurité (aucun risque sur le chemin) : trajet à pied depuis la station de métro la plus proche (stations MTA, jeu MTAPI) testé contre les zones (ligne droite + deux trajets en L, un point tous les 10 m, zoneAt à 150 m). 14 lieux retirés du pré-choix (liste RETIRES du script, fiches gardées) : Shrine, CUP @ Africa Center, El Kallejon, The Chipped Cup, Mushtari, Silvana, Bill's Place, LAAMS, The Ten Bells, Saraghina, LunÀtico, Forró New York, Silent Book Club, Reading Rhythms. Résultat : 51 cœurs au départ, tous avec un trajet sans zone à moins de 150 m.
+- Limite : trajets approchés (pas d'itinéraire réel) ; un itinéraire Google Maps peut passer ailleurs.
 
 ## 19 décembre 2026 (v2.40.0 : 2e lot de perles cachées)
 - Demande de Julie : d'autres perles, avec une attention particulière à la sécurité. Règle : « tout ce qui passe le test » des zones à éviter le soir.

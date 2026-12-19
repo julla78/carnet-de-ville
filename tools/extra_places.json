@@ -21427,7 +21427,6 @@
    "gfNote": "Pâtisseries et gaufres au blé ; rien de sans gluten signalé.",
    "priceNote": "Petit budget",
    "tags": [
-    "Perle cachée",
     "Café cozy",
     "Télétravail",
     "Jardin",
@@ -21824,8 +21823,7 @@
    "address": "34 W 126th St, Harlem, NY 10027 (adresse du registre sanitaire de la ville ; certains annuaires indiquent 31 W 125th St)",
    "hours": "Tous les jours 8h-17h (Google Maps, 9 déc. 2026)",
    "tags_add": [
-    "Travailler",
-    "Perle cachée"
+    "Travailler"
    ],
    "sources": [
     "https://cremaapp.com/shop/502939bd-b0bc-4439-af8e-43f9a7e566c2",
@@ -22424,9 +22422,7 @@
    "hours": "Lun fermé ; mar-dim 12h-20h (Google Maps, 10 déc. 2026)",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
    "toConfirm": false,
-   "tags_add": [
-    "Perle cachée"
-   ]
+   "tags_add": []
   },
   "r061": {
    "rating": "4,9/5 sur Google (492 avis), relevé le 10 déc. 2026",
@@ -22576,9 +22572,7 @@
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
    "rating": "4,5/5 sur Google (155 avis), relevé le 10 déc. 2026",
    "toConfirm": false,
-   "tags_add": [
-    "Perle cachée"
-   ]
+   "tags_add": []
   },
   "r093": {
    "address": "204 Varick St, New York, NY 10014 (S.O.B.'s)",
@@ -23060,9 +23054,7 @@
    "rating": "4,5/5 sur Google (138 avis), relevé le 10 déc. 2026",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
    "priceNote": "Petit budget : café et pâtisserie autour de 5 à 12 $",
-   "tags_add": [
-    "Perle cachée"
-   ]
+   "tags_add": []
   },
   "r109": {
    "rating": "4,6/5 sur Google (115 avis), relevé le 10 déc. 2026",
@@ -23153,9 +23145,7 @@
   "r129": {
    "rating": "4,5/5 sur Google (2369 avis), relevé le 10 déc. 2026",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
-   "tags_add": [
-    "Perle cachée"
-   ]
+   "tags_add": []
   },
   "r130": {
    "rating": "4,2/5 sur Google (851 avis), relevé le 10 déc. 2026",
@@ -23275,9 +23265,7 @@
   "r208": {
    "rating": "4,7/5 sur Google (1082 avis), relevé le 10 déc. 2026",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
-   "tags_add": [
-    "Perle cachée"
-   ]
+   "tags_add": []
   },
   "r209": {
    "rating": "4,4/5 sur Google (925 avis), relevé le 10 déc. 2026",
@@ -23289,16 +23277,12 @@
   "r210": {
    "rating": "4,4/5 sur Google (1556 avis), relevé le 10 déc. 2026",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
-   "tags_add": [
-    "Perle cachée"
-   ]
+   "tags_add": []
   },
   "r211": {
    "rating": "4,5/5 sur Google (2047 avis), relevé le 10 déc. 2026",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
-   "tags_add": [
-    "Perle cachée"
-   ],
+   "tags_add": [],
    "auditNote": "Le soir : venir et repartir en taxi ou VTC jusqu'à la porte ; un secteur à éviter le soir se trouve à environ 250 m (l'avenue en direction de 130th St et de 140th St en fait partie)."
   },
   "r212": {
@@ -23325,9 +23309,7 @@
   "r215": {
    "rating": "4,8/5 sur Google (422 avis), relevé le 10 déc. 2026",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
-   "tags_add": [
-    "Perle cachée"
-   ],
+   "tags_add": [],
    "auditNote": "Le soir : arriver et repartir par Malcolm X Blvd (Lenox Ave, avenue animée, métro 2/3 à 135th St) ou en taxi ; un secteur à éviter le soir se trouve à environ 200 m."
   },
   "r316": {
@@ -23788,9 +23770,7 @@
   "r490": {
    "rating": "4,4/5 sur Google (888 avis), relevé le 10 déc. 2026",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
-   "tags_add": [
-    "Perle cachée"
-   ]
+   "tags_add": []
   },
   "r491": {
    "rating": "4,7/5 sur Google (652 avis), relevé le 10 déc. 2026",
@@ -24312,9 +24292,7 @@
   },
   "r946": {
    "verification": "Vérifié le 13 déc. 2026 (Luma, Time Out) | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale) ; revérifié le 19 déc. 2026 (Google Maps et sites officiels)",
-   "tags_add": [
-    "Perle cachée"
-   ]
+   "tags_add": []
   },
   "r945": {
    "url": "https://www.eventbrite.com",
@@ -24330,14 +24308,10 @@
    ]
   },
   "r411": {
-   "tags_add": [
-    "Perle cachée"
-   ]
+   "tags_add": []
   },
   "r902": {
-   "tags_add": [
-    "Perle cachée"
-   ]
+   "tags_add": []
   }
  }
 }
