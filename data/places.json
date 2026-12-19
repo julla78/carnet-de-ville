@@ -1,6 +1,6 @@
 {
  "source": "xlsx",
- "count": 581,
+ "count": 577,
  "places": [
   {
    "id": "r001",
@@ -41,12 +41,14 @@
      "lng": -73.94876
     }
    ],
-   "walk103": 3,
+   "walk103": null,
    "rating": "4,8/5 sur Google (1837 avis), relevé le 10 déc. 2026",
    "desc": "Petite salle thaïe moderne au calme, à 5 minutes de la station. Les habitués viennent pour le khao soi au steak (nouilles au curry jaune), les drunken noodles et le canard. Côté sans gluten, le pad thaï est adaptable : le demander en précisant l'intolérance. Parfait pour un dîner en semaine, entre 20 et 30 $ par personne.",
    "services": [
     "Resto"
    ],
+   "trip": "≈ 12 min : ligne 6 jusqu'à 96th St, puis 5 min à pied",
+   "access": "Venir par le métro 6 à 96th St (Lexington Ave), puis 5 min à pied par Lexington Ave ; ne pas venir à pied depuis le métro 6 à 103rd St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (E 102nd St, de Lexington à 1st Ave)",
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -161,12 +163,14 @@
      "lng": -73.94914
     }
    ],
-   "walk103": 4,
+   "walk103": null,
    "rating": "4,8/5 sur Google (336 avis), relevé le 10 déc. 2026",
    "desc": "Bar brésilien au décor soigné, dédié aux artistes brésiliennes. On y boit des caïpirinhas et le cocktail Pineapple da Goyana, et on y mange des petites assiettes, avec une feijoada (ragoût de haricots noirs) que les avis adorent le week-end. Rien n'est signalé sans gluten : à demander sur place. Réserver le vendredi et le samedi.",
    "services": [
     "Bar"
    ],
+   "trip": "≈ 12 min : ligne 6 jusqu'à 96th St, puis 5 min à pied",
+   "access": "Venir par le métro 6 à 96th St (Lexington Ave), puis 5 min à pied ; ne pas venir à pied depuis le métro 6 à 103rd St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (E 102nd St, de Lexington à 1st Ave)",
    "shelter": "abri",
    "openHours": {
     "1": [
@@ -246,12 +250,14 @@
      "lng": -73.94922
     }
    ],
-   "walk103": 4,
+   "walk103": null,
    "rating": "4,9/5 sur Google (77 avis), relevé le 10 déc. 2026",
    "desc": "La trattoria voisine de Bar Goyana, tenue par le même couple, dans la même adresse. Rigatoni bolognaise, poulet à la française, arancini et quelques clins d'œil brésiliens comme les coxinhas ou la feijoada. Service à table posé, idéal pour un vrai dîner en semaine. Pâtes classiques : demander s'il existe des options sans gluten.",
    "services": [
     "Resto"
    ],
+   "trip": "≈ 11 min : ligne 6 jusqu'à 96th St, puis 4 min à pied",
+   "access": "Venir par le métro 6 à 96th St (Lexington Ave), puis 4 min à pied ; ne pas venir à pied depuis le métro 6 à 103rd St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (E 102nd St, de Lexington à 1st Ave)",
    "shelter": "abri"
   },
   {
@@ -303,6 +309,7 @@
     "Brunch",
     "Café"
    ],
+   "access": "Lieu en bordure d'un secteur à éviter le soir (E 102nd St, de Lexington à 1st Ave) ; y aller de jour ; le soir, taxi ou VTC jusqu'à la porte",
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -473,12 +480,14 @@
      "lng": -73.94276
     }
    ],
-   "walk103": 7,
+   "walk103": null,
    "rating": "4,7/5 sur Google (325 avis), relevé le 10 déc. 2026",
    "desc": "Thaï de quartier sans chichis, en salle simple ou à emporter. Les avis citent la salade de papaye, les nouilles « morning market » et le poulet frit au tamarin. Pratique les soirs de fatigue. Côté sans gluten, rien n'est signalé.",
    "services": [
     "Resto"
    ],
+   "trip": "≈ 16 min : ligne 6 jusqu'à 110th St, puis 9 min à pied",
+   "access": "Venir par le métro 6 à 110th St (Lexington Ave), puis 9 min à pied par Lexington Ave, E 110th St ; ne pas venir à pied depuis le métro 6 à 103rd St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (Washington Houses, E 97th à E 104th St, entre 2nd et 3rd Ave)",
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -751,13 +760,15 @@
      "lng": -73.94023
     }
    ],
-   "walk103": 11,
+   "walk103": null,
    "rating": "4,2/5 sur Google (535 avis), relevé le 10 déc. 2026",
    "desc": "Petit mexicain coloré et familial près de Thomas Jefferson Park. On y commande les cemitas (sandwichs de Puebla), les nachos maison, les quesatacos de birria et une margarita, ou l'horchata maison. Beaucoup de plats à base de maïs : préciser l'intolérance stricte.",
    "services": [
     "Brunch",
     "Resto"
    ],
+   "trip": "≈ 15 min : ligne 6 jusqu'à 110th St, puis 8 min à pied",
+   "access": "Venir par le métro 6 à 110th St (Lexington Ave), puis 8 min à pied par Lexington Ave, E 110th St, E 108th St ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (Washington Houses, E 97th à E 104th St, entre 2nd et 3rd Ave)",
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -938,6 +949,7 @@
    "walk103": 14,
    "desc": "Marché couvert historique d'East Harlem, sous les voies du train de banlieue sur Park Avenue. On y trouve des stands latino-caribéens, des produits locaux et, aux beaux jours, des après-midi salsa et de la musique live sur la place. Entrée libre ; le sans gluten dépend des stands.",
    "rating": "4,3/5 sur Google (544 avis), relevé le 10 déc. 2026",
+   "access": "Lieu en bordure d'un secteur à éviter le soir (East Harlem, autour de Park Ave et de la 116th St) ; y aller de jour ; le soir, taxi ou VTC jusqu'à la porte",
    "shelter": "abri",
    "openHours": {
     "1": [
@@ -1017,12 +1029,14 @@
      "lng": -73.93877
     }
    ],
-   "walk103": 16,
+   "walk103": null,
    "rating": "4,2/5 sur Google (1939 avis), relevé le 10 déc. 2026",
    "desc": "Le comptoir à tacos d'East Harlem, ouvert tard. On commande au comptoir des tacos al pastor coupés à la broche, de la birria, du suadero ou de la tinga, sur petites tortillas de maïs. Quelques dollars le taco, ambiance de quartier et pas de réservation.",
    "services": [
     "Resto"
    ],
+   "trip": "≈ 24 min : ligne 6 jusqu'à 125th St, puis 13 min à pied",
+   "access": "Venir par le métro 4, 5 ou 6 à 125th St (Lexington Ave), puis 13 min à pied par E 123rd St, E 122nd St, 3rd Ave ; ne pas venir à pied depuis le métro 6 à 116th St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (East Harlem (North))",
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -1110,7 +1124,7 @@
      "lng": -73.93668
     }
    ],
-   "walk103": 19,
+   "walk103": null,
    "rating": "4,5/5 sur Google (1625 avis), relevé le 10 déc. 2026",
    "desc": "Restaurant dominicain festif avec un patio-biergarten à l'arrière. Au menu : queue de bœuf, aubergines mijotées, empanadas au fromage, riz et plantains, mimosas au brunch et happy hour animé. Viandes grillées, riz et haricots conviennent souvent sans gluten : vérifier l'huile de friture.",
    "services": [
@@ -1118,6 +1132,8 @@
     "Resto",
     "Bar"
    ],
+   "trip": "≈ 25 min : ligne 6 jusqu'à 125th St, puis 14 min à pied",
+   "access": "Venir par le métro 4, 5 ou 6 à 125th St (Lexington Ave), puis 14 min à pied par E 123rd St, E 122nd St, 3rd Ave ; ne pas venir à pied depuis le métro 6 à 116th St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (East Harlem (North))",
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -1202,12 +1218,14 @@
      "lng": -73.93886
     }
    ],
-   "walk103": 16,
+   "walk103": null,
    "rating": "4,5/5 sur Google (424 avis), relevé le 10 déc. 2026",
    "desc": "Italien rustique avec patio, à l'ambiance de trattoria familiale. Les avis citent les boulettes en sauce, le pesto, la carbonara, les gnocchis, les arancini et le tiramisu. Pâtes sans gluten disponibles sur demande. Réserver le vendredi et le samedi soir.",
    "services": [
     "Resto"
    ],
+   "trip": "≈ 24 min : ligne 6 jusqu'à 125th St, puis 13 min à pied",
+   "access": "Venir par le métro 4, 5 ou 6 à 125th St (Lexington Ave), puis 13 min à pied par E 123rd St, E 122nd St, 3rd Ave ; ne pas venir à pied depuis le métro 6 à 116th St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (East Harlem (North))",
    "shelter": "abri",
    "openHours": {
     "1": [
@@ -1286,6 +1304,7 @@
    "services": [
     "Resto"
    ],
+   "access": "Venir par le métro 4, 5 ou 6 à 125th St (Lexington Ave), puis 15 min à pied par 3rd Ave, E 124th St ; ne pas venir à pied depuis le métro 6 à 116th St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (East Harlem (North))",
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -1375,6 +1394,7 @@
    "walk103": 24,
    "desc": "Supermarché discount au centre commercial East River Plaza, à côté du Costco : produits de base, fruits, viande, laitages, conserves et surgelés à petits prix ($), avec la marque maison sans gluten liveGfree (pains, pâtes, snacks), au choix plus limité qu'ailleurs. Ouvert tous les jours 8h30-21h. Livraison via Instacart. Y aller en bus M15 ou en 15 à 18 minutes à pied.",
    "rating": "4,3/5 sur Google (1955 avis), relevé le 10 déc. 2026",
+   "access": "Venir par le métro 4, 5 ou 6 à 125th St (Lexington Ave), puis 16 min à pied par 3rd Ave, E 124th St ; ne pas venir à pied depuis le métro 6 à 116th St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (East Harlem (North))",
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -1468,6 +1488,7 @@
     "Resto",
     "Bar"
    ],
+   "access": "Venir par le métro 4, 5 ou 6 à 125th St (Lexington Ave), puis 16 min à pied par 3rd Ave, E 124th St ; ne pas venir à pied depuis le métro 6 à 116th St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (East Harlem (North))",
    "shelter": "abri",
    "openHours": {
     "2": [
@@ -1541,13 +1562,15 @@
      "lng": -73.94186
     }
    ],
-   "walk103": 17,
+   "walk103": null,
    "rating": "4,8/5 sur Google (484 avis), relevé le 10 déc. 2026",
    "desc": "Bistrot caribéen et haïtien chaleureux, avec de la musique et un grand bar. À goûter : champignons jerk, beignets de morue, choux de Bruxelles, bar poêlé et riz aux haricots rouges. Beaucoup de plats sont naturellement sans gluten : le signaler en commandant. Réserver le week-end et pour le brunch.",
    "services": [
     "Brunch",
     "Resto"
    ],
+   "trip": "≈ 19 min : ligne 6 jusqu'à 125th St, puis 8 min à pied",
+   "access": "Venir par le métro 4, 5 ou 6 à 125th St (Lexington Ave), puis 8 min à pied par Lexington Ave, Park Ave ; ne pas venir à pied depuis le métro 6 à 116th St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (East Harlem (North))",
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -1633,12 +1656,14 @@
      "lng": -73.95056
     }
    ],
-   "walk103": 7,
+   "walk103": null,
    "rating": "4,5/5 sur Google (421 avis), relevé le 10 déc. 2026",
    "desc": "Taqueria familiale généreuse, simple et authentique. On y va pour les tacos « con todo » au steak, les burritos, le pozole, les tamales et la salsa verde maison. Tortillas de maïs et tamales à la masa conviennent souvent sans gluten. Sans réservation.",
    "services": [
     "Resto"
    ],
+   "trip": "≈ 8 min : ligne 6 jusqu'à 96th St, puis 1 min à pied",
+   "access": "Venir par le métro 6 à 96th St (Lexington Ave), puis 1 min à pied ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (E 102nd St, de Lexington à 1st Ave)",
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -1723,12 +1748,14 @@
      "lng": -73.95214
     }
    ],
-   "walk103": 9,
+   "walk103": null,
    "rating": "4,6/5 sur Google (866 avis), relevé le 10 déc. 2026",
    "desc": "Minuscule bar de quartier dédié à la bière et au fromage, très serré au comptoir. Spécialités : le beer cheese, le mac and cheese, le grilled cheese au cheddar de l'État de New York. Presque tout est à base de pain : y aller pour un verre de vin ou un cidre et l'ambiance.",
    "services": [
     "Bar"
    ],
+   "trip": "≈ 10 min : ligne 6 jusqu'à 96th St, puis 3 min à pied",
+   "access": "Venir par le métro 6 à 96th St (Lexington Ave), puis 3 min à pied ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (E 102nd St, de Lexington à 1st Ave)",
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -1820,6 +1847,7 @@
    "desc": "Le seul jardin classique de Central Park, caché derrière les grilles de la 105e rue sur la 5e Avenue. Trois jardins (italien, français, anglais), des tulipes au printemps et des chrysanthèmes à l'automne, des bancs à l'ombre et très peu de monde. Gratuit, idéal pour lire au calme.",
    "rating": "4,8/5 sur Google (2994 avis), relevé le 10 déc. 2026",
    "crowd": "Le samedi de printemps, séances photo de mariages et de quinceañeras : venir en semaine ou tôt le matin pour le calme.",
+   "access": "Venir par le métro 2 ou 3 à 110th St (Lenox Ave), puis environ 11 min à pied le long de la 110th St (Central Park North) et de la 5e Avenue ; ne pas venir à pied depuis le métro 6 à 103rd St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (Carver Houses, E 99th à E 106th St entre Madison et Park Ave)",
    "shelter": "dehors"
   },
   {
@@ -1926,12 +1954,14 @@
      "lng": -73.95654
     }
    ],
-   "walk103": 20,
+   "walk103": null,
    "rating": "4,5/5 sur Google (480 avis), relevé le 10 déc. 2026",
    "desc": "Pâtisserie 100 % sans gluten et sans produits laitiers, d'esprit fait maison. Les avis citent le whoopie pie, les cookies aux amandes, les brownies et les mini gâteaux, dont beaucoup sont véganes. Parfait pour acheter un gâteau d'anniversaire ou une boîte de biscuits à offrir.",
    "services": [
     "Café"
    ],
+   "trip": "≈ 11 min : ligne 6 jusqu'à 86th St, puis 2 min à pied",
+   "access": "Venir par le métro 4, 5 ou 6 à 86th St (Lexington Ave), puis 2 min à pied par Lexington Ave ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (E 102nd St, de Lexington à 1st Ave)",
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -3027,125 +3057,6 @@
    }
   },
   {
-   "id": "r038",
-   "name": "Musette Wine Bar",
-   "category": "Restaurants & Cafés",
-   "zone": "Harlem & Bronx",
-   "address": "420 Malcolm X Blvd, Central Harlem, NY 10037 (tél. 646-707-3271)",
-   "mapsQuery": "Musette Wine Bar, 420 Malcolm X Blvd, Central Harlem, NY 10037",
-   "price": "$$",
-   "priceFlags": {
-    "free": false,
-    "min": 2,
-    "max": 2
-   },
-   "priceNote": "Café le jour, vins naturels et assiettes le soir",
-   "gf": "peu",
-   "gfLabel": "Peu d'options GF",
-   "gfNote": "Carte du soir surtout servie avec baguette (planches, bœuf bourguignon) ; brochettes d'agneau, ailes de poulet et mezze sans pain possibles : demander.",
-   "booking": "Réservation conseillée en soirée ; tél. (646) 707-3271 / contact@musettewinebar.com.",
-   "hours": "Lun-jeu et dim 8h-15h et 17h-23h, ven et sam 8h-15h et 17h-minuit (Google Maps, 10 déc. 2026)",
-   "about": "Hybride café de quartier le jour / bar à vins naturels convivial le soir.",
-   "tags": [
-    "Travailler",
-    "Verre entre amies"
-   ],
-   "seasons": [],
-   "url": "https://www.musettewinebar.com/",
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
-   "toConfirm": false,
-   "auditNote": "",
-   "cuisine": null,
-   "placeType": "Bar à vin",
-   "country": null,
-   "pins": [
-    {
-     "lat": 40.8118,
-     "lng": -73.9426
-    }
-   ],
-   "walk103": null,
-   "rating": "4,7/5 sur Google (273 avis), relevé le 10 déc. 2026",
-   "desc": "Café le jour, bar à vins naturels le soir, à Harlem. On y goûte des vins au verre ou en dégustation avec un barman de bon conseil, et une crème brûlée aux myrtilles en dessert. Ambiance de quartier conviviale ; réserver le soir.",
-   "services": [
-    "Café",
-    "Bar"
-   ],
-   "shelter": "abri",
-   "openHours": {
-    "0": [
-     [
-      480,
-      900
-     ],
-     [
-      1020,
-      1380
-     ]
-    ],
-    "1": [
-     [
-      480,
-      900
-     ],
-     [
-      1020,
-      1380
-     ]
-    ],
-    "2": [
-     [
-      480,
-      900
-     ],
-     [
-      1020,
-      1380
-     ]
-    ],
-    "3": [
-     [
-      480,
-      900
-     ],
-     [
-      1020,
-      1380
-     ]
-    ],
-    "4": [
-     [
-      480,
-      900
-     ],
-     [
-      1020,
-      1440
-     ]
-    ],
-    "5": [
-     [
-      480,
-      900
-     ],
-     [
-      1020,
-      1440
-     ]
-    ],
-    "6": [
-     [
-      480,
-      900
-     ],
-     [
-      1020,
-      1380
-     ]
-    ]
-   }
-  },
-  {
    "id": "r039",
    "name": "Hudson Clearwater",
    "category": "Restaurants & Cafés",
@@ -3657,6 +3568,7 @@
    "walk103": 6,
    "desc": "Le musée de l'art latino-américain et caribéen, fondé en 1969 par des artistes portoricains d'East Harlem. Expositions vivantes et engagées, une collection de santos et d'objets taïnos, une boutique et une cour. Entrée au prix que l'on veut (9 $ suggérés), qui donne aussi accès au MCNY voisin.",
    "rating": "4,4/5 sur Google (974 avis), relevé le 10 déc. 2026",
+   "access": "Venir par le métro 2 ou 3 à 110th St (Lenox Ave), puis environ 11 min à pied le long de la 110th St (Central Park North) et de la 5e Avenue ; ne pas venir à pied depuis le métro 6 à 103rd St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (Carver Houses, E 99th à E 106th St entre Madison et Park Ave)",
    "shelter": "abri",
    "openHours": {
     "3": [
@@ -3730,6 +3642,7 @@
    "desc": "Le musée de l'histoire de New York, à l'angle de la 103e rue et de la 5e Avenue. L'exposition permanente « New York at Its Core » raconte la ville en 400 ans, et les expositions temporaires parlent de mode, de hip-hop ou d'activisme. Gratuit le mercredi en nocturne jusqu'à 21 h.",
    "rating": "4,5/5 sur Google (6554 avis), relevé le 10 déc. 2026",
    "crowd": "Le mercredi gratuit (jusqu'à 21h) attire du monde en fin d'après-midi ; en semaine le matin, le musée est presque vide.",
+   "access": "Venir par le métro 2 ou 3 à 110th St (Lenox Ave), puis environ 12 min à pied le long de la 110th St (Central Park North) et de la 5e Avenue ; ne pas venir à pied depuis le métro 6 à 103rd St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (Carver Houses, E 99th à E 106th St entre Madison et Park Ave)",
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -3816,9 +3729,11 @@
      "lng": -73.95769
     }
    ],
-   "walk103": 18,
+   "walk103": null,
    "desc": "Le musée national du design, installé dans l'hôtel particulier d'Andrew Carnegie. Avec le stylo interactif remis à l'entrée, on collectionne les objets et on dessine ses propres motifs sur les tables numériques. Le jardin est un havre de calme. Prix libre tous les jours de 17 h à 18 h.",
    "rating": "4,4/5 sur Google (3192 avis), relevé le 10 déc. 2026",
+   "trip": "≈ 17 min : ligne 6 jusqu'à 96th St, puis 10 min à pied",
+   "access": "Venir par le métro 6 à 96th St (Lexington Ave), puis 10 min à pied par Lexington Ave, E 92nd St, Park Ave ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (Carver Houses, E 99th à E 106th St, entre Madison et Park Ave)",
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -3904,9 +3819,11 @@
      "lng": -73.95744
     }
    ],
-   "walk103": 17,
+   "walk103": null,
    "desc": "Musée de l'art et de la culture juive dans un manoir néogothique de la 5e Avenue. Expositions d'art moderne et contemporain, objets rituels sur 4 000 ans d'histoire, avec un audioguide excellent. Gratuit le samedi toute la journée et le 3e jeudi du mois en soirée.",
    "rating": "4,4/5 sur Google (1915 avis), relevé le 10 déc. 2026",
+   "trip": "≈ 17 min : ligne 6 jusqu'à 96th St, puis 10 min à pied",
+   "access": "Venir par le métro 6 à 96th St (Lexington Ave), puis 10 min à pied par Lexington Ave, E 92nd St, Park Ave ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (Carver Houses, E 99th à E 106th St, entre Madison et Park Ave)",
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -4248,9 +4165,11 @@
      "lng": -73.9433
     }
    ],
-   "walk103": 8,
+   "walk103": null,
    "desc": "Avec une carte complète de bibliothèque new-yorkaise (NYPL, BPL ou QPL), Culture Pass donne des entrées gratuites pour plus de 100 musées et jardins, souvent avec des accompagnants. On obtient la carte en bibliothèque avec un justificatif d'adresse, puis on réserve sur culturepass.nyc. La bibliothèque Aguilar est la plus proche d'East Harlem.",
    "crowd": "Les réservations Culture Pass des grands musées (Guggenheim, MoMA) partent vite : réserver dès la mise en ligne, le matin.",
+   "trip": "≈ 9 min : ligne 6 jusqu'à 110th St, puis 2 min à pied",
+   "access": "Venir par le métro 6 à 110th St (Lexington Ave), puis 2 min à pied ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (East Harlem (South) (autour d'E 102nd St))",
    "shelter": "abri"
   },
   {
@@ -4350,9 +4269,11 @@
      "label": "West Village"
     }
    ],
-   "walk103": 18,
+   "walk103": null,
    "desc": "Friperie solidaire dont les bénéfices soutiennent la lutte contre le VIH et le sans-abrisme. Sur 2nd Avenue, on trouve des pièces de créateurs, des manteaux, de la vaisselle et des livres à petits prix ; l'adresse du West Village est une autre pépite. Les arrivages changent tous les jours.",
    "aVerifier": [],
+   "trip": "≈ 18 min : ligne 6 jusqu'à 86th St, puis 9 min à pied",
+   "access": "Venir par le métro Q à 86th St (2nd Ave), puis 4 min à pied par 2nd Ave (ou le métro 4, 5 ou 6 à 86th St (Lexington Ave), puis 9 min à pied) ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (Washington Houses, E 97th à E 104th St, entre 2nd et 3rd Ave)",
    "shelter": "abri"
   },
   {
@@ -5768,6 +5689,7 @@
    "desc": "Le jardin botanique de New York : forêt ancienne, roseraie, grande serre victorienne et expositions saisonnières. À 10 minutes à pied, Arthur Avenue, le vrai quartier italien du Bronx, avec son marché couvert, ses épiceries et des pâtes sans gluten chez Zero Otto Nove ou Roberto's. Billets et gratuités sur nybg.org.",
    "rating": "4,7/5 sur Google (13323 avis), relevé le 10 déc. 2026",
    "crowd": "Le jardin est fermé le lundi ; Arthur Avenue est plus animée le samedi matin (marché couvert).",
+   "access": "Jardin botanique : train Metro-North (Harlem Line) jusqu'à Botanical Garden, en face de l'entrée ; Arthur Avenue : y aller à pied depuis le jardin (environ 21 min par E Fordham Rd et Hoffman St) ; ne pas venir à pied depuis le métro B ou D à Fordham Rd : le chemin traverse un secteur à éviter le soir (Belmont, autour de Webster Ave)",
    "shelter": "mixte",
    "openHours": {
     "1": [
@@ -6079,7 +6001,7 @@
      "lng": -73.95288
     }
    ],
-   "walk103": 12,
+   "walk103": null,
    "desc": "Centre culturel historique de Lexington Avenue, avec un grand atelier de céramique et des cours de bijouterie, de peinture, de photographie et de danse pour adultes. Ambiance intergénérationnelle et cultivée, sans snobisme. Inscription en ligne, à la session. Son centre sportif, avec piscine, a sa propre fiche (92NY May Center).",
    "format": "Céramique pour débutantes « Handbuilding and Wheel (Beginner) » : 6 séances de 3 h pour 495 $ (mercredi soir dès le 13 janvier, jeudi soir dès le 14, samedi après-midi dès le 16), ou 5 lundis soir pour 425 $. Peinture acrylique pour grandes débutantes : 6 séances pour 350 $ (soir) ou 420 $ (journée).",
    "sources": [
@@ -6087,6 +6009,8 @@
     "https://www.92ny.org/class/acrylic-painting-for-absolute-beginners"
    ],
    "rating": "4,1/5 sur Google (291 avis), relevé le 10 déc. 2026",
+   "trip": "≈ 11 min : ligne 6 jusqu'à 96th St, puis 4 min à pied",
+   "access": "Venir par le métro 6 à 96th St (Lexington Ave), puis 4 min à pied par Lexington Ave ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (E 102nd St, de Lexington à 1st Ave)",
    "shelter": "abri"
   },
   {
@@ -6613,6 +6537,7 @@
    "walk103": 25,
    "rating": "Ponty Bistro 4,4/5 sur Google (1237 avis) ; Pikine fermé définitivement, relevé le 7 déc. 2026",
    "desc": "Sur la 116e rue Ouest, le Petit Sénégal rassemble épiceries, tailleurs et restaurants d'Afrique de l'Ouest. On y achète fonio, attiéké, ignames, bissap ou gingembre, et l'on déjeune d'un thiéboudienne ou d'un yassa chez Ponty Bistro. Accessible en bus M116.",
+   "access": "Lieu en bordure d'un secteur à éviter le soir (Harlem, de 111th à 116th St autour de W 112th St) ; y aller de jour ; le soir, taxi ou VTC jusqu'à la porte",
    "shelter": "abri"
   },
   {
@@ -6709,10 +6634,12 @@
      "label": "Thomas Jefferson Pool"
     }
    ],
-   "walk103": 18,
+   "walk103": null,
    "desc": "Les piscines municipales extérieures sont gratuites en été. Thomas Jefferson Pool, à East Harlem, permet de nager en plein air près de chez soi ; Astoria Pool, dans le Queens, est l'une des plus grandes, avec vue sur les ponts. Venir avec un cadenas et vérifier le règlement (tenue, horaires) sur le site de NYC Parks.",
    "rating": "4,1/5 sur Google (235 avis), relevé le 10 déc. 2026",
    "crowd": "Le samedi de canicule, file avant l'ouverture (11h) : y aller en semaine ou après la pause de 15h-16h.",
+   "trip": "≈ 18 min : ligne 6 jusqu'à 110th St, puis 11 min à pied",
+   "access": "Venir par le métro 6 à 110th St (Lexington Ave), puis 11 min à pied ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (Washington Houses, E 97th à E 104th St, entre 2nd et 3rd Ave)",
    "shelter": "dehors"
   },
   {
@@ -6938,9 +6865,11 @@
      "label": "The Corner Bookstore"
     }
    ],
-   "walk103": 15,
+   "walk103": null,
    "desc": "Books of Wonder, près d'Union Square, est la plus ancienne librairie indépendante pour enfants de New York, avec des éditions illustrées et des dédicaces d'auteurs. The Corner Bookstore, sur Madison Avenue, est une librairie de quartier chaleureuse de l'Upper East Side. Deux mines pour des albums en anglais.",
    "rating": "4,8/5 sur Google (584 avis), relevé le 10 déc. 2026",
+   "trip": "≈ 15 min : ligne 6 jusqu'à 96th St, puis 8 min à pied",
+   "access": "Venir par le métro 6 à 96th St (Lexington Ave), puis 8 min à pied par Lexington Ave ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (Carver Houses, E 99th à E 106th St, entre Madison et Park Ave)",
    "shelter": "abri"
   },
   {
@@ -7077,6 +7006,8 @@
    },
    "seasons": [],
    "auditNote": "",
+   "trip": "≈ 11 min : ligne 6 jusqu'à 110th St, puis 4 min à pied",
+   "access": "Venir par le métro 6 à 110th St (Lexington Ave), puis 4 min à pied par Lexington Ave ; ne pas venir à pied depuis le métro 6 à 103rd St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (East Harlem (South) (autour d'E 102nd St))",
    "cuisine": null,
    "placeType": "Café",
    "country": null,
@@ -7086,7 +7017,7 @@
      "lng": -73.94615
     }
    ],
-   "walk103": 3,
+   "walk103": null,
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -7173,6 +7104,7 @@
    },
    "seasons": [],
    "auditNote": "",
+   "access": "Venir par le métro 6 à 110th St (Lexington Ave), puis 6 min à pied par Lexington Ave ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (Washington Houses, E 97th à E 104th St, entre 2nd et 3rd Ave)",
    "cuisine": "Café italien",
    "placeType": "Café",
    "country": "IT",
@@ -7268,6 +7200,8 @@
    },
    "seasons": [],
    "auditNote": "",
+   "trip": "≈ 19 min : ligne 6 jusqu'à 125th St, puis 8 min à pied",
+   "access": "Venir par le métro 4, 5 ou 6 à 125th St (Lexington Ave), puis 8 min à pied par E 123rd St, E 122nd St, 3rd Ave ; ne pas venir à pied depuis le métro 6 à 116th St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (East Harlem (North))",
    "cuisine": null,
    "placeType": "Café",
    "country": null,
@@ -7277,7 +7211,7 @@
      "lng": -73.9382
     }
    ],
-   "walk103": 18,
+   "walk103": null,
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -7364,6 +7298,8 @@
    "seasons": [],
    "auditNote": "",
    "rating": "4,2/5 sur Google (159 avis), relevé le 10 déc. 2026",
+   "trip": "≈ 9 min : ligne 6 jusqu'à 96th St, puis 2 min à pied",
+   "access": "Venir par le métro 6 à 96th St (Lexington Ave), puis 2 min à pied ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (E 102nd St, de Lexington à 1st Ave)",
    "cuisine": null,
    "placeType": "Bibliothèque",
    "country": null,
@@ -7373,7 +7309,7 @@
      "lng": -73.9523
     }
    ],
-   "walk103": 9,
+   "walk103": null,
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -9458,6 +9394,8 @@
    "priceNote": "",
    "seasons": [],
    "auditNote": "",
+   "trip": "≈ 17 min : ligne 6 jusqu'à 86th St, puis 8 min à pied",
+   "access": "Venir par le métro 4, 5 ou 6 à 86th St (Lexington Ave), puis 8 min à pied par E 86th St, Madison Ave ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (Carver Houses, E 99th à E 106th St, entre Madison et Park Ave)",
    "cuisine": "Glaces",
    "placeType": "Café",
    "country": null,
@@ -9467,7 +9405,7 @@
      "lng": -73.9569
     }
    ],
-   "walk103": 17,
+   "walk103": null,
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -10386,6 +10324,8 @@
    },
    "seasons": [],
    "auditNote": "Note Google : 3,3/5 (964 avis, relevé le 10 déc. 2026).",
+   "trip": "≈ 18 min : ligne 6 jusqu'à 86th St, puis 9 min à pied",
+   "access": "Venir par le métro 4, 5 ou 6 à 86th St (Lexington Ave), puis 9 min à pied par E 86th St, E 89th St, E 90th St ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (Carver Houses, E 99th à E 106th St, entre Madison et Park Ave)",
    "cuisine": "Française",
    "placeType": "Boulangerie & pâtisserie",
    "country": "FR",
@@ -10395,7 +10335,7 @@
      "lng": -73.956
     }
    ],
-   "walk103": 16,
+   "walk103": null,
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -12921,6 +12861,7 @@
    "url": "https://daviscenter.centralparknyc.org",
    "mapsQuery": "Central Park nord : Harlem Meer, patinoire du Davis Center et North Woods, Davis Center, 106-51 East Drive",
    "auditNote": "",
+   "access": "Venir par le métro 2 ou 3 à 110th St (Lenox Ave), puis 7 min à pied par Malcolm X Blvd ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (Carver Houses, E 99th à E 106th St, entre Madison et Park Ave)",
    "cuisine": null,
    "placeType": "Central Park",
    "country": null,
@@ -13604,6 +13545,7 @@
    "mapsQuery": "Mount Neboh Baptist Church (gospel à Harlem, sans groupes de touristes), 1883 Adam Clayton Powell Jr Blvd",
    "auditNote": "",
    "crowd": "Arriver 30 min avant l'office, s'habiller correctement et rester jusqu'à la fin : c'est un culte, pas un spectacle.",
+   "access": "Lieu en bordure d'un secteur à éviter le soir (Harlem, de 111th à 116th St autour de W 112th St) ; y aller de jour ; le soir, taxi ou VTC jusqu'à la porte",
    "cuisine": null,
    "placeType": "Gospel (culte du dimanche)",
    "country": "US",
@@ -13616,56 +13558,6 @@
    "walk103": 23,
    "shelter": "abri",
    "desc": "Une congrégation baptiste de Harlem dont la chorale chante les grands classiques du gospel (« O Happy Day »). Ici, pas de bus de touristes : on vient prier avec la communauté, qui accueille volontiers les visiteurs respectueux (« Come as you are », dit l'église). Arriver 15 minutes avant, s'asseoir où l'on vous indique, rester jusqu'à la fin, prévoir un peu de monnaie : la quête peut passer deux fois."
-  },
-  {
-   "id": "r316",
-   "name": "Canaan Baptist Church of Christ (gospel, 116th St)",
-   "zone": "Harlem & Bronx",
-   "address": "132 W 116th St, New York, NY 10026",
-   "price": "Gratuit",
-   "priceFlags": {
-    "free": true,
-    "min": 0,
-    "max": 0
-   },
-   "priceNote": "",
-   "gf": "na",
-   "gfLabel": "Sans objet",
-   "gfNote": "",
-   "booking": "Sans réservation. Assister au culte en entier (souvent 2 h), tenue soignée (ni short ni casquette), pas de photos ni de vidéos, un petit don à la quête.",
-   "hours": "Dimanche 8h et 11h ; un seul culte à 10h l'été",
-   "about": "Une grande église historique de Harlem, moins connue des tour-opérateurs qu'Abyssinian.",
-   "tags": [
-    "Gospel",
-    "Dimanche",
-    "Harlem",
-    "Gratuit",
-    "Bon plan new-yorkais"
-   ],
-   "seasons": [],
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
-   "toConfirm": false,
-   "rating": "4,4/5 sur Google (510 avis), relevé le 10 déc. 2026",
-   "sources": [
-    "https://freetoursbyfoot.com/where-to-hear-gospel-music-in-new-york-city/",
-    "https://www.spottedbylocals.com/newyork/gospel-music"
-   ],
-   "category": "Danse & Musique",
-   "url": "",
-   "mapsQuery": "Canaan Baptist Church of Christ (gospel, 116th St), 132 W 116th St, New York, NY 10026",
-   "auditNote": "",
-   "cuisine": null,
-   "placeType": "Gospel (culte du dimanche)",
-   "country": "US",
-   "pins": [
-    {
-     "lat": 40.80248,
-     "lng": -73.95156
-    }
-   ],
-   "walk103": 24,
-   "shelter": "abri",
-   "desc": "Église baptiste où prêcha Wyatt Tee Walker, compagnon de Martin Luther King. Chorale et orgue puissants, sermon vivant, congrégation chaleureuse. Cultes le dimanche à 8h et 11h, et à 10h l'été (Free Tours by Foot, nov. 2026) ; le site de l'église n'affiche pas les horaires, le secrétariat les donne au 212 866 0301."
   },
   {
    "id": "r317",
@@ -13753,6 +13645,7 @@
    "url": "",
    "mapsQuery": "Bethel Gospel Assembly (East Harlem, 120th St), 2-26 E 120th St, New York, NY 10035",
    "auditNote": "",
+   "access": "Venir par le métro 4, 5 ou 6 à 125th St (Lexington Ave), puis 9 min à pied par E 122nd St, E 121st St ; ne pas venir à pied depuis le métro 6 à 116th St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (East Harlem (North))",
    "cuisine": null,
    "placeType": "Gospel (culte du dimanche)",
    "country": "US",
@@ -13899,6 +13792,7 @@
    "url": "https://caveat.nyc",
    "mapsQuery": "Caveat (stand-up « nerd », Lower East Side), 21 A Clinton St, New York, NY 10002",
    "auditNote": "",
+   "access": "Venir par le métro F à 2 Av (Houston St), puis 9 min à pied par East Houston St, 1st Ave, Allen St ; ne pas venir à pied depuis le métro F, J, M ou Z à Delancey St-Essex St : le plus court chemin traverse un secteur à éviter le soir (Lower East Side)",
    "cuisine": null,
    "placeType": "Stand-up & comédie",
    "country": null,
@@ -15605,6 +15499,7 @@
    "url": "",
    "mapsQuery": "Barney Greengrass (« The Sturgeon King », Upper West Side), 541 Amsterdam Ave",
    "auditNote": "",
+   "access": "Ouvert le matin et le midi : y aller de jour, par Broadway puis la 86th ou la 87th St",
    "cuisine": "Deli juive new-yorkaise",
    "placeType": "Restaurant",
    "country": "US",
@@ -15698,6 +15593,7 @@
    "mapsQuery": "Sylvia's (la reine de la soul food, Harlem), 328 Malcolm X Blvd, New York, NY 10027",
    "auditNote": "",
    "crowd": "Brunch gospel du dimanche très demandé : réserver.",
+   "access": "Brunch et déjeuner : de jour ; le soir, taxi ou VTC jusqu'à la porte et au retour",
    "cuisine": "Soul food",
    "placeType": "Restaurant",
    "country": "US",
@@ -16630,56 +16526,6 @@
    "walk103": null,
    "shelter": "abri",
    "desc": "On s'installe, on note sa commande sur un petit papier et le repas arrive pendant le film, sans bruit. Programmation mêlant sorties du moment, films cultes et séances à thème le week-end en matinée. Une sortie parfaite entre amies à Williamsburg."
-  },
-  {
-   "id": "r407",
-   "name": "Maysles Documentary Center (documentaires, Harlem)",
-   "zone": "Harlem & Bronx",
-   "address": "343 Malcolm X Blvd (Lenox Ave), New York, NY 10027",
-   "price": "$",
-   "priceFlags": {
-    "free": false,
-    "min": 1,
-    "max": 1
-   },
-   "priceNote": "Billets à petit prix sur maysles.org",
-   "gf": "na",
-   "gfLabel": "Sans objet",
-   "gfNote": "Sans objet.",
-   "booking": "Billets sur maysles.org ; petite salle.",
-   "hours": "Séances plusieurs soirs par semaine (programme sur maysles.org)",
-   "about": "Petit cinéma associatif consacré au documentaire, avec débats après les projections.",
-   "tags": [
-    "Cinéma",
-    "Pluie",
-    "Harlem",
-    "Rencontres",
-    "Dans le quartier"
-   ],
-   "seasons": [],
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
-   "toConfirm": false,
-   "rating": "4,6/5 sur Google (56 avis), relevé le 10 déc. 2026",
-   "sources": [
-    "https://maysles.org",
-    "https://www.timeout.com/newyork/movie-theaters/maysles-cinema"
-   ],
-   "category": "Cinéma",
-   "url": "https://maysles.org",
-   "mapsQuery": "Maysles Documentary Center (documentaires, Harlem), 343 Malcolm X Blvd",
-   "auditNote": "",
-   "cuisine": null,
-   "placeType": "Cinéma documentaire",
-   "country": null,
-   "pins": [
-    {
-     "lat": 40.80943,
-     "lng": -73.9447
-    }
-   ],
-   "walk103": null,
-   "shelter": "abri",
-   "desc": "Une petite salle de quartier fondée par le documentariste Albert Maysles, où chaque projection est suivie d'une discussion avec le public. Programmation engagée sur Harlem, la ville et le monde, avec parfois des cycles francophones. Tout près de chez soi, et une belle façon de rencontrer des gens du quartier."
   },
   {
    "id": "r408",
@@ -18284,65 +18130,6 @@
    "desc": "Plusieurs grands théâtres subventionnés ont un programme gratuit qui donne des places à prix fixe : Hiptix au Roundabout (30 $, de 18 à 40 inclus), LincTix au Lincoln Center Theater (35-40,50 $, de 18 à 35 inclus), MTC35 au Manhattan Theatre Club (35 $, 35 et moins) et New Deal à Theatre for a New Audience (20 $, 30 et moins ou étudiants). Inscription en ligne avec une pièce d'identité."
   },
   {
-   "id": "r524",
-   "name": "The Shakespeare Forum : atelier ouvert du mardi (East Harlem)",
-   "zone": "East Harlem & UES (103 St)",
-   "address": "El Barrio's Artspace PS109, 215 E 99th St, New York, NY 10029",
-   "price": "$",
-   "priceFlags": {
-    "free": false,
-    "min": 0,
-    "max": 1
-   },
-   "priceNote": "Don suggéré de 5 $",
-   "gf": "na",
-   "gfLabel": "Sans objet",
-   "gfNote": "Sans objet.",
-   "booking": "Sans réservation : on arrive, on joue ou on regarde. Don suggéré de 5 $.",
-   "hours": "Le mardi de 20h à 22h (vérifier la page Workshops avant de venir)",
-   "about": "Un atelier Shakespeare fréquenté par des comédiens professionnels : on travaille un monologue devant le groupe, avec des retours précis.",
-   "tags": [
-    "Cours",
-    "Shakespeare",
-    "Anglais",
-    "Rencontres",
-    "Dans le quartier",
-    "Bon plan",
-    "Niveau confirmé"
-   ],
-   "seasons": [],
-   "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
-   "toConfirm": false,
-   "rating": "4,9/5 sur Google (187 avis), relevé le 10 déc. 2026",
-   "sources": [
-    "https://www.theshakespeareforum.org/workshops"
-   ],
-   "category": "Cours & Ateliers",
-   "url": "https://www.theshakespeareforum.org/workshops",
-   "mapsQuery": "The Shakespeare Forum : atelier ouvert du mardi (East Harlem), El Barrio's Artspace PS109, 215 E 99th St, New York, NY 10029",
-   "auditNote": "",
-   "cuisine": null,
-   "placeType": "Cours de théâtre & impro",
-   "country": "GB",
-   "pins": [
-    {
-     "lat": 40.78709,
-     "lng": -73.94668
-    }
-   ],
-   "walk103": 7,
-   "shelter": "abri",
-   "openHours": {
-    "1": [
-     [
-      1200,
-      1320
-     ]
-    ]
-   },
-   "desc": "Chaque mardi soir, The Shakespeare Forum tient un atelier ouvert dans l'ancienne école PS109 devenue résidence d'artistes, sur la 99e rue. Chacun peut présenter un monologue ou une scène et reçoit des retours bienveillants, ou simplement regarder. Pas de réservation, don suggéré de 5 $. À quelques minutes de la station 103 St."
-  },
-  {
    "id": "r527",
    "name": "T. Schreiber Studio : Advanced Scene Study (Chelsea)",
    "zone": "Midtown",
@@ -18663,6 +18450,8 @@
    "url": "https://92ny.org/maycenter/membership",
    "mapsQuery": "92NY May Center (piscine, salle de sport et cours collectifs), 1395 Lexington Ave",
    "auditNote": "",
+   "trip": "≈ 11 min : ligne 6 jusqu'à 96th St, puis 4 min à pied",
+   "access": "Venir par le métro 6 à 96th St (Lexington Ave), puis 4 min à pied ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (E 102nd St, de Lexington à 1st Ave)",
    "cuisine": null,
    "placeType": "Salle de sport & piscine",
    "country": null,
@@ -18672,7 +18461,7 @@
      "lng": -73.95253
     }
    ],
-   "walk103": 12,
+   "walk103": null,
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -18912,6 +18701,7 @@
    "url": "https://www.nycgovparks.org/parks/holcombe-rucker-park",
    "mapsQuery": "Rucker Park (le basket de rue légendaire de Harlem), 280 W 155th St, New York, NY 10039",
    "auditNote": "",
+   "access": "Venir par le métro 3 à Harlem-148 St, puis 16 min à pied par Adam Clayton Powell Jr. Blvd, Harlem River Drive, Frederick Douglass Blvd ; ne pas venir à pied depuis le métro B ou D à 155th St : le plus court chemin traverse un secteur à éviter le soir (Harlem (North) (autour de W 155th St))",
    "cuisine": null,
    "placeType": "Basket de rue",
    "country": "US",
@@ -19587,6 +19377,7 @@
    "url": "",
    "mapsQuery": "Sathi Nails (manucure de quartier, 104th St), 180 E 104th St, New York, NY 10029",
    "auditNote": "",
+   "access": "Lieu en bordure d'un secteur à éviter le soir (E 102nd St, de Lexington à 1st Ave) ; y aller de jour ; le soir, taxi ou VTC jusqu'à la porte",
    "cuisine": null,
    "placeType": "Manucure",
    "country": null,
@@ -23866,6 +23657,8 @@
     "max": 1
    },
    "auditNote": "",
+   "trip": "≈ 14 min : ligne 6 jusqu'à 110th St, puis 7 min à pied",
+   "access": "Venir par le métro 6 à 110th St (Lexington Ave), puis 7 min à pied par Lexington Ave, E 110th St ; ne pas venir à pied depuis le métro 6 à 103rd St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (Washington Houses, E 97th à E 104th St, entre 2nd et 3rd Ave)",
    "cuisine": null,
    "placeType": "Supermarché",
    "country": null,
@@ -23875,7 +23668,7 @@
      "lng": -73.94489
     }
    ],
-   "walk103": 4,
+   "walk103": null,
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -24145,6 +23938,8 @@
     "max": 1
    },
    "auditNote": "",
+   "trip": "≈ 10 min : ligne 6 jusqu'à 86th St, puis 1 min à pied",
+   "access": "Venir par le métro 4, 5 ou 6 à 86th St (Lexington Ave), puis 1 min à pied par Lexington Ave ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (E 102nd St, de Lexington à 1st Ave)",
    "cuisine": null,
    "placeType": "Supermarché",
    "country": null,
@@ -24154,7 +23949,7 @@
      "lng": -73.95464
     }
    ],
-   "walk103": 19,
+   "walk103": null,
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -24331,6 +24126,7 @@
     "max": 1
    },
    "auditNote": "",
+   "access": "Venir par le métro 4, 5 ou 6 à 125th St (Lexington Ave), puis 15 min à pied par 3rd Ave, E 124th St ; ne pas venir à pied depuis le métro 6 à 116th St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (East Harlem (North))",
    "cuisine": null,
    "placeType": "Supermarché pas cher",
    "country": null,
@@ -24423,6 +24219,8 @@
     "max": 1
    },
    "auditNote": "",
+   "trip": "≈ 12 min : ligne 6 jusqu'à 86th St, puis 3 min à pied",
+   "access": "Venir par le métro 4, 5 ou 6 à 86th St (Lexington Ave), puis 3 min à pied par E 86th St ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (E 102nd St, de Lexington à 1st Ave)",
    "cuisine": null,
    "placeType": "Supermarché bio",
    "country": null,
@@ -24432,7 +24230,7 @@
      "lng": -73.95301
     }
    ],
-   "walk103": 18,
+   "walk103": null,
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -24517,6 +24315,8 @@
     "max": 1
    },
    "auditNote": "",
+   "trip": "≈ 13 min : ligne 6 jusqu'à 96th St, puis 6 min à pied",
+   "access": "Venir par le métro 6 à 96th St (Lexington Ave), puis 6 min à pied par 3rd Ave ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (E 102nd St, de Lexington à 1st Ave)",
    "cuisine": null,
    "placeType": "Supermarché bio",
    "country": null,
@@ -24526,7 +24326,7 @@
      "lng": -73.95075
     }
    ],
-   "walk103": 14,
+   "walk103": null,
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -24578,7 +24378,7 @@
    "id": "r161",
    "name": "CVS (pharmacie et droguerie, autour du 103 St)",
    "zone": "East Harlem & UES (103 St)",
-   "address": "1500 Lexington Ave (96th-97th St), NY 10029 | 1622 3rd Ave (91st-92nd St), NY 10128 | 130 Lenox Ave (116th-117th St), NY 10026 | 115 W 125th St, NY 10027",
+   "address": "1500 Lexington Ave (96th-97th St), NY 10029 | 1622 3rd Ave (91st-92nd St), NY 10128 | 115 W 125th St, NY 10027",
    "price": "$",
    "gf": "options",
    "gfNote": "Rayon snacks et épicerie avec quelques produits étiquetés sans gluten.",
@@ -24609,6 +24409,7 @@
     "max": 1
    },
    "auditNote": "",
+   "access": "Magasins de Lexington Ave (96th St) et de la 3rd Ave (92nd St) : venir par le métro 6 à 96th St (Lexington Ave) ; ne pas descendre à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (E 102nd St, de Lexington à 1st Ave) ; magasin de 125th St : métro 2 ou 3 à 125th St (Lenox Ave), à 2 min",
    "cuisine": null,
    "placeType": "Pharmacie & droguerie",
    "country": null,
@@ -24622,11 +24423,6 @@
      "lat": 40.78209,
      "lng": -73.9512,
      "label": "3rd Ave & 92nd"
-    },
-    {
-     "lat": 40.80195,
-     "lng": -73.94995,
-     "label": "Lenox & 116th"
     },
     {
      "lat": 40.8081,
@@ -24950,6 +24746,7 @@
     "max": 1
    },
    "auditNote": "",
+   "access": "Venir par le métro 4, 5 ou 6 à 125th St (Lexington Ave), puis 16 min à pied par 3rd Ave, E 124th St ; ne pas venir à pied depuis le métro 6 à 116th St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (East Harlem (North))",
    "cuisine": null,
    "placeType": "Grand magasin",
    "country": null,
@@ -25003,6 +24800,7 @@
     "max": 1
    },
    "auditNote": "",
+   "access": "Venir par le métro 4, 5 ou 6 à 125th St (Lexington Ave), puis 16 min à pied par 3rd Ave, E 124th St ; ne pas venir à pied depuis le métro 6 à 116th St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (East Harlem (North))",
    "cuisine": null,
    "placeType": "Grand magasin",
    "country": null,
@@ -25094,6 +24892,7 @@
     "max": 1
    },
    "auditNote": "",
+   "access": "Venir par le métro 4, 5 ou 6 à 125th St (Lexington Ave), puis 16 min à pied par 3rd Ave, E 124th St ; ne pas venir à pied depuis le métro 6 à 116th St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (East Harlem (North))",
    "cuisine": null,
    "placeType": "Déco & maison",
    "country": null,
@@ -26156,6 +25955,7 @@
    "toConfirm": false,
    "mapsQuery": "Mila's Porcelain Bar : poterie à 5 minutes de 103 St, 1798 3rd Ave",
    "auditNote": "",
+   "access": "Lieu en bordure d'un secteur à éviter le soir (Washington Houses, E 97th à E 104th St entre 2nd et 3rd Ave) ; y aller de jour ; le soir, taxi ou VTC jusqu'à la porte",
    "cuisine": null,
    "placeType": "Poterie & céramique",
    "country": null,
@@ -26361,6 +26161,7 @@
    "toConfirm": false,
    "mapsQuery": "Drop-in Drawing au Met Cloisters (gratuit avec l'entrée), The Met Cloisters, 99 Margaret Corbin Dr, Fort Tryon Park, New York, NY 10040",
    "auditNote": "",
+   "access": "Venir par le métro A à 190th St (Fort Washington Ave), puis 11 min à pied par Fort Washington Ave, Margaret Corbin Plaza, Margaret Corbin Drive ; ne pas venir à pied depuis le métro A à Dyckman St (Fort Washington Ave) : le plus court chemin traverse un secteur à éviter le soir (Inwood)",
    "cuisine": null,
    "placeType": "Dessin & peinture",
    "country": null,
@@ -27016,6 +26817,8 @@
    "toConfirm": false,
    "mapsQuery": "East Side Toastmasters : club de prise de parole au 92NY, 92NY, salle M3, 1395 Lexington Ave",
    "auditNote": "",
+   "trip": "≈ 11 min : ligne 6 jusqu'à 96th St, puis 4 min à pied",
+   "access": "Venir par le métro 6 à 96th St (Lexington Ave), puis 4 min à pied ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (E 102nd St, de Lexington à 1st Ave)",
    "cuisine": null,
    "placeType": "Prise de parole & affirmation",
    "country": null,
@@ -27025,7 +26828,7 @@
      "lng": -73.95277
     }
    ],
-   "walk103": 12,
+   "walk103": null,
    "shelter": "abri",
    "desc": "Chaque réunion suit un rituel précis : une personne anime, d'autres prononcent des discours préparés selon un parcours progressif, puis vient l'exercice d'improvisation (« Table Topics »), où l'on répond à une question imprévue. Chaque prise de parole reçoit une évaluation écrite et orale, et on compte même les « euh ». C'est la manière la plus économique et la plus régulière de gagner en aisance, en voix et en affirmation."
   },
@@ -29791,6 +29594,8 @@
    "toConfirm": false,
    "mapsQuery": "Greenmarket de Ruppert Park, Ruppert Park, 2nd Ave et E 90th St, New York, NY 10128",
    "auditNote": "",
+   "trip": "≈ 19 min : ligne 6 jusqu'à 96th St, puis 12 min à pied",
+   "access": "Venir par le métro Q à 86th St (2nd Ave), puis 8 min à pied par E 86th St (ou le métro 6 à 96th St (Lexington Ave), puis 12 min à pied) ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (Washington Houses, E 97th à E 104th St, entre 2nd et 3rd Ave)",
    "cuisine": null,
    "placeType": "Marché fermier",
    "country": null,
@@ -29800,7 +29605,7 @@
      "lng": -73.948
     }
    ],
-   "walk103": 20,
+   "walk103": null,
    "shelter": "dehors",
    "openHours": {
     "6": [
@@ -29849,6 +29654,7 @@
    "toConfirm": false,
    "mapsQuery": "Greenmarket d'Inwood, Isham St, entre Seaman Ave et Cooper St, New York, NY 10034",
    "auditNote": "",
+   "access": "Venir par le métro 1 à 215th St, puis 8 min à pied par W 215th St, Park Terrace West, Cooper St ; ne pas venir à pied depuis le métro A à Inwood-207 St (Fort Washington Ave) : le plus court chemin traverse un secteur à éviter le soir (Inwood (autour de Broadway))",
    "cuisine": null,
    "placeType": "Marché fermier",
    "country": null,
@@ -31401,6 +31207,7 @@
    "toConfirm": false,
    "mapsQuery": "Intrepid Museum (porte-avions, navette spatiale, sous-marin), Pier 86, W 46th St et 12th Ave, New York, NY 10036",
    "auditNote": "",
+   "access": "Lieu en bordure d'un secteur à éviter le soir (Hell's Kitchen, côté 11th Ave) ; y aller de jour ; le soir, taxi ou VTC jusqu'à la porte",
    "cuisine": null,
    "placeType": "Musée & galerie",
    "country": null,
@@ -31719,6 +31526,7 @@
    "toConfirm": false,
    "mapsQuery": "Bronx Zoo, 2300 Southern Blvd, Bronx, NY 10460",
    "auditNote": "",
+   "access": "Venir par le métro 2 ou 5 à E 180 St (Boston Road), puis 18 min à pied par Boston Road ; ne pas venir à pied depuis le métro 2 ou 5 à West Farms Sq-E Tremont Av (Boston Road) : le plus court chemin traverse un secteur à éviter le soir (West Farms (autour de Boston Road))",
    "cuisine": null,
    "placeType": "Parc & jardin",
    "country": null,
@@ -31768,6 +31576,8 @@
    "url": "",
    "mapsQuery": "Waxing & Threading Spa (sourcils au fil, 108th St), 1719 Lexington Ave, New York, NY 10029",
    "auditNote": "",
+   "trip": "≈ 10 min : ligne 6 jusqu'à 110th St, puis 3 min à pied",
+   "access": "Venir par le métro 6 à 110th St (Lexington Ave), puis 3 min à pied par Lexington Ave, E 110th St ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (East Harlem (South) (autour d'E 102nd St))",
    "cuisine": null,
    "placeType": "Sourcils",
    "country": null,
@@ -31777,7 +31587,7 @@
      "lng": -73.9437
     }
    ],
-   "walk103": 7,
+   "walk103": null,
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -32222,6 +32032,8 @@
    "url": "",
    "mapsQuery": "Green Forest Foot & Body Work (pieds et réflexologie, 93rd St), 312 E 93rd St, New York, NY 10128",
    "auditNote": "",
+   "trip": "≈ 17 min : ligne 6 jusqu'à 96th St, puis 10 min à pied",
+   "access": "Venir par le métro Q à 96th St (2nd Ave), puis 6 min à pied par E 96th St, 2nd Ave (ou le métro 6 à 96th St (Lexington Ave), puis 10 min à pied) ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (Washington Houses, E 97th à E 104th St, entre 2nd et 3rd Ave)",
    "cuisine": null,
    "placeType": "Massage des pieds",
    "country": null,
@@ -32231,7 +32043,7 @@
      "lng": -73.9468
     }
    ],
-   "walk103": 18,
+   "walk103": null,
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -35261,6 +35073,8 @@
    "priceNote": "",
    "mapsQuery": "Café d'Anvers (bistrot et bar à vin, Lexington Ave), 1567 Lexington Ave",
    "auditNote": "",
+   "trip": "≈ 12 min : ligne 6 jusqu'à 96th St, puis 5 min à pied",
+   "access": "Venir par le métro 6 à 96th St (Lexington Ave), puis 5 min à pied par Lexington Ave ; ne pas venir à pied depuis le métro 6 à 103rd St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (E 102nd St, de Lexington à 1st Ave)",
    "cuisine": "Française",
    "placeType": "Restaurant",
    "country": "FR",
@@ -35270,7 +35084,7 @@
      "lng": -73.94876
     }
    ],
-   "walk103": 3,
+   "walk103": null,
    "shelter": "abri",
    "openHours": {
     "2": [
@@ -35347,6 +35161,8 @@
    "priceNote": "",
    "mapsQuery": "Sylla (cuisine ivoirienne, Park Ave), 1664 Park Ave",
    "auditNote": "",
+   "trip": "≈ 21 min : ligne 6 jusqu'à 125th St, puis 10 min à pied",
+   "access": "Venir par le métro 4, 5 ou 6 à 125th St (Lexington Ave), puis 10 min à pied par Lexington Ave, Park Ave ; ne pas venir à pied depuis le métro 6 à 116th St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (East Harlem (North))",
    "cuisine": "Ouest-africaine",
    "placeType": "Restaurant",
    "country": "CI",
@@ -35356,7 +35172,7 @@
      "lng": -73.94253
     }
    ],
-   "walk103": 16,
+   "walk103": null,
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -35446,6 +35262,7 @@
    "mapsQuery": "El Kallejon (cuisine mexicaine créative, 117th St), 209 E 117th St",
    "auditNote": "",
    "access": "Secteur à éviter le soir à 230 m à l'ouest : de 112th à 117th St, entre Park Ave et la 3e Avenue ; ne pas prendre le métro 6 à 116th St (Lexington Ave) ; venir par le métro 4, 5 ou 6 à 125th St (Lexington Ave), 125th St vers l'est jusqu'à la 2e Avenue, la descendre jusqu'à 117th St, puis 117th St vers l'ouest jusqu'au n° 209 ; dîner le soir : taxi ou VTC conseillé",
+   "trip": "≈ 23 min : ligne 6 jusqu'à 125th St, puis 12 min à pied",
    "cuisine": "Mexicaine",
    "placeType": "Restaurant",
    "country": "MX",
@@ -35455,7 +35272,7 @@
      "lng": -73.93832
     }
    ],
-   "walk103": 17,
+   "walk103": null,
    "shelter": "abri",
    "desc": "Mexicain inventif dans un sous-sol couvert d'art populaire, avec un patio aux beaux jours. À prendre : le ceviche, les tacos de poisson à la salsa orange-piment, le guacamole au crabe.",
    "services": [
@@ -35499,6 +35316,8 @@
    "priceNote": "",
    "mapsQuery": "Cocotazo (portoricain festif, 109th St), 349 E 109th St",
    "auditNote": "",
+   "trip": "≈ 13 min : ligne 6 jusqu'à 110th St, puis 6 min à pied",
+   "access": "Venir par le métro 6 à 110th St (Lexington Ave), puis 6 min à pied par Lexington Ave, E 110th St ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (Washington Houses, E 97th à E 104th St, entre 2nd et 3rd Ave)",
    "cuisine": "Portoricaine",
    "placeType": "Restaurant",
    "country": "PR",
@@ -35508,7 +35327,7 @@
      "lng": -73.93996
     }
    ],
-   "walk103": 12,
+   "walk103": null,
    "shelter": "abri",
    "openHours": {
     "2": [
@@ -35585,6 +35404,8 @@
    "priceNote": "",
    "mapsQuery": "La Fonda (portoricain, jazz latin le vendredi, 106th St), 169 E 106th St",
    "auditNote": "",
+   "trip": "≈ 12 min : ligne 6 jusqu'à 110th St, puis 5 min à pied",
+   "access": "Venir par le métro 6 à 110th St (Lexington Ave), puis 5 min à pied par Lexington Ave ; ne pas venir à pied depuis le métro 6 à 103rd St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (East Harlem (South) (autour d'E 102nd St))",
    "cuisine": "Portoricaine",
    "placeType": "Restaurant",
    "country": "PR",
@@ -35594,7 +35415,7 @@
      "lng": -73.94514
     }
    ],
-   "walk103": 4,
+   "walk103": null,
    "shelter": "abri",
    "desc": "Institution portoricaine à 5 minutes de 103 St. Mofongo aux crevettes, côtelettes frites ; jazz latin et salsa en live le vendredi, flamenco au brunch du week-end.",
    "services": [
@@ -35638,6 +35459,8 @@
    "priceNote": "",
    "mapsQuery": "Cuchifritos (comptoir portoricain, 116th St), 168 E 116th St",
    "auditNote": "",
+   "trip": "≈ 22 min : ligne 6 jusqu'à 125th St, puis 11 min à pied",
+   "access": "Venir par le métro 4, 5 ou 6 à 125th St (Lexington Ave), puis 11 min à pied par E 123rd St, E 122nd St ; ne pas venir à pied depuis le métro 6 à 116th St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (East Harlem (North))",
    "cuisine": "Portoricaine",
    "placeType": "Comptoir & street food",
    "country": "PR",
@@ -35647,7 +35470,7 @@
      "lng": -73.94067
     }
    ],
-   "walk103": 14,
+   "walk103": null,
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -35822,6 +35645,8 @@
    "priceNote": "",
    "mapsQuery": "Quesadillas Doña Maty (quesadillas faites main, 116th St), 228 E 116th St",
    "auditNote": "",
+   "trip": "≈ 24 min : ligne 6 jusqu'à 125th St, puis 13 min à pied",
+   "access": "Venir par le métro 4, 5 ou 6 à 125th St (Lexington Ave), puis 13 min à pied par E 123rd St, E 122nd St, 3rd Ave ; ne pas venir à pied depuis le métro 6 à 116th St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (East Harlem (North))",
    "cuisine": "Mexicaine",
    "placeType": "Comptoir & street food",
    "country": "MX",
@@ -35831,7 +35656,7 @@
      "lng": -73.93877
     }
    ],
-   "walk103": 16,
+   "walk103": null,
    "shelter": "abri",
    "desc": "Quesadillas de maïs faites à la main (tinga de poulet, bœuf aux pommes de terre). La 116e rue reste ouverte jusqu'à 6h du matin ; la 110e ferme à 22h.",
    "services": [
@@ -36409,6 +36234,7 @@
    "priceNote": "",
    "mapsQuery": "National Jazz Museum in Harlem (jam du lundi soir), 58 W 129th St",
    "auditNote": "",
+   "access": "Venir par le métro 4, 5 ou 6 à 125th St (Lexington Ave), puis 11 min à pied par Lexington Ave, E 126th St, Park Ave ; ne pas venir à pied depuis le métro 2 ou 3 à 125th St (Lenox Ave) : le plus court chemin traverse un secteur à éviter le soir (Harlem (North))",
    "cuisine": null,
    "placeType": "Musée & galerie",
    "country": "US",
@@ -36462,6 +36288,7 @@
    "toConfirm": false,
    "mapsQuery": "Ballet Hispánico : salsa, tango, hip-hop pour adultes (Upper West Side), 167 W 89th St",
    "auditNote": "",
+   "access": "Venir par le métro B ou C à 86th St (Central Park West), puis 7 min à pied par Central Park West ; ne pas venir à pied depuis le métro 1 à 86th St (Broadway) : le plus court chemin traverse un secteur à éviter le soir (Upper West Side (Central) (autour d'Amsterdam Ave))",
    "cuisine": null,
    "placeType": "Cours de danse",
    "country": "CU+AR+US",
@@ -36831,6 +36658,8 @@
    "toConfirm": false,
    "mapsQuery": "92NY : « Try it! Printmaking », gravure en une soirée, 92NY, 3e étage, 1395 Lexington Ave",
    "auditNote": "",
+   "trip": "≈ 11 min : ligne 6 jusqu'à 96th St, puis 4 min à pied",
+   "access": "Venir par le métro 6 à 96th St (Lexington Ave), puis 4 min à pied par Lexington Ave ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (E 102nd St, de Lexington à 1st Ave)",
    "cuisine": null,
    "placeType": "Dessin & peinture",
    "country": null,
@@ -36840,7 +36669,7 @@
      "lng": -73.95288
     }
    ],
-   "walk103": 12,
+   "walk103": null,
    "shelter": "abri",
    "desc": "Initiation à la gravure en une soirée de 3 h au 92NY, sans aucune expérience. 45 $."
   },
