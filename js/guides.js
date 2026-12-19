@@ -113,6 +113,17 @@ const DORMIR = [
     id: "mediter", label: "Méditer",
     html: () => `
       ${intro("La méditation de pleine conscience s'apprend comme un sport : quelques minutes par jour suffisent pour commencer. Les programmes de huit semaines réduisent nettement le stress chez les adultes en bonne santé (méta-analyse de 29 études, Khoury et coll., Journal of Psychosomatic Research, 2015).")}
+      ${tips({
+        title: "Une minute, n'importe où",
+        items: [
+          "<strong>Respirer</strong> : respirer normalement et suivre l'air qui entre et qui sort. L'esprit part ailleurs ? Le ramener doucement au souffle, sans se juger.",
+          "<strong>Parcourir le corps</strong> : yeux fermés, porter l'attention des pieds jusqu'aux mains, et simplement remarquer ce qu'on sent.",
+          "<strong>Écouter</strong> : une minute pour les sons autour de soi, dans le métro ou au parc. Reconnaître un son, le nommer, passer au suivant.",
+          "<strong>Marcher lentement</strong> : sentir chaque pas, les pieds qui touchent le sol, le rythme du souffle. Riverside Park ou Central Park s'y prêtent bien.",
+          "<strong>Ralentir</strong> : faire une chose à la fois, sans se presser, et marquer une petite pause avant de répondre.",
+        ],
+        src: `<a href="https://www.mentalhealth.org.uk/explore-mental-health/publications/how-look-after-your-mental-health-using-mindfulness" target="_blank" rel="noopener noreferrer">Mental Health Foundation</a>, <a href="https://www.nhs.uk/every-mind-matters/" target="_blank" rel="noopener noreferrer">NHS</a>.`,
+      })}
       <h4 class="gsub">Sur place, à New York</h4>
       ${lieu({
         name: "New York Insight Meditation Center",
@@ -126,6 +137,10 @@ const DORMIR = [
       })}
       <h4 class="gsub">En ligne, gratuit</h4>
       ${sites([
+        { name: "Petit BamBou", tag: "Méditations guidées sur YouTube", lang: "en français", url: "https://www.youtube.com/channel/UCWtk5On87GoxzgbUbftQSxQ", tone: "hibiscus",
+          points: ["Respiration, cohérence cardiaque, sommeil, émotions : des séances d'une dizaine de minutes.", "Pour débuter : le programme « Découverte de la méditation », en 8 séances."] },
+        { name: "Mental Health Foundation : le guide de la pleine conscience", tag: "Fondation britannique, guide gratuit", lang: "en anglais", url: "https://www.mentalhealth.org.uk/explore-mental-health/publications/how-look-after-your-mental-health-using-mindfulness", tone: "indigo",
+          points: ["Ce qu'est la pleine conscience, ce que dit la recherche, sept façons de la pratiquer dans la journée et des exercices d'une minute."] },
         { name: "Shambhala New York : apprendre à méditer", tag: "Cours pour débutants, chaque mardi", lang: "en anglais", url: "https://ny.shambhala.org/?p=588", tone: "indigo",
           points: ["Le mardi à 18h (heure de New York), 45 minutes, gratuit, en visio, à refaire autant de fois qu'on veut."] },
         { name: "Palouse Mindfulness", tag: "Le programme de huit semaines, en entier", lang: "anglais, italien, portugais", url: "https://palousemindfulness.com/MBSR/", tone: "jade",

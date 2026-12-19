@@ -2536,6 +2536,17 @@
       label: "M\xE9diter",
       html: () => `
       ${intro("La m\xE9ditation de pleine conscience s'apprend comme un sport : quelques minutes par jour suffisent pour commencer. Les programmes de huit semaines r\xE9duisent nettement le stress chez les adultes en bonne sant\xE9 (m\xE9ta-analyse de 29 \xE9tudes, Khoury et coll., Journal of Psychosomatic Research, 2015).")}
+      ${tips({
+        title: "Une minute, n'importe o\xF9",
+        items: [
+          "<strong>Respirer</strong> : respirer normalement et suivre l'air qui entre et qui sort. L'esprit part ailleurs ? Le ramener doucement au souffle, sans se juger.",
+          "<strong>Parcourir le corps</strong> : yeux ferm\xE9s, porter l'attention des pieds jusqu'aux mains, et simplement remarquer ce qu'on sent.",
+          "<strong>\xC9couter</strong> : une minute pour les sons autour de soi, dans le m\xE9tro ou au parc. Reconna\xEEtre un son, le nommer, passer au suivant.",
+          "<strong>Marcher lentement</strong> : sentir chaque pas, les pieds qui touchent le sol, le rythme du souffle. Riverside Park ou Central Park s'y pr\xEAtent bien.",
+          "<strong>Ralentir</strong> : faire une chose \xE0 la fois, sans se presser, et marquer une petite pause avant de r\xE9pondre."
+        ],
+        src: `<a href="https://www.mentalhealth.org.uk/explore-mental-health/publications/how-look-after-your-mental-health-using-mindfulness" target="_blank" rel="noopener noreferrer">Mental Health Foundation</a>, <a href="https://www.nhs.uk/every-mind-matters/" target="_blank" rel="noopener noreferrer">NHS</a>.`
+      })}
       <h4 class="gsub">Sur place, \xE0 New York</h4>
       ${lieu({
         name: "New York Insight Meditation Center",
@@ -2550,6 +2561,22 @@
       })}
       <h4 class="gsub">En ligne, gratuit</h4>
       ${sites([
+        {
+          name: "Petit BamBou",
+          tag: "M\xE9ditations guid\xE9es sur YouTube",
+          lang: "en fran\xE7ais",
+          url: "https://www.youtube.com/channel/UCWtk5On87GoxzgbUbftQSxQ",
+          tone: "hibiscus",
+          points: ["Respiration, coh\xE9rence cardiaque, sommeil, \xE9motions : des s\xE9ances d'une dizaine de minutes.", "Pour d\xE9buter : le programme \xAB D\xE9couverte de la m\xE9ditation \xBB, en 8 s\xE9ances."]
+        },
+        {
+          name: "Mental Health Foundation : le guide de la pleine conscience",
+          tag: "Fondation britannique, guide gratuit",
+          lang: "en anglais",
+          url: "https://www.mentalhealth.org.uk/explore-mental-health/publications/how-look-after-your-mental-health-using-mindfulness",
+          tone: "indigo",
+          points: ["Ce qu'est la pleine conscience, ce que dit la recherche, sept fa\xE7ons de la pratiquer dans la journ\xE9e et des exercices d'une minute."]
+        },
         {
           name: "Shambhala New York : apprendre \xE0 m\xE9diter",
           tag: "Cours pour d\xE9butants, chaque mardi",

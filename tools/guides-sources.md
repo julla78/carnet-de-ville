@@ -19,7 +19,9 @@ officiels, universitaires ou de référence. Liens qui demandent un contrôle an
 - Méditation : New York Insight Meditation Center, 115 W 29th St (agenda « open to
   all », don suggéré) ; Shambhala NYC (mardi 18h, gratuit, en ligne) ; Palouse
   Mindfulness (programme de 8 semaines, gratuit) ; UCLA Mindful (gratuite, 19 langues) ;
-  Rubin Museum, podcast. Méta-analyse : Khoury et coll., J Psychosom Res 2015;78:519-528
+  Rubin Museum, podcast ; Petit BamBou (chaîne YouTube, en français, séances d'environ
+  10 min, programme découverte en 8 séances) ; Mental Health Foundation, guide « How to
+  look after your mental health using mindfulness » (exercices d'une minute, reformulés). Méta-analyse : Khoury et coll., J Psychosom Res 2015;78:519-528
   (PMID 25818837).
 - Pensées : NHS « Reframing unhelpful thoughts » ; OMS « Doing What Matters in Times of
   Stress » (version et audios en français) ; Psycom sur Santé.fr « S'aider soi-même ».
