@@ -230,6 +230,17 @@ const LIRE = [
       ])}`,
   },
   {
+    id: "jeunesse", label: "Livres jeunesse par âge",
+    html: () => `
+      ${intro("Des livres pour enfants et ados en français, classés par âge.")}
+      ${sites([
+        { name: "Ricochet", tag: "La base de la littérature jeunesse en français", lang: "en français", url: "https://ricochet-jeunes.org/recherche", tone: "indigo",
+          points: ["Gratuite, tenue par l'Institut suisse Jeunesse et Médias.", "Chaque livre a un âge conseillé : on filtre par âge, par thème ou par prix."] },
+        { name: "BnF : la sélection annuelle jeunesse", tag: "Centre national de la littérature pour la jeunesse", lang: "en français", url: "https://cnlj.bnf.fr/sites/default/files/flash_2024-2025.pdf", tone: "jade",
+          points: ["Les meilleurs livres de l'année choisis par les bibliothécaires de la BnF, de l'album au roman ado."] },
+      ])}`,
+  },
+  {
     id: "emprunter", label: "Emprunter à NY",
     html: () => `
       ${intro("Lire gratuitement à New York, et trouver des livres en français.")}
@@ -349,9 +360,9 @@ const CUISINER = [
 const PUB = (url, label) => `<a href="${url}" target="_blank" rel="noopener noreferrer">${label}</a>`;
 const BOUSSOLE_TOP = [
   {
-    id: "humeur", label: "Ma météo",
+    id: "humeur", label: "Ma météo intérieure",
     html: () => `
-      ${intro("Chaque soir, un geste : choisir le temps qu'il a fait en soi aujourd'hui. Avec les semaines, on voit ce qui va avec les beaux jours, et on peut en prévoir davantage.")}
+      ${intro("Trois gestes par jour, le matin, le midi et le soir : choisir le temps qu'il fait en soi. Avec les semaines, on voit ce qui va avec les beaux moments, et on peut en prévoir davantage.")}
       ${renderHumeur()}
       ${tips({
         title: "Pourquoi ça aide",
@@ -364,7 +375,7 @@ const BOUSSOLE_TOP = [
       })}`,
   },
   {
-    id: "reves", label: "Mes rêves",
+    id: "reves", label: "Mes rêves (WOOP)",
     html: () => `
       ${intro("Un tableau de rêves qui marche : chaque image a son obstacle et son plan. Rêver seulement, sans penser aux obstacles, donne une sensation agréable mais fait baisser l'énergie pour agir. Le rêve suivi de l'obstacle, puis du plan, aide vraiment à avancer.")}
       ${tips({
@@ -381,7 +392,7 @@ const BOUSSOLE_TOP = [
       ${renderBoard()}`,
   },
   {
-    id: "creer", label: "Créer",
+    id: "creer", label: "The Artist's Way",
     html: () => `
       ${intro("Deux rituels du livre <cite>The Artist's Way</cite> de Julia Cameron, à lire en entier pour aller plus loin : un chapitre par semaine, pendant douze semaines.")}
       ${tips({
@@ -544,7 +555,7 @@ const carte = (c) => {
   </article>`;
 };
 const cartes = (list) => `<div class="gcards">${list.map(carte).join("")}</div>`;
-const LEGENDE = `<p class="glegend"><span class="lvl lvl--prouve">Prouvé</span> <span class="lvl lvl--probable">Probable</span> <span class="lvl lvl--peu">Peu prouvé</span> <span class="lvl lvl--refute">Réfuté</span> : le niveau de preuve de chaque théorie. Touchez une carte pour la retourner.</p>`;
+const LEGENDE = `<p class="glegend"><span class="lvl lvl--prouve">Prouvé</span> <span class="lvl lvl--probable">Probable</span> <span class="lvl lvl--peu">Peu prouvé</span> : le niveau de preuve de chaque théorie. Touchez une carte pour la retourner.</p>`;
 
 const APA = ["https://www.apa.org/topics/research/multitasking", "American Psychological Association"];
 const MONSELL = ["https://pubmed.ncbi.nlm.nih.gov/12639695/", "Monsell, Trends in Cognitive Sciences, 2003"];
@@ -638,12 +649,6 @@ const TRAVAIL = [
           tip: "se lever, regarder au loin, marcher, boire un verre d'eau ; pas les réseaux sociaux.",
           defi: "une pause de 5 minutes debout à chaque fin de bloc aujourd'hui.",
           src: [["https://pmc.ncbi.nlm.nih.gov/articles/PMC9432722/", "Albulescu et coll., PLoS One, 2022"]] },
-        { t: "La technique Pomodoro", lvl: "peu",
-          idea: "25 minutes de travail, 5 minutes de pause, une pause longue toutes les quatre séries.",
-          why: "les pauses régulières sont utiles, mais le découpage strict en 25 minutes ne fait pas mieux que des pauses prises quand on en a besoin ; dans un essai de 2025, la fatigue montait même plus vite.",
-          tip: "garder l'idée du minuteur pour démarrer, puis choisir la durée qui convient à la tâche.",
-          defi: "tester une fois 25 minutes, une fois 50 minutes, et comparer.",
-          src: [["https://pmc.ncbi.nlm.nih.gov/articles/PMC12292963/", "Smits, Wenzel et de Bruin, Behavioral Sciences, 2025"]] },
       ])}`,
   },
   {
@@ -738,23 +743,6 @@ const TRAVAIL = [
           tip: "mélanger les exercices quand le plus dur est de savoir quelle méthode choisir.",
           defi: "pour la prochaine révision, mélanger deux chapitres.",
           src: [["https://pubmed.ncbi.nlm.nih.gov/31556629/", "Brunmair et Richter, Psychological Bulletin, 2019"]] },
-        { t: "Les styles d'apprentissage", lvl: "refute",
-          idea: "Chacun apprendrait mieux selon son style : visuel, auditif ou kinesthésique.",
-          why: "la grande revue sur le sujet ne trouve pas de preuve qu'adapter l'enseignement au « style » de chacun améliore l'apprentissage. Ce qui aide tout le monde : varier les supports selon le contenu.",
-          tip: "choisir le support selon ce qu'on apprend (une carte pour la géographie, l'oral pour une langue), pas selon un « style ».",
-          defi: "pour une même notion, essayer un schéma et une explication orale.",
-          src: [["https://pubmed.ncbi.nlm.nih.gov/26162104/", "Pashler et coll., Psychological Science in the Public Interest, 2008"]] },
-      ])}`,
-  },
-  {
-    id: "jeunesse", label: "Livres jeunesse par âge",
-    html: () => `
-      ${intro("Des livres pour enfants et ados en français, classés par âge.")}
-      ${sites([
-        { name: "Ricochet", tag: "La base de la littérature jeunesse en français", lang: "en français", url: "https://ricochet-jeunes.org/recherche", tone: "indigo",
-          points: ["Gratuite, tenue par l'Institut suisse Jeunesse et Médias.", "Chaque livre a un âge conseillé : on filtre par âge, par thème ou par prix."] },
-        { name: "BnF : la sélection annuelle jeunesse", tag: "Centre national de la littérature pour la jeunesse", lang: "en français", url: "https://cnlj.bnf.fr/sites/default/files/flash_2024-2025.pdf", tone: "jade",
-          points: ["Les meilleurs livres de l'année choisis par les bibliothécaires de la BnF, de l'album au roman ado."] },
       ])}`,
   },
 ];
@@ -807,6 +795,14 @@ function keepRecent(r) {
 export function renderGuide(id) {
   const parts = GUIDES[id];
   if (!parts) return "";
+  if (id === "boussole") return `
+    <div class="gbody bous-page" id="gbody">
+      ${BOUSSOLE_TOP.map((p) => `<h3 class="bous__h">${p.label}</h3>${p.html()}`).join("")}
+      <details class="bous__more">
+        <summary>Plus de conseils : s'affirmer, oser, se sentir bien</summary>
+        ${OSER.map((p) => `<h3 class="bous__h">${p.label}</h3>${p.html()}`).join("")}
+      </details>
+    </div>`;
   const cur = parts.find((p) => p.id === current[id]) || parts[0];
   return `
     <nav class="gtabs" aria-label="Sous-parties">
