@@ -1,5 +1,13 @@
 # Journal des mises à jour
 
+## 19 décembre 2026 (v2.44.0 : rubrique Hip-hop & R&B)
+- Demande de Julie (oral) : sorties hip-hop, R&B et danse hip-hop, d'abord pour danser elle-même, aussi pour voir danser (battles, jams) et pour des amis danseurs de passage ; cours adultes dans le budget cours (300 $/mois) et ses créneaux.
+- Nouvelle rubrique « Hip-hop & R&B » (famille Sortir, tag du même nom) : r1001-r1007 (Brooklyn Bowl, Lot45, Xanadu Roller Arts, Mark Morris Dance Center, Peridance, Broadway Dance Center, Steps on Broadway) + 4 fiches existantes taguées (Ailey Extension complétée avec ses cours de hip-hop, S.O.B.'s, Cafe Erzulie, Amateur Night à l'Apollo).
+- Agenda : e301-e306 (happy hours dansants de S.O.B.'s, Everyday People, Soul Summit, First Saturdays du Brooklyn Museum, Red Bull Dance Your Style, battles Motion/Matter et Street Dance Takeover).
+- Sécurité : adresses testées contre js/zones.js (aucune zone à moins de 300 m, sauf Fort Greene Park : conseil d'accès par DeKalb Ave) et trajet à pied depuis chaque station proche calculé sur le réseau des rues (méthode de notes/acces-sur-2026-12-19) : aucun ne traverse ni ne frôle une zone. Écarté : cours de hip-hop du Harlem Oval (Central Park nord).
+- Cœurs d'office : Xanadu (Grown Folks Adult Skate) et Mark Morris Dance Center.
+- Script : tools/hiphop_2026_12_19.py (relançable, avant build.py).
+
 ## 19 décembre 2026 (v2.41.0 : plus de perles à part, des cœurs)
 - Demande de Julie : les perles ne doivent pas être une catégorie à part ; un seul geste personnel, le cœur.
 - Les 39 lieux tagués « Perle cachée » (PR #70 et #71) arrivent en favoris d'office au premier lancement de la v2.41, une seule fois par lieu (liste heartsOffered du carnet) : les cœurs déjà posés ne sont pas touchés, un cœur retiré ne revient jamais, même après import d'une ancienne sauvegarde.
