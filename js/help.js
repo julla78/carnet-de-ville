@@ -36,6 +36,10 @@ const HELP = `
       `<p>En haut de la rubrique Cinéma (ou dans Chercher, avec « Cinéma » sous « Quoi ? »), deux sites : <strong>CinemaClock</strong> pour tous les films de toutes les salles, <strong>Screen Slate</strong> pour les séances rares (classiques, musées, petits lieux). Touchez-en un pour l'ouvrir.</p>`)}
     ${q("Voir ce qu'il y a autour de moi sur une carte ?",
       `<p>Touchez « Carte » dans la barre du bas : tout ce qui est autour de vous, vos cœurs, les zones à éviter et « ◎ Me situer ». Deux boutons : « Tout autour de moi » ou « ♥ Mes favoris », et « Ouvert maintenant ».</p><p>Pour une carte filtrée (brunch, gratuit, un quartier…), cherchez dans Chercher puis touchez « Carte » juste au-dessus des résultats : elle suit les filtres en direct.</p>`)}
+    ${q("Où sont le yoga et les séances à la maison ?",
+      `<p>Touchez « Ma séance » dans la barre du bas : la page « Yoga et sport à la maison » regroupe les séances à faire chez soi. Le sport dehors (course en groupe, boxe, danse…) est dans la rubrique « Sport et activités ».</p>`)}
+    ${q("Aller vite à une partie d'une page ?",
+      `<p>En haut des pages à plusieurs parties (Ma séance, Balades, Agenda de l'année, Dix jours, Quartiers & balades, Mon Carnet), une rangée de pastilles défile au doigt : touchez-en une pour y aller.</p>`)}
     ${q("Où est passé l'Agenda ?",
       `<p>À l'Accueil, touchez « Cette semaine » (les 7 jours) ou « À venir » (les semaines suivantes), puis « 📅 Tout l'agenda de l'année ». Les événements apparaissent aussi dans Chercher (bouton « Événements » au-dessus des résultats).</p>`)}
     ${q("Trouver un musée gratuit, ou un petit musée secret ?",

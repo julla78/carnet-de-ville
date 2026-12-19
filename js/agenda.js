@@ -13,6 +13,7 @@ import { ref } from "./data.js";
 import { carnet, save } from "./store.js";
 import { esc, bullets, safeUrl, mapsUrl, toast } from "./util.js";
 import { openPlan } from "./plan.js";
+import { renderPartbar } from "./partbar.js";
 
 const sheet = () => document.getElementById("sheet");
 const MONTHS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"];
@@ -124,6 +125,7 @@ function agendaBlocks(filter) {
   const list = events().filter((e) => matches(e, filter));
   const start = now.getMonth();
   const blocks = [];
+  const months = []; // mois affichés, pour le bandeau glissant
   const shown = new Set();
   for (let i = 0; i < 12; i++) {
     const m = (start + i) % 12 + 1;
@@ -136,14 +138,16 @@ function agendaBlocks(filter) {
     const point = here.filter((e) => !e.season);
     const season = here.filter((e) => e.season);
     if (!here.length) continue;
+    months.push(m);
     blocks.push(`
-      <section class="agenda-month">
+      <section class="agenda-month" id="part-mois-${m}">
         <h3 class="agenda-month__title">${MONTHS[m - 1]} <small>${year}</small></h3>
         <ul class="agenda-list">${point.map((e) => row(e, m, year, now)).join("")}</ul>
         ${season.length ? `<p class="hint agenda-season">Toute la saison : ${season.map((e) => `<button class="linklike" data-event="${esc(e.id)}">${esc(e.name)}</button>`).join(", ")}</p>` : ""}
       </section>`);
   }
   return `
+    ${renderPartbar(months.map((m) => [`part-mois-${m}`, MONTHS[m - 1].charAt(0).toUpperCase() + MONTHS[m - 1].slice(1)]), "Aller au mois")}
     <div class="chips agenda-chips">${FILTERS.map(([v, l]) => `<button class="chip" data-afilter="${esc(v)}" aria-pressed="${v === filter}">${esc(l)}</button>`).join("")}</div>
     ${blocks.join("") || `<p class="empty">${filter === "wish" ? "Aucune envie notée : touchez « J'ai envie d'y aller » sur un événement." : "Aucun événement ne correspond."}</p>`}`;
 }

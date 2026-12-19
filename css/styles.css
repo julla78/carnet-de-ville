@@ -203,6 +203,7 @@ details summary { min-height: var(--tap); display: flex; align-items: center; fo
   background: var(--ink);
   padding-bottom: var(--safe-bottom);
 }
+.tabbar__item span { white-space: nowrap; } /* « Mon Carnet » sur une ligne, petits iPhone (repris de la PR 86) */
 .tabbar__item { min-height: var(--tabbar-h); border: 0; background: none; display: grid; justify-items: center; align-content: center; gap: 3px; font-size: .68rem; font-weight: 500; color: #E9DCCB; padding: 6px 2px; }
 .tabbar__item svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linejoin: round; stroke-linecap: round; }
 .tabbar__item[aria-current="page"] { color: var(--marigold); font-weight: 700; }
@@ -1133,3 +1134,11 @@ details.passport > summary { cursor: pointer; font: 700 .92rem/1.3 var(--sans); 
 .vf__count { margin: 2px 0 0; }
 [data-vf-kind][hidden], [data-vf-head][hidden], #balades-a-faire[hidden] { display: none !important; }
 .hometile__short { font: 500 .68rem/1.25 var(--sans); color: var(--ink-soft); }
+/* v2.52 : bandeau glissant commun (js/partbar.js) : même geste sur toutes les pages à parties */
+.partbar { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch; margin: 10px 0 12px; padding: 2px 2px 4px; }
+.partbar::-webkit-scrollbar { display: none; }
+.partbar__btn { --c: var(--hibiscus); flex: 0 0 auto; font-family: inherit; cursor: pointer; border: 2px solid var(--c); color: var(--c); background: #fff; border-radius: 999px; padding: 8px 14px; font-weight: 700; font-size: .85rem; min-height: 44px; display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
+.partbar__btn[aria-pressed="true"] { background: var(--c); color: #fff; }
+.partbar__btn:focus-visible { outline: 3px solid #FF8A3D; outline-offset: 2px; }
+.partbar__btn b { font-weight: 800; opacity: .8; }
+[id^="part-"], .yoga-group, .agenda-month { scroll-margin-top: 72px; }

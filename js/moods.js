@@ -6,6 +6,7 @@
 import { ref } from "./data.js";
 import { carnet, save } from "./store.js";
 import { esc, safeUrl, toast } from "./util.js";
+import { renderPartbar } from "./partbar.js";
 
 /** Reprend une seule fois les liens perso de l'ancien module Humeurs. */
 function myVideos() {
@@ -27,13 +28,11 @@ const card = (c) => `
 
 export function renderYoga() {
   const y = ref.yoga;
-  if (!y) return `<h2 class="section-title">Yoga</h2><p class="lede">Contenu indisponible.</p>`;
+  if (!y) return `<h2 class="section-title">Yoga et sport à la maison</h2><p class="lede">Contenu indisponible.</p>`;
   const mine = myVideos();
   return `
-    <h2 class="section-title">Yoga</h2>
-    <nav class="yoga-nav" aria-label="Types de yoga">${y.groups.map((g) => `
-      <button type="button" data-yoga-jump="${esc(g.id)}" style="--c:${esc(g.color)}">${esc(g.title)}</button>`).join("")}
-    </nav>
+    <h2 class="section-title">Yoga et sport à la maison</h2>
+    ${renderPartbar(y.groups.map((g) => [`yoga-${g.id}`, g.title, g.color]), "Types de séances")}
     ${y.groups.map((g) => `
       <section class="yoga-group" id="yoga-${esc(g.id)}" style="--c:${esc(g.color)}" aria-labelledby="yoga-h-${esc(g.id)}">
         <header class="yoga-group__head${g.img ? " yoga-group__head--img" : ""}">

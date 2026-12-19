@@ -6,6 +6,7 @@
 import { ref, findPlace } from "./data.js";
 import { esc, shareText } from "./util.js";
 import { openFriends } from "./envies.js";
+import { renderPartbar } from "./partbar.js";
 
 const walk = (id) => (ref.walks || []).find((w) => w.id === id);
 const event = (id) => (ref.events || []).find((e) => e.id === id);
@@ -51,7 +52,7 @@ document.addEventListener("click", (e) => {
 });
 
 function programme(v) {
-  return `${guideBox()}<ol class="visit-days">${v.programme.map((d) => `
+  return `${renderPartbar([["part-programme", "Le programme, jour par jour"], ["selon-saison", "Selon la saison"], ["part-amis", "Bons plans pour eux"]], "Parties de la page")}<div id="part-programme">${guideBox()}</div><ol class="visit-days">${v.programme.map((d) => `
     <li class="visit-card">
       <span class="kicker">Programme · jour ${d.day}</span>
       <h3 class="visit-card__title">${esc(d.title)}</h3>
@@ -73,7 +74,7 @@ function programme(v) {
 function forFriends() {
   const list = ref.places.filter((p) => (p.tags || []).includes("Pour les amis"));
   return `
-    <h3 class="section-title visit-sub">Bons plans pour eux</h3>
+    <h3 class="section-title visit-sub" id="part-amis">Bons plans pour eux</h3>
     <div class="visit-card">
       <p>Les bons plans qui ne vous concernent pas (cartes jeunes des théâtres, avec une limite d'âge) et les tables où le sans gluten est impossible.</p>
       <div class="visit-list">${list.map((p) => placePick(p.id)).join("")}</div>
@@ -122,7 +123,7 @@ function quartiers(v) {
   const src = (keys) => keys.map((k) => v.sources[k]).filter(Boolean)
     .map((s) => `<a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.label)}</a>`).join(", ");
   let last = "";
-  return vfBar(v) + v.quartiers.map((q) => {
+  return renderPartbar([["part-quartiers", "Quartiers"], ["balades-a-faire", "Balades à faire avec eux"]], "Parties de la page") + vfBar(v) + `<span id="part-quartiers"></span>` + v.quartiers.map((q) => {
     const head = q.borough !== last ? `<h3 class="visit-borough" data-vf-head="${esc(q.borough)}">${esc(q.borough)}</h3>` : "";
     last = q.borough;
     return `${head}

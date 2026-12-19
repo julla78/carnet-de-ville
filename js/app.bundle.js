@@ -1032,6 +1032,24 @@
     toast("Rendez-vous cr\xE9\xE9 : l'ouvrir pour l'ajouter \xE0 l'agenda.");
   }
 
+  // js/partbar.js
+  function renderPartbar(parts, label) {
+    return `<nav class="partbar" aria-label="${esc(label)}">${parts.map(([id, l, c]) => `<button type="button" class="partbar__btn" data-part="${esc(id)}"${c ? ` style="--c:${esc(c)}"` : ""}>${esc(l)}</button>`).join("")}</nav>`;
+  }
+  document.addEventListener("click", (e) => {
+    const b = e.target.closest("[data-part]");
+    if (!b) return;
+    const t = document.getElementById(b.dataset.part);
+    if (!t) return;
+    const reduce = window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
+    t.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
+    const h = t.matches("h2,h3,h4") ? t : t.querySelector("h2,h3,h4");
+    if (h) {
+      if (!h.hasAttribute("tabindex")) h.setAttribute("tabindex", "-1");
+      h.focus({ preventScroll: true });
+    }
+  });
+
   // js/agenda.js
   var sheet2 = () => document.getElementById("sheet");
   var MONTHS = ["janvier", "f\xE9vrier", "mars", "avril", "mai", "juin", "juillet", "ao\xFBt", "septembre", "octobre", "novembre", "d\xE9cembre"];
@@ -1113,6 +1131,7 @@
     const list2 = events().filter((e) => matches(e, filter));
     const start2 = now.getMonth();
     const blocks = [];
+    const months = [];
     const shown2 = /* @__PURE__ */ new Set();
     for (let i = 0; i < 12; i++) {
       const m = (start2 + i) % 12 + 1;
@@ -1124,14 +1143,16 @@
       const point = here.filter((e) => !e.season);
       const season = here.filter((e) => e.season);
       if (!here.length) continue;
+      months.push(m);
       blocks.push(`
-      <section class="agenda-month">
+      <section class="agenda-month" id="part-mois-${m}">
         <h3 class="agenda-month__title">${MONTHS[m - 1]} <small>${year}</small></h3>
         <ul class="agenda-list">${point.map((e) => row(e, m, year, now)).join("")}</ul>
         ${season.length ? `<p class="hint agenda-season">Toute la saison : ${season.map((e) => `<button class="linklike" data-event="${esc(e.id)}">${esc(e.name)}</button>`).join(", ")}</p>` : ""}
       </section>`);
     }
     return `
+    ${renderPartbar(months.map((m) => [`part-mois-${m}`, MONTHS[m - 1].charAt(0).toUpperCase() + MONTHS[m - 1].slice(1)]), "Aller au mois")}
     <div class="chips agenda-chips">${FILTERS.map(([v, l]) => `<button class="chip" data-afilter="${esc(v)}" aria-pressed="${v === filter}">${esc(l)}</button>`).join("")}</div>
     ${blocks.join("") || `<p class="empty">${filter === "wish" ? "Aucune envie not\xE9e : touchez \xAB J'ai envie d'y aller \xBB sur un \xE9v\xE9nement." : "Aucun \xE9v\xE9nement ne correspond."}</p>`}`;
   }
@@ -12943,6 +12964,7 @@
     return `
     <h2 class="section-title">Mon Carnet</h2>
     <p class="lede">Tout ce qui est ici reste sur ce t\xE9l\xE9phone. Rien n'est envoy\xE9 ailleurs.</p>
+    ${renderPartbar([["envies-c-title", "\u2665 Mes envies"], ["souvenirs-title", "Ce que j'ai v\xE9cu"], ["ajouts-title", "Ce que j'ai ajout\xE9"], ["backup-title", "Sauvegarde"]], "Parties du carnet")}
 
     <section class="panel carnet__sec" aria-labelledby="envies-c-title">
       <h3 id="envies-c-title">\u2665 Mes envies</h3>
@@ -13135,13 +13157,11 @@ Ce qui n'y figure pas sera perdu.`)) return;
   </a>`;
   function renderYoga() {
     const y = ref.yoga;
-    if (!y) return `<h2 class="section-title">Yoga</h2><p class="lede">Contenu indisponible.</p>`;
+    if (!y) return `<h2 class="section-title">Yoga et sport \xE0 la maison</h2><p class="lede">Contenu indisponible.</p>`;
     const mine = myVideos();
     return `
-    <h2 class="section-title">Yoga</h2>
-    <nav class="yoga-nav" aria-label="Types de yoga">${y.groups.map((g) => `
-      <button type="button" data-yoga-jump="${esc(g.id)}" style="--c:${esc(g.color)}">${esc(g.title)}</button>`).join("")}
-    </nav>
+    <h2 class="section-title">Yoga et sport \xE0 la maison</h2>
+    ${renderPartbar(y.groups.map((g) => [`yoga-${g.id}`, g.title, g.color]), "Types de s\xE9ances")}
     ${y.groups.map((g) => `
       <section class="yoga-group" id="yoga-${esc(g.id)}" style="--c:${esc(g.color)}" aria-labelledby="yoga-h-${esc(g.id)}">
         <header class="yoga-group__head${g.img ? " yoga-group__head--img" : ""}">
@@ -13218,7 +13238,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
     <section class="walks" aria-labelledby="walks-title">
       <h2 class="section-title" id="walks-title">Balades \xE0 th\xE8me</h2>
       <p class="lede">Un d\xE9part en m\xE9tro, un trac\xE9 rue par rue, des \xE9tapes dans l'ordre et des pauses choisies selon l'heure : caf\xE9, d\xE9jeuner, go\xFBter ou verre du soir.</p>
-      <div class="walk-aud" role="group" aria-label="Pour qui ?">${Object.entries(AUD).map(([k, a]) => `<button class="walk-aud__btn" data-walk-f="aud" data-value="${k}" aria-pressed="${state.aud === k}">${esc(a.label)} <b>${ref.walks.filter((w) => audOf(w) === k).length}</b></button>`).join("")}</div>
+      <div class="partbar walk-aud" role="group" aria-label="Pour qui ?">${Object.entries(AUD).map(([k, a]) => `<button class="partbar__btn walk-aud__btn" data-walk-f="aud" data-value="${k}" aria-pressed="${state.aud === k}">${esc(a.label)} <b>${ref.walks.filter((w) => audOf(w) === k).length}</b></button>`).join("")}</div>
       <p class="walk-aud__lede">${esc(AUD[state.aud].lede)}</p>
       <div class="filter-group"><div class="filter-group__label">Quartier</div><div class="chips">${chips("zone", [["all", "Partout"], ...BOROS.filter((b) => fam.some((w) => hoodsOf(w, "walk").some(([, x]) => x === b))).map((b) => [b, b])])}</div></div>
       <div class="filter-group"><div class="filter-group__label">Dur\xE9e</div><div class="chips">${chips("dur", DUR)}</div></div>
@@ -13361,6 +13381,14 @@ Ce qui n'y figure pas sera perdu.`)) return;
     ${q(
     "Voir ce qu'il y a autour de moi sur une carte ?",
     `<p>Touchez \xAB Carte \xBB dans la barre du bas : tout ce qui est autour de vous, vos c\u0153urs, les zones \xE0 \xE9viter et \xAB \u25CE Me situer \xBB. Deux boutons : \xAB Tout autour de moi \xBB ou \xAB \u2665 Mes favoris \xBB, et \xAB Ouvert maintenant \xBB.</p><p>Pour une carte filtr\xE9e (brunch, gratuit, un quartier\u2026), cherchez dans Chercher puis touchez \xAB Carte \xBB juste au-dessus des r\xE9sultats : elle suit les filtres en direct.</p>`
+  )}
+    ${q(
+    "O\xF9 sont le yoga et les s\xE9ances \xE0 la maison ?",
+    `<p>Touchez \xAB Ma s\xE9ance \xBB dans la barre du bas : la page \xAB Yoga et sport \xE0 la maison \xBB regroupe les s\xE9ances \xE0 faire chez soi. Le sport dehors (course en groupe, boxe, danse\u2026) est dans la rubrique \xAB Sport et activit\xE9s \xBB.</p>`
+  )}
+    ${q(
+    "Aller vite \xE0 une partie d'une page ?",
+    `<p>En haut des pages \xE0 plusieurs parties (Ma s\xE9ance, Balades, Agenda de l'ann\xE9e, Dix jours, Quartiers & balades, Mon Carnet), une rang\xE9e de pastilles d\xE9file au doigt : touchez-en une pour y aller.</p>`
   )}
     ${q(
     "O\xF9 est pass\xE9 l'Agenda ?",
@@ -14159,7 +14187,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
     shareText({ title: "New York en 10 jours \xB7 New York in 10 days", text: "Le guide pratique pour votre s\xE9jour (fran\xE7ais / English) :", url: GUIDE_URL() });
   });
   function programme(v) {
-    return `${guideBox()}<ol class="visit-days">${v.programme.map((d) => `
+    return `${renderPartbar([["part-programme", "Le programme, jour par jour"], ["selon-saison", "Selon la saison"], ["part-amis", "Bons plans pour eux"]], "Parties de la page")}<div id="part-programme">${guideBox()}</div><ol class="visit-days">${v.programme.map((d) => `
     <li class="visit-card">
       <span class="kicker">Programme \xB7 jour ${d.day}</span>
       <h3 class="visit-card__title">${esc(d.title)}</h3>
@@ -14179,7 +14207,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
   function forFriends() {
     const list2 = ref.places.filter((p) => (p.tags || []).includes("Pour les amis"));
     return `
-    <h3 class="section-title visit-sub">Bons plans pour eux</h3>
+    <h3 class="section-title visit-sub" id="part-amis">Bons plans pour eux</h3>
     <div class="visit-card">
       <p>Les bons plans qui ne vous concernent pas (cartes jeunes des th\xE9\xE2tres, avec une limite d'\xE2ge) et les tables o\xF9 le sans gluten est impossible.</p>
       <div class="visit-list">${list2.map((p) => placePick(p.id)).join("")}</div>
@@ -14228,7 +14256,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
   function quartiers(v) {
     const src = (keys) => keys.map((k) => v.sources[k]).filter(Boolean).map((s) => `<a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.label)}</a>`).join(", ");
     let last = "";
-    return vfBar(v) + v.quartiers.map((q2) => {
+    return renderPartbar([["part-quartiers", "Quartiers"], ["balades-a-faire", "Balades \xE0 faire avec eux"]], "Parties de la page") + vfBar(v) + `<span id="part-quartiers"></span>` + v.quartiers.map((q2) => {
       const head = q2.borough !== last ? `<h3 class="visit-borough" data-vf-head="${esc(q2.borough)}">${esc(q2.borough)}</h3>` : "";
       last = q2.borough;
       return `${head}

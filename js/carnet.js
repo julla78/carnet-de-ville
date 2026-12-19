@@ -11,6 +11,7 @@ import { renderMyQuotes, bindMyQuotes } from "./quotes.js";
 import { esc, toast, formatBytes } from "./util.js";
 import { renderPassport } from "./envies.js";
 import { renderEventWishes, bindEventWishes } from "./agenda.js";
+import { renderPartbar } from "./partbar.js";
 
 const WARN_RATIO = 0.8;               // alerte douce à 80 % du quota
 const LOCALSTORAGE_SOFT_LIMIT = 4.5e6; // Safari limite localStorage à ~5 Mo
@@ -20,6 +21,7 @@ export function renderCarnet() {
   return `
     <h2 class="section-title">Mon Carnet</h2>
     <p class="lede">Tout ce qui est ici reste sur ce téléphone. Rien n'est envoyé ailleurs.</p>
+    ${renderPartbar([["envies-c-title", "♥ Mes envies"], ["souvenirs-title", "Ce que j'ai vécu"], ["ajouts-title", "Ce que j'ai ajouté"], ["backup-title", "Sauvegarde"]], "Parties du carnet")}
 
     <section class="panel carnet__sec" aria-labelledby="envies-c-title">
       <h3 id="envies-c-title">♥ Mes envies</h3>

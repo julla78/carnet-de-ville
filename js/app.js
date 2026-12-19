@@ -1,6 +1,6 @@
 /* ==========================================================================
    Point d'entrée : onglets, rubriques, rendu et navigation.
-   - Barre du bas : Accueil · Chercher · Carte · Yoga · Mon Carnet (v2.51).
+   - Barre du bas : Accueil · Chercher · Carte · Ma séance (#yoga, « Yoga et sport à la maison ») · Mon Carnet (v2.52).
    - L'Agenda (#agenda) n'est plus un onglet : on l'ouvre depuis « Bientôt à New York » (Accueil).
    - Accueil : Quoi de neuf, Boost, anglais du jour, 4 raccourcis (Cette semaine, À venir, De saison, J'ai de la visite), grille des rubriques.
    - Rubrique (#r-<id>) : rangée des rubriques collée en haut, puis la liste.
