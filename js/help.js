@@ -186,9 +186,15 @@ export function setupUpdates() {
   navigator.serviceWorker.register("service-worker.js", { updateViaCache: "none" })
     .then((reg) => { registration = reg; })
     .catch(() => {});
-  navigator.serviceWorker.addEventListener("controllerchange", () => { if (hadController) showUpdateBanner(); });
-  // Une appli installée reste souvent ouverte en arrière-plan : on revérifie au retour (au plus toutes les 30 min).
+  const openedAt = Date.now();
+  navigator.serviceWorker.addEventListener("controllerchange", () => {
+    if (!hadController) return;
+    // Juste après l'ouverture (ou appli en arrière-plan) : on recharge tout de suite, rien n'est en cours.
+    if (Date.now() - openedAt < 15000 || document.visibilityState === "hidden") location.reload();
+    else showUpdateBanner();
+  });
+  // Une appli installée reste souvent ouverte en arrière-plan : on revérifie au retour (au plus une fois par minute).
   document.addEventListener("visibilitychange", () => {
-    if (document.visibilityState === "visible" && Date.now() - lastCheck > 30 * 60 * 1000) checkForUpdate();
+    if (document.visibilityState === "visible" && Date.now() - lastCheck > 60 * 1000) checkForUpdate();
   });
 }

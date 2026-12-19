@@ -13507,11 +13507,14 @@ Ce qui n'y figure pas sera perdu.`)) return;
       registration = reg;
     }).catch(() => {
     });
+    const openedAt = Date.now();
     navigator.serviceWorker.addEventListener("controllerchange", () => {
-      if (hadController) showUpdateBanner();
+      if (!hadController) return;
+      if (Date.now() - openedAt < 15e3 || document.visibilityState === "hidden") location.reload();
+      else showUpdateBanner();
     });
     document.addEventListener("visibilitychange", () => {
-      if (document.visibilityState === "visible" && Date.now() - lastCheck > 30 * 60 * 1e3) checkForUpdate();
+      if (document.visibilityState === "visible" && Date.now() - lastCheck > 60 * 1e3) checkForUpdate();
     });
   }
 

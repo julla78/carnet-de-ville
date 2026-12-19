@@ -1,5 +1,10 @@
 # Journal des mises à jour
 
+## 19 décembre 2026 (v2.41.1 : mises à jour qui arrivent plus vite)
+- Julie ne voyait pas les cœurs de la v2.41.0 juste après la publication : l'ancienne version restait affichée jusqu'à une vraie réouverture de l'appli (bandeau « Nouvelle version prête »).
+- Service worker : réseau d'abord avec revalidation (cache « no-cache »), pour ne plus resservir l'ancienne version gardée 10 min par le cache HTTP de GitHub Pages.
+- Nouvelle version reçue juste après l'ouverture (moins de 15 s) ou appli en arrière-plan : rechargement automatique au lieu du bandeau. Vérification au retour dans l'appli au plus une fois par minute (au lieu de 30 min).
+
 ## 19 décembre 2026 (v2.41.0 : plus de perles à part, des cœurs)
 - Demande de Julie : les perles ne doivent pas être une catégorie à part ; un seul geste personnel, le cœur.
 - Les 39 lieux tagués « Perle cachée » (PR #70 et #71) arrivent en favoris d'office au premier lancement de la v2.41, une seule fois par lieu (liste heartsOffered du carnet) : les cœurs déjà posés ne sont pas touchés, un cœur retiré ne revient jamais, même après import d'une ancienne sauvegarde.
