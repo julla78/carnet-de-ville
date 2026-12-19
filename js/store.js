@@ -94,6 +94,7 @@ export function sanitizeCarnet(raw) {
   if ("voyage" in c) out.voyage = sanitizeVoyage(c.voyage);
   if ("reperes" in c) out.reperes = sanitizeReperes(c.reperes);
   if ("boussole" in c) out.boussole = sanitizeBoussole(c.boussole);
+  if ("garde" in c) out.garde = strList(c.garde).filter((id) => SAFE_ID.test(id)).slice(0, 100);
   out.updatedAt = typeof c.updatedAt === "string" && !Number.isNaN(Date.parse(c.updatedAt)) ? c.updatedAt : null;
   return out;
 }
