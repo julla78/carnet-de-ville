@@ -4,7 +4,7 @@
    ========================================================================== */
 import { ZONES, CATEGORIES, SEASONS, SERVICES, ref } from "./data.js";
 import { flagSvg, filterCountries } from "./flags.js";
-import { peek, isFav, PRE_FAV } from "./store.js";
+import { peek, isFav, isWish, PRE_FAV } from "./store.js";
 import { isOpenNow } from "./hours.js";
 import { esc } from "./util.js";
 import { BOROS, OUTSIDE, matchHood, hoodCounts, hoodValueLabel, hoodLabel } from "./hoods.js";
@@ -27,13 +27,14 @@ export const GROUPS = {
   who: { label: "Avec qui", options: [["all", "Peu importe"], ["solo", "Seule"], ["friends", "Avec des amis"]] },
   status: {
     label: "Mon carnet",
-    options: [["all", "Tous"], ["todo", "À faire"], ["done", "Déjà fait"], ["five", "5 étoiles"], ["mine", "Ajoutées par moi"], ["photo", "Avec photo"]],
+    options: [["all", "Tous"], ["todo", "À faire"], ["done", "J'y suis allée"], ["five", "5 étoiles"], ["mine", "Ajoutées par moi"], ["photo", "Avec photo"]],
   },
 };
 
 /** Filtres pratiques toujours visibles, à côté de la recherche (on les active d'un geste). */
 export const QUICK = [
-  ["fav", "♥ Mes favoris", "Seulement les lieux que j'ai mis en favori (cœur sur la fiche)"],
+  ["wish", "♡ Mes envies", "Seulement les lieux que je veux tester (cœur bleu)"],
+  ["fav", "♥ Mes favoris", "Seulement les lieux où je suis allée et que j'ai adorés (cœur rouge)"],
   ["rain", "☂ Plan pluie", "Seulement les lieux où l'on est à l'abri"],
   ["openNow", "Ouvert maintenant", "Seulement les lieux dont les horaires sont connus et qui sont ouverts à cette heure-ci (heure de New York)"],
   ["free", "Gratuit", "Gratuit, au moins en partie (entrée libre, accès gratuit)"],
@@ -67,7 +68,7 @@ function options(g, places) {
 }
 
 export function initialFilters() {
-  return { q: "", service: "all", gf: "all", zone: "all", category: "all", cuisine: "all", placeType: "all", country: "all", walk: "all", season: "all", status: "all", kind: "all", day: "all", mom: "all", whats: [], price: "all", trip: "all", inout: "all", who: "all", nobook: false, unsure: false, fav: false, rain: false, openNow: false, free: false, canEat: false, open: false, view: "list" };
+  return { q: "", service: "all", gf: "all", zone: "all", category: "all", cuisine: "all", placeType: "all", country: "all", walk: "all", season: "all", status: "all", kind: "all", day: "all", mom: "all", whats: [], price: "all", trip: "all", inout: "all", who: "all", nobook: false, unsure: false, fav: false, wish: false, rain: false, openNow: false, free: false, canEat: false, open: false, view: "list" };
 }
 
 const norm = (s) => String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
@@ -88,6 +89,7 @@ export function applyFilters(places, f) {
     // Une fiche sans saison précisée est valable toute l'année.
     if (f.season !== "all" && p.seasons?.length && !p.seasons.includes(f.season)) return false;
     if (f.fav && !isFav(p.id)) return false;
+    if (f.wish && !isWish(p.id)) return false;
     if (f.rain && p.shelter !== "abri") return false;
     if (f.free && !isFree(p)) return false;
     if (f.canEat && !canEat(p)) return false;
@@ -125,6 +127,7 @@ const PRACTICAL = [
   ["free", "Gratuit"],
   ["nobook", "Sans réservation"],
   ["canEat", "Sans gluten sûr"],
+  ["wish", "♡ Envies"],
   ["fav", "♥ Favoris"],
 ];
 const PAIRS = { inout: [["in", "☂ Dedans"], ["out", "☀ Dehors"]], who: [["solo", "Seule"], ["friends", "Avec des amis"]] };
@@ -263,7 +266,8 @@ export function renderCarteBar(f) {
   const seg = (attrs, label, on) => `<button class="seg__btn" ${attrs} aria-pressed="${on}">${label}</button>`;
   return `
     <div class="seg seg--full" role="group" aria-label="Que montrer sur la carte ?">
-      ${seg(`data-action="carte-all"`, "Tout autour de moi", !f.fav)}
+      ${seg(`data-action="carte-all"`, "Tout autour de moi", !f.fav && !f.wish)}
+      ${seg(`data-action="wish-map"`, "♡ Mes envies", !!f.wish)}
       ${seg(`data-action="fav-map"`, "♥ Mes favoris", !!f.fav)}
     </div>
     <div class="chips carte-chips">

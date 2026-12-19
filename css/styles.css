@@ -1243,3 +1243,26 @@ details.passport > summary { cursor: pointer; font: 700 .92rem/1.3 var(--sans); 
 .bous__pm { display: flex; gap: 8px; align-items: center; margin: 6px 0; }
 .bous__done { list-style: none; padding: 0; margin: 4px 0; font-size: .88rem; }
 .bous__done span { opacity: .7; margin-right: 6px; }
+/* v2.54 : deux cœurs. Bleu VIDE = envie, rouge PLEIN = favori (la forme change aussi, pas seulement la couleur). */
+.hearts { display: flex; flex-wrap: wrap; gap: 8px; margin: 2px 0 8px; }
+.hearts .fav-btn { margin: 0; }
+.wish-btn { border: 2px solid #1D5FB4; color: #1D5FB4; background: #fff; }
+.wish-btn[aria-pressed="true"] { background: #E3EEFB; color: #123F7A; box-shadow: inset 0 0 0 1px #1D5FB4; }
+.badge--wish { background: #E3EEFB; color: #1D5FB4; border-color: #1D5FB4; }
+.visit-stars { border: 0; padding: 0; margin: 6px 0; }
+.visit-stars legend { font-size: .85rem; margin-bottom: 4px; }
+.map-legend__heart { display: inline-flex; width: 22px; height: 20px; flex: none; }
+/* v2.54 (Julie : « les encadrés de couleur au-dessus des bandeaux, c'est redondant ») :
+   les encadrés SONT le sélecteur. Ouvert = couleur pleine ; les autres = contour de couleur.
+   La liste s'ouvre dans un cadre de la même couleur, sans titre qui répète l'encadré. */
+.homeshort .envie[role="tab"][aria-selected="false"] { opacity: 1; background: #fff; color: var(--ink); box-shadow: inset 0 0 0 3px var(--c, var(--ink)); }
+.homeshort .envie[role="tab"][aria-selected="true"] { box-shadow: 0 6px 0 -2px var(--c, var(--ink)); }
+.homeshort .envie--marigold { --c: #FF8A3D; } .homeshort .envie--hibiscus { --c: #B3135F; } .homeshort .envie--jade { --c: #0B6E4F; } .homeshort .envie--indigo { --c: #5A1E7A; }
+.homeshort__panel { margin-top: 0; padding: 4px 10px 8px; border: 3px solid var(--c, var(--ink)); border-radius: 22px; }
+.homeshort__panel--marigold { --c: #FF8A3D; } .homeshort__panel--hibiscus { --c: #B3135F; } .homeshort__panel--jade { --c: #0B6E4F; }
+.homeshort__panel .strip__title:first-child { margin-top: 10px; }
+.heart-wish { color: #1D5FB4; } .heart-fav { color: #B3135F; }
+.carnet__sec--wish { box-shadow: inset 4px 0 0 #1D5FB4, 0 10px 24px -12px rgba(29,95,180,.35); }
+.carnet__sec--fav { box-shadow: inset 4px 0 0 #B3135F, 0 10px 24px -12px rgba(179,19,95,.35); }
+.favs--wish .btn--primary { background: #1D5FB4; border-color: #1D5FB4; }
+.pause-tag--wish { background: #E3EEFB; color: #1D5FB4; }
