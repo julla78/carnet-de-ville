@@ -212,7 +212,7 @@ export function offerHearts(places) {
 }
 
 /** Retrait groupé (à appeler dans une future version) : ôte les cœurs posés d'office
-    pour ces lieux, sauf ceux qu'elle a touchés elle-même depuis. */
+    pour ces lieux, sauf ceux touchés à la main depuis. */
 export function withdrawHearts(ids) {
   const out = new Set(ids);
   let n = 0;

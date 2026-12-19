@@ -2,7 +2,7 @@
 """Cœurs proposés, 3e lot (19 déc. 2026) : 26 fiches existantes, bohèmes et originales, reçoivent le
 marqueur interne « Perle cachée » (= cœur posé d'office une fois, voir PRE_FAV dans js/store.js).
 Choisi par Julie « pour tester » : elle demandera plus tard de les retirer. Pour cela, appeler
-withdrawHearts(LOT_3) dans l'appli (ne touche pas aux cœurs qu'elle a touchés elle-même) et retirer
+withdrawHearts(LOT_3) dans l'appli (ne touche pas aux cœurs touchés à la main) et retirer
 le marqueur de ces fiches. Zones à éviter le soir testées (zoneAt, 50/150/300 m) : aucune à moins de 150 m ;
 Shrine (r211, lieu du soir) à environ 260 m, conseil d'accès ajouté.
 Écartés pour la sécurité : Musette, Petit Sénégal, Maysles (< 50 m), Caveat, Jazz Museum (< 150 m, le soir),
