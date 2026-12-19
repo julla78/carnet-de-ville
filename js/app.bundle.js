@@ -2543,9 +2543,11 @@
           "<strong>Parcourir le corps</strong> : yeux ferm\xE9s, porter l'attention des pieds jusqu'aux mains, et simplement remarquer ce qu'on sent.",
           "<strong>\xC9couter</strong> : une minute pour les sons autour de soi, dans le m\xE9tro ou au parc. Reconna\xEEtre un son, le nommer, passer au suivant.",
           "<strong>Marcher lentement</strong> : sentir chaque pas, les pieds qui touchent le sol, le rythme du souffle. Riverside Park ou Central Park s'y pr\xEAtent bien.",
-          "<strong>Ralentir</strong> : faire une chose \xE0 la fois, sans se presser, et marquer une petite pause avant de r\xE9pondre."
+          "<strong>Ralentir</strong> : faire une chose \xE0 la fois, sans se presser, et marquer une petite pause avant de r\xE9pondre.",
+          "<strong>Regarder</strong> : choisir une chose de la nature (un nuage, un arbre, l'eau de l'Hudson) et l'observer une ou deux minutes comme si on la voyait pour la premi\xE8re fois.",
+          "<strong>Remarquer le bon</strong> : le soir, noter cinq petites choses de la journ\xE9e qui ont fait du bien."
         ],
-        src: `<a href="https://www.mentalhealth.org.uk/explore-mental-health/publications/how-look-after-your-mental-health-using-mindfulness" target="_blank" rel="noopener noreferrer">Mental Health Foundation</a>, <a href="https://www.nhs.uk/every-mind-matters/" target="_blank" rel="noopener noreferrer">NHS</a>.`
+        src: `<a href="https://www.mentalhealth.org.uk/explore-mental-health/publications/how-look-after-your-mental-health-using-mindfulness" target="_blank" rel="noopener noreferrer">Mental Health Foundation</a>, <a href="https://www.nhs.uk/every-mind-matters/" target="_blank" rel="noopener noreferrer">NHS</a>, <a href="https://www.sante.fr/node/6918885" target="_blank" rel="noopener noreferrer">Psycom</a>.`
       })}
       <h4 class="gsub">Sur place, \xE0 New York</h4>
       ${lieu({
