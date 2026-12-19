@@ -1,6 +1,6 @@
 {
  "source": "xlsx",
- "count": 594,
+ "count": 601,
  "places": [
   {
    "id": "r001",
@@ -6363,7 +6363,9 @@
     "Samba",
     "Danse africaine",
     "Salsa débutant",
-    "Drop-in"
+    "Drop-in",
+    "Hip-hop & R&B",
+    "Hip-hop"
    ],
    "seasons": [],
    "url": "https://www.aileyextension.com",
@@ -6380,8 +6382,9 @@
     }
    ],
    "walk103": null,
-   "desc": "L'école ouverte au public de la compagnie Alvin Ailey : samba, danse ouest-africaine, afrobeat, salsa, technique Horton, étirements. On réserve un cours à l'unité quand on veut, sans abonnement, dans des studios de professionnels. Débutantes bienvenues.",
+   "desc": "L'école ouverte au public de la compagnie Alvin Ailey : samba, danse ouest-africaine, afrobeat, salsa, technique Horton, étirements. On réserve un cours à l'unité quand on veut, sans abonnement, dans des studios de professionnels. Débutantes bienvenues. Aussi du hip-hop jusqu'au niveau intermédiaire-avancé, de la house et du heels.",
    "rating": "4,5/5 sur Google (307 avis), relevé le 10 déc. 2026",
+   "format": "Hip-hop à tous les niveaux, dont Advanced Beginner, Intermediate/Advanced et Open (profs : Robin Dunn, Yancy Greene, Antonio Jefferson, Jonathan Lee, Aaron Thomas, Amy Mitchell) ; aussi house et heels (ailey.org, 19 déc. 2026).",
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -6452,7 +6455,9 @@
     "Brésil",
     "Afrobeat",
     "Musique live",
-    "Soirée"
+    "Soirée",
+    "Hip-hop & R&B",
+    "Danser"
    ],
    "seasons": [],
    "url": "https://sobs.com",
@@ -36213,7 +36218,8 @@
     "Spectacle",
     "Harlem",
     "Soirée",
-    "Entre amies"
+    "Entre amies",
+    "Hip-hop & R&B"
    ],
    "rating": "Institution ; fiche TDF « open run »",
    "verification": "Vérifié le 13 déc. 2026 (apollotheater.org, TDF)",
@@ -39404,7 +39410,8 @@
     "Musique live",
     "Danser",
     "Jardin",
-    "Soirée"
+    "Soirée",
+    "Hip-hop & R&B"
    ],
    "url": "https://www.cafeerzulie.com",
    "rating": "4,3/5 sur Google (417 avis), relevé le 19 déc. 2026",
@@ -41734,6 +41741,381 @@
    "services": [
     "Resto"
    ]
+  },
+  {
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "id": "r1001",
+   "name": "Brooklyn Bowl (concerts hip-hop et soirées R&B des années 90-2000, Williamsburg)",
+   "category": "Danse & Musique",
+   "zone": "Brooklyn",
+   "address": "61 Wythe Ave (entre N 11th et N 12th St), Brooklyn, NY 11249",
+   "hours": "Mer-ven 18h-tard ; sam-dim 11h-tard ; fermé lun et mar (site officiel, relevé le 19 déc. 2026)",
+   "about": "Bowling, scène et piste de danse dans un ancien entrepôt : légendes du hip-hop en concert et soirées où toute la salle danse sur les tubes R&B.",
+   "priceNote": "Billet selon la soirée (souvent 20 à 40 $) ; bowling en plus",
+   "booking": "Billets sur Ticketmaster depuis le site ; 21+ pour la plupart des soirées, pièce d'identité avec photo (passeport accepté, pas l'IDNYC).",
+   "tags": [
+    "Hip-hop & R&B",
+    "Danser",
+    "Concert",
+    "Soirée",
+    "Williamsburg"
+   ],
+   "url": "https://brooklyn.brooklynbowl.com",
+   "rating": "Salle de référence du hip-hop live à Brooklyn (programme relevé sur le site officiel le 19 déc. 2026)",
+   "verification": "Vérifié le 19 déc. 2026 : en activité ; adresse et trajet à pied depuis le métro contrôlés contre les zones à éviter le soir (aucune à moins de 300 m) ; site officiel (horaires, âge, programme jusqu'en janv. 2027), Ticketmaster, ma.to (soirée Love in the Club du 5 sept. 2026)",
+   "sources": [
+    "https://brooklyn.brooklynbowl.com/faqs",
+    "https://brooklyn.brooklynbowl.com/",
+    "https://www.brooklynbowl.com/brooklyn/events/detail/ralph-mcdaniels-k7vgfbm5unxe_",
+    "https://ma.to/event/love-in-the-club-2000s-hip-hop-rb-party-05-sep-2026"
+   ],
+   "trip": "Métro 6 jusqu'à 14 St-Union Sq, puis L jusqu'à Bedford Av et 10 min à pied, environ 50 min",
+   "access": "Venir par le métro L à Bedford Av ou G à Nassau Av (rues animées, aucune zone à éviter sur le chemin) ; le soir tard, taxi ou VTC conseillé pour rentrer",
+   "mapsQuery": "Brooklyn Bowl (concerts hip-hop et soirées R&B des années 90-2000, Williamsburg), 61 Wythe Ave",
+   "cuisine": null,
+   "placeType": "Danse & musique live",
+   "country": "US",
+   "pins": [
+    {
+     "lat": 40.72193,
+     "lng": -73.95762
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Un immense entrepôt de Williamsburg avec seize pistes de bowling, une vraie scène et une piste de danse devant. La programmation revient souvent au hip-hop et au R&B : soirée « Video Music Box » de Ralph McDaniels (le DJ-présentateur qui a fait connaître le rap new-yorkais à la télé), concert de Slick Rick le 15 janv. 2027, soirées « Love in the Club » sur les tubes des années 2000 (Beyoncé, Usher, Missy Elliott, Ashanti). Cuisine de Blue Ribbon sur place."
+  },
+  {
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "id": "r1002",
+   "name": "Lot45 (soirées R&B, hip-hop et caribéennes, Bushwick)",
+   "category": "Danse & Musique",
+   "zone": "Brooklyn",
+   "address": "411 Troutman St (angle Jefferson St), Brooklyn, NY 11237",
+   "hours": "Soirées le vendredi et le samedi, 22h-4h (programme sur ma.to et DoNYC, relevé le 19 déc. 2026)",
+   "about": "Grand club de quartier avec une vraie piste et une cour : on vient pour danser sur du R&B, du hip-hop, des classiques et de la musique caribéenne.",
+   "priceNote": "Entrée 10 $ avant 22h30, environ 20 $ après (RSVP gratuit en ligne)",
+   "booking": "RSVP gratuit sur DoNYC ou ma.to, paiement à l'entrée ; 21+, pièce d'identité avec photo.",
+   "tags": [
+    "Hip-hop & R&B",
+    "Danser",
+    "Soirée",
+    "Tard",
+    "Bushwick"
+   ],
+   "url": "https://ma.to/venue/lot45bushwick",
+   "rating": "Soirées R&B régulières en 2026 (ma.to, DoNYC, relevé le 19 déc. 2026)",
+   "verification": "Vérifié le 19 déc. 2026 : en activité ; adresse et trajet à pied depuis le métro contrôlés contre les zones à éviter le soir (aucune à moins de 300 m) ; ma.to (programme de déc. 2026), DoNYC (RNB Nights, prix, âge)",
+   "sources": [
+    "https://ma.to/venue/lot45bushwick",
+    "https://donyc.com/events/2026/11/28/rnb-nights-tickets"
+   ],
+   "trip": "Métro 6 jusqu'à 14 St-Union Sq, puis L jusqu'à Jefferson St, environ 45 min",
+   "access": "Le club est à 1 minute du métro L (Jefferson St) ; soirée jusqu'à 4h : taxi ou VTC conseillé pour rentrer",
+   "mapsQuery": "Lot45 (soirées R&B, hip-hop et caribéennes, Bushwick), 411 Troutman St",
+   "cuisine": null,
+   "placeType": "Danse & musique live",
+   "country": "US",
+   "pins": [
+    {
+     "lat": 40.70695,
+     "lng": -73.92258
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Un grand club de Bushwick, à une minute du métro Jefferson St : grande piste de danse, cour extérieure, DJ qui enchaînent R&B (slow jams, années 2000, nouveautés), hip-hop, afrobeats et musique caribéenne. Deux soirées reviennent souvent : « RNB Nights » et « Hip-Hop, R&B & Caribbean » (prochaine le samedi 19 déc. 2026). Public jeune et mélangé, on y danse vraiment."
+  },
+  {
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "id": "r1003",
+   "name": "Xanadu Roller Arts (Grown Folks Adult Skate, R&B et hip-hop sur roulettes, Bushwick)",
+   "category": "Danse & Musique",
+   "zone": "Brooklyn",
+   "address": "262 Starr St (entre Wyckoff et St Nicholas Ave), Brooklyn, NY 11237",
+   "hours": "Soirées adultes en semaine à 20h, selon le programme (Discotech et DoNYC, relevé le 19 déc. 2026)",
+   "about": "La grande piste de roller en bois de Bushwick : les soirées « Grown Folks » réservées aux adultes tournent au R&B, au funk et au hip-hop.",
+   "priceNote": "Entrée à partir de 18 $ ; location de patins en plus",
+   "booking": "Billets sur Discotech, DICE ou DoNYC ; 21+ aux soirées adultes, pièce d'identité officielle (pas de photo de pièce).",
+   "tags": [
+    "Hip-hop & R&B",
+    "Danser",
+    "Roller",
+    "Soirée",
+    "Perle cachée",
+    "Bushwick"
+   ],
+   "url": "https://dice.fm/venue/xanadu-5knl",
+   "rating": "Recommandé par Time Out ; soirées Grown Folks en nov. 2026 (Discotech, relevé le 19 déc. 2026)",
+   "verification": "Vérifié le 19 déc. 2026 : en activité ; adresse et trajet à pied depuis le métro contrôlés contre les zones à éviter le soir (aucune à moins de 300 m) ; Time Out (adresse, piste, prix), Discotech (soirées Grown Folks du 24 nov. 2026 et suivantes, âge, DJ)",
+   "sources": [
+    "https://timeout.com/newyork/things-to-do/xanadu-roller-arts",
+    "https://app.discotech.me/events/38305374-grown-folks-adult-skate-ft-dj-big-bob-and-donna-edwards-skate-at-xanadu",
+    "https://donyc.com/events/2026/11/6/adult-skate-night-ft-dj-suave-skate-tickets"
+   ],
+   "trip": "Métro 6 jusqu'à 14 St-Union Sq, puis L jusqu'à Jefferson St et 3 min à pied, environ 45 min",
+   "access": "Venir par le métro L à Jefferson St, puis Starr St (2 rues) ; le soir, taxi ou VTC conseillé pour rentrer",
+   "mapsQuery": "Xanadu Roller Arts (Grown Folks Adult Skate, R&B et hip-hop sur roulettes, Bushwick), 262 Starr St",
+   "cuisine": null,
+   "placeType": "Danse & musique live",
+   "country": "US",
+   "pins": [
+    {
+     "lat": 40.70645,
+     "lng": -73.92143
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Une piste de roller en parquet de 1 500 m², la première ouverte à New York depuis plus de dix ans, avec un bar au bord de la piste. Les soirées « Grown Folks Adult Skate » (réservées aux 21+) sont animées par DJ Big Bob : classiques R&B, funk, hip-hop et tubes de fête, on patine et on danse sur roulettes. D'autres soirées adultes ont lieu avec DJ Suave. Location de patins sur place."
+  },
+  {
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "id": "r1004",
+   "name": "Mark Morris Dance Center : hip-hop pour adultes (Fort Greene)",
+   "category": "Cours & Ateliers",
+   "zone": "Brooklyn",
+   "address": "3 Lafayette Ave (angle Flatbush Ave), Brooklyn, NY 11217",
+   "hours": "Hip-hop : lun 19h15-20h45 (Open Level, tous niveaux) ; sam 11h30-13h (Hip-Hop Grooves) (planning 2026, relevé le 19 déc. 2026)",
+   "format": "Cours à l'unité de 1 h 30, sans engagement ; niveau ouvert (on suit à son rythme, les habituées dansent déjà) ; même groupe d'habitués d'une semaine à l'autre.",
+   "about": "Le centre de danse d'une grande compagnie de Brooklyn, à côté de BAM : hip-hop pour adultes à petits prix, ambiance de quartier.",
+   "priceNote": "22 $ le cours (23 $ en 2027) ; carte 10 cours 205 $ ; forfait 8 cours par mois 152 $",
+   "booking": "Inscription en ligne sur markmorrisdancegroup.org (planning de la semaine et réservation).",
+   "tags": [
+    "Hip-hop & R&B",
+    "Cours",
+    "Danse",
+    "Tous niveaux",
+    "Drop-in",
+    "Perle cachée",
+    "Fort Greene"
+   ],
+   "url": "https://markmorrisdancegroup.org/dance-center/adult-classes/hip-hop",
+   "rating": "Centre de la Mark Morris Dance Group ; tarifs et planning relevés sur le site officiel le 19 déc. 2026",
+   "verification": "Vérifié le 19 déc. 2026 : en activité ; adresse et trajet à pied depuis le métro contrôlés contre les zones à éviter le soir (aucune à moins de 300 m) ; site officiel (tarifs 2026-2027, planning des cours adultes 2026, niveaux)",
+   "sources": [
+    "https://markmorrisdancegroup.org/dance-center/adult-classes/hip-hop",
+    "https://markmorrisdancegroup.org/dance-center/adult-classes/adult-class-policies/",
+    "https://markmorrisdancegroup.org/wp-content/uploads/2026/03/2026-Class-Schedule.pdf"
+   ],
+   "trip": "Métro 4 ou 5 (depuis 86 St) jusqu'à Nevins St, puis 3 min à pied, environ 40 min",
+   "mapsQuery": "Mark Morris Dance Center : hip-hop pour adultes (Fort Greene), 3 Lafayette Ave",
+   "cuisine": null,
+   "placeType": "Cours de danse",
+   "country": "US",
+   "pins": [
+    {
+     "lat": 40.68689,
+     "lng": -73.97886
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Les studios lumineux de la compagnie de Mark Morris, en face de BAM. Pour danser sur la musique sans repartir de zéro : le lundi soir, un cours Open Level où se retrouvent des habituées de tous niveaux, et le samedi matin « Hip-Hop Grooves », centré sur le groove et les pas de base enchaînés en musique. Le lundi, un cours de jazz funk au même horaire. Les cours d'à côté : danse ouest-africaine (mercredi et jeudi soir) et afro-caribéenne (samedi après-midi)."
+  },
+  {
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "id": "r1005",
+   "name": "Peridance : street styles niveau intermédiaire, samedi et fin d'après-midi en semaine (Union Square)",
+   "category": "Cours & Ateliers",
+   "zone": "Downtown",
+   "address": "126 E 13th St (entre 3rd et 4th Ave), New York, NY 10003",
+   "hours": "Street styles intermédiaire (chorégraphie hip-hop) : sam 15h-16h30 (Bo Belza) ; lun 18h-19h30 ; mar 16h-17h30 et 17h30-19h ; mer 17h30-19h (Sam Javi) (CourseHorse, planning jusqu'en juin 2027, relevé le 19 déc. 2026)",
+   "format": "Cours à l'unité de 1 h 30, petits groupes, niveau intermédiaire : on apprend une chorégraphie hip-hop sur un morceau, sans compétition.",
+   "about": "Grand centre de danse près d'Union Square : des cours de hip-hop de niveau intermédiaire presque tous les jours, avec des profs de la scène street dance.",
+   "priceNote": "27 $ le cours ; carte 10 cours 250 $ (valable 4 mois)",
+   "booking": "Réservation sur peridance.com ou CourseHorse ; arriver 15 min avant (au-delà de 15 min de retard, la place peut être perdue).",
+   "tags": [
+    "Hip-hop & R&B",
+    "Cours",
+    "Danse",
+    "Intermédiaire",
+    "Drop-in",
+    "Union Square"
+   ],
+   "url": "https://www.peridance.com/open-classes",
+   "rating": "Centre de danse de référence à Manhattan ; tarifs relevés sur peridance.com le 19 déc. 2026",
+   "verification": "Vérifié le 19 déc. 2026 : en activité ; adresse et trajet à pied depuis le métro contrôlés contre les zones à éviter le soir (aucune à moins de 300 m) ; peridance.com (tarifs, niveaux, règles), CourseHorse (horaires des cours intermédiaires jusqu'en juin 2027)",
+   "sources": [
+    "https://www.peridance.com/open-classes",
+    "https://coursehorse.com/nyc/classes/performing-arts/dance/more-dance/street-styles--intermediate-choreography"
+   ],
+   "trip": "Métro 6 jusqu'à 14 St-Union Sq, puis 6 min à pied, environ 25 min",
+   "mapsQuery": "Peridance : street styles niveau intermédiaire, samedi et fin d'après-midi en semaine (Union Square), 126 E 13th St",
+   "cuisine": null,
+   "placeType": "Cours de danse",
+   "country": "US",
+   "pins": [
+    {
+     "lat": 40.73288,
+     "lng": -73.98863
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Un des grands centres de danse de Manhattan, à quatre rues d'Union Square, avec des dizaines de cours ouverts chaque jour. Les cours « Street Styles » de niveau intermédiaire (une chorégraphie hip-hop apprise sur un morceau, en petit groupe) ont lieu le samedi après-midi, le lundi, le mardi en fin d'après-midi et le mercredi en début de soirée. L'accueil aide à choisir le niveau (frontdesk@peridance.com). Studios pros, vestiaires, et le reste du planning pour varier : house, heels, afro, contemporain."
+  },
+  {
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "id": "r1006",
+   "name": "Broadway Dance Center : hip-hop intermédiaire et tous niveaux, tous les jours (Midtown)",
+   "category": "Cours & Ateliers",
+   "zone": "Midtown",
+   "address": "322 W 45th St (entre 8th et 9th Ave), New York, NY 10036",
+   "hours": "Plus de 300 cours par semaine, tous les jours, du matin au soir (site officiel, relevé le 19 déc. 2026)",
+   "format": "Cours à l'unité, sans abonnement ; hip-hop, street styles, afro et heels, du niveau intermédiaire au niveau pro ; choisir « Intermediate » ou « Open » dans le planning.",
+   "about": "Le grand centre de danse de Broadway : le plus de cours de hip-hop de la ville, avec des cours intermédiaires chaque jour, aussi en fin d'après-midi et le week-end.",
+   "priceNote": "29 $ le cours ; 5 cours 120 $, 10 cours 230 $ (valables 2 mois)",
+   "booking": "Compte gratuit et réservation sur broadwaydancecenter.com ; sans réservation possible selon les places.",
+   "tags": [
+    "Hip-hop & R&B",
+    "Cours",
+    "Danse",
+    "Intermédiaire",
+    "Drop-in",
+    "Times Square"
+   ],
+   "url": "https://broadwaydancecenter.com/drop-in-classes",
+   "rating": "Centre de danse de référence ; tarifs et dates relevés sur broadwaydancecenter.com le 19 déc. 2026",
+   "verification": "Vérifié le 19 déc. 2026 : en activité ; adresse et trajet à pied depuis le métro contrôlés contre les zones à éviter le soir (aucune à moins de 300 m) ; site officiel (tarifs, plus de 300 cours par semaine)",
+   "sources": [
+    "https://broadwaydancecenter.com/about/class-rates-policies",
+    "https://broadwaydancecenter.com/drop-in-classes",
+    "https://www.timeout.com/newyork/dance/best-hip-hop-dance-classes-in-nyc"
+   ],
+   "trip": "Métro 6 jusqu'à Grand Central, navette S jusqu'à Times Sq puis 8 min à pied, environ 35 min",
+   "mapsQuery": "Broadway Dance Center : hip-hop intermédiaire et tous niveaux, tous les jours (Midtown), 322 W 45th St",
+   "cuisine": null,
+   "placeType": "Cours de danse",
+   "country": "US",
+   "pins": [
+    {
+     "lat": 40.7595,
+     "lng": -73.98957
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Le centre de danse le plus fréquenté de Manhattan, près de Times Square, où passent danseurs pros et amateurs. On y trouve du hip-hop chaque jour à plusieurs niveaux : les cours « Intermediate » et « Open » conviennent pour danser sur la musique et apprendre des chorégraphies, sans esprit de compétition. Aussi du street jazz, de l'afro et du heels. Arriver 45 min avant son premier cours pour créer son compte."
+  },
+  {
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "id": "r1007",
+   "name": "Steps on Broadway : hip-hop débutant avancé (pour qui danse déjà), Upper West Side",
+   "category": "Cours & Ateliers",
+   "zone": "Midtown",
+   "address": "2121 Broadway (angle 74th St), New York, NY 10023",
+   "hours": "Jusqu'à 50 cours par jour, 7 jours sur 7 ; hip-hop débutant avancé plusieurs fois par semaine (planning sur stepsnyc.com, relevé le 19 déc. 2026)",
+   "format": "Cours à l'unité ; le niveau « advanced beginner » demande au moins deux ans de pratique : bon niveau pour une danseuse amatrice qui veut progresser sans compétition.",
+   "about": "Le grand studio de l'Upper West Side : des cours de hip-hop pour danseuses qui ont déjà quelques années de pratique.",
+   "priceNote": "25 $ le cours (26 $ dès le 4 janv. 2027) ; 10 cours 220 $ (valables 60 jours)",
+   "booking": "Réservation en ligne sur stepsnyc.com ou à l'accueil.",
+   "tags": [
+    "Hip-hop & R&B",
+    "Cours",
+    "Danse",
+    "Intermédiaire",
+    "Drop-in",
+    "Upper West Side"
+   ],
+   "url": "https://www.stepsnyc.com/",
+   "rating": "Studio de référence ; dates et tarifs relevés sur stepsnyc.com le 19 déc. 2026",
+   "verification": "Vérifié le 19 déc. 2026 : en activité ; adresse et trajet à pied depuis le métro contrôlés contre les zones à éviter le soir (aucune à moins de 300 m) ; stepsnyc.com (tarifs 2026-2027, adresse), Time Out (niveau débutant avancé)",
+   "sources": [
+    "https://www.stepsnyc.com/classes/rates-regulations/",
+    "https://www.timeout.com/newyork/dance/best-hip-hop-dance-classes-in-nyc"
+   ],
+   "trip": "Métro 6 jusqu'à 96 St, bus M96 jusqu'à Broadway puis métro 1 jusqu'à 72 St, environ 35 min",
+   "mapsQuery": "Steps on Broadway : hip-hop débutant avancé (pour qui danse déjà), Upper West Side, 2121 Broadway",
+   "cuisine": null,
+   "placeType": "Cours de danse",
+   "country": "US",
+   "pins": [
+    {
+     "lat": 40.78067,
+     "lng": -73.9817
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Studio mythique de l'Upper West Side, au-dessus de Broadway. Jusqu'à 50 cours par jour : le hip-hop « advanced beginner » s'adresse à qui a au moins deux ans de pratique, pour travailler le groove et les chorégraphies. Studios lumineux, ambiance de danseurs du quartier."
   }
  ]
 }

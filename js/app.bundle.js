@@ -1291,6 +1291,14 @@
       match: (p) => cat(p, "Danse & Musique") && !type(p, "Gospel (culte du dimanche)") || type(p, "Bar musical", "Bar \xE0 cocktails", "Bar", "Bar \xE0 vin", "Stand-up & com\xE9die", "Sc\xE8ne ouverte & r\xE9cits")
     },
     {
+      id: "hiphop",
+      fam: "sortir",
+      title: "Hip-hop & R&B",
+      lede: "Pour danser soi-m\xEAme (soir\xE9es R&B, roller, happy hours dansants), voir danser (battles, Amateur Night) et prendre des cours de hip-hop pour adultes, niveau interm\xE9diaire ou tous niveaux. Les f\xEAtes et battles de l'ann\xE9e sont dans l'Agenda de l'ann\xE9e.",
+      groups: ["placeType", "zone", "country", "status"],
+      match: (p) => has2(p, "Hip-hop & R&B")
+    },
+    {
       id: "spectacles",
       fam: "sortir",
       title: "Spectacles",
@@ -1465,6 +1473,7 @@
     "bons-plans": ["\u{1F5FD}", "Gospel, stand-up, petits secrets d'ici"],
     manger: ["\u{1F35C}", "Restos, caf\xE9s, brunchs, sans gluten"],
     soir: ["\u{1F3B7}", "Jazz, salsa, bars musicaux"],
+    hiphop: ["\u{1F3A4}", "Danser, battles, cours adultes"],
     spectacles: ["\u{1F3AD}", "Th\xE9\xE2tre, op\xE9ra, loteries et places rush"],
     cinema: ["\u{1F3AC}", "Salles de quartier, 35 mm, festivals"],
     sport: ["\u{1F3C0}", "Matchs pas chers, course en groupe"],
