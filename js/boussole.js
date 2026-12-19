@@ -38,6 +38,15 @@ const prune = (b) => {
   b.ad.done = b.ad.done.slice(-30);
 };
 const frDay = (k) => { const [y, m, d] = k.split("-").map(Number); return new Intl.DateTimeFormat("fr-FR", { day: "numeric", month: "short" }).format(new Date(y, m - 1, d)); };
+/** Le temps le plus fréquent de la journée (à égalité : celui du soir, sinon le dernier noté). */
+const dominant = (x) => {
+  if (!x) return 0;
+  const v = ["a", "b", "c"].map((k) => x[k]).filter(Boolean);
+  if (!v.length) return 0;
+  const n = {}; v.forEach((m) => { n[m] = (n[m] || 0) + 1; });
+  const max = Math.max(...Object.values(n)), top = v.filter((m) => n[m] === max);
+  return x.c && top.includes(x.c) ? x.c : top[top.length - 1];
+};
 const sky = (m) => METEO.find(([v]) => v === m);
 
 /* ---------- Météo intérieure : matin, midi, soir ---------- */
@@ -77,8 +86,12 @@ export function renderHumeur() {
 
     <h4 class="gtips__title">Mes cinq dernières semaines</h4>
     <div class="bous__month" aria-label="Météo des 35 derniers jours">
-      ${month.map((d) => { const x = b.h[dayKey(d)]; return `<span class="bous__cell" title="${d.getDate()}">${x && MOMENTS.some(([k]) => x[k]) ? `<span class="bous__mini">${trio(x)}</span>` : ""}</span>`; }).join("")}
+      ${["L", "M", "M", "J", "V", "S", "D"].map((x) => `<b class="bous__wd">${x}</b>`).join("")}
+      ${'<span class="bous__cell is-blank"></span>'.repeat((month[0].getDay() + 6) % 7)}
+      ${month.map((d) => { const m = dominant(b.h[dayKey(d)]), s = m && sky(m);
+        return `<span class="bous__cell${m ? ` is-m${m}` : ""}" aria-label="${d.getDate()} : ${s ? s[2] : "pas noté"}">${d.getDate()}</span>`; }).join("")}
     </div>
+    <p class="bous__legend">${METEO.slice().reverse().map(([v, e]) => `<i class="bous__sw is-m${v}"></i>${e}`).join(" ")}</p>
     <p class="bous__hint">Tout reste sur ce téléphone et part dans la sauvegarde du carnet. Ce n'est pas une note : un moment gris n'est pas un échec, c'est une information.</p>
   </section>`;
 }
@@ -87,21 +100,20 @@ export function renderHumeur() {
 export function renderBoard() {
   const b = B();
   return `
-  <section class="bous" id="bous-board" aria-labelledby="bb-t">
-    <h4 class="gtips__title" id="bb-t">Mon tableau de rêves</h4>
+  <section class="bous" id="bous-board" aria-label="Mes objectifs">
     <div class="bous__board">
-      ${b.b.map((c) => `
+      ${b.b.map((c, i) => `
         <article class="bous__card" data-card="${esc(c.id)}">
-          <div class="bous__img" data-img="${esc(c.ph || "")}"><span>🖼️</span></div>
-          <label>✨ Mon souhait<textarea rows="2" maxlength="160" data-wf="w" placeholder="Ex. : jouer dans une pièce cette année">${esc(c.w || "")}</textarea></label>
+          <h4 class="bous__ctitle">Objectif ${i + 1}</h4>
+          <label>✨ Mon souhait<textarea rows="2" maxlength="200" data-wf="w" placeholder="Ex. : jouer dans une pièce cette année">${esc(c.w || "")}</textarea></label>
           <label>🌈 Le meilleur résultat<textarea rows="2" maxlength="200" data-wf="o" placeholder="Ce que je ressentirai, ce qui changera">${esc(c.o || "")}</textarea></label>
           <label>🪨 Mon obstacle<textarea rows="2" maxlength="200" data-wf="ob" placeholder="Ce qui, en moi, peut m'arrêter">${esc(c.ob || "")}</textarea></label>
           <label>🧭 Mon plan si… alors…<textarea rows="2" maxlength="200" data-wf="p" placeholder="Si … , alors je …">${esc(c.p || "")}</textarea></label>
-          <button class="bous__del" data-wdel="${esc(c.id)}">Retirer cette image</button>
+          <button class="bous__del" data-wdel="${esc(c.id)}">Retirer cet objectif</button>
         </article>`).join("")}
     </div>
-    ${b.b.length < MAX_BOARD ? `<label class="btn bous__add">＋ Ajouter une image<input type="file" accept="image/*" data-wadd hidden></label>` : `<p class="bous__hint">${MAX_BOARD} images au maximum : retirez-en une pour en ajouter une autre.</p>`}
-    <p class="bous__hint">Les images restent sur ce téléphone et partent dans la sauvegarde du carnet.</p>
+    ${b.b.length < MAX_BOARD ? `<button class="btn bous__add" data-wnew>＋ Ajouter un objectif</button>` : `<p class="bous__hint">${MAX_BOARD} objectifs au maximum.</p>`}
+    <p class="bous__hint">Enregistré sur ce téléphone, et dans la sauvegarde du carnet.</p>
   </section>`;
 }
 
@@ -158,6 +170,14 @@ export function onClick(e, root) {
     if (h[mo] === v) delete h[mo]; else h[mo] = v;
     prune(b); save();
     rerender(root, "bous-humeur", renderHumeur());
+    return true;
+  }
+  if (t.closest("[data-wnew]")) {
+    const b = B();
+    if (b.b.length < MAX_BOARD) b.b.push({ id: "c" + Date.now().toString(36) + Math.random().toString(36).slice(2, 6) });
+    save();
+    rerender(root, "bous-board", renderBoard());
+    root.querySelector("#bous-board .bous__card:last-child textarea")?.focus();
     return true;
   }
   const del = t.closest("[data-wdel]");

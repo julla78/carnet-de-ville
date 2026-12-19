@@ -1246,7 +1246,6 @@ details.passport > summary { cursor: pointer; font: 700 .92rem/1.3 var(--sans); 
 .bous__mlabel { font-weight: 700; font-size: .9rem; }
 .bous__sub { font-weight: 400; font-size: .75rem; opacity: .7; }
 .bous__trio { display: flex; flex-direction: column; font-size: 1.05rem; line-height: 1.25; }
-.bous__mini { display: flex; font-size: .62rem; letter-spacing: -1px; }
 .bous__h { font-size: 1.15rem; margin: 22px 0 8px; }
 .bous__more { margin: 18px 0; }
 .bous__more > summary { cursor: pointer; font-weight: 700; padding: 12px 14px; background: #fff; border-radius: 16px; box-shadow: 0 1px 0 rgba(30,26,29,.06); }
@@ -1263,7 +1262,15 @@ details.passport > summary { cursor: pointer; font: 700 .92rem/1.3 var(--sans); 
 .bous__day small { font-size: .7rem; }
 .bous__e { font-size: 1.4rem; line-height: 1.2; min-height: 1.7rem; }
 .bous__month { display: grid; grid-template-columns: repeat(7, 1fr); gap: 3px; margin: 6px 0; }
-.bous__cell { border-radius: 8px; aspect-ratio: 1; display: flex; align-items: center; justify-content: center; background: #F4F1EA; font-size: 1.1rem; }
+.bous__cell { border-radius: 8px; aspect-ratio: 1; display: flex; align-items: center; justify-content: center; background: #F4F1EA; font: 600 .78rem/1 var(--sans); color: #1E1A1D; }
+.bous__cell.is-blank { background: none; }
+.bous__wd { font: 700 .7rem/1 var(--sans); text-align: center; }
+.is-m1 { background: #5B6378 !important; color: #fff !important; }
+.is-m2 { background: #9DB0C7 !important; }
+.is-m3 { background: #DCDCD6 !important; }
+.is-m4 { background: #FFE08A !important; }
+.is-m5 { background: #FFB627 !important; }
+.bous__sw { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin: 0 2px -1px 6px; }
 .bous__grid { width: 100%; border-collapse: separate; border-spacing: 3px; table-layout: fixed; margin: 4px 0; }
 .bous__grid th { font: 600 .72rem/1.1 var(--sans); padding: 2px 0; text-align: center; }
 .bous__grid thead th:first-child, .bous__grid tbody th { width: 1.6rem; }
@@ -1273,6 +1280,7 @@ details.passport > summary { cursor: pointer; font: 700 .92rem/1.3 var(--sans); 
 .bous__grid thead .is-today { background: none; color: var(--hibiscus); }
 .bous__date { margin: 0 0 4px; font-weight: 600; }
 .bous__date::first-letter { text-transform: uppercase; }
+.bous__ctitle { margin: 0; font: 800 .95rem/1.2 var(--sans); }
 .bous__saved { font-size: .8rem; color: #0B6E4F; font-weight: 600; min-height: 1em; margin: 4px 0 0; }
 .bous__notes { list-style: none; padding: 0; margin: 6px 0; font-size: .86rem; }
 .bous__notes li { padding: 4px 0; border-top: 1px solid #EDE6DA; }
