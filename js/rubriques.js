@@ -135,23 +135,22 @@ const LOOK = {
 };
 
 export function renderGrid() {
+  // v2.52 : grille compacte (icône + nom), une famille par bandeau ; le détail est dans chaque rubrique.
   return `
     <section class="rublist" aria-labelledby="rublist-title">
       <h2 class="section-title" id="rublist-title">Mes rubriques</h2>
-      <nav class="rublist__jump" aria-label="Aller à une famille de rubriques">
-        ${FAMILIES.map((f) => `<button class="rublist__pill rublist--${f.color}" data-jump="fam-${f.id}">${esc(f.title)}</button>`).join("")}
-      </nav>
       ${FAMILIES.map((f) => `
-        <section class="rublist__fam rublist--${f.color}" id="fam-${f.id}" aria-labelledby="fam-${f.id}-t">
-          <h3 class="rublist__title" id="fam-${f.id}-t">${esc(f.title)}</h3>${f.note ? `<p class="rublist__note">${esc(f.note)}</p>` : ""}
+        <section class="homefam rublist--${f.color}" id="fam-${f.id}" aria-labelledby="fam-${f.id}-t">
+          <h3 class="homefam__title" id="fam-${f.id}-t">${esc(f.title)}</h3>${f.note ? `<p class="homefam__note">${esc(f.note)}</p>` : ""}
+          <div class="homegrid">
           ${RUBRIQUES.filter((r) => r.fam === f.id).map((r) => {
             const [icon, short] = LOOK[r.id] || ["•", ""];
-            return `<a class="rubrow" href="#r-${r.id}" data-rub="${r.id}">
-              <span class="rubrow__icon" aria-hidden="true">${icon}</span>
-              <span class="rubrow__text"><span class="rubrow__name">${esc(r.title)}</span>${short ? `<span class="rubrow__short">${esc(short)}</span>` : ""}</span>
-              <span class="rubrow__chev" aria-hidden="true">›</span>
+            return `<a class="hometile" href="#r-${r.id}" data-rub="${r.id}" ${short ? `title="${esc(short)}"` : ""}>
+              <span class="hometile__icon" aria-hidden="true">${icon}</span>
+              <span class="hometile__name">${esc(r.title)}</span>
             </a>`;
           }).join("")}
+          </div>
         </section>`).join("")}
     </section>`;
 }

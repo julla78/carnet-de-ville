@@ -1094,3 +1094,28 @@ html.has-dialog{overflow:hidden}
 .agenda-back { display: inline-block; margin: 6px 0 2px; font-weight: 600; }
 .carte-chips { margin: 8px 0 10px; }
 .carte-more { margin-top: 10px; }
+
+/* ---------- Accueil v2.52 : carte Agenda à onglets, deux raccourcis, grille compacte ---------- */
+.envies__grid--two { margin: 12px 0 14px; }
+.envies__grid--two .envie { min-height: 76px; }
+.agcard { margin: 18px 0 8px; background: var(--surface); border-radius: 24px; padding: 14px 0 10px; box-shadow: 0 2px 12px rgba(0,0,0,.05); }
+.agcard__title { margin: 0 16px 10px; font: 800 1.25rem/1.1 var(--serif); letter-spacing: -.01em; }
+.agcard__tabs { display: flex; gap: 6px; padding: 0 12px; overflow-x: auto; }
+.agcard__tab { flex: 1 0 auto; min-height: 40px; border: 0; border-radius: 99px; padding: 8px 12px; background: #FFE3EE; color: #9C1249; font: 700 .85rem/1 var(--sans); cursor: pointer; white-space: nowrap; }
+.agcard__tab small { font-weight: 600; opacity: .8; }
+.agcard__tab[aria-selected="true"] { background: var(--hibiscus); color: #fff; }
+.agcard__tab:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
+.agcard__panel { padding: 0 12px; }
+.agcard__row { display: flex; gap: 10px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 12px 2px 8px; }
+.agcard__panel .hint { margin: 12px 4px; }
+.agcard .agenda-all { width: auto; margin: 6px 12px 2px; }
+.homefam { margin: 14px 0 0; }
+.homefam__title { margin: 0 0 8px; display: inline-block; padding: 6px 12px; border-radius: 99px; background: var(--c); color: #fff; font: 800 .92rem/1.1 var(--sans); }
+.homefam__note { margin: -2px 0 8px; font: 500 .8rem/1.35 var(--sans); color: var(--ink-soft); }
+.homegrid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.hometile { display: grid; justify-items: center; align-content: start; gap: 6px; min-height: 84px; padding: 10px 6px; border-radius: 18px; background: var(--surface); color: var(--ink); text-decoration: none; text-align: center; box-shadow: 0 1px 6px rgba(0,0,0,.05); }
+.hometile:active { background: #FFF3F7; }
+.hometile:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
+.hometile__icon { width: 38px; height: 38px; border-radius: 12px; display: grid; place-items: center; font-size: 1.2rem; background: #F6EEF2; background: color-mix(in srgb, var(--c) 14%, #fff); }
+.hometile__name { font: 700 .8rem/1.2 var(--sans); hyphens: auto; overflow-wrap: anywhere; }
+.agcard__panel[hidden] { display: none; }

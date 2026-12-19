@@ -2,7 +2,7 @@
    Point d'entrée : onglets, rubriques, rendu et navigation.
    - Barre du bas : Accueil · Chercher · Carte · Yoga · Mon Carnet (v2.51).
    - L'Agenda (#agenda) n'est plus un onglet : on l'ouvre depuis « Bientôt à New York » (Accueil).
-   - Accueil : Quoi de neuf, Boost, grille des rubriques, Envie de quoi ?
+   - Accueil : Quoi de neuf, Boost, 2 raccourcis, anglais du jour, carte Agenda, grille des rubriques.
    - Rubrique (#r-<id>) : rangée des rubriques collée en haut, puis la liste.
    Les rubriques se règlent dans js/rubriques.js.
    ========================================================================== */
@@ -19,7 +19,7 @@ import { renderYoga, bindYoga } from "./moods.js";
 import { esc, toast } from "./util.js";
 import { offerHearts } from "./store.js";
 import { renderMapView } from "./map.js";
-import { renderEnvies, bindEnvies, renderIntro } from "./envies.js";
+import { renderAgendaCard, renderShortcuts, bindEnvies, renderIntro } from "./envies.js";
 import { renderWalks, handleWalkClick, openWalk } from "./walks.js";
 import { mountHelpButton, setupUpdates } from "./help.js";
 import { setupRowFades, renderTip, bindTip } from "./hints.js";
@@ -79,7 +79,8 @@ function render(route = current) {
   }
   if (route === "agenda") { main.innerHTML = renderAgendaPage(); bindAgendaPage(main); return; }
   if (route === "accueil") {
-    main.innerHTML = `${renderNews()}${renderIntro()}${renderBoost()}${renderDayCard()}${renderTip()}${renderEnvies()}${renderGrid()}`;
+    // v2.52 (Julie : « l'accueil est fouillis ») : Boost, deux raccourcis, l'anglais du jour, la carte Agenda, les rubriques.
+    main.innerHTML = `${renderNews()}${renderIntro()}${renderBoost()}${renderShortcuts()}${renderDayCard()}${renderTip()}${renderAgendaCard()}${renderGrid()}`;
     bindBoost(main);
     bindEnvies(main, (id) => openDetail(id, onChange), () => {
       // « Quel jour, quelle heure ? » : Chercher, avec aujourd'hui et le moment présent.

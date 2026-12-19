@@ -56,7 +56,27 @@ function gfBadge(e) {
   return "";
 }
 
-/* ---------- Bandeau d'accueil ---------- */
+/* ---------- Carte Agenda de l'accueil (v2.52) ----------
+   En ce moment = éditions en cours ; Bientôt = dans les 45 jours. */
+export function agendaLists() {
+  const now = today();
+  const all = events().map((e) => ({ e, n: nextEdition(e, now) })).filter(({ n }) => n.confirmed)
+    .sort((a, b) => a.n.sort - b.n.sort);
+  return {
+    now: all.filter(({ n }) => n.ongoing),
+    soon: all.filter(({ n }) => !n.ongoing && (n.sort - now) / 86400000 <= 45),
+  };
+}
+export function eventChip({ e, n }) {
+  return `
+        <button class="strip__item event-chip" role="listitem" data-event="${esc(e.id)}">
+          <span class="strip__new ${n.ongoing ? "is-now" : ""}">${n.ongoing ? "En ce moment" : esc(shortDate(n.date.start))}</span>
+          <span class="strip__name">${esc(e.name)}</span>
+          <span class="strip__meta">${esc([SHORT[e.kind] || e.kind, e.free ? "Gratuit" : ""].filter(Boolean).join(" · "))}</span>
+        </button>`;
+}
+
+/* ---------- Bandeau d'accueil (avant v2.52) ---------- */
 export function renderAgendaStrip() {
   const now = today();
   const soon = events().map((e) => ({ e, n: nextEdition(e, now) }))
@@ -230,7 +250,7 @@ function downloadIcs(e, d) {
 /** Liaison des boutons du bandeau d'accueil. */
 export function bindAgenda(root) {
   onWishChange = null;
-  root.querySelectorAll(".strip [data-event]").forEach((b) => b.onclick = () => openEvent(b.dataset.event));
+  root.querySelectorAll(".strip [data-event], .agcard [data-event]").forEach((b) => b.onclick = () => openEvent(b.dataset.event));
 }
 
 /* ---------- Mon Carnet : événements notés ---------- */

@@ -867,9 +867,9 @@
   var kind = (p) => (p.services || []).some((s) => ["Brunch", "Caf\xE9", "Resto", "Bar"].includes(s)) || p.category === "Restaurants & Caf\xE9s" ? "manger" : p.category;
   function around(p, max = 6, limit = 10) {
     if (!p.pins?.length || p.zone === "Hors de New York") return [];
-    const near2 = allPlaces().filter((q2) => q2.id !== p.id && q2.pins?.length && !NOT_NEAR.has(q2.placeType) && !(q2.tags || []).includes("Pour les amis")).map((q2) => ({ q: q2, m: Math.min(...q2.pins.flatMap((a) => p.pins.map((b) => walkMin(a, b)))) })).filter((x) => x.m <= limit).sort((a, b) => a.m - b.m);
+    const near = allPlaces().filter((q2) => q2.id !== p.id && q2.pins?.length && !NOT_NEAR.has(q2.placeType) && !(q2.tags || []).includes("Pour les amis")).map((q2) => ({ q: q2, m: Math.min(...q2.pins.flatMap((a) => p.pins.map((b) => walkMin(a, b)))) })).filter((x) => x.m <= limit).sort((a, b) => a.m - b.m);
     const out = [], seen = /* @__PURE__ */ new Map();
-    for (const x of near2) {
+    for (const x of near) {
       const k = kind(x.q);
       if ((seen.get(k) || 0) >= 2) continue;
       seen.set(k, (seen.get(k) || 0) + 1);
@@ -1070,21 +1070,21 @@
     if (e.gf === "peu") return `<span class="badge badge--confirm">Peu d'options GF</span>`;
     return "";
   }
-  function renderAgendaStrip() {
+  function agendaLists() {
     const now = today();
-    const soon = events().map((e) => ({ e, n: nextEdition(e, now) })).filter(({ n }) => n.confirmed && (n.ongoing || (n.sort - now) / 864e5 <= 45)).sort((a, b) => a.n.sort - b.n.sort).slice(0, 4);
-    if (!events().length) return "";
+    const all = events().map((e) => ({ e, n: nextEdition(e, now) })).filter(({ n }) => n.confirmed).sort((a, b) => a.n.sort - b.n.sort);
+    return {
+      now: all.filter(({ n }) => n.ongoing),
+      soon: all.filter(({ n }) => !n.ongoing && (n.sort - now) / 864e5 <= 45)
+    };
+  }
+  function eventChip({ e, n }) {
     return `
-    <h3 class="strip__title">Bient\xF4t \xE0 New York</h3>
-    <div class="strip" role="list">
-      ${soon.map(({ e, n }) => `
         <button class="strip__item event-chip" role="listitem" data-event="${esc(e.id)}">
           <span class="strip__new ${n.ongoing ? "is-now" : ""}">${n.ongoing ? "En ce moment" : esc(shortDate(n.date.start))}</span>
           <span class="strip__name">${esc(e.name)}</span>
           <span class="strip__meta">${esc([SHORT[e.kind] || e.kind, e.free ? "Gratuit" : ""].filter(Boolean).join(" \xB7 "))}</span>
-        </button>`).join("") || `<p class="hint">Rien d'annonc\xE9 dans les semaines qui viennent : l'agenda de l'ann\xE9e montre la suite.</p>`}
-    </div>
-    <a class="btn agenda-all" href="#agenda">\u{1F4C5} Tout l'agenda de l'ann\xE9e <span aria-hidden="true">\u2192</span></a>`;
+        </button>`;
   }
   var MON2 = ["janv.", "f\xE9vr.", "mars", "avr.", "mai", "juin", "juil.", "ao\xFBt", "sept.", "oct.", "nov.", "d\xE9c."];
   var shortDate = (s) => {
@@ -1249,7 +1249,7 @@
   }
   function bindAgenda(root) {
     onWishChange = null;
-    root.querySelectorAll(".strip [data-event]").forEach((b) => b.onclick = () => openEvent(b.dataset.event));
+    root.querySelectorAll(".strip [data-event], .agcard [data-event]").forEach((b) => b.onclick = () => openEvent(b.dataset.event));
   }
   function renderEventWishes() {
     const list2 = events().filter((e) => wished(e.id)).map((e) => ({ e, n: nextEdition(e) })).sort((a, b) => a.n.sort - b.n.sort);
@@ -1520,20 +1520,18 @@
     return `
     <section class="rublist" aria-labelledby="rublist-title">
       <h2 class="section-title" id="rublist-title">Mes rubriques</h2>
-      <nav class="rublist__jump" aria-label="Aller \xE0 une famille de rubriques">
-        ${FAMILIES.map((f) => `<button class="rublist__pill rublist--${f.color}" data-jump="fam-${f.id}">${esc(f.title)}</button>`).join("")}
-      </nav>
       ${FAMILIES.map((f) => `
-        <section class="rublist__fam rublist--${f.color}" id="fam-${f.id}" aria-labelledby="fam-${f.id}-t">
-          <h3 class="rublist__title" id="fam-${f.id}-t">${esc(f.title)}</h3>${f.note ? `<p class="rublist__note">${esc(f.note)}</p>` : ""}
+        <section class="homefam rublist--${f.color}" id="fam-${f.id}" aria-labelledby="fam-${f.id}-t">
+          <h3 class="homefam__title" id="fam-${f.id}-t">${esc(f.title)}</h3>${f.note ? `<p class="homefam__note">${esc(f.note)}</p>` : ""}
+          <div class="homegrid">
           ${RUBRIQUES.filter((r) => r.fam === f.id).map((r) => {
       const [icon, short] = LOOK[r.id] || ["\u2022", ""];
-      return `<a class="rubrow" href="#r-${r.id}" data-rub="${r.id}">
-              <span class="rubrow__icon" aria-hidden="true">${icon}</span>
-              <span class="rubrow__text"><span class="rubrow__name">${esc(r.title)}</span>${short ? `<span class="rubrow__short">${esc(short)}</span>` : ""}</span>
-              <span class="rubrow__chev" aria-hidden="true">\u203A</span>
+      return `<a class="hometile" href="#r-${r.id}" data-rub="${r.id}" ${short ? `title="${esc(short)}"` : ""}>
+              <span class="hometile__icon" aria-hidden="true">${icon}</span>
+              <span class="hometile__name">${esc(r.title)}</span>
             </a>`;
     }).join("")}
+          </div>
         </section>`).join("")}
     </section>`;
   }
@@ -1620,9 +1618,9 @@
   };
   function seasonal() {
     const s = currentSeason();
-    const list2 = allPlaces().filter((p) => !p.isMine && !SKIP.has(p.placeType) && (p.seasons?.includes(s) || (p.tags || []).includes("Nouveau") || !p.seasons?.length && SEASON_TYPES[s].includes(p.placeType)));
-    const fresh = list2.filter((p) => (p.tags || []).includes("Nouveau"));
-    return { s, list: [...fresh, ...shuffle(list2.filter((p) => !fresh.includes(p)))].slice(0, 10) };
+    const list2 = allPlaces().filter((p) => !p.isMine && !SKIP.has(p.placeType) && !(p.tags || []).includes("Pour les amis") && (p.seasons?.includes(s) || !p.seasons?.length && SEASON_TYPES[s].includes(p.placeType)));
+    const strict = list2.filter((p) => p.seasons?.includes(s));
+    return { s, list: [...shuffle(strict), ...shuffle(list2.filter((p) => !strict.includes(p)))].slice(0, 10) };
   }
   function renderIntro(d = /* @__PURE__ */ new Date()) {
     let date;
@@ -1633,77 +1631,48 @@
     }
     return `<p class="intro__date">${esc(date.charAt(0).toUpperCase() + date.slice(1))}</p>`;
   }
-  var weekShift = 0;
-  var tagged = (p, t) => (p.tags || []).includes(t);
-  function weekNumber(d = /* @__PURE__ */ new Date()) {
-    return Math.floor((d - new Date(2026, 0, 5)) / 6048e5);
-  }
-  function seeded(list2, seed) {
-    let a = seed * 2654435761 >>> 0;
-    const rnd = () => {
-      a = a + 1831565813 >>> 0;
-      let t = Math.imul(a ^ a >>> 15, 1 | a);
-      t ^= t + Math.imul(t ^ t >>> 7, 61 | t);
-      return ((t ^ t >>> 14) >>> 0) / 4294967296;
-    };
-    return list2.map((x) => [rnd(), x]).sort((p, q2) => p[0] - q2[0]).map((x) => x[1]);
-  }
-  function weekPicks() {
-    const s = currentSeason();
-    const base = allPlaces().filter((p) => !p.isMine && !SKIP.has(p.placeType) && !done(p) && !tagged(p, "Pour les amis") && !tagged(p, "Incontournable") && p.placeType !== "Com\xE9die musicale" && (!p.seasons?.length || p.seasons.includes(s)));
-    const learn = base.filter((p) => p.category === "Cours & Ateliers");
-    const seed = weekNumber() * 7 + weekShift;
-    const groups = [
-      ["Apprendre", [...learn.filter((p) => tagged(p, "En s\xE9rie")), ...learn]],
-      // les cours en série comptent double
-      ["Sortir", base.filter((p) => ["Danse & Musique", "Th\xE9\xE2tre & Spectacles", "Mus\xE9es & Art", "Cin\xE9ma"].includes(p.category))],
-      ["Manger", base.filter((p) => p.category === "Restaurants & Caf\xE9s" && canEat(p))]
-    ];
-    return groups.map(([k, list2], i) => ({ k, p: seeded(list2, seed + i * 101)[0] })).filter((x) => x.p);
-  }
-  function renderWeek() {
-    const picks2 = weekPicks();
-    return `<div class="week" id="week">
-    <h3 class="strip__title">Cette semaine</h3>
-    <div class="week__list">${picks2.map(({ k, p }) => `
-      <div class="week__item">
-        <button class="pick" data-open="${esc(p.id)}">
-          <span class="kicker">${esc(k)} \xB7 ${esc(p.cuisine || p.placeType || p.category)}</span>
-          <span class="pick__name">${esc(p.name)}</span>
-          <span class="pick__meta">${esc([hoodLabel(p), p.walk103 != null ? `\u2248 ${p.walk103} min de 103 St` : ""].filter(Boolean).join(" \xB7 "))}</span>
-        </button>
-        <button class="btn btn--ghost btn--small week__plan" data-plan="${esc(p.id)}">\u{1F4C5} Je le cale</button>
-      </div>`).join("")}</div>
-    <button class="linklike week__again" data-week-again>Trois autres id\xE9es</button>
-  </div>`;
-  }
-  function plan(id) {
-    const p = allPlaces().find((x) => x.id === id);
-    if (p) openPlan({ id: p.id, name: p.name, address: p.address, hours: p.hours, details: [p.hours, p.booking].filter(Boolean).join(" \xB7 ") });
-  }
-  function renderEnvies() {
+  var agTab = null;
+  function renderAgendaCard() {
+    const { now, soon } = agendaLists();
     const { s, list: list2 } = seasonal();
-    return `
-    <section class="envies" aria-labelledby="envies-title">
-      <h2 class="section-title" id="envies-title">Envie de quoi ?</h2>
-      <div class="envies__grid">
-        <button class="envie envie--marigold" data-envie="tonight"><span class="envie__t">Ce soir \xB7 ce week-end</span><span class="envie__s">3 questions, 3 id\xE9es</span></button>
-        <button class="envie envie--hibiscus" data-envie="quand"><span class="envie__t">Quel jour, quelle heure ?</span><span class="envie__s">Jour, moment, envie : ce qui est ouvert</span></button>
-        <button class="envie envie--jade" data-envie="near"><span class="envie__t">Autour de moi</span><span class="envie__s">\xC0 moins de 15 min \xE0 pied</span></button>
-        <button class="envie envie--indigo" data-envie="friends"><span class="envie__t">Amis de passage</span><span class="envie__s">Une s\xE9lection \xE0 partager</span></button>
-      </div>
-      ${renderWeek()}
-      ${renderAgendaStrip()}
-      <h3 class="strip__title">De saison \xB7 ${esc(s.toLowerCase())}</h3>
-      <div class="strip" role="list">
-        ${list2.map((p) => `
+    const tabs2 = [
+      ["now", "En ce moment", now.length, now.map(eventChip).join("") || `<p class="hint">Rien en cours aujourd'hui : regardez \xAB Bient\xF4t \xBB.</p>`],
+      ["soon", "Bient\xF4t", soon.length, soon.slice(0, 6).map(eventChip).join("") || `<p class="hint">Rien d'annonc\xE9 dans les semaines qui viennent : l'agenda de l'ann\xE9e montre la suite.</p>`],
+      ["season", `De saison`, list2.length, list2.map((p) => `
           <button class="strip__item" role="listitem" data-open="${esc(p.id)}">
-            ${(p.tags || []).includes("Nouveau") ? `<span class="strip__new">Nouveau</span>` : ""}
             <span class="strip__name">${esc(p.name)}</span>
             <span class="strip__meta">${p.country ? flagSvg(p.country, "flag flag--chip") : ""}${esc(p.cuisine || p.placeType || p.category)}</span>
-          </button>`).join("")}
+          </button>`).join("")]
+    ];
+    const sel = agTab || (now.length ? "now" : "soon");
+    return `
+    <section class="agcard" aria-labelledby="agcard-title">
+      <h2 class="agcard__title" id="agcard-title">Agenda</h2>
+      <div class="agcard__tabs" role="tablist" aria-label="Agenda">
+        ${tabs2.map(([id, label, n]) => `<button class="agcard__tab" role="tab" id="agtab-${id}" aria-controls="agpanel-${id}" aria-selected="${id === sel}" tabindex="${id === sel ? 0 : -1}" data-agtab="${id}">${esc(label)}${id === "season" ? ` <small>${esc(s.toLowerCase())}</small>` : n ? ` <small>${n}</small>` : ""}</button>`).join("")}
       </div>
+      ${tabs2.map(([id, , , html]) => `<div class="agcard__panel" role="tabpanel" id="agpanel-${id}" aria-labelledby="agtab-${id}" ${id === sel ? "" : "hidden"}><div class="agcard__row" role="list">${html}</div></div>`).join("")}
+      <a class="btn agenda-all" href="#agenda">\u{1F4C5} Tout l'agenda de l'ann\xE9e <span aria-hidden="true">\u2192</span></a>
     </section>`;
+  }
+  function selectTab(root, id, focus) {
+    agTab = id;
+    root.querySelectorAll("[data-agtab]").forEach((t) => {
+      const on2 = t.dataset.agtab === id;
+      t.setAttribute("aria-selected", on2);
+      t.tabIndex = on2 ? 0 : -1;
+      if (on2 && focus) t.focus();
+    });
+    root.querySelectorAll(".agcard__panel").forEach((pnl) => {
+      pnl.hidden = pnl.id !== `agpanel-${id}`;
+    });
+  }
+  function renderShortcuts() {
+    return `
+    <nav class="envies__grid envies__grid--two" aria-label="Raccourcis">
+      <button class="envie envie--marigold" data-envie="tonight"><span class="envie__t">Ce soir \xB7 ce week-end</span><span class="envie__s">3 questions, 3 id\xE9es</span></button>
+      <button class="envie envie--hibiscus" data-envie="quand"><span class="envie__t">Quel jour, quelle heure ?</span><span class="envie__s">Ce qui est ouvert au bon moment</span></button>
+    </nav>`;
   }
   function openSheet2(html, bind2) {
     sheet3().innerHTML = `<div class="sheet__inner"><button class="sheet__close" data-close aria-label="Fermer">\xD7</button>${html}</div>`;
@@ -1776,53 +1745,6 @@
   function quand() {
     toSearch();
   }
-  function minutesFrom(lat, lng, p) {
-    return Math.min(...p.pins.map((x) => {
-      const dn = (x.lat - lat) * 111e3, de = (x.lng - lng) * 111e3 * Math.cos(lat * Math.PI / 180);
-      return Math.round(Math.hypot(dn, de) * 1.3 / 80);
-    }));
-  }
-  function near(origin) {
-    if (!origin) {
-      openSheet2(
-        `<span class="kicker">Autour de moi</span><h2 id="sheet-title">O\xF9 \xEAtes-vous ?</h2>
-      <p>La position reste sur ce t\xE9l\xE9phone : le calcul des distances se fait ici, rien n'est envoy\xE9.</p>
-      <div class="choices">
-        <button class="choice" data-geo>Utiliser ma position</button>
-        <button class="choice" data-home>Partir de la station 103 St</button>
-      </div>`,
-        (e) => {
-          if (e.target.closest("[data-home]")) return near({ lat: 40.7906, lng: -73.9475, label: "la station 103 St" });
-          if (!e.target.closest("[data-geo]")) return;
-          if (!navigator.geolocation) return toast("Position indisponible sur cet appareil.");
-          toast("Recherche de la position\u2026");
-          navigator.geolocation.getCurrentPosition(
-            (pos) => near({ lat: pos.coords.latitude, lng: pos.coords.longitude, label: "votre position" }),
-            () => toast("Position refus\xE9e ou indisponible : essayez \xAB Partir de la station 103 St \xBB."),
-            { enableHighAccuracy: false, timeout: 1e4, maximumAge: 3e5 }
-          );
-        }
-      );
-      return;
-    }
-    const list2 = allPlaces().filter((p) => p.pins?.length && !SKIP.has(p.placeType)).map((p) => ({ p, m: minutesFrom(origin.lat, origin.lng, p) })).filter((x) => x.m <= 15).sort((a, b) => a.m - b.m);
-    openSheet2(
-      `<span class="kicker">Autour de ${esc(origin.label)}</span>
-    <h2 id="sheet-title">\xC0 moins de 15 min \xE0 pied</h2>
-    <p class="hint">Horaires affich\xE9s pour v\xE9rifier avant d'y aller ; les temps de marche sont approximatifs.</p>
-    <ul class="near">${list2.map(({ p, m }) => `
-      <li><button class="near__item" data-open="${esc(p.id)}">
-        <span class="near__min">${m}<small>min</small></span>
-        <span><span class="pick__name">${esc(p.name)}</span>
-        <span class="pick__meta">${esc([p.cuisine || p.placeType, done(p) ? "d\xE9j\xE0 fait" : "jamais test\xE9"].filter(Boolean).join(" \xB7 "))}</span>
-        ${p.hours ? `<span class="hint">${esc(p.hours)}</span>` : ""}</span>
-      </button></li>`).join("") || `<li class="empty">Rien \xE0 moins de 15 min ici : la vue Carte montre les adresses les plus proches.</li>`}</ul>`,
-      (e) => {
-        const o = e.target.closest("[data-open]");
-        if (o) openPlace(o.dataset.open);
-      }
-    );
-  }
   function isFriendPick(id) {
     return carnet.friends?.includes(id);
   }
@@ -1830,32 +1752,6 @@
     carnet.friends ||= [];
     carnet.friends = isFriendPick(id) ? carnet.friends.filter((x) => x !== id) : [...carnet.friends, id];
     save();
-  }
-  function friends() {
-    carnet.friends ||= [];
-    const all = allPlaces();
-    const chosen = carnet.friends.map((id) => all.find((p) => p.id === id)).filter(Boolean);
-    const ideas = all.filter((p) => !isFriendPick(p.id) && (p.tags || []).some((t) => ["Amis en visite", "Typique NY", "Entre amis", "Entre potes", "Jazz", "Th\xE9\xE2tre"].includes(t))).slice(0, 8);
-    openSheet2(
-      `<span class="kicker">Amis de passage</span>
-    <h2 id="sheet-title">La s\xE9lection \xE0 partager</h2>
-    <p class="hint">Ajoutez un lieu depuis sa fiche (\xAB Pour les amis de passage \xBB) ou ci-dessous.</p>
-    <ul class="link-list">${chosen.map((p) => `<li><span>${esc(p.name)}</span><button class="btn btn--ghost btn--small" data-del="${esc(p.id)}" aria-label="Retirer">\xD7</button></li>`).join("") || `<li class="hint">S\xE9lection vide pour l'instant.</li>`}</ul>
-    ${chosen.length ? `<div class="btn-row"><button class="btn btn--primary btn--small" data-share>Partager la s\xE9lection</button><button class="btn btn--ghost btn--small" data-copy>Copier le texte</button></div>` : ""}
-    <h3 class="strip__title">Id\xE9es qui plaisent aux visiteurs</h3>
-    <div class="choices">${ideas.map((p) => `<button class="choice choice--small" data-add="${esc(p.id)}">+ ${esc(p.name)}</button>`).join("")}</div>`,
-      (e) => {
-        const add = e.target.closest("[data-add]"), del = e.target.closest("[data-del]");
-        if (add || del) {
-          toggleFriendPick((add || del).dataset.add || (add || del).dataset.del);
-          return friends();
-        }
-        const text = chosen.map((p) => `\u2022 ${p.name}${p.address ? ` : ${p.address}` : ""}
-  ${mapsUrl(p.mapsQuery || p.address || p.name)}`).join("\n");
-        if (e.target.closest("[data-share]")) return shareText({ title: "Mes adresses New York", text });
-        if (e.target.closest("[data-copy]")) return copyText("Mes adresses New York\n" + text, "S\xE9lection copi\xE9e");
-      }
-    );
   }
   function renderPassport() {
     const all = allPlaces();
@@ -1887,17 +1783,21 @@
   function bindEnvies(root, open, search) {
     openPlace = open;
     if (search) toSearch = search;
+    root.querySelectorAll("[data-envie]").forEach((b) => b.onclick = () => ({ tonight, quand })[b.dataset.envie]());
     bindAgenda(root);
-    root.querySelectorAll("[data-envie]").forEach((b) => b.onclick = () => ({ tonight, quand, near, friends })[b.dataset.envie]());
-    const week = root.querySelector("#week");
-    if (week) week.addEventListener("click", (e) => {
-      const pl = e.target.closest("[data-plan]");
-      if (pl) return plan(pl.dataset.plan);
-      if (e.target.closest("[data-week-again]")) {
-        weekShift += 1;
-        week.outerHTML = renderWeek();
-        bindEnvies(root, openPlace, toSearch);
-      }
+    const card4 = root.querySelector(".agcard");
+    if (!card4) return;
+    card4.addEventListener("click", (e) => {
+      const t = e.target.closest("[data-agtab]");
+      if (t) selectTab(card4, t.dataset.agtab);
+    });
+    card4.addEventListener("keydown", (e) => {
+      const t = e.target.closest("[data-agtab]");
+      if (!t || !["ArrowLeft", "ArrowRight"].includes(e.key)) return;
+      const all = [...card4.querySelectorAll("[data-agtab]")];
+      const i = (all.indexOf(t) + (e.key === "ArrowRight" ? 1 : all.length - 1)) % all.length;
+      selectTab(card4, all[i].dataset.agtab, true);
+      e.preventDefault();
     });
   }
 
@@ -2034,13 +1934,13 @@
   var FRIENDS_TYPES = ["Bar musical", "Bar \xE0 cocktails", "Bar", "Bar \xE0 vin", "Stand-up & com\xE9die", "Pique-nique", "Danse & musique live", "Com\xE9die musicale", "Match de basket", "Match de baseball", "Th\xE9\xE2tre immersif"];
   var has3 = (p, ...t) => (p.tags || []).some((x) => t.includes(x));
   var solo = (p) => has3(p, "Seule", "Cocon", "Travailler") || SOLO_TYPES.includes(p.placeType) || p.category === "Cours & Ateliers" || p.category === "Cin\xE9ma" || p.category === "Travailler";
-  var friends2 = (p) => has3(p, "Entre amies", "Entre amis", "Amis en visite", "Amis de passage", "Soir\xE9e") || FRIENDS_TYPES.includes(p.placeType) || (p.services || []).some((x) => x === "Resto" || x === "Bar" || x === "Brunch");
+  var friends = (p) => has3(p, "Entre amies", "Entre amis", "Amis en visite", "Amis de passage", "Soir\xE9e") || FRIENDS_TYPES.includes(p.placeType) || (p.services || []).some((x) => x === "Resto" || x === "Bar" || x === "Brunch");
   var noBooking = (p) => NO_BOOKING.test(p.booking || "") && !MUST_BOOK.test(p.booking || "");
   function keep(p, { zone = "all", price = "all", trip = "all", inout = "all", who = "all", nobook = false, eat = false }) {
     if (inout === "in" && p.shelter !== "abri") return false;
     if (inout === "out" && !["dehors", "mixte"].includes(p.shelter)) return false;
     if (who === "solo" && !solo(p)) return false;
-    if (who === "friends" && !friends2(p)) return false;
+    if (who === "friends" && !friends(p)) return false;
     if (nobook && !noBooking(p)) return false;
     if (eat && (p.services?.length || p.category === "Restaurants & Caf\xE9s") && !canEat(p)) return false;
     if (zone !== "all" && p.zone !== zone) return false;
@@ -12452,8 +12352,8 @@
     requestAnimationFrame(() => {
       big.invalidateSize();
       const onlyTrips = list2.every((p) => p.zone === "Hors de New York");
-      const near2 = pts.filter(([lat, lng]) => lat >= 40.49 && lat <= 41.55 && lng >= -74.27 && lng <= -73.7);
-      const fit = onlyTrips || !near2.length ? pts : near2;
+      const near = pts.filter(([lat, lng]) => lat >= 40.49 && lat <= 41.55 && lng >= -74.27 && lng <= -73.7);
+      const fit = onlyTrips || !near.length ? pts : near;
       if (aroundHome || !fit.length) big.setView(HOME2, 15);
       else big.fitBounds(fit, { padding: [28, 28], maxZoom: 16 });
     });
@@ -15081,7 +14981,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
       return;
     }
     if (route === "accueil") {
-      main.innerHTML = `${renderNews()}${renderIntro()}${renderBoost()}${renderDayCard()}${renderTip()}${renderEnvies()}${renderGrid()}`;
+      main.innerHTML = `${renderNews()}${renderIntro()}${renderBoost()}${renderShortcuts()}${renderDayCard()}${renderTip()}${renderAgendaCard()}${renderGrid()}`;
       bindBoost(main);
       bindEnvies(main, (id) => openDetail(id, onChange), () => {
         Object.assign(filtersOf("chercher"), { day: "0", mom: momentNow(), view: "list" });
