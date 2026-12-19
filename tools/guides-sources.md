@@ -35,7 +35,7 @@ ActuaLitté (classement Edistat), Babelio, NYPL Best Books 2026 (Libby jusqu'au
 carte NYPL (résidents, travailleurs et étudiants de l'État), Le Temps, Wikipédia
 (Le Monde, 100 livres du siècle).
 
-## Cuisiner
+## Cuisiner (rubrique retirée le 19 déc. à la demande de Julie)
 Marmiton, Ricardo (catégorie 30 minutes), Chocolate & Zucchini (version française),
 David Lebovitz « American baking » (farines, beurre, crème, levures), Jacques Pépin
 Foundation, RecipeTin Eats, Just One Cookbook, Hot Thai Kitchen, The Woks of Life,

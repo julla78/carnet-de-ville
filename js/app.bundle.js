@@ -1514,7 +1514,6 @@
       match: (p) => cat(p, "Librairies, Papeterie & Cadeaux") || type(p, "Friperie & vintage", "D\xE9guisements", "March\xE9 aux puces", "Grand magasin", "D\xE9co & maison", "Ustensiles de cuisine")
     },
     { id: "fetes", fam: "vivre", title: "F\xEAtes & rituels", lede: "Les f\xEAtes que vivent les Am\xE9ricains, et comment les New-Yorkais les c\xE9l\xE8brent.", rituals: true },
-    { id: "cuisiner", fam: "vivre", title: "Cuisiner", lede: "Des sites de recettes fiables : cuisine fran\xE7aise, d\xEEners rapides, \xE9quivalences avec les ingr\xE9dients d'ici, \xE9pices du monde et, si besoin, sans gluten.", guide: "cuisiner", kw: "cuisine recettes \xE9pices farine cr\xE8me sans gluten" },
     { id: "travail", fam: "vivre", title: "Productivit\xE9", lede: "Les th\xE9ories pour s'organiser, se concentrer, passer \xE0 l'action, finir sa journ\xE9e et apprendre, en cartes \xE0 retourner : d'abord ce que la recherche valide, puis des m\xE9thodes \xE0 tester sur soi.", guide: "travail", kw: "productivit\xE9 travail organisation eisenhower pareto concentration procrastination m\xE9moire r\xE9vision" },
     {
       id: "travailler",
@@ -1600,7 +1599,6 @@
     voyage: ["\u2708\uFE0F", "O\xF9 partir au soleil, ma valise"],
     lire: ["\u{1F4DA}", "Romans en anglais et en fran\xE7ais, jeunesse"],
     travail: ["\u{1F5C2}\uFE0F", "S'organiser, se concentrer, retenir"],
-    cuisiner: ["\u{1F373}", "Recettes rapides, fran\xE7aises, \xE9pices"],
     dormir: ["\u{1F319}", "Rythme, sommeil, m\xE9ditation"],
     boussole: ["\u{1F9ED}", "S'affirmer, oser, petits bonheurs"],
     fetes: ["\u{1F389}", "Les f\xEAtes am\xE9ricaines, mois par mois"],
@@ -3126,204 +3124,6 @@
       <p class="gmore">Lire avec d'autres : ${rub("rencontres", "Rencontres")} (lectures partag\xE9es) \xB7 Librairies : ${rub("shopping", "Shopping")}</p>`
     }
   ];
-  var CUISINER = [
-    {
-      id: "francaise",
-      label: "Cuisine fran\xE7aise",
-      html: () => `
-      ${intro("Les classiques, la cuisine de tous les jours et les desserts, par des sites qui testent leurs recettes.")}
-      ${sites([
-        {
-          name: "Marmiton",
-          tag: "La plus grande base de recettes en fran\xE7ais",
-          lang: "en fran\xE7ais",
-          url: "https://www.marmiton.org/",
-          tone: "hibiscus",
-          points: ["Des dizaines de milliers de recettes not\xE9es par les lecteurs : prendre celles qui ont beaucoup d'avis."]
-        },
-        {
-          name: "Ricardo",
-          tag: "Le chef qu\xE9b\xE9cois, recettes test\xE9es",
-          lang: "fran\xE7ais et anglais",
-          url: "https://www.ricardocuisine.com/",
-          tone: "jade",
-          points: ["Ingr\xE9dients et mesures d'Am\xE9rique du Nord : tout se trouve au supermarch\xE9 d'ici.", "Une cat\xE9gorie \xAB 30 minutes \xBB pour les soirs de semaine."]
-        },
-        {
-          name: "Chocolate & Zucchini",
-          tag: "Une cuisini\xE8re parisienne, depuis 2003",
-          lang: "fran\xE7ais et anglais",
-          url: "https://cnz.to/vf/",
-          tone: "marigold",
-          points: ["Cuisine de march\xE9, simple et de saison, chaque recette dans les deux langues."]
-        },
-        {
-          name: "David Lebovitz",
-          tag: "Un p\xE2tissier am\xE9ricain install\xE9 \xE0 Paris",
-          lang: "en anglais",
-          url: "https://www.davidlebovitz.com/",
-          tone: "indigo",
-          points: ["P\xE2tisseries et plats fran\xE7ais expliqu\xE9s avec les mesures et les ingr\xE9dients am\xE9ricains."]
-        },
-        {
-          name: "Jacques P\xE9pin : Cooking at Home",
-          tag: "Le grand chef, en vid\xE9os courtes et gratuites",
-          lang: "en anglais",
-          url: "https://jp.foundation/video-series/jacques-at-home-2020",
-          tone: "hibiscus",
-          points: ["Omelette, poulet r\xF4ti, tartes : les gestes de base de la cuisine fran\xE7aise, film\xE9s dans sa cuisine am\xE9ricaine."]
-        }
-      ])}`
-    },
-    {
-      id: "vite",
-      label: "Vite fait",
-      html: () => `
-      ${intro("Des d\xEEners pr\xEAts en 15 \xE0 30 minutes, avec des recettes fiables.")}
-      ${sites([
-        {
-          name: "Ricardo : recettes en 30 minutes",
-          tag: "Les soirs de semaine",
-          lang: "fran\xE7ais et anglais",
-          url: "https://www.ricardocuisine.com/en/articles/recipes/2285-10-ricardo-staff-approved-dinners-you-can-make-in-30-minutes-or-less",
-          tone: "jade",
-          points: ["Les d\xEEners pr\xE9f\xE9r\xE9s de l'\xE9quipe, pr\xEAts en 30 minutes ou moins."]
-        },
-        {
-          name: "RecipeTin Eats",
-          tag: "Plus de 1 500 recettes gratuites, cuisines du monde",
-          lang: "en anglais",
-          url: "https://www.recipetineats.com/",
-          tone: "marigold",
-          points: ["Rubriques \xAB Quick & Easy \xBB et repas en 15 minutes ; tha\xEF, vietnamien, japonais, fran\xE7ais, italien, mexicain\u2026"]
-        },
-        {
-          name: "Just One Cookbook",
-          tag: "La cuisine japonaise de tous les jours",
-          lang: "en anglais",
-          url: "https://www.justonecookbook.com/",
-          tone: "indigo",
-          points: ["Une rubrique \xAB moins de 30 minutes \xBB, avec photos de chaque \xE9tape et vid\xE9os."]
-        }
-      ])}`
-    },
-    {
-      id: "ingredients",
-      label: "Ingr\xE9dients d'ici",
-      html: () => `
-      ${intro("Faire une recette europ\xE9enne avec ce qu'on trouve dans un supermarch\xE9 new-yorkais.")}
-      ${tips({
-        title: "Les \xE9quivalences",
-        items: [
-          "<strong>Farine T45 ou T55</strong> : la farine europ\xE9enne est plus fine et moins riche en prot\xE9ines, plus proche de la <em>cake flour</em> ou de la <em>pastry flour</em>. L'<em>all-purpose flour (unbleached)</em> convient \xE0 presque tout ; la p\xE2te est juste un peu plus ferme. La T65 correspond \xE0 l'<em>all-purpose</em>.",
-          "<strong>Beurre</strong> : le beurre am\xE9ricain est un peu moins gras. Pour les p\xE2tisseries et les sauces, prendre un <em>European-style butter</em> (souvent baratt\xE9 \xE0 partir de cr\xE8me matur\xE9e).",
-          "<strong>Cr\xE8me liquide enti\xE8re</strong> : <em>heavy cream</em>, plus riche (environ 36 % contre 30 %), elle monte tr\xE8s bien en chantilly.",
-          "<strong>Cr\xE8me fra\xEEche</strong> : vendue telle quelle chez les fromagers et chez Whole Foods. Sinon, la faire : de la <em>heavy cream</em> avec une cuill\xE8re de <em>buttermilk</em>, couverte, 12 \xE0 24 heures \xE0 temp\xE9rature ambiante.",
-          "<strong>Fromage blanc</strong> : <em>fromage blanc</em> de Vermont Creamery, ou un yaourt grec nature. <strong>Lait ribot</strong> : <em>buttermilk</em>.",
-          "<strong>Levure chimique</strong> : <em>baking powder</em>. <strong>Bicarbonate</strong> : <em>baking soda</em>. <strong>Ma\xEFzena</strong> : <em>cornstarch</em>. <strong>Sucre glace</strong> : <em>powdered</em> ou <em>confectioners' sugar</em>. <strong>Cassonade</strong> : <em>light brown sugar</em>, le plus proche.",
-          "<strong>Mesures</strong> : les recettes d'ici comptent en <em>cups</em> ; le tableau de King Arthur donne le poids en grammes de chaque ingr\xE9dient. Four : 180 \xB0C = 350 \xB0F, 200 \xB0C = 400 \xB0F, 220 \xB0C = 425 \xB0F."
-        ],
-        src: `<a href="https://www.davidlebovitz.com/american-baking/" target="_blank" rel="noopener noreferrer">David Lebovitz</a>, <a href="https://murrayscheese.com/dp/vermont-creamery-creme-fraiche" target="_blank" rel="noopener noreferrer">Murray's Cheese</a>, <a href="https://smittenkitchen.com/2010/04/make-your-own-creme-fraiche/" target="_blank" rel="noopener noreferrer">Smitten Kitchen</a>.`
-      })}
-      ${sites([
-        {
-          name: "King Arthur : poids des ingr\xE9dients",
-          tag: "Cups et cuill\xE8res converties en grammes",
-          lang: "en anglais",
-          url: "https://www.kingarthurbaking.com/learn/ingredient-weight-chart",
-          tone: "jade",
-          points: ["Le tableau de r\xE9f\xE9rence du plus ancien meunier am\xE9ricain."]
-        }
-      ])}
-      <h4 class="gsub">O\xF9 les trouver</h4>
-      <div class="gpicks">
-        ${fiche("r154", "Fairway Market (86th St)", "Grand supermarch\xE9, fromages et \xE9picerie fine")}
-        ${fiche("r096", "Kalustyan's", "\xC9pices, farines, produits de 80 pays")}
-      </div>
-      <p class="gmore">Plus d'adresses : ${rub("courses", "Courses & march\xE9s")}</p>`
-    },
-    {
-      id: "epices",
-      label: "\xC9pices du monde",
-      html: () => `
-      ${intro("Cuisiner avec des \xE9pices : les meilleurs sites par cuisine, et o\xF9 acheter \xE0 New York.")}
-      ${sites([
-        {
-          name: "Ottolenghi",
-          tag: "Moyen-Orient, l\xE9gumes et \xE9pices",
-          lang: "en anglais",
-          url: "https://ottolenghi.co.uk/blogs/stories/ottolenghi-pantry",
-          tone: "hibiscus",
-          points: ["Des recettes autour des \xE9pices et condiments du chef (sumac, za'atar, harissa\u2026), et beaucoup de l\xE9gumes."]
-        },
-        {
-          name: "Hot Thai Kitchen",
-          tag: "Cuisine tha\xEFe, par la cheffe Pailin",
-          lang: "en anglais",
-          url: "https://hot-thai-kitchen.com/",
-          tone: "jade",
-          points: ["Currys, nouilles, salades, avec une vid\xE9o pour chaque recette."]
-        },
-        {
-          name: "The Woks of Life",
-          tag: "Cuisine chinoise, recettes d'une famille",
-          lang: "en anglais",
-          url: "https://thewoksoflife.com/",
-          tone: "marigold",
-          points: ["Saut\xE9s, raviolis, sauces : recettes test\xE9es, ingr\xE9dients expliqu\xE9s."]
-        },
-        {
-          name: "Maangchi",
-          tag: "Cuisine cor\xE9enne",
-          lang: "en anglais",
-          url: "https://www.maangchi.com/",
-          tone: "indigo",
-          points: ["Kimchi, japchae, tteokbokki, avec vid\xE9os."]
-        },
-        {
-          name: "RecipeTin Eats",
-          tag: "Tha\xEF, vietnamien, indien, mexicain\u2026",
-          lang: "en anglais",
-          url: "https://www.recipetineats.com/",
-          tone: "hibiscus",
-          points: ["Recettes du monde entier, test\xE9es, faciles \xE0 suivre."]
-        },
-        {
-          name: "Burlap & Barrel",
-          tag: "\xC9pices d'origine unique, maison new-yorkaise",
-          lang: "en anglais",
-          url: "https://www.burlapandbarrel.com",
-          tone: "jade",
-          points: ["Achet\xE9es directement aux producteurs, livr\xE9es \xE0 domicile."]
-        }
-      ])}
-      <div class="gpicks">${fiche("r096", "Kalustyan's (Murray Hill)", "La caverne aux \xE9pices de New York, depuis 1944")}</div>`
-    },
-    {
-      id: "sans-gluten",
-      label: "Sans gluten",
-      html: () => `
-      ${intro("Si besoin : des recettes sans gluten test\xE9es.")}
-      ${sites([
-        {
-          name: "King Arthur : recettes sans gluten",
-          tag: "Pain, g\xE2teaux, p\xE2tes \xE0 tarte",
-          lang: "en anglais",
-          url: "https://www.kingarthurbaking.com/search?query=gluten-free",
-          tone: "jade",
-          points: ["Recettes test\xE9es avec leur propre m\xE9lange de farines sans gluten, ou d'autres."]
-        },
-        {
-          name: "Ricardo : sans gluten",
-          tag: "Des plats de tous les jours",
-          lang: "fran\xE7ais et anglais",
-          url: "https://www.ricardocuisine.com/",
-          tone: "marigold",
-          points: ["Chercher \xAB sans gluten \xBB dans le site : plats, desserts et pains."]
-        }
-      ])}`
-    }
-  ];
   var PUB = (url, label) => `<a href="${url}" target="_blank" rel="noopener noreferrer">${label}</a>`;
   var BOUSSOLE_TOP = [
     {
@@ -3785,7 +3585,7 @@
       ])}`
     }
   ];
-  var GUIDES = { dormir: DORMIR, lire: LIRE, cuisiner: CUISINER, boussole: [...BOUSSOLE_TOP, ...OSER], travail: TRAVAIL };
+  var GUIDES = { dormir: DORMIR, lire: LIRE, boussole: [...BOUSSOLE_TOP, ...OSER], travail: TRAVAIL };
   var current = {};
   var REPERES = [
     ["lever", "Lever"],
@@ -15055,10 +14855,6 @@ Ce qui n'y figure pas sera perdu.`)) return;
     `<p>Rubrique \xAB Lire \xBB (famille D\xE9couvrir). Le bandeau en haut change de partie : <strong>Incontournables</strong>, <strong>Les plus lus</strong>, <strong>Nouveaut\xE9s</strong>, <strong>Livres jeunesse par \xE2ge</strong> (des livres en fran\xE7ais pour enfants et ados) et <strong>Emprunter \xE0 NY</strong> (carte gratuite de la biblioth\xE8que, livres num\xE9riques). Touchez un site pour l'ouvrir.</p>`
   )}
     ${q(
-    "Trouver une recette rapide, ou remplacer un ingr\xE9dient introuvable ?",
-    `<p>Rubrique \xAB Cuisiner \xBB (famille Vivre ici) : <strong>Vite fait</strong> pour les d\xEEners en 30 minutes, <strong>Ingr\xE9dients d'ici</strong> pour les \xE9quivalences (farine, beurre, cr\xE8me, levure, mesures en <em>cups</em>, degr\xE9s du four) et les adresses o\xF9 les trouver, <strong>\xC9pices du monde</strong> pour les cuisines tha\xEFe, chinoise, cor\xE9enne, du Moyen-Orient\u2026</p>`
-  )}
-    ${q(
     "Mieux dormir, m\xE9diter, garder un rythme r\xE9gulier ?",
     `<p>Rubrique \xAB Dormir et apaiser le stress \xBB (famille Prendre soin de moi) : un rythme r\xE9gulier, mieux dormir, m\xE9diter (un centre \xE0 Midtown et des cours gratuits en ligne) et des exercices pour apaiser les pens\xE9es qui tournent. Chaque conseil cite sa source officielle.</p><p>\xAB Mes rep\xE8res \xBB : choisissez une heure pour le lever, le premier \xE9change avec quelqu'un, le d\xE9but de journ\xE9e, le d\xEEner et le coucher, puis cochez le soir ceux qui ont \xE9t\xE9 tenus. Les points des sept derniers jours restent sur ce t\xE9l\xE9phone (et dans la sauvegarde), sans score.</p>`
   )}
@@ -16682,7 +16478,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
   var TABS = ["accueil", "chercher", "carte", "yoga", "carnet"];
   var CARTE = { title: "Carte", groups: [], match: () => true, mapOnly: true };
   var PARENT2 = { agenda: "accueil" };
-  var OLD = { explorer: "accueil", theatre: "r-spectacles", balades: "r-balades", local: "r-quartier" };
+  var OLD = { explorer: "accueil", theatre: "r-spectacles", balades: "r-balades", local: "r-quartier", "r-cuisiner": "accueil" };
   var filters = {};
   var current2 = "accueil";
   var cfg = null;

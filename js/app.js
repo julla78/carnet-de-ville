@@ -44,7 +44,7 @@ const CARTE = { title: "Carte", groups: [], match: () => true, mapOnly: true };
 /** Pages hors barre du bas : quel onglet allumer. */
 const PARENT = { agenda: "accueil" };
 /** Anciennes adresses (#explorer, #theatre…) : on les redirige. */
-const OLD = { explorer: "accueil", theatre: "r-spectacles", balades: "r-balades", local: "r-quartier" };
+const OLD = { explorer: "accueil", theatre: "r-spectacles", balades: "r-balades", local: "r-quartier", "r-cuisiner": "accueil" };
 
 const filters = {};
 let current = "accueil";
