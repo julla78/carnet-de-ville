@@ -62,6 +62,9 @@ export function pick(list) {
 
 /** Plusieurs idées séparées par « ; » (hors parenthèses) : une puce par idée.
     Une seule idée : le texte tel quel. Tout passe par esc(). */
+/** Typographie française : espace insécable avant « : ; ? ! » et dans « », pour qu'un signe ne parte jamais seul à la ligne. */
+export const nbsp = (html) => html.replace(/ ([:;?!»])/g, "\u00a0$1").replace(/« /g, "«\u00a0");
+
 export function bullets(value) {
   const s = String(value ?? "").trim();
   const parts = [];
@@ -73,6 +76,6 @@ export function bullets(value) {
   }
   parts.push(cur);
   const items = parts.map((x) => x.trim().replace(/\.$/, "")).filter(Boolean);
-  if (items.length < 2) return esc(s);
-  return `<ul class="bullets">${items.map((x) => `<li>${esc(x.charAt(0).toUpperCase() + x.slice(1))}</li>`).join("")}</ul>`;
+  if (items.length < 2) return nbsp(esc(s));
+  return `<ul class="bullets">${items.map((x) => `<li>${nbsp(esc(x.charAt(0).toUpperCase() + x.slice(1)))}</li>`).join("")}</ul>`;
 }

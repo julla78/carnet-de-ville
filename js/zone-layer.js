@@ -103,6 +103,11 @@ export function drawZones(map, lang = "fr") {
   map.whenReady(sync);
 }
 
+/** Contenu de la légende (aussi repris tel quel dans la FAQ, js/help.js). */
+export const legendHTML = (lang = "fr") => `<span class="map-legend__item"><span class="map-legend__danger" aria-hidden="true"><b>!</b></span><span>${tr(lang, "<strong>À éviter</strong> le soir et la nuit", "<strong>Avoid</strong> in the evening and at night")}</span></span>
+    <span class="map-legend__item"><span class="map-legend__crowd" aria-hidden="true"></span><span>${tr(lang, "<strong>Zone très fréquentée</strong>, sans danger", "<strong>Very busy</strong>, safe")}</span></span>
+    ${lang === "fr" ? `<span class="map-legend__item"><span class="map-legend__badge" aria-hidden="true">${CROWD_SVG}</span><span><strong>Lieu très fréquenté</strong> (sur le pin)</span></span>` : ""}`;
+
 /** Légende SOUS la carte (hors de la carte, pour ne rien cacher), toujours visible.
     Un élément par ligne, pastille à gauche : jamais de retour à la ligne au milieu
     d'un élément sur iPhone étroit (styles : fin de css/styles.css, « Cartes v2.42 »). */
@@ -112,9 +117,7 @@ export function addLegend(map, { lang = "fr" } = {}) {
   if (prev && prev.classList.contains("map-legend")) prev.remove(); // carte redessinée
   const box = document.createElement("div");
   box.className = "map-legend";
-  box.innerHTML = `<span class="map-legend__item"><span class="map-legend__danger" aria-hidden="true"><b>!</b></span><span>${tr(lang, "<strong>À éviter</strong> le soir et la nuit", "<strong>Avoid</strong> in the evening and at night")}</span></span>
-    <span class="map-legend__item"><span class="map-legend__crowd" aria-hidden="true"></span><span>${tr(lang, "<strong>Zone très fréquentée</strong>, sans danger", "<strong>Very busy</strong>, safe")}</span></span>
-    ${lang === "fr" ? `<span class="map-legend__item"><span class="map-legend__badge" aria-hidden="true">${CROWD_SVG}</span><span><strong>Lieu très fréquenté</strong> (sur le pin)</span></span>` : ""}`;
+  box.innerHTML = legendHTML(lang);
   el.insertAdjacentElement("afterend", box);
   map.on("unload", () => box.remove());
   addFullscreen(map, box, lang);
