@@ -3,7 +3,7 @@
    - la date du jour à New York ;
    - quatre raccourcis colorés (choix de Julie) : Cette semaine (agenda des 7 jours +
      3 idées « Je le cale »), À venir (agenda des semaines suivantes), De saison,
-     J'ai de la visite (famille « Faire visiter New York ») ; la liste s'ouvre dessous ;
+     (v2.57.1 : J'ai de la visite retiré, demande de Julie) ; la liste s'ouvre dessous, en colonne ;
    - la sélection « Amis de passage » (ouverte depuis « Faire visiter New York ») ;
    - le passeport de Mon Carnet.
    Retirés : Ce soir, Quel jour quelle heure (= Chercher), Autour de moi (= onglet Carte),
@@ -40,7 +40,7 @@ function seasonal() {
     (p.seasons?.includes(s) || (!p.seasons?.length && SEASON_TYPES[s].includes(p.placeType))));
   // D'abord les adresses vraiment saisonnières (champ seasons), puis les types de lieux de la saison.
   const strict = list.filter((p) => p.seasons?.includes(s));
-  return { s, list: [...shuffle(strict), ...shuffle(list.filter((p) => !strict.includes(p)))].slice(0, 10) };
+  return { s, list: [...shuffle(strict), ...shuffle(list.filter((p) => !strict.includes(p)))].slice(0, Math.max(20, strict.length)) }; // v2.56.1 : liste verticale complète
 }
 
 /* ---------- Date en haut de l'accueil (v2.20) : le jour à New York, rien d'autre. ---------- */
@@ -102,9 +102,9 @@ function plan(id) {
 }
 
 /* ---------- Quatre raccourcis colorés + la liste qui s'ouvre dessous (v2.52) ----------
-   Choix de Julie : Cette semaine, À venir, De saison, J'ai de la visite.
+   Choix de Julie : Cette semaine, À venir, De saison (J'ai de la visite retiré en v2.57.1).
    Les trois premiers ouvrent leur liste juste en dessous (pas de doublon avec un
-   bandeau Agenda) ; « J'ai de la visite » mène à la famille « Faire visiter New York ». */
+   bandeau Agenda). */
 let agTab = "week";
 const DAY = 86400000;
 function panelHtml(id) {
@@ -117,7 +117,7 @@ function panelHtml(id) {
   }
   if (id === "soon") {
     const evs = soon.filter((x) => inDays(x) > 7);
-    return `<div class="strip" role="list" aria-label="Événements des semaines qui viennent">${evs.slice(0, 6).map(eventChip).join("") || `<p class="hint">Rien d'annoncé dans les semaines qui viennent : l'agenda de l'année montre la suite.</p>`}</div>
+    return `<div class="strip" role="list" aria-label="Événements des semaines qui viennent">${evs.map(eventChip).join("") || `<p class="hint">Rien d'annoncé dans les semaines qui viennent : l'agenda de l'année montre la suite.</p>`}</div>
       `;
   }
   const { s, list } = seasonal();
@@ -134,12 +134,12 @@ const SHORTCUTS = [
 ];
 export function renderShortcuts() {
   return `
-    <section class="homeshort" aria-label="Raccourcis">
-      <div class="envies__grid" role="tablist" aria-label="Que faire ?">
+    <section class="homeshort" id="homeshort" aria-label="Raccourcis">
+      <div class="envies__grid envies__grid--three" role="tablist" aria-label="Que faire ?">
         ${SHORTCUTS.map(([id, t, sub, c]) => `<button class="envie envie--${c}" role="tab" id="hs-${id}" aria-controls="hs-panel" aria-selected="${id === agTab}" tabindex="${id === agTab ? 0 : -1}" data-agtab="${id}"><span class="envie__t">${esc(t)}</span><span class="envie__s">${esc(sub)}</span></button>`).join("")}
-        <button class="envie envie--indigo envie--go" data-jump="fam-visite"><span class="envie__t">J'ai de la visite <span aria-hidden="true">↗</span></span><span class="envie__s">Programme, monuments, quartiers</span></button>
       </div>
       <div class="homeshort__panel homeshort__panel--${(SHORTCUTS.find(([id]) => id === agTab) || SHORTCUTS[0])[3]}" id="hs-panel" role="tabpanel" aria-labelledby="hs-${agTab}">${panelHtml(agTab)}</div>
+      <button type="button" class="linklike homeshort__up" data-part="homeshort">↑ Revenir aux encadrés</button>
       <a class="btn agenda-all" href="#agenda">📅 Tout l'agenda de l'année <span aria-hidden="true">→</span></a>
     </section>`;
 }
