@@ -88,7 +88,26 @@ export function sanitizeCarnet(raw) {
   if ("myVideos" in c) out.myVideos = (Array.isArray(c.myVideos) ? c.myVideos : []).map(obj)
     .map((v) => ({ title: str(v.title, 300), url: str(v.url, 1000) })).filter((v) => v.url);
   if ("english" in c) out.english = sanitizeEnglish(c.english);
+  if ("voyage" in c) out.voyage = sanitizeVoyage(c.voyage);
   out.updatedAt = typeof c.updatedAt === "string" && !Number.isNaN(Date.parse(c.updatedAt)) ? c.updatedAt : null;
+  return out;
+}
+
+/** Rubrique Voyage : passeport et permis choisis, état de la valise (cases cochées, ajouts, éléments retirés). */
+const CODE2 = /^[A-Z]{2}$/;
+const PERMITS = ["eee", "us", "ca", "gb", "au", "autre"];
+const BAGS = ["v", "d", "m"];
+function sanitizeVoyage(v) {
+  const x = obj(v), out = {}, va = obj(x.valise);
+  if (typeof x.passport === "string" && CODE2.test(x.passport)) out.passport = x.passport;
+  if (PERMITS.includes(x.permit)) out.permit = x.permit;
+  const done = {}, where = {};
+  for (const [id, on] of Object.entries(obj(va.done))) if (SAFE_ID.test(id) && on === true) done[id] = true;
+  for (const [id, k] of Object.entries(obj(va.where))) if (SAFE_ID.test(id) && BAGS.includes(k)) where[id] = k;
+  const custom = (Array.isArray(va.custom) ? va.custom : []).map(obj)
+    .filter((c) => SAFE_ID.test(String(c.id)) && typeof c.text === "string" && c.text.trim())
+    .map((c) => ({ id: c.id, text: str(c.text, 120), sec: str(c.sec, 60) })).slice(0, 300);
+  out.valise = { done, where, hidden: strList(va.hidden).filter((id) => SAFE_ID.test(id)), custom };
   return out;
 }
 

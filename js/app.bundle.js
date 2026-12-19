@@ -202,7 +202,22 @@
     if ("boost" in c) out.boost = sanitizeBoost(c.boost);
     if ("myVideos" in c) out.myVideos = (Array.isArray(c.myVideos) ? c.myVideos : []).map(obj).map((v) => ({ title: str(v.title, 300), url: str(v.url, 1e3) })).filter((v) => v.url);
     if ("english" in c) out.english = sanitizeEnglish(c.english);
+    if ("voyage" in c) out.voyage = sanitizeVoyage(c.voyage);
     out.updatedAt = typeof c.updatedAt === "string" && !Number.isNaN(Date.parse(c.updatedAt)) ? c.updatedAt : null;
+    return out;
+  }
+  var CODE2 = /^[A-Z]{2}$/;
+  var PERMITS = ["eee", "us", "ca", "gb", "au", "autre"];
+  var BAGS = ["v", "d", "m"];
+  function sanitizeVoyage(v) {
+    const x = obj(v), out = {}, va = obj(x.valise);
+    if (typeof x.passport === "string" && CODE2.test(x.passport)) out.passport = x.passport;
+    if (PERMITS.includes(x.permit)) out.permit = x.permit;
+    const done2 = {}, where = {};
+    for (const [id, on2] of Object.entries(obj(va.done))) if (SAFE_ID.test(id) && on2 === true) done2[id] = true;
+    for (const [id, k] of Object.entries(obj(va.where))) if (SAFE_ID.test(id) && BAGS.includes(k)) where[id] = k;
+    const custom = (Array.isArray(va.custom) ? va.custom : []).map(obj).filter((c) => SAFE_ID.test(String(c.id)) && typeof c.text === "string" && c.text.trim()).map((c) => ({ id: c.id, text: str(c.text, 120), sec: str(c.sec, 60) })).slice(0, 300);
+    out.valise = { done: done2, where, hidden: strList(va.hidden).filter((id) => SAFE_ID.test(id)), custom };
     return out;
   }
   function sanitizeEnglish(v) {
@@ -988,8 +1003,8 @@
     start2.setHours(h, m, 0, 0);
     const dur = (toMin(endHHMM) - toMin(hhmm) + 1440) % 1440 || 1440;
     const end = new Date(start2.getTime() + dur * 6e4);
-    const pad2 = (n) => String(n).padStart(2, "0");
-    const stamp2 = (x) => `${x.getFullYear()}${pad2(x.getMonth() + 1)}${pad2(x.getDate())}T${pad2(x.getHours())}${pad2(x.getMinutes())}00`;
+    const pad3 = (n) => String(n).padStart(2, "0");
+    const stamp2 = (x) => `${x.getFullYear()}${pad3(x.getMonth() + 1)}${pad3(x.getDate())}T${pad3(x.getHours())}${pad3(x.getMinutes())}00`;
     const txt = (s) => String(s || "").replace(/[\;,]/g, (c) => "\\" + c).replace(/\n/g, "\\n");
     const where = item.address || "";
     const ics = [
@@ -1355,6 +1370,7 @@
       groups: ["placeType", "season", "country", "status"],
       match: (p) => cat(p, "Escapades d'un jour")
     },
+    { id: "voyage", fam: "decouvrir", title: "Voyage", lede: "O\xF9 partir selon la m\xE9t\xE9o, au d\xE9part de New York, et la checklist pour ne rien oublier.", voyage: true },
     { id: "fetes", fam: "decouvrir", title: "F\xEAtes & rituels", lede: "Les f\xEAtes que vivent les Am\xE9ricains, et comment les New-Yorkais les c\xE9l\xE8brent.", rituals: true },
     {
       id: "quartier",
@@ -1481,6 +1497,7 @@
     balades: ["\u{1F6B6}\u200D\u2640\uFE0F", "\xC0 pied, \xE0 v\xE9lo, en ferry"],
     parcs: ["\u{1F333}", "Central Park, jardins, plages"],
     escapades: ["\u{1F686}", "En train ou en bus, sans voiture"],
+    voyage: ["\u2708\uFE0F", "O\xF9 partir au soleil, ma valise"],
     fetes: ["\u{1F389}", "Les f\xEAtes am\xE9ricaines, mois par mois"],
     quartier: ["\u{1F3E0}", "Le quotidien autour de 103 St"],
     courses: ["\u{1F6D2}", "Supermarch\xE9s, pharmacies, \xE9piceries"],
@@ -2058,8 +2075,8 @@
   function eventsOn(dayIdx) {
     const day2 = nextDays2()[Number(dayIdx)];
     if (!day2) return [];
-    const d = day2.date, iso = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
-    return (ref.events || []).filter((e) => (e.dates || []).some((x) => x.start <= iso && iso <= (x.end || x.start)));
+    const d = day2.date, iso2 = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+    return (ref.events || []).filter((e) => (e.dates || []).some((x) => x.start <= iso2 && iso2 <= (x.end || x.start)));
   }
 
   // js/filters.js
@@ -2268,8 +2285,8 @@
     <div class="filter-group" role="group" aria-label="${esc(GROUPS[g].label)}">
       <div class="filter-group__label">${esc(GROUPS[g].label)}</div>
       <div class="chips chips--wrap">
-        ${options(g, places).map(([value, label, flag]) => `
-          <button class="chip" data-filter="${g}" data-value="${esc(value)}" aria-pressed="${f[g] === value}">${flag ? flagSvg(flag, "flag flag--chip") : ""}${esc(label)}</button>`).join("")}
+        ${options(g, places).map(([value, label, flag2]) => `
+          <button class="chip" data-filter="${g}" data-value="${esc(value)}" aria-pressed="${f[g] === value}">${flag2 ? flagSvg(flag2, "flag flag--chip") : ""}${esc(label)}</button>`).join("")}
       </div>
     </div>`).join("");
   }
@@ -3040,9 +3057,9 @@
   Events.fireEvent = Events.fire;
   Events.hasEventListeners = Events.listens;
   var Evented = Class.extend(Events);
-  function Point(x, y, round) {
-    this.x = round ? Math.round(x) : x;
-    this.y = round ? Math.round(y) : y;
+  function Point(x, y, round2) {
+    this.x = round2 ? Math.round(x) : x;
+    this.y = round2 ? Math.round(y) : y;
   }
   var trunc = Math.trunc || function(v) {
     return v > 0 ? Math.floor(v) : Math.ceil(v);
@@ -3172,7 +3189,7 @@
       return "Point(" + formatNum(this.x) + ", " + formatNum(this.y) + ")";
     }
   };
-  function toPoint(x, y, round) {
+  function toPoint(x, y, round2) {
     if (x instanceof Point) {
       return x;
     }
@@ -3185,7 +3202,7 @@
     if (typeof x === "object" && "x" in x && "y" in x) {
       return new Point(x.x, x.y);
     }
-    return new Point(x, y, round);
+    return new Point(x, y, round2);
   }
   function Bounds(a, b) {
     if (!a) {
@@ -3230,11 +3247,11 @@
     },
     // @method getCenter(round?: Boolean): Point
     // Returns the center point of the bounds.
-    getCenter: function(round) {
+    getCenter: function(round2) {
       return toPoint(
         (this.min.x + this.max.x) / 2,
         (this.min.y + this.max.y) / 2,
-        round
+        round2
       );
     },
     // @method getBottomLeft(): Point
@@ -4474,18 +4491,18 @@
       this._animId = requestAnimFrame(this._animate, this);
       this._step();
     },
-    _step: function(round) {
+    _step: function(round2) {
       var elapsed = +/* @__PURE__ */ new Date() - this._startTime, duration = this._duration * 1e3;
       if (elapsed < duration) {
-        this._runFrame(this._easeOut(elapsed / duration), round);
+        this._runFrame(this._easeOut(elapsed / duration), round2);
       } else {
         this._runFrame(1);
         this._complete();
       }
     },
-    _runFrame: function(progress, round) {
+    _runFrame: function(progress, round2) {
       var pos = this._startPos.add(this._offset.multiplyBy(progress));
-      if (round) {
+      if (round2) {
         pos._round();
       }
       setPosition(this._el, pos);
@@ -5331,14 +5348,14 @@
     // @section Map state change events
     _resetView: function(center, zoom2, noMoveStart) {
       setPosition(this._mapPane, new Point(0, 0));
-      var loading = !this._loaded;
+      var loading2 = !this._loaded;
       this._loaded = true;
       zoom2 = this._limitZoom(zoom2);
       this.fire("viewprereset");
       var zoomChanged = this._zoom !== zoom2;
       this._moveStart(zoomChanged, noMoveStart)._move(center, zoom2)._moveEnd(zoomChanged);
       this.fire("viewreset");
-      if (loading) {
+      if (loading2) {
         this.fire("load");
       }
     },
@@ -6587,7 +6604,7 @@
       }
     }
   });
-  function clipPolygon(points, bounds, round) {
+  function clipPolygon(points, bounds, round2) {
     var clippedPoints, edges = [1, 4, 2, 8], i, j, k, a, b, len, edge2, p;
     for (i = 0, len = points.length; i < len; i++) {
       points[i]._code = _getBitCode(points[i], bounds);
@@ -6600,13 +6617,13 @@
         b = points[j];
         if (!(a._code & edge2)) {
           if (b._code & edge2) {
-            p = _getEdgeIntersection(b, a, edge2, bounds, round);
+            p = _getEdgeIntersection(b, a, edge2, bounds, round2);
             p._code = _getBitCode(p, bounds);
             clippedPoints.push(p);
           }
           clippedPoints.push(a);
         } else if (!(b._code & edge2)) {
-          p = _getEdgeIntersection(b, a, edge2, bounds, round);
+          p = _getEdgeIntersection(b, a, edge2, bounds, round2);
           p._code = _getBitCode(p, bounds);
           clippedPoints.push(p);
         }
@@ -6718,7 +6735,7 @@
     return reducedPoints;
   }
   var _lastCode;
-  function clipSegment(a, b, bounds, useLastCode, round) {
+  function clipSegment(a, b, bounds, useLastCode, round2) {
     var codeA = useLastCode ? _lastCode : _getBitCode(a, bounds), codeB = _getBitCode(b, bounds), codeOut, p, newCode;
     _lastCode = codeB;
     while (true) {
@@ -6729,7 +6746,7 @@
         return false;
       }
       codeOut = codeA || codeB;
-      p = _getEdgeIntersection(a, b, codeOut, bounds, round);
+      p = _getEdgeIntersection(a, b, codeOut, bounds, round2);
       newCode = _getBitCode(p, bounds);
       if (codeOut === codeA) {
         a = p;
@@ -6740,7 +6757,7 @@
       }
     }
   }
-  function _getEdgeIntersection(a, b, code, bounds, round) {
+  function _getEdgeIntersection(a, b, code, bounds, round2) {
     var dx = b.x - a.x, dy = b.y - a.y, min = bounds.min, max = bounds.max, x, y;
     if (code & 8) {
       x = a.x + dx * (max.y - a.y) / dy;
@@ -6755,7 +6772,7 @@
       x = min.x;
       y = a.y + dy * (min.x - a.x) / dx;
     }
-    return new Point(x, y, round);
+    return new Point(x, y, round2);
   }
   function _getBitCode(p, bounds) {
     var code = 0;
@@ -12563,8 +12580,8 @@
     const d = /* @__PURE__ */ new Date();
     return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
   }
-  function frenchDate(iso) {
-    const [y, m, d] = iso.split("-").map(Number);
+  function frenchDate(iso2) {
+    const [y, m, d] = iso2.split("-").map(Number);
     return new Date(y, m - 1, d).toLocaleDateString("fr-FR", { day: "numeric", month: "short", year: "numeric" });
   }
   function openLine(p) {
@@ -13463,6 +13480,10 @@ Ce qui n'y figure pas sera perdu.`)) return;
     `<p>Sur la fiche du mus\xE9e, l'encadr\xE9 \xAB \u{1F5BC} Expositions en cours \xBB ouvre directement la page du mus\xE9e qui liste ce qui est expos\xE9 en ce moment, toujours \xE0 jour.</p>`
   )}
     ${q(
+    "Savoir o\xF9 partir en voyage selon la m\xE9t\xE9o ?",
+    `<p>Rubrique \xAB Voyage \xBB (famille D\xE9couvrir) : entrez vos dates, choisissez le temps voulu, la dur\xE9e de vol, la zone et le budget. Les destinations au bon climat s'affichent d'abord ; celles en niveau 4 de s\xE9curit\xE9 sont regroup\xE9es tout en bas, avec un bandeau rouge. L'onglet \xAB Ma valise \xBB est une liste \xE0 cocher, modifiable, gard\xE9e sur ce t\xE9l\xE9phone.</p>`
+  )}
+    ${q(
     "Retirer un filtre, ou tout remettre \xE0 z\xE9ro ?",
     `<p>Touchez \xE0 nouveau un bouton allum\xE9 (marqu\xE9 \xD7) pour le retirer. \xAB Tout effacer \xBB, dans la barre coll\xE9e en haut, retire tout.</p>`
   )}
@@ -14285,6 +14306,719 @@ Ce qui n'y figure pas sera perdu.`)) return;
     return { programme, quartiers, archi, saisons }[kind2]?.(v) || "";
   }
 
+  // js/voyage.js
+  var loading = null;
+  function loadScript(src) {
+    return new Promise((ok, ko) => {
+      const s = document.createElement("script");
+      s.src = src;
+      s.onload = ok;
+      s.onerror = ko;
+      document.body.append(s);
+    });
+  }
+  function voyageReady() {
+    return !!(window.ILNY_DATA?.voyage && window.ILNY_DATA?.visas);
+  }
+  function loadVoyage() {
+    if (voyageReady()) return Promise.resolve();
+    if (!loading) loading = Promise.all([
+      window.ILNY_DATA?.voyage ? null : loadScript("data/voyage.js"),
+      window.ILNY_DATA?.visas ? null : loadScript("data/visas.js")
+    ]).catch((e) => {
+      loading = null;
+      throw e;
+    });
+    return loading;
+  }
+  var V = () => window.ILNY_DATA.voyage;
+  var VISAS = () => window.ILNY_DATA.visas;
+  var pad2 = (n) => String(n).padStart(2, "0");
+  var iso = (d) => `${d.getFullYear()}-${pad2(d.getMonth() + 1)}-${pad2(d.getDate())}`;
+  var parse = (s) => {
+    const [y, m, d] = String(s).split("-").map(Number);
+    return new Date(y, (m || 1) - 1, d || 1);
+  };
+  function defaultDates() {
+    const a = /* @__PURE__ */ new Date();
+    a.setDate(a.getDate() + 30);
+    const b = new Date(a);
+    b.setDate(b.getDate() + 7);
+    return [iso(a), iso(b)];
+  }
+  var [d0, d1] = defaultDates();
+  var ui2 = { tab: "ou", from: d0, to: d1, envie: "tout", vol: 0, zone: "all", budget: 0, sort: "meteo", q: "", detail: null, more: false, risky: false, adding: false };
+  function vstate() {
+    const v = carnet.voyage ||= {};
+    v.valise ||= { done: {}, where: {}, hidden: [], custom: [] };
+    return v;
+  }
+  var ENVIES = [
+    { id: "tout", label: "Peu importe", icon: "\u{1F30D}" },
+    { id: "plage", label: "Plage et chaleur", icon: "\u2600\uFE0F", type: "p", rule: "25 \xE0 32\xB0 le jour, mer \xE0 25\xB0 ou plus, peu de pluie, du soleil." },
+    { id: "doux", label: "Doux pour visiter", icon: "\u{1F324}\uFE0F", type: "v", rule: "19 \xE0 26\xB0 le jour, peu de pluie, air pas trop lourd." },
+    { id: "rando", label: "Randonn\xE9e", icon: "\u{1F97E}", type: "r", rule: "12 \xE0 24\xB0 le jour, peu de pluie, ni lourd ni venteux, sentiers sans neige." },
+    { id: "nature", label: "Nature et grands espaces", icon: "\u{1F33F}", type: "n", rule: "12 \xE0 30\xB0 le jour, pluie mod\xE9r\xE9e, vent raisonnable." },
+    { id: "neige", label: "Neige", icon: "\u2744\uFE0F", type: "s", rule: "Chutes de neige r\xE9guli\xE8res et temp\xE9ratures sous 3\xB0 le jour." }
+  ];
+  var VOLS = [[0, "Peu importe"], [4, "\u2264 4 h"], [8, "\u2264 8 h"], [12, "\u2264 12 h"], [20, "\u2264 20 h"]];
+  var BUDGETS = [[0, "Tous"], [1, "$"], [2, "$$ ou moins"], [3, "$$$ ou moins"]];
+  var PRICE = ["", "$", "$$", "$$$", "$$$$"];
+  var PRICE_TXT = ["", "petit budget", "budget moyen", "cher", "tr\xE8s cher"];
+  var MONTHS3 = ["janv.", "f\xE9vr.", "mars", "avr.", "mai", "juin", "juil.", "ao\xFBt", "sept.", "oct.", "nov.", "d\xE9c."];
+  var MONTHS_LONG = ["janvier", "f\xE9vrier", "mars", "avril", "mai", "juin", "juillet", "ao\xFBt", "septembre", "octobre", "novembre", "d\xE9cembre"];
+  var TYPE_LABEL = { p: "plage", v: "ville", r: "randonn\xE9e", n: "nature", s: "neige" };
+  var RISK = { C: "criminalit\xE9", T: "terrorisme", K: "enl\xE8vements", U: "troubles et manifestations", H: "sant\xE9", N: "catastrophes naturelles", D: "d\xE9tentions arbitraires", O: "autres risques" };
+  var clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+  function band(x, lo, hi, softLo, softHi) {
+    if (x == null || Number.isNaN(x)) return 0.5;
+    if (x >= lo && x <= hi) return 1;
+    if (x < lo) return clamp((x - softLo) / (lo - softLo));
+    return clamp((softHi - x) / (softHi - hi));
+  }
+  var daysIn = (y, m) => new Date(y, m + 1, 0).getDate();
+  function weights(from, to) {
+    const w = new Array(12).fill(0);
+    let a = parse(from), b = parse(to);
+    if (b < a) [a, b] = [b, a];
+    let n = 0;
+    for (const d = new Date(a); d <= b && n < 366; d.setDate(d.getDate() + 1)) {
+      w[d.getMonth()]++;
+      n++;
+    }
+    return { w, n: Math.max(n, 1) };
+  }
+  var K = ["tx", "tn", "rd", "rr", "rh", "td", "ws", "sun", "sn", "sst"];
+  function climate(dest, wt) {
+    const out = {};
+    let tot = 0;
+    for (const k of K) out[k] = 0;
+    const has4 = { sst: 0 };
+    wt.w.forEach((n, m) => {
+      if (!n) return;
+      const row2 = dest.c[m];
+      tot += n;
+      const dim = daysIn(2021, m);
+      K.forEach((k, i) => {
+        let v = row2[i];
+        if (k === "sst") {
+          if (v == null) return;
+          has4.sst += n;
+          out.sst += v * n;
+          return;
+        }
+        if (k === "rd" || k === "sn") v = v / dim;
+        out[k] += v * n;
+      });
+    });
+    for (const k of K) if (k !== "sst") out[k] /= tot;
+    out.sst = has4.sst ? out.sst / has4.sst : null;
+    return out;
+  }
+  var rdEff = (c) => Math.min(c.rd, c.rr / 8 / 30.4);
+  function scoreFor(envie, c) {
+    const rdE = rdEff(c);
+    const R = 1 - clamp((rdE - 0.12) / 0.43);
+    const sunN = clamp((c.sun - 3) / 5);
+    const muggy = band(c.td, -40, 17, -60, 23);
+    const windy = band(c.ws, 0, 24, 0, 40);
+    switch (envie) {
+      case "plage":
+        return 100 * band(c.tx, 25, 32, 21, 36) * R * (0.55 + 0.45 * sunN) * (c.sst == null ? 0.85 : 0.55 + 0.45 * band(c.sst, 25, 30, 19, 32)) * (0.75 + 0.25 * windy) * (0.8 + 0.2 * band(c.td, -40, 22, -60, 26));
+      case "doux":
+        return 100 * band(c.tx, 19, 26, 12, 31) * R * (0.8 + 0.2 * sunN) * muggy;
+      case "rando":
+        return 100 * band(c.tx, 12, 24, 6, 29) * R * muggy * windy * (1 - clamp(c.sn / 0.12)) * band(c.tn, 0, 40, -6, 60);
+      case "nature":
+        return 100 * band(c.tx, 12, 30, 5, 35) * (1 - clamp((c.rd - 0.2) / 0.5)) * (0.7 + 0.3 * windy);
+      case "neige":
+        return 100 * clamp(c.sn / 0.25) * band(c.tx, -12, 3, -25, 7) * (0.8 + 0.2 * sunN);
+      default:
+        return 0;
+    }
+  }
+  function evaluate(dest, wt) {
+    const c = climate(dest, wt);
+    const list2 = ui2.envie === "tout" ? ENVIES.filter((e) => e.type && dest.types.includes(e.type)) : ENVIES.filter((e) => e.id === ui2.envie);
+    let best = { score: 0, envie: list2[0]?.id };
+    for (const e of list2) {
+      const s = scoreFor(e.id, c);
+      if (s > best.score) best = { score: s, envie: e.id };
+    }
+    return { c, ...best };
+  }
+  var rainLabel = (p) => p < 0.12 ? "faible" : p < 0.3 ? "moyen" : "\xE9lev\xE9";
+  var windLabel = (w) => w < 12 ? "l\xE9ger" : w < 22 ? "mod\xE9r\xE9" : "fort";
+  var dewLabel = (td) => td < 10 ? "air sec" : td < 16 ? "agr\xE9able" : td < 20 ? "lourd" : "tr\xE8s lourd";
+  var round = (x) => Math.round(x);
+  function flightTxt(d) {
+    const h = Math.floor(d.fly / 60), m = d.fly % 60;
+    return `\u2248 ${h} h${m ? ` ${pad2(m)}` : ""}${d.direct ? ", vol direct" : ", avec escale"}`;
+  }
+  var fmtKm = (n) => n.toLocaleString("fr-FR").replace(/\u202f|\s/g, "\xA0");
+  var fmtDate = (s) => {
+    const d = parse(s);
+    return `${d.getDate()} ${MONTHS3[d.getMonth()]}`;
+  };
+  var fmtUsDate = (s) => {
+    const [y, m, d] = s.split("-");
+    return `${Number(d)} ${MONTHS_LONG[Number(m) - 1]} ${y}`;
+  };
+  function flag(cc) {
+    if (cc === "US") return "";
+    return String.fromCodePoint(...[...cc].map((ch) => 127462 + ch.charCodeAt(0) - 65));
+  }
+  var country2 = (cc) => V().countries[cc];
+  var titleOf = (d) => d.name === country2(d.cc).name ? d.name : `${d.name} \xB7 ${country2(d.cc).name}`;
+  function levelOf(d) {
+    const us = country2(d.cc).us;
+    return { lvl: d.lvl || 0, note: d.lvlNote, us };
+  }
+  function seasonWarnings(d, wt) {
+    const months = new Set(wt.w.map((n, m) => n ? m : -1).filter((m) => m >= 0));
+    const any = (list2) => list2.some((m) => months.has(m));
+    const out = [];
+    const { lat, lon } = d;
+    const atl = lat > 9 && lat < 36 && lon > -100 && lon < -55;
+    if (atl && any([5, 6, 7, 8, 9, 10])) out.push(`\u{1F300} Saison des ouragans (juin \xE0 novembre, pic de fin ao\xFBt \xE0 octobre)${any([7, 8, 9]) ? " : vos dates tombent dans la p\xE9riode la plus active." : "."}`);
+    const typhoon = lat > 8 && lat < 40 && lon > 100 && lon < 150 && !["SG", "MY", "ID", "KH", "TH", "LA"].includes(d.cc);
+    if (typhoon && any([6, 7, 8, 9])) out.push("\u{1F300} Saison des typhons (juillet \xE0 octobre) : vols et ferries parfois annul\xE9s.");
+    const siCyclone = lat < -10 && lat > -26 && lon > 30 && lon < 70;
+    if (siCyclone && any([0, 1, 2])) out.push("\u{1F300} Saison des cyclones de l'oc\xE9an Indien (janvier \xE0 mars).");
+    const spCyclone = lat < -8 && lat > -25 && (lon > 140 || lon < -140);
+    if (spCyclone && any([0, 1, 2])) out.push("\u{1F300} Saison des cyclones du Pacifique Sud (janvier \xE0 mars).");
+    const bengal = ["IN", "LK", "BD"].includes(d.cc) && lat < 23;
+    if (bengal && any([4, 9, 10])) out.push("\u{1F300} Cyclones possibles dans le golfe du Bengale (mai, octobre et novembre).");
+    const sarg = (d.zones.includes("car") || ["cancun", "tulum", "puertoviejo", "belize", "roatan", "bocas"].includes(d.id)) && d.types.includes("p");
+    if (sarg && any([3, 4, 5, 6, 7, 8])) out.push("\u{1F33F} Algues sargasses possibles sur les plages expos\xE9es \xE0 l'est (avril \xE0 septembre).");
+    if (["chiangmai", "luangprabang", "yangon"].includes(d.id) && any([1, 2, 3])) out.push("\u{1F32B}\uFE0F Saison des br\xFBlis : air souvent tr\xE8s pollu\xE9 de f\xE9vrier \xE0 avril.");
+    if (["cairns", "whitsundays", "darwin"].includes(d.id) && any([10, 11, 0, 1, 2, 3, 4])) out.push("\u{1FABC} M\xE9duses dangereuses de novembre \xE0 mai : se baigner dans les zones prot\xE9g\xE9es.");
+    if (["reykjavik", "tromso", "laponie"].includes(d.id) && any([10, 11, 0])) out.push("\u{1F311} Jours tr\xE8s courts (4 \xE0 6 h de lumi\xE8re, voire moins au nord).");
+    return out;
+  }
+  function norm4(t) {
+    return String(t || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, " ").trim();
+  }
+  function results() {
+    const wt = weights(ui2.from, ui2.to);
+    const all = V().dest.map((d) => ({ d, ...evaluate(d, wt) }));
+    const q2 = ui2.zone === "autre" ? norm4(ui2.q) : "";
+    const ok = all.filter(({ d }) => (ui2.zone === "all" || (ui2.zone === "autre" ? !q2 || norm4(`${d.name} ${country2(d.cc).name} ${d.sit}`).includes(q2) : d.zones.includes(ui2.zone))) && (!ui2.vol || d.fly <= ui2.vol * 60) && (!ui2.budget || d.price <= ui2.budget) && (ui2.envie === "tout" ? true : d.types.includes(ENVIES.find((e) => e.id === ui2.envie).type)));
+    const sorter = ui2.sort === "vol" ? (a, b) => a.d.fly - b.d.fly : (a, b) => b.score - a.score;
+    const risky = ok.filter((x) => x.d.lvl >= 4).sort(sorter);
+    const rest = ok.filter((x) => x.d.lvl < 4);
+    const good = rest.filter((x) => x.score >= 55).sort(sorter);
+    const other = rest.filter((x) => x.score < 55).sort(sorter);
+    return { wt, good, other, risky };
+  }
+  function badge(x) {
+    const lvl = x.d.lvl;
+    if (lvl >= 4) return `<span class="vy-badge vy-badge--red">D\xC9CONSEILL\xC9</span>`;
+    if (x.score >= 75 && lvl < 3) return `<span class="vy-badge vy-badge--ideal">ID\xC9AL${x.envie === "rando" ? " RANDO" : x.envie === "neige" ? " NEIGE" : ""}</span>`;
+    if (x.score >= 55) return `<span class="vy-badge vy-badge--good">BON CLIMAT</span>`;
+    return `<span class="vy-badge vy-badge--meh">MOINS FAVORABLE</span>`;
+  }
+  function wxRow(c, d) {
+    const cells = [
+      ["\u2600\uFE0F", `${round(c.sun)} h`, "/jour"],
+      ["\u{1F326}\uFE0F", rainLabel(rdEff(c)), "pluie"],
+      ["\u{1F4A7}", `${round(c.rh)} %`, "humid."],
+      ["\u{1F32C}\uFE0F", windLabel(c.ws), "vent"],
+      ["\u{1F321}\uFE0F", `${round(c.tx)}\xB0`, `/ ${round(c.tn)}\xB0`]
+    ];
+    if (d.types.includes("p") && c.sst != null) cells.push(["\u{1F30A}", `${round(c.sst)}\xB0`, "mer"]);
+    return `<div class="vy-wx vy-wx--${cells.length}">${cells.map(([i, s, l]) => `<div><span aria-hidden="true">${i}</span><strong>${esc(s)}</strong>${esc(l)}</div>`).join("")}</div>`;
+  }
+  function safetyLine(d) {
+    const { lvl, note, us } = levelOf(d);
+    if (!us && !lvl) return d.cc === "US" ? "" : `<span class="vy-safe">Territoire des \xC9tats-Unis : pas d'avis aux voyageurs.</span>`;
+    const why = us?.why ? [...us.why].map((k) => RISK[k]).filter(Boolean).join(", ") : "";
+    const src = us ? `\xC9tat US, ${fmtUsDate(us.date)}` : "\xC9tat US";
+    if (lvl >= 4) return `<span class="vy-alert vy-alert--red">\u26D4 Niveau 4 : \xAB ne pas y aller \xBB. ${esc(note || (why ? `Risques : ${why}.` : ""))} <small>(${esc(src)})</small></span>`;
+    if (lvl === 3) return `<span class="vy-alert vy-alert--orange">\u26A0 Attention, niveau 3 : voyage \xE0 reconsid\xE9rer. ${esc(note || (why ? `Risques : ${why}.` : ""))} <small>(${esc(src)})</small></span>`;
+    if (lvl === 2) return `<span class="vy-safe">S\xE9curit\xE9 : niveau 2, prudence accrue${why ? ` (${esc(why)})` : ""}. <small>${esc(src)}</small></span>`;
+    return `<span class="vy-safe">S\xE9curit\xE9 : niveau 1, pr\xE9cautions normales${note ? `. ${esc(note)}` : ""}. <small>${esc(src)}</small></span>`;
+  }
+  function card3(x) {
+    const { d, c } = x;
+    const fl = flag(d.cc);
+    return `<button class="vy-card${d.lvl >= 4 ? " vy-card--red" : d.lvl === 3 ? " vy-card--orange" : ""}" data-vy-open="${esc(d.id)}">
+    <span class="vy-card__top"><span><b>${fl ? `<span class="vy-flag" aria-hidden="true">${fl}</span> ` : ""}${esc(titleOf(d))}</b>
+      <small>${esc(d.sit)} \xB7 ${esc([...d.types].map((t) => TYPE_LABEL[t]).join(", "))}</small></span>${badge(x)}</span>
+    ${wxRow(c, d)}
+    <span class="vy-meta"><span>\u2708\uFE0F ${fmtKm(d.km)} km</span><span>${esc(flightTxt(d))}</span><span title="${esc(PRICE_TXT[d.price])}">${PRICE[d.price]}</span></span>
+    ${safetyLine(d)}
+  </button>`;
+  }
+  function chips3(name, list2, cur) {
+    return `<div class="chips vy-chips">${list2.map(([v, l]) => `<button class="chip${String(v) === String(cur) ? " is-on" : ""}" data-vy-set="${name}" data-v="${esc(v)}" aria-pressed="${String(v) === String(cur)}">${esc(l)}</button>`).join("")}</div>`;
+  }
+  function renderForm() {
+    const zones = [["all", "Partout"], ...V().zones.map((z) => [z.id, z.label]), ["autre", "Autre\u2026"]];
+    const env = ENVIES.find((e) => e.id === ui2.envie);
+    return `<section class="vy-form" aria-label="Mes dates et mes envies">
+    <h2 class="section-title">O\xF9 partir quand il fait beau ?</h2>
+    <p class="lede">Indiquez vos dates : l'appli cherche les destinations o\xF9 le temps est id\xE9al \xE0 cette p\xE9riode, au d\xE9part de New York.</p>
+    <div class="vy-dates">
+      <label><span>D\xE9part</span><input type="date" data-vy-date="from" value="${esc(ui2.from)}"></label>
+      <label><span>Retour</span><input type="date" data-vy-date="to" value="${esc(ui2.to)}"></label>
+    </div>
+    <h3 class="vy-h3">Quel temps id\xE9al ?</h3>
+    ${chips3("envie", ENVIES.map((e) => [e.id, `${e.icon} ${e.label}`]), ui2.envie)}
+    ${env?.rule ? `<p class="hint">${esc(env.icon)} ${esc(env.label)} = ${esc(env.rule)}</p>` : `<p class="hint">Chaque destination est jug\xE9e selon ce qu'on y fait (plage, ville, randonn\xE9e, nature, neige).</p>`}
+    <h3 class="vy-h3">Dur\xE9e de vol</h3>
+    ${chips3("vol", VOLS, ui2.vol)}
+    <h3 class="vy-h3">O\xF9 dans le monde</h3>
+    ${chips3("zone", zones, ui2.zone)}
+    ${ui2.zone === "autre" ? `<label class="vy-select vy-q"><span>Autre : un pays, une ville, une \xEEle, une r\xE9gion</span><input type="search" data-vy-q value="${esc(ui2.q)}" placeholder="ex. Japon, Sicile, Patagonie" autocomplete="off"></label>` : ""}
+    <h3 class="vy-h3">Budget sur place</h3>
+    ${chips3("budget", BUDGETS, ui2.budget)}
+  </section>`;
+  }
+  function renderList() {
+    const { wt, good, other, risky } = results();
+    const n = wt.n;
+    return `<section class="vy-results" aria-live="polite">
+    <h2 class="vy-count">${good.length} destination${good.length > 1 ? "s" : ""} au bon climat<br><small>du ${esc(fmtDate(ui2.from))} au ${esc(fmtDate(ui2.to))} (${n} jour${n > 1 ? "s" : ""})</small></h2>
+    ${chips3("sort", [["meteo", "Meilleure m\xE9t\xE9o"], ["vol", "Vol le plus court"]], ui2.sort)}
+    ${good.map(card3).join("") || `<p class="empty">Aucune destination ne coche tout \xE0 ces dates. \xC9largissez la dur\xE9e de vol, la zone ou le budget.</p>`}
+    ${other.length ? `<details class="vy-fold"${ui2.more ? " open" : ""} data-vy-fold="more"><summary>${other.length} autre${other.length > 1 ? "s" : ""} destination${other.length > 1 ? "s" : ""}, m\xE9t\xE9o moins favorable \xE0 ces dates</summary>${ui2.more ? other.map(card3).join("") : ""}</details>` : ""}
+    ${risky.length ? `<details class="vy-fold vy-fold--red"${ui2.risky ? " open" : ""} data-vy-fold="risky"><summary>\u26D4 ${risky.length} destination${risky.length > 1 ? "s" : ""} en niveau 4 (\xAB ne pas y aller \xBB)</summary>${ui2.risky ? risky.map(card3).join("") : ""}</details>` : ""}
+    <h3 class="vy-h3">Les sites m\xE9t\xE9o-voyage</h3>
+    ${HOME_SITES.map(([n2, s, u]) => `<a class="vy-site" href="${esc(u)}" target="_blank" rel="noopener"><span><b>${esc(n2)}</b><small>${esc(s)}</small></span>\u2197</a>`).join("")}
+    <p class="hint">M\xE9t\xE9o : moyennes de la p\xE9riode 1991-2020, pas une pr\xE9vision. Vols : dur\xE9e estim\xE9e depuis JFK. Prix : co\xFBt d'une journ\xE9e sur place (logement et repas).</p>
+  </section>`;
+  }
+  function bars(d, wt) {
+    const max = Math.max(...d.c.map((r) => r[0])), min = Math.min(0, ...d.c.map((r) => r[0]));
+    return `<div class="vy-bars" role="img" aria-label="Temp\xE9rature maximale moyenne, mois par mois">
+    ${d.c.map((r, m) => `<div class="vy-bar${wt.w[m] ? " is-on" : ""}"><span class="vy-bar__v">${round(r[0])}\xB0</span><span class="vy-bar__b" style="height:${Math.max(6, Math.round((r[0] - min) / (max - min || 1) * 64))}px"></span><span class="vy-bar__m">${MONTHS3[m].charAt(0).toUpperCase()}</span><span class="vy-bar__r" title="jours de pluie">${round(r[2])}</span></div>`).join("")}
+  </div><p class="hint">En bas : jours de pluie par mois. En couleur : les mois du voyage.</p>`;
+  }
+  var PARENT = {
+    GP: "FR",
+    MQ: "FR",
+    RE: "FR",
+    GF: "FR",
+    YT: "FR",
+    BL: "FR",
+    PF: "FR",
+    NC: "FR",
+    PR: "US",
+    VI: "US",
+    GU: "US",
+    AW: "NL",
+    CW: "NL",
+    SX: "NL",
+    BQ: "NL",
+    AI: "GB",
+    BM: "GB",
+    KY: "GB",
+    TC: "GB",
+    VG: "GB",
+    CK: "NZ"
+  };
+  function visaBlock(d) {
+    const v = vstate();
+    const data = VISAS();
+    const c = country2(d.cc);
+    const links = `${c.frUrl ? `<a href="${esc(safeUrl(c.frUrl))}" target="_blank" rel="noopener">Entr\xE9e et s\xE9jour (France Diplomatie)</a>` : ""}${c.usUrl ? `<a href="${esc(safeUrl(c.usUrl))}" target="_blank" rel="noopener">Entry requirements (State Dept)</a>` : ""}`;
+    const select = `<label class="vy-select"><span>Mon passeport</span><select data-vy-pref="passport"><option value="">Choisir\u2026</option>${data.passports.map((p) => `<option value="${esc(p.cc)}"${v.passport === p.cc ? " selected" : ""}>${esc(p.name)}</option>`).join("")}<option value="ZZ"${v.passport === "ZZ" ? " selected" : ""}>Autre passeport</option></select></label>`;
+    let txt = "";
+    if (!v.passport) txt = `<p>Choisissez votre passeport : l'appli affichera le visa demand\xE9 pour chaque pays. Ce choix reste sur ce t\xE9l\xE9phone.</p>`;
+    else {
+      const i = v.passport === "ZZ" ? -1 : data.dest.indexOf(d.cc);
+      const code = i >= 0 ? (data.t[v.passport] || "").split("|")[i] : "";
+      if (v.passport === "ZZ") txt = `<p>Les r\xE8gles d'entr\xE9e de ce pays se lisent sur les pages officielles ci-dessous.</p>`;
+      else if (!code && PARENT[d.cc] === v.passport) txt = `<p><strong>Territoire rattach\xE9 au pays du passeport : pas de visa.</strong></p>`;
+      else if (!code) txt = `<p>Pas de donn\xE9e pour ce territoire : ses r\xE8gles d'entr\xE9e peuvent diff\xE9rer de celles du pays dont il d\xE9pend. \xC0 v\xE9rifier sur la page officielle.</p>`;
+      else if (code === "=") txt = `<p><strong>C'est le pays du passeport : pas de visa.</strong></p>`;
+      else {
+        const label = /^\d+$/.test(code) ? `Sans visa, jusqu'\xE0 ${code} jours` : {
+          f: "Sans visa",
+          a: "Visa \xE0 l'arriv\xE9e (d\xE9livr\xE9 \xE0 l'a\xE9roport)",
+          t: "Autorisation \xE9lectronique \xE0 demander en ligne avant le d\xE9part (type ESTA ou ETA)",
+          e: "E-visa \xE0 demander en ligne avant le d\xE9part",
+          v: "Visa \xE0 demander au consulat avant le d\xE9part",
+          x: "Entr\xE9e refus\xE9e pour ce passeport"
+        }[code] || "\xC0 v\xE9rifier";
+        txt = `<p><strong>${esc(label)}.</strong></p>`;
+      }
+      if (v.passport !== "ZZ") txt += `<p class="hint">Source : ${esc(data.source)}. Les r\xE8gles changent : v\xE9rifiez toujours sur la page officielle avant de r\xE9server.</p>`;
+    }
+    return `<section class="vy-sec"><h3 class="vy-h3">\u{1F6C2} Entr\xE9e dans le pays</h3>${select}${txt}<p class="vy-links">${links}</p></section>`;
+  }
+  var PERMITS2 = [["", "Choisir\u2026"], ["eee", "Permis europ\xE9en (UE, EEE, Suisse)"], ["us", "Permis am\xE9ricain"], ["ca", "Permis canadien"], ["gb", "Permis britannique"], ["au", "Permis australien ou n\xE9o-z\xE9landais"], ["autre", "Autre permis"]];
+  var PERMIT_HOME = { us: ["US", "PR", "VI", "GU"], ca: ["CA"], gb: ["GB"], au: ["AU", "NZ"] };
+  function driveBlock(d) {
+    const v = vstate();
+    const c = country2(d.cc);
+    const side = c.side === "G" ? "On conduit \xE0 <strong>gauche</strong>." : "On conduit \xE0 <strong>droite</strong>.";
+    const select = `<label class="vy-select"><span>Mon permis</span><select data-vy-pref="permit">${PERMITS2.map(([k, l]) => `<option value="${k}"${(v.permit || "") === k ? " selected" : ""}>${esc(l)}</option>`).join("")}</select></label>`;
+    let rule = "";
+    if (v.permit) {
+      if (v.permit === "eee" && c.eee || (PERMIT_HOME[v.permit] || []).includes(d.cc)) rule = "Le permis national suffit ici.";
+      else if (d.cc === "CN") rule = "Un permis \xE9tranger, m\xEAme international, ne permet pas de conduire en Chine continentale : il faut un permis chinois temporaire. Mieux vaut le train ou un chauffeur.";
+      else if (d.cc === "JP") rule = "Seul le permis international de la convention de Gen\xE8ve (1949) est accept\xE9, \xE0 demander avant le d\xE9part dans le pays du permis (certains permis europ\xE9ens passent par une traduction officielle).";
+      else if (["US", "PR", "VI", "GU", "CA"].includes(d.cc)) rule = "Le permis national est accept\xE9 pour un court s\xE9jour ; le permis international (traduction) est conseill\xE9 s'il n'est pas en anglais.";
+      else rule = "Demandez un permis international avant de partir, \xE0 pr\xE9senter avec le permis national : la plupart des loueurs et des polices l'exigent.";
+      rule += " \xC2ge minimum chez la plupart des loueurs : 21, avec un suppl\xE9ment en dessous de 25.";
+    }
+    return `<section class="vy-sec"><h3 class="vy-h3">\u{1F697} Louer une voiture</h3><p>${side}</p>${select}${rule ? `<p>${esc(rule)}</p><p class="hint">Sources : conventions de Gen\xE8ve (1949) et de Vienne (1968) sur la circulation routi\xE8re, conditions des loueurs. \xC0 v\xE9rifier aupr\xE8s du loueur.</p>` : `<p class="hint">Choisissez votre permis pour savoir s'il suffit ou s'il faut un permis international. Ce choix reste sur ce t\xE9l\xE9phone.</p>`}</section>`;
+  }
+  function safetyBlock(d) {
+    const c = country2(d.cc);
+    const { lvl, note, us } = levelOf(d);
+    const why = us?.why ? [...us.why].map((k) => RISK[k]).filter(Boolean).join(", ") : "";
+    const head = !us && !lvl ? "Territoire des \xC9tats-Unis : pas d'avis aux voyageurs." : `Niveau ${lvl} sur 4 (${["", "pr\xE9cautions normales", "prudence accrue", "voyage \xE0 reconsid\xE9rer", "ne pas y aller"][lvl]})${note ? ` pour cette destination ; pays : niveau ${us ? us.lvl : "?"}` : ""}.`;
+    return `<section class="vy-sec vy-sec--safe${lvl >= 4 ? " is-red" : lvl === 3 ? " is-orange" : ""}"><h3 class="vy-h3">${lvl >= 3 ? "\u26A0 " : ""}S\xE9curit\xE9</h3>
+    <p><strong>${esc(head)}</strong>${note ? ` ${esc(note)}` : ""}</p>
+    ${why ? `<p>Risques signal\xE9s : ${esc(why)}.</p>` : ""}
+    ${c.zones ? `<p>${esc(c.zones)}</p>` : ""}
+    ${us ? `<p class="hint">Source : avis du D\xE9partement d'\xC9tat am\xE9ricain du ${esc(fmtUsDate(us.date))}, relev\xE9 le ${esc(fmtUsDate(V().asof))}. France Diplomatie publie sa propre carte des zones (vert, jaune, orange, rouge) : \xE0 consulter avant de r\xE9server.</p>` : ""}
+    <p class="vy-links">${c.usUrl ? `<a href="${esc(safeUrl(c.usUrl))}" target="_blank" rel="noopener">Avis du D\xE9partement d'\xC9tat \u2197</a>` : ""}${c.frUrl ? `<a href="${esc(safeUrl(c.frUrl))}" target="_blank" rel="noopener">Conseils aux voyageurs, France Diplomatie \u2197</a>` : ""}</p>
+  </section>`;
+  }
+  var HOME_SITES = [
+    ["O\xF9 et Quand", "o\xF9 partir mois par mois, en fran\xE7ais", "https://www.ou-et-quand.net/"],
+    ["Weather Spark", "le temps jour par jour, toute l'ann\xE9e", "https://weatherspark.com/"],
+    ["Climate-Data.org", "tableaux climatiques de chaque ville, en fran\xE7ais", "https://fr.climate-data.org/"],
+    ["weather2travel", "soleil, pluie et mer, mois par mois", "https://www.weather2travel.com/"],
+    ["Holiday-Weather", "moyennes mensuelles et meilleures p\xE9riodes", "https://www.holiday-weather.com/"],
+    ["Climates to Travel", "climat expliqu\xE9 pays par pays", "https://www.climatestotravel.com/"]
+  ];
+  var SITES2 = [
+    ["Weather Spark", "courbes jour par jour", "weatherspark"],
+    ["Climate-Data.org", "tableau mois par mois", "climate-data.org"],
+    ["O\xF9 et Quand", "note du mois, en fran\xE7ais", "ou-et-quand.net"],
+    ["weather2travel", "soleil, mer et pluie par mois", "weather2travel.com"]
+  ];
+  var searchUrl = (site, q2) => `https://www.google.com/search?q=${encodeURIComponent(`${site} ${q2}`)}`;
+  function renderDetail(id) {
+    const d = V().dest.find((x2) => x2.id === id);
+    if (!d) {
+      ui2.detail = null;
+      return renderOu();
+    }
+    const wt = weights(ui2.from, ui2.to);
+    const x = { d, ...evaluate(d, wt) };
+    const c = x.c;
+    const warns = seasonWarnings(d, wt);
+    const elsewhere = V().dest.filter((o) => o.cc === d.cc && o.id !== d.id).map((o) => ({ o, c: climate(o, wt) }));
+    const fl = flag(d.cc);
+    const { lvl } = levelOf(d);
+    const dewTxt = dewLabel(c.td);
+    return `<article class="vy-detail">
+    <button class="btn btn--small vy-back" data-vy-back>\u2190 R\xE9sultats</button>
+    ${lvl >= 4 ? `<p class="vy-banner vy-banner--red">\u26D4 Niveau 4 : le D\xE9partement d'\xC9tat am\xE9ricain demande de ne pas y aller. Voir la rubrique S\xE9curit\xE9 ci-dessous.</p>` : lvl === 3 ? `<p class="vy-banner vy-banner--orange">\u26A0 Attention : niveau 3, voyage \xE0 reconsid\xE9rer. Voir la rubrique S\xE9curit\xE9 ci-dessous.</p>` : ""}
+    <h2 class="vy-title">${fl ? `<span aria-hidden="true">${fl}</span> ` : ""}${esc(titleOf(d))}</h2>
+    <p class="lede"><strong>O\xF9 :</strong> ${esc(d.sit)} \xB7 ${esc([...d.types].map((t) => TYPE_LABEL[t]).join(", "))}</p>
+    <p class="vy-trip">\u2708\uFE0F Depuis New York (JFK ou Newark) jusqu'\xE0 <strong>${esc(d.iata)}</strong> : ${fmtKm(d.km)} km, ${esc(flightTxt(d))}.${d.last ? `<br>\u{1F686} Ensuite : ${esc(d.last)}.` : ""}<br>\u{1F4B5} Sur place : ${PRICE[d.price]} (${esc(PRICE_TXT[d.price])}).</p>
+    <h3 class="vy-h3">Du ${esc(fmtDate(ui2.from))} au ${esc(fmtDate(ui2.to))}, en moyenne ${badge(x)}</h3>
+    <table class="vy-table">
+      <tr><td>\u2600\uFE0F Soleil</td><td>${round(c.sun)} h par jour</td></tr>
+      <tr><td>\u{1F326}\uFE0F Jours de pluie</td><td>${round(c.rd * wt.n)} sur ${wt.n} avec au moins 1 mm, ${round(c.rr)} mm sur le mois (risque ${rainLabel(rdEff(c))}${c.rd > rdEff(c) + 0.1 ? ", surtout des averses br\xE8ves" : ""})</td></tr>
+      <tr><td>\u{1F321}\uFE0F Temp\xE9ratures</td><td>${round(c.tx)}\xB0 le jour, ${round(c.tn)}\xB0 la nuit</td></tr>
+      ${c.sst != null && d.types.includes("p") ? `<tr><td>\u{1F30A} Mer</td><td>${round(c.sst)}\xB0</td></tr>` : ""}
+      <tr><td>\u{1F4A7} Humidit\xE9</td><td>${round(c.rh)} % (${dewTxt})</td></tr>
+      <tr><td>\u{1F32C}\uFE0F Vent</td><td>${round(c.ws)} km/h en journ\xE9e (${windLabel(c.ws)})</td></tr>
+      ${c.sn > 0.02 ? `<tr><td>\u2744\uFE0F Jours de neige</td><td>${Math.max(1, round(c.sn * wt.n))} sur ${wt.n}</td></tr>` : ""}
+    </table>
+    ${warns.map((w) => `<p class="vy-warn">${esc(w)}</p>`).join("")}
+    <h3 class="vy-h3">Le meilleur mois ? Temp\xE9ratures maximales</h3>
+    ${bars(d, wt)}
+    ${elsewhere.length ? `<section class="vy-sec vy-sec--else"><h3 class="vy-h3">Ailleurs ${esc(d.cc === "US" ? "aux \xC9tats-Unis" : `\xB7 ${country2(d.cc).name}`)} \xE0 ces dates</h3><ul>${elsewhere.map(({ o, c: oc }) => `<li><button class="linkish" data-vy-open="${esc(o.id)}"><b>${esc(o.name)}</b></button> (${esc(o.sit)}) : ${round(oc.tx)}\xB0 / ${round(oc.tn)}\xB0, pluie ${rainLabel(rdEff(oc))}${o.types.includes("p") && oc.sst != null ? `, mer ${round(oc.sst)}\xB0` : ""}</li>`).join("")}</ul></section>` : ""}
+    ${safetyBlock(d)}
+    ${visaBlock(d)}
+    ${driveBlock(d)}
+    <section class="vy-sec"><h3 class="vy-h3">Le d\xE9tail sur les sites sp\xE9cialis\xE9s</h3>
+      ${SITES2.map(([n, s, q2]) => `<a class="vy-site" href="${esc(searchUrl(q2, d.name))}" target="_blank" rel="noopener"><span><b>${esc(n)}</b><small>${esc(s)}</small></span>\u2197</a>`).join("")}
+    </section>
+    <p class="hint">M\xE9t\xE9o : normales 1991-2020 de la r\xE9analyse ERA5 (Copernicus, ECMWF), via Open-Meteo, licence CC BY 4.0 ; moyennes sur une maille d'environ 25 km, donc un peu liss\xE9es en montagne et sur les petites \xEEles (souvent 1 \xE0 3\xB0 de moins que sur la plage). Heures de soleil : estimation tir\xE9e du rayonnement, plut\xF4t optimiste sous les tropiques. Mer : ERA5, moyennes 2025-2026.</p>
+  </article>`;
+  }
+  function renderOu() {
+    if (ui2.detail) return renderDetail(ui2.detail);
+    return `${renderForm()}${renderList()}`;
+  }
+  var VALISE = [
+    { sec: "Avant de partir", todo: true, items: [
+      ["t-checkin", "Enregistrement en ligne", "24 \xE0 48 h avant le vol"],
+      ["t-cles", "Donner un double des cl\xE9s \xE0 quelqu'un"],
+      ["t-passeport", "V\xE9rifier la validit\xE9 du passeport", "souvent 6 mois apr\xE8s le retour"],
+      ["t-visa", "Visa ou autorisation \xE9lectronique si besoin", "voir la fiche du pays"],
+      ["t-assurance", "Assurance voyage et sant\xE9"],
+      ["t-banque", "Carte bancaire activ\xE9e pour l'\xE9tranger"],
+      ["t-hors-ligne", "Billets et cartes hors ligne dans le t\xE9l\xE9phone"],
+      ["t-maison", "Frigo vid\xE9, poubelles sorties, plantes arros\xE9es"],
+      ["t-debrancher", "Appareils d\xE9branch\xE9s, fen\xEAtres ferm\xE9es"],
+      ["t-mail", "R\xE9ponse automatique des e-mails"]
+    ] },
+    { sec: "Papiers et argent", items: [
+      ["passeport", "Passeport"],
+      ["identite", "Pi\xE8ce d'identit\xE9"],
+      ["cb", "Carte bancaire et une carte de secours"],
+      ["liquide", "Un peu de liquide"],
+      ["billets", "Cartes d'embarquement"],
+      ["permis", "Permis de conduire (et permis international)"],
+      ["copie", "Copie du passeport", "photo dans le t\xE9l\xE9phone"]
+    ] },
+    { sec: "Cl\xE9s", items: [["cles-maison", "Cl\xE9s de la maison"], ["cles-autres", "Cl\xE9s des autres lieux", "bureau, voiture, chez quelqu'un\u2026"]] },
+    { sec: "\xC9lectronique", items: [
+      ["tel", "T\xE9l\xE9phone et chargeur"],
+      ["ordi", "Ordinateur et chargeur"],
+      ["batterie", "Batterie externe", "en cabine seulement, jamais en soute", true],
+      ["adaptateur", "Adaptateur de prise"],
+      ["ecouteurs", "\xC9couteurs"]
+    ] },
+    { sec: "Toilette et sant\xE9", items: [
+      ["lunettes", "Lunettes"],
+      ["lunettes-soleil", "Lunettes de soleil"],
+      ["medicaments", "M\xE9dicaments habituels et ordonnance"],
+      ["toilette", "Produits de toilette", "liquides en cabine : 100 ml maximum par flacon"],
+      ["solaire", "Cr\xE8me solaire"],
+      ["brosse", "Brosse \xE0 dents"]
+    ] },
+    { sec: "V\xEAtements", items: [
+      ["vetements", "V\xEAtements"],
+      ["sous-vetements", "Sous-v\xEAtements"],
+      ["maillot", "Maillot de bain"],
+      ["pyjama", "Pyjama"],
+      ["chaussures", "Chaussures de marche"],
+      ["pull", "Un pull ou une veste pour l'avion"]
+    ] },
+    { sec: "Confort du vol", items: [
+      ["gourde", "Gourde vide", "\xE0 remplir apr\xE8s la s\xE9curit\xE9"],
+      ["masque", "Masque et bouchons d'oreilles"],
+      ["stylo", "Un stylo", "pour les formulaires d'arriv\xE9e"]
+    ] }
+  ];
+  var BAGS2 = [["v", "\u{1F9F3}", "valise"], ["d", "\u{1F392}", "sac \xE0 dos"], ["m", "\u{1F45C}", "sac \xE0 main"]];
+  function valiseItems() {
+    const v = vstate().valise;
+    const hidden2 = new Set(v.hidden);
+    return VALISE.map((s) => ({
+      ...s,
+      items: [
+        ...s.items.filter(([id]) => !hidden2.has(id)).map(([id, text, note, cabinOnly]) => ({ id, text, note, cabinOnly, custom: false })),
+        ...v.custom.filter((c) => c.sec === s.sec).map((c) => ({ id: c.id, text: c.text, custom: true }))
+      ]
+    }));
+  }
+  function renderValise() {
+    const v = vstate().valise;
+    const secs = valiseItems();
+    const all = secs.flatMap((s) => s.items.map((it) => ({ it, todo: s.todo })));
+    const done2 = all.filter(({ it, todo }) => todo ? v.done[it.id] : v.where[it.id]).length;
+    const pct = all.length ? Math.round(done2 / all.length * 100) : 0;
+    return `<section class="vy-valise">
+    <h2 class="section-title">Partir sans rien oublier</h2>
+    <div class="vy-prog" role="progressbar" aria-valuemin="0" aria-valuemax="${all.length}" aria-valuenow="${done2}"><span style="width:${pct}%"></span></div>
+    <p class="hint">${done2} sur ${all.length} \xB7 touchez o\xF9 vous rangez chaque chose : \u{1F9F3} valise, \u{1F392} sac \xE0 dos, \u{1F45C} sac \xE0 main. La liste reste sur ce t\xE9l\xE9phone.</p>
+    ${secs.map((s) => `<h3 class="vy-h3">${esc(s.sec)}</h3><div class="vy-cl">${s.items.map((it) => {
+      const isDone = s.todo ? !!v.done[it.id] : !!v.where[it.id];
+      return `<div class="vy-it${isDone ? " is-done" : ""}"><span class="vy-it__t">${esc(it.text)}${it.note ? `<small>${it.cabinOnly ? "\u26A0\uFE0F " : ""}${esc(it.note)}</small>` : ""}</span>
+        ${s.todo ? `<button class="vy-bx vy-bx--todo${isDone ? " is-on" : ""}" data-vy-todo="${esc(it.id)}" aria-pressed="${isDone}">${isDone ? "\u2713 fait" : "\xE0 faire"}</button>` : BAGS2.map(([k, icon, label]) => {
+        const off2 = it.cabinOnly && k === "v";
+        const on2 = v.where[it.id] === k;
+        return `<button class="vy-bx${on2 ? " is-on" : ""}" data-vy-bag="${esc(it.id)}" data-k="${k}" aria-pressed="${on2}" aria-label="${esc(it.text)} : ${label}"${off2 ? " disabled" : ""}>${icon}</button>`;
+      }).join("")}
+        <button class="vy-del" data-vy-del="${esc(it.id)}" data-custom="${it.custom ? 1 : 0}" aria-label="Retirer \xAB ${esc(it.text)} \xBB de ma liste">\xD7</button></div>`;
+    }).join("")}</div>`).join("")}
+    ${ui2.adding ? `<form class="vy-add" data-vy-addform>
+        <label><span>Ce que je veux ajouter</span><input name="text" maxlength="120" required autocomplete="off"></label>
+        <label><span>Dans quelle partie</span><select name="sec">${VALISE.map((s) => `<option>${esc(s.sec)}</option>`).join("")}</select></label>
+        <div class="vy-add__btns"><button class="btn btn--primary btn--small" type="submit">Ajouter</button><button class="btn btn--small" type="button" data-vy-addcancel>Annuler</button></div>
+      </form>` : `<button class="vy-addbtn" data-vy-add>\uFF0B Ajouter un \xE9l\xE9ment</button>`}
+    <div class="vy-reset">
+      <button class="btn btn--small" data-vy-reset>\u21BA Tout d\xE9cocher pour le prochain voyage</button>
+      ${v.hidden.length ? `<button class="btn btn--small" data-vy-restore>Remettre les ${v.hidden.length} \xE9l\xE9ment${v.hidden.length > 1 ? "s" : ""} retir\xE9${v.hidden.length > 1 ? "s" : ""}</button>` : ""}
+    </div>
+  </section>`;
+  }
+  function renderVoyage() {
+    if (!voyageReady() && ui2.tab === "ou") return `<div class="vy-tabs">${tabs()}</div><p class="lede" id="vy-loading">Chargement des destinations\u2026</p>`;
+    return `<div class="vy-tabs">${tabs()}</div><div id="vy-body">${ui2.tab === "ou" ? renderOu() : renderValise()}</div>`;
+  }
+  function tabs() {
+    return [["ou", "O\xF9 partir ?"], ["valise", "Ma valise"]].map(([k, l]) => `<button class="vy-tab${ui2.tab === k ? " is-on" : ""}" data-vy-tab="${k}" aria-pressed="${ui2.tab === k}">${l}</button>`).join("");
+  }
+  function bindVoyage(root, redraw) {
+    const body = () => root.querySelector("#vy-body");
+    const refresh2 = (scrollTop = false) => {
+      const el = body();
+      if (!el) {
+        redraw();
+        return;
+      }
+      el.innerHTML = ui2.tab === "ou" ? renderOu() : renderValise();
+      root.querySelectorAll(".vy-tab").forEach((b) => {
+        const on2 = b.dataset.vyTab === ui2.tab;
+        b.classList.toggle("is-on", on2);
+        b.setAttribute("aria-pressed", on2);
+      });
+      if (scrollTop) root.querySelector(".vy-tabs")?.scrollIntoView({ block: "start" });
+    };
+    const refreshList = () => {
+      const el = root.querySelector(".vy-results");
+      if (el) el.outerHTML = renderList();
+      else refresh2();
+    };
+    if (!voyageReady()) {
+      loadVoyage().then(() => redraw()).catch(() => {
+        const el = root.querySelector("#vy-loading");
+        if (el) el.textContent = "Les destinations n'ont pas pu se charger. Connectez-vous une fois \xE0 Internet, puis rouvrez la rubrique.";
+      });
+    }
+    root.onclick = (e) => {
+      const t = e.target.closest("button, summary");
+      if (!t) return;
+      const v = vstate();
+      if (t.dataset.vyTab) {
+        ui2.tab = t.dataset.vyTab;
+        if (ui2.tab === "ou" && !voyageReady()) {
+          redraw();
+          return;
+        }
+        refresh2();
+        return;
+      }
+      if (t.dataset.vySet) {
+        const k = t.dataset.vySet, val = t.dataset.v;
+        ui2[k] = ["vol", "budget"].includes(k) ? Number(val) : val;
+        if (k === "envie" || k === "zone") {
+          const f = root.querySelector(".vy-form");
+          if (f) f.outerHTML = renderForm();
+          refreshList();
+          if (val === "autre") root.querySelector("[data-vy-q]")?.focus();
+          return;
+        }
+        t.parentElement.querySelectorAll(".chip").forEach((b) => {
+          const on2 = b === t;
+          b.classList.toggle("is-on", on2);
+          b.setAttribute("aria-pressed", on2);
+        });
+        refreshList();
+        return;
+      }
+      if (t.dataset.vyOpen) {
+        ui2.detail = t.dataset.vyOpen;
+        refresh2(true);
+        return;
+      }
+      if (t.hasAttribute("data-vy-back")) {
+        ui2.detail = null;
+        refresh2(true);
+        return;
+      }
+      if (t.tagName === "SUMMARY") {
+        const fold = t.parentElement.dataset.vyFold;
+        if (fold) {
+          e.preventDefault();
+          ui2[fold] = !ui2[fold];
+          refreshList();
+        }
+        return;
+      }
+      if (t.dataset.vyTodo) {
+        v.valise.done[t.dataset.vyTodo] = !v.valise.done[t.dataset.vyTodo];
+        if (!v.valise.done[t.dataset.vyTodo]) delete v.valise.done[t.dataset.vyTodo];
+        save();
+        refresh2();
+        return;
+      }
+      if (t.dataset.vyBag) {
+        const id = t.dataset.vyBag;
+        if (v.valise.where[id] === t.dataset.k) delete v.valise.where[id];
+        else v.valise.where[id] = t.dataset.k;
+        save();
+        refresh2();
+        return;
+      }
+      if (t.dataset.vyDel) {
+        const id = t.dataset.vyDel;
+        if (t.dataset.custom === "1") v.valise.custom = v.valise.custom.filter((c) => c.id !== id);
+        else if (!v.valise.hidden.includes(id)) v.valise.hidden.push(id);
+        delete v.valise.where[id];
+        delete v.valise.done[id];
+        save();
+        refresh2();
+        toast("Retir\xE9 de la liste");
+        return;
+      }
+      if (t.hasAttribute("data-vy-add")) {
+        ui2.adding = true;
+        refresh2();
+        root.querySelector(".vy-add input")?.focus();
+        return;
+      }
+      if (t.hasAttribute("data-vy-addcancel")) {
+        ui2.adding = false;
+        refresh2();
+        return;
+      }
+      if (t.hasAttribute("data-vy-reset")) {
+        if (!confirm("Tout d\xE9cocher pour le prochain voyage ? Vos ajouts restent dans la liste.")) return;
+        v.valise.done = {};
+        v.valise.where = {};
+        save();
+        refresh2();
+        return;
+      }
+      if (t.hasAttribute("data-vy-restore")) {
+        v.valise.hidden = [];
+        save();
+        refresh2();
+        return;
+      }
+    };
+    root.onsubmit = (e) => {
+      const f = e.target.closest("[data-vy-addform]");
+      if (!f) return;
+      e.preventDefault();
+      const text = f.elements.text.value.trim().slice(0, 120);
+      if (!text) return;
+      const v = vstate();
+      v.valise.custom.push({ id: `c${Date.now().toString(36)}`, text, sec: f.elements.sec.value });
+      ui2.adding = false;
+      save();
+      refresh2();
+    };
+    root.onchange = (e) => {
+      const el = e.target;
+      if (el.dataset.vyDate) {
+        if (!el.value) return;
+        ui2[el.dataset.vyDate] = el.value;
+        if (parse(ui2.to) < parse(ui2.from)) {
+          if (el.dataset.vyDate === "from") {
+            const b = parse(ui2.from);
+            b.setDate(b.getDate() + 7);
+            ui2.to = iso(b);
+            root.querySelector('[data-vy-date="to"]').value = ui2.to;
+          } else {
+            ui2.from = ui2.to;
+            root.querySelector('[data-vy-date="from"]').value = ui2.from;
+          }
+        }
+        refreshList();
+        return;
+      }
+      if (el.dataset.vyPref) {
+        const v = vstate();
+        if (el.value) v[el.dataset.vyPref] = el.value;
+        else delete v[el.dataset.vyPref];
+        save();
+        refresh2();
+        return;
+      }
+    };
+    root.oninput = (e) => {
+      if (!e.target.hasAttribute("data-vy-q")) return;
+      ui2.q = e.target.value.slice(0, 60);
+      refreshList();
+    };
+  }
+
   // js/app.js
   var ALL_GROUPS = ["what", "when", "service", "gf", "cuisine", "placeType", "country", "walk", "zone", "price", "trip", "inout", "who", "category", "season", "status"];
   var SEARCH = { title: "Chercher", lede: "", groups: ALL_GROUPS, match: () => true };
@@ -14311,7 +15045,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
       else b.removeAttribute("aria-current");
     });
     cfg = null;
-    main.onclick = main.oninput = main.onchange = null;
+    main.onclick = main.oninput = main.onchange = main.onsubmit = null;
     if (route === "yoga") {
       main.innerHTML = renderYoga();
       bindYoga(main, () => render("yoga"));
@@ -14352,6 +15086,15 @@ Ce qui n'y figure pas sera perdu.`)) return;
       };
       draw2();
       bindEnglish(main, draw2);
+      return;
+    }
+    if (cfg.voyage) {
+      const draw2 = () => {
+        main.innerHTML = `${renderRubStrip(cfg.id)}${renderVoyage()}`;
+        revealCurrent(main);
+        bindVoyage(main, draw2);
+      };
+      draw2();
       return;
     }
     if (cfg.visite) {
@@ -14408,13 +15151,13 @@ Ce qui n'y figure pas sera perdu.`)) return;
       if (unknown) count.textContent += ` ouverte${list2.length > 1 ? "s" : ""} maintenant \xB7 ${unknown} autre${unknown > 1 ? "s" : ""} sans horaires pr\xE9cis, non affich\xE9e${unknown > 1 ? "s" : ""}`;
     }
     renderExtra(f.q);
-    const results = document.getElementById("results");
+    const results2 = document.getElementById("results");
     if (f.view === "map") {
       if (f.fav && !list2.length) {
-        results.innerHTML = `<p class="empty">Aucun favori ici pour l'instant. Ouvrez une fiche et touchez \xAB \u2661 Ajouter aux favoris \xBB : son pin appara\xEEtra sur cette carte.</p>`;
+        results2.innerHTML = `<p class="empty">Aucun favori ici pour l'instant. Ouvrez une fiche et touchez \xAB \u2661 Ajouter aux favoris \xBB : son pin appara\xEEtra sur cette carte.</p>`;
         return;
       }
-      results.innerHTML = `<div class="bigmap" id="bigmap"></div>`;
+      results2.innerHTML = `<div class="bigmap" id="bigmap"></div>`;
       renderMapView(document.getElementById("bigmap"), list2, (id) => openDetail(id, onChange), {
         // Chercher sans aucun filtre : on cadre sur le quartier, pas sur toute la ville.
         aroundHome: current === "chercher" && !f.fav && list2.length === tabPlaces(cfg).length
@@ -14423,31 +15166,31 @@ Ce qui n'y figure pas sera perdu.`)) return;
       if (off2) count.textContent += `${count.textContent ? " \xB7 " : ""}${off2} sans adresse fixe (en ligne ou lieu variable)${`, visible${off2 > 1 ? "s" : ""} en mode Liste`}`;
       return;
     }
-    results.innerHTML = `<p class="add-hint">Une adresse manque ? <button class="linklike" data-action="add-place">L'ajouter</button></p>`;
+    results2.innerHTML = `<p class="add-hint">Une adresse manque ? <button class="linklike" data-action="add-place">L'ajouter</button></p>`;
     const walkFirst = (f.whats || []).includes("balade") || k === "walks";
     const exHtml = (arr) => arr.length ? `<ul class="cards">${arr.join("")}</ul>` : "";
-    if (!walkFirst) results.insertAdjacentHTML("afterbegin", exHtml(walks.map(walkCard)));
-    results.insertAdjacentHTML("afterbegin", list2.length || !total ? renderCards(list2, when ? (p) => {
+    if (!walkFirst) results2.insertAdjacentHTML("afterbegin", exHtml(walks.map(walkCard)));
+    results2.insertAdjacentHTML("afterbegin", list2.length || !total ? renderCards(list2, when ? (p) => {
       const a = when.get(p.id);
       return a.level === "open" ? `<span class="badge badge--gfopt">Ouvert \xE0 ce moment-l\xE0</span>` : a.level === "likely" ? `<span class="badge">Sans doute ouvert${a.why ? ` : ${a.why}` : ""}</span>` : `<span class="badge badge--confirm">Horaires \xE0 v\xE9rifier</span>`;
     } : null) : "");
-    if (walkFirst) results.insertAdjacentHTML("afterbegin", exHtml(walks.map(walkCard)));
-    results.insertAdjacentHTML("afterbegin", exHtml(evs.map((e) => eventCard(e, f.day))));
-    if (current === "chercher" && (f.whats || []).includes("cinema")) results.insertAdjacentHTML("afterbegin", renderFilmSites(true));
-    hydrateThumbs(results);
+    if (walkFirst) results2.insertAdjacentHTML("afterbegin", exHtml(walks.map(walkCard)));
+    results2.insertAdjacentHTML("afterbegin", exHtml(evs.map((e) => eventCard(e, f.day))));
+    if (current === "chercher" && (f.whats || []).includes("cinema")) results2.insertAdjacentHTML("afterbegin", renderFilmSites(true));
+    hydrateThumbs(results2);
   }
-  var norm4 = (s) => String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+  var norm5 = (s) => String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
   function renderExtra(q2) {
     const box = document.getElementById("extra");
     if (!box) return;
-    const words = norm4(q2).split(/\s+/).filter(Boolean);
+    const words = norm5(q2).split(/\s+/).filter(Boolean);
     const f = filtersOf(current);
     const day2 = f.day && f.day !== "all";
     if (current !== "chercher" || !words.length) {
       box.innerHTML = "";
       return;
     }
-    const hit = (txt) => words.every((w) => norm4(txt).includes(w));
+    const hit = (txt) => words.every((w) => norm5(txt).includes(w));
     const rits = words.length ? (ref.rituals || []).filter((r) => hit([r.name, r.desc].join(" "))).slice(0, 4) : [];
     const rubs = words.length ? RUBRIQUES.filter((r) => hit(r.title)) : [];
     const cards2 = words.length ? searchCards(q2).slice(0, 6) : [];

@@ -29,6 +29,7 @@ import { availabilityOn, momentNow, eventsOn, wantsWalks, nextDays, MOMENTS } fr
 import { travel } from "./trajet.js";
 import { renderEnglish, bindEnglish, renderDayCard, searchCards, focusCard } from "./anglais.js";
 import { renderVisite } from "./visite.js";
+import { renderVoyage, bindVoyage } from "./voyage.js";
 import { RUBRIQUES, rubrique, renderGrid, renderRubStrip, revealCurrent, renderRituals, ritualSheet } from "./rubriques.js";
 
 const ALL_GROUPS = ["what", "when", "service", "gf", "cuisine", "placeType", "country", "walk", "zone", "price", "trip", "inout", "who", "category", "season", "status"];
@@ -59,7 +60,7 @@ function render(route = current) {
     if (b.dataset.tab === tab) b.setAttribute("aria-current", "page"); else b.removeAttribute("aria-current");
   });
   cfg = null;
-  main.onclick = main.oninput = main.onchange = null; // gestionnaires posés par la rubrique Anglais
+  main.onclick = main.oninput = main.onchange = main.onsubmit = null; // gestionnaires posés par la rubrique Anglais
 
   if (route === "yoga") { main.innerHTML = renderYoga(); bindYoga(main, () => render("yoga")); return; }
   if (route === "carnet") {
@@ -91,6 +92,11 @@ function render(route = current) {
     const draw = () => { main.innerHTML = `${renderRubStrip(cfg.id)}${renderEnglish()}`; revealCurrent(main); };
     draw();
     bindEnglish(main, draw);
+    return;
+  }
+  if (cfg.voyage) {
+    const draw = () => { main.innerHTML = `${renderRubStrip(cfg.id)}${renderVoyage()}`; revealCurrent(main); bindVoyage(main, draw); };
+    draw();
     return;
   }
   if (cfg.visite) {
