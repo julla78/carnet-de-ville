@@ -271,20 +271,11 @@ const BOUSSOLE_TOP = [
       ${renderHumeur()}`,
   },
   {
-    id: "reves", label: "Mes rêves (WOOP)",
+    id: "reves", label: "Mes objectifs (WOOP)",
     html: () => `
-      ${tips({
-        title: "La méthode WOOP, en quatre temps",
-        items: [
-          "<strong>Souhait</strong> : quelque chose qui compte et qui est possible, pour les semaines ou les mois qui viennent.",
-          "<strong>Résultat</strong> : imaginer, quelques instants, le meilleur résultat et ce qu'on ressentira.",
-          "<strong>Obstacle</strong> : chercher l'obstacle intérieur le plus probable (une peur, une habitude, la fatigue du soir), pas celui des autres.",
-          "<strong>Plan</strong> : « Si [l'obstacle] arrive, alors je [une action précise]. »",
-          "Le refaire de temps en temps : le tableau change avec nous.",
-        ],
-        src: PUB("https://pmc.ncbi.nlm.nih.gov/articles/PMC8149892", "Wang, Wang et Gai, méta-analyse, Frontiers in Psychology, 2021") + ", " + PUB("https://researchonline.lse.ac.uk/id/eprint/46284", "Kappes et Oettingen, J. of Experimental Social Psychology, 2011") + ", " + PUB("https://woopmylife.org/", "WOOP, le site de la chercheuse Gabriele Oettingen") + ".",
-      })}
-      ${renderBoard()}`,
+      ${intro("Pour chaque objectif : le souhait, le meilleur résultat, l'obstacle intérieur le plus probable, puis le plan « si [l'obstacle] arrive, alors je… ».")}
+      ${renderBoard()}
+      <p class="gtips__src">La recherche : ${PUB("https://pmc.ncbi.nlm.nih.gov/articles/PMC8149892", "méta-analyse de Wang et coll., Frontiers in Psychology, 2021")}, d'après les travaux de Gabriele Oettingen sur le « mental contrasting » (${PUB("https://woopmylife.org/", "woopmylife.org")}).</p>`
   },
   {
     id: "creer", label: "The Artist's Way",
@@ -722,6 +713,7 @@ export function bindGuide(root, id) {
   });
   root.addEventListener("input", (e) => {
     if (active === "boussole" && e.target.matches("[data-mnote]")) saveNote(e.target, root);
+    else if (active === "boussole" && e.target.matches("[data-wf]")) bousChange(e, root);
   });
   root.addEventListener("change", (e) => {
     const t = e.target;

@@ -2490,16 +2490,23 @@
     b.pm = b.pm.filter((k) => k >= min).sort();
     b.ad.done = b.ad.done.slice(-30);
   };
+  var dominant = (x) => {
+    if (!x) return 0;
+    const v = ["a", "b", "c"].map((k) => x[k]).filter(Boolean);
+    if (!v.length) return 0;
+    const n = {};
+    v.forEach((m) => {
+      n[m] = (n[m] || 0) + 1;
+    });
+    const max = Math.max(...Object.values(n)), top = v.filter((m) => n[m] === max);
+    return x.c && top.includes(x.c) ? x.c : top[top.length - 1];
+  };
   var sky = (m) => METEO.find(([v]) => v === m);
   var MOMENTS2 = [["a", "\u{1F305}", "Ce matin"], ["b", "\u2600\uFE0F", "Ce midi"], ["c", "\u{1F319}", "Ce soir"]];
   var nowMoment = () => {
     const h = (/* @__PURE__ */ new Date()).getHours();
     return h < 11 ? "a" : h < 17 ? "b" : "c";
   };
-  var trio = (x) => MOMENTS2.map(([k]) => {
-    const s = x && sky(x[k]);
-    return `<span aria-label="${s ? s[2] : "pas not\xE9"}">${s ? s[1] : "\xB7"}</span>`;
-  }).join("");
   function renderHumeur() {
     const b = B(), today3 = dayKey(/* @__PURE__ */ new Date());
     const h = b.h[today3] || {}, cur = nowMoment();
@@ -2537,32 +2544,34 @@
 
     <h4 class="gtips__title">Mes cinq derni\xE8res semaines</h4>
     <div class="bous__month" aria-label="M\xE9t\xE9o des 35 derniers jours">
+      ${["L", "M", "M", "J", "V", "S", "D"].map((x) => `<b class="bous__wd">${x}</b>`).join("")}
+      ${'<span class="bous__cell is-blank"></span>'.repeat((month[0].getDay() + 6) % 7)}
       ${month.map((d) => {
-      const x = b.h[dayKey(d)];
-      return `<span class="bous__cell" title="${d.getDate()}">${x && MOMENTS2.some(([k]) => x[k]) ? `<span class="bous__mini">${trio(x)}</span>` : ""}</span>`;
+      const m = dominant(b.h[dayKey(d)]), s = m && sky(m);
+      return `<span class="bous__cell${m ? ` is-m${m}` : ""}" aria-label="${d.getDate()} : ${s ? s[2] : "pas not\xE9"}">${d.getDate()}</span>`;
     }).join("")}
     </div>
+    <p class="bous__legend">${METEO.slice().reverse().map(([v, e]) => `<i class="bous__sw is-m${v}"></i>${e}`).join(" ")}</p>
     <p class="bous__hint">Tout reste sur ce t\xE9l\xE9phone et part dans la sauvegarde du carnet. Ce n'est pas une note : un moment gris n'est pas un \xE9chec, c'est une information.</p>
   </section>`;
   }
   function renderBoard() {
     const b = B();
     return `
-  <section class="bous" id="bous-board" aria-labelledby="bb-t">
-    <h4 class="gtips__title" id="bb-t">Mon tableau de r\xEAves</h4>
+  <section class="bous" id="bous-board" aria-label="Mes objectifs">
     <div class="bous__board">
-      ${b.b.map((c) => `
+      ${b.b.map((c, i) => `
         <article class="bous__card" data-card="${esc(c.id)}">
-          <div class="bous__img" data-img="${esc(c.ph || "")}"><span>\u{1F5BC}\uFE0F</span></div>
-          <label>\u2728 Mon souhait<textarea rows="2" maxlength="160" data-wf="w" placeholder="Ex. : jouer dans une pi\xE8ce cette ann\xE9e">${esc(c.w || "")}</textarea></label>
+          <h4 class="bous__ctitle">Objectif ${i + 1}</h4>
+          <label>\u2728 Mon souhait<textarea rows="2" maxlength="200" data-wf="w" placeholder="Ex. : jouer dans une pi\xE8ce cette ann\xE9e">${esc(c.w || "")}</textarea></label>
           <label>\u{1F308} Le meilleur r\xE9sultat<textarea rows="2" maxlength="200" data-wf="o" placeholder="Ce que je ressentirai, ce qui changera">${esc(c.o || "")}</textarea></label>
           <label>\u{1FAA8} Mon obstacle<textarea rows="2" maxlength="200" data-wf="ob" placeholder="Ce qui, en moi, peut m'arr\xEAter">${esc(c.ob || "")}</textarea></label>
           <label>\u{1F9ED} Mon plan si\u2026 alors\u2026<textarea rows="2" maxlength="200" data-wf="p" placeholder="Si \u2026 , alors je \u2026">${esc(c.p || "")}</textarea></label>
-          <button class="bous__del" data-wdel="${esc(c.id)}">Retirer cette image</button>
+          <button class="bous__del" data-wdel="${esc(c.id)}">Retirer cet objectif</button>
         </article>`).join("")}
     </div>
-    ${b.b.length < MAX_BOARD ? `<label class="btn bous__add">\uFF0B Ajouter une image<input type="file" accept="image/*" data-wadd hidden></label>` : `<p class="bous__hint">${MAX_BOARD} images au maximum : retirez-en une pour en ajouter une autre.</p>`}
-    <p class="bous__hint">Les images restent sur ce t\xE9l\xE9phone et partent dans la sauvegarde du carnet.</p>
+    ${b.b.length < MAX_BOARD ? `<button class="btn bous__add" data-wnew>\uFF0B Ajouter un objectif</button>` : `<p class="bous__hint">${MAX_BOARD} objectifs au maximum.</p>`}
+    <p class="bous__hint">Enregistr\xE9 sur ce t\xE9l\xE9phone, et dans la sauvegarde du carnet.</p>
   </section>`;
   }
   async function fillBoard(root) {
@@ -2614,6 +2623,14 @@
       prune(b);
       save();
       rerender(root, "bous-humeur", renderHumeur());
+      return true;
+    }
+    if (t.closest("[data-wnew]")) {
+      const b = B();
+      if (b.b.length < MAX_BOARD) b.b.push({ id: "c" + Date.now().toString(36) + Math.random().toString(36).slice(2, 6) });
+      save();
+      rerender(root, "bous-board", renderBoard());
+      root.querySelector("#bous-board .bous__card:last-child textarea")?.focus();
       return true;
     }
     const del = t.closest("[data-wdel]");
@@ -3089,20 +3106,11 @@
     },
     {
       id: "reves",
-      label: "Mes r\xEAves (WOOP)",
+      label: "Mes objectifs (WOOP)",
       html: () => `
-      ${tips({
-        title: "La m\xE9thode WOOP, en quatre temps",
-        items: [
-          "<strong>Souhait</strong> : quelque chose qui compte et qui est possible, pour les semaines ou les mois qui viennent.",
-          "<strong>R\xE9sultat</strong> : imaginer, quelques instants, le meilleur r\xE9sultat et ce qu'on ressentira.",
-          "<strong>Obstacle</strong> : chercher l'obstacle int\xE9rieur le plus probable (une peur, une habitude, la fatigue du soir), pas celui des autres.",
-          "<strong>Plan</strong> : \xAB Si [l'obstacle] arrive, alors je [une action pr\xE9cise]. \xBB",
-          "Le refaire de temps en temps : le tableau change avec nous."
-        ],
-        src: PUB("https://pmc.ncbi.nlm.nih.gov/articles/PMC8149892", "Wang, Wang et Gai, m\xE9ta-analyse, Frontiers in Psychology, 2021") + ", " + PUB("https://researchonline.lse.ac.uk/id/eprint/46284", "Kappes et Oettingen, J. of Experimental Social Psychology, 2011") + ", " + PUB("https://woopmylife.org/", "WOOP, le site de la chercheuse Gabriele Oettingen") + "."
-      })}
-      ${renderBoard()}`
+      ${intro("Pour chaque objectif : le souhait, le meilleur r\xE9sultat, l'obstacle int\xE9rieur le plus probable, puis le plan \xAB si [l'obstacle] arrive, alors je\u2026 \xBB.")}
+      ${renderBoard()}
+      <p class="gtips__src">La recherche : ${PUB("https://pmc.ncbi.nlm.nih.gov/articles/PMC8149892", "m\xE9ta-analyse de Wang et coll., Frontiers in Psychology, 2021")}, d'apr\xE8s les travaux de Gabriele Oettingen sur le \xAB mental contrasting \xBB (${PUB("https://woopmylife.org/", "woopmylife.org")}).</p>`
     },
     {
       id: "creer",
@@ -3605,6 +3613,7 @@
     });
     root.addEventListener("input", (e) => {
       if (active === "boussole" && e.target.matches("[data-mnote]")) saveNote(e.target, root);
+      else if (active === "boussole" && e.target.matches("[data-wf]")) onChange(e, root);
     });
     root.addEventListener("change", (e) => {
       const t = e.target;
@@ -14780,7 +14789,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
   )}
     ${q(
     "Noter mon humeur, mon tableau de r\xEAves, les pages du matin ?",
-    `<p>Rubrique \xAB Ma boussole \xBB (famille Prendre soin de moi, juste apr\xE8s Bien-\xEAtre), sur une seule page. <strong>Ma m\xE9t\xE9o int\xE9rieure</strong> : le matin, le midi et le soir, toucher le temps qu'il fait en soi (de l'orage au grand soleil), plus un mot libre sur la journ\xE9e si on veut (enregistr\xE9 \xE0 chaque lettre) ; la semaine s'affiche avec les rep\xE8res de rythme, puis les cinq derni\xE8res semaines. Pas de score. <strong>Mes r\xEAves (WOOP)</strong> : un tableau d'images, chacune avec son souhait, son obstacle et son plan \xAB si\u2026 alors\u2026 \xBB. <strong>The Artist's Way</strong> : la case \xAB Fait \xBB des pages du matin, et le jour (et le lieu) du prochain rendez-vous cr\xE9atif. En bas, repli\xE9 : s'affirmer, oser, se sentir bien. Tout reste sur ce t\xE9l\xE9phone et part dans la sauvegarde du carnet.</p>`
+    `<p>Rubrique \xAB Ma boussole \xBB (famille Prendre soin de moi, juste apr\xE8s Bien-\xEAtre), sur une seule page. <strong>Ma m\xE9t\xE9o int\xE9rieure</strong> : le matin, le midi et le soir, toucher le temps qu'il fait en soi (de l'orage au grand soleil), plus un mot libre sur la journ\xE9e si on veut (enregistr\xE9 \xE0 chaque lettre) ; la semaine s'affiche avec les rep\xE8res de rythme, puis les cinq derni\xE8res semaines. Pas de score. <strong>Mes objectifs (WOOP)</strong> : des fiches simples, chacune avec son souhait, son r\xE9sultat, son obstacle et son plan \xAB si\u2026 alors\u2026 \xBB. <strong>The Artist's Way</strong> : la case \xAB Fait \xBB des pages du matin, et le jour (et le lieu) du prochain rendez-vous cr\xE9atif. En bas, repli\xE9 : s'affirmer, oser, se sentir bien. Tout reste sur ce t\xE9l\xE9phone et part dans la sauvegarde du carnet.</p>`
   )}
     ${q(
     "Mieux m'organiser, me concentrer, retenir ?",
