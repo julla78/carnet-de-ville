@@ -88,8 +88,8 @@ export function applyFilters(places, f) {
     if (f.walk !== "all" && !(p.walk103 != null && p.walk103 <= Number(f.walk))) return false;
     // Une fiche sans saison précisée est valable toute l'année.
     if (f.season !== "all" && p.seasons?.length && !p.seasons.includes(f.season)) return false;
-    if (f.fav && !isFav(p.id)) return false;
-    if (f.wish && !isWish(p.id)) return false;
+    // Envies et favoris : l'un, l'autre, ou les deux ensemble (OU), jamais « les deux à la fois ».
+    if ((f.fav || f.wish) && !((f.fav && isFav(p.id)) || (f.wish && isWish(p.id)))) return false;
     if (f.rain && p.shelter !== "abri") return false;
     if (f.free && !isFree(p)) return false;
     if (f.canEat && !canEat(p)) return false;
@@ -267,8 +267,8 @@ export function renderCarteBar(f) {
   return `
     <div class="seg seg--full" role="group" aria-label="Que montrer sur la carte ?">
       ${seg(`data-action="carte-all"`, "Tout autour de moi", !f.fav && !f.wish)}
-      ${seg(`data-action="wish-map"`, "♡ Mes envies", !!f.wish)}
-      ${seg(`data-action="fav-map"`, "♥ Mes favoris", !!f.fav)}
+      ${seg(`data-action="wish-map"`, "♡ Envies", !!f.wish)}
+      ${seg(`data-action="fav-map"`, "♥ Favoris", !!f.fav)}
     </div>
     <div class="chips carte-chips">
       <button class="chip" data-quick="openNow" aria-pressed="${!!f.openNow}">Ouvert maintenant</button>

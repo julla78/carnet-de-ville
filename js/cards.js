@@ -119,6 +119,9 @@ function fact(label, value, extra = "") {
 export async function openDetail(id, onChange) {
   const p = findPlace(id);
   if (!p) return;
+  // v2.60.1 : même fiche redessinée (note, envie, passage…) = on reste au même endroit de la fiche.
+  const prev = sheet().open && sheet().dataset.place === p.id && sheet().querySelector('[data-act="wish"]') ? sheet().querySelector(".sheet__inner")?.scrollTop || 0 : 0;
+  sheet().dataset.place = p.id;
   const mine = entry(p.id);
   const url = safeUrl(p.url);
   // Dans le classeur, pour les lieux « Sans objet », la colonne GF sert de description.
@@ -210,6 +213,7 @@ export async function openDetail(id, onChange) {
   renderPhotos(p.id);
   bindDetail(p, mine, onChange);
   if (!sheet().open) sheet().showModal();
+  if (prev) { const inner = sheet().querySelector(".sheet__inner"); if (inner) { inner.scrollTop = prev; requestAnimationFrame(() => { inner.scrollTop = prev; }); } }
   if (p.pins?.length) miniMap(document.getElementById("minimap"), p);
 }
 
