@@ -33,6 +33,23 @@ def add_descriptions():
         path.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
 add_descriptions()
 
+# Liens « expositions en cours » des musées (tools/expos.json) -> champ « expos » [{label?, url}].
+def add_expos():
+    root = pathlib.Path(__file__).resolve().parent.parent
+    src = json.loads((root / "tools" / "expos.json").read_text(encoding="utf-8"))["places"]
+    path = root / "data" / "places.json"
+    data = json.loads(path.read_text(encoding="utf-8"))
+    ids = {it["id"] for it in data["places"]}
+    for k in src: assert k in ids, ("expos", k)
+    for it in data["places"]:
+        links = src.get(it["id"])
+        if links:
+            assert all(l["url"].startswith("https://") for l in links), it["id"]
+            it["expos"] = links
+        else: it.pop("expos", None)
+    path.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
+add_expos()
+
 # Ce que sert chaque lieu (tools/services.json, relevé sur Google Maps « Dining options ») -> champ « services ».
 # Sans entrée explicite : valeur par défaut selon le type de lieu (un bar musical est un « Bar », etc.).
 SERVICE_DEFAULTS = {"Bar à cocktails": ["Bar"], "Bar": ["Bar"], "Bar à vin": ["Bar"], "Bar musical": ["Bar"],

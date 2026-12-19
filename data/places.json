@@ -3575,6 +3575,11 @@
    "desc": "Le musée de l'art latino-américain et caribéen, fondé en 1969 par des artistes portoricains d'East Harlem. Expositions vivantes et engagées, une collection de santos et d'objets taïnos, une boutique et une cour. Entrée au prix que l'on veut (9 $ suggérés), qui donne aussi accès au MCNY voisin.",
    "rating": "4,4/5 sur Google (974 avis), relevé le 10 déc. 2026",
    "access": "Venir par le métro 2 ou 3 à 110th St (Lenox Ave), puis environ 11 min à pied le long de la 110th St (Central Park North) et de la 5e Avenue ; ne pas venir à pied depuis le métro 6 à 103rd St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (Carver Houses, E 99th à E 106th St entre Madison et Park Ave)",
+   "expos": [
+    {
+     "url": "https://elmuseo.org/exhibitions/on-view/"
+    }
+   ],
    "shelter": "abri",
    "openHours": {
     "3": [
@@ -3649,6 +3654,11 @@
    "rating": "4,5/5 sur Google (6554 avis), relevé le 10 déc. 2026",
    "crowd": "Le mercredi gratuit (jusqu'à 21h) attire du monde en fin d'après-midi ; en semaine le matin, le musée est presque vide.",
    "access": "Venir par le métro 2 ou 3 à 110th St (Lenox Ave), puis environ 12 min à pied le long de la 110th St (Central Park North) et de la 5e Avenue ; ne pas venir à pied depuis le métro 6 à 103rd St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (Carver Houses, E 99th à E 106th St entre Madison et Park Ave)",
+   "expos": [
+    {
+     "url": "https://www.mcny.org/exhibitions"
+    }
+   ],
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -3740,6 +3750,11 @@
    "rating": "4,4/5 sur Google (3192 avis), relevé le 10 déc. 2026",
    "trip": "≈ 17 min : ligne 6 jusqu'à 96th St, puis 10 min à pied",
    "access": "Venir par le métro 6 à 96th St (Lexington Ave), puis 10 min à pied par Lexington Ave, E 92nd St, Park Ave ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (Carver Houses, E 99th à E 106th St, entre Madison et Park Ave)",
+   "expos": [
+    {
+     "url": "https://www.cooperhewitt.org/exhibitions/"
+    }
+   ],
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -3830,6 +3845,11 @@
    "rating": "4,4/5 sur Google (1915 avis), relevé le 10 déc. 2026",
    "trip": "≈ 17 min : ligne 6 jusqu'à 96th St, puis 10 min à pied",
    "access": "Venir par le métro 6 à 96th St (Lexington Ave), puis 10 min à pied par Lexington Ave, E 92nd St, Park Ave ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (Carver Houses, E 99th à E 106th St, entre Madison et Park Ave)",
+   "expos": [
+    {
+     "url": "https://thejewishmuseum.org/exhibitions/"
+    }
+   ],
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -3908,6 +3928,11 @@
    "rating": "4,3/5 sur Google (1312 avis), relevé le 10 déc. 2026",
    "services": [
     "Café"
+   ],
+   "expos": [
+    {
+     "url": "https://www.neuegalerie.org/content/exhibitions-landing-page"
+    }
    ],
    "shelter": "abri",
    "openHours": {
@@ -3993,6 +4018,11 @@
    "desc": "Le musée en spirale de Frank Lloyd Wright : on monte par la rampe en admirant l'expo du moment, puis on redescend vers la rotonde. La collection permanente compte Kandinsky, Picasso et des impressionnistes. Prix libre le mardi et le dimanche de 16 h à 17 h 30 ; réserver en ligne.",
    "rating": "4,3/5 sur Google (27174 avis), relevé le 10 déc. 2026",
    "crowd": "Venir à l'ouverture : la rampe se remplit vite l'après-midi et le week-end.",
+   "expos": [
+    {
+     "url": "https://www.guggenheim.org/exhibitions"
+    }
+   ],
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -4091,6 +4121,11 @@
    "desc": "Le plus grand musée d'art des États-Unis : temple de Dendour, peintures européennes, Costume Institute, art africain et océanien. De mai à octobre, le Cantor Roof Garden offre une installation d'art et une vue sur Central Park et la skyline. Prix libre pour les résidents de l'État de New York, sans créneau horaire.",
    "rating": "4,8/5 sur Google (95925 avis), relevé le 10 déc. 2026",
    "crowd": "Le moins de monde : en semaine à l'ouverture (10 h). Nocturnes le vendredi et le samedi jusqu'à 21 h, plus calmes en fin de soirée. Fermé le mercredi.",
+   "expos": [
+    {
+     "url": "https://www.metmuseum.org/exhibitions"
+    }
+   ],
    "shelter": "abri",
    "openHours": {
     "0": [
@@ -4227,6 +4262,16 @@
    "desc": "Deux lieux d'art contemporain toujours gratuits : le Drawing Center (SoHo), seul musée de New York consacré au dessin, et Artists Space (Tribeca), pionnier de l'art expérimental. Visites courtes, expos exigeantes, parfaites pendant une balade downtown.",
    "rating": "4,5/5 sur Google (271 avis), relevé le 10 déc. 2026",
    "crowd": "Rarement plein ; les vernissages le soir sont animés. Le week-end après-midi, SoHo est bondé dans la rue mais pas dans la galerie.",
+   "expos": [
+    {
+     "label": "The Drawing Center",
+     "url": "https://www.drawingcenter.org/exhibitions"
+    },
+    {
+     "label": "Artists Space",
+     "url": "https://artistsspace.org/exhibitions"
+    }
+   ],
    "shelter": "abri"
   },
   {
@@ -5696,6 +5741,12 @@
    "rating": "4,7/5 sur Google (13323 avis), relevé le 10 déc. 2026",
    "crowd": "Le jardin est fermé le lundi ; Arthur Avenue est plus animée le samedi matin (marché couvert).",
    "access": "Jardin botanique : train Metro-North (Harlem Line) jusqu'à Botanical Garden, en face de l'entrée ; Arthur Avenue : y aller à pied depuis le jardin (environ 21 min par E Fordham Rd et Hoffman St) ; ne pas venir à pied depuis le métro B ou D à Fordham Rd : le chemin traverse un secteur à éviter le soir (Belmont, autour de Webster Ave)",
+   "expos": [
+    {
+     "label": "NYBG (expositions et événements)",
+     "url": "https://www.nybg.org/whats-on/"
+    }
+   ],
    "shelter": "mixte",
    "openHours": {
     "1": [
@@ -13307,7 +13358,13 @@
    ],
    "walk103": null,
    "shelter": "dehors",
-   "desc": "Tout au nord de Manhattan (métro A jusqu'à 190 St) : le Heather Garden, long jardin de bruyères et de vivaces au-dessus de l'Hudson et des Palisades, des pelouses en pente et peu de touristes. Au bout du parc, The Met Cloisters, un monastère médiéval reconstitué avec ses jardins de plantes du Moyen Âge, en tarif libre pour les résidents new-yorkais. Superbe en octobre avec les couleurs d'automne."
+   "desc": "Tout au nord de Manhattan (métro A jusqu'à 190 St) : le Heather Garden, long jardin de bruyères et de vivaces au-dessus de l'Hudson et des Palisades, des pelouses en pente et peu de touristes. Au bout du parc, The Met Cloisters, un monastère médiéval reconstitué avec ses jardins de plantes du Moyen Âge, en tarif libre pour les résidents new-yorkais. Superbe en octobre avec les couleurs d'automne.",
+   "expos": [
+    {
+     "label": "The Met Cloisters",
+     "url": "https://www.metmuseum.org/exhibitions?building=Cloisters"
+    }
+   ]
   },
   {
    "id": "r311",
@@ -16605,7 +16662,12 @@
      ]
     ]
    },
-   "desc": "Un musée interactif sur la fabrication des images : maquillages, marionnettes de Jim Henson, bruitages à essayer, jeux vidéo d'arcade. Deux salles projettent des classiques et des avant-premières. Entrée gratuite le jeudi de 14h à 18h, sans réservation."
+   "desc": "Un musée interactif sur la fabrication des images : maquillages, marionnettes de Jim Henson, bruitages à essayer, jeux vidéo d'arcade. Deux salles projettent des classiques et des avant-premières. Entrée gratuite le jeudi de 14h à 18h, sans réservation.",
+   "expos": [
+    {
+     "url": "https://movingimage.org/exhibitions/"
+    }
+   ]
   },
   {
    "id": "r409",
@@ -16967,7 +17029,13 @@
      ]
     ]
    },
-   "desc": "Le train longe l'Hudson jusqu'à Beacon, puis on marche dix minutes jusqu'à une ancienne imprimerie de biscuits transformée en musée lumineux : sculptures géantes de Richard Serra, Louise Bourgeois, Andy Warhol. L'après-midi, on remonte la Main Street de Beacon, ses cafés, friperies et galeries. Une sortie possible même sous la pluie."
+   "desc": "Le train longe l'Hudson jusqu'à Beacon, puis on marche dix minutes jusqu'à une ancienne imprimerie de biscuits transformée en musée lumineux : sculptures géantes de Richard Serra, Louise Bourgeois, Andy Warhol. L'après-midi, on remonte la Main Street de Beacon, ses cafés, friperies et galeries. Une sortie possible même sous la pluie.",
+   "expos": [
+    {
+     "label": "Dia Beacon",
+     "url": "https://diaart.org/exhibition/exhibitions-projects/location/dia-beacon-beacon-united-states"
+    }
+   ]
   },
   {
    "id": "r417",
@@ -21975,7 +22043,12 @@
    ],
    "walk103": null,
    "shelter": "abri",
-   "desc": "Le musée d'art américain du Meatpacking District, au pied de la High Line : Hopper, O'Keeffe, artistes vivants, et surtout ses terrasses en escalier avec vue sur l'Hudson au coucher du soleil. Le vendredi de 17h à 22h, l'entrée est gratuite pour tout le monde : réserver un créneau en ligne et finir par un verre dans le quartier."
+   "desc": "Le musée d'art américain du Meatpacking District, au pied de la High Line : Hopper, O'Keeffe, artistes vivants, et surtout ses terrasses en escalier avec vue sur l'Hudson au coucher du soleil. Le vendredi de 17h à 22h, l'entrée est gratuite pour tout le monde : réserver un créneau en ligne et finir par un verre dans le quartier.",
+   "expos": [
+    {
+     "url": "https://whitney.org/exhibitions"
+    }
+   ]
   },
   {
    "id": "r473",
@@ -22025,7 +22098,12 @@
    ],
    "walk103": null,
    "shelter": "abri",
-   "desc": "Le musée d'art moderne : Les Nymphéas, La Nuit étoilée, Les Demoiselles d'Avignon, le design et le jardin de sculptures Abby Aldrich Rockefeller. Gratuit le vendredi soir pour les résidents de l'État de New York, sur réservation : y aller vers 19h, quand la première vague repart. Le MoMA PS1, son antenne de Long Island City, est désormais gratuit pour tous."
+   "desc": "Le musée d'art moderne : Les Nymphéas, La Nuit étoilée, Les Demoiselles d'Avignon, le design et le jardin de sculptures Abby Aldrich Rockefeller. Gratuit le vendredi soir pour les résidents de l'État de New York, sur réservation : y aller vers 19h, quand la première vague repart. Le MoMA PS1, son antenne de Long Island City, est désormais gratuit pour tous.",
+   "expos": [
+    {
+     "url": "https://www.moma.org/calendar/exhibitions"
+    }
+   ]
   },
   {
    "id": "r474",
@@ -22075,7 +22153,12 @@
    ],
    "walk103": null,
    "shelter": "abri",
-   "desc": "Dinosaures, baleine bleue suspendue, dioramas des années 1930 et l'architecture organique du Gilder Center, avec son insectarium et son vivarium de papillons. Les résidents de New York paient ce qu'ils veulent pour l'entrée générale : idéal pour y venir une heure, souvent, plutôt qu'une journée épuisante."
+   "desc": "Dinosaures, baleine bleue suspendue, dioramas des années 1930 et l'architecture organique du Gilder Center, avec son insectarium et son vivarium de papillons. Les résidents de New York paient ce qu'ils veulent pour l'entrée générale : idéal pour y venir une heure, souvent, plutôt qu'une journée épuisante.",
+   "expos": [
+    {
+     "url": "https://www.amnh.org/exhibitions"
+    }
+   ]
   },
   {
    "id": "r475",
@@ -22126,7 +22209,12 @@
    ],
    "walk103": null,
    "shelter": "abri",
-   "desc": "La demeure d'Henry Clay Frick, rénovée et rouverte en 2025 : trois Vermeer, des Rembrandt, la salle Fragonard, une cour intérieure avec fontaine, et désormais des salles à l'étage. Une collection de chefs-d'œuvre à taille humaine. Les soirs gratuits partent vite : réserver dès l'ouverture des billets."
+   "desc": "La demeure d'Henry Clay Frick, rénovée et rouverte en 2025 : trois Vermeer, des Rembrandt, la salle Fragonard, une cour intérieure avec fontaine, et désormais des salles à l'étage. Une collection de chefs-d'œuvre à taille humaine. Les soirs gratuits partent vite : réserver dès l'ouverture des billets.",
+   "expos": [
+    {
+     "url": "https://www.frick.org/exhibitions"
+    }
+   ]
   },
   {
    "id": "r476",
@@ -22176,7 +22264,12 @@
    ],
    "walk103": null,
    "shelter": "abri",
-   "desc": "La bibliothèque privée du banquier J.P. Morgan : trois étages de livres anciens sous un plafond peint, des manuscrits de Dickens, de Mozart et des Bibles de Gutenberg, plus des expositions de dessins et de littérature. Une parenthèse silencieuse en plein Murray Hill, gratuite le vendredi de 17h à 19h."
+   "desc": "La bibliothèque privée du banquier J.P. Morgan : trois étages de livres anciens sous un plafond peint, des manuscrits de Dickens, de Mozart et des Bibles de Gutenberg, plus des expositions de dessins et de littérature. Une parenthèse silencieuse en plein Murray Hill, gratuite le vendredi de 17h à 19h.",
+   "expos": [
+    {
+     "url": "https://www.themorgan.org/exhibitions/current"
+    }
+   ]
   },
   {
    "id": "r479",
@@ -26483,7 +26576,12 @@
      ]
     ]
    },
-   "desc": "Les expositions changent plusieurs fois par an : en ce moment, « Hard Art », une sélection d'art contemporain de la collection Beth Rudin DeWoody, et « Artifact XXX », des objets tirés des réserves. On y apprend autant sur l'histoire des corps, de la censure et des luttes féministes que sur l'art. Les étages « Super Funland » (jeux de foire revisités) sont plus légers. Bar et boutique sur place. Très bien noté (4,6/5, 1 200 avis sur Bing)."
+   "desc": "Les expositions changent plusieurs fois par an : en ce moment, « Hard Art », une sélection d'art contemporain de la collection Beth Rudin DeWoody, et « Artifact XXX », des objets tirés des réserves. On y apprend autant sur l'histoire des corps, de la censure et des luttes féministes que sur l'art. Les étages « Super Funland » (jeux de foire revisités) sont plus légers. Bar et boutique sur place. Très bien noté (4,6/5, 1 200 avis sur Bing).",
+   "expos": [
+    {
+     "url": "https://www.museumofsex.com/now-on-view/?location=new-york-city&time=now-on-view"
+    }
+   ]
   },
   {
    "id": "r581",
@@ -26571,7 +26669,12 @@
      ]
     ]
    },
-   "desc": "« The Dinner Party » (1974-1979) est une immense table triangulaire dressée pour 39 femmes de l'histoire, de la déesse primordiale à Georgia O'Keeffe, chacune avec une assiette sculptée et un chemin de table brodé ; 999 autres noms sont inscrits au sol. On y passe longtemps à lire les noms et à découvrir des destins oubliés. Les galeries voisines du centre Sackler accueillent des expositions d'artistes femmes. Musée très bien noté (4,5/5, 1 700 avis sur Bing)."
+   "desc": "« The Dinner Party » (1974-1979) est une immense table triangulaire dressée pour 39 femmes de l'histoire, de la déesse primordiale à Georgia O'Keeffe, chacune avec une assiette sculptée et un chemin de table brodé ; 999 autres noms sont inscrits au sol. On y passe longtemps à lire les noms et à découvrir des destins oubliés. Les galeries voisines du centre Sackler accueillent des expositions d'artistes femmes. Musée très bien noté (4,5/5, 1 700 avis sur Bing).",
+   "expos": [
+    {
+     "url": "https://www.brooklynmuseum.org/exhibitions"
+    }
+   ]
   },
   {
    "id": "r582",
@@ -26991,7 +27094,12 @@
    ],
    "walk103": null,
    "shelter": "mixte",
-   "desc": "Deux bassins carrés, chacun dans l'empreinte d'une tour, où l'eau tombe vers un vide central ; les noms des 2 983 victimes de 2001 et de 1993 sont gravés dans le bronze. Le musée, sous la place, garde la « Last Column », l'escalier des survivants et des objets du quotidien. Visite émouvante : prévoir 2 heures."
+   "desc": "Deux bassins carrés, chacun dans l'empreinte d'une tour, où l'eau tombe vers un vide central ; les noms des 2 983 victimes de 2001 et de 1993 sont gravés dans le bronze. Le musée, sous la place, garde la « Last Column », l'escalier des survivants et des objets du quotidien. Visite émouvante : prévoir 2 heures.",
+   "expos": [
+    {
+     "url": "https://www.911memorial.org/visit/museum/exhibitions"
+    }
+   ]
   },
   {
    "id": "r703",
@@ -27398,7 +27506,13 @@
    ],
    "walk103": null,
    "shelter": "abri",
-   "desc": "Un immeuble de 1863 où ont vécu près de 7 000 personnes de vingt pays : la visite fait entrer dans les deux-pièces reconstitués de familles allemandes, juives, italiennes, irlandaises ou chinoises, avec leurs objets et leurs histoires. Le meilleur musée pour comprendre le New York des immigrants."
+   "desc": "Un immeuble de 1863 où ont vécu près de 7 000 personnes de vingt pays : la visite fait entrer dans les deux-pièces reconstitués de familles allemandes, juives, italiennes, irlandaises ou chinoises, avec leurs objets et leurs histoires. Le meilleur musée pour comprendre le New York des immigrants.",
+   "expos": [
+    {
+     "label": "Nouvel appartement-exposition",
+     "url": "https://www.tenement.org/new-exhibit/"
+    }
+   ]
   },
   {
    "id": "r713",
@@ -28181,7 +28295,13 @@
    ],
    "walk103": null,
    "shelter": "mixte",
-   "desc": "Le bâtiment de marbre de 1911, gardé par deux lions de pierre, abrite la salle de lecture Rose, longue comme un terrain de football, sous un plafond de nuages peints. Derrière, Bryant Park : chaises vertes, carrousel, patinoire gratuite l'hiver et cinéma en plein air l'été."
+   "desc": "Le bâtiment de marbre de 1911, gardé par deux lions de pierre, abrite la salle de lecture Rose, longue comme un terrain de football, sous un plafond de nuages peints. Derrière, Bryant Park : chaises vertes, carrousel, patinoire gratuite l'hiver et cinéma en plein air l'été.",
+   "expos": [
+    {
+     "label": "Expositions des bibliothèques NYPL",
+     "url": "https://www.nypl.org/events/exhibitions"
+    }
+   ]
   },
   {
    "id": "r727",
@@ -31225,7 +31345,12 @@
    ],
    "walk103": null,
    "shelter": "abri",
-   "desc": "L'USS Intrepid, porte-avions de la Seconde Guerre mondiale devenu musée : le pont d'envol couvert d'avions de chasse, la navette spatiale Enterprise sous son pavillon, le sous-marin Growler où l'on se faufile entre les couchettes, et un Concorde sur le quai. Vue sur l'Hudson et le New Jersey."
+   "desc": "L'USS Intrepid, porte-avions de la Seconde Guerre mondiale devenu musée : le pont d'envol couvert d'avions de chasse, la navette spatiale Enterprise sous son pavillon, le sous-marin Growler où l'on se faufile entre les couchettes, et un Concorde sur le quai. Vue sur l'Hudson et le New Jersey.",
+   "expos": [
+    {
+     "url": "https://intrepidmuseum.org/exhibitions/temporary-exhibitions"
+    }
+   ]
   },
   {
    "id": "r734",
@@ -31276,7 +31401,12 @@
    ],
    "walk103": null,
    "shelter": "mixte",
-   "desc": "Le quartier du port d'avant les gratte-ciel : Schermerhorn Row et ses entrepôts de brique, Fulton Street pavée, l'imprimerie Bowne & Co. (1775, entrée libre) et, sur le quai 16, le trois-mâts Wavertree de 1885 et le bateau-phare Ambrose. Au bout, le Pier 17 et son toit : vue sur le pont de Brooklyn, patinoire l'hiver, concerts l'été."
+   "desc": "Le quartier du port d'avant les gratte-ciel : Schermerhorn Row et ses entrepôts de brique, Fulton Street pavée, l'imprimerie Bowne & Co. (1775, entrée libre) et, sur le quai 16, le trois-mâts Wavertree de 1885 et le bateau-phare Ambrose. Au bout, le Pier 17 et son toit : vue sur le pont de Brooklyn, patinoire l'hiver, concerts l'été.",
+   "expos": [
+    {
+     "url": "https://southstreetseaportmuseum.org/exhibitions/on_view/"
+    }
+   ]
   },
   {
    "id": "r735",
@@ -32490,7 +32620,13 @@
    ],
    "walk103": null,
    "shelter": "mixte",
-   "desc": "Philadelphie se visite à pied : la vieille ville autour de la cloche de la Liberté, puis les grands musées le long de la Parkway. Le train combiné NJ Transit + SEPTA coûte le même prix à toute heure, sans réservation. Une journée suffit pour l'essentiel ; deux jours pour la Barnes et les quartiers."
+   "desc": "Philadelphie se visite à pied : la vieille ville autour de la cloche de la Liberté, puis les grands musées le long de la Parkway. Le train combiné NJ Transit + SEPTA coûte le même prix à toute heure, sans réservation. Une journée suffit pour l'essentiel ; deux jours pour la Barnes et les quartiers.",
+   "expos": [
+    {
+     "label": "Barnes Foundation",
+     "url": "https://www.barnesfoundation.org/whats-on/exhibitions"
+    }
+   ]
   },
   {
    "id": "r802",
@@ -32560,7 +32696,13 @@
    ],
    "walk103": null,
    "shelter": "mixte",
-   "desc": "La capitale offre une vingtaine de musées nationaux gratuits, presque tous autour du National Mall, qu'on parcourt à pied entre les monuments. Au printemps 2027, le festival des cerisiers fête le centenaire des arbres : la ville est magnifique mais très fréquentée. Hors festival, un week-end prolongé suffit."
+   "desc": "La capitale offre une vingtaine de musées nationaux gratuits, presque tous autour du National Mall, qu'on parcourt à pied entre les monuments. Au printemps 2027, le festival des cerisiers fête le centenaire des arbres : la ville est magnifique mais très fréquentée. Hors festival, un week-end prolongé suffit.",
+   "expos": [
+    {
+     "label": "Musées Smithsonian",
+     "url": "https://www.si.edu/exhibitions"
+    }
+   ]
   },
   {
    "id": "r803",
@@ -32620,7 +32762,13 @@
    ],
    "walk103": null,
    "shelter": "mixte",
-   "desc": "Boston se découvre à pied en suivant la ligne rouge de la Freedom Trail, du parc Boston Common jusqu'aux quais de Charlestown. De l'autre côté de la rivière, Cambridge et Harvard ont une ambiance d'université à l'anglaise. Le jeudi soir, le musée Gardner est gratuit : un bon programme pour le premier soir."
+   "desc": "Boston se découvre à pied en suivant la ligne rouge de la Freedom Trail, du parc Boston Common jusqu'aux quais de Charlestown. De l'autre côté de la rivière, Cambridge et Harvard ont une ambiance d'université à l'anglaise. Le jeudi soir, le musée Gardner est gratuit : un bon programme pour le premier soir.",
+   "expos": [
+    {
+     "label": "Musée Isabella Stewart Gardner",
+     "url": "https://www.gardnermuseum.org/experience/exhibitions"
+    }
+   ]
   },
   {
    "id": "r804",
@@ -33014,7 +33162,13 @@
    ],
    "walk103": null,
    "shelter": "mixte",
-   "desc": "Un petit train de deux voitures, le Dinky, dépose au bord du campus de Princeton, tout en pierre et en arcades gothiques. Au centre, le musée d'art de l'université a rouvert fin 2025 dans un bâtiment neuf : entrée gratuite, collections de l'Antiquité à aujourd'hui. Une sortie facile, même sous la pluie."
+   "desc": "Un petit train de deux voitures, le Dinky, dépose au bord du campus de Princeton, tout en pierre et en arcades gothiques. Au centre, le musée d'art de l'université a rouvert fin 2025 dans un bâtiment neuf : entrée gratuite, collections de l'Antiquité à aujourd'hui. Une sortie facile, même sous la pluie.",
+   "expos": [
+    {
+     "label": "Princeton University Art Museum",
+     "url": "https://artmuseum.princeton.edu/exhibitions"
+    }
+   ]
   },
   {
    "id": "r810",
@@ -33077,7 +33231,13 @@
    ],
    "walk103": null,
    "shelter": "mixte",
-   "desc": "Deux grands musées gratuits se font face sur Chapel Street : la galerie d'art de Yale, le plus ancien musée universitaire du continent, et le centre d'art britannique dessiné par Louis Kahn. On complète par une promenade sur le campus. Le train part de 125th St, tout près de chez soi."
+   "desc": "Deux grands musées gratuits se font face sur Chapel Street : la galerie d'art de Yale, le plus ancien musée universitaire du continent, et le centre d'art britannique dessiné par Louis Kahn. On complète par une promenade sur le campus. Le train part de 125th St, tout près de chez soi.",
+   "expos": [
+    {
+     "label": "Yale University Art Gallery",
+     "url": "https://artgallery.yale.edu/visit/exhibitions"
+    }
+   ]
   },
   {
    "id": "r811",
@@ -36025,7 +36185,12 @@
    ],
    "walk103": null,
    "shelter": "abri",
-   "desc": "Musée consacré aux artistes noirs, rouvert en novembre 2025 dans un bâtiment neuf sur la 125e rue. Entrée gratuite le dimanche ; ouvert jusqu'à 21h le vendredi."
+   "desc": "Musée consacré aux artistes noirs, rouvert en novembre 2025 dans un bâtiment neuf sur la 125e rue. Entrée gratuite le dimanche ; ouvert jusqu'à 21h le vendredi.",
+   "expos": [
+    {
+     "url": "https://studiomuseum.org/exhibitions"
+    }
+   ]
   },
   {
    "id": "r921",
@@ -36202,7 +36367,13 @@
    ],
    "walk103": null,
    "shelter": "abri",
-   "desc": "Le centre de la New York Public Library consacré aux cultures noires, 100 ans en 2026 : expositions gratuites du lundi au samedi, conférences et projections."
+   "desc": "Le centre de la New York Public Library consacré aux cultures noires, 100 ans en 2026 : expositions gratuites du lundi au samedi, conférences et projections.",
+   "expos": [
+    {
+     "label": "Expositions NYPL (dont le Schomburg)",
+     "url": "https://www.nypl.org/events/exhibitions"
+    }
+   ]
   },
   {
    "id": "r924",
