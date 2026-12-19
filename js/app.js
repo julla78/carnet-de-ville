@@ -31,7 +31,7 @@ import { travel } from "./trajet.js";
 import { renderEnglish, bindEnglish, renderDayCard, searchCards, focusCard } from "./anglais.js";
 import { renderVisite } from "./visite.js";
 import { renderVoyage, bindVoyage } from "./voyage.js";
-import { RUBRIQUES, rubrique, renderGrid, renderRubStrip, revealCurrent, renderRituals, ritualSheet } from "./rubriques.js";
+import { RUBRIQUES, MERGED, rubrique, renderGrid, renderRubStrip, revealCurrent, renderRituals, ritualSheet } from "./rubriques.js";
 
 const ALL_GROUPS = ["what", "when", "service", "gf", "cuisine", "placeType", "country", "walk", "zone", "price", "trip", "inout", "who", "category", "season", "status"];
 const SEARCH = { title: "Chercher", lede: "", groups: ALL_GROUPS, match: () => true };
@@ -56,6 +56,13 @@ const tabPlaces = (c) => allPlaces().filter(c.match);
 /* ---------- Rendu ---------- */
 function render(route = current) {
   if (OLD[route]) route = OLD[route];
+  if (route.startsWith("r-") && MERGED[route.slice(2)]) {
+    const from = route.slice(2);
+    route = `r-${MERGED[from]}`;
+    // Les comédies musicales arrivent dans Spectacles déjà filtrées.
+    if (from === "comedies-musicales") filtersOf(route).placeType = "Comédie musicale";
+    history.replaceState(null, "", `#${route}`);
+  }
   if (!TABS.includes(route) && !PARENT[route] && !(route.startsWith("r-") && rubrique(route.slice(2)))) route = "accueil";
   current = route;
   const tab = route.startsWith("r-") ? "accueil" : PARENT[route] || route;

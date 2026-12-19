@@ -5,6 +5,7 @@
    ========================================================================== */
 import { ref, findPlace } from "./data.js";
 import { esc, shareText } from "./util.js";
+import { openFriends } from "./envies.js";
 
 const walk = (id) => (ref.walks || []).find((w) => w.id === id);
 const event = (id) => (ref.events || []).find((e) => e.id === id);
@@ -59,8 +60,26 @@ function programme(v) {
       ${d.tip ? `<p class="visit-tip">${esc(d.tip)}</p>` : ""}
       <details class="visit-more"><summary>Balades et adresses du jour</summary>${picks(d)}</details>
     </li>`).join("")}</ol>
-    <p class="hint">Le jour 7 tombe idéalement un dimanche (gospel). Pour la saison du séjour, voir « Au fil des saisons ».</p>`;
+    <p class="hint">Le jour 7 tombe idéalement un dimanche (gospel).</p>
+    <h3 class="section-title visit-sub" id="selon-saison">Selon la saison du séjour</h3>
+    ${saisons(v)}
+    ${forFriends()}`;
 }
+
+/* v2.52 : ex-rubrique « À conseiller aux amis » + la sélection à partager (ex-raccourci de l'accueil). */
+function forFriends() {
+  const list = ref.places.filter((p) => (p.tags || []).includes("Pour les amis"));
+  return `
+    <h3 class="section-title visit-sub">Bons plans pour eux</h3>
+    <div class="visit-card">
+      <p>Les bons plans qui ne vous concernent pas (cartes jeunes des théâtres, avec une limite d'âge) et les tables où le sans gluten est impossible.</p>
+      <div class="visit-list">${list.map((p) => placePick(p.id)).join("")}</div>
+      <p>Composez aussi votre propre sélection : sur une fiche, « ☆ Pour les amis de passage », puis partagez-la.</p>
+      <div class="btn-row"><button class="btn btn--primary btn--small" data-friends-open>Ma sélection à partager</button>
+        <a class="btn btn--ghost btn--small" href="#r-balades">Balades : Le vrai NY et Première visite</a></div>
+    </div>`;
+}
+document.addEventListener("click", (e) => { if (e.target.closest("[data-friends-open]")) openFriends(); });
 
 function quartiers(v) {
   const src = (keys) => keys.map((k) => v.sources[k]).filter(Boolean)
@@ -82,24 +101,27 @@ function quartiers(v) {
 }
 
 function archi(v) {
-  return `<p class="lede">${esc(v.archiLede)}</p><div class="visit-list">${v.archi.map(walkPick).join("")}</div>
-    <p class="hint">Toutes les balades du guide sont dans la rubrique <a href="#r-balades">Balades</a>.</p>`;
+  return `<h3 class="section-title visit-sub" id="balades-a-faire">Les balades à faire avec eux</h3>
+    <p class="lede">${esc(v.archiLede)}</p><div class="visit-list">${v.archi.map(walkPick).join("")}</div>
+    <p class="hint">Toutes les balades, y compris « Le vrai New York » (rues de quartier, peu de touristes), sont dans la rubrique <a href="#r-balades">Balades</a>.</p>`;
 }
 
 function saisons(v) {
+  // v2.52 : la saison en cours est ouverte, les trois autres repliées (la page du programme reste courte).
   const m = new Date().getMonth() + 1;
   const order = [...v.saisons].sort((a, b) => (b.months.includes(m) ? 1 : 0) - (a.months.includes(m) ? 1 : 0));
   return order.map((s) => `
-    <section class="visit-card">
-      <span class="kicker">${s.months.includes(m) ? "En ce moment" : ""}</span>
-      <h3 class="visit-card__title">${esc(s.name)}</h3>
+    <details class="visit-card visit-season-card" ${s.months.includes(m) ? "open" : ""}>
+      <summary><span class="visit-card__title">${esc(s.name)}</span>${s.months.includes(m) ? ` <span class="kicker">En ce moment</span>` : ""}</summary>
       <p>${esc(s.lede)}</p>
       <ul class="visit-season">${s.items.map((it) => `<li><span>${esc(it.text)}</span>${picks(it)}</li>`).join("")}</ul>
-    </section>`).join("");
+    </details>`).join("");
 }
 
 export function renderVisite(kind) {
   const v = ref.visite;
   if (!v) return `<p class="empty">Contenu indisponible : recharger la page.</p>`;
+  // v2.52 : les quartiers sont suivis des balades architecturales (rubriques fusionnées).
+  if (kind === "quartiers") return quartiers(v) + archi(v);
   return { programme, quartiers, archi, saisons }[kind]?.(v) || "";
 }

@@ -21,7 +21,7 @@ export const FAMILIES = [
   { id: "decouvrir", title: "Découvrir", color: "jade" },
   { id: "vivre", title: "Vivre ici", color: "marigold" },
   { id: "soin", title: "Prendre soin de moi", color: "indigo" },
-  { id: "visite", title: "Les incontournables", color: "papaya", note: "Pour les amis de passage : ce que font les touristes, à part de tes rubriques." },
+  { id: "visite", title: "J'ai de la visite", color: "papaya", note: "Pour les amis de passage : le programme, les monuments et les quartiers à leur montrer." },
 ];
 
 export const RUBRIQUES = [
@@ -33,12 +33,12 @@ export const RUBRIQUES = [
     groups: ["placeType", "zone", "country", "status"], match: (p) => (cat(p, "Danse & Musique") && !type(p, "Gospel (culte du dimanche)")) || type(p, "Bar musical", "Bar à cocktails", "Bar", "Bar à vin", "Stand-up & comédie", "Scène ouverte & récits") },
   { id: "hiphop", fam: "sortir", title: "Hip-hop & R&B", lede: "Pour danser soi-même (soirées R&B, roller, happy hours dansants), voir danser (battles, Amateur Night) et prendre des cours de hip-hop pour adultes, niveau intermédiaire ou tous niveaux. Les fêtes et battles de l'année sont dans l'Agenda de l'année.",
     groups: ["placeType", "zone", "country", "status"], match: (p) => has(p, "Hip-hop & R&B") },
-  { id: "spectacles", fam: "sortir", title: "Spectacles", lede: "Théâtre, stand-up, opéra, comédies musicales, et les loteries et places « rush » pour payer moins : cocher les loteries le matin, tenter TKTS l'après-midi.",
+  { id: "spectacles", fam: "sortir", title: "Spectacles", lede: "Théâtre, stand-up, opéra, comédies musicales de Broadway (filtre « Comédie musicale »), et les loteries et places « rush » pour payer moins : cocher les loteries le matin, tenter TKTS l'après-midi.",
     groups: ["placeType", "zone", "country", "status"], match: (p) => cat(p, "Théâtre & Spectacles") },
   { id: "cinema", fam: "sortir", title: "Cinéma", lede: "Salles de quartier, classiques en 35 mm, festivals et dîner pendant le film.",
     groups: ["zone", "country", "status"], match: (p) => cat(p, "Cinéma") },
-  { id: "sport", fam: "sortir", title: "Sport", lede: "Voir un match comme une New-Yorkaise (basket, baseball, avec les bons plans pour payer moins cher) et courir en groupe.",
-    groups: ["placeType", "zone", "season", "country", "status"], match: (p) => cat(p, "Sport") },
+  { id: "sport", fam: "sortir", title: "Voir un match", lede: "Voir un match comme une New-Yorkaise : basket, baseball, basket de rue, avec les bons plans pour payer moins cher. Pour bouger soi-même, voir « Sport et activités ».",
+    groups: ["placeType", "zone", "season", "country", "status"], match: (p) => cat(p, "Sport") && !type(p, "Course à pied") },
   { id: "musees", fam: "decouvrir", title: "Musées & art", lede: "Grands musées, petits musées secrets, galeries et la carte IDNYC qui en ouvre une trentaine gratuitement. Sur chaque fiche, un lien vers les expositions du moment.",
     groups: PLACES, match: (p) => cat(p, "Musées & Art") },
   { id: "balades", fam: "decouvrir", title: "Balades", lede: "À pied, à vélo, en ferry ou en train : New York sans voiture.", walks: true,
@@ -48,41 +48,38 @@ export const RUBRIQUES = [
   { id: "escapades", fam: "decouvrir", title: "Escapades d'un à trois jours", lede: "Sans voiture, en train ou en bus : la vallée de l'Hudson pour une journée, la mer ou la montagne pour un week-end, Philadelphie, Washington ou Boston en trois jours. Chaque fiche donne le trajet depuis 103 St, le budget, quoi faire et quoi réserver.",
     groups: ["placeType", "season", "country", "status"], match: (p) => cat(p, "Escapades d'un jour") },
   { id: "voyage", fam: "decouvrir", title: "Voyage", lede: "Où partir selon la météo, au départ de New York, et la checklist pour ne rien oublier.", voyage: true },
-  { id: "fetes", fam: "decouvrir", title: "Fêtes & rituels", lede: "Les fêtes que vivent les Américains, et comment les New-Yorkais les célèbrent.", rituals: true },
   { id: "quartier", fam: "vivre", title: "Près de chez moi", lede: "Le quotidien autour de 103 St.",
     groups: FOOD, match: (p) => p.zone === "East Harlem & UES (103 St)" },
-  { id: "courses", fam: "vivre", title: "Courses & marchés", lede: "Supermarchés (classiques, pas chers, bio), pharmacies, épiceries du monde et marchés.",
-    groups: ["placeType", "zone", "country", "status"], match: (p) => (cat(p, "Courses & Monde") && !type(p, "Grand magasin", "Déco & maison", "Ustensiles de cuisine")) || type(p, "Marché & épicerie", "Épicerie fine", "Supermarché", "Marché fermier", "Marché couvert") },
-  { id: "anglais", fam: "vivre", title: "Anglais", lede: "Flashcards B2 à C2 : phrasal verbs, idioms, proverbes et collocations, en situation à New York.", english: true },
+  { id: "courses", fam: "vivre", title: "Courses", lede: "Supermarchés (classiques, pas chers, bio), pharmacies et épiceries du monde. Les marchés fermiers ont leur rubrique.",
+    groups: ["placeType", "zone", "country", "status"], match: (p) => ((cat(p, "Courses & Monde") && !type(p, "Grand magasin", "Déco & maison", "Ustensiles de cuisine")) || type(p, "Marché & épicerie", "Épicerie fine", "Supermarché")) && !type(p, "Marché fermier", "Marché couvert") && p.id !== "r011" },
+  { id: "marches", fam: "vivre", title: "Marchés fermiers", lede: "Les Greenmarkets de GrowNYC (fruits, légumes, fromages des fermes de la région) et les marchés couverts, jour par jour.",
+    groups: ["zone", "season", "country", "status"], match: (p) => type(p, "Marché fermier", "Marché couvert") || p.id === "r011" },
+  { id: "shopping", fam: "vivre", title: "Shopping", lede: "Friperies, librairies, papeteries, cadeaux, grands magasins, déco et cuisine à petits prix.",
+    groups: PLACES, match: (p) => cat(p, "Librairies, Papeterie & Cadeaux") || type(p, "Friperie & vintage", "Déguisements", "Marché aux puces", "Grand magasin", "Déco & maison", "Ustensiles de cuisine") },
+  { id: "fetes", fam: "vivre", title: "Fêtes & rituels", lede: "Les fêtes que vivent les Américains, et comment les New-Yorkais les célèbrent.", rituals: true },
   { id: "travailler", fam: "vivre", title: "Travailler dehors", lede: "Cafés et bibliothèques où poser l'ordinateur : wifi, prises, calme.",
     groups: ["placeType", "zone", "country", "status"], match: (p) => cat(p, "Travailler") || has(p, "Travailler") },
+  { id: "anglais", fam: "vivre", title: "Anglais", lede: "Flashcards B2 à C2 : phrasal verbs, idioms, proverbes et collocations, en situation à New York.", english: true },
   { id: "bien-etre", fam: "soin", title: "Bien-être", lede: "Massages (dont massages des pieds), spas, bains, saunas et piscines, avec les bons plans pour payer moins cher.",
     groups: PLACES, match: (p) => cat(p, "Spas & Piscines") || type(p, "Appli bon plan") },
   { id: "beaute", fam: "soin", title: "Beauté", lede: "Manucure, coiffure, sourcils au fil, épilation des jambes et des aisselles, et les applis pour payer moins : des adresses fiables et bien notées.",
     groups: ["placeType", "zone", "country", "status"], match: (p) => cat(p, "Beauté") },
+  { id: "cours", fam: "soin", title: "Sport et activités", lede: "Bouger et apprendre : course en groupe, boxe, self-défense, danse (salsa, tango, capoeira, afro), musique et chant, écriture, photo, cuisine, poterie, dessin, gravure, sculpture, boxe, self-défense, burlesque, théâtre pour comédiens confirmés, italien et portugais, bricolage, prise de parole, plus des lieux insolites autour du féminisme et de l'histoire des femmes : prix, format et niveau pour chaque cours. Les cours « En série » retrouvent le même groupe chaque semaine : c'est là que naissent les amitiés.",
+    groups: PLACES, match: (p) => cat(p, "Cours & Ateliers") || type(p, "Corps & féminisme", "Histoire des femmes", "Course à pied") },
   { id: "rencontres", fam: "soin", title: "Rencontres", lede: "Se faire des amies : échanges de langues, lectures partagées, chorale, course en groupe, bénévolat. Et, à part et clairement signalées, des soirées pour les rencontres amoureuses (tag « Rencontres amoureuses »).",
     groups: ["placeType", "zone", "country", "status"], match: (p) => cat(p, "Rencontres") || has(p, "Rencontres") },
-  { id: "cours", fam: "soin", title: "Cours & ateliers", lede: "Danse (salsa, tango, capoeira, afro), musique et chant, écriture, photo, cuisine, poterie, dessin, gravure, sculpture, boxe, self-défense, burlesque, théâtre pour comédiens confirmés, italien et portugais, bricolage, prise de parole, plus des lieux insolites autour du féminisme et de l'histoire des femmes : prix, format et niveau pour chaque cours. Les cours « En série » retrouvent le même groupe chaque semaine : c'est là que naissent les amitiés.",
-    groups: PLACES, match: (p) => cat(p, "Cours & Ateliers") || type(p, "Corps & féminisme", "Histoire des femmes") },
-  { id: "shopping", fam: "soin", title: "Shopping", lede: "Friperies, librairies, papeteries, cadeaux, grands magasins, déco et cuisine à petits prix.",
-    groups: PLACES, match: (p) => cat(p, "Librairies, Papeterie & Cadeaux") || type(p, "Friperie & vintage", "Déguisements", "Marché aux puces", "Grand magasin", "Déco & maison", "Ustensiles de cuisine") },
-  /* ---- Faire visiter New York : pour les amis de passage (tools/visite.json) ---- */
-  { id: "dix-jours", fam: "visite", title: "Dix jours à New York", lede: "Un programme type pour des amis qui découvrent la ville : un quartier par jour, ce qu'il faut réserver et les heures où c'est très fréquenté.", visite: "programme" },
+  /* ---- J'ai de la visite : pour les amis de passage (tools/visite.json), 3 rubriques (v2.52) ----
+     Fusionnées : « Au fil des saisons » et « À conseiller aux amis » dans le programme,
+     « Balades architecturales » dans les quartiers, les comédies musicales dans Spectacles,
+     les marchés fermiers dans Vivre ici. Anciennes adresses : voir MERGED. */
+  { id: "dix-jours", fam: "visite", title: "Dix jours à New York", lede: "Un programme type pour des amis qui découvrent la ville : un quartier par jour, ce qu'il faut réserver et les heures où c'est très fréquenté. En dessous : quoi faire selon la saison du séjour, et les bons plans pour eux.", visite: "programme" },
   { id: "monuments", fam: "visite", title: "Monuments & visites", lede: "Gratte-ciel, observatoires, ponts, musées, cathédrales et universités : prix, réservations et heures creuses.",
     groups: ["placeType", "zone", "country", "status"], match: (p) => has(p, "Incontournable") && !cat(p, "Restaurants & Cafés", "Sport") && !type(p, "Comédie musicale", "Marché fermier", "Marché couvert", "Marché & épicerie", "Marché aux puces", "Billets & loteries", "Épicerie fine") },
-  { id: "quartiers", fam: "visite", title: "Quartiers à voir", lede: "Tous les quartiers à montrer en dix jours, d'après Lonely Planet et le Routard, avec les balades et les adresses du guide.", visite: "quartiers" },
-  { id: "balades-archi", fam: "visite", title: "Balades architecturales", lede: "", visite: "archi" },
-  { id: "comedies-musicales", fam: "visite", title: "Comédies musicales", lede: "Les grands classiques de Broadway à l'affiche (décembre 2026) : lesquelles réserver longtemps avant, lesquelles tenter au TKTS ou en loterie.",
-    groups: ["country", "status"], match: (p) => type(p, "Comédie musicale") },
-  { id: "saisons", fam: "visite", title: "Au fil des saisons", lede: "Ce qu'on fait à New York selon la saison du séjour : cinéma en plein air l'été, sapins l'hiver, feuillages l'automne, cerisiers au printemps.", visite: "saisons" },
-  { id: "pour-amis", fam: "visite", title: "À conseiller aux amis", lede: "Les bons plans qui ne te concernent pas (cartes jeunes des théâtres, avec une limite d'âge à 35 ou 40) et les tables où le sans gluten est impossible : à garder pour les amis.",
-    groups: ["zone", "country", "status"], match: (p) => has(p, "Pour les amis") },
-  { id: "marches", fam: "visite", title: "Marchés fermiers", lede: "Les Greenmarkets de GrowNYC (fruits, légumes, fromages des fermes de la région) et les marchés couverts, jour par jour.",
-    groups: ["zone", "season", "country", "status"], match: (p) => type(p, "Marché fermier", "Marché couvert") || p.id === "r011" },
+  { id: "quartiers", fam: "visite", title: "Quartiers & balades", lede: "Les quartiers à montrer en dix jours, d'après Lonely Planet et le Routard, puis les balades à faire avec eux.", visite: "quartiers" },
 ];
 
 /* Fiches marquées « Pour les amis » (ex. cartes jeunes à limite d'âge) : hors des rubriques
-   personnelles, regroupées dans « À conseiller aux amis ». */
+   personnelles, regroupées dans « Dix jours à New York » › « Bons plans pour eux ». */
 for (const r of RUBRIQUES) {
   if (!r.match || r.fam === "visite") continue;
   const m = r.match;
@@ -97,6 +94,9 @@ for (const r of RUBRIQUES) {
 
 export const rubrique = (id) => RUBRIQUES.find((r) => r.id === id);
 
+/** v2.52 : rubriques fusionnées → où elles vivent maintenant (les vieux liens #r-<id> continuent de marcher). */
+export const MERGED = { "comedies-musicales": "spectacles", saisons: "dix-jours", "pour-amis": "dix-jours", "balades-archi": "quartiers" };
+
 /* ---------- Liste de l'accueil (v2.20) ----------
    Une famille = un bandeau de couleur ; une rubrique = une ligne lisible
    (icône, nom sur une ligne, ce qu'on y trouve). Des pastilles en tête
@@ -108,7 +108,7 @@ const LOOK = {
   hiphop: ["🎤", "Danser, battles, cours adultes"],
   spectacles: ["🎭", "Théâtre, opéra, loteries et places rush"],
   cinema: ["🎬", "Salles de quartier, 35 mm, festivals"],
-  sport: ["🏀", "Matchs pas chers, course en groupe"],
+  sport: ["🏀", "Basket, baseball, places pas chères"],
   musees: ["🖼️", "Musées, galeries, carte IDNYC"],
   balades: ["🚶‍♀️", "À pied, à vélo, en ferry"],
   parcs: ["🌳", "Central Park, jardins, plages"],
@@ -117,21 +117,17 @@ const LOOK = {
   fetes: ["🎉", "Les fêtes américaines, mois par mois"],
   quartier: ["🏠", "Le quotidien autour de 103 St"],
   courses: ["🛒", "Supermarchés, pharmacies, épiceries"],
+  marches: ["🥕", "Greenmarkets, jour par jour"],
   anglais: ["💬", "Flashcards B2 à C2"],
   travailler: ["💻", "Cafés et bibliothèques, wifi, prises"],
   "bien-etre": ["💆‍♀️", "Massages, spas, bains, piscines"],
   beaute: ["💅", "Manucure, coiffure, épilation"],
   rencontres: ["🤝", "Amitiés, langues, lecture ; amour à part"],
-  cours: ["🎨", "Danse, musique, photo, poterie, théâtre"],
+  cours: ["🎨", "Course, boxe, danse, théâtre, art"],
   shopping: ["🛍️", "Friperies, librairies, déco"],
   "dix-jours": ["🗓️", "Le programme type, jour par jour"],
   monuments: ["🏙️", "Prix, réservations, heures creuses"],
-  quartiers: ["🧭", "Les quartiers à montrer"],
-  "balades-archi": ["🏛️", "Façades, gratte-ciel, styles"],
-  "comedies-musicales": ["🎤", "Réserver ou tenter la loterie"],
-  saisons: ["🍂", "Selon la saison du séjour"],
-  marches: ["🥕", "Greenmarkets, jour par jour"],
-  "pour-amis": ["🎁", "Bons plans pour les autres"],
+  quartiers: ["🧭", "Les quartiers, puis les balades"],
 };
 
 export function renderGrid() {
