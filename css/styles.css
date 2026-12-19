@@ -946,7 +946,7 @@ html.has-dialog{overflow:hidden}
 .map-full { border: 0 !important; border-radius: 0 !important; bottom: var(--legend-h, calc(84px + env(safe-area-inset-bottom, 0px))) !important; }
 .map-legend--full { height: auto; margin: 0; padding: 10px 16px calc(10px + env(safe-area-inset-bottom, 0px)); border: 0; border-top: 2px solid var(--ink); border-radius: 0; font-size: .8rem; gap: 6px; justify-content: stretch; box-shadow: 0 -4px 14px rgba(30,26,29,.12); }
 
-/* ---------- Tous les films à l'affiche (v2.43, js/films.js) ----------
+/* ---------- Tous les films à l'affiche (v2.45, js/films.js) ----------
    Deux vignettes dessinées (pas de capture ni de logo des sites) : bande « pellicule »
    à gauche, couleur de la vignette = jade (toutes les salles) ou hibiscus (séances rares). */
 .film-sites { margin: 6px 0 18px; }
