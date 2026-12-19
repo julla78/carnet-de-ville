@@ -19,16 +19,6 @@ export const METEO = [
   [4, "🌤️", "Belles éclaircies"],
   [5, "☀️", "Grand soleil"],
 ];
-export const TAGS = [
-  ["sommeil", "😴 Sommeil"],
-  ["gens", "👭 Des gens"],
-  ["bouger", "🏃‍♀️ Bouger"],
-  ["dehors", "🌳 Dehors"],
-  ["creer", "🎨 Créer"],
-  ["travail", "💼 Travail"],
-  ["repas", "🍽️ Repas"],
-  ["calme", "🧘‍♀️ Calme"],
-];
 const MAX_BOARD = 12;
 
 const pad = (n) => String(n).padStart(2, "0");
@@ -72,22 +62,18 @@ export function renderHumeur() {
           ${METEO.map(([v, e, l]) => `<button class="bous__skybtn" role="radio" aria-checked="${h[k] === v}" aria-label="${l}" title="${l}" data-mood="${v}" data-moment="${k}"><span aria-hidden="true">${e}</span></button>`).join("")}
         </div>
       </div>`).join("")}
-    <p class="bous__label">Ce qui a compté aujourd'hui <small>(facultatif)</small></p>
-    <div class="bous__tags">
-      ${TAGS.map(([k, l]) => `<button class="chip bous__tag" data-mtag="${k}" aria-pressed="${(h.t || []).includes(k)}">${l}</button>`).join("")}
-    </div>
     <label class="bous__label" for="bous-note">Un mot sur la journée <small>(facultatif)</small></label>
-    <textarea id="bous-note" class="bous__note" data-mnote rows="2" maxlength="280" placeholder="Ex. : super cours de danse, un peu fatiguée le soir">${esc(h.n || "")}</textarea>
+    <textarea id="bous-note" class="bous__note" data-mnote rows="3" maxlength="1000" placeholder="Ce qui a compté aujourd'hui, avec mes mots. Ex. : super cours de danse, un peu fatiguée le soir">${esc(h.n || "")}</textarea>
+    <p class="bous__saved" id="bous-saved" aria-live="polite">${h.n ? "Enregistré sur ce téléphone ✓" : ""}</p>
 
-    <h4 class="gtips__title">Ma semaine <small class="bous__sub">matin, midi, soir</small></h4>
-    <div class="bous__week">
-      ${week.map((d) => { const k = dayKey(d), x = b.h[k], n = (reps[k] || []).length;
-        return `<div class="bous__day${k === today ? " is-today" : ""}" title="${x?.n ? esc(x.n) : ""}">
-          <span class="bous__trio">${trio(x)}</span>
-          <span class="reperes__dots" aria-label="${n} repère${n > 1 ? "s" : ""} tenus">${[0, 1, 2, 3, 4].map((i) => `<i class="${i < n ? "on" : ""}"></i>`).join("")}</span>
-          <small>${wd.format(d)}</small></div>`; }).join("")}
-    </div>
-    <p class="bous__hint">Les points sous chaque jour : <a class="glink" href="#r-dormir">mes repères de rythme ›</a>. Au fil des semaines, on voit ce qui va avec les beaux jours (des gens, dehors, une nuit complète…).</p>
+    <h4 class="gtips__title">Ma semaine</h4>
+    <table class="bous__grid">
+      <thead><tr><th></th>${week.map((d) => `<th scope="col" class="${dayKey(d) === today ? "is-today" : ""}">${wd.format(d).replace(".", "")}</th>`).join("")}</tr></thead>
+      <tbody>${MOMENTS.map(([m, ic, label]) => `<tr><th scope="row" aria-label="${label}">${ic}</th>${week.map((d) => { const k = dayKey(d), s = sky(b.h[k]?.[m]); return `<td class="${k === today ? "is-today" : ""}" aria-label="${s ? s[2] : "pas noté"}">${s ? s[1] : ""}</td>`; }).join("")}</tr>`).join("")}</tbody>
+    </table>
+    ${(() => { const notes = week.map((d) => [d, b.h[dayKey(d)]?.n]).filter(([, n]) => n).reverse();
+      return notes.length ? `<ul class="bous__notes" aria-label="Mes mots de la semaine">${notes.map(([d, n]) => `<li><span>${wd.format(d)}</span> ${esc(n)}</li>`).join("")}</ul>` : ""; })()}
+    <p class="bous__hint">🌅 matin, ☀️ midi, 🌙 soir. Au fil des semaines, on voit ce qui va avec les beaux jours (des gens, dehors, une nuit complète…). Et pour le rythme : <a class="glink" href="#r-dormir">mes repères ›</a></p>
 
     <h4 class="gtips__title">Mes cinq dernières semaines</h4>
     <div class="bous__month" aria-label="Météo des 35 derniers jours">
@@ -131,26 +117,31 @@ export async function fillBoard(root) {
 
 /* ---------- Pages du matin et rendez-vous créatifs ---------- */
 export function renderCreer() {
-  const b = B(), today = dayKey(new Date());
-  const week = daysBack(7), wd = new Intl.DateTimeFormat("fr-FR", { weekday: "short" });
-  const ad = b.ad;
+  const b = B(), today = dayKey(new Date()), ad = b.ad;
+  const long = new Intl.DateTimeFormat("fr-FR", { weekday: "long", day: "numeric", month: "long" }).format(new Date());
   return `
   <section class="bous" id="bous-creer" aria-labelledby="bc-t">
     <h4 class="gtips__title" id="bc-t">Mes pages du matin</h4>
-    <label class="reperes__check bous__pm"><input type="checkbox" data-pm ${b.pm.includes(today) ? "checked" : ""}> J'ai écrit mes trois pages ce matin</label>
-    <div class="bous__week">
-      ${week.map((d) => { const on = b.pm.includes(dayKey(d)); return `<div class="bous__day"><span class="bous__e" aria-label="${on ? "écrites" : "pas écrites"}">${on ? "📝" : "·"}</span><small>${wd.format(d)}</small></div>`; }).join("")}
-    </div>
+    <p class="bous__date">${long}</p>
+    <label class="reperes__check bous__pm"><input type="checkbox" data-pm ${b.pm.includes(today) ? "checked" : ""}> Fait</label>
 
     <h4 class="gtips__title">Mon prochain rendez-vous créatif</h4>
-    <label class="bous__label">L'idée<input class="bous__in" type="text" maxlength="120" data-ad="idea" value="${esc(ad.idea || "")}" placeholder="Ex. : dessiner au Met, une friperie, un concert de jazz"></label>
     <label class="bous__label">Le jour<input class="bous__in" type="date" data-ad="date" value="${esc(ad.date || "")}"></label>
-    <button class="btn" data-addone>C'est fait ✓</button>
-    ${ad.done.length ? `<p class="bous__label">Mes derniers rendez-vous</p><ul class="bous__done">${ad.done.slice(-6).reverse().map((x) => `<li><span>${esc(frDay(x.d))}</span> ${esc(x.idea)}</li>`).join("")}</ul>` : ""}
+    <label class="bous__label">Le lieu <small>(facultatif)</small><input class="bous__in" type="text" maxlength="120" data-ad="idea" value="${esc(ad.idea || "")}"></label>
   </section>`;
 }
 
 /* ---------- Événements (appelés par bindGuide) ---------- */
+/** Le petit mot du jour : enregistré à chaque frappe (et à la sortie du champ). */
+export function saveNote(t, root) {
+  const b = B(), k = dayKey(new Date());
+  const h = (b.h[k] ||= {});
+  const v = t.value.trim().slice(0, 1000);
+  if (v) h.n = v; else delete h.n;
+  save();
+  const ok = root.querySelector("#bous-saved");
+  if (ok) ok.textContent = v ? "Enregistré sur ce téléphone ✓" : "";
+}
 function rerender(root, id, html) {
   const el = root.querySelector(`#${id}`);
   if (el) el.outerHTML = html;
@@ -169,17 +160,6 @@ export function onClick(e, root) {
     rerender(root, "bous-humeur", renderHumeur());
     return true;
   }
-  const tag = t.closest("[data-mtag]");
-  if (tag) {
-    const b = B(), k = dayKey(new Date());
-    const h = (b.h[k] ||= {});
-    const set = new Set(h.t || []);
-    set.has(tag.dataset.mtag) ? set.delete(tag.dataset.mtag) : set.add(tag.dataset.mtag);
-    h.t = TAGS.map(([x]) => x).filter((x) => set.has(x));
-    save();
-    tag.setAttribute("aria-pressed", set.has(tag.dataset.mtag));
-    return true;
-  }
   const del = t.closest("[data-wdel]");
   if (del) {
     const b = B();
@@ -191,30 +171,12 @@ export function onClick(e, root) {
     fillBoard(root);
     return true;
   }
-  if (t.closest("[data-addone]")) {
-    const ad = B().ad;
-    for (const el of root.querySelectorAll("[data-ad]")) { const v = el.value.trim(); if (v) ad[el.dataset.ad] = v.slice(0, 120); }
-    if (!ad.idea) { toast("Écris d'abord l'idée du rendez-vous."); return true; }
-    ad.done.push({ d: ad.date || dayKey(new Date()), idea: ad.idea });
-    delete ad.idea; delete ad.date;
-    prune(B()); save();
-    rerender(root, "bous-creer", renderCreer());
-    toast("Rendez-vous noté. À la semaine prochaine !");
-    return true;
-  }
   return false;
 }
 
 export async function onChange(e, root) {
   const t = e.target;
-  if (t.matches("[data-mnote]")) {
-    const b = B(), k = dayKey(new Date());
-    const h = (b.h[k] ||= {});
-    const v = t.value.trim().slice(0, 280);
-    if (v) h.n = v; else delete h.n;
-    save();
-    return true;
-  }
+  if (t.matches("[data-mnote]")) { saveNote(t, root); return true; }
   if (t.matches("[data-wf]")) {
     const c = B().b.find((x) => x.id === t.closest("[data-card]").dataset.card);
     if (c) { c[t.dataset.wf] = t.value.slice(0, 200); save(); }

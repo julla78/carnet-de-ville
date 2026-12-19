@@ -236,7 +236,7 @@
     }
     return { t, d };
   }
-  var MOOD_TAGS = ["sommeil", "gens", "bouger", "dehors", "creer", "travail", "repas", "calme"];
+  var MOOD_LABELS = [["sommeil", "sommeil"], ["gens", "des gens"], ["bouger", "bouger"], ["dehors", "dehors"], ["creer", "cr\xE9er"], ["travail", "travail"], ["repas", "repas"], ["calme", "calme"]];
   function sanitizeBoussole(v) {
     const x = obj(v), h = {};
     for (const [day2, e] of Object.entries(obj(x.h)).slice(-150)) {
@@ -245,8 +245,10 @@
       const okMood = (v2) => Number.isInteger(v2) && v2 >= 1 && v2 <= 5;
       for (const k of ["a", "b", "c"]) if (okMood(Number(y[k]))) out[k] = Number(y[k]);
       if (!out.c && okMood(Number(y.m))) out.c = Number(y.m);
-      if (Array.isArray(y.t)) out.t = MOOD_TAGS.filter((k) => y.t.includes(k));
-      if (typeof y.n === "string" && y.n.trim()) out.n = str(y.n, 280);
+      const tags = Array.isArray(y.t) ? MOOD_LABELS.filter(([k]) => y.t.includes(k)).map(([, l]) => l) : [];
+      const note = typeof y.n === "string" ? y.n.trim() : "";
+      const merged = [tags.length ? `Ce qui a compt\xE9 : ${tags.join(", ")}.` : "", note].filter(Boolean).join(" ");
+      if (merged) out.n = str(merged, 1e3);
       h[day2] = out;
     }
     const b = (Array.isArray(x.b) ? x.b : []).map(obj).filter((c) => SAFE_ID.test(String(c.id))).slice(0, 12).map((c) => ({ id: c.id, ph: SAFE_ID.test(String(c.ph)) ? c.ph : "", w: str(c.w, 200), o: str(c.o, 200), ob: str(c.ob, 200), p: str(c.p, 200) }));
@@ -2463,16 +2465,6 @@
     [4, "\u{1F324}\uFE0F", "Belles \xE9claircies"],
     [5, "\u2600\uFE0F", "Grand soleil"]
   ];
-  var TAGS = [
-    ["sommeil", "\u{1F634} Sommeil"],
-    ["gens", "\u{1F46D} Des gens"],
-    ["bouger", "\u{1F3C3}\u200D\u2640\uFE0F Bouger"],
-    ["dehors", "\u{1F333} Dehors"],
-    ["creer", "\u{1F3A8} Cr\xE9er"],
-    ["travail", "\u{1F4BC} Travail"],
-    ["repas", "\u{1F37D}\uFE0F Repas"],
-    ["calme", "\u{1F9D8}\u200D\u2640\uFE0F Calme"]
-  ];
   var MAX_BOARD = 12;
   var pad = (n) => String(n).padStart(2, "0");
   var dayKey = (d) => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
@@ -2497,10 +2489,6 @@
     for (const k of Object.keys(b.h)) if (k < min) delete b.h[k];
     b.pm = b.pm.filter((k) => k >= min).sort();
     b.ad.done = b.ad.done.slice(-30);
-  };
-  var frDay = (k) => {
-    const [y, m, d] = k.split("-").map(Number);
-    return new Intl.DateTimeFormat("fr-FR", { day: "numeric", month: "short" }).format(new Date(y, m - 1, d));
   };
   var sky = (m) => METEO.find(([v]) => v === m);
   var MOMENTS2 = [["a", "\u{1F305}", "Ce matin"], ["b", "\u2600\uFE0F", "Ce midi"], ["c", "\u{1F319}", "Ce soir"]];
@@ -2529,24 +2517,23 @@
           ${METEO.map(([v, e, l]) => `<button class="bous__skybtn" role="radio" aria-checked="${h[k] === v}" aria-label="${l}" title="${l}" data-mood="${v}" data-moment="${k}"><span aria-hidden="true">${e}</span></button>`).join("")}
         </div>
       </div>`).join("")}
-    <p class="bous__label">Ce qui a compt\xE9 aujourd'hui <small>(facultatif)</small></p>
-    <div class="bous__tags">
-      ${TAGS.map(([k, l]) => `<button class="chip bous__tag" data-mtag="${k}" aria-pressed="${(h.t || []).includes(k)}">${l}</button>`).join("")}
-    </div>
     <label class="bous__label" for="bous-note">Un mot sur la journ\xE9e <small>(facultatif)</small></label>
-    <textarea id="bous-note" class="bous__note" data-mnote rows="2" maxlength="280" placeholder="Ex. : super cours de danse, un peu fatigu\xE9e le soir">${esc(h.n || "")}</textarea>
+    <textarea id="bous-note" class="bous__note" data-mnote rows="3" maxlength="1000" placeholder="Ce qui a compt\xE9 aujourd'hui, avec mes mots. Ex. : super cours de danse, un peu fatigu\xE9e le soir">${esc(h.n || "")}</textarea>
+    <p class="bous__saved" id="bous-saved" aria-live="polite">${h.n ? "Enregistr\xE9 sur ce t\xE9l\xE9phone \u2713" : ""}</p>
 
-    <h4 class="gtips__title">Ma semaine <small class="bous__sub">matin, midi, soir</small></h4>
-    <div class="bous__week">
-      ${week.map((d) => {
-      const k = dayKey(d), x = b.h[k], n = (reps[k] || []).length;
-      return `<div class="bous__day${k === today3 ? " is-today" : ""}" title="${x?.n ? esc(x.n) : ""}">
-          <span class="bous__trio">${trio(x)}</span>
-          <span class="reperes__dots" aria-label="${n} rep\xE8re${n > 1 ? "s" : ""} tenus">${[0, 1, 2, 3, 4].map((i) => `<i class="${i < n ? "on" : ""}"></i>`).join("")}</span>
-          <small>${wd.format(d)}</small></div>`;
-    }).join("")}
-    </div>
-    <p class="bous__hint">Les points sous chaque jour : <a class="glink" href="#r-dormir">mes rep\xE8res de rythme \u203A</a>. Au fil des semaines, on voit ce qui va avec les beaux jours (des gens, dehors, une nuit compl\xE8te\u2026).</p>
+    <h4 class="gtips__title">Ma semaine</h4>
+    <table class="bous__grid">
+      <thead><tr><th></th>${week.map((d) => `<th scope="col" class="${dayKey(d) === today3 ? "is-today" : ""}">${wd.format(d).replace(".", "")}</th>`).join("")}</tr></thead>
+      <tbody>${MOMENTS2.map(([m, ic, label]) => `<tr><th scope="row" aria-label="${label}">${ic}</th>${week.map((d) => {
+      const k = dayKey(d), s = sky(b.h[k]?.[m]);
+      return `<td class="${k === today3 ? "is-today" : ""}" aria-label="${s ? s[2] : "pas not\xE9"}">${s ? s[1] : ""}</td>`;
+    }).join("")}</tr>`).join("")}</tbody>
+    </table>
+    ${(() => {
+      const notes = week.map((d) => [d, b.h[dayKey(d)]?.n]).filter(([, n]) => n).reverse();
+      return notes.length ? `<ul class="bous__notes" aria-label="Mes mots de la semaine">${notes.map(([d, n]) => `<li><span>${wd.format(d)}</span> ${esc(n)}</li>`).join("")}</ul>` : "";
+    })()}
+    <p class="bous__hint">\u{1F305} matin, \u2600\uFE0F midi, \u{1F319} soir. Au fil des semaines, on voit ce qui va avec les beaux jours (des gens, dehors, une nuit compl\xE8te\u2026). Et pour le rythme : <a class="glink" href="#r-dormir">mes rep\xE8res \u203A</a></p>
 
     <h4 class="gtips__title">Mes cinq derni\xE8res semaines</h4>
     <div class="bous__month" aria-label="M\xE9t\xE9o des 35 derniers jours">
@@ -2587,26 +2574,28 @@
     }
   }
   function renderCreer() {
-    const b = B(), today3 = dayKey(/* @__PURE__ */ new Date());
-    const week = daysBack(7), wd = new Intl.DateTimeFormat("fr-FR", { weekday: "short" });
-    const ad = b.ad;
+    const b = B(), today3 = dayKey(/* @__PURE__ */ new Date()), ad = b.ad;
+    const long = new Intl.DateTimeFormat("fr-FR", { weekday: "long", day: "numeric", month: "long" }).format(/* @__PURE__ */ new Date());
     return `
   <section class="bous" id="bous-creer" aria-labelledby="bc-t">
     <h4 class="gtips__title" id="bc-t">Mes pages du matin</h4>
-    <label class="reperes__check bous__pm"><input type="checkbox" data-pm ${b.pm.includes(today3) ? "checked" : ""}> J'ai \xE9crit mes trois pages ce matin</label>
-    <div class="bous__week">
-      ${week.map((d) => {
-      const on2 = b.pm.includes(dayKey(d));
-      return `<div class="bous__day"><span class="bous__e" aria-label="${on2 ? "\xE9crites" : "pas \xE9crites"}">${on2 ? "\u{1F4DD}" : "\xB7"}</span><small>${wd.format(d)}</small></div>`;
-    }).join("")}
-    </div>
+    <p class="bous__date">${long}</p>
+    <label class="reperes__check bous__pm"><input type="checkbox" data-pm ${b.pm.includes(today3) ? "checked" : ""}> Fait</label>
 
     <h4 class="gtips__title">Mon prochain rendez-vous cr\xE9atif</h4>
-    <label class="bous__label">L'id\xE9e<input class="bous__in" type="text" maxlength="120" data-ad="idea" value="${esc(ad.idea || "")}" placeholder="Ex. : dessiner au Met, une friperie, un concert de jazz"></label>
     <label class="bous__label">Le jour<input class="bous__in" type="date" data-ad="date" value="${esc(ad.date || "")}"></label>
-    <button class="btn" data-addone>C'est fait \u2713</button>
-    ${ad.done.length ? `<p class="bous__label">Mes derniers rendez-vous</p><ul class="bous__done">${ad.done.slice(-6).reverse().map((x) => `<li><span>${esc(frDay(x.d))}</span> ${esc(x.idea)}</li>`).join("")}</ul>` : ""}
+    <label class="bous__label">Le lieu <small>(facultatif)</small><input class="bous__in" type="text" maxlength="120" data-ad="idea" value="${esc(ad.idea || "")}"></label>
   </section>`;
+  }
+  function saveNote(t, root) {
+    const b = B(), k = dayKey(/* @__PURE__ */ new Date());
+    const h = b.h[k] ||= {};
+    const v = t.value.trim().slice(0, 1e3);
+    if (v) h.n = v;
+    else delete h.n;
+    save();
+    const ok = root.querySelector("#bous-saved");
+    if (ok) ok.textContent = v ? "Enregistr\xE9 sur ce t\xE9l\xE9phone \u2713" : "";
   }
   function rerender(root, id, html) {
     const el = root.querySelector(`#${id}`);
@@ -2627,17 +2616,6 @@
       rerender(root, "bous-humeur", renderHumeur());
       return true;
     }
-    const tag = t.closest("[data-mtag]");
-    if (tag) {
-      const b = B(), k = dayKey(/* @__PURE__ */ new Date());
-      const h = b.h[k] ||= {};
-      const set = new Set(h.t || []);
-      set.has(tag.dataset.mtag) ? set.delete(tag.dataset.mtag) : set.add(tag.dataset.mtag);
-      h.t = TAGS.map(([x]) => x).filter((x) => set.has(x));
-      save();
-      tag.setAttribute("aria-pressed", set.has(tag.dataset.mtag));
-      return true;
-    }
     const del = t.closest("[data-wdel]");
     if (del) {
       const b = B();
@@ -2650,36 +2628,12 @@
       fillBoard(root);
       return true;
     }
-    if (t.closest("[data-addone]")) {
-      const ad = B().ad;
-      for (const el of root.querySelectorAll("[data-ad]")) {
-        const v = el.value.trim();
-        if (v) ad[el.dataset.ad] = v.slice(0, 120);
-      }
-      if (!ad.idea) {
-        toast("\xC9cris d'abord l'id\xE9e du rendez-vous.");
-        return true;
-      }
-      ad.done.push({ d: ad.date || dayKey(/* @__PURE__ */ new Date()), idea: ad.idea });
-      delete ad.idea;
-      delete ad.date;
-      prune(B());
-      save();
-      rerender(root, "bous-creer", renderCreer());
-      toast("Rendez-vous not\xE9. \xC0 la semaine prochaine !");
-      return true;
-    }
     return false;
   }
   async function onChange(e, root) {
     const t = e.target;
     if (t.matches("[data-mnote]")) {
-      const b = B(), k = dayKey(/* @__PURE__ */ new Date());
-      const h = b.h[k] ||= {};
-      const v = t.value.trim().slice(0, 280);
-      if (v) h.n = v;
-      else delete h.n;
-      save();
+      saveNote(t, root);
       return true;
     }
     if (t.matches("[data-wf]")) {
@@ -3131,22 +3085,12 @@
       label: "Ma m\xE9t\xE9o int\xE9rieure",
       html: () => `
       ${intro("Trois gestes par jour, le matin, le midi et le soir : choisir le temps qu'il fait en soi. Avec les semaines, on voit ce qui va avec les beaux moments, et on peut en pr\xE9voir davantage.")}
-      ${renderHumeur()}
-      ${tips({
-        title: "Pourquoi \xE7a aide",
-        items: [
-          "<strong>Mettre un mot sur ce qu'on ressent</strong> calme d\xE9j\xE0 un peu l'\xE9motion : nommer, c'est prendre du recul.",
-          "<strong>Relier l'humeur \xE0 la journ\xE9e</strong> (des gens, dehors, bouger, une nuit compl\xE8te) montre ce qui fait du bien. On peut alors le remettre dans l'agenda, sans attendre d'en avoir envie.",
-          "Si plusieurs semaines restent grises, ou si \xE7a p\xE8se trop, en parler \xE0 un m\xE9decin ou \xE0 quelqu'un de confiance. Ce suivi ne remplace pas un professionnel."
-        ],
-        src: PUB("https://pubmed.ncbi.nlm.nih.gov/17576282/", "Lieberman et coll., Psychological Science, 2007") + ", " + PUB("https://pmc.ncbi.nlm.nih.gov/articles/PMC2882847", "Mazzucchelli et coll., J. of Positive Psychology, 2010") + "."
-      })}`
+      ${renderHumeur()}`
     },
     {
       id: "reves",
       label: "Mes r\xEAves (WOOP)",
       html: () => `
-      ${intro("Un tableau de r\xEAves qui marche : chaque image a son obstacle et son plan. R\xEAver seulement, sans penser aux obstacles, donne une sensation agr\xE9able mais fait baisser l'\xE9nergie pour agir. Le r\xEAve suivi de l'obstacle, puis du plan, aide vraiment \xE0 avancer.")}
       ${tips({
         title: "La m\xE9thode WOOP, en quatre temps",
         items: [
@@ -3163,34 +3107,7 @@
     {
       id: "creer",
       label: "The Artist's Way",
-      html: () => `
-      ${intro("Deux rituels du livre <cite>The Artist's Way</cite> de Julia Cameron, \xE0 lire en entier pour aller plus loin : un chapitre par semaine, pendant douze semaines.")}
-      ${tips({
-        title: "Les pages du matin",
-        items: [
-          "Au r\xE9veil, avant le reste, \xE9crire trois pages \xE0 la main, sans s'arr\xEAter, tout ce qui passe par la t\xEAte.",
-          "Ce n'est pas de l'\xE9criture \xAB r\xE9ussie \xBB : les petits soucis, les listes, les id\xE9es en vrac, tout y va.",
-          "Ne pas les relire au d\xE9but, ni les montrer : elles servent \xE0 vider la t\xEAte pour faire de la place."
-        ]
-      })}
-      ${tips({
-        title: "Le rendez-vous cr\xE9atif (\xAB artist date \xBB)",
-        items: [
-          "Une fois par semaine, une \xE0 deux heures seule, pour quelque chose qui \xE9merveille ou amuse : pas utile, pas un devoir.",
-          "Le pr\xE9voir \xE0 l'avance, comme un rendez-vous, et le prot\xE9ger.",
-          "Id\xE9es : dessiner devant un tableau au mus\xE9e, fouiller une friperie, une balade dans un quartier inconnu, un concert de jazz, un atelier de poterie, un film seule, une librairie."
-        ]
-      })}
-      <p class="gmore">Des id\xE9es dans l'appli : ${rub("musees", "Mus\xE9es & art")} \xB7 ${rub("balades", "Balades")} \xB7 ${rub("shopping", "Shopping")} \xB7 ${rub("cinema", "Cin\xE9ma")} \xB7 ${rub("soir", "Sortir le soir")} \xB7 ${rub("cours", "Sport et activit\xE9s")} \xB7 ${rub("lire", "Lire")}</p>
-      ${renderCreer()}
-      ${tips({
-        title: "Ce qu'en dit la recherche",
-        items: [
-          "Les pages du matin elles-m\xEAmes n'ont pas \xE9t\xE9 test\xE9es en essai contr\xF4l\xE9 : c'est un rituel d'artiste, \xE0 essayer pour voir.",
-          "Des id\xE9es voisines sont \xE9tudi\xE9es : \xE9crire librement sur ce qu'on vit a un petit effet positif, et les jours o\xF9 l'on fait quelque chose de cr\xE9atif, on se sent plus en forme et plus \xE9panouie le lendemain."
-        ],
-        src: PUB("https://pubmed.ncbi.nlm.nih.gov/17073523/", "Frattaroli, m\xE9ta-analyse, Psychological Bulletin, 2006") + ", " + PUB("https://www.tandfonline.com/doi/full/10.1080/17439760.2016.1257049", "Conner, DeYoung et Silvia, J. of Positive Psychology, 2018") + ", " + PUB("https://juliacameronlive.com/", "le site de Julia Cameron") + "."
-      })}`
+      html: () => renderCreer()
     }
   ];
   var OSER = [
@@ -3685,6 +3602,9 @@
       if (id2 === "boussole") fillBoard(root);
       root.querySelectorAll("[data-gpart]").forEach((x) => x.setAttribute("aria-pressed", x === b));
       b.scrollIntoView({ block: "nearest", inline: "center" });
+    });
+    root.addEventListener("input", (e) => {
+      if (active === "boussole" && e.target.matches("[data-mnote]")) saveNote(e.target, root);
     });
     root.addEventListener("change", (e) => {
       const t = e.target;
@@ -14860,7 +14780,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
   )}
     ${q(
     "Noter mon humeur, mon tableau de r\xEAves, les pages du matin ?",
-    `<p>Rubrique \xAB Ma boussole \xBB (famille Prendre soin de moi, juste apr\xE8s Bien-\xEAtre), sur une seule page. <strong>Ma m\xE9t\xE9o int\xE9rieure</strong> : le matin, le midi et le soir, toucher le temps qu'il fait en soi (de l'orage au grand soleil), plus ce qui a compt\xE9 et un mot si on veut ; la semaine s'affiche avec les rep\xE8res de rythme, puis les cinq derni\xE8res semaines. Pas de score. <strong>Mes r\xEAves (WOOP)</strong> : un tableau d'images, chacune avec son souhait, son obstacle et son plan \xAB si\u2026 alors\u2026 \xBB. <strong>The Artist's Way</strong> : la case des pages du matin et le rendez-vous cr\xE9atif de la semaine. En bas, repli\xE9 : s'affirmer, oser, se sentir bien. Tout reste sur ce t\xE9l\xE9phone et part dans la sauvegarde du carnet.</p>`
+    `<p>Rubrique \xAB Ma boussole \xBB (famille Prendre soin de moi, juste apr\xE8s Bien-\xEAtre), sur une seule page. <strong>Ma m\xE9t\xE9o int\xE9rieure</strong> : le matin, le midi et le soir, toucher le temps qu'il fait en soi (de l'orage au grand soleil), plus un mot libre sur la journ\xE9e si on veut (enregistr\xE9 \xE0 chaque lettre) ; la semaine s'affiche avec les rep\xE8res de rythme, puis les cinq derni\xE8res semaines. Pas de score. <strong>Mes r\xEAves (WOOP)</strong> : un tableau d'images, chacune avec son souhait, son obstacle et son plan \xAB si\u2026 alors\u2026 \xBB. <strong>The Artist's Way</strong> : la case \xAB Fait \xBB des pages du matin, et le jour (et le lieu) du prochain rendez-vous cr\xE9atif. En bas, repli\xE9 : s'affirmer, oser, se sentir bien. Tout reste sur ce t\xE9l\xE9phone et part dans la sauvegarde du carnet.</p>`
   )}
     ${q(
     "Mieux m'organiser, me concentrer, retenir ?",
