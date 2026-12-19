@@ -1,5 +1,10 @@
 # Journal des mises à jour
 
+## 19 décembre 2026 (v2.44.1 : Harlemite, le péruvien de Lenox Ave)
+- Demande de Julie : le restaurant sud-américain près de 125th St, avec brunch, tables dehors et patio. Identifié : Harlemite Peruvian Cuisine (231 Lenox Ave), jardin caché à l'arrière, tables sur le perron. Cœur au départ. Drapeau Pérou ajouté.
+- Accès : même point que Sottocasa, métro 2/3 à 125th St par Lenox Ave, sans zone.
+- Script : tools/coeurs_2026_12_19d.py (relançable, avant build.py).
+
 ## 19 décembre 2026 (v2.44.0 : Harlem, jazz gratuit, gospel et diners, avec cœur au départ)
 - Demandes de Julie (appel) : Sugar Monk, Red Rooster, deux italiens de Harlem, Harlem Shake, Dinosaur Bar-B-Que, des jazz gratuits, du gospel bien accueilli et de bonne qualité musicale, des diners au vrai décor et des cafés originaux (Ellen's Stardust Diner demandé nommément). Tous reçoivent le marqueur « Perle cachée » (cœur proposé une fois).
 - Sugar Monk (r036) complété : jazz le mardi sans entrée obligatoire (don suggéré), accès conseillé.
