@@ -21,7 +21,6 @@ RETIRES = {
  "r108": "CUP @ Africa Center : trajet depuis 110 St à moins de 75 m d'une zone",
  "r902": "El Kallejon : trajet depuis 116 St à moins de 75 m d'une zone",
  "r969": "The Chipped Cup : trajet depuis 145 St à moins de 75 m d'une zone",
- "r037": "Mushtari Cafe : trajet depuis 125 St à moins de 150 m d'une zone",
  "r210": "Silvana : trajet depuis 116 St à moins de 150 m d'une zone",
  "r215": "Bill's Place : trajet depuis 135 St à moins de 150 m d'une zone",
  "r060": "LAAMS : trajet depuis Delancey St à moins de 150 m d'une zone (accès propre par Grand St)",
@@ -33,7 +32,9 @@ RETIRES = {
  "r946": "Reading Rhythms : lieux qui changent, trajet impossible à vérifier",
 }
 x = json.loads(XP.read_text(encoding="utf-8"))
-LOT_3 = [i for i in LOT_3 if i not in RETIRES]
+# Mushtari Cafe (r037, lot du 19 déc.) : trajet depuis 125 St à moins de 150 m d'une zone, mais Julie y est
+# allée et l'a jugé sans danger (19 déc.) : cœur de départ gardé.
+LOT_3 = [i for i in LOT_3 + ["r037"] if i not in RETIRES]
 for i in LOT_3:
     tags = x["patches"].setdefault(i, {}).setdefault("tags_add", [])
     if "Perle cachée" not in tags: tags.append("Perle cachée")
