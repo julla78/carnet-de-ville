@@ -438,6 +438,12 @@
       tint: "#F3F4FA",
       svg: `<rect width="30" height="20" fill="#fff"/><path d="M11 10a4 4 0 0 1 8 0z" fill="#CD2E3A"/><path d="M11 10a4 4 0 0 0 8 0z" fill="#0047A0"/><g stroke="#000" stroke-width="1"><path d="M4 4l3 2M5 3l3 2M23 5l3-2M22 4l3-2M4 16l3-2M5 17l3-2M23 15l3 2M22 16l3 2"/></g>`
     },
+    PE: {
+      name: "P\xE9rou",
+      stripe: ["#D91023", "#FFFFFF", "#D91023"],
+      tint: "#FCEDEF",
+      svg: `<rect width="10" height="20" fill="#D91023"/><rect x="10" width="10" height="20" fill="#fff"/><rect x="20" width="10" height="20" fill="#D91023"/>`
+    },
     CO: {
       name: "Colombie",
       stripe: ["#FCD116", "#003893", "#CE1126"],
@@ -2319,6 +2325,53 @@
       ${e.desc ? `<p class="card__about">${esc(e.desc)}</p>` : ""}
       <span class="badges">${e.free ? `<span class="badge badge--gfopt">Gratuit</span>` : e.price ? `<span class="badge">${esc(e.price.length > 40 ? e.price.slice(0, 38) + "\u2026" : e.price)}</span>` : ""}</span>
     </span></button></li>`;
+  }
+
+  // js/films.js
+  var SITES = [
+    {
+      id: "cinemaclock",
+      name: "CinemaClock",
+      tag: "Tous les films, toutes les salles",
+      url: "https://www.cinemaclock.com/new-york-city-ny/movies-now-playing",
+      tone: "jade",
+      short: "Toutes les salles",
+      points: [
+        "Pr\xE8s de 200 films en ce moment, des AMC et Regal jusqu'\xE0 Film Forum, Metrograph, IFC Center, Angelika, Quad, BAM, Nitehawk, MoMA et Museum of the Moving Image.",
+        "Par film (o\xF9 et \xE0 quelle heure) ou par salle.",
+        "En anglais, avec de la publicit\xE9."
+      ]
+    },
+    {
+      id: "screenslate",
+      name: "Screen Slate",
+      tag: "Les s\xE9ances rares, chaque jour",
+      url: "https://www.screenslate.com/",
+      tone: "hibiscus",
+      short: "S\xE9ances rares",
+      points: [
+        "Classiques en 35 mm, r\xE9trospectives, avant-premi\xE8res avec l'\xE9quipe du film, projections dans les mus\xE9es, les galeries et les petits lieux associatifs.",
+        "Le programme du jour, salle par salle, et une lettre d'info gratuite chaque matin.",
+        "Les films qui passent dans plusieurs salles n'y sont pas : ils sont sur CinemaClock."
+      ]
+    }
+  ];
+  var card = (s, compact) => `
+  <a class="film-site film-site--${s.tone}" href="${s.url}" target="_blank" rel="noopener noreferrer">
+    <span class="film-site__strip" aria-hidden="true"></span>
+    <span class="film-site__body">
+      <span class="film-site__tag">${compact ? s.short : s.tag}</span>
+      <span class="film-site__name">${s.name}</span>
+      ${compact ? "" : `<ul class="film-site__points">${s.points.map((p) => `<li>${p}</li>`).join("")}</ul>`}
+      <span class="film-site__go">Ouvrir le site \u2197</span>
+    </span>
+  </a>`;
+  function renderFilmSites(compact = false) {
+    return `<section class="film-sites${compact ? " film-sites--compact" : ""}" aria-labelledby="film-sites-title">
+    <h3 class="film-sites__title" id="film-sites-title">Tous les films \xE0 l'affiche</h3>
+    ${compact ? "" : `<p class="film-sites__lede">Deux sites qui se compl\xE8tent : le premier couvre toutes les salles, le second les s\xE9ances uniques que le premier ne voit pas.</p>`}
+    <div class="film-sites__row">${SITES.map((s) => card(s, compact)).join("")}</div>
+  </section>`;
   }
 
   // js/photos.js
@@ -13146,7 +13199,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
     }
     return carnet.myVideos;
   }
-  var card = (c) => `
+  var card2 = (c) => `
   <a class="yoga-card" href="${esc(safeUrl(c.url))}" target="_blank" rel="noopener noreferrer">
     <span class="yoga-card__top"><span class="yoga-card__style">${esc(c.style)}</span><span class="yoga-card__lang">${esc(c.lang)}</span></span>
     <span class="yoga-card__name">${esc(c.name)}</span>${c.subs ? `
@@ -13169,7 +13222,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
           <h3 id="yoga-h-${esc(g.id)}" tabindex="-1">${esc(g.title)}</h3>
           <p>${esc(g.intro)}</p>
         </header>
-        <div class="yoga-grid">${g.channels.map(card).join("")}</div>
+        <div class="yoga-grid">${g.channels.map(card2).join("")}</div>
       </section>`).join("")}
     <section class="panel">
       <h3>Mes vid\xE9os</h3>
@@ -13373,6 +13426,10 @@ Ce qui n'y figure pas sera perdu.`)) return;
     ${q(
     "Ne voir que les endroits o\xF9 je peux manger ?",
     `<p>Touchez \xAB Sans gluten s\xFBr \xBB (sous \xAB Pratique \xBB). \xC9teint, tout reste visible, y compris les bonnes tables pour les amis.</p>`
+  )}
+    ${q(
+    "Voir tous les films qui passent en ce moment ?",
+    `<p>En haut de la rubrique Cin\xE9ma (ou dans Chercher, avec \xAB Cin\xE9ma \xBB sous \xAB Quoi ? \xBB), deux sites : <strong>CinemaClock</strong> pour tous les films de toutes les salles, <strong>Screen Slate</strong> pour les s\xE9ances rares (classiques, mus\xE9es, petits lieux). Touchez-en un pour l'ouvrir.</p>`
   )}
     ${q(
     "Voir les r\xE9sultats sur une carte ?",
@@ -14278,6 +14335,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
     main.innerHTML = `
     ${isRub ? renderRubStrip(cfg.id) : ""}
     ${cfg.walks ? `<div id="walks-zone">${renderWalks()}</div>` : `<h2 class="section-title">${esc(cfg.title)}</h2>${cfg.lede ? `<p class="lede">${esc(cfg.lede)}</p>` : ""}`}
+    ${cfg.id === "cinema" ? renderFilmSites() : ""}
     ${cfg.rituals ? renderRituals() : ""}
     ${cfg.match ? `
       <div id="filter-zone">${renderFilters(filtersOf(route), cfg.groups, tabPlaces(cfg))}</div>
@@ -14348,6 +14406,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
     } : null) : "");
     if (walkFirst) results.insertAdjacentHTML("afterbegin", exHtml(walks.map(walkCard)));
     results.insertAdjacentHTML("afterbegin", exHtml(evs.map((e) => eventCard(e, f.day))));
+    if (current === "chercher" && (f.whats || []).includes("cinema")) results.insertAdjacentHTML("afterbegin", renderFilmSites(true));
     hydrateThumbs(results);
   }
   var norm4 = (s) => String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();

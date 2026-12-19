@@ -8,6 +8,11 @@
 - FAQ : « Suivre une balade sur sa carte ? », illustrée.
 - Julie garde toutes les balades et veut deux familles : « Le vrai New York » (72, authentique, pour qui connaît déjà la ville) et « Première visite » (20, incontournables et décors de films : w01 w06 w07 w11 w15 w16 w17 w18 w65 w84 w101-w110). Bouton en haut de la rubrique Balades (champ audience, tools/walks_extra.json), FAQ « Choisir une balade ». Fort Tryon (w26) passe à 1 h (23 min de marche réelle).
 
+## 19 décembre 2026 (v2.44.1 : Harlemite, le péruvien de Lenox Ave)
+- Demande de Julie : le restaurant sud-américain près de 125th St, avec brunch, tables dehors et patio. Identifié : Harlemite Peruvian Cuisine (231 Lenox Ave), jardin caché à l'arrière, tables sur le perron. Cœur au départ. Drapeau Pérou ajouté.
+- Accès : même point que Sottocasa, métro 2/3 à 125th St par Lenox Ave, sans zone.
+- Script : tools/coeurs_2026_12_19d.py (relançable, avant build.py).
+
 ## 19 décembre 2026 (v2.44.0 : Harlem, jazz gratuit, gospel et diners, avec cœur au départ)
 - Demandes de Julie (appel) : Sugar Monk, Red Rooster, deux italiens de Harlem, Harlem Shake, Dinosaur Bar-B-Que, des jazz gratuits, du gospel bien accueilli et de bonne qualité musicale, des diners au vrai décor et des cafés originaux (Ellen's Stardust Diner demandé nommément). Tous reçoivent le marqueur « Perle cachée » (cœur proposé une fois).
 - Sugar Monk (r036) complété : jazz le mardi sans entrée obligatoire (don suggéré), accès conseillé.
