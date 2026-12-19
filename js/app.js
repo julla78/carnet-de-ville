@@ -378,7 +378,8 @@ main.addEventListener("input", (e) => {
   }
   const hearts = offerHearts(ref.places);
   render(location.hash.slice(1) || "accueil");
-  if (hearts) toast(`♥ ${hearts} lieux bohèmes et originaux ajoutés à vos favoris. Un cœur en trop ? Touchez-le sur la fiche pour le retirer.`, 7000);
+  // v2.52.1 : plus de message noir à l'ouverture (Julie l'expliquera elle-même) ; les cœurs sont posés sans rien dire.
+  void hearts;
   checkQuota();
   // Le service worker n'existe qu'en http(s) : ignoré quand on ouvre le fichier en local.
   setupUpdates();
