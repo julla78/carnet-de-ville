@@ -13,6 +13,7 @@ import { ref } from "./data.js";
 import { carnet, save } from "./store.js";
 import { esc, bullets, safeUrl, mapsUrl, toast } from "./util.js";
 import { openPlan } from "./plan.js";
+import { renderPartbar } from "./partbar.js";
 
 const sheet = () => document.getElementById("sheet");
 const MONTHS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"];
@@ -56,7 +57,27 @@ function gfBadge(e) {
   return "";
 }
 
-/* ---------- Bandeau d'accueil ---------- */
+/* ---------- Carte Agenda de l'accueil (v2.52) ----------
+   En ce moment = éditions en cours ; Bientôt = dans les 45 jours. */
+export function agendaLists() {
+  const now = today();
+  const all = events().map((e) => ({ e, n: nextEdition(e, now) })).filter(({ n }) => n.confirmed)
+    .sort((a, b) => a.n.sort - b.n.sort);
+  return {
+    now: all.filter(({ n }) => n.ongoing),
+    soon: all.filter(({ n }) => !n.ongoing && (n.sort - now) / 86400000 <= 45),
+  };
+}
+export function eventChip({ e, n }) {
+  return `
+        <button class="strip__item event-chip" role="listitem" data-event="${esc(e.id)}">
+          <span class="strip__new ${n.ongoing ? "is-now" : ""}">${n.ongoing ? "En ce moment" : esc(shortDate(n.date.start))}</span>
+          <span class="strip__name">${esc(e.name)}</span>
+          <span class="strip__meta">${esc([SHORT[e.kind] || e.kind, e.free ? "Gratuit" : ""].filter(Boolean).join(" · "))}</span>
+        </button>`;
+}
+
+/* ---------- Bandeau d'accueil (avant v2.52) ---------- */
 export function renderAgendaStrip() {
   const now = today();
   const soon = events().map((e) => ({ e, n: nextEdition(e, now) }))
@@ -104,6 +125,7 @@ function agendaBlocks(filter) {
   const list = events().filter((e) => matches(e, filter));
   const start = now.getMonth();
   const blocks = [];
+  const months = []; // mois affichés, pour le bandeau glissant
   const shown = new Set();
   for (let i = 0; i < 12; i++) {
     const m = (start + i) % 12 + 1;
@@ -116,14 +138,16 @@ function agendaBlocks(filter) {
     const point = here.filter((e) => !e.season);
     const season = here.filter((e) => e.season);
     if (!here.length) continue;
+    months.push(m);
     blocks.push(`
-      <section class="agenda-month">
+      <section class="agenda-month" id="part-mois-${m}">
         <h3 class="agenda-month__title">${MONTHS[m - 1]} <small>${year}</small></h3>
         <ul class="agenda-list">${point.map((e) => row(e, m, year, now)).join("")}</ul>
         ${season.length ? `<p class="hint agenda-season">Toute la saison : ${season.map((e) => `<button class="linklike" data-event="${esc(e.id)}">${esc(e.name)}</button>`).join(", ")}</p>` : ""}
       </section>`);
   }
   return `
+    ${renderPartbar(months.map((m) => [`part-mois-${m}`, MONTHS[m - 1].charAt(0).toUpperCase() + MONTHS[m - 1].slice(1)]), "Aller au mois")}
     <div class="chips agenda-chips">${FILTERS.map(([v, l]) => `<button class="chip" data-afilter="${esc(v)}" aria-pressed="${v === filter}">${esc(l)}</button>`).join("")}</div>
     ${blocks.join("") || `<p class="empty">${filter === "wish" ? "Aucune envie notée : touchez « J'ai envie d'y aller » sur un événement." : "Aucun événement ne correspond."}</p>`}`;
 }
@@ -235,15 +259,13 @@ export function bindAgenda(root) {
 
 /* ---------- Mon Carnet : événements notés ---------- */
 export function renderEventWishes() {
+  // v2.52 : dans la section « ♥ Mes envies » de Mon Carnet, sous les lieux favoris.
   const list = events().filter((e) => wished(e.id)).map((e) => ({ e, n: nextEdition(e) })).sort((a, b) => a.n.sort - b.n.sort);
   return `
-    <section class="panel">
-      <h3>Mes envies d'événements</h3>
+      <h4 class="carnet__sub">Événements notés${list.length ? ` (${list.length})` : ""}</h4>
       ${list.length ? `<ul class="agenda-list">${list.map(({ e, n }) => `<li><button class="agenda-item" data-event="${esc(e.id)}">
         <span class="agenda-item__when">${esc(whenLine(e, n))}</span><span class="pick__name">${esc(e.name)}</span></button></li>`).join("")}</ul>`
-        : `<p class="hint">Touchez « J'ai envie d'y aller » sur un événement de l'agenda pour le retrouver ici.</p>`}
-      <div class="btn-row"><a class="btn btn--ghost btn--small" href="#agenda">Ouvrir l'agenda</a></div>
-    </section>`;
+        : `<p class="hint">Touchez « J'ai envie d'y aller » sur un événement (Accueil : Cette semaine, À venir) pour le retrouver ici.</p>`}`;
 }
 export function bindEventWishes(root, rerender) {
   root.querySelectorAll(".agenda-list [data-event]").forEach((b) => b.onclick = () => openEvent(b.dataset.event));

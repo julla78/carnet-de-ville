@@ -1,8 +1,8 @@
 /* ==========================================================================
    Point d'entrée : onglets, rubriques, rendu et navigation.
-   - Barre du bas : Accueil · Chercher · Carte · Yoga · Mon Carnet (v2.51).
+   - Barre du bas : Accueil · Chercher · Carte · Ma séance (#yoga, « Yoga et sport à la maison ») · Mon Carnet (v2.52).
    - L'Agenda (#agenda) n'est plus un onglet : on l'ouvre depuis « Bientôt à New York » (Accueil).
-   - Accueil : Quoi de neuf, Boost, grille des rubriques, Envie de quoi ?
+   - Accueil : Quoi de neuf, Boost, anglais du jour, 4 raccourcis (Cette semaine, À venir, De saison, J'ai de la visite), grille des rubriques.
    - Rubrique (#r-<id>) : rangée des rubriques collée en haut, puis la liste.
    Les rubriques se règlent dans js/rubriques.js.
    ========================================================================== */
@@ -20,7 +20,7 @@ import { renderYoga, bindYoga } from "./moods.js";
 import { esc, toast } from "./util.js";
 import { offerHearts } from "./store.js";
 import { renderMapView } from "./map.js";
-import { renderEnvies, bindEnvies, renderIntro } from "./envies.js";
+import { renderShortcuts, bindEnvies, renderIntro } from "./envies.js";
 import { renderWalks, handleWalkClick, openWalk } from "./walks.js";
 import { mountHelpButton, setupUpdates } from "./help.js";
 import { setupRowFades, renderTip, bindTip } from "./hints.js";
@@ -30,9 +30,9 @@ import { isOpenNow } from "./hours.js";
 import { availabilityOn, momentNow, eventsOn, wantsWalks, nextDays, MOMENTS } from "./quand.js";
 import { travel } from "./trajet.js";
 import { renderEnglish, bindEnglish, renderDayCard, searchCards, focusCard } from "./anglais.js";
-import { renderVisite } from "./visite.js";
+import { renderVisite, applyVf } from "./visite.js";
 import { renderVoyage, bindVoyage } from "./voyage.js";
-import { RUBRIQUES, rubrique, renderGrid, renderRubStrip, revealCurrent, renderRituals, ritualSheet } from "./rubriques.js";
+import { RUBRIQUES, MERGED, rubrique, renderGrid, renderRubStrip, revealCurrent, renderRituals, ritualSheet } from "./rubriques.js";
 
 const ALL_GROUPS = ["what", "when", "service", "gf", "cuisine", "placeType", "country", "walk", "zone", "price", "trip", "inout", "who", "category", "season", "status"];
 const SEARCH = { title: "Chercher", lede: "", groups: ALL_GROUPS, match: () => true };
@@ -57,6 +57,13 @@ const tabPlaces = (c) => allPlaces().filter(c.match);
 /* ---------- Rendu ---------- */
 function render(route = current) {
   if (OLD[route]) route = OLD[route];
+  if (route.startsWith("r-") && MERGED[route.slice(2)]) {
+    const from = route.slice(2);
+    route = `r-${MERGED[from]}`;
+    // Les comédies musicales arrivent dans Spectacles déjà filtrées.
+    if (from === "comedies-musicales") filtersOf(route).placeType = "Comédie musicale";
+    history.replaceState(null, "", `#${route}`);
+  }
   if (!TABS.includes(route) && !PARENT[route] && !(route.startsWith("r-") && rubrique(route.slice(2)))) route = "accueil";
   current = route;
   const tab = route.startsWith("r-") ? "accueil" : PARENT[route] || route;
@@ -80,13 +87,10 @@ function render(route = current) {
   }
   if (route === "agenda") { main.innerHTML = renderAgendaPage(); bindAgendaPage(main); return; }
   if (route === "accueil") {
-    main.innerHTML = `${renderNews()}${renderIntro()}${renderBoost()}${renderDayCard()}${renderTip()}${renderEnvies()}${renderGrid()}`;
+    // v2.52 (Julie : « l'accueil est fouillis ») : Boost, l'anglais du jour, 4 raccourcis qui ouvrent leur liste, les rubriques.
+    main.innerHTML = `${renderNews()}${renderIntro()}${renderBoost()}${renderDayCard()}${renderTip()}${renderShortcuts()}${renderGrid()}`;
     bindBoost(main);
-    bindEnvies(main, (id) => openDetail(id, onChange), () => {
-      // « Quel jour, quelle heure ? » : Chercher, avec aujourd'hui et le moment présent.
-      Object.assign(filtersOf("chercher"), { day: "0", mom: momentNow(), view: "list" });
-      go("chercher");
-    });
+    bindEnvies(main);
     bindNews(main, openEvent);
     bindTip(main);
     return;
@@ -114,6 +118,7 @@ function render(route = current) {
   if (cfg.visite) {
     main.innerHTML = `${renderRubStrip(cfg.id)}<h2 class="section-title">${esc(cfg.title)}</h2>${cfg.lede ? `<p class="lede">${esc(cfg.lede)}</p>` : ""}${renderVisite(cfg.visite)}`;
     revealCurrent(main);
+    applyVf(main);
     return;
   }
   if (cfg.mapOnly) {
