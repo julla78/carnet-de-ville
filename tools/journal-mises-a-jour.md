@@ -1,5 +1,14 @@
 # Journal des mises à jour
 
+## 19 décembre 2026 (v2.47.0 : rubrique Hip-hop & R&B)
+- Demande de Julie (oral) : sorties hip-hop, R&B et danse hip-hop, d'abord pour danser elle-même, aussi pour voir danser (battles, jams) et pour des amis danseurs de passage ; cours adultes dans le budget cours (300 $/mois) et ses créneaux.
+- Nouvelle rubrique « Hip-hop & R&B » (famille Sortir, tag du même nom) : r1001-r1007 (Brooklyn Bowl, Lot45, Xanadu Roller Arts, Mark Morris Dance Center, Peridance, Broadway Dance Center, Steps on Broadway) + 4 fiches existantes taguées (Ailey Extension complétée avec ses cours de hip-hop, S.O.B.'s, Cafe Erzulie, Amateur Night à l'Apollo).
+- Agenda : e301-e306 (happy hours dansants de S.O.B.'s, Everyday People, Soul Summit, First Saturdays du Brooklyn Museum, Red Bull Dance Your Style, battles Motion/Matter et Street Dance Takeover).
+- Sécurité : adresses testées contre js/zones.js (aucune zone à moins de 300 m, sauf Fort Greene Park : conseil d'accès par DeKalb Ave) et trajet à pied depuis chaque station proche calculé sur le réseau des rues (méthode de notes/acces-sur-2026-12-19) : aucun ne traverse ni ne frôle une zone. Écarté : cours de hip-hop du Harlem Oval (Central Park nord).
+- Cœurs d'office : Xanadu (Grown Folks Adult Skate) et Mark Morris Dance Center.
+- Niveau (Julie) : amatrice intermédiaire, sans compétition : pas de cours pour débutantes ; cours intermédiaires, débutant avancé et Open seulement.
+- Script : tools/hiphop_2026_12_19.py (relançable, avant build.py).
+
 ## 19 décembre 2026 (v2.44.1 : Harlemite, le péruvien de Lenox Ave)
 - Demande de Julie : le restaurant sud-américain près de 125th St, avec brunch, tables dehors et patio. Identifié : Harlemite Peruvian Cuisine (231 Lenox Ave), jardin caché à l'arrière, tables sur le perron. Cœur au départ. Drapeau Pérou ajouté.
 - Accès : même point que Sottocasa, métro 2/3 à 125th St par Lenox Ave, sans zone.
