@@ -950,6 +950,26 @@ html.has-dialog{overflow:hidden}
 .expos__t{font-weight:800;color:var(--indigo);margin-bottom:6px}
 .expos__a{display:block;padding:6px 0;color:var(--indigo);font-weight:700;text-decoration:underline;word-break:break-word}
 
+/* ---------- Balades v2.44 : tracé, métro et pauses sur la carte ---------- */
+.walkmap, #walkmap { height: 300px; }
+.pin__metro { display: grid; place-items: center; width: 26px; height: 26px; box-sizing: border-box; border-radius: 6px; background: #1E1A1D; color: #fff; font: 800 .8rem/1 var(--sans); border: 2px solid #fff; box-shadow: 0 1px 3px rgba(0,0,0,.35); }
+.pin__pause { display: grid; place-items: center; width: 28px; height: 28px; box-sizing: border-box; border-radius: 50%; background: #fff; border: 2px solid #1E1A1D; font-size: 15px; line-height: 1; box-shadow: 0 1px 3px rgba(0,0,0,.3); }
+.walk-key { display: flex; flex-wrap: wrap; gap: 4px 14px; margin: 6px 0 0; font-size: .8rem; color: var(--ink-soft); }
+.walk-key span { white-space: nowrap; }
+.walk-key i { display: inline-block; vertical-align: middle; width: 22px; height: 0; margin-right: 5px; border-top: 5px solid #B3135F; border-radius: 3px; }
+.walk-key i.metro { border-top: 3px dotted #1E1A1D; }
+.stop--pause { border-top: 1px dashed #F3C6D8; padding: 8px 0 8px 6px; }
+.stop__ico { flex: 0 0 28px; width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; background: #fff; border: 2px solid var(--ink); font-size: 15px; box-sizing: border-box; }
+.stop--pause .kicker { color: #B5175E; }
+.pause-tag { display: inline-block; margin-left: 6px; padding: 1px 8px; border-radius: 999px; background: #E3F4EC; color: #0B6E4F; font-size: .72rem; font-weight: 700; vertical-align: middle; }
+.pause-tag--fav { background: #FFE1EC; color: #B5175E; }
+.walk-aud { display: grid; grid-template-columns: 1fr 1fr; gap: 0; margin: 10px 0 6px; border: 2px solid var(--ink); border-radius: 999px; overflow: hidden; background: #fff; }
+.walk-aud__btn { border: 0; background: #fff; padding: 10px 8px; font: 700 .9rem/1.2 var(--sans); color: var(--ink); min-height: 44px; }
+.walk-aud__btn + .walk-aud__btn { border-left: 2px solid var(--ink); }
+.walk-aud__btn[aria-pressed="true"] { background: #B3135F; color: #fff; }
+.walk-aud__btn b { font-weight: 800; opacity: .75; margin-left: 2px; }
+.walk-aud__lede { margin: 4px 0 12px; font-size: .9rem; color: var(--ink-soft); }
+
 /* ---------- Tous les films à l'affiche (v2.45, js/films.js) ----------
    Deux vignettes dessinées (pas de capture ni de logo des sites) : bande « pellicule »
    à gauche, couleur de la vignette = jade (toutes les salles) ou hibiscus (séances rares). */

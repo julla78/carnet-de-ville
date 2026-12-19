@@ -505,5 +505,30 @@
    "address": "888 Madison Ave (72nd St)",
    "rating": "4,2/5 (1 800 avis Google)"
   }
+ },
+ "audience": {
+  "_note": "Deux familles (19 déc. 2026). « decouverte » = pour les invités qui découvrent New York (incontournables, décors de films célèbres) ; toutes les autres = « habitue », pour qui connaît déjà la ville (authentique, peu touristique).",
+  "decouverte": [
+   "w01",
+   "w06",
+   "w07",
+   "w11",
+   "w15",
+   "w16",
+   "w17",
+   "w18",
+   "w65",
+   "w84",
+   "w101",
+   "w102",
+   "w103",
+   "w104",
+   "w105",
+   "w106",
+   "w107",
+   "w108",
+   "w109",
+   "w110"
+  ]
  }
 }
