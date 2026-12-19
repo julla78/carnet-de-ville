@@ -1341,10 +1341,125 @@
    }
   ]
  },
- "short": [
-  "3 jours, les incontournables : le jour 1 (les gratte-ciel de Midtown), le jour 4 (Central Park et le Met) et le jour 2 (la statue de la Liberté et Lower Manhattan), en finissant à pied sur le pont de Brooklyn au coucher du soleil plutôt qu'en ferry.",
-  "5 jours : les trois jours ci-dessus, plus le jour 5 (Chinatown, SoHo et le Village) et le jour 3 (le pont de Brooklyn, Dumbo et Williamsburg).",
-  "7 jours : les cinq jours ci-dessus, plus le jour 6 (la High Line et Broadway) et le jour 7 (Harlem et Sugar Hill, à garder pour le dimanche).",
-  "10 jours : tout le programme, avec en plus le jour 8 (Flatiron et Lower East Side), le jour 9 (Coney Island l'été, le Queens l'hiver) et le jour 10, au choix."
- ]
+ "formulas": {
+  "3": {
+   "label": "3 jours",
+   "lede": "L'essentiel sans courir : les gratte-ciel et Broadway, la statue et le pont de Brooklyn, Central Park, le Met et le Village.",
+   "days": [
+    {
+     "title": "Midtown, des gratte-ciel à Broadway",
+     "morning": "La bibliothèque de la 5e Avenue (salle de lecture avant 11 h), Grand Central et la flèche du Chrysler Building.",
+     "afternoon": "La cathédrale Saint-Patrick, le Rockefeller Center et le Top of the Rock au coucher du soleil.",
+     "evening": "Times Square quand les écrans s'allument, puis une comédie musicale à Broadway.",
+     "walks": [],
+     "places": [
+      "r726",
+      "r724",
+      "r725",
+      "r727",
+      "r722",
+      "r708",
+      "r744"
+     ],
+     "events": [],
+     "tip": "Réserver le Top of the Rock (créneau du coucher du soleil) et les places de la comédie musicale. Sans billet : le guichet TKTS de Times Square."
+    },
+    {
+     "title": "La statue de la Liberté, Lower Manhattan et le pont de Brooklyn",
+     "morning": "Le premier ferry pour la statue et Ellis Island, à Battery Park.",
+     "afternoon": "Wall Street, les bassins du mémorial du 11 Septembre et l'Oculus.",
+     "evening": "Le pont de Brooklyn à pied quand la ville s'allume, puis Dumbo et ses pelouses face à Manhattan.",
+     "walks": [
+      "w07"
+     ],
+     "places": [
+      "r701",
+      "r705",
+      "r702",
+      "r704",
+      "r706",
+      "r311"
+     ],
+     "events": [],
+     "tip": "Réserver le ferry sur le site officiel (seul vendeur autorisé). Traverser le pont en fin de journée : moins de monde qu'à midi."
+    },
+    {
+     "title": "Central Park, le Met et le Village",
+     "morning": "Petit-déjeuner new-yorkais à l'Upper West Side, Central Park par Bethesda Terrace, puis le Met (trois ou quatre salles).",
+     "afternoon": "Métro jusqu'à Union Square : Washington Square et la grande boucle du West Village.",
+     "evening": "Dîner italien au Village, puis jazz gratuit.",
+     "walks": [
+      "w60"
+     ],
+     "places": [
+      "r343",
+      "r306",
+      "r051",
+      "r713",
+      "r144",
+      "r214"
+     ],
+     "events": [],
+     "tip": "Pas le mercredi (le Met est fermé). Un seul grand musée ce jour-là."
+    }
+   ]
+  },
+  "5": {
+   "label": "5 jours",
+   "lede": "Les incontournables, plus Dumbo et Williamsburg, puis Chinatown, SoHo et le Village. Broadway se fait dès le premier soir.",
+   "days": [
+    {
+     "title": "Midtown, des gratte-ciel à Broadway",
+     "morning": "La bibliothèque de la 5e Avenue (salle de lecture avant 11 h), Grand Central et la flèche du Chrysler Building.",
+     "afternoon": "La cathédrale Saint-Patrick, le Rockefeller Center et le Top of the Rock au coucher du soleil.",
+     "evening": "Times Square quand les écrans s'allument, puis une comédie musicale à Broadway.",
+     "walks": [],
+     "places": [
+      "r726",
+      "r724",
+      "r725",
+      "r727",
+      "r722",
+      "r708",
+      "r744"
+     ],
+     "events": [],
+     "tip": "Réserver le Top of the Rock (créneau du coucher du soleil) et les places de la comédie musicale. Sans billet : le guichet TKTS de Times Square."
+    },
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  "7": {
+   "label": "7 jours",
+   "lede": "La High Line et Broadway ont leur journée, et Harlem un dimanche.",
+   "days": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  "10": {
+   "label": "10 jours",
+   "lede": "Le programme complet : un quartier par jour, avec le Lower East Side, Coney Island ou le Queens, et un jour au choix.",
+   "days": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ]
+  }
+ }
 }
