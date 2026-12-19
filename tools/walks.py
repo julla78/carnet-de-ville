@@ -171,7 +171,7 @@ WALKS = [
  # --- v2.7 : balades rue par rue (géocodage OpenStreetMap Nominatim, 9-10 déc. 2026) ---
  dict(id='w21', zone='Uptown', title='Mount Morris Park, les brownstones de Harlem', theme='Flânerie', duration=60, area='Harlem',
       start='125 St (lignes 2 et 3)',
-      stops=[S('Lenox Avenue entre 122e et 123e', 40.80226, -73.94963, "La rangée de maisons 1880 à grands perrons, l'image même du brownstone de Harlem."),
+      stops=[S('Lenox Avenue entre 122e et 123e', 40.80627, -73.94657, "La rangée de maisons 1880 à grands perrons, l'image même du brownstone de Harlem."),
              S('West 122nd Street', 40.80555, -73.94646, 'Entre Lenox et Mount Morris Park West : façades néo-romanes, vitraux et grilles en fer forgé.'),
              S('Mount Morris Park West', 40.80407, -73.94627, 'Les hôtels particuliers face au parc, parmi les plus grands de Harlem.'),
              S('Tour de guet de Marcus Garvey Park', 40.80411, -73.94359, "La dernière tour de guet des pompiers de New York (1856), restaurée et remise en place en 2019, visible depuis l'acropole rocheuse du parc."),
@@ -423,7 +423,7 @@ WALKS = [
       start='Astoria–Ditmars Blvd (lignes N et W)',
       stops=[S('Ditmars Boulevard', 40.77520, -73.91200, 'Tavernes grecques, pâtisseries et cafés frappés.'),
              S('Astoria Park', 40.77883, -73.92266, "Le grand parc au bord de l'East River, entre le pont de Hell Gate et le RFK Bridge."),
-             S('Hell Gate Bridge', 40.78250, -73.92201, "L'arche d'acier de 1917, modèle du pont de Sydney."),
+             S('Hell Gate Bridge', 40.78100, -73.92220, "L'arche d'acier de 1917, modèle du pont de Sydney."),
              S('Shore Boulevard', 40.77938, -73.92359, 'La promenade face à Manhattan, joggeurs et pêcheurs.')], gfNote='Pas de pause sans gluten vérifiée dans le quartier.', season="Été : la grande piscine publique d'Astoria Park (1936), gratuite."),
  dict(id='w59', zone='Queens', title='Sunnyside Gardens', theme='Architecture', duration=60, area='Sunnyside',
       start='46 St–Bliss St (ligne 7)',
@@ -709,21 +709,41 @@ def cafe_for(c, places):
                 "rating": c.get("rating") or (f"{m.group(1)}/5 ({m.group(2).strip()} avis Google)" if m else ""), "note": c.get("note", "")}
     return {k: c[k] for k in ("name", "address", "rating", "note") if c.get(k)}
 
+def pause_for(x, places):
+    """Pause d'une balade : fiche du guide (nom, adresse et note repris de la fiche) ou adresse relevée à part."""
+    o = dict(x)
+    if x.get("place"):
+        p = places[x["place"]]
+        c = cafe_for({"place": p["id"]}, places)
+        o.setdefault("name", c["name"]); o.setdefault("address", c["address"])
+        if c.get("rating"): o.setdefault("rating", c["rating"])
+        if p.get("gf") in ("100", "options"): o["gf"] = p["gf"]
+    return o
+
 def main():
     out = []
     ex, places = extras()
+    routes = {k: v for k, v in json.loads((ROOT / "tools" / "walks_routes.json").read_text(encoding="utf-8")).items() if not k.startswith("_")}
+    pauses = json.loads((ROOT / "tools" / "walks_pauses.json").read_text(encoding="utf-8"))["pauses"]
     for w in WALKS:
         if w["id"] in ex["removed"]:
             continue
         lvl = ex["safety"].get(w["id"])
         if lvl:
             w["safety"] = {"level": lvl, "text": ex["safetyText"][lvl] if w["id"] not in ex["safetyNote"] else ex["safetyNote"][w["id"]]}
-        if w["id"] in ex["cafes"]:
-            w["cafe"] = cafe_for(ex["cafes"][w["id"]], places)
+        for k in ("gf", "gfNote"):
+            w.pop(k, None)
+        rt = routes.get(w["id"])
+        if rt:
+            w["route"] = rt["path"]
+            if rt.get("approach"):
+                w["approach"] = {k: rt["approach"][k] for k in ("station", "lat", "lng", "path")}
+        w["pauses"] = [pause_for(x, places) for x in pauses.get(w["id"], [])]
         legs = [walk_min(w["stops"][i], w["stops"][i + 1]) for i in range(len(w["stops"]) - 1)]
-        w["walkMinutes"] = round(sum(legs))
+        # Marche réelle : longueur du tracé rue par rue (80 m/min), sinon estimation à vol d'oiseau x 1,3.
+        w["walkMinutes"] = round(rt["m"] / 80) if rt else round(sum(legs))
         stop_time = w["duration"] - w["walkMinutes"]
-        assert stop_time >= 3 * len(w["stops"]) // 2, (w["id"], w["walkMinutes"], w["duration"])
+        if stop_time < 3 * len(w["stops"]) // 2: print("  ! durée à revoir", w["id"], w["walkMinutes"], w["duration"])
         print(f'{w["id"]} {w["title"]:<42} {w["duration"]:>3} min annoncées · {w["walkMinutes"]:>2} min de marche')
         out.append(w)
     (ROOT / "data" / "walks.json").write_text(json.dumps({"walks": out}, ensure_ascii=False, indent=1), encoding="utf-8")

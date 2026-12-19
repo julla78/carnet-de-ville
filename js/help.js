@@ -62,6 +62,27 @@ const HELP = `
       <p>La même légende est sous chaque carte :</p>
       <div class="map-legend">${LEGEND}</div>
       <p class="hint">Touchez une zone pour savoir pourquoi. « ⤢ Agrandir » met la carte en plein écran, la légende reste en bas.</p>`)}
+    ${q("Suivre une balade sur sa carte ?", `
+      <svg class="help__mapdemo" viewBox="0 0 300 110" role="img" aria-label="Exemple : un carré noir M pour le métro, un pointillé jusqu'à l'étape 1, puis un trait rose plein qui passe par les étapes 1, 2 et 3, avec une tasse de café et une assiette posées le long du trait.">
+        <rect width="300" height="110" rx="10" fill="#F4EFE6"/>
+        <path d="M0 35 H300 M0 75 H300 M70 0 V110 M170 0 V110 M250 0 V110" stroke="#fff" stroke-width="9"/>
+        <path d="M30 92 H70 V75" fill="none" stroke="#1E1A1D" stroke-width="3" stroke-dasharray="1 6" stroke-linecap="round"/>
+        <path d="M70 75 V35 H170 V75 H250" fill="none" stroke="#fff" stroke-width="9" stroke-linejoin="round"/>
+        <path d="M70 75 V35 H170 V75 H250" fill="none" stroke="#B3135F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+        <rect x="18" y="80" width="24" height="24" rx="5" fill="#1E1A1D" stroke="#fff" stroke-width="2"/><text x="30" y="97" text-anchor="middle" font-size="12" font-weight="800" fill="#fff">M</text>
+        <g font-size="11" font-weight="700" fill="#fff" text-anchor="middle">
+          <circle cx="70" cy="75" r="12" fill="#D6336C" stroke="#1E1A1D" stroke-width="2"/><text x="70" y="79">1</text>
+          <circle cx="170" cy="35" r="12" fill="#D6336C" stroke="#1E1A1D" stroke-width="2"/><text x="170" y="39">2</text>
+          <circle cx="250" cy="75" r="12" fill="#D6336C" stroke="#1E1A1D" stroke-width="2"/><text x="250" y="79">3</text></g>
+        <g font-size="13" text-anchor="middle"><circle cx="118" cy="18" r="12" fill="#fff" stroke="#1E1A1D" stroke-width="2"/><text x="118" y="23">☕</text>
+          <circle cx="210" cy="95" r="12" fill="#fff" stroke="#1E1A1D" stroke-width="2"/><text x="210" y="100">🍽</text></g>
+      </svg>
+      <ul>
+        <li><strong>Trait rose plein</strong> : le chemin conseillé, rue par rue, qui contourne les secteurs à éviter. Les cercles numérotés sont les étapes.</li>
+        <li><strong>Pointillé noir et carré « M »</strong> : le chemin depuis la station de métro du départ.</li>
+        <li><strong>☕ 🍽 🍰 🍷</strong> : une adresse par moment de la journée (café le matin, déjeuner ou brunch à midi, goûter l'après-midi, un verre le soir), rangée dans la liste des étapes à l'endroit où l'on passe devant. Choisissez celle qui tombe à votre heure. Vos favoris sont signalés d'un ♥.</li>
+      </ul>
+      <p class="hint">Google Maps peut proposer un autre chemin : suivez plutôt le trait rose.</p>`)}
     ${q("Que veut dire le petit drapeau d'une fiche ?",
       `<p>D'où vient ce qu'on y trouve (cuisine, musique, théâtre, langue). Plusieurs couleurs : plusieurs pays, nommés sur la fiche.</p>`)}
     ${q("Mettre une sortie dans mon agenda ?",

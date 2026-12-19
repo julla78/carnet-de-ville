@@ -168,17 +168,56 @@ let favM;
 
 let walkM;
 /** Carte d'une balade : étapes numérotées reliées par un tracé. */
+/** Décode un tracé au format « polyline » de Google (précision 1e-5), calculé par tools/walks.py. */
+export function decodePath(str) {
+  const out = []; let i = 0, lat = 0, lng = 0;
+  while (i < (str || "").length) {
+    for (let k = 0; k < 2; k++) {
+      let sh = 0, r = 0, b;
+      do { b = str.charCodeAt(i++) - 63; r |= (b & 0x1f) << sh; sh += 5; } while (b >= 0x20);
+      const d = r & 1 ? ~(r >> 1) : r >> 1;
+      if (k === 0) lat += d; else lng += d;
+    }
+    out.push([lat / 1e5, lng / 1e5]);
+  }
+  return out;
+}
+
+/** Icônes des pauses (café, déjeuner, goûter, soir) posées sur le tracé. */
+export const PAUSE_ICON = { matin: "☕", midi: "🍽", gouter: "🍰", soir: "🍷" };
+
 export function walkMap(el, walk) {
   if (!el) return;
   if (walkM) { walkM.remove(); walkM = null; }
   walkM = baseMap(el, { dragging: !L.Browser.mobile, tap: false });
   const pts = walk.stops.map((s) => [s.lat, s.lng]);
-  L.polyline(pts, { color: "#B3135F", weight: 4, dashArray: "2 8", lineCap: "round" }).addTo(walkM);
+  const route = walk.route ? decodePath(walk.route) : pts;
+  const bounds = [...route];
+  /* Depuis le métro : pointillé fin ; balade : trait plein liseré de blanc pour rester lisible sur le fond. */
+  if (walk.approach) {
+    const a = decodePath(walk.approach.path);
+    bounds.push(...a);
+    L.polyline(a, { color: "#1E1A1D", weight: 3, dashArray: "1 7", lineCap: "round", interactive: false }).addTo(walkM);
+    L.marker([walk.approach.lat, walk.approach.lng], {
+      icon: L.divIcon({ className: "pin", html: `<span class="pin__metro" aria-hidden="true">M</span>`, iconSize: [26, 26], iconAnchor: [13, 13] }),
+      keyboard: false,
+    }).addTo(walkM).bindTooltip(`Métro ${esc(walk.approach.station)}`);
+  }
+  L.polyline(route, { color: "#FFFFFF", weight: 9, opacity: 0.9, lineCap: "round", lineJoin: "round", interactive: false }).addTo(walkM);
+  L.polyline(route, { color: "#B3135F", weight: 5, lineCap: "round", lineJoin: "round", interactive: false }).addTo(walkM);
+  (walk.pauses || []).forEach((p) => {
+    if (!p.lat) return;
+    bounds.push([p.lat, p.lng]);
+    L.marker([p.lat, p.lng], {
+      icon: L.divIcon({ className: "pin", html: `<span class="pin__pause" aria-hidden="true">${PAUSE_ICON[p.moment] || "☕"}</span>`, iconSize: [28, 28], iconAnchor: [14, 14] }),
+      keyboard: false,
+    }).addTo(walkM).bindTooltip(esc(p.name));
+  });
   walk.stops.forEach((s, i) => {
     L.marker([s.lat, s.lng], {
       icon: L.divIcon({ className: "pin", html: `<span class="pin__num">${i + 1}</span>`, iconSize: [28, 28], iconAnchor: [14, 14] }),
-      keyboard: false,
+      keyboard: false, zIndexOffset: 500,
     }).addTo(walkM).bindTooltip(esc(s.name));
   });
-  requestAnimationFrame(() => { walkM.invalidateSize(); walkM.fitBounds(pts, { padding: [26, 26], maxZoom: 17 }); });
+  requestAnimationFrame(() => { walkM.invalidateSize(); walkM.fitBounds(bounds, { padding: [26, 26], maxZoom: 17 }); });
 }

@@ -1,5 +1,12 @@
 # Journal des mises à jour
 
+## 19 décembre 2026 (v2.44.0 : balades tracées rue par rue, pauses selon l'heure)
+- Demande de Julie (appel) : un itinéraire clairement tracé sur la carte avec les arrêts marqués ; des adresses sans doublons qui valent le coup, ses cœurs d'abord, choisies selon le moment du passage ; des balades intéressantes aussi pour des gens de passage.
+- Tracés : plus court chemin piéton réel (Overture Maps du 16 déc. 2026) entre les étapes, sans aucun tronçon à moins de 25 m d'une zone de js/zones.js ; chemin depuis la station du départ (79 balades). Stocké dans tools/walks_routes.json (polyline), affiché en trait plein, métro en pointillé. Durée de marche recalculée sur le tracé.
+- Pauses : tools/walks_pauses.json, une adresse par moment (☕ matin, 🍽 midi, 🍰 goûter, 🍷 soir), placée dans la liste après l'étape devant laquelle on passe ; aucune adresse deux fois dans le guide, aucune qui soit déjà une étape ; pas de pause du soir sur les balades « sûres de jour ». 168 pauses : 15 cœurs, 87 fiches du guide, les cafés relevés le 10 déc., 35 adresses reconnues ajoutées (ouvertes dans Overture Maps du 16 déc.). Écartés : Devoción (spot à influenceurs), The Townhouse Cafe pour w01 (chemin par Carver Houses), Americano Cafe (pas près du ferry), Sylvia's et Barney Greengrass (au bord d'une zone).
+- Données corrigées : étape 1 de w21 (placée à la 116e au lieu de Lenox entre 122e et 123e), Hell Gate Bridge de w58 (point inaccessible). Descriptions : phrases « Pause … chez … » retirées (les pauses sont dans la liste), Barney Greengrass et Herbert Von King Park retirés des textes de w14 et w52.
+- FAQ : « Suivre une balade sur sa carte ? », illustrée.
+
 ## 19 décembre 2026 (v2.43.0 : accès sûrs à tous les lieux)
 - Consigne de Julie : aucun trajet à pied qui traverse une zone à éviter, sur toutes les fiches, balades et événements.
 - Contrôle : plus court chemin piéton réel (plan Overture Maps / OpenStreetMap du 16 déc. 2026) depuis les stations de métro (MTA) jusqu'à chaque adresse, comparé aux zones de js/zones.js (dedans ou à moins de 25 m = traverse, 25-50 m = frôle). Rapport validé par Julie le 19 déc.
