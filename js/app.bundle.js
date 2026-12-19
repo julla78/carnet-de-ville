@@ -14902,7 +14902,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
   )}
     ${q(
     "Pr\xE9parer la venue d'amis ?",
-    `<p>En bas de l'accueil, dans les rubriques \xAB J'ai de la visite \xBB : dans \xAB Programme cl\xE9 en main \xBB, \xAB Envoyer le guide \xBB : ils re\xE7oivent un lien vers une page en fran\xE7ais, sans rien \xE0 installer. Pour chaque jour, le guide donne la station de d\xE9part et d'arriv\xE9e, les kilom\xE8tres \xE0 pied, un peu d'histoire, les pauses caf\xE9 en chemin, quoi faire s'il pleut et un avis franc (\xAB vaut l'entr\xE9e \xBB ou \xAB de l'ext\xE9rieur suffit \xBB) ; en t\xEAte, quels jours garder pour un s\xE9jour de 3, 5, 7 ou 10 jours, et \xE0 la fin, o\xF9 voir les plus belles brownstones.</p>`
+    `<p>En bas de l'accueil, dans les rubriques \xAB J'ai de la visite \xBB : dans \xAB Programme cl\xE9 en main \xBB, \xAB Envoyer le guide \xBB : ils re\xE7oivent un lien vers une page en fran\xE7ais, sans rien \xE0 installer. Pour chaque jour, le guide donne la station de d\xE9part et d'arriv\xE9e, les kilom\xE8tres \xE0 pied, un peu d'histoire, les pauses caf\xE9 en chemin, quoi faire s'il pleut et un avis franc (\xAB vaut l'entr\xE9e \xBB ou \xAB de l'ext\xE9rieur suffit \xBB) . En haut, quatre boutons (3, 5, 7 ou 10 jours) changent le programme : chaque dur\xE9e a ses propres journ\xE9es. Choisissez la dur\xE9e avant d'envoyer, le lien s'ouvre d\xE9j\xE0 r\xE9gl\xE9. Le bouton \xAB Programme personnalis\xE9 : ma liste d'envies \xBB laisse vos amis cocher les monuments, quartiers, balades et \xE9v\xE9nements qui leur plaisent : le guide les regroupe par journ\xE9e, dans l'ordre du trajet, avec un caf\xE9 \xE0 c\xF4t\xE9 et ce qu'il faut r\xE9server. Leurs choix restent sur leur t\xE9l\xE9phone, et \xAB Partager mon programme \xBB vous les envoie. \xC0 la fin, o\xF9 voir les plus belles brownstones.</p>`
   )}
     ${q(
     "Comment marchent les cartes d'anglais ?",
@@ -15596,17 +15596,20 @@ Ce qui n'y figure pas sera perdu.`)) return;
       </ul>
       <div class="btn-row">
         <button class="btn btn--primary btn--small" data-guide-share>Envoyer le guide</button>
-        <a class="btn btn--ghost btn--small" href="guide.html" target="_blank" rel="noopener">Ouvrir le guide</a>
+        <a class="btn btn--ghost btn--small" href="guide.html" target="_blank" rel="noopener" data-guide-open>Ouvrir le guide</a>
       </div>
     </div>`;
   document.addEventListener("click", (e) => {
     if (!e.target.closest("[data-guide-share]")) return;
-    shareText({ title: "Programme cl\xE9 en main : New York en 3, 5, 7 ou 10 jours", text: "Le guide pratique pour votre s\xE9jour :", url: GUIDE_URL() });
+    const u = new URL(GUIDE_URL());
+    u.searchParams.set("jours", FORM);
+    shareText({ title: `Programme cl\xE9 en main : New York en ${FORM} jours`, text: "Le guide pratique pour votre s\xE9jour :", url: u.href });
   });
-  function programme(v) {
-    return `${renderPartbar([["part-programme", "Le programme, jour par jour"], ["selon-saison", "Selon la saison"], ["part-amis", "Bons plans pour eux"]], "Parties de la page")}<div id="part-programme">${v.short ? `<div class="visit-card"><h3 class="visit-card__title">En 3, 5, 7 ou 10 jours</h3><ul class="visit-see">${v.short.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></div>` : ""}${guideBox()}</div><ol class="visit-days">${v.programme.map((d) => `
+  var FORM = "10";
+  function dayCard(d, n) {
+    return `
     <li class="visit-card">
-      <span class="kicker">Programme \xB7 jour ${d.day}</span>
+      <span class="kicker">Programme \xB7 jour ${n}</span>
       <h3 class="visit-card__title">${esc(d.title)}</h3>
       <dl class="visit-day">
         <dt>Matin</dt><dd>${esc(d.morning)}</dd>
@@ -15615,12 +15618,35 @@ Ce qui n'y figure pas sera perdu.`)) return;
       </dl>
       ${d.tip ? `<p class="visit-tip">${esc(d.tip)}</p>` : ""}
       <details class="visit-more"><summary>Balades et adresses du jour</summary>${picks(d)}</details>
-    </li>`).join("")}</ol>
-    <p class="hint">Le jour 7 tombe id\xE9alement un dimanche (gospel).</p>
+    </li>`;
+  }
+  function formDays(v) {
+    const f = (v.formulas || {})[FORM];
+    const byNum = Object.fromEntries(v.programme.map((d) => [d.day, d]));
+    const list2 = f ? f.days.map((d) => typeof d === "number" ? byNum[d] : d) : v.programme;
+    return `${f ? `<p class="lede visit-form-lede">${esc(f.lede)}</p>` : ""}<ol class="visit-days">${list2.map((d, i) => dayCard(d, i + 1)).join("")}</ol>
+    ${list2.some((d) => /Harlem/.test(d.title)) ? `<p class="hint">Le jour de Harlem tombe id\xE9alement un dimanche (gospel).</p>` : ""}`;
+  }
+  function formBar(v) {
+    const keys = Object.keys(v.formulas || {});
+    if (!keys.length) return "";
+    return `<div class="chips visit-forms" role="group" aria-label="Dur\xE9e du s\xE9jour">${keys.map((k) => `<button class="chip" data-vform="${esc(k)}" aria-pressed="${FORM === k}">${esc(v.formulas[k].label)}</button>`).join("")}
+    <a class="chip" href="guide.html?jours=envies" target="_blank" rel="noopener">Programme personnalis\xE9 : ma liste d'envies</a></div>`;
+  }
+  function programme(v) {
+    return `${renderPartbar([["part-programme", "Le programme, jour par jour"], ["selon-saison", "Selon la saison"], ["part-amis", "Bons plans pour eux"]], "Parties de la page")}<div id="part-programme">${formBar(v)}${guideBox()}</div><div id="visit-form-days">${formDays(v)}</div>
     <h3 class="section-title visit-sub" id="selon-saison">Selon la saison du s\xE9jour</h3>
     ${saisons(v)}
     ${forFriends()}`;
   }
+  document.addEventListener("click", (e) => {
+    const b = e.target.closest("[data-vform]");
+    if (!b) return;
+    FORM = b.dataset.vform;
+    document.querySelectorAll("[data-vform]").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+    const box = document.getElementById("visit-form-days");
+    if (box) box.innerHTML = formDays(ref.visite);
+  });
   function forFriends() {
     const list2 = ref.places.filter((p) => (p.tags || []).includes("Pour les amis"));
     return `
