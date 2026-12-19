@@ -1,6 +1,6 @@
 # Journal des mises à jour
 
-## 19 décembre 2026 (v2.45.0 : rubrique Hip-hop & R&B)
+## 19 décembre 2026 (v2.47.0 : rubrique Hip-hop & R&B)
 - Demande de Julie (oral) : sorties hip-hop, R&B et danse hip-hop, d'abord pour danser elle-même, aussi pour voir danser (battles, jams) et pour des amis danseurs de passage ; cours adultes dans le budget cours (300 $/mois) et ses créneaux.
 - Nouvelle rubrique « Hip-hop & R&B » (famille Sortir, tag du même nom) : r1001-r1007 (Brooklyn Bowl, Lot45, Xanadu Roller Arts, Mark Morris Dance Center, Peridance, Broadway Dance Center, Steps on Broadway) + 4 fiches existantes taguées (Ailey Extension complétée avec ses cours de hip-hop, S.O.B.'s, Cafe Erzulie, Amateur Night à l'Apollo).
 - Agenda : e301-e306 (happy hours dansants de S.O.B.'s, Everyday People, Soul Summit, First Saturdays du Brooklyn Museum, Red Bull Dance Your Style, battles Motion/Matter et Street Dance Takeover).
