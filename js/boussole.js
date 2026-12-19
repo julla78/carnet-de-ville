@@ -63,7 +63,6 @@ export function renderHumeur() {
   return `
   <section class="bous" id="bous-humeur" aria-labelledby="bh-t">
     <h4 class="gtips__title" id="bh-t">Ma météo d'aujourd'hui</h4>
-    <p class="bous__legend">${METEO.map(([, e, l]) => `${e} ${l.toLowerCase()}`).join(" · ")}</p>
     ${MOMENTS.map(([k, ic, label]) => `
       <div class="bous__moment${k === cur ? " is-now" : ""}">
         <span class="bous__mlabel">${ic} ${label}</span>
@@ -72,7 +71,7 @@ export function renderHumeur() {
         </div>
       </div>`).join("")}
     <label class="bous__label" for="bous-note">Un mot sur la journée <small>(facultatif)</small></label>
-    <textarea id="bous-note" class="bous__note" data-mnote rows="3" maxlength="1000" placeholder="Ce qui a compté aujourd'hui, avec mes mots. Ex. : super cours de danse, un peu fatiguée le soir">${esc(h.n || "")}</textarea>
+    <textarea id="bous-note" class="bous__note" data-mnote rows="3" maxlength="1000" placeholder="Ex. : super cours de danse, un peu fatiguée le soir">${esc(h.n || "")}</textarea>
     <p class="bous__saved" id="bous-saved" aria-live="polite">${h.n ? "Enregistré sur ce téléphone ✓" : ""}</p>
 
     <h4 class="gtips__title">Ma semaine</h4>
@@ -82,7 +81,6 @@ export function renderHumeur() {
     </table>
     ${(() => { const notes = week.map((d) => [d, b.h[dayKey(d)]?.n]).filter(([, n]) => n).reverse();
       return notes.length ? `<ul class="bous__notes" aria-label="Mes mots de la semaine">${notes.map(([d, n]) => `<li><span>${wd.format(d)}</span> ${esc(n)}</li>`).join("")}</ul>` : ""; })()}
-    <p class="bous__hint">🌅 matin, ☀️ midi, 🌙 soir. Au fil des semaines, on voit ce qui va avec les beaux jours (des gens, dehors, une nuit complète…). Et pour le rythme : <a class="glink" href="#r-dormir">mes repères ›</a></p>
 
     <h4 class="gtips__title">Mes cinq dernières semaines</h4>
     <div class="bous__month" aria-label="Météo des 35 derniers jours">
@@ -92,7 +90,6 @@ export function renderHumeur() {
         return `<span class="bous__cell${m ? ` is-m${m}` : ""}" aria-label="${d.getDate()} : ${s ? s[2] : "pas noté"}">${d.getDate()}</span>`; }).join("")}
     </div>
     <p class="bous__legend">${METEO.slice().reverse().map(([v, e]) => `<i class="bous__sw is-m${v}"></i>${e}`).join(" ")}</p>
-    <p class="bous__hint">Tout reste sur ce téléphone et part dans la sauvegarde du carnet. Ce n'est pas une note : un moment gris n'est pas un échec, c'est une information.</p>
   </section>`;
 }
 
@@ -113,7 +110,7 @@ export function renderBoard() {
         </article>`).join("")}
     </div>
     ${b.b.length < MAX_BOARD ? `<button class="btn bous__add" data-wnew>＋ Ajouter un objectif</button>` : `<p class="bous__hint">${MAX_BOARD} objectifs au maximum.</p>`}
-    <p class="bous__hint">Enregistré sur ce téléphone, et dans la sauvegarde du carnet.</p>
+    <p class="bous__saved" id="woop-saved" aria-live="polite"></p>
   </section>`;
 }
 
@@ -199,7 +196,7 @@ export async function onChange(e, root) {
   if (t.matches("[data-mnote]")) { saveNote(t, root); return true; }
   if (t.matches("[data-wf]")) {
     const c = B().b.find((x) => x.id === t.closest("[data-card]").dataset.card);
-    if (c) { c[t.dataset.wf] = t.value.slice(0, 200); save(); }
+    if (c) { c[t.dataset.wf] = t.value.slice(0, 200); save(); const ok = root.querySelector("#woop-saved"); if (ok) ok.textContent = "Enregistré ✓"; }
     return true;
   }
   if (t.matches("[data-wadd]")) {

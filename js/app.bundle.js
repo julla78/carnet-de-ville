@@ -2519,7 +2519,6 @@
     return `
   <section class="bous" id="bous-humeur" aria-labelledby="bh-t">
     <h4 class="gtips__title" id="bh-t">Ma m\xE9t\xE9o d'aujourd'hui</h4>
-    <p class="bous__legend">${METEO.map(([, e, l]) => `${e} ${l.toLowerCase()}`).join(" \xB7 ")}</p>
     ${MOMENTS2.map(([k, ic, label]) => `
       <div class="bous__moment${k === cur ? " is-now" : ""}">
         <span class="bous__mlabel">${ic} ${label}</span>
@@ -2528,7 +2527,7 @@
         </div>
       </div>`).join("")}
     <label class="bous__label" for="bous-note">Un mot sur la journ\xE9e <small>(facultatif)</small></label>
-    <textarea id="bous-note" class="bous__note" data-mnote rows="3" maxlength="1000" placeholder="Ce qui a compt\xE9 aujourd'hui, avec mes mots. Ex. : super cours de danse, un peu fatigu\xE9e le soir">${esc(h.n || "")}</textarea>
+    <textarea id="bous-note" class="bous__note" data-mnote rows="3" maxlength="1000" placeholder="Ex. : super cours de danse, un peu fatigu\xE9e le soir">${esc(h.n || "")}</textarea>
     <p class="bous__saved" id="bous-saved" aria-live="polite">${h.n ? "Enregistr\xE9 sur ce t\xE9l\xE9phone \u2713" : ""}</p>
 
     <h4 class="gtips__title">Ma semaine</h4>
@@ -2543,7 +2542,6 @@
       const notes = week.map((d) => [d, b.h[dayKey(d)]?.n]).filter(([, n]) => n).reverse();
       return notes.length ? `<ul class="bous__notes" aria-label="Mes mots de la semaine">${notes.map(([d, n]) => `<li><span>${wd.format(d)}</span> ${esc(n)}</li>`).join("")}</ul>` : "";
     })()}
-    <p class="bous__hint">\u{1F305} matin, \u2600\uFE0F midi, \u{1F319} soir. Au fil des semaines, on voit ce qui va avec les beaux jours (des gens, dehors, une nuit compl\xE8te\u2026). Et pour le rythme : <a class="glink" href="#r-dormir">mes rep\xE8res \u203A</a></p>
 
     <h4 class="gtips__title">Mes cinq derni\xE8res semaines</h4>
     <div class="bous__month" aria-label="M\xE9t\xE9o des 35 derniers jours">
@@ -2555,7 +2553,6 @@
     }).join("")}
     </div>
     <p class="bous__legend">${METEO.slice().reverse().map(([v, e]) => `<i class="bous__sw is-m${v}"></i>${e}`).join(" ")}</p>
-    <p class="bous__hint">Tout reste sur ce t\xE9l\xE9phone et part dans la sauvegarde du carnet. Ce n'est pas une note : un moment gris n'est pas un \xE9chec, c'est une information.</p>
   </section>`;
   }
   function renderBoard() {
@@ -2574,7 +2571,7 @@
         </article>`).join("")}
     </div>
     ${b.b.length < MAX_BOARD ? `<button class="btn bous__add" data-wnew>\uFF0B Ajouter un objectif</button>` : `<p class="bous__hint">${MAX_BOARD} objectifs au maximum.</p>`}
-    <p class="bous__hint">Enregistr\xE9 sur ce t\xE9l\xE9phone, et dans la sauvegarde du carnet.</p>
+    <p class="bous__saved" id="woop-saved" aria-live="polite"></p>
   </section>`;
   }
   async function fillBoard(root) {
@@ -2661,6 +2658,8 @@
       if (c) {
         c[t.dataset.wf] = t.value.slice(0, 200);
         save();
+        const ok = root.querySelector("#woop-saved");
+        if (ok) ok.textContent = "Enregistr\xE9 \u2713";
       }
       return true;
     }
@@ -3104,7 +3103,6 @@
       id: "humeur",
       label: "Ma m\xE9t\xE9o int\xE9rieure",
       html: () => `
-      ${intro("Trois gestes par jour, le matin, le midi et le soir : choisir le temps qu'il fait en soi. Avec les semaines, on voit ce qui va avec les beaux moments, et on peut en pr\xE9voir davantage.")}
       ${renderHumeur()}`
     },
     {
@@ -3128,7 +3126,6 @@
       id: "reves",
       label: "Mes objectifs (WOOP)",
       html: () => `
-      ${intro("Pour chaque objectif : le souhait, le meilleur r\xE9sultat, l'obstacle int\xE9rieur le plus probable, puis le plan \xAB si [l'obstacle] arrive, alors je\u2026 \xBB.")}
       ${renderBoard()}
       <p class="gtips__src">La recherche : ${PUB("https://pmc.ncbi.nlm.nih.gov/articles/PMC8149892", "m\xE9ta-analyse de Wang et coll., Frontiers in Psychology, 2021")}, d'apr\xE8s les travaux de Gabriele Oettingen sur le \xAB mental contrasting \xBB (${PUB("https://woopmylife.org/", "woopmylife.org")}).</p>`
     },
@@ -3583,10 +3580,14 @@
     if (id === "boussole") return `
     <div class="gbody bous-page" id="gbody">
       ${BOUSSOLE_TOP.map((p) => `<h3 class="bous__h">${p.label}</h3>${p.html()}`).join("")}
-      <details class="bous__more">
-        <summary>Plus de conseils : s'affirmer, oser, se sentir bien</summary>
-        ${OSER.map((p) => `<h3 class="bous__h">${p.label}</h3>${p.html()}`).join("")}
-      </details>
+      <h3 class="bous__h">S'affirmer, oser, se sentir bien</h3>
+      <div class="bmore">
+        <span class="bmore__icon" aria-hidden="true">\u{1F331}</span>
+        <div class="bmore__pills" role="group" aria-label="Choisir une partie">
+          ${OSER.map((p) => `<button class="bmore__pill" data-bmore="${p.id}" aria-pressed="false" aria-controls="bmore-body">${p.label}</button>`).join("")}
+        </div>
+      </div>
+      <div id="bmore-body"></div>
     </div>`;
     const cur = parts.find((p) => p.id === current[id]) || parts[0];
     return `
@@ -3604,6 +3605,14 @@
     bound.add(root);
     root.addEventListener("click", (e) => {
       if (active === "boussole" && onClick(e, root)) return;
+      const pill = e.target.closest("[data-bmore]");
+      if (pill) {
+        const open = pill.getAttribute("aria-pressed") !== "true";
+        root.querySelectorAll("[data-bmore]").forEach((x) => x.setAttribute("aria-pressed", x === pill && open));
+        const body = root.querySelector("#bmore-body");
+        body.innerHTML = open ? OSER.find((p) => p.id === pill.dataset.bmore).html() : "";
+        return;
+      }
       const f = e.target.closest("[data-flip]");
       if (f) {
         const card4 = f.closest(".gcard");
@@ -14813,7 +14822,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
   )}
     ${q(
     "Noter mon humeur, mon tableau de r\xEAves, les pages du matin ?",
-    `<p>\xAB Ma boussole \xBB est dans la barre du bas, \xE0 la place de \xAB Ma s\xE9ance \xBB, et reste aussi dans la famille Prendre soin de moi. <strong>Ma m\xE9t\xE9o int\xE9rieure</strong> : le matin, le midi et le soir, toucher le temps qu'il fait en soi (de l'orage au grand soleil), plus un mot libre sur la journ\xE9e si on veut (enregistr\xE9 \xE0 chaque lettre) ; la semaine s'affiche avec les rep\xE8res de rythme, puis les cinq derni\xE8res semaines. Pas de score. <strong>Mes objectifs (WOOP)</strong> : des fiches simples, chacune avec son souhait, son r\xE9sultat, son obstacle et son plan \xAB si\u2026 alors\u2026 \xBB. <strong>The Artist's Way</strong> : la case \xAB Fait \xBB des pages du matin, et le jour (et le lieu) du prochain rendez-vous cr\xE9atif. En bas, repli\xE9 : s'affirmer, oser, se sentir bien. Tout reste sur ce t\xE9l\xE9phone et part dans la sauvegarde du carnet.</p>`
+    `<p>\xAB Ma boussole \xBB est dans la barre du bas, \xE0 la place de \xAB Ma s\xE9ance \xBB, et reste aussi dans la famille Prendre soin de moi. <strong>Ma m\xE9t\xE9o int\xE9rieure</strong> : le matin, le midi et le soir, toucher le temps qu'il fait en soi (de l'orage au grand soleil), plus un mot libre sur la journ\xE9e si on veut (enregistr\xE9 \xE0 chaque lettre) ; la semaine s'affiche en grille, puis les cinq derni\xE8res semaines en couleur du jour. Pas de score. <strong>Mes objectifs (WOOP)</strong> : des fiches simples, chacune avec son souhait, son r\xE9sultat, son obstacle et son plan \xAB si\u2026 alors\u2026 \xBB. <strong>The Artist's Way</strong> : la case \xAB Fait \xBB des pages du matin, et le jour (et le lieu) du prochain rendez-vous cr\xE9atif. Enfin, \xAB S'affirmer, oser, se sentir bien \xBB : trois boutons qui ouvrent chacun ses conseils. Tout reste sur ce t\xE9l\xE9phone et part dans la sauvegarde du carnet.</p>`
   )}
     ${q(
     "Mieux m'organiser, me concentrer, retenir ?",
