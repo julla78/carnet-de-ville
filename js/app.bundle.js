@@ -1326,7 +1326,7 @@
       id: "musees",
       fam: "decouvrir",
       title: "Mus\xE9es & art",
-      lede: "Mus\xE9es, galeries et la carte IDNYC qui en ouvre une trentaine gratuitement.",
+      lede: "Grands mus\xE9es, petits mus\xE9es secrets, galeries et la carte IDNYC qui en ouvre une trentaine gratuitement. Sur chaque fiche, un lien vers les expositions du moment.",
       groups: PLACES,
       match: (p) => cat(p, "Mus\xE9es & Art")
     },
@@ -13449,6 +13449,14 @@ Ce qui n'y figure pas sera perdu.`)) return;
     ${q(
     "Voir les r\xE9sultats sur une carte ?",
     `<p>Juste au-dessus des r\xE9sultats, touchez \xAB Carte \xBB. Elle suit la recherche et les filtres en direct.</p>`
+  )}
+    ${q(
+    "Trouver un mus\xE9e gratuit, ou un petit mus\xE9e secret ?",
+    `<p>Ouvrez la rubrique \xAB Mus\xE9es & art \xBB et touchez \xAB Gratuit \xBB (sous \xAB Pratique \xBB) : il ne reste que les mus\xE9es gratuits, au moins certains jours. Les petits mus\xE9es secrets (maisons-mus\xE9es, livres rares, affiches) arrivent avec un c\u0153ur : vous les retrouvez dans Mon Carnet \u203A \xAB \u2665 Mes favoris \xBB.</p>`
+  )}
+    ${q(
+    "Aller danser sur du hip-hop ou du R&B ?",
+    `<p>Ouvrez la rubrique \xAB Hip-hop & R&B \xBB : soir\xE9es o\xF9 l'on danse, battles \xE0 regarder et cours pour adultes (interm\xE9diaire ou tous niveaux). Les grandes f\xEAtes et battles de l'ann\xE9e sont dans l'Agenda.</p>`
   )}
     ${q(
     "Voir les expositions du moment d'un mus\xE9e ?",

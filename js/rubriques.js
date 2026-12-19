@@ -39,7 +39,7 @@ export const RUBRIQUES = [
     groups: ["zone", "country", "status"], match: (p) => cat(p, "Cinéma") },
   { id: "sport", fam: "sortir", title: "Sport", lede: "Voir un match comme une New-Yorkaise (basket, baseball, avec les bons plans pour payer moins cher) et courir en groupe.",
     groups: ["placeType", "zone", "season", "country", "status"], match: (p) => cat(p, "Sport") },
-  { id: "musees", fam: "decouvrir", title: "Musées & art", lede: "Musées, galeries et la carte IDNYC qui en ouvre une trentaine gratuitement.",
+  { id: "musees", fam: "decouvrir", title: "Musées & art", lede: "Grands musées, petits musées secrets, galeries et la carte IDNYC qui en ouvre une trentaine gratuitement. Sur chaque fiche, un lien vers les expositions du moment.",
     groups: PLACES, match: (p) => cat(p, "Musées & Art") },
   { id: "balades", fam: "decouvrir", title: "Balades", lede: "À pied, à vélo, en ferry ou en train : New York sans voiture.", walks: true,
     groups: ["zone", "placeType", "season", "country", "status"], match: (p) => cat(p, "Balades & Plages") },

@@ -22958,6 +22958,919 @@
      -73.9817
     ]
    ]
+  },
+  {
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "category": "Musées & Art",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "booking": "Billets en ligne ; pour le jeudi soir à prix libre, réserver à l'avance.",
+   "id": "r1061",
+   "name": "New Museum (art contemporain, Bowery)",
+   "zone": "Downtown",
+   "address": "235 Bowery (angle Prince St), New York, NY 10002",
+   "hours": "Mar-dim 11h-18h, jeudi jusqu'à 21h ; fermé lundi",
+   "price": "$$ / 🆓",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 2
+   },
+   "priceNote": "28 $ ; 19 $ étudiants ; prix libre le jeudi 19h-21h (réserver en ligne)",
+   "about": "Le musée d'art contemporain de la Bowery, rouvert le 21 mars 2026 avec un deuxième bâtiment signé OMA.",
+   "tags": [
+    "Musée",
+    "Art contemporain",
+    "Pluie",
+    "Nouveau",
+    "Le soir"
+   ],
+   "url": "https://www.newmuseum.org/visit/",
+   "rating": "Réouverture couverte par The Art Newspaper, Artforum, Time Out (mars 2026)",
+   "verification": "Vérifié le 19 déc. 2026 sur newmuseum.org, The Free List (horaires, prix libre vérifiés le 9 oct. 2026) et artfluence (tarifs) (adresse, horaires, tarifs) ; trajet depuis le métro contrôlé contre les zones à éviter le soir",
+   "sources": [
+    "https://www.newmuseum.org/visit/",
+    "https://thefreelist.nyc/guides/museums-open-late-nyc",
+    "https://artfluence.app/en/new-york/museums/new-museum"
+   ],
+   "_enrich": [
+    null,
+    "Musée & galerie",
+    null,
+    [
+     40.7224,
+     -73.9929
+    ]
+   ]
+  },
+  {
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "category": "Musées & Art",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "booking": "Billets en ligne ou sur place.",
+   "id": "r1062",
+   "name": "New-York Historical (musée d'histoire de New York, Central Park West)",
+   "zone": "Midtown",
+   "address": "170 Central Park West (entre 76th et 77th St), New York, NY 10024",
+   "hours": "Mar-jeu, sam-dim 11h-17h ; vendredi 11h-20h ; fermé lundi",
+   "price": "$$ / 🆓",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 2
+   },
+   "priceNote": "24 $ ; 13 $ étudiants ; prix libre le vendredi 17h-20h",
+   "about": "Le plus ancien musée de New York (1804) : histoire de la ville et du pays, lampes Tiffany, expositions temporaires soignées.",
+   "tags": [
+    "Musée",
+    "Histoire",
+    "Pluie",
+    "Le soir",
+    "Femmes"
+   ],
+   "url": "https://www.nyhistory.org/visit",
+   "rating": "Institution de 1804 ; Time Out (horaires et tarifs)",
+   "verification": "Vérifié le 19 déc. 2026 sur Time Out et nyhistory.org (adresse, horaires, tarifs) ; trajet depuis le métro contrôlé contre les zones à éviter le soir",
+   "sources": [
+    "https://timeout.com/newyork/museums/new-york-historical-society-manhattan-ny"
+   ],
+   "_enrich": [
+    null,
+    "Musée & galerie",
+    null,
+    [
+     40.7794,
+     -73.974
+    ]
+   ]
+  },
+  {
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "category": "Musées & Art",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "booking": "Billet gratuit à réserver en ligne, ou sur place.",
+   "id": "r1063",
+   "name": "MoMA PS1 (art contemporain gratuit, Long Island City)",
+   "zone": "Queens & Îles",
+   "address": "22-25 Jackson Ave (angle 46th Ave), Long Island City, NY 11101",
+   "hours": "Jeu-lun 12h-18h, samedi dès 10h ; fermé mardi et mercredi",
+   "price": "🆓",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "🆓 Gratuit pour tous (billet gratuit à réserver)",
+   "about": "L'antenne expérimentale du MoMA dans une ancienne école publique, gratuite pour tous.",
+   "tags": [
+    "Musée",
+    "Art contemporain",
+    "Gratuit",
+    "Pluie",
+    "Queens"
+   ],
+   "url": "https://www.momaps1.org/en/visit",
+   "rating": "Antenne du MoMA ; gratuité confirmée sur momaps1.org",
+   "verification": "Vérifié le 19 déc. 2026 sur momaps1.org (adresse, horaires, tarifs) ; trajet depuis le métro contrôlé contre les zones à éviter le soir",
+   "sources": [
+    "https://www.momaps1.org/en/visit"
+   ],
+   "_enrich": [
+    null,
+    "Musée & galerie",
+    null,
+    [
+     40.7454,
+     -73.9472
+    ]
+   ]
+  },
+  {
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "category": "Musées & Art",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "booking": "Billets en ligne ou sur place.",
+   "id": "r1064",
+   "name": "Noguchi Museum (sculptures et jardin zen, Long Island City)",
+   "zone": "Queens & Îles",
+   "address": "9-01 33rd Rd (angle Vernon Blvd), Long Island City, NY 11106",
+   "hours": "Mer-dim 10h-17h (dernière entrée 16h30) ; fermé lundi et mardi",
+   "price": "$$ / 🆓",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 2
+   },
+   "priceNote": "16 $ ; 6 $ étudiants et seniors ; gratuit le premier vendredi du mois",
+   "about": "L'atelier-musée d'Isamu Noguchi : sculptures de pierre, lampes Akari et un jardin de sculptures très calme.",
+   "tags": [
+    "Musée",
+    "Art",
+    "Perle cachée",
+    "Jardin",
+    "Calme",
+    "Queens"
+   ],
+   "url": "https://www.noguchi.org/museum/visit/",
+   "rating": "Musée-atelier de l'artiste ; Time Out, Atlas Obscura",
+   "verification": "Vérifié le 19 déc. 2026 sur noguchi.org (adresse, horaires, tarifs) ; trajet depuis le métro contrôlé contre les zones à éviter le soir",
+   "sources": [
+    "https://noguchi.org/museum/visit"
+   ],
+   "_enrich": [
+    null,
+    "Musée & galerie",
+    null,
+    [
+     40.767,
+     -73.9384
+    ]
+   ]
+  },
+  {
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "category": "Musées & Art",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "booking": "Billets en ligne ou sur place.",
+   "id": "r1065",
+   "name": "International Center of Photography (ICP, Lower East Side)",
+   "zone": "Downtown",
+   "address": "84 Ludlow St (entre Delancey et Broome St), New York, NY 10002",
+   "hours": "Tous les jours 10h30-18h30, jeudi jusqu'à 20h",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 2
+   },
+   "priceNote": "18 $ ; 12 $ étudiants ; 5 $ le jeudi 17h-20h",
+   "about": "Le musée de la photographie de New York : expositions de photographes du monde entier, librairie spécialisée.",
+   "tags": [
+    "Musée",
+    "Photographie",
+    "Pluie",
+    "Le soir"
+   ],
+   "url": "https://www.icp.org/visit",
+   "rating": "Institution fondée en 1974 ; icp.org",
+   "verification": "Vérifié le 19 déc. 2026 sur icp.org (adresse, horaires, tarifs) ; trajet depuis le métro contrôlé contre les zones à éviter le soir",
+   "sources": [
+    "https://www.icp.org/visit"
+   ],
+   "_enrich": [
+    null,
+    "Musée & galerie",
+    null,
+    [
+     40.7184,
+     -73.9893
+    ]
+   ]
+  },
+  {
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "category": "Musées & Art",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "booking": "Billets en ligne ou sur place.",
+   "id": "r1066",
+   "name": "Museum of Arts and Design (MAD, Columbus Circle)",
+   "zone": "Midtown",
+   "address": "2 Columbus Circle, New York, NY 10019",
+   "hours": "Mar, jeu-dim 10h-18h ; mercredi 12h-20h ; fermé lundi",
+   "price": "$$ / 🆓",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 2
+   },
+   "priceNote": "20 $ ; 14 $ étudiants ; prix libre le premier mercredi du mois 17h-20h (sur place)",
+   "about": "Musée de l'artisanat d'art et du design : verre, céramique, bijoux, textile ; ateliers d'artistes ouverts au public.",
+   "tags": [
+    "Musée",
+    "Design",
+    "Artisanat",
+    "Pluie"
+   ],
+   "url": "https://madmuseum.org/visit",
+   "rating": "madmuseum.org",
+   "verification": "Vérifié le 19 déc. 2026 sur madmuseum.org (adresse, horaires, tarifs) ; trajet depuis le métro contrôlé contre les zones à éviter le soir",
+   "sources": [
+    "https://madmuseum.org/visit"
+   ],
+   "_enrich": [
+    null,
+    "Musée & galerie",
+    null,
+    [
+     40.7676,
+     -73.9821
+    ]
+   ]
+  },
+  {
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "category": "Musées & Art",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "booking": "Sans réservation.",
+   "id": "r1067",
+   "name": "The Museum at FIT (musée de la mode, gratuit, Chelsea)",
+   "zone": "Midtown",
+   "address": "227 W 27th St (angle 7th Ave), New York, NY 10001",
+   "hours": "Mer-ven 12h-20h ; sam-dim 10h-17h ; fermé lundi et mardi",
+   "price": "🆓",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "🆓 Toujours gratuit",
+   "about": "Le musée de l'école de mode FIT : expositions de mode et de costume, gratuites.",
+   "tags": [
+    "Musée",
+    "Mode",
+    "Gratuit",
+    "Pluie",
+    "Le soir",
+    "Perle cachée"
+   ],
+   "url": "https://www.fitnyc.edu/museum/visit/",
+   "rating": "fitnyc.edu",
+   "verification": "Vérifié le 19 déc. 2026 sur fitnyc.edu (adresse, horaires, tarifs) ; trajet depuis le métro contrôlé contre les zones à éviter le soir",
+   "sources": [
+    "https://www.fitnyc.edu/museum/visit/"
+   ],
+   "_enrich": [
+    null,
+    "Musée & galerie",
+    null,
+    [
+     40.7473,
+     -73.994
+    ]
+   ]
+  },
+  {
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "category": "Musées & Art",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "booking": "Billets en ligne ou sur place.",
+   "id": "r1068",
+   "name": "Asia Society (art asiatique, Park Avenue)",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "725 Park Ave (angle 70th St), New York, NY 10021",
+   "hours": "Mar-dim 11h-17h ; fermé lundi et entre deux expositions",
+   "price": "$$ / 🆓",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 2
+   },
+   "priceNote": "15 $ ; 10 $ étudiants et seniors ; gratuit le vendredi",
+   "about": "Art traditionnel et contemporain d'Asie, dans le bâtiment fondé par John D. Rockefeller III.",
+   "tags": [
+    "Musée",
+    "Art",
+    "Asie",
+    "Pluie"
+   ],
+   "url": "https://asiasociety.org/new-york/plan-your-visit",
+   "rating": "asiasociety.org",
+   "verification": "Vérifié le 19 déc. 2026 sur asiasociety.org (adresse, horaires, tarifs) ; trajet depuis le métro contrôlé contre les zones à éviter le soir",
+   "sources": [
+    "https://asiasociety.org/new-york/plan-your-visit"
+   ],
+   "_enrich": [
+    null,
+    "Musée & galerie",
+    "INTL",
+    [
+     40.7699,
+     -73.9645
+    ]
+   ]
+  },
+  {
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "category": "Musées & Art",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "booking": "Billets en ligne ou sur place.",
+   "id": "r1069",
+   "name": "Japan Society (galerie d'art japonais, Turtle Bay)",
+   "zone": "Midtown",
+   "address": "333 E 47th St (entre 1st et 2nd Ave), New York, NY 10017",
+   "hours": "Pendant les expositions : mar-ven 11h-17h ; sam-dim 12h-18h",
+   "price": "$$ / 🆓",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 2
+   },
+   "priceNote": "20 $ ; 15 $ étudiants et seniors ; gratuit le premier vendredi du mois 17h-19h",
+   "about": "Galerie d'art japonais dans un bâtiment moderniste de 1971, avec un jardin intérieur ; films et spectacles.",
+   "tags": [
+    "Musée",
+    "Art",
+    "Japon",
+    "Pluie",
+    "Calme"
+   ],
+   "url": "https://www.japansociety.org/visit",
+   "rating": "japansociety.org",
+   "verification": "Vérifié le 19 déc. 2026 sur japansociety.org (galerie : exposition en cours jusqu'au 10 janv. 2027) (adresse, horaires, tarifs) ; trajet depuis le métro contrôlé contre les zones à éviter le soir",
+   "sources": [
+    "https://www.japansociety.org/visit",
+    "https://japansociety.org/gallery/"
+   ],
+   "_enrich": [
+    null,
+    "Musée & galerie",
+    "JP",
+    [
+     40.7527,
+     -73.9681
+    ]
+   ]
+  },
+  {
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "category": "Musées & Art",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "booking": "Sans réservation.",
+   "id": "r1070",
+   "name": "Musée national des Amérindiens (Smithsonian, gratuit, Bowling Green)",
+   "zone": "Downtown",
+   "address": "One Bowling Green (Alexander Hamilton U.S. Custom House), New York, NY 10004",
+   "hours": "Tous les jours 10h-17h (fermé le 25 déc.)",
+   "price": "🆓",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "🆓 Gratuit, sans billet",
+   "about": "Le musée Smithsonian des peuples autochtones des Amériques, dans l'ancienne douane de 1907.",
+   "tags": [
+    "Musée",
+    "Histoire",
+    "Gratuit",
+    "Pluie",
+    "Architecture"
+   ],
+   "url": "https://americanindian.si.edu/visit/newyork",
+   "rating": "Smithsonian Institution",
+   "verification": "Vérifié le 19 déc. 2026 sur americanindian.si.edu (adresse, horaires, tarifs) ; trajet depuis le métro contrôlé contre les zones à éviter le soir",
+   "sources": [
+    "https://americanindian.si.edu/visit/newyork"
+   ],
+   "_enrich": [
+    null,
+    "Musée & galerie",
+    null,
+    [
+     40.7041,
+     -74.0137
+    ]
+   ]
+  },
+  {
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "category": "Musées & Art",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "booking": "Billets en ligne ou sur place.",
+   "id": "r1071",
+   "name": "Queens Museum (la maquette géante de New York)",
+   "zone": "Queens & Îles",
+   "address": "New York City Building, Flushing Meadows Corona Park, Queens, NY 11368",
+   "hours": "Mer-ven 12h-17h ; sam-dim 11h-17h (dernière entrée 16h30) ; fermé lundi et mardi",
+   "price": "$ / 🆓",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 1
+   },
+   "priceNote": "Prix libre (8 $ suggérés)",
+   "about": "Le musée du parc de l'Exposition universelle, célèbre pour sa maquette de toute la ville.",
+   "tags": [
+    "Musée",
+    "Art",
+    "Histoire",
+    "Pluie",
+    "Queens"
+   ],
+   "url": "https://queensmuseum.org/visit/",
+   "rating": "queensmuseum.org",
+   "verification": "Vérifié le 19 déc. 2026 sur queensmuseum.org (adresse, horaires, tarifs) ; trajet depuis le métro contrôlé contre les zones à éviter le soir",
+   "sources": [
+    "https://queensmuseum.org/visit/"
+   ],
+   "_enrich": [
+    null,
+    "Musée & galerie",
+    null,
+    [
+     40.7458,
+     -73.8467
+    ]
+   ]
+  },
+  {
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "category": "Musées & Art",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "booking": "Visite libre sans réservation ; visite guidée de 12h à réserver.",
+   "id": "r1072",
+   "name": "Merchant's House Museum (maison de 1832 intacte, NoHo)",
+   "zone": "Downtown",
+   "address": "29 E 4th St (entrée au 35 E 4th St pendant les travaux), New York, NY 10003",
+   "hours": "Mer-dim 13h-17h (dernière entrée 16h30) ; visite guidée à 12h",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 2
+   },
+   "priceNote": "15,50 $ ; 10,50 $ étudiants ; visite guidée 20,50 $ (réserver)",
+   "about": "La seule maison familiale du XIXe siècle de New York conservée intacte, meubles et objets d'origine.",
+   "tags": [
+    "Musée",
+    "Histoire",
+    "Perle cachée",
+    "Architecture",
+    "Pluie"
+   ],
+   "url": "https://www.merchantshouse.org/visit/",
+   "rating": "Monument historique national ; merchantshouse.org",
+   "verification": "Vérifié le 19 déc. 2026 sur merchantshouse.org (adresse, horaires, tarifs) ; trajet depuis le métro contrôlé contre les zones à éviter le soir",
+   "sources": [
+    "https://www.merchantshouse.org/visit/"
+   ],
+   "_enrich": [
+    null,
+    "Musée & galerie",
+    null,
+    [
+     40.7276,
+     -73.9925
+    ]
+   ]
+  },
+  {
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "category": "Musées & Art",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "booking": "Sans réservation.",
+   "id": "r1073",
+   "name": "Grolier Club (expositions gratuites sur les livres rares, UES)",
+   "zone": "Midtown",
+   "address": "47 E 60th St (entre Madison et Park Ave), New York, NY 10022",
+   "hours": "Lun-sam 10h-17h (salles d'exposition)",
+   "price": "🆓",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "🆓 Expositions gratuites et ouvertes à tous",
+   "about": "Le plus ancien club de bibliophiles d'Amérique (1884) ouvre gratuitement ses salles d'exposition.",
+   "tags": [
+    "Musée",
+    "Livres",
+    "Perle cachée",
+    "Gratuit",
+    "Calme",
+    "Pluie"
+   ],
+   "url": "https://grolierclub.org",
+   "rating": "Atlas Obscura, Afar, Time Out",
+   "verification": "Vérifié le 19 déc. 2026 sur grolierclub.org (adresse, horaires, tarifs) ; trajet depuis le métro contrôlé contre les zones à éviter le soir",
+   "sources": [
+    "https://grolierclub.org",
+    "https://www.afar.com/magazine/the-grolier-club-in-new-york-city-a-destination-for-book-lovers"
+   ],
+   "_enrich": [
+    null,
+    "Musée & galerie",
+    null,
+    [
+     40.7643,
+     -73.97
+    ]
+   ]
+  },
+  {
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "category": "Musées & Art",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "booking": "Sans réservation.",
+   "id": "r1074",
+   "name": "Nicholas Roerich Museum (maison-musée gratuite, Upper West Side)",
+   "zone": "Midtown",
+   "address": "319 W 107th St (entre Riverside Dr et Broadway), New York, NY 10025",
+   "hours": "Mar-ven 12h-16h ; sam-dim 12h-17h ; fermé lundi",
+   "price": "🆓",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "🆓 Gratuit (dons bienvenus)",
+   "about": "Une maison de ville de 1898 remplie des peintures himalayennes de Nicholas Roerich ; concerts gratuits.",
+   "tags": [
+    "Musée",
+    "Art",
+    "Perle cachée",
+    "Gratuit",
+    "Calme",
+    "Seule"
+   ],
+   "url": "https://roerich.org/plan-your-visit.html",
+   "rating": "Atlas Obscura, Time Out",
+   "verification": "Vérifié le 19 déc. 2026 sur roerich.org (adresse, horaires, tarifs) ; trajet depuis le métro contrôlé contre les zones à éviter le soir",
+   "sources": [
+    "https://roerich.org/plan-your-visit.html"
+   ],
+   "_enrich": [
+    null,
+    "Musée & galerie",
+    "RU",
+    [
+     40.8026,
+     -73.968
+    ]
+   ]
+  },
+  {
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "category": "Musées & Art",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "booking": "Billets en ligne ou sur place.",
+   "id": "r1075",
+   "name": "Poster House (musée de l'affiche, Chelsea)",
+   "zone": "Midtown",
+   "address": "119 W 23rd St (entre 6th et 7th Ave), New York, NY 10011",
+   "hours": "Jeu, sam-dim 10h-18h ; vendredi 10h-21h ; fermé lundi-mercredi",
+   "price": "$$ / 🆓",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 2
+   },
+   "priceNote": "15 $ ; 10 $ étudiants ; gratuit tous les vendredis et le 3e dimanche du mois",
+   "about": "Le premier musée des États-Unis consacré aux affiches : graphisme, publicité, propagande, du monde entier.",
+   "tags": [
+    "Musée",
+    "Design",
+    "Perle cachée",
+    "Gratuit le vendredi",
+    "Le soir",
+    "Pluie"
+   ],
+   "url": "https://www.posterhouse.org/visit/",
+   "rating": "posterhouse.org",
+   "verification": "Vérifié le 19 déc. 2026 sur posterhouse.org (adresse, horaires, tarifs) ; trajet depuis le métro contrôlé contre les zones à éviter le soir",
+   "sources": [
+    "https://www.posterhouse.org/visit/"
+   ],
+   "_enrich": [
+    null,
+    "Musée & galerie",
+    "INTL",
+    [
+     40.7432,
+     -73.9933
+    ]
+   ]
+  },
+  {
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "category": "Musées & Art",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "booking": "Billet gratuit à réserver en ligne avant de venir.",
+   "id": "r1076",
+   "name": "Hispanic Society (Sorolla, Goya et Velázquez, Audubon Terrace)",
+   "zone": "Harlem & Bronx",
+   "address": "3741 Broadway (entre 155th et 156th St), New York, NY 10032",
+   "hours": "Jeu-dim 12h-17h ; fermé lundi-mercredi",
+   "price": "🆓",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 1
+   },
+   "priceNote": "🆓 Gratuit (don suggéré 10-15 $) ; billet gratuit à réserver",
+   "about": "Trésor méconnu : Goya, Velázquez, El Greco et la salle des grandes peintures de Sorolla sur les régions d'Espagne.",
+   "tags": [
+    "Musée",
+    "Art",
+    "Perle cachée",
+    "Gratuit",
+    "Espagne",
+    "Portugal"
+   ],
+   "url": "https://hispanicsociety.org/visit/",
+   "rating": "Rouverture couverte par CBS, Artnet, Time Out (2023)",
+   "verification": "Vérifié le 19 déc. 2026 sur hispanicsociety.org (adresse, horaires, tarifs) ; trajet depuis le métro contrôlé contre les zones à éviter le soir",
+   "sources": [
+    "https://hispanicsociety.org/visit/"
+   ],
+   "_enrich": [
+    null,
+    "Musée & galerie",
+    "ES",
+    [
+     40.8335,
+     -73.9467
+    ]
+   ],
+   "access": "Arriver par le métro 1 à 157 St (sortie côté 157th St), puis 4 min à pied sur Broadway vers le sud : trajet sans zone à éviter ; Ne pas venir à pied depuis 145 St : Broadway autour de la 145th traverse un secteur à éviter le soir ; Musée ouvert de jour (12h-17h) : repartir avant la nuit, sinon taxi",
+   "trip": "1 jusqu'à 157 St puis 4 min à pied"
+  },
+  {
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "category": "Musées & Art",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "booking": "Billets en ligne ou sur place.",
+   "id": "r1077",
+   "name": "Bard Graduate Center Gallery (arts décoratifs, Upper West Side)",
+   "zone": "Midtown",
+   "address": "18 W 86th St (entre Columbus Ave et Central Park West), New York, NY 10024",
+   "hours": "Mar, jeu, sam-dim 11h-17h ; mercredi 11h-18h ; vendredi 11h-20h ; fermé lundi",
+   "price": "$$ / 🆓",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 2
+   },
+   "priceNote": "15 $ ; 6 $ étudiants ; gratuit le vendredi",
+   "about": "Une petite galerie universitaire dans une maison de ville : objets, mode, design et arts décoratifs.",
+   "tags": [
+    "Musée",
+    "Design",
+    "Perle cachée",
+    "Gratuit le vendredi",
+    "Calme",
+    "Pluie"
+   ],
+   "url": "https://www.bgc.bard.edu/gallery/26/visit",
+   "rating": "bgc.bard.edu, Time Out",
+   "verification": "Vérifié le 19 déc. 2026 sur bgc.bard.edu (adresse, horaires, tarifs) ; trajet depuis le métro contrôlé contre les zones à éviter le soir",
+   "sources": [
+    "https://www.bgc.bard.edu/gallery/26/visit"
+   ],
+   "_enrich": [
+    null,
+    "Musée & galerie",
+    null,
+    [
+     40.7855,
+     -73.9707
+    ]
+   ]
+  },
+  {
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "category": "Musées & Art",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "booking": "Sans réservation.",
+   "id": "r1078",
+   "name": "City Reliquary (cabinet de curiosités new-yorkais, Williamsburg)",
+   "zone": "Brooklyn",
+   "address": "370 Metropolitan Ave (angle Havemeyer St), Brooklyn, NY 11211",
+   "hours": "Jeu-dim 12h-18h",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "10 $ ; 8 $ résidents de New York ; 5 $ étudiants et seniors",
+   "about": "Petit musée associatif des souvenirs de New York : jetons de métro, morceaux de bâtiments, objets de l'Expo 1939.",
+   "tags": [
+    "Musée",
+    "Histoire",
+    "Perle cachée",
+    "Brooklyn",
+    "Insolite"
+   ],
+   "url": "https://www.cityreliquary.org/plan-your-visit/",
+   "rating": "Atlas Obscura, Time Out",
+   "verification": "Vérifié le 19 déc. 2026 sur cityreliquary.org (adresse, horaires, tarifs) ; trajet depuis le métro contrôlé contre les zones à éviter le soir",
+   "sources": [
+    "https://www.cityreliquary.org/plan-your-visit/",
+    "https://www.cityreliquary.org/admission/"
+   ],
+   "_enrich": [
+    null,
+    "Musée & galerie",
+    null,
+    [
+     40.7141,
+     -73.9555
+    ]
+   ]
+  },
+  {
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "category": "Musées & Art",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "booking": "Billets en ligne ou sur place.",
+   "id": "r1079",
+   "name": "Museum at Eldridge Street (synagogue de 1887, Lower East Side)",
+   "zone": "Downtown",
+   "address": "12 Eldridge St (entre Canal et Division St), New York, NY 10002",
+   "hours": "Dim-ven 10h-17h ; fermé samedi",
+   "price": "$$ / 🆓",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 2
+   },
+   "priceNote": "15 $ ; 10 $ étudiants ; prix libre le lundi et le vendredi ; gratuit avec IDNYC",
+   "about": "Une synagogue de 1887 magnifiquement restaurée, avec son immense vitrail en rosace.",
+   "tags": [
+    "Musée",
+    "Histoire",
+    "Perle cachée",
+    "Architecture",
+    "Pluie"
+   ],
+   "url": "https://www.eldridgestreet.org/visit/",
+   "rating": "Monument historique national ; eldridgestreet.org",
+   "verification": "Vérifié le 19 déc. 2026 sur eldridgestreet.org (adresse, horaires, tarifs) ; trajet depuis le métro contrôlé contre les zones à éviter le soir",
+   "sources": [
+    "https://www.eldridgestreet.org/visit/"
+   ],
+   "_enrich": [
+    null,
+    "Musée & galerie",
+    null,
+    [
+     40.7149,
+     -73.9937
+    ]
+   ]
+  },
+  {
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "category": "Musées & Art",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "booking": "Sans réservation.",
+   "id": "r1080",
+   "name": "Bronx Museum (art contemporain gratuit, Grand Concourse)",
+   "zone": "Harlem & Bronx",
+   "address": "1040 Grand Concourse (angle E 165th St), Bronx, NY 10456",
+   "hours": "Mer-dim 11h-18h ; fermé lundi et mardi (entrée nord, côté 166th St, pendant les travaux)",
+   "price": "🆓",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "🆓 Toujours gratuit",
+   "about": "Musée d'art contemporain gratuit sur le Grand Concourse, tourné vers les artistes du Bronx et des diasporas.",
+   "tags": [
+    "Musée",
+    "Art contemporain",
+    "Gratuit",
+    "Pluie",
+    "Bronx"
+   ],
+   "url": "https://www.bronxmuseum.org/visit",
+   "rating": "bronxmuseum.org",
+   "verification": "Vérifié le 19 déc. 2026 sur bronxmuseum.org (adresse, horaires, tarifs) ; trajet depuis le métro contrôlé contre les zones à éviter le soir",
+   "sources": [
+    "https://www.bronxmuseum.org/visit"
+   ],
+   "_enrich": [
+    null,
+    "Musée & galerie",
+    null,
+    [
+     40.8312,
+     -73.9198
+    ]
+   ],
+   "access": "Arriver par le métro B ou D à 167 St (sur le Grand Concourse), puis 5 min à pied vers le sud sur le Grand Concourse : trajet sans zone à éviter ; Éviter la station 170 St et les rues à l'est du Grand Concourse autour de la 166th St, signalées le soir ; Venir de jour (musée ouvert jusqu'à 18h) ; en hiver, il fait nuit vers 16h30 : repartir tôt ou en taxi",
+   "trip": "B ou D jusqu'à 167 St puis 5 min à pied"
   }
  ],
  "patches": {
