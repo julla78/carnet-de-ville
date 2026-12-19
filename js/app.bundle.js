@@ -1249,7 +1249,7 @@
   }
   function bindAgenda(root) {
     onWishChange = null;
-    root.querySelectorAll(".strip [data-event], .agcard [data-event]").forEach((b) => b.onclick = () => openEvent(b.dataset.event));
+    root.querySelectorAll(".strip [data-event]").forEach((b) => b.onclick = () => openEvent(b.dataset.event));
   }
   function renderEventWishes() {
     const list2 = events().filter((e) => wished(e.id)).map((e) => ({ e, n: nextEdition(e) })).sort((a, b) => a.n.sort - b.n.sort);
@@ -1257,8 +1257,7 @@
     <section class="panel">
       <h3>Mes envies d'\xE9v\xE9nements</h3>
       ${list2.length ? `<ul class="agenda-list">${list2.map(({ e, n }) => `<li><button class="agenda-item" data-event="${esc(e.id)}">
-        <span class="agenda-item__when">${esc(whenLine(e, n))}</span><span class="pick__name">${esc(e.name)}</span></button></li>`).join("")}</ul>` : `<p class="hint">Touchez \xAB J'ai envie d'y aller \xBB sur un \xE9v\xE9nement de l'agenda pour le retrouver ici.</p>`}
-      <div class="btn-row"><a class="btn btn--ghost btn--small" href="#agenda">Ouvrir l'agenda</a></div>
+        <span class="agenda-item__when">${esc(whenLine(e, n))}</span><span class="pick__name">${esc(e.name)}</span></button></li>`).join("")}</ul>` : `<p class="hint">Touchez \xAB J'ai envie d'y aller \xBB sur un \xE9v\xE9nement (Accueil : Cette semaine, \xC0 venir) pour le retrouver ici.</p>`}
     </section>`;
   }
   function bindEventWishes(root, rerender) {
@@ -1585,27 +1584,9 @@
   }
 
   // js/envies.js
-  var sheet3 = () => document.getElementById("sheet");
   var SKIP = /* @__PURE__ */ new Set(["Billets & loteries", "Supermarch\xE9", "Supermarch\xE9 pas cher", "Supermarch\xE9 bio", "Pharmacie & droguerie", "Grand magasin", "D\xE9co & maison", "Ustensiles de cuisine"]);
   var shuffle = (a) => a.map((x) => [Math.random(), x]).sort((p, q2) => p[0] - q2[0]).map((x) => x[1]);
   var done = (p) => Boolean(peek(p.id)?.done);
-  var LOW = ["Caf\xE9", "Restaurant", "Bar", "Bar \xE0 vin", "Bar \xE0 cocktails", "Librairie", "Biblioth\xE8que", "Spa & piscine", "Boulangerie & p\xE2tisserie", "Comptoir & street food", "\xC9picerie fine", "Papeterie & cadeaux"];
-  var HIGH = ["Plage", "Balade & itin\xE9raire", "Danse & musique live"];
-  function energy(p) {
-    if (HIGH.includes(p.placeType)) return "haute";
-    if (LOW.includes(p.placeType)) return "basse";
-    return "moyenne";
-  }
-  function timeNeeded(p) {
-    const far = p.walk103 == null && ["Queens & \xCEles", "Harlem & Bronx"].includes(p.zone) && p.category === "Balades & Plages";
-    if (far || p.placeType === "Plage") return "journ\xE9e";
-    if (["Mus\xE9e & galerie", "Atelier & cours", "Parc & jardin", "Spa & piscine", "Danse & musique live", "Th\xE9\xE2tre & sc\xE8ne", "Th\xE9\xE2tre immersif", "Cours de th\xE9\xE2tre & impro", "Salle de sport & piscine", "Balade & itin\xE9raire"].includes(p.placeType)) return "demi";
-    return "court";
-  }
-  function minPrice(p) {
-    if (p.priceFlags?.free || /🆓|Gratuit/.test(p.price || "")) return 0;
-    return p.priceFlags?.min ?? 2;
-  }
   function currentSeason(d = /* @__PURE__ */ new Date()) {
     const m = d.getMonth();
     return m <= 1 || m === 11 ? "Hiver" : m <= 4 ? "Printemps" : m <= 7 ? "\xC9t\xE9" : "Automne";
@@ -1631,27 +1612,92 @@
     }
     return `<p class="intro__date">${esc(date.charAt(0).toUpperCase() + date.slice(1))}</p>`;
   }
-  var agTab = null;
-  function renderAgendaCard() {
-    const { now, soon } = agendaLists();
-    const { s, list: list2 } = seasonal();
-    const tabs2 = [
-      ["now", "En ce moment", now.length, now.map(eventChip).join("") || `<p class="hint">Rien en cours aujourd'hui : regardez \xAB Bient\xF4t \xBB.</p>`],
-      ["soon", "Bient\xF4t", soon.length, soon.slice(0, 6).map(eventChip).join("") || `<p class="hint">Rien d'annonc\xE9 dans les semaines qui viennent : l'agenda de l'ann\xE9e montre la suite.</p>`],
-      ["season", `De saison`, list2.length, list2.map((p) => `
-          <button class="strip__item" role="listitem" data-open="${esc(p.id)}">
-            <span class="strip__name">${esc(p.name)}</span>
-            <span class="strip__meta">${p.country ? flagSvg(p.country, "flag flag--chip") : ""}${esc(p.cuisine || p.placeType || p.category)}</span>
-          </button>`).join("")]
+  var weekShift = 0;
+  var tagged = (p, t) => (p.tags || []).includes(t);
+  function weekNumber(d = /* @__PURE__ */ new Date()) {
+    return Math.floor((d - new Date(2026, 0, 5)) / 6048e5);
+  }
+  function seeded(list2, seed) {
+    let a = seed * 2654435761 >>> 0;
+    const rnd = () => {
+      a = a + 1831565813 >>> 0;
+      let t = Math.imul(a ^ a >>> 15, 1 | a);
+      t ^= t + Math.imul(t ^ t >>> 7, 61 | t);
+      return ((t ^ t >>> 14) >>> 0) / 4294967296;
+    };
+    return list2.map((x) => [rnd(), x]).sort((p, q2) => p[0] - q2[0]).map((x) => x[1]);
+  }
+  function weekPicks() {
+    const s = currentSeason();
+    const base = allPlaces().filter((p) => !p.isMine && !SKIP.has(p.placeType) && !done(p) && !tagged(p, "Pour les amis") && !tagged(p, "Incontournable") && p.placeType !== "Com\xE9die musicale" && (!p.seasons?.length || p.seasons.includes(s)));
+    const learn = base.filter((p) => p.category === "Cours & Ateliers");
+    const seed = weekNumber() * 7 + weekShift;
+    const groups = [
+      ["Apprendre", [...learn.filter((p) => tagged(p, "En s\xE9rie")), ...learn]],
+      // les cours en série comptent double
+      ["Sortir", base.filter((p) => ["Danse & Musique", "Th\xE9\xE2tre & Spectacles", "Mus\xE9es & Art", "Cin\xE9ma"].includes(p.category))],
+      ["Manger", base.filter((p) => p.category === "Restaurants & Caf\xE9s" && canEat(p))]
     ];
-    const sel = agTab || (now.length ? "now" : "soon");
+    return groups.map(([k, list2], i) => ({ k, p: seeded(list2, seed + i * 101)[0] })).filter((x) => x.p);
+  }
+  function renderWeek() {
+    const picks2 = weekPicks();
+    return `<div class="week" id="week">
+    <h3 class="strip__title">Trois id\xE9es pour la semaine</h3>
+    <div class="week__list">${picks2.map(({ k, p }) => `
+      <div class="week__item">
+        <button class="pick" data-open="${esc(p.id)}">
+          <span class="kicker">${esc(k)} \xB7 ${esc(p.cuisine || p.placeType || p.category)}</span>
+          <span class="pick__name">${esc(p.name)}</span>
+          <span class="pick__meta">${esc([hoodLabel(p), p.walk103 != null ? `\u2248 ${p.walk103} min de 103 St` : ""].filter(Boolean).join(" \xB7 "))}</span>
+        </button>
+        <button class="btn btn--ghost btn--small week__plan" data-plan="${esc(p.id)}">\u{1F4C5} Je le cale</button>
+      </div>`).join("")}</div>
+    <button class="linklike week__again" data-week-again>Trois autres id\xE9es</button>
+  </div>`;
+  }
+  function plan(id) {
+    const p = allPlaces().find((x) => x.id === id);
+    if (p) openPlan({ id: p.id, name: p.name, address: p.address, hours: p.hours, details: [p.hours, p.booking].filter(Boolean).join(" \xB7 ") });
+  }
+  var agTab = "week";
+  var DAY = 864e5;
+  function panelHtml(id) {
+    const { now, soon } = agendaLists();
+    const t0 = /* @__PURE__ */ new Date();
+    t0.setHours(12, 0, 0, 0);
+    const inDays = ({ n }) => (n.sort - t0) / DAY;
+    if (id === "week") {
+      const evs = [...now, ...soon.filter((x) => inDays(x) <= 7)];
+      return `${evs.length ? `<h3 class="strip__title">\xC0 l'agenda cette semaine</h3><div class="strip" role="list">${evs.map(eventChip).join("")}</div>` : ""}${renderWeek()}`;
+    }
+    if (id === "soon") {
+      const evs = soon.filter((x) => inDays(x) > 7);
+      return `<h3 class="strip__title">Dans les semaines qui viennent</h3>
+      <div class="strip" role="list">${evs.slice(0, 6).map(eventChip).join("") || `<p class="hint">Rien d'annonc\xE9 dans les semaines qui viennent : l'agenda de l'ann\xE9e montre la suite.</p>`}</div>
+      `;
+    }
+    const { s, list: list2 } = seasonal();
+    return `<h3 class="strip__title">De saison \xB7 ${esc(s.toLowerCase())}</h3>
+    <div class="strip" role="list">${list2.map((p) => `
+      <button class="strip__item" role="listitem" data-open="${esc(p.id)}">
+        <span class="strip__name">${esc(p.name)}</span>
+        <span class="strip__meta">${p.country ? flagSvg(p.country, "flag flag--chip") : ""}${esc(p.cuisine || p.placeType || p.category)}</span>
+      </button>`).join("")}</div>`;
+  }
+  var SHORTCUTS = [
+    ["week", "Cette semaine", "Agenda et trois id\xE9es", "marigold"],
+    ["soon", "\xC0 venir", "Les prochaines semaines", "hibiscus"],
+    ["season", "De saison", "Ce qui se vit maintenant", "jade"]
+  ];
+  function renderShortcuts() {
     return `
-    <section class="agcard" aria-labelledby="agcard-title">
-      <h2 class="agcard__title" id="agcard-title">Agenda</h2>
-      <div class="agcard__tabs" role="tablist" aria-label="Agenda">
-        ${tabs2.map(([id, label, n]) => `<button class="agcard__tab" role="tab" id="agtab-${id}" aria-controls="agpanel-${id}" aria-selected="${id === sel}" tabindex="${id === sel ? 0 : -1}" data-agtab="${id}">${esc(label)}${id === "season" ? ` <small>${esc(s.toLowerCase())}</small>` : n ? ` <small>${n}</small>` : ""}</button>`).join("")}
+    <section class="homeshort" aria-label="Raccourcis">
+      <div class="envies__grid" role="tablist" aria-label="Que faire ?">
+        ${SHORTCUTS.map(([id, t, sub, c]) => `<button class="envie envie--${c}" role="tab" id="hs-${id}" aria-controls="hs-panel" aria-selected="${id === agTab}" tabindex="${id === agTab ? 0 : -1}" data-agtab="${id}"><span class="envie__t">${esc(t)}</span><span class="envie__s">${esc(sub)}</span></button>`).join("")}
+        <button class="envie envie--indigo" data-jump="fam-visite"><span class="envie__t">J'ai de la visite</span><span class="envie__s">Programme, monuments, quartiers</span></button>
       </div>
-      ${tabs2.map(([id, , , html]) => `<div class="agcard__panel" role="tabpanel" id="agpanel-${id}" aria-labelledby="agtab-${id}" ${id === sel ? "" : "hidden"}><div class="agcard__row" role="list">${html}</div></div>`).join("")}
+      <div class="homeshort__panel" id="hs-panel" role="tabpanel" aria-labelledby="hs-${agTab}">${panelHtml(agTab)}</div>
       <a class="btn agenda-all" href="#agenda">\u{1F4C5} Tout l'agenda de l'ann\xE9e <span aria-hidden="true">\u2192</span></a>
     </section>`;
   }
@@ -1663,87 +1709,10 @@
       t.tabIndex = on2 ? 0 : -1;
       if (on2 && focus) t.focus();
     });
-    root.querySelectorAll(".agcard__panel").forEach((pnl) => {
-      pnl.hidden = pnl.id !== `agpanel-${id}`;
-    });
-  }
-  function renderShortcuts() {
-    return `
-    <nav class="envies__grid envies__grid--two" aria-label="Raccourcis">
-      <button class="envie envie--marigold" data-envie="tonight"><span class="envie__t">Ce soir \xB7 ce week-end</span><span class="envie__s">3 questions, 3 id\xE9es</span></button>
-      <button class="envie envie--hibiscus" data-envie="quand"><span class="envie__t">Quel jour, quelle heure ?</span><span class="envie__s">Ce qui est ouvert au bon moment</span></button>
-    </nav>`;
-  }
-  function openSheet2(html, bind2) {
-    sheet3().innerHTML = `<div class="sheet__inner"><button class="sheet__close" data-close aria-label="Fermer">\xD7</button>${html}</div>`;
-    sheet3().onclick = (e) => {
-      if (e.target === sheet3() || e.target.closest("[data-close]")) return sheet3().close();
-      bind2?.(e);
-    };
-    if (!sheet3().open) sheet3().showModal();
-  }
-  function miniCard(p) {
-    const fresh = !done(p);
-    return `<button class="pick" data-open="${esc(p.id)}">
-    <span class="kicker">${esc(p.placeType || p.category)}${fresh ? " \xB7 jamais test\xE9" : ""}</span>
-    <span class="pick__name">${esc(p.name)}</span>
-    <span class="pick__meta">${p.country ? flagSvg(p.country, "flag flag--chip") : ""}${esc([p.cuisine, hoodLabel(p), p.walk103 != null ? `\u2248 ${p.walk103} min de 103 St` : ""].filter(Boolean).join(" \xB7 "))}</span>
-  </button>`;
-  }
-  var Q = [
-    ["energy", "Niveau d'\xE9nergie", [["basse", "Basse : cocon"], ["moyenne", "Moyenne : on bouge un peu"], ["haute", "Haute : on y va !"]]],
-    ["time", "Temps disponible", [["court", "1 \xE0 2 h"], ["demi", "Une demi-journ\xE9e"], ["journ\xE9e", "Toute la journ\xE9e"]]],
-    ["budget", "Budget", [["0", "Gratuit"], ["1", "Petit budget"], ["9", "On se fait plaisir"]]]
-  ];
-  function tonight(answers = {}) {
-    const step = Q.findIndex(([k]) => !(k in answers));
-    if (step >= 0) {
-      const [k, label, opts] = Q[step];
-      return openSheet2(
-        `
-      <span class="kicker">Question ${step + 1} sur 3</span>
-      <h2 id="sheet-title">${esc(label)}</h2>
-      <div class="choices">${opts.map(([v, l]) => `<button class="choice" data-k="${k}" data-v="${esc(v)}">${esc(l)}</button>`).join("")}</div>`,
-        (e) => {
-          const b = e.target.closest("[data-k]");
-          if (b) tonight({ ...answers, [b.dataset.k]: b.dataset.v });
-        }
-      );
-    }
-    const order = { court: 0, demi: 1, journ\u00E9e: 2 };
-    const pool2 = allPlaces().filter((p) => !SKIP.has(p.placeType) && p.pins?.length && energy(p) === answers.energy && order[timeNeeded(p)] <= order[answers.time] && minPrice(p) <= Number(answers.budget));
-    const wide = pool2.length >= 3 ? pool2 : allPlaces().filter((p) => !SKIP.has(p.placeType) && p.pins?.length && minPrice(p) <= Number(answers.budget) && order[timeNeeded(p)] <= order[answers.time]);
-    const fresh = shuffle(wide.filter((p) => !done(p)));
-    const seen = shuffle(wide.filter(done));
-    const picks2 = [];
-    const types = /* @__PURE__ */ new Set();
-    for (const p of [...fresh, ...seen]) {
-      if (picks2.length === 3) break;
-      if (types.has(p.placeType) && picks2.length < 2) continue;
-      picks2.push(p);
-      types.add(p.placeType);
-    }
-    openSheet2(
-      `
-    <span class="kicker">Trois id\xE9es</span>
-    <h2 id="sheet-title">Et pourquoi pas\u2026</h2>
-    <div class="picks">${picks2.map(miniCard).join("") || `<p class="empty">Rien ne colle exactement : un autre tirage changera la donne.</p>`}</div>
-    <div class="btn-row">
-      <button class="btn btn--accent btn--small" data-again>Trois autres id\xE9es</button>
-      <button class="btn btn--ghost btn--small" data-restart>Changer les r\xE9ponses</button>
-    </div>`,
-      (e) => {
-        if (e.target.closest("[data-again]")) return tonight(answers);
-        if (e.target.closest("[data-restart]")) return tonight({});
-        const o = e.target.closest("[data-open]");
-        if (o) openPlace(o.dataset.open);
-      }
-    );
-  }
-  var toSearch = () => {
-  };
-  function quand() {
-    toSearch();
+    const panel = root.querySelector("#hs-panel");
+    panel.setAttribute("aria-labelledby", `hs-${id}`);
+    panel.innerHTML = panelHtml(id);
+    bindAgenda(root);
   }
   function isFriendPick(id) {
     return carnet.friends?.includes(id);
@@ -1778,25 +1747,26 @@
       <div class="passport__flags">${flags}</div>
     </section>`;
   }
-  var openPlace = () => {
-  };
-  function bindEnvies(root, open, search) {
-    openPlace = open;
-    if (search) toSearch = search;
-    root.querySelectorAll("[data-envie]").forEach((b) => b.onclick = () => ({ tonight, quand })[b.dataset.envie]());
+  function bindEnvies(root) {
     bindAgenda(root);
-    const card4 = root.querySelector(".agcard");
-    if (!card4) return;
-    card4.addEventListener("click", (e) => {
+    const box = root.querySelector(".homeshort");
+    if (!box) return;
+    box.addEventListener("click", (e) => {
       const t = e.target.closest("[data-agtab]");
-      if (t) selectTab(card4, t.dataset.agtab);
+      if (t) return selectTab(box, t.dataset.agtab);
+      const pl = e.target.closest("[data-plan]");
+      if (pl) return plan(pl.dataset.plan);
+      if (e.target.closest("[data-week-again]")) {
+        weekShift += 1;
+        box.querySelector("#week").outerHTML = renderWeek();
+      }
     });
-    card4.addEventListener("keydown", (e) => {
+    box.addEventListener("keydown", (e) => {
       const t = e.target.closest("[data-agtab]");
       if (!t || !["ArrowLeft", "ArrowRight"].includes(e.key)) return;
-      const all = [...card4.querySelectorAll("[data-agtab]")];
-      const i = (all.indexOf(t) + (e.key === "ArrowRight" ? 1 : all.length - 1)) % all.length;
-      selectTab(card4, all[i].dataset.agtab, true);
+      const all = [...box.querySelectorAll("[data-agtab]")];
+      const k = (all.indexOf(t) + (e.key === "ArrowRight" ? 1 : all.length - 1)) % all.length;
+      selectTab(box, all[k].dataset.agtab, true);
       e.preventDefault();
     });
   }
@@ -1860,12 +1830,12 @@
     ["rencontres", "\u{1F91D} Rencontres", inRub("rencontres")]
   ];
   var DAYS = { lun: 0, mar: 1, mer: 2, jeu: 3, ven: 4, sam: 5, dim: 6 };
-  var DAY = "(?:lun(?:di)?|mar(?:di)?|mer(?:credi)?|jeu(?:di)?|ven(?:dredi)?|sam(?:edi)?|dim(?:anche)?)\\.?(?![a-z\xE9\xFB])";
-  var DAYS_PART = `(?:tous les jours|tlj|7 ?j ?/ ?7|${DAY}(?:\\s*(?:-|&|et|,|au)\\s*${DAY})*)`;
+  var DAY2 = "(?:lun(?:di)?|mar(?:di)?|mer(?:credi)?|jeu(?:di)?|ven(?:dredi)?|sam(?:edi)?|dim(?:anche)?)\\.?(?![a-z\xE9\xFB])";
+  var DAYS_PART = `(?:tous les jours|tlj|7 ?j ?/ ?7|${DAY2}(?:\\s*(?:-|&|et|,|au)\\s*${DAY2})*)`;
   var TIME = "(\\d{1,2})h(\\d{2})?|(minuit|midi)";
   var SEG = new RegExp(`(${DAYS_PART})\\s*[,:]?\\s*(?:de\\s+)?(?:${TIME})\\s*(?:-|\xE0)\\s*(?:${TIME})`, "gi");
-  var CLOSED = new RegExp(`ferm[\xE9e]s?\\s+(?:le\\s+)?(${DAY}(?:\\s*(?:-|&|et|,)\\s*${DAY})*)`, "gi");
-  var DAY_TOKEN = new RegExp(`(${DAY})(?:\\s*(-|au)\\s*(${DAY}))?`, "gi");
+  var CLOSED = new RegExp(`ferm[\xE9e]s?\\s+(?:le\\s+)?(${DAY2}(?:\\s*(?:-|&|et|,)\\s*${DAY2})*)`, "gi");
+  var DAY_TOKEN = new RegExp(`(${DAY2})(?:\\s*(-|au)\\s*(${DAY2}))?`, "gi");
   function daysOf(txt) {
     const t = txt.toLowerCase();
     if (/tous les jours|tlj|7 ?j/.test(t)) return [0, 1, 2, 3, 4, 5, 6];
@@ -12502,7 +12472,7 @@
     if (!links.length) return "";
     return `<div class="expos"><div class="expos__t">\u{1F5BC} Expositions en cours</div>${links.map((l) => `<a class="expos__a" href="${esc(l.url)}" target="_blank" rel="noopener noreferrer">${esc(l.label || "Voir ce qui est expos\xE9 en ce moment")} \u2197</a>`).join("")}</div>`;
   }
-  var sheet4 = () => document.getElementById("sheet");
+  var sheet3 = () => document.getElementById("sheet");
   function fact2(label, value, extra = "") {
     return value ? `<div class="fact ${extra}"><div class="fact__label">${esc(label)}</div>${value}</div>` : "";
   }
@@ -12513,7 +12483,7 @@
     const url = safeUrl(p.url);
     const gfText = p.gf === "na" ? "" : [GF[p.gf] ? esc(GF[p.gf]) : "", p.gfNote ? bullets(p.gfNote) : ""].filter(Boolean).join(p.gfNote && p.gfNote.includes(";") ? "" : " : ");
     const brief = p.gf === "na" && p.gfNote && !/^sans objet/i.test(p.gfNote) ? esc(p.gfNote) : "";
-    sheet4().innerHTML = `
+    sheet3().innerHTML = `
     <div class="sheet__inner ${shownCode(p.country) ? "sheet--flag" : ""}" style="${flagStyle(p.country)}">
       <button class="sheet__close" data-close aria-label="Fermer">\xD7</button>
       <span class="kicker">${kickerOf(p)} \xB7 ${esc(hoodLabel(p))}</span>
@@ -12588,7 +12558,7 @@
     </div>`;
     renderPhotos(p.id);
     bindDetail(p, mine, onChange2);
-    if (!sheet4().open) sheet4().showModal();
+    if (!sheet3().open) sheet3().showModal();
     if (p.pins?.length) miniMap(document.getElementById("minimap"), p);
   }
   function aroundBlock(p) {
@@ -12618,7 +12588,7 @@
     <div class="photo"><img src="${esc(ph.dataUrl)}" alt="Photo souvenir"><button data-del-photo="${esc(ph.id)}" aria-label="Supprimer la photo">\xD7</button></div>`).join("");
   }
   function bindDetail(p, mine, onChange2) {
-    const root = sheet4();
+    const root = sheet3();
     root.onclick = async (ev) => {
       const t = ev.target.closest("button, [data-close]");
       if (!t) {
@@ -13214,7 +13184,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
     decouverte: { label: "Premi\xE8re visite", lede: "Pour les amis qui d\xE9couvrent New York : les incontournables et les d\xE9cors de films, avec le bon chemin et les bonnes pauses." }
   };
   var audOf = (w) => w.audience === "decouverte" ? "decouverte" : "habitue";
-  var sheet5 = () => document.getElementById("sheet");
+  var sheet4 = () => document.getElementById("sheet");
   var DUR = [["all", "Toutes"], ["30", "30 min"], ["60", "1 h"], ["120", "2 h"]];
   var durLabel2 = (d) => d >= 120 ? `${d / 60} h` : d === 60 ? "1 h" : `${d} min`;
   function list() {
@@ -13280,10 +13250,10 @@ Ce qui n'y figure pas sera perdu.`)) return;
             </span>
           </li>`;
   }
-  function openWalk(id, openPlace2) {
+  function openWalk(id, openPlace) {
     const w = ref.walks.find((x) => x.id === id);
     if (!w) return;
-    sheet5().innerHTML = `
+    sheet4().innerHTML = `
     <div class="sheet__inner">
       <button class="sheet__close" data-close aria-label="Fermer">\xD7</button>
       <span class="kicker">${esc(AUD[audOf(w)].label)} \xB7 ${esc(w.theme)} \xB7 ${esc(durLabel2(w.duration))} \xB7 ${esc(w.area)}</span>
@@ -13312,16 +13282,16 @@ Ce qui n'y figure pas sera perdu.`)) return;
         <a class="btn btn--primary btn--small" href="${esc(directionsUrl2(w))}" target="_blank" rel="noopener noreferrer">Itin\xE9raire \xE0 pied dans Google Maps</a>
       </div>
     </div>`;
-    sheet5().onclick = (e) => {
-      if (e.target === sheet5() || e.target.closest("[data-close]")) return sheet5().close();
-      if (e.target.closest("[data-plan-walk]")) return openPlan({ id: w.id, name: `Balade : ${w.title}`, address: String(w.start || "").split("\n")[0], details: `${durLabel2(w.duration)} \xB7 ${w.area}` }, { minutes: Math.max(60, w.duration), back: () => openWalk(id, openPlace2) });
+    sheet4().onclick = (e) => {
+      if (e.target === sheet4() || e.target.closest("[data-close]")) return sheet4().close();
+      if (e.target.closest("[data-plan-walk]")) return openPlan({ id: w.id, name: `Balade : ${w.title}`, address: String(w.start || "").split("\n")[0], details: `${durLabel2(w.duration)} \xB7 ${w.area}` }, { minutes: Math.max(60, w.duration), back: () => openWalk(id, openPlace) });
       const o = e.target.closest("[data-open]");
-      if (o) openPlace2(o.dataset.open);
+      if (o) openPlace(o.dataset.open);
     };
-    if (!sheet5().open) sheet5().showModal();
+    if (!sheet4().open) sheet4().showModal();
     walkMap(document.getElementById("walkmap"), w);
   }
-  function handleWalkClick(t, rerender, openPlace2) {
+  function handleWalkClick(t, rerender, openPlace) {
     if (t.dataset.walkF) {
       state[t.dataset.walkF] = t.dataset.value;
       if (t.dataset.walkF === "aud") {
@@ -13332,7 +13302,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
       return true;
     }
     if (t.dataset.walk) {
-      openWalk(t.dataset.walk, openPlace2);
+      openWalk(t.dataset.walk, openPlace);
       return true;
     }
     return false;
@@ -14981,12 +14951,9 @@ Ce qui n'y figure pas sera perdu.`)) return;
       return;
     }
     if (route === "accueil") {
-      main.innerHTML = `${renderNews()}${renderIntro()}${renderBoost()}${renderShortcuts()}${renderDayCard()}${renderTip()}${renderAgendaCard()}${renderGrid()}`;
+      main.innerHTML = `${renderNews()}${renderIntro()}${renderBoost()}${renderDayCard()}${renderTip()}${renderShortcuts()}${renderGrid()}`;
       bindBoost(main);
-      bindEnvies(main, (id) => openDetail(id, onChange), () => {
-        Object.assign(filtersOf("chercher"), { day: "0", mom: momentNow(), view: "list" });
-        go("chercher");
-      });
+      bindEnvies(main);
       bindNews(main, openEvent);
       bindTip(main);
       return;
@@ -15137,16 +15104,16 @@ Ce qui n'y figure pas sera perdu.`)) return;
     else if (cfg?.match) renderResults();
   }
   function openRitual(id) {
-    const sheet6 = document.getElementById("sheet");
-    sheet6.innerHTML = `<div class="sheet__inner"><button class="sheet__close" data-close aria-label="Fermer">\xD7</button>${ritualSheet(id)}</div>`;
-    sheet6.onclick = (e) => {
-      if (e.target === sheet6 || e.target.closest("[data-close]")) return sheet6.close();
+    const sheet5 = document.getElementById("sheet");
+    sheet5.innerHTML = `<div class="sheet__inner"><button class="sheet__close" data-close aria-label="Fermer">\xD7</button>${ritualSheet(id)}</div>`;
+    sheet5.onclick = (e) => {
+      if (e.target === sheet5 || e.target.closest("[data-close]")) return sheet5.close();
       const ev = e.target.closest("[data-event]");
       if (ev) return openEvent(ev.dataset.event, () => openRitual(id));
       const pl = e.target.closest("[data-open]");
       if (pl) return openDetail(pl.dataset.open, onChange);
     };
-    if (!sheet6.open) sheet6.showModal();
+    if (!sheet5.open) sheet5.showModal();
   }
   function go(route) {
     if (location.hash.slice(1) === route) {

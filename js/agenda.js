@@ -250,7 +250,7 @@ function downloadIcs(e, d) {
 /** Liaison des boutons du bandeau d'accueil. */
 export function bindAgenda(root) {
   onWishChange = null;
-  root.querySelectorAll(".strip [data-event], .agcard [data-event]").forEach((b) => b.onclick = () => openEvent(b.dataset.event));
+  root.querySelectorAll(".strip [data-event]").forEach((b) => b.onclick = () => openEvent(b.dataset.event));
 }
 
 /* ---------- Mon Carnet : événements notés ---------- */
@@ -261,8 +261,7 @@ export function renderEventWishes() {
       <h3>Mes envies d'événements</h3>
       ${list.length ? `<ul class="agenda-list">${list.map(({ e, n }) => `<li><button class="agenda-item" data-event="${esc(e.id)}">
         <span class="agenda-item__when">${esc(whenLine(e, n))}</span><span class="pick__name">${esc(e.name)}</span></button></li>`).join("")}</ul>`
-        : `<p class="hint">Touchez « J'ai envie d'y aller » sur un événement de l'agenda pour le retrouver ici.</p>`}
-      <div class="btn-row"><a class="btn btn--ghost btn--small" href="#agenda">Ouvrir l'agenda</a></div>
+        : `<p class="hint">Touchez « J'ai envie d'y aller » sur un événement (Accueil : Cette semaine, À venir) pour le retrouver ici.</p>`}
     </section>`;
 }
 export function bindEventWishes(root, rerender) {

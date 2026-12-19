@@ -1,12 +1,12 @@
 /* ==========================================================================
    Accueil (v2.52, demande de Julie : « l'accueil est fouillis ») :
    - la date du jour à New York ;
-   - la carte Agenda à trois onglets : En ce moment, Bientôt, De saison
-     (événements de js/agenda.js, adresses de saison), lien vers l'agenda de l'année ;
-   - deux raccourcis colorés : Ce soir (3 questions, 3 idées) et Quel jour, quelle heure ? (Chercher pré-rempli) ;
+   - quatre raccourcis colorés (choix de Julie) : Cette semaine (agenda des 7 jours +
+     3 idées « Je le cale »), À venir (agenda des semaines suivantes), De saison,
+     J'ai de la visite (famille « Faire visiter New York ») ; la liste s'ouvre dessous ;
    - la sélection « Amis de passage » (ouverte depuis « Faire visiter New York ») ;
    - le passeport de Mon Carnet.
-   Retirés : Autour de moi (= onglet Carte), Cette semaine (= carte Agenda),
+   Retirés : Ce soir, Quel jour quelle heure (= Chercher), Autour de moi (= onglet Carte),
    Amis de passage (= famille « Faire visiter New York »).
    ========================================================================== */
 import { hoodLabel } from "./hoods.js";
@@ -15,30 +15,13 @@ import { carnet, peek, save } from "./store.js";
 import { esc, mapsUrl, shareText, copyText } from "./util.js";
 import { flagSvg, COUNTRIES, countryCodes } from "./flags.js";
 import { bindAgenda, agendaLists, eventChip } from "./agenda.js";
+import { canEat } from "./filters.js";
+import { openPlan } from "./plan.js";
 
 const sheet = () => document.getElementById("sheet");
 const SKIP = new Set(["Billets & loteries", "Supermarché", "Supermarché pas cher", "Supermarché bio", "Pharmacie & droguerie", "Grand magasin", "Déco & maison", "Ustensiles de cuisine"]);
 const shuffle = (a) => a.map((x) => [Math.random(), x]).sort((p, q) => p[0] - q[0]).map((x) => x[1]);
 const done = (p) => Boolean(peek(p.id)?.done);
-
-/* ---------- Profils des lieux (déduits des données) ---------- */
-const LOW = ["Café", "Restaurant", "Bar", "Bar à vin", "Bar à cocktails", "Librairie", "Bibliothèque", "Spa & piscine", "Boulangerie & pâtisserie", "Comptoir & street food", "Épicerie fine", "Papeterie & cadeaux"];
-const HIGH = ["Plage", "Balade & itinéraire", "Danse & musique live"];
-function energy(p) {
-  if (HIGH.includes(p.placeType)) return "haute";
-  if (LOW.includes(p.placeType)) return "basse";
-  return "moyenne";
-}
-function timeNeeded(p) {
-  const far = p.walk103 == null && ["Queens & Îles", "Harlem & Bronx"].includes(p.zone) && p.category === "Balades & Plages";
-  if (far || p.placeType === "Plage") return "journée";
-  if (["Musée & galerie", "Atelier & cours", "Parc & jardin", "Spa & piscine", "Danse & musique live", "Théâtre & scène", "Théâtre immersif", "Cours de théâtre & impro", "Salle de sport & piscine", "Balade & itinéraire"].includes(p.placeType)) return "demi";
-  return "court";
-}
-function minPrice(p) {
-  if (p.priceFlags?.free || /🆓|Gratuit/.test(p.price || "")) return 0;
-  return p.priceFlags?.min ?? 2;
-}
 
 /* ---------- Saison en cours ---------- */
 export function currentSeason(d = new Date()) {
@@ -70,28 +53,95 @@ export function renderIntro(d = new Date()) {
 }
 
 
-/* ---------- Carte Agenda (v2.52) : une seule carte, trois onglets ---------- */
-let agTab = null; // onglet choisi pendant la visite (sinon : En ce moment s'il y a quelque chose)
-export function renderAgendaCard() {
-  const { now, soon } = agendaLists();
-  const { s, list } = seasonal();
-  const tabs = [
-    ["now", "En ce moment", now.length, now.map(eventChip).join("") || `<p class="hint">Rien en cours aujourd'hui : regardez « Bientôt ».</p>`],
-    ["soon", "Bientôt", soon.length, soon.slice(0, 6).map(eventChip).join("") || `<p class="hint">Rien d'annoncé dans les semaines qui viennent : l'agenda de l'année montre la suite.</p>`],
-    ["season", `De saison`, list.length, list.map((p) => `
-          <button class="strip__item" role="listitem" data-open="${esc(p.id)}">
-            <span class="strip__name">${esc(p.name)}</span>
-            <span class="strip__meta">${p.country ? flagSvg(p.country, "flag flag--chip") : ""}${esc(p.cuisine || p.placeType || p.category)}</span>
-          </button>`).join("")],
+/* ---------- Cette semaine : 3 idées et un créneau à caler ----------
+   Les mêmes idées toute la semaine (tirage fixé par le numéro de semaine),
+   « Trois autres idées » en propose d'autres. Décider d'avance du jour et de
+   l'heure aide à passer à l'acte : le bouton prépare le rendez-vous (.ics). */
+let weekShift = 0;
+const tagged = (p, t) => (p.tags || []).includes(t);
+function weekNumber(d = new Date()) { return Math.floor((d - new Date(2026, 0, 5)) / 6048e5); }
+function seeded(list, seed) {
+  let a = (seed * 2654435761) >>> 0;
+  const rnd = () => { a = (a + 0x6D2B79F5) >>> 0; let t = Math.imul(a ^ (a >>> 15), 1 | a); t ^= t + Math.imul(t ^ (t >>> 7), 61 | t); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
+  return list.map((x) => [rnd(), x]).sort((p, q) => p[0] - q[0]).map((x) => x[1]);
+}
+function weekPicks() {
+  const s = currentSeason();
+  const base = allPlaces().filter((p) => !p.isMine && !SKIP.has(p.placeType) && !done(p) && !tagged(p, "Pour les amis") &&
+    !tagged(p, "Incontournable") && p.placeType !== "Comédie musicale" && (!p.seasons?.length || p.seasons.includes(s)));
+  const learn = base.filter((p) => p.category === "Cours & Ateliers");
+  const seed = weekNumber() * 7 + weekShift;
+  const groups = [
+    ["Apprendre", [...learn.filter((p) => tagged(p, "En série")), ...learn]],   // les cours en série comptent double
+    ["Sortir", base.filter((p) => ["Danse & Musique", "Théâtre & Spectacles", "Musées & Art", "Cinéma"].includes(p.category))],
+    ["Manger", base.filter((p) => p.category === "Restaurants & Cafés" && canEat(p))],
   ];
-  const sel = agTab || (now.length ? "now" : "soon");
+  return groups.map(([k, list], i) => ({ k, p: seeded(list, seed + i * 101)[0] })).filter((x) => x.p);
+}
+function renderWeek() {
+  const picks = weekPicks();
+  return `<div class="week" id="week">
+    <h3 class="strip__title">Trois idées pour la semaine</h3>
+    <div class="week__list">${picks.map(({ k, p }) => `
+      <div class="week__item">
+        <button class="pick" data-open="${esc(p.id)}">
+          <span class="kicker">${esc(k)} · ${esc(p.cuisine || p.placeType || p.category)}</span>
+          <span class="pick__name">${esc(p.name)}</span>
+          <span class="pick__meta">${esc([hoodLabel(p), p.walk103 != null ? `≈ ${p.walk103} min de 103 St` : ""].filter(Boolean).join(" · "))}</span>
+        </button>
+        <button class="btn btn--ghost btn--small week__plan" data-plan="${esc(p.id)}">📅 Je le cale</button>
+      </div>`).join("")}</div>
+    <button class="linklike week__again" data-week-again>Trois autres idées</button>
+  </div>`;
+}
+
+/* « Je le cale » : sélecteur partagé (js/plan.js). */
+function plan(id) {
+  const p = allPlaces().find((x) => x.id === id);
+  if (p) openPlan({ id: p.id, name: p.name, address: p.address, hours: p.hours, details: [p.hours, p.booking].filter(Boolean).join(" · ") });
+}
+
+/* ---------- Quatre raccourcis colorés + la liste qui s'ouvre dessous (v2.52) ----------
+   Choix de Julie : Cette semaine, À venir, De saison, J'ai de la visite.
+   Les trois premiers ouvrent leur liste juste en dessous (pas de doublon avec un
+   bandeau Agenda) ; « J'ai de la visite » mène à la famille « Faire visiter New York ». */
+let agTab = "week";
+const DAY = 86400000;
+function panelHtml(id) {
+  const { now, soon } = agendaLists();
+  const t0 = new Date(); t0.setHours(12, 0, 0, 0);
+  const inDays = ({ n }) => (n.sort - t0) / DAY;
+  if (id === "week") {
+    const evs = [...now, ...soon.filter((x) => inDays(x) <= 7)];
+    return `${evs.length ? `<h3 class="strip__title">À l'agenda cette semaine</h3><div class="strip" role="list">${evs.map(eventChip).join("")}</div>` : ""}${renderWeek()}`;
+  }
+  if (id === "soon") {
+    const evs = soon.filter((x) => inDays(x) > 7);
+    return `<h3 class="strip__title">Dans les semaines qui viennent</h3>
+      <div class="strip" role="list">${evs.slice(0, 6).map(eventChip).join("") || `<p class="hint">Rien d'annoncé dans les semaines qui viennent : l'agenda de l'année montre la suite.</p>`}</div>
+      `;
+  }
+  const { s, list } = seasonal();
+  return `<h3 class="strip__title">De saison · ${esc(s.toLowerCase())}</h3>
+    <div class="strip" role="list">${list.map((p) => `
+      <button class="strip__item" role="listitem" data-open="${esc(p.id)}">
+        <span class="strip__name">${esc(p.name)}</span>
+        <span class="strip__meta">${p.country ? flagSvg(p.country, "flag flag--chip") : ""}${esc(p.cuisine || p.placeType || p.category)}</span>
+      </button>`).join("")}</div>`;
+}
+const SHORTCUTS = [
+  ["week", "Cette semaine", "Agenda et trois idées", "marigold"],
+  ["soon", "À venir", "Les prochaines semaines", "hibiscus"],
+  ["season", "De saison", "Ce qui se vit maintenant", "jade"],
+];
+export function renderShortcuts() {
   return `
-    <section class="agcard" aria-labelledby="agcard-title">
-      <h2 class="agcard__title" id="agcard-title">Agenda</h2>
-      <div class="agcard__tabs" role="tablist" aria-label="Agenda">
-        ${tabs.map(([id, label, n]) => `<button class="agcard__tab" role="tab" id="agtab-${id}" aria-controls="agpanel-${id}" aria-selected="${id === sel}" tabindex="${id === sel ? 0 : -1}" data-agtab="${id}">${esc(label)}${id === "season" ? ` <small>${esc(s.toLowerCase())}</small>` : n ? ` <small>${n}</small>` : ""}</button>`).join("")}
+    <section class="homeshort" aria-label="Raccourcis">
+      <div class="envies__grid" role="tablist" aria-label="Que faire ?">
+        ${SHORTCUTS.map(([id, t, sub, c]) => `<button class="envie envie--${c}" role="tab" id="hs-${id}" aria-controls="hs-panel" aria-selected="${id === agTab}" tabindex="${id === agTab ? 0 : -1}" data-agtab="${id}"><span class="envie__t">${esc(t)}</span><span class="envie__s">${esc(sub)}</span></button>`).join("")}
+        <button class="envie envie--indigo" data-jump="fam-visite"><span class="envie__t">J'ai de la visite</span><span class="envie__s">Programme, monuments, quartiers</span></button>
       </div>
-      ${tabs.map(([id, , , html]) => `<div class="agcard__panel" role="tabpanel" id="agpanel-${id}" aria-labelledby="agtab-${id}" ${id === sel ? "" : "hidden"}><div class="agcard__row" role="list">${html}</div></div>`).join("")}
+      <div class="homeshort__panel" id="hs-panel" role="tabpanel" aria-labelledby="hs-${agTab}">${panelHtml(agTab)}</div>
       <a class="btn agenda-all" href="#agenda">📅 Tout l'agenda de l'année <span aria-hidden="true">→</span></a>
     </section>`;
 }
@@ -102,16 +152,10 @@ function selectTab(root, id, focus) {
     t.setAttribute("aria-selected", on); t.tabIndex = on ? 0 : -1;
     if (on && focus) t.focus();
   });
-  root.querySelectorAll(".agcard__panel").forEach((pnl) => { pnl.hidden = pnl.id !== `agpanel-${id}`; });
-}
-
-/* ---------- Raccourcis colorés (v2.52 : deux seulement, ils ne doublent ni la barre du bas ni l'Agenda) ---------- */
-export function renderShortcuts() {
-  return `
-    <nav class="envies__grid envies__grid--two" aria-label="Raccourcis">
-      <button class="envie envie--marigold" data-envie="tonight"><span class="envie__t">Ce soir · ce week-end</span><span class="envie__s">3 questions, 3 idées</span></button>
-      <button class="envie envie--hibiscus" data-envie="quand"><span class="envie__t">Quel jour, quelle heure ?</span><span class="envie__s">Ce qui est ouvert au bon moment</span></button>
-    </nav>`;
+  const panel = root.querySelector("#hs-panel");
+  panel.setAttribute("aria-labelledby", `hs-${id}`);
+  panel.innerHTML = panelHtml(id);
+  bindAgenda(root);
 }
 
 /* ---------- Feuilles ---------- */
@@ -123,63 +167,6 @@ function openSheet(html, bind) {
   };
   if (!sheet().open) sheet().showModal();
 }
-
-function miniCard(p) {
-  const fresh = !done(p);
-  return `<button class="pick" data-open="${esc(p.id)}">
-    <span class="kicker">${esc(p.placeType || p.category)}${fresh ? " · jamais testé" : ""}</span>
-    <span class="pick__name">${esc(p.name)}</span>
-    <span class="pick__meta">${p.country ? flagSvg(p.country, "flag flag--chip") : ""}${esc([p.cuisine, hoodLabel(p), p.walk103 != null ? `≈ ${p.walk103} min de 103 St` : ""].filter(Boolean).join(" · "))}</span>
-  </button>`;
-}
-
-/* 1. Ce soir / ce week-end */
-const Q = [
-  ["energy", "Niveau d'énergie", [["basse", "Basse : cocon"], ["moyenne", "Moyenne : on bouge un peu"], ["haute", "Haute : on y va !"]]],
-  ["time", "Temps disponible", [["court", "1 à 2 h"], ["demi", "Une demi-journée"], ["journée", "Toute la journée"]]],
-  ["budget", "Budget", [["0", "Gratuit"], ["1", "Petit budget"], ["9", "On se fait plaisir"]]],
-];
-function tonight(answers = {}) {
-  const step = Q.findIndex(([k]) => !(k in answers));
-  if (step >= 0) {
-    const [k, label, opts] = Q[step];
-    return openSheet(`
-      <span class="kicker">Question ${step + 1} sur 3</span>
-      <h2 id="sheet-title">${esc(label)}</h2>
-      <div class="choices">${opts.map(([v, l]) => `<button class="choice" data-k="${k}" data-v="${esc(v)}">${esc(l)}</button>`).join("")}</div>`,
-    (e) => { const b = e.target.closest("[data-k]"); if (b) tonight({ ...answers, [b.dataset.k]: b.dataset.v }); });
-  }
-  const order = { court: 0, demi: 1, journée: 2 };
-  const pool = allPlaces().filter((p) => !SKIP.has(p.placeType) && p.pins?.length &&
-    energy(p) === answers.energy && order[timeNeeded(p)] <= order[answers.time] && minPrice(p) <= Number(answers.budget));
-  const wide = pool.length >= 3 ? pool : allPlaces().filter((p) => !SKIP.has(p.placeType) && p.pins?.length && minPrice(p) <= Number(answers.budget) && order[timeNeeded(p)] <= order[answers.time]);
-  const fresh = shuffle(wide.filter((p) => !done(p)));
-  const seen = shuffle(wide.filter(done));
-  const picks = [];
-  const types = new Set();
-  for (const p of [...fresh, ...seen]) {
-    if (picks.length === 3) break;
-    if (types.has(p.placeType) && picks.length < 2) continue; // de la variété
-    picks.push(p); types.add(p.placeType);
-  }
-  openSheet(`
-    <span class="kicker">Trois idées</span>
-    <h2 id="sheet-title">Et pourquoi pas…</h2>
-    <div class="picks">${picks.map(miniCard).join("") || `<p class="empty">Rien ne colle exactement : un autre tirage changera la donne.</p>`}</div>
-    <div class="btn-row">
-      <button class="btn btn--accent btn--small" data-again>Trois autres idées</button>
-      <button class="btn btn--ghost btn--small" data-restart>Changer les réponses</button>
-    </div>`,
-  (e) => {
-    if (e.target.closest("[data-again]")) return tonight(answers);
-    if (e.target.closest("[data-restart]")) return tonight({});
-    const o = e.target.closest("[data-open]"); if (o) openPlace(o.dataset.open);
-  });
-}
-
-/* 2. Quel jour, quelle heure ? : ouvre Chercher avec le jour d'aujourd'hui (v2.24) */
-let toSearch = () => {};
-function quand() { toSearch(); }
 
 /* 4. Amis de passage */
 export function isFriendPick(id) { return carnet.friends?.includes(id); }
@@ -237,20 +224,20 @@ export function renderPassport() {
     </section>`;
 }
 /* ---------- Liaison ---------- */
-let openPlace = () => {};
-export function bindEnvies(root, open, search) {
-  openPlace = open;
-  if (search) toSearch = search;
-  root.querySelectorAll("[data-envie]").forEach((b) => b.onclick = () => ({ tonight, quand })[b.dataset.envie]());
+export function bindEnvies(root) {
   bindAgenda(root);
-  const card = root.querySelector(".agcard");
-  if (!card) return;
-  card.addEventListener("click", (e) => { const t = e.target.closest("[data-agtab]"); if (t) selectTab(card, t.dataset.agtab); });
-  // Flèches gauche/droite entre les onglets (motif ARIA des onglets).
-  card.addEventListener("keydown", (e) => {
+  const box = root.querySelector(".homeshort");
+  if (!box) return;
+  box.addEventListener("click", (e) => {
+    const t = e.target.closest("[data-agtab]"); if (t) return selectTab(box, t.dataset.agtab);
+    const pl = e.target.closest("[data-plan]"); if (pl) return plan(pl.dataset.plan);
+    if (e.target.closest("[data-week-again]")) { weekShift += 1; box.querySelector("#week").outerHTML = renderWeek(); }
+  });
+  // Flèches gauche/droite entre les trois raccourcis (motif ARIA des onglets).
+  box.addEventListener("keydown", (e) => {
     const t = e.target.closest("[data-agtab]"); if (!t || !["ArrowLeft", "ArrowRight"].includes(e.key)) return;
-    const all = [...card.querySelectorAll("[data-agtab]")];
-    const i = (all.indexOf(t) + (e.key === "ArrowRight" ? 1 : all.length - 1)) % all.length;
-    selectTab(card, all[i].dataset.agtab, true); e.preventDefault();
+    const all = [...box.querySelectorAll("[data-agtab]")];
+    const k = (all.indexOf(t) + (e.key === "ArrowRight" ? 1 : all.length - 1)) % all.length;
+    selectTab(box, all[k].dataset.agtab, true); e.preventDefault();
   });
 }
