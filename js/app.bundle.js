@@ -15089,7 +15089,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
   )}
     ${q(
     "Pr\xE9parer la venue d'amis ?",
-    `<p>\xC0 l'accueil, touchez \xAB J'ai de la visite \xBB : vous arrivez aux rubriques pour les invit\xE9s. Dans \xAB Dix jours \xE0 New York \xBB, \xAB Envoyer le guide \xBB : ils re\xE7oivent un lien en fran\xE7ais et en anglais, sans rien \xE0 installer.</p>`
+    `<p>\xC0 l'accueil, touchez \xAB J'ai de la visite \xBB : vous arrivez aux rubriques pour les invit\xE9s. Dans \xAB Dix jours \xE0 New York \xBB, \xAB Envoyer le guide \xBB : ils re\xE7oivent un lien en fran\xE7ais et en anglais, sans rien \xE0 installer. Pour chaque jour, le guide donne la station de d\xE9part et d'arriv\xE9e, les kilom\xE8tres \xE0 pied, un peu d'histoire, les pauses caf\xE9 en chemin, quoi faire s'il pleut et un avis franc (\xAB vaut l'entr\xE9e \xBB ou \xAB de l'ext\xE9rieur suffit \xBB) ; en t\xEAte, quels jours garder pour un s\xE9jour de 1, 2 ou 3 jours, et \xE0 la fin, o\xF9 voir les plus belles brownstones.</p>`
   )}
     ${q(
     "Comment marchent les cartes d'anglais ?",
@@ -15878,6 +15878,8 @@ Ce qui n'y figure pas sera perdu.`)) return;
   function archi(v) {
     return `<section id="balades-a-faire"><h3 class="section-title visit-sub">Les balades \xE0 faire avec eux</h3>
     <p class="lede">${esc(v.archiLede)}</p><div class="visit-list">${v.archi.map(walkPick).join("")}</div>
+    ${v.brownstones ? `<h3 class="section-title visit-sub" id="brownstones">Les plus belles brownstones</h3><p class="lede">${esc(v.brownstones.lede)}</p>
+      ${v.brownstones.groups.map((g) => `<h4 class="visit-borough">${esc(g.t)}</h4><div class="visit-list">${g.walks.map(walkPick).join("")}</div>`).join("")}` : ""}
     <p class="hint">Toutes les balades, y compris \xAB Le vrai New York \xBB (rues de quartier, peu de touristes), sont dans la rubrique <a href="#r-balades">Balades</a>.</p></section>`;
   }
   function saisons(v) {

@@ -48,7 +48,7 @@ function draw(el) {
   addLegend(map, { lang: "both" });
   pins.forEach((p) => L.marker([p.lat, p.lng], {
     keyboard: false,
-    icon: L.divIcon({ className: "", html: `<span class="gpin${p.n ? "" : " gpin--opt"}">${p.n || "+"}</span>`, iconSize: [24, 24], iconAnchor: [12, 12] }),
+    icon: L.divIcon({ className: "", html: p.k === "c" ? '<span class="gpin gpin--cafe" aria-label="Pause café">☕</span>' : `<span class="gpin${p.n ? "" : " gpin--opt"}">${p.n || "+"}</span>`, iconSize: [24, 24], iconAnchor: [12, 12] }),
   }).addTo(map));
   map.fitBounds(pins.map((p) => [p.lat, p.lng]), { padding: [24, 24], maxZoom: 15 });
 }

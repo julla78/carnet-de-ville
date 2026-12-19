@@ -36,6 +36,12 @@ UI = {
     "walk": ("Balade à pied", "Walk"), "start": ("Départ", "Start"),
     "next": ("Jour suivant", "Next day"), "top": ("Haut de page", "Back to top"),
     "nothing": ("Rien à réserver ce jour-là.", "Nothing to book for this day."),
+    "start_st": ("Départ", "Start"), "end_st": ("Arrivée", "Finish"), "onfoot": ("À pied", "On foot"),
+    "story": ("Un peu d'histoire", "A little history"), "fact": ("Le saviez-vous ?", "Did you know?"),
+    "planb": ("S'il pleut", "If it rains"), "pauses": ("Pauses en chemin", "Breaks along the way"),
+    "v_in": ("Vaut l'entrée", "Worth going in"), "v_out": ("De l'extérieur suffit", "Outside is enough"),
+    "short": ("Vous n'avez que 1, 2 ou 3 jours ?", "Only 1, 2 or 3 days?"),
+    "brown": ("Les plus belles brownstones", "The finest brownstones"),
     "checked": ("Infos vérifiées en décembre 2026 : les horaires changent, un coup d'œil au site officiel la veille ne fait pas de mal.",
                 "Information checked in December 2026: hours change, so a quick look at the official site the day before is a good idea."),
 }
@@ -139,13 +145,51 @@ def main():
         if p.get("url"):
             btns += f'<a class="btn btn--light" href="{e(p["url"])}" target="_blank" rel="noopener noreferrer">{ui("site")}</a>'
         return f'''<li class="stop{' stop--opt' if s.get('o') else ''}">
-  <div class="stop__head">{f'<span class="stop__n">{n}</span>' if n else ''}{time_html(s)}{'<span class="stop__opt">' + ui('option') + '</span>' if s.get('o') else ''}<span class="stop__type">{both(e(field(pid, 'fr', 'type')), e(field(pid, 'en', 'type')))}</span></div>
+  <div class="stop__head">{f'<span class="stop__n">{n}</span>' if n else ''}{time_html(s)}{'<span class="stop__opt">' + ui('option') + '</span>' if s.get('o') else ''}<span class="stop__type">{both(e(field(pid, 'fr', 'type')), e(field(pid, 'en', 'type')))}</span>{verdict(s)}</div>
   <h3>{both(e(field(pid, 'fr', 'name') or p['name']), e(field(pid, 'en', 'name')))}</h3>
   <p class="stop__addr"><a href="{e(maps_search(addr(pid)))}" target="_blank" rel="noopener noreferrer">{e(addr(pid))}</a></p>
   <div class="stop__note">{note}<p class="stop__about">{about}</p></div>
   <ul class="facts">{rows}</ul>
   <div class="btns">{btns}</div>
 </li>'''
+
+    def verdict(s):
+        v = s.get("v")
+        return f'<span class="verdict verdict--{v}">{ui("v_" + v)}</span>' if v in ("in", "out") else ""
+
+    def pause_item(x):
+        if x.get("p"):
+            q = P[x["p"]]
+            name_fr, name_en, a = q["name"], x.get("en") or q["name"], addr(x["p"])
+            pt = pin(x["p"])
+        else:
+            name_fr = name_en = x["name"]; a = x["addr"]; pt = (x["lat"], x["lng"])
+        li = (f'<li><b>{both(e(name_fr), e(name_en))}</b> · <a href="{e(maps_dir(a))}" target="_blank" rel="noopener noreferrer">{e(a.split(", New York")[0].split(", Brooklyn")[0])}</a>'
+              f'<br>{both(e(x["fr"]), e(x["en_n"]))}</li>')
+        return li, pt
+
+    def km_on_foot(d):
+        """Distance à pied approximative : étapes successives à moins de 1,6 km (au-delà : métro), plus les balades."""
+        import math
+        tot, prev = 0.0, None
+        for s in d["steps"]:
+            if s.get("o") or "h" in s:
+                continue
+            if "w" in s:
+                w = W[s["w"]]
+                tot += (w.get("walkMinutes") or w["duration"] * 0.6) * 80
+                last = w["stops"][-1]; first = w["stops"][0]
+                pt0, pt1 = (first["lat"], first["lng"]), (last["lat"], last["lng"])
+            elif "p" in s and pin(s["p"]):
+                pt0 = pt1 = pin(s["p"])
+            else:
+                continue
+            if prev:
+                dd = math.hypot((pt0[0] - prev[0]) * 111320, (pt0[1] - prev[1]) * 84300) * 1.25
+                if dd < 2000:
+                    tot += dd
+            prev = pt1
+        return round(tot / 500) / 2  # au demi-kilomètre près
 
     def time_html(s):
         if not s.get("t"):
@@ -161,7 +205,7 @@ def main():
         den = f"{dur // 60} h" if dur >= 60 else f"{dur} min"
         note = both(e(s["n"]["fr"]), e(s["n"]["en"]), "p") if s.get("n") else ""
         return f'''<li class="stop stop--walk{' stop--opt' if s.get('o') else ''}">
-  <div class="stop__head">{f'<span class="stop__n">{n}</span>' if n else ''}{time_html(s)}{'<span class="stop__opt">' + ui('option') + '</span>' if s.get('o') else ''}<span class="stop__type">{ui('walk')} · {both(dfr, den)}</span></div>
+  <div class="stop__head">{f'<span class="stop__n">{n}</span>' if n else ''}{time_html(s)}{'<span class="stop__opt">' + ui('option') + '</span>' if s.get('o') else ''}<span class="stop__type">{ui('walk')} · {both(dfr, den)}</span>{verdict(s)}</div>
   <h3>{both(e(w['title']), e(g['walks_en'].get(w['id'], w['title'])))}</h3>
   <div class="stop__note">{note}</div>
   <ul class="facts"><li><b>{ui('start')}</b> {e(w['start'])}</li><li>{stops}</li></ul>
@@ -207,20 +251,51 @@ def main():
         has_headers = any("h" in s for s in d["steps"])
         daylink = "" if has_headers or len(route) < 2 else \
             f'<a class="btn btn--light" href="{e(maps_route(route))}" target="_blank" rel="noopener noreferrer">{ui("daymap")}</a>'
+        info = ""
+        if d.get("start"):
+            km = km_on_foot(d)
+            mi = round(km / 1.609 * 2) / 2
+            kmtxt = both(f"environ {str(km).replace('.0', '').replace('.', ',')} km", f"about {str(mi).replace('.0', '')} miles") if km else ""
+            info = (f'<ul class="dayinfo"><li><b>{ui("start_st")}</b> {both(e(d["start"]["fr"]), e(d["start"]["en"]))}</li>'
+                    f'<li><b>{ui("end_st")}</b> {both(e(d["end"]["fr"]), e(d["end"]["en"]))}</li>'
+                    + (f'<li><b>{ui("onfoot")}</b> {kmtxt}</li>' if kmtxt and num != 10 else "") + '</ul>')
+        story = (f'<details class="story" open><summary>{ui("story")}</summary>{both(e(d["story"]["fr"]), e(d["story"]["en"]), "p")}'
+                 f'<p class="fact"><b>{ui("fact")}</b> {both(e(d["fact"]["fr"]), e(d["fact"]["en"]))}</p></details>') if d.get("story") else ""
+        pz = [pause_item(x) for x in d.get("pauses", [])]
+        for _, pt in pz:
+            if pt:
+                pins.append({"lat": pt[0], "lng": pt[1], "n": 0, "k": "c"})
+        pauses = f'<div class="pauses"><b>☕ {ui("pauses")}</b><ul>{"".join(li for li, _ in pz)}</ul></div>' if pz else ""
+        planb = f'<p class="planb"><b>☂ {ui("planb")}</b> {both(e(d["planb"]["fr"]), e(d["planb"]["en"]))}</p>' if d.get("planb") else ""
         nxt = f'<a href="#j{num + 1}">{ui("next")} ›</a>' if num < len(g["days"]) else f'<a href="#top">{ui("top")} ↑</a>'
         days_html.append(f'''<section class="day" id="j{num}">
   <h2><span class="day__k">{ui('day')} {num}</span>{both(e(d['title']['fr']), e(d['title']['en']))}</h2>
   <p class="day__when"><b>{ui('when')}</b> {both(e(d['when']['fr']), e(d['when']['en']))}</p>
+  {info}
+  {story}
   {res_html}
   <div class="daymap" data-pins='{e(json.dumps(pins))}'></div>
   <div class="btns">{daylink}</div>
   <ol class="stops">{''.join(items)}</ol>
+  {pauses}
+  {planb}
   <p class="day__next">{nxt}</p>
 </section>''')
 
     book_all = "".join(
         f'<li><a href="#j{num}">{ui("day")} {num}</a> · {both(e(r["fr"]), e(r["en"]))}</li>' for num, r in all_reserve)
     tips = "".join(f'<li>{both(e(fr), e(en))}</li>' for fr, en in TIPS)
+    short = "".join(f'<li>{both(e(x["fr"]), e(x["en"]))}</li>' for x in g.get("short", []))
+    bs = g.get("brownstones")
+    brown = ""
+    if bs:
+        for grp in bs["groups"]:
+            lis = "".join(
+                f'<li><a href="{e(maps_route([(x["lat"], x["lng"]) for x in W[w]["stops"]]))}" target="_blank" rel="noopener noreferrer">'
+                f'{both(e(W[w]["title"]), e(g["walks_en"].get(w, W[w]["title"])))}</a> · {e(W[w]["start"])}</li>' for w in grp["walks"])
+            brown += f'<h4>{both(e(grp["t"]["fr"]), e(grp["t"]["en"]))}</h4><ul>{lis}</ul>'
+        brown = f'<section class="before" id="brownstones"><h2>{ui("brown")}</h2>{both(e(bs["lede"]["fr"]), e(bs["lede"]["en"]), "p")}{brown}</section>'
+
 
     page = f'''<!DOCTYPE html>
 <html lang="fr" data-lang="fr">
@@ -245,11 +320,13 @@ def main():
     {both(e(UI['title'][0]), e(UI['title'][1]), 'h1')}
     {both(e(UI['sub'][0]), e(UI['sub'][1]), 'p')}
   </header>
-  <nav class="daynav" aria-label="Jours / Days"><a href="#avant">✓</a>{''.join(nav)}</nav>
+  <nav class="daynav" aria-label="Jours / Days"><a href="#avant">✓</a>{''.join(nav)}<a href="#brownstones" aria-label="Brownstones">🏠</a></nav>
   <main>
     <p class="how">{ui('how')}</p>
     <section class="before" id="avant">
       <h2>{ui('before')}</h2>
+      <h3>{ui('short')}</h3>
+      <ul class="short">{short}</ul>
       <h3>{ui('book')}</h3>
       <ul class="checklist">{book_all}</ul>
       <h3>{ui('tips')}</h3>
@@ -257,6 +334,7 @@ def main():
       <p class="hint">{ui('checked')}</p>
     </section>
     {''.join(days_html)}
+    {brown}
   </main>
   <script type="module" src="js/guide.js"></script>
 </body>
