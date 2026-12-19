@@ -2315,7 +2315,7 @@
   function walkCard(w) {
     return `<li><button class="card card--walk" data-walk-open="${esc(w.id)}">
     <span class="card__body">
-      <span class="kicker kicker--walk">Balade du guide \xB7 ${esc(durLabel(w.duration))} \xB7 ${esc(w.theme)}</span>
+      <span class="kicker kicker--walk">Balade \xB7 ${w.audience === "decouverte" ? "Premi\xE8re visite" : "Le vrai New York"} \xB7 ${esc(durLabel(w.duration))} \xB7 ${esc(w.theme)}</span>
       <h3 class="card__title">${esc(w.title)}</h3>
       <span class="card__meta">${esc(w.area)}</span>
       ${w.desc ? `<p class="card__about">${esc(w.desc)}</p>` : ""}
@@ -12435,6 +12435,26 @@
     return pts.length;
   }
   var walkM;
+  function decodePath(str2) {
+    const out = [];
+    let i = 0, lat = 0, lng = 0;
+    while (i < (str2 || "").length) {
+      for (let k = 0; k < 2; k++) {
+        let sh = 0, r = 0, b;
+        do {
+          b = str2.charCodeAt(i++) - 63;
+          r |= (b & 31) << sh;
+          sh += 5;
+        } while (b >= 32);
+        const d = r & 1 ? ~(r >> 1) : r >> 1;
+        if (k === 0) lat += d;
+        else lng += d;
+      }
+      out.push([lat / 1e5, lng / 1e5]);
+    }
+    return out;
+  }
+  var PAUSE_ICON = { matin: "\u2615", midi: "\u{1F37D}", gouter: "\u{1F370}", soir: "\u{1F377}" };
   function walkMap(el, walk3) {
     if (!el) return;
     if (walkM) {
@@ -12443,16 +12463,36 @@
     }
     walkM = baseMap(el, { dragging: !Browser.mobile, tap: false });
     const pts = walk3.stops.map((s) => [s.lat, s.lng]);
-    polyline(pts, { color: "#B3135F", weight: 4, dashArray: "2 8", lineCap: "round" }).addTo(walkM);
+    const route = walk3.route ? decodePath(walk3.route) : pts;
+    const bounds = [...route];
+    if (walk3.approach) {
+      const a = decodePath(walk3.approach.path);
+      bounds.push(...a);
+      polyline(a, { color: "#1E1A1D", weight: 3, dashArray: "1 7", lineCap: "round", interactive: false }).addTo(walkM);
+      marker([walk3.approach.lat, walk3.approach.lng], {
+        icon: divIcon({ className: "pin", html: `<span class="pin__metro" aria-hidden="true">M</span>`, iconSize: [26, 26], iconAnchor: [13, 13] }),
+        keyboard: false
+      }).addTo(walkM).bindTooltip(`M\xE9tro ${esc(walk3.approach.station)}`);
+    }
+    polyline(route, { color: "#FFFFFF", weight: 9, opacity: 0.9, lineCap: "round", lineJoin: "round", interactive: false }).addTo(walkM);
+    polyline(route, { color: "#B3135F", weight: 5, lineCap: "round", lineJoin: "round", interactive: false }).addTo(walkM);
+    (walk3.pauses || []).forEach((p) => {
+      if (!p.lat) return;
+      marker([p.lat, p.lng], {
+        icon: divIcon({ className: "pin", html: `<span class="pin__pause" aria-hidden="true">${PAUSE_ICON[p.moment] || "\u2615"}</span>`, iconSize: [28, 28], iconAnchor: [14, 14] }),
+        keyboard: false
+      }).addTo(walkM).bindTooltip(esc(p.name));
+    });
     walk3.stops.forEach((s, i) => {
       marker([s.lat, s.lng], {
         icon: divIcon({ className: "pin", html: `<span class="pin__num">${i + 1}</span>`, iconSize: [28, 28], iconAnchor: [14, 14] }),
-        keyboard: false
+        keyboard: false,
+        zIndexOffset: 500
       }).addTo(walkM).bindTooltip(esc(s.name));
     });
     requestAnimationFrame(() => {
       walkM.invalidateSize();
-      walkM.fitBounds(pts, { padding: [26, 26], maxZoom: 17 });
+      walkM.fitBounds(bounds, { padding: [26, 26], maxZoom: 17 });
     });
   }
 
@@ -13242,25 +13282,33 @@ Ce qui n'y figure pas sera perdu.`)) return;
   }
 
   // js/walks.js
-  var state = { dur: "all", theme: "all", zone: "all" };
+  var state = { aud: "habitue", dur: "all", theme: "all", zone: "all" };
+  var AUD = {
+    habitue: { label: "Le vrai New York", lede: "Pour soi et les amis qui connaissent d\xE9j\xE0 la ville : rues de quartier, maisons, jardins, peu de touristes." },
+    decouverte: { label: "Premi\xE8re visite", lede: "Pour les amis qui d\xE9couvrent New York : les incontournables et les d\xE9cors de films, avec le bon chemin et les bonnes pauses." }
+  };
+  var audOf = (w) => w.audience === "decouverte" ? "decouverte" : "habitue";
   var sheet5 = () => document.getElementById("sheet");
   var DUR = [["all", "Toutes"], ["30", "30 min"], ["60", "1 h"], ["120", "2 h"]];
   var durLabel2 = (d) => d >= 120 ? `${d / 60} h` : d === 60 ? "1 h" : `${d} min`;
   function list() {
-    return ref.walks.filter((w) => (state.dur === "all" || String(w.duration) === state.dur) && (state.theme === "all" || w.theme === state.theme) && (state.zone === "all" || hoodsOf(w, "walk").some(([, b]) => b === state.zone)));
+    return ref.walks.filter((w) => audOf(w) === state.aud && (state.dur === "all" || String(w.duration) === state.dur) && (state.theme === "all" || w.theme === state.theme) && (state.zone === "all" || hoodsOf(w, "walk").some(([, b]) => b === state.zone)));
   }
   function chips(key, options3) {
     return options3.map(([v, l]) => `<button class="chip" data-walk-f="${key}" data-value="${esc(v)}" aria-pressed="${state[key] === v}">${esc(l)}</button>`).join("");
   }
   function renderWalks() {
     if (!ref.walks?.length) return "";
-    const themes = [...new Set(ref.walks.map((w) => w.theme))].sort((a, b) => a.localeCompare(b, "fr"));
+    const fam = ref.walks.filter((w) => audOf(w) === state.aud);
+    const themes = [...new Set(fam.map((w) => w.theme))].sort((a, b) => a.localeCompare(b, "fr"));
     const items = list();
     return `
     <section class="walks" aria-labelledby="walks-title">
       <h2 class="section-title" id="walks-title">Balades \xE0 th\xE8me</h2>
-      <p class="lede">Un d\xE9part en m\xE9tro, des \xE9tapes dans l'ordre, une pause sans gluten. Ou simplement fl\xE2ner.</p>
-      <div class="filter-group"><div class="filter-group__label">Quartier</div><div class="chips">${chips("zone", [["all", "Partout"], ...BOROS.filter((b) => ref.walks.some((w) => hoodsOf(w, "walk").some(([, x]) => x === b))).map((b) => [b, b])])}</div></div>
+      <p class="lede">Un d\xE9part en m\xE9tro, un trac\xE9 rue par rue, des \xE9tapes dans l'ordre et des pauses choisies selon l'heure : caf\xE9, d\xE9jeuner, go\xFBter ou verre du soir.</p>
+      <div class="walk-aud" role="group" aria-label="Pour qui ?">${Object.entries(AUD).map(([k, a]) => `<button class="walk-aud__btn" data-walk-f="aud" data-value="${k}" aria-pressed="${state.aud === k}">${esc(a.label)} <b>${ref.walks.filter((w) => audOf(w) === k).length}</b></button>`).join("")}</div>
+      <p class="walk-aud__lede">${esc(AUD[state.aud].lede)}</p>
+      <div class="filter-group"><div class="filter-group__label">Quartier</div><div class="chips">${chips("zone", [["all", "Partout"], ...BOROS.filter((b) => fam.some((w) => hoodsOf(w, "walk").some(([, x]) => x === b))).map((b) => [b, b])])}</div></div>
       <div class="filter-group"><div class="filter-group__label">Dur\xE9e</div><div class="chips">${chips("dur", DUR)}</div></div>
       <div class="filter-group"><div class="filter-group__label">Th\xE8me</div><div class="chips">${chips("theme", [["all", "Tous"], ...themes.map((t) => [t, t])])}</div></div>
       <div class="walk-list">
@@ -13270,7 +13318,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
             <span class="walk-card__body">
               <span class="kicker">${esc(w.theme)} \xB7 ${esc(w.area)}</span>
               <span class="walk-card__title">${esc(w.title)}</span>
-              <span class="walk-card__meta">${w.stops.length} \xE9tapes \xB7 \u2248 ${w.walkMinutes} min de marche${w.gf && w.cafe && walkPauses(w).cafeIsGf ? " \xB7 caf\xE9 sans gluten" : `${w.cafe ? " \xB7 caf\xE9" : ""}${w.gf ? " \xB7 pause GF" : ""}`}${w.safety && w.safety.level === "jour" ? " \xB7 s\xFBre de jour mais moins le soir" : ""}</span>
+              <span class="walk-card__meta">${w.stops.length} \xE9tapes \xB7 \u2248 ${w.walkMinutes} min de marche${pauseSummary(w)}${w.safety && w.safety.level === "jour" ? " \xB7 s\xFBre de jour mais moins le soir" : ""}</span>
               ${w.desc ? `<span class="walk-card__desc">${esc(w.desc)}</span>` : ""}
             </span>
           </button>`).join("") || `<p class="empty">Aucune balade pour cette combinaison.</p>`}
@@ -13284,65 +13332,55 @@ Ce qui n'y figure pas sera perdu.`)) return;
     if (pts.length > 2) q2.set("waypoints", pts.slice(1, -1).join("|"));
     return `https://www.google.com/maps/dir/?${q2}`;
   }
-  var norm3 = (s) => String(s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/\(.*?\)/g, "").replace(/[^a-z0-9]/g, "");
-  var sameName = (a, b) => {
-    const x = norm3(a), y = norm3(b);
-    return !!x && !!y && (x === y || Math.min(x.length, y.length) >= 6 && (x.startsWith(y) || y.startsWith(x)));
-  };
-  function walkPauses(w) {
-    const gf = w.gf ? findPlace(w.gf) : null;
-    const c = w.cafe || null;
-    const isStop = (id, name) => w.stops.findIndex((s) => id && s.place === id || sameName(s.name, name));
-    const gfStop = gf ? isStop(gf.id, gf.name) : -1;
-    const cafeIsGf = !!(gf && c && (c.place === gf.id || sameName(c.name, gf.name)));
-    const cafeStop = c && !cafeIsGf ? isStop(c.place, c.name) : -1;
-    return { gf, gfStop, cafeIsGf, cafeStop };
+  var MOMENT = { matin: "Le matin, un caf\xE9", midi: "\xC0 midi, d\xE9jeuner ou brunch", gouter: "L'apr\xE8s-midi, un go\xFBter", soir: "Le soir, un verre ou un d\xEEner" };
+  var MOMENT_SHORT = { matin: "caf\xE9", midi: "d\xE9jeuner", gouter: "go\xFBter", soir: "verre du soir" };
+  var GF_TAG = { "100": "100 % sans gluten", options: "options sans gluten" };
+  function pauseSummary(w) {
+    const m = [...new Set((w.pauses || []).map((p) => MOMENT_SHORT[p.moment]).filter(Boolean))];
+    return m.length ? ` \xB7 pauses : ${m.join(", ")}` : "";
   }
-  function cafeBlock(w) {
-    const c = w.cafe;
-    const d = walkPauses(w);
-    if (!c || d.cafeIsGf || d.cafeStop >= 0) return "";
-    const p = c.place ? findPlace(c.place) : null;
-    const name = p ? `<button class="stop__name stop__name--link" data-open="${esc(p.id)}">${esc(c.name)}</button>` : `<span class="stop__name">${esc(c.name)}</span>`;
-    const line = [c.address, c.rating].filter(Boolean).join(" \xB7 ");
-    return `<div class="walk-gf walk-cafe"><span class="kicker">Caf\xE9 en route</span>${name}<span class="stop__note">${esc(line)}</span>${c.note ? `<span class="stop__note">${esc(c.note)}</span>` : ""}</div>`;
+  function pauseItem(p) {
+    const name = p.place ? `<button class="stop__name stop__name--link" data-open="${esc(p.place)}">${esc(p.name)}</button>` : `<span class="stop__name">${esc(p.name)}</span>`;
+    const tags = [p.place && isFav(p.place) ? `<span class="pause-tag pause-tag--fav">\u2665 dans mes favoris</span>` : "", GF_TAG[p.gf] ? `<span class="pause-tag">${esc(GF_TAG[p.gf])}</span>` : ""].join("");
+    const line = [p.address, p.rating, p.detour ? `\xE0 ${p.detour} min du trac\xE9` : ""].filter(Boolean).join(" \xB7 ");
+    return `
+          <li class="stop stop--pause">
+            <span class="stop__ico" aria-hidden="true">${PAUSE_ICON[p.moment] || "\u2615"}</span>
+            <span class="stop__body">
+              <span class="kicker">${esc(MOMENT[p.moment] || "Pause")}</span>
+              <span>${name}${tags}</span>
+              ${line ? `<span class="stop__note">${esc(line)}</span>` : ""}
+              ${p.note ? `<span class="stop__note">${esc(p.note)}</span>` : ""}
+            </span>
+          </li>`;
   }
   function openWalk(id, openPlace2) {
     const w = ref.walks.find((x) => x.id === id);
     if (!w) return;
-    const { gf, gfStop, cafeIsGf, cafeStop } = walkPauses(w);
-    const c = w.cafe;
-    const stopBadge = (i) => [i === gfStop ? cafeIsGf ? "Pause caf\xE9, sans gluten" : "Pause sans gluten" : "", i === cafeStop ? "Caf\xE9 en route" : ""].filter(Boolean).join(" \xB7 ");
     sheet5().innerHTML = `
     <div class="sheet__inner">
       <button class="sheet__close" data-close aria-label="Fermer">\xD7</button>
-      <span class="kicker">${esc(w.theme)} \xB7 ${esc(durLabel2(w.duration))} \xB7 ${esc(w.area)}</span>
+      <span class="kicker">${esc(AUD[audOf(w)].label)} \xB7 ${esc(w.theme)} \xB7 ${esc(durLabel2(w.duration))} \xB7 ${esc(w.area)}</span>
       <h2 id="sheet-title">${esc(w.title)}</h2>
       ${w.desc ? `<p class="sheet__desc">${esc(w.desc)}</p>` : ""}
       <div class="walk-start"><b>D\xE9part</b> ${bullets(w.start)}</div>
       ${w.season ? `<div class="walk-season"><b>Au fil des saisons</b> ${bullets(w.season)}</div>` : ""}
       ${w.safety ? `<p class="walk-safety walk-safety--${esc(w.safety.level)}"><b>${w.safety.level === "jour" ? "De jour" : "Le soir"}</b> ${esc(w.safety.text)}</p>` : ""}
       ${walkZoneNote(w)}
-      <div class="minimap walkmap" id="walkmap" role="img" aria-label="Carte du parcours : ${w.stops.length} \xE9tapes num\xE9rot\xE9es"></div>
+      <div class="minimap walkmap" id="walkmap" role="img" aria-label="Carte du parcours : trac\xE9 conseill\xE9, ${w.stops.length} \xE9tapes num\xE9rot\xE9es et ${(w.pauses || []).length} pauses"></div>
+      <p class="walk-key"><span><i></i>trac\xE9 conseill\xE9</span>${w.approach ? `<span><i class="metro"></i>depuis le m\xE9tro ${esc(w.approach.station)}</span>` : ""}<span>\u2615 \u{1F37D} \u{1F370} \u{1F377} pauses selon l'heure</span></p>
       <ol class="stops">
+        ${(w.pauses || []).filter((p) => !p.after).map(pauseItem).join("")}
         ${w.stops.map((s, i) => `
           <li class="stop">
             <span class="stop__n" aria-hidden="true">${i + 1}</span>
             <span class="stop__body">
-              ${stopBadge(i) ? `<span class="kicker">${esc(stopBadge(i))}</span>` : ""}
               ${s.place ? `<button class="stop__name stop__name--link" data-open="${esc(s.place)}">${esc(s.name)}</button>` : `<span class="stop__name">${esc(s.name)}</span>`}
               <span class="stop__note">${esc(s.note)}</span>
-              ${i === gfStop && w.gfNote ? `<div class="stop__note">${bullets(w.gfNote)}</div>` : ""}
             </span>
-          </li>`).join("")}
+          </li>${(w.pauses || []).filter((p) => p.after === i + 1).map(pauseItem).join("")}`).join("")}
       </ol>
-      ${gf && gfStop >= 0 ? "" : gf ? `<div class="walk-gf${cafeIsGf ? " walk-cafe" : ""}"><span class="kicker">${cafeIsGf ? "Pause caf\xE9, sans gluten" : "Pause sans gluten"}</span>
-        <button class="stop__name stop__name--link" data-open="${esc(gf.id)}">${esc(gf.name)}</button>
-        <span class="stop__note">${esc([gf.cuisine || gf.placeType, gf.address].filter(Boolean).join(" \xB7 "))}${cafeIsGf && c.rating ? ` \xB7 ${esc(c.rating)}` : ""}</span>
-        ${w.gfNote ? `<div class="stop__note">${bullets(w.gfNote)}</div>` : ""}
-        ${cafeIsGf && c.note ? `<span class="stop__note">${esc(c.note)}</span>` : ""}</div>` : w.gfNote ? `<div class="walk-gf"><span class="kicker">Pause sans gluten</span><div class="stop__note">${bullets(w.gfNote)}</div></div>` : ""}
-      ${cafeBlock(w)}
-      <p class="hint">Marche effective \u2248 ${w.walkMinutes} min ; le reste du temps est pour regarder. Trac\xE9 indicatif : Google Maps donne le chemin exact.</p>
+      <p class="hint">Marche effective \u2248 ${w.walkMinutes} min ; le reste du temps est pour regarder. Le trac\xE9 suit les rues et contourne les secteurs \xE0 \xE9viter ; Google Maps peut proposer un autre chemin : suivez plut\xF4t le trac\xE9 rose.</p>
       <div class="btn-row">
         <button class="btn btn--accent btn--small" data-plan-walk>\u{1F4C5} Je le cale</button>
         <a class="btn btn--primary btn--small" href="${esc(directionsUrl2(w))}" target="_blank" rel="noopener noreferrer">Itin\xE9raire \xE0 pied dans Google Maps</a>
@@ -13360,6 +13398,10 @@ Ce qui n'y figure pas sera perdu.`)) return;
   function handleWalkClick(t, rerender, openPlace2) {
     if (t.dataset.walkF) {
       state[t.dataset.walkF] = t.dataset.value;
+      if (t.dataset.walkF === "aud") {
+        state.theme = "all";
+        state.zone = "all";
+      }
       rerender();
       return true;
     }
@@ -13444,6 +13486,31 @@ Ce qui n'y figure pas sera perdu.`)) return;
       <p>La m\xEAme l\xE9gende est sous chaque carte :</p>
       <div class="map-legend">${LEGEND}</div>
       <p class="hint">Touchez une zone pour savoir pourquoi. \xAB \u2922 Agrandir \xBB met la carte en plein \xE9cran, la l\xE9gende reste en bas.</p>`)}
+    ${q(
+    "Choisir une balade, pour moi ou pour des amis ?",
+    `<ul><li><strong>Le vrai New York</strong> : rues de quartier, maisons, jardins, peu de touristes. Pour soi et pour les amis qui connaissent d\xE9j\xE0 la ville.</li><li><strong>Premi\xE8re visite</strong> : les incontournables et les d\xE9cors de films, pour les amis qui d\xE9couvrent New York.</li></ul><p>Le bouton est en haut de la rubrique Balades ; les filtres Quartier, Dur\xE9e et Th\xE8me s'appliquent ensuite.</p>`
+  )}
+    ${q("Suivre une balade sur sa carte ?", `
+      <svg class="help__mapdemo" viewBox="0 0 300 110" role="img" aria-label="Exemple : un carr\xE9 noir M pour le m\xE9tro, un pointill\xE9 jusqu'\xE0 l'\xE9tape 1, puis un trait rose plein qui passe par les \xE9tapes 1, 2 et 3, avec une tasse de caf\xE9 et une assiette pos\xE9es le long du trait.">
+        <rect width="300" height="110" rx="10" fill="#F4EFE6"/>
+        <path d="M0 35 H300 M0 75 H300 M70 0 V110 M170 0 V110 M250 0 V110" stroke="#fff" stroke-width="9"/>
+        <path d="M30 92 H70 V75" fill="none" stroke="#1E1A1D" stroke-width="3" stroke-dasharray="1 6" stroke-linecap="round"/>
+        <path d="M70 75 V35 H170 V75 H250" fill="none" stroke="#fff" stroke-width="9" stroke-linejoin="round"/>
+        <path d="M70 75 V35 H170 V75 H250" fill="none" stroke="#B3135F" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+        <rect x="18" y="80" width="24" height="24" rx="5" fill="#1E1A1D" stroke="#fff" stroke-width="2"/><text x="30" y="97" text-anchor="middle" font-size="12" font-weight="800" fill="#fff">M</text>
+        <g font-size="11" font-weight="700" fill="#fff" text-anchor="middle">
+          <circle cx="70" cy="75" r="12" fill="#D6336C" stroke="#1E1A1D" stroke-width="2"/><text x="70" y="79">1</text>
+          <circle cx="170" cy="35" r="12" fill="#D6336C" stroke="#1E1A1D" stroke-width="2"/><text x="170" y="39">2</text>
+          <circle cx="250" cy="75" r="12" fill="#D6336C" stroke="#1E1A1D" stroke-width="2"/><text x="250" y="79">3</text></g>
+        <g font-size="13" text-anchor="middle"><circle cx="118" cy="18" r="12" fill="#fff" stroke="#1E1A1D" stroke-width="2"/><text x="118" y="23">\u2615</text>
+          <circle cx="210" cy="95" r="12" fill="#fff" stroke="#1E1A1D" stroke-width="2"/><text x="210" y="100">\u{1F37D}</text></g>
+      </svg>
+      <ul>
+        <li><strong>Trait rose plein</strong> : le chemin conseill\xE9, rue par rue, qui contourne les secteurs \xE0 \xE9viter. Les cercles num\xE9rot\xE9s sont les \xE9tapes.</li>
+        <li><strong>Pointill\xE9 noir et carr\xE9 \xAB M \xBB</strong> : le chemin depuis la station de m\xE9tro du d\xE9part.</li>
+        <li><strong>\u2615 \u{1F37D} \u{1F370} \u{1F377}</strong> : une adresse par moment de la journ\xE9e (caf\xE9 le matin, d\xE9jeuner ou brunch \xE0 midi, go\xFBter l'apr\xE8s-midi, un verre le soir), rang\xE9e dans la liste des \xE9tapes \xE0 l'endroit o\xF9 l'on passe devant. Choisissez celle qui tombe \xE0 votre heure. Vos favoris sont signal\xE9s d'un \u2665.</li>
+      </ul>
+      <p class="hint">Google Maps peut proposer un autre chemin : suivez plut\xF4t le trait rose.</p>`)}
     ${q(
     "Que veut dire le petit drapeau d'une fiche ?",
     `<p>D'o\xF9 vient ce qu'on y trouve (cuisine, musique, th\xE9\xE2tre, langue). Plusieurs couleurs : plusieurs pays, nomm\xE9s sur la fiche.</p>`
@@ -14028,10 +14095,10 @@ Ce qui n'y figure pas sera perdu.`)) return;
     </div>
     <label class="en-rev"><input type="checkbox" data-en="rev" ${st().rev ? "checked" : ""}> Sens inverse \xE0 partir de la bo\xEEte 3 : voir l'explication, retrouver l'expression</label>`;
   }
-  var norm4 = (s) => String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+  var norm3 = (s) => String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
   var searchCards = (q2) => {
-    const w = norm4(q2).split(/\s+/).filter(Boolean).map((x) => new RegExp(`\\b${x.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}`));
-    return w.length ? cards().filter((c) => w.every((x) => x.test(norm4([c.expr, c.answer, c.back, ...c.front.map(plain)].join(" "))))) : [];
+    const w = norm3(q2).split(/\s+/).filter(Boolean).map((x) => new RegExp(`\\b${x.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}`));
+    return w.length ? cards().filter((c) => w.every((x) => x.test(norm3([c.expr, c.answer, c.back, ...c.front.map(plain)].join(" "))))) : [];
   };
   function browseBlock() {
     let list2 = cards().filter(matches2);
@@ -14361,18 +14428,18 @@ Ce qui n'y figure pas sera perdu.`)) return;
     if (current === "chercher" && (f.whats || []).includes("cinema")) results.insertAdjacentHTML("afterbegin", renderFilmSites(true));
     hydrateThumbs(results);
   }
-  var norm5 = (s) => String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+  var norm4 = (s) => String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
   function renderExtra(q2) {
     const box = document.getElementById("extra");
     if (!box) return;
-    const words = norm5(q2).split(/\s+/).filter(Boolean);
+    const words = norm4(q2).split(/\s+/).filter(Boolean);
     const f = filtersOf(current);
     const day2 = f.day && f.day !== "all";
     if (current !== "chercher" || !words.length) {
       box.innerHTML = "";
       return;
     }
-    const hit = (txt) => words.every((w) => norm5(txt).includes(w));
+    const hit = (txt) => words.every((w) => norm4(txt).includes(w));
     const rits = words.length ? (ref.rituals || []).filter((r) => hit([r.name, r.desc].join(" "))).slice(0, 4) : [];
     const rubs = words.length ? RUBRIQUES.filter((r) => hit(r.title)) : [];
     const cards2 = words.length ? searchCards(q2).slice(0, 6) : [];

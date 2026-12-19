@@ -1,5 +1,13 @@
 # Journal des mises à jour
 
+## 19 décembre 2026 (v2.48.0 : balades tracées rue par rue, pauses selon l'heure)
+- Demande de Julie (appel) : un itinéraire clairement tracé sur la carte avec les arrêts marqués ; des adresses sans doublons qui valent le coup, ses cœurs d'abord, choisies selon le moment du passage ; des balades intéressantes aussi pour des gens de passage.
+- Tracés : plus court chemin piéton réel (Overture Maps du 16 déc. 2026) entre les étapes, sans aucun tronçon à moins de 25 m d'une zone de js/zones.js ; chemin depuis la station du départ (79 balades). Stocké dans tools/walks_routes.json (polyline), affiché en trait plein, métro en pointillé. Durée de marche recalculée sur le tracé.
+- Pauses : tools/walks_pauses.json, une adresse par moment (☕ matin, 🍽 midi, 🍰 goûter, 🍷 soir), placée dans la liste après l'étape devant laquelle on passe ; aucune adresse deux fois dans le guide, aucune qui soit déjà une étape ; pas de pause du soir sur les balades « sûres de jour ». 168 pauses : 15 cœurs, 87 fiches du guide, les cafés relevés le 10 déc., 35 adresses reconnues ajoutées (ouvertes dans Overture Maps du 16 déc.). Écartés : Devoción (spot à influenceurs), The Townhouse Cafe pour w01 (chemin par Carver Houses), Americano Cafe (pas près du ferry), Sylvia's et Barney Greengrass (au bord d'une zone).
+- Données corrigées : étape 1 de w21 (placée à la 116e au lieu de Lenox entre 122e et 123e), Hell Gate Bridge de w58 (point inaccessible). Descriptions : phrases « Pause … chez … » retirées (les pauses sont dans la liste), Barney Greengrass et Herbert Von King Park retirés des textes de w14 et w52.
+- FAQ : « Suivre une balade sur sa carte ? », illustrée.
+- Julie garde toutes les balades et veut deux familles : « Le vrai New York » (72, authentique, pour qui connaît déjà la ville) et « Première visite » (20, incontournables et décors de films : w01 w06 w07 w11 w15 w16 w17 w18 w65 w84 w101-w110). Bouton en haut de la rubrique Balades (champ audience, tools/walks_extra.json), FAQ « Choisir une balade ». Fort Tryon (w26) passe à 1 h (23 min de marche réelle).
+
 ## 19 décembre 2026 (v2.47.0 : rubrique Hip-hop & R&B)
 - Demande de Julie (oral) : sorties hip-hop, R&B et danse hip-hop, d'abord pour danser elle-même, aussi pour voir danser (battles, jams) et pour des amis danseurs de passage ; cours adultes dans le budget cours (300 $/mois) et ses créneaux.
 - Nouvelle rubrique « Hip-hop & R&B » (famille Sortir, tag du même nom) : r1001-r1007 (Brooklyn Bowl, Lot45, Xanadu Roller Arts, Mark Morris Dance Center, Peridance, Broadway Dance Center, Steps on Broadway) + 4 fiches existantes taguées (Ailey Extension complétée avec ses cours de hip-hop, S.O.B.'s, Cafe Erzulie, Amateur Night à l'Apollo).
