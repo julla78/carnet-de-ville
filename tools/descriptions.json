@@ -677,7 +677,7 @@
   "w49": "Une heure parmi les grandes maisons victoriennes en bois de Flatbush : Argyle Road, Albemarle Road, Marlborough Road, Ditmas Avenue et Cortelyou Road.",
   "w50": "Une heure dans un quartier de maisons de famille au sud de Prospect Park : Lefferts Historic House, Midwood Street, Rutland Road, Fenimore Street et Maple Street.",
   "w51": "Une heure dans le Greenpoint polonais, jusqu'au fleuve : Milton Street, Franklin Street, Kent Street, WNYC Transmitter Park et Manhattan Avenue.",
-  "w52": "Une heure parmi les plus beaux brownstones de Bed-Stuy : Hancock Street, Jefferson Avenue et Halsey Street.",
+  "w52": "Une heure dans le Bed-Stuy des brownstones, jusqu'au quartier historique de Stuyvesant Heights : Jefferson Avenue, Hancock Street, Halsey Street, la bibliothèque Carnegie de Macon Street, MacDonough et Decatur Street. L'une des plus grandes collections de maisons victoriennes du pays.",
   "w53": "Trente minutes dans le port de Red Hook, face à la Statue de la Liberté : Van Brunt Street, Pioneer Works, Valentino Pier et Louis Valentino Jr. Park.",
   "w54": "Une heure dans l'un des quartiers les plus divers du monde : Diversity Plaza, Hawthorne Court, Paseo Park (34th Avenue), The Towers et Travers Park.",
   "w55": "Trente minutes dans un village anglais du Queens : Station Square, Greenway Terrace et Austin Street.",
@@ -704,7 +704,7 @@
   "w76": "Deux heures à Riverdale, dans les jardins et villas au-dessus de l'Hudson : Wave Hill, Independence Avenue, Villas de Palisade Avenue et Henry Hudson Park.",
   "w78": "Une demi-heure au marché aux fleurs du petit matin, puis à Koreatown : West 28th Street, marché aux fleurs, Sixth Avenue et Koreatown (West 32nd Street).",
   "w79": "Une heure le long de l'Hudson à Battery Park City, parcs cachés et esplanade : Rockefeller Park, Teardrop Park, Irish Hunger Memorial, North Cove et Esplanade vers Battery Park.",
-  "w80": "Une heure dans les rues de brownstones de Prospect Heights, entre Grand Army Plaza et le Brooklyn Museum : Grand Army Plaza, Park Place, Sterling Place, Vanderbilt Avenue et Brooklyn Museum.",
+  "w80": "Une heure dans les rues de brownstones de Prospect Heights, entre Grand Army Plaza et Eastern Parkway : Park Place, Sterling Place, Vanderbilt Avenue, puis le Brooklyn Museum et le Jardin botanique.",
   "w81": "Une heure sur City Island, village de bateaux et de maisons de bois au bout du Bronx : Pont de City Island, City Island Nautical Museum, City Island Avenue et Belden Point.",
   "w82": "Une demi-heure dans Kew Gardens, petit village anglais du Queens : Lefferts Boulevard, le cinéma Kew Gardens Cinemas, les maisons de Grosvenor Road et d'Abingdon Road, puis Forest Park.",
   "w83": "Une heure dans Douglas Manor, quartier historique au bord de Little Neck Bay : Gare de Douglaston, Douglas Manor, Shore Road et Zion Episcopal Church.",
@@ -721,6 +721,10 @@
   "w107": "Little Island, le Whitney, Chelsea Market, puis la High Line vers le nord jusqu'au Vessel et à la plateforme Edge de Hudson Yards : deux heures entre jardins suspendus et architecture contemporaine.",
   "w108": "Le quartier de NYU : l'arche de Washington Square, Judson Memorial Church, la bibliothèque Bobst, la ruelle de Washington Mews, Grace Church et le Foundation Building de Cooper Union à Astor Place.",
   "w109": "Coney Island à pied : le hot-dog de Nathan's, le Cyclone de 1927, la Wonder Wheel, le boardwalk jusqu'à Brighton Beach et ses épiceries russes.",
-  "w110": "La 5e Avenue des grandes fortunes, de l'hôtel Plaza au Met : le Temple Emanu-El, la Frick Collection et ses Vermeer, puis les marches du Metropolitan Museum."
+  "w110": "La 5e Avenue des grandes fortunes, de l'hôtel Plaza au Met : le Temple Emanu-El, la Frick Collection et ses Vermeer, puis les marches du Metropolitan Museum.",
+  "w88": "Une heure au bord de l'eau, loin des foules de Coney Island : les bateaux de pêche de Sheepshead Bay, la passerelle en bois d'Ocean Avenue, puis les rues tranquilles de Manhattan Beach et sa petite plage de quartier.",
+  "w89": "Une heure dans un Queens que personne ne connaît : les grandes maisons victoriennes en bois de Richmond Hill, à tourelles et vérandas, entre Forest Park et l'église de pierre de 1874.",
+  "w90": "Deux heures dans l'un des plus beaux jardins du monde, à 20 minutes de Grand Central : la grande serre victorienne, la bibliothèque, le jardin de rocaille, la forêt d'origine de New York et la roseraie.",
+  "w91": "Une journée hors du temps à Staten Island : un village-musée de maisons du XVIIe au XIXe siècle, la plus ancienne école du pays, une église de 1708, puis un petit temple tibétain en haut de la colline. Ferry gratuit à l'aller."
  }
 }

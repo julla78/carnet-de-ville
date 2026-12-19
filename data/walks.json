@@ -43,7 +43,17 @@
     "lng": -73.95182,
     "path": "}o_xFhvjbMJFDQhBjAxEeOPLn@I`@[xAbAPi@fOxJ"
    },
-   "pauses": [],
+   "pauses": [
+    {
+     "moment": "midi",
+     "name": "Chalsty's Cafe (Amy's Bread)",
+     "address": "1220 5th Ave, dans le Museum of the City of New York",
+     "note": "Le café du musée de la Ville, tenu par la boulangerie Amy's Bread. Mêmes horaires que le musée (jusqu'à 19 h 30 le mercredi).",
+     "lat": 40.79251,
+     "lng": -73.95192,
+     "after": 2
+    }
+   ],
    "walkMinutes": 5,
    "desc": "Trente minutes sur le Museum Mile, en arrivant par Central Park North (110 St) : on longe El Museo del Barrio et le Museum of the City of New York, puis on entre au Conservatory Garden par ses grilles de 1894. Idéal pour une pause entre deux rendez-vous, sans billet à acheter."
   },
@@ -3507,42 +3517,60 @@
   {
    "id": "w52",
    "zone": "Brooklyn",
-   "title": "Bed-Stuy, Hancock Street et Jefferson Avenue",
+   "title": "Bed-Stuy et Stuyvesant Heights, rue par rue",
    "theme": "Architecture",
    "duration": 60,
    "area": "Bed-Stuy",
    "start": "Nostrand Av (ligne A)",
    "stops": [
     {
-     "name": "Hancock Street",
-     "lat": 40.6828,
-     "lng": -73.94654,
-     "note": "L'hôtel particulier dessiné par Montrose Morris au coin de Marcy, et des brownstones splendides jusqu'à Nostrand."
-    },
-    {
      "name": "Jefferson Avenue",
-     "lat": 40.68301,
-     "lng": -73.95169,
+     "lat": 40.68362,
+     "lng": -73.9471,
      "note": "Façades en grès et perrons doubles, rue large et calme."
     },
     {
+     "name": "Hancock Street",
+     "lat": 40.68307,
+     "lng": -73.94531,
+     "note": "L'hôtel particulier dessiné par Montrose Morris au coin de Marcy, et des brownstones splendides jusqu'à Tompkins."
+    },
+    {
      "name": "Halsey Street",
-     "lat": 40.68251,
-     "lng": -73.94193,
+     "lat": 40.68338,
+     "lng": -73.9395,
      "note": "Encore des brownstones, jusqu'à Lewis Avenue."
+    },
+    {
+     "name": "Macon Street et la bibliothèque Macon",
+     "lat": 40.68276,
+     "lng": -73.93501,
+     "note": "Au coin de Lewis Avenue, la bibliothèque Macon (1907), une des bibliothèques Carnegie de Brooklyn, au milieu de rangées de maisons néo-romanes."
+    },
+    {
+     "name": "MacDonough Street",
+     "lat": 40.6816,
+     "lng": -73.9391,
+     "note": "Le cœur du quartier historique de Stuyvesant Heights : perrons, grilles en fer forgé et grands arbres."
+    },
+    {
+     "name": "Decatur Street",
+     "lat": 40.6808,
+     "lng": -73.939,
+     "note": "Maisons en grès et en brique aux corniches ouvragées, l'une des rues les plus homogènes du quartier."
     }
    ],
    "safety": {
     "level": "jour",
-    "text": "Sûre de jour. Rester sur Hancock St, Jefferson Ave et Halsey St ; ne pas monter vers Herbert Von King Park ni Marcus Garvey Blvd (secteur à éviter le soir)."
+    "text": "Sûre de jour. Suivre le tracé, qui reste au sud de Jefferson Avenue ; ne pas monter vers Herbert Von King Park ni remonter Marcus Garvey Blvd vers le nord (secteur à éviter le soir)."
    },
    "audience": "habitue",
-   "route": "{zhwFjuibM??B^dAnR??@D@`@qC\\vBWXEkE}v@pC_@",
+   "route": "u_iwFrwibM`C[Cc@NCaAwPJA{@oOtBYaAsPLACg@NC_AaPtBWASNA@RpC[`ApPHAxBU??@PLA??P`DJA@P",
    "approach": {
     "station": "Nostrand Av",
     "lat": 40.68044,
     "lng": -73.95043,
-    "path": "}khwFlqjbM{@EUi@UsEEg@k@wJ?AAO??KAYyEeCV?EAK[DAQuBT"
+    "path": "}khwFlqjbM{@EUi@UsEEg@k@wJ?AAO??KAYyEuLvA"
    },
    "pauses": [
     {
@@ -3552,12 +3580,23 @@
      "rating": "4,9/5 (207 avis Google)",
      "lat": 40.68118,
      "lng": -73.94625,
-     "after": 0,
+     "after": 2,
      "detour": 3
+    },
+    {
+     "moment": "midi",
+     "place": "r129",
+     "gf": "options",
+     "lat": 40.6837,
+     "lng": -73.9354,
+     "after": 3,
+     "name": "Pizzeria Saraghina",
+     "address": "350 Lewis Ave (angle Halsey St), Bed-Stuy, Brooklyn",
+     "rating": "4,5/5 (2369 avis Google)"
     }
    ],
-   "walkMinutes": 16,
-   "desc": "Une heure parmi les plus beaux brownstones de Bed-Stuy : Hancock Street, Jefferson Avenue et Halsey Street."
+   "walkMinutes": 22,
+   "desc": "Une heure dans le Bed-Stuy des brownstones, jusqu'au quartier historique de Stuyvesant Heights : Jefferson Avenue, Hancock Street, Halsey Street, la bibliothèque Carnegie de Macon Street, MacDonough et Decatur Street. L'une des plus grandes collections de maisons victoriennes du pays."
   },
   {
    "id": "w53",
@@ -5380,12 +5419,18 @@
      "name": "Brooklyn Museum",
      "lat": 40.67095,
      "lng": -73.96329,
-     "note": "Le grand musée Beaux-Arts sur Eastern Parkway ; le Jardin botanique est juste à côté (cerisiers en avril)."
+     "note": "Le grand musée Beaux-Arts sur Eastern Parkway."
+    },
+    {
+     "name": "Brooklyn Botanic Garden",
+     "lat": 40.66862,
+     "lng": -73.96446,
+     "note": "Juste à côté du musée : jardin japonais, allée des cerisiers (fin avril) et roseraie. Entrée payante, horaires et tarifs sur bbg.org."
     }
    ],
    "season": "Avril : les cerisiers du Jardin botanique voisin. Décembre : grand sapin et illuminations sur Grand Army Plaza.",
    "audience": "habitue",
-   "route": "iigwFtlnbMuCjBSSgCdB]`BcB`G??B@HDFDqC}Aj@eDqDaABOuCu@zBkQ??tQtE^y@r@{@x@o@bAc@zB]jDTP{DHQHu@JB~@kHLs@jAiFBK??NLj@@XXdCn@NARUd@_DaB_@BSEA",
+   "route": "iigwFtlnbMuCjBSSgCdB]`BcB`G??B@HDFDqC}Aj@eDqDaABOuCu@zBkQ??tQtE^y@r@{@x@o@bAc@zB]jDTP{DHQHu@JB~@kHLs@jAiFBK??NLj@@XXjBd@`@HNGPe@PoALy@??i@Mw@QBSEAD@CRl@NH@h@L`@{CHI^DLUNqAxAMP^HGVbADx@Gx@zAfAd@Fd@Q",
    "approach": {
     "station": "Grand Army Plaza",
     "lat": 40.67524,
@@ -5423,8 +5468,8 @@
      "after": 3
     }
    ],
-   "walkMinutes": 29,
-   "desc": "Une heure dans les rues de brownstones de Prospect Heights, entre Grand Army Plaza et le Brooklyn Museum : Grand Army Plaza, Park Place, Sterling Place, Vanderbilt Avenue et Brooklyn Museum."
+   "walkMinutes": 35,
+   "desc": "Une heure dans les rues de brownstones de Prospect Heights, entre Grand Army Plaza et Eastern Parkway : Park Place, Sterling Place, Vanderbilt Avenue, puis le Brooklyn Museum et le Jardin botanique."
   },
   {
    "id": "w81",
@@ -6695,6 +6740,247 @@
    ],
    "walkMinutes": 28,
    "desc": "La 5e Avenue des grandes fortunes, de l'hôtel Plaza au Met : le Temple Emanu-El, la Frick Collection et ses Vermeer, puis les marches du Metropolitan Museum."
+  },
+  {
+   "id": "w88",
+   "zone": "Brooklyn",
+   "title": "Sheepshead Bay et Manhattan Beach, la mer côté habitants",
+   "theme": "Flânerie",
+   "duration": 60,
+   "area": "Manhattan Beach",
+   "start": "Sheepshead Bay (lignes B et Q), puis 10 min à pied vers Emmons Avenue",
+   "stops": [
+    {
+     "name": "Les quais d'Emmons Avenue",
+     "lat": 40.58363,
+     "lng": -73.94592,
+     "note": "Bateaux de pêche et de promenade amarrés le long de la baie ; le matin, on vend le poisson du jour sur les quais."
+    },
+    {
+     "name": "Passerelle d'Ocean Avenue",
+     "lat": 40.58372,
+     "lng": -73.94845,
+     "note": "Petite passerelle piétonne en bois qui enjambe la baie jusqu'à Manhattan Beach."
+    },
+    {
+     "name": "Les rues de Manhattan Beach",
+     "lat": 40.57735,
+     "lng": -73.94824,
+     "note": "Rues aux noms anglais rangés par ordre alphabétique (Amherst, Beaumont, Coleridge, Dover, Exeter…), maisons cossues à deux pas de la mer."
+    },
+    {
+     "name": "Manhattan Beach Park",
+     "lat": 40.577,
+     "lng": -73.9455,
+     "note": "Petite plage tranquille, fréquentée surtout par les gens du quartier ; vue sur l'Atlantique."
+    },
+    {
+     "name": "Oriental Boulevard",
+     "lat": 40.57829,
+     "lng": -73.93974,
+     "note": "Le long boulevard bordé de maisons, jusqu'au bout de la presqu'île ; retour en bus B49."
+    }
+   ],
+   "season": "Été : baignade et coucher de soleil sur la plage. Hiver : promenade très calme, vent du large.",
+   "audience": "habitue",
+   "route": "knuvFppibMHdNSB?XQB@\\h@GVlEfFk@n@oFp@@dJcARjD`O_Bk@gKpCaBU_BMqB{@Ho@oAKk@a@DMsBOBuAgW",
+   "approach": {
+    "station": "Sheepshead Bay",
+    "lat": 40.5869,
+    "lng": -73.95416,
+    "path": "kevvFlckbMd@oEZk@pGkEhB}@??Hi@tBeALIFoEJAGmF|BW?YRCIeN"
+   },
+   "pauses": [
+    {
+     "moment": "midi",
+     "name": "Roll N Roaster",
+     "address": "2901 Emmons Ave, Sheepshead Bay",
+     "note": "Une institution du quartier depuis les années 1970 : sandwichs de rôti, frites au fromage, ambiance diner.",
+     "lat": 40.58408,
+     "lng": -73.93965,
+     "after": 1,
+     "detour": 9
+    }
+   ],
+   "walkMinutes": 26,
+   "desc": "Une heure au bord de l'eau, loin des foules de Coney Island : les bateaux de pêche de Sheepshead Bay, la passerelle en bois d'Ocean Avenue, puis les rues tranquilles de Manhattan Beach et sa petite plage de quartier."
+  },
+  {
+   "id": "w89",
+   "zone": "Queens",
+   "title": "Richmond Hill, les maisons victoriennes du Queens",
+   "theme": "Architecture",
+   "duration": 60,
+   "area": "Richmond Hill",
+   "start": "Kew Gardens (LIRR) ou Kew Gardens–Union Tpke (lignes E et F), puis Lefferts Boulevard vers le sud",
+   "stops": [
+    {
+     "name": "Lefferts Boulevard",
+     "lat": 40.707,
+     "lng": -73.8318,
+     "note": "On longe Forest Park en descendant vers Richmond Hill."
+    },
+    {
+     "name": "84th Avenue et 118th Street",
+     "lat": 40.70415,
+     "lng": -73.83371,
+     "note": "Grandes maisons victoriennes à tourelles et vérandas, bâties vers 1900 quand Richmond Hill était une banlieue-jardin."
+    },
+    {
+     "name": "Church of the Resurrection",
+     "lat": 40.70258,
+     "lng": -73.83303,
+     "note": "Église épiscopale en pierre de 1874 et son petit cimetière, au coin de la 85th Avenue."
+    },
+    {
+     "name": "86th Avenue et 114th Street",
+     "lat": 40.69945,
+     "lng": -73.83542,
+     "note": "Encore des maisons en bois à pignons et porches, rue après rue."
+    },
+    {
+     "name": "84th Avenue et 115th Street",
+     "lat": 40.70342,
+     "lng": -73.83662,
+     "note": "Retour vers Forest Park par les plus belles façades du quartier."
+    }
+   ],
+   "audience": "habitue",
+   "route": "wqmwFpgsaMfAXhA?`BQd@Hp@p@~@tB\\Zx@Tl@If@bDxHiCjBhLN|A`MwEr@lDOF??CMcM|Eg@wCw@`COw@qEdB",
+   "approach": {
+    "station": "Kew Gardens-Union Tpke",
+    "lat": 40.71444,
+    "lng": -73.83101,
+    "path": "w`owFxbsaMt@oAn@mBlA~@~@cAbDiCJGHPpCwAfB{A`F`JBAFG??DJNQj@r@jAsA|ApCf@@~A`@tEdD"
+   },
+   "pauses": [
+    {
+     "moment": "matin",
+     "name": "Roast & Co",
+     "address": "82-60 Austin St, Kew Gardens",
+     "note": "Café de quartier près de la gare de Kew Gardens, pâtisseries et sandwichs.",
+     "lat": 40.70961,
+     "lng": -73.83038,
+     "after": 1,
+     "detour": 5
+    }
+   ],
+   "walkMinutes": 22,
+   "desc": "Une heure dans un Queens que personne ne connaît : les grandes maisons victoriennes en bois de Richmond Hill, à tourelles et vérandas, entre Forest Park et l'église de pierre de 1874."
+  },
+  {
+   "id": "w90",
+   "zone": "Bronx",
+   "title": "Le Jardin botanique de New York, dans le Bronx",
+   "theme": "Nature",
+   "duration": 120,
+   "area": "Bronx Park",
+   "start": "Botanical Garden (Metro-North, ligne Harlem, 20 min depuis Grand Central), en face de l'entrée Mosholu",
+   "stops": [
+    {
+     "name": "Enid A. Haupt Conservatory",
+     "lat": 40.86375,
+     "lng": -73.88216,
+     "note": "La grande serre victorienne de verre ; en décembre et janvier, le Holiday Train Show et ses trains miniatures."
+    },
+    {
+     "name": "LuEsther T. Mertz Library",
+     "lat": 40.86668,
+     "lng": -73.87877,
+     "note": "Bâtiment de 1901 qui abrite l'une des plus grandes bibliothèques botaniques du monde."
+    },
+    {
+     "name": "Rock Garden",
+     "lat": 40.86447,
+     "lng": -73.87782,
+     "note": "Jardin de rocaille et cascade, très beau au printemps."
+    },
+    {
+     "name": "Thain Family Forest",
+     "lat": 40.86441,
+     "lng": -73.87572,
+     "note": "Vingt hectares de forêt ancienne, le plus grand reste de la forêt d'origine de New York, au bord de la Bronx River."
+    },
+    {
+     "name": "Peggy Rockefeller Rose Garden",
+     "lat": 40.85911,
+     "lng": -73.87352,
+     "note": "La roseraie, en fleurs de juin à octobre."
+    }
+   ],
+   "season": "Hiver : Holiday Train Show sous la grande serre. Printemps : cerisiers, magnolias et orchidées. Entrée payante, horaires et tarifs sur nybg.org.",
+   "audience": "habitue",
+   "route": "eelxFdd}aM[XC\\sAhAS_@c@`@[]UPIZYAIw@o@y@KkAqAqDa@Nk@iACa@Ng@GWHGoBuFF_@IUHOFNb@KNLPb@FCF[Ik@\\]Ty@tAP|AdArACrAk@TWLa@m@m@B]o@c@W@c@Qu@F?y@y@qA@]z@Fl@[x@Q\\@^XlA\\`@f@~At@f@Qx@L^kCpAkBj@g@H_@XQrAJ`@gBc@k@EUFcATaAvAa@b@`@r@RhBSvALTW?QJEJwAKO",
+   "pauses": [
+    {
+     "moment": "midi",
+     "name": "Pine Tree Café",
+     "address": "Jardin botanique de New York, près de l'entrée principale",
+     "note": "Le café du jardin, sous les pins, près de l'entrée ; sandwichs, soupes et chocolat chaud.",
+     "lat": 40.86555,
+     "lng": -73.8813,
+     "after": 1
+    }
+   ],
+   "walkMinutes": 28,
+   "desc": "Deux heures dans l'un des plus beaux jardins du monde, à 20 minutes de Grand Central : la grande serre victorienne, la bibliothèque, le jardin de rocaille, la forêt d'origine de New York et la roseraie."
+  },
+  {
+   "id": "w91",
+   "zone": "Staten Island",
+   "title": "Historic Richmond Town, un village du XVIIIe siècle à Staten Island",
+   "theme": "Histoire",
+   "duration": 120,
+   "area": "Richmondtown",
+   "start": "Ferry de Staten Island (gratuit), puis bus S74 depuis St. George jusqu'à Richmond Road et St. Patrick's Place (40 min environ)",
+   "stops": [
+    {
+     "name": "Third County Courthouse",
+     "lat": 40.5708,
+     "lng": -74.1456,
+     "note": "Le tribunal de 1837, aujourd'hui centre d'accueil du village-musée."
+    },
+    {
+     "name": "Voorlezer's House",
+     "lat": 40.57137,
+     "lng": -74.14731,
+     "note": "Maison de bois de la fin du XVIIe siècle, considérée comme la plus ancienne école des États-Unis encore debout."
+    },
+    {
+     "name": "Church of St. Andrew",
+     "lat": 40.57296,
+     "lng": -74.14688,
+     "note": "Église anglicane fondée en 1708, avec son vieux cimetière."
+    },
+    {
+     "name": "Lake-Tysen House",
+     "lat": 40.5718,
+     "lng": -74.14574,
+     "note": "Ferme hollandaise du XVIIIe siècle, toits en croupe et jardin potager."
+    },
+    {
+     "name": "Jacques Marchais Museum of Tibetan Art",
+     "lat": 40.57635,
+     "lng": -74.13827,
+     "note": "En haut de Lighthouse Hill (15 min de montée) : un petit temple de pierre inspiré des monastères himalayens et son jardin."
+    }
+   ],
+   "season": "Décembre : visites aux chandelles et fêtes de Noël à l'ancienne. Entrée payante pour les intérieurs ; les rues du village se visitent librement.",
+   "audience": "habitue",
+   "route": "}}rvFrppcMEo@hBWZPuAlEiBy@uAtFoBq@uBy@c@O???NCnAB_BxChA`@eFHA?MK@??c@iHG@AQ??gKlAkAaRoANQIqDiGIPDbBa@|AMLOA]k@SDsCkQ",
+   "pauses": [
+    {
+     "moment": "gouter",
+     "name": "Egger's Ice Cream Parlor",
+     "address": "441 Clarke Ave, Staten Island",
+     "note": "Le glacier à l'ancienne de Staten Island, à deux pas du village : coupes, milk-shakes et bonbons.",
+     "lat": 40.57119,
+     "lng": -74.14588,
+     "after": 1
+    }
+   ],
+   "walkMinutes": 26,
+   "desc": "Une journée hors du temps à Staten Island : un village-musée de maisons du XVIIe au XIXe siècle, la plus ancienne école du pays, une église de 1708, puis un petit temple tibétain en haut de la colline. Ferry gratuit à l'aller."
   }
  ]
 }
