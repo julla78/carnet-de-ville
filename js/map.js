@@ -14,7 +14,7 @@ import * as L from "./vendor/leaflet.js";
 import { esc } from "./util.js";
 import { country, shownCode } from "./flags.js";
 import { drawZones, addLegend, CROWD_SVG } from "./zone-layer.js";
-import { isFav } from "./store.js";
+import { isFav, isWish } from "./store.js";
 
 const PROVIDERS = [
   {
@@ -32,13 +32,19 @@ const PROVIDERS = [
 const HOME = [40.7906, -73.9475]; // station 103 St (ligne 6), repère du quartier
 
 /** Pin en forme de cœur pour les favoris (couleur de la famille de rubriques sur la carte du carnet). */
-const HEART = (fill) => `<svg class="pin__heart" viewBox="0 0 32 30" width="30" height="28" aria-hidden="true"><path d="M16 28.5S2 20 2 10.2C2 5.6 5.5 2 9.8 2c2.7 0 4.9 1.4 6.2 3.5C17.3 3.4 19.5 2 22.2 2 26.5 2 30 5.6 30 10.2 30 20 16 28.5 16 28.5z" fill="${fill}" stroke="#1E1A1D" stroke-width="2.2" stroke-linejoin="round"/></svg>`;
+export const HEART = (fill, stroke = "#1E1A1D", w = 2.2) => `<svg class="pin__heart" viewBox="0 0 32 30" width="30" height="28" aria-hidden="true"><path d="M16 28.5S2 20 2 10.2C2 5.6 5.5 2 9.8 2c2.7 0 4.9 1.4 6.2 3.5C17.3 3.4 19.5 2 22.2 2 26.5 2 30 5.6 30 10.2 30 20 16 28.5 16 28.5z" fill="${fill}" stroke="${stroke}" stroke-width="${w}" stroke-linejoin="round"/></svg>`;
+/* v2.54 : envie = cœur bleu vide (contour épais), favori = cœur rouge plein. */
+const WISH_HEART = () => HEART("#FFFFFF", "#1D5FB4", 3.4);
 function heartIcon(fill = "#B3135F") {
   return L.divIcon({ className: "pin pin--fav", html: HEART(fill), iconSize: [30, 28], iconAnchor: [15, 27], popupAnchor: [0, -24] });
 }
 
+function wishIcon() {
+  return L.divIcon({ className: "pin pin--wish", html: WISH_HEART(), iconSize: [30, 28], iconAnchor: [15, 27], popupAnchor: [0, -24] });
+}
 function pinIcon(p) {
   if (isFav(p.id)) return heartIcon();
+  if (isWish(p.id)) return wishIcon();
   const c = country(shownCode(p.country));
   const fill = c ? c.stripe.find((x) => x.toUpperCase() !== "#FFFFFF") : "#B3135F";
   const crowd = p.crowd ? `<span class="pin__crowd" title="Lieu très fréquenté">${CROWD_SVG}</span>` : "";
@@ -140,7 +146,7 @@ export function renderMapView(el, list, onOpen, { aroundHome = false } = {}) {
     for (const x of p.pins || []) {
       pts.push([x.lat, x.lng]);
       const label = `<strong>${esc(p.name)}</strong>${x.label ? `<br>${esc(x.label)}` : ""}${p.cuisine ? `<br>${esc(p.cuisine)}` : ""}`;
-      L.marker([x.lat, x.lng], { icon: isFav(p.id) ? heartIcon() : pinIcon(p), title: p.name, zIndexOffset: isFav(p.id) ? 500 : 0 })
+      L.marker([x.lat, x.lng], { icon: pinIcon(p), title: p.name, zIndexOffset: isFav(p.id) ? 500 : isWish(p.id) ? 400 : 0 })
         .addTo(big)
         .bindPopup(`${label}<br><button class="btn btn--primary btn--small" data-open-map="${esc(p.id)}">Voir la fiche</button>`);
     }

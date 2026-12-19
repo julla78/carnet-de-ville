@@ -4,7 +4,7 @@
 import { hoodLabel } from "./hoods.js";
 import { GF, SHELTER, findPlace } from "./data.js";
 import { isOpenNow, nyClock } from "./hours.js";
-import { carnet, peek, entry, save, photos, isSafeImage, isFav, toggleFav, PRE_FAV } from "./store.js";
+import { carnet, peek, entry, save, photos, isSafeImage, isFav, toggleFav, isWish, toggleWish, applyRating, PRE_FAV } from "./store.js";
 import { addPhoto, removePhoto } from "./photos.js";
 import { esc, bullets, safeUrl, mapsUrl, shareText, toast } from "./util.js";
 import { openForm } from "./form.js";
@@ -34,8 +34,9 @@ function badges(p, mine) {
     p.access ? `<span class="badge badge--access">⚠ Chemin à lire</span>` : "",
     p.toConfirm && !p.isMine ? `<span class="badge badge--confirm">Infos à reconfirmer</span>` : "",
     p.isMine ? `<span class="badge badge--mine">Ajoutée par moi</span>` : "",
-    mine?.done ? `<span class="badge badge--done">✓ Déjà fait</span>` : "",
+    mine?.done ? `<span class="badge badge--done">✓ J'y suis allée</span>` : "",
     mine?.fav ? `<span class="badge badge--fav">♥ Favori</span>` : "",
+    mine?.wish ? `<span class="badge badge--wish">♡ Envie</span>` : "",
   ].join("");
 }
 
@@ -129,7 +130,10 @@ export async function openDetail(id, onChange) {
       <button class="sheet__close" data-close aria-label="Fermer">×</button>
       <span class="kicker">${kickerOf(p)} · ${esc(hoodLabel(p))}</span>
       <h2 id="sheet-title">${esc(p.name)}</h2>
-      <button class="btn btn--small fav-btn" data-act="fav" aria-pressed="${isFav(p.id)}">${isFav(p.id) ? "♥ Dans mes favoris" : "♡ Ajouter aux favoris"}</button>
+      <div class="hearts" role="group" aria-label="Mes cœurs">
+        <button class="btn btn--small wish-btn" data-act="wish" aria-pressed="${isWish(p.id)}">${isWish(p.id) ? "♡ Dans mes envies" : "♡ Envie de tester"}</button>
+        <button class="btn btn--small fav-btn" data-act="fav" aria-pressed="${isFav(p.id)}">${isFav(p.id) ? "♥ Dans mes favoris" : "♥ Favori"}</button>
+      </div>
       ${cuisineLine(p, true)}
       ${p.desc || p.about ? `<p class="sheet__desc">${esc(p.desc || p.about)}</p>` : ""}
       <div class="badges">${badges(p, mine)}</div>
@@ -150,6 +154,10 @@ export async function openDetail(id, onChange) {
           <button class="btn btn--primary btn--small" data-act="visit-open">✓ J'y suis allée</button>
           <form class="visit-form" hidden>
             <label>Quand <input type="date" name="date" value="${today()}" max="${today()}" required></label>
+            <fieldset class="visit-stars"><legend>Ma note (facultatif) : 4 ou 5 étoiles, et le lieu passe en favori ♥</legend>
+              <input type="hidden" name="stars" value="${mine.rating || 0}">
+              <span class="stars">${[1, 2, 3, 4, 5].map((n) => `<button type="button" class="star" data-vstar="${n}" aria-pressed="${n <= mine.rating}" aria-label="${n} étoile${n > 1 ? "s" : ""}">★</button>`).join("")}</span>
+            </fieldset>
             <label>Un mot pour m'en souvenir (facultatif) <input type="text" name="note" maxlength="300" placeholder="Avec qui, ce que j'ai pris, l'ambiance…"></label>
             <div class="btn-row"><button type="submit" class="btn btn--primary btn--small">Enregistrer</button>
               <button type="button" class="btn btn--ghost btn--small" data-act="visit-cancel">Annuler</button></div>
@@ -243,10 +251,20 @@ function bindDetail(p, mine, onChange) {
     if (!t) { if (ev.target === root) root.close(); return; } // clic sur le fond
     if (t.hasAttribute("data-close")) return root.close();
     if (t.dataset.near) { root.querySelector(".sheet__inner")?.scrollTo(0, 0); return openDetail(t.dataset.near, onChange); }
+    if (t.dataset.vstar) { // étoiles du formulaire « J'y suis allée » : rien n'est enregistré avant « Enregistrer »
+      const f = t.closest("form"), cur = Number(f.stars.value), n = Number(t.dataset.vstar);
+      f.stars.value = cur === n ? 0 : n;
+      f.querySelectorAll("[data-vstar]").forEach((b) => b.setAttribute("aria-pressed", Number(b.dataset.vstar) <= Number(f.stars.value)));
+      return;
+    }
     if (t.dataset.star) {
       const n = Number(t.dataset.star);
       mine.rating = mine.rating === n ? 0 : n; // re-cliquer la même étoile efface la note
-      save(); onChange(); return openDetail(p.id, onChange);
+      const wasFav = mine.fav;
+      applyRating(mine, mine.done || mine.visits.length > 0);
+      save(); onChange();
+      if (mine.fav && !wasFav) toast("4 étoiles ou plus : le lieu passe en favori ♥");
+      return openDetail(p.id, onChange);
     }
     if (t.dataset.delVisit != null) {
       mine.visits.splice(Number(t.dataset.delVisit), 1);
@@ -266,7 +284,10 @@ function bindDetail(p, mine, onChange) {
       case "visit-cancel": return openDetail(p.id, onChange);
       case "undone": mine.done = false; save(); onChange(); return openDetail(p.id, onChange);
       case "fav":
-        toast(toggleFav(p.id) ? "Ajouté aux favoris : un cœur sur toutes les cartes" : "Retiré des favoris");
+        toast(toggleFav(p.id) ? "Ajouté aux favoris : un cœur rouge sur toutes les cartes" : "Retiré des favoris");
+        onChange(); return openDetail(p.id, onChange);
+      case "wish":
+        toast(toggleWish(p.id) ? "Ajouté à mes envies : un cœur bleu sur toutes les cartes" : "Retiré de mes envies");
         onChange(); return openDetail(p.id, onChange);
       case "friend":
         toggleFriendPick(p.id); toast(isFriendPick(p.id) ? "Ajouté à la sélection amis" : "Retiré de la sélection amis");
@@ -292,7 +313,11 @@ function bindDetail(p, mine, onChange) {
     if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) { toast("Choisissez une date"); return; }
     mine.visits.push({ date, note: String(fd.get("note") || "").trim().slice(0, 300) });
     mine.done = true;
-    save(); onChange(); toast("Souvenir ajouté au carnet");
+    const r = Number(fd.get("stars") || 0);
+    if (r >= 1 && r <= 5) mine.rating = r;
+    applyRating(mine, true);
+    save(); onChange();
+    toast(mine.fav ? "Souvenir ajouté, et le lieu passe en favori ♥" : "Souvenir ajouté au carnet");
     openDetail(p.id, onChange);
   };
   root.querySelector("#note").oninput = (e) => { mine.note = e.target.value; save(); };

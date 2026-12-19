@@ -113,17 +113,15 @@ function panelHtml(id) {
   const inDays = ({ n }) => (n.sort - t0) / DAY;
   if (id === "week") {
     const evs = [...now, ...soon.filter((x) => inDays(x) <= 7)];
-    return `${evs.length ? `<h3 class="strip__title">À l'agenda cette semaine</h3><div class="strip" role="list">${evs.map(eventChip).join("")}</div>` : ""}${renderWeek()}`;
+    return `${evs.length ? `<div class="strip" role="list" aria-label="Événements de la semaine">${evs.map(eventChip).join("")}</div>` : ""}${renderWeek()}`;
   }
   if (id === "soon") {
     const evs = soon.filter((x) => inDays(x) > 7);
-    return `<h3 class="strip__title">Dans les semaines qui viennent</h3>
-      <div class="strip" role="list">${evs.slice(0, 6).map(eventChip).join("") || `<p class="hint">Rien d'annoncé dans les semaines qui viennent : l'agenda de l'année montre la suite.</p>`}</div>
+    return `<div class="strip" role="list" aria-label="Événements des semaines qui viennent">${evs.slice(0, 6).map(eventChip).join("") || `<p class="hint">Rien d'annoncé dans les semaines qui viennent : l'agenda de l'année montre la suite.</p>`}</div>
       `;
   }
   const { s, list } = seasonal();
-  return `<h3 class="strip__title">De saison · ${esc(s.toLowerCase())}</h3>
-    <div class="strip" role="list">${list.map((p) => `
+  return `<div class="strip" role="list" aria-label="De saison, ${esc(s.toLowerCase())}">${list.map((p) => `
       <button class="strip__item" role="listitem" data-open="${esc(p.id)}">
         <span class="strip__name">${esc(p.name)}</span>
         <span class="strip__meta">${p.country ? flagSvg(p.country, "flag flag--chip") : ""}${esc(p.cuisine || p.placeType || p.category)}</span>
@@ -139,9 +137,9 @@ export function renderShortcuts() {
     <section class="homeshort" aria-label="Raccourcis">
       <div class="envies__grid" role="tablist" aria-label="Que faire ?">
         ${SHORTCUTS.map(([id, t, sub, c]) => `<button class="envie envie--${c}" role="tab" id="hs-${id}" aria-controls="hs-panel" aria-selected="${id === agTab}" tabindex="${id === agTab ? 0 : -1}" data-agtab="${id}"><span class="envie__t">${esc(t)}</span><span class="envie__s">${esc(sub)}</span></button>`).join("")}
-        <button class="envie envie--indigo" data-jump="fam-visite"><span class="envie__t">J'ai de la visite</span><span class="envie__s">Programme, monuments, quartiers</span></button>
+        <button class="envie envie--indigo envie--go" data-jump="fam-visite"><span class="envie__t">J'ai de la visite <span aria-hidden="true">↗</span></span><span class="envie__s">Programme, monuments, quartiers</span></button>
       </div>
-      <div class="homeshort__panel" id="hs-panel" role="tabpanel" aria-labelledby="hs-${agTab}">${panelHtml(agTab)}</div>
+      <div class="homeshort__panel homeshort__panel--${(SHORTCUTS.find(([id]) => id === agTab) || SHORTCUTS[0])[3]}" id="hs-panel" role="tabpanel" aria-labelledby="hs-${agTab}">${panelHtml(agTab)}</div>
       <a class="btn agenda-all" href="#agenda">📅 Tout l'agenda de l'année <span aria-hidden="true">→</span></a>
     </section>`;
 }
@@ -154,6 +152,7 @@ function selectTab(root, id, focus) {
   });
   const panel = root.querySelector("#hs-panel");
   panel.setAttribute("aria-labelledby", `hs-${id}`);
+  panel.className = `homeshort__panel homeshort__panel--${SHORTCUTS.find(([x]) => x === id)[3]}`;
   panel.innerHTML = panelHtml(id);
   bindAgenda(root);
 }
