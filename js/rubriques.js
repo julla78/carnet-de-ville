@@ -61,8 +61,7 @@ export const RUBRIQUES = [
   { id: "anglais", fam: "vivre", title: "Anglais", english: true },
   { id: "rencontres", fam: "vivre", title: "Rencontres",
     groups: ["placeType", "zone", "country", "status"], match: (p) => cat(p, "Rencontres") || has(p, "Rencontres") },
-  { id: "actu", fam: "vivre", title: "L'actu en 3 minutes", guide: "actu", kw: "actualité actualités infos news politique présidentielle 2027 élection candidats france monde sciences débat" },
-  { id: "conversation", fam: "vivre", title: "L'art de la conversation", guide: "conversation", kw: "conversation small talk parler inconnus aborder relance questions compliment actualité newsletter sujets de conversation" },
+  { id: "conversation", fam: "vivre", title: "L'art de la conversation", guide: "conversation", kw: "conversation small talk parler inconnus aborder relance questions compliment actualité actualités infos news newsletter sujets de conversation clés de l'actu politique présidentielle 2027 élection candidats voter france monde sciences débat" },
   { id: "bien-etre", fam: "soin", title: "Bien-être",
     groups: PLACES, match: (p) => cat(p, "Spas & Piscines") || type(p, "Appli bon plan") },
   // v2.62 : la page Yoga quitte la barre du bas (remplacée par Ma boussole) et devient une rubrique de Soin.
@@ -101,7 +100,7 @@ for (const r of RUBRIQUES) {
 export const rubrique = (id) => RUBRIQUES.find((r) => r.id === id);
 
 /** v2.52 : rubriques fusionnées → où elles vivent maintenant (les vieux liens #r-<id> continuent de marcher). */
-export const MERGED = { "comedies-musicales": "spectacles", saisons: "dix-jours", "pour-amis": "dix-jours", "balades-archi": "quartiers" };
+export const MERGED = { actu: "conversation", "comedies-musicales": "spectacles", saisons: "dix-jours", "pour-amis": "dix-jours", "balades-archi": "quartiers" };
 
 /* ---------- Liste de l'accueil (v2.20) ----------
    Une famille = un bandeau de couleur ; une rubrique = une ligne lisible
@@ -133,8 +132,7 @@ const LOOK = {
   "bien-etre": ["💆‍♀️", "Massages, spas, bains, piscines"],
   beaute: ["💅", "Manucure, coiffure, épilation"],
   rencontres: ["🤝", "Amitiés, langues, lecture ; amour à part"],
-  actu: ["🗞️", "France, monde, présidentielle"],
-  conversation: ["🗣️", "Ce que dit la recherche, sujets du moment"],
+  conversation: ["🗣️", "Les clés de l'actu, ce que dit la recherche"],
   cours: ["🎨", "Course, boxe, danse, théâtre, art"],
   shopping: ["🛍️", "Friperies, librairies, déco"],
   "dix-jours": ["🗺️", "Coche, le guide se compose"],

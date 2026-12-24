@@ -1894,8 +1894,8 @@ button.badge.badge--reco { color: #8A5A00; }
 .actu__body { padding: 4px 18px 16px; }
 .actu__body h4 { margin: 14px 0 2px; font: 700 .95rem/1.3 var(--sans); color: var(--ac); }
 .actu__body p { margin: 0; font-size: .95rem; line-height: 1.5; }
-.actu__mot, .actu__parler { border-radius: 16px; padding: 12px 14px; margin-top: 14px; }
-.actu__mot { background: #FFE7DA; } .actu__parler { background: #E2F3EA; margin-top: 10px; }
+.actu__mot { border-radius: 16px; padding: 12px 14px; margin-top: 14px; }
+.actu__mot { background: #FFE7DA; }
 .actu__body .gtips__src { margin-top: 14px; font-size: .82rem; line-height: 1.7; }
 .actuquiz { background: #FFE7DA; border-radius: 28px 28px 28px 8px; padding: 18px; }
 .actuquiz h4 { font: 800 1.1rem/1.2 var(--serif); margin: 0 0 4px; }
@@ -1923,3 +1923,16 @@ button.badge.badge--reco { color: #8A5A00; }
 .actuvote summary::-webkit-details-marker { display: none; } .actuvote summary::after { content: "▾"; margin-left: auto; } .actuvote[open] summary::after { content: "▴"; }
 .actuvote ul { list-style: none; margin: 0; padding: 0 0 8px; } .actuvote li { padding: 10px 0; border-top: 1px solid #EFE4F4; font-size: .95rem; line-height: 1.45; }
 .actuvote p { margin: 2px 0; } .actuvote a { display: inline-block; padding: 8px 0; font-weight: 700; color: #5A1E7A; }
+
+/* Les clés de l'actu : sous-parties de l'onglet (2 x 2, pour ne pas ressembler aux onglets du dessus) */
+.actutabs { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin: 0 0 14px; padding: 6px; background: #FBE6EF; border-radius: 18px; }
+.actutabs button { min-height: 44px; border: 0; border-radius: 13px; background: transparent; color: var(--ink); font: 700 .92rem/1.2 var(--sans); }
+.actutabs button[aria-pressed="true"] { background: #fff; color: #B3135F; box-shadow: 0 1px 4px rgba(31,26,23,.18); }
+.actutabs .actu__flag { display: inline-block; vertical-align: -2px; box-shadow: 0 0 0 1px rgba(31,26,23,.25); }
+a.envie { text-decoration: none; }
+
+/* Accueil : « À venir » sur toute la largeur ; dedans, « Cette semaine » en couleur, puis « Ensuite » */
+.envies__grid--venir > :first-child { grid-column: 1 / -1; min-height: 76px; }
+.venir { padding: 10px 6px 0; }
+.venir--now { margin: 6px -4px 6px; padding: 12px 10px 8px; background: #FFE7CF; border-radius: 18px; }
+.venir__h { margin: 0; font: 800 1.1rem/1.2 var(--serif); letter-spacing: -.02em; }

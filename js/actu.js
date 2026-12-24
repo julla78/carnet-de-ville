@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Rubrique-guide « L'actu en 3 minutes » (famille Vivre ici).
+   « Les clés de l'actu » : onglet de « L'art de la conversation ».
    - Tout le texte est fixe : résumés réécrits, jamais de phrase ni de photo
      reprise d'un journal, et des liens vers les articles.
    - EDITION : chaque semaine, trois sujets en France et trois dans le monde
@@ -23,7 +23,6 @@ export const EDITION = {
       pourquoi: "C'est le dernier budget avant la présidentielle. Il vise un déficit de 5 % du PIB en 2027 : le pays dépensera encore nettement plus qu'il n'encaisse.",
       debat: "Le gouvernement veut réduire le déficit. La gauche juge que l'effort pèse sur ceux qu'il fallait épargner. Le RN n'a pas voté la censure, en invoquant le risque d'une crise financière.",
       mot: ["49.3", "Le gouvernement fait passer un texte sans vote. Les députés ne peuvent l'arrêter qu'en renversant le gouvernement."],
-      parler: "Le 49.3, tu trouves ça utile pour avancer, ou trop facile ?",
       src: [["https://www.ouest-france.fr/economie/budget-collectivites-etat/les-ultimes-motions-de-censures-contre-le-gouvernement-rejetees-a-lassemblee-le-budget-2027-est-desormais-definitivement-adopte-ddebbe10-fb00-11f1-a606-fb5dc38b9a4b", "Ouest-France"], ["https://www.boursorama.com/actualite-economique/actualites/budgets-2027-les-textes-avancent-a-l-assemblee-les-senateurs-echaudes-56cb9bf536a6429b2336696caef35537", "AFP via Boursorama, 16 déc."], ["https://lcp.fr/dossiers/budget-2027-440523", "LCP, dossier"]],
     },
     {
@@ -33,7 +32,6 @@ export const EDITION = {
       pourquoi: "Le 6 octobre, entre 250 000 personnes selon le gouvernement et 450 000 selon les syndicats ont défilé. L'école devient un sujet de la campagne présidentielle.",
       debat: "Le gouvernement dit avoir entendu les demandes. Des syndicats jugent les mesures insuffisantes, et dénoncent aussi les nombreuses gardes à vue de mineurs. Le Conseil d'État vient de rejeter leur recours sur ce point.",
       mot: ["Parcoursup", "Le site où les lycéens de terminale demandent leur place dans le supérieur. On lui reproche surtout d'être opaque et stressant."],
-      parler: "Comment choisir qui entre à l'université, si on remplace Parcoursup ?",
       src: [["https://www.letudiant.fr/lycee/controle-continu-places-dans-le-superieur-parcoursup-quelles-sont-les-dernieres-mesures-pour-les-lyceens.html", "L'Étudiant"], ["https://theconversation.com/manifestations-lyceennes-reponse-du-gouvernement-pourquoi-la-situation-est-inedite-et-imprevisible-293772", "The Conversation, analyse"], ["https://www.franceinfo.fr/societe/education/blocage-des-lycees/le-conseil-d-etat-rejette-un-recours-contre-les-placements-en-garde-a-vue-massifs-de-lyceens_8340746.html", "franceinfo"]],
     },
     {
@@ -43,7 +41,6 @@ export const EDITION = {
       pourquoi: "SFR compte environ 25 millions de clients. La France passerait de quatre grands opérateurs à trois, avec moins de concurrence.",
       debat: "Les acheteurs promettent un emploi aux 8 000 salariés. Reste la question des prix : avec un rival de moins, les forfaits pourraient augmenter. L'Autorité de la concurrence doit trancher.",
       mot: ["Autorité de la concurrence", "L'organisme indépendant qui peut refuser un rachat, ou poser des conditions, pour éviter que les prix montent."],
-      parler: "Trois opérateurs au lieu de quatre, tu penses que ça change quelque chose pour nous ?",
       src: [["https://siecledigital.fr/2026/12/21/rachat-de-sfr-orange-free-et-bouygues-telecom-saccordent-sur-un-montant-de-2035-milliards-deuros/", "Siècle Digital"], ["https://www.linformatique.org/rachat-sfr-signe-20-35-milliards-bouygues-free-orange-clients/", "L'Informatique"]],
     },
   ],
@@ -55,7 +52,6 @@ export const EDITION = {
       pourquoi: "C'est une première étape possible vers l'arrêt d'une guerre commencée en 2022. Les États-Unis ont servi d'intermédiaires.",
       debat: "Kiev se dit prêt à prolonger la trêve, mais doute que Moscou accepte. La Russie promet de la respecter si l'Ukraine fait de même. L'ONU demande un cessez-le-feu complet.",
       mot: ["Trêve", "Une pause courte, avec une date de fin. Un cessez-le-feu arrête les combats sans limite fixée ; seul un traité de paix met fin à la guerre."],
-      parler: "Une trêve de deux jours, ça peut vraiment mener à la paix ?",
       src: [["https://news.un.org/fr/story/2026/12/1160060", "ONU Info, 23 déc."], ["https://www.france24.com/fr/europe/20261222-en-direct-ukraine-russie-tirs-missiles-balistiques-russes-kiev-frappes-meurtrieres-zaporijjia", "France 24"], ["https://ouest-france.fr/europe/ukraine/guerre-en-ukraine-debut-de-la-treve-de-noel-macron-denonce-le-cynisme-russe-apres-des-bombardements-le-point-sur-la-nuit-95260408-ff18-11f1-941a-fad2d65d6924", "Ouest-France, 24 déc."]],
     },
     {
@@ -65,7 +61,6 @@ export const EDITION = {
       pourquoi: "L'île est à environ 150 km de la Floride, et la Chine promet de défendre ses intérêts. Une crise locale devient un bras de fer entre deux grandes puissances.",
       debat: "Washington dit viser le pouvoir cubain, pas la population. L'ONU, elle, alerte sur le manque d'eau et de médicaments pour les habitants.",
       mot: ["Blocus", "Empêcher les livraisons d'arriver. Un embargo, lui, interdit le commerce : celui des États-Unis contre Cuba date de 1962."],
-      parler: "Peut-on faire pression sur un gouvernement sans punir ses habitants ?",
       src: [["https://www.aljazeera.com/news/2026/12/22/china-warns-the-us-over-threats-to-cuba-what-can-it-do", "Al Jazeera, 22 déc., en anglais"], ["https://www.franceinfo.fr/monde/cuba/il-faut-qu-on-resiste-c-est-tout-cuba-un-pays-asphyxie-par-la-crise_8336844.html", "franceinfo"], ["https://en.wikipedia.org/wiki/2026_Cuban_crisis", "Wikipédia, en anglais"]],
     },
     {
@@ -75,7 +70,6 @@ export const EDITION = {
       pourquoi: "C'est l'un des cancers les plus difficiles à soigner. La revue Nature a placé le médecin qui a mené l'essai parmi les dix personnes de l'année en sciences.",
       debat: "Ce n'est pas une guérison : le traitement fait gagner du temps. Un autre essai teste s'il est utile dès le premier traitement, avec des résultats attendus en 2028.",
       mot: ["Médiane", "La valeur du milieu : une moitié des patients est au-dessus, l'autre en dessous."],
-      parler: "Quelle découverte de cette année t'a le plus surpris ?",
       src: [["https://www.vidal.fr/actualites/37861-a-l-asco-2026-un-accueil-tres-enthousiaste-des-resultats-positifs-du-daraxonrasib-dans-le-cancer-du-pancreas.html", "Vidal"], ["https://ascopost.com/articles/2026/06-june/daraxonrasib-nearly-doubles-survival-in-previously-treated-metastatic-pancreatic-cancer/", "ASCO Post, en anglais"], ["https://www.nature.com/immersive/d41586-026-03739-z/index.html", "Nature, en anglais"]],
     },
   ],
@@ -164,13 +158,13 @@ const drapeau = (c) => `<svg class="flag actu__flag" viewBox="0 0 30 20" aria-hi
 
 /** Accueil : le premier titre de France et du monde, sous la date. */
 export function renderActuHome(esc) {
-  const ligne = (part, s) => `<a class="actuhome__l" href="#r-actu" data-gopart="actu:${part}">${s.pays.map(drapeau).join("")}<span>${esc(s.t)}</span></a>`;
-  return `<section class="actuhome" aria-labelledby="actuhome-t"><h2 id="actuhome-t">L'actu en 3 minutes</h2>${ligne("france", EDITION.france[0])}${ligne("monde", EDITION.monde[0])}</section>`;
+  const ligne = (part, s) => `<a class="actuhome__l" href="#r-conversation" data-gopart="conversation:moment:${part}">${s.pays.map(drapeau).join("")}<span>${esc(s.t)}</span></a>`;
+  return `<section class="actuhome" aria-labelledby="actuhome-t"><h2 id="actuhome-t">Les clés de l'actu</h2>${ligne("france", EDITION.france[0])}${ligne("monde", EDITION.monde[0])}</section>`;
 }
 
 /** `h` = briques d'affichage de js/guides.js (évite un import circulaire). */
 export function actuParts(h) {
-  const { esc, PUB, rub } = h;
+  const { esc, PUB } = h;
   const src = (list) => list.map(([u, l]) => PUB(u, l)).join(", ");
 
   const drapeaux = (l) => l.map((c) => drapeau(c)).join("");
@@ -187,7 +181,6 @@ export function actuParts(h) {
         <h4>Pourquoi ça compte</h4><p>${esc(s.pourquoi)}</p>
         <h4>Ce qui fait débat</h4><p>${esc(s.debat)}</p>
         <div class="actu__mot"><strong>${esc(s.mot[0])}</strong><p>${esc(s.mot[1])}</p></div>
-        <div class="actu__parler"><strong>Pour en parler</strong><p>« ${esc(s.parler)} »</p></div>
         <p class="gtips__src">Lire plus : ${src(s.src)}</p>
       </div>
     </details>`;
@@ -227,7 +220,7 @@ export function actuParts(h) {
         <p class="gmore">Au jour le jour : ${PUB("https://www.rfi.fr/fr/", "RFI")}, ${PUB("https://www.france24.com/fr/", "France 24")}</p>`,
     },
     {
-      id: "presidentielle", label: "Présidentielle 2027",
+      id: "presidentielle", label: "🗳️ Présidentielle",
       html: () => {
         const d = new Date(), today = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
         const dates = PRESIDENTIELLE.dates.filter(([iso]) => iso >= today);
@@ -242,15 +235,36 @@ export function actuParts(h) {
         <div class="actuthemes">${PRESIDENTIELLE.themes.map((t) => `<button type="button" class="chip" data-actu-theme="${t.id}" aria-pressed="${t.id === theme}">${esc(t.t)}</button>`).join("")}</div>
         <div id="actu-idees">${idees()}</div>
         <div class="actuavis"><h3>Si on te demande ton avis</h3>${PRESIDENTIELLE.avis.map((a) => `<p>« ${esc(a)} »</p>`).join("")}</div>
-        <p class="gmore">Comparer les autres candidats, phrases d'origine à l'appui : ${PUB("https://www.civiqo.fr/presidentielle-2027/positions", "Civiqo")}, gratuit et sans inscription</p>
-        <p class="gmore">Pour la suite de l'échange : ${rub("conversation", "L'art de la conversation")}</p>`;
+        <p class="gmore">Comparer les autres candidats, phrases d'origine à l'appui : ${PUB("https://www.civiqo.fr/presidentielle-2027/positions", "Civiqo")}, gratuit et sans inscription</p>`;
       },
     },
   ];
 }
 
+/* Sous-partie ouverte dans l'onglet (le temps de la session). */
+let sous = "france";
+export function setActuPart(id) { sous = id; }
+/** L'onglet complet : France, Monde, Présidentielle, puis les parties ajoutées par la rubrique (New York). */
+export function actuTab(h, autres) {
+  const parts = [...actuParts(h), ...autres];
+  actuTab.parts = parts;
+  const cur = parts.find((p) => p.id === sous) || parts[0];
+  return `
+    <nav class="actutabs" aria-label="Les clés de l'actu">
+      ${parts.map((p) => `<button type="button" data-actu-part="${p.id}" aria-pressed="${p.id === cur.id}">${p.label}</button>`).join("")}
+    </nav>
+    <div id="actu-corps">${cur.html()}</div>`;
+}
+
 /** Clics propres à la rubrique ; vrai si le clic est traité. Aucune écriture dans le carnet. */
 export function onActuClick(e, root) {
+  const o = e.target.closest("[data-actu-part]");
+  if (o) {
+    sous = o.dataset.actuPart;
+    root.querySelectorAll("[data-actu-part]").forEach((b) => b.setAttribute("aria-pressed", b === o));
+    root.querySelector("#actu-corps").innerHTML = actuTab.parts.find((p) => p.id === sous).html();
+    return true;
+  }
   const t = e.target.closest("[data-actu-theme]");
   if (t) {
     theme = t.dataset.actuTheme;

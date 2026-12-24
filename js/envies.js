@@ -1,9 +1,8 @@
 /* ==========================================================================
    Accueil :
    - la date du jour à New York ;
-   - quatre raccourcis colorés : Cette semaine (agenda des 7 jours +
-     tous les événements des 7 jours, v2.65.1), À venir (agenda des semaines suivantes), De saison,
- ; la liste s'ouvre dessous, en colonne ;
+   - trois raccourcis colorés : À venir (cette semaine mise en valeur, puis la suite ; la liste s'ouvre
+     dessous, en colonne), Les clés de l'actu, Rubriques ;
    - la sélection « Amis de passage » (ouverte depuis « Faire visiter New York ») ;
    - le passeport de Mon Carnet.
    Retirés : Ce soir, Quel jour quelle heure (= Chercher), Autour de moi (= onglet Carte),
@@ -29,23 +28,6 @@ export function currentSeason(d = new Date()) {
   const m = d.getMonth();
   return m <= 1 || m === 11 ? "Hiver" : m <= 4 ? "Printemps" : m <= 7 ? "Été" : "Automne";
 }
-const SEASON_TYPES = {
-  Hiver: ["Musée & galerie", "Spa & piscine", "Café", "Librairie", "Théâtre & scène", "Théâtre immersif", "Boulangerie & pâtisserie", "Danse & musique live"],
-  Printemps: ["Parc & jardin", "Balade & itinéraire", "Friperie & vintage", "Marché & épicerie"],
-  Été: ["Plage", "Parc & jardin", "Balade & itinéraire", "Spa & piscine"],
-  Automne: ["Parc & jardin", "Balade & itinéraire", "Musée & galerie", "Café"],
-};
-function seasonal() {
-  const s = currentSeason();
-  const list = allPlaces().filter((p) => !p.isMine && !SKIP.has(p.placeType) && !(p.tags || []).includes("Pour les amis") &&
-    (p.seasons?.includes(s) || (!p.seasons?.length && SEASON_TYPES[s].includes(p.placeType))));
-  // D'abord les adresses vraiment saisonnières (champ seasons), puis les types de lieux de la saison.
-  const strict = list.filter((p) => p.seasons?.includes(s));
-  // v2.65.1 : plus de tirage au sort ni de mélange avec les simples
-  // types de lieux (musées, cafés…, 130 adresses) ; toutes les adresses vraiment de saison, par ordre alphabétique.
-  return { s, list: strict.sort((a, b) => a.name.localeCompare(b.name, "fr")) };
-}
-
 /* ---------- Date en haut de l'accueil (v2.20) : le jour à New York, rien d'autre. ---------- */
 export function renderIntro(d = new Date()) {
   let date;
@@ -105,44 +87,39 @@ function plan(id) {
 }
 
 /* ---------- Encadrés colorés de l'accueil ----------
-   Cette semaine, À venir, De saison : tous FERMÉS au départ ; toucher un encadré ouvre sa
-   liste juste en dessous (en colonne), le retoucher la referme. 4e encadré « Rubriques ↓ » :
+   À venir : FERMÉ au départ ; toucher l'encadré ouvre sa
+   liste juste en dessous (en colonne), le retoucher la referme. « Les clés de l'actu » ouvre l'onglet de la conversation. Encadré « Rubriques ↓ » :
    descend à la grille des rubriques. */
 let agTab = null;
 const DAY = 86400000;
-function panelHtml(id) {
+function panelHtml() {
   const { now, soon } = agendaLists();
   const t0 = new Date(); t0.setHours(12, 0, 0, 0);
   const inDays = ({ n }) => (n.sort - t0) / DAY;
-  if (id === "week") {
-    const evs = [...now, ...soon.filter((x) => inDays(x) <= 7)];
-    // v2.65.1 : tous les événements de la semaine, sans les « trois idées ».
-    return `<div class="strip" role="list" aria-label="Événements de la semaine">${evs.map(eventChip).join("") || `<p class="hint">Rien d'annoncé cette semaine : « À venir » montre la suite.</p>`}</div>`;
-  }
-  if (id === "soon") {
-    const evs = soon.filter((x) => inDays(x) > 7);
-    return `<div class="strip" role="list" aria-label="Événements des semaines qui viennent">${evs.map(eventChip).join("") || `<p class="hint">Rien d'annoncé dans les semaines qui viennent : l'agenda de l'année montre la suite.</p>`}</div>
-      `;
-  }
-  const { s, list } = seasonal();
-  return `<div class="strip" role="list" aria-label="De saison, ${esc(s.toLowerCase())}">${list.map((p) => `
-      <button class="strip__item" role="listitem" data-open="${esc(p.id)}">
-        <span class="strip__name">${esc(p.name)}</span>
-        <span class="strip__meta">${p.country ? flagSvg(p.country, "flag flag--chip") : ""}${esc(p.cuisine || p.placeType || p.category)}</span>
-      </button>`).join("")}</div>`;
+  const week = [...now, ...soon.filter((x) => inDays(x) <= 7)];
+  const later = soon.filter((x) => inDays(x) > 7);
+  const list = (evs, vide) => evs.map(eventChip).join("") || `<p class="hint">${vide}</p>`;
+  return `
+      <section class="venir venir--now" aria-labelledby="venir-now">
+        <h3 class="venir__h" id="venir-now">Cette semaine</h3>
+        <div class="strip" role="list" aria-labelledby="venir-now">${list(week, "Rien d'annoncé cette semaine.")}</div>
+      </section>
+      <section class="venir" aria-labelledby="venir-next">
+        <h3 class="venir__h" id="venir-next">Ensuite</h3>
+        <div class="strip" role="list" aria-labelledby="venir-next">${list(later, "Rien d'annoncé pour l'instant : l'agenda de l'année montre la suite.")}</div>
+      </section>`;
 }
 const SHORTCUTS = [
-  ["week", "Cette semaine", "Tout ce qui se passe", "marigold"],
-  ["soon", "À venir", "Les prochaines semaines", "hibiscus"],
-  ["season", "De saison", "Ce qui se vit maintenant", "jade"],
+  ["soon", "À venir", "Cette semaine, et la suite", "marigold"],
 ];
-const panelInner = () => (agTab ? `${panelHtml(agTab)}
+const panelInner = () => (agTab ? `${panelHtml()}
       <button type="button" class="linklike homeshort__up" data-part="homeshort">↑ Revenir aux encadrés</button>` : "");
 export function renderShortcuts() {
   return `
     <section class="homeshort ${agTab ? "is-open" : ""}" id="homeshort" aria-label="Raccourcis">
-      <div class="envies__grid">
+      <div class="envies__grid envies__grid--venir">
         ${SHORTCUTS.map(([id, t, sub, c]) => `<button class="envie envie--${c}" aria-expanded="${id === agTab}" aria-controls="hs-panel" data-agtab="${id}"><span class="envie__t">${esc(t)}</span><span class="envie__s">${esc(sub)}</span></button>`).join("")}
+        <a class="envie envie--jade" href="#r-conversation" data-gopart="conversation:moment"><span class="envie__t">Les clés de l'actu</span><span class="envie__s">France, monde, New York</span></a>
         <button class="envie envie--indigo envie--go" data-part="rublist-title"><span class="envie__t">Rubriques <span aria-hidden="true">↓</span></span><span class="envie__s">Toutes les rubriques, plus bas</span></button>
       </div>
       <div class="homeshort__panel ${agTab ? `homeshort__panel--${SHORTCUTS.find(([x]) => x === agTab)[3]}` : ""}" id="hs-panel" ${agTab ? "" : "hidden"}>${panelInner()}</div>
