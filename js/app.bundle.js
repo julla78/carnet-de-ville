@@ -19613,7 +19613,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
       return;
     }
     if (route === "accueil") {
-      main.innerHTML = `${renderNews()}${renderIntro()}${renderBoost()}${renderDayCard()}${renderShortcuts()}${renderTip()}${renderGrid()}`;
+      main.innerHTML = `${renderNews()}${renderIntro()}${renderBoost()}${renderShortcuts()}${renderTip()}${renderGrid()}${renderDayCard()}`;
       bindBoost(main);
       bindEnvies(main);
       bindNews(main, openEvent);

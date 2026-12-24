@@ -726,6 +726,7 @@ html:has(dialog[open]){overflow:hidden}
 .boost:has(.boost__body.is-empty) .btn-row{margin:0}
 /* Carte du jour compacte : titre discret, une phrase, retournement sur place. */
 .en-day{margin:0 0 6px}
+.rublist + .en-day{margin-top:28px}
 .en-day__title{margin:0 0 6px;font:800 .78rem/1.2 var(--sans);text-transform:uppercase;letter-spacing:.1em;color:#0B6E4F}
 .flip--compact{margin:0 0 8px}
 .flip--compact .flip__face{padding:12px 14px 12px}

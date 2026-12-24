@@ -2,7 +2,7 @@
    Point d'entrée : onglets, rubriques, rendu et navigation.
    - Barre du bas : Accueil · Chercher · Carte · Ma boussole (#r-boussole) · Mon Carnet (v2.62 ; #yoga = rubrique de Soin).
    - L'Agenda (#agenda) n'est plus un onglet : on l'ouvre depuis « Bientôt à New York » (Accueil).
-   - Accueil : Quoi de neuf, Boost, anglais du jour, 4 raccourcis (Cette semaine, À venir, De saison, J'ai de la visite), grille des rubriques.
+   - Accueil : Quoi de neuf, Boost, 4 raccourcis (Cette semaine, À venir, De saison, J'ai de la visite), grille des rubriques, anglais du jour.
    - Rubrique (#r-<id>) : rangée des rubriques collée en haut, puis la liste.
    Les rubriques se règlent dans js/rubriques.js.
    ========================================================================== */
@@ -126,8 +126,8 @@ function drawPage(route) {
   }
   if (route === "agenda") { main.innerHTML = renderAgendaPage(); bindAgendaPage(main); return; }
   if (route === "accueil") {
-    // v2.52 : Boost, l'anglais du jour, 4 raccourcis qui ouvrent leur liste, les rubriques.
-    main.innerHTML = `${renderNews()}${renderIntro()}${renderBoost()}${renderDayCard()}${renderShortcuts()}${renderTip()}${renderGrid()}`;
+    // Boost, 4 raccourcis qui ouvrent leur liste, les rubriques, puis l'anglais du jour tout en bas.
+    main.innerHTML = `${renderNews()}${renderIntro()}${renderBoost()}${renderShortcuts()}${renderTip()}${renderGrid()}${renderDayCard()}`;
     bindBoost(main);
     bindEnvies(main);
     bindNews(main, openEvent);
