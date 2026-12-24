@@ -96,9 +96,11 @@ const DAY = 86400000;
 /* « Autour de moi en direct » et « Demande à l'IA » : de simples liens, rien n'est transmis (ni position, ni référent). */
 const LIENS = {
   cartes: [
-    ["🚇", "Métro (MTA)", "Appli officielle : trains en temps réel, travaux", "https://apps.apple.com/us/app/id1297605670"],
-    ["📍", "Google Maps", "Tout ce qu'il y a autour, itinéraires", "https://www.google.com/maps/@?api=1&map_action=map"],
+    ["🚇", "Citymapper", "Trajets, métro et bus en direct", "https://citymapper.com/nyc"],
+    ["📍", "Google Maps", "Tout ce qu'il y a autour", "https://www.google.com/maps/@?api=1&map_action=map"],
     ["🍽️", "The Infatuation", "Appli gratuite : la carte des bons restos", "https://apps.apple.com/us/app/the-infatuation/id465685575"],
+    ["🗝️", "Atlas Obscura", "La carte des lieux insolites", "https://www.atlasobscura.com/things-to-do/new-york#map"],
+    ["📖", "Resy", "Réserver une table", "https://resy.com/cities/new-york-ny"],
   ],
   ia: [
     ["✨", "Gemini", "", "https://gemini.google.com/"],
@@ -131,7 +133,7 @@ function panelHtml(id) {
 }
 const SHORTCUTS = [
   ["soon", "À venir", "Cette semaine, et la suite", "marigold"],
-  ["cartes", "Autour de moi en direct", "Métro, carte, restos", "indigo"],
+  ["cartes", "Autour de moi en direct", "Trajets, restos, insolite", "indigo"],
   ["ia", "Demande à l'IA", "Gemini, Claude et d'autres", "hibiscus"],
 ];
 const tile = (x) => {
