@@ -644,6 +644,9 @@ const ACTU = actuParts({ rub, PUB, esc });
 const GUIDES = { actu: ACTU, dormir: DORMIR, lire: LIRE, boussole: BOUSSOLE_TOP, travail: TRAVAIL, conversation: CONVERSATION };
 const current = {}; // sous-partie ouverte, par rubrique (le temps de la session)
 
+/** Choisit la sous-partie à montrer avant d'ouvrir une rubrique (« actu:monde »). */
+export function openPart(ref) { const [g, p] = ref.split(":"); current[g] = p; }
+
 /* ---------- Rendu et événements ---------- */
 export function renderGuide(id) {
   const parts = GUIDES[id];

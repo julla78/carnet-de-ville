@@ -133,7 +133,7 @@ const LOOK = {
   "bien-etre": ["💆‍♀️", "Massages, spas, bains, piscines"],
   beaute: ["💅", "Manucure, coiffure, épilation"],
   rencontres: ["🤝", "Amitiés, langues, lecture ; amour à part"],
-  actu: ["🗞️", "L'essentiel de la semaine, la présidentielle"],
+  actu: ["🗞️", "France, monde, présidentielle"],
   conversation: ["🗣️", "Ce que dit la recherche, sujets du moment"],
   cours: ["🎨", "Course, boxe, danse, théâtre, art"],
   shopping: ["🛍️", "Friperies, librairies, déco"],
