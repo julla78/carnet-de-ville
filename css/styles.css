@@ -1931,8 +1931,10 @@ button.badge.badge--reco { color: #8A5A00; }
 .actutabs .actu__flag { display: inline-block; vertical-align: -2px; box-shadow: 0 0 0 1px rgba(31,26,23,.25); }
 a.envie { text-decoration: none; }
 
-/* Accueil : « À venir » sur toute la largeur ; dedans, « Cette semaine » en couleur, puis « Ensuite » */
-.envies__grid--venir > :first-child { grid-column: 1 / -1; min-height: 76px; }
+/* Accueil : « À venir » : « Cette semaine » en couleur, puis « Ensuite » */
 .venir { padding: 10px 6px 0; }
 .venir--now { margin: 6px -4px 6px; padding: 12px 10px 8px; background: #FFE7CF; border-radius: 18px; }
 .venir__h { margin: 0; font: 800 1.1rem/1.2 var(--serif); letter-spacing: -.02em; }
+.direct { display: flex; align-items: center; gap: 12px; box-sizing: border-box; color: var(--ink); text-decoration: none; }
+.direct__ic { font-size: 1.5rem; } .direct .strip__name { display: block; } .direct__s { display: block; margin-top: 4px; font-size: .85rem; line-height: 1.3; color: var(--ink-soft); }
+.direct__go { margin-left: auto; color: #B3135F; font-weight: 800; }

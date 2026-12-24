@@ -2485,7 +2485,17 @@
   }
   var agTab = null;
   var DAY = 864e5;
-  function panelHtml() {
+  var DIRECT = [
+    ["\u{1F687}", "M\xE9tro (MTA)", "L'appli officielle : trains en temps r\xE9el, travaux", "https://apps.apple.com/us/app/id1297605670"],
+    ["\u{1F4CD}", "Autour de moi", "Google Maps", "https://www.google.com/maps/@?api=1&map_action=map"],
+    ["\u{1F4AC}", "Demander \xE0 Claude", "claude.ai", "https://claude.ai/"]
+  ];
+  function directHtml() {
+    return `<div class="strip" role="list" aria-label="En direct">${DIRECT.map(([ic, t, sub, u]) => `
+        <div role="listitem"><a class="strip__item direct" href="${esc(u)}" target="_blank" rel="noopener noreferrer"><span class="direct__ic" aria-hidden="true">${ic}</span><span><span class="strip__name">${esc(t)}</span><span class="direct__s">${esc(sub)}</span></span><span class="direct__go" aria-hidden="true">\u2197</span></a></div>`).join("")}</div>`;
+  }
+  function panelHtml(id) {
+    if (id === "direct") return directHtml();
     const { now, soon } = agendaLists();
     const t0 = /* @__PURE__ */ new Date();
     t0.setHours(12, 0, 0, 0);
@@ -2504,17 +2514,23 @@
       </section>`;
   }
   var SHORTCUTS = [
-    ["soon", "\xC0 venir", "Cette semaine, et la suite", "marigold"]
+    ["soon", "\xC0 venir", "Cette semaine, et la suite", "marigold"],
+    ["direct", "En direct", "M\xE9tro, autour de moi, Claude", "hibiscus"]
   ];
-  var panelInner = () => agTab ? `${panelHtml()}
+  var tile = (x) => {
+    const [id, t, sub, c] = SHORTCUTS.find(([k]) => k === x);
+    return `<button class="envie envie--${c}" aria-expanded="${id === agTab}" aria-controls="hs-panel" data-agtab="${id}"><span class="envie__t">${esc(t)}</span><span class="envie__s">${esc(sub)}</span></button>`;
+  };
+  var panelInner = () => agTab ? `${panelHtml(agTab)}
       <button type="button" class="linklike homeshort__up" data-part="homeshort">\u2191 Revenir aux encadr\xE9s</button>` : "";
   function renderShortcuts() {
     return `
     <section class="homeshort ${agTab ? "is-open" : ""}" id="homeshort" aria-label="Raccourcis">
-      <div class="envies__grid envies__grid--venir">
-        ${SHORTCUTS.map(([id, t, sub, c]) => `<button class="envie envie--${c}" aria-expanded="${id === agTab}" aria-controls="hs-panel" data-agtab="${id}"><span class="envie__t">${esc(t)}</span><span class="envie__s">${esc(sub)}</span></button>`).join("")}
+      <div class="envies__grid">
+        ${tile("soon")}
         <a class="envie envie--jade" href="#r-conversation" data-gopart="conversation:moment"><span class="envie__t">Les cl\xE9s de l'actu</span><span class="envie__s">France, monde, New York</span></a>
         <button class="envie envie--indigo envie--go" data-part="rublist-title"><span class="envie__t">Rubriques <span aria-hidden="true">\u2193</span></span><span class="envie__s">Toutes les rubriques, plus bas</span></button>
+        ${tile("direct")}
       </div>
       <div class="homeshort__panel ${agTab ? `homeshort__panel--${SHORTCUTS.find(([x]) => x === agTab)[3]}` : ""}" id="hs-panel" ${agTab ? "" : "hidden"}>${panelInner()}</div>
       <a class="btn agenda-all" href="#agenda">\u{1F4C5} Tout l'agenda de l'ann\xE9e <span aria-hidden="true">\u2192</span></a>
@@ -13872,21 +13888,21 @@
       setOpacity(this._container, this.options.opacity);
       var now = +/* @__PURE__ */ new Date(), nextFrame = false, willPrune = false;
       for (var key in this._tiles) {
-        var tile = this._tiles[key];
-        if (!tile.current || !tile.loaded) {
+        var tile2 = this._tiles[key];
+        if (!tile2.current || !tile2.loaded) {
           continue;
         }
-        var fade2 = Math.min(1, (now - tile.loaded) / 200);
-        setOpacity(tile.el, fade2);
+        var fade2 = Math.min(1, (now - tile2.loaded) / 200);
+        setOpacity(tile2.el, fade2);
         if (fade2 < 1) {
           nextFrame = true;
         } else {
-          if (tile.active) {
+          if (tile2.active) {
             willPrune = true;
           } else {
-            this._onOpaqueTile(tile);
+            this._onOpaqueTile(tile2);
           }
-          tile.active = true;
+          tile2.active = true;
         }
       }
       if (willPrune && !this._noPrune) {
@@ -13947,20 +13963,20 @@
       if (!this._map) {
         return;
       }
-      var key, tile;
+      var key, tile2;
       var zoom2 = this._map.getZoom();
       if (zoom2 > this.options.maxZoom || zoom2 < this.options.minZoom) {
         this._removeAllTiles();
         return;
       }
       for (key in this._tiles) {
-        tile = this._tiles[key];
-        tile.retain = tile.current;
+        tile2 = this._tiles[key];
+        tile2.retain = tile2.current;
       }
       for (key in this._tiles) {
-        tile = this._tiles[key];
-        if (tile.current && !tile.active) {
-          var coords = tile.coords;
+        tile2 = this._tiles[key];
+        if (tile2.current && !tile2.active) {
+          var coords = tile2.coords;
           if (!this._retainParent(coords.x, coords.y, coords.z, coords.z - 5)) {
             this._retainChildren(coords.x, coords.y, coords.z, coords.z + 2);
           }
@@ -13997,12 +14013,12 @@
     _retainParent: function(x, y, z, minZoom) {
       var x2 = Math.floor(x / 2), y2 = Math.floor(y / 2), z2 = z - 1, coords2 = new Point(+x2, +y2);
       coords2.z = +z2;
-      var key = this._tileCoordsToKey(coords2), tile = this._tiles[key];
-      if (tile && tile.active) {
-        tile.retain = true;
+      var key = this._tileCoordsToKey(coords2), tile2 = this._tiles[key];
+      if (tile2 && tile2.active) {
+        tile2.retain = true;
         return true;
-      } else if (tile && tile.loaded) {
-        tile.retain = true;
+      } else if (tile2 && tile2.loaded) {
+        tile2.retain = true;
       }
       if (z2 > minZoom) {
         return this._retainParent(x2, y2, z2, minZoom);
@@ -14014,12 +14030,12 @@
         for (var j = 2 * y; j < 2 * y + 2; j++) {
           var coords = new Point(i, j);
           coords.z = z + 1;
-          var key = this._tileCoordsToKey(coords), tile = this._tiles[key];
-          if (tile && tile.active) {
-            tile.retain = true;
+          var key = this._tileCoordsToKey(coords), tile2 = this._tiles[key];
+          if (tile2 && tile2.active) {
+            tile2.retain = true;
             continue;
-          } else if (tile && tile.loaded) {
-            tile.retain = true;
+          } else if (tile2 && tile2.loaded) {
+            tile2.retain = true;
           }
           if (z + 1 < maxZoom) {
             this._retainChildren(i, j, z + 1, maxZoom);
@@ -14144,9 +14160,9 @@
           if (!this._isValidTile(coords)) {
             continue;
           }
-          var tile = this._tiles[this._tileCoordsToKey(coords)];
-          if (tile) {
-            tile.current = true;
+          var tile2 = this._tiles[this._tileCoordsToKey(coords)];
+          if (tile2) {
+            tile2.current = true;
           } else {
             queue.push(coords);
           }
@@ -14207,73 +14223,73 @@
       return coords;
     },
     _removeTile: function(key) {
-      var tile = this._tiles[key];
-      if (!tile) {
+      var tile2 = this._tiles[key];
+      if (!tile2) {
         return;
       }
-      remove(tile.el);
+      remove(tile2.el);
       delete this._tiles[key];
       this.fire("tileunload", {
-        tile: tile.el,
+        tile: tile2.el,
         coords: this._keyToTileCoords(key)
       });
     },
-    _initTile: function(tile) {
-      addClass(tile, "leaflet-tile");
+    _initTile: function(tile2) {
+      addClass(tile2, "leaflet-tile");
       var tileSize = this.getTileSize();
-      tile.style.width = tileSize.x + "px";
-      tile.style.height = tileSize.y + "px";
-      tile.onselectstart = falseFn;
-      tile.onmousemove = falseFn;
+      tile2.style.width = tileSize.x + "px";
+      tile2.style.height = tileSize.y + "px";
+      tile2.onselectstart = falseFn;
+      tile2.onmousemove = falseFn;
       if (Browser.ielt9 && this.options.opacity < 1) {
-        setOpacity(tile, this.options.opacity);
+        setOpacity(tile2, this.options.opacity);
       }
     },
     _addTile: function(coords, container) {
       var tilePos = this._getTilePos(coords), key = this._tileCoordsToKey(coords);
-      var tile = this.createTile(this._wrapCoords(coords), bind(this._tileReady, this, coords));
-      this._initTile(tile);
+      var tile2 = this.createTile(this._wrapCoords(coords), bind(this._tileReady, this, coords));
+      this._initTile(tile2);
       if (this.createTile.length < 2) {
-        requestAnimFrame(bind(this._tileReady, this, coords, null, tile));
+        requestAnimFrame(bind(this._tileReady, this, coords, null, tile2));
       }
-      setPosition(tile, tilePos);
+      setPosition(tile2, tilePos);
       this._tiles[key] = {
-        el: tile,
+        el: tile2,
         coords,
         current: true
       };
-      container.appendChild(tile);
+      container.appendChild(tile2);
       this.fire("tileloadstart", {
-        tile,
+        tile: tile2,
         coords
       });
     },
-    _tileReady: function(coords, err, tile) {
+    _tileReady: function(coords, err, tile2) {
       if (err) {
         this.fire("tileerror", {
           error: err,
-          tile,
+          tile: tile2,
           coords
         });
       }
       var key = this._tileCoordsToKey(coords);
-      tile = this._tiles[key];
-      if (!tile) {
+      tile2 = this._tiles[key];
+      if (!tile2) {
         return;
       }
-      tile.loaded = +/* @__PURE__ */ new Date();
+      tile2.loaded = +/* @__PURE__ */ new Date();
       if (this._map._fadeAnimated) {
-        setOpacity(tile.el, 0);
+        setOpacity(tile2.el, 0);
         cancelAnimFrame(this._fadeFrame);
         this._fadeFrame = requestAnimFrame(this._updateOpacity, this);
       } else {
-        tile.active = true;
+        tile2.active = true;
         this._pruneTiles();
       }
       if (!err) {
-        addClass(tile.el, "leaflet-tile-loaded");
+        addClass(tile2.el, "leaflet-tile-loaded");
         this.fire("tileload", {
-          tile: tile.el,
+          tile: tile2.el,
           coords
         });
       }
@@ -14397,18 +14413,18 @@
     // to return an `<img>` HTML element with the appropriate image URL given `coords`. The `done`
     // callback is called when the tile has been loaded.
     createTile: function(coords, done2) {
-      var tile = document.createElement("img");
-      on(tile, "load", bind(this._tileOnLoad, this, done2, tile));
-      on(tile, "error", bind(this._tileOnError, this, done2, tile));
+      var tile2 = document.createElement("img");
+      on(tile2, "load", bind(this._tileOnLoad, this, done2, tile2));
+      on(tile2, "error", bind(this._tileOnError, this, done2, tile2));
       if (this.options.crossOrigin || this.options.crossOrigin === "") {
-        tile.crossOrigin = this.options.crossOrigin === true ? "" : this.options.crossOrigin;
+        tile2.crossOrigin = this.options.crossOrigin === true ? "" : this.options.crossOrigin;
       }
       if (typeof this.options.referrerPolicy === "string") {
-        tile.referrerPolicy = this.options.referrerPolicy;
+        tile2.referrerPolicy = this.options.referrerPolicy;
       }
-      tile.alt = "";
-      tile.src = this.getTileUrl(coords);
-      return tile;
+      tile2.alt = "";
+      tile2.src = this.getTileUrl(coords);
+      return tile2;
     },
     // @section Extension methods
     // @uninheritable
@@ -14433,19 +14449,19 @@
       }
       return template(this._url, extend(data, this.options));
     },
-    _tileOnLoad: function(done2, tile) {
+    _tileOnLoad: function(done2, tile2) {
       if (Browser.ielt9) {
-        setTimeout(bind(done2, this, null, tile), 0);
+        setTimeout(bind(done2, this, null, tile2), 0);
       } else {
-        done2(null, tile);
+        done2(null, tile2);
       }
     },
-    _tileOnError: function(done2, tile, e) {
+    _tileOnError: function(done2, tile2, e) {
       var errorUrl = this.options.errorTileUrl;
-      if (errorUrl && tile.getAttribute("src") !== errorUrl) {
-        tile.src = errorUrl;
+      if (errorUrl && tile2.getAttribute("src") !== errorUrl) {
+        tile2.src = errorUrl;
       }
-      done2(e, tile);
+      done2(e, tile2);
     },
     _onTileRemove: function(e) {
       e.tile.onload = null;
@@ -14463,19 +14479,19 @@
     },
     // stops loading all tiles in the background layer
     _abortLoading: function() {
-      var i, tile;
+      var i, tile2;
       for (i in this._tiles) {
         if (this._tiles[i].coords.z !== this._tileZoom) {
-          tile = this._tiles[i].el;
-          tile.onload = falseFn;
-          tile.onerror = falseFn;
-          if (!tile.complete) {
-            tile.src = emptyImageUrl;
+          tile2 = this._tiles[i].el;
+          tile2.onload = falseFn;
+          tile2.onerror = falseFn;
+          if (!tile2.complete) {
+            tile2.src = emptyImageUrl;
             var coords = this._tiles[i].coords;
-            remove(tile);
+            remove(tile2);
             delete this._tiles[i];
             this.fire("tileabort", {
-              tile,
+              tile: tile2,
               coords
             });
           }
@@ -14483,18 +14499,18 @@
       }
     },
     _removeTile: function(key) {
-      var tile = this._tiles[key];
-      if (!tile) {
+      var tile2 = this._tiles[key];
+      if (!tile2) {
         return;
       }
-      tile.el.setAttribute("src", emptyImageUrl);
+      tile2.el.setAttribute("src", emptyImageUrl);
       return GridLayer.prototype._removeTile.call(this, key);
     },
-    _tileReady: function(coords, err, tile) {
-      if (!this._map || tile && tile.getAttribute("src") === emptyImageUrl) {
+    _tileReady: function(coords, err, tile2) {
+      if (!this._map || tile2 && tile2.getAttribute("src") === emptyImageUrl) {
         return;
       }
-      return GridLayer.prototype._tileReady.call(this, coords, err, tile);
+      return GridLayer.prototype._tileReady.call(this, coords, err, tile2);
     }
   });
   function tileLayer(url, options3) {

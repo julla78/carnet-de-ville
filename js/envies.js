@@ -1,8 +1,9 @@
 /* ==========================================================================
    Accueil :
    - la date du jour à New York ;
-   - trois raccourcis colorés : À venir (cette semaine mise en valeur, puis la suite ; la liste s'ouvre
-     dessous, en colonne), Les clés de l'actu, Rubriques ;
+   - quatre raccourcis colorés : À venir (cette semaine mise en valeur, puis la suite ; la liste s'ouvre
+     dessous, en colonne), Les clés de l'actu, Rubriques,
+     En direct (trois liens : métro, Google Maps, Claude) ;
    - la sélection « Amis de passage » (ouverte depuis « Faire visiter New York ») ;
    - le passeport de Mon Carnet.
    Retirés : Ce soir, Quel jour quelle heure (= Chercher), Autour de moi (= onglet Carte),
@@ -87,12 +88,23 @@ function plan(id) {
 }
 
 /* ---------- Encadrés colorés de l'accueil ----------
-   À venir : FERMÉ au départ ; toucher l'encadré ouvre sa
+   À venir, En direct : FERMÉS au départ ; toucher l'encadré ouvre sa
    liste juste en dessous (en colonne), le retoucher la referme. « Les clés de l'actu » ouvre l'onglet de la conversation. Encadré « Rubriques ↓ » :
    descend à la grille des rubriques. */
 let agTab = null;
 const DAY = 86400000;
-function panelHtml() {
+/* « En direct » : de simples liens, rien n'est transmis (ni position, ni référent). */
+const DIRECT = [
+  ["🚇", "Métro (MTA)", "L'appli officielle : trains en temps réel, travaux", "https://apps.apple.com/us/app/id1297605670"],
+  ["📍", "Autour de moi", "Google Maps", "https://www.google.com/maps/@?api=1&map_action=map"],
+  ["💬", "Demander à Claude", "claude.ai", "https://claude.ai/"],
+];
+function directHtml() {
+  return `<div class="strip" role="list" aria-label="En direct">${DIRECT.map(([ic, t, sub, u]) => `
+        <div role="listitem"><a class="strip__item direct" href="${esc(u)}" target="_blank" rel="noopener noreferrer"><span class="direct__ic" aria-hidden="true">${ic}</span><span><span class="strip__name">${esc(t)}</span><span class="direct__s">${esc(sub)}</span></span><span class="direct__go" aria-hidden="true">↗</span></a></div>`).join("")}</div>`;
+}
+function panelHtml(id) {
+  if (id === "direct") return directHtml();
   const { now, soon } = agendaLists();
   const t0 = new Date(); t0.setHours(12, 0, 0, 0);
   const inDays = ({ n }) => (n.sort - t0) / DAY;
@@ -111,16 +123,22 @@ function panelHtml() {
 }
 const SHORTCUTS = [
   ["soon", "À venir", "Cette semaine, et la suite", "marigold"],
+  ["direct", "En direct", "Métro, autour de moi, Claude", "hibiscus"],
 ];
-const panelInner = () => (agTab ? `${panelHtml()}
+const tile = (x) => {
+  const [id, t, sub, c] = SHORTCUTS.find(([k]) => k === x);
+  return `<button class="envie envie--${c}" aria-expanded="${id === agTab}" aria-controls="hs-panel" data-agtab="${id}"><span class="envie__t">${esc(t)}</span><span class="envie__s">${esc(sub)}</span></button>`;
+};
+const panelInner = () => (agTab ? `${panelHtml(agTab)}
       <button type="button" class="linklike homeshort__up" data-part="homeshort">↑ Revenir aux encadrés</button>` : "");
 export function renderShortcuts() {
   return `
     <section class="homeshort ${agTab ? "is-open" : ""}" id="homeshort" aria-label="Raccourcis">
-      <div class="envies__grid envies__grid--venir">
-        ${SHORTCUTS.map(([id, t, sub, c]) => `<button class="envie envie--${c}" aria-expanded="${id === agTab}" aria-controls="hs-panel" data-agtab="${id}"><span class="envie__t">${esc(t)}</span><span class="envie__s">${esc(sub)}</span></button>`).join("")}
+      <div class="envies__grid">
+        ${tile("soon")}
         <a class="envie envie--jade" href="#r-conversation" data-gopart="conversation:moment"><span class="envie__t">Les clés de l'actu</span><span class="envie__s">France, monde, New York</span></a>
         <button class="envie envie--indigo envie--go" data-part="rublist-title"><span class="envie__t">Rubriques <span aria-hidden="true">↓</span></span><span class="envie__s">Toutes les rubriques, plus bas</span></button>
+        ${tile("direct")}
       </div>
       <div class="homeshort__panel ${agTab ? `homeshort__panel--${SHORTCUTS.find(([x]) => x === agTab)[3]}` : ""}" id="hs-panel" ${agTab ? "" : "hidden"}>${panelInner()}</div>
       <a class="btn agenda-all" href="#agenda">📅 Tout l'agenda de l'année <span aria-hidden="true">→</span></a>
