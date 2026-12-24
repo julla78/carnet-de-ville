@@ -2334,7 +2334,7 @@
     "bien-etre": ["\u{1F486}\u200D\u2640\uFE0F", "Massages, spas, bains, piscines"],
     beaute: ["\u{1F485}", "Manucure, coiffure, \xE9pilation"],
     rencontres: ["\u{1F91D}", "Amiti\xE9s, langues, lecture ; amour \xE0 part"],
-    actu: ["\u{1F5DE}\uFE0F", "L'essentiel de la semaine, la pr\xE9sidentielle"],
+    actu: ["\u{1F5DE}\uFE0F", "France, monde, pr\xE9sidentielle"],
     conversation: ["\u{1F5E3}\uFE0F", "Ce que dit la recherche, sujets du moment"],
     cours: ["\u{1F3A8}", "Course, boxe, danse, th\xE9\xE2tre, art"],
     shopping: ["\u{1F6CD}\uFE0F", "Friperies, librairies, d\xE9co"],
@@ -3341,10 +3341,11 @@
   // js/actu.js
   var EDITION = {
     titre: "Semaine du 21 d\xE9cembre 2026",
-    sujets: [
+    france: [
       {
         tone: "hibiscus",
-        k: "France",
+        pays: ["FR"],
+        k: "Politique",
         t: "Le budget 2027 est adopt\xE9",
         s: "Le texte est pass\xE9 d\xE9finitivement le 18 d\xE9cembre, sans vote direct des d\xE9put\xE9s.",
         quoi: "Le Premier ministre, S\xE9bastien Lecornu, a utilis\xE9 l'article 49.3. La gauche a tent\xE9 de renverser le gouvernement, sans r\xE9unir assez de voix.",
@@ -3356,7 +3357,49 @@
       },
       {
         tone: "indigo",
-        k: "Monde",
+        pays: ["FR"],
+        k: "\xC9ducation",
+        t: "Les lyc\xE9ens ont obtenu des r\xE9ponses",
+        s: "Apr\xE8s un automne de blocages, le gouvernement promet plus de places apr\xE8s le bac, et de r\xE9former Parcoursup pour 2028.",
+        quoi: "Depuis septembre, des lyc\xE9ens protestent contre le manque de professeurs, les classes charg\xE9es et les b\xE2timents ab\xEEm\xE9s. Le 7 d\xE9cembre, le Premier ministre a annonc\xE9 60 000 places de plus dans le sup\xE9rieur et des classes de seconde limit\xE9es \xE0 28.",
+        pourquoi: "Le 6 octobre, entre 250 000 personnes selon le gouvernement et 450 000 selon les syndicats ont d\xE9fil\xE9. L'\xE9cole devient un sujet de la campagne pr\xE9sidentielle.",
+        debat: "Le gouvernement dit avoir entendu les demandes. Des syndicats jugent les mesures insuffisantes, et d\xE9noncent aussi les nombreuses gardes \xE0 vue de mineurs. Le Conseil d'\xC9tat vient de rejeter leur recours sur ce point.",
+        mot: ["Parcoursup", "Le site o\xF9 les lyc\xE9ens de terminale demandent leur place dans le sup\xE9rieur. On lui reproche surtout d'\xEAtre opaque et stressant."],
+        parler: "Comment choisir qui entre \xE0 l'universit\xE9, si on remplace Parcoursup ?",
+        src: [["https://www.letudiant.fr/lycee/controle-continu-places-dans-le-superieur-parcoursup-quelles-sont-les-dernieres-mesures-pour-les-lyceens.html", "L'\xC9tudiant"], ["https://theconversation.com/manifestations-lyceennes-reponse-du-gouvernement-pourquoi-la-situation-est-inedite-et-imprevisible-293772", "The Conversation, analyse"], ["https://www.franceinfo.fr/societe/education/blocage-des-lycees/le-conseil-d-etat-rejette-un-recours-contre-les-placements-en-garde-a-vue-massifs-de-lyceens_8340746.html", "franceinfo"]]
+      },
+      {
+        tone: "jade",
+        pays: ["FR"],
+        k: "\xC9conomie",
+        t: "SFR va \xEAtre partag\xE9 entre ses trois rivaux",
+        s: "Orange, Free et Bouygues Telecom ont sign\xE9 son rachat pour 20,35 milliards d'euros.",
+        quoi: "L'accord date du 19 d\xE9cembre. Bouygues prendrait environ 42 % de l'ensemble, Free 31 % et Orange 27 %. Rien ne change pour les abonn\xE9s avant la fin de 2027, au plus t\xF4t.",
+        pourquoi: "SFR compte environ 25 millions de clients. La France passerait de quatre grands op\xE9rateurs \xE0 trois, avec moins de concurrence.",
+        debat: "Les acheteurs promettent un emploi aux 8 000 salari\xE9s. Reste la question des prix : avec un rival de moins, les forfaits pourraient augmenter. L'Autorit\xE9 de la concurrence doit trancher.",
+        mot: ["Autorit\xE9 de la concurrence", "L'organisme ind\xE9pendant qui peut refuser un rachat, ou poser des conditions, pour \xE9viter que les prix montent."],
+        parler: "Trois op\xE9rateurs au lieu de quatre, tu penses que \xE7a change quelque chose pour nous ?",
+        src: [["https://siecledigital.fr/2026/12/21/rachat-de-sfr-orange-free-et-bouygues-telecom-saccordent-sur-un-montant-de-2035-milliards-deuros/", "Si\xE8cle Digital"], ["https://www.linformatique.org/rachat-sfr-signe-20-35-milliards-bouygues-free-orange-clients/", "L'Informatique"]]
+      }
+    ],
+    monde: [
+      {
+        tone: "hibiscus",
+        pays: ["UA", "RU"],
+        k: "Guerre",
+        t: "Une tr\xEAve de No\xEBl en Ukraine",
+        s: "La Russie et l'Ukraine ont accept\xE9 de suspendre les combats pendant 48 heures.",
+        quoi: "La tr\xEAve a commenc\xE9 le 23 d\xE9cembre au soir, quelques heures apr\xE8s des frappes russes meurtri\xE8res sur Kiev. Deux autres sont pr\xE9vues, au Nouvel An et pour le No\xEBl orthodoxe.",
+        pourquoi: "C'est une premi\xE8re \xE9tape possible vers l'arr\xEAt d'une guerre commenc\xE9e en 2022. Les \xC9tats-Unis ont servi d'interm\xE9diaires.",
+        debat: "Kiev se dit pr\xEAt \xE0 prolonger la tr\xEAve, mais doute que Moscou accepte. La Russie promet de la respecter si l'Ukraine fait de m\xEAme. L'ONU demande un cessez-le-feu complet.",
+        mot: ["Tr\xEAve", "Une pause courte, avec une date de fin. Un cessez-le-feu arr\xEAte les combats sans limite fix\xE9e ; seul un trait\xE9 de paix met fin \xE0 la guerre."],
+        parler: "Une tr\xEAve de deux jours, \xE7a peut vraiment mener \xE0 la paix ?",
+        src: [["https://news.un.org/fr/story/2026/12/1160060", "ONU Info, 23 d\xE9c."], ["https://www.france24.com/fr/europe/20261222-en-direct-ukraine-russie-tirs-missiles-balistiques-russes-kiev-frappes-meurtrieres-zaporijjia", "France 24"], ["https://ouest-france.fr/europe/ukraine/guerre-en-ukraine-debut-de-la-treve-de-noel-macron-denonce-le-cynisme-russe-apres-des-bombardements-le-point-sur-la-nuit-95260408-ff18-11f1-941a-fad2d65d6924", "Ouest-France, 24 d\xE9c."]]
+      },
+      {
+        tone: "indigo",
+        pays: ["CU", "US"],
+        k: "\xC9nergie",
         t: "Cuba, presque un an sans p\xE9trole",
         s: "Depuis janvier, les \xC9tats-Unis bloquent les livraisons de p\xE9trole vers l'\xEEle.",
         quoi: "Dans certaines r\xE9gions, le courant a \xE9t\xE9 coup\xE9 jusqu'\xE0 20 heures par jour. Washington vient d'ajouter des sanctions, dont deux contre des entreprises solaires li\xE9es \xE0 la Chine.",
@@ -3368,6 +3411,7 @@
       },
       {
         tone: "jade",
+        pays: ["US"],
         k: "Sciences",
         t: "Cancer du pancr\xE9as : un vrai progr\xE8s",
         s: "Un nouveau comprim\xE9 a presque doubl\xE9 la dur\xE9e de survie dans un grand essai.",
@@ -3455,16 +3499,22 @@
     ]
   };
   var theme = PRESIDENTIELLE.themes[0].id;
+  var drapeau = (c) => `<svg class="flag actu__flag" viewBox="0 0 30 20" aria-hidden="true">${country(c).svg}</svg>`;
+  function renderActuHome(esc3) {
+    const ligne = (part2, s) => `<a class="actuhome__l" href="#r-actu" data-gopart="actu:${part2}">${s.pays.map(drapeau).join("")}<span>${esc3(s.t)}</span></a>`;
+    return `<section class="actuhome" aria-labelledby="actuhome-t"><h2 id="actuhome-t">L'actu en 3 minutes</h2>${ligne("france", EDITION.france[0])}${ligne("monde", EDITION.monde[0])}</section>`;
+  }
   function actuParts(h) {
     const { esc: esc3, PUB: PUB2, rub: rub2 } = h;
     const src2 = (list2) => list2.map(([u, l]) => PUB2(u, l)).join(", ");
+    const drapeaux = (l) => l.map((c) => drapeau(c)).join("");
     const sujet = (s) => `
     <details class="actu actu--${s.tone}">
       <summary class="actu__top">
-        <span class="actu__k">${esc3(s.k)}</span>
+        <span class="actu__k">${drapeaux(s.pays)}<span>${esc3(s.pays.map((c) => country(c).name).join(", "))} \xB7 ${esc3(s.k)}</span></span>
         <span class="actu__t">${esc3(s.t)}</span>
         <span class="actu__s">${esc3(s.s)}</span>
-        <span class="actu__go">Comprendre en une minute</span>
+        <span class="actu__go">Comprendre</span>
       </summary>
       <div class="actu__body">
         <h4>Ce qui se passe</h4><p>${esc3(s.quoi)}</p>
@@ -3490,16 +3540,25 @@
     actuParts.idees = idees;
     return [
       {
-        id: "semaine",
-        label: "Cette semaine",
+        id: "france",
+        label: `${drapeau("FR")} France`,
         html: () => `
         <p class="actu__date">${esc3(EDITION.titre)}</p>
-        ${EDITION.sujets.map(sujet).join("")}
+        ${EDITION.france.map(sujet).join("")}
         <div class="actuquiz">
           <h4>${esc3(EDITION.quiz.q)}</h4>
           ${EDITION.quiz.r.map(([r], i) => `<button type="button" data-actu-quiz="${i}">${esc3(r)}</button>`).join("")}
           <p class="actuquiz__fb" role="status"></p>
-        </div>`
+        </div>
+        <p class="gmore">Au jour le jour : ${PUB2("https://www.franceinfo.fr/", "franceinfo")}, ${PUB2("https://www.20minutes.fr/", "20 Minutes")}</p>`
+      },
+      {
+        id: "monde",
+        label: "\u{1F30D} Monde",
+        html: () => `
+        <p class="actu__date">${esc3(EDITION.titre)}</p>
+        ${EDITION.monde.map(sujet).join("")}
+        <p class="gmore">Au jour le jour : ${PUB2("https://www.rfi.fr/fr/", "RFI")}, ${PUB2("https://www.france24.com/fr/", "France 24")}</p>`
       },
       {
         id: "presidentielle",
@@ -3513,6 +3572,7 @@
         <div class="actuthemes">${PRESIDENTIELLE.themes.map((t) => `<button type="button" class="chip" data-actu-theme="${t.id}" aria-pressed="${t.id === theme}">${esc3(t.t)}</button>`).join("")}</div>
         <div id="actu-idees">${idees()}</div>
         <div class="actuavis"><h3>Si on te demande ton avis</h3>${PRESIDENTIELLE.avis.map((a) => `<p>\xAB ${esc3(a)} \xBB</p>`).join("")}</div>
+        <p class="gmore">Comparer les autres candidats, phrases d'origine \xE0 l'appui : ${PUB2("https://www.civiqo.fr/presidentielle-2027/positions", "Civiqo")}, gratuit et sans inscription</p>
         <p class="gmore">Pour la suite de l'\xE9change : ${rub2("conversation", "L'art de la conversation")}</p>`;
         }
       }
@@ -6177,6 +6237,10 @@
   var ACTU = actuParts({ rub, PUB, esc });
   var GUIDES = { actu: ACTU, dormir: DORMIR, lire: LIRE, boussole: BOUSSOLE_TOP, travail: TRAVAIL, conversation: CONVERSATION };
   var current = {};
+  function openPart(ref2) {
+    const [g, p] = ref2.split(":");
+    current[g] = p;
+  }
   function renderGuide(id) {
     const parts = GUIDES[id];
     if (!parts) return "";
@@ -19613,7 +19677,8 @@ Ce qui n'y figure pas sera perdu.`)) return;
       return;
     }
     if (route === "accueil") {
-      main.innerHTML = `${renderNews()}${renderIntro()}${renderBoost()}${renderDayCard()}${renderShortcuts()}${renderTip()}${renderGrid()}`;
+      main.innerHTML = `${renderNews()}${renderIntro()}${renderActuHome(esc)}${renderBoost()}${renderDayCard()}${renderShortcuts()}${renderTip()}${renderGrid()}`;
+      main.querySelectorAll("[data-gopart]").forEach((a) => a.addEventListener("click", () => openPart(a.dataset.gopart)));
       bindBoost(main);
       bindEnvies(main);
       bindNews(main, openEvent);

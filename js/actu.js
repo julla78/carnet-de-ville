@@ -2,7 +2,8 @@
    Rubrique-guide « L'actu en 3 minutes » (famille Vivre ici).
    - Tout le texte est fixe : résumés réécrits, jamais de phrase ni de photo
      reprise d'un journal, et des liens vers les articles.
-   - EDITION : trois sujets par semaine (France, Monde, Sciences).
+   - EDITION : chaque semaine, trois sujets en France et trois dans le monde
+     (le dernier est une avancée en sciences), chacun avec le drapeau du pays.
      À RENOUVELER à chaque mise à jour hebdomadaire : mode d'emploi et règles
      de neutralité dans les outils
    - PRESIDENTIELLE : positions des candidats, montrées avant les noms.
@@ -10,11 +11,13 @@
      ici n'est enregistré, ni dans le carnet ni ailleurs.
    ========================================================================== */
 
+import { country } from "./flags.js";
+
 export const EDITION = {
   titre: "Semaine du 21 décembre 2026",
-  sujets: [
+  france: [
     {
-      tone: "hibiscus", k: "France", t: "Le budget 2027 est adopté",
+      tone: "hibiscus", pays: ["FR"], k: "Politique", t: "Le budget 2027 est adopté",
       s: "Le texte est passé définitivement le 18 décembre, sans vote direct des députés.",
       quoi: "Le Premier ministre, Sébastien Lecornu, a utilisé l'article 49.3. La gauche a tenté de renverser le gouvernement, sans réunir assez de voix.",
       pourquoi: "C'est le dernier budget avant la présidentielle. Il vise un déficit de 5 % du PIB en 2027 : le pays dépensera encore nettement plus qu'il n'encaisse.",
@@ -24,7 +27,39 @@ export const EDITION = {
       src: [["https://www.ouest-france.fr/economie/budget-collectivites-etat/les-ultimes-motions-de-censures-contre-le-gouvernement-rejetees-a-lassemblee-le-budget-2027-est-desormais-definitivement-adopte-ddebbe10-fb00-11f1-a606-fb5dc38b9a4b", "Ouest-France"], ["https://www.boursorama.com/actualite-economique/actualites/budgets-2027-les-textes-avancent-a-l-assemblee-les-senateurs-echaudes-56cb9bf536a6429b2336696caef35537", "AFP via Boursorama, 16 déc."], ["https://lcp.fr/dossiers/budget-2027-440523", "LCP, dossier"]],
     },
     {
-      tone: "indigo", k: "Monde", t: "Cuba, presque un an sans pétrole",
+      tone: "indigo", pays: ["FR"], k: "Éducation", t: "Les lycéens ont obtenu des réponses",
+      s: "Après un automne de blocages, le gouvernement promet plus de places après le bac, et de réformer Parcoursup pour 2028.",
+      quoi: "Depuis septembre, des lycéens protestent contre le manque de professeurs, les classes chargées et les bâtiments abîmés. Le 7 décembre, le Premier ministre a annoncé 60 000 places de plus dans le supérieur et des classes de seconde limitées à 28.",
+      pourquoi: "Le 6 octobre, entre 250 000 personnes selon le gouvernement et 450 000 selon les syndicats ont défilé. L'école devient un sujet de la campagne présidentielle.",
+      debat: "Le gouvernement dit avoir entendu les demandes. Des syndicats jugent les mesures insuffisantes, et dénoncent aussi les nombreuses gardes à vue de mineurs. Le Conseil d'État vient de rejeter leur recours sur ce point.",
+      mot: ["Parcoursup", "Le site où les lycéens de terminale demandent leur place dans le supérieur. On lui reproche surtout d'être opaque et stressant."],
+      parler: "Comment choisir qui entre à l'université, si on remplace Parcoursup ?",
+      src: [["https://www.letudiant.fr/lycee/controle-continu-places-dans-le-superieur-parcoursup-quelles-sont-les-dernieres-mesures-pour-les-lyceens.html", "L'Étudiant"], ["https://theconversation.com/manifestations-lyceennes-reponse-du-gouvernement-pourquoi-la-situation-est-inedite-et-imprevisible-293772", "The Conversation, analyse"], ["https://www.franceinfo.fr/societe/education/blocage-des-lycees/le-conseil-d-etat-rejette-un-recours-contre-les-placements-en-garde-a-vue-massifs-de-lyceens_8340746.html", "franceinfo"]],
+    },
+    {
+      tone: "jade", pays: ["FR"], k: "Économie", t: "SFR va être partagé entre ses trois rivaux",
+      s: "Orange, Free et Bouygues Telecom ont signé son rachat pour 20,35 milliards d'euros.",
+      quoi: "L'accord date du 19 décembre. Bouygues prendrait environ 42 % de l'ensemble, Free 31 % et Orange 27 %. Rien ne change pour les abonnés avant la fin de 2027, au plus tôt.",
+      pourquoi: "SFR compte environ 25 millions de clients. La France passerait de quatre grands opérateurs à trois, avec moins de concurrence.",
+      debat: "Les acheteurs promettent un emploi aux 8 000 salariés. Reste la question des prix : avec un rival de moins, les forfaits pourraient augmenter. L'Autorité de la concurrence doit trancher.",
+      mot: ["Autorité de la concurrence", "L'organisme indépendant qui peut refuser un rachat, ou poser des conditions, pour éviter que les prix montent."],
+      parler: "Trois opérateurs au lieu de quatre, tu penses que ça change quelque chose pour nous ?",
+      src: [["https://siecledigital.fr/2026/12/21/rachat-de-sfr-orange-free-et-bouygues-telecom-saccordent-sur-un-montant-de-2035-milliards-deuros/", "Siècle Digital"], ["https://www.linformatique.org/rachat-sfr-signe-20-35-milliards-bouygues-free-orange-clients/", "L'Informatique"]],
+    },
+  ],
+  monde: [
+    {
+      tone: "hibiscus", pays: ["UA", "RU"], k: "Guerre", t: "Une trêve de Noël en Ukraine",
+      s: "La Russie et l'Ukraine ont accepté de suspendre les combats pendant 48 heures.",
+      quoi: "La trêve a commencé le 23 décembre au soir, quelques heures après des frappes russes meurtrières sur Kiev. Deux autres sont prévues, au Nouvel An et pour le Noël orthodoxe.",
+      pourquoi: "C'est une première étape possible vers l'arrêt d'une guerre commencée en 2022. Les États-Unis ont servi d'intermédiaires.",
+      debat: "Kiev se dit prêt à prolonger la trêve, mais doute que Moscou accepte. La Russie promet de la respecter si l'Ukraine fait de même. L'ONU demande un cessez-le-feu complet.",
+      mot: ["Trêve", "Une pause courte, avec une date de fin. Un cessez-le-feu arrête les combats sans limite fixée ; seul un traité de paix met fin à la guerre."],
+      parler: "Une trêve de deux jours, ça peut vraiment mener à la paix ?",
+      src: [["https://news.un.org/fr/story/2026/12/1160060", "ONU Info, 23 déc."], ["https://www.france24.com/fr/europe/20261222-en-direct-ukraine-russie-tirs-missiles-balistiques-russes-kiev-frappes-meurtrieres-zaporijjia", "France 24"], ["https://ouest-france.fr/europe/ukraine/guerre-en-ukraine-debut-de-la-treve-de-noel-macron-denonce-le-cynisme-russe-apres-des-bombardements-le-point-sur-la-nuit-95260408-ff18-11f1-941a-fad2d65d6924", "Ouest-France, 24 déc."]],
+    },
+    {
+      tone: "indigo", pays: ["CU", "US"], k: "Énergie", t: "Cuba, presque un an sans pétrole",
       s: "Depuis janvier, les États-Unis bloquent les livraisons de pétrole vers l'île.",
       quoi: "Dans certaines régions, le courant a été coupé jusqu'à 20 heures par jour. Washington vient d'ajouter des sanctions, dont deux contre des entreprises solaires liées à la Chine.",
       pourquoi: "L'île est à environ 150 km de la Floride, et la Chine promet de défendre ses intérêts. Une crise locale devient un bras de fer entre deux grandes puissances.",
@@ -34,7 +69,7 @@ export const EDITION = {
       src: [["https://www.aljazeera.com/news/2026/12/22/china-warns-the-us-over-threats-to-cuba-what-can-it-do", "Al Jazeera, 22 déc., en anglais"], ["https://www.franceinfo.fr/monde/cuba/il-faut-qu-on-resiste-c-est-tout-cuba-un-pays-asphyxie-par-la-crise_8336844.html", "franceinfo"], ["https://en.wikipedia.org/wiki/2026_Cuban_crisis", "Wikipédia, en anglais"]],
     },
     {
-      tone: "jade", k: "Sciences", t: "Cancer du pancréas : un vrai progrès",
+      tone: "jade", pays: ["US"], k: "Sciences", t: "Cancer du pancréas : un vrai progrès",
       s: "Un nouveau comprimé a presque doublé la durée de survie dans un grand essai.",
       quoi: "Avec le daraxonrasib, la moitié des patients ont vécu plus de 13 mois, contre moins de 7 avec la chimiothérapie. Leur cancer était avancé et déjà traité une première fois.",
       pourquoi: "C'est l'un des cancers les plus difficiles à soigner. La revue Nature a placé le médecin qui a mené l'essai parmi les dix personnes de l'année en sciences.",
@@ -114,18 +149,28 @@ export const PRESIDENTIELLE = {
 
 let theme = PRESIDENTIELLE.themes[0].id; // thème affiché, le temps de la session
 
+/** Drapeau d'un pays de l'actualité (États-Unis compris, contrairement aux fiches). */
+const drapeau = (c) => `<svg class="flag actu__flag" viewBox="0 0 30 20" aria-hidden="true">${country(c).svg}</svg>`;
+
+/** Accueil : le premier titre de France et du monde, sous la date. */
+export function renderActuHome(esc) {
+  const ligne = (part, s) => `<a class="actuhome__l" href="#r-actu" data-gopart="actu:${part}">${s.pays.map(drapeau).join("")}<span>${esc(s.t)}</span></a>`;
+  return `<section class="actuhome" aria-labelledby="actuhome-t"><h2 id="actuhome-t">L'actu en 3 minutes</h2>${ligne("france", EDITION.france[0])}${ligne("monde", EDITION.monde[0])}</section>`;
+}
+
 /** `h` = briques d'affichage de js/guides.js (évite un import circulaire). */
 export function actuParts(h) {
   const { esc, PUB, rub } = h;
   const src = (list) => list.map(([u, l]) => PUB(u, l)).join(", ");
 
+  const drapeaux = (l) => l.map((c) => drapeau(c)).join("");
   const sujet = (s) => `
     <details class="actu actu--${s.tone}">
       <summary class="actu__top">
-        <span class="actu__k">${esc(s.k)}</span>
+        <span class="actu__k">${drapeaux(s.pays)}<span>${esc(s.pays.map((c) => country(c).name).join(", "))} · ${esc(s.k)}</span></span>
         <span class="actu__t">${esc(s.t)}</span>
         <span class="actu__s">${esc(s.s)}</span>
-        <span class="actu__go">Comprendre en une minute</span>
+        <span class="actu__go">Comprendre</span>
       </summary>
       <div class="actu__body">
         <h4>Ce qui se passe</h4><p>${esc(s.quoi)}</p>
@@ -153,15 +198,23 @@ export function actuParts(h) {
 
   return [
     {
-      id: "semaine", label: "Cette semaine",
+      id: "france", label: `${drapeau("FR")} France`,
       html: () => `
         <p class="actu__date">${esc(EDITION.titre)}</p>
-        ${EDITION.sujets.map(sujet).join("")}
+        ${EDITION.france.map(sujet).join("")}
         <div class="actuquiz">
           <h4>${esc(EDITION.quiz.q)}</h4>
           ${EDITION.quiz.r.map(([r], i) => `<button type="button" data-actu-quiz="${i}">${esc(r)}</button>`).join("")}
           <p class="actuquiz__fb" role="status"></p>
-        </div>`,
+        </div>
+        <p class="gmore">Au jour le jour : ${PUB("https://www.franceinfo.fr/", "franceinfo")}, ${PUB("https://www.20minutes.fr/", "20 Minutes")}</p>`,
+    },
+    {
+      id: "monde", label: "🌍 Monde",
+      html: () => `
+        <p class="actu__date">${esc(EDITION.titre)}</p>
+        ${EDITION.monde.map(sujet).join("")}
+        <p class="gmore">Au jour le jour : ${PUB("https://www.rfi.fr/fr/", "RFI")}, ${PUB("https://www.france24.com/fr/", "France 24")}</p>`,
     },
     {
       id: "presidentielle", label: "Présidentielle 2027",
@@ -174,6 +227,7 @@ export function actuParts(h) {
         <div class="actuthemes">${PRESIDENTIELLE.themes.map((t) => `<button type="button" class="chip" data-actu-theme="${t.id}" aria-pressed="${t.id === theme}">${esc(t.t)}</button>`).join("")}</div>
         <div id="actu-idees">${idees()}</div>
         <div class="actuavis"><h3>Si on te demande ton avis</h3>${PRESIDENTIELLE.avis.map((a) => `<p>« ${esc(a)} »</p>`).join("")}</div>
+        <p class="gmore">Comparer les autres candidats, phrases d'origine à l'appui : ${PUB("https://www.civiqo.fr/presidentielle-2027/positions", "Civiqo")}, gratuit et sans inscription</p>
         <p class="gmore">Pour la suite de l'échange : ${rub("conversation", "L'art de la conversation")}</p>`;
       },
     },

@@ -11,7 +11,8 @@ import { loadReference, allPlaces, ref } from "./data.js";
 import { initialFilters, applyFilters, renderFilters, renderResultsBar, renderCarteBar } from "./filters.js";
 import { extrasFor, walkCard, eventCard } from "./extras.js";
 import { renderFilmSites } from "./films.js";
-import { renderGuide, bindGuide } from "./guides.js";
+import { renderGuide, bindGuide, openPart } from "./guides.js";
+import { renderActuHome } from "./actu.js";
 import { renderCards, openDetail, hydrateThumbs } from "./cards.js";
 import { openForm } from "./form.js";
 import { renderBoost, bindBoost } from "./quotes.js";
@@ -127,7 +128,8 @@ function drawPage(route) {
   if (route === "agenda") { main.innerHTML = renderAgendaPage(); bindAgendaPage(main); return; }
   if (route === "accueil") {
     // v2.52 : Boost, l'anglais du jour, 4 raccourcis qui ouvrent leur liste, les rubriques.
-    main.innerHTML = `${renderNews()}${renderIntro()}${renderBoost()}${renderDayCard()}${renderShortcuts()}${renderTip()}${renderGrid()}`;
+    main.innerHTML = `${renderNews()}${renderIntro()}${renderActuHome(esc)}${renderBoost()}${renderDayCard()}${renderShortcuts()}${renderTip()}${renderGrid()}`;
+    main.querySelectorAll("[data-gopart]").forEach((a) => a.addEventListener("click", () => openPart(a.dataset.gopart)));
     bindBoost(main);
     bindEnvies(main);
     bindNews(main, openEvent);
