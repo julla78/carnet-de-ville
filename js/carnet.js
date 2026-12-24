@@ -172,7 +172,7 @@ export async function checkQuota() {
 
 /* ---------- Export / import ---------- */
 export async function exportBackup() {
-  askPersistence(); // geste de l'utilisatrice : bon moment pour redemander au navigateur de garder le carnet
+  askPersistence(); // geste volontaire : bon moment pour redemander au navigateur de garder le carnet
   const payload = {
     app: "i-love-ny",
     format: 1,

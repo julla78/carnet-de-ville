@@ -1,6 +1,6 @@
 /* ==========================================================================
    « Ouvert maintenant » : lit les horaires structurés (openHours, calculés
-   par tools/practical.py à partir du texte des horaires) à l'heure de New York.
+   par les outils à partir du texte des horaires) à l'heure de New York.
    ========================================================================== */
 
 /** Jour (0 = lundi) et minute de la journée, à l'heure de New York. */

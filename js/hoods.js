@@ -1,7 +1,7 @@
 /* ==========================================================================
    Quartiers usuels de New York (SoHo, NoLita, Upper West Side, Williamsburg…)
    v2.27 : les vrais quartiers dans les filtres.
-   Chaque fiche reçoit ses quartiers (tools/hoods.py, d'après l'adresse et les
+   Chaque fiche reçoit ses quartiers (les outils, d'après l'adresse et les
    points sur la carte, contours Pediacities). Valeur du filtre « zone » :
    "all", "b:Manhattan" (tout un borough), "h:SoHo" (un quartier),
    "x" (Hors de New York).

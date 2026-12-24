@@ -105,7 +105,7 @@ function directionsUrl(w) {
 }
 
 /* ---------- Pauses : ce qu'on peut y prendre ----------
-   Étiquettes non exclusives écrites par tools/walks.py (tools/walks_pauses.json) :
+   Étiquettes non exclusives écrites par les outils :
    jamais deux fois la même adresse, ni dans une balade ni d'une balade à l'autre. */
 const LABELS = ["café", "brunch", "déjeuner", "goûter", "verre"];
 const GF_TAG = { "100": "100 % sans gluten", options: "options sans gluten" };

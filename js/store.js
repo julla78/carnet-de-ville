@@ -15,7 +15,7 @@ function blank() {
   return {
     schema: 1,
     places: {},   // { [placeId]: { done, rating, note, photos: [photoId], edits: {} } }
-    custom: [],   // adresses créées par l'utilisatrice
+    custom: [],   // adresses ajoutées à la main
     moods: null,  // null = humeurs par défaut ; sinon copie modifiée
     myQuotes: [], // citations ajoutées localement
     friends: [],  // sélection « Amis de passage » (ids de lieux)
@@ -79,7 +79,7 @@ export function sanitizeCarnet(raw) {
   out.custom = (Array.isArray(c.custom) ? c.custom : [])
     .map((p) => sanitizePlace(obj(p)))
     .filter((p) => SAFE_ID.test(p.id || "") && p.name);
-  out.moods = c.moods ?? null;
+  out.moods = Array.isArray(c.moods) ? c.moods : null;
   out.myQuotes = (Array.isArray(c.myQuotes) ? c.myQuotes : []).map(obj).filter((q) => q.text)
     .map((q) => ({ text: str(q.text), author: str(q.author, 300) }));
   out.friends = strList(c.friends);
@@ -253,6 +253,7 @@ function sanitizePlace(p) {
     else if (typeof v === "boolean") out[k] = v;
     else if (Array.isArray(v) && k !== "pins") out[k] = strList(v);
   }
+  for (const k of ["services", "tags", "seasons", "plan"]) if (k in out && !Array.isArray(out[k])) delete out[k]; // attendus en listes
   delete out.walk103;
   if (typeof p.walk103 === "number" && Number.isFinite(p.walk103)) out.walk103 = Math.round(p.walk103);
   if (Array.isArray(p.pins)) {
@@ -369,7 +370,7 @@ export function migrateHearts() {
 export const PRE_FAV = "Perle cachée";
 
 /** v2.83 : les recos remplacent les cœurs posés d'office ; les cœurs
-    ne sont plus que ceux de l'utilisatrice. Une seule fois : on retire les envies posées
+    ne sont plus que ceux posés à la main. Une seule fois : on retire les envies posées
     d'office (heartsAuto) que personne n'a touchées depuis, jamais un cœur posé à la main. */
 export function retireAutoHearts() {
   if (carnet.recos1) return 0;

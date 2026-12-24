@@ -3,7 +3,7 @@
    Les situations reviennent selon des boîtes de Leitner : une situation ratée revient
    le lendemain, une réussie s'espace (1, 3, 7, 14, 30 jours). Mots neutres : aucun nom de
    méthode ni de diagnostic. Exercices rédigés avec nos mots, d'après des techniques
-   connues et évaluées (voir tools/guides-sources.md). État : carnet.exos. */
+   connues et évaluées. État : carnet.exos. */
 import { carnet, save } from "./store.js";
 import { esc, copyText } from "./util.js";
 
@@ -221,7 +221,7 @@ const DIRE = {
 const cap = (t) => t.charAt(0).toUpperCase() + t.slice(1);
 
 /* Me faire du bien : 8 gestes, 3 cartes face cachée tirées chaque jour. */
-/* Geste, ce qu'on fait, ce que dit la recherche (reformulé, sources dans tools/guides-sources.md). */
+/* Geste, ce qu'on fait, ce que dit la recherche (reformulé, sources dans les outils). */
 const BIEN = [
   ["👯", "Proposer un café", "Envoyer tout de suite « Un café cette semaine ? » à quelqu'un.", "Les liens réguliers comptent parmi ce qui pèse le plus sur la santé et le bien-être, autant que d'autres habitudes bien connues. (Holt-Lunstad et coll., 2010, 148 études)"],
   ["🤝", "Cinq gestes gentils", "Un café offert, un coup de main, un merci : cinq petits gestes dans la même journée.", "Réunir cinq gestes gentils dans une seule journée faisait plus de bien que les étaler sur la semaine. (Lyubomirsky, Sheldon et Schkade, 2005)"],

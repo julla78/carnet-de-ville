@@ -4,7 +4,7 @@
      reprise d'un journal, et des liens vers les articles.
    - EDITION : trois sujets par semaine (France, Monde, Sciences).
      À RENOUVELER à chaque mise à jour hebdomadaire : mode d'emploi et règles
-     de neutralité dans tools/actu.md.
+     de neutralité dans les outils
    - PRESIDENTIELLE : positions des candidats, montrées avant les noms.
    - Une opinion politique est une donnée sensible : RIEN de ce qui est touché
      ici n'est enregistré, ni dans le carnet ni ailleurs.

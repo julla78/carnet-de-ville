@@ -1,7 +1,7 @@
 /* ==========================================================================
    « Faire visiter New York » : rubriques pour les amis de passage, à part des
    rubriques de tous les jours. Guide des visiteurs (cases à cocher, js : vg*), quartiers, balades
-   architecturales et saisons (data/visite.json, construit par tools/build.py).
+   architecturales et saisons (data/visite.json, construit par les outils).
    ========================================================================== */
 import { ref, findPlace } from "./data.js";
 import { isBad, isFav, peek } from "./store.js";
