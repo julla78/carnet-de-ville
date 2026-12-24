@@ -19692,7 +19692,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
       return;
     }
     if (route === "accueil") {
-      main.innerHTML = `${renderNews()}${renderIntro()}${renderActuHome(esc)}${renderBoost()}${renderDayCard()}${renderShortcuts()}${renderTip()}${renderGrid()}`;
+      main.innerHTML = `${renderNews()}${renderIntro()}${renderActuHome(esc)}${renderBoost()}${renderShortcuts()}${renderTip()}${renderGrid()}${renderDayCard()}`;
       main.querySelectorAll("[data-gopart]").forEach((a) => a.addEventListener("click", () => openPart(a.dataset.gopart)));
       bindBoost(main);
       bindEnvies(main);
