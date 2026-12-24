@@ -130,6 +130,8 @@ function pauseItem(p) {
               <span>${name}${tags}</span>
               ${line ? `<span class="stop__note">${esc(line)}</span>` : ""}
               ${p.note ? `<span class="stop__note">${esc(p.note)}</span>` : ""}
+              ${p.hours ? `<span class="stop__note">${esc(p.hours)}</span>` : ""}
+              ${p.gfNote ? `<span class="stop__note">Sans gluten : ${esc(p.gfNote)}</span>` : ""}
             </span>
           </li>`;
 }

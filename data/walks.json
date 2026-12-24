@@ -320,13 +320,16 @@
     {
      "name": "Juliana's",
      "address": "19 Old Fulton St, Brooklyn",
-     "note": "La pizza au feu de charbon de Patsy Grimaldi, au pied du pont de Brooklyn.",
+     "note": "La pizza au feu de charbon de Patsy Grimaldi, au pied du pont de Brooklyn. Sans réservation : viens dès l'ouverture.",
      "lat": 40.70268,
      "lng": -73.99349,
      "after": 4,
      "labels": [
       "déjeuner"
-     ]
+     ],
+     "gfNote": "pas de pizza sans gluten",
+     "hours": "Tous les jours dès 11h30, pause vers 15h15-16h",
+     "rating": "4,6/5 (6 883 avis Google)"
     },
     {
      "place": "r1226",
@@ -491,7 +494,9 @@
      "detour": 3,
      "labels": [
       "café"
-     ]
+     ],
+     "note": "Un comptoir pour curieux de café : grains d'une seule origine, du Panama au Myanmar.",
+     "gfNote": "rien d'indiqué en ligne, demande sur place"
     },
     {
      "place": "r347",
@@ -588,8 +593,14 @@
      "lng": -73.98951,
      "after": 1,
      "labels": [
-      "café"
-     ]
+      "café",
+      "brunch",
+      "déjeuner",
+      "verre"
+     ],
+     "note": "Café-restaurant australien : gros petit déjeuner, bowls, burger, puis cocktails.",
+     "gfNote": "toast sans gluten, et plusieurs plats adaptables (marqués « gfo » sur la carte)",
+     "gf": "options"
     },
     {
      "place": "r875",
@@ -1780,8 +1791,12 @@
      "lng": -73.94478,
      "after": 4,
      "labels": [
-      "café"
-     ]
+      "café",
+      "goûter"
+     ],
+     "note": "Petit café douillet au plafond couvert de tournesols, viennoiseries fraîches et vieux tubes.",
+     "gfNote": "rien d'indiqué en ligne, demande sur place",
+     "hours": "Lun-sam 7h-20h, dim 8h-19h"
     }
    ],
    "goodies": [
@@ -1851,8 +1866,11 @@
      "after": 1,
      "detour": 4,
      "labels": [
-      "café"
-     ]
+      "café",
+      "goûter"
+     ],
+     "note": "Un café plein de plantes, avec un coin dehors et un piano en libre accès. Matcha et sandwichs du matin.",
+     "gfNote": "rien d'indiqué en ligne, demande sur place"
     }
    ],
    "goodies": [],
@@ -1908,18 +1926,6 @@
    },
    "pauses": [
     {
-     "name": "Buunni Coffee",
-     "address": "213 Pinehurst Ave",
-     "rating": "4,7/5 (423 avis Google)",
-     "lat": 40.85519,
-     "lng": -73.93781,
-     "after": 0,
-     "detour": 5,
-     "labels": [
-      "café"
-     ]
-    },
-    {
      "place": "r1219",
      "gf": "options",
      "lat": 40.85521,
@@ -1927,8 +1933,10 @@
      "after": 0,
      "detour": 5,
      "labels": [
+      "café",
       "goûter"
      ],
+     "note": "Minuscule café éthiopien : grande table à partager, patio couvert et chauffé, livres et art du quartier.",
      "name": "Buunni Coffee",
      "address": "213 Pinehurst Ave (angle W 187th St), Washington Heights",
      "rating": "4,7/5 (423 avis Google)"
@@ -1997,8 +2005,14 @@
      "after": 3,
      "detour": 4,
      "labels": [
-      "déjeuner"
-     ]
+      "brunch",
+      "déjeuner",
+      "verre"
+     ],
+     "gfNote": "pâtes sans gluten, équipe attentive",
+     "gf": "options",
+     "hours": "Lun-jeu 12h-22h, ven 12h-23h, sam 11h-23h, dim 11h-22h",
+     "rating": "4,5/5 (1 086 avis Google)"
     },
     {
      "labels": [
@@ -2184,7 +2198,9 @@
      "detour": 7,
      "labels": [
       "café"
-     ]
+     ],
+     "note": "Tout petit café calme, surtout à emporter : bon espresso, viennoiseries et cookies.",
+     "gfNote": "rien d'indiqué en ligne, demande sur place"
     }
    ],
    "goodies": [],
@@ -2419,8 +2435,13 @@
      "after": 2,
      "detour": 4,
      "labels": [
-      "café"
-     ]
+      "café",
+      "brunch",
+      "goûter"
+     ],
+     "note": "Grande salle claire où s'installer, crêpes très appréciées et sandwichs du matin.",
+     "gfNote": "signalé par les clients, à préciser à la commande",
+     "gf": "options"
     },
     {
      "place": "r138",
@@ -2501,8 +2522,13 @@
      "after": 4,
      "detour": 5,
      "labels": [
-      "café"
-     ]
+      "café",
+      "brunch",
+      "déjeuner"
+     ],
+     "note": "Décor fleuri aux tons pastel, tables dedans et dehors, petits déjeuners toute la journée.",
+     "gfNote": "pain sans gluten à la carte, équipe formée (cuisine partagée)",
+     "gf": "options"
     }
    ],
    "goodies": [
@@ -3081,8 +3107,13 @@
      "lng": -73.98712,
      "after": 3,
      "labels": [
+      "brunch",
+      "déjeuner",
       "verre"
-     ]
+     ],
+     "gfNote": "bortsch et chou farci signalés sans gluten (cuisine partagée)",
+     "gf": "options",
+     "rating": "4,6/5 (7 987 avis Google)"
     }
    ],
    "goodies": [
@@ -3438,8 +3469,12 @@
      "lng": -73.94989,
      "after": 3,
      "labels": [
-      "café"
-     ]
+      "café",
+      "goûter"
+     ],
+     "note": "Petit café joliment décoré, quelques tables dehors : babka, croissants et lait de noix maison.",
+     "gfNote": "rien d'indiqué en ligne, demande sur place",
+     "hours": "Mar-sam 8h30-17h, fermé dim et lun"
     }
    ],
    "goodies": [],
@@ -3494,7 +3529,10 @@
      "detour": 6,
      "labels": [
       "café"
-     ]
+     ],
+     "note": "Petit café chaleureux, connu pour son latte espagnol.",
+     "gfNote": "rien d'indiqué en ligne, demande sur place",
+     "hours": "Tous les jours 8h-18h"
     }
    ],
    "goodies": [],
@@ -3570,27 +3608,32 @@
      "address": "513 Henry St (angle Sackett St), Brooklyn"
     },
     {
-     "name": "Ferdinando's Focacceria",
-     "address": "151 Union St, Carroll Gardens",
-     "note": "Trattoria sicilienne de 1904 : panelle, arancini, à midi en semaine.",
-     "lat": 40.68425,
-     "lng": -74.00184,
-     "after": 2,
-     "detour": 5,
-     "labels": [
-      "déjeuner"
-     ]
-    },
-    {
      "name": "Court Pastry Shop",
      "address": "298 Court St, Carroll Gardens",
-     "note": "Cannoli et sfogliatelle depuis 1948, la pâtisserie italienne du quartier.",
+     "note": "Cannoli et sfogliatelle depuis 1948, la pâtisserie italienne du quartier, photos de famille au mur.",
      "lat": 40.68404,
      "lng": -73.99521,
      "after": 2,
      "labels": [
       "goûter"
-     ]
+     ],
+     "gfNote": "rien d'indiqué en ligne, demande sur place",
+     "hours": "Lun-sam 8h30-20h, dim 8h30-19h",
+     "rating": "4,6/5 (334 avis Google)"
+    },
+    {
+     "labels": [
+      "déjeuner"
+     ],
+     "place": "r1232",
+     "lat": 40.69015,
+     "lng": -73.99634,
+     "after": 5,
+     "detour": 3,
+     "name": "Hibino",
+     "address": "333 Henry St, Cobble Hill, Brooklyn, NY",
+     "rating": "4,7/5 (503 avis Google)",
+     "gf": "options"
     }
    ],
    "goodies": [],
@@ -3656,8 +3699,12 @@
      "after": 1,
      "detour": 6,
      "labels": [
-      "café"
-     ]
+      "café",
+      "goûter"
+     ],
+     "note": "Café d'artistes : grandes tables et matériel pour dessiner ou faire de la poterie en buvant ton café.",
+     "gfNote": "des pâtisseries sans gluten",
+     "gf": "options"
     },
     {
      "place": "r147",
@@ -3728,17 +3775,6 @@
    },
    "pauses": [
     {
-     "name": "Teresa's",
-     "address": "80 Montague St, Brooklyn Heights",
-     "note": "Diner polonais du quartier depuis 1985 : pierogi, blintzes, soupe du jour.",
-     "lat": 40.69518,
-     "lng": -73.99625,
-     "after": 3,
-     "labels": [
-      "déjeuner"
-     ]
-    },
-    {
      "labels": [
       "café",
       "goûter"
@@ -3764,6 +3800,20 @@
      "name": "Diljān Bakery",
      "address": "330 Hicks St, Brooklyn Heights, Brooklyn, NY",
      "rating": "4,8/5 (251 avis Google)"
+    },
+    {
+     "labels": [
+      "déjeuner"
+     ],
+     "place": "r1229",
+     "lat": 40.69459,
+     "lng": -73.99428,
+     "after": 4,
+     "detour": 3,
+     "name": "Khaosan",
+     "address": "128 Montague St, Brooklyn Heights, Brooklyn, NY",
+     "rating": "4,9/5 (3895 avis Google)",
+     "gf": "options"
     }
    ],
    "goodies": [],
@@ -3826,16 +3876,19 @@
    },
    "pauses": [
     {
-     "name": "Moka & Co",
-     "address": "725 Fulton St",
-     "rating": "4,7/5 (1600 avis Google)",
      "lat": 40.6873,
      "lng": -73.97631,
      "after": 2,
      "detour": 2,
      "labels": [
-      "café"
-     ]
+      "café",
+      "goûter"
+     ],
+     "note": "Café yéménite ouvert tard : cafés et thés aux épices, gâteaux, jeux sur les tables. Sans alcool.",
+     "place": "r1234",
+     "name": "Moka & Co",
+     "address": "725 Fulton St, Fort Greene, Brooklyn, NY",
+     "rating": "4,7/5 (1609 avis Google)"
     },
     {
      "place": "r134",
@@ -3929,17 +3982,6 @@
      "name": "Cafe Tibet",
      "address": "1510 Cortelyou Rd, Flatbush, Brooklyn, NY",
      "rating": "4,5/5 (488 avis Google)"
-    },
-    {
-     "name": "The Farm on Adderley",
-     "address": "1108 Cortelyou Rd, Ditmas Park",
-     "note": "Le bistrot du quartier, produits de saison et jardin à l'arrière.",
-     "lat": 40.63953,
-     "lng": -73.96753,
-     "after": 0,
-     "labels": [
-      "verre"
-     ]
     },
     {
      "labels": [
@@ -4037,8 +4079,11 @@
      "after": 3,
      "detour": 5,
      "labels": [
-      "café"
-     ]
+      "café",
+      "goûter"
+     ],
+     "note": "Un ancien garage devenu café : grand volume, art local aux murs, matcha à la fraise.",
+     "gfNote": "rien d'indiqué en ligne, demande sur place"
     }
    ],
    "goodies": [
@@ -4110,8 +4155,12 @@
      "after": 4,
      "detour": 3,
      "labels": [
-      "café"
-     ]
+      "café",
+      "goûter"
+     ],
+     "note": "Torréfacteur colombien au décor de village, avec des petits pains tout juste sortis du four.",
+     "gfNote": "pandebono et pains au fromage (cuisine partagée)",
+     "gf": "options"
     },
     {
      "place": "r151",
@@ -4212,8 +4261,11 @@
      "after": 2,
      "detour": 3,
      "labels": [
-      "café"
-     ]
+      "café",
+      "goûter"
+     ],
+     "note": "Café d'inspiration brésilienne avec un grand jardin sous les arbres, chauffé quand il fait froid.",
+     "gfNote": "rien d'indiqué en ligne, demande sur place"
     },
     {
      "place": "r129",
@@ -4286,8 +4338,13 @@
      "after": 1,
      "detour": 2,
      "labels": [
-      "café"
-     ]
+      "café",
+      "brunch",
+      "déjeuner"
+     ],
+     "note": "Café art déco aux photos anciennes, petit jardin plein de plantes : quiches, scones au cheddar, gaufres.",
+     "gfNote": "rien d'indiqué en ligne, demande sur place",
+     "hours": "Lun-ven 7h30-16h, sam-dim 8h-16h"
     },
     {
      "place": "r1306",
@@ -4377,8 +4434,11 @@
      "after": 1,
      "detour": 4,
      "labels": [
-      "café"
-     ]
+      "café",
+      "goûter"
+     ],
+     "note": "Café aux accents colombiens : matcha à la goyave, empanadas au four épinards-fromage.",
+     "gfNote": "rien d'indiqué en ligne, demande sur place"
     },
     {
      "place": "r124",
@@ -4452,8 +4512,12 @@
      "after": 3,
      "detour": 6,
      "labels": [
-      "café"
-     ]
+      "café",
+      "goûter"
+     ],
+     "note": "Petit café douillet, souvent plein : latte banane et beurre noisette, croffles, carrot cake.",
+     "gfNote": "rien d'indiqué en ligne, demande sur place",
+     "hours": "Ferme tôt, vers 16h"
     }
    ],
    "goodies": [],
@@ -4511,14 +4575,16 @@
      "name": "Topos Bookstore Cafe",
      "address": "788 Woodward Ave, Ridgewood",
      "rating": "4,6/5 (464 avis Google)",
-     "note": "Café-librairie de livres d'occasion.",
+     "note": "Café-librairie de livres d'occasion : tu fouilles les rayons, ton café à la main.",
      "lat": 40.7034,
      "lng": -73.9035,
      "after": 4,
      "detour": 7,
      "labels": [
       "café"
-     ]
+     ],
+     "gfNote": "rien d'indiqué en ligne, demande sur place",
+     "hours": "Lun-ven 8h-19h, sam-dim 10h-19h"
     }
    ],
    "goodies": [],
@@ -4577,18 +4643,10 @@
      "after": 3,
      "labels": [
       "café"
-     ]
-    },
-    {
-     "name": "Casa Enrique",
-     "address": "5-48 49th Ave, Long Island City",
-     "note": "Cuisine du Chiapas étoilée, salle simple ; brunch le week-end.",
-     "lat": 40.74345,
-     "lng": -73.95436,
-     "after": 2,
-     "labels": [
-      "déjeuner"
-     ]
+     ],
+     "note": "Un chariot à café soigné, face à l'eau : à emporter pour regarder Manhattan.",
+     "gfNote": "boissons seulement, ou presque",
+     "hours": "Ouvert jusqu'à épuisement du stock"
     },
     {
      "place": "r1326",
@@ -4597,8 +4655,10 @@
      "lng": -73.95438,
      "after": 2,
      "labels": [
+      "brunch",
       "verre"
      ],
+     "note": "Cuisine mexicaine du Chiapas, salle simple, belle carte de mezcals. En semaine, ouvert seulement le soir.",
      "name": "Casa Enrique",
      "address": "5-48 49th Ave, Long Island City, Queens, NY",
      "rating": "4,5/5 (3128 avis Google)"
@@ -4655,20 +4715,12 @@
      "after": 1,
      "detour": 5,
      "labels": [
-      "café"
-     ]
-    },
-    {
-     "name": "Taverna Kyclades",
-     "address": "36-01 Ditmars Blvd, Astoria",
-     "note": "La taverne grecque préférée d'Astoria : poissons grillés, file d'attente le week-end.",
-     "lat": 40.77439,
-     "lng": -73.90793,
-     "after": 1,
-     "detour": 6,
-     "labels": [
-      "déjeuner"
-     ]
+      "café",
+      "goûter"
+     ],
+     "note": "Café torréfié au feu de bois et pâtisseries véganes, ambiance détendue.",
+     "gfNote": "rien d'indiqué en ligne, demande sur place",
+     "hours": "Tous les jours 6h30-19h"
     },
     {
      "place": "r1323",
@@ -4690,8 +4742,9 @@
      "after": 1,
      "detour": 6,
      "labels": [
-      "verre"
+      "déjeuner"
      ],
+     "note": "La taverne grecque préférée d'Astoria : poissons grillés, file d'attente le week-end.",
      "name": "Taverna Kyclades",
      "address": "36-01 Ditmars Blvd, Astoria, Queens, NY",
      "rating": "4,6/5 (5440 avis Google)"
@@ -4753,8 +4806,11 @@
      "after": 4,
      "detour": 8,
      "labels": [
-      "café"
-     ]
+      "café",
+      "verre"
+     ],
+     "note": "Café le jour, vin et cocktails le soir, avec une galerie et un salon sans ordinateur.",
+     "gfNote": "rien d'indiqué en ligne, demande sur place"
     }
    ],
    "goodies": [],
@@ -4937,16 +4993,19 @@
    },
    "pauses": [
     {
-     "name": "Absolute Bagels",
-     "address": "2788 Broadway (108th St)",
-     "note": "Les bagels chauds préférés de l'Upper West Side, file rapide.",
-     "lat": 40.80252,
-     "lng": -73.96749,
-     "after": 1,
-     "detour": 6,
      "labels": [
-      "café"
-     ]
+      "déjeuner"
+     ],
+     "place": "r910",
+     "lat": 40.8013,
+     "lng": -73.9663,
+     "after": 1,
+     "detour": 5,
+     "note": "Le midi du vendredi au dimanche. Pour un café, la première étape est déjà une pâtisserie.",
+     "name": "Bánh",
+     "address": "942 Amsterdam Ave (entre 106th et 107th St)",
+     "rating": "4,5/5 (713 avis Google)",
+     "gf": "options"
     }
    ],
    "goodies": [],
@@ -5497,8 +5556,11 @@
      "lng": -73.99295,
      "after": 1,
      "labels": [
-      "café"
-     ]
+      "café",
+      "goûter"
+     ],
+     "note": "Café aux airs de bar clandestin des années 1920 : art déco, jazz doux, croissants au chocolat.",
+     "gfNote": "rien d'indiqué en ligne, demande sur place"
     },
     {
      "place": "r042",
@@ -5654,8 +5716,12 @@
      "lng": -73.99367,
      "after": 2,
      "labels": [
-      "café"
-     ]
+      "café",
+      "brunch",
+      "goûter"
+     ],
+     "note": "Café turc du quartier : grand plateau de petit déjeuner, douceurs maison et patio.",
+     "gfNote": "rien d'indiqué en ligne, demande sur place"
     }
    ],
    "goodies": [],
@@ -5716,14 +5782,15 @@
      "name": "Poetica Coffee",
      "address": "240 7th Ave, Brooklyn",
      "rating": "4,8/5 (348 avis Google)",
-     "note": "Sur la 7e Avenue, à 8 min au sud de Garfield Place.",
+     "note": "Un café de quartier pour souffler, sur la 7e Avenue, à 8 min au sud de Garfield Place.",
      "lat": 40.6697,
      "lng": -73.9794,
      "after": 1,
      "detour": 6,
      "labels": [
       "café"
-     ]
+     ],
+     "gfNote": "rien d'indiqué en ligne, demande sur place"
     }
    ],
    "goodies": [],
@@ -5777,26 +5844,34 @@
     {
      "name": "Baked in Brooklyn",
      "address": "755 5th Ave, Brooklyn",
-     "note": "Boulangerie de quartier juste en face de la grande porte du cimetière.",
+     "note": "Boulangerie de quartier juste en face de la grande porte du cimetière : on voit le fournil derrière la vitre. Peu de places assises.",
      "lat": 40.65884,
      "lng": -73.99623,
      "after": 3,
      "labels": [
-      "café"
-     ]
+      "café",
+      "goûter"
+     ],
+     "gfNote": "rien d'indiqué en ligne, demande sur place",
+     "hours": "Lun-ven 6h30-19h, sam 7h-19h, dim 7h-18h",
+     "rating": "4,6/5 (1 254 avis Google)"
     },
     {
      "name": "Roots Cafe",
      "address": "639 5th Ave, Brooklyn",
      "rating": "4,7/5 (426 avis Google)",
-     "note": "À 10 min à pied au nord de la grande porte, sur la 5e Avenue.",
+     "note": "Café de quartier aux bons sandwichs du matin, à 10 min à pied au nord de la grande porte.",
      "lat": 40.66289,
      "lng": -73.99172,
      "after": 3,
      "detour": 6,
      "labels": [
-      "goûter"
-     ]
+      "café",
+      "brunch",
+      "déjeuner"
+     ],
+     "gfNote": "sandwichs et burritos sur pain sans gluten, pâtisseries (vitrine partagée)",
+     "gf": "options"
     }
    ],
    "goodies": [],
@@ -6015,16 +6090,20 @@
    },
    "pauses": [
     {
-     "name": "Healing Bean Cafe",
-     "address": "7904 3rd Ave, Brooklyn",
-     "rating": "4,9/5 (746 avis Google)",
      "lat": 40.62841,
      "lng": -74.02914,
      "after": 4,
      "detour": 7,
      "labels": [
-      "café"
-     ]
+      "café",
+      "brunch",
+      "goûter"
+     ],
+     "note": "Café et art : croissants, crêpes, sandwichs et macarons, beaucoup de choix végétarien.",
+     "place": "r1286",
+     "name": "Healing Bean Cafe",
+     "address": "7904 3rd Ave (angle 79th St), Bay Ridge, Brooklyn",
+     "rating": "4,9/5 (747 avis Google)"
     }
    ],
    "goodies": [],
@@ -6079,14 +6158,18 @@
      "name": "Cafe 9",
      "address": "9-02 34th Ave, Astoria",
      "rating": "4,8/5 (277 avis Google)",
-     "note": "Entre Socrates Sculpture Park et le musée Noguchi.",
+     "note": "Jazz doux et patio verdoyant, entre Socrates Sculpture Park et le musée Noguchi : omelettes, toasts, empanadas.",
      "lat": 40.76565,
      "lng": -73.93895,
      "after": 4,
      "detour": 2,
      "labels": [
-      "café"
-     ]
+      "café",
+      "brunch",
+      "déjeuner"
+     ],
+     "gfNote": "rien d'indiqué en ligne, demande sur place",
+     "hours": "Lun-ven 7h-19h, sam-dim 8h-19h"
     }
    ],
    "goodies": [],
@@ -6299,8 +6382,13 @@
      "after": 2,
      "detour": 2,
      "labels": [
-      "café"
-     ]
+      "café",
+      "déjeuner",
+      "goûter"
+     ],
+     "note": "La version de poche du café Maman : paninis, cookies et moka. Peu de places assises.",
+     "gfNote": "rien d'indiqué en ligne, demande sur place",
+     "hours": "Lun-ven 7h30-18h, sam-dim 8h-16h"
     }
    ],
    "goodies": [],
@@ -6371,8 +6459,11 @@
      "lng": -73.9682,
      "after": 3,
      "labels": [
-      "café"
-     ]
+      "café",
+      "goûter"
+     ],
+     "note": "Un petit bout d'Italie : espresso, croissants aux amandes, biscotti, et une cabane chauffée dehors.",
+     "gfNote": "rien d'indiqué en ligne, demande sur place"
     },
     {
      "name": "Ample Hills Creamery",
@@ -6383,7 +6474,10 @@
      "after": 3,
      "labels": [
       "goûter"
-     ]
+     ],
+     "gfNote": "rien d'indiqué en ligne, demande sur place",
+     "hours": "Mar-jeu 14h-22h, ven 14h-23h, sam 12h-23h, dim 12h-22h, fermé lun",
+     "rating": "4,6/5 (près de 1 900 avis Google)"
     },
     {
      "place": "r1237",
@@ -6449,8 +6543,13 @@
      "lng": -73.78604,
      "after": 3,
      "labels": [
-      "café"
-     ]
+      "café",
+      "brunch",
+      "goûter"
+     ],
+     "note": "Café au décor marin : petite bibliothèque, jeux de société et patio à l'arrière.",
+     "gfNote": "rien d'indiqué en ligne, demande sur place",
+     "hours": "Lun-ven 7h-17h, sam-dim 8h-17h"
     },
     {
      "place": "r1351",
@@ -6517,13 +6616,16 @@
      "name": "Le Petit Paris",
      "address": "81-45 Lefferts Blvd, Kew Gardens",
      "rating": "4,7/5 (161 avis Google)",
-     "note": "Boulangerie-café française, sur le trajet.",
+     "note": "Boulangerie-café française aux grandes fenêtres, sur le trajet : baguettes, croissants, salades et sandwichs.",
      "lat": 40.7095,
      "lng": -73.831,
      "after": 1,
      "labels": [
-      "café"
-     ]
+      "café",
+      "déjeuner",
+      "goûter"
+     ],
+     "gfNote": "rien d'indiqué en ligne, demande sur place"
     },
     {
      "place": "r1341",
@@ -6585,14 +6687,16 @@
      "name": "Bean & Bean",
      "address": "252-29 Northern Blvd, Little Neck",
      "rating": "4,5/5 (1200 avis Google)",
-     "note": "À 10 min à l'est de l'église, sur Northern Boulevard.",
+     "note": "Atelier de torréfaction et café lumineux, à 10 min à l'est de l'église : toast avocat et œuf poché, terrasse.",
      "lat": 40.77061,
      "lng": -73.73592,
      "after": 3,
      "detour": 13,
      "labels": [
-      "café"
-     ]
+      "café",
+      "brunch"
+     ],
+     "gfNote": "rien d'indiqué en ligne, demande sur place"
     }
    ],
    "goodies": [],
@@ -6640,13 +6744,18 @@
     {
      "name": "Enoteca Maria",
      "address": "27 Hyatt St, St. George",
-     "note": "Des grands-mères du monde entier y cuisinent à tour de rôle ; réserver, jours d'ouverture sur leur site.",
+     "note": "Des grands-mères du monde entier y cuisinent à tour de rôle. Une trentaine de places : réserve. Espèces ou Venmo seulement.",
      "lat": 40.6419,
      "lng": -74.07725,
      "after": 1,
      "labels": [
+      "déjeuner",
       "verre"
-     ]
+     ],
+     "gfNote": "équipe arrangeante d'après les clients, à préciser en réservant",
+     "gf": "options",
+     "hours": "Ven-dim 12h30-19h30",
+     "rating": "4,7/5 (1 699 avis Google)"
     }
    ],
    "goodies": [],
@@ -6768,14 +6877,16 @@
      "name": "Makina Cafe",
      "address": "Governors Island",
      "rating": "4,6/5 (148 avis Google)",
-     "note": "Café éthiopien sur l'île ; horaires réduits hors saison : prévoir aussi un pique-nique.",
+     "note": "Cuisine éthiopienne et érythréenne à manger dans l'herbe, face à la ville. Horaires réduits hors saison : prévois aussi un pique-nique.",
      "lat": 40.69032,
      "lng": -74.01904,
      "after": 3,
      "detour": 16,
      "labels": [
-      "café"
-     ]
+      "café",
+      "déjeuner"
+     ],
+     "gfNote": "la maison annonce des plats sans gluten à son adresse du Queens ; ici, demande avant de commander"
     }
    ],
    "goodies": [],
@@ -6824,13 +6935,18 @@
      "name": "The French Workshop",
      "address": "38-39 Bell Blvd, Bayside",
      "rating": "4,5/5 (2900 avis Google)",
-     "note": "Boulangerie-café, à la fin de la balade.",
+     "note": "Grande boulangerie-café, à la fin de la balade : gâteaux, quiches et sandwichs.",
      "lat": 40.76549,
      "lng": -73.77178,
      "after": 3,
      "labels": [
-      "café"
-     ]
+      "café",
+      "déjeuner",
+      "goûter"
+     ],
+     "gfNote": "plusieurs cakes et barres marqués sans gluten",
+     "gf": "options",
+     "hours": "Lun-jeu 8h-22h, ven 8h-23h, sam 9h-23h, dim 9h-22h"
     }
    ],
    "goodies": [],
@@ -6937,8 +7053,14 @@
      "lng": -73.98156,
      "after": 2,
      "labels": [
+      "café",
+      "brunch",
+      "déjeuner",
       "goûter"
-     ]
+     ],
+     "note": "Café santé venu de Miami, à côté de Bryant Park : bowls, salades et smoothies.",
+     "gfNote": "bowls, salades et smoothies d'après les clients de la chaîne, à confirmer sur place",
+     "gf": "options"
     }
    ],
    "goodies": [
@@ -7157,7 +7279,10 @@
      "detour": 4,
      "labels": [
       "café"
-     ]
+     ],
+     "note": "Un bon café de torréfacteur en plein Wall Street, connu pour son latte à la pression.",
+     "gfNote": "rien d'indiqué en ligne, demande sur place",
+     "hours": "Lun-ven 6h30-18h, sam-dim 7h-17h"
     }
    ],
    "goodies": [],
@@ -7223,8 +7348,14 @@
      "lng": -73.99236,
      "after": 2,
      "labels": [
-      "café"
-     ]
+      "café",
+      "brunch",
+      "déjeuner",
+      "goûter"
+     ],
+     "note": "Café-pâtisserie de chef : sandwich du matin sur brioche pomme de terre et ciboule, tourte au curry.",
+     "gfNote": "rien d'indiqué en ligne, demande sur place",
+     "hours": "Lun-ven 6h30-18h, sam-dim 7h30-18h"
     },
     {
      "place": "r120",
@@ -7322,7 +7453,9 @@
      "after": 2,
      "labels": [
       "café"
-     ]
+     ],
+     "note": "Café moderne aux grandes vitres, images de l'histoire chinoise aux murs. Goûte le latte au sésame noir.",
+     "gfNote": "rien d'indiqué en ligne, demande sur place"
     },
     {
      "place": "r873",
@@ -7622,14 +7755,17 @@
      "name": "Coppola Cafe",
      "address": "171 W 4th St",
      "rating": "4,7/5 (614 avis Google)",
-     "note": "À 5 min à l'ouest de Washington Square.",
+     "note": "Café italien à 5 min à l'ouest de Washington Square : sfogliatelle, paninis, focaccia et tables dehors.",
      "lat": 40.73229,
      "lng": -74.00157,
      "after": 1,
      "detour": 6,
      "labels": [
-      "café"
-     ]
+      "café",
+      "déjeuner",
+      "goûter"
+     ],
+     "gfNote": "deux salades à la carte, sinon rien d'indiqué"
     },
     {
      "place": "r1217",
@@ -7740,13 +7876,16 @@
     {
      "name": "William's Candy Shop",
      "address": "1318 Surf Ave, Coney Island",
-     "note": "Pommes d'amour et barbe à papa, la boutique de bonbons de Coney Island.",
+     "note": "Pommes d'amour et barbe à papa, la boutique de bonbons de Coney Island depuis 1941.",
      "lat": 40.57536,
      "lng": -73.98197,
      "after": 1,
      "labels": [
       "goûter"
-     ]
+     ],
+     "gfNote": "rien d'indiqué en ligne, demande sur place",
+     "hours": "Tous les jours 10h-19h",
+     "rating": "4,6/5 (392 avis Google)"
     }
    ],
    "goodies": [],
@@ -7984,14 +8123,19 @@
     {
      "name": "Roast & Co",
      "address": "82-60 Austin St, Kew Gardens",
-     "note": "Café de quartier près de la gare de Kew Gardens, pâtisseries et sandwichs.",
+     "note": "Café de quartier près de la gare de Kew Gardens : pâtisseries, sandwichs, livres en libre-service.",
      "lat": 40.70961,
      "lng": -73.83038,
      "after": 1,
      "detour": 5,
      "labels": [
-      "café"
-     ]
+      "café",
+      "déjeuner",
+      "goûter"
+     ],
+     "gfNote": "rien d'indiqué en ligne, demande sur place",
+     "hours": "Mar-mer 7h-18h30, jeu-ven 7h30-18h30, sam 8h-18h30, dim 8h30-18h30, fermé lun",
+     "rating": "4,6/5 (277 avis Google)"
     }
    ],
    "goodies": [],
