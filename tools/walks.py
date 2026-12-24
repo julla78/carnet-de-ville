@@ -743,9 +743,22 @@ def cafe_for(c, places):
                 "rating": c.get("rating") or (f"{m.group(1)}/5 ({m.group(2).strip()} avis Google)" if m else ""), "note": c.get("note", "")}
     return {k: c[k] for k in ("name", "address", "rating", "note") if c.get(k)}
 
+LABELS = ["café", "brunch", "déjeuner", "goûter", "verre"]
+FROM_MOMENT = {"matin": "café", "midi": "déjeuner", "gouter": "goûter", "soir": "verre"}
+FROM_SERVICE = {"Brunch": "brunch", "Café": "café", "Bar": "verre"}
+
+def labels_for(x, places):
+    """Étiquettes d'une pause, non exclusives : celles relevées à la main, sinon le moment prévu et ce que sert la fiche."""
+    if x.get("labels"):
+        s = set(x["labels"])
+    else:
+        s = {FROM_MOMENT[x["moment"]]} | {FROM_SERVICE[v] for v in places.get(x.get("place"), {}).get("services", []) if v in FROM_SERVICE}
+    return [k for k in LABELS if k in s]
+
 def pause_for(x, places):
     """Pause d'une balade : fiche du guide (nom, adresse et note repris de la fiche) ou adresse relevée à part."""
-    o = dict(x)
+    o = {k: v for k, v in x.items() if k != "moment"}
+    o["labels"] = labels_for(x, places)
     if x.get("place"):
         p = places[x["place"]]
         c = cafe_for({"place": p["id"]}, places)

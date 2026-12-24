@@ -55,6 +55,8 @@ DAY = r"(?:lun(?:di)?|mar(?:di)?|mer(?:credi)?|jeu(?:di)?|ven(?:dredi)?|sam(?:ed
 DAYS_PART = rf"(?:tous les jours|tlj|{DAY}(?:\s*(?:-|&|et|,)\s*{DAY})*)"
 TIME = r"(\d{1,2})h(\d{2})?|(minuit|midi)"
 SEG = re.compile(rf"({DAYS_PART})\s*(?:de\s+)?(?:{TIME})\s*(?:-|à)\s*(?:{TIME})", re.I)
+CLOCK = r"(?:\d{1,2}h(?:\d{2})?|minuit|midi)"
+TWICE = re.compile(rf"((?P<days>{DAYS_PART})\s*{CLOCK}\s*-\s*{CLOCK})\s+et\s+(?P<next>{CLOCK}\s*-\s*{CLOCK})", re.I)
 CLOSED = re.compile(rf"ferm[ée]s?\s+(?:le\s+)?{DAY}(?:\s*(?:-|&|et|,)\s*{DAY})*", re.I)
 # Textes à ne pas interpréter : plusieurs adresses, horaires incertains ou saisonniers.
 UNSURE = re.compile(r"variable|selon|saison|env\.|~|\bou\b|non (?:affich|publi|indiqu)|vérifier|:|\||jusqu'à|dès|vers", re.I)
@@ -87,6 +89,8 @@ def parse_hours(text):
     t = re.sub(r"\([^)]*\)", "", text)  # « (à confirmer) », « (site officiel) »…
     if UNSURE.search(t):
         return None
+    # « jeu 12h-15h et 17h-22h » : la seconde plage reprend les mêmes jours.
+    t = TWICE.sub(lambda m: f"{m.group(1)}, {m.group('days')} {m.group('next')}", t)
     week = {}
     for m in SEG.finditer(t):
         start = minutes(m.group(2), m.group(3), m.group(4))

@@ -1,7 +1,21 @@
 {
  "_source": "Pauses des balades (19 déc. 2026) : une adresse par moment (matin, midi, goûter, soir), à moins de 300 m du tracé (400 m pour un cœur, un peu plus quand la note le dit), jamais deux fois la même adresse dans tout le guide, ni une adresse qui est déjà une étape. Ordre de priorité : cœurs, fiches du guide (vérifiées sur Google Maps), cafés relevés le 10 déc. 2026, puis adresses reconnues ajoutées le 19 déc. (présentes et ouvertes dans Overture Maps, version du 16 déc. 2026). Pas de pause du soir sur les balades « sûres de jour ». Contrôle des zones : épingle à plus de 50 m d'une zone et chemin depuis le tracé sans zone. after = numéro de l'étape après laquelle on passe devant (0 = avant la première).",
  "pauses": {
-  "w01": [],
+  "w01": [
+   {
+    "labels": [
+     "café",
+     "déjeuner",
+     "goûter",
+     "verre"
+    ],
+    "place": "r1352",
+    "lat": 40.78768,
+    "lng": -73.954,
+    "after": 1,
+    "detour": 9
+   }
+  ],
   "w05": [
    {
     "moment": "matin",
@@ -158,7 +172,79 @@
     "address": "119 Christopher St"
    }
   ],
-  "w13": [],
+  "w13": [
+   {
+    "labels": [
+     "café",
+     "goûter",
+     "verre"
+    ],
+    "place": "r1354",
+    "lat": 40.67423,
+    "lng": -73.97545,
+    "after": 2
+   },
+   {
+    "labels": [
+     "goûter"
+    ],
+    "place": "r1355",
+    "gf": "options",
+    "lat": 40.67527,
+    "lng": -73.97466,
+    "after": 3
+   },
+   {
+    "labels": [
+     "café",
+     "brunch",
+     "déjeuner",
+     "goûter"
+    ],
+    "place": "r1377",
+    "gf": "options",
+    "lat": 40.67229,
+    "lng": -73.97742,
+    "after": 4
+   },
+   {
+    "labels": [
+     "café",
+     "déjeuner",
+     "goûter",
+     "verre"
+    ],
+    "place": "r1378",
+    "gf": "options",
+    "lat": 40.67213,
+    "lng": -73.97693,
+    "after": 2
+   },
+   {
+    "labels": [
+     "café",
+     "goûter",
+     "verre"
+    ],
+    "place": "r1379",
+    "lat": 40.67536,
+    "lng": -73.97514,
+    "after": 3
+   },
+   {
+    "labels": [
+     "brunch",
+     "déjeuner",
+     "verre"
+    ],
+    "place": "r1380",
+    "gf": "options",
+    "lat": 40.67475,
+    "lng": -73.97654,
+    "after": 3,
+    "detour": 2
+   }
+  ],
   "w14": [
    {
     "moment": "matin",
@@ -198,6 +284,16 @@
     "lat": 40.7263,
     "lng": -73.9935,
     "after": 1
+   },
+   {
+    "labels": [
+     "café",
+     "goûter"
+    ],
+    "place": "r1358",
+    "lat": 40.72434,
+    "lng": -73.99498,
+    "after": 3
    }
   ],
   "w17": [
@@ -236,6 +332,17 @@
     "lat": 40.71926,
     "lng": -74.00661,
     "after": 1
+   },
+   {
+    "labels": [
+     "café",
+     "déjeuner"
+    ],
+    "place": "r1363",
+    "gf": "options",
+    "lat": 40.71755,
+    "lng": -74.01034,
+    "after": 2
    }
   ],
   "w20": [
@@ -253,7 +360,11 @@
     "lat": 40.73462,
     "lng": -73.98622,
     "after": 1,
-    "detour": 3
+    "detour": 3,
+    "labels": [
+     "café",
+     "déjeuner"
+    ]
    }
   ],
   "w21": [
@@ -358,6 +469,30 @@
     "lng": -73.9809,
     "after": 3,
     "detour": 4
+   },
+   {
+    "labels": [
+     "café",
+     "brunch",
+     "déjeuner"
+    ],
+    "place": "r1356",
+    "gf": "options",
+    "lat": 40.77672,
+    "lng": -73.97973,
+    "after": 2,
+    "detour": 2
+   },
+   {
+    "labels": [
+     "café",
+     "goûter"
+    ],
+    "place": "r1357",
+    "lat": 40.78089,
+    "lng": -73.97973,
+    "after": 3,
+    "detour": 4
    }
   ],
   "w28": [
@@ -392,7 +527,33 @@
     "detour": 7
    }
   ],
-  "w30": [],
+  "w30": [
+   {
+    "labels": [
+     "café",
+     "brunch",
+     "déjeuner",
+     "goûter"
+    ],
+    "place": "r1381",
+    "gf": "options",
+    "lat": 40.768,
+    "lng": -73.96218,
+    "after": 1
+   },
+   {
+    "labels": [
+     "déjeuner",
+     "verre"
+    ],
+    "place": "r1382",
+    "gf": "options",
+    "lat": 40.76497,
+    "lng": -73.96588,
+    "after": 1,
+    "detour": 7
+   }
+  ],
   "w31": [
    {
     "moment": "matin",
@@ -455,6 +616,16 @@
     "lat": 40.73484,
     "lng": -73.9998,
     "after": 2
+   },
+   {
+    "labels": [
+     "goûter"
+    ],
+    "place": "r1360",
+    "lat": 40.73449,
+    "lng": -74.0019,
+    "after": 2,
+    "detour": 3
    }
   ],
   "w35": [
@@ -511,6 +682,17 @@
     "gf": "options",
     "lat": 40.7203,
     "lng": -73.9967,
+    "after": 4
+   },
+   {
+    "labels": [
+     "café",
+     "goûter"
+    ],
+    "place": "r1359",
+    "gf": "options",
+    "lat": 40.72079,
+    "lng": -73.99653,
     "after": 4
    }
   ],
@@ -616,6 +798,20 @@
     "lng": -74.00874,
     "after": 5,
     "address": "85 Beaver St"
+   },
+   {
+    "labels": [
+     "café",
+     "brunch",
+     "déjeuner",
+     "goûter"
+    ],
+    "place": "r1367",
+    "gf": "options",
+    "lat": 40.70639,
+    "lng": -74.00796,
+    "after": 5,
+    "detour": 3
    }
   ],
   "w43": [
@@ -700,6 +896,27 @@
     "lat": 40.69518,
     "lng": -73.99625,
     "after": 3
+   },
+   {
+    "labels": [
+     "café",
+     "goûter"
+    ],
+    "place": "r1368",
+    "lat": 40.69521,
+    "lng": -73.99478,
+    "after": 3
+   },
+   {
+    "labels": [
+     "café",
+     "goûter"
+    ],
+    "place": "r1369",
+    "lat": 40.69153,
+    "lng": -73.99789,
+    "after": 4,
+    "detour": 5
    }
   ],
   "w48": [
@@ -727,7 +944,11 @@
     "gf": "peu",
     "lat": 40.68978,
     "lng": -73.96519,
-    "after": 5
+    "after": 5,
+    "labels": [
+     "café",
+     "déjeuner"
+    ]
    }
   ],
   "w49": [
@@ -746,6 +967,33 @@
     "lat": 40.63953,
     "lng": -73.96753,
     "after": 0
+   },
+   {
+    "labels": [
+     "café",
+     "goûter",
+     "verre"
+    ],
+    "place": "r1371",
+    "gf": "options",
+    "lat": 40.63923,
+    "lng": -73.96842,
+    "after": 0,
+    "detour": 2
+   },
+   {
+    "labels": [
+     "café",
+     "brunch",
+     "déjeuner",
+     "goûter"
+    ],
+    "place": "r1372",
+    "gf": "options",
+    "lat": 40.64193,
+    "lng": -73.96335,
+    "after": 1,
+    "detour": 2
    }
   ],
   "w50": [
@@ -968,6 +1216,17 @@
     "lat": 40.73348,
     "lng": -73.9999,
     "after": 1
+   },
+   {
+    "labels": [
+     "café",
+     "goûter",
+     "verre"
+    ],
+    "place": "r1361",
+    "lat": 40.73402,
+    "lng": -74.00139,
+    "after": 1
    }
   ],
   "w61": [
@@ -1011,6 +1270,19 @@
     "lng": -73.95214,
     "after": 1,
     "detour": 5
+   },
+   {
+    "labels": [
+     "café",
+     "brunch",
+     "déjeuner",
+     "goûter",
+     "verre"
+    ],
+    "place": "r1353",
+    "lat": 40.78267,
+    "lng": -73.95347,
+    "after": 0
    }
   ],
   "w64": [
@@ -1029,6 +1301,30 @@
     "lat": 40.76,
     "lng": -73.9912,
     "after": 3
+   },
+   {
+    "labels": [
+     "café",
+     "brunch",
+     "goûter"
+    ],
+    "place": "r1373",
+    "gf": "options",
+    "lat": 40.76084,
+    "lng": -73.989,
+    "after": 2
+   },
+   {
+    "labels": [
+     "café",
+     "goûter"
+    ],
+    "place": "r1374",
+    "gf": "options",
+    "lat": 40.75944,
+    "lng": -73.9933,
+    "after": 3,
+    "detour": 2
    }
   ],
   "w65": [
@@ -1040,6 +1336,19 @@
     "lng": -73.9989,
     "after": 4,
     "detour": 5
+   },
+   {
+    "labels": [
+     "café",
+     "brunch",
+     "déjeuner",
+     "goûter",
+     "verre"
+    ],
+    "place": "r1362",
+    "lat": 40.73528,
+    "lng": -74.00589,
+    "after": 3
    }
   ],
   "w66": [
@@ -1077,17 +1386,23 @@
     "place": "r340",
     "lat": 40.72223,
     "lng": -73.98743,
-    "after": 3
+    "after": 3,
+    "labels": [
+     "déjeuner"
+    ]
    }
   ],
   "w68": [
    {
-    "moment": "matin",
-    "name": "Nako",
-    "address": "18 Columbia Pl",
-    "rating": "4,7/5 (229 avis Google)",
-    "lat": 40.69317,
-    "lng": -73.9987,
+    "labels": [
+     "café",
+     "goûter",
+     "verre"
+    ],
+    "place": "r1370",
+    "gf": "options",
+    "lat": 40.69319,
+    "lng": -73.99875,
     "after": 3,
     "detour": 2
    }
@@ -1201,7 +1516,32 @@
     "detour": 2
    }
   ],
-  "w76": [],
+  "w76": [
+   {
+    "labels": [
+     "café",
+     "déjeuner",
+     "goûter"
+    ],
+    "place": "r1386",
+    "gf": "100",
+    "lat": 40.88687,
+    "lng": -73.90672,
+    "after": 2,
+    "detour": 9
+   },
+   {
+    "labels": [
+     "brunch",
+     "verre"
+    ],
+    "place": "r1387",
+    "lat": 40.88704,
+    "lng": -73.90685,
+    "after": 2,
+    "detour": 9
+   }
+  ],
   "w78": [
    {
     "moment": "midi",
@@ -1211,6 +1551,17 @@
     "lng": -73.9868,
     "after": 2,
     "detour": 5
+   },
+   {
+    "labels": [
+     "café",
+     "goûter"
+    ],
+    "place": "r1365",
+    "lat": 40.74569,
+    "lng": -73.9882,
+    "after": 2,
+    "detour": 3
    }
   ],
   "w79": [
@@ -1396,6 +1747,17 @@
     "lng": -73.9926,
     "after": 5,
     "detour": 4
+   },
+   {
+    "labels": [
+     "café",
+     "goûter"
+    ],
+    "place": "r1364",
+    "lat": 40.74348,
+    "lng": -73.98969,
+    "after": 2,
+    "detour": 3
    }
   ],
   "w103": [
@@ -1549,8 +1911,69 @@
     "after": 1
    }
   ],
-  "w110": [],
-  "w88": [],
+  "w110": [
+   {
+    "labels": [
+     "café",
+     "brunch",
+     "déjeuner",
+     "verre"
+    ],
+    "place": "r1366",
+    "gf": "options",
+    "lat": 40.76944,
+    "lng": -73.96326,
+    "after": 2,
+    "detour": 6
+   },
+   {
+    "labels": [
+     "déjeuner",
+     "verre"
+    ],
+    "place": "r1383",
+    "lat": 40.7657,
+    "lng": -73.96921,
+    "after": 1,
+    "detour": 5
+   }
+  ],
+  "w88": [
+   {
+    "labels": [
+     "café",
+     "goûter"
+    ],
+    "place": "r1375",
+    "lat": 40.58516,
+    "lng": -73.94838,
+    "after": 2,
+    "detour": 3
+   },
+   {
+    "labels": [
+     "déjeuner",
+     "verre"
+    ],
+    "place": "r1384",
+    "gf": "options",
+    "lat": 40.58393,
+    "lng": -73.9473,
+    "after": 1
+   },
+   {
+    "labels": [
+     "brunch",
+     "déjeuner",
+     "verre"
+    ],
+    "place": "r1385",
+    "gf": "options",
+    "lat": 40.58396,
+    "lng": -73.9465,
+    "after": 1
+   }
+  ],
   "w89": [
    {
     "moment": "matin",
@@ -1563,7 +1986,42 @@
     "detour": 5
    }
   ],
-  "w90": [],
-  "w91": []
+  "w90": [
+   {
+    "labels": [
+     "déjeuner"
+    ],
+    "place": "r1389",
+    "lat": 40.85875,
+    "lng": -73.88482,
+    "after": 1,
+    "detour": 10
+   }
+  ],
+  "w91": [
+   {
+    "labels": [
+     "café",
+     "goûter"
+    ],
+    "place": "r1376",
+    "lat": 40.57319,
+    "lng": -74.13683,
+    "after": 4,
+    "detour": 7
+   },
+   {
+    "labels": [
+     "déjeuner",
+     "verre"
+    ],
+    "place": "r1388",
+    "gf": "options",
+    "lat": 40.57322,
+    "lng": -74.13657,
+    "after": 4,
+    "detour": 7
+   }
+  ]
  }
 }

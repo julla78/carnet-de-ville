@@ -191,7 +191,9 @@ export function decodePath(str) {
 }
 
 /** Icônes des pauses (café, déjeuner, goûter, soir) posées sur le tracé. */
-export const PAUSE_ICON = { matin: "☕", midi: "🍽", gouter: "🍰", soir: "🍷" };
+export const PAUSE_ICON = { "café": "☕", brunch: "🥞", "déjeuner": "🍽", "goûter": "🍰", verre: "🍷" };
+/** Une seule icône par pause : ce qu'elle offre de plus copieux. */
+export const pauseIcon = (p) => PAUSE_ICON[["déjeuner", "brunch", "goûter", "café", "verre"].find((l) => (p.labels || []).includes(l))] || "☕";
 
 export function walkMap(el, walk) {
   if (!el) return;
@@ -215,7 +217,7 @@ export function walkMap(el, walk) {
   (walk.pauses || []).forEach((p) => {
     if (!p.lat) return;
     L.marker([p.lat, p.lng], {
-      icon: L.divIcon({ className: "pin", html: `<span class="pin__pause" aria-hidden="true">${PAUSE_ICON[p.moment] || "☕"}</span>`, iconSize: [28, 28], iconAnchor: [14, 14] }),
+      icon: L.divIcon({ className: "pin", html: `<span class="pin__pause" aria-hidden="true">${pauseIcon(p)}</span>`, iconSize: [28, 28], iconAnchor: [14, 14] }),
       keyboard: false,
     }).addTo(walkM).bindTooltip(esc(p.name));
   });
