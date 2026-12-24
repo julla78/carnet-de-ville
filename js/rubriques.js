@@ -28,7 +28,7 @@ export const FAMILIES = [
 export const RUBRIQUES = [
   { id: "bons-plans", fam: "sortir", title: "Bons plans new-yorkais",
     groups: PLACES, match: (p) => has(p, "Bon plan new-yorkais") || cat(p, "Comme une New-Yorkaise") },
-  { id: "manger", fam: "sortir", title: "Manger & boire",
+  { id: "manger", fam: "sortir", title: "Manger & boire", link: ["https://www.theinfatuation.com/new-york/guides/best-new-restaurants-new-york-2026", "The Infatuation", "Les meilleurs nouveaux restos de 2026, en anglais"],
     groups: FOOD, match: (p) => cat(p, "Restaurants & Cafés") || type(p, "Café", "Boulangerie & pâtisserie") },
   { id: "soir", fam: "sortir", title: "Sortir le soir",
     groups: ["placeType", "zone", "country", "status"], match: (p) => (cat(p, "Danse & Musique") && !type(p, "Gospel (culte du dimanche)")) || type(p, "Bar musical", "Bar à cocktails", "Bar", "Bar à vin", "Stand-up & comédie", "Scène ouverte & récits") },

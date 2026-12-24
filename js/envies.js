@@ -2,8 +2,8 @@
    Accueil :
    - la date du jour à New York ;
    - quatre raccourcis colorés : À venir (cette semaine mise en valeur, puis la suite ; la liste s'ouvre
-     dessous, en colonne), Les clés de l'actu, Rubriques,
-     En direct (trois liens : métro, Google Maps, Claude) ;
+     dessous, en colonne), Les clés de l'actu,
+     Autour de moi en direct et Demande à l'IA (de simples liens) ;
    - la sélection « Amis de passage » (ouverte depuis « Faire visiter New York ») ;
    - le passeport de Mon Carnet.
    Retirés : Ce soir, Quel jour quelle heure (= Chercher), Autour de moi (= onglet Carte),
@@ -29,13 +29,14 @@ export function currentSeason(d = new Date()) {
   const m = d.getMonth();
   return m <= 1 || m === 11 ? "Hiver" : m <= 4 ? "Printemps" : m <= 7 ? "Été" : "Automne";
 }
-/* ---------- Date en haut de l'accueil (v2.20) : le jour à New York, rien d'autre. ---------- */
+/* ---------- Date en haut de l'accueil (v2.20) : le jour à New York, puis la météo (un lien : la page officielle est à jour, l'appli n'appelle aucun service). ---------- */
 export function renderIntro(d = new Date()) {
   let date;
   try {
     date = new Intl.DateTimeFormat("fr-FR", { timeZone: "America/New_York", weekday: "long", day: "numeric", month: "long" }).format(d);
   } catch { date = d.toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" }); }
-  return `<p class="intro__date">${esc(date.charAt(0).toUpperCase() + date.slice(1))}</p>`;
+  return `<div class="intro__row"><p class="intro__date">${esc(date.charAt(0).toUpperCase() + date.slice(1))}</p>
+    <a class="intro__meteo" href="https://forecast.weather.gov/MapClick.php?lat=40.7142&amp;lon=-74.0059&amp;unit=1" target="_blank" rel="noopener noreferrer">🌤️ Météo en direct <span aria-hidden="true">↗</span></a></div>`;
 }
 
 
@@ -88,23 +89,29 @@ function plan(id) {
 }
 
 /* ---------- Encadrés colorés de l'accueil ----------
-   À venir, En direct : FERMÉS au départ ; toucher l'encadré ouvre sa
-   liste juste en dessous (en colonne), le retoucher la referme. « Les clés de l'actu » ouvre l'onglet de la conversation. Encadré « Rubriques ↓ » :
-   descend à la grille des rubriques. */
+   À venir, Autour de moi en direct, Demande à l'IA : FERMÉS au départ ; toucher l'encadré ouvre sa
+   liste juste en dessous (en colonne), le retoucher la referme. « Les clés de l'actu » ouvre l'onglet de la conversation. */
 let agTab = null;
 const DAY = 86400000;
-/* « En direct » : de simples liens, rien n'est transmis (ni position, ni référent). */
-const DIRECT = [
-  ["🚇", "Métro (MTA)", "L'appli officielle : trains en temps réel, travaux", "https://apps.apple.com/us/app/id1297605670"],
-  ["📍", "Autour de moi", "Google Maps", "https://www.google.com/maps/@?api=1&map_action=map"],
-  ["💬", "Demander à Claude", "claude.ai", "https://claude.ai/"],
-];
-function directHtml() {
-  return `<div class="strip" role="list" aria-label="En direct">${DIRECT.map(([ic, t, sub, u]) => `
-        <div role="listitem"><a class="strip__item direct" href="${esc(u)}" target="_blank" rel="noopener noreferrer"><span class="direct__ic" aria-hidden="true">${ic}</span><span><span class="strip__name">${esc(t)}</span><span class="direct__s">${esc(sub)}</span></span><span class="direct__go" aria-hidden="true">↗</span></a></div>`).join("")}</div>`;
+/* « Autour de moi en direct » et « Demande à l'IA » : de simples liens, rien n'est transmis (ni position, ni référent). */
+const LIENS = {
+  cartes: [
+    ["🚇", "Métro (MTA)", "Appli officielle : trains en temps réel, travaux", "https://apps.apple.com/us/app/id1297605670"],
+    ["📍", "Google Maps", "Tout ce qu'il y a autour, itinéraires", "https://www.google.com/maps/@?api=1&map_action=map"],
+  ],
+  ia: [
+    ["✨", "Gemini", "", "https://gemini.google.com/"],
+    ["💬", "Claude", "", "https://claude.ai/"],
+    ["🔎", "Perplexity", "Cite ses sources", "https://www.perplexity.ai/"],
+    ["🤖", "ChatGPT", "", "https://chatgpt.com/"],
+  ],
+};
+function liensHtml(id) {
+  return `<div class="strip" role="list" aria-label="${esc(SHORTCUTS.find(([x]) => x === id)[1])}">${LIENS[id].map(([ic, t, sub, u]) => `
+        <div role="listitem"><a class="strip__item direct" href="${esc(u)}" target="_blank" rel="noopener noreferrer"><span class="direct__ic" aria-hidden="true">${ic}</span><span><span class="strip__name">${esc(t)}</span>${sub ? `<span class="direct__s">${esc(sub)}</span>` : ""}</span><span class="direct__go" aria-hidden="true">↗</span></a></div>`).join("")}</div>`;
 }
 function panelHtml(id) {
-  if (id === "direct") return directHtml();
+  if (LIENS[id]) return liensHtml(id);
   const { now, soon } = agendaLists();
   const t0 = new Date(); t0.setHours(12, 0, 0, 0);
   const inDays = ({ n }) => (n.sort - t0) / DAY;
@@ -123,7 +130,8 @@ function panelHtml(id) {
 }
 const SHORTCUTS = [
   ["soon", "À venir", "Cette semaine, et la suite", "marigold"],
-  ["direct", "En direct", "Métro, autour de moi, Claude", "hibiscus"],
+  ["cartes", "Autour de moi en direct", "Métro, Google Maps", "indigo"],
+  ["ia", "Demande à l'IA", "Gemini, Claude et d'autres", "hibiscus"],
 ];
 const tile = (x) => {
   const [id, t, sub, c] = SHORTCUTS.find(([k]) => k === x);
@@ -137,8 +145,8 @@ export function renderShortcuts() {
       <div class="envies__grid">
         ${tile("soon")}
         <a class="envie envie--jade" href="#r-conversation" data-gopart="conversation:moment"><span class="envie__t">Les clés de l'actu</span><span class="envie__s">France, monde, New York</span></a>
-        <button class="envie envie--indigo envie--go" data-part="rublist-title"><span class="envie__t">Rubriques <span aria-hidden="true">↓</span></span><span class="envie__s">Toutes les rubriques, plus bas</span></button>
-        ${tile("direct")}
+        ${tile("cartes")}
+        ${tile("ia")}
       </div>
       <div class="homeshort__panel ${agTab ? `homeshort__panel--${SHORTCUTS.find(([x]) => x === agTab)[3]}` : ""}" id="hs-panel" ${agTab ? "" : "hidden"}>${panelInner()}</div>
       <a class="btn agenda-all" href="#agenda">📅 Tout l'agenda de l'année <span aria-hidden="true">→</span></a>

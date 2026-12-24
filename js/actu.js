@@ -156,11 +156,6 @@ let theme = PRESIDENTIELLE.themes[0].id; // thème affiché, le temps de la sess
 /** Drapeau d'un pays de l'actualité (États-Unis compris, contrairement aux fiches). */
 const drapeau = (c) => `<svg class="flag actu__flag" viewBox="0 0 30 20" aria-hidden="true">${country(c).svg}</svg>`;
 
-/** Accueil : le premier titre de France et du monde, sous la date. */
-export function renderActuHome(esc) {
-  const ligne = (part, s) => `<a class="actuhome__l" href="#r-conversation" data-gopart="conversation:moment:${part}">${s.pays.map(drapeau).join("")}<span>${esc(s.t)}</span></a>`;
-  return `<section class="actuhome" aria-labelledby="actuhome-t"><h2 id="actuhome-t">Les clés de l'actu</h2>${ligne("france", EDITION.france[0])}${ligne("monde", EDITION.monde[0])}</section>`;
-}
 
 /** `h` = briques d'affichage de js/guides.js (évite un import circulaire). */
 export function actuParts(h) {

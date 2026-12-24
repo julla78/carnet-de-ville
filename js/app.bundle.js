@@ -2148,6 +2148,7 @@
       id: "manger",
       fam: "sortir",
       title: "Manger & boire",
+      link: ["https://www.theinfatuation.com/new-york/guides/best-new-restaurants-new-york-2026", "The Infatuation", "Les meilleurs nouveaux restos de 2026, en anglais"],
       groups: FOOD,
       match: (p) => cat(p, "Restaurants & Caf\xE9s") || type(p, "Caf\xE9", "Boulangerie & p\xE2tisserie")
     },
@@ -2433,7 +2434,8 @@
     } catch {
       date = d.toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" });
     }
-    return `<p class="intro__date">${esc(date.charAt(0).toUpperCase() + date.slice(1))}</p>`;
+    return `<div class="intro__row"><p class="intro__date">${esc(date.charAt(0).toUpperCase() + date.slice(1))}</p>
+    <a class="intro__meteo" href="https://forecast.weather.gov/MapClick.php?lat=40.7142&amp;lon=-74.0059&amp;unit=1" target="_blank" rel="noopener noreferrer">\u{1F324}\uFE0F M\xE9t\xE9o en direct <span aria-hidden="true">\u2197</span></a></div>`;
   }
   var weekShift = 0;
   var tagged = (p, t) => (p.tags || []).includes(t);
@@ -2485,17 +2487,24 @@
   }
   var agTab = null;
   var DAY = 864e5;
-  var DIRECT = [
-    ["\u{1F687}", "M\xE9tro (MTA)", "L'appli officielle : trains en temps r\xE9el, travaux", "https://apps.apple.com/us/app/id1297605670"],
-    ["\u{1F4CD}", "Autour de moi", "Google Maps", "https://www.google.com/maps/@?api=1&map_action=map"],
-    ["\u{1F4AC}", "Demander \xE0 Claude", "claude.ai", "https://claude.ai/"]
-  ];
-  function directHtml() {
-    return `<div class="strip" role="list" aria-label="En direct">${DIRECT.map(([ic, t, sub, u]) => `
-        <div role="listitem"><a class="strip__item direct" href="${esc(u)}" target="_blank" rel="noopener noreferrer"><span class="direct__ic" aria-hidden="true">${ic}</span><span><span class="strip__name">${esc(t)}</span><span class="direct__s">${esc(sub)}</span></span><span class="direct__go" aria-hidden="true">\u2197</span></a></div>`).join("")}</div>`;
+  var LIENS = {
+    cartes: [
+      ["\u{1F687}", "M\xE9tro (MTA)", "Appli officielle : trains en temps r\xE9el, travaux", "https://apps.apple.com/us/app/id1297605670"],
+      ["\u{1F4CD}", "Google Maps", "Tout ce qu'il y a autour, itin\xE9raires", "https://www.google.com/maps/@?api=1&map_action=map"]
+    ],
+    ia: [
+      ["\u2728", "Gemini", "", "https://gemini.google.com/"],
+      ["\u{1F4AC}", "Claude", "", "https://claude.ai/"],
+      ["\u{1F50E}", "Perplexity", "Cite ses sources", "https://www.perplexity.ai/"],
+      ["\u{1F916}", "ChatGPT", "", "https://chatgpt.com/"]
+    ]
+  };
+  function liensHtml(id) {
+    return `<div class="strip" role="list" aria-label="${esc(SHORTCUTS.find(([x]) => x === id)[1])}">${LIENS[id].map(([ic, t, sub, u]) => `
+        <div role="listitem"><a class="strip__item direct" href="${esc(u)}" target="_blank" rel="noopener noreferrer"><span class="direct__ic" aria-hidden="true">${ic}</span><span><span class="strip__name">${esc(t)}</span>${sub ? `<span class="direct__s">${esc(sub)}</span>` : ""}</span><span class="direct__go" aria-hidden="true">\u2197</span></a></div>`).join("")}</div>`;
   }
   function panelHtml(id) {
-    if (id === "direct") return directHtml();
+    if (LIENS[id]) return liensHtml(id);
     const { now, soon } = agendaLists();
     const t0 = /* @__PURE__ */ new Date();
     t0.setHours(12, 0, 0, 0);
@@ -2515,7 +2524,8 @@
   }
   var SHORTCUTS = [
     ["soon", "\xC0 venir", "Cette semaine, et la suite", "marigold"],
-    ["direct", "En direct", "M\xE9tro, autour de moi, Claude", "hibiscus"]
+    ["cartes", "Autour de moi en direct", "M\xE9tro, Google Maps", "indigo"],
+    ["ia", "Demande \xE0 l'IA", "Gemini, Claude et d'autres", "hibiscus"]
   ];
   var tile = (x) => {
     const [id, t, sub, c] = SHORTCUTS.find(([k]) => k === x);
@@ -2529,8 +2539,8 @@
       <div class="envies__grid">
         ${tile("soon")}
         <a class="envie envie--jade" href="#r-conversation" data-gopart="conversation:moment"><span class="envie__t">Les cl\xE9s de l'actu</span><span class="envie__s">France, monde, New York</span></a>
-        <button class="envie envie--indigo envie--go" data-part="rublist-title"><span class="envie__t">Rubriques <span aria-hidden="true">\u2193</span></span><span class="envie__s">Toutes les rubriques, plus bas</span></button>
-        ${tile("direct")}
+        ${tile("cartes")}
+        ${tile("ia")}
       </div>
       <div class="homeshort__panel ${agTab ? `homeshort__panel--${SHORTCUTS.find(([x]) => x === agTab)[3]}` : ""}" id="hs-panel" ${agTab ? "" : "hidden"}>${panelInner()}</div>
       <a class="btn agenda-all" href="#agenda">\u{1F4C5} Tout l'agenda de l'ann\xE9e <span aria-hidden="true">\u2192</span></a>
@@ -3293,10 +3303,6 @@
   };
   var theme = PRESIDENTIELLE.themes[0].id;
   var drapeau = (c) => `<svg class="flag actu__flag" viewBox="0 0 30 20" aria-hidden="true">${country(c).svg}</svg>`;
-  function renderActuHome(esc3) {
-    const ligne = (part2, s) => `<a class="actuhome__l" href="#r-conversation" data-gopart="conversation:moment:${part2}">${s.pays.map(drapeau).join("")}<span>${esc3(s.t)}</span></a>`;
-    return `<section class="actuhome" aria-labelledby="actuhome-t"><h2 id="actuhome-t">Les cl\xE9s de l'actu</h2>${ligne("france", EDITION.france[0])}${ligne("monde", EDITION.monde[0])}</section>`;
-  }
   function actuParts(h) {
     const { esc: esc3, PUB: PUB2 } = h;
     const src2 = (list2) => list2.map(([u, l]) => PUB2(u, l)).join(", ");
@@ -19709,7 +19715,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
       return;
     }
     if (route === "accueil") {
-      main.innerHTML = `${renderNews()}${renderIntro()}${renderActuHome(esc)}${renderBoost()}${renderShortcuts()}${renderTip()}${renderGrid()}${renderDayCard()}`;
+      main.innerHTML = `${renderNews()}${renderIntro()}${renderBoost()}${renderShortcuts()}${renderTip()}${renderGrid()}${renderDayCard()}`;
       main.querySelectorAll("[data-gopart]").forEach((a) => a.addEventListener("click", () => openPart(a.dataset.gopart)));
       bindBoost(main);
       bindEnvies(main);
@@ -19763,6 +19769,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
     main.innerHTML = `
     ${isRub ? renderRubStrip(cfg.id) : ""}
     ${cfg.walks ? `<div id="walks-zone">${renderWalks()}</div>` : `<h2 class="section-title">${esc(cfg.title)}</h2>${cfg.lede ? `<p class="lede">${esc(cfg.lede)}</p>` : ""}`}
+    ${cfg.link ? `<a class="rublink" href="${esc(cfg.link[0])}" target="_blank" rel="noopener noreferrer"><span><strong>${esc(cfg.link[1])}</strong> ${esc(cfg.link[2])}</span><span aria-hidden="true">\u2197</span></a>` : ""}
     ${cfg.id === "cinema" ? renderFilmSites() : ""}
     ${cfg.rituals ? renderRituals() : ""}
     ${cfg.match ? `
