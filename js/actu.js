@@ -108,6 +108,16 @@ export const PRESIDENTIELLE = {
     ["2027-04-11", "11 avril", "Premier tour : on choisit parmi tous les candidats."],
     ["2027-04-25", "25 avril", "Second tour : il n'en reste que deux."],
   ],
+  // Vote depuis l'étranger : disparaît seul après le second tour (`fin`), code à retirer fin mai 2027.
+  etranger: {
+    fin: "2027-04-25",
+    etapes: [
+      ["Dès maintenant", "Vérifier où l'on est inscrit : liste consulaire, ou commune en France.", "https://www.service-public.fr/particuliers/vosdroits/R51788", "Vérifier son inscription"],
+      ["Jusqu'au 5 mars", "S'inscrire sur la liste électorale consulaire. Une inscription en France est alors annulée.", "https://www.service-public.gouv.fr/particuliers/vosdroits/F33307", "S'inscrire en ligne"],
+      ["En cas d'absence", "Donner procuration, puis la faire valider au consulat, au plus tard la veille du vote.", "https://maprocuration.gouv.fr", "Faire une procuration"],
+      ["10 et 24 avril", "Sur le continent américain, on vote le samedi, un jour avant la France. Pas de vote par internet.", "https://us.diplomatie.gouv.fr/fr/citoyennete/voter-letranger", "Infos des consulats aux États-Unis"],
+    ],
+  },
   themes: [
     { id: "retraites", t: "Retraites", q: "À quel âge partir ? Aujourd'hui, l'âge légal est un peu en dessous de 63.",
       p: [
@@ -223,6 +233,11 @@ export function actuParts(h) {
         const dates = PRESIDENTIELLE.dates.filter(([iso]) => iso >= today);
         return `
         ${dates.length ? `<ul class="actudates">${dates.map(([, j, x]) => `<li><strong>${esc(j)}</strong><span>${esc(x)}</span></li>`).join("")}</ul>` : ""}
+        ${today <= PRESIDENTIELLE.etranger.fin ? `
+        <details class="actuvote">
+          <summary>🗳️ Voter depuis l'étranger</summary>
+          <ul>${PRESIDENTIELLE.etranger.etapes.map(([q, x, u, l]) => `<li><strong>${esc(q)}</strong><p>${esc(x)}</p>${PUB(u, esc(l))}</li>`).join("")}</ul>
+        </details>` : ""}
         <h3 class="actu__h">Quelle idée te parle ?</h3>
         <div class="actuthemes">${PRESIDENTIELLE.themes.map((t) => `<button type="button" class="chip" data-actu-theme="${t.id}" aria-pressed="${t.id === theme}">${esc(t.t)}</button>`).join("")}</div>
         <div id="actu-idees">${idees()}</div>

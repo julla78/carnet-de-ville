@@ -3448,6 +3448,16 @@
       ["2027-04-11", "11 avril", "Premier tour : on choisit parmi tous les candidats."],
       ["2027-04-25", "25 avril", "Second tour : il n'en reste que deux."]
     ],
+    // Vote depuis l'étranger : disparaît seul après le second tour (`fin`), code à retirer fin mai 2027.
+    etranger: {
+      fin: "2027-04-25",
+      etapes: [
+        ["D\xE8s maintenant", "V\xE9rifier o\xF9 l'on est inscrit : liste consulaire, ou commune en France.", "https://www.service-public.fr/particuliers/vosdroits/R51788", "V\xE9rifier son inscription"],
+        ["Jusqu'au 5 mars", "S'inscrire sur la liste \xE9lectorale consulaire. Une inscription en France est alors annul\xE9e.", "https://www.service-public.gouv.fr/particuliers/vosdroits/F33307", "S'inscrire en ligne"],
+        ["En cas d'absence", "Donner procuration, puis la faire valider au consulat, au plus tard la veille du vote.", "https://maprocuration.gouv.fr", "Faire une procuration"],
+        ["10 et 24 avril", "Sur le continent am\xE9ricain, on vote le samedi, un jour avant la France. Pas de vote par internet.", "https://us.diplomatie.gouv.fr/fr/citoyennete/voter-letranger", "Infos des consulats aux \xC9tats-Unis"]
+      ]
+    },
     themes: [
       {
         id: "retraites",
@@ -3568,6 +3578,11 @@
           const dates = PRESIDENTIELLE.dates.filter(([iso]) => iso >= today4);
           return `
         ${dates.length ? `<ul class="actudates">${dates.map(([, j, x]) => `<li><strong>${esc3(j)}</strong><span>${esc3(x)}</span></li>`).join("")}</ul>` : ""}
+        ${today4 <= PRESIDENTIELLE.etranger.fin ? `
+        <details class="actuvote">
+          <summary>\u{1F5F3}\uFE0F Voter depuis l'\xE9tranger</summary>
+          <ul>${PRESIDENTIELLE.etranger.etapes.map(([q2, x, u, l]) => `<li><strong>${esc3(q2)}</strong><p>${esc3(x)}</p>${PUB2(u, esc3(l))}</li>`).join("")}</ul>
+        </details>` : ""}
         <h3 class="actu__h">Quelle id\xE9e te parle ?</h3>
         <div class="actuthemes">${PRESIDENTIELLE.themes.map((t) => `<button type="button" class="chip" data-actu-theme="${t.id}" aria-pressed="${t.id === theme}">${esc3(t.t)}</button>`).join("")}</div>
         <div id="actu-idees">${idees()}</div>
