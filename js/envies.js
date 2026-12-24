@@ -29,14 +29,14 @@ export function currentSeason(d = new Date()) {
   const m = d.getMonth();
   return m <= 1 || m === 11 ? "Hiver" : m <= 4 ? "Printemps" : m <= 7 ? "Été" : "Automne";
 }
-/* ---------- Date en haut de l'accueil (v2.20) : le jour à New York, puis la météo (un lien : la page officielle est à jour, l'appli n'appelle aucun service). ---------- */
+/* ---------- Date en haut de l'accueil (v2.20) : le jour à New York, puis la météo (un lien : l'appli n'appelle aucun service). ---------- */
 export function renderIntro(d = new Date()) {
   let date;
   try {
     date = new Intl.DateTimeFormat("fr-FR", { timeZone: "America/New_York", weekday: "long", day: "numeric", month: "long" }).format(d);
   } catch { date = d.toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" }); }
   return `<div class="intro__row"><p class="intro__date">${esc(date.charAt(0).toUpperCase() + date.slice(1))}</p>
-    <a class="intro__meteo" href="https://forecast.weather.gov/MapClick.php?lat=40.7142&amp;lon=-74.0059&amp;unit=1" target="_blank" rel="noopener noreferrer">🌤️ Météo en direct <span aria-hidden="true">↗</span></a></div>`;
+    <a class="intro__meteo" href="https://www.google.com/search?q=m%C3%A9t%C3%A9o+new+york" target="_blank" rel="noopener noreferrer">🌤️ Météo en direct <span aria-hidden="true">↗</span></a></div>`;
 }
 
 

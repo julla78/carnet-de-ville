@@ -2435,7 +2435,7 @@
       date = d.toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" });
     }
     return `<div class="intro__row"><p class="intro__date">${esc(date.charAt(0).toUpperCase() + date.slice(1))}</p>
-    <a class="intro__meteo" href="https://forecast.weather.gov/MapClick.php?lat=40.7142&amp;lon=-74.0059&amp;unit=1" target="_blank" rel="noopener noreferrer">\u{1F324}\uFE0F M\xE9t\xE9o en direct <span aria-hidden="true">\u2197</span></a></div>`;
+    <a class="intro__meteo" href="https://www.google.com/search?q=m%C3%A9t%C3%A9o+new+york" target="_blank" rel="noopener noreferrer">\u{1F324}\uFE0F M\xE9t\xE9o en direct <span aria-hidden="true">\u2197</span></a></div>`;
   }
   var weekShift = 0;
   var tagged = (p, t) => (p.tags || []).includes(t);
