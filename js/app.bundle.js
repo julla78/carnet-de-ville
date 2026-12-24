@@ -2490,7 +2490,8 @@
   var LIENS = {
     cartes: [
       ["\u{1F687}", "M\xE9tro (MTA)", "Appli officielle : trains en temps r\xE9el, travaux", "https://apps.apple.com/us/app/id1297605670"],
-      ["\u{1F4CD}", "Google Maps", "Tout ce qu'il y a autour, itin\xE9raires", "https://www.google.com/maps/@?api=1&map_action=map"]
+      ["\u{1F4CD}", "Google Maps", "Tout ce qu'il y a autour, itin\xE9raires", "https://www.google.com/maps/@?api=1&map_action=map"],
+      ["\u{1F37D}\uFE0F", "The Infatuation", "Appli gratuite : la carte des bons restos", "https://apps.apple.com/us/app/the-infatuation/id465685575"]
     ],
     ia: [
       ["\u2728", "Gemini", "", "https://gemini.google.com/"],
@@ -2524,7 +2525,7 @@
   }
   var SHORTCUTS = [
     ["soon", "\xC0 venir", "Cette semaine, et la suite", "marigold"],
-    ["cartes", "Autour de moi en direct", "M\xE9tro, Google Maps", "indigo"],
+    ["cartes", "Autour de moi en direct", "M\xE9tro, carte, restos", "indigo"],
     ["ia", "Demande \xE0 l'IA", "Gemini, Claude et d'autres", "hibiscus"]
   ];
   var tile = (x) => {
