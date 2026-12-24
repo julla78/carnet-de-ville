@@ -281,7 +281,7 @@ export function renderEventWishes() {
       <h4 class="carnet__sub">Événements notés${list.length ? ` (${list.length})` : ""}</h4>
       ${list.length ? `<ul class="agenda-list">${list.map(({ e, n }) => `<li><button class="agenda-item" data-event="${esc(e.id)}">
         <span class="agenda-item__when">${esc(whenLine(e, n))}</span><span class="pick__name">${esc(e.name)}</span></button></li>`).join("")}</ul>`
-        : `<p class="hint">Touche « ♡ Envie d'y aller » sur un événement (Accueil : Cette semaine, À venir) pour le retrouver ici.</p>`}`;
+        : `<p class="hint">Touche « ♡ Envie d'y aller » sur un événement (Accueil › « À venir ») pour le retrouver ici.</p>`}`;
 }
 export function bindEventWishes(root, rerender) {
   root.querySelectorAll(".agenda-list [data-event]").forEach((b) => b.onclick = () => openEvent(b.dataset.event));

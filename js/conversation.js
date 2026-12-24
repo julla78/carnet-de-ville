@@ -10,6 +10,7 @@
      drame, pas de sujet qui divise ; deux sources datées par sujet.
    ========================================================================== */
 
+import { actuTab } from "./actu.js";
 export const MOMENT = {
   date: "19 décembre 2026",
   sujets: [
@@ -105,8 +106,8 @@ export function conversationParts(h) {
         <p class="gmore">Pour mettre tout ça en pratique : ${rub("rencontres", "Rencontres")}</p>`,
     },
     {
-      id: "moment", label: "Actualités du moment",
-      html: () => `
+      id: "moment", label: "Les clés de l'actu",
+      html: () => actuTab(h, [{ id: "newyork", label: "🗽 New York", html: () => `
         <div class="gmoment">
           <p class="gmoment__date">Trois sujets dont New York parle · ${esc(MOMENT.date)}</p>
           ${MOMENT.sujets.map((s) => `
@@ -137,7 +138,7 @@ export function conversationParts(h) {
             points: ["Séries, films, musique, célébrités : ce dont tout le monde parle", "Une partie des articles réservée aux abonnés"] },
           { name: "Time Out New York", tag: "Sorties", lang: "en anglais", url: "https://www.timeout.com/newyork", tone: "hibiscus",
             points: ["Les nouveautés et les sorties de la semaine", "Pour répondre à « Anything fun this weekend? »"] },
-        ])}`,
+        ])}` }]),
     },
   ];
 }

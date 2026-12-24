@@ -1,9 +1,9 @@
 /* ==========================================================================
    Accueil :
    - la date du jour à New York ;
-   - quatre raccourcis colorés : Cette semaine (agenda des 7 jours +
-     tous les événements des 7 jours, v2.65.1), À venir (agenda des semaines suivantes), De saison,
- ; la liste s'ouvre dessous, en colonne ;
+   - quatre raccourcis colorés : À venir (cette semaine mise en valeur, puis la suite ; la liste s'ouvre
+     dessous, en colonne), Les clés de l'actu,
+     Autour de moi en direct et Demande à l'IA (de simples liens) ;
    - la sélection « Amis de passage » (ouverte depuis « Faire visiter New York ») ;
    - le passeport de Mon Carnet.
    Retirés : Ce soir, Quel jour quelle heure (= Chercher), Autour de moi (= onglet Carte),
@@ -29,30 +29,14 @@ export function currentSeason(d = new Date()) {
   const m = d.getMonth();
   return m <= 1 || m === 11 ? "Hiver" : m <= 4 ? "Printemps" : m <= 7 ? "Été" : "Automne";
 }
-const SEASON_TYPES = {
-  Hiver: ["Musée & galerie", "Spa & piscine", "Café", "Librairie", "Théâtre & scène", "Théâtre immersif", "Boulangerie & pâtisserie", "Danse & musique live"],
-  Printemps: ["Parc & jardin", "Balade & itinéraire", "Friperie & vintage", "Marché & épicerie"],
-  Été: ["Plage", "Parc & jardin", "Balade & itinéraire", "Spa & piscine"],
-  Automne: ["Parc & jardin", "Balade & itinéraire", "Musée & galerie", "Café"],
-};
-function seasonal() {
-  const s = currentSeason();
-  const list = allPlaces().filter((p) => !p.isMine && !SKIP.has(p.placeType) && !(p.tags || []).includes("Pour les amis") &&
-    (p.seasons?.includes(s) || (!p.seasons?.length && SEASON_TYPES[s].includes(p.placeType))));
-  // D'abord les adresses vraiment saisonnières (champ seasons), puis les types de lieux de la saison.
-  const strict = list.filter((p) => p.seasons?.includes(s));
-  // v2.65.1 : plus de tirage au sort ni de mélange avec les simples
-  // types de lieux (musées, cafés…, 130 adresses) ; toutes les adresses vraiment de saison, par ordre alphabétique.
-  return { s, list: strict.sort((a, b) => a.name.localeCompare(b.name, "fr")) };
-}
-
-/* ---------- Date en haut de l'accueil (v2.20) : le jour à New York, rien d'autre. ---------- */
+/* ---------- Date en haut de l'accueil (v2.20) : le jour à New York, puis la météo (un lien : la page officielle est à jour, l'appli n'appelle aucun service). ---------- */
 export function renderIntro(d = new Date()) {
   let date;
   try {
     date = new Intl.DateTimeFormat("fr-FR", { timeZone: "America/New_York", weekday: "long", day: "numeric", month: "long" }).format(d);
   } catch { date = d.toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" }); }
-  return `<p class="intro__date">${esc(date.charAt(0).toUpperCase() + date.slice(1))}</p>`;
+  return `<div class="intro__row"><p class="intro__date">${esc(date.charAt(0).toUpperCase() + date.slice(1))}</p>
+    <a class="intro__meteo" href="https://forecast.weather.gov/MapClick.php?lat=40.7142&amp;lon=-74.0059&amp;unit=1" target="_blank" rel="noopener noreferrer">🌤️ Météo en direct <span aria-hidden="true">↗</span></a></div>`;
 }
 
 
@@ -105,45 +89,67 @@ function plan(id) {
 }
 
 /* ---------- Encadrés colorés de l'accueil ----------
-   Cette semaine, À venir, De saison : tous FERMÉS au départ ; toucher un encadré ouvre sa
-   liste juste en dessous (en colonne), le retoucher la referme. 4e encadré « Rubriques ↓ » :
-   descend à la grille des rubriques. */
+   À venir, Autour de moi en direct, Demande à l'IA : FERMÉS au départ ; toucher l'encadré ouvre sa
+   liste juste en dessous (en colonne), le retoucher la referme. « Les clés de l'actu » ouvre l'onglet de la conversation. */
 let agTab = null;
 const DAY = 86400000;
+/* « Autour de moi en direct » et « Demande à l'IA » : de simples liens, rien n'est transmis (ni position, ni référent). */
+const LIENS = {
+  cartes: [
+    ["🚇", "Citymapper", "Trajets, métro et bus en direct", "https://citymapper.com/nyc"],
+    ["📍", "Google Maps", "Tout ce qu'il y a autour", "https://www.google.com/maps/@?api=1&map_action=map"],
+    ["🍽️", "The Infatuation", "Appli gratuite : la carte des bons restos", "https://apps.apple.com/us/app/the-infatuation/id465685575"],
+    ["🗝️", "Atlas Obscura", "La carte des lieux insolites", "https://www.atlasobscura.com/things-to-do/new-york#map"],
+    ["📖", "Resy", "Réserver une table", "https://resy.com/cities/new-york-ny"],
+  ],
+  ia: [
+    ["✨", "Gemini", "", "https://gemini.google.com/"],
+    ["💬", "Claude", "", "https://claude.ai/"],
+    ["🔎", "Perplexity", "Cite ses sources", "https://www.perplexity.ai/"],
+    ["🤖", "ChatGPT", "", "https://chatgpt.com/"],
+  ],
+};
+function liensHtml(id) {
+  return `<div class="strip" role="list" aria-label="${esc(SHORTCUTS.find(([x]) => x === id)[1])}">${LIENS[id].map(([ic, t, sub, u]) => `
+        <div role="listitem"><a class="strip__item direct" href="${esc(u)}" target="_blank" rel="noopener noreferrer"><span class="direct__ic" aria-hidden="true">${ic}</span><span><span class="strip__name">${esc(t)}</span>${sub ? `<span class="direct__s">${esc(sub)}</span>` : ""}</span><span class="direct__go" aria-hidden="true">↗</span></a></div>`).join("")}</div>`;
+}
 function panelHtml(id) {
+  if (LIENS[id]) return liensHtml(id);
   const { now, soon } = agendaLists();
   const t0 = new Date(); t0.setHours(12, 0, 0, 0);
   const inDays = ({ n }) => (n.sort - t0) / DAY;
-  if (id === "week") {
-    const evs = [...now, ...soon.filter((x) => inDays(x) <= 7)];
-    // v2.65.1 : tous les événements de la semaine, sans les « trois idées ».
-    return `<div class="strip" role="list" aria-label="Événements de la semaine">${evs.map(eventChip).join("") || `<p class="hint">Rien d'annoncé cette semaine : « À venir » montre la suite.</p>`}</div>`;
-  }
-  if (id === "soon") {
-    const evs = soon.filter((x) => inDays(x) > 7);
-    return `<div class="strip" role="list" aria-label="Événements des semaines qui viennent">${evs.map(eventChip).join("") || `<p class="hint">Rien d'annoncé dans les semaines qui viennent : l'agenda de l'année montre la suite.</p>`}</div>
-      `;
-  }
-  const { s, list } = seasonal();
-  return `<div class="strip" role="list" aria-label="De saison, ${esc(s.toLowerCase())}">${list.map((p) => `
-      <button class="strip__item" role="listitem" data-open="${esc(p.id)}">
-        <span class="strip__name">${esc(p.name)}</span>
-        <span class="strip__meta">${p.country ? flagSvg(p.country, "flag flag--chip") : ""}${esc(p.cuisine || p.placeType || p.category)}</span>
-      </button>`).join("")}</div>`;
+  const week = [...now, ...soon.filter((x) => inDays(x) <= 7)];
+  const later = soon.filter((x) => inDays(x) > 7);
+  const list = (evs, vide) => evs.map(eventChip).join("") || `<p class="hint">${vide}</p>`;
+  return `
+      <section class="venir venir--now" aria-labelledby="venir-now">
+        <h3 class="venir__h" id="venir-now">Cette semaine</h3>
+        <div class="strip" role="list" aria-labelledby="venir-now">${list(week, "Rien d'annoncé cette semaine.")}</div>
+      </section>
+      <section class="venir" aria-labelledby="venir-next">
+        <h3 class="venir__h" id="venir-next">Ensuite</h3>
+        <div class="strip" role="list" aria-labelledby="venir-next">${list(later, "Rien d'annoncé pour l'instant : l'agenda de l'année montre la suite.")}</div>
+      </section>`;
 }
 const SHORTCUTS = [
-  ["week", "Cette semaine", "Tout ce qui se passe", "marigold"],
-  ["soon", "À venir", "Les prochaines semaines", "hibiscus"],
-  ["season", "De saison", "Ce qui se vit maintenant", "jade"],
+  ["soon", "À venir", "Cette semaine, et la suite", "marigold"],
+  ["cartes", "Autour de moi en direct", "Trajets, restos, insolite", "indigo"],
+  ["ia", "Demande à l'IA", "Gemini, Claude et d'autres", "hibiscus"],
 ];
+const tile = (x) => {
+  const [id, t, sub, c] = SHORTCUTS.find(([k]) => k === x);
+  return `<button class="envie envie--${c}" aria-expanded="${id === agTab}" aria-controls="hs-panel" data-agtab="${id}"><span class="envie__t">${esc(t)}</span><span class="envie__s">${esc(sub)}</span></button>`;
+};
 const panelInner = () => (agTab ? `${panelHtml(agTab)}
       <button type="button" class="linklike homeshort__up" data-part="homeshort">↑ Revenir aux encadrés</button>` : "");
 export function renderShortcuts() {
   return `
     <section class="homeshort ${agTab ? "is-open" : ""}" id="homeshort" aria-label="Raccourcis">
       <div class="envies__grid">
-        ${SHORTCUTS.map(([id, t, sub, c]) => `<button class="envie envie--${c}" aria-expanded="${id === agTab}" aria-controls="hs-panel" data-agtab="${id}"><span class="envie__t">${esc(t)}</span><span class="envie__s">${esc(sub)}</span></button>`).join("")}
-        <button class="envie envie--indigo envie--go" data-part="rublist-title"><span class="envie__t">Rubriques <span aria-hidden="true">↓</span></span><span class="envie__s">Toutes les rubriques, plus bas</span></button>
+        ${tile("soon")}
+        <a class="envie envie--jade" href="#r-conversation" data-gopart="conversation:moment"><span class="envie__t">Les clés de l'actu</span><span class="envie__s">France, monde, New York</span></a>
+        ${tile("cartes")}
+        ${tile("ia")}
       </div>
       <div class="homeshort__panel ${agTab ? `homeshort__panel--${SHORTCUTS.find(([x]) => x === agTab)[3]}` : ""}" id="hs-panel" ${agTab ? "" : "hidden"}>${panelInner()}</div>
       <a class="btn agenda-all" href="#agenda">📅 Tout l'agenda de l'année <span aria-hidden="true">→</span></a>

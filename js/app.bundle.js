@@ -2116,7 +2116,7 @@
     return `
       <h4 class="carnet__sub">\xC9v\xE9nements not\xE9s${list2.length ? ` (${list2.length})` : ""}</h4>
       ${list2.length ? `<ul class="agenda-list">${list2.map(({ e, n }) => `<li><button class="agenda-item" data-event="${esc(e.id)}">
-        <span class="agenda-item__when">${esc(whenLine(e, n))}</span><span class="pick__name">${esc(e.name)}</span></button></li>`).join("")}</ul>` : `<p class="hint">Touche \xAB \u2661 Envie d'y aller \xBB sur un \xE9v\xE9nement (Accueil : Cette semaine, \xC0 venir) pour le retrouver ici.</p>`}`;
+        <span class="agenda-item__when">${esc(whenLine(e, n))}</span><span class="pick__name">${esc(e.name)}</span></button></li>`).join("")}</ul>` : `<p class="hint">Touche \xAB \u2661 Envie d'y aller \xBB sur un \xE9v\xE9nement (Accueil \u203A \xAB \xC0 venir \xBB) pour le retrouver ici.</p>`}`;
   }
   function bindEventWishes(root, rerender2) {
     root.querySelectorAll(".agenda-list [data-event]").forEach((b) => b.onclick = () => openEvent(b.dataset.event));
@@ -2148,6 +2148,7 @@
       id: "manger",
       fam: "sortir",
       title: "Manger & boire",
+      link: ["https://www.theinfatuation.com/new-york/guides/best-new-restaurants-new-york-2026", "The Infatuation", "Les meilleurs nouveaux restos de 2026, en anglais"],
       groups: FOOD,
       match: (p) => cat(p, "Restaurants & Caf\xE9s") || type(p, "Caf\xE9", "Boulangerie & p\xE2tisserie")
     },
@@ -2255,8 +2256,7 @@
       groups: ["placeType", "zone", "country", "status"],
       match: (p) => cat(p, "Rencontres") || has2(p, "Rencontres")
     },
-    { id: "actu", fam: "vivre", title: "L'actu en 3 minutes", guide: "actu", kw: "actualit\xE9 actualit\xE9s infos news politique pr\xE9sidentielle 2027 \xE9lection candidats france monde sciences d\xE9bat" },
-    { id: "conversation", fam: "vivre", title: "L'art de la conversation", guide: "conversation", kw: "conversation small talk parler inconnus aborder relance questions compliment actualit\xE9 newsletter sujets de conversation" },
+    { id: "conversation", fam: "vivre", title: "L'art de la conversation", guide: "conversation", kw: "conversation small talk parler inconnus aborder relance questions compliment actualit\xE9 actualit\xE9s infos news newsletter sujets de conversation cl\xE9s de l'actu politique pr\xE9sidentielle 2027 \xE9lection candidats voter france monde sciences d\xE9bat" },
     {
       id: "bien-etre",
       fam: "soin",
@@ -2307,7 +2307,7 @@
     r.groups = [.../* @__PURE__ */ new Set(["when", ...r.groups.filter((g) => g !== "status"), "price", "trip", ...r.groups.includes("status") ? ["status"] : []])];
   }
   var rubrique = (id) => RUBRIQUES.find((r) => r.id === id);
-  var MERGED = { "comedies-musicales": "spectacles", saisons: "dix-jours", "pour-amis": "dix-jours", "balades-archi": "quartiers" };
+  var MERGED = { actu: "conversation", "comedies-musicales": "spectacles", saisons: "dix-jours", "pour-amis": "dix-jours", "balades-archi": "quartiers" };
   var LOOK = {
     "bons-plans": ["\u{1F5FD}", "Gospel, stand-up, petits secrets d'ici"],
     manger: ["\u{1F35C}", "Restos, caf\xE9s, brunchs, sans gluten"],
@@ -2334,8 +2334,7 @@
     "bien-etre": ["\u{1F486}\u200D\u2640\uFE0F", "Massages, spas, bains, piscines"],
     beaute: ["\u{1F485}", "Manucure, coiffure, \xE9pilation"],
     rencontres: ["\u{1F91D}", "Amiti\xE9s, langues, lecture ; amour \xE0 part"],
-    actu: ["\u{1F5DE}\uFE0F", "France, monde, pr\xE9sidentielle"],
-    conversation: ["\u{1F5E3}\uFE0F", "Ce que dit la recherche, sujets du moment"],
+    conversation: ["\u{1F5E3}\uFE0F", "Les cl\xE9s de l'actu, ce que dit la recherche"],
     cours: ["\u{1F3A8}", "Course, boxe, danse, th\xE9\xE2tre, art"],
     shopping: ["\u{1F6CD}\uFE0F", "Friperies, librairies, d\xE9co"],
     "dix-jours": ["\u{1F5FA}\uFE0F", "Coche, le guide se compose"],
@@ -2428,18 +2427,6 @@
     const m = d.getMonth();
     return m <= 1 || m === 11 ? "Hiver" : m <= 4 ? "Printemps" : m <= 7 ? "\xC9t\xE9" : "Automne";
   }
-  var SEASON_TYPES = {
-    Hiver: ["Mus\xE9e & galerie", "Spa & piscine", "Caf\xE9", "Librairie", "Th\xE9\xE2tre & sc\xE8ne", "Th\xE9\xE2tre immersif", "Boulangerie & p\xE2tisserie", "Danse & musique live"],
-    Printemps: ["Parc & jardin", "Balade & itin\xE9raire", "Friperie & vintage", "March\xE9 & \xE9picerie"],
-    \u00C9t\u00E9: ["Plage", "Parc & jardin", "Balade & itin\xE9raire", "Spa & piscine"],
-    Automne: ["Parc & jardin", "Balade & itin\xE9raire", "Mus\xE9e & galerie", "Caf\xE9"]
-  };
-  function seasonal() {
-    const s = currentSeason();
-    const list2 = allPlaces().filter((p) => !p.isMine && !SKIP.has(p.placeType) && !(p.tags || []).includes("Pour les amis") && (p.seasons?.includes(s) || !p.seasons?.length && SEASON_TYPES[s].includes(p.placeType)));
-    const strict = list2.filter((p) => p.seasons?.includes(s));
-    return { s, list: strict.sort((a, b) => a.name.localeCompare(b.name, "fr")) };
-  }
   function renderIntro(d = /* @__PURE__ */ new Date()) {
     let date;
     try {
@@ -2447,7 +2434,8 @@
     } catch {
       date = d.toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" });
     }
-    return `<p class="intro__date">${esc(date.charAt(0).toUpperCase() + date.slice(1))}</p>`;
+    return `<div class="intro__row"><p class="intro__date">${esc(date.charAt(0).toUpperCase() + date.slice(1))}</p>
+    <a class="intro__meteo" href="https://forecast.weather.gov/MapClick.php?lat=40.7142&amp;lon=-74.0059&amp;unit=1" target="_blank" rel="noopener noreferrer">\u{1F324}\uFE0F M\xE9t\xE9o en direct <span aria-hidden="true">\u2197</span></a></div>`;
   }
   var weekShift = 0;
   var tagged = (p, t) => (p.tags || []).includes(t);
@@ -2499,40 +2487,63 @@
   }
   var agTab = null;
   var DAY = 864e5;
+  var LIENS = {
+    cartes: [
+      ["\u{1F687}", "Citymapper", "Trajets, m\xE9tro et bus en direct", "https://citymapper.com/nyc"],
+      ["\u{1F4CD}", "Google Maps", "Tout ce qu'il y a autour", "https://www.google.com/maps/@?api=1&map_action=map"],
+      ["\u{1F37D}\uFE0F", "The Infatuation", "Appli gratuite : la carte des bons restos", "https://apps.apple.com/us/app/the-infatuation/id465685575"],
+      ["\u{1F5DD}\uFE0F", "Atlas Obscura", "La carte des lieux insolites", "https://www.atlasobscura.com/things-to-do/new-york#map"],
+      ["\u{1F4D6}", "Resy", "R\xE9server une table", "https://resy.com/cities/new-york-ny"]
+    ],
+    ia: [
+      ["\u2728", "Gemini", "", "https://gemini.google.com/"],
+      ["\u{1F4AC}", "Claude", "", "https://claude.ai/"],
+      ["\u{1F50E}", "Perplexity", "Cite ses sources", "https://www.perplexity.ai/"],
+      ["\u{1F916}", "ChatGPT", "", "https://chatgpt.com/"]
+    ]
+  };
+  function liensHtml(id) {
+    return `<div class="strip" role="list" aria-label="${esc(SHORTCUTS.find(([x]) => x === id)[1])}">${LIENS[id].map(([ic, t, sub, u]) => `
+        <div role="listitem"><a class="strip__item direct" href="${esc(u)}" target="_blank" rel="noopener noreferrer"><span class="direct__ic" aria-hidden="true">${ic}</span><span><span class="strip__name">${esc(t)}</span>${sub ? `<span class="direct__s">${esc(sub)}</span>` : ""}</span><span class="direct__go" aria-hidden="true">\u2197</span></a></div>`).join("")}</div>`;
+  }
   function panelHtml(id) {
+    if (LIENS[id]) return liensHtml(id);
     const { now, soon } = agendaLists();
     const t0 = /* @__PURE__ */ new Date();
     t0.setHours(12, 0, 0, 0);
     const inDays = ({ n }) => (n.sort - t0) / DAY;
-    if (id === "week") {
-      const evs = [...now, ...soon.filter((x) => inDays(x) <= 7)];
-      return `<div class="strip" role="list" aria-label="\xC9v\xE9nements de la semaine">${evs.map(eventChip).join("") || `<p class="hint">Rien d'annonc\xE9 cette semaine : \xAB \xC0 venir \xBB montre la suite.</p>`}</div>`;
-    }
-    if (id === "soon") {
-      const evs = soon.filter((x) => inDays(x) > 7);
-      return `<div class="strip" role="list" aria-label="\xC9v\xE9nements des semaines qui viennent">${evs.map(eventChip).join("") || `<p class="hint">Rien d'annonc\xE9 dans les semaines qui viennent : l'agenda de l'ann\xE9e montre la suite.</p>`}</div>
-      `;
-    }
-    const { s, list: list2 } = seasonal();
-    return `<div class="strip" role="list" aria-label="De saison, ${esc(s.toLowerCase())}">${list2.map((p) => `
-      <button class="strip__item" role="listitem" data-open="${esc(p.id)}">
-        <span class="strip__name">${esc(p.name)}</span>
-        <span class="strip__meta">${p.country ? flagSvg(p.country, "flag flag--chip") : ""}${esc(p.cuisine || p.placeType || p.category)}</span>
-      </button>`).join("")}</div>`;
+    const week = [...now, ...soon.filter((x) => inDays(x) <= 7)];
+    const later = soon.filter((x) => inDays(x) > 7);
+    const list2 = (evs, vide) => evs.map(eventChip).join("") || `<p class="hint">${vide}</p>`;
+    return `
+      <section class="venir venir--now" aria-labelledby="venir-now">
+        <h3 class="venir__h" id="venir-now">Cette semaine</h3>
+        <div class="strip" role="list" aria-labelledby="venir-now">${list2(week, "Rien d'annonc\xE9 cette semaine.")}</div>
+      </section>
+      <section class="venir" aria-labelledby="venir-next">
+        <h3 class="venir__h" id="venir-next">Ensuite</h3>
+        <div class="strip" role="list" aria-labelledby="venir-next">${list2(later, "Rien d'annonc\xE9 pour l'instant : l'agenda de l'ann\xE9e montre la suite.")}</div>
+      </section>`;
   }
   var SHORTCUTS = [
-    ["week", "Cette semaine", "Tout ce qui se passe", "marigold"],
-    ["soon", "\xC0 venir", "Les prochaines semaines", "hibiscus"],
-    ["season", "De saison", "Ce qui se vit maintenant", "jade"]
+    ["soon", "\xC0 venir", "Cette semaine, et la suite", "marigold"],
+    ["cartes", "Autour de moi en direct", "Trajets, restos, insolite", "indigo"],
+    ["ia", "Demande \xE0 l'IA", "Gemini, Claude et d'autres", "hibiscus"]
   ];
+  var tile = (x) => {
+    const [id, t, sub, c] = SHORTCUTS.find(([k]) => k === x);
+    return `<button class="envie envie--${c}" aria-expanded="${id === agTab}" aria-controls="hs-panel" data-agtab="${id}"><span class="envie__t">${esc(t)}</span><span class="envie__s">${esc(sub)}</span></button>`;
+  };
   var panelInner = () => agTab ? `${panelHtml(agTab)}
       <button type="button" class="linklike homeshort__up" data-part="homeshort">\u2191 Revenir aux encadr\xE9s</button>` : "";
   function renderShortcuts() {
     return `
     <section class="homeshort ${agTab ? "is-open" : ""}" id="homeshort" aria-label="Raccourcis">
       <div class="envies__grid">
-        ${SHORTCUTS.map(([id, t, sub, c]) => `<button class="envie envie--${c}" aria-expanded="${id === agTab}" aria-controls="hs-panel" data-agtab="${id}"><span class="envie__t">${esc(t)}</span><span class="envie__s">${esc(sub)}</span></button>`).join("")}
-        <button class="envie envie--indigo envie--go" data-part="rublist-title"><span class="envie__t">Rubriques <span aria-hidden="true">\u2193</span></span><span class="envie__s">Toutes les rubriques, plus bas</span></button>
+        ${tile("soon")}
+        <a class="envie envie--jade" href="#r-conversation" data-gopart="conversation:moment"><span class="envie__t">Les cl\xE9s de l'actu</span><span class="envie__s">France, monde, New York</span></a>
+        ${tile("cartes")}
+        ${tile("ia")}
       </div>
       <div class="homeshort__panel ${agTab ? `homeshort__panel--${SHORTCUTS.find(([x]) => x === agTab)[3]}` : ""}" id="hs-panel" ${agTab ? "" : "hidden"}>${panelInner()}</div>
       <a class="btn agenda-all" href="#agenda">\u{1F4C5} Tout l'agenda de l'ann\xE9e <span aria-hidden="true">\u2192</span></a>
@@ -3129,6 +3140,297 @@
   </section>`;
   }
 
+  // js/actu.js
+  var EDITION = {
+    titre: "Semaine du 21 d\xE9cembre 2026",
+    france: [
+      {
+        tone: "hibiscus",
+        pays: ["FR"],
+        k: "Politique",
+        t: "Le budget 2027 est adopt\xE9",
+        s: "Le texte est pass\xE9 d\xE9finitivement le 18 d\xE9cembre, sans vote direct des d\xE9put\xE9s.",
+        quoi: "Le Premier ministre, S\xE9bastien Lecornu, a utilis\xE9 l'article 49.3. La gauche a tent\xE9 de renverser le gouvernement, sans r\xE9unir assez de voix.",
+        pourquoi: "C'est le dernier budget avant la pr\xE9sidentielle. Il vise un d\xE9ficit de 5 % du PIB en 2027 : le pays d\xE9pensera encore nettement plus qu'il n'encaisse.",
+        debat: "Le gouvernement veut r\xE9duire le d\xE9ficit. La gauche juge que l'effort p\xE8se sur ceux qu'il fallait \xE9pargner. Le RN n'a pas vot\xE9 la censure, en invoquant le risque d'une crise financi\xE8re.",
+        mot: ["49.3", "Le gouvernement fait passer un texte sans vote. Les d\xE9put\xE9s ne peuvent l'arr\xEAter qu'en renversant le gouvernement."],
+        src: [["https://www.ouest-france.fr/economie/budget-collectivites-etat/les-ultimes-motions-de-censures-contre-le-gouvernement-rejetees-a-lassemblee-le-budget-2027-est-desormais-definitivement-adopte-ddebbe10-fb00-11f1-a606-fb5dc38b9a4b", "Ouest-France"], ["https://www.boursorama.com/actualite-economique/actualites/budgets-2027-les-textes-avancent-a-l-assemblee-les-senateurs-echaudes-56cb9bf536a6429b2336696caef35537", "AFP via Boursorama, 16 d\xE9c."], ["https://lcp.fr/dossiers/budget-2027-440523", "LCP, dossier"]]
+      },
+      {
+        tone: "indigo",
+        pays: ["FR"],
+        k: "\xC9ducation",
+        t: "Les lyc\xE9ens ont obtenu des r\xE9ponses",
+        s: "Apr\xE8s un automne de blocages, le gouvernement promet plus de places apr\xE8s le bac, et de r\xE9former Parcoursup pour 2028.",
+        quoi: "Depuis septembre, des lyc\xE9ens protestent contre le manque de professeurs, les classes charg\xE9es et les b\xE2timents ab\xEEm\xE9s. Le 7 d\xE9cembre, le Premier ministre a annonc\xE9 60 000 places de plus dans le sup\xE9rieur et des classes de seconde limit\xE9es \xE0 28.",
+        pourquoi: "Le 6 octobre, entre 250 000 personnes selon le gouvernement et 450 000 selon les syndicats ont d\xE9fil\xE9. L'\xE9cole devient un sujet de la campagne pr\xE9sidentielle.",
+        debat: "Le gouvernement dit avoir entendu les demandes. Des syndicats jugent les mesures insuffisantes, et d\xE9noncent aussi les nombreuses gardes \xE0 vue de mineurs. Le Conseil d'\xC9tat vient de rejeter leur recours sur ce point.",
+        mot: ["Parcoursup", "Le site o\xF9 les lyc\xE9ens de terminale demandent leur place dans le sup\xE9rieur. On lui reproche surtout d'\xEAtre opaque et stressant."],
+        src: [["https://www.letudiant.fr/lycee/controle-continu-places-dans-le-superieur-parcoursup-quelles-sont-les-dernieres-mesures-pour-les-lyceens.html", "L'\xC9tudiant"], ["https://theconversation.com/manifestations-lyceennes-reponse-du-gouvernement-pourquoi-la-situation-est-inedite-et-imprevisible-293772", "The Conversation, analyse"], ["https://www.franceinfo.fr/societe/education/blocage-des-lycees/le-conseil-d-etat-rejette-un-recours-contre-les-placements-en-garde-a-vue-massifs-de-lyceens_8340746.html", "franceinfo"]]
+      },
+      {
+        tone: "jade",
+        pays: ["FR"],
+        k: "\xC9conomie",
+        t: "SFR va \xEAtre partag\xE9 entre ses trois rivaux",
+        s: "Orange, Free et Bouygues Telecom ont sign\xE9 son rachat pour 20,35 milliards d'euros.",
+        quoi: "L'accord date du 19 d\xE9cembre. Bouygues prendrait environ 42 % de l'ensemble, Free 31 % et Orange 27 %. Rien ne change pour les abonn\xE9s avant la fin de 2027, au plus t\xF4t.",
+        pourquoi: "SFR compte environ 25 millions de clients. La France passerait de quatre grands op\xE9rateurs \xE0 trois, avec moins de concurrence.",
+        debat: "Les acheteurs promettent un emploi aux 8 000 salari\xE9s. Reste la question des prix : avec un rival de moins, les forfaits pourraient augmenter. L'Autorit\xE9 de la concurrence doit trancher.",
+        mot: ["Autorit\xE9 de la concurrence", "L'organisme ind\xE9pendant qui peut refuser un rachat, ou poser des conditions, pour \xE9viter que les prix montent."],
+        src: [["https://siecledigital.fr/2026/12/21/rachat-de-sfr-orange-free-et-bouygues-telecom-saccordent-sur-un-montant-de-2035-milliards-deuros/", "Si\xE8cle Digital"], ["https://www.linformatique.org/rachat-sfr-signe-20-35-milliards-bouygues-free-orange-clients/", "L'Informatique"]]
+      }
+    ],
+    monde: [
+      {
+        tone: "hibiscus",
+        pays: ["UA", "RU"],
+        k: "Guerre",
+        t: "Une tr\xEAve de No\xEBl en Ukraine",
+        s: "La Russie et l'Ukraine ont accept\xE9 de suspendre les combats pendant 48 heures.",
+        quoi: "La tr\xEAve a commenc\xE9 le 23 d\xE9cembre au soir, quelques heures apr\xE8s des frappes russes meurtri\xE8res sur Kiev. Deux autres sont pr\xE9vues, au Nouvel An et pour le No\xEBl orthodoxe.",
+        pourquoi: "C'est une premi\xE8re \xE9tape possible vers l'arr\xEAt d'une guerre commenc\xE9e en 2022. Les \xC9tats-Unis ont servi d'interm\xE9diaires.",
+        debat: "Kiev se dit pr\xEAt \xE0 prolonger la tr\xEAve, mais doute que Moscou accepte. La Russie promet de la respecter si l'Ukraine fait de m\xEAme. L'ONU demande un cessez-le-feu complet.",
+        mot: ["Tr\xEAve", "Une pause courte, avec une date de fin. Un cessez-le-feu arr\xEAte les combats sans limite fix\xE9e ; seul un trait\xE9 de paix met fin \xE0 la guerre."],
+        src: [["https://news.un.org/fr/story/2026/12/1160060", "ONU Info, 23 d\xE9c."], ["https://www.france24.com/fr/europe/20261222-en-direct-ukraine-russie-tirs-missiles-balistiques-russes-kiev-frappes-meurtrieres-zaporijjia", "France 24"], ["https://ouest-france.fr/europe/ukraine/guerre-en-ukraine-debut-de-la-treve-de-noel-macron-denonce-le-cynisme-russe-apres-des-bombardements-le-point-sur-la-nuit-95260408-ff18-11f1-941a-fad2d65d6924", "Ouest-France, 24 d\xE9c."]]
+      },
+      {
+        tone: "indigo",
+        pays: ["CU", "US"],
+        k: "\xC9nergie",
+        t: "Cuba, presque un an sans p\xE9trole",
+        s: "Depuis janvier, les \xC9tats-Unis bloquent les livraisons de p\xE9trole vers l'\xEEle.",
+        quoi: "Dans certaines r\xE9gions, le courant a \xE9t\xE9 coup\xE9 jusqu'\xE0 20 heures par jour. Washington vient d'ajouter des sanctions, dont deux contre des entreprises solaires li\xE9es \xE0 la Chine.",
+        pourquoi: "L'\xEEle est \xE0 environ 150 km de la Floride, et la Chine promet de d\xE9fendre ses int\xE9r\xEAts. Une crise locale devient un bras de fer entre deux grandes puissances.",
+        debat: "Washington dit viser le pouvoir cubain, pas la population. L'ONU, elle, alerte sur le manque d'eau et de m\xE9dicaments pour les habitants.",
+        mot: ["Blocus", "Emp\xEAcher les livraisons d'arriver. Un embargo, lui, interdit le commerce : celui des \xC9tats-Unis contre Cuba date de 1962."],
+        src: [["https://www.aljazeera.com/news/2026/12/22/china-warns-the-us-over-threats-to-cuba-what-can-it-do", "Al Jazeera, 22 d\xE9c., en anglais"], ["https://www.franceinfo.fr/monde/cuba/il-faut-qu-on-resiste-c-est-tout-cuba-un-pays-asphyxie-par-la-crise_8336844.html", "franceinfo"], ["https://en.wikipedia.org/wiki/2026_Cuban_crisis", "Wikip\xE9dia, en anglais"]]
+      },
+      {
+        tone: "jade",
+        pays: ["US"],
+        k: "Sciences",
+        t: "Cancer du pancr\xE9as : un vrai progr\xE8s",
+        s: "Un nouveau comprim\xE9 a presque doubl\xE9 la dur\xE9e de survie dans un grand essai.",
+        quoi: "Avec le daraxonrasib, la moiti\xE9 des patients ont v\xE9cu plus de 13 mois, contre moins de 7 avec la chimioth\xE9rapie. Leur cancer \xE9tait avanc\xE9 et d\xE9j\xE0 trait\xE9 une premi\xE8re fois.",
+        pourquoi: "C'est l'un des cancers les plus difficiles \xE0 soigner. La revue Nature a plac\xE9 le m\xE9decin qui a men\xE9 l'essai parmi les dix personnes de l'ann\xE9e en sciences.",
+        debat: "Ce n'est pas une gu\xE9rison : le traitement fait gagner du temps. Un autre essai teste s'il est utile d\xE8s le premier traitement, avec des r\xE9sultats attendus en 2028.",
+        mot: ["M\xE9diane", "La valeur du milieu : une moiti\xE9 des patients est au-dessus, l'autre en dessous."],
+        src: [["https://www.vidal.fr/actualites/37861-a-l-asco-2026-un-accueil-tres-enthousiaste-des-resultats-positifs-du-daraxonrasib-dans-le-cancer-du-pancreas.html", "Vidal"], ["https://ascopost.com/articles/2026/06-june/daraxonrasib-nearly-doubles-survival-in-previously-treated-metastatic-pancreatic-cancer/", "ASCO Post, en anglais"], ["https://www.nature.com/immersive/d41586-026-03739-z/index.html", "Nature, en anglais"]]
+      }
+    ],
+    // Une question sur le mot de la semaine : [réponse, retour, juste ?]. Les pièges existent vraiment, dans un autre cas.
+    quiz: {
+      q: "Le 49.3, c'est\u2026",
+      r: [
+        ["une loi vot\xE9e en urgence, en une seule lecture.", "\xC7a existe aussi : c'est la proc\xE9dure acc\xE9l\xE9r\xE9e. Mais le Parlement y vote, alors que le 49.3 se passe de vote.", false],
+        ["un texte adopt\xE9 sans vote, sauf si le gouvernement est renvers\xE9.", "Oui. C'est ce qui vient de se passer pour le budget.", true],
+        ["une question pos\xE9e directement aux Fran\xE7ais.", "\xC7a existe aussi : c'est le r\xE9f\xE9rendum. Le 49.3 se joue entre le gouvernement et les d\xE9put\xE9s.", false]
+      ]
+    }
+  };
+  var CANDIDATS = {
+    attal: ["Gabriel Attal", "Renaissance"],
+    glucksmann: ["Rapha\xEBl Glucksmann", "Place publique, soutenu par le PS"],
+    lepen: ["Marine Le Pen", "Rassemblement national"],
+    lisnard: ["David Lisnard", "Nouvelle \xC9nergie"],
+    melenchon: ["Jean-Luc M\xE9lenchon", "La France insoumise"],
+    philippe: ["\xC9douard Philippe", "Horizons"]
+  };
+  var PRESIDENTIELLE = {
+    regle: "Candidats \xE0 5 % ou plus dans le sondage Toluna Harris Interactive du 15 au 17 d\xE9cembre 2026.",
+    dates: [
+      ["2027-03-05", "5 mars", "Dernier jour pour r\xE9unir 500 signatures d'\xE9lus. Sans elles, pas de candidature."],
+      ["2027-04-11", "11 avril", "Premier tour : on choisit parmi tous les candidats."],
+      ["2027-04-25", "25 avril", "Second tour : il n'en reste que deux."]
+    ],
+    // Vote depuis l'étranger : disparaît seul après le second tour (`fin`), code à retirer fin mai 2027.
+    etranger: {
+      fin: "2027-04-25",
+      etapes: [
+        ["D\xE8s maintenant", "V\xE9rifier o\xF9 l'on est inscrit : liste consulaire, ou commune en France.", "https://www.service-public.fr/particuliers/vosdroits/R51788", "V\xE9rifier son inscription"],
+        ["Jusqu'au 5 mars", "S'inscrire sur la liste \xE9lectorale consulaire. Une inscription en France est alors annul\xE9e.", "https://www.service-public.gouv.fr/particuliers/vosdroits/F33307", "S'inscrire en ligne"],
+        ["En cas d'absence", "Donner procuration, puis la faire valider au consulat, au plus tard la veille du vote.", "https://maprocuration.gouv.fr", "Faire une procuration"],
+        ["10 et 24 avril", "Sur le continent am\xE9ricain, on vote le samedi, un jour avant la France. Pas de vote par internet.", "https://us.diplomatie.gouv.fr/fr/citoyennete/voter-letranger", "Infos des consulats aux \xC9tats-Unis"]
+      ]
+    },
+    themes: [
+      {
+        id: "retraites",
+        t: "Retraites",
+        q: "\xC0 quel \xE2ge partir ? Aujourd'hui, l'\xE2ge l\xE9gal est un peu en dessous de 63.",
+        p: [
+          ["attal", "Plus d'\xE2ge l\xE9gal : seule compterait la dur\xE9e de cotisation."],
+          ["melenchon", "\xC0 60, apr\xE8s 40 ann\xE9es de cotisation."],
+          ["philippe", "\xC0 65, atteint progressivement, avec 45 ann\xE9es de cotisation."],
+          ["lepen", "Entre 60 et 62, selon l'\xE2ge du premier emploi."],
+          ["glucksmann", "Annuler la r\xE9forme de 2023 et revenir \xE0 62, en tenant compte des m\xE9tiers p\xE9nibles."],
+          ["lisnard", "\xC0 65, avec une part de la retraite \xE9pargn\xE9e par chacun."]
+        ],
+        src: [["https://repere2027.fr/programmes/retraites/", "Rep\xE8re 2027"], ["https://lcp.fr/actualites/presidentielle-que-proposent-les-candidats-a-l-elysee-sur-les-retraites-441751", "LCP"]]
+      },
+      {
+        id: "immigration",
+        t: "Immigration",
+        q: "Accueillir moins, autant, ou autrement ?",
+        p: [
+          ["glucksmann", "Une convention de citoyens tir\xE9s au sort, puis un vote du Parlement."],
+          ["lisnard", "Huit fois moins de titres de s\xE9jour, et des quotas."],
+          ["attal", "Un syst\xE8me \xE0 points, et des quotas de travail vot\xE9s par le Parlement."],
+          ["lepen", "Moins d'immigration l\xE9gale, et la pr\xE9f\xE9rence nationale dans la Constitution."],
+          ["philippe", "Deux fois moins d'immigration l\xE9gale, et le regroupement familial suspendu."],
+          ["melenchon", "R\xE9gulariser les travailleurs sans papiers, avec une carte de s\xE9jour de dix ans comme r\xE9f\xE9rence."]
+        ],
+        src: [["https://repere2027.fr/programmes/immigration/", "Rep\xE8re 2027"], ["https://lhemicycle.com/theme/immigration/", "L'H\xE9micycle"]]
+      },
+      {
+        id: "fortunes",
+        t: "Grandes fortunes",
+        q: "Faut-il les taxer davantage ?",
+        p: [
+          ["philippe", "Non : aucun nouvel imp\xF4t pendant cinq ans."],
+          ["melenchon", "Oui : 2 % par an au-del\xE0 de 100 millions d'euros, et le retour d'un imp\xF4t sur la fortune."],
+          ["lisnard", "Non : supprimer l'imp\xF4t sur la fortune immobili\xE8re, et revoir la fiscalit\xE9 fonci\xE8re."],
+          ["glucksmann", "Oui : une contribution exceptionnelle, une seule fois, et plus d'imp\xF4t sur les gros h\xE9ritages."],
+          ["lepen", "En partie : taxer la fortune financi\xE8re \xE0 la place de la fortune immobili\xE8re."],
+          ["attal", "Pas de retour \xE0 l'ancien imp\xF4t sur la fortune."]
+        ],
+        src: [["https://www.comparatif2027.fr/theme/fiscalite-dette#q-grandes-fortunes", "Comparatif 2027"], ["https://dechiffrer2027.fr/", "D\xE9chiffrer 2027"]]
+      }
+    ],
+    avis: [
+      "Je compare encore. Toi, c'est quel sujet qui te d\xE9cide ?",
+      "Sur les retraites, la vraie diff\xE9rence, c'est l'\xE2ge : 60, 62 ou 65.",
+      "Je vois l'id\xE9e, pas encore comment c'est financ\xE9. Tu sais, toi ?"
+    ]
+  };
+  var theme = PRESIDENTIELLE.themes[0].id;
+  var drapeau = (c) => `<svg class="flag actu__flag" viewBox="0 0 30 20" aria-hidden="true">${country(c).svg}</svg>`;
+  function actuParts(h) {
+    const { esc: esc3, PUB: PUB2 } = h;
+    const src2 = (list2) => list2.map(([u, l]) => PUB2(u, l)).join(", ");
+    const drapeaux = (l) => l.map((c) => drapeau(c)).join("");
+    const sujet = (s) => `
+    <details class="actu actu--${s.tone}">
+      <summary class="actu__top">
+        <span class="actu__k">${drapeaux(s.pays)}<span>${esc3(s.pays.map((c) => country(c).name).join(", "))} \xB7 ${esc3(s.k)}</span></span>
+        <span class="actu__t">${esc3(s.t)}</span>
+        <span class="actu__s">${esc3(s.s)}</span>
+        <span class="actu__go">Comprendre</span>
+      </summary>
+      <div class="actu__body">
+        <h4>Ce qui se passe</h4><p>${esc3(s.quoi)}</p>
+        <h4>Pourquoi \xE7a compte</h4><p>${esc3(s.pourquoi)}</p>
+        <h4>Ce qui fait d\xE9bat</h4><p>${esc3(s.debat)}</p>
+        <div class="actu__mot"><strong>${esc3(s.mot[0])}</strong><p>${esc3(s.mot[1])}</p></div>
+        <p class="gtips__src">Lire plus : ${src2(s.src)}</p>
+      </div>
+    </details>`;
+    const idees = () => {
+      const t = PRESIDENTIELLE.themes.find((x) => x.id === theme);
+      return `
+      <p class="actu__q">${esc3(t.q)}</p>
+      ${t.p.map(([c, x]) => `
+        <details class="idee">
+          <summary><span>${esc3(x)}</span><span class="idee__go">Qui propose \xE7a ?</span></summary>
+          <p><strong>${esc3(CANDIDATS[c][0])}</strong> ${esc3(CANDIDATS[c][1])}</p>
+        </details>`).join("")}
+      <button type="button" class="btn btn--accent idee__all" data-actu-all>Voir tous les noms</button>
+      <p class="gtips__src">${esc3(PRESIDENTIELLE.regle)} Sources : ${src2(t.src)}. Tes choix ne sont pas enregistr\xE9s.</p>`;
+    };
+    actuParts.idees = idees;
+    return [
+      {
+        id: "france",
+        label: `${drapeau("FR")} France`,
+        html: () => `
+        <p class="actu__date">${esc3(EDITION.titre)}</p>
+        ${EDITION.france.map(sujet).join("")}
+        <div class="actuquiz">
+          <h4>${esc3(EDITION.quiz.q)}</h4>
+          ${EDITION.quiz.r.map(([r], i) => `<button type="button" data-actu-quiz="${i}">${esc3(r)}</button>`).join("")}
+          <p class="actuquiz__fb" role="status"></p>
+        </div>
+        <p class="gmore">Au jour le jour : ${PUB2("https://www.franceinfo.fr/", "franceinfo")}, ${PUB2("https://www.20minutes.fr/", "20 Minutes")}</p>`
+      },
+      {
+        id: "monde",
+        label: "\u{1F30D} Monde",
+        html: () => `
+        <p class="actu__date">${esc3(EDITION.titre)}</p>
+        ${EDITION.monde.map(sujet).join("")}
+        <p class="gmore">Au jour le jour : ${PUB2("https://www.rfi.fr/fr/", "RFI")}, ${PUB2("https://www.france24.com/fr/", "France 24")}</p>`
+      },
+      {
+        id: "presidentielle",
+        label: "\u{1F5F3}\uFE0F Pr\xE9sidentielle",
+        html: () => {
+          const d = /* @__PURE__ */ new Date(), today4 = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+          const dates = PRESIDENTIELLE.dates.filter(([iso]) => iso >= today4);
+          return `
+        ${dates.length ? `<ul class="actudates">${dates.map(([, j, x]) => `<li><strong>${esc3(j)}</strong><span>${esc3(x)}</span></li>`).join("")}</ul>` : ""}
+        ${today4 <= PRESIDENTIELLE.etranger.fin ? `
+        <details class="actuvote">
+          <summary>\u{1F5F3}\uFE0F Voter depuis l'\xE9tranger</summary>
+          <ul>${PRESIDENTIELLE.etranger.etapes.map(([q2, x, u, l]) => `<li><strong>${esc3(q2)}</strong><p>${esc3(x)}</p>${PUB2(u, esc3(l))}</li>`).join("")}</ul>
+        </details>` : ""}
+        <h3 class="actu__h">Quelle id\xE9e te parle ?</h3>
+        <div class="actuthemes">${PRESIDENTIELLE.themes.map((t) => `<button type="button" class="chip" data-actu-theme="${t.id}" aria-pressed="${t.id === theme}">${esc3(t.t)}</button>`).join("")}</div>
+        <div id="actu-idees">${idees()}</div>
+        <div class="actuavis"><h3>Si on te demande ton avis</h3>${PRESIDENTIELLE.avis.map((a) => `<p>\xAB ${esc3(a)} \xBB</p>`).join("")}</div>
+        <p class="gmore">Comparer les autres candidats, phrases d'origine \xE0 l'appui : ${PUB2("https://www.civiqo.fr/presidentielle-2027/positions", "Civiqo")}, gratuit et sans inscription</p>`;
+        }
+      }
+    ];
+  }
+  var sous = "france";
+  function setActuPart(id) {
+    sous = id;
+  }
+  function actuTab(h, autres) {
+    const parts = [...actuParts(h), ...autres];
+    actuTab.parts = parts;
+    const cur = parts.find((p) => p.id === sous) || parts[0];
+    return `
+    <nav class="actutabs" aria-label="Les cl\xE9s de l'actu">
+      ${parts.map((p) => `<button type="button" data-actu-part="${p.id}" aria-pressed="${p.id === cur.id}">${p.label}</button>`).join("")}
+    </nav>
+    <div id="actu-corps">${cur.html()}</div>`;
+  }
+  function onActuClick(e, root) {
+    const o = e.target.closest("[data-actu-part]");
+    if (o) {
+      sous = o.dataset.actuPart;
+      root.querySelectorAll("[data-actu-part]").forEach((b) => b.setAttribute("aria-pressed", b === o));
+      root.querySelector("#actu-corps").innerHTML = actuTab.parts.find((p) => p.id === sous).html();
+      return true;
+    }
+    const t = e.target.closest("[data-actu-theme]");
+    if (t) {
+      theme = t.dataset.actuTheme;
+      root.querySelectorAll("[data-actu-theme]").forEach((b) => b.setAttribute("aria-pressed", b === t));
+      root.querySelector("#actu-idees").innerHTML = actuParts.idees();
+      return true;
+    }
+    if (e.target.closest("[data-actu-all]")) {
+      root.querySelectorAll(".idee").forEach((d) => {
+        d.open = true;
+      });
+      return true;
+    }
+    const q2 = e.target.closest("[data-actu-quiz]");
+    if (q2) {
+      const [, retour, juste] = EDITION.quiz.r[+q2.dataset.actuQuiz];
+      root.querySelectorAll("[data-actu-quiz]").forEach((b) => {
+        b.classList.remove("is-ok", "is-no");
+      });
+      q2.classList.add(juste ? "is-ok" : "is-no");
+      root.querySelector(".actuquiz__fb").textContent = retour;
+      return true;
+    }
+    return false;
+  }
+
   // js/conversation.js
   var MOMENT = {
     date: "19 d\xE9cembre 2026",
@@ -3247,8 +3549,8 @@
       },
       {
         id: "moment",
-        label: "Actualit\xE9s du moment",
-        html: () => `
+        label: "Les cl\xE9s de l'actu",
+        html: () => actuTab(h, [{ id: "newyork", label: "\u{1F5FD} New York", html: () => `
         <div class="gmoment">
           <p class="gmoment__date">Trois sujets dont New York parle \xB7 ${esc3(MOMENT.date)}</p>
           ${MOMENT.sujets.map((s) => `
@@ -3333,291 +3635,9 @@
             tone: "hibiscus",
             points: ["Les nouveaut\xE9s et les sorties de la semaine", "Pour r\xE9pondre \xE0 \xAB\xA0Anything fun this weekend?\xA0\xBB"]
           }
-        ])}`
+        ])}` }])
       }
     ];
-  }
-
-  // js/actu.js
-  var EDITION = {
-    titre: "Semaine du 21 d\xE9cembre 2026",
-    france: [
-      {
-        tone: "hibiscus",
-        pays: ["FR"],
-        k: "Politique",
-        t: "Le budget 2027 est adopt\xE9",
-        s: "Le texte est pass\xE9 d\xE9finitivement le 18 d\xE9cembre, sans vote direct des d\xE9put\xE9s.",
-        quoi: "Le Premier ministre, S\xE9bastien Lecornu, a utilis\xE9 l'article 49.3. La gauche a tent\xE9 de renverser le gouvernement, sans r\xE9unir assez de voix.",
-        pourquoi: "C'est le dernier budget avant la pr\xE9sidentielle. Il vise un d\xE9ficit de 5 % du PIB en 2027 : le pays d\xE9pensera encore nettement plus qu'il n'encaisse.",
-        debat: "Le gouvernement veut r\xE9duire le d\xE9ficit. La gauche juge que l'effort p\xE8se sur ceux qu'il fallait \xE9pargner. Le RN n'a pas vot\xE9 la censure, en invoquant le risque d'une crise financi\xE8re.",
-        mot: ["49.3", "Le gouvernement fait passer un texte sans vote. Les d\xE9put\xE9s ne peuvent l'arr\xEAter qu'en renversant le gouvernement."],
-        parler: "Le 49.3, tu trouves \xE7a utile pour avancer, ou trop facile ?",
-        src: [["https://www.ouest-france.fr/economie/budget-collectivites-etat/les-ultimes-motions-de-censures-contre-le-gouvernement-rejetees-a-lassemblee-le-budget-2027-est-desormais-definitivement-adopte-ddebbe10-fb00-11f1-a606-fb5dc38b9a4b", "Ouest-France"], ["https://www.boursorama.com/actualite-economique/actualites/budgets-2027-les-textes-avancent-a-l-assemblee-les-senateurs-echaudes-56cb9bf536a6429b2336696caef35537", "AFP via Boursorama, 16 d\xE9c."], ["https://lcp.fr/dossiers/budget-2027-440523", "LCP, dossier"]]
-      },
-      {
-        tone: "indigo",
-        pays: ["FR"],
-        k: "\xC9ducation",
-        t: "Les lyc\xE9ens ont obtenu des r\xE9ponses",
-        s: "Apr\xE8s un automne de blocages, le gouvernement promet plus de places apr\xE8s le bac, et de r\xE9former Parcoursup pour 2028.",
-        quoi: "Depuis septembre, des lyc\xE9ens protestent contre le manque de professeurs, les classes charg\xE9es et les b\xE2timents ab\xEEm\xE9s. Le 7 d\xE9cembre, le Premier ministre a annonc\xE9 60 000 places de plus dans le sup\xE9rieur et des classes de seconde limit\xE9es \xE0 28.",
-        pourquoi: "Le 6 octobre, entre 250 000 personnes selon le gouvernement et 450 000 selon les syndicats ont d\xE9fil\xE9. L'\xE9cole devient un sujet de la campagne pr\xE9sidentielle.",
-        debat: "Le gouvernement dit avoir entendu les demandes. Des syndicats jugent les mesures insuffisantes, et d\xE9noncent aussi les nombreuses gardes \xE0 vue de mineurs. Le Conseil d'\xC9tat vient de rejeter leur recours sur ce point.",
-        mot: ["Parcoursup", "Le site o\xF9 les lyc\xE9ens de terminale demandent leur place dans le sup\xE9rieur. On lui reproche surtout d'\xEAtre opaque et stressant."],
-        parler: "Comment choisir qui entre \xE0 l'universit\xE9, si on remplace Parcoursup ?",
-        src: [["https://www.letudiant.fr/lycee/controle-continu-places-dans-le-superieur-parcoursup-quelles-sont-les-dernieres-mesures-pour-les-lyceens.html", "L'\xC9tudiant"], ["https://theconversation.com/manifestations-lyceennes-reponse-du-gouvernement-pourquoi-la-situation-est-inedite-et-imprevisible-293772", "The Conversation, analyse"], ["https://www.franceinfo.fr/societe/education/blocage-des-lycees/le-conseil-d-etat-rejette-un-recours-contre-les-placements-en-garde-a-vue-massifs-de-lyceens_8340746.html", "franceinfo"]]
-      },
-      {
-        tone: "jade",
-        pays: ["FR"],
-        k: "\xC9conomie",
-        t: "SFR va \xEAtre partag\xE9 entre ses trois rivaux",
-        s: "Orange, Free et Bouygues Telecom ont sign\xE9 son rachat pour 20,35 milliards d'euros.",
-        quoi: "L'accord date du 19 d\xE9cembre. Bouygues prendrait environ 42 % de l'ensemble, Free 31 % et Orange 27 %. Rien ne change pour les abonn\xE9s avant la fin de 2027, au plus t\xF4t.",
-        pourquoi: "SFR compte environ 25 millions de clients. La France passerait de quatre grands op\xE9rateurs \xE0 trois, avec moins de concurrence.",
-        debat: "Les acheteurs promettent un emploi aux 8 000 salari\xE9s. Reste la question des prix : avec un rival de moins, les forfaits pourraient augmenter. L'Autorit\xE9 de la concurrence doit trancher.",
-        mot: ["Autorit\xE9 de la concurrence", "L'organisme ind\xE9pendant qui peut refuser un rachat, ou poser des conditions, pour \xE9viter que les prix montent."],
-        parler: "Trois op\xE9rateurs au lieu de quatre, tu penses que \xE7a change quelque chose pour nous ?",
-        src: [["https://siecledigital.fr/2026/12/21/rachat-de-sfr-orange-free-et-bouygues-telecom-saccordent-sur-un-montant-de-2035-milliards-deuros/", "Si\xE8cle Digital"], ["https://www.linformatique.org/rachat-sfr-signe-20-35-milliards-bouygues-free-orange-clients/", "L'Informatique"]]
-      }
-    ],
-    monde: [
-      {
-        tone: "hibiscus",
-        pays: ["UA", "RU"],
-        k: "Guerre",
-        t: "Une tr\xEAve de No\xEBl en Ukraine",
-        s: "La Russie et l'Ukraine ont accept\xE9 de suspendre les combats pendant 48 heures.",
-        quoi: "La tr\xEAve a commenc\xE9 le 23 d\xE9cembre au soir, quelques heures apr\xE8s des frappes russes meurtri\xE8res sur Kiev. Deux autres sont pr\xE9vues, au Nouvel An et pour le No\xEBl orthodoxe.",
-        pourquoi: "C'est une premi\xE8re \xE9tape possible vers l'arr\xEAt d'une guerre commenc\xE9e en 2022. Les \xC9tats-Unis ont servi d'interm\xE9diaires.",
-        debat: "Kiev se dit pr\xEAt \xE0 prolonger la tr\xEAve, mais doute que Moscou accepte. La Russie promet de la respecter si l'Ukraine fait de m\xEAme. L'ONU demande un cessez-le-feu complet.",
-        mot: ["Tr\xEAve", "Une pause courte, avec une date de fin. Un cessez-le-feu arr\xEAte les combats sans limite fix\xE9e ; seul un trait\xE9 de paix met fin \xE0 la guerre."],
-        parler: "Une tr\xEAve de deux jours, \xE7a peut vraiment mener \xE0 la paix ?",
-        src: [["https://news.un.org/fr/story/2026/12/1160060", "ONU Info, 23 d\xE9c."], ["https://www.france24.com/fr/europe/20261222-en-direct-ukraine-russie-tirs-missiles-balistiques-russes-kiev-frappes-meurtrieres-zaporijjia", "France 24"], ["https://ouest-france.fr/europe/ukraine/guerre-en-ukraine-debut-de-la-treve-de-noel-macron-denonce-le-cynisme-russe-apres-des-bombardements-le-point-sur-la-nuit-95260408-ff18-11f1-941a-fad2d65d6924", "Ouest-France, 24 d\xE9c."]]
-      },
-      {
-        tone: "indigo",
-        pays: ["CU", "US"],
-        k: "\xC9nergie",
-        t: "Cuba, presque un an sans p\xE9trole",
-        s: "Depuis janvier, les \xC9tats-Unis bloquent les livraisons de p\xE9trole vers l'\xEEle.",
-        quoi: "Dans certaines r\xE9gions, le courant a \xE9t\xE9 coup\xE9 jusqu'\xE0 20 heures par jour. Washington vient d'ajouter des sanctions, dont deux contre des entreprises solaires li\xE9es \xE0 la Chine.",
-        pourquoi: "L'\xEEle est \xE0 environ 150 km de la Floride, et la Chine promet de d\xE9fendre ses int\xE9r\xEAts. Une crise locale devient un bras de fer entre deux grandes puissances.",
-        debat: "Washington dit viser le pouvoir cubain, pas la population. L'ONU, elle, alerte sur le manque d'eau et de m\xE9dicaments pour les habitants.",
-        mot: ["Blocus", "Emp\xEAcher les livraisons d'arriver. Un embargo, lui, interdit le commerce : celui des \xC9tats-Unis contre Cuba date de 1962."],
-        parler: "Peut-on faire pression sur un gouvernement sans punir ses habitants ?",
-        src: [["https://www.aljazeera.com/news/2026/12/22/china-warns-the-us-over-threats-to-cuba-what-can-it-do", "Al Jazeera, 22 d\xE9c., en anglais"], ["https://www.franceinfo.fr/monde/cuba/il-faut-qu-on-resiste-c-est-tout-cuba-un-pays-asphyxie-par-la-crise_8336844.html", "franceinfo"], ["https://en.wikipedia.org/wiki/2026_Cuban_crisis", "Wikip\xE9dia, en anglais"]]
-      },
-      {
-        tone: "jade",
-        pays: ["US"],
-        k: "Sciences",
-        t: "Cancer du pancr\xE9as : un vrai progr\xE8s",
-        s: "Un nouveau comprim\xE9 a presque doubl\xE9 la dur\xE9e de survie dans un grand essai.",
-        quoi: "Avec le daraxonrasib, la moiti\xE9 des patients ont v\xE9cu plus de 13 mois, contre moins de 7 avec la chimioth\xE9rapie. Leur cancer \xE9tait avanc\xE9 et d\xE9j\xE0 trait\xE9 une premi\xE8re fois.",
-        pourquoi: "C'est l'un des cancers les plus difficiles \xE0 soigner. La revue Nature a plac\xE9 le m\xE9decin qui a men\xE9 l'essai parmi les dix personnes de l'ann\xE9e en sciences.",
-        debat: "Ce n'est pas une gu\xE9rison : le traitement fait gagner du temps. Un autre essai teste s'il est utile d\xE8s le premier traitement, avec des r\xE9sultats attendus en 2028.",
-        mot: ["M\xE9diane", "La valeur du milieu : une moiti\xE9 des patients est au-dessus, l'autre en dessous."],
-        parler: "Quelle d\xE9couverte de cette ann\xE9e t'a le plus surpris ?",
-        src: [["https://www.vidal.fr/actualites/37861-a-l-asco-2026-un-accueil-tres-enthousiaste-des-resultats-positifs-du-daraxonrasib-dans-le-cancer-du-pancreas.html", "Vidal"], ["https://ascopost.com/articles/2026/06-june/daraxonrasib-nearly-doubles-survival-in-previously-treated-metastatic-pancreatic-cancer/", "ASCO Post, en anglais"], ["https://www.nature.com/immersive/d41586-026-03739-z/index.html", "Nature, en anglais"]]
-      }
-    ],
-    // Une question sur le mot de la semaine : [réponse, retour, juste ?]. Les pièges existent vraiment, dans un autre cas.
-    quiz: {
-      q: "Le 49.3, c'est\u2026",
-      r: [
-        ["une loi vot\xE9e en urgence, en une seule lecture.", "\xC7a existe aussi : c'est la proc\xE9dure acc\xE9l\xE9r\xE9e. Mais le Parlement y vote, alors que le 49.3 se passe de vote.", false],
-        ["un texte adopt\xE9 sans vote, sauf si le gouvernement est renvers\xE9.", "Oui. C'est ce qui vient de se passer pour le budget.", true],
-        ["une question pos\xE9e directement aux Fran\xE7ais.", "\xC7a existe aussi : c'est le r\xE9f\xE9rendum. Le 49.3 se joue entre le gouvernement et les d\xE9put\xE9s.", false]
-      ]
-    }
-  };
-  var CANDIDATS = {
-    attal: ["Gabriel Attal", "Renaissance"],
-    glucksmann: ["Rapha\xEBl Glucksmann", "Place publique, soutenu par le PS"],
-    lepen: ["Marine Le Pen", "Rassemblement national"],
-    lisnard: ["David Lisnard", "Nouvelle \xC9nergie"],
-    melenchon: ["Jean-Luc M\xE9lenchon", "La France insoumise"],
-    philippe: ["\xC9douard Philippe", "Horizons"]
-  };
-  var PRESIDENTIELLE = {
-    regle: "Candidats \xE0 5 % ou plus dans le sondage Toluna Harris Interactive du 15 au 17 d\xE9cembre 2026.",
-    dates: [
-      ["2027-03-05", "5 mars", "Dernier jour pour r\xE9unir 500 signatures d'\xE9lus. Sans elles, pas de candidature."],
-      ["2027-04-11", "11 avril", "Premier tour : on choisit parmi tous les candidats."],
-      ["2027-04-25", "25 avril", "Second tour : il n'en reste que deux."]
-    ],
-    // Vote depuis l'étranger : disparaît seul après le second tour (`fin`), code à retirer fin mai 2027.
-    etranger: {
-      fin: "2027-04-25",
-      etapes: [
-        ["D\xE8s maintenant", "V\xE9rifier o\xF9 l'on est inscrit : liste consulaire, ou commune en France.", "https://www.service-public.fr/particuliers/vosdroits/R51788", "V\xE9rifier son inscription"],
-        ["Jusqu'au 5 mars", "S'inscrire sur la liste \xE9lectorale consulaire. Une inscription en France est alors annul\xE9e.", "https://www.service-public.gouv.fr/particuliers/vosdroits/F33307", "S'inscrire en ligne"],
-        ["En cas d'absence", "Donner procuration, puis la faire valider au consulat, au plus tard la veille du vote.", "https://maprocuration.gouv.fr", "Faire une procuration"],
-        ["10 et 24 avril", "Sur le continent am\xE9ricain, on vote le samedi, un jour avant la France. Pas de vote par internet.", "https://us.diplomatie.gouv.fr/fr/citoyennete/voter-letranger", "Infos des consulats aux \xC9tats-Unis"]
-      ]
-    },
-    themes: [
-      {
-        id: "retraites",
-        t: "Retraites",
-        q: "\xC0 quel \xE2ge partir ? Aujourd'hui, l'\xE2ge l\xE9gal est un peu en dessous de 63.",
-        p: [
-          ["attal", "Plus d'\xE2ge l\xE9gal : seule compterait la dur\xE9e de cotisation."],
-          ["melenchon", "\xC0 60, apr\xE8s 40 ann\xE9es de cotisation."],
-          ["philippe", "\xC0 65, atteint progressivement, avec 45 ann\xE9es de cotisation."],
-          ["lepen", "Entre 60 et 62, selon l'\xE2ge du premier emploi."],
-          ["glucksmann", "Annuler la r\xE9forme de 2023 et revenir \xE0 62, en tenant compte des m\xE9tiers p\xE9nibles."],
-          ["lisnard", "\xC0 65, avec une part de la retraite \xE9pargn\xE9e par chacun."]
-        ],
-        src: [["https://repere2027.fr/programmes/retraites/", "Rep\xE8re 2027"], ["https://lcp.fr/actualites/presidentielle-que-proposent-les-candidats-a-l-elysee-sur-les-retraites-441751", "LCP"]]
-      },
-      {
-        id: "immigration",
-        t: "Immigration",
-        q: "Accueillir moins, autant, ou autrement ?",
-        p: [
-          ["glucksmann", "Une convention de citoyens tir\xE9s au sort, puis un vote du Parlement."],
-          ["lisnard", "Huit fois moins de titres de s\xE9jour, et des quotas."],
-          ["attal", "Un syst\xE8me \xE0 points, et des quotas de travail vot\xE9s par le Parlement."],
-          ["lepen", "Moins d'immigration l\xE9gale, et la pr\xE9f\xE9rence nationale dans la Constitution."],
-          ["philippe", "Deux fois moins d'immigration l\xE9gale, et le regroupement familial suspendu."],
-          ["melenchon", "R\xE9gulariser les travailleurs sans papiers, avec une carte de s\xE9jour de dix ans comme r\xE9f\xE9rence."]
-        ],
-        src: [["https://repere2027.fr/programmes/immigration/", "Rep\xE8re 2027"], ["https://lhemicycle.com/theme/immigration/", "L'H\xE9micycle"]]
-      },
-      {
-        id: "fortunes",
-        t: "Grandes fortunes",
-        q: "Faut-il les taxer davantage ?",
-        p: [
-          ["philippe", "Non : aucun nouvel imp\xF4t pendant cinq ans."],
-          ["melenchon", "Oui : 2 % par an au-del\xE0 de 100 millions d'euros, et le retour d'un imp\xF4t sur la fortune."],
-          ["lisnard", "Non : supprimer l'imp\xF4t sur la fortune immobili\xE8re, et revoir la fiscalit\xE9 fonci\xE8re."],
-          ["glucksmann", "Oui : une contribution exceptionnelle, une seule fois, et plus d'imp\xF4t sur les gros h\xE9ritages."],
-          ["lepen", "En partie : taxer la fortune financi\xE8re \xE0 la place de la fortune immobili\xE8re."],
-          ["attal", "Pas de retour \xE0 l'ancien imp\xF4t sur la fortune."]
-        ],
-        src: [["https://www.comparatif2027.fr/theme/fiscalite-dette#q-grandes-fortunes", "Comparatif 2027"], ["https://dechiffrer2027.fr/", "D\xE9chiffrer 2027"]]
-      }
-    ],
-    avis: [
-      "Je compare encore. Toi, c'est quel sujet qui te d\xE9cide ?",
-      "Sur les retraites, la vraie diff\xE9rence, c'est l'\xE2ge : 60, 62 ou 65.",
-      "Je vois l'id\xE9e, pas encore comment c'est financ\xE9. Tu sais, toi ?"
-    ]
-  };
-  var theme = PRESIDENTIELLE.themes[0].id;
-  var drapeau = (c) => `<svg class="flag actu__flag" viewBox="0 0 30 20" aria-hidden="true">${country(c).svg}</svg>`;
-  function renderActuHome(esc3) {
-    const ligne = (part2, s) => `<a class="actuhome__l" href="#r-actu" data-gopart="actu:${part2}">${s.pays.map(drapeau).join("")}<span>${esc3(s.t)}</span></a>`;
-    return `<section class="actuhome" aria-labelledby="actuhome-t"><h2 id="actuhome-t">L'actu en 3 minutes</h2>${ligne("france", EDITION.france[0])}${ligne("monde", EDITION.monde[0])}</section>`;
-  }
-  function actuParts(h) {
-    const { esc: esc3, PUB: PUB2, rub: rub2 } = h;
-    const src2 = (list2) => list2.map(([u, l]) => PUB2(u, l)).join(", ");
-    const drapeaux = (l) => l.map((c) => drapeau(c)).join("");
-    const sujet = (s) => `
-    <details class="actu actu--${s.tone}">
-      <summary class="actu__top">
-        <span class="actu__k">${drapeaux(s.pays)}<span>${esc3(s.pays.map((c) => country(c).name).join(", "))} \xB7 ${esc3(s.k)}</span></span>
-        <span class="actu__t">${esc3(s.t)}</span>
-        <span class="actu__s">${esc3(s.s)}</span>
-        <span class="actu__go">Comprendre</span>
-      </summary>
-      <div class="actu__body">
-        <h4>Ce qui se passe</h4><p>${esc3(s.quoi)}</p>
-        <h4>Pourquoi \xE7a compte</h4><p>${esc3(s.pourquoi)}</p>
-        <h4>Ce qui fait d\xE9bat</h4><p>${esc3(s.debat)}</p>
-        <div class="actu__mot"><strong>${esc3(s.mot[0])}</strong><p>${esc3(s.mot[1])}</p></div>
-        <div class="actu__parler"><strong>Pour en parler</strong><p>\xAB ${esc3(s.parler)} \xBB</p></div>
-        <p class="gtips__src">Lire plus : ${src2(s.src)}</p>
-      </div>
-    </details>`;
-    const idees = () => {
-      const t = PRESIDENTIELLE.themes.find((x) => x.id === theme);
-      return `
-      <p class="actu__q">${esc3(t.q)}</p>
-      ${t.p.map(([c, x]) => `
-        <details class="idee">
-          <summary><span>${esc3(x)}</span><span class="idee__go">Qui propose \xE7a ?</span></summary>
-          <p><strong>${esc3(CANDIDATS[c][0])}</strong> ${esc3(CANDIDATS[c][1])}</p>
-        </details>`).join("")}
-      <button type="button" class="btn btn--accent idee__all" data-actu-all>Voir tous les noms</button>
-      <p class="gtips__src">${esc3(PRESIDENTIELLE.regle)} Sources : ${src2(t.src)}. Tes choix ne sont pas enregistr\xE9s.</p>`;
-    };
-    actuParts.idees = idees;
-    return [
-      {
-        id: "france",
-        label: `${drapeau("FR")} France`,
-        html: () => `
-        <p class="actu__date">${esc3(EDITION.titre)}</p>
-        ${EDITION.france.map(sujet).join("")}
-        <div class="actuquiz">
-          <h4>${esc3(EDITION.quiz.q)}</h4>
-          ${EDITION.quiz.r.map(([r], i) => `<button type="button" data-actu-quiz="${i}">${esc3(r)}</button>`).join("")}
-          <p class="actuquiz__fb" role="status"></p>
-        </div>
-        <p class="gmore">Au jour le jour : ${PUB2("https://www.franceinfo.fr/", "franceinfo")}, ${PUB2("https://www.20minutes.fr/", "20 Minutes")}</p>`
-      },
-      {
-        id: "monde",
-        label: "\u{1F30D} Monde",
-        html: () => `
-        <p class="actu__date">${esc3(EDITION.titre)}</p>
-        ${EDITION.monde.map(sujet).join("")}
-        <p class="gmore">Au jour le jour : ${PUB2("https://www.rfi.fr/fr/", "RFI")}, ${PUB2("https://www.france24.com/fr/", "France 24")}</p>`
-      },
-      {
-        id: "presidentielle",
-        label: "Pr\xE9sidentielle 2027",
-        html: () => {
-          const d = /* @__PURE__ */ new Date(), today4 = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
-          const dates = PRESIDENTIELLE.dates.filter(([iso]) => iso >= today4);
-          return `
-        ${dates.length ? `<ul class="actudates">${dates.map(([, j, x]) => `<li><strong>${esc3(j)}</strong><span>${esc3(x)}</span></li>`).join("")}</ul>` : ""}
-        ${today4 <= PRESIDENTIELLE.etranger.fin ? `
-        <details class="actuvote">
-          <summary>\u{1F5F3}\uFE0F Voter depuis l'\xE9tranger</summary>
-          <ul>${PRESIDENTIELLE.etranger.etapes.map(([q2, x, u, l]) => `<li><strong>${esc3(q2)}</strong><p>${esc3(x)}</p>${PUB2(u, esc3(l))}</li>`).join("")}</ul>
-        </details>` : ""}
-        <h3 class="actu__h">Quelle id\xE9e te parle ?</h3>
-        <div class="actuthemes">${PRESIDENTIELLE.themes.map((t) => `<button type="button" class="chip" data-actu-theme="${t.id}" aria-pressed="${t.id === theme}">${esc3(t.t)}</button>`).join("")}</div>
-        <div id="actu-idees">${idees()}</div>
-        <div class="actuavis"><h3>Si on te demande ton avis</h3>${PRESIDENTIELLE.avis.map((a) => `<p>\xAB ${esc3(a)} \xBB</p>`).join("")}</div>
-        <p class="gmore">Comparer les autres candidats, phrases d'origine \xE0 l'appui : ${PUB2("https://www.civiqo.fr/presidentielle-2027/positions", "Civiqo")}, gratuit et sans inscription</p>
-        <p class="gmore">Pour la suite de l'\xE9change : ${rub2("conversation", "L'art de la conversation")}</p>`;
-        }
-      }
-    ];
-  }
-  function onActuClick(e, root) {
-    const t = e.target.closest("[data-actu-theme]");
-    if (t) {
-      theme = t.dataset.actuTheme;
-      root.querySelectorAll("[data-actu-theme]").forEach((b) => b.setAttribute("aria-pressed", b === t));
-      root.querySelector("#actu-idees").innerHTML = actuParts.idees();
-      return true;
-    }
-    if (e.target.closest("[data-actu-all]")) {
-      root.querySelectorAll(".idee").forEach((d) => {
-        d.open = true;
-      });
-      return true;
-    }
-    const q2 = e.target.closest("[data-actu-quiz]");
-    if (q2) {
-      const [, retour, juste] = EDITION.quiz.r[+q2.dataset.actuQuiz];
-      root.querySelectorAll("[data-actu-quiz]").forEach((b) => {
-        b.classList.remove("is-ok", "is-no");
-      });
-      q2.classList.add(juste ? "is-ok" : "is-no");
-      root.querySelector(".actuquiz__fb").textContent = retour;
-      return true;
-    }
-    return false;
   }
 
   // js/exercices.js
@@ -6249,12 +6269,12 @@
     }
   ];
   var CONVERSATION = conversationParts({ cartes, LEGENDE, sites, intro, rub, PUB, esc });
-  var ACTU = actuParts({ rub, PUB, esc });
-  var GUIDES = { actu: ACTU, dormir: DORMIR, lire: LIRE, boussole: BOUSSOLE_TOP, travail: TRAVAIL, conversation: CONVERSATION };
+  var GUIDES = { dormir: DORMIR, lire: LIRE, boussole: BOUSSOLE_TOP, travail: TRAVAIL, conversation: CONVERSATION };
   var current = {};
   function openPart(ref2) {
-    const [g, p] = ref2.split(":");
+    const [g, p, s] = ref2.split(":");
     current[g] = p;
+    if (s) setActuPart(s);
   }
   function renderGuide(id) {
     const parts = GUIDES[id];
@@ -6308,8 +6328,7 @@
     root.addEventListener("click", (e) => {
       const gp = e.target.closest("[data-gopart]");
       if (gp) {
-        const [g, p] = gp.dataset.gopart.split(":");
-        current[g] = p;
+        openPart(gp.dataset.gopart);
         return;
       }
       const gb = e.target.closest("[data-gobh]");
@@ -6324,7 +6343,7 @@
         return;
       }
       if (active === "boussole" && (onClick(e, root) || onExoClick(e, root) || onMinuteClick(e, root))) return;
-      if (active === "actu" && onActuClick(e, root)) return;
+      if (active === "conversation" && onActuClick(e, root)) return;
       const ff = e.target.closest("[data-frflip]");
       if (ff) {
         const back2 = root.querySelector(`#${ff.dataset.frflip}`), open = back2.hidden;
@@ -13878,21 +13897,21 @@
       setOpacity(this._container, this.options.opacity);
       var now = +/* @__PURE__ */ new Date(), nextFrame = false, willPrune = false;
       for (var key in this._tiles) {
-        var tile = this._tiles[key];
-        if (!tile.current || !tile.loaded) {
+        var tile2 = this._tiles[key];
+        if (!tile2.current || !tile2.loaded) {
           continue;
         }
-        var fade2 = Math.min(1, (now - tile.loaded) / 200);
-        setOpacity(tile.el, fade2);
+        var fade2 = Math.min(1, (now - tile2.loaded) / 200);
+        setOpacity(tile2.el, fade2);
         if (fade2 < 1) {
           nextFrame = true;
         } else {
-          if (tile.active) {
+          if (tile2.active) {
             willPrune = true;
           } else {
-            this._onOpaqueTile(tile);
+            this._onOpaqueTile(tile2);
           }
-          tile.active = true;
+          tile2.active = true;
         }
       }
       if (willPrune && !this._noPrune) {
@@ -13953,20 +13972,20 @@
       if (!this._map) {
         return;
       }
-      var key, tile;
+      var key, tile2;
       var zoom2 = this._map.getZoom();
       if (zoom2 > this.options.maxZoom || zoom2 < this.options.minZoom) {
         this._removeAllTiles();
         return;
       }
       for (key in this._tiles) {
-        tile = this._tiles[key];
-        tile.retain = tile.current;
+        tile2 = this._tiles[key];
+        tile2.retain = tile2.current;
       }
       for (key in this._tiles) {
-        tile = this._tiles[key];
-        if (tile.current && !tile.active) {
-          var coords = tile.coords;
+        tile2 = this._tiles[key];
+        if (tile2.current && !tile2.active) {
+          var coords = tile2.coords;
           if (!this._retainParent(coords.x, coords.y, coords.z, coords.z - 5)) {
             this._retainChildren(coords.x, coords.y, coords.z, coords.z + 2);
           }
@@ -14003,12 +14022,12 @@
     _retainParent: function(x, y, z, minZoom) {
       var x2 = Math.floor(x / 2), y2 = Math.floor(y / 2), z2 = z - 1, coords2 = new Point(+x2, +y2);
       coords2.z = +z2;
-      var key = this._tileCoordsToKey(coords2), tile = this._tiles[key];
-      if (tile && tile.active) {
-        tile.retain = true;
+      var key = this._tileCoordsToKey(coords2), tile2 = this._tiles[key];
+      if (tile2 && tile2.active) {
+        tile2.retain = true;
         return true;
-      } else if (tile && tile.loaded) {
-        tile.retain = true;
+      } else if (tile2 && tile2.loaded) {
+        tile2.retain = true;
       }
       if (z2 > minZoom) {
         return this._retainParent(x2, y2, z2, minZoom);
@@ -14020,12 +14039,12 @@
         for (var j = 2 * y; j < 2 * y + 2; j++) {
           var coords = new Point(i, j);
           coords.z = z + 1;
-          var key = this._tileCoordsToKey(coords), tile = this._tiles[key];
-          if (tile && tile.active) {
-            tile.retain = true;
+          var key = this._tileCoordsToKey(coords), tile2 = this._tiles[key];
+          if (tile2 && tile2.active) {
+            tile2.retain = true;
             continue;
-          } else if (tile && tile.loaded) {
-            tile.retain = true;
+          } else if (tile2 && tile2.loaded) {
+            tile2.retain = true;
           }
           if (z + 1 < maxZoom) {
             this._retainChildren(i, j, z + 1, maxZoom);
@@ -14150,9 +14169,9 @@
           if (!this._isValidTile(coords)) {
             continue;
           }
-          var tile = this._tiles[this._tileCoordsToKey(coords)];
-          if (tile) {
-            tile.current = true;
+          var tile2 = this._tiles[this._tileCoordsToKey(coords)];
+          if (tile2) {
+            tile2.current = true;
           } else {
             queue.push(coords);
           }
@@ -14213,73 +14232,73 @@
       return coords;
     },
     _removeTile: function(key) {
-      var tile = this._tiles[key];
-      if (!tile) {
+      var tile2 = this._tiles[key];
+      if (!tile2) {
         return;
       }
-      remove(tile.el);
+      remove(tile2.el);
       delete this._tiles[key];
       this.fire("tileunload", {
-        tile: tile.el,
+        tile: tile2.el,
         coords: this._keyToTileCoords(key)
       });
     },
-    _initTile: function(tile) {
-      addClass(tile, "leaflet-tile");
+    _initTile: function(tile2) {
+      addClass(tile2, "leaflet-tile");
       var tileSize = this.getTileSize();
-      tile.style.width = tileSize.x + "px";
-      tile.style.height = tileSize.y + "px";
-      tile.onselectstart = falseFn;
-      tile.onmousemove = falseFn;
+      tile2.style.width = tileSize.x + "px";
+      tile2.style.height = tileSize.y + "px";
+      tile2.onselectstart = falseFn;
+      tile2.onmousemove = falseFn;
       if (Browser.ielt9 && this.options.opacity < 1) {
-        setOpacity(tile, this.options.opacity);
+        setOpacity(tile2, this.options.opacity);
       }
     },
     _addTile: function(coords, container) {
       var tilePos = this._getTilePos(coords), key = this._tileCoordsToKey(coords);
-      var tile = this.createTile(this._wrapCoords(coords), bind(this._tileReady, this, coords));
-      this._initTile(tile);
+      var tile2 = this.createTile(this._wrapCoords(coords), bind(this._tileReady, this, coords));
+      this._initTile(tile2);
       if (this.createTile.length < 2) {
-        requestAnimFrame(bind(this._tileReady, this, coords, null, tile));
+        requestAnimFrame(bind(this._tileReady, this, coords, null, tile2));
       }
-      setPosition(tile, tilePos);
+      setPosition(tile2, tilePos);
       this._tiles[key] = {
-        el: tile,
+        el: tile2,
         coords,
         current: true
       };
-      container.appendChild(tile);
+      container.appendChild(tile2);
       this.fire("tileloadstart", {
-        tile,
+        tile: tile2,
         coords
       });
     },
-    _tileReady: function(coords, err, tile) {
+    _tileReady: function(coords, err, tile2) {
       if (err) {
         this.fire("tileerror", {
           error: err,
-          tile,
+          tile: tile2,
           coords
         });
       }
       var key = this._tileCoordsToKey(coords);
-      tile = this._tiles[key];
-      if (!tile) {
+      tile2 = this._tiles[key];
+      if (!tile2) {
         return;
       }
-      tile.loaded = +/* @__PURE__ */ new Date();
+      tile2.loaded = +/* @__PURE__ */ new Date();
       if (this._map._fadeAnimated) {
-        setOpacity(tile.el, 0);
+        setOpacity(tile2.el, 0);
         cancelAnimFrame(this._fadeFrame);
         this._fadeFrame = requestAnimFrame(this._updateOpacity, this);
       } else {
-        tile.active = true;
+        tile2.active = true;
         this._pruneTiles();
       }
       if (!err) {
-        addClass(tile.el, "leaflet-tile-loaded");
+        addClass(tile2.el, "leaflet-tile-loaded");
         this.fire("tileload", {
-          tile: tile.el,
+          tile: tile2.el,
           coords
         });
       }
@@ -14403,18 +14422,18 @@
     // to return an `<img>` HTML element with the appropriate image URL given `coords`. The `done`
     // callback is called when the tile has been loaded.
     createTile: function(coords, done2) {
-      var tile = document.createElement("img");
-      on(tile, "load", bind(this._tileOnLoad, this, done2, tile));
-      on(tile, "error", bind(this._tileOnError, this, done2, tile));
+      var tile2 = document.createElement("img");
+      on(tile2, "load", bind(this._tileOnLoad, this, done2, tile2));
+      on(tile2, "error", bind(this._tileOnError, this, done2, tile2));
       if (this.options.crossOrigin || this.options.crossOrigin === "") {
-        tile.crossOrigin = this.options.crossOrigin === true ? "" : this.options.crossOrigin;
+        tile2.crossOrigin = this.options.crossOrigin === true ? "" : this.options.crossOrigin;
       }
       if (typeof this.options.referrerPolicy === "string") {
-        tile.referrerPolicy = this.options.referrerPolicy;
+        tile2.referrerPolicy = this.options.referrerPolicy;
       }
-      tile.alt = "";
-      tile.src = this.getTileUrl(coords);
-      return tile;
+      tile2.alt = "";
+      tile2.src = this.getTileUrl(coords);
+      return tile2;
     },
     // @section Extension methods
     // @uninheritable
@@ -14439,19 +14458,19 @@
       }
       return template(this._url, extend(data, this.options));
     },
-    _tileOnLoad: function(done2, tile) {
+    _tileOnLoad: function(done2, tile2) {
       if (Browser.ielt9) {
-        setTimeout(bind(done2, this, null, tile), 0);
+        setTimeout(bind(done2, this, null, tile2), 0);
       } else {
-        done2(null, tile);
+        done2(null, tile2);
       }
     },
-    _tileOnError: function(done2, tile, e) {
+    _tileOnError: function(done2, tile2, e) {
       var errorUrl = this.options.errorTileUrl;
-      if (errorUrl && tile.getAttribute("src") !== errorUrl) {
-        tile.src = errorUrl;
+      if (errorUrl && tile2.getAttribute("src") !== errorUrl) {
+        tile2.src = errorUrl;
       }
-      done2(e, tile);
+      done2(e, tile2);
     },
     _onTileRemove: function(e) {
       e.tile.onload = null;
@@ -14469,19 +14488,19 @@
     },
     // stops loading all tiles in the background layer
     _abortLoading: function() {
-      var i, tile;
+      var i, tile2;
       for (i in this._tiles) {
         if (this._tiles[i].coords.z !== this._tileZoom) {
-          tile = this._tiles[i].el;
-          tile.onload = falseFn;
-          tile.onerror = falseFn;
-          if (!tile.complete) {
-            tile.src = emptyImageUrl;
+          tile2 = this._tiles[i].el;
+          tile2.onload = falseFn;
+          tile2.onerror = falseFn;
+          if (!tile2.complete) {
+            tile2.src = emptyImageUrl;
             var coords = this._tiles[i].coords;
-            remove(tile);
+            remove(tile2);
             delete this._tiles[i];
             this.fire("tileabort", {
-              tile,
+              tile: tile2,
               coords
             });
           }
@@ -14489,18 +14508,18 @@
       }
     },
     _removeTile: function(key) {
-      var tile = this._tiles[key];
-      if (!tile) {
+      var tile2 = this._tiles[key];
+      if (!tile2) {
         return;
       }
-      tile.el.setAttribute("src", emptyImageUrl);
+      tile2.el.setAttribute("src", emptyImageUrl);
       return GridLayer.prototype._removeTile.call(this, key);
     },
-    _tileReady: function(coords, err, tile) {
-      if (!this._map || tile && tile.getAttribute("src") === emptyImageUrl) {
+    _tileReady: function(coords, err, tile2) {
+      if (!this._map || tile2 && tile2.getAttribute("src") === emptyImageUrl) {
         return;
       }
-      return GridLayer.prototype._tileReady.call(this, coords, err, tile);
+      return GridLayer.prototype._tileReady.call(this, coords, err, tile2);
     }
   });
   function tileLayer(url, options3) {
@@ -17573,6 +17592,10 @@ Ce qui n'y figure pas sera perdu.`)) return;
     `<ul><li>Accueil \u203A \xAB J'ai de la visite \xBB \u203A \xAB Guide des visiteurs \xBB : coche ce qui leur pla\xEEt, la dur\xE9e s'additionne en bas.</li><li>Un autre lieu : sur sa fiche, \xAB \u2606 Ajouter au guide des visiteurs \xBB.</li><li>\xAB Voir le guide \xBB regroupe tes choix par borough, avec ce qu'il faut r\xE9server.</li><li>\xAB Partager \xBB leur envoie un lien qui ouvre le guide, cases d\xE9j\xE0 coch\xE9es, sans rien installer.</li></ul>`
   )}
     ${q(
+    "\u{1F5DE}\uFE0F|O\xF9 suivre l'actualit\xE9 ?",
+    `<p>Accueil \u203A \xAB Les cl\xE9s de l'actu \xBB, aussi dans la rubrique \xAB L'art de la conversation \xBB. Quatre parties : France, Monde, Pr\xE9sidentielle (avec comment voter depuis l'\xE9tranger) et New York. Touche un sujet pour le comprendre.</p>`
+  )}
+    ${q(
     "\u{1F1EC}\u{1F1E7}|Comment marchent les cartes d'anglais ?",
     `<p>Touche la carte pour la retourner, puis choisis \xAB Facile \xBB (elle reviendra dans quelques jours) ou \xAB Difficile \xBB (elle revient demain).</p>`
   )}
@@ -19656,6 +19679,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
       const from = route.slice(2);
       route = `r-${MERGED[from]}`;
       if (from === "comedies-musicales") filtersOf(route).placeType = "Com\xE9die musicale";
+      if (from === "actu") openPart("conversation:moment");
       history.replaceState(history.state, "", `#${route}`);
     }
     if (!TABS.includes(route) && !PARENT2[route] && !(route.startsWith("r-") && rubrique(route.slice(2)))) route = "accueil";
@@ -19694,7 +19718,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
       return;
     }
     if (route === "accueil") {
-      main.innerHTML = `${renderNews()}${renderIntro()}${renderActuHome(esc)}${renderBoost()}${renderShortcuts()}${renderTip()}${renderGrid()}${renderDayCard()}`;
+      main.innerHTML = `${renderNews()}${renderIntro()}${renderBoost()}${renderShortcuts()}${renderTip()}${renderGrid()}${renderDayCard()}`;
       main.querySelectorAll("[data-gopart]").forEach((a) => a.addEventListener("click", () => openPart(a.dataset.gopart)));
       bindBoost(main);
       bindEnvies(main);
@@ -19748,6 +19772,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
     main.innerHTML = `
     ${isRub ? renderRubStrip(cfg.id) : ""}
     ${cfg.walks ? `<div id="walks-zone">${renderWalks()}</div>` : `<h2 class="section-title">${esc(cfg.title)}</h2>${cfg.lede ? `<p class="lede">${esc(cfg.lede)}</p>` : ""}`}
+    ${cfg.link ? `<a class="rublink" href="${esc(cfg.link[0])}" target="_blank" rel="noopener noreferrer"><span><strong>${esc(cfg.link[1])}</strong> ${esc(cfg.link[2])}</span><span aria-hidden="true">\u2197</span></a>` : ""}
     ${cfg.id === "cinema" ? renderFilmSites() : ""}
     ${cfg.rituals ? renderRituals() : ""}
     ${cfg.match ? `

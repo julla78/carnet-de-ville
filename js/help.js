@@ -88,6 +88,8 @@ const HELP = `
       `<ul><li>Corriger : « Corriger une info », en bas de la fiche (« Revenir aux infos d'origine » annule).</li><li>Ajouter : Mon Carnet › « + Ajouter une adresse ».</li></ul>`)}
     ${q("👯|Préparer la venue d'amis ?",
       `<ul><li>Accueil › « J'ai de la visite » › « Guide des visiteurs » : coche ce qui leur plaît, la durée s'additionne en bas.</li><li>Un autre lieu : sur sa fiche, « ☆ Ajouter au guide des visiteurs ».</li><li>« Voir le guide » regroupe tes choix par borough, avec ce qu'il faut réserver.</li><li>« Partager » leur envoie un lien qui ouvre le guide, cases déjà cochées, sans rien installer.</li></ul>`)}
+    ${q("🗞️|Où suivre l'actualité ?",
+      `<p>Accueil › « Les clés de l'actu », aussi dans la rubrique « L'art de la conversation ». Quatre parties : France, Monde, Présidentielle (avec comment voter depuis l'étranger) et New York. Touche un sujet pour le comprendre.</p>`)}
     ${q("🇬🇧|Comment marchent les cartes d'anglais ?",
       `<p>Touche la carte pour la retourner, puis choisis « Facile » (elle reviendra dans quelques jours) ou « Difficile » (elle revient demain).</p>`)}
 

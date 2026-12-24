@@ -2,7 +2,7 @@
    Point d'entrée : onglets, rubriques, rendu et navigation.
    - Barre du bas : Accueil · Chercher · Carte · Ma boussole (#r-boussole) · Mon Carnet (v2.62 ; #yoga = rubrique de Soin).
    - L'Agenda (#agenda) n'est plus un onglet : on l'ouvre depuis « Bientôt à New York » (Accueil).
-   - Accueil : Quoi de neuf, Boost, 4 raccourcis (Cette semaine, À venir, De saison, J'ai de la visite), grille des rubriques, anglais du jour.
+   - Accueil : Quoi de neuf, Boost, 4 raccourcis (À venir, Les clés de l'actu, Autour de moi en direct, Demande à l'IA), grille des rubriques, anglais du jour.
    - Rubrique (#r-<id>) : rangée des rubriques collée en haut, puis la liste.
    Les rubriques se règlent dans js/rubriques.js.
    ========================================================================== */
@@ -12,7 +12,6 @@ import { initialFilters, applyFilters, renderFilters, renderResultsBar, renderCa
 import { extrasFor, walkCard, eventCard } from "./extras.js";
 import { renderFilmSites } from "./films.js";
 import { renderGuide, bindGuide, openPart } from "./guides.js";
-import { renderActuHome } from "./actu.js";
 import { renderCards, openDetail, hydrateThumbs } from "./cards.js";
 import { openForm } from "./form.js";
 import { renderBoost, bindBoost } from "./quotes.js";
@@ -101,6 +100,7 @@ function drawPage(route) {
     route = `r-${MERGED[from]}`;
     // Les comédies musicales arrivent dans Spectacles déjà filtrées.
     if (from === "comedies-musicales") filtersOf(route).placeType = "Comédie musicale";
+    if (from === "actu") openPart("conversation:moment"); // devenue l'onglet « Les clés de l'actu »
     history.replaceState(history.state, "", `#${route}`);
   }
   if (!TABS.includes(route) && !PARENT[route] && !(route.startsWith("r-") && rubrique(route.slice(2)))) route = "accueil";
@@ -127,8 +127,8 @@ function drawPage(route) {
   }
   if (route === "agenda") { main.innerHTML = renderAgendaPage(); bindAgendaPage(main); return; }
   if (route === "accueil") {
-    // L'actu, Boost, 4 raccourcis qui ouvrent leur liste, les rubriques, puis l'anglais du jour tout en bas.
-    main.innerHTML = `${renderNews()}${renderIntro()}${renderActuHome(esc)}${renderBoost()}${renderShortcuts()}${renderTip()}${renderGrid()}${renderDayCard()}`;
+    // Date et météo, Boost, 4 raccourcis, les rubriques, puis l'anglais du jour tout en bas.
+    main.innerHTML = `${renderNews()}${renderIntro()}${renderBoost()}${renderShortcuts()}${renderTip()}${renderGrid()}${renderDayCard()}`;
     main.querySelectorAll("[data-gopart]").forEach((a) => a.addEventListener("click", () => openPart(a.dataset.gopart)));
     bindBoost(main);
     bindEnvies(main);
@@ -176,6 +176,7 @@ function drawPage(route) {
   main.innerHTML = `
     ${isRub ? renderRubStrip(cfg.id) : ""}
     ${cfg.walks ? `<div id="walks-zone">${renderWalks()}</div>` : `<h2 class="section-title">${esc(cfg.title)}</h2>${cfg.lede ? `<p class="lede">${esc(cfg.lede)}</p>` : ""}`}
+    ${cfg.link ? `<a class="rublink" href="${esc(cfg.link[0])}" target="_blank" rel="noopener noreferrer"><span><strong>${esc(cfg.link[1])}</strong> ${esc(cfg.link[2])}</span><span aria-hidden="true">↗</span></a>` : ""}
     ${cfg.id === "cinema" ? renderFilmSites() : ""}
     ${cfg.rituals ? renderRituals() : ""}
     ${cfg.match ? `

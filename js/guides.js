@@ -1,7 +1,7 @@
 /* ==========================================================================
    Rubriques-guides : « Dormir », « Lire », « Ma boussole », « Productivité »,
    « L'art de la conversation » (contenu dans js/conversation.js),
-   « L'actu en 3 minutes » (contenu dans js/actu.js).
+   « Les clés de l'actu », onglet de la conversation (contenu dans js/actu.js).
    Des encadrés de sites vérifiés, rangés en sous-parties ; un bandeau
    glissant de boutons montre une sous-partie à la fois.
    - Tout le texte est fixe (aucune donnée extérieure injectée en HTML).
@@ -15,7 +15,7 @@ import { carnet, save } from "./store.js";
 import { esc, safeUrl } from "./util.js";
 import { ref } from "./data.js";
 import { conversationParts } from "./conversation.js";
-import { actuParts, onActuClick } from "./actu.js";
+import { setActuPart, onActuClick } from "./actu.js";
 import { renderOutils, renderDefi, onExoClick, onOutilsInput, onOutilsChange, openSos } from "./exercices.js";
 import { renderMinute, onMinuteClick } from "./minute.js";
 import { renderHumeur, renderBoard, renderCreer, fillBoard, saveNote, onClick as bousClick, onChange as bousChange } from "./boussole.js";
@@ -640,12 +640,11 @@ const TRAVAIL = [
 ];
 
 const CONVERSATION = conversationParts({ cartes, LEGENDE, sites, intro, rub, PUB, esc });
-const ACTU = actuParts({ rub, PUB, esc });
-const GUIDES = { actu: ACTU, dormir: DORMIR, lire: LIRE, boussole: BOUSSOLE_TOP, travail: TRAVAIL, conversation: CONVERSATION };
+const GUIDES = { dormir: DORMIR, lire: LIRE, boussole: BOUSSOLE_TOP, travail: TRAVAIL, conversation: CONVERSATION };
 const current = {}; // sous-partie ouverte, par rubrique (le temps de la session)
 
-/** Choisit la sous-partie à montrer avant d'ouvrir une rubrique (« actu:monde »). */
-export function openPart(ref) { const [g, p] = ref.split(":"); current[g] = p; }
+/** Choisit la sous-partie à montrer avant d'ouvrir une rubrique (« conversation:moment:monde »). */
+export function openPart(ref) { const [g, p, s] = ref.split(":"); current[g] = p; if (s) setActuPart(s); }
 
 /* ---------- Rendu et événements ---------- */
 export function renderGuide(id) {
@@ -698,13 +697,13 @@ export function bindGuide(root, id) {
   bound.add(root);
   root.addEventListener("click", (e) => {
     const gp = e.target.closest("[data-gopart]");
-    if (gp) { const [g, p] = gp.dataset.gopart.split(":"); current[g] = p; return; }
+    if (gp) { openPart(gp.dataset.gopart); return; }
     const gb = e.target.closest("[data-gobh]");
     if (gb) { pendingAnchor = gb.dataset.gobh; return; }
     const gs = e.target.closest("[data-gosos]");
     if (gs) { openSos(gs.dataset.gosos); pendingAnchor = "bh-outils"; return; }
     if (active === "boussole" && (bousClick(e, root) || onExoClick(e, root) || onMinuteClick(e, root))) return;
-    if (active === "actu" && onActuClick(e, root)) return;
+    if (active === "conversation" && onActuClick(e, root)) return;
     const ff = e.target.closest("[data-frflip]");
     if (ff) {
       const back = root.querySelector(`#${ff.dataset.frflip}`), open = back.hidden;
