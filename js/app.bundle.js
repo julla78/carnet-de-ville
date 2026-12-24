@@ -730,6 +730,12 @@
       tint: "#FBEDEE",
       svg: `<rect width="30" height="6.7" fill="#CE1126"/><rect y="6.7" width="30" height="6.6" fill="#FFFFFF"/><rect y="13.3" width="30" height="6.7" fill="#000000"/>`
     },
+    AF: {
+      name: "Afghanistan",
+      stripe: ["#000000", "#D32011", "#007A36"],
+      tint: "#F3F1EC",
+      svg: `<rect width="10" height="20" fill="#000000"/><rect x="10" width="10" height="20" fill="#D32011"/><rect x="20" width="10" height="20" fill="#007A36"/><circle cx="15" cy="10" r="2.6" fill="none" stroke="#FFFFFF" stroke-width="1.1"/>`
+    },
     PS: {
       name: "Palestine",
       stripe: ["#000000", "#FFFFFF", "#009736"],
@@ -16186,7 +16192,8 @@
     }
     return out;
   }
-  var PAUSE_ICON = { matin: "\u2615", midi: "\u{1F37D}", gouter: "\u{1F370}", soir: "\u{1F377}" };
+  var PAUSE_ICON = { "caf\xE9": "\u2615", brunch: "\u{1F95E}", "d\xE9jeuner": "\u{1F37D}", "go\xFBter": "\u{1F370}", verre: "\u{1F377}" };
+  var pauseIcon = (p) => PAUSE_ICON[["d\xE9jeuner", "brunch", "go\xFBter", "caf\xE9", "verre"].find((l) => (p.labels || []).includes(l))] || "\u2615";
   function walkMap(el, walk3) {
     if (!el) return;
     if (walkM) {
@@ -16211,7 +16218,7 @@
     (walk3.pauses || []).forEach((p) => {
       if (!p.lat) return;
       marker([p.lat, p.lng], {
-        icon: divIcon({ className: "pin", html: `<span class="pin__pause" aria-hidden="true">${PAUSE_ICON[p.moment] || "\u2615"}</span>`, iconSize: [28, 28], iconAnchor: [14, 14] }),
+        icon: divIcon({ className: "pin", html: `<span class="pin__pause" aria-hidden="true">${pauseIcon(p)}</span>`, iconSize: [28, 28], iconAnchor: [14, 14] }),
         keyboard: false
       }).addTo(walkM).bindTooltip(esc(p.name));
     });
@@ -17297,11 +17304,10 @@ Ce qui n'y figure pas sera perdu.`)) return;
     if (pts.length > 2) q2.set("waypoints", pts.slice(1, -1).join("|"));
     return `https://www.google.com/maps/dir/?${q2}`;
   }
-  var MOMENT3 = { matin: "Le matin, un caf\xE9", midi: "\xC0 midi, d\xE9jeuner ou brunch", gouter: "L'apr\xE8s-midi, un go\xFBter", soir: "Le soir, un verre ou un d\xEEner" };
-  var MOMENT_SHORT = { matin: "caf\xE9", midi: "d\xE9jeuner", gouter: "go\xFBter", soir: "verre du soir" };
+  var LABELS = ["caf\xE9", "brunch", "d\xE9jeuner", "go\xFBter", "verre"];
   var GF_TAG = { "100": "100 % sans gluten", options: "options sans gluten" };
   function pauseSummary(w) {
-    const m = [...new Set((w.pauses || []).map((p) => MOMENT_SHORT[p.moment]).filter(Boolean))];
+    const m = LABELS.filter((l) => (w.pauses || []).some((p) => (p.labels || []).includes(l)));
     return m.length ? ` \xB7 pauses : ${m.join(", ")}` : "";
   }
   function pauseItem(p) {
@@ -17311,9 +17317,9 @@ Ce qui n'y figure pas sera perdu.`)) return;
     const line = [p.address, p.rating, p.detour ? `\xE0 ${p.detour} min du trac\xE9` : ""].filter(Boolean).join(" \xB7 ");
     return `
           <li class="stop stop--pause">
-            <span class="stop__ico" aria-hidden="true">${PAUSE_ICON[p.moment] || "\u2615"}</span>
+            <span class="stop__ico" aria-hidden="true">${pauseIcon(p)}</span>
             <span class="stop__body">
-              <span class="kicker">${esc(MOMENT3[p.moment] || "Pause")}</span>
+              <span class="pause-labels">${(p.labels || []).map((l) => `<span class="pause-label">${PAUSE_ICON[l]} ${esc(l)}</span>`).join("")}</span>
               <span>${name}${tags}</span>
               ${line ? `<span class="stop__note">${esc(line)}</span>` : ""}
               ${p.note ? `<span class="stop__note">${esc(p.note)}</span>` : ""}
@@ -17334,7 +17340,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
       ${w.safety ? `<p class="walk-safety walk-safety--${esc(w.safety.level)}"><b>${w.safety.level === "jour" ? "De jour" : "Le soir"}</b> ${esc(w.safety.text)}</p>` : ""}
       ${walkZoneNote(w)}
       <div class="minimap walkmap" id="walkmap" role="img" aria-label="Carte du parcours : trac\xE9 conseill\xE9, ${w.stops.length} \xE9tapes num\xE9rot\xE9es et ${(w.pauses || []).length} pauses"></div>
-      <p class="walk-key"><span><i></i>trac\xE9 conseill\xE9</span>${w.approach ? `<span><i class="metro"></i>depuis le m\xE9tro ${esc(w.approach.station)}</span>` : ""}<span>\u2615 \u{1F37D} \u{1F370} \u{1F377} pauses selon l'heure</span></p>
+      <p class="walk-key"><span><i></i>trac\xE9 conseill\xE9</span>${w.approach ? `<span><i class="metro"></i>depuis le m\xE9tro ${esc(w.approach.station)}</span>` : ""}<span>\u2615 \u{1F95E} \u{1F37D} \u{1F370} \u{1F377} pauses</span></p>
       <ol class="stops">
         ${(w.pauses || []).filter((p) => !p.after).map(pauseItem).join("")}
         ${w.stops.map((s, i) => `

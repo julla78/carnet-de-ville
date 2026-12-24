@@ -38,6 +38,8 @@ export const COUNTRIES = {
     svg: `<rect width="30" height="6.7" fill="#078930"/><rect y="6.7" width="30" height="6.6" fill="#FCDD09"/><rect y="13.3" width="30" height="6.7" fill="#DA121A"/><circle cx="15" cy="10" r="4" fill="#0F47AF"/><path d="M15 7.2l.8 2.3h2.4l-1.9 1.4.7 2.3-2-1.4-2 1.4.7-2.3-1.9-1.4h2.4z" fill="#FCDD09"/>` },
   YE: { name: "Yémen", stripe: ["#CE1126", "#FFFFFF", "#000000"], tint: "#FBEDEE",
     svg: `<rect width="30" height="6.7" fill="#CE1126"/><rect y="6.7" width="30" height="6.6" fill="#FFFFFF"/><rect y="13.3" width="30" height="6.7" fill="#000000"/>` },
+  AF: { name: "Afghanistan", stripe: ["#000000", "#D32011", "#007A36"], tint: "#F3F1EC",
+    svg: `<rect width="10" height="20" fill="#000000"/><rect x="10" width="10" height="20" fill="#D32011"/><rect x="20" width="10" height="20" fill="#007A36"/><circle cx="15" cy="10" r="2.6" fill="none" stroke="#FFFFFF" stroke-width="1.1"/>` },
   PS: { name: "Palestine", stripe: ["#000000", "#FFFFFF", "#009736"], tint: "#EEF6F0",
     svg: `<rect width="30" height="6.7" fill="#000000"/><rect y="6.7" width="30" height="6.6" fill="#FFFFFF"/><rect y="13.3" width="30" height="6.7" fill="#009736"/><path d="M0 0L11 10L0 20z" fill="#EE2A35"/>` },
   GT: { name: "Guatemala", stripe: ["#4997D0", "#FFFFFF", "#4997D0"], tint: "#EEF5FB",

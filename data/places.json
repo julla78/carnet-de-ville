@@ -1,6 +1,6 @@
 {
  "source": "xlsx",
- "count": 726,
+ "count": 792,
  "places": [
   {
    "id": "r001",
@@ -29354,6 +29354,58 @@
    ],
    "walk103": null,
    "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      1020,
+      1320
+     ]
+    ],
+    "1": [
+     [
+      1020,
+      1320
+     ]
+    ],
+    "2": [
+     [
+      1020,
+      1320
+     ]
+    ],
+    "3": [
+     [
+      1020,
+      1320
+     ]
+    ],
+    "4": [
+     [
+      1020,
+      1320
+     ]
+    ],
+    "5": [
+     [
+      720,
+      900
+     ],
+     [
+      1020,
+      1380
+     ]
+    ],
+    "6": [
+     [
+      720,
+      900
+     ],
+     [
+      1020,
+      1320
+     ]
+    ]
+   },
    "desc": "Restaurant thaï du Lower East Side : boulettes enroulées de nouilles (moo sarong), saucisse sai oua, salade de riz croustillant, currys et riz au crabe, mangue au riz gluant en dessert.",
    "services": [
     "Resto"
@@ -29462,6 +29514,66 @@
    ],
    "walk103": 29,
    "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      720,
+      930
+     ],
+     [
+      1020,
+      1290
+     ]
+    ],
+    "1": [
+     [
+      720,
+      930
+     ],
+     [
+      1020,
+      1290
+     ]
+    ],
+    "2": [
+     [
+      720,
+      930
+     ],
+     [
+      1020,
+      1290
+     ]
+    ],
+    "3": [
+     [
+      720,
+      930
+     ],
+     [
+      1020,
+      1290
+     ]
+    ],
+    "4": [
+     [
+      720,
+      1290
+     ]
+    ],
+    "5": [
+     [
+      720,
+      1290
+     ]
+    ],
+    "6": [
+     [
+      720,
+      1290
+     ]
+    ]
+   },
    "desc": "Petit restaurant vietnamien de quartier. On y vient pour le phở « UES » (bouillon de 20 h et côte de bœuf fumée aux cinq épices), le phở classique, les rouleaux frits, la crêpe bánh xèo au porc et le bœuf « shaking beef ».",
    "services": [
     "Resto"
@@ -29571,6 +29683,66 @@
    ],
    "walk103": null,
    "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      720,
+      870
+     ],
+     [
+      1020,
+      1290
+     ]
+    ],
+    "1": [
+     [
+      720,
+      870
+     ],
+     [
+      1020,
+      1290
+     ]
+    ],
+    "2": [
+     [
+      720,
+      870
+     ],
+     [
+      1020,
+      1290
+     ]
+    ],
+    "3": [
+     [
+      720,
+      870
+     ],
+     [
+      1020,
+      1290
+     ]
+    ],
+    "4": [
+     [
+      720,
+      1290
+     ]
+    ],
+    "5": [
+     [
+      720,
+      1290
+     ]
+    ],
+    "6": [
+     [
+      720,
+      1290
+     ]
+    ]
+   },
    "desc": "Restaurant coréen de cuisine paysanne, réputé pour son tofu maison. On y vient pour le soondubu jjigae (ragoût de tofu soyeux), le galbi-jjim (côtes braisées), le kongbiji (purée de soja) et le bulgogi, avec une ronde de banchan.",
    "services": [
     "Resto"
@@ -30562,6 +30734,78 @@
    ],
    "walk103": 28,
    "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      720,
+      960
+     ],
+     [
+      1020,
+      1320
+     ]
+    ],
+    "1": [
+     [
+      720,
+      960
+     ],
+     [
+      1020,
+      1320
+     ]
+    ],
+    "2": [
+     [
+      720,
+      960
+     ],
+     [
+      1020,
+      1320
+     ]
+    ],
+    "3": [
+     [
+      720,
+      960
+     ],
+     [
+      1020,
+      1320
+     ]
+    ],
+    "4": [
+     [
+      720,
+      960
+     ],
+     [
+      1020,
+      1320
+     ]
+    ],
+    "5": [
+     [
+      720,
+      960
+     ],
+     [
+      1020,
+      1320
+     ]
+    ],
+    "6": [
+     [
+      720,
+      960
+     ],
+     [
+      1020,
+      1320
+     ]
+    ]
+   },
    "desc": "Thaï de l'Isan dans une petite salle dorée et jaune, pleine d'habitués. À prendre : les crevettes crues au nam pla, la soupe gaeng om à la citronnelle, le khao soi. Plats sans gluten signalés sur la carte.",
    "services": [
     "Resto"
@@ -30674,6 +30918,50 @@
    ],
    "walk103": 28,
    "shelter": "abri",
+   "openHours": {
+    "1": [
+     [
+      1080,
+      1320
+     ]
+    ],
+    "2": [
+     [
+      1080,
+      1320
+     ]
+    ],
+    "4": [
+     [
+      720,
+      960
+     ],
+     [
+      1080,
+      1320
+     ]
+    ],
+    "5": [
+     [
+      720,
+      960
+     ],
+     [
+      1080,
+      1320
+     ]
+    ],
+    "6": [
+     [
+      720,
+      960
+     ],
+     [
+      1080,
+      1260
+     ]
+    ]
+   },
    "desc": "Vietnamien de quartier sur Amsterdam Ave : bún bò bơ (nouilles froides au bœuf), phở et plats du week-end. Plats sans gluten marqués sur la carte. Venir tôt : pas de réservation.",
    "services": [
     "Resto"
@@ -42787,6 +43075,66 @@
    ],
    "walk103": null,
    "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      720,
+      960
+     ],
+     [
+      1080,
+      1290
+     ]
+    ],
+    "1": [
+     [
+      720,
+      960
+     ],
+     [
+      1080,
+      1290
+     ]
+    ],
+    "2": [
+     [
+      720,
+      960
+     ],
+     [
+      1080,
+      1290
+     ]
+    ],
+    "3": [
+     [
+      720,
+      960
+     ],
+     [
+      1080,
+      1290
+     ]
+    ],
+    "4": [
+     [
+      720,
+      1320
+     ]
+    ],
+    "5": [
+     [
+      720,
+      1320
+     ]
+    ],
+    "6": [
+     [
+      720,
+      1320
+     ]
+    ]
+   },
    "desc": "Une salle simple de l'East Village et une cuisine du nord du Vietnam faite avec soin : le bún chả, porc grillé, vermicelles de riz, herbes fraîches et sauce aigre-douce à tremper, élu parmi les meilleurs plats de l'année par Time Out. Prix doux, accueil familial.",
    "services": [
     "Resto"
@@ -43432,6 +43780,78 @@
    ],
    "walk103": null,
    "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      690,
+      990
+     ],
+     [
+      1020,
+      1380
+     ]
+    ],
+    "1": [
+     [
+      690,
+      990
+     ],
+     [
+      1020,
+      1380
+     ]
+    ],
+    "2": [
+     [
+      690,
+      990
+     ],
+     [
+      1020,
+      1380
+     ]
+    ],
+    "3": [
+     [
+      690,
+      990
+     ],
+     [
+      1020,
+      1380
+     ]
+    ],
+    "4": [
+     [
+      690,
+      990
+     ],
+     [
+      1020,
+      1380
+     ]
+    ],
+    "5": [
+     [
+      690,
+      990
+     ],
+     [
+      1020,
+      1380
+     ]
+    ],
+    "6": [
+     [
+      690,
+      990
+     ],
+     [
+      1020,
+      1380
+     ]
+    ]
+   },
    "desc": "Derrière une façade discrète d'Amsterdam Ave, un comptoir de sushis tenu par un chef japonais : poisson très frais, omakase ou à la carte, et au fond un jardin couvert, rare dans le quartier. Une adresse de quartier pour une belle soirée.",
    "services": [
     "Resto"
@@ -44803,6 +45223,58 @@
    ],
    "walk103": null,
    "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      1020,
+      1320
+     ]
+    ],
+    "1": [
+     [
+      1020,
+      1320
+     ]
+    ],
+    "2": [
+     [
+      1020,
+      1320
+     ]
+    ],
+    "3": [
+     [
+      1050,
+      1380
+     ]
+    ],
+    "4": [
+     [
+      1050,
+      1380
+     ]
+    ],
+    "5": [
+     [
+      660,
+      960
+     ],
+     [
+      1050,
+      1380
+     ]
+    ],
+    "6": [
+     [
+      660,
+      960
+     ],
+     [
+      1020,
+      1320
+     ]
+    ]
+   },
    "desc": "On entre comme chez quelqu'un : lampes, bibelots, fauteuils, et une cuisine vénézuélienne généreuse, des arepas de maïs aux plats mijotés et au brunch du week-end. Chaleureux, parfait à deux ou entre amies.",
    "services": [
     "Resto"
@@ -44858,6 +45330,52 @@
    ],
    "walk103": null,
    "shelter": "abri",
+   "openHours": {
+    "1": [
+     [
+      1020,
+      1320
+     ]
+    ],
+    "2": [
+     [
+      1020,
+      1320
+     ]
+    ],
+    "3": [
+     [
+      1020,
+      1320
+     ]
+    ],
+    "4": [
+     [
+      1020,
+      1320
+     ]
+    ],
+    "5": [
+     [
+      660,
+      900
+     ],
+     [
+      1020,
+      1320
+     ]
+    ],
+    "6": [
+     [
+      660,
+      900
+     ],
+     [
+      1020,
+      1320
+     ]
+    ]
+   },
    "desc": "Au pied du pont de Brooklyn, une cantina qui fait la cuisine du nord du Mexique, celle des grillades, du fromage fondu et des tortillas de farine. Salle chaleureuse, mezcal, et une balade le long de l'eau à la sortie.",
    "services": [
     "Resto"
@@ -45496,6 +46014,52 @@
    ],
    "walk103": null,
    "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      1050,
+      1260
+     ]
+    ],
+    "2": [
+     [
+      1050,
+      1260
+     ]
+    ],
+    "3": [
+     [
+      1050,
+      1260
+     ]
+    ],
+    "4": [
+     [
+      1050,
+      1260
+     ]
+    ],
+    "5": [
+     [
+      630,
+      900
+     ],
+     [
+      1020,
+      1320
+     ]
+    ],
+    "6": [
+     [
+      630,
+      900
+     ],
+     [
+      1020,
+      1260
+     ]
+    ]
+   },
    "desc": "Une salle lumineuse ouverte sur un jardin, des plats de saison soignés, un brunch apprécié le week-end : romantique sans être guindé, à trois minutes du Brooklyn Museum et du jardin botanique.",
    "services": [
     "Resto"
@@ -45552,6 +46116,78 @@
    ],
    "walk103": null,
    "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      660,
+      900
+     ],
+     [
+      1020,
+      1320
+     ]
+    ],
+    "1": [
+     [
+      660,
+      900
+     ],
+     [
+      1020,
+      1320
+     ]
+    ],
+    "2": [
+     [
+      660,
+      900
+     ],
+     [
+      1020,
+      1320
+     ]
+    ],
+    "3": [
+     [
+      660,
+      900
+     ],
+     [
+      1020,
+      1320
+     ]
+    ],
+    "4": [
+     [
+      660,
+      900
+     ],
+     [
+      1020,
+      1320
+     ]
+    ],
+    "5": [
+     [
+      660,
+      900
+     ],
+     [
+      1020,
+      1320
+     ]
+    ],
+    "6": [
+     [
+      660,
+      900
+     ],
+     [
+      1020,
+      1320
+     ]
+    ]
+   },
    "desc": "Une cuisine métissée, entre Méditerranée et Caraïbes, servie au comptoir à prix doux, et un patio de coussins et de guirlandes lumineuses à l'arrière. Juste à côté du Prospect Park.",
    "services": [
     "Resto"
@@ -46091,6 +46727,58 @@
    ],
    "walk103": null,
    "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      1020,
+      1320
+     ]
+    ],
+    "1": [
+     [
+      1020,
+      1320
+     ]
+    ],
+    "2": [
+     [
+      1020,
+      1320
+     ]
+    ],
+    "3": [
+     [
+      1020,
+      1320
+     ]
+    ],
+    "4": [
+     [
+      1020,
+      1320
+     ]
+    ],
+    "5": [
+     [
+      660,
+      900
+     ],
+     [
+      1020,
+      1380
+     ]
+    ],
+    "6": [
+     [
+      660,
+      900
+     ],
+     [
+      1020,
+      1320
+     ]
+    ]
+   },
    "desc": "Le restaurant pour lequel les New-Yorkais traversent la ville : un grand grill à bois, des viandes fumées et des légumes grillés servis en grandes assiettes à partager, des pains et pâtes maison, un brunch réputé. Salle chaleureuse et animée.",
    "services": [
     "Resto"
@@ -46699,6 +47387,60 @@
    ],
    "walk103": null,
    "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      720,
+      960
+     ],
+     [
+      1050,
+      1260
+     ]
+    ],
+    "2": [
+     [
+      720,
+      960
+     ],
+     [
+      1050,
+      1260
+     ]
+    ],
+    "3": [
+     [
+      720,
+      960
+     ],
+     [
+      1050,
+      1260
+     ]
+    ],
+    "4": [
+     [
+      720,
+      960
+     ],
+     [
+      1020,
+      1290
+     ]
+    ],
+    "5": [
+     [
+      720,
+      1290
+     ]
+    ],
+    "6": [
+     [
+      720,
+      1260
+     ]
+    ]
+   },
    "desc": "Un bistrot familial vietnamien chaleureux, à prix doux pour DUMBO.",
    "services": [
     "Resto"
@@ -46749,6 +47491,78 @@
    ],
    "walk103": null,
    "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      720,
+      960
+     ],
+     [
+      1020,
+      1320
+     ]
+    ],
+    "1": [
+     [
+      720,
+      960
+     ],
+     [
+      1020,
+      1320
+     ]
+    ],
+    "2": [
+     [
+      720,
+      960
+     ],
+     [
+      1020,
+      1320
+     ]
+    ],
+    "3": [
+     [
+      720,
+      960
+     ],
+     [
+      1020,
+      1320
+     ]
+    ],
+    "6": [
+     [
+      720,
+      960
+     ],
+     [
+      1020,
+      1320
+     ]
+    ],
+    "4": [
+     [
+      720,
+      960
+     ],
+     [
+      1020,
+      1350
+     ]
+    ],
+    "5": [
+     [
+      720,
+      960
+     ],
+     [
+      1020,
+      1350
+     ]
+    ]
+   },
    "desc": "Noté 4,9 sur près de 4 000 avis : une adresse thaïe vive et bon marché sur Montague Street, la rue des brownstones.",
    "services": [
     "Resto"
@@ -46987,6 +47801,58 @@
    ],
    "walk103": null,
    "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      720,
+      870
+     ],
+     [
+      990,
+      1290
+     ]
+    ],
+    "1": [
+     [
+      720,
+      870
+     ],
+     [
+      990,
+      1290
+     ]
+    ],
+    "3": [
+     [
+      720,
+      870
+     ],
+     [
+      990,
+      1290
+     ]
+    ],
+    "4": [
+     [
+      720,
+      870
+     ],
+     [
+      990,
+      1320
+     ]
+    ],
+    "5": [
+     [
+      720,
+      870
+     ],
+     [
+      990,
+      1320
+     ]
+    ]
+   },
    "desc": "Une petite adresse japonaise de quartier, plats du jour à la kyotoïte et tofu fait sur place.",
    "services": [
     "Resto"
@@ -47040,6 +47906,78 @@
    ],
    "walk103": null,
    "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      660,
+      945
+     ],
+     [
+      990,
+      1290
+     ]
+    ],
+    "1": [
+     [
+      660,
+      945
+     ],
+     [
+      990,
+      1290
+     ]
+    ],
+    "2": [
+     [
+      660,
+      945
+     ],
+     [
+      990,
+      1290
+     ]
+    ],
+    "3": [
+     [
+      660,
+      945
+     ],
+     [
+      990,
+      1290
+     ]
+    ],
+    "4": [
+     [
+      660,
+      945
+     ],
+     [
+      990,
+      1320
+     ]
+    ],
+    "5": [
+     [
+      600,
+      945
+     ],
+     [
+      990,
+      1320
+     ]
+    ],
+    "6": [
+     [
+      600,
+      945
+     ],
+     [
+      990,
+      1290
+     ]
+    ]
+   },
    "desc": "Une institution de Fort Greene à côté du parc : brunch copieux et terrasse sur Lafayette Ave.",
    "services": [
     "Resto"
@@ -47467,6 +48405,70 @@
    ],
    "walk103": null,
    "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      720,
+      885
+     ],
+     [
+      1020,
+      1305
+     ]
+    ],
+    "1": [
+     [
+      720,
+      885
+     ],
+     [
+      1020,
+      1305
+     ]
+    ],
+    "2": [
+     [
+      720,
+      885
+     ],
+     [
+      1020,
+      1305
+     ]
+    ],
+    "3": [
+     [
+      720,
+      885
+     ],
+     [
+      1020,
+      1305
+     ]
+    ],
+    "4": [
+     [
+      720,
+      885
+     ],
+     [
+      1020,
+      1335
+     ]
+    ],
+    "5": [
+     [
+      720,
+      1335
+     ]
+    ],
+    "6": [
+     [
+      720,
+      1305
+     ]
+    ]
+   },
    "desc": "Une izakaya chaleureuse sur Vanderbilt Ave, rue de quartier très vivante le soir.",
    "services": [
     "Resto"
@@ -47614,6 +48616,62 @@
    ],
    "walk103": null,
    "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      1050,
+      1320
+     ]
+    ],
+    "1": [
+     [
+      1050,
+      1320
+     ]
+    ],
+    "2": [
+     [
+      1050,
+      1320
+     ]
+    ],
+    "3": [
+     [
+      1050,
+      1320
+     ]
+    ],
+    "4": [
+     [
+      720,
+      930
+     ],
+     [
+      1020,
+      1350
+     ]
+    ],
+    "5": [
+     [
+      720,
+      930
+     ],
+     [
+      1020,
+      1350
+     ]
+    ],
+    "6": [
+     [
+      720,
+      930
+     ],
+     [
+      1020,
+      1320
+     ]
+    ]
+   },
    "desc": "Une petite trattoria de Franklin Ave, la rue la plus vivante de Crown Heights.",
    "services": [
     "Resto"
@@ -49117,6 +50175,56 @@
    ],
    "walk103": null,
    "shelter": "abri",
+   "openHours": {
+    "1": [
+     [
+      1050,
+      1320
+     ]
+    ],
+    "2": [
+     [
+      1050,
+      1320
+     ]
+    ],
+    "3": [
+     [
+      1050,
+      1320
+     ]
+    ],
+    "4": [
+     [
+      660,
+      840
+     ],
+     [
+      1050,
+      1320
+     ]
+    ],
+    "5": [
+     [
+      660,
+      840
+     ],
+     [
+      1050,
+      1320
+     ]
+    ],
+    "6": [
+     [
+      660,
+      840
+     ],
+     [
+      1050,
+      1260
+     ]
+    ]
+   },
    "desc": "Une table indienne inventive et chaleureuse, avec un jardin.",
    "services": [
     "Resto"
@@ -50192,6 +51300,62 @@
    ],
    "walk103": null,
    "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      720,
+      1320
+     ]
+    ],
+    "2": [
+     [
+      720,
+      1320
+     ]
+    ],
+    "3": [
+     [
+      720,
+      1320
+     ]
+    ],
+    "1": [
+     [
+      1020,
+      1320
+     ]
+    ],
+    "4": [
+     [
+      720,
+      960
+     ],
+     [
+      1020,
+      1380
+     ]
+    ],
+    "5": [
+     [
+      720,
+      960
+     ],
+     [
+      1020,
+      1380
+     ]
+    ],
+    "6": [
+     [
+      720,
+      960
+     ],
+     [
+      1020,
+      1320
+     ]
+    ]
+   },
    "desc": "Plateaux éthiopiens à partager sur l'injera, concerts certains soirs, ambiance très conviviale.",
    "services": [
     "Resto"
@@ -50339,6 +51503,62 @@
    ],
    "walk103": null,
    "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      1080,
+      1320
+     ]
+    ],
+    "1": [
+     [
+      1080,
+      1320
+     ]
+    ],
+    "2": [
+     [
+      1080,
+      1320
+     ]
+    ],
+    "3": [
+     [
+      1080,
+      1320
+     ]
+    ],
+    "4": [
+     [
+      600,
+      900
+     ],
+     [
+      1020,
+      1380
+     ]
+    ],
+    "5": [
+     [
+      600,
+      900
+     ],
+     [
+      1020,
+      1380
+     ]
+    ],
+    "6": [
+     [
+      600,
+      900
+     ],
+     [
+      1020,
+      1320
+     ]
+    ]
+   },
    "desc": "Un petit restaurant dans un brownstone, avec un jardin et un potager.",
    "services": [
     "Resto"
@@ -50852,6 +52072,78 @@
    ],
    "walk103": null,
    "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      720,
+      900
+     ],
+     [
+      1020,
+      1320
+     ]
+    ],
+    "1": [
+     [
+      720,
+      900
+     ],
+     [
+      1020,
+      1320
+     ]
+    ],
+    "2": [
+     [
+      720,
+      900
+     ],
+     [
+      1020,
+      1320
+     ]
+    ],
+    "3": [
+     [
+      720,
+      900
+     ],
+     [
+      1020,
+      1320
+     ]
+    ],
+    "4": [
+     [
+      720,
+      960
+     ],
+     [
+      1020,
+      1320
+     ]
+    ],
+    "5": [
+     [
+      720,
+      960
+     ],
+     [
+      1020,
+      1320
+     ]
+    ],
+    "6": [
+     [
+      720,
+      960
+     ],
+     [
+      1020,
+      1320
+     ]
+    ]
+   },
    "desc": "Un comptoir de ramen chaleureux, très aimé des habitants de Ditmars.",
    "services": [
     "Resto"
@@ -51466,6 +52758,78 @@
    ],
    "walk103": null,
    "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      690,
+      930
+     ],
+     [
+      990,
+      1320
+     ]
+    ],
+    "1": [
+     [
+      690,
+      930
+     ],
+     [
+      990,
+      1320
+     ]
+    ],
+    "2": [
+     [
+      690,
+      930
+     ],
+     [
+      990,
+      1320
+     ]
+    ],
+    "3": [
+     [
+      690,
+      930
+     ],
+     [
+      990,
+      1320
+     ]
+    ],
+    "4": [
+     [
+      690,
+      930
+     ],
+     [
+      990,
+      1320
+     ]
+    ],
+    "5": [
+     [
+      690,
+      930
+     ],
+     [
+      990,
+      1320
+     ]
+    ],
+    "6": [
+     [
+      690,
+      930
+     ],
+     [
+      990,
+      1320
+     ]
+    ]
+   },
    "desc": "Noté 5,0 sur près de 1 800 avis : une petite adresse thaïe très aimée du quartier.",
    "services": [
     "Resto"
@@ -53291,6 +54655,5820 @@
    "services": [
     "Resto"
    ]
+  },
+  {
+   "id": "r1352",
+   "name": "Da Capo Aperitivo e Caffè (espresso et apéritif italien, Carnegie Hill)",
+   "category": "Restaurants & Cafés",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "1392 Madison Ave, Upper East Side (Carnegie Hill), New York, NY",
+   "hours": "Lun-ven 7h-21h, sam et dim 8h-19h (Google Maps, horaires habituels relevés le 24 déc. 2026)",
+   "about": "Espresso, paninis et pâtisseries le jour ; vin et cocktails italiens à l'apéritif.",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "",
+   "booking": "Sans réservation.",
+   "tags": [
+    "Italien",
+    "Apéritif",
+    "Perle de quartier"
+   ],
+   "url": "https://dacapoatmadison.com/",
+   "rating": "4,5/5 sur Google (518 avis), relevé le 24 déc. 2026",
+   "verification": "Vérifié le 24 déc. 2026 sur Google Maps et le site officiel : ouvert, note, horaires (jours de fête repris d'un jour voisin) ; trajet à pied contrôlé contre les zones à éviter",
+   "sources": [
+    "https://www.google.com/maps/search/?api=1&query=Da%20Capo%20Aperitivo%20e%20Caff%C3%A8%201392%20Madison%20Ave%2C%20Upper%20East%20Side%20%28Carnegie%20Hill%29%2C%20New%20York%2C%20NY",
+    "https://dacapoatmadison.com/"
+   ],
+   "trip": "Métro 6 jusqu'à 96 St, puis 5 min à pied",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "gfNote": "Aucune option trouvée sur leur site ni dans les avis.",
+   "outdoor": "terrasse",
+   "outdoorSource": "Google Maps : places dehors (relevé le 24 déc. 2026)",
+   "mapsQuery": "Da Capo Aperitivo e Caffè (espresso et apéritif italien, Carnegie Hill), 1392 Madison Ave, Upper East Side",
+   "cuisine": "Italienne",
+   "placeType": "Café",
+   "country": "IT",
+   "pins": [
+    {
+     "lat": 40.78768,
+     "lng": -73.954
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      420,
+      1260
+     ]
+    ],
+    "1": [
+     [
+      420,
+      1260
+     ]
+    ],
+    "2": [
+     [
+      420,
+      1260
+     ]
+    ],
+    "3": [
+     [
+      420,
+      1260
+     ]
+    ],
+    "4": [
+     [
+      420,
+      1260
+     ]
+    ],
+    "5": [
+     [
+      480,
+      1140
+     ]
+    ],
+    "6": [
+     [
+      480,
+      1140
+     ]
+    ]
+   },
+   "desc": "Bar à espresso tout en longueur, tenu en famille, sur Madison. Latte, panini à la soppressata et pâtisseries le jour, vin et cocktails italiens dès l'apéritif.",
+   "services": [
+    "Café",
+    "Resto",
+    "Bar"
+   ]
+  },
+  {
+   "id": "r1353",
+   "name": "La Bomboniera (café italien, Carnegie Hill)",
+   "category": "Restaurants & Cafés",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "1378 Lexington Ave, Upper East Side (Carnegie Hill), New York, NY",
+   "hours": "Lun-mer 7h30-20h, jeu et ven 7h30-21h, sam 8h-21h, dim 8h-20h (Google Maps, horaires habituels relevés le 24 déc. 2026)",
+   "about": "Espresso, sandwichs et vin au verre sous des photos de stars de cinéma.",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "",
+   "booking": "Sans réservation.",
+   "tags": [
+    "Italien",
+    "Brunch",
+    "Perle de quartier"
+   ],
+   "url": "https://labombonieranyc.com/",
+   "rating": "4,7/5 sur Google (641 avis), relevé le 24 déc. 2026",
+   "verification": "Vérifié le 24 déc. 2026 sur Google Maps et le site officiel : ouvert, note, horaires (jours de fête repris d'un jour voisin) ; trajet à pied contrôlé contre les zones à éviter",
+   "sources": [
+    "https://www.google.com/maps/search/?api=1&query=La%20Bomboniera%201378%20Lexington%20Ave%2C%20Upper%20East%20Side%20%28Carnegie%20Hill%29%2C%20New%20York%2C%20NY",
+    "https://labombonieranyc.com/"
+   ],
+   "trip": "Métro 4, 5 ou 6 jusqu'à 86 St, ou 6 jusqu'à 96 St, puis 6 min à pied",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "gfNote": "Menu publié en image, rien dans les avis.",
+   "outdoor": "terrasse",
+   "outdoorSource": "Google Maps : places dehors (relevé le 24 déc. 2026)",
+   "mapsQuery": "La Bomboniera (café italien, Carnegie Hill), 1378 Lexington Ave, Upper East Side",
+   "cuisine": "Italienne",
+   "placeType": "Café",
+   "country": "IT",
+   "pins": [
+    {
+     "lat": 40.78267,
+     "lng": -73.95347
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      450,
+      1200
+     ]
+    ],
+    "1": [
+     [
+      450,
+      1200
+     ]
+    ],
+    "2": [
+     [
+      450,
+      1200
+     ]
+    ],
+    "3": [
+     [
+      450,
+      1260
+     ]
+    ],
+    "4": [
+     [
+      450,
+      1260
+     ]
+    ],
+    "5": [
+     [
+      480,
+      1260
+     ]
+    ],
+    "6": [
+     [
+      480,
+      1200
+     ]
+    ]
+   },
+   "desc": "Café italien aux murs couverts de photos de stars de cinéma en noir et blanc, avec terrasse. Espresso très loué, sandwichs, vin au verre.",
+   "services": [
+    "Brunch",
+    "Café",
+    "Resto",
+    "Bar"
+   ]
+  },
+  {
+   "id": "r1354",
+   "name": "Art Collective Cafe (café d'artistes et musique live, Park Slope)",
+   "category": "Restaurants & Cafés",
+   "zone": "Brooklyn",
+   "address": "97 7th Ave, Park Slope, Brooklyn, NY",
+   "hours": "Mer 15h-21h30, jeu 11h30-19h30, ven 9h30-20h, sam 10h-19h30, dim 10h-19h, fermé lun et mar (Google Maps, horaires habituels relevés le 24 déc. 2026)",
+   "about": "Café calme le jour, vin, cocktails et musique live le soir.",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "",
+   "booking": "Sans réservation.",
+   "tags": [
+    "Art",
+    "Musique live",
+    "Perle de quartier"
+   ],
+   "url": "https://artcollectivecafe.com/",
+   "rating": "4,8/5 sur Google (113 avis), relevé le 24 déc. 2026",
+   "verification": "Vérifié le 24 déc. 2026 sur Google Maps et le site officiel : ouvert, note, horaires (jours de fête repris d'un jour voisin) ; trajet à pied contrôlé contre les zones à éviter",
+   "sources": [
+    "https://www.google.com/maps/search/?api=1&query=Art%20Collective%20Cafe%2097%207th%20Ave%2C%20Park%20Slope%2C%20Brooklyn%2C%20NY",
+    "https://artcollectivecafe.com/"
+   ],
+   "trip": "Métro 2 ou 3 jusqu'à Grand Army Plaza, puis 6 min à pied",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "gfNote": "Le menu en ligne ne liste que des boissons : le café et le vin conviennent.",
+   "mapsQuery": "Art Collective Cafe (café d'artistes et musique live, Park Slope), 97 7th Ave, Park Slope, Brooklyn, NY",
+   "cuisine": null,
+   "placeType": "Café",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.67423,
+     "lng": -73.97545
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "2": [
+     [
+      900,
+      1290
+     ]
+    ],
+    "3": [
+     [
+      690,
+      1170
+     ]
+    ],
+    "4": [
+     [
+      570,
+      1200
+     ]
+    ],
+    "5": [
+     [
+      600,
+      1170
+     ]
+    ],
+    "6": [
+     [
+      600,
+      1140
+     ]
+    ]
+   },
+   "desc": "Café d'inspiration française où l'on lit, discute ou travaille au calme, avec art aux murs et musique live. Cocktails et vin le soir.",
+   "services": [
+    "Café",
+    "Bar"
+   ]
+  },
+  {
+   "id": "r1355",
+   "name": "BKHL The Parlour (afternoon tea caché sous un perron, Park Slope)",
+   "category": "Restaurants & Cafés",
+   "zone": "Brooklyn",
+   "address": "69 7th Ave, Park Slope, Brooklyn, NY",
+   "hours": "Ven 14h-17h, sam et dim 10h-15h30, fermé lun-jeu (Google Maps, horaires habituels relevés le 24 déc. 2026)",
+   "about": "Afternoon tea avec scones et sandwichs, dans le salon d'un brownstone.",
+   "price": "$$$",
+   "priceFlags": {
+    "free": false,
+    "min": 3,
+    "max": 3
+   },
+   "priceNote": "Cream Tea 30 $ (vendredi), afternoon tea 65 ou 78 $ par personne, hors taxe et service",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "booking": "Réservation obligatoire : brooklynhighlow.com/reservations.",
+   "tags": [
+    "Salon de thé",
+    "Caché",
+    "Perle de quartier"
+   ],
+   "url": "https://brooklynhighlow.com/",
+   "rating": "4,9/5 sur Google (89 avis), relevé le 24 déc. 2026",
+   "verification": "Vérifié le 24 déc. 2026 sur Google Maps et le site officiel : ouvert, note, horaires (jours de fête repris d'un jour voisin) ; trajet à pied contrôlé contre les zones à éviter",
+   "sources": [
+    "https://www.google.com/maps/search/?api=1&query=BKHL%20The%20Parlour%2069%207th%20Ave%2C%20Park%20Slope%2C%20Brooklyn%2C%20NY",
+    "https://brooklynhighlow.com/"
+   ],
+   "trip": "Métro B ou Q jusqu'à 7 Av, puis 4 min à pied",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "gfNote": "Version sans gluten (scones, sandwichs, desserts) à demander 48 h avant, d'après Find Me Gluten Free.",
+   "mapsQuery": "BKHL The Parlour (afternoon tea caché sous un perron, Park Slope), 69 7th Ave, Park Slope, Brooklyn, NY",
+   "cuisine": "Anglaise",
+   "placeType": "Café",
+   "country": "GB",
+   "pins": [
+    {
+     "lat": 40.67527,
+     "lng": -73.97466
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "4": [
+     [
+      840,
+      1020
+     ]
+    ],
+    "5": [
+     [
+      600,
+      930
+     ]
+    ],
+    "6": [
+     [
+      600,
+      930
+     ]
+    ]
+   },
+   "desc": "Salon de thé caché sous le perron d'un brownstone, ambiance salon de famille : vrai afternoon tea avec scones et sandwichs. Une sortie en soi, à réserver.",
+   "services": [
+    "Café"
+   ]
+  },
+  {
+   "id": "r1356",
+   "name": "Solid State Coffee (torréfacteur sans wifi, Upper West Side)",
+   "category": "Restaurants & Cafés",
+   "zone": "Midtown",
+   "address": "104 W 71st St, Upper West Side, New York, NY",
+   "hours": "Lun-ven et dim 7h-16h, sam 9h-16h (Google Maps, horaires habituels relevés le 24 déc. 2026)",
+   "about": "Cafés de spécialité, toast à l'avocat, grits et biscotti.",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "booking": "Sans réservation.",
+   "tags": [
+    "Petit-déjeuner",
+    "Brunch",
+    "Perle de quartier"
+   ],
+   "url": "https://solidstatecoffee.com/",
+   "rating": "4,7/5 sur Google (807 avis), relevé le 24 déc. 2026",
+   "verification": "Vérifié le 24 déc. 2026 sur Google Maps et le site officiel : ouvert, note, horaires (jours de fête repris d'un jour voisin) ; trajet à pied contrôlé contre les zones à éviter",
+   "sources": [
+    "https://www.google.com/maps/search/?api=1&query=Solid%20State%20Coffee%20104%20W%2071st%20St%2C%20Upper%20West%20Side%2C%20New%20York%2C%20NY",
+    "https://solidstatecoffee.com/"
+   ],
+   "trip": "Métro 1, 2 ou 3 jusqu'à 72 St, puis 4 min à pied",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "gfNote": "Options signalées par Google et citées dans un avis : « peu nombreuses mais bonnes ».",
+   "outdoor": "terrasse",
+   "outdoorSource": "Google Maps : places dehors (relevé le 24 déc. 2026)",
+   "mapsQuery": "Solid State Coffee (torréfacteur sans wifi, Upper West Side), 104 W 71st St, Upper West Side, New York, NY",
+   "cuisine": null,
+   "placeType": "Café",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.77672,
+     "lng": -73.97973
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      420,
+      960
+     ]
+    ],
+    "1": [
+     [
+      420,
+      960
+     ]
+    ],
+    "2": [
+     [
+      420,
+      960
+     ]
+    ],
+    "3": [
+     [
+      420,
+      960
+     ]
+    ],
+    "4": [
+     [
+      420,
+      960
+     ]
+    ],
+    "6": [
+     [
+      420,
+      960
+     ]
+    ],
+    "5": [
+     [
+      540,
+      960
+     ]
+    ]
+   },
+   "desc": "Torréfacteur discret avec une dizaine de tables au fond et quelques-unes dehors, sans wifi. Petit-déjeuner complet, toast à l'avocat, grits et biscotti.",
+   "services": [
+    "Brunch",
+    "Café",
+    "Resto"
+   ]
+  },
+  {
+   "id": "r1357",
+   "name": "Sote Coffee Roasters (torréfacteur aux plantes vertes, Upper West Side)",
+   "category": "Restaurants & Cafés",
+   "zone": "Midtown",
+   "address": "329 Amsterdam Ave, Upper West Side, New York, NY",
+   "hours": "Lun-ven et dim 7h-18h, sam 7h-19h (Google Maps, horaires habituels relevés le 24 déc. 2026)",
+   "about": "Cafés signature et pâtisseries dans des fauteuils, au milieu des plantes.",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "",
+   "booking": "Sans réservation.",
+   "tags": [
+    "Cozy",
+    "Perle de quartier"
+   ],
+   "url": "https://sotecoffeeroasters.com/",
+   "rating": "4,8/5 sur Google (526 avis), relevé le 24 déc. 2026",
+   "verification": "Vérifié le 24 déc. 2026 sur Google Maps et le site officiel : ouvert, note, horaires (jours de fête repris d'un jour voisin) ; trajet à pied contrôlé contre les zones à éviter",
+   "sources": [
+    "https://www.google.com/maps/search/?api=1&query=Sote%20Coffee%20Roasters%20329%20Amsterdam%20Ave%2C%20Upper%20West%20Side%2C%20New%20York%2C%20NY",
+    "https://sotecoffeeroasters.com/"
+   ],
+   "trip": "Métro 1, 2 ou 3 jusqu'à 72 St, puis 5 min à pied",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "gfNote": "Aucune option indiquée par la maison ni dans les avis.",
+   "mapsQuery": "Sote Coffee Roasters (torréfacteur aux plantes vertes, Upper West Side), 329 Amsterdam Ave, Upper West Side, New York, NY",
+   "cuisine": null,
+   "placeType": "Café",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.78089,
+     "lng": -73.97973
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      420,
+      1080
+     ]
+    ],
+    "1": [
+     [
+      420,
+      1080
+     ]
+    ],
+    "2": [
+     [
+      420,
+      1080
+     ]
+    ],
+    "3": [
+     [
+      420,
+      1080
+     ]
+    ],
+    "4": [
+     [
+      420,
+      1080
+     ]
+    ],
+    "6": [
+     [
+      420,
+      1080
+     ]
+    ],
+    "5": [
+     [
+      420,
+      1140
+     ]
+    ]
+   },
+   "desc": "Torréfacteur de quartier tenu par ses propriétaires, avec fauteuils et beaucoup de plantes. Cafés signature réputés.",
+   "services": [
+    "Café"
+   ]
+  },
+  {
+   "id": "r1358",
+   "name": "Cafè Belle (pasticceria rétro et sandwich glacé, Nolita)",
+   "category": "Restaurants & Cafés",
+   "zone": "Downtown",
+   "address": "280 Mulberry St, Nolita, New York, NY",
+   "hours": "Lun-ven et dim 8h30-19h, sam 9h-19h (Google Maps, horaires habituels relevés le 24 déc. 2026)",
+   "about": "Biscuits italo-américains maison et sandwich glacé au rainbow cookie.",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "",
+   "booking": "Sans réservation.",
+   "tags": [
+    "Italien",
+    "Pâtisseries",
+    "Perle de quartier"
+   ],
+   "url": "https://cafebelle.nyc/",
+   "rating": "4,6/5 sur Google (251 avis), relevé le 24 déc. 2026",
+   "verification": "Vérifié le 24 déc. 2026 sur Google Maps et le site officiel : ouvert, note, horaires (jours de fête repris d'un jour voisin) ; trajet à pied contrôlé contre les zones à éviter",
+   "sources": [
+    "https://www.google.com/maps/search/?api=1&query=Caf%C3%A8%20Belle%20280%20Mulberry%20St%2C%20Nolita%2C%20New%20York%2C%20NY",
+    "https://cafebelle.nyc/"
+   ],
+   "trip": "Métro B, D, F ou M jusqu'à Broadway-Lafayette St, puis 2 min à pied",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "gfNote": "Aucune option indiquée par la maison ni dans les avis.",
+   "outdoor": "terrasse",
+   "outdoorSource": "Google Maps : places dehors (relevé le 24 déc. 2026)",
+   "mapsQuery": "Cafè Belle (pasticceria rétro et sandwich glacé, Nolita), 280 Mulberry St, Nolita, New York, NY",
+   "cuisine": "Italienne",
+   "placeType": "Café",
+   "country": "IT",
+   "pins": [
+    {
+     "lat": 40.72434,
+     "lng": -73.99498
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      510,
+      1140
+     ]
+    ],
+    "1": [
+     [
+      510,
+      1140
+     ]
+    ],
+    "2": [
+     [
+      510,
+      1140
+     ]
+    ],
+    "3": [
+     [
+      510,
+      1140
+     ]
+    ],
+    "4": [
+     [
+      510,
+      1140
+     ]
+    ],
+    "6": [
+     [
+      510,
+      1140
+     ]
+    ],
+    "5": [
+     [
+      540,
+      1140
+     ]
+    ]
+   },
+   "desc": "Petit café-pasticceria au décor rétro, avec biscuits italo-américains maison. La spécialité : le sandwich glacé au rainbow cookie.",
+   "services": [
+    "Café"
+   ]
+  },
+  {
+   "id": "r1359",
+   "name": "Urban Backyard Nolita (café végétal et salle cachée, Nolita)",
+   "category": "Restaurants & Cafés",
+   "zone": "Downtown",
+   "address": "180 Mulberry St, Nolita, New York, NY",
+   "hours": "Lun-ven 7h30-18h, sam et dim 8h30-19h (Google Maps, horaires habituels relevés le 24 déc. 2026)",
+   "about": "Latte tiramisu et cupcakes décorés, avec une salle au sous-sol.",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "booking": "Sans réservation.",
+   "tags": [
+    "Cozy",
+    "Caché",
+    "Perle de quartier"
+   ],
+   "url": "https://urbanbackyardnyc.com/",
+   "rating": "4,8/5 sur Google (772 avis), relevé le 24 déc. 2026",
+   "verification": "Vérifié le 24 déc. 2026 sur Google Maps et le site officiel : ouvert, note, horaires (jours de fête repris d'un jour voisin) ; trajet à pied contrôlé contre les zones à éviter",
+   "sources": [
+    "https://www.google.com/maps/search/?api=1&query=Urban%20Backyard%20Nolita%20180%20Mulberry%20St%2C%20Nolita%2C%20New%20York%2C%20NY",
+    "https://urbanbackyardnyc.com/"
+   ],
+   "trip": "Métro 6 jusqu'à Spring St, puis 3 min à pied",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "gfNote": "Options signalées par Google ; à préciser au comptoir.",
+   "outdoor": "terrasse",
+   "outdoorSource": "Google Maps : places dehors (relevé le 24 déc. 2026)",
+   "mapsQuery": "Urban Backyard Nolita (café végétal et salle cachée, Nolita), 180 Mulberry St, Nolita, New York, NY",
+   "cuisine": null,
+   "placeType": "Café",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.72079,
+     "lng": -73.99653
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      450,
+      1080
+     ]
+    ],
+    "1": [
+     [
+      450,
+      1080
+     ]
+    ],
+    "2": [
+     [
+      450,
+      1080
+     ]
+    ],
+    "3": [
+     [
+      450,
+      1080
+     ]
+    ],
+    "4": [
+     [
+      450,
+      1080
+     ]
+    ],
+    "5": [
+     [
+      510,
+      1140
+     ]
+    ],
+    "6": [
+     [
+      510,
+      1140
+     ]
+    ]
+   },
+   "desc": "Café végétal et rustique avec une salle cachée au sous-sol. On y vient pour le latte tiramisu et les cupcakes décorés.",
+   "services": [
+    "Café"
+   ]
+  },
+  {
+   "id": "r1360",
+   "name": "Té Company (maison de thé taïwanaise, West Village)",
+   "category": "Restaurants & Cafés",
+   "zone": "Downtown",
+   "address": "163 W 10th St, West Village, New York, NY",
+   "hours": "Mar-ven 12h-18h, sam et dim 11h-18h, fermé lun (Google Maps, horaires habituels relevés le 24 déc. 2026)",
+   "about": "Oolongs rares et biscuit linzer à l'ananas.",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "",
+   "booking": "Sans réservation.",
+   "tags": [
+    "Salon de thé",
+    "Taïwan",
+    "Perle de quartier"
+   ],
+   "url": "https://tecompanytea.com/",
+   "rating": "4,8/5 sur Google (470 avis), relevé le 24 déc. 2026",
+   "verification": "Vérifié le 24 déc. 2026 sur Google Maps et le site officiel : ouvert, note, horaires (jours de fête repris d'un jour voisin) ; trajet à pied contrôlé contre les zones à éviter",
+   "sources": [
+    "https://www.google.com/maps/search/?api=1&query=T%C3%A9%20Company%20163%20W%2010th%20St%2C%20West%20Village%2C%20New%20York%2C%20NY",
+    "https://tecompanytea.com/"
+   ],
+   "trip": "Métro 1 jusqu'à Christopher St-Stonewall, puis 2 min à pied",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "gfNote": "Les biscuits contiennent de la farine ; le thé seul convient.",
+   "mapsQuery": "Té Company (maison de thé taïwanaise, West Village), 163 W 10th St, West Village, New York, NY",
+   "cuisine": "Taïwanaise",
+   "placeType": "Café",
+   "country": "TW",
+   "pins": [
+    {
+     "lat": 40.73449,
+     "lng": -74.0019
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "1": [
+     [
+      720,
+      1080
+     ]
+    ],
+    "2": [
+     [
+      720,
+      1080
+     ]
+    ],
+    "3": [
+     [
+      720,
+      1080
+     ]
+    ],
+    "4": [
+     [
+      720,
+      1080
+     ]
+    ],
+    "5": [
+     [
+      660,
+      1080
+     ]
+    ],
+    "6": [
+     [
+      660,
+      1080
+     ]
+    ]
+   },
+   "desc": "Minuscule maison de thé taïwanaise en haut d'un perron : oolongs rares servis lentement, et le biscuit linzer à l'ananas que le magazine Saveur dit meilleur de New York.",
+   "services": [
+    "Café"
+   ]
+  },
+  {
+   "id": "r1361",
+   "name": "Radiant Café & Wine Bar (coffee shop le jour, bar à vin le soir, West Village)",
+   "category": "Restaurants & Cafés",
+   "zone": "Downtown",
+   "address": "172 Waverly Pl, West Village, New York, NY",
+   "hours": "Lun-ven 7h-22h, fermé sam et dim (Google Maps, horaires habituels relevés le 24 déc. 2026)",
+   "about": "Café le jour, verres de vin à la tombée de la nuit.",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "",
+   "booking": "Sans réservation.",
+   "tags": [
+    "Vin",
+    "Terrasse",
+    "Perle de quartier"
+   ],
+   "url": "https://www.instagram.com/radiantcafe.nyc/",
+   "rating": "4,7/5 sur Google (456 avis), relevé le 24 déc. 2026",
+   "verification": "Vérifié le 24 déc. 2026 sur Google Maps et le site officiel : ouvert, note, horaires (jours de fête repris d'un jour voisin) ; trajet à pied contrôlé contre les zones à éviter",
+   "sources": [
+    "https://www.google.com/maps/search/?api=1&query=Radiant%20Caf%C3%A9%20%26%20Wine%20Bar%20172%20Waverly%20Pl%2C%20West%20Village%2C%20New%20York%2C%20NY",
+    "https://www.instagram.com/radiantcafe.nyc/"
+   ],
+   "trip": "Métro 1 jusqu'à Christopher St-Stonewall, puis 2 min à pied",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "gfNote": "Aucune option indiquée par la maison ni dans les avis. Vin et café conviennent.",
+   "outdoor": "terrasse",
+   "outdoorSource": "Google Maps : places dehors (relevé le 24 déc. 2026)",
+   "mapsQuery": "Radiant Café & Wine Bar (coffee shop le jour, bar à vin le soir, West Village), 172 Waverly Pl, West Village, New York, NY",
+   "cuisine": null,
+   "placeType": "Café",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.73402,
+     "lng": -74.00139
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      420,
+      1320
+     ]
+    ],
+    "1": [
+     [
+      420,
+      1320
+     ]
+    ],
+    "2": [
+     [
+      420,
+      1320
+     ]
+    ],
+    "3": [
+     [
+      420,
+      1320
+     ]
+    ],
+    "4": [
+     [
+      420,
+      1320
+     ]
+    ]
+   },
+   "desc": "Coffee shop chaleureux le jour, bar à vin le soir. Tables serrées, belle ambiance à la tombée de la nuit.",
+   "services": [
+    "Café",
+    "Bar"
+   ]
+  },
+  {
+   "id": "r1362",
+   "name": "The C Cafe & Wine (bistrot-café et bons vins, West Village)",
+   "category": "Restaurants & Cafés",
+   "zone": "Downtown",
+   "address": "552 Hudson St, West Village, New York, NY",
+   "hours": "Tous les jours 9h-22h (Google Maps, horaires habituels relevés le 24 déc. 2026)",
+   "about": "Huîtres, omelettes, brunch et vins, du matin au soir.",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "Environ 20 à 30 $ par personne (avis Google)",
+   "gf": "na",
+   "gfLabel": "",
+   "booking": "Sans réservation.",
+   "tags": [
+    "Brunch",
+    "Vin",
+    "Terrasse",
+    "Perle de quartier"
+   ],
+   "url": "https://thec.cafe/",
+   "rating": "4,6/5 sur Google (364 avis), relevé le 24 déc. 2026",
+   "verification": "Vérifié le 24 déc. 2026 sur Google Maps et le site officiel : ouvert, note, horaires (jours de fête repris d'un jour voisin) ; trajet à pied contrôlé contre les zones à éviter",
+   "sources": [
+    "https://www.google.com/maps/search/?api=1&query=The%20C%20Cafe%20%26%20Wine%20552%20Hudson%20St%2C%20West%20Village%2C%20New%20York%2C%20NY",
+    "https://thec.cafe/"
+   ],
+   "trip": "Métro 1 jusqu'à Christopher St-Stonewall, puis 5 min à pied",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "gfNote": "Pas de mention au menu, mais huîtres, omelettes et salades a priori sans gluten : à confirmer.",
+   "outdoor": "terrasse",
+   "outdoorSource": "Google Maps : places dehors (relevé le 24 déc. 2026)",
+   "mapsQuery": "The C Cafe & Wine (bistrot-café et bons vins, West Village), 552 Hudson St, West Village, New York, NY",
+   "cuisine": "Française",
+   "placeType": "Café",
+   "country": "FR",
+   "pins": [
+    {
+     "lat": 40.73528,
+     "lng": -74.00589
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      540,
+      1320
+     ]
+    ],
+    "1": [
+     [
+      540,
+      1320
+     ]
+    ],
+    "2": [
+     [
+      540,
+      1320
+     ]
+    ],
+    "3": [
+     [
+      540,
+      1320
+     ]
+    ],
+    "4": [
+     [
+      540,
+      1320
+     ]
+    ],
+    "5": [
+     [
+      540,
+      1320
+     ]
+    ],
+    "6": [
+     [
+      540,
+      1320
+     ]
+    ]
+   },
+   "desc": "Bistrot-café à la française, calme, avec huîtres, omelettes, brunch et bons vins. Très régulier d'après les habitués.",
+   "services": [
+    "Brunch",
+    "Café",
+    "Resto",
+    "Bar"
+   ]
+  },
+  {
+   "id": "r1363",
+   "name": "Cafe Clementine (soupes et sandwichs du midi, TriBeCa)",
+   "category": "Restaurants & Cafés",
+   "zone": "Downtown",
+   "address": "325 Greenwich St, TriBeCa, New York, NY",
+   "hours": "Fermé du 24 au 30 déc. 2026 (Google Maps, relevé le 24 déc. 2026) ; horaires habituels non affichés, appeler le 347-599-9900 avant d'y aller",
+   "about": "Soupes du jour, sandwichs chauds, salades et biscuits.",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "booking": "Sans réservation.",
+   "tags": [
+    "Déjeuner",
+    "Soupes",
+    "Perle de quartier"
+   ],
+   "url": "https://cafeclementine.com/",
+   "rating": "4,6/5 sur Google (114 avis), relevé le 24 déc. 2026",
+   "verification": "Vérifié le 24 déc. 2026 sur Google Maps et le site officiel : ouvert, note, horaires (jours de fête repris d'un jour voisin) ; trajet à pied contrôlé contre les zones à éviter",
+   "sources": [
+    "https://www.google.com/maps/search/?api=1&query=Cafe%20Clementine%20325%20Greenwich%20St%2C%20TriBeCa%2C%20New%20York%2C%20NY",
+    "https://cafeclementine.com/"
+   ],
+   "trip": "Métro 1, 2 ou 3 jusqu'à Chambers St, puis 4 min à pied",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "gfNote": "Pain sans gluten cité dans un avis Google.",
+   "mapsQuery": "Cafe Clementine (soupes et sandwichs du midi, TriBeCa), 325 Greenwich St, TriBeCa, New York, NY",
+   "cuisine": "Américaine",
+   "placeType": "Café",
+   "country": "US",
+   "pins": [
+    {
+     "lat": 40.71755,
+     "lng": -74.01034
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Petit café de TriBeCa pour déjeuner : soupes du jour, sandwich chaud au rosbif, salades. Peu de places assises.",
+   "services": [
+    "Café",
+    "Resto"
+   ]
+  },
+  {
+   "id": "r1364",
+   "name": "Sunday Morning (cinnamon rolls cuits sur place, Flatiron)",
+   "category": "Restaurants & Cafés",
+   "zone": "Midtown",
+   "address": "11 W 25th St, Flatiron, New York, NY",
+   "hours": "Lun-ven 9h-16h, sam et dim 10h-16h (Google Maps, horaires habituels relevés le 24 déc. 2026)",
+   "about": "Cinnamon rolls moelleux, dont un au citron et à la myrtille.",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "",
+   "booking": "Sans réservation.",
+   "tags": [
+    "Cinnamon rolls",
+    "Pâtisseries",
+    "Perle de quartier"
+   ],
+   "url": "https://sundaymorningnyc.com/",
+   "rating": "4,7/5 sur Google (376 avis), relevé le 24 déc. 2026",
+   "verification": "Vérifié le 24 déc. 2026 sur Google Maps et le site officiel : ouvert, note, horaires (jours de fête repris d'un jour voisin) ; trajet à pied contrôlé contre les zones à éviter",
+   "sources": [
+    "https://www.google.com/maps/search/?api=1&query=Sunday%20Morning%2011%20W%2025th%20St%2C%20Flatiron%2C%20New%20York%2C%20NY",
+    "https://sundaymorningnyc.com/"
+   ],
+   "trip": "Métro R ou W jusqu'à 28 St, puis 4 min à pied",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "gfNote": "Aucune option indiquée par la maison ni dans les avis. À éviter en sans gluten.",
+   "mapsQuery": "Sunday Morning (cinnamon rolls cuits sur place, Flatiron), 11 W 25th St, Flatiron, New York, NY",
+   "cuisine": "Américaine",
+   "placeType": "Boulangerie & pâtisserie",
+   "country": "US",
+   "pins": [
+    {
+     "lat": 40.74348,
+     "lng": -73.98969
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      540,
+      960
+     ]
+    ],
+    "1": [
+     [
+      540,
+      960
+     ]
+    ],
+    "2": [
+     [
+      540,
+      960
+     ]
+    ],
+    "3": [
+     [
+      540,
+      960
+     ]
+    ],
+    "4": [
+     [
+      540,
+      960
+     ]
+    ],
+    "5": [
+     [
+      600,
+      960
+     ]
+    ],
+    "6": [
+     [
+      600,
+      960
+     ]
+    ]
+   },
+   "desc": "Le comptoir des cinnamon rolls moelleux, cuits sur place, dont un au citron et à la myrtille. Attention : souvent 25 à 35 minutes de queue.",
+   "services": [
+    "Café"
+   ]
+  },
+  {
+   "id": "r1365",
+   "name": "Isshiki Matcha (matcha dans le lobby de l'Ace Hotel, NoMad)",
+   "category": "Restaurants & Cafés",
+   "zone": "Midtown",
+   "address": "20 W 29th St, NoMad, New York, NY",
+   "hours": "Tous les jours 7h30-17h (Google Maps, horaires habituels relevés le 24 déc. 2026)",
+   "about": "Matcha à boire dans les canapés du hall de l'hôtel.",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "",
+   "booking": "Sans réservation.",
+   "tags": [
+    "Matcha",
+    "Japon",
+    "Perle de quartier"
+   ],
+   "url": "https://isshikimatcha.com/",
+   "rating": "4,7/5 sur Google (184 avis), relevé le 24 déc. 2026",
+   "verification": "Vérifié le 24 déc. 2026 sur Google Maps et le site officiel : ouvert, note, horaires (jours de fête repris d'un jour voisin) ; trajet à pied contrôlé contre les zones à éviter",
+   "sources": [
+    "https://www.google.com/maps/search/?api=1&query=Isshiki%20Matcha%2020%20W%2029th%20St%2C%20NoMad%2C%20New%20York%2C%20NY",
+    "https://isshikimatcha.com/"
+   ],
+   "trip": "Métro R ou W jusqu'à 28 St, puis 1 min à pied",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "gfNote": "Le matcha convient a priori ; rien trouvé pour les douceurs.",
+   "mapsQuery": "Isshiki Matcha (matcha dans le lobby de l'Ace Hotel, NoMad), 20 W 29th St, NoMad, New York, NY",
+   "cuisine": "Japonaise",
+   "placeType": "Café",
+   "country": "JP",
+   "pins": [
+    {
+     "lat": 40.74569,
+     "lng": -73.9882
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      450,
+      1020
+     ]
+    ],
+    "1": [
+     [
+      450,
+      1020
+     ]
+    ],
+    "2": [
+     [
+      450,
+      1020
+     ]
+    ],
+    "3": [
+     [
+      450,
+      1020
+     ]
+    ],
+    "4": [
+     [
+      450,
+      1020
+     ]
+    ],
+    "5": [
+     [
+      450,
+      1020
+     ]
+    ],
+    "6": [
+     [
+      450,
+      1020
+     ]
+    ]
+   },
+   "desc": "Comptoir de matcha dans le hall de l'Ace Hotel : on boit son matcha dans les canapés du lobby.",
+   "services": [
+    "Café"
+   ]
+  },
+  {
+   "id": "r1366",
+   "name": "Cafe Commerce (brasserie new-yorkaise, Upper East Side)",
+   "category": "Restaurants & Cafés",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "964 Lexington Ave, Upper East Side, New York, NY",
+   "hours": "Lun-ven 8h-22h, sam et dim 10h-22h (Google Maps, horaires habituels relevés le 24 déc. 2026)",
+   "about": "Salade aux 20 herbes, frites et roulé à la cannelle.",
+   "price": "$$$$",
+   "priceFlags": {
+    "free": false,
+    "min": 4,
+    "max": 4
+   },
+   "priceNote": "Plats de 38 à 49 $",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "booking": "Réservation conseillée le soir.",
+   "tags": [
+    "Brunch",
+    "Occasion",
+    "Terrasse",
+    "Perle de quartier"
+   ],
+   "url": "https://cafecommercenyc.com/",
+   "rating": "4,6/5 sur Google (409 avis), relevé le 24 déc. 2026",
+   "verification": "Vérifié le 24 déc. 2026 sur Google Maps et le site officiel : ouvert, note, horaires (jours de fête repris d'un jour voisin) ; trajet à pied contrôlé contre les zones à éviter",
+   "sources": [
+    "https://www.google.com/maps/search/?api=1&query=Cafe%20Commerce%20964%20Lexington%20Ave%2C%20Upper%20East%20Side%2C%20New%20York%2C%20NY",
+    "https://cafecommercenyc.com/"
+   ],
+   "trip": "Métro 6 jusqu'à 68 St-Hunter College, puis 2 min à pied",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "gfNote": "« Plein d'options sans gluten, dont une pavlova » d'après un avis.",
+   "outdoor": "terrasse",
+   "outdoorSource": "Google Maps : places dehors (relevé le 24 déc. 2026)",
+   "mapsQuery": "Cafe Commerce (brasserie new-yorkaise, Upper East Side), 964 Lexington Ave, Upper East Side, New York, NY",
+   "cuisine": "Américaine",
+   "placeType": "Restaurant",
+   "country": "US",
+   "pins": [
+    {
+     "lat": 40.76944,
+     "lng": -73.96326
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      480,
+      1320
+     ]
+    ],
+    "1": [
+     [
+      480,
+      1320
+     ]
+    ],
+    "2": [
+     [
+      480,
+      1320
+     ]
+    ],
+    "3": [
+     [
+      480,
+      1320
+     ]
+    ],
+    "4": [
+     [
+      480,
+      1320
+     ]
+    ],
+    "5": [
+     [
+      600,
+      1320
+     ]
+    ],
+    "6": [
+     [
+      600,
+      1320
+     ]
+    ]
+   },
+   "desc": "Petite brasserie new-yorkaise très vivante. Salade aux 20 herbes, frites, roulé à la cannelle offert. Plats de 38 à 49 $, à garder pour une occasion.",
+   "services": [
+    "Brunch",
+    "Café",
+    "Resto",
+    "Bar"
+   ]
+  },
+  {
+   "id": "r1367",
+   "name": "Black Fox Coffee (grand café avec vraie cuisine, Financial District)",
+   "category": "Restaurants & Cafés",
+   "zone": "Downtown",
+   "address": "70 Pine St, Financial District, New York, NY",
+   "hours": "Lun-ven 7h-17h, sam et dim 8h-16h (Google Maps, horaires habituels relevés le 24 déc. 2026)",
+   "about": "Latte vanille-datte, brunch et plats du midi.",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "booking": "Sans réservation.",
+   "tags": [
+    "Brunch",
+    "Petit-déjeuner",
+    "Perle de quartier"
+   ],
+   "url": "https://blackfoxcoffee.com/",
+   "rating": "4,5/5 sur Google (1254 avis), relevé le 24 déc. 2026",
+   "verification": "Vérifié le 24 déc. 2026 sur Google Maps et le site officiel : ouvert, note, horaires (jours de fête repris d'un jour voisin) ; trajet à pied contrôlé contre les zones à éviter",
+   "sources": [
+    "https://www.google.com/maps/search/?api=1&query=Black%20Fox%20Coffee%2070%20Pine%20St%2C%20Financial%20District%2C%20New%20York%2C%20NY",
+    "https://blackfoxcoffee.com/"
+   ],
+   "trip": "Métro 2 ou 3 jusqu'à Wall St, puis 2 min à pied",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "gfNote": "Options signalées par Google.",
+   "mapsQuery": "Black Fox Coffee (grand café avec vraie cuisine, Financial District), 70 Pine St, Financial District, New York, NY",
+   "cuisine": null,
+   "placeType": "Café",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.70639,
+     "lng": -74.00796
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      420,
+      1020
+     ]
+    ],
+    "1": [
+     [
+      420,
+      1020
+     ]
+    ],
+    "2": [
+     [
+      420,
+      1020
+     ]
+    ],
+    "3": [
+     [
+      420,
+      1020
+     ]
+    ],
+    "4": [
+     [
+      420,
+      1020
+     ]
+    ],
+    "5": [
+     [
+      480,
+      960
+     ]
+    ],
+    "6": [
+     [
+      480,
+      960
+     ]
+    ]
+   },
+   "desc": "Grand café lumineux du quartier financier, avec vraie cuisine et sirops maison. Le latte vanille-datte est la spécialité.",
+   "services": [
+    "Brunch",
+    "Café",
+    "Resto"
+   ]
+  },
+  {
+   "id": "r1368",
+   "name": "L'Appartement 4F (croissants français, Brooklyn Heights)",
+   "category": "Restaurants & Cafés",
+   "zone": "Brooklyn",
+   "address": "115 Montague St, Brooklyn Heights, Brooklyn, NY",
+   "hours": "Lun et mar 8h-18h, mer-ven 8h-17h, sam et dim 8h-14h (Google Maps, horaires habituels relevés le 24 déc. 2026)",
+   "about": "Croissants très feuilletés, dont un à la framboise, et pains.",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "",
+   "booking": "Sans réservation.",
+   "tags": [
+    "Croissants",
+    "Français",
+    "Perle de quartier"
+   ],
+   "url": "https://lappartement4f.com/",
+   "rating": "4,5/5 sur Google (1227 avis), relevé le 24 déc. 2026",
+   "verification": "Vérifié le 24 déc. 2026 sur Google Maps et le site officiel : ouvert, note, horaires (jours de fête repris d'un jour voisin) ; trajet à pied contrôlé contre les zones à éviter",
+   "sources": [
+    "https://www.google.com/maps/search/?api=1&query=L%27Appartement%204F%20115%20Montague%20St%2C%20Brooklyn%20Heights%2C%20Brooklyn%2C%20NY",
+    "https://lappartement4f.com/"
+   ],
+   "trip": "Métro 2 ou 3 jusqu'à Clark St, puis 4 min à pied",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "gfNote": "Aucune option indiquée par la maison ni dans les avis. À éviter en sans gluten.",
+   "mapsQuery": "L'Appartement 4F (croissants français, Brooklyn Heights), 115 Montague St, Brooklyn Heights, Brooklyn, NY",
+   "cuisine": "Française",
+   "placeType": "Boulangerie & pâtisserie",
+   "country": "FR",
+   "pins": [
+    {
+     "lat": 40.69521,
+     "lng": -73.99478
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      480,
+      1080
+     ]
+    ],
+    "1": [
+     [
+      480,
+      1080
+     ]
+    ],
+    "2": [
+     [
+      480,
+      1020
+     ]
+    ],
+    "3": [
+     [
+      480,
+      1020
+     ]
+    ],
+    "4": [
+     [
+      480,
+      1020
+     ]
+    ],
+    "5": [
+     [
+      480,
+      840
+     ]
+    ],
+    "6": [
+     [
+      480,
+      840
+     ]
+    ]
+   },
+   "desc": "Boulangerie française connue pour ses croissants feuilletés, dont un à la framboise. Files le week-end.",
+   "services": [
+    "Café"
+   ]
+  },
+  {
+   "id": "r1369",
+   "name": "Diljān Bakery (boulangerie afghane, Brooklyn Heights)",
+   "category": "Restaurants & Cafés",
+   "zone": "Brooklyn",
+   "address": "330 Hicks St, Brooklyn Heights, Brooklyn, NY",
+   "hours": "Lun-jeu 8h-16h, ven-dim 8h-17h (Google Maps, horaires habituels relevés le 24 déc. 2026)",
+   "about": "Pains afghans, pâtisseries à la cardamome, croissant à la pistache.",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "",
+   "booking": "Sans réservation.",
+   "tags": [
+    "Afghanistan",
+    "Pistache",
+    "Perle de quartier"
+   ],
+   "url": "https://www.instagram.com/diljanbakery/",
+   "rating": "4,8/5 sur Google (251 avis), relevé le 24 déc. 2026",
+   "verification": "Vérifié le 24 déc. 2026 sur Google Maps et le site officiel : ouvert, note, horaires (jours de fête repris d'un jour voisin) ; trajet à pied contrôlé contre les zones à éviter",
+   "sources": [
+    "https://www.google.com/maps/search/?api=1&query=Dilj%C4%81n%20Bakery%20330%20Hicks%20St%2C%20Brooklyn%20Heights%2C%20Brooklyn%2C%20NY",
+    "https://www.instagram.com/diljanbakery/"
+   ],
+   "trip": "Métro 2, 3, 4, 5 ou R jusqu'à Borough Hall / Court St, puis 8 min à pied",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "gfNote": "Aucune option indiquée par la maison ni dans les avis. À éviter en sans gluten.",
+   "mapsQuery": "Diljān Bakery (boulangerie afghane, Brooklyn Heights), 330 Hicks St, Brooklyn Heights, Brooklyn, NY",
+   "cuisine": "Afghane",
+   "placeType": "Boulangerie & pâtisserie",
+   "country": "AF",
+   "pins": [
+    {
+     "lat": 40.69153,
+     "lng": -73.99789
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      480,
+      960
+     ]
+    ],
+    "1": [
+     [
+      480,
+      960
+     ]
+    ],
+    "2": [
+     [
+      480,
+      960
+     ]
+    ],
+    "3": [
+     [
+      480,
+      960
+     ]
+    ],
+    "4": [
+     [
+      480,
+      1020
+     ]
+    ],
+    "5": [
+     [
+      480,
+      1020
+     ]
+    ],
+    "6": [
+     [
+      480,
+      1020
+     ]
+    ]
+   },
+   "desc": "Boulangerie afghane rare à New York : pains, pâtisseries à la cardamome et croissant à la pistache, sucré et salé.",
+   "services": [
+    "Café"
+   ]
+  },
+  {
+   "id": "r1370",
+   "name": "Nako (petit café aux torréfacteurs invités, Brooklyn Heights)",
+   "category": "Restaurants & Cafés",
+   "zone": "Brooklyn",
+   "address": "18 Columbia Pl, Brooklyn Heights, Brooklyn, NY",
+   "hours": "Lun-ven 7h-16h, dim 9h-13h, fermé sam (Google Maps, horaires habituels relevés le 24 déc. 2026)",
+   "about": "Cafés de torréfacteurs qui changent, spritz yuzu-matcha en été.",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "booking": "Sans réservation.",
+   "tags": [
+    "Café de spécialité",
+    "Terrasse",
+    "Perle de quartier"
+   ],
+   "url": "https://www.instagram.com/nako_brooklyn/",
+   "rating": "4,7/5 sur Google (233 avis), relevé le 24 déc. 2026",
+   "verification": "Vérifié le 24 déc. 2026 sur Google Maps et le site officiel : ouvert, note, horaires (jours de fête repris d'un jour voisin) ; trajet à pied contrôlé contre les zones à éviter",
+   "sources": [
+    "https://www.google.com/maps/search/?api=1&query=Nako%2018%20Columbia%20Pl%2C%20Brooklyn%20Heights%2C%20Brooklyn%2C%20NY",
+    "https://www.instagram.com/nako_brooklyn/"
+   ],
+   "trip": "Métro 2 ou 3 jusqu'à Clark St, puis 9 min à pied",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "gfNote": "Banana bread sans gluten cité dans un avis.",
+   "outdoor": "terrasse",
+   "outdoorSource": "Google Maps : places dehors (relevé le 24 déc. 2026)",
+   "mapsQuery": "Nako (petit café aux torréfacteurs invités, Brooklyn Heights), 18 Columbia Pl, Brooklyn Heights, Brooklyn, NY",
+   "cuisine": null,
+   "placeType": "Café",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.69319,
+     "lng": -73.99875
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      420,
+      960
+     ]
+    ],
+    "1": [
+     [
+      420,
+      960
+     ]
+    ],
+    "2": [
+     [
+      420,
+      960
+     ]
+    ],
+    "3": [
+     [
+      420,
+      960
+     ]
+    ],
+    "4": [
+     [
+      420,
+      960
+     ]
+    ],
+    "6": [
+     [
+      540,
+      780
+     ]
+    ]
+   },
+   "desc": "Petit café qui change sans cesse de torréfacteur, américain ou européen. Spritz yuzu-matcha l'été, quelques tables dehors. Y aller tôt.",
+   "services": [
+    "Café",
+    "Bar"
+   ]
+  },
+  {
+   "id": "r1371",
+   "name": "Bad Therapy (café le jour, bar à jazz le soir, Ditmas Park)",
+   "category": "Restaurants & Cafés",
+   "zone": "Brooklyn",
+   "address": "1008 Cortelyou Rd, Ditmas Park, Brooklyn, NY",
+   "hours": "Lun 7h-17h, mar et mer 7h-17h et 18h-23h, jeu et ven 7h-17h et 18h-minuit, sam 8h-17h et 18h-minuit, dim 8h-17h et 18h-23h (Google Maps, horaires habituels relevés le 24 déc. 2026)",
+   "about": "Café, planches et cocktails, avec concerts et jardin à l'arrière.",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "booking": "Sans réservation.",
+   "tags": [
+    "Jazz",
+    "Jardin",
+    "Cocktails",
+    "Perle de quartier"
+   ],
+   "url": "https://badtherapybar.com/",
+   "rating": "4,7/5 sur Google (272 avis), relevé le 24 déc. 2026",
+   "verification": "Vérifié le 24 déc. 2026 sur Google Maps et le site officiel : ouvert, note, horaires (jours de fête repris d'un jour voisin) ; trajet à pied contrôlé contre les zones à éviter",
+   "sources": [
+    "https://www.google.com/maps/search/?api=1&query=Bad%20Therapy%201008%20Cortelyou%20Rd%2C%20Ditmas%20Park%2C%20Brooklyn%2C%20NY",
+    "https://badtherapybar.com/"
+   ],
+   "trip": "Métro Q jusqu'à Cortelyou Rd, puis 6 min à pied",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "gfNote": "Seuls les amandes, olives et légumes marinés sont marqués sans gluten au menu.",
+   "outdoor": "terrasse",
+   "outdoorSource": "Google Maps : places dehors (relevé le 24 déc. 2026)",
+   "mapsQuery": "Bad Therapy (café le jour, bar à jazz le soir, Ditmas Park), 1008 Cortelyou Rd, Ditmas Park, Brooklyn, NY",
+   "cuisine": null,
+   "placeType": "Café",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.63923,
+     "lng": -73.96842
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      420,
+      1020
+     ]
+    ],
+    "1": [
+     [
+      420,
+      1020
+     ],
+     [
+      1080,
+      1380
+     ]
+    ],
+    "2": [
+     [
+      420,
+      1020
+     ],
+     [
+      1080,
+      1380
+     ]
+    ],
+    "3": [
+     [
+      420,
+      1020
+     ],
+     [
+      1080,
+      1440
+     ]
+    ],
+    "4": [
+     [
+      420,
+      1020
+     ],
+     [
+      1080,
+      1440
+     ]
+    ],
+    "5": [
+     [
+      480,
+      1020
+     ],
+     [
+      1080,
+      1440
+     ]
+    ],
+    "6": [
+     [
+      480,
+      1020
+     ],
+     [
+      1080,
+      1380
+     ]
+    ]
+   },
+   "desc": "Café le jour, bar à jazz le soir, avec un jardin à l'arrière. Planches de fromages, cocktails, concerts.",
+   "services": [
+    "Café",
+    "Bar"
+   ]
+  },
+  {
+   "id": "r1372",
+   "name": "Atelier December (pancakes, gaufres et matcha, Ditmas Park)",
+   "category": "Restaurants & Cafés",
+   "zone": "Brooklyn",
+   "address": "1605 Cortelyou Rd, Ditmas Park, Brooklyn, NY",
+   "hours": "Tous les jours 9h-21h (Google Maps, horaires habituels relevés le 24 déc. 2026)",
+   "about": "Pancakes, gaufres, pain perdu, pâtes et matcha, avec terrasse.",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "booking": "Sans réservation.",
+   "tags": [
+    "Brunch",
+    "Matcha",
+    "Terrasse",
+    "Perle de quartier"
+   ],
+   "url": "https://www.instagram.com/atelier.december/",
+   "rating": "4,6/5 sur Google (185 avis), relevé le 24 déc. 2026",
+   "verification": "Vérifié le 24 déc. 2026 sur Google Maps et le site officiel : ouvert, note, horaires (jours de fête repris d'un jour voisin) ; trajet à pied contrôlé contre les zones à éviter",
+   "sources": [
+    "https://www.google.com/maps/search/?api=1&query=Atelier%20December%201605%20Cortelyou%20Rd%2C%20Ditmas%20Park%2C%20Brooklyn%2C%20NY",
+    "https://www.instagram.com/atelier.december/"
+   ],
+   "trip": "Métro Q jusqu'à Cortelyou Rd, puis 2 min à pied",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "gfNote": "Options signalées par Google et au menu.",
+   "outdoor": "terrasse",
+   "outdoorSource": "Google Maps : places dehors (relevé le 24 déc. 2026)",
+   "mapsQuery": "Atelier December (pancakes, gaufres et matcha, Ditmas Park), 1605 Cortelyou Rd, Ditmas Park, Brooklyn, NY",
+   "cuisine": null,
+   "placeType": "Café",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.64193,
+     "lng": -73.96335
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      540,
+      1260
+     ]
+    ],
+    "1": [
+     [
+      540,
+      1260
+     ]
+    ],
+    "2": [
+     [
+      540,
+      1260
+     ]
+    ],
+    "3": [
+     [
+      540,
+      1260
+     ]
+    ],
+    "4": [
+     [
+      540,
+      1260
+     ]
+    ],
+    "5": [
+     [
+      540,
+      1260
+     ]
+    ],
+    "6": [
+     [
+      540,
+      1260
+     ]
+    ]
+   },
+   "desc": "Petit café cosy qui sert pancakes, gaufres, pain perdu, toast au steak et pâtes, avec du matcha soigné et une terrasse.",
+   "services": [
+    "Brunch",
+    "Café",
+    "Resto"
+   ]
+  },
+  {
+   "id": "r1373",
+   "name": "Frisson Espresso (coffee shop près des théâtres, Hell's Kitchen)",
+   "category": "Restaurants & Cafés",
+   "zone": "Midtown",
+   "address": "326 W 47th St, Hell's Kitchen, New York, NY",
+   "hours": "Lun-ven 7h-18h, sam et dim 7h30-19h (Google Maps, horaires habituels relevés le 24 déc. 2026)",
+   "about": "Espresso soigné et croissants jambon-fromage.",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "booking": "Sans réservation.",
+   "tags": [
+    "Cozy",
+    "Broadway",
+    "Perle de quartier"
+   ],
+   "url": "https://frissonespresso.co/",
+   "rating": "4,7/5 sur Google (1334 avis), relevé le 24 déc. 2026",
+   "verification": "Vérifié le 24 déc. 2026 sur Google Maps et le site officiel : ouvert, note, horaires (jours de fête repris d'un jour voisin) ; trajet à pied contrôlé contre les zones à éviter",
+   "sources": [
+    "https://www.google.com/maps/search/?api=1&query=Frisson%20Espresso%20326%20W%2047th%20St%2C%20Hell%27s%20Kitchen%2C%20New%20York%2C%20NY",
+    "https://frissonespresso.co/"
+   ],
+   "trip": "Métro C ou E jusqu'à 50 St, puis 4 min à pied",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "gfNote": "Options signalées par Google.",
+   "mapsQuery": "Frisson Espresso (coffee shop près des théâtres, Hell's Kitchen), 326 W 47th St, Hell's Kitchen, New York, NY",
+   "cuisine": null,
+   "placeType": "Café",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.76084,
+     "lng": -73.989
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      420,
+      1080
+     ]
+    ],
+    "1": [
+     [
+      420,
+      1080
+     ]
+    ],
+    "2": [
+     [
+      420,
+      1080
+     ]
+    ],
+    "3": [
+     [
+      420,
+      1080
+     ]
+    ],
+    "4": [
+     [
+      420,
+      1080
+     ]
+    ],
+    "5": [
+     [
+      450,
+      1140
+     ]
+    ],
+    "6": [
+     [
+      450,
+      1140
+     ]
+    ]
+   },
+   "desc": "Petit coffee shop chaleureux à la lumière douce, à deux pas des théâtres. Baristas attentionnés, croissants jambon-fromage.",
+   "services": [
+    "Brunch",
+    "Café"
+   ]
+  },
+  {
+   "id": "r1374",
+   "name": "Little Pie Company (tartes américaines, Hell's Kitchen)",
+   "category": "Restaurants & Cafés",
+   "zone": "Midtown",
+   "address": "424 W 43rd St, Hell's Kitchen, New York, NY",
+   "hours": "Lun-ven 8h-20h, sam 9h-20h, dim 9h-18h (Google Maps, horaires habituels relevés le 24 déc. 2026)",
+   "about": "Tartes maison, dont pomme, crème aigre et noix.",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "booking": "Sans réservation.",
+   "tags": [
+    "Tartes",
+    "Institution",
+    "Perle de quartier"
+   ],
+   "url": "https://littlepiecompany.com/",
+   "rating": "4,6/5 sur Google (1473 avis), relevé le 24 déc. 2026",
+   "verification": "Vérifié le 24 déc. 2026 sur Google Maps et le site officiel : ouvert, note, horaires (jours de fête repris d'un jour voisin) ; trajet à pied contrôlé contre les zones à éviter",
+   "sources": [
+    "https://www.google.com/maps/search/?api=1&query=Little%20Pie%20Company%20424%20W%2043rd%20St%2C%20Hell%27s%20Kitchen%2C%20New%20York%2C%20NY",
+    "https://littlepiecompany.com/"
+   ],
+   "trip": "Métro A, C ou E jusqu'à 42 St-Port Authority, puis 5 min à pied",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "gfNote": "Tarte au citron vert sans gluten, à commander en ligne à l'avance.",
+   "mapsQuery": "Little Pie Company (tartes américaines, Hell's Kitchen), 424 W 43rd St, Hell's Kitchen, New York, NY",
+   "cuisine": "Américaine",
+   "placeType": "Boulangerie & pâtisserie",
+   "country": "US",
+   "pins": [
+    {
+     "lat": 40.75944,
+     "lng": -73.9933
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      480,
+      1200
+     ]
+    ],
+    "1": [
+     [
+      480,
+      1200
+     ]
+    ],
+    "2": [
+     [
+      480,
+      1200
+     ]
+    ],
+    "3": [
+     [
+      480,
+      1200
+     ]
+    ],
+    "4": [
+     [
+      480,
+      1200
+     ]
+    ],
+    "5": [
+     [
+      540,
+      1200
+     ]
+    ],
+    "6": [
+     [
+      540,
+      1080
+     ]
+    ]
+   },
+   "desc": "La maison des tartes américaines depuis des décennies. La plus aimée : pomme, crème aigre et noix. Quelques tables sur place.",
+   "services": [
+    "Café"
+   ]
+  },
+  {
+   "id": "r1375",
+   "name": "Ristretto Cafe (café à l'étage, Sheepshead Bay)",
+   "category": "Restaurants & Cafés",
+   "zone": "Brooklyn",
+   "address": "3121 Ocean Ave, Sheepshead Bay, Brooklyn, NY",
+   "hours": "Lun-ven 7h-20h, sam et dim 8h-21h (Google Maps, horaires habituels relevés le 24 déc. 2026)",
+   "about": "Gâteaux maison, petits-déjeuners et grand choix de thés.",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "",
+   "booking": "Sans réservation.",
+   "tags": [
+    "Gâteaux",
+    "Thé",
+    "Terrasse",
+    "Perle de quartier"
+   ],
+   "url": "https://www.google.com/maps/search/?api=1&query=Ristretto%20Cafe%203121%20Ocean%20Ave%2C%20Sheepshead%20Bay%2C%20Brooklyn%2C%20NY",
+   "rating": "4,6/5 sur Google (155 avis), relevé le 24 déc. 2026",
+   "verification": "Vérifié le 24 déc. 2026 sur Google Maps et le site officiel : ouvert, note, horaires (jours de fête repris d'un jour voisin) ; trajet à pied contrôlé contre les zones à éviter",
+   "sources": [
+    "https://www.google.com/maps/search/?api=1&query=Ristretto%20Cafe%203121%20Ocean%20Ave%2C%20Sheepshead%20Bay%2C%20Brooklyn%2C%20NY"
+   ],
+   "trip": "Métro B ou Q jusqu'à Sheepshead Bay, puis 7 min à pied",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "gfNote": "Aucune option indiquée par la maison ni dans les avis.",
+   "outdoor": "terrasse",
+   "outdoorSource": "Google Maps : places dehors (relevé le 24 déc. 2026)",
+   "mapsQuery": "Ristretto Cafe (café à l'étage, Sheepshead Bay), 3121 Ocean Ave, Sheepshead Bay, Brooklyn, NY",
+   "cuisine": null,
+   "placeType": "Café",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.58516,
+     "lng": -73.94838
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      420,
+      1200
+     ]
+    ],
+    "1": [
+     [
+      420,
+      1200
+     ]
+    ],
+    "2": [
+     [
+      420,
+      1200
+     ]
+    ],
+    "3": [
+     [
+      420,
+      1200
+     ]
+    ],
+    "4": [
+     [
+      420,
+      1200
+     ]
+    ],
+    "5": [
+     [
+      480,
+      1260
+     ]
+    ],
+    "6": [
+     [
+      480,
+      1260
+     ]
+    ]
+   },
+   "desc": "Café à l'esprit européen, à l'étage, où la patronne prépare elle-même gâteaux et petits-déjeuners. Grand choix de thés.",
+   "services": [
+    "Café"
+   ]
+  },
+  {
+   "id": "r1376",
+   "name": "Mark's Bake Shoppe (boulangerie à l'ancienne, Staten Island)",
+   "category": "Restaurants & Cafés",
+   "zone": "Queens & Îles",
+   "address": "3479 Richmond Rd, Richmondtown, Staten Island, NY",
+   "hours": "Mar-ven 7h-17h, sam 8h-17h, dim 8h-15h, fermé lun (Google Maps, horaires habituels relevés le 24 déc. 2026)",
+   "about": "Pains, gâteaux et pâtisseries de quartier.",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "",
+   "booking": "Sans réservation.",
+   "tags": [
+    "Pâtisseries",
+    "Perle de quartier"
+   ],
+   "url": "https://marksbakeshoppe.com/",
+   "rating": "4,6/5 sur Google (321 avis), relevé le 24 déc. 2026",
+   "verification": "Vérifié le 24 déc. 2026 sur Google Maps et le site officiel : ouvert, note, horaires (jours de fête repris d'un jour voisin) ; trajet à pied contrôlé contre les zones à éviter",
+   "sources": [
+    "https://www.google.com/maps/search/?api=1&query=Mark%27s%20Bake%20Shoppe%203479%20Richmond%20Rd%2C%20Richmondtown%2C%20Staten%20Island%2C%20NY",
+    "https://marksbakeshoppe.com/"
+   ],
+   "trip": "Ferry de Staten Island jusqu'à St. George, puis bus S74 jusqu'à Richmondtown",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "gfNote": "Aucune option indiquée par la maison ni dans les avis. À éviter en sans gluten.",
+   "mapsQuery": "Mark's Bake Shoppe (boulangerie à l'ancienne, Staten Island), 3479 Richmond Rd, Richmondtown, Staten Island, NY",
+   "cuisine": "Américaine",
+   "placeType": "Boulangerie & pâtisserie",
+   "country": "US",
+   "pins": [
+    {
+     "lat": 40.57319,
+     "lng": -74.13683
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "1": [
+     [
+      420,
+      1020
+     ]
+    ],
+    "2": [
+     [
+      420,
+      1020
+     ]
+    ],
+    "3": [
+     [
+      420,
+      1020
+     ]
+    ],
+    "4": [
+     [
+      420,
+      1020
+     ]
+    ],
+    "5": [
+     [
+      480,
+      1020
+     ]
+    ],
+    "6": [
+     [
+      480,
+      900
+     ]
+    ]
+   },
+   "desc": "Boulangerie de quartier à l'ancienne, avec pains et gâteaux, pratique avant ou après le village historique.",
+   "services": [
+    "Café"
+   ]
+  },
+  {
+   "id": "r1377",
+   "name": "Electric Beets (comptoir végétal, Park Slope)",
+   "category": "Restaurants & Cafés",
+   "zone": "Brooklyn",
+   "address": "158 7th Ave, Park Slope, Brooklyn, NY",
+   "hours": "Tous les jours 7h30-19h (Google Maps, horaires habituels relevés le 24 déc. 2026)",
+   "about": "Bols, soupes, jus et muffins, ingrédients affichés.",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "booking": "Sans réservation.",
+   "tags": [
+    "Végétal",
+    "Brunch",
+    "Terrasse",
+    "Perle de quartier"
+   ],
+   "url": "https://electricbeets.com/",
+   "rating": "4,8/5 sur Google (247 avis), relevé le 24 déc. 2026",
+   "verification": "Vérifié le 24 déc. 2026 sur Google Maps et le site officiel : ouvert, note, horaires (jours de fête repris d'un jour voisin) ; trajet à pied contrôlé contre les zones à éviter",
+   "sources": [
+    "https://www.google.com/maps/search/?api=1&query=Electric%20Beets%20158%207th%20Ave%2C%20Park%20Slope%2C%20Brooklyn%2C%20NY",
+    "https://electricbeets.com/"
+   ],
+   "trip": "Métro 2 ou 3 jusqu'à Grand Army Plaza, puis 10 min à pied",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "gfNote": "Options signalées par Google et au menu.",
+   "outdoor": "terrasse",
+   "outdoorSource": "Google Maps : places dehors (relevé le 24 déc. 2026)",
+   "mapsQuery": "Electric Beets (comptoir végétal, Park Slope), 158 7th Ave, Park Slope, Brooklyn, NY",
+   "cuisine": "Végétarienne",
+   "placeType": "Café",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.67229,
+     "lng": -73.97742
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      450,
+      1140
+     ]
+    ],
+    "1": [
+     [
+      450,
+      1140
+     ]
+    ],
+    "2": [
+     [
+      450,
+      1140
+     ]
+    ],
+    "3": [
+     [
+      450,
+      1140
+     ]
+    ],
+    "4": [
+     [
+      450,
+      1140
+     ]
+    ],
+    "5": [
+     [
+      450,
+      1140
+     ]
+    ],
+    "6": [
+     [
+      450,
+      1140
+     ]
+    ]
+   },
+   "desc": "Petit comptoir végétal tenu par sa fondatrice : bols, soupes, jus et muffins banane-cannelle, ingrédients affichés.",
+   "services": [
+    "Brunch",
+    "Café",
+    "Resto"
+   ]
+  },
+  {
+   "id": "r1378",
+   "name": "Un Posto Italiano (café-épicerie italien, Park Slope)",
+   "category": "Restaurants & Cafés",
+   "zone": "Brooklyn",
+   "address": "206 Garfield Pl, Park Slope, Brooklyn, NY",
+   "hours": "Mer-ven 8h-17h, sam 9h-19h, dim 9h-17h, fermé lun et mar (Google Maps, horaires habituels relevés le 24 déc. 2026 ; jeudi et vendredi déduits du mercredi (semaine de Noël))",
+   "about": "Focaccias, pâtes fraîches, vin et terrasse.",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "booking": "Sans réservation.",
+   "tags": [
+    "Italien",
+    "Terrasse",
+    "Perle de quartier"
+   ],
+   "url": "https://unpostoitaliano.com/",
+   "rating": "4,8/5 sur Google (197 avis), relevé le 24 déc. 2026",
+   "verification": "Vérifié le 24 déc. 2026 sur Google Maps et le site officiel : ouvert, note, horaires (jours de fête repris d'un jour voisin) ; trajet à pied contrôlé contre les zones à éviter",
+   "sources": [
+    "https://www.google.com/maps/search/?api=1&query=Un%20Posto%20Italiano%20206%20Garfield%20Pl%2C%20Park%20Slope%2C%20Brooklyn%2C%20NY",
+    "https://unpostoitaliano.com/"
+   ],
+   "trip": "Métro 2 ou 3 jusqu'à Grand Army Plaza, puis 9 min à pied",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "gfNote": "Torta caprese (chocolat-amande) marquée sans gluten au menu.",
+   "outdoor": "terrasse",
+   "outdoorSource": "Google Maps : places dehors (relevé le 24 déc. 2026)",
+   "mapsQuery": "Un Posto Italiano (café-épicerie italien, Park Slope), 206 Garfield Pl, Park Slope, Brooklyn, NY",
+   "cuisine": "Italienne",
+   "placeType": "Café",
+   "country": "IT",
+   "pins": [
+    {
+     "lat": 40.67213,
+     "lng": -73.97693
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "2": [
+     [
+      480,
+      1020
+     ]
+    ],
+    "3": [
+     [
+      480,
+      1020
+     ]
+    ],
+    "4": [
+     [
+      480,
+      1020
+     ]
+    ],
+    "5": [
+     [
+      540,
+      1140
+     ]
+    ],
+    "6": [
+     [
+      540,
+      1020
+     ]
+    ]
+   },
+   "desc": "Café-épicerie italien sans ordinateurs, avec sandwichs en focaccia, pâtes fraîches, vin et terrasse. On se croirait en Italie.",
+   "services": [
+    "Café",
+    "Resto",
+    "Bar"
+   ]
+  },
+  {
+   "id": "r1379",
+   "name": "HOM Cafe & Wine (dim sum, pandan et bar à vin, Park Slope)",
+   "category": "Restaurants & Cafés",
+   "zone": "Brooklyn",
+   "address": "72 7th Ave, Park Slope, Brooklyn, NY",
+   "hours": "Lun-jeu 7h30-17h30, ven 7h30-21h, sam 8h30-21h, dim 8h30-17h30 (Google Maps, horaires habituels relevés le 24 déc. 2026)",
+   "about": "Dim sum et cafés d'Asie du Sud-Est, vin en fin de semaine.",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "",
+   "booking": "Sans réservation.",
+   "tags": [
+    "Dim sum",
+    "Vin",
+    "Perle de quartier"
+   ],
+   "url": "https://sipathom.com/",
+   "rating": "4,7/5 sur Google (123 avis), relevé le 24 déc. 2026",
+   "verification": "Vérifié le 24 déc. 2026 sur Google Maps et le site officiel : ouvert, note, horaires (jours de fête repris d'un jour voisin) ; trajet à pied contrôlé contre les zones à éviter",
+   "sources": [
+    "https://www.google.com/maps/search/?api=1&query=HOM%20Cafe%20%26%20Wine%2072%207th%20Ave%2C%20Park%20Slope%2C%20Brooklyn%2C%20NY",
+    "https://sipathom.com/"
+   ],
+   "trip": "Métro B ou Q jusqu'à 7 Av, puis 4 min à pied",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "gfNote": "Aucune option indiquée par la maison ni dans les avis.",
+   "mapsQuery": "HOM Cafe & Wine (dim sum, pandan et bar à vin, Park Slope), 72 7th Ave, Park Slope, Brooklyn, NY",
+   "cuisine": "Asie du Sud-Est",
+   "placeType": "Café",
+   "country": "INTL",
+   "pins": [
+    {
+     "lat": 40.67536,
+     "lng": -73.97514
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      450,
+      1050
+     ]
+    ],
+    "1": [
+     [
+      450,
+      1050
+     ]
+    ],
+    "2": [
+     [
+      450,
+      1050
+     ]
+    ],
+    "3": [
+     [
+      450,
+      1050
+     ]
+    ],
+    "4": [
+     [
+      450,
+      1260
+     ]
+    ],
+    "5": [
+     [
+      510,
+      1260
+     ]
+    ],
+    "6": [
+     [
+      510,
+      1050
+     ]
+    ]
+   },
+   "desc": "Dim sum et cafés d'Asie du Sud-Est (pandan, hojicha) dans une ancienne maison, bar à vin en fin de semaine.",
+   "services": [
+    "Café",
+    "Bar"
+   ]
+  },
+  {
+   "id": "r1380",
+   "name": "Scottadito Osteria Toscana (osteria toscane, Park Slope)",
+   "category": "Restaurants & Cafés",
+   "zone": "Brooklyn",
+   "address": "788A Union St, Park Slope, Brooklyn, NY",
+   "hours": "Mer 16h-21h30, jeu et ven 16h-22h, sam et dim 11h-22h, fermé lun et mar (Google Maps, horaires habituels relevés le 24 déc. 2026)",
+   "about": "Pâtes, pizzette, cocktails et brunch du week-end.",
+   "price": "$$$",
+   "priceFlags": {
+    "free": false,
+    "min": 3,
+    "max": 3
+   },
+   "priceNote": "Environ 30 à 40 $ par personne (avis Google)",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "booking": "Réservation conseillée le week-end.",
+   "tags": [
+    "Italien",
+    "Brunch",
+    "Pâtes sans gluten",
+    "Perle de quartier"
+   ],
+   "url": "https://scottadito.com/",
+   "rating": "4,7/5 sur Google (1302 avis), relevé le 24 déc. 2026",
+   "verification": "Vérifié le 24 déc. 2026 sur Google Maps et le site officiel : ouvert, note, horaires (jours de fête repris d'un jour voisin) ; trajet à pied contrôlé contre les zones à éviter",
+   "sources": [
+    "https://www.google.com/maps/search/?api=1&query=Scottadito%20Osteria%20Toscana%20788A%20Union%20St%2C%20Park%20Slope%2C%20Brooklyn%2C%20NY",
+    "https://scottadito.com/"
+   ],
+   "trip": "Métro B ou Q jusqu'à 7 Av, puis 6 min à pied",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "gfNote": "Toutes les pâtes possibles en penne sans gluten, pizzette sans gluten pour 7 $ de plus.",
+   "outdoor": "terrasse",
+   "outdoorSource": "Google Maps : places dehors (relevé le 24 déc. 2026)",
+   "mapsQuery": "Scottadito Osteria Toscana (osteria toscane, Park Slope), 788A Union St, Park Slope, Brooklyn, NY",
+   "cuisine": "Italienne",
+   "placeType": "Restaurant",
+   "country": "IT",
+   "pins": [
+    {
+     "lat": 40.67475,
+     "lng": -73.97654
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "2": [
+     [
+      960,
+      1290
+     ]
+    ],
+    "3": [
+     [
+      960,
+      1320
+     ]
+    ],
+    "4": [
+     [
+      960,
+      1320
+     ]
+    ],
+    "5": [
+     [
+      660,
+      1320
+     ]
+    ],
+    "6": [
+     [
+      660,
+      1320
+     ]
+    ]
+   },
+   "desc": "Osteria toscane rustique aux airs de ferme, avec brunch à volonté le week-end et cocktails italiens en fin d'après-midi.",
+   "services": [
+    "Brunch",
+    "Resto",
+    "Bar"
+   ]
+  },
+  {
+   "id": "r1381",
+   "name": "goodsugar (comptoir vegan sans sucre raffiné, Upper East Side)",
+   "category": "Restaurants & Cafés",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "1186 3rd Ave, Upper East Side, New York, NY",
+   "hours": "Lun-ven 7h30-20h, sam et dim 8h-19h (Google Maps, horaires habituels relevés le 24 déc. 2026)",
+   "about": "Jus, bols, nouilles et pâtisseries.",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "booking": "Sans réservation.",
+   "tags": [
+    "Végétal",
+    "Brunch",
+    "Perle de quartier"
+   ],
+   "url": "https://ilovegoodsugar.com/",
+   "rating": "4,6/5 sur Google (293 avis), relevé le 24 déc. 2026",
+   "verification": "Vérifié le 24 déc. 2026 sur Google Maps et le site officiel : ouvert, note, horaires (jours de fête repris d'un jour voisin) ; trajet à pied contrôlé contre les zones à éviter",
+   "sources": [
+    "https://www.google.com/maps/search/?api=1&query=goodsugar%201186%203rd%20Ave%2C%20Upper%20East%20Side%2C%20New%20York%2C%20NY",
+    "https://ilovegoodsugar.com/"
+   ],
+   "trip": "Métro 6 jusqu'à 68 St-Hunter College, puis 2 min à pied",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "gfNote": "Pâtisseries, chocolats et bocaux de nouilles annoncés sans gluten.",
+   "mapsQuery": "goodsugar (comptoir vegan sans sucre raffiné, Upper East Side), 1186 3rd Ave, Upper East Side, New York, NY",
+   "cuisine": "Végétarienne",
+   "placeType": "Comptoir & street food",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.768,
+     "lng": -73.96218
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      450,
+      1200
+     ]
+    ],
+    "1": [
+     [
+      450,
+      1200
+     ]
+    ],
+    "2": [
+     [
+      450,
+      1200
+     ]
+    ],
+    "3": [
+     [
+      450,
+      1200
+     ]
+    ],
+    "4": [
+     [
+      450,
+      1200
+     ]
+    ],
+    "5": [
+     [
+      480,
+      1140
+     ]
+    ],
+    "6": [
+     [
+      480,
+      1140
+     ]
+    ]
+   },
+   "desc": "Comptoir vegan et sans sucre raffiné : jus, bols, nouilles et pâtisseries.",
+   "services": [
+    "Brunch",
+    "Café",
+    "Resto"
+   ]
+  },
+  {
+   "id": "r1382",
+   "name": "Le Botaniste (bols végétaux et vins naturels, Upper East Side)",
+   "category": "Restaurants & Cafés",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "833 Lexington Ave, Upper East Side, New York, NY",
+   "hours": "Tous les jours 11h-21h (Google Maps, horaires habituels relevés le 24 déc. 2026)",
+   "about": "Bols bio, soupes et vins naturels dans une ancienne apothicairerie.",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "booking": "Sans réservation.",
+   "tags": [
+    "Végétal",
+    "Vin",
+    "Terrasse",
+    "Perle de quartier"
+   ],
+   "url": "https://lebotaniste.us/",
+   "rating": "4,6/5 sur Google (1257 avis), relevé le 24 déc. 2026",
+   "verification": "Vérifié le 24 déc. 2026 sur Google Maps et le site officiel : ouvert, note, horaires (jours de fête repris d'un jour voisin) ; trajet à pied contrôlé contre les zones à éviter",
+   "sources": [
+    "https://www.google.com/maps/search/?api=1&query=Le%20Botaniste%20833%20Lexington%20Ave%2C%20Upper%20East%20Side%2C%20New%20York%2C%20NY",
+    "https://lebotaniste.us/"
+   ],
+   "trip": "Métro F ou Q jusqu'à Lexington Av/63 St, puis 1 min à pied",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "gfNote": "Classé restaurant sans gluten sur Google ; à confirmer pour les ajouts.",
+   "outdoor": "terrasse",
+   "outdoorSource": "Google Maps : places dehors (relevé le 24 déc. 2026)",
+   "mapsQuery": "Le Botaniste (bols végétaux et vins naturels, Upper East Side), 833 Lexington Ave, Upper East Side, New York, NY",
+   "cuisine": "Végétarienne",
+   "placeType": "Restaurant",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.76497,
+     "lng": -73.96588
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      660,
+      1260
+     ]
+    ],
+    "1": [
+     [
+      660,
+      1260
+     ]
+    ],
+    "2": [
+     [
+      660,
+      1260
+     ]
+    ],
+    "3": [
+     [
+      660,
+      1260
+     ]
+    ],
+    "4": [
+     [
+      660,
+      1260
+     ]
+    ],
+    "5": [
+     [
+      660,
+      1260
+     ]
+    ],
+    "6": [
+     [
+      660,
+      1260
+     ]
+    ]
+   },
+   "desc": "Décor d'ancienne apothicairerie, bols végétaux bio, soupes et vins naturels.",
+   "services": [
+    "Resto",
+    "Bar"
+   ]
+  },
+  {
+   "id": "r1383",
+   "name": "Jacques (bar à cocktails de l'hôtel Lowell, Upper East Side)",
+   "category": "Restaurants & Cafés",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "28 E 63rd St, Upper East Side, New York, NY",
+   "hours": "Lun 16h30-23h, mar-sam 12h-23h, dim 13h-22h (Google Maps, horaires habituels relevés le 24 déc. 2026)",
+   "about": "Cocktails, petites assiettes et burger.",
+   "price": "$$$$",
+   "priceFlags": {
+    "free": false,
+    "min": 4,
+    "max": 4
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "",
+   "booking": "Réservation conseillée le soir.",
+   "tags": [
+    "Cocktails",
+    "Occasion",
+    "Perle de quartier"
+   ],
+   "url": "https://www.lowellhotel.com/",
+   "rating": "4,6/5 sur Google (62 avis), relevé le 24 déc. 2026",
+   "verification": "Vérifié le 24 déc. 2026 sur Google Maps et le site officiel : ouvert, note, horaires (jours de fête repris d'un jour voisin) ; trajet à pied contrôlé contre les zones à éviter",
+   "sources": [
+    "https://www.google.com/maps/search/?api=1&query=Jacques%2028%20E%2063rd%20St%2C%20Upper%20East%20Side%2C%20New%20York%2C%20NY",
+    "https://www.lowellhotel.com/"
+   ],
+   "trip": "Métro F ou Q jusqu'à Lexington Av/63 St, puis 4 min à pied",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "gfNote": "Aucune option indiquée par la maison ni dans les avis.",
+   "mapsQuery": "Jacques (bar à cocktails de l'hôtel Lowell, Upper East Side), 28 E 63rd St, Upper East Side, New York, NY",
+   "cuisine": null,
+   "placeType": "Bar à cocktails",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.7657,
+     "lng": -73.96921
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      990,
+      1380
+     ]
+    ],
+    "1": [
+     [
+      720,
+      1380
+     ]
+    ],
+    "2": [
+     [
+      720,
+      1380
+     ]
+    ],
+    "3": [
+     [
+      720,
+      1380
+     ]
+    ],
+    "4": [
+     [
+      720,
+      1380
+     ]
+    ],
+    "5": [
+     [
+      720,
+      1380
+     ]
+    ],
+    "6": [
+     [
+      780,
+      1320
+     ]
+    ]
+   },
+   "desc": "Bar à cocktails feutré d'inspiration marocaine dans l'hôtel Lowell, petites assiettes et très bon burger. Cher, à garder pour une occasion.",
+   "services": [
+    "Resto",
+    "Bar"
+   ]
+  },
+  {
+   "id": "r1384",
+   "name": "Lokum (grillades et mezzés face aux bateaux, Sheepshead Bay)",
+   "category": "Restaurants & Cafés",
+   "zone": "Brooklyn",
+   "address": "2027 Emmons Ave, 2e étage, Sheepshead Bay, Brooklyn, NY",
+   "hours": "Mar-jeu 17h-1h, ven 17h-2h, sam 13h-2h, dim 12h-minuit, fermé lun (Google Maps, horaires habituels relevés le 24 déc. 2026)",
+   "about": "Grillades, mezzés et terrasse à l'étage, face au port.",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "booking": "Sans réservation.",
+   "tags": [
+    "Vue",
+    "Port",
+    "Terrasse",
+    "Perle de quartier"
+   ],
+   "url": "https://lokum-ny.com/",
+   "rating": "4,5/5 sur Google (875 avis), relevé le 24 déc. 2026",
+   "verification": "Vérifié le 24 déc. 2026 sur Google Maps et le site officiel : ouvert, note, horaires (jours de fête repris d'un jour voisin) ; trajet à pied contrôlé contre les zones à éviter",
+   "sources": [
+    "https://www.google.com/maps/search/?api=1&query=Lokum%202027%20Emmons%20Ave%2C%202e%20%C3%A9tage%2C%20Sheepshead%20Bay%2C%20Brooklyn%2C%20NY",
+    "https://lokum-ny.com/"
+   ],
+   "trip": "Métro B ou Q jusqu'à Sheepshead Bay, puis 9 min à pied",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "gfNote": "Plusieurs plats marqués sans gluten : agneau grillé, filet, pâtes.",
+   "outdoor": "terrasse",
+   "outdoorSource": "Google Maps : places dehors (relevé le 24 déc. 2026)",
+   "mapsQuery": "Lokum (grillades et mezzés face aux bateaux, Sheepshead Bay), 2027 Emmons Ave, 2e étage, Sheepshead Bay, Brooklyn, NY",
+   "cuisine": "Turque",
+   "placeType": "Restaurant",
+   "country": "TR",
+   "pins": [
+    {
+     "lat": 40.58393,
+     "lng": -73.9473
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "1": [
+     [
+      1020,
+      1500
+     ]
+    ],
+    "2": [
+     [
+      1020,
+      1500
+     ]
+    ],
+    "3": [
+     [
+      1020,
+      1500
+     ]
+    ],
+    "4": [
+     [
+      1020,
+      1560
+     ]
+    ],
+    "5": [
+     [
+      780,
+      1560
+     ]
+    ],
+    "6": [
+     [
+      720,
+      1440
+     ]
+    ]
+   },
+   "desc": "Table méditerranéenne à l'étage face aux bateaux, grillades, mezzés et terrasse. Ambiance plus calme le week-end à midi.",
+   "services": [
+    "Resto",
+    "Bar"
+   ]
+  },
+  {
+   "id": "r1385",
+   "name": "Oda House (cuisine géorgienne face au port, Sheepshead Bay)",
+   "category": "Restaurants & Cafés",
+   "zone": "Brooklyn",
+   "address": "2027 Emmons Ave, Sheepshead Bay, Brooklyn, NY",
+   "hours": "Lun-jeu et dim 12h-22h, ven et sam 12h-23h (Google Maps, horaires habituels relevés le 24 déc. 2026)",
+   "about": "Plats géorgiens à partager et vins de Géorgie.",
+   "price": "$$$",
+   "priceFlags": {
+    "free": false,
+    "min": 3,
+    "max": 3
+   },
+   "priceNote": "",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "booking": "Réservation conseillée le week-end.",
+   "tags": [
+    "Géorgie",
+    "Port",
+    "Terrasse",
+    "Perle de quartier"
+   ],
+   "url": "https://www.google.com/maps/search/?api=1&query=Oda%20House%202027%20Emmons%20Ave%2C%20Sheepshead%20Bay%2C%20Brooklyn%2C%20NY",
+   "rating": "4,5/5 sur Google (727 avis), relevé le 24 déc. 2026",
+   "verification": "Vérifié le 24 déc. 2026 sur Google Maps et le site officiel : ouvert, note, horaires (jours de fête repris d'un jour voisin) ; trajet à pied contrôlé contre les zones à éviter",
+   "sources": [
+    "https://www.google.com/maps/search/?api=1&query=Oda%20House%202027%20Emmons%20Ave%2C%20Sheepshead%20Bay%2C%20Brooklyn%2C%20NY"
+   ],
+   "trip": "Métro B ou Q jusqu'à Sheepshead Bay, puis 9 min à pied",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "gfNote": "L'établissement annonce des plats sans gluten ; pas le khachapuri.",
+   "outdoor": "terrasse",
+   "outdoorSource": "Google Maps : places dehors (relevé le 24 déc. 2026)",
+   "mapsQuery": "Oda House (cuisine géorgienne face au port, Sheepshead Bay), 2027 Emmons Ave, Sheepshead Bay, Brooklyn, NY",
+   "cuisine": "Géorgienne",
+   "placeType": "Restaurant",
+   "country": "GE",
+   "pins": [
+    {
+     "lat": 40.58396,
+     "lng": -73.9465
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      720,
+      1320
+     ]
+    ],
+    "1": [
+     [
+      720,
+      1320
+     ]
+    ],
+    "2": [
+     [
+      720,
+      1320
+     ]
+    ],
+    "3": [
+     [
+      720,
+      1320
+     ]
+    ],
+    "6": [
+     [
+      720,
+      1320
+     ]
+    ],
+    "4": [
+     [
+      720,
+      1380
+     ]
+    ],
+    "5": [
+     [
+      720,
+      1380
+     ]
+    ]
+   },
+   "desc": "Cuisine géorgienne généreuse à partager, face au port, avec vins de Géorgie.",
+   "services": [
+    "Brunch",
+    "Resto",
+    "Bar"
+   ]
+  },
+  {
+   "id": "r1386",
+   "name": "3x3 Kitchen (boulangerie 100 % sans gluten, Riverdale)",
+   "category": "Restaurants & Cafés",
+   "zone": "Harlem & Bronx",
+   "address": "3601 Fieldston Rd, Riverdale, Bronx, NY",
+   "hours": "Mer-ven 10h-18h, sam 10h-17h, dim 11h-16h, fermé lun et mar (Google Maps, horaires habituels relevés le 24 déc. 2026)",
+   "about": "Pain au riz noir, babkas, mini-pizzas, quiches et brownies.",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "",
+   "gf": "100",
+   "gfLabel": "100 % GF",
+   "booking": "Sans réservation.",
+   "tags": [
+    "Sans gluten",
+    "Pâtisseries",
+    "Perle de quartier"
+   ],
+   "url": "https://3x3kitchen.com/",
+   "rating": "4,8/5 sur Google (49 avis), relevé le 24 déc. 2026",
+   "verification": "Vérifié le 24 déc. 2026 sur Google Maps et le site officiel : ouvert, note, horaires (jours de fête repris d'un jour voisin) ; trajet à pied contrôlé contre les zones à éviter",
+   "sources": [
+    "https://www.google.com/maps/search/?api=1&query=3x3%20Kitchen%203601%20Fieldston%20Rd%2C%20Riverdale%2C%20Bronx%2C%20NY",
+    "https://3x3kitchen.com/"
+   ],
+   "trip": "Métro 1 jusqu'à 238 St, puis 9 min à pied",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "gfNote": "Tout le menu est sans gluten ; une cliente cœliaque la recommande.",
+   "mapsQuery": "3x3 Kitchen (boulangerie 100 % sans gluten, Riverdale), 3601 Fieldston Rd, Riverdale, Bronx, NY",
+   "cuisine": null,
+   "placeType": "Boulangerie & pâtisserie",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.88687,
+     "lng": -73.90672
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "2": [
+     [
+      600,
+      1080
+     ]
+    ],
+    "3": [
+     [
+      600,
+      1080
+     ]
+    ],
+    "4": [
+     [
+      600,
+      1080
+     ]
+    ],
+    "5": [
+     [
+      600,
+      1020
+     ]
+    ],
+    "6": [
+     [
+      660,
+      960
+     ]
+    ]
+   },
+   "desc": "Jolie boulangerie claire entièrement sans gluten : pain au riz noir, babkas, mini-pizzas, quiches et brownies.",
+   "services": [
+    "Café",
+    "Resto"
+   ]
+  },
+  {
+   "id": "r1387",
+   "name": "Tin Marín Tapas (tapas latino-américaines, Riverdale)",
+   "category": "Restaurants & Cafés",
+   "zone": "Harlem & Bronx",
+   "address": "3708 Riverdale Ave, Riverdale, Bronx, NY",
+   "hours": "Lun-jeu 15h-minuit, ven et sam 14h-1h30, dim 12h-1h (Google Maps, horaires habituels relevés le 24 déc. 2026)",
+   "about": "Tapas, cocktails, terrasse et soirées musicales.",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "",
+   "booking": "Sans réservation.",
+   "tags": [
+    "Tapas",
+    "Cocktails",
+    "Terrasse",
+    "Perle de quartier"
+   ],
+   "url": "https://tinmarintapas.com/",
+   "rating": "4,5/5 sur Google (1306 avis), relevé le 24 déc. 2026",
+   "verification": "Vérifié le 24 déc. 2026 sur Google Maps et le site officiel : ouvert, note, horaires (jours de fête repris d'un jour voisin) ; trajet à pied contrôlé contre les zones à éviter",
+   "sources": [
+    "https://www.google.com/maps/search/?api=1&query=Tin%20Mar%C3%ADn%20Tapas%203708%20Riverdale%20Ave%2C%20Riverdale%2C%20Bronx%2C%20NY",
+    "https://tinmarintapas.com/"
+   ],
+   "trip": "Métro 1 jusqu'à 238 St, puis 10 min à pied",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "gfNote": "Aucune option indiquée par la maison ni dans les avis.",
+   "outdoor": "terrasse",
+   "outdoorSource": "Google Maps : places dehors (relevé le 24 déc. 2026)",
+   "mapsQuery": "Tin Marín Tapas (tapas latino-américaines, Riverdale), 3708 Riverdale Ave, Riverdale, Bronx, NY",
+   "cuisine": "Latino-américaine",
+   "placeType": "Restaurant",
+   "country": "INTL",
+   "pins": [
+    {
+     "lat": 40.88704,
+     "lng": -73.90685
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      900,
+      1440
+     ]
+    ],
+    "1": [
+     [
+      900,
+      1440
+     ]
+    ],
+    "2": [
+     [
+      900,
+      1440
+     ]
+    ],
+    "3": [
+     [
+      900,
+      1440
+     ]
+    ],
+    "4": [
+     [
+      840,
+      1530
+     ]
+    ],
+    "5": [
+     [
+      840,
+      1530
+     ]
+    ],
+    "6": [
+     [
+      720,
+      1500
+     ]
+    ]
+   },
+   "desc": "Tapas latino-américaines, cocktails, terrasse et soirées musicales.",
+   "services": [
+    "Brunch",
+    "Bar"
+   ]
+  },
+  {
+   "id": "r1388",
+   "name": "Casa Verde (italien de quartier, Staten Island)",
+   "category": "Restaurants & Cafés",
+   "zone": "Queens & Îles",
+   "address": "3471 Richmond Rd, Richmondtown, Staten Island, NY",
+   "hours": "Lun-jeu 12h-21h, ven et sam 12h-22h, dim 13h-21h (Google Maps, horaires habituels relevés le 24 déc. 2026)",
+   "about": "Menu du midi, moules à l'ail et piccata.",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "booking": "Sans réservation.",
+   "tags": [
+    "Italien",
+    "Déjeuner",
+    "Perle de quartier"
+   ],
+   "url": "https://casaverdesi.com/",
+   "rating": "4,6/5 sur Google (389 avis), relevé le 24 déc. 2026",
+   "verification": "Vérifié le 24 déc. 2026 sur Google Maps et le site officiel : ouvert, note, horaires (jours de fête repris d'un jour voisin) ; trajet à pied contrôlé contre les zones à éviter",
+   "sources": [
+    "https://www.google.com/maps/search/?api=1&query=Casa%20Verde%203471%20Richmond%20Rd%2C%20Richmondtown%2C%20Staten%20Island%2C%20NY",
+    "https://casaverdesi.com/"
+   ],
+   "trip": "Ferry de Staten Island jusqu'à St. George, puis bus S74 jusqu'à Richmondtown",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "gfNote": "« Plein d'options sans gluten » selon un avis ; menu en PDF non lu.",
+   "mapsQuery": "Casa Verde (italien de quartier, Staten Island), 3471 Richmond Rd, Richmondtown, Staten Island, NY",
+   "cuisine": "Italienne",
+   "placeType": "Restaurant",
+   "country": "IT",
+   "pins": [
+    {
+     "lat": 40.57322,
+     "lng": -74.13657
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      720,
+      1260
+     ]
+    ],
+    "1": [
+     [
+      720,
+      1260
+     ]
+    ],
+    "2": [
+     [
+      720,
+      1260
+     ]
+    ],
+    "3": [
+     [
+      720,
+      1260
+     ]
+    ],
+    "4": [
+     [
+      720,
+      1320
+     ]
+    ],
+    "5": [
+     [
+      720,
+      1320
+     ]
+    ],
+    "6": [
+     [
+      780,
+      1260
+     ]
+    ]
+   },
+   "desc": "Restaurant italien de quartier avec menu du midi à prix fixe, moules à l'ail et piccata.",
+   "services": [
+    "Resto",
+    "Bar"
+   ]
+  },
+  {
+   "id": "r1389",
+   "name": "Pugsley Pizza (pizzeria familiale, Fordham)",
+   "category": "Restaurants & Cafés",
+   "zone": "Harlem & Bronx",
+   "address": "590 E 191st St, Fordham, Bronx, NY",
+   "hours": "Lun-jeu 11h-23h, ven et sam 11h-3h30, dim 14h-23h (Google Maps, horaires habituels relevés le 24 déc. 2026)",
+   "about": "Parts de pizza et histoires du patron.",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "",
+   "booking": "Sans réservation.",
+   "tags": [
+    "Pizza",
+    "Petit prix",
+    "Perle de quartier"
+   ],
+   "url": "https://pugsleypizza.com/",
+   "rating": "4,6/5 sur Google (751 avis), relevé le 24 déc. 2026",
+   "verification": "Vérifié le 24 déc. 2026 sur Google Maps et le site officiel : ouvert, note, horaires (jours de fête repris d'un jour voisin) ; trajet à pied contrôlé contre les zones à éviter",
+   "sources": [
+    "https://www.google.com/maps/search/?api=1&query=Pugsley%20Pizza%20590%20E%20191st%20St%2C%20Fordham%2C%20Bronx%2C%20NY",
+    "https://pugsleypizza.com/"
+   ],
+   "trip": "Metro-North jusqu'à Botanical Garden, puis à pied avec la balade du jardin",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "gfNote": "Aucune option indiquée par la maison ni dans les avis. À éviter en sans gluten.",
+   "access": "Y aller de jour, avec la balade du jardin botanique ; à pied depuis Fordham Rd (métro B, D ou 4), le plus court chemin traverse un secteur à éviter",
+   "outdoor": "terrasse",
+   "outdoorSource": "Google Maps : places dehors (relevé le 24 déc. 2026)",
+   "mapsQuery": "Pugsley Pizza (pizzeria familiale, Fordham), 590 E 191st St, Fordham, Bronx, NY",
+   "cuisine": "Pizza",
+   "placeType": "Comptoir & street food",
+   "country": "IT",
+   "pins": [
+    {
+     "lat": 40.85875,
+     "lng": -73.88482
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      660,
+      1380
+     ]
+    ],
+    "1": [
+     [
+      660,
+      1380
+     ]
+    ],
+    "2": [
+     [
+      660,
+      1380
+     ]
+    ],
+    "3": [
+     [
+      660,
+      1380
+     ]
+    ],
+    "4": [
+     [
+      660,
+      1650
+     ]
+    ],
+    "5": [
+     [
+      660,
+      1650
+     ]
+    ],
+    "6": [
+     [
+      840,
+      1380
+     ]
+    ]
+   },
+   "desc": "Pizzeria familiale hors du temps, où le patron raconte des histoires. Un avis la conseille après le jardin botanique.",
+   "services": [
+    "Resto"
+   ]
+  },
+  {
+   "id": "r1390",
+   "name": "Casa Lalo (café mexicain familial, East Harlem)",
+   "category": "Restaurants & Cafés",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "1569 Lexington Ave, East Harlem, New York, NY",
+   "hours": "Lun-ven 7h-22h, sam et dim 8h-22h (Google Maps, horaires habituels relevés le 24 déc. 2026)",
+   "about": "Chilaquiles verts, tortas, pain perdu, lattes, vin et bière.",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "",
+   "booking": "Sans réservation.",
+   "tags": [
+    "Mexique",
+    "Brunch",
+    "Perle de quartier"
+   ],
+   "url": "https://casa-lalo.com/",
+   "rating": "5,0/5 sur Google (54 avis), relevé le 24 déc. 2026",
+   "verification": "Vérifié le 24 déc. 2026 sur Google Maps et le site officiel : ouvert, note, horaires (jours de fête repris d'un jour voisin) ; trajet à pied contrôlé contre les zones à éviter",
+   "sources": [
+    "https://www.google.com/maps/search/?api=1&query=Casa%20Lalo%201569%20Lexington%20Ave%2C%20East%20Harlem%2C%20New%20York%2C%20NY",
+    "https://casa-lalo.com/"
+   ],
+   "trip": "Métro 6 jusqu'à 96 St, puis 5 min à pied",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "gfNote": "Rien d'indiqué. Les chilaquiles sont souvent au maïs : à demander.",
+   "access": "Venir par le métro 6 à 96th St (Lexington Ave), puis 5 min à pied par Lexington Ave ; ne pas venir à pied depuis le métro 6 à 103rd St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (E 102nd St, de Lexington à 1st Ave)",
+   "mapsQuery": "Casa Lalo (café mexicain familial, East Harlem), 1569 Lexington Ave, East Harlem, New York, NY",
+   "cuisine": "Mexicaine",
+   "placeType": "Café",
+   "country": "MX",
+   "pins": [
+    {
+     "lat": 40.78859,
+     "lng": -73.94865
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      420,
+      1320
+     ]
+    ],
+    "1": [
+     [
+      420,
+      1320
+     ]
+    ],
+    "2": [
+     [
+      420,
+      1320
+     ]
+    ],
+    "3": [
+     [
+      420,
+      1320
+     ]
+    ],
+    "4": [
+     [
+      420,
+      1320
+     ]
+    ],
+    "5": [
+     [
+      480,
+      1320
+     ]
+    ],
+    "6": [
+     [
+      480,
+      1320
+     ]
+    ]
+   },
+   "desc": "Nouveau café mexicain d'une famille du quartier, très beau et chaleureux : chilaquiles verts, tortas, pain perdu, lattes, vin et bière.",
+   "services": [
+    "Brunch",
+    "Café",
+    "Resto",
+    "Bar"
+   ]
+  },
+  {
+   "id": "r1391",
+   "name": "MOJO Mousse Bar (bar à mousses au chocolat, East Harlem)",
+   "category": "Restaurants & Cafés",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "177 E 100th St, East Harlem, New York, NY",
+   "hours": "Mer-dim 15h-21h30, fermé lun et mar (Google Maps, horaires habituels relevés le 24 déc. 2026)",
+   "about": "Mousses au chocolat belge, chocolat chaud et vin.",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "",
+   "booking": "Sans réservation.",
+   "tags": [
+    "Chocolat",
+    "Insolite",
+    "Perle de quartier"
+   ],
+   "url": "https://mojodesserts.com/",
+   "rating": "4,9/5 sur Google (225 avis), relevé le 24 déc. 2026",
+   "verification": "Vérifié le 24 déc. 2026 sur Google Maps et le site officiel : ouvert, note, horaires (jours de fête repris d'un jour voisin) ; trajet à pied contrôlé contre les zones à éviter",
+   "sources": [
+    "https://www.google.com/maps/search/?api=1&query=MOJO%20Mousse%20Bar%20177%20E%20100th%20St%2C%20East%20Harlem%2C%20New%20York%2C%20NY",
+    "https://mojodesserts.com/"
+   ],
+   "trip": "Métro 6 jusqu'à 96 St, puis 5 min à pied",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "gfNote": "Rien d'indiqué par la maison pour les mousses : à demander.",
+   "access": "Venir par le métro 6 à 96th St (Lexington Ave), puis 5 min à pied par Lexington Ave ; ne pas venir à pied depuis le métro 6 à 103rd St (Lexington Ave) : le plus court chemin traverse un secteur à éviter le soir (E 102nd St, de Lexington à 1st Ave)",
+   "mapsQuery": "MOJO Mousse Bar (bar à mousses au chocolat, East Harlem), 177 E 100th St, East Harlem, New York, NY",
+   "cuisine": "Desserts",
+   "placeType": "Café",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.78848,
+     "lng": -73.94888
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "2": [
+     [
+      900,
+      1290
+     ]
+    ],
+    "3": [
+     [
+      900,
+      1290
+     ]
+    ],
+    "4": [
+     [
+      900,
+      1290
+     ]
+    ],
+    "5": [
+     [
+      900,
+      1290
+     ]
+    ],
+    "6": [
+     [
+      900,
+      1290
+     ]
+    ]
+   },
+   "desc": "Bar à mousses au chocolat belge : noir, praliné, matcha, passion. Chocolat chaud et vin. Pas grand, très original.",
+   "services": [
+    "Café",
+    "Bar"
+   ]
+  },
+  {
+   "id": "r1392",
+   "name": "Rosenthal Wine Merchant (caviste et dégustations, East Harlem)",
+   "category": "Restaurants & Cafés",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "1590 Lexington Ave, East Harlem, New York, NY",
+   "hours": "Mar-jeu 11h-18h30, ven et sam 11h-20h, fermé lun et dim (Google Maps, horaires habituels relevés le 24 déc. 2026)",
+   "about": "Vins de petits vignerons européens et dégustations commentées.",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "Dégustations autour de 20 $",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "booking": "Entrée libre ; dates des dégustations sur leur site.",
+   "tags": [
+    "Vin",
+    "Dégustation",
+    "Rencontres",
+    "Perle de quartier"
+   ],
+   "url": "https://rwmselections.com/",
+   "rating": "5,0/5 sur Google (22 avis), relevé le 24 déc. 2026",
+   "verification": "Vérifié le 24 déc. 2026 sur Google Maps et le site officiel : ouvert, note, horaires (jours de fête repris d'un jour voisin) ; trajet à pied contrôlé contre les zones à éviter",
+   "sources": [
+    "https://www.google.com/maps/search/?api=1&query=Rosenthal%20Wine%20Merchant%201590%20Lexington%20Ave%2C%20East%20Harlem%2C%20New%20York%2C%20NY",
+    "https://rwmselections.com/"
+   ],
+   "trip": "Métro 6 jusqu'à 96 St, puis 6 min à pied",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "gfNote": "Le vin est naturellement sans gluten.",
+   "access": "Lieu en bordure d'un secteur à éviter le soir (E 102nd St, de Lexington à 1st Ave) ; y aller de jour ; le soir, taxi ou VTC jusqu'à la porte",
+   "mapsQuery": "Rosenthal Wine Merchant (caviste et dégustations, East Harlem), 1590 Lexington Ave, East Harlem, New York, NY",
+   "cuisine": null,
+   "placeType": "Bar à vin",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.78925,
+     "lng": -73.94883
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "1": [
+     [
+      660,
+      1110
+     ]
+    ],
+    "2": [
+     [
+      660,
+      1110
+     ]
+    ],
+    "3": [
+     [
+      660,
+      1110
+     ]
+    ],
+    "4": [
+     [
+      660,
+      1200
+     ]
+    ],
+    "5": [
+     [
+      660,
+      1200
+     ]
+    ]
+   },
+   "desc": "Caviste d'exception spécialisé dans les petits vignerons européens. Dégustations commentées autour de 20 $, en musique : bonne occasion de rencontrer du monde.",
+   "services": [
+    "Bar"
+   ]
+  },
+  {
+   "id": "r1393",
+   "name": "Chu Ros Thai (thaï de quartier, East Harlem)",
+   "category": "Restaurants & Cafés",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "1590 Lexington Ave, East Harlem, New York, NY",
+   "hours": "Lun-ven 11h-22h, sam et dim 11h30-22h (Google Maps, horaires habituels relevés le 24 déc. 2026)",
+   "about": "Soupe tom yum, khao soi au saumon et cocktails.",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "booking": "Sans réservation.",
+   "tags": [
+    "Thaï",
+    "Terrasse",
+    "Perle de quartier"
+   ],
+   "url": "https://churosthainyc.com/",
+   "rating": "4,8/5 sur Google (966 avis), relevé le 24 déc. 2026",
+   "verification": "Vérifié le 24 déc. 2026 sur Google Maps et le site officiel : ouvert, note, horaires (jours de fête repris d'un jour voisin) ; trajet à pied contrôlé contre les zones à éviter",
+   "sources": [
+    "https://www.google.com/maps/search/?api=1&query=Chu%20Ros%20Thai%201590%20Lexington%20Ave%2C%20East%20Harlem%2C%20New%20York%2C%20NY",
+    "https://churosthainyc.com/"
+   ],
+   "trip": "Métro 6 jusqu'à 96 St, puis 6 min à pied",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "gfNote": "Options signalées par Google.",
+   "access": "Lieu en bordure d'un secteur à éviter le soir (E 102nd St, de Lexington à 1st Ave) ; y aller de jour ; le soir, taxi ou VTC jusqu'à la porte",
+   "outdoor": "terrasse",
+   "outdoorSource": "Google Maps : places dehors (relevé le 24 déc. 2026)",
+   "mapsQuery": "Chu Ros Thai (thaï de quartier, East Harlem), 1590 Lexington Ave, East Harlem, New York, NY",
+   "cuisine": "Thaïlandaise",
+   "placeType": "Restaurant",
+   "country": "TH",
+   "pins": [
+    {
+     "lat": 40.7893,
+     "lng": -73.94863
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      660,
+      1320
+     ]
+    ],
+    "1": [
+     [
+      660,
+      1320
+     ]
+    ],
+    "2": [
+     [
+      660,
+      1320
+     ]
+    ],
+    "3": [
+     [
+      660,
+      1320
+     ]
+    ],
+    "4": [
+     [
+      660,
+      1320
+     ]
+    ],
+    "5": [
+     [
+      690,
+      1320
+     ]
+    ],
+    "6": [
+     [
+      690,
+      1320
+     ]
+    ]
+   },
+   "desc": "Thaï de quartier régulier depuis des années : soupe tom yum au porc, khao soi au saumon, cocktails.",
+   "services": [
+    "Brunch",
+    "Resto",
+    "Bar"
+   ]
+  },
+  {
+   "id": "r1394",
+   "name": "Sugoi Ramen & Izakaya (ramen et izakaya, East Harlem)",
+   "category": "Restaurants & Cafés",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "1621 Lexington Ave, East Harlem, New York, NY",
+   "hours": "Lun-ven 11h-22h, sam et dim 11h30-22h (Google Maps, horaires habituels relevés le 24 déc. 2026)",
+   "about": "Ramen, bol à l'anguille, maquereau grillé et brochettes.",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "",
+   "booking": "Sans réservation.",
+   "tags": [
+    "Ramen",
+    "Japon",
+    "Terrasse",
+    "Perle de quartier"
+   ],
+   "url": "https://sugoiramenizakaya.toast.site/",
+   "rating": "4,8/5 sur Google (431 avis), relevé le 24 déc. 2026",
+   "verification": "Vérifié le 24 déc. 2026 sur Google Maps et le site officiel : ouvert, note, horaires (jours de fête repris d'un jour voisin) ; trajet à pied contrôlé contre les zones à éviter",
+   "sources": [
+    "https://www.google.com/maps/search/?api=1&query=Sugoi%20Ramen%20%26%20Izakaya%201621%20Lexington%20Ave%2C%20East%20Harlem%2C%20New%20York%2C%20NY",
+    "https://sugoiramenizakaya.toast.site/"
+   ],
+   "trip": "Métro 6 jusqu'à 96 St, puis 7 min à pied",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "gfNote": "Aucune option indiquée par la maison ni dans les avis. Les ramen contiennent du blé.",
+   "access": "Lieu en bordure d'un secteur à éviter le soir (E 102nd St, de Lexington à 1st Ave) ; y aller de jour ; le soir, taxi ou VTC jusqu'à la porte",
+   "outdoor": "terrasse",
+   "outdoorSource": "Google Maps : places dehors (relevé le 24 déc. 2026)",
+   "mapsQuery": "Sugoi Ramen & Izakaya (ramen et izakaya, East Harlem), 1621 Lexington Ave, East Harlem, New York, NY",
+   "cuisine": "Japonaise",
+   "placeType": "Restaurant",
+   "country": "JP",
+   "pins": [
+    {
+     "lat": 40.78977,
+     "lng": -73.9479
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      660,
+      1320
+     ]
+    ],
+    "1": [
+     [
+      660,
+      1320
+     ]
+    ],
+    "2": [
+     [
+      660,
+      1320
+     ]
+    ],
+    "3": [
+     [
+      660,
+      1320
+     ]
+    ],
+    "4": [
+     [
+      660,
+      1320
+     ]
+    ],
+    "5": [
+     [
+      690,
+      1320
+     ]
+    ],
+    "6": [
+     [
+      690,
+      1320
+     ]
+    ]
+   },
+   "desc": "Petit japonais cosy : ramen, bol à l'anguille, maquereau grillé, brochettes.",
+   "services": [
+    "Resto"
+   ]
+  },
+  {
+   "id": "r1395",
+   "name": "Supreme Eats Pizza & Pasta (pizzeria au comptoir, East Harlem)",
+   "category": "Restaurants & Cafés",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "1590 Lexington Ave, East Harlem, New York, NY",
+   "hours": "Tous les jours 10h-21h30 (Google Maps, horaires habituels relevés le 24 déc. 2026)",
+   "about": "Pizzas croustillantes et sandwich aux boulettes d'aubergine.",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "",
+   "gf": "options",
+   "gfLabel": "Options GF",
+   "booking": "Sans réservation.",
+   "tags": [
+    "Pizza",
+    "Petit prix",
+    "Terrasse",
+    "Perle de quartier"
+   ],
+   "url": "https://supremeeatspizzaandpasta.com/",
+   "rating": "4,9/5 sur Google (138 avis), relevé le 24 déc. 2026",
+   "verification": "Vérifié le 24 déc. 2026 sur Google Maps et le site officiel : ouvert, note, horaires (jours de fête repris d'un jour voisin) ; trajet à pied contrôlé contre les zones à éviter",
+   "sources": [
+    "https://www.google.com/maps/search/?api=1&query=Supreme%20Eats%20Pizza%20%26%20Pasta%201590%20Lexington%20Ave%2C%20East%20Harlem%2C%20New%20York%2C%20NY",
+    "https://supremeeatspizzaandpasta.com/"
+   ],
+   "trip": "Métro 6 jusqu'à 96 St, puis 6 min à pied",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "gfNote": "Pizzas à pâte de chou-fleur sans gluten au menu.",
+   "access": "Lieu en bordure d'un secteur à éviter le soir (E 102nd St, de Lexington à 1st Ave) ; y aller de jour ; le soir, taxi ou VTC jusqu'à la porte",
+   "outdoor": "terrasse",
+   "outdoorSource": "Google Maps : places dehors (relevé le 24 déc. 2026)",
+   "mapsQuery": "Supreme Eats Pizza & Pasta (pizzeria au comptoir, East Harlem), 1590 Lexington Ave, East Harlem, New York, NY",
+   "cuisine": "Pizza",
+   "placeType": "Comptoir & street food",
+   "country": "IT",
+   "pins": [
+    {
+     "lat": 40.78929,
+     "lng": -73.94873
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      600,
+      1290
+     ]
+    ],
+    "1": [
+     [
+      600,
+      1290
+     ]
+    ],
+    "2": [
+     [
+      600,
+      1290
+     ]
+    ],
+    "3": [
+     [
+      600,
+      1290
+     ]
+    ],
+    "4": [
+     [
+      600,
+      1290
+     ]
+    ],
+    "5": [
+     [
+      600,
+      1290
+     ]
+    ],
+    "6": [
+     [
+      600,
+      1290
+     ]
+    ]
+   },
+   "desc": "Pizzeria au comptoir à la pâte croustillante, avec sandwich aux boulettes d'aubergine.",
+   "services": [
+    "Resto"
+   ]
+  },
+  {
+   "id": "r1396",
+   "name": "Jalapeño Deli (comptoir mexicain, East Harlem)",
+   "category": "Restaurants & Cafés",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "1629 Lexington Ave, East Harlem, New York, NY",
+   "hours": "Lun-jeu et dim 8h-21h, ven et sam 8h-16h30 (Google Maps, horaires habituels relevés le 24 déc. 2026)",
+   "about": "Tortas al pastor et cemitas.",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "",
+   "booking": "Sans réservation.",
+   "tags": [
+    "Mexique",
+    "Petit prix",
+    "Perle de quartier"
+   ],
+   "url": "https://www.google.com/maps/search/?api=1&query=Jalape%C3%B1o%20Deli%201629%20Lexington%20Ave%2C%20East%20Harlem%2C%20New%20York%2C%20NY",
+   "rating": "4,9/5 sur Google (42 avis), relevé le 24 déc. 2026",
+   "verification": "Vérifié le 24 déc. 2026 sur Google Maps et le site officiel : ouvert, note, horaires (jours de fête repris d'un jour voisin) ; trajet à pied contrôlé contre les zones à éviter",
+   "sources": [
+    "https://www.google.com/maps/search/?api=1&query=Jalape%C3%B1o%20Deli%201629%20Lexington%20Ave%2C%20East%20Harlem%2C%20New%20York%2C%20NY"
+   ],
+   "trip": "Métro 6 jusqu'à 96 St, puis 8 min à pied",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "gfNote": "Aucune option indiquée par la maison ni dans les avis.",
+   "access": "Lieu en bordure d'un secteur à éviter le soir (E 102nd St, de Lexington à 1st Ave) ; y aller de jour ; le soir, taxi ou VTC jusqu'à la porte",
+   "mapsQuery": "Jalapeño Deli (comptoir mexicain, East Harlem), 1629 Lexington Ave, East Harlem, New York, NY",
+   "cuisine": "Mexicaine",
+   "placeType": "Comptoir & street food",
+   "country": "MX",
+   "pins": [
+    {
+     "lat": 40.79007,
+     "lng": -73.9477
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      480,
+      1260
+     ]
+    ],
+    "1": [
+     [
+      480,
+      1260
+     ]
+    ],
+    "2": [
+     [
+      480,
+      1260
+     ]
+    ],
+    "3": [
+     [
+      480,
+      1260
+     ]
+    ],
+    "6": [
+     [
+      480,
+      1260
+     ]
+    ],
+    "4": [
+     [
+      480,
+      990
+     ]
+    ],
+    "5": [
+     [
+      480,
+      990
+     ]
+    ]
+   },
+   "desc": "Comptoir mexicain familial, là depuis les années 90 : tortas al pastor et cemitas, à petit prix.",
+   "services": [
+    "Resto"
+   ]
+  },
+  {
+   "id": "r1397",
+   "name": "Gold Deli (deli des habitués, East Harlem)",
+   "category": "Restaurants & Cafés",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "126 E 103rd St, East Harlem, New York, NY",
+   "hours": "Lun-ven 6h-22h, sam et dim 7h-22h (Google Maps, horaires habituels relevés le 24 déc. 2026)",
+   "about": "Sandwich à l'œuf, pastrami, yaourt aux fruits et granola.",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "",
+   "gf": "na",
+   "gfLabel": "",
+   "booking": "Sans réservation.",
+   "tags": [
+    "Deli",
+    "Petit prix",
+    "Perle de quartier"
+   ],
+   "url": "https://www.google.com/maps/search/?api=1&query=Gold%20Deli%20126%20E%20103rd%20St%2C%20East%20Harlem%2C%20New%20York%2C%20NY",
+   "rating": "4,6/5 sur Google (144 avis), relevé le 24 déc. 2026",
+   "verification": "Vérifié le 24 déc. 2026 sur Google Maps et le site officiel : ouvert, note, horaires (jours de fête repris d'un jour voisin) ; trajet à pied contrôlé contre les zones à éviter",
+   "sources": [
+    "https://www.google.com/maps/search/?api=1&query=Gold%20Deli%20126%20E%20103rd%20St%2C%20East%20Harlem%2C%20New%20York%2C%20NY"
+   ],
+   "trip": "Métro 6 jusqu'à 103 St, puis 1 min à pied",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "gfNote": "Aucune option indiquée par la maison ni dans les avis.",
+   "access": "Lieu proche d'un secteur à éviter le soir (E 102nd St, de Lexington à 1st Ave) ; y aller de jour",
+   "mapsQuery": "Gold Deli (deli des habitués, East Harlem), 126 E 103rd St, East Harlem, New York, NY",
+   "cuisine": "Américaine",
+   "placeType": "Comptoir & street food",
+   "country": "US",
+   "pins": [
+    {
+     "lat": 40.79041,
+     "lng": -73.94823
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      360,
+      1320
+     ]
+    ],
+    "1": [
+     [
+      360,
+      1320
+     ]
+    ],
+    "2": [
+     [
+      360,
+      1320
+     ]
+    ],
+    "3": [
+     [
+      360,
+      1320
+     ]
+    ],
+    "4": [
+     [
+      360,
+      1320
+     ]
+    ],
+    "5": [
+     [
+      420,
+      1320
+     ]
+    ],
+    "6": [
+     [
+      420,
+      1320
+     ]
+    ]
+   },
+   "desc": "Le deli des habitués, près du métro : sandwich à l'œuf, pastrami, yaourt aux fruits frais et granola.",
+   "services": [
+    "Café",
+    "Resto"
+   ]
+  },
+  {
+   "id": "r1398",
+   "name": "Center for Book Arts (reliure et impression, NoMad)",
+   "category": "Cours & Ateliers",
+   "zone": "Midtown",
+   "address": "28 W 27th St, NoMad, New York, NY",
+   "hours": "Lun-jeu 11h-18h, ven et sam 11h-17h, fermé dim (Google Maps, horaires habituels relevés le 24 déc. 2026)",
+   "about": "Presses anciennes, cours de reliure et expositions gratuites.",
+   "price": "$$$",
+   "priceFlags": {
+    "free": false,
+    "min": 3,
+    "max": 3
+   },
+   "priceNote": "Expositions gratuites ; cours en ligne dès 40 $, week-end de typographie à 420 $ plus 25 $ de fournitures",
+   "gf": "na",
+   "gfLabel": "",
+   "booking": "Expositions sans réservation ; cours sur le site.",
+   "tags": [
+    "Reliure",
+    "Livre",
+    "Exposition",
+    "Perle de quartier"
+   ],
+   "url": "https://centerforbookarts.org/",
+   "rating": "4,7/5 sur Google (62 avis), relevé le 24 déc. 2026",
+   "verification": "Vérifié le 24 déc. 2026 sur Google Maps et le site officiel : ouvert, note, horaires (jours de fête repris d'un jour voisin) ; trajet à pied contrôlé contre les zones à éviter",
+   "sources": [
+    "https://www.google.com/maps/search/?api=1&query=Center%20for%20Book%20Arts%2028%20W%2027th%20St%2C%20NoMad%2C%20New%20York%2C%20NY",
+    "https://centerforbookarts.org/"
+   ],
+   "trip": "Métro R ou W jusqu'à 28 St, puis 2 min à pied",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "mapsQuery": "Center for Book Arts (reliure et impression, NoMad), 28 W 27th St, NoMad, New York, NY",
+   "cuisine": null,
+   "placeType": "Atelier & cours",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.74477,
+     "lng": -73.98993
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      660,
+      1080
+     ]
+    ],
+    "1": [
+     [
+      660,
+      1080
+     ]
+    ],
+    "2": [
+     [
+      660,
+      1080
+     ]
+    ],
+    "3": [
+     [
+      660,
+      1080
+     ]
+    ],
+    "4": [
+     [
+      660,
+      1020
+     ]
+    ],
+    "5": [
+     [
+      660,
+      1020
+     ]
+    ]
+   },
+   "desc": "Atelier en activité avec presses anciennes et salle de reliure : cours d'impression et de reliure, et expositions gratuites à voir."
+  },
+  {
+   "id": "r1399",
+   "name": "Poets House (bibliothèque de poésie face à l'Hudson, Battery Park City)",
+   "category": "Librairies, Papeterie & Cadeaux",
+   "zone": "Downtown",
+   "address": "10 River Terrace, Battery Park City, New York, NY",
+   "hours": "Mar-ven 11h-19h, sam 11h-18h, fermé lun et dim (Google Maps, horaires habituels relevés le 24 déc. 2026)",
+   "about": "Lire et écrire de la poésie face au fleuve.",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "Bibliothèque en accès libre ; ateliers payants",
+   "gf": "na",
+   "gfLabel": "",
+   "booking": "Entrée libre ; ateliers et lectures sur le site.",
+   "tags": [
+    "Poésie",
+    "Écriture",
+    "Vue",
+    "Perle de quartier"
+   ],
+   "url": "https://poetshouse.org/",
+   "rating": "4,8/5 sur Google (68 avis), relevé le 24 déc. 2026",
+   "verification": "Vérifié le 24 déc. 2026 sur Google Maps et le site officiel : ouvert, note, horaires (jours de fête repris d'un jour voisin) ; trajet à pied contrôlé contre les zones à éviter",
+   "sources": [
+    "https://www.google.com/maps/search/?api=1&query=Poets%20House%2010%20River%20Terrace%2C%20Battery%20Park%20City%2C%20New%20York%2C%20NY",
+    "https://poetshouse.org/"
+   ],
+   "trip": "Métro 1 jusqu'à WTC Cortlandt, puis 9 min à pied",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "mapsQuery": "Poets House (bibliothèque de poésie face à l'Hudson, Battery Park City), 10 River Terrace, Battery Park City, New York, NY",
+   "cuisine": null,
+   "placeType": "Bibliothèque",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.71605,
+     "lng": -74.01633
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "1": [
+     [
+      660,
+      1140
+     ]
+    ],
+    "2": [
+     [
+      660,
+      1140
+     ]
+    ],
+    "3": [
+     [
+      660,
+      1140
+     ]
+    ],
+    "4": [
+     [
+      660,
+      1140
+     ]
+    ],
+    "5": [
+     [
+      660,
+      1080
+     ]
+    ]
+   },
+   "desc": "Bibliothèque de poésie face à l'Hudson, très calme, avec de grandes fenêtres sur le fleuve. Ateliers d'écriture, lectures et un groupe de lecture mensuel."
+  },
+  {
+   "id": "r1400",
+   "name": "Brandy's Piano Bar (piano-bar où toute la salle chante, Upper East Side)",
+   "category": "Danse & Musique",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "235 E 84th St, Upper East Side, New York, NY",
+   "hours": "Tous les jours 16h-4h (Google Maps, horaires habituels relevés le 24 déc. 2026)",
+   "about": "Pianiste, serveurs et clients chantent des airs de comédies musicales.",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "Pas d'entrée à payer ; deux consommations minimum par personne",
+   "gf": "na",
+   "gfLabel": "",
+   "booking": "Sans réservation. Musique live de 21h30 à 3h, happy hour de 16h à 20h30.",
+   "tags": [
+    "Piano-bar",
+    "Chant",
+    "Comédie musicale",
+    "Perle de quartier"
+   ],
+   "url": "https://www.brandyspianobar.com/",
+   "rating": "4,5/5 sur Google (632 avis), relevé le 24 déc. 2026",
+   "verification": "Vérifié le 24 déc. 2026 sur Google Maps et le site officiel : ouvert, note, horaires (jours de fête repris d'un jour voisin) ; trajet à pied contrôlé contre les zones à éviter",
+   "sources": [
+    "https://www.google.com/maps/search/?api=1&query=Brandy%27s%20Piano%20Bar%20235%20E%2084th%20St%2C%20Upper%20East%20Side%2C%20New%20York%2C%20NY",
+    "https://www.brandyspianobar.com/"
+   ],
+   "trip": "Métro Q jusqu'à 86 St, puis 3 min à pied",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "mapsQuery": "Brandy's Piano Bar (piano-bar où toute la salle chante, Upper East Side), 235 E 84th St, Upper East Side, New York, NY",
+   "cuisine": null,
+   "placeType": "Bar musical",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.77713,
+     "lng": -73.95345
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      960,
+      1680
+     ]
+    ],
+    "1": [
+     [
+      960,
+      1680
+     ]
+    ],
+    "2": [
+     [
+      960,
+      1680
+     ]
+    ],
+    "3": [
+     [
+      960,
+      1680
+     ]
+    ],
+    "4": [
+     [
+      960,
+      1680
+     ]
+    ],
+    "5": [
+     [
+      960,
+      1680
+     ]
+    ],
+    "6": [
+     [
+      960,
+      1680
+     ]
+    ]
+   },
+   "desc": "Pianiste, serveurs et clients chantent ensemble comédies musicales et classiques. Happy hour apprécié, on repart avec des connaissances.",
+   "services": [
+    "Bar"
+   ]
+  },
+  {
+   "id": "r1401",
+   "name": "The Drama Book Shop (librairie de théâtre et café, Garment District)",
+   "category": "Librairies, Papeterie & Cadeaux",
+   "zone": "Midtown",
+   "address": "266 W 39th St, Garment District, New York, NY",
+   "hours": "Lun-sam 10h-19h, dim 12h-19h (Google Maps, horaires habituels relevés le 24 déc. 2026)",
+   "about": "Pièces, scénarios et café, depuis 1917.",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "Entrée libre",
+   "gf": "na",
+   "gfLabel": "",
+   "booking": "Entrée libre ; lectures et rencontres sur le site.",
+   "tags": [
+    "Théâtre",
+    "Pièces",
+    "Café",
+    "Vu sur Insta",
+    "Repéré par influenceurs",
+    "Perle de quartier"
+   ],
+   "url": "https://www.dramabookshop.com/",
+   "rating": "4,8/5 sur Google (1568 avis), relevé le 24 déc. 2026",
+   "verification": "Vérifié le 24 déc. 2026 sur Google Maps et le site officiel : ouvert, note, horaires (jours de fête repris d'un jour voisin) ; trajet à pied contrôlé contre les zones à éviter",
+   "sources": [
+    "https://www.google.com/maps/search/?api=1&query=The%20Drama%20Book%20Shop%20266%20W%2039th%20St%2C%20Garment%20District%2C%20New%20York%2C%20NY",
+    "https://www.dramabookshop.com/"
+   ],
+   "trip": "Métro A, C ou E jusqu'à 42 St-Port Authority, puis 4 min à pied",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "mapsQuery": "The Drama Book Shop (librairie de théâtre et café, Garment District), 266 W 39th St, Garment District, New York, NY",
+   "cuisine": null,
+   "placeType": "Librairie",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.75496,
+     "lng": -73.9908
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      600,
+      1140
+     ]
+    ],
+    "1": [
+     [
+      600,
+      1140
+     ]
+    ],
+    "2": [
+     [
+      600,
+      1140
+     ]
+    ],
+    "3": [
+     [
+      600,
+      1140
+     ]
+    ],
+    "4": [
+     [
+      600,
+      1140
+     ]
+    ],
+    "5": [
+     [
+      600,
+      1140
+     ]
+    ],
+    "6": [
+     [
+      720,
+      1140
+     ]
+    ]
+   },
+   "desc": "Librairie de théâtre fondée en 1917, avec une spirale sculptée faite de livres, un café et des lectures. Pièces, scénarios, livres de jeu."
+  },
+  {
+   "id": "r1402",
+   "name": "Village Community Boathouse (barque gratuite sur l'Hudson, West Village)",
+   "category": "Comme une New-Yorkaise",
+   "zone": "Downtown",
+   "address": "353 West St, Hudson River Park, New York, NY",
+   "hours": "Barque : dimanche dès midi et mercredi soir, d'avril à novembre ; reprise en avril 2027 (site du club, relevé le 24 déc. 2026)",
+   "about": "Ramer gratuitement sur l'Hudson, d'avril à novembre.",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "🆓 Gratuit",
+   "gf": "na",
+   "gfLabel": "",
+   "booking": "Sans réservation ; annulé par mauvais temps, vérifier le site le jour même.",
+   "tags": [
+    "Barque",
+    "Hudson",
+    "Bon plan new-yorkais",
+    "Perle de quartier"
+   ],
+   "url": "https://villagecommunityboathouse.org/",
+   "rating": "5,0/5 sur Google (20 avis), relevé le 24 déc. 2026",
+   "verification": "Vérifié le 24 déc. 2026 sur Google Maps et le site officiel : ouvert, note, horaires (jours de fête repris d'un jour voisin) ; trajet à pied contrôlé contre les zones à éviter",
+   "sources": [
+    "https://www.google.com/maps/search/?api=1&query=Village%20Community%20Boathouse%20353%20West%20St%2C%20Hudson%20River%20Park%2C%20New%20York%2C%20NY",
+    "https://villagecommunityboathouse.org/"
+   ],
+   "trip": "Métro 1 jusqu'à Houston St, puis 9 min à pied",
+   "seasons": [
+    "Printemps",
+    "Été",
+    "Automne"
+   ],
+   "toConfirm": false,
+   "auditNote": "",
+   "mapsQuery": "Village Community Boathouse (barque gratuite sur l'Hudson, West Village), 353 West St, Hudson River Park, New York, NY",
+   "cuisine": null,
+   "placeType": "Activité en plein air",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.72846,
+     "lng": -74.01303
+    }
+   ],
+   "walk103": null,
+   "shelter": "dehors",
+   "desc": "Sorties gratuites en barque sur l'Hudson, avec des équipiers expérimentés. Le reste de l'année, on peut aider à construire des bateaux."
+  },
+  {
+   "id": "r1403",
+   "name": "RESOBOX (arts japonais en cours d'une heure, East Village)",
+   "category": "Cours & Ateliers",
+   "zone": "Downtown",
+   "address": "91 E 3rd St, East Village, New York, NY",
+   "hours": "Selon le calendrier des cours (site, relevé le 24 déc. 2026)",
+   "about": "Encre, pâtisserie et artisanat du Japon.",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "Initiation à l'encre sumi-e : 60 $",
+   "gf": "na",
+   "gfLabel": "",
+   "booking": "Réservation sur le site (calendrier des cours).",
+   "tags": [
+    "Japon",
+    "Encre",
+    "Artisanat",
+    "Perle de quartier"
+   ],
+   "url": "https://resobox.com/",
+   "rating": "4,6/5 sur Google (67 avis), relevé le 24 déc. 2026",
+   "verification": "Vérifié le 24 déc. 2026 sur Google Maps et le site officiel : ouvert, note, horaires (jours de fête repris d'un jour voisin) ; trajet à pied contrôlé contre les zones à éviter",
+   "sources": [
+    "https://www.google.com/maps/search/?api=1&query=RESOBOX%2091%20E%203rd%20St%2C%20East%20Village%2C%20New%20York%2C%20NY",
+    "https://resobox.com/"
+   ],
+   "trip": "Métro F jusqu'à 2 Av, puis 4 min à pied",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "mapsQuery": "RESOBOX (arts japonais en cours d'une heure, East Village), 91 E 3rd St, East Village, New York, NY",
+   "cuisine": null,
+   "placeType": "Atelier & cours",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.72483,
+     "lng": -73.98776
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Cours courts d'arts japonais : encre sumi-e, pâtisserie wagashi, artisanat. Les professeurs sont patients."
+  },
+  {
+   "id": "r1404",
+   "name": "6BC Botanical Garden (jardin communautaire et cabane, East Village)",
+   "category": "Balades & Plages",
+   "zone": "Downtown",
+   "address": "630 E 6th St, East Village, New York, NY",
+   "hours": "Sam-dim 12h-18h d'avril à fin octobre, ou quand la grille est ouverte (site du jardin, relevé le 24 déc. 2026)",
+   "about": "Bancs, bassin et cabane dans les arbres.",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "🆓 Gratuit, dons bienvenus",
+   "gf": "na",
+   "gfLabel": "",
+   "booking": "Entrée libre.",
+   "tags": [
+    "Jardin",
+    "Lecture",
+    "Perle de quartier"
+   ],
+   "url": "https://www.6bcgarden.org/",
+   "rating": "4,6/5 sur Google (296 avis), relevé le 24 déc. 2026",
+   "verification": "Vérifié le 24 déc. 2026 sur Google Maps et le site officiel : ouvert, note, horaires (jours de fête repris d'un jour voisin) ; trajet à pied contrôlé contre les zones à éviter",
+   "sources": [
+    "https://www.google.com/maps/search/?api=1&query=6BC%20Botanical%20Garden%20630%20E%206th%20St%2C%20East%20Village%2C%20New%20York%2C%20NY",
+    "https://www.6bcgarden.org/"
+   ],
+   "trip": "Métro F jusqu'à 2 Av, puis 11 min à pied",
+   "seasons": [
+    "Printemps",
+    "Été",
+    "Automne"
+   ],
+   "toConfirm": false,
+   "auditNote": "",
+   "mapsQuery": "6BC Botanical Garden (jardin communautaire et cabane, East Village), 630 E 6th St, East Village, New York, NY",
+   "cuisine": null,
+   "placeType": "Parc & jardin",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.72382,
+     "lng": -73.98071
+    }
+   ],
+   "walk103": null,
+   "shelter": "dehors",
+   "desc": "Petit jardin communautaire avec cabane dans les arbres, bancs et bassin : parfait pour lire. Surtout le week-end après-midi."
+  },
+  {
+   "id": "r1405",
+   "name": "Jefferson Market Garden (jardin fleuri et bassin à carpes, Greenwich Village)",
+   "category": "Balades & Plages",
+   "zone": "Downtown",
+   "address": "10 Greenwich Ave, Greenwich Village, New York, NY",
+   "hours": "Mar-dim 10h-18h, d'avril à octobre (site du jardin, relevé le 24 déc. 2026)",
+   "about": "Jardin de bénévoles au pied de l'ancien tribunal.",
+   "price": "Gratuit",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "🆓 Gratuit",
+   "gf": "na",
+   "gfLabel": "",
+   "booking": "Entrée libre.",
+   "tags": [
+    "Jardin",
+    "Fleurs",
+    "Perle de quartier"
+   ],
+   "url": "https://www.jeffersonmarketgarden.org/",
+   "rating": "4,7/5 sur Google (304 avis), relevé le 24 déc. 2026",
+   "verification": "Vérifié le 24 déc. 2026 sur Google Maps et le site officiel : ouvert, note, horaires (jours de fête repris d'un jour voisin) ; trajet à pied contrôlé contre les zones à éviter",
+   "sources": [
+    "https://www.google.com/maps/search/?api=1&query=Jefferson%20Market%20Garden%2010%20Greenwich%20Ave%2C%20Greenwich%20Village%2C%20New%20York%2C%20NY",
+    "https://www.jeffersonmarketgarden.org/"
+   ],
+   "trip": "Métro A, B, C, D, E, F ou M jusqu'à W 4 St, puis 4 min à pied",
+   "seasons": [
+    "Printemps",
+    "Été",
+    "Automne"
+   ],
+   "toConfirm": false,
+   "auditNote": "",
+   "mapsQuery": "Jefferson Market Garden (jardin fleuri et bassin à carpes, Greenwich Village), 10 Greenwich Ave, Greenwich Village, New York, NY",
+   "cuisine": null,
+   "placeType": "Parc & jardin",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.73442,
+     "lng": -73.99954
+    }
+   ],
+   "walk103": null,
+   "shelter": "dehors",
+   "desc": "Jardin fleuri très soigné au pied de l'ancien tribunal, avec bassin à carpes et bancs à l'ombre. D'avril à octobre."
+  },
+  {
+   "id": "r1406",
+   "name": "Brooklyn Brainery (cours du soir inattendus, Prospect Heights)",
+   "category": "Cours & Ateliers",
+   "zone": "Brooklyn",
+   "address": "190 Underhill Ave, Prospect Heights, Brooklyn, NY",
+   "hours": "Selon les cours, surtout en soirée et le week-end (site, relevé le 24 déc. 2026)",
+   "about": "Petits cours pour adultes sur des sujets inattendus.",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "Prix affiché pour chaque cours sur le site",
+   "gf": "na",
+   "gfLabel": "",
+   "booking": "Réservation obligatoire (site) ; se remplit vite.",
+   "tags": [
+    "Cours du soir",
+    "Rencontres",
+    "Perle de quartier"
+   ],
+   "url": "https://brooklynbrainery.com/",
+   "rating": "4,9/5 sur Google (23 avis), relevé le 24 déc. 2026",
+   "verification": "Vérifié le 24 déc. 2026 sur Google Maps et le site officiel : ouvert, note, horaires (jours de fête repris d'un jour voisin) ; trajet à pied contrôlé contre les zones à éviter",
+   "sources": [
+    "https://www.google.com/maps/search/?api=1&query=Brooklyn%20Brainery%20190%20Underhill%20Ave%2C%20Prospect%20Heights%2C%20Brooklyn%2C%20NY",
+    "https://brooklynbrainery.com/"
+   ],
+   "trip": "Métro 2 ou 3 jusqu'à Grand Army Plaza, puis 5 min à pied",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "mapsQuery": "Brooklyn Brainery (cours du soir inattendus, Prospect Heights), 190 Underhill Ave, Prospect Heights, Brooklyn, NY",
+   "cuisine": null,
+   "placeType": "Atelier & cours",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.6749,
+     "lng": -73.96696
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Cours du soir courts et joyeux sur des sujets inattendus : feutrage, bonsaï avec un ancien du jardin botanique. Se remplit vite."
+  },
+  {
+   "id": "r1407",
+   "name": "recess grove (café-atelier et matériel de dessin gratuit, Williamsburg)",
+   "category": "Cours & Ateliers",
+   "zone": "Brooklyn",
+   "address": "327 Grand St, Williamsburg, Brooklyn, NY",
+   "hours": "Tous les jours ; lun-mer 16h-22h, dim 11h-20h (Google Maps), jeudi à samedi sur leur site (relevé le 24 déc. 2026)",
+   "about": "Dessiner et discuter autour d'un café ou d'un verre.",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "Comptoir et soirées hebdomadaires gratuits ; consommations et séances d'atelier payantes",
+   "gf": "na",
+   "gfLabel": "",
+   "booking": "Comptoir sans réservation ; créneaux d'atelier sur le site.",
+   "tags": [
+    "Dessin",
+    "Rencontres",
+    "Café",
+    "Vu sur Insta",
+    "Perle de quartier"
+   ],
+   "url": "https://www.recessgrove.com/",
+   "rating": "4,9/5 sur Google (108 avis), relevé le 24 déc. 2026",
+   "verification": "Vérifié le 24 déc. 2026 sur Google Maps et le site officiel : ouvert, note, horaires (jours de fête repris d'un jour voisin) ; trajet à pied contrôlé contre les zones à éviter",
+   "sources": [
+    "https://www.google.com/maps/search/?api=1&query=recess%20grove%20327%20Grand%20St%2C%20Williamsburg%2C%20Brooklyn%2C%20NY",
+    "https://www.recessgrove.com/"
+   ],
+   "trip": "Métro L ou G jusqu'à Lorimer St / Metropolitan Av, puis 6 min à pied",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "mapsQuery": "recess grove (café-atelier et matériel de dessin gratuit, Williamsburg), 327 Grand St, Williamsburg, Brooklyn, NY",
+   "cuisine": null,
+   "placeType": "Atelier & cours",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.71284,
+     "lng": -73.95626
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Café-atelier où l'on dessine avec le matériel gratuit : soirées jazz et dessin, tricot, fresque collective, cours de bois. On y vient facilement en solo."
+  },
+  {
+   "id": "r1408",
+   "name": "RecCreate Collective (collage, gravure et céramique, Clinton Hill)",
+   "category": "Cours & Ateliers",
+   "zone": "Brooklyn",
+   "address": "20 Grand Ave #604, Clinton Hill, Brooklyn, NY",
+   "hours": "Selon les ateliers, surtout en soirée et le week-end (site, relevé le 24 déc. 2026)",
+   "about": "Ateliers créatifs pour débutants.",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "Prix affiché pour chaque atelier ; certains à tarif libre",
+   "gf": "na",
+   "gfLabel": "",
+   "booking": "Réservation obligatoire (calendrier du site).",
+   "tags": [
+    "Collage",
+    "Gravure",
+    "Rencontres",
+    "Vu sur Insta",
+    "Repéré par influenceurs",
+    "Perle de quartier"
+   ],
+   "url": "https://www.reccreatecollective.com/",
+   "rating": "5,0/5 sur Google (37 avis), relevé le 24 déc. 2026",
+   "verification": "Vérifié le 24 déc. 2026 sur Google Maps et le site officiel : ouvert, note, horaires (jours de fête repris d'un jour voisin) ; trajet à pied contrôlé contre les zones à éviter",
+   "sources": [
+    "https://www.google.com/maps/search/?api=1&query=RecCreate%20Collective%2020%20Grand%20Ave%20%23604%2C%20Clinton%20Hill%2C%20Brooklyn%2C%20NY",
+    "https://www.reccreatecollective.com/"
+   ],
+   "trip": "Métro G jusqu'à Classon Av, puis 13 min à pied",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "mapsQuery": "RecCreate Collective (collage, gravure et céramique, Clinton Hill), 20 Grand Ave #604, Clinton Hill, Brooklyn, NY",
+   "cuisine": null,
+   "placeType": "Atelier & cours",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.69705,
+     "lng": -73.96494
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Ateliers détendus dans un bel espace : linogravure, mobile, céramique. Convient aux débutants."
+  },
+  {
+   "id": "r1409",
+   "name": "Craft Society (vannerie, couture et reliure, Gowanus)",
+   "category": "Cours & Ateliers",
+   "zone": "Brooklyn",
+   "address": "569 Union St, Gowanus, Brooklyn, NY",
+   "hours": "Tous les jours 12h-17h (Google Maps, horaires habituels relevés le 24 déc. 2026)",
+   "about": "Ateliers d'artisanat et soirées de quartier.",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "Prix affiché pour chaque atelier sur le site",
+   "gf": "na",
+   "gfLabel": "",
+   "booking": "Réservation obligatoire (site).",
+   "tags": [
+    "Vannerie",
+    "Couture",
+    "Rencontres",
+    "Vu sur Insta",
+    "Perle de quartier"
+   ],
+   "url": "https://www.craft-society.com/",
+   "rating": "5,0/5 sur Google (18 avis), relevé le 24 déc. 2026",
+   "verification": "Vérifié le 24 déc. 2026 sur Google Maps et le site officiel : ouvert, note, horaires (jours de fête repris d'un jour voisin) ; trajet à pied contrôlé contre les zones à éviter",
+   "sources": [
+    "https://www.google.com/maps/search/?api=1&query=Craft%20Society%20569%20Union%20St%2C%20Gowanus%2C%20Brooklyn%2C%20NY",
+    "https://www.craft-society.com/"
+   ],
+   "trip": "Métro R jusqu'à Union St, puis 5 min à pied",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "mapsQuery": "Craft Society (vannerie, couture et reliure, Gowanus), 569 Union St, Gowanus, Brooklyn, NY",
+   "cuisine": null,
+   "placeType": "Atelier & cours",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.67893,
+     "lng": -73.98646
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      720,
+      1020
+     ]
+    ],
+    "1": [
+     [
+      720,
+      1020
+     ]
+    ],
+    "2": [
+     [
+      720,
+      1020
+     ]
+    ],
+    "3": [
+     [
+      720,
+      1020
+     ]
+    ],
+    "4": [
+     [
+      720,
+      1020
+     ]
+    ],
+    "5": [
+     [
+      720,
+      1020
+     ]
+    ],
+    "6": [
+     [
+      720,
+      1020
+     ]
+    ]
+   },
+   "desc": "Vannerie, couture, reliure, tricot : on apprend et on rencontre du monde. Soirées de quartier en plus des ateliers."
+  },
+  {
+   "id": "r1410",
+   "name": "Hey Clay Pottery Studio (atelier de poterie de quartier, Gowanus)",
+   "category": "Cours & Ateliers",
+   "zone": "Brooklyn",
+   "address": "430 Carroll St, Gowanus, Brooklyn, NY",
+   "hours": "Selon les cours ; accès libre pour les abonnés (site, relevé le 24 déc. 2026)",
+   "about": "Cours et abonnements de poterie.",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "Atelier de 2 h vu à 60 $ en mai 2026 ; carnets et abonnements",
+   "gf": "na",
+   "gfLabel": "",
+   "booking": "Réservation obligatoire (site).",
+   "tags": [
+    "Poterie",
+    "Vu sur Insta",
+    "Perle de quartier"
+   ],
+   "url": "https://www.heyclay.studio/",
+   "rating": "4,9/5 sur Google (31 avis), relevé le 24 déc. 2026",
+   "verification": "Vérifié le 24 déc. 2026 sur Google Maps et le site officiel : ouvert, note, horaires (jours de fête repris d'un jour voisin) ; trajet à pied contrôlé contre les zones à éviter",
+   "sources": [
+    "https://www.google.com/maps/search/?api=1&query=Hey%20Clay%20Pottery%20Studio%20430%20Carroll%20St%2C%20Gowanus%2C%20Brooklyn%2C%20NY",
+    "https://www.heyclay.studio/"
+   ],
+   "trip": "Métro R jusqu'à Union St, puis 6 min à pied",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "mapsQuery": "Hey Clay Pottery Studio (atelier de poterie de quartier, Gowanus), 430 Carroll St, Gowanus, Brooklyn, NY",
+   "cuisine": null,
+   "placeType": "Poterie & céramique",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.67727,
+     "lng": -73.98851
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Atelier de poterie à l'ambiance de communauté, avec carnets de séances ou abonnement."
+  },
+  {
+   "id": "r1411",
+   "name": "Craftsman Ave (vitrail, cuir et soudure en petit groupe, Industry City)",
+   "category": "Cours & Ateliers",
+   "zone": "Brooklyn",
+   "address": "68 34th St, Sunset Park, Brooklyn, NY",
+   "hours": "Lun-ven 9h-22h, sam et dim 8h-22h (Google Maps, horaires habituels relevés le 24 déc. 2026)",
+   "about": "Fabriquer un objet en une séance, sans expérience.",
+   "price": "$$$$",
+   "priceFlags": {
+    "free": false,
+    "min": 4,
+    "max": 4
+   },
+   "priceNote": "Portefeuille en cuir 205 $, vitrail ou soudure 265 $, couteau dès 275 $ ; moins cher par personne à deux",
+   "gf": "na",
+   "gfLabel": "",
+   "booking": "Réservation obligatoire (site).",
+   "tags": [
+    "Vitrail",
+    "Cuir",
+    "Métal",
+    "Vu sur Insta",
+    "Repéré par influenceurs",
+    "Perle de quartier"
+   ],
+   "url": "https://craftsmanave.com/",
+   "rating": "5,0/5 sur Google (475 avis), relevé le 24 déc. 2026",
+   "verification": "Vérifié le 24 déc. 2026 sur Google Maps et le site officiel : ouvert, note, horaires (jours de fête repris d'un jour voisin) ; trajet à pied contrôlé contre les zones à éviter",
+   "sources": [
+    "https://www.google.com/maps/search/?api=1&query=Craftsman%20Ave%2068%2034th%20St%2C%20Sunset%20Park%2C%20Brooklyn%2C%20NY",
+    "https://craftsmanave.com/"
+   ],
+   "trip": "Métro D, N ou R jusqu'à 36 St, puis 5 min à pied",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "mapsQuery": "Craftsman Ave (vitrail, cuir et soudure en petit groupe, Industry City), 68 34th St, Sunset Park, Brooklyn, NY",
+   "cuisine": null,
+   "placeType": "Atelier & cours",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.65717,
+     "lng": -74.00653
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      540,
+      1320
+     ]
+    ],
+    "1": [
+     [
+      540,
+      1320
+     ]
+    ],
+    "2": [
+     [
+      540,
+      1320
+     ]
+    ],
+    "3": [
+     [
+      540,
+      1320
+     ]
+    ],
+    "4": [
+     [
+      540,
+      1320
+     ]
+    ],
+    "5": [
+     [
+      480,
+      1320
+     ]
+    ],
+    "6": [
+     [
+      480,
+      1320
+     ]
+    ]
+   },
+   "desc": "Stages en petit groupe : vitrail, sac en cuir, soudure, forge de couteaux. Sans expérience."
+  },
+  {
+   "id": "r1412",
+   "name": "Seelye Designs (sculpter sa bague, Greenpoint)",
+   "category": "Cours & Ateliers",
+   "zone": "Brooklyn",
+   "address": "61 Greenpoint Ave #504, Greenpoint, Brooklyn, NY",
+   "hours": "Mer-sam 11h-18h, dim 11h-17h, fermé lun et mar (Google Maps, horaires habituels relevés le 24 déc. 2026)",
+   "about": "Fabriquer sa bague.",
+   "price": "$$$",
+   "priceFlags": {
+    "free": false,
+    "min": 3,
+    "max": 3
+   },
+   "priceNote": "Prix affiché avec chaque date sur le site",
+   "gf": "na",
+   "gfLabel": "",
+   "booking": "Réservation obligatoire (site).",
+   "tags": [
+    "Bijoux",
+    "Argent",
+    "Vu sur Insta",
+    "Repéré par influenceurs",
+    "Perle de quartier"
+   ],
+   "url": "https://www.seelyedesigns.com/",
+   "rating": "5,0/5 sur Google (5 avis), relevé le 24 déc. 2026",
+   "verification": "Vérifié le 24 déc. 2026 sur Google Maps et le site officiel : ouvert, note, horaires (jours de fête repris d'un jour voisin) ; trajet à pied contrôlé contre les zones à éviter",
+   "sources": [
+    "https://www.google.com/maps/search/?api=1&query=Seelye%20Designs%2061%20Greenpoint%20Ave%20%23504%2C%20Greenpoint%2C%20Brooklyn%2C%20NY",
+    "https://www.seelyedesigns.com/"
+   ],
+   "trip": "Métro G jusqu'à Greenpoint Av, puis 5 min à pied",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "mapsQuery": "Seelye Designs (sculpter sa bague, Greenpoint), 61 Greenpoint Ave #504, Greenpoint, Brooklyn, NY",
+   "cuisine": null,
+   "placeType": "Atelier & cours",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.73003,
+     "lng": -73.95844
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "2": [
+     [
+      660,
+      1080
+     ]
+    ],
+    "3": [
+     [
+      660,
+      1080
+     ]
+    ],
+    "4": [
+     [
+      660,
+      1080
+     ]
+    ],
+    "5": [
+     [
+      660,
+      1080
+     ]
+    ],
+    "6": [
+     [
+      660,
+      1020
+     ]
+    ]
+   },
+   "desc": "On sculpte sa propre bague dans la cire dans un beau studio de bijoutières, avant qu'elle soit fondue en métal."
+  },
+  {
+   "id": "r1413",
+   "name": "Textile Arts Center (batik, teinture et tissage, Gowanus)",
+   "category": "Cours & Ateliers",
+   "zone": "Brooklyn",
+   "address": "505 Carroll St, Gowanus, Brooklyn, NY",
+   "hours": "Lun-jeu, sam et dim 11h-17h, fermé ven (Google Maps, horaires habituels relevés le 24 déc. 2026)",
+   "about": "Cours de textile et de teinture.",
+   "price": "$$$",
+   "priceFlags": {
+    "free": false,
+    "min": 3,
+    "max": 3
+   },
+   "priceNote": "Prix affiché pour chaque cours sur le site",
+   "gf": "na",
+   "gfLabel": "",
+   "booking": "Réservation obligatoire (site). Fermé jusqu'au 3 janvier 2027.",
+   "tags": [
+    "Textile",
+    "Teinture",
+    "Batik",
+    "Perle de quartier"
+   ],
+   "url": "https://textileartscenter.com/",
+   "rating": "4,5/5 sur Google (33 avis), relevé le 24 déc. 2026",
+   "verification": "Vérifié le 24 déc. 2026 sur Google Maps et le site officiel : ouvert, note, horaires (jours de fête repris d'un jour voisin) ; trajet à pied contrôlé contre les zones à éviter",
+   "sources": [
+    "https://www.google.com/maps/search/?api=1&query=Textile%20Arts%20Center%20505%20Carroll%20St%2C%20Gowanus%2C%20Brooklyn%2C%20NY",
+    "https://textileartscenter.com/"
+   ],
+   "trip": "Métro R jusqu'à Union St, puis 3 min à pied",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "mapsQuery": "Textile Arts Center (batik, teinture et tissage, Gowanus), 505 Carroll St, Gowanus, Brooklyn, NY",
+   "cuisine": null,
+   "placeType": "Atelier & cours",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.67682,
+     "lng": -73.98528
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      660,
+      1020
+     ]
+    ],
+    "1": [
+     [
+      660,
+      1020
+     ]
+    ],
+    "2": [
+     [
+      660,
+      1020
+     ]
+    ],
+    "3": [
+     [
+      660,
+      1020
+     ]
+    ],
+    "5": [
+     [
+      660,
+      1020
+     ]
+    ],
+    "6": [
+     [
+      660,
+      1020
+     ]
+    ]
+   },
+   "desc": "Vrais cours de textile, sur un jour ou plusieurs semaines : batik, teinture naturelle, vannerie, tissage."
+  },
+  {
+   "id": "r1414",
+   "name": "Pioneer Works (art, sciences et jardin dans une usine de briques, Red Hook)",
+   "category": "Musées & Art",
+   "zone": "Brooklyn",
+   "address": "159 Pioneer St, Red Hook, Brooklyn, NY",
+   "hours": "Mer-dim 12h-18h, fermé lun et mar (Google Maps, horaires habituels relevés le 24 déc. 2026)",
+   "about": "Expositions, concerts et jardin.",
+   "price": "🆓 / $$",
+   "priceFlags": {
+    "free": true,
+    "min": 0,
+    "max": 2
+   },
+   "priceNote": "Expositions gratuites ; concerts et certaines rencontres payants",
+   "gf": "na",
+   "gfLabel": "",
+   "booking": "Expositions sans réservation ; concerts et rencontres sur le site.",
+   "tags": [
+    "Exposition",
+    "Concert",
+    "Jardin",
+    "Perle de quartier"
+   ],
+   "url": "https://pioneerworks.org/",
+   "rating": "4,7/5 sur Google (373 avis), relevé le 24 déc. 2026",
+   "verification": "Vérifié le 24 déc. 2026 sur Google Maps et le site officiel : ouvert, note, horaires (jours de fête repris d'un jour voisin) ; trajet à pied contrôlé contre les zones à éviter",
+   "sources": [
+    "https://www.google.com/maps/search/?api=1&query=Pioneer%20Works%20159%20Pioneer%20St%2C%20Red%20Hook%2C%20Brooklyn%2C%20NY",
+    "https://pioneerworks.org/"
+   ],
+   "trip": "Bus B61 jusqu'à King St, ou ferry NYC South Brooklyn jusqu'à Red Hook/Atlantic Basin",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "mapsQuery": "Pioneer Works (art, sciences et jardin dans une usine de briques, Red Hook), 159 Pioneer St, Red Hook, Brooklyn, NY",
+   "cuisine": null,
+   "placeType": "Musée & galerie",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.67925,
+     "lng": -74.01215
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "2": [
+     [
+      720,
+      1080
+     ]
+    ],
+    "3": [
+     [
+      720,
+      1080
+     ]
+    ],
+    "4": [
+     [
+      720,
+      1080
+     ]
+    ],
+    "5": [
+     [
+      720,
+      1080
+     ]
+    ],
+    "6": [
+     [
+      720,
+      1080
+     ]
+    ]
+   },
+   "desc": "Ancienne usine de briques avec un beau jardin : expositions, concerts et rencontres entre artistes et scientifiques."
+  },
+  {
+   "id": "r1415",
+   "name": "Jalopy Theatre (folk, blues et cours de mandoline, Columbia Street)",
+   "category": "Danse & Musique",
+   "zone": "Brooklyn",
+   "address": "315 Columbia St, Columbia Street Waterfront, Brooklyn, NY",
+   "hours": "Selon les concerts et les cours, surtout en soirée (site, relevé le 24 déc. 2026)",
+   "about": "Concerts et cours de folk.",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "Mandoline débutant : 300 $ les 8 séances (mercredi 19h, dès le 13 janvier 2027) ; prix des concerts sur le site",
+   "gf": "na",
+   "gfLabel": "",
+   "booking": "Réservation sur le site pour les concerts et les cours.",
+   "tags": [
+    "Folk",
+    "Mandoline",
+    "Concert",
+    "Vu sur Insta",
+    "Perle de quartier"
+   ],
+   "url": "https://jalopytheatre.org/",
+   "rating": "4,8/5 sur Google (101 avis), relevé le 24 déc. 2026",
+   "verification": "Vérifié le 24 déc. 2026 sur Google Maps et le site officiel : ouvert, note, horaires (jours de fête repris d'un jour voisin) ; trajet à pied contrôlé contre les zones à éviter",
+   "sources": [
+    "https://www.google.com/maps/search/?api=1&query=Jalopy%20Theatre%20315%20Columbia%20St%2C%20Columbia%20Street%20Waterfront%2C%20Brooklyn%2C%20NY",
+    "https://jalopytheatre.org/"
+   ],
+   "trip": "Métro F ou G jusqu'à Carroll St, puis 10 min à pied",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "mapsQuery": "Jalopy Theatre (folk, blues et cours de mandoline, Columbia Street), 315 Columbia St, Columbia Street Waterfront, Brooklyn, NY",
+   "cuisine": null,
+   "placeType": "Danse & musique live",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.68132,
+     "lng": -74.00423
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "Petite salle de folk et de blues qui est aussi une école : concerts, scène ouverte et cours de mandoline pour débutants."
+  },
+  {
+   "id": "r1416",
+   "name": "Union Hall (bar-bibliothèque, bocce et humour, Park Slope)",
+   "category": "Danse & Musique",
+   "zone": "Brooklyn",
+   "address": "702 Union St, Park Slope, Brooklyn, NY",
+   "hours": "Lun-jeu 16h-2h, ven 18h-2h, sam 13h-4h, dim 13h-2h (Google Maps, horaires habituels relevés le 24 déc. 2026)",
+   "about": "Canapés, livres, bocce et spectacles au sous-sol.",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 2,
+    "max": 2
+   },
+   "priceNote": "Bar en entrée libre ; spectacles du sous-sol sur billet",
+   "gf": "na",
+   "gfLabel": "",
+   "booking": "Bar sans réservation ; billets des spectacles sur le site.",
+   "tags": [
+    "Bocce",
+    "Humour",
+    "Concert",
+    "Perle de quartier"
+   ],
+   "url": "https://www.unionhallny.com/",
+   "rating": "4,5/5 sur Google (1689 avis), relevé le 24 déc. 2026",
+   "verification": "Vérifié le 24 déc. 2026 sur Google Maps et le site officiel : ouvert, note, horaires (jours de fête repris d'un jour voisin) ; trajet à pied contrôlé contre les zones à éviter",
+   "sources": [
+    "https://www.google.com/maps/search/?api=1&query=Union%20Hall%20702%20Union%20St%2C%20Park%20Slope%2C%20Brooklyn%2C%20NY",
+    "https://www.unionhallny.com/"
+   ],
+   "trip": "Métro R jusqu'à Union St, puis 4 min à pied",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "mapsQuery": "Union Hall (bar-bibliothèque, bocce et humour, Park Slope), 702 Union St, Park Slope, Brooklyn, NY",
+   "cuisine": null,
+   "placeType": "Bar musical",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.67607,
+     "lng": -73.98008
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      960,
+      1560
+     ]
+    ],
+    "1": [
+     [
+      960,
+      1560
+     ]
+    ],
+    "2": [
+     [
+      960,
+      1560
+     ]
+    ],
+    "3": [
+     [
+      960,
+      1560
+     ]
+    ],
+    "4": [
+     [
+      1080,
+      1560
+     ]
+    ],
+    "5": [
+     [
+      780,
+      1680
+     ]
+    ],
+    "6": [
+     [
+      780,
+      1560
+     ]
+    ]
+   },
+   "desc": "Bar aux allures de bibliothèque avec canapés, terrains de bocce et humour ou concerts au sous-sol.",
+   "services": [
+    "Bar"
+   ]
+  },
+  {
+   "id": "r1417",
+   "name": "Mil Mundos Books (librairie bilingue et cours de langues, Bushwick)",
+   "category": "Librairies, Papeterie & Cadeaux",
+   "zone": "Brooklyn",
+   "address": "323 Linden St, Bushwick, Brooklyn, NY",
+   "hours": "Tous les jours 12h-19h (Google Maps, horaires habituels relevés le 24 déc. 2026)",
+   "about": "Livres bilingues, cours de langues et rencontres.",
+   "price": "$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "priceNote": "Entrée libre ; cours d'espagnol vu à 250 $ les 6 séances",
+   "gf": "na",
+   "gfLabel": "",
+   "booking": "Entrée libre ; cours et rencontres sur le site.",
+   "tags": [
+    "Espagnol",
+    "Rencontres",
+    "Bilingue",
+    "Perle de quartier"
+   ],
+   "url": "https://www.milmundosbooks.com/",
+   "rating": "5,0/5 sur Google (90 avis), relevé le 24 déc. 2026",
+   "verification": "Vérifié le 24 déc. 2026 sur Google Maps et le site officiel : ouvert, note, horaires (jours de fête repris d'un jour voisin) ; trajet à pied contrôlé contre les zones à éviter",
+   "sources": [
+    "https://www.google.com/maps/search/?api=1&query=Mil%20Mundos%20Books%20323%20Linden%20St%2C%20Bushwick%2C%20Brooklyn%2C%20NY",
+    "https://www.milmundosbooks.com/"
+   ],
+   "trip": "Métro L ou M jusqu'à Myrtle-Wyckoff Avs, puis 3 min à pied",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "mapsQuery": "Mil Mundos Books (librairie bilingue et cours de langues, Bushwick), 323 Linden St, Bushwick, Brooklyn, NY",
+   "cuisine": null,
+   "placeType": "Librairie",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.6987,
+     "lng": -73.91439
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      720,
+      1140
+     ]
+    ],
+    "1": [
+     [
+      720,
+      1140
+     ]
+    ],
+    "2": [
+     [
+      720,
+      1140
+     ]
+    ],
+    "3": [
+     [
+      720,
+      1140
+     ]
+    ],
+    "4": [
+     [
+      720,
+      1140
+     ]
+    ],
+    "5": [
+     [
+      720,
+      1140
+     ]
+    ],
+    "6": [
+     [
+      720,
+      1140
+     ]
+    ]
+   },
+   "desc": "Librairie en espagnol et en anglais, avec rencontres et cours de langues : on y échange facilement."
   }
  ]
 }

@@ -994,6 +994,8 @@ html.has-dialog{overflow:hidden}
 .stop__ico { flex: 0 0 28px; width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; background: #fff; border: 2px solid var(--ink); font-size: 15px; box-sizing: border-box; }
 .stop--pause .kicker { color: #B5175E; }
 .pause-tag { display: inline-block; margin-left: 6px; padding: 1px 8px; border-radius: 999px; background: #E3F4EC; color: #0B6E4F; font-size: .72rem; font-weight: 700; vertical-align: middle; }
+.pause-labels { display: flex; flex-wrap: wrap; gap: 4px; margin-bottom: 3px; }
+.pause-label { padding: 1px 8px; border-radius: 999px; background: #FFF1DC; color: #7A4300; font-size: .74rem; font-weight: 700; }
 .pause-tag--fav { background: #FFE1EC; color: #B5175E; }
 .walk-aud { display: grid; grid-template-columns: 1fr 1fr; gap: 0; margin: 10px 0 6px; border: 2px solid var(--ink); border-radius: 999px; overflow: hidden; background: #fff; }
 .walk-aud__btn { border: 0; background: #fff; padding: 10px 8px; font: 700 .9rem/1.2 var(--sans); color: var(--ink); min-height: 44px; }

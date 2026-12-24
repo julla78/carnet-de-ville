@@ -5,7 +5,7 @@
 import { BOROS, hoodsOf } from "./hoods.js";
 import { ref } from "./data.js";
 import { esc, bullets } from "./util.js";
-import { walkMap, PAUSE_ICON } from "./map.js";
+import { walkMap, PAUSE_ICON, pauseIcon } from "./map.js";
 import { isFav, isWish, isBad } from "./store.js";
 import { zoneAt } from "./zones.js";
 import { openPlan } from "./plan.js";
@@ -104,16 +104,15 @@ function directionsUrl(w) {
   return `https://www.google.com/maps/dir/?${q}`;
 }
 
-/* ---------- Pauses : une adresse par moment de la journée ----------
-   Choisies par tools/walks.py (tools/walks_pauses.json) : jamais deux fois la
-   même adresse, ni dans une balade ni d'une balade à l'autre. */
-const MOMENT = { matin: "Le matin, un café", midi: "À midi, déjeuner ou brunch", gouter: "L'après-midi, un goûter", soir: "Le soir, un verre ou un dîner" };
-const MOMENT_SHORT = { matin: "café", midi: "déjeuner", gouter: "goûter", soir: "verre du soir" };
+/* ---------- Pauses : ce qu'on peut y prendre ----------
+   Étiquettes non exclusives écrites par tools/walks.py (tools/walks_pauses.json) :
+   jamais deux fois la même adresse, ni dans une balade ni d'une balade à l'autre. */
+const LABELS = ["café", "brunch", "déjeuner", "goûter", "verre"];
 const GF_TAG = { "100": "100 % sans gluten", options: "options sans gluten" };
 
 /** « · pauses : café, déjeuner, goûter » sur la carte de la balade. */
 function pauseSummary(w) {
-  const m = [...new Set((w.pauses || []).map((p) => MOMENT_SHORT[p.moment]).filter(Boolean))];
+  const m = LABELS.filter((l) => (w.pauses || []).some((p) => (p.labels || []).includes(l)));
   return m.length ? ` · pauses : ${m.join(", ")}` : "";
 }
 
@@ -125,9 +124,9 @@ function pauseItem(p) {
   const line = [p.address, p.rating, p.detour ? `à ${p.detour} min du tracé` : ""].filter(Boolean).join(" · ");
   return `
           <li class="stop stop--pause">
-            <span class="stop__ico" aria-hidden="true">${PAUSE_ICON[p.moment] || "☕"}</span>
+            <span class="stop__ico" aria-hidden="true">${pauseIcon(p)}</span>
             <span class="stop__body">
-              <span class="kicker">${esc(MOMENT[p.moment] || "Pause")}</span>
+              <span class="pause-labels">${(p.labels || []).map((l) => `<span class="pause-label">${PAUSE_ICON[l]} ${esc(l)}</span>`).join("")}</span>
               <span>${name}${tags}</span>
               ${line ? `<span class="stop__note">${esc(line)}</span>` : ""}
               ${p.note ? `<span class="stop__note">${esc(p.note)}</span>` : ""}
@@ -149,7 +148,7 @@ export function openWalk(id, openPlace) {
       ${w.safety ? `<p class="walk-safety walk-safety--${esc(w.safety.level)}"><b>${w.safety.level === "jour" ? "De jour" : "Le soir"}</b> ${esc(w.safety.text)}</p>` : ""}
       ${walkZoneNote(w)}
       <div class="minimap walkmap" id="walkmap" role="img" aria-label="Carte du parcours : tracé conseillé, ${w.stops.length} étapes numérotées et ${(w.pauses || []).length} pauses"></div>
-      <p class="walk-key"><span><i></i>tracé conseillé</span>${w.approach ? `<span><i class="metro"></i>depuis le métro ${esc(w.approach.station)}</span>` : ""}<span>☕ 🍽 🍰 🍷 pauses selon l'heure</span></p>
+      <p class="walk-key"><span><i></i>tracé conseillé</span>${w.approach ? `<span><i class="metro"></i>depuis le métro ${esc(w.approach.station)}</span>` : ""}<span>☕ 🥞 🍽 🍰 🍷 pauses</span></p>
       <ol class="stops">
         ${(w.pauses || []).filter((p) => !p.after).map(pauseItem).join("")}
         ${w.stops.map((s, i) => `
