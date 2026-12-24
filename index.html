@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>I ♥ NY</title>
+  <meta name="description" content="Guide éditorial et pratique de New York : adresses, balades, théâtre et carnet personnel hors ligne.">
+  <meta name="theme-color" content="#FFF7F3">
+  <meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
+  <meta name="googlebot" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <!-- Politique de sécurité : seuls les scripts du site s'exécutent ; images de carte Esri / OSM France seulement. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://server.arcgisonline.com https://*.tile.openstreetmap.fr; font-src 'self' data:; connect-src 'self'; manifest-src 'self'; worker-src 'self'; media-src 'none'; frame-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+  <!-- iOS : mode application plein écran après « Sur l'écran d'accueil » -->
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="I ♥ NY">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/leaflet.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Aller au contenu</a>
+
+  <header class="masthead">
+    <p class="masthead__kicker">Uptown · Downtown · ailleurs</p>
+    <h1 class="masthead__title"><a class="masthead__home" href="#accueil" aria-label="I love NY, revenir à l'accueil">I <span class="heart" aria-hidden="true">♥</span> NY</a></h1>
+    <p class="masthead__subtitle">My Bucket List</p>
+  </header>
+
+  <!-- Chaque onglet est rendu dans <main> par js/app.js -->
+  <main id="main" tabindex="-1"></main>
+
+  <nav class="tabbar" aria-label="Navigation principale">
+    <button class="tabbar__item" data-tab="accueil" aria-current="page">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg>
+      <span>Accueil</span>
+    </button>
+    <button class="tabbar__item" data-tab="chercher">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+      <span>Chercher</span>
+    </button>
+    <button class="tabbar__item" data-tab="carte">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-6.1-6.5-11.2A6.5 6.5 0 0 1 12 3.3a6.5 6.5 0 0 1 6.5 6.5C18.5 14.9 12 21 12 21z"/><circle cx="12" cy="9.8" r="2.4"/></svg>
+      <span>Carte</span>
+    </button>
+    <button class="tabbar__item" data-tab="r-boussole">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></svg>
+      <span>Ma boussole</span>
+    </button>
+    <button class="tabbar__item" data-tab="carnet">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h11a1 1 0 0 1 1 1v17l-6-3-6 3V4a1 1 0 0 1 1-1z"/></svg>
+      <span>Mon Carnet</span>
+    </button>
+  </nav>
+
+  <!-- Feuille de détail d'une fiche et formulaire d'ajout/édition -->
+  <dialog id="sheet" class="sheet" aria-labelledby="sheet-title"></dialog>
+  <dialog id="form-dialog" class="sheet" aria-labelledby="form-title"></dialog>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <!-- Scripts classiques (pas de modules) : l'app marche aussi en double-cliquant sur index.html.
+       Sources lisibles dans js/*.js ; app.bundle.js est généré par tools/build.py. -->
+  <script src="data/places.js"></script>
+  <script src="data/quotes.js"></script>
+  <script src="data/moods.js"></script>
+  <script src="data/walks.js"></script>
+  <script src="data/events.js"></script>
+  <script src="data/rituals.js"></script>
+  <script src="data/english.js"></script>
+  <script src="data/visite.js"></script>
+  <script src="data/hoods.js"></script>
+  <script src="data/hoodshapes.js"></script>
+  <script src="js/app.bundle.js"></script>
+  <noscript>Cette application a besoin de JavaScript.</noscript>
+</body>
+</html>

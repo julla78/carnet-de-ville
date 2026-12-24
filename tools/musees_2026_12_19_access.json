@@ -1,0 +1,5 @@
+{
+ "_doc": "Accès conseillés des musées r1061-r1080 (contrôle du 19 déc. 2026, graphe piéton Overture + zones de js/zones.js). Seules les fiches dont une station proche impose de traverser une zone ont un encadré access.",
+ "r1076": {"access": "Arriver par le métro 1 à 157 St (sortie côté 157th St), puis 4 min à pied sur Broadway vers le sud : trajet sans zone à éviter ; Ne pas venir à pied depuis 145 St : Broadway autour de la 145th traverse un secteur à éviter le soir ; Musée ouvert de jour (12h-17h) : repartir avant la nuit, sinon taxi", "trip": "1 jusqu'à 157 St puis 4 min à pied"},
+ "r1080": {"access": "Arriver par le métro B ou D à 167 St (sur le Grand Concourse), puis 5 min à pied vers le sud sur le Grand Concourse : trajet sans zone à éviter ; Éviter la station 170 St et les rues à l'est du Grand Concourse autour de la 166th St, signalées le soir ; Venir de jour (musée ouvert jusqu'à 18h) ; en hiver, il fait nuit vers 16h30 : repartir tôt ou en taxi", "trip": "B ou D jusqu'à 167 St puis 5 min à pied"}
+}

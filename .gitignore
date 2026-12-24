@@ -1,0 +1,6 @@
+# Le classeur source contient des informations personnelles : ne jamais le publier.
+*.xlsx
+*.xls
+*.csv
+.DS_Store
+__pycache__/

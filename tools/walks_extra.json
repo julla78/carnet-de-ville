@@ -1,0 +1,515 @@
+{
+ "_source": "Sécurité : agressions (vols avec violence, agressions graves, viols) signalées à la NYPD de janvier à septembre 2026 à moins de 200 m de chaque étape (NYC Open Data 5uac-w243), relevé le 10 déc. 2026. Cafés : note Google relevée le 10 déc. 2026 (ou fiche du guide).",
+ "removed": [
+  "w02",
+  "w03",
+  "w04",
+  "w22"
+ ],
+ "safety": {
+  "w02": "jour",
+  "w03": "jour",
+  "w04": "jour",
+  "w11": "jour",
+  "w21": "jour",
+  "w22": "jour",
+  "w23": "jour",
+  "w24": "jour",
+  "w25": "jour",
+  "w52": "jour",
+  "w54": "jour",
+  "w56": "jour",
+  "w73": "jour",
+  "w05": "soir",
+  "w06": "soir",
+  "w09": "soir",
+  "w10": "soir",
+  "w12": "soir",
+  "w16": "soir",
+  "w41": "soir",
+  "w64": "soir",
+  "w66": "soir",
+  "w67": "soir",
+  "w78": "soir",
+  "w62": "soir",
+  "w85": "soir",
+  "w101": "soir",
+  "w105": "soir",
+  "w106": "soir",
+  "w108": "soir",
+  "w109": "jour",
+  "w01": "jour",
+  "w26": "jour",
+  "w14": "jour"
+ },
+ "safetyText": {
+  "jour": "Sûre de jour mais moins le soir : le quartier compte plus d'agressions signalées que la plupart des balades du guide. Le soir, reste sur les avenues animées et rentre en taxi ou en métro.",
+  "soir": "Très fréquenté de jour comme le soir. La nuit, reste sur les rues passantes et éclairées."
+ },
+ "safetyNote": {
+  "w11": "Sûre de jour mais moins le soir. Pour le jazz après la nuit tombée : reste sur Lenox Avenue et Frederick Douglass Boulevard, animés, et rentre en taxi.",
+  "w62": "Parc calme et fréquenté de jour. Après la nuit tombée, évite les allées boisées et sors par les grandes entrées.",
+  "w85": "Parc calme et fréquenté de jour. Après la nuit tombée, évite les allées boisées et sors par les grandes entrées.",
+  "w106": "Très fréquenté jusque tard dans la nuit. Garder son sac fermé devant soi, refuser les personnages costumés qui réclament de l'argent après une photo, et rentrer par les avenues éclairées.",
+  "w109": "Sûre de jour mais moins le soir : hors saison et après la fermeture des manèges, le boardwalk se vide. Y aller de jour et rentrer avant la nuit.",
+  "w01": "Ne pas venir à pied depuis 103 St (ligne 6) : le chemin coupe par Carver Houses, entre Madison et Park Ave (secteur à éviter le soir). Retour par le même chemin, ou en bus M1, M2, M3 ou M4 sur la 5e Avenue.",
+  "w26": "Parc calme de jour. Pour repartir des Cloîtres, revenir à 190 St (ligne A) par le parc ou prendre le bus M4 devant l'entrée ; ne pas descendre à pied vers Dyckman St (secteur à éviter le soir côté Inwood).",
+  "w52": "Sûre de jour. Suivre le tracé, qui reste au sud de Jefferson Avenue ; ne pas monter vers Herbert Von King Park ni remonter Marcus Garvey Blvd vers le nord (secteur à éviter le soir).",
+  "w14": "Rester sur Broadway, Columbus Ave et Riverside Drive ; le soir, éviter Amsterdam Ave entre la 84th et la 91st St (secteur à éviter)."
+ },
+ "cafes": {
+  "w01": {
+   "name": "The Townhouse Cafe",
+   "address": "1669 Lexington Ave",
+   "rating": "4,9/5 (209 avis Google)"
+  },
+  "w02": {
+   "place": "r104"
+  },
+  "w03": {
+   "place": "r329"
+  },
+  "w04": {
+   "name": "Cafe Bossa",
+   "address": "925 Marcy Ave",
+   "rating": "4,9/5 (207 avis Google)"
+  },
+  "w05": {
+   "place": "r330"
+  },
+  "w06": {
+   "place": "r330"
+  },
+  "w07": {
+   "name": "Butler",
+   "address": "40 Water St, Brooklyn",
+   "rating": "4,5/5 (1200 avis Google)"
+  },
+  "w08": {
+   "place": "r114"
+  },
+  "w09": {
+   "name": "BAZU! by Superwow Coffee",
+   "address": "41 Division St",
+   "rating": "4,8/5 (139 avis Google)"
+  },
+  "w10": {
+   "name": "Isla & Co - Lower East Side",
+   "address": "139 Orchard St",
+   "rating": "4,9/5 (955 avis Google)"
+  },
+  "w11": {
+   "place": "r037"
+  },
+  "w12": {
+   "place": "r330"
+  },
+  "w13": {
+   "name": "Poetica Coffee",
+   "address": "240 7th Ave",
+   "rating": "4,8/5 (348 avis Google)"
+  },
+  "w14": {
+   "place": "r026"
+  },
+  "w15": {
+   "place": "r026"
+  },
+  "w16": {
+   "place": "r118"
+  },
+  "w17": {
+   "place": "r330"
+  },
+  "w18": {
+   "name": "787 Coffee",
+   "address": "401 E 58th St",
+   "rating": "4,9/5 (3000 avis Google)"
+  },
+  "w19": {
+   "name": "787 Coffee",
+   "address": "93 Worth St",
+   "rating": "4,9/5 (4000 avis Google)"
+  },
+  "w20": {
+   "name": "Devoción",
+   "address": "25 E 20th St",
+   "rating": "4,5/5 (1100 avis Google)"
+  },
+  "w21": {
+   "place": "r954"
+  },
+  "w22": {
+   "place": "r037"
+  },
+  "w23": {
+   "place": "r329"
+  },
+  "w24": {
+   "name": "Red Kup",
+   "address": "701 St Nicholas Ave",
+   "rating": "4,8/5 (267 avis Google)"
+  },
+  "w25": {
+   "name": "Duaa's Cafe",
+   "address": "500 W 162nd St",
+   "rating": "4,8/5 (222 avis Google)"
+  },
+  "w26": {
+   "name": "Buunni Coffee",
+   "address": "213 Pinehurst Ave",
+   "rating": "4,7/5 (423 avis Google)"
+  },
+  "w27": {
+   "name": "Salumeria Rosi",
+   "address": "283 Amsterdam Ave (73rd St)"
+  },
+  "w28": {
+   "name": "Green Lane Coffee",
+   "address": "204 W 96th St",
+   "rating": "4,8/5 (121 avis Google)"
+  },
+  "w29": {
+   "name": "Green Lane Coffee",
+   "address": "1582 1st Ave",
+   "rating": "4,6/5 (194 avis Google)"
+  },
+  "w30": {
+   "name": "787 Coffee",
+   "address": "228 E 80th St",
+   "rating": "4,9/5 (4100 avis Google)"
+  },
+  "w31": {
+   "name": "787 Coffee",
+   "address": "401 E 58th St",
+   "rating": "4,9/5 (3000 avis Google)"
+  },
+  "w32": {
+   "name": "Gold Coffee",
+   "address": "491 3rd Ave",
+   "rating": "4,9/5 (2000 avis Google)"
+  },
+  "w33": {
+   "name": "Citizen of Chelsea",
+   "address": "401 W 25th St",
+   "rating": "4,7/5 (6000 avis Google)"
+  },
+  "w34": {
+   "place": "r330"
+  },
+  "w35": {
+   "place": "r040"
+  },
+  "w36": {
+   "place": "r118"
+  },
+  "w37": {
+   "place": "r118"
+  },
+  "w38": {
+   "place": "r028",
+   "name": "Senza Gluten Cafe & Bakery",
+   "address": "171 Sullivan St",
+   "rating": "4,6/5 (424 avis Google)"
+  },
+  "w39": {
+   "place": "r126"
+  },
+  "w40": {
+   "place": "r117",
+   "name": "Crepe Master & Align Coffee",
+   "address": "123 E 7th St",
+   "rating": "4,9/5 (827 avis Google)"
+  },
+  "w41": {
+   "name": "Embriago Coffee",
+   "address": "5 Rivington St",
+   "rating": "4,8/5 (478 avis Google)"
+  },
+  "w42": {
+   "place": "r1144"
+  },
+  "w43": {
+   "name": "Cafe Aviva",
+   "address": "559 Main St",
+   "rating": "4,8/5 (154 avis Google)"
+  },
+  "w44": {
+   "name": "Twist Coffee",
+   "address": "7824 13th Ave",
+   "rating": "4,6/5 (146 avis Google)"
+  },
+  "w45": {
+   "name": "Bolo Bolo Café & Bakery",
+   "address": "196 Court St",
+   "rating": "4,8/5 (376 avis Google)"
+  },
+  "w46": {
+   "name": "Still Life",
+   "address": "573 Sackett St",
+   "rating": "4,8/5 (162 avis Google)"
+  },
+  "w47": {
+   "name": "Nako",
+   "address": "18 Columbia Pl",
+   "rating": "4,7/5 (229 avis Google)"
+  },
+  "w48": {
+   "name": "Moka & Co",
+   "address": "725 Fulton St",
+   "rating": "4,7/5 (1600 avis Google)"
+  },
+  "w49": {
+   "name": "Bad Therapy",
+   "address": "1008 Cortelyou Rd",
+   "rating": "4,7/5 (266 avis Google)"
+  },
+  "w50": {
+   "name": "Coffee Break Cafe",
+   "address": "11 Winthrop St",
+   "rating": "4,9/5 (112 avis Google)"
+  },
+  "w51": {
+   "name": "Pueblo Querido Coffee Roasters",
+   "address": "195 Greenpoint Ave",
+   "rating": "4,8/5 (317 avis Google)"
+  },
+  "w52": {
+   "name": "Cafe Bossa",
+   "address": "925 Marcy Ave",
+   "rating": "4,9/5 (207 avis Google)"
+  },
+  "w53": {
+   "name": "The Black Flamingo",
+   "address": "281 Van Brunt St",
+   "rating": "4,6/5 (286 avis Google)"
+  },
+  "w54": {
+   "name": "Santuario Café",
+   "address": "81-17 37th Ave",
+   "rating": "4,7/5 (89 avis Google)"
+  },
+  "w55": {
+   "name": "Forest Cafe",
+   "address": "68-04 Burns St, Forest Hills",
+   "rating": "4,7/5 (539 avis Google)"
+  },
+  "w56": {
+   "name": "Topos Bookstore Cafe",
+   "address": "788 Woodward Ave, Ridgewood",
+   "rating": "4,6/5 (464 avis Google)",
+   "note": "Café-librairie de livres d'occasion."
+  },
+  "w57": {
+   "name": "Deploy Coffee",
+   "address": "47-40 Center Blvd, Long Island City",
+   "rating": "4,8/5 (177 avis Google)"
+  },
+  "w58": {
+   "name": "Mighty Oak Roasters",
+   "address": "28-01 24th Ave, Astoria",
+   "rating": "4,6/5 (454 avis Google)"
+  },
+  "w59": {
+   "name": "Melting Cups",
+   "address": "43-45 40th St, Sunnyside",
+   "rating": "4,8/5 (190 avis Google)"
+  },
+  "w60": {
+   "place": "r330"
+  },
+  "w61": {
+   "name": "The Hungarian Pastry Shop",
+   "address": "1030 Amsterdam Ave",
+   "rating": "4,6/5 (2600 avis Google)"
+  },
+  "w62": {
+   "place": "r108",
+   "name": "CUP @ The Africa Center",
+   "address": "1280 5th Ave (110th St)",
+   "rating": "4,5/5 (137 avis Google)"
+  },
+  "w63": {
+   "place": "r020"
+  },
+  "w64": {
+   "place": "r028",
+   "name": "Senza Gluten by Jemiko (café-restaurant)",
+   "address": "626 10th Ave",
+   "rating": "4,8/5 (940 avis Google)"
+  },
+  "w65": {
+   "place": "r330"
+  },
+  "w66": {
+   "place": "r028",
+   "name": "Senza Gluten Cafe & Bakery",
+   "address": "171 Sullivan St",
+   "rating": "4,6/5 (424 avis Google)"
+  },
+  "w67": {
+   "name": "Embriago Coffee",
+   "address": "5 Rivington St",
+   "rating": "4,8/5 (478 avis Google)"
+  },
+  "w68": {
+   "name": "Nako",
+   "address": "18 Columbia Pl",
+   "rating": "4,7/5 (229 avis Google)"
+  },
+  "w69": {
+   "name": "Bolo Bolo Café & Bakery",
+   "address": "196 Court St",
+   "rating": "4,8/5 (376 avis Google)"
+  },
+  "w70": {
+   "name": "Poetica Coffee",
+   "address": "240 7th Ave, Brooklyn",
+   "rating": "4,8/5 (348 avis Google)",
+   "note": "Sur la 7e Avenue, à 8 min au sud de Garfield Place."
+  },
+  "w71": {
+   "name": "Roots Cafe",
+   "address": "639 5th Ave, Brooklyn",
+   "rating": "4,7/5 (426 avis Google)",
+   "note": "À 10 min à pied au nord de la grande porte, sur la 5e Avenue."
+  },
+  "w72": {
+   "place": "r965"
+  },
+  "w73": {
+   "place": "r334"
+  },
+  "w74": {
+   "name": "Healing Bean Cafe",
+   "address": "7904 3rd Ave, Brooklyn",
+   "rating": "4,9/5 (746 avis Google)"
+  },
+  "w75": {
+   "name": "Cafe 9",
+   "address": "9-02 34th Ave, Astoria",
+   "rating": "4,8/5 (277 avis Google)",
+   "note": "Entre Socrates Sculpture Park et le musée Noguchi."
+  },
+  "w78": {
+   "place": "r874"
+  },
+  "w79": {
+   "name": "{petite} maman",
+   "address": "210 Murray St",
+   "rating": "4,8/5 (224 avis Google)"
+  },
+  "w80": {
+   "name": "Caffè De Martini",
+   "address": "609 Vanderbilt Ave, Brooklyn",
+   "rating": "4,8/5 (535 avis Google)"
+  },
+  "w81": {
+   "name": "Clipper Coffee",
+   "address": "274 City Island Ave, Bronx",
+   "rating": "4,8/5 (209 avis Google)"
+  },
+  "w82": {
+   "name": "Le Petit Paris",
+   "address": "81-45 Lefferts Blvd, Kew Gardens",
+   "rating": "4,7/5 (161 avis Google)",
+   "note": "Boulangerie-café française, sur le trajet."
+  },
+  "w83": {
+   "name": "Bean & Bean",
+   "address": "252-29 Northern Blvd, Little Neck",
+   "rating": "4,5/5 (1200 avis Google)",
+   "note": "À 10 min à l'est de l'église, sur Northern Boulevard."
+  },
+  "w84": {
+   "name": "Americano Cafe",
+   "address": "7 Navy Pier Ct, Staten Island",
+   "rating": "4,6/5 (390 avis Google)",
+   "note": "À deux pas du terminal du ferry."
+  },
+  "w85": {
+   "name": "Hibiscus Brew",
+   "address": "546 Flatbush Ave, Brooklyn",
+   "rating": "4,7/5 (467 avis Google)",
+   "note": "Près de l'entrée Lincoln Road, avant d'entrer dans le parc."
+  },
+  "w86": {
+   "name": "Makina Cafe",
+   "address": "Governors Island",
+   "rating": "4,6/5 (148 avis Google)",
+   "note": "Café éthiopien sur l'île ; horaires réduits hors saison : prévoir aussi un pique-nique."
+  },
+  "w87": {
+   "name": "The French Workshop",
+   "address": "38-39 Bell Blvd, Bayside",
+   "rating": "4,5/5 (2900 avis Google)",
+   "note": "Boulangerie-café, à la fin de la balade."
+  },
+  "w101": {
+   "name": "Pura Vida (Bryant Park)",
+   "address": "11 W 42nd St",
+   "rating": "4,5/5 (571 avis Google)"
+  },
+  "w102": {
+   "place": "r886"
+  },
+  "w103": {
+   "name": "La Colombe Coffee",
+   "address": "67 Wall St",
+   "rating": "4,5/5 (610 avis Google)"
+  },
+  "w104": {
+   "name": "Butler",
+   "address": "40 Water St, Dumbo",
+   "rating": "4,5/5 (1 200 avis Google)"
+  },
+  "w105": {
+   "name": "Paper Sons Cafe",
+   "address": "10 Mott St",
+   "rating": "4,7/5 (274 avis Google)"
+  },
+  "w106": {
+   "name": "Bird Branch Coffee Roasters",
+   "address": "359 W 45th St",
+   "rating": "4,6/5 (989 avis Google)"
+  },
+  "w107": {
+   "place": "r491"
+  },
+  "w108": {
+   "name": "Coppola Cafe",
+   "address": "171 W 4th St",
+   "rating": "4,7/5 (614 avis Google)",
+   "note": "À 5 min à l'ouest de Washington Square."
+  },
+  "w109": {
+   "name": "William's Candy Shop",
+   "address": "1318 Surf Ave, Coney Island"
+  }
+ },
+ "audience": {
+  "_note": "Deux familles (19 déc. 2026). « decouverte » = pour les invités qui découvrent New York (incontournables, décors de films célèbres) ; toutes les autres = « habitue », pour qui connaît déjà la ville (authentique, peu touristique).",
+  "decouverte": [
+   "w01",
+   "w06",
+   "w07",
+   "w11",
+   "w15",
+   "w16",
+   "w17",
+   "w18",
+   "w65",
+   "w84",
+   "w101",
+   "w102",
+   "w103",
+   "w104",
+   "w105",
+   "w106",
+   "w107",
+   "w108",
+   "w109",
+   "w110"
+  ]
+ }
+}

@@ -1,0 +1,1569 @@
+{
+ "_source": "Pauses des balades (19 déc. 2026) : une adresse par moment (matin, midi, goûter, soir), à moins de 300 m du tracé (400 m pour un cœur, un peu plus quand la note le dit), jamais deux fois la même adresse dans tout le guide, ni une adresse qui est déjà une étape. Ordre de priorité : cœurs, fiches du guide (vérifiées sur Google Maps), cafés relevés le 10 déc. 2026, puis adresses reconnues ajoutées le 19 déc. (présentes et ouvertes dans Overture Maps, version du 16 déc. 2026). Pas de pause du soir sur les balades « sûres de jour ». Contrôle des zones : épingle à plus de 50 m d'une zone et chemin depuis le tracé sans zone. after = numéro de l'étape après laquelle on passe devant (0 = avant la première).",
+ "pauses": {
+  "w01": [],
+  "w05": [
+   {
+    "moment": "matin",
+    "place": "r892",
+    "gf": "options",
+    "lat": 40.7303,
+    "lng": -74.004,
+    "after": 3
+   },
+   {
+    "moment": "midi",
+    "place": "r116",
+    "lat": 40.7854,
+    "lng": -73.9745,
+    "after": 3
+   },
+   {
+    "moment": "soir",
+    "place": "r1253",
+    "gf": "options",
+    "lat": 40.73153,
+    "lng": -74.00296,
+    "after": 3
+   }
+  ],
+  "w06": [
+   {
+    "moment": "matin",
+    "place": "r960",
+    "gf": "peu",
+    "lat": 40.72941,
+    "lng": -73.99871,
+    "after": 3,
+    "detour": 2
+   },
+   {
+    "moment": "midi",
+    "place": "r031",
+    "gf": "options",
+    "lat": 40.731,
+    "lng": -74.0021,
+    "after": 2
+   }
+  ],
+  "w07": [
+   {
+    "moment": "midi",
+    "name": "Juliana's",
+    "address": "19 Old Fulton St, Brooklyn",
+    "note": "La pizza au feu de charbon de Patsy Grimaldi, au pied du pont de Brooklyn.",
+    "lat": 40.70268,
+    "lng": -73.99349,
+    "after": 4
+   },
+   {
+    "moment": "gouter",
+    "place": "r1226",
+    "lat": 40.70337,
+    "lng": -73.99119,
+    "after": 5
+   }
+  ],
+  "w08": [
+   {
+    "moment": "matin",
+    "place": "r1315",
+    "lat": 40.67723,
+    "lng": -73.986,
+    "after": 1
+   },
+   {
+    "moment": "midi",
+    "place": "r1314",
+    "lat": 40.67684,
+    "lng": -73.98628,
+    "after": 1
+   }
+  ],
+  "w09": [
+   {
+    "moment": "matin",
+    "name": "BAZU! by Superwow Coffee",
+    "address": "41 Division St",
+    "rating": "4,8/5 (139 avis Google)",
+    "lat": 40.71402,
+    "lng": -73.99549,
+    "after": 3,
+    "detour": 3
+   },
+   {
+    "moment": "midi",
+    "place": "r347",
+    "gf": "peu",
+    "lat": 40.71741,
+    "lng": -73.99209,
+    "after": 4,
+    "detour": 3
+   }
+  ],
+  "w10": [
+   {
+    "moment": "matin",
+    "name": "Isla & Co - Lower East Side",
+    "address": "139 Orchard St",
+    "rating": "4,9/5 (955 avis Google)",
+    "lat": 40.72001,
+    "lng": -73.98951,
+    "after": 1
+   },
+   {
+    "moment": "midi",
+    "place": "r875",
+    "gf": "peu",
+    "lat": 40.7222,
+    "lng": -73.9893,
+    "after": 1
+   },
+   {
+    "moment": "soir",
+    "place": "r891",
+    "gf": "options",
+    "lat": 40.7236,
+    "lng": -73.9881,
+    "after": 1,
+    "detour": 2
+   }
+  ],
+  "w11": [
+   {
+    "moment": "midi",
+    "place": "r994",
+    "lat": 40.80562,
+    "lng": -73.94697,
+    "after": 3
+   }
+  ],
+  "w12": [
+   {
+    "moment": "matin",
+    "place": "r330",
+    "gf": "options",
+    "lat": 40.73395,
+    "lng": -74.00399,
+    "after": 5
+   },
+   {
+    "moment": "midi",
+    "place": "r119",
+    "gf": "100",
+    "lat": 40.73339,
+    "lng": -74.00562,
+    "after": 0,
+    "detour": 2,
+    "address": "119 Christopher St"
+   }
+  ],
+  "w13": [],
+  "w14": [
+   {
+    "moment": "matin",
+    "place": "r024",
+    "gf": "100",
+    "lat": 40.7903,
+    "lng": -73.9751,
+    "after": 4,
+    "detour": 2
+   }
+  ],
+  "w15": [
+   {
+    "moment": "midi",
+    "place": "r026",
+    "gf": "100",
+    "lat": 40.7766,
+    "lng": -73.9792,
+    "after": 1,
+    "detour": 4
+   }
+  ],
+  "w16": [
+   {
+    "moment": "midi",
+    "place": "r112",
+    "gf": "options",
+    "lat": 40.7245,
+    "lng": -73.9924,
+    "after": 3,
+    "address": "E Houston St et Bowery (camion)"
+   },
+   {
+    "moment": "soir",
+    "place": "r909",
+    "gf": "options",
+    "lat": 40.7263,
+    "lng": -73.9935,
+    "after": 1
+   }
+  ],
+  "w17": [
+   {
+    "moment": "midi",
+    "place": "r122",
+    "gf": "100",
+    "lat": 40.7347,
+    "lng": -74.0063,
+    "after": 2,
+    "detour": 2
+   },
+   {
+    "moment": "soir",
+    "place": "r1251",
+    "lat": 40.73837,
+    "lng": -74.00534,
+    "after": 3
+   }
+  ],
+  "w18": [
+   {
+    "moment": "gouter",
+    "place": "r862",
+    "gf": "peu",
+    "lat": 40.7647,
+    "lng": -73.9654,
+    "after": 1,
+    "detour": 5
+   }
+  ],
+  "w19": [
+   {
+    "moment": "midi",
+    "place": "r1203",
+    "lat": 40.71926,
+    "lng": -74.00661,
+    "after": 1
+   }
+  ],
+  "w20": [
+   {
+    "moment": "midi",
+    "place": "r1135",
+    "lat": 40.74114,
+    "lng": -73.99015,
+    "after": 4
+   },
+   {
+    "moment": "soir",
+    "place": "r991",
+    "gf": "peu",
+    "lat": 40.73462,
+    "lng": -73.98622,
+    "after": 1,
+    "detour": 3
+   }
+  ],
+  "w21": [
+   {
+    "moment": "matin",
+    "place": "r954",
+    "gf": "peu",
+    "lat": 40.80538,
+    "lng": -73.93922,
+    "after": 4,
+    "detour": 5
+   },
+   {
+    "moment": "midi",
+    "place": "r979",
+    "gf": "options",
+    "lat": 40.80556,
+    "lng": -73.94701,
+    "after": 2
+   },
+   {
+    "moment": "gouter",
+    "place": "r037",
+    "gf": "peu",
+    "lat": 40.8077,
+    "lng": -73.9439,
+    "after": 1,
+    "detour": 4
+   }
+  ],
+  "w23": [
+   {
+    "moment": "matin",
+    "place": "r329",
+    "gf": "peu",
+    "lat": 40.81942,
+    "lng": -73.94411,
+    "after": 4,
+    "detour": 2
+   },
+   {
+    "moment": "midi",
+    "place": "r349",
+    "gf": "options",
+    "lat": 40.81989,
+    "lng": -73.94611,
+    "after": 4,
+    "detour": 3
+   }
+  ],
+  "w24": [
+   {
+    "moment": "matin",
+    "name": "Red Kup",
+    "address": "701 St Nicholas Ave",
+    "rating": "4,8/5 (267 avis Google)",
+    "lat": 40.82434,
+    "lng": -73.94478,
+    "after": 4
+   }
+  ],
+  "w25": [
+   {
+    "moment": "matin",
+    "name": "Duaa's Cafe",
+    "address": "500 W 162nd St",
+    "rating": "4,8/5 (222 avis Google)",
+    "lat": 40.83643,
+    "lng": -73.94046,
+    "after": 1,
+    "detour": 4
+   }
+  ],
+  "w26": [
+   {
+    "moment": "matin",
+    "name": "Buunni Coffee",
+    "address": "213 Pinehurst Ave",
+    "rating": "4,7/5 (423 avis Google)",
+    "lat": 40.85519,
+    "lng": -73.93781,
+    "after": 0,
+    "detour": 5
+   },
+   {
+    "moment": "gouter",
+    "place": "r1219",
+    "gf": "options",
+    "lat": 40.85521,
+    "lng": -73.93776,
+    "after": 0,
+    "detour": 5
+   }
+  ],
+  "w27": [
+   {
+    "moment": "midi",
+    "name": "Salumeria Rosi",
+    "address": "283 Amsterdam Ave (73rd St)",
+    "note": "Petites assiettes italiennes et charcuteries, comptoir chaleureux.",
+    "lat": 40.77932,
+    "lng": -73.9809,
+    "after": 3,
+    "detour": 4
+   }
+  ],
+  "w28": [
+   {
+    "moment": "midi",
+    "place": "r910",
+    "gf": "options",
+    "lat": 40.8013,
+    "lng": -73.9663,
+    "after": 5,
+    "detour": 3
+   },
+   {
+    "moment": "soir",
+    "place": "r493",
+    "gf": "100",
+    "lat": 40.80081,
+    "lng": -73.96519,
+    "after": 5,
+    "detour": 5
+   }
+  ],
+  "w29": [
+   {
+    "moment": "matin",
+    "name": "Green Lane Coffee",
+    "address": "1582 1st Ave",
+    "rating": "4,6/5 (194 avis Google)",
+    "lat": 40.77437,
+    "lng": -73.95077,
+    "after": 5,
+    "detour": 7
+   }
+  ],
+  "w30": [],
+  "w31": [
+   {
+    "moment": "matin",
+    "place": "r957",
+    "gf": "peu",
+    "lat": 40.75591,
+    "lng": -73.9666,
+    "after": 3,
+    "detour": 3
+   },
+   {
+    "moment": "soir",
+    "place": "r494",
+    "gf": "options",
+    "lat": 40.75513,
+    "lng": -73.96869,
+    "after": 5,
+    "detour": 2
+   }
+  ],
+  "w32": [
+   {
+    "moment": "matin",
+    "name": "Gold Coffee",
+    "address": "491 3rd Ave",
+    "rating": "4,9/5 (2000 avis Google)",
+    "lat": 40.74505,
+    "lng": -73.97829,
+    "after": 2,
+    "detour": 4
+   },
+   {
+    "moment": "midi",
+    "place": "r138",
+    "gf": "100",
+    "lat": 40.751,
+    "lng": -73.9788,
+    "after": 4,
+    "detour": 5,
+    "address": "100 Park Ave (40th-41st St)"
+   }
+  ],
+  "w33": [
+   {
+    "moment": "matin",
+    "name": "Citizen of Chelsea",
+    "address": "401 W 25th St",
+    "rating": "4,7/5 (6000 avis Google)",
+    "lat": 40.74854,
+    "lng": -74.00055,
+    "after": 4,
+    "detour": 5
+   }
+  ],
+  "w34": [
+   {
+    "moment": "midi",
+    "place": "r144",
+    "gf": "options",
+    "lat": 40.73484,
+    "lng": -73.9998,
+    "after": 2
+   }
+  ],
+  "w35": [
+   {
+    "moment": "matin",
+    "place": "r040",
+    "gf": "options",
+    "lat": 40.7343,
+    "lng": -74.0083,
+    "after": 4,
+    "detour": 2
+   },
+   {
+    "moment": "midi",
+    "place": "r139",
+    "gf": "options",
+    "lat": 40.7345,
+    "lng": -74.0083,
+    "after": 4,
+    "detour": 2
+   }
+  ],
+  "w36": [
+   {
+    "moment": "midi",
+    "place": "r032",
+    "gf": "options",
+    "lat": 40.7229,
+    "lng": -73.996,
+    "after": 4,
+    "detour": 2
+   },
+   {
+    "moment": "gouter",
+    "place": "r881",
+    "gf": "peu",
+    "lat": 40.7215,
+    "lng": -73.9973,
+    "after": 4,
+    "detour": 2
+   }
+  ],
+  "w37": [
+   {
+    "moment": "midi",
+    "place": "r1140",
+    "lat": 40.72144,
+    "lng": -73.9957,
+    "after": 4
+   },
+   {
+    "moment": "soir",
+    "place": "r889",
+    "gf": "options",
+    "lat": 40.7203,
+    "lng": -73.9967,
+    "after": 4
+   }
+  ],
+  "w38": [
+   {
+    "moment": "midi",
+    "place": "r876",
+    "gf": "peu",
+    "lat": 40.7276,
+    "lng": -74.0027,
+    "after": 2
+   },
+   {
+    "moment": "gouter",
+    "place": "r028",
+    "gf": "100",
+    "lat": 40.728,
+    "lng": -74.001,
+    "after": 2,
+    "detour": 3,
+    "address": "171 Sullivan St"
+   }
+  ],
+  "w39": [
+   {
+    "moment": "matin",
+    "place": "r126",
+    "gf": "options",
+    "lat": 40.7294,
+    "lng": -73.9882,
+    "after": 1
+   },
+   {
+    "moment": "midi",
+    "place": "r869",
+    "gf": "peu",
+    "lat": 40.7323,
+    "lng": -73.9867,
+    "after": 2,
+    "detour": 4
+   },
+   {
+    "moment": "soir",
+    "name": "Veselka",
+    "address": "144 2nd Ave, East Village",
+    "note": "Le diner ukrainien de l'East Village depuis 1954 : pierogi et bortsch.",
+    "lat": 40.72901,
+    "lng": -73.98712,
+    "after": 3
+   }
+  ],
+  "w40": [
+   {
+    "moment": "matin",
+    "place": "r117",
+    "gf": "100",
+    "lat": 40.7264,
+    "lng": -73.9838,
+    "after": 2,
+    "detour": 5,
+    "address": "123 E 7th St"
+   },
+   {
+    "moment": "soir",
+    "place": "r110",
+    "gf": "100",
+    "lat": 40.7238,
+    "lng": -73.983,
+    "after": 2
+   }
+  ],
+  "w41": [
+   {
+    "moment": "midi",
+    "place": "r868",
+    "gf": "peu",
+    "lat": 40.7186,
+    "lng": -73.9926,
+    "after": 1
+   },
+   {
+    "moment": "gouter",
+    "place": "r882",
+    "gf": "peu",
+    "lat": 40.7191,
+    "lng": -73.9921,
+    "after": 1
+   },
+   {
+    "moment": "soir",
+    "place": "r1143",
+    "lat": 40.71974,
+    "lng": -73.98951,
+    "after": 3
+   }
+  ],
+  "w42": [
+   {
+    "moment": "midi",
+    "place": "r1144",
+    "gf": "options",
+    "lat": 40.70542,
+    "lng": -74.00874,
+    "after": 5,
+    "address": "85 Beaver St"
+   }
+  ],
+  "w43": [
+   {
+    "moment": "matin",
+    "name": "Cafe Aviva",
+    "address": "559 Main St",
+    "rating": "4,8/5 (154 avis Google)",
+    "lat": 40.76211,
+    "lng": -73.94989,
+    "after": 3
+   }
+  ],
+  "w44": [
+   {
+    "moment": "matin",
+    "name": "Twist Coffee",
+    "address": "7824 13th Ave",
+    "rating": "4,6/5 (146 avis Google)",
+    "lat": 40.61822,
+    "lng": -74.00998,
+    "after": 2,
+    "detour": 6
+   }
+  ],
+  "w45": [
+   {
+    "moment": "matin",
+    "place": "r993",
+    "gf": "peu",
+    "lat": 40.68414,
+    "lng": -73.9994,
+    "after": 2,
+    "detour": 2
+   },
+   {
+    "moment": "midi",
+    "name": "Ferdinando's Focacceria",
+    "address": "151 Union St, Carroll Gardens",
+    "note": "Trattoria sicilienne de 1904 : panelle, arancini, à midi en semaine.",
+    "lat": 40.68425,
+    "lng": -74.00184,
+    "after": 2,
+    "detour": 5
+   },
+   {
+    "moment": "gouter",
+    "name": "Court Pastry Shop",
+    "address": "298 Court St, Carroll Gardens",
+    "note": "Cannoli et sfogliatelle depuis 1948, la pâtisserie italienne du quartier.",
+    "lat": 40.68404,
+    "lng": -73.99521,
+    "after": 2
+   }
+  ],
+  "w46": [
+   {
+    "moment": "matin",
+    "name": "Still Life",
+    "address": "573 Sackett St",
+    "rating": "4,8/5 (162 avis Google)",
+    "lat": 40.67938,
+    "lng": -73.98538,
+    "after": 1,
+    "detour": 6
+   },
+   {
+    "moment": "midi",
+    "place": "r147",
+    "gf": "options",
+    "lat": 40.6796,
+    "lng": -73.9976,
+    "after": 4
+   }
+  ],
+  "w47": [
+   {
+    "moment": "midi",
+    "name": "Teresa's",
+    "address": "80 Montague St, Brooklyn Heights",
+    "note": "Diner polonais du quartier depuis 1985 : pierogi, blintzes, soupe du jour.",
+    "lat": 40.69518,
+    "lng": -73.99625,
+    "after": 3
+   }
+  ],
+  "w48": [
+   {
+    "moment": "matin",
+    "name": "Moka & Co",
+    "address": "725 Fulton St",
+    "rating": "4,7/5 (1600 avis Google)",
+    "lat": 40.6873,
+    "lng": -73.97631,
+    "after": 2,
+    "detour": 2
+   },
+   {
+    "moment": "midi",
+    "place": "r134",
+    "gf": "options",
+    "lat": 40.6897,
+    "lng": -73.9707,
+    "after": 4
+   },
+   {
+    "moment": "soir",
+    "place": "r990",
+    "gf": "peu",
+    "lat": 40.68978,
+    "lng": -73.96519,
+    "after": 5
+   }
+  ],
+  "w49": [
+   {
+    "moment": "midi",
+    "place": "r1248",
+    "lat": 40.64108,
+    "lng": -73.96408,
+    "after": 1
+   },
+   {
+    "moment": "soir",
+    "name": "The Farm on Adderley",
+    "address": "1108 Cortelyou Rd, Ditmas Park",
+    "note": "Le bistrot du quartier, produits de saison et jardin à l'arrière.",
+    "lat": 40.63953,
+    "lng": -73.96753,
+    "after": 0
+   }
+  ],
+  "w50": [
+   {
+    "moment": "matin",
+    "name": "Coffee Break Cafe",
+    "address": "11 Winthrop St",
+    "rating": "4,9/5 (112 avis Google)",
+    "lat": 40.6566,
+    "lng": -73.95969,
+    "after": 3,
+    "detour": 5
+   }
+  ],
+  "w51": [
+   {
+    "moment": "matin",
+    "name": "Pueblo Querido Coffee Roasters",
+    "address": "195 Greenpoint Ave",
+    "rating": "4,8/5 (317 avis Google)",
+    "lat": 40.73057,
+    "lng": -73.95178,
+    "after": 4,
+    "detour": 3
+   },
+   {
+    "moment": "midi",
+    "place": "r151",
+    "gf": "options",
+    "lat": 40.72897,
+    "lng": -73.95396,
+    "after": 4
+   },
+   {
+    "moment": "soir",
+    "place": "r135",
+    "gf": "options",
+    "lat": 40.7298,
+    "lng": -73.9555,
+    "after": 4
+   }
+  ],
+  "w52": [
+   {
+    "moment": "matin",
+    "name": "Cafe Bossa",
+    "address": "925 Marcy Ave",
+    "rating": "4,9/5 (207 avis Google)",
+    "lat": 40.68118,
+    "lng": -73.94625,
+    "after": 2,
+    "detour": 3
+   },
+   {
+    "moment": "midi",
+    "place": "r129",
+    "gf": "options",
+    "lat": 40.6837,
+    "lng": -73.9354,
+    "after": 3
+   }
+  ],
+  "w53": [
+   {
+    "moment": "matin",
+    "name": "The Black Flamingo",
+    "address": "281 Van Brunt St",
+    "rating": "4,6/5 (286 avis Google)",
+    "lat": 40.67912,
+    "lng": -74.01073,
+    "after": 1,
+    "detour": 2
+   },
+   {
+    "moment": "midi",
+    "place": "r1306",
+    "gf": "options",
+    "lat": 40.67492,
+    "lng": -74.01616,
+    "after": 2,
+    "detour": 5
+   },
+   {
+    "moment": "soir",
+    "place": "r1307",
+    "lat": 40.67661,
+    "lng": -74.01354,
+    "after": 0,
+    "detour": 3
+   }
+  ],
+  "w54": [
+   {
+    "moment": "matin",
+    "name": "Santuario Café",
+    "address": "81-17 37th Ave",
+    "rating": "4,7/5 (89 avis Google)",
+    "lat": 40.74965,
+    "lng": -73.88544,
+    "after": 1,
+    "detour": 4
+   },
+   {
+    "moment": "midi",
+    "place": "r124",
+    "gf": "options",
+    "lat": 40.7495,
+    "lng": -73.8883,
+    "after": 1
+   }
+  ],
+  "w55": [
+   {
+    "moment": "matin",
+    "name": "Forest Cafe",
+    "address": "68-04 Burns St, Forest Hills",
+    "rating": "4,7/5 (539 avis Google)",
+    "lat": 40.72125,
+    "lng": -73.85189,
+    "after": 3,
+    "detour": 6
+   }
+  ],
+  "w56": [
+   {
+    "moment": "matin",
+    "name": "Topos Bookstore Cafe",
+    "address": "788 Woodward Ave, Ridgewood",
+    "rating": "4,6/5 (464 avis Google)",
+    "note": "Café-librairie de livres d'occasion.",
+    "lat": 40.7034,
+    "lng": -73.9035,
+    "after": 4,
+    "detour": 7
+   }
+  ],
+  "w57": [
+   {
+    "moment": "matin",
+    "name": "Deploy Coffee",
+    "address": "47-40 Center Blvd, Long Island City",
+    "rating": "4,8/5 (177 avis Google)",
+    "lat": 40.74525,
+    "lng": -73.95796,
+    "after": 3
+   },
+   {
+    "moment": "midi",
+    "name": "Casa Enrique",
+    "address": "5-48 49th Ave, Long Island City",
+    "note": "Cuisine du Chiapas étoilée, salle simple ; brunch le week-end.",
+    "lat": 40.74345,
+    "lng": -73.95436,
+    "after": 2
+   },
+   {
+    "moment": "soir",
+    "place": "r1326",
+    "gf": "options",
+    "lat": 40.74341,
+    "lng": -73.95438,
+    "after": 2
+   }
+  ],
+  "w58": [
+   {
+    "moment": "matin",
+    "name": "Mighty Oak Roasters",
+    "address": "28-01 24th Ave, Astoria",
+    "rating": "4,6/5 (454 avis Google)",
+    "lat": 40.77355,
+    "lng": -73.91689,
+    "after": 1,
+    "detour": 5
+   },
+   {
+    "moment": "midi",
+    "name": "Taverna Kyclades",
+    "address": "36-01 Ditmars Blvd, Astoria",
+    "note": "La taverne grecque préférée d'Astoria : poissons grillés, file d'attente le week-end.",
+    "lat": 40.77439,
+    "lng": -73.90793,
+    "after": 1,
+    "detour": 6
+   },
+   {
+    "moment": "gouter",
+    "place": "r1323",
+    "lat": 40.77524,
+    "lng": -73.91155,
+    "after": 1
+   },
+   {
+    "moment": "soir",
+    "place": "r1321",
+    "gf": "options",
+    "lat": 40.77438,
+    "lng": -73.90795,
+    "after": 1,
+    "detour": 6
+   }
+  ],
+  "w59": [
+   {
+    "moment": "matin",
+    "name": "Melting Cups",
+    "address": "43-45 40th St, Sunnyside",
+    "rating": "4,8/5 (190 avis Google)",
+    "lat": 40.74427,
+    "lng": -73.92391,
+    "after": 4,
+    "detour": 8
+   }
+  ],
+  "w60": [
+   {
+    "moment": "midi",
+    "place": "r1137",
+    "gf": "options",
+    "lat": 40.73348,
+    "lng": -73.9999,
+    "after": 1
+   }
+  ],
+  "w61": [
+   {
+    "moment": "matin",
+    "name": "Absolute Bagels",
+    "address": "2788 Broadway (108th St)",
+    "note": "Les bagels chauds préférés de l'Upper West Side, file rapide.",
+    "lat": 40.80252,
+    "lng": -73.96749,
+    "after": 1,
+    "detour": 6
+   }
+  ],
+  "w62": [
+   {
+    "moment": "matin",
+    "place": "r108",
+    "gf": "peu",
+    "lat": 40.7969,
+    "lng": -73.949,
+    "after": 4,
+    "detour": 3
+   }
+  ],
+  "w63": [
+   {
+    "moment": "midi",
+    "place": "r019",
+    "gf": "options",
+    "lat": 40.78638,
+    "lng": -73.95056,
+    "after": 1,
+    "detour": 6
+   },
+   {
+    "moment": "soir",
+    "place": "r020",
+    "gf": "peu",
+    "lat": 40.78691,
+    "lng": -73.95214,
+    "after": 1,
+    "detour": 5
+   }
+  ],
+  "w64": [
+   {
+    "moment": "midi",
+    "place": "r888",
+    "gf": "options",
+    "lat": 40.7598,
+    "lng": -73.9877,
+    "after": 3
+   },
+   {
+    "moment": "soir",
+    "place": "r132",
+    "gf": "options",
+    "lat": 40.76,
+    "lng": -73.9912,
+    "after": 3
+   }
+  ],
+  "w65": [
+   {
+    "moment": "midi",
+    "place": "r145",
+    "gf": "peu",
+    "lat": 40.73844,
+    "lng": -73.9989,
+    "after": 4,
+    "detour": 5
+   }
+  ],
+  "w66": [
+   {
+    "moment": "matin",
+    "place": "r1252",
+    "gf": "options",
+    "lat": 40.73067,
+    "lng": -74.00005,
+    "after": 1,
+    "detour": 2
+   }
+  ],
+  "w67": [
+   {
+    "moment": "matin",
+    "name": "Embriago Coffee",
+    "address": "5 Rivington St",
+    "rating": "4,8/5 (478 avis Google)",
+    "lat": 40.7213,
+    "lng": -73.99295,
+    "after": 1
+   },
+   {
+    "moment": "midi",
+    "place": "r042",
+    "gf": "options",
+    "lat": 40.7193,
+    "lng": -73.9897,
+    "after": 3,
+    "address": "127 Orchard St"
+   },
+   {
+    "moment": "soir",
+    "place": "r340",
+    "lat": 40.72223,
+    "lng": -73.98743,
+    "after": 3
+   }
+  ],
+  "w68": [
+   {
+    "moment": "matin",
+    "name": "Nako",
+    "address": "18 Columbia Pl",
+    "rating": "4,7/5 (229 avis Google)",
+    "lat": 40.69317,
+    "lng": -73.9987,
+    "after": 3,
+    "detour": 2
+   }
+  ],
+  "w69": [
+   {
+    "moment": "matin",
+    "name": "Bolo Bolo Café & Bakery",
+    "address": "196 Court St",
+    "rating": "4,8/5 (376 avis Google)",
+    "lat": 40.6872,
+    "lng": -73.99367,
+    "after": 2
+   }
+  ],
+  "w70": [
+   {
+    "moment": "matin",
+    "name": "Poetica Coffee",
+    "address": "240 7th Ave, Brooklyn",
+    "rating": "4,8/5 (348 avis Google)",
+    "note": "Sur la 7e Avenue, à 8 min au sud de Garfield Place.",
+    "lat": 40.6697,
+    "lng": -73.9794,
+    "after": 1,
+    "detour": 6
+   }
+  ],
+  "w71": [
+   {
+    "moment": "matin",
+    "name": "Baked in Brooklyn",
+    "address": "755 5th Ave, Brooklyn",
+    "note": "Boulangerie de quartier juste en face de la grande porte du cimetière.",
+    "lat": 40.65884,
+    "lng": -73.99623,
+    "after": 3
+   },
+   {
+    "moment": "gouter",
+    "name": "Roots Cafe",
+    "address": "639 5th Ave, Brooklyn",
+    "rating": "4,7/5 (426 avis Google)",
+    "note": "À 10 min à pied au nord de la grande porte, sur la 5e Avenue.",
+    "lat": 40.66289,
+    "lng": -73.99172,
+    "after": 3,
+    "detour": 6
+   }
+  ],
+  "w72": [
+   {
+    "moment": "matin",
+    "place": "r965",
+    "gf": "options",
+    "lat": 40.71765,
+    "lng": -73.954,
+    "after": 4,
+    "detour": 4
+   },
+   {
+    "moment": "midi",
+    "place": "r1150",
+    "lat": 40.71233,
+    "lng": -73.96296,
+    "after": 2
+   },
+   {
+    "moment": "gouter",
+    "place": "r966",
+    "gf": "options",
+    "lat": 40.71624,
+    "lng": -73.96193,
+    "after": 2,
+    "detour": 2
+   }
+  ],
+  "w73": [
+   {
+    "moment": "matin",
+    "place": "r334",
+    "gf": "peu",
+    "lat": 40.70502,
+    "lng": -73.9246,
+    "after": 3,
+    "detour": 2
+   }
+  ],
+  "w74": [
+   {
+    "moment": "matin",
+    "name": "Healing Bean Cafe",
+    "address": "7904 3rd Ave, Brooklyn",
+    "rating": "4,9/5 (746 avis Google)",
+    "lat": 40.62841,
+    "lng": -74.02914,
+    "after": 4,
+    "detour": 7
+   }
+  ],
+  "w75": [
+   {
+    "moment": "matin",
+    "name": "Cafe 9",
+    "address": "9-02 34th Ave, Astoria",
+    "rating": "4,8/5 (277 avis Google)",
+    "note": "Entre Socrates Sculpture Park et le musée Noguchi.",
+    "lat": 40.76565,
+    "lng": -73.93895,
+    "after": 4,
+    "detour": 2
+   }
+  ],
+  "w76": [],
+  "w78": [
+   {
+    "moment": "midi",
+    "place": "r874",
+    "gf": "peu",
+    "lat": 40.7497,
+    "lng": -73.9868,
+    "after": 2,
+    "detour": 5
+   }
+  ],
+  "w79": [
+   {
+    "moment": "matin",
+    "name": "{petite} maman",
+    "address": "210 Murray St",
+    "rating": "4,8/5 (224 avis Google)",
+    "lat": 40.71527,
+    "lng": -74.01459,
+    "after": 2,
+    "detour": 2
+   }
+  ],
+  "w80": [
+   {
+    "moment": "matin",
+    "name": "Caffè De Martini",
+    "address": "609 Vanderbilt Ave, Brooklyn",
+    "rating": "4,8/5 (535 avis Google)",
+    "lat": 40.67908,
+    "lng": -73.9682,
+    "after": 3
+   },
+   {
+    "moment": "gouter",
+    "name": "Ample Hills Creamery",
+    "address": "623 Vanderbilt Ave, Prospect Heights",
+    "note": "Le glacier né à Prospect Heights, parfums maison.",
+    "lat": 40.67871,
+    "lng": -73.9682,
+    "after": 3
+   },
+   {
+    "moment": "soir",
+    "place": "r1237",
+    "lat": 40.67424,
+    "lng": -73.96324,
+    "after": 4,
+    "detour": 4
+   }
+  ],
+  "w81": [
+   {
+    "moment": "matin",
+    "name": "Clipper Coffee",
+    "address": "274 City Island Ave, Bronx",
+    "rating": "4,8/5 (209 avis Google)",
+    "lat": 40.84632,
+    "lng": -73.78604,
+    "after": 3
+   },
+   {
+    "moment": "soir",
+    "place": "r1351",
+    "lat": 40.84634,
+    "lng": -73.78634,
+    "after": 3
+   }
+  ],
+  "w82": [
+   {
+    "moment": "matin",
+    "name": "Le Petit Paris",
+    "address": "81-45 Lefferts Blvd, Kew Gardens",
+    "rating": "4,7/5 (161 avis Google)",
+    "note": "Boulangerie-café française, sur le trajet.",
+    "lat": 40.7095,
+    "lng": -73.831,
+    "after": 1
+   },
+   {
+    "moment": "soir",
+    "place": "r1341",
+    "gf": "options",
+    "lat": 40.70868,
+    "lng": -73.83119,
+    "after": 2
+   }
+  ],
+  "w83": [
+   {
+    "moment": "matin",
+    "name": "Bean & Bean",
+    "address": "252-29 Northern Blvd, Little Neck",
+    "rating": "4,5/5 (1200 avis Google)",
+    "note": "À 10 min à l'est de l'église, sur Northern Boulevard.",
+    "lat": 40.77061,
+    "lng": -73.73592,
+    "after": 3,
+    "detour": 13
+   }
+  ],
+  "w84": [
+   {
+    "moment": "soir",
+    "name": "Enoteca Maria",
+    "address": "27 Hyatt St, St. George",
+    "note": "Des grands-mères du monde entier y cuisinent à tour de rôle ; réserver, jours d'ouverture sur leur site.",
+    "lat": 40.6419,
+    "lng": -74.07725,
+    "after": 1
+   }
+  ],
+  "w85": [
+   {
+    "moment": "matin",
+    "place": "r972",
+    "gf": "options",
+    "lat": 40.6607,
+    "lng": -73.9612,
+    "after": 2,
+    "detour": 5
+   }
+  ],
+  "w86": [
+   {
+    "moment": "matin",
+    "name": "Makina Cafe",
+    "address": "Governors Island",
+    "rating": "4,6/5 (148 avis Google)",
+    "note": "Café éthiopien sur l'île ; horaires réduits hors saison : prévoir aussi un pique-nique.",
+    "lat": 40.69032,
+    "lng": -74.01904,
+    "after": 3,
+    "detour": 16
+   }
+  ],
+  "w87": [
+   {
+    "moment": "matin",
+    "name": "The French Workshop",
+    "address": "38-39 Bell Blvd, Bayside",
+    "rating": "4,5/5 (2900 avis Google)",
+    "note": "Boulangerie-café, à la fin de la balade.",
+    "lat": 40.76549,
+    "lng": -73.77178,
+    "after": 3
+   }
+  ],
+  "w101": [
+   {
+    "moment": "matin",
+    "place": "r958",
+    "gf": "peu",
+    "lat": 40.75713,
+    "lng": -73.97746,
+    "after": 4,
+    "detour": 2
+   },
+   {
+    "moment": "midi",
+    "place": "r1131",
+    "lat": 40.75036,
+    "lng": -73.97613,
+    "after": 3
+   },
+   {
+    "moment": "gouter",
+    "name": "Pura Vida (Bryant Park)",
+    "address": "11 W 42nd St",
+    "rating": "4,5/5 (571 avis Google)",
+    "lat": 40.75411,
+    "lng": -73.98156,
+    "after": 2
+   }
+  ],
+  "w102": [
+   {
+    "moment": "midi",
+    "place": "r886",
+    "gf": "options",
+    "lat": 40.7394,
+    "lng": -73.9927,
+    "after": 5,
+    "detour": 4
+   },
+   {
+    "moment": "soir",
+    "place": "r890",
+    "gf": "options",
+    "lat": 40.7401,
+    "lng": -73.9926,
+    "after": 5,
+    "detour": 4
+   }
+  ],
+  "w103": [
+   {
+    "moment": "matin",
+    "name": "La Colombe Coffee",
+    "address": "67 Wall St",
+    "rating": "4,5/5 (610 avis Google)",
+    "lat": 40.70577,
+    "lng": -74.0085,
+    "after": 3,
+    "detour": 4
+   }
+  ],
+  "w104": [
+   {
+    "moment": "matin",
+    "name": "Butler",
+    "address": "40 Water St, Dumbo",
+    "rating": "4,5/5 (1 200 avis Google)",
+    "lat": 40.70329,
+    "lng": -73.99236,
+    "after": 2
+   },
+   {
+    "moment": "midi",
+    "place": "r120",
+    "gf": "options",
+    "lat": 40.7093,
+    "lng": -74.0049,
+    "after": 1,
+    "detour": 4
+   },
+   {
+    "moment": "gouter",
+    "place": "r866",
+    "gf": "peu",
+    "lat": 40.7137,
+    "lng": -74.0081,
+    "after": 1,
+    "detour": 3
+   }
+  ],
+  "w105": [
+   {
+    "moment": "matin",
+    "name": "Paper Sons Cafe",
+    "address": "10 Mott St",
+    "rating": "4,7/5 (274 avis Google)",
+    "lat": 40.71406,
+    "lng": -73.99858,
+    "after": 2
+   },
+   {
+    "moment": "midi",
+    "place": "r873",
+    "gf": "peu",
+    "lat": 40.7191,
+    "lng": -73.997,
+    "after": 4
+   },
+   {
+    "moment": "gouter",
+    "place": "r885",
+    "gf": "options",
+    "lat": 40.7155,
+    "lng": -73.9978,
+    "after": 2
+   }
+  ],
+  "w106": [
+   {
+    "moment": "gouter",
+    "place": "r1260",
+    "lat": 40.76145,
+    "lng": -73.98452,
+    "after": 4
+   },
+   {
+    "moment": "soir",
+    "place": "r121",
+    "gf": "options",
+    "lat": 40.7627,
+    "lng": -73.9867,
+    "after": 3,
+    "detour": 2
+   }
+  ],
+  "w107": [
+   {
+    "moment": "matin",
+    "place": "r1139",
+    "gf": "options",
+    "lat": 40.75094,
+    "lng": -74.00247,
+    "after": 5
+   },
+   {
+    "moment": "midi",
+    "place": "r491",
+    "gf": "options",
+    "lat": 40.74813,
+    "lng": -74.0042,
+    "after": 4
+   }
+  ],
+  "w108": [
+   {
+    "moment": "matin",
+    "name": "Coppola Cafe",
+    "address": "171 W 4th St",
+    "rating": "4,7/5 (614 avis Google)",
+    "note": "À 5 min à l'ouest de Washington Square.",
+    "lat": 40.73229,
+    "lng": -74.00157,
+    "after": 1,
+    "detour": 6
+   },
+   {
+    "moment": "midi",
+    "place": "r1217",
+    "gf": "options",
+    "lat": 40.7298,
+    "lng": -73.99269,
+    "after": 5,
+    "detour": 3
+   }
+  ],
+  "w109": [
+   {
+    "moment": "matin",
+    "place": "r1309",
+    "lat": 40.57739,
+    "lng": -73.96446,
+    "after": 4
+   },
+   {
+    "moment": "midi",
+    "place": "r1308",
+    "lat": 40.57646,
+    "lng": -73.96612,
+    "after": 4
+   },
+   {
+    "moment": "gouter",
+    "name": "William's Candy Shop",
+    "address": "1318 Surf Ave, Coney Island",
+    "note": "Pommes d'amour et barbe à papa, la boutique de bonbons de Coney Island.",
+    "lat": 40.57536,
+    "lng": -73.98197,
+    "after": 1
+   }
+  ],
+  "w110": [],
+  "w88": [],
+  "w89": [
+   {
+    "moment": "matin",
+    "name": "Roast & Co",
+    "address": "82-60 Austin St, Kew Gardens",
+    "note": "Café de quartier près de la gare de Kew Gardens, pâtisseries et sandwichs.",
+    "lat": 40.70961,
+    "lng": -73.83038,
+    "after": 1,
+    "detour": 5
+   }
+  ],
+  "w90": [],
+  "w91": []
+ }
+}
