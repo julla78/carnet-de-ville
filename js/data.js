@@ -40,8 +40,8 @@ export const CATEGORIES = [
 export const SEASONS = ["Printemps", "Été", "Automne", "Hiver"];
 /** Ce que sert un lieu (un même lieu peut tout faire : brunch, café et resto). */
 export const SERVICES = ["Brunch", "Café", "Resto", "Bar"];
-/** À l'abri de la pluie ou non (champ « shelter » calculé par tools/practical.py). */
-/** Espace dehors vérifié (v2.84, tools/exterieur_2026_12_20.py). */
+/** À l'abri de la pluie ou non (champ « shelter » calculé par les outils). */
+/** Espace dehors vérifié (v2.84, les outils). */
 export const OUTDOOR = { terrasse: "☀ Terrasse", jardin: "🌿 Jardin", rooftop: "🏙 Rooftop", pleinair: "☀ En plein air" };
 export const SHELTER = { abri: "À l'abri", dehors: "En plein air", mixte: "Dedans et dehors" };
 export const GF = {

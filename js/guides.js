@@ -6,7 +6,7 @@
    glissant de boutons montre une sous-partie à la fois.
    - Tout le texte est fixe (aucune donnée extérieure injectée en HTML).
    - Sources : sites officiels ou académiques, cités sous chaque conseil.
-     Liens vérifiés le 19 déc. 2026 (voir tools/guides-sources.md).
+     Liens vérifiés le 19 déc. 2026.
    - Dormir (v2.70) n'écrit plus aucune heure : une horloge à une aiguille
      montre le moment de la journée. La saisie du lever et du coucher vit dans
      Ma boussole (carnet.reperes reste lu par la sauvegarde).
@@ -68,7 +68,7 @@ const intro = (t) => `<p class="gintro">${t}</p>`;
      donnée courte au recto, l'explication et la source (Auteur, année) au
      verso. 🔬 = établi ; 🧪 = piste à confirmer. Aucun conseil sans étude.
    - Ce qui apaise le stress (méditer, pensées) vit dans Ma boussole.
-   Liens vérifiés le 19 déc. 2026 (voir tools/guides-sources.md).
+   Liens vérifiés le 19 déc. 2026.
    ========================================================================== */
 const A = (url, label) => `<a href="${url}" target="_blank" rel="noopener noreferrer">${label}</a>`;
 const PM = (id) => `https://pubmed.ncbi.nlm.nih.gov/${id}/`;
@@ -341,7 +341,7 @@ const LIRE = [
    4. Ma boussole : météo du jour, tableau de rêves (WOOP), pages du matin et
    rendez-vous créatifs, puis s'affirmer, oser, se sentir bien
    Seulement des pratiques évaluées par des essais contrôlés ou des
-   méta-analyses (voir tools/guides-sources.md). Effets modestes : le dire.
+   méta-analyses. Effets modestes : le dire.
    ========================================================================== */
 const PUB = (url, label) => `<a href="${url}" target="_blank" rel="noopener noreferrer">${label}</a>`;
 const BOUSSOLE_TOP = [

@@ -1,6 +1,9 @@
-# Le classeur source contient des informations personnelles : ne jamais le publier.
+# Fichiers de travail
 *.xlsx
 *.xls
 *.csv
 .DS_Store
 __pycache__/
+
+# outils de préparation : hors du dépôt
+tools/

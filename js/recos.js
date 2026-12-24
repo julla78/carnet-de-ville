@@ -1,10 +1,9 @@
 /* Recos : les lieux et les rendez-vous
    recommandés, montrés à part (badge « ★ Reco » sur la fiche, choix « ★ Recos » en haut de Chercher et des rubriques). Ils remplacent les cœurs posés d'office : les cœurs
-   ne sont plus que ceux de l'utilisatrice. Sélection triée avec tools/recos_candidats.py ; la
+   ne sont plus que ceux posés à la main ; la sélection se
    modifier ici (ids rNNN des fiches, eNNN des événements). */
 import { carnet, save } from "./store.js";
 export const RECOS = new Set([
-  // Sélection du 19 déc. 2026 (questionnaire « Choisir les recos »), 111 recos, plus QC Spa (r044).
   "r044", // + Hudson Clearwater
   "r922", "r091", "r215", "r982", "r986", "r1003", "r924", "r987",
   "r975", "r203", "r206", "r325", "r321", "r324", "r504", "r514", "r481", "r323",
@@ -19,7 +18,7 @@ export const RECOS = new Set([
   "r498", "r488", "r480", "e036", "e303", "e012", "e027", "e028", "e040", "e023",
   "e202"
 ]);
-/* v2.87 : l'utilisatrice peut retirer une reco qu'elle ne veut plus,
+/* v2.87 : on peut retirer une reco,
    d'un geste sur la fiche ; c'est gardé dans son carnet (carnet.recosOff) et réversible. */
 export const isRecoOff = (id) => (carnet.recosOff || []).includes(id);
 /* v2.94 : un seul réglage dans Mon Carnet masque toutes les recos

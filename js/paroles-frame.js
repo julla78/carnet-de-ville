@@ -2,6 +2,7 @@
    Insère le module d'intégration officiel de Genius, puis transmet la hauteur
    du contenu à l'application pour que le cadre s'ajuste sans barre de défilement. */
 (function () {
+  if (self.origin !== "null") return; // hors du cadre isolé (page ouverte seule) : Genius n'est pas chargé
   var id = (new URLSearchParams(location.search).get("id") || "").replace(/\D/g, "");
   if (!id) { parent.postMessage({ paroles: "erreur" }, "*"); return; }
   // document.write pendant le chargement de la page : c'est ainsi que fonctionne le module Genius.

@@ -101,7 +101,7 @@ const HELP = `
       <p class="hint">Version installée : <span data-help="version">…</span></p>
       <div class="btn-row"><button class="btn btn--ghost btn--small" data-help="check">Vérifier maintenant</button></div>`)}
     ${q("🔒|Mes données partent-elles quelque part ?",
-      `<p>Non. Pas de compte, pas de publicité, aucune mesure d'audience. Le carnet et la position restent sur le téléphone. « Près de chez moi » compte depuis deux stations de métro ; si tu choisis « compter d'ici », le point est arrondi à 100 m environ, absent des sauvegardes et effaçable d'un geste. Seul le fond des cartes vient d'un autre site (Esri ou OpenStreetMap), et les paroles de Genius : ils reçoivent la demande d'image ou de page, jamais ton carnet.</p>`)}
+      `<p>Non. Pas de compte, pas de publicité, aucune mesure d'audience. Le carnet et la position restent sur le téléphone. « Près de chez moi » compte depuis deux stations de métro ; si tu choisis « compter d'ici », le point est arrondi à 100 m environ, absent des sauvegardes et effaçable d'un geste. Seul le fond des cartes vient d'un autre site (Esri ou OpenStreetMap), qui voit donc la partie de la carte affichée, même après « Me situer », et les paroles de Genius : ils reçoivent la demande d'image ou de page, jamais ton carnet.</p>`)}
     <button class="btn btn--ghost sheet__bottom-close" data-close>Fermer</button>
   </div>`;
 

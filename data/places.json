@@ -24,8 +24,7 @@
    "about": "Thaï contemporain soigné, idéal en semaine ou à emporter.",
    "tags": [
     "Semaine",
-    "Dîner",
-    "Dans le quartier"
+    "Dîner"
    ],
    "seasons": [],
    "url": "https://www.pluenyc.com",
@@ -148,8 +147,7 @@
    "tags": [
     "Brésil",
     "Entre amies",
-    "Week-end",
-    "Dans le quartier"
+    "Week-end"
    ],
    "seasons": [],
    "url": "https://bargoyana.com",
@@ -235,8 +233,7 @@
    "about": "Trattoria italienne du même couple que Bar Goyana. Service à table posé, parfait pour un dîner posé ou un moment convivial.",
    "tags": [
     "Dîner convivial",
-    "Cozy",
-    "Dans le quartier"
+    "Cozy"
    ],
    "seasons": [],
    "url": "https://girasoletrattoria.com",
@@ -284,8 +281,7 @@
    "about": "Pâtisserie 100 % sans fruits à coque (nut-free) : idéale pour un petit cadeau gourmand à partager en groupe.",
    "tags": [
     "Goûter",
-    "Cadeaux",
-    "Dans le quartier"
+    "Cadeaux"
    ],
    "seasons": [],
    "url": "https://bakedcravings.com",
@@ -369,8 +365,7 @@
    "about": "Cuisine thaïe maison, légère et parfumée, dans une petite salle sans chichis.",
    "tags": [
     "Semaine",
-    "À emporter",
-    "Dans le quartier"
+    "À emporter"
    ],
    "seasons": [],
    "url": "https://bangklyn.com",
@@ -652,8 +647,7 @@
    "about": "Café-boulangerie chaleureux tenu par un frère et une sœur, top pour lire ou travailler au calme.",
    "tags": [
     "Travailler",
-    "Café cozy",
-    "Dans le quartier"
+    "Café cozy"
    ],
    "seasons": [],
    "url": "https://www.pabadebakery.com",
@@ -1276,8 +1270,7 @@
    "about": "Taqueria familiale authentique et généreuse, au sud du quartier.",
    "tags": [
     "Semaine",
-    "Pas cher",
-    "Dans le quartier"
+    "Pas cher"
    ],
    "seasons": [],
    "url": "https://eltepeyactaqueria.com",
@@ -1463,7 +1456,6 @@
     "Gratuit",
     "Balade",
     "Lecture",
-    "Dans le quartier",
     "Incontournable"
    ],
    "seasons": [],
@@ -2770,7 +2762,6 @@
    "about": "Sur le Museum Mile, côté East Harlem. Art latino, caribéen et latino-américain vibrant. Le billet donne aussi accès au Museum of the City of New York voisin.",
    "tags": [
     "Musée",
-    "Dans le quartier",
     "Gratuit/PWYW",
     "Culture"
    ],
@@ -2847,7 +2838,6 @@
    "about": "Au coin de 103rd St et 5th Ave. Expositions passionnantes sur l'histoire de NY, la mode, le hip-hop et la vie urbaine. Nocturne gratuite le mercredi soir.",
    "tags": [
     "Musée",
-    "Dans le quartier",
     "Gratuit mercredi",
     "Amis en visite",
     "Incontournable"
@@ -3040,8 +3030,7 @@
    "about": "Sur le Museum Mile. Gratuit toute la journée du samedi ! Collections d'art et de culture sur 4 000 ans, excellent audioguide.",
    "tags": [
     "Musée",
-    "Gratuit samedi",
-    "Dans le quartier"
+    "Gratuit samedi"
    ],
    "seasons": [],
    "url": "https://thejewishmuseum.org/visit/",
@@ -3514,8 +3503,7 @@
    "tags": [
     "Friperie",
     "Vintage",
-    "Solidaire",
-    "Dans le quartier"
+    "Solidaire"
    ],
    "seasons": [],
    "url": "https://www.housingworks.org/locations/west-village-thrift-shop",
@@ -4377,8 +4365,7 @@
    "tags": [
     "Vélo",
     "Jogging",
-    "Gratuit",
-    "Dans le quartier"
+    "Gratuit"
    ],
    "seasons": [],
    "url": "https://www.nycgovparks.org",
@@ -4614,7 +4601,6 @@
     "Insolite",
     "Pas cher",
     "Vue panoramique",
-    "Dans le quartier",
     "Incontournable"
    ],
    "seasons": [],
@@ -4665,8 +4651,7 @@
    "tags": [
     "Insolite",
     "Pas cher",
-    "Bateau",
-    "Dans le quartier"
+    "Bateau"
    ],
    "seasons": [],
    "url": "https://www.ferry.nyc",
@@ -5080,7 +5065,6 @@
    "tags": [
     "Poterie",
     "Art",
-    "Dans le quartier",
     "Rencontres",
     "Peinture",
     "Débutante"
@@ -5540,8 +5524,7 @@
    "tags": [
     "Afrique",
     "Courses",
-    "Cuisiner",
-    "Dans le quartier"
+    "Cuisiner"
    ],
    "seasons": [],
    "url": "https://www.nycgo.com",
@@ -5637,8 +5620,7 @@
    "tags": [
     "Piscine",
     "Gratuit",
-    "Été",
-    "Dans le quartier"
+    "Été"
    ],
    "seasons": [
     "Été"
@@ -5658,7 +5640,7 @@
     }
    ],
    "walk103": null,
-   "desc": "Les piscines municipales extérieures sont gratuites en été. Thomas Jefferson Pool, à East Harlem, permet de nager en plein air près de chez soi ; Astoria Pool, dans le Queens, est l'une des plus grandes, avec vue sur les ponts. Venir avec un cadenas et vérifier le règlement (tenue, horaires) sur le site de NYC Parks.",
+   "desc": "Les piscines municipales extérieures sont gratuites en été. Thomas Jefferson Pool, à East Harlem, permet de nager en plein air ; Astoria Pool, dans le Queens, est l'une des plus grandes, avec vue sur les ponts. Venir avec un cadenas et vérifier le règlement (tenue, horaires) sur le site de NYC Parks.",
    "rating": "4,1/5 sur Google (235 avis), relevé le 10 déc. 2026",
    "crowd": "Le samedi de canicule, file avant l'ouverture (11h) : y aller en semaine ou après la pause de 15h-16h.",
    "trip": "≈ 18 min : ligne 6 jusqu'à 110th St, puis 11 min à pied",
@@ -5784,7 +5766,6 @@
    "tags": [
     "Librairie",
     "Enfants 4-8 ans",
-    "Dans le quartier",
     "Beauté"
    ],
    "seasons": [],
@@ -6009,8 +5990,7 @@
    "tags": [
     "Travailler",
     "Café cozy",
-    "Patio",
-    "Dans le quartier"
+    "Patio"
    ],
    "url": "",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
@@ -6308,8 +6288,7 @@
    "tags": [
     "Travailler",
     "Gratuit",
-    "Calme",
-    "Dans le quartier"
+    "Calme"
    ],
    "url": "https://www.nypl.org/locations/96th-street",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires | Complété le 13 déc. 2026 sans Google Maps (sites officiels, Time Out, presse locale)",
@@ -14949,7 +14928,6 @@
     "Piscine",
     "Pluie",
     "Seule",
-    "Dans le quartier",
     "Ligne 6"
    ],
    "seasons": [],
@@ -15227,7 +15205,7 @@
    ],
    "walk103": null,
    "shelter": "dehors",
-   "desc": "L'été, les tournois de Rucker Park attirent les meilleurs joueurs de rue de New York, et parfois des pros. On s'assoit dans les gradins, un DJ ou un commentateur au micro anime le match, et l'ambiance est celle d'une fête de quartier. Gratuit, à 15 minutes de chez soi en métro."
+   "desc": "L'été, les tournois de Rucker Park attirent les meilleurs joueurs de rue de New York, et parfois des pros. On s'assoit dans les gradins, un DJ ou un commentateur au micro anime le match, et l'ambiance est celle d'une fête de quartier. Gratuit, à 15 minutes de Harlem en métro."
   },
   {
    "id": "r424",
@@ -15554,8 +15532,7 @@
     "Cinéma",
     "Pluie",
     "Bon plan",
-    "Harlem",
-    "Dans le quartier"
+    "Harlem"
    ],
    "seasons": [],
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
@@ -15877,8 +15854,7 @@
    "about": "Le salon de manucure de quartier, à une minute de la station 103 St.",
    "tags": [
     "Beauté",
-    "Manucure",
-    "Dans le quartier"
+    "Manucure"
    ],
    "seasons": [],
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
@@ -21756,7 +21732,6 @@
     "Cours",
     "Poterie",
     "Débutante",
-    "Dans le quartier",
     "Entre amies"
    ],
    "rating": "5,0/5 sur Google (16 avis), relevé le 10 déc. 2026",
@@ -27421,8 +27396,7 @@
    "tags": [
     "Beauté",
     "Sourcils",
-    "Épilation",
-    "Dans le quartier"
+    "Épilation"
    ],
    "seasons": [],
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
@@ -27784,7 +27758,6 @@
    "tags": [
     "Massage",
     "Massage des pieds",
-    "Dans le quartier",
     "Bien-être"
    ],
    "seasons": [],
@@ -28813,7 +28786,7 @@
    ],
    "walk103": null,
    "shelter": "mixte",
-   "desc": "Deux grands musées gratuits se font face sur Chapel Street : la galerie d'art de Yale, le plus ancien musée universitaire du continent, et le centre d'art britannique dessiné par Louis Kahn. On complète par une promenade sur le campus. Le train part de 125th St, tout près de chez soi.",
+   "desc": "Deux grands musées gratuits se font face sur Chapel Street : la galerie d'art de Yale, le plus ancien musée universitaire du continent, et le centre d'art britannique dessiné par Louis Kahn. On complète par une promenade sur le campus. Le train part de 125th St.",
    "expos": [
     {
      "label": "Yale University Art Gallery",
@@ -28968,7 +28941,6 @@
    "booking": "Sans réservation.",
    "about": "Le glacier artisanal né à Harlem a une boutique sur Lexington, à une minute de 103 St : idéal pour une glace après le dîner.",
    "tags": [
-    "Dans le quartier",
     "Ligne 6",
     "Glaces",
     "Goûter",
@@ -30366,7 +30338,6 @@
    "booking": "Sans réservation en semaine ; réserver le week-end.",
    "about": "Petit bistrot cosy de quartier : coq au vin, ratatouille, crème brûlée et un verre de vin.",
    "tags": [
-    "Dans le quartier",
     "Ligne 6",
     "Cozy",
     "Bistrot",
@@ -30459,7 +30430,6 @@
     "Afrique de l'Ouest",
     "Côte d'Ivoire",
     "Dîner",
-    "Dans le quartier",
     "Cozy"
    ],
    "rating": "4,6/5 sur Google (247 avis), relevé le 19 déc. 2026",
@@ -30559,7 +30529,6 @@
     "Mexique",
     "Dîner",
     "Patio",
-    "Dans le quartier",
     "Entre amies",
     "Perle cachée"
    ],
@@ -30616,7 +30585,6 @@
    "tags": [
     "Porto Rico",
     "Musique",
-    "Dans le quartier",
     "Entre amies",
     "Week-end"
    ],
@@ -31706,7 +31674,6 @@
     "Cours",
     "Art",
     "Débutante",
-    "Dans le quartier",
     "Ligne 6"
    ],
    "rating": "Programme 92NY relevé le 13 déc. 2026",

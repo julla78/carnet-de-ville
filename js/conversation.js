@@ -2,7 +2,7 @@
    Rubrique-guide « L'art de la conversation » (famille Vivre ici).
    Les phrases à dire sont en anglais ; les explications en français.
    - Tout le texte est fixe (aucune donnée extérieure injectée en HTML).
-   - Études vérifiées le 19 déc. 2026 (voir tools/guides-sources.md).
+   - Études vérifiées le 19 déc. 2026.
    - MOMENT : la « carte du moment » (trois sujets dont New York parle).
      À RAFRAÎCHIR le 1er et le 15 de chaque mois (tâche de mise à jour) :
      changer `date` et les trois sujets, sans rien d'autre. Sujets légers

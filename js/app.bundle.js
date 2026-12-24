@@ -168,7 +168,7 @@
       places: {},
       // { [placeId]: { done, rating, note, photos: [photoId], edits: {} } }
       custom: [],
-      // adresses créées par l'utilisatrice
+      // adresses ajoutées à la main
       moods: null,
       // null = humeurs par défaut ; sinon copie modifiée
       myQuotes: [],
@@ -226,7 +226,7 @@
       };
     }
     out.custom = (Array.isArray(c.custom) ? c.custom : []).map((p) => sanitizePlace(obj(p))).filter((p) => SAFE_ID.test(p.id || "") && p.name);
-    out.moods = c.moods ?? null;
+    out.moods = Array.isArray(c.moods) ? c.moods : null;
     out.myQuotes = (Array.isArray(c.myQuotes) ? c.myQuotes : []).map(obj).filter((q2) => q2.text).map((q2) => ({ text: str(q2.text), author: str(q2.author, 300) }));
     out.friends = strList(c.friends);
     out.heartsOffered = strList(c.heartsOffered).filter((id) => SAFE_ID.test(id));
@@ -377,6 +377,7 @@
       else if (typeof v === "boolean") out[k] = v;
       else if (Array.isArray(v) && k !== "pins") out[k] = strList(v);
     }
+    for (const k of ["services", "tags", "seasons", "plan"]) if (k in out && !Array.isArray(out[k])) delete out[k];
     delete out.walk103;
     if (typeof p.walk103 === "number" && Number.isFinite(p.walk103)) out.walk103 = Math.round(p.walk103);
     if (Array.isArray(p.pins)) {
@@ -1065,7 +1066,6 @@
 
   // js/recos.js
   var RECOS = /* @__PURE__ */ new Set([
-    // Sélection du 19 déc. 2026 (questionnaire « Choisir les recos »), 111 recos, plus QC Spa (r044).
     "r044",
     // + Hudson Clearwater
     "r922",
@@ -2283,7 +2283,7 @@
       groups: PLACES,
       match: (p) => cat(p, "Cours & Ateliers") || type(p, "Corps & f\xE9minisme", "Histoire des femmes", "Course \xE0 pied")
     },
-    /* ---- J'ai de la visite : pour les amis de passage (tools/visite.json), 3 rubriques (v2.52) ----
+    /* ---- J'ai de la visite : pour les amis de passage, 3 rubriques (v2.52) ----
        Fusionnées : « Au fil des saisons » et « À conseiller aux amis » dans le programme,
        « Balades architecturales » dans les quartiers, les comédies musicales dans Spectacles,
        les marchés fermiers dans Vivre ici. Anciennes adresses : voir MERGED. */
@@ -17511,7 +17511,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
       <div class="btn-row"><button class="btn btn--ghost btn--small" data-help="check">V\xE9rifier maintenant</button></div>`)}
     ${q(
     "\u{1F512}|Mes donn\xE9es partent-elles quelque part ?",
-    `<p>Non. Pas de compte, pas de publicit\xE9, aucune mesure d'audience. Le carnet et la position restent sur le t\xE9l\xE9phone. \xAB Pr\xE8s de chez moi \xBB compte depuis deux stations de m\xE9tro ; si tu choisis \xAB compter d'ici \xBB, le point est arrondi \xE0 100 m environ, absent des sauvegardes et effa\xE7able d'un geste. Seul le fond des cartes vient d'un autre site (Esri ou OpenStreetMap), et les paroles de Genius : ils re\xE7oivent la demande d'image ou de page, jamais ton carnet.</p>`
+    `<p>Non. Pas de compte, pas de publicit\xE9, aucune mesure d'audience. Le carnet et la position restent sur le t\xE9l\xE9phone. \xAB Pr\xE8s de chez moi \xBB compte depuis deux stations de m\xE9tro ; si tu choisis \xAB compter d'ici \xBB, le point est arrondi \xE0 100 m environ, absent des sauvegardes et effa\xE7able d'un geste. Seul le fond des cartes vient d'un autre site (Esri ou OpenStreetMap), qui voit donc la partie de la carte affich\xE9e, m\xEAme apr\xE8s \xAB Me situer \xBB, et les paroles de Genius : ils re\xE7oivent la demande d'image ou de page, jamais ton carnet.</p>`
   )}
     <button class="btn btn--ghost sheet__bottom-close" data-close>Fermer</button>
   </div>`;

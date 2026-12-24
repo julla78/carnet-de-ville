@@ -2,7 +2,7 @@
    Cartes (Leaflet, intégré dans le bundle : aucune clé d'API).
    - miniMap : petite carte avec le pin dans la fiche détaillée ;
    - renderMapView : vue « Carte » des fiches filtrées.
-   Les coordonnées sont calculées à l'avance (tools/geo_enrich.py).
+   Les coordonnées sont calculées à l'avance.
    Seules les tuiles du fond de carte viennent d'un serveur tiers, sans clé
    et sans Referer requis (indispensable en file://) : Esri World Street Map,
    puis OpenStreetMap France en secours. Aucune donnée du carnet n'est envoyée.
@@ -175,7 +175,7 @@ let favM;
 
 let walkM;
 /** Carte d'une balade : étapes numérotées reliées par un tracé. */
-/** Décode un tracé au format « polyline » de Google (précision 1e-5), calculé par tools/walks.py. */
+/** Décode un tracé au format « polyline » de Google (précision 1e-5), calculé par les outils */
 export function decodePath(str) {
   const out = []; let i = 0, lat = 0, lng = 0;
   while (i < (str || "").length) {

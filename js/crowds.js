@@ -1,5 +1,5 @@
 /* Zones très fréquentées (foule, sans danger), en jaune sur les cartes.
-   Fichier généré par tools/crowds.py : modifier la liste là-bas. */
+   Fichier généré par les outils : modifier la liste là-bas. */
 export const CROWDS = [
   {"name":"Times Square","nameEn":"Times Square","when":"Tous les jours, surtout le soir et le week-end","whenEn":"Every day, busiest in the evening and at weekends","ring":[[40.75949,-73.98544],[40.75963,-73.9853],[40.75972,-73.98511],[40.75974,-73.98476],[40.75966,-73.98455],[40.75954,-73.9844],[40.75937,-73.98431],[40.7592,-73.98432],[40.75581,-73.98636],[40.75567,-73.9865],[40.75558,-73.98669],[40.75556,-73.98704],[40.75564,-73.98725],[40.75576,-73.9874],[40.75593,-73.98749],[40.7561,-73.98748]]},
   {"name":"Rockefeller Center, sapin et patinoire","nameEn":"Rockefeller Center tree and rink","when":"Bondé de fin novembre à début janvier","whenEn":"Packed from late November to early January","ring":[[40.75844,-73.97934],[40.75854,-73.9795],[40.75867,-73.97961],[40.75891,-73.97961],[40.75911,-73.97945],[40.75918,-73.97927],[40.7592,-73.97906],[40.75916,-73.97886],[40.75862,-73.97747],[40.75843,-73.97729],[40.75827,-73.97727],[40.75812,-73.97732],[40.75799,-73.97745],[40.75792,-73.97763],[40.7579,-73.97784],[40.75794,-73.97804]]},

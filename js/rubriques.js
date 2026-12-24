@@ -74,7 +74,7 @@ export const RUBRIQUES = [
     groups: ["placeType", "zone", "country", "status"], match: (p) => cat(p, "Beauté") },
   { id: "cours", fam: "soin", title: "Sport et activités",
     groups: PLACES, match: (p) => cat(p, "Cours & Ateliers") || type(p, "Corps & féminisme", "Histoire des femmes", "Course à pied") },
-  /* ---- J'ai de la visite : pour les amis de passage (tools/visite.json), 3 rubriques (v2.52) ----
+  /* ---- J'ai de la visite : pour les amis de passage, 3 rubriques (v2.52) ----
      Fusionnées : « Au fil des saisons » et « À conseiller aux amis » dans le programme,
      « Balades architecturales » dans les quartiers, les comédies musicales dans Spectacles,
      les marchés fermiers dans Vivre ici. Anciennes adresses : voir MERGED. */
