@@ -102,7 +102,7 @@ const kind = (p) => (p.services || []).some((s) => ["Brunch", "Café", "Resto", 
 /** Jusqu'à `max` fiches à moins de `limit` min à pied, en variant les genres (pas trois restos d'affilée). */
 export function around(p, max = 6, limit = 10) {
   if (!p.pins?.length || p.zone === "Hors de New York") return [];
-  const near = allPlaces().filter((q) => q.id !== p.id && q.pins?.length && !NOT_NEAR.has(q.placeType) && !(q.tags || []).includes("Pour les amis"))
+  const near = allPlaces().filter((q) => q.id !== p.id && !q.ended && q.pins?.length && !NOT_NEAR.has(q.placeType) && !(q.tags || []).includes("Pour les amis"))
     .map((q) => ({ q, m: Math.min(...q.pins.flatMap((a) => p.pins.map((b) => walkMin(a, b)))) }))
     .filter((x) => x.m <= limit).sort((a, b) => a.m - b.m);
   const out = [], seen = new Map();

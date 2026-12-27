@@ -580,6 +580,10 @@
   var current = (x, now) => !x.until || now <= x.until;
   function atDate(list2, now = nyDate()) {
     return list2.filter((p) => current(p, now) || peek(p.id)).map((p) => {
+      if (!current(p, now)) {
+        const ended = p.closed || "Termin\xE9";
+        return { ...p, ended, openHours: null, hours: ended };
+      }
       if (!p.later) return p;
       const { later, ...rest } = p;
       return later.filter((l) => now >= l.on).reduce((acc, l) => ({ ...acc, ...l.set }), rest);
@@ -1552,7 +1556,7 @@
   var kind = (p) => (p.services || []).some((s) => ["Brunch", "Caf\xE9", "Resto", "Bar"].includes(s)) || p.category === "Restaurants & Caf\xE9s" ? "manger" : p.category;
   function around(p, max = 6, limit = 10) {
     if (!p.pins?.length || p.zone === "Hors de New York") return [];
-    const near = allPlaces().filter((q2) => q2.id !== p.id && q2.pins?.length && !NOT_NEAR.has(q2.placeType) && !(q2.tags || []).includes("Pour les amis")).map((q2) => ({ q: q2, m: Math.min(...q2.pins.flatMap((a) => p.pins.map((b) => walkMin(a, b)))) })).filter((x) => x.m <= limit).sort((a, b) => a.m - b.m);
+    const near = allPlaces().filter((q2) => q2.id !== p.id && !q2.ended && q2.pins?.length && !NOT_NEAR.has(q2.placeType) && !(q2.tags || []).includes("Pour les amis")).map((q2) => ({ q: q2, m: Math.min(...q2.pins.flatMap((a) => p.pins.map((b) => walkMin(a, b)))) })).filter((x) => x.m <= limit).sort((a, b) => a.m - b.m);
     const out = [], seen = /* @__PURE__ */ new Map();
     for (const x of near) {
       const k = kind(x.q);
@@ -2479,7 +2483,7 @@
   }
   function weekPicks() {
     const s = currentSeason();
-    const base = allPlaces().filter((p) => !p.isMine && !SKIP.has(p.placeType) && !done(p) && !tagged(p, "Pour les amis") && !tagged(p, "Incontournable") && p.placeType !== "Com\xE9die musicale" && (!p.seasons?.length || p.seasons.includes(s)));
+    const base = allPlaces().filter((p) => !p.isMine && !p.ended && !SKIP.has(p.placeType) && !done(p) && !tagged(p, "Pour les amis") && !tagged(p, "Incontournable") && p.placeType !== "Com\xE9die musicale" && (!p.seasons?.length || p.seasons.includes(s)));
     const learn = base.filter((p) => p.category === "Cours & Ateliers");
     const seed = weekNumber() * 7 + weekShift;
     const groups = [
@@ -16445,6 +16449,7 @@
   var servicesLine = (p) => p.services?.length ? `<span class="badge badge--service">${esc(p.services.join(" \xB7 "))}</span>` : "";
   function badges(p, mine2, sheet5) {
     return [
+      p.ended ? `<span class="badge badge--confirm">${esc(p.ended)}</span>` : "",
       servicesLine(p),
       gfBadge2(p),
       p.outdoor ? `<span class="badge badge--outdoor">${esc(OUTDOOR[p.outdoor] || "\u2600 Dehors")}</span>` : "",

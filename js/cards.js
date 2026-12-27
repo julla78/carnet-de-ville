@@ -28,6 +28,7 @@ const servicesLine = (p) => (p.services?.length ? `<span class="badge badge--ser
 
 function badges(p, mine, sheet) {
   return [
+    p.ended ? `<span class="badge badge--confirm">${esc(p.ended)}</span>` : "",
     servicesLine(p),
     gfBadge(p),
     p.outdoor ? `<span class="badge badge--outdoor">${esc(OUTDOOR[p.outdoor] || "☀ Dehors")}</span>` : "",

@@ -13,11 +13,13 @@ function nyDate(d = new Date()) {
 }
 /* Dates qui se mettent à jour seules :
    - `until` : dernier jour utile ; ensuite la fiche (ou le conseil de saison) disparaît,
-     sauf si elle est dans le carnet ;
+     sauf si elle est dans le carnet : elle y reste alors, avec le badge `closed`
+     (« Fermé » pour un lieu, « Terminé » par défaut) ;
    - `later: [{ on, set }]` : à partir de `on`, les champs de `set` remplacent ceux de la fiche. */
 const current = (x, now) => !x.until || now <= x.until;
 export function atDate(list, now = nyDate()) {
   return list.filter((p) => current(p, now) || peek(p.id)).map((p) => {
+    if (!current(p, now)) { const ended = p.closed || "Terminé"; return { ...p, ended, openHours: null, hours: ended }; }
     if (!p.later) return p;
     const { later, ...rest } = p;
     return later.filter((l) => now >= l.on).reduce((acc, l) => ({ ...acc, ...l.set }), rest);
