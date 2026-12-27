@@ -17641,7 +17641,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
     `<ul><li>Un moment (Ce matin, Ce midi, Ce soir) se replie tout seul quand tout y est not\xE9 ; touche son titre pour le rouvrir.</li><li>Les heures reprennent celles de la veille : touche l'heure pour la garder telle quelle, \u2212 et + changent de 15 minutes.</li><li>Un oubli ? Touche le jour dans \xAB \u{1F4C8} Mes heures \xBB ou \xAB \u{1F5D3}\uFE0F Mon mois \xBB pour le compl\xE9ter apr\xE8s coup.</li></ul>`
   )}
     ${q("\u{1F504}|Avoir la derni\xE8re version ?", `
-      <p>Rien \xE0 faire : quand \xAB Nouvelle version pr\xEAte \xBB appara\xEEt, touche \xAB Afficher \xBB. Le carnet n'est jamais touch\xE9.</p>
+      <p>Rien \xE0 faire : quand \xAB Nouvelle version pr\xEAte \xBB appara\xEEt, touche le bouton. \xAB Plus tard \xBB (\xD7) ne change rien. Le carnet n'est jamais touch\xE9.</p>
       <p class="hint">Version install\xE9e : <span data-help="version">\u2026</span></p>
       <div class="btn-row"><button class="btn btn--ghost btn--small" data-help="check">V\xE9rifier maintenant</button></div>`)}
     ${q(
@@ -17710,19 +17710,20 @@ Ce qui n'y figure pas sera perdu.`)) return;
     b.onclick = openHelp;
     head.append(b);
   }
-  function swVersion() {
+  function askWorker(message, wait = 1500) {
     const sw = navigator.serviceWorker?.controller;
-    if (!sw) return Promise.resolve("");
+    if (!sw) return Promise.resolve(null);
     return new Promise((resolve) => {
       const ch = new MessageChannel();
-      const t = setTimeout(() => resolve(""), 1500);
+      const t = setTimeout(() => resolve(null), wait);
       ch.port1.onmessage = (e) => {
         clearTimeout(t);
-        resolve(typeof e.data === "string" ? e.data : "");
+        resolve(e.data);
       };
-      sw.postMessage("version", [ch.port2]);
+      sw.postMessage(message, [ch.port2]);
     });
   }
+  var swVersion = () => askWorker("version").then((v) => typeof v === "string" ? v : "");
   var registration = null;
   var lastCheck = Date.now();
   async function checkForUpdate(manual = false) {
@@ -17740,8 +17741,21 @@ Ce qui n'y figure pas sera perdu.`)) return;
       if (manual) toast("Pas de r\xE9seau : nouvel essai plus tard.");
     }
   }
+  var LATER_MS = 12 * 3600 * 1e3;
+  var laterUntil = 0;
+  var updateOffered = () => Boolean(document.querySelector(".update-banner"));
+  async function offerUpdate() {
+    if (updateOffered() || Date.now() < laterUntil) return;
+    const state2 = await askWorker("etat");
+    if (state2?.ready && state2.ready !== state2.shown && !updateOffered()) showUpdateBanner();
+  }
+  function needsBackup() {
+    if (!carnet.updatedAt) return false;
+    const last = lastBackup();
+    return !last || last < new Date(carnet.updatedAt);
+  }
   function showUpdateBanner() {
-    if (document.querySelector(".update-banner")) return;
+    document.querySelector('.tip[data-tip="backup"]')?.remove();
     const bar = document.createElement("div");
     bar.className = "update-banner";
     bar.setAttribute("role", "status");
@@ -17749,31 +17763,47 @@ Ce qui n'y figure pas sera perdu.`)) return;
     text.textContent = "Nouvelle version pr\xEAte.";
     const go2 = document.createElement("button");
     go2.className = "btn btn--primary btn--small";
-    go2.textContent = "Afficher";
-    go2.onclick = () => location.reload();
+    go2.textContent = needsBackup() ? "Sauvegarder et mettre \xE0 jour" : "Mettre \xE0 jour";
+    let busy = false;
+    go2.onclick = async () => {
+      if (busy) return;
+      busy = true;
+      if (needsBackup()) {
+        try {
+          await exportBackup();
+        } catch {
+        }
+        await new Promise((r) => setTimeout(r, 600));
+      }
+      if (await askWorker("mettre-a-jour", 5e3)) location.reload();
+      else {
+        busy = false;
+        toast("Pas cette fois : r\xE9essaie dans un instant.");
+      }
+    };
     const later = document.createElement("button");
     later.className = "update-banner__close";
     later.setAttribute("aria-label", "Plus tard");
     later.textContent = "\xD7";
-    later.onclick = () => bar.remove();
+    later.onclick = () => {
+      laterUntil = Date.now() + LATER_MS;
+      bar.remove();
+    };
     bar.append(text, go2, later);
     document.body.append(bar);
   }
   function setupUpdates() {
     if (!("serviceWorker" in navigator) || !location.protocol.startsWith("http")) return;
-    const hadController = Boolean(navigator.serviceWorker.controller);
     navigator.serviceWorker.register("service-worker.js", { updateViaCache: "none" }).then((reg) => {
       registration = reg;
     }).catch(() => {
     });
-    const openedAt = Date.now();
-    navigator.serviceWorker.addEventListener("controllerchange", () => {
-      if (!hadController) return;
-      if (Date.now() - openedAt < 15e3 || document.visibilityState === "hidden") location.reload();
-      else showUpdateBanner();
-    });
+    offerUpdate();
+    navigator.serviceWorker.addEventListener("controllerchange", offerUpdate);
     document.addEventListener("visibilitychange", () => {
-      if (document.visibilityState === "visible" && Date.now() - lastCheck > 60 * 1e3) checkForUpdate();
+      if (document.visibilityState !== "visible") return;
+      offerUpdate();
+      if (Date.now() - lastCheck > 60 * 1e3) checkForUpdate();
     });
   }
 
@@ -17823,7 +17853,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
   function whichTip() {
     const last = lastBackup();
     const hasData = Boolean(carnet.updatedAt);
-    if (hasData && (!last || Date.now() - last.getTime() > WEEK2) && !snoozed("backup")) return "backup";
+    if (hasData && (!last || Date.now() - last.getTime() > WEEK2) && !snoozed("backup") && !updateOffered()) return "backup";
     if (isIOS() && !isInstalled() && !snoozed("install")) return "install";
     return null;
   }
