@@ -1,6 +1,6 @@
 {
  "source": "xlsx",
- "count": 796,
+ "count": 797,
  "places": [
   {
    "id": "r001",
@@ -22492,7 +22492,7 @@
    "name": "The Pleasure Chest : ateliers gratuits d'éducation au plaisir (Upper East Side)",
    "category": "Cours & Ateliers",
    "zone": "East Harlem & UES (103 St)",
-   "address": "1150 2nd Ave (entre 60th et 61st St, entrée sur 2nd Ave), New York, NY 10065",
+   "address": "810 Lexington Ave (entre 62nd et 63rd St), New York, NY 10065",
    "price": "🆓",
    "priceFlags": {
     "free": true,
@@ -22501,7 +22501,7 @@
    },
    "priceNote": "Ateliers gratuits ; quelques soirées payantes (spectacle d'humour à partir de 10 $)",
    "format": "Ateliers d'environ 1 h 30 en soirée, animés par des sexologues et éducatrices, adultes uniquement, tous niveaux. Contenu franc et pratique (plaisir, corps, communication, nouvelles technologies), plus concret qu'intellectuel.",
-   "trip": "≈ 20 min : ligne 6 jusqu'à 59 St, puis 7 min à pied vers l'est",
+   "trip": "≈ 17 min : ligne 6 jusqu'à 59 St, puis 4 min à pied par Lexington Ave",
    "booking": "Inscription gratuite sur la page Eventbrite de The Pleasure Chest (programme publié quelques semaines à l'avance).",
    "hours": "Boutique ouverte tous les jours 12h-22h ; ateliers surtout le vendredi ou le samedi vers 19h",
    "about": "Boutique pionnière (depuis 1971) qui propose chaque semaine des ateliers gratuits d'éducation sexuelle.",
@@ -22513,8 +22513,8 @@
     "Confiance en soi",
     "Soirée"
    ],
-   "rating": "4,3/5 sur Bing (80 avis), relevé le 10 déc. 2026",
-   "verification": "Vérifié le 10 déc. 2026 sur Eventbrite (programme et gratuité des ateliers) et Yelp (adresse, horaires relevés via Bing)",
+   "rating": "3,9/5 sur Google (59 avis), relevé le 27 déc. 2026",
+   "verification": "Vérifié le 27 déc. 2026 sur le site officiel et Google Maps (adresse, horaires de la boutique) ; ateliers vérifiés le 10 déc. 2026 sur Eventbrite",
    "sources": [
     "https://www.eventbrite.com/o/the-pleasure-chest-65136776923"
    ],
@@ -22524,20 +22524,20 @@
    "gfNote": "Sans objet.",
    "seasons": [],
    "toConfirm": false,
-   "mapsQuery": "The Pleasure Chest : ateliers gratuits d'éducation au plaisir (Upper East Side), 1150 2nd Ave",
+   "mapsQuery": "The Pleasure Chest : ateliers gratuits d'éducation au plaisir (Upper East Side), 810 Lexington Ave",
    "auditNote": "",
    "cuisine": null,
    "placeType": "Corps & féminisme",
    "country": null,
    "pins": [
     {
-     "lat": 40.76144,
-     "lng": -73.96334
+     "lat": 40.76443,
+     "lng": -73.96684
     }
    ],
    "walk103": null,
    "shelter": "abri",
-   "desc": "Le programme « PleasurEd » invite des éducatrices reconnues à parler sans tabou du plaisir, de l'anatomie, du consentement, de la douleur ou des nouvelles technologies, dans une boutique claire et accueillante (pas une ambiance de sex-shop glauque). Thèmes récents : passer de la douleur au plaisir, l'art de l'oral, la tech intime. On peut écouter sans participer. Bien noté (4,3/5, 80 avis sur Bing)."
+   "desc": "Le programme « PleasurEd » invite des éducatrices reconnues à parler sans tabou du plaisir, de l'anatomie, du consentement, de la douleur ou des nouvelles technologies, dans une boutique claire et accueillante (pas une ambiance de sex-shop glauque). Thèmes récents : passer de la douleur au plaisir, l'art de l'oral, la tech intime. On peut écouter sans participer."
   },
   {
    "id": "r583",
@@ -25529,7 +25529,7 @@
     "max": 0
    },
    "priceNote": "",
-   "hours": "Dimanche 9h-15h",
+   "hours": "Fermé temporairement pour l'hiver ; en 2026 : dimanche 9h-15h, du 7 juin au 13 décembre (grownyc.org)",
    "booking": "Accès libre ; la plupart des producteurs acceptent la carte, certains seulement le liquide.",
    "crowd": "Venir à l'ouverture pour le meilleur choix ; les dernières heures, on trouve parfois des prix cassés.",
    "about": "Marché de producteurs GrowNYC. Saisonnier : du début juin à la mi-décembre (13 déc. en 2026). Le plus proche de 103 St.",
@@ -25570,14 +25570,6 @@
    ],
    "walk103": null,
    "shelter": "dehors",
-   "openHours": {
-    "6": [
-     [
-      540,
-      900
-     ]
-    ]
-   },
    "desc": "Fruits et légumes de saison, œufs, fromages, viandes, pains et fleurs des fermes de la région (New York, New Jersey, Pennsylvanie), vendus par ceux qui les produisent."
   },
   {
@@ -25652,7 +25644,7 @@
     "max": 0
    },
    "priceNote": "",
-   "hours": "Mardi 8h-16h",
+   "hours": "Fermé temporairement pour l'hiver ; en 2026 : mardi 8h-16h, du 2 juin au 15 décembre (grownyc.org)",
    "booking": "Accès libre ; la plupart des producteurs acceptent la carte, certains seulement le liquide.",
    "crowd": "Venir à l'ouverture pour le meilleur choix ; les dernières heures, on trouve parfois des prix cassés.",
    "about": "Marché de producteurs GrowNYC. Saisonnier : de juin à la mi-décembre (15 déc. en 2026).",
@@ -25691,14 +25683,6 @@
    ],
    "walk103": null,
    "shelter": "dehors",
-   "openHours": {
-    "1": [
-     [
-      480,
-      960
-     ]
-    ]
-   },
    "desc": "Fruits et légumes de saison, œufs, fromages, viandes, pains et fleurs des fermes de la région (New York, New Jersey, Pennsylvanie), vendus par ceux qui les produisent."
   },
   {
@@ -25888,7 +25872,7 @@
     "max": 0
    },
    "priceNote": "",
-   "hours": "Dimanche 9h30-16h",
+   "hours": "Fermé temporairement pour l'hiver ; en 2026 : dimanche 9h30-16h, du 10 mai au 13 décembre (grownyc.org)",
    "booking": "Accès libre ; la plupart des producteurs acceptent la carte, certains seulement le liquide.",
    "crowd": "Venir à l'ouverture pour le meilleur choix ; les dernières heures, on trouve parfois des prix cassés.",
    "about": "Marché de producteurs GrowNYC. Saisonnier : de mai à la mi-décembre (13 déc. en 2026).",
@@ -25927,14 +25911,6 @@
    ],
    "walk103": null,
    "shelter": "dehors",
-   "openHours": {
-    "6": [
-     [
-      570,
-      960
-     ]
-    ]
-   },
    "desc": "Fruits et légumes de saison, œufs, fromages, viandes, pains et fleurs des fermes de la région (New York, New Jersey, Pennsylvanie), vendus par ceux qui les produisent."
   },
   {
@@ -26470,7 +26446,7 @@
     "max": 0
    },
    "priceNote": "",
-   "hours": "Samedi 8h-14h",
+   "hours": "Fermé temporairement pour l'hiver ; en 2026 : samedi 8h-14h, du 2 mai au 19 décembre (grownyc.org)",
    "booking": "Accès libre ; la plupart des producteurs acceptent la carte, certains seulement le liquide.",
    "crowd": "Venir à l'ouverture pour le meilleur choix ; les dernières heures, on trouve parfois des prix cassés.",
    "about": "Marché de producteurs GrowNYC. Saisonnier : de mai au 19 décembre.",
@@ -26509,14 +26485,6 @@
    ],
    "walk103": null,
    "shelter": "dehors",
-   "openHours": {
-    "5": [
-     [
-      480,
-      840
-     ]
-    ]
-   },
    "desc": "Fruits et légumes de saison, œufs, fromages, viandes, pains et fleurs des fermes de la région (New York, New Jersey, Pennsylvanie), vendus par ceux qui les produisent."
   },
   {
@@ -26706,7 +26674,7 @@
     "max": 0
    },
    "priceNote": "",
-   "hours": "Samedi 8h-15h",
+   "hours": "Fermé temporairement pour l'hiver ; en 2026 : samedi 8h-15h, du 12 septembre au 19 décembre (grownyc.org)",
    "booking": "Accès libre ; la plupart des producteurs acceptent la carte, certains seulement le liquide.",
    "crowd": "Venir à l'ouverture pour le meilleur choix ; les dernières heures, on trouve parfois des prix cassés.",
    "about": "Marché de producteurs GrowNYC. Saisonnier : de mi-septembre au 19 décembre.",
@@ -26727,7 +26695,6 @@
    "gfLabel": "100 % GF",
    "gfNote": "Produits bruts de la ferme : fruits, légumes, œufs, fromages, viandes (pains et pâtisseries contiennent du gluten).",
    "seasons": [
-    "Printemps",
     "Été",
     "Automne"
    ],
@@ -26745,14 +26712,6 @@
    ],
    "walk103": null,
    "shelter": "dehors",
-   "openHours": {
-    "5": [
-     [
-      480,
-      900
-     ]
-    ]
-   },
    "desc": "Fruits et légumes de saison, œufs, fromages, viandes, pains et fleurs des fermes de la région (New York, New Jersey, Pennsylvanie), vendus par ceux qui les produisent."
   },
   {
@@ -26826,7 +26785,7 @@
     "max": 0
    },
    "priceNote": "",
-   "hours": "Mercredi (saison 2026 : du 12 août au 4 novembre)",
+   "hours": "Fermé temporairement pour l'hiver ; en 2026 : mercredi, du 12 août au 4 novembre (grownyc.org)",
    "booking": "Accès libre ; la plupart des producteurs acceptent la carte, certains seulement le liquide.",
    "crowd": "Venir à l'ouverture pour le meilleur choix ; les dernières heures, on trouve parfois des prix cassés.",
    "about": "Marché de producteurs GrowNYC. Saisonnier : d'août à début novembre.",
@@ -26847,7 +26806,6 @@
    "gfLabel": "100 % GF",
    "gfNote": "Produits bruts de la ferme : fruits, légumes, œufs, fromages, viandes (pains et pâtisseries contiennent du gluten).",
    "seasons": [
-    "Printemps",
     "Été",
     "Automne"
    ],
@@ -26880,7 +26838,7 @@
     "max": 0
    },
    "priceNote": "",
-   "hours": "Mardi (saison 2026 : du 5 mai au 24 novembre)",
+   "hours": "Fermé temporairement pour l'hiver ; en 2026 : mardi, du 5 mai au 24 novembre (grownyc.org)",
    "booking": "Accès libre ; la plupart des producteurs acceptent la carte, certains seulement le liquide.",
    "crowd": "Venir à l'ouverture pour le meilleur choix ; les dernières heures, on trouve parfois des prix cassés.",
    "about": "Marché de producteurs GrowNYC. Saisonnier : de mai à fin novembre.",
@@ -26934,7 +26892,7 @@
     "max": 0
    },
    "priceNote": "",
-   "hours": "Mardi (saison 2026 : du 5 mai au 24 novembre)",
+   "hours": "Fermé temporairement pour l'hiver ; en 2026 : mardi, du 5 mai au 24 novembre (grownyc.org)",
    "booking": "Accès libre ; la plupart des producteurs acceptent la carte, certains seulement le liquide.",
    "crowd": "Venir à l'ouverture pour le meilleur choix ; les dernières heures, on trouve parfois des prix cassés.",
    "about": "Marché de producteurs GrowNYC. Saisonnier : de mai à fin novembre.",
@@ -26988,7 +26946,7 @@
     "max": 0
    },
    "priceNote": "",
-   "hours": "Dimanche (saison 2026 : du 14 juin au 22 novembre)",
+   "hours": "Fermé temporairement pour l'hiver ; en 2026 : dimanche, du 14 juin au 22 novembre (grownyc.org)",
    "booking": "Accès libre ; la plupart des producteurs acceptent la carte, certains seulement le liquide.",
    "crowd": "Venir à l'ouverture pour le meilleur choix ; les dernières heures, on trouve parfois des prix cassés.",
    "about": "Marché de producteurs GrowNYC. Saisonnier : de mi-juin à fin novembre.",
@@ -39694,7 +39652,7 @@
    "gfLabel": "Sans objet",
    "gfNote": "Sans objet.",
    "booking": "Sans rendez-vous.",
-   "hours": "Mer 8h-15h, fermé lun, mar et jeu-dim (Google Maps, relevé le 19 déc. 2026)",
+   "hours": "Fermé temporairement pour l'hiver ; en 2026 : mercredi 8h-15h, du 17 juin au 25 novembre (grownyc.org)",
    "about": "Marché de producteurs GrowNYC du mercredi, toute l'année.",
    "tags": [
     "Quotidien"
@@ -39702,7 +39660,11 @@
    "url": "https://www.grownyc.org/greenmarket/manhattan/mount-sinai",
    "rating": "5,0/5 sur Google (2 avis), relevé le 19 déc. 2026",
    "category": "Courses & Monde",
-   "seasons": [],
+   "seasons": [
+    "Printemps",
+    "Été",
+    "Automne"
+   ],
    "verification": "Vérifié le 19 déc. 2026 sur Google Maps et Bing : ouvert, horaires de la semaine ; à 15 min au plus à pied de 103 St",
    "toConfirm": false,
    "priceNote": "",
@@ -39729,14 +39691,6 @@
    ],
    "walk103": 8,
    "shelter": "dehors",
-   "openHours": {
-    "2": [
-     [
-      480,
-      900
-     ]
-    ]
-   },
    "desc": "Marché de producteurs GrowNYC du mercredi, toute l'année : fruits et légumes de saison, pain, œufs, fromages des fermes de la région."
   },
   {
@@ -42604,6 +42558,8 @@
    "outdoor": "terrasse",
    "outdoorSource": "sujet d'avis Google « outdoor seating » (14 avis positifs) (relevé le 20 déc. 2026)",
    "mapsQuery": "Tsion Cafe (éthiopien et israélien, Sugar Hill), 763 St Nicholas Ave",
+   "until": "2026-12-26",
+   "closed": "Fermé",
    "cuisine": "Éthiopienne",
    "placeType": "Restaurant",
    "country": "ET+IL",
@@ -43088,6 +43044,8 @@
    "toConfirm": false,
    "auditNote": "",
    "mapsQuery": "LINES Atelier (dessin d'après modèle vivant, Bowery), 21 E 1st St",
+   "until": "2026-12-26",
+   "closed": "Fermé",
    "cuisine": null,
    "placeType": "Dessin & peinture",
    "country": null,
@@ -43941,6 +43899,8 @@
    "outdoor": "terrasse",
    "outdoorSource": "Google Maps : places dehors (« Outdoor seating »), relevé le 20 déc. 2026",
    "mapsQuery": "Sushi Nonaka (sushis et jardin caché, Upper West Side), 410 Amsterdam Ave",
+   "until": "2026-12-26",
+   "closed": "Fermé",
    "cuisine": "Japonaise",
    "placeType": "Restaurant",
    "country": "JP",
@@ -46696,6 +46656,8 @@
    "outdoor": "terrasse",
    "outdoorSource": "Google Maps : places dehors (« Outdoor seating »), relevé le 20 déc. 2026",
    "mapsQuery": "Upstairs Cocktail Bar (speakeasy au-dessus d'un poulet frit, Jackson Heights), 71-22 Roosevelt Ave, 1er étage",
+   "until": "2026-12-26",
+   "closed": "Fermé",
    "cuisine": null,
    "placeType": "Bar à cocktails",
    "country": null,
@@ -50346,7 +50308,7 @@
    "outdoor": "terrasse",
    "outdoorSource": "Google Maps : type de places « Outdoor patio / terrace » (relevé le 20 déc. 2026)",
    "mapsQuery": "LORE (indien moderne, South Slope), 441 7th Ave, South Slope, Brooklyn, NY",
-   "gfNote": "Demander ce qui est sans gluten avant de commander.",
+   "gfNote": "Marqués sans gluten sur la carte : dosa fermentée, chapli kebab d'agneau, ragoût de crabe, uttapam aux champignons, canard confit, crevettes bafat, carré d'agneau, noix de Saint-Jacques, fish & chips, flan à la vanille.",
    "cuisine": "Indienne",
    "placeType": "Restaurant",
    "country": "IN",
@@ -51929,8 +51891,8 @@
    "toConfirm": false,
    "auditNote": "",
    "booking": "Sans réservation.",
-   "gf": "options",
-   "gfLabel": "Options GF",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
    "price": "$$$",
    "priceFlags": {
     "free": false,
@@ -51959,7 +51921,7 @@
    "outdoor": "terrasse",
    "outdoorSource": "Google Maps : type de places « Outdoor patio / terrace » (relevé le 20 déc. 2026)",
    "mapsQuery": "Taverna Kyclades (taverne grecque de la mer, Astoria), 36-01 Ditmars Blvd, Astoria, Queens, NY",
-   "gfNote": "Demander ce qui est sans gluten avant de commander.",
+   "gfNote": "Rien d'indiqué sans gluten sur la carte : demander avant de commander.",
    "cuisine": "Grecque",
    "placeType": "Restaurant",
    "country": "GR",
@@ -52056,7 +52018,7 @@
    "outdoor": "terrasse",
    "outdoorSource": "sujet d'avis Google « outdoor seating » (5 avis positifs) (relevé le 20 déc. 2026)",
    "mapsQuery": "Loukoumi Taverna (taverne grecque avec patio, Astoria), 45-07 Ditmars Blvd, Astoria, Queens, NY",
-   "gfNote": "Demander ce qui est sans gluten avant de commander.",
+   "gfNote": "Rien d'indiqué sans gluten sur la carte. À éviter : calamars frits, tirokeftedes, bakaliaro, saganaki et chips de loukoumi, passés dans la farine.",
    "cuisine": "Grecque",
    "placeType": "Restaurant",
    "country": "GR",
@@ -52466,7 +52428,7 @@
    "outdoor": "terrasse",
    "outdoorSource": "sujet d'avis Google « outdoor seating » (16 avis positifs) (relevé le 20 déc. 2026)",
    "mapsQuery": "Casa Enrique (mexicain du Chiapas, Long Island City), 5-48 49th Ave, Long Island City, Queens, NY",
-   "gfNote": "Demander ce qui est sans gluten avant de commander.",
+   "gfNote": "Rien d'indiqué sans gluten sur la carte. Les sopecitos et les enchiladas sont aux tortillas de maïs ; demander pour les sauces.",
    "cuisine": "Mexicaine",
    "placeType": "Restaurant",
    "country": "MX",
@@ -52911,8 +52873,8 @@
    "toConfirm": false,
    "auditNote": "",
    "booking": "Sans réservation.",
-   "gf": "options",
-   "gfLabel": "Options GF",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
    "price": "$$",
    "priceFlags": {
     "free": false,
@@ -52938,7 +52900,7 @@
    ],
    "trip": "Station 52 St, 190 m à pied",
    "mapsQuery": "Prung Asian Cuisine (thaï, Sunnyside), 51-20 Skillman Ave, Sunnyside, Queens, NY",
-   "gfNote": "Demander ce qui est sans gluten avant de commander.",
+   "gfNote": "Rien d'indiqué sans gluten sur la carte : demander avant de commander.",
    "cuisine": "Thaïe",
    "placeType": "Restaurant",
    "country": "TH",
@@ -53241,7 +53203,7 @@
    ],
    "trip": "Station Roosevelt Av / 74 St-Broadway, 320 m à pied",
    "mapsQuery": "Red Chilli (indien moderne, Jackson Heights), 76-05 37th Ave, Jackson Heights, Queens, NY",
-   "gfNote": "Demander ce qui est sans gluten avant de commander.",
+   "gfNote": "Rien d'indiqué sans gluten sur la carte. À éviter : naans, roti, paratha et les biryanis « parda », scellés par une croûte de blé.",
    "cuisine": "Indienne",
    "placeType": "Restaurant",
    "country": "IN",
@@ -54604,8 +54566,8 @@
    "toConfirm": false,
    "auditNote": "",
    "booking": "Sans réservation.",
-   "gf": "options",
-   "gfLabel": "Options GF",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
    "price": "$$",
    "priceFlags": {
     "free": false,
@@ -54632,7 +54594,7 @@
    ],
    "trip": "Station 121 St, 390 m à pied",
    "mapsQuery": "Spicy Lanka (sri-lankais, Richmond Hill), 117-03 Hillside Ave, Richmond Hill, Queens, NY",
-   "gfNote": "Demander ce qui est sans gluten avant de commander.",
+   "gfNote": "Rien d'indiqué sans gluten sur la carte : demander avant de commander.",
    "cuisine": "Sri-lankaise",
    "placeType": "Restaurant",
    "country": "LK",
@@ -61014,6 +60976,102 @@
     ]
    },
    "desc": "Un cordonnier très bien noté pour les belles chaussures : talons, satin taché, chaussures de danse, et même une fermeture éclair de sac à dos. Il y a souvent du monde : dépose tes chaussures tôt le matin."
+  },
+  {
+   "id": "r1422",
+   "name": "Sushi Kitsune (sushis 100 % sans gluten, Greenpoint)",
+   "category": "Restaurants & Cafés",
+   "zone": "Brooklyn",
+   "address": "70 Dobbin St, Greenpoint, Brooklyn, NY 11222",
+   "hours": "Lun-jeu 17h-22h, ven-sam 11h45-22h30, dim 11h45-21h (site officiel, 27 déc. 2026)",
+   "about": "Sushis de tradition japonaise, dans un restaurant entièrement sans gluten.",
+   "price": "",
+   "priceFlags": {
+    "free": false,
+    "min": 0,
+    "max": 0
+   },
+   "priceNote": "Prix non publiés sur le site.",
+   "gf": "100",
+   "gfLabel": "100 % GF",
+   "gfNote": "Le restaurant annonce une cuisine 100 % sans gluten, sauces comprises.",
+   "booking": "Réservation sur Resy.",
+   "tags": [
+    "Japonais",
+    "Sushis",
+    "Nouveau"
+   ],
+   "url": "https://www.kitsune-ny.com/",
+   "rating": "5/5 sur Google (115 avis), relevé le 27 déc. 2026",
+   "verification": "Vérifié le 27 déc. 2026 sur Google Maps et le site officiel : ouvert depuis novembre 2026, note, horaires ; trajet à pied contrôlé contre les zones à éviter",
+   "sources": [
+    "https://www.google.com/maps/search/?api=1&query=Sushi%20Kitsune%2070%20Dobbin%20St%2C%20Brooklyn%2C%20NY",
+    "https://www.kitsune-ny.com/"
+   ],
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "trip": "Métro 6 jusqu'à 14 St-Union Sq, L jusqu'à Lorimer St, G jusqu'à Nassau Av et 4 min à pied, environ 50 min",
+   "mapsQuery": "Sushi Kitsune (sushis 100 % sans gluten, Greenpoint), 70 Dobbin St, Greenpoint, Brooklyn, NY 11222",
+   "cuisine": "Japonaise",
+   "placeType": "Restaurant",
+   "country": "JP",
+   "pins": [
+    {
+     "lat": 40.72436,
+     "lng": -73.95403
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      1020,
+      1320
+     ]
+    ],
+    "1": [
+     [
+      1020,
+      1320
+     ]
+    ],
+    "2": [
+     [
+      1020,
+      1320
+     ]
+    ],
+    "3": [
+     [
+      1020,
+      1320
+     ]
+    ],
+    "4": [
+     [
+      705,
+      1350
+     ]
+    ],
+    "5": [
+     [
+      705,
+      1350
+     ]
+    ],
+    "6": [
+     [
+      705,
+      1260
+     ]
+    ]
+   },
+   "desc": "Des sushis sans se poser de question : ici, toute la carte est sans gluten, jusqu'aux sauces. Salle spacieuse, bonne musique et sushis de tradition. Ouvert en novembre 2026, à deux pas de McCarren Park.",
+   "services": [
+    "Resto"
+   ]
   }
  ]
 }
