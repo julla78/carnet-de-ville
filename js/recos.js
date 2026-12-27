@@ -16,7 +16,7 @@ export const RECOS = new Set([
   "r970", "r627", "r628", "r061", "r629", "r060", "r335", "r686", "r448", "r099",
   "r688", "r021", "r310", "r313", "r078", "r081", "r073", "r587", "r735", "r338",
   "r498", "r488", "r480", "e036", "e303", "e012", "e027", "e028", "e040", "e023",
-  "e202"
+  "e202", "r1111", "r1418", "r1419"
 ]);
 /* v2.87 : on peut retirer une reco,
    d'un geste sur la fiche ; c'est gardé dans son carnet (carnet.recosOff) et réversible. */
