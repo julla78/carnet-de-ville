@@ -111,10 +111,11 @@ function openSheet(html, bind) {
   sheet().querySelector(".sheet__inner").scrollTop = 0;
 }
 
-const FILTERS = [["all", "Tout"], ["fetes", "🎉 Fêtes américaines"], ["reco", "★ Recos"], ["wish", "Mes envies"], ["free", "Gratuit"], ["gf", "Options GF"], ...KINDS.map((k) => [k, SHORT[k] || k])];
+const FILTERS = [["all", "Tout"], ["soon", "📅 À venir"], ["fetes", "🎉 Fêtes américaines"], ["reco", "★ Recos"], ["wish", "Mes envies"], ["free", "Gratuit"], ["gf", "Options GF"], ...KINDS.map((k) => [k, SHORT[k] || k])];
 function matches(e, f) {
   if (f === "all") return true;
   if (f === "fetes") return false; // ce filtre ne montre que les fêtes (data/rituals.json)
+  if (f === "soon") return false; // liste à part, voir agendaBlocks
   if (f === "wish") return wished(e.id);
   if (f === "reco") return isReco(e);
   if (f === "free") return e.free;
@@ -127,7 +128,13 @@ function agendaBlocks(filter) {
   const now = today();
   const list = events().filter((e) => matches(e, filter));
   const start = now.getMonth();
-  const blocks = [];
+  // « À venir » : une seule liste, dans l'ordre des dates (la même que sur l'accueil).
+  const { now: ongoing, soon } = filter === "soon" ? agendaLists() : { now: [], soon: [] };
+  const blocks = [["En ce moment", ongoing], ["Bientôt", soon]].filter(([, l]) => l.length).map(([t, l]) => `
+      <section class="agenda-month">
+        <h3 class="agenda-month__title agenda-month__title--plain">${t}</h3>
+        <ul class="agenda-list">${l.map(({ e, n }) => row(e, n.sort.getMonth() + 1, n.sort.getFullYear(), now)).join("")}</ul>
+      </section>`);
   const months = []; // mois affichés, pour le bandeau glissant
   const shown = new Set(), shownR = new Set();
   for (let i = 0; i < 12; i++) {
@@ -153,8 +160,8 @@ function agendaBlocks(filter) {
       </section>`);
   }
   return `
-    ${renderPartbar(months.map((m) => [`part-mois-${m}`, MONTHS[m - 1].charAt(0).toUpperCase() + MONTHS[m - 1].slice(1)]), "Aller au mois")}
-    <div class="chips agenda-chips">${FILTERS.filter(([v]) => v !== "reco" || recosShown()).map(([v, l]) => `<button class="chip${v === "reco" ? " chip--home" : ""}" data-afilter="${esc(v)}" aria-pressed="${v === filter}">${esc(l)}</button>`).join("")}</div>
+    ${filter === "soon" ? "" : renderPartbar(months.map((m) => [`part-mois-${m}`, MONTHS[m - 1].charAt(0).toUpperCase() + MONTHS[m - 1].slice(1)]), "Aller au mois")}
+    <div class="chips chips--wrap agenda-chips">${FILTERS.filter(([v]) => v !== "reco" || recosShown()).map(([v, l]) => `<button class="chip${v === "reco" ? " chip--home" : ""}" data-afilter="${esc(v)}" aria-pressed="${v === filter}">${esc(l)}</button>`).join("")}</div>
     ${blocks.join("") || `<p class="empty">${filter === "wish" ? "Aucune envie notée : touche « ♡ Envie d'y aller » sur un événement." : "Aucun événement ne correspond."}</p>`}`;
 }
 

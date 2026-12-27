@@ -156,7 +156,7 @@ function vgMatch(it) {
   if (VG.night && it.day) return false;
   return true;
 }
-const chipRow = (key, label, opts) => `<div class="vf__row"><span class="vf__label">${label}</span><div class="chips">${opts.map(([val, l]) =>
+const chipRow = (key, label, opts) => `<div class="vf__row"><span class="vf__label">${label}</span><div class="chips chips--wrap">${opts.map(([val, l]) =>
   `<button class="chip" data-vg="${key}" data-val="${esc(val)}" aria-pressed="${String(VG[key]) === val}">${esc(l)}</button>`).join("")}</div></div>`;
 function vgFilters() {
   const items = vgItems().filter((x) => x.tab === VG.tab);
@@ -167,7 +167,7 @@ function vgFilters() {
     <option value="all">Partout</option>${boros.map((b) => `<optgroup label="${esc(b)}"><option value="b:${esc(b)}"${VG.hood === `b:${b}` ? " selected" : ""}>Tout ${esc(b)}</option>${hoodsBy[b].map((h) =>
       `<option value="h:${esc(h)}"${VG.hood === `h:${h}` ? " selected" : ""}>${esc(h)}</option>`).join("")}</optgroup>`).join("")}</select></div>`;
   const q = (a, l, on, c = "") => `<button class="chip${c}" ${a} aria-pressed="${on}">${esc(l)}</button>`;
-  return `${VG.tab !== "inc" ? "" : `<div class="row quickrow" role="group" aria-label="Raccourcis">
+  return `${VG.tab !== "inc" ? "" : `<div class="row row--wrap quickrow" role="group" aria-label="Raccourcis">
     ${recosShown() ? q(`data-vg-q="reco"`, "★ Recos", VG.reco, " chip--home") : ""}${q(`data-vg-q="fav"`, "♥ Favoris", VG.fav, " chip--fav")}${q(`data-vg-s="done"`, "✓ J'y suis allée", VG.status === "done")}${q(`data-vg-s="todo"`, "Jamais testé", VG.status === "todo")}
   </div>`}
   <div class="vf">
@@ -319,7 +319,7 @@ function forFriends() {
 const VF = { kind: "all", borough: "all", dur: "all" };
 function vfBar(v) {
   const boroughs = [...new Set(v.quartiers.map((q) => q.borough))];
-  const row = (key, label, opts) => `<div class="vf__row"><span class="vf__label">${label}</span><div class="chips">${opts.map(([val, l]) =>
+  const row = (key, label, opts) => `<div class="vf__row"><span class="vf__label">${label}</span><div class="chips chips--wrap">${opts.map(([val, l]) =>
     `<button class="chip" data-vf="${key}" data-val="${esc(val)}" aria-pressed="${VF[key] === val}">${esc(l)}</button>`).join("")}</div></div>`;
   return `<div class="vf" aria-label="Filtrer les quartiers et les balades">
     ${row("kind", "Quoi ?", [["all", "Tout"], ["quartier", "Quartiers"], ["balade", "Balades"]])}

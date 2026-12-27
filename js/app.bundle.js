@@ -570,13 +570,28 @@
 
   // js/data.js
   var ref = { hoods: null, places: [], quotes: [], moods: [], walks: [], events: [], rituals: [], english: [], visite: null };
+  function nyDate(d = /* @__PURE__ */ new Date()) {
+    try {
+      return new Intl.DateTimeFormat("en-CA", { timeZone: "America/New_York", year: "numeric", month: "2-digit", day: "2-digit" }).format(d);
+    } catch {
+      return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+    }
+  }
+  var current = (x, now) => !x.until || now <= x.until;
+  function atDate(list2, now = nyDate()) {
+    return list2.filter((p) => current(p, now) || peek(p.id)).map((p) => {
+      if (!p.later) return p;
+      const { later, ...rest } = p;
+      return later.filter((l) => now >= l.on).reduce((acc, l) => ({ ...acc, ...l.set }), rest);
+    });
+  }
   async function loadReference() {
     const get2 = (name) => window.ILNY_DATA?.[name] ? Promise.resolve(window.ILNY_DATA[name]) : fetch(`data/${name}.json`, { cache: "no-cache" }).then((r) => {
       if (!r.ok) throw new Error(name);
       return r.json();
     });
     const [places, quotes, moods, walks2, events2, rituals2, english, visite, hoods] = await Promise.all([get2("places"), get2("quotes"), get2("moods"), get2("walks").catch(() => ({ walks: [] })), get2("events").catch(() => ({ events: [] })), get2("rituals").catch(() => ({ rituals: [] })), get2("english").catch(() => ({ english: [] })), get2("visite").catch(() => null), get2("hoods").catch(() => null)]);
-    ref.places = places.places;
+    ref.places = atDate(places.places);
     ref.quotes = quotes.quotes;
     ref.moods = moods.moods;
     ref.yoga = moods.yoga || null;
@@ -584,7 +599,8 @@
     ref.events = events2.events;
     ref.rituals = rituals2.rituals;
     ref.english = english.english;
-    ref.visite = visite;
+    const now = nyDate();
+    ref.visite = visite && { ...visite, saisons: visite.saisons.map((x) => ({ ...x, items: x.items.filter((it) => current(it, now)) })) };
     ref.hoods = hoods;
   }
   var ZONES = ["East Harlem & UES (103 St)", "Harlem & Bronx", "Midtown", "Downtown", "Brooklyn", "Queens & \xCEles", "Hors de New York"];
@@ -1944,10 +1960,11 @@
     if (!sheet2().open) sheet2().showModal();
     sheet2().querySelector(".sheet__inner").scrollTop = 0;
   }
-  var FILTERS = [["all", "Tout"], ["fetes", "\u{1F389} F\xEAtes am\xE9ricaines"], ["reco", "\u2605 Recos"], ["wish", "Mes envies"], ["free", "Gratuit"], ["gf", "Options GF"], ...KINDS.map((k) => [k, SHORT[k] || k])];
+  var FILTERS = [["all", "Tout"], ["soon", "\u{1F4C5} \xC0 venir"], ["fetes", "\u{1F389} F\xEAtes am\xE9ricaines"], ["reco", "\u2605 Recos"], ["wish", "Mes envies"], ["free", "Gratuit"], ["gf", "Options GF"], ...KINDS.map((k) => [k, SHORT[k] || k])];
   function matches(e, f) {
     if (f === "all") return true;
     if (f === "fetes") return false;
+    if (f === "soon") return false;
     if (f === "wish") return wished(e.id);
     if (f === "reco") return isReco(e);
     if (f === "free") return e.free;
@@ -1958,7 +1975,12 @@
     const now = today();
     const list2 = events().filter((e) => matches(e, filter));
     const start3 = now.getMonth();
-    const blocks = [];
+    const { now: ongoing, soon } = filter === "soon" ? agendaLists() : { now: [], soon: [] };
+    const blocks = [["En ce moment", ongoing], ["Bient\xF4t", soon]].filter(([, l]) => l.length).map(([t, l]) => `
+      <section class="agenda-month">
+        <h3 class="agenda-month__title agenda-month__title--plain">${t}</h3>
+        <ul class="agenda-list">${l.map(({ e, n }) => row(e, n.sort.getMonth() + 1, n.sort.getFullYear(), now)).join("")}</ul>
+      </section>`);
     const months = [];
     const shown2 = /* @__PURE__ */ new Set(), shownR = /* @__PURE__ */ new Set();
     for (let i = 0; i < 12; i++) {
@@ -1982,8 +2004,8 @@
       </section>`);
     }
     return `
-    ${renderPartbar(months.map((m) => [`part-mois-${m}`, MONTHS[m - 1].charAt(0).toUpperCase() + MONTHS[m - 1].slice(1)]), "Aller au mois")}
-    <div class="chips agenda-chips">${FILTERS.filter(([v]) => v !== "reco" || recosShown()).map(([v, l]) => `<button class="chip${v === "reco" ? " chip--home" : ""}" data-afilter="${esc(v)}" aria-pressed="${v === filter}">${esc(l)}</button>`).join("")}</div>
+    ${filter === "soon" ? "" : renderPartbar(months.map((m) => [`part-mois-${m}`, MONTHS[m - 1].charAt(0).toUpperCase() + MONTHS[m - 1].slice(1)]), "Aller au mois")}
+    <div class="chips chips--wrap agenda-chips">${FILTERS.filter(([v]) => v !== "reco" || recosShown()).map(([v, l]) => `<button class="chip${v === "reco" ? " chip--home" : ""}" data-afilter="${esc(v)}" aria-pressed="${v === filter}">${esc(l)}</button>`).join("")}</div>
     ${blocks.join("") || `<p class="empty">${filter === "wish" ? "Aucune envie not\xE9e : touche \xAB \u2661 Envie d'y aller \xBB sur un \xE9v\xE9nement." : "Aucun \xE9v\xE9nement ne correspond."}</p>`}`;
   }
   var pageFilter = "all";
@@ -2380,11 +2402,11 @@
     if (backTarget) return `<button type="button" class="backbtn" data-goback aria-label="Retour \xE0 ${esc(backTarget.label)}"><span class="backbtn__arrow" aria-hidden="true">\u2039</span><span class="backbtn__label">${esc(backTarget.label)}</span></button>`;
     return fallbackHome ? `<a class="backbtn" href="#accueil" aria-label="Retour \xE0 l'accueil"><span class="backbtn__arrow" aria-hidden="true">\u2039</span><span class="backbtn__label">Accueil</span></a>` : "";
   }
-  function renderRubStrip(current3) {
+  function renderRubStrip(current4) {
     return `<nav class="rubstrip" aria-label="Rubriques">
     ${renderBackButton(true)}
     <div class="rubstrip__row">
-    ${RUBRIQUES.map((r) => `<a class="chip rubstrip__chip" href="${r.href || `#r-${r.id}`}" data-rub="${r.id}" ${r.id === current3 ? 'aria-current="page"' : ""}>${esc(r.title)}</a>`).join("")}
+    ${RUBRIQUES.map((r) => `<a class="chip rubstrip__chip" href="${r.href || `#r-${r.id}`}" data-rub="${r.id}" ${r.id === current4 ? 'aria-current="page"' : ""}>${esc(r.title)}</a>`).join("")}
     </div>
   </nav>`;
   }
@@ -2817,13 +2839,13 @@
         counts2.set(c, (counts2.get(c) || 0) + 1);
         names.set(c, n);
       }
-      const sorted2 = [...counts2].sort((a, b) => b[1] - a[1] || names.get(a[0]).localeCompare(names.get(b[0]), "fr"));
+      const sorted2 = [...counts2].sort((a, b) => (counts2.size > 12 ? 0 : b[1] - a[1]) || names.get(a[0]).localeCompare(names.get(b[0]), "fr"));
       return [["all", "Tous"], ...sorted2.map(([c]) => [c, names.get(c), c === "INTL" ? null : c])];
     }
     const counts = /* @__PURE__ */ new Map();
     for (const p of places) if (p[def.dynamic]) counts.set(p[def.dynamic], (counts.get(p[def.dynamic]) || 0) + 1);
     const flagOf = new Map(ref.places.filter((p) => p.country && p.cuisine).map((p) => [p.cuisine, p.country]));
-    const sorted = [...counts].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], "fr"));
+    const sorted = [...counts].sort((a, b) => (counts.size > 12 ? 0 : b[1] - a[1]) || a[0].localeCompare(b[0], "fr"));
     return [["all", "Tous"], ...sorted.map(([v]) => [v, v, def.dynamic === "cuisine" ? flagOf.get(v) : null])];
   }
   function initialFilters() {
@@ -2898,6 +2920,7 @@
   var labelOf = (g, v, places) => (options(g, places).find(([x]) => x === v) || [v, v])[1];
   var practicalFor = (groups) => PRACTICAL.filter(([k]) => (k !== "canEat" || groups.includes("gf")) && (k !== "free" || !groups.includes("price")));
   var SECONDARY = (groups) => groups.filter((g) => GROUPS[g] && !(g in PAIRS) && g !== "zone" && g !== "price");
+  var HINT = { placeType: "type de lieu", cuisine: "cuisine", country: "pays", season: "saison", trip: "trajet" };
   var PILL = {
     zone: (l) => l,
     placeType: (l) => l,
@@ -2922,7 +2945,7 @@
   var inQuick = (g, f) => g === "walk" && f.walk === "15" || g === "status" && (f.status === "done" || f.status === "todo");
   var quickCount = (f) => SHORTCUTS2.filter(([, , on2]) => on2(f)).length;
   var shortcuts = () => SHORTCUTS2.filter(([a]) => a !== `data-quick="reco"` || recosShown());
-  var quickRow = (f, only = null) => `<div class="row quickrow" role="group" aria-label="Raccourcis">
+  var quickRow = (f, only = null) => `<div class="row row--wrap quickrow" role="group" aria-label="Raccourcis">
       ${shortcuts().filter(([a]) => !only || only.some((k) => a.includes(k))).map(([a, l, on2, c]) => `<button class="chip${c ? ` ${c}` : ""}" ${a} aria-pressed="${on2(f)}">${esc(l)}</button>`).join("")}
     </div>${f.openNow ? `<p class="hint quickrow__hint">Maintenant : ouvert \xE0 ${nyClock()}, heure de New York</p>` : ""}${f.walk !== "all" && (!only || only.includes("walk")) ? `<p class="hint quickrow__hint">${ownStart() ? `\xC0 pied depuis chez toi \xB7 <button type="button" class="linklike" data-start="reset">Oublier ce point</button>` : `\xC0 pied depuis ${FROM} \xB7 <button type="button" class="linklike" data-start="here">Je suis chez moi : compter d'ici</button>`}</p>` : ""}`;
   function activeCount(f, groups) {
@@ -2966,14 +2989,14 @@
 
     ${hasWhat ? `<section class="sect">
       ${title("Quoi ?", (f.whats || []).length || "")} <span class="hint sect__hint">plusieurs possibles</span>
-      <div class="row row--two">${WHATS.map(([k, l]) => chip(`data-multi="${esc(k)}"`, l, (f.whats || []).includes(k))).join("")}</div>
+      <div class="row row--wrap">${WHATS.map(([k, l]) => chip(`data-multi="${esc(k)}"`, l, (f.whats || []).includes(k))).join("")}</div>
     </section>` : ""}
 
     ${groups.includes("zone") ? whereHtml(f, places, title) : ""}
 
     ${groups.includes("price") ? `<section class="sect">
       ${title("Prix ?", (f.prices || []).length + (f.free ? 1 : 0) || "")}
-      <div class="row">
+      <div class="row row--wrap">
         ${chip(`data-quick="free"`, "Gratuit", f.free)}
         ${[1, 2, 3, 4, 5].map((n3) => chip(`data-price="${n3}"${n3 === 5 ? ` title="Tr\xE8s, tr\xE8s cher : perle d'exception, plus de 150 $ par personne"` : ""}`, "$".repeat(n3), (f.prices || []).includes(n3))).join("")}
       </div>
@@ -2981,14 +3004,14 @@
 
     <section class="sect">
       ${title("Pratique", practicalFor(groups).filter(([k]) => f[k]).length + Object.keys(PAIRS).filter((g) => groups.includes(g) && f[g] !== "all").length || "")}
-      <div class="row">
+      <div class="row row--wrap">
         ${practicalFor(groups).map(([k, l]) => chip(`data-quick="${k}"`, l, f[k])).join("")}
         ${Object.entries(PAIRS).filter(([g]) => groups.includes(g)).map(([g, opts]) => `<span class="pair">${opts.map(([v, l]) => chip(`data-filter="${g}" data-value="${v}"`, l, f[g] === v)).join("")}</span>`).join("")}
       </div>
     </section>
 
     <details class="more-filters" ${f.moreOpen ? "open" : ""}>
-      <summary data-more-filters><span class="more-filters__l">Plus de filtres${n2 ? ` <span class="more-filters__n">${n2}</span>` : ""}</span> <span class="more-filters__h">trajet, cuisine, pays\u2026</span><span class="more-filters__c" aria-hidden="true">\u25BE</span></summary>
+      <summary data-more-filters><span class="more-filters__l">Plus de filtres${n2 ? ` <span class="more-filters__n">${n2}</span>` : ""}</span> <span class="more-filters__h">${[...new Set(SECONDARY(groups).map((g) => HINT[g]).filter(Boolean))].slice(0, 3).join(", ")}\u2026</span><span class="more-filters__c" aria-hidden="true">\u25BE</span></summary>
       ${groupsHtml(f, SECONDARY(groups), places)}
     </details>
     ${secondaryPills(f, groups, places)}`;
@@ -3003,7 +3026,7 @@
     const hoods = B2 ? [...B2.hoods].sort((a, b) => a[0].localeCompare(b[0], "fr")) : [];
     return `<section class="sect">
       ${title("O\xF9 ?", v !== "all" ? "1" : "")} <span class="hint sect__hint">${B2 ? "choisis un quartier" : "un borough, puis un quartier"}</span>
-      <div class="row">
+      <div class="row row--wrap">
         ${btn("all", "Partout", null, v === "all" && f.walk === "all")}
         ${BOROS.filter((b) => boros.get(b).n).map((b) => btn(`b:${b}`, b, boros.get(b).n, boroOn === b)).join("")}
         ${outside ? btn("x", OUTSIDE, outside, v === "x") : ""}
@@ -3145,43 +3168,43 @@
 
   // js/actu.js
   var EDITION = {
-    titre: "Semaine du 21 d\xE9cembre 2026",
+    titre: "Semaine du 28 d\xE9cembre 2026",
     france: [
       {
         tone: "hibiscus",
         pays: ["FR"],
-        k: "Politique",
-        t: "Le budget 2027 est adopt\xE9",
-        s: "Le texte est pass\xE9 d\xE9finitivement le 18 d\xE9cembre, sans vote direct des d\xE9put\xE9s.",
-        quoi: "Le Premier ministre, S\xE9bastien Lecornu, a utilis\xE9 l'article 49.3. La gauche a tent\xE9 de renverser le gouvernement, sans r\xE9unir assez de voix.",
-        pourquoi: "C'est le dernier budget avant la pr\xE9sidentielle. Il vise un d\xE9ficit de 5 % du PIB en 2027 : le pays d\xE9pensera encore nettement plus qu'il n'encaisse.",
-        debat: "Le gouvernement veut r\xE9duire le d\xE9ficit. La gauche juge que l'effort p\xE8se sur ceux qu'il fallait \xE9pargner. Le RN n'a pas vot\xE9 la censure, en invoquant le risque d'une crise financi\xE8re.",
-        mot: ["49.3", "Le gouvernement fait passer un texte sans vote. Les d\xE9put\xE9s ne peuvent l'arr\xEAter qu'en renversant le gouvernement."],
-        src: [["https://www.ouest-france.fr/economie/budget-collectivites-etat/les-ultimes-motions-de-censures-contre-le-gouvernement-rejetees-a-lassemblee-le-budget-2027-est-desormais-definitivement-adopte-ddebbe10-fb00-11f1-a606-fb5dc38b9a4b", "Ouest-France"], ["https://www.boursorama.com/actualite-economique/actualites/budgets-2027-les-textes-avancent-a-l-assemblee-les-senateurs-echaudes-56cb9bf536a6429b2336696caef35537", "AFP via Boursorama, 16 d\xE9c."], ["https://lcp.fr/dossiers/budget-2027-440523", "LCP, dossier"]]
+        k: "Vie quotidienne",
+        t: "Ce qui change le 1er janvier",
+        s: "Le timbre, le gaz, la voiture : plusieurs r\xE8gles et tarifs bougent en m\xEAme temps.",
+        quoi: "La lettre verte passe de 1,52 \xE0 1,67 \u20AC, et le prix rep\xE8re du gaz monte de 3,9 %. Se garer \xE0 moins de 5 m\xE8tres avant un passage pi\xE9ton co\xFBtera 135 \u20AC.",
+        pourquoi: "Ce sont de petites sommes, mais elles tombent toutes en m\xEAme temps. Le Smic, lui, n'augmente pas en janvier : sa hausse a \xE9t\xE9 avanc\xE9e au 1er d\xE9cembre.",
+        debat: "Plusieurs mesures du budget attendent l'avis du Conseil constitutionnel, au plus tard le 21 janvier. L'une permet de donner jusqu'\xE0 70 000 \u20AC \xE0 un proche sans imp\xF4t : elle est contest\xE9e, et les d\xE9put\xE9s n'ont pas pu voter dessus.",
+        mot: ["Prix rep\xE8re", "Un prix moyen publi\xE9 chaque mois par l'\xC9tat pour comparer les offres de gaz. Chaque fournisseur reste libre du sien."],
+        src: [["https://nosparlementaires.fr/actualites/ce-qui-change-1er-janvier-2027-qui-a-vote", "NosParlementaires"], ["https://reussir.fr/articles/ce-qui-change-au-1er-janvier-2027", "R\xE9ussir"], ["https://www.laposte.fr/tarifs-postaux-courrier-lettres-timbres-2027", "La Poste, tarifs 2027"]]
       },
       {
         tone: "indigo",
         pays: ["FR"],
-        k: "\xC9ducation",
-        t: "Les lyc\xE9ens ont obtenu des r\xE9ponses",
-        s: "Apr\xE8s un automne de blocages, le gouvernement promet plus de places apr\xE8s le bac, et de r\xE9former Parcoursup pour 2028.",
-        quoi: "Depuis septembre, des lyc\xE9ens protestent contre le manque de professeurs, les classes charg\xE9es et les b\xE2timents ab\xEEm\xE9s. Le 7 d\xE9cembre, le Premier ministre a annonc\xE9 60 000 places de plus dans le sup\xE9rieur et des classes de seconde limit\xE9es \xE0 28.",
-        pourquoi: "Le 6 octobre, entre 250 000 personnes selon le gouvernement et 450 000 selon les syndicats ont d\xE9fil\xE9. L'\xE9cole devient un sujet de la campagne pr\xE9sidentielle.",
-        debat: "Le gouvernement dit avoir entendu les demandes. Des syndicats jugent les mesures insuffisantes, et d\xE9noncent aussi les nombreuses gardes \xE0 vue de mineurs. Le Conseil d'\xC9tat vient de rejeter leur recours sur ce point.",
-        mot: ["Parcoursup", "Le site o\xF9 les lyc\xE9ens de terminale demandent leur place dans le sup\xE9rieur. On lui reproche surtout d'\xEAtre opaque et stressant."],
-        src: [["https://www.letudiant.fr/lycee/controle-continu-places-dans-le-superieur-parcoursup-quelles-sont-les-dernieres-mesures-pour-les-lyceens.html", "L'\xC9tudiant"], ["https://theconversation.com/manifestations-lyceennes-reponse-du-gouvernement-pourquoi-la-situation-est-inedite-et-imprevisible-293772", "The Conversation, analyse"], ["https://www.franceinfo.fr/societe/education/blocage-des-lycees/le-conseil-d-etat-rejette-un-recours-contre-les-placements-en-garde-a-vue-massifs-de-lyceens_8340746.html", "franceinfo"]]
+        k: "\xC9conomie",
+        t: "\xC0 Paris, le BHV ferme ses portes",
+        s: "Le grand magasin du Marais, ouvert en 1856, a pr\xE9vu son dernier jour le 27 d\xE9cembre.",
+        quoi: "Environ 650 emplois sont concern\xE9s, avec le magasin de Parly 2. Le BHV avait des dettes et un loyer tr\xE8s \xE9lev\xE9. Le tribunal doit rendre sa d\xE9cision le 11 janvier.",
+        pourquoi: "C'est un lieu que beaucoup de Parisiens connaissent depuis l'enfance. Sa fin montre aussi la fragilit\xE9 des grands magasins face \xE0 la vente en ligne.",
+        debat: "Pour certains, l'arriv\xE9e de la marque Shein, en 2025, a fait fuir des marques et des clients. Pour d'autres, le loyer et les dettes condamnaient d\xE9j\xE0 le magasin.",
+        mot: ["Liquidation judiciaire", "Un tribunal arr\xEAte l'activit\xE9 et fait vendre ce qui reste pour payer les dettes. Le redressement, lui, laisse une chance de continuer."],
+        src: [["https://lexpress-franchise.com/actualites/bhv-marais-fermeture-definitive-27-decembre-2026/", "L'Express Franchise"], ["https://www.mysweetimmo.com/2026/12/26/fermeture-bhv-paris-loyer-brookfield/", "MySweetImmo, 26 d\xE9c."]]
       },
       {
         tone: "jade",
         pays: ["FR"],
-        k: "\xC9conomie",
-        t: "SFR va \xEAtre partag\xE9 entre ses trois rivaux",
-        s: "Orange, Free et Bouygues Telecom ont sign\xE9 son rachat pour 20,35 milliards d'euros.",
-        quoi: "L'accord date du 19 d\xE9cembre. Bouygues prendrait environ 42 % de l'ensemble, Free 31 % et Orange 27 %. Rien ne change pour les abonn\xE9s avant la fin de 2027, au plus t\xF4t.",
-        pourquoi: "SFR compte environ 25 millions de clients. La France passerait de quatre grands op\xE9rateurs \xE0 trois, avec moins de concurrence.",
-        debat: "Les acheteurs promettent un emploi aux 8 000 salari\xE9s. Reste la question des prix : avec un rival de moins, les forfaits pourraient augmenter. L'Autorit\xE9 de la concurrence doit trancher.",
-        mot: ["Autorit\xE9 de la concurrence", "L'organisme ind\xE9pendant qui peut refuser un rachat, ou poser des conditions, pour \xE9viter que les prix montent."],
-        src: [["https://siecledigital.fr/2026/12/21/rachat-de-sfr-orange-free-et-bouygues-telecom-saccordent-sur-un-montant-de-2035-milliards-deuros/", "Si\xE8cle Digital"], ["https://www.linformatique.org/rachat-sfr-signe-20-35-milliards-bouygues-free-orange-clients/", "L'Informatique"]]
+        k: "Justice",
+        t: "Un avocat pour chaque enfant prot\xE9g\xE9",
+        s: "D\xE8s le 6 janvier, tout enfant suivi par un juge des enfants aura son propre avocat.",
+        quoi: "La loi concerne l'assistance \xE9ducative : les cas o\xF9 un juge intervient parce qu'un enfant est en danger. Les d\xE9put\xE9s l'ont vot\xE9e \xE0 l'unanimit\xE9 le 1er juillet, \xE0 292 voix.",
+        pourquoi: "Le juge peut d\xE9cider d'un placement hors de la famille. L'enfant aura quelqu'un pour porter sa parole, \xE0 c\xF4t\xE9 de celle des parents et des services sociaux.",
+        debat: "Personne n'a vot\xE9 contre. Le doute porte sur les moyens : le barreau de Paris demande que l'intervention de ces avocats soit vraiment financ\xE9e.",
+        mot: ["Promulguer", "Signer une loi d\xE9j\xE0 vot\xE9e pour qu'elle puisse s'appliquer. C'est le pr\xE9sident de la R\xE9publique qui le fait."],
+        src: [["https://www.service-public.gouv.fr/particuliers/actualites/A19005", "Service-Public"], ["https://www.vie-publique.fr/loi/301315-droit-de-lenfant-etre-assiste-dun-avocat-proposition-de-loi", "Vie publique"], ["https://www.avocatparis.org/garantir-le-financement-de-lintervention-de-lavocat-de-lenfant-en-matiere-dassistance-educative", "Barreau de Paris"]]
       }
     ],
     monde: [
@@ -3189,46 +3212,46 @@
         tone: "hibiscus",
         pays: ["UA", "RU"],
         k: "Guerre",
-        t: "Une tr\xEAve de No\xEBl en Ukraine",
-        s: "La Russie et l'Ukraine ont accept\xE9 de suspendre les combats pendant 48 heures.",
-        quoi: "La tr\xEAve a commenc\xE9 le 23 d\xE9cembre au soir, quelques heures apr\xE8s des frappes russes meurtri\xE8res sur Kiev. Deux autres sont pr\xE9vues, au Nouvel An et pour le No\xEBl orthodoxe.",
-        pourquoi: "C'est une premi\xE8re \xE9tape possible vers l'arr\xEAt d'une guerre commenc\xE9e en 2022. Les \xC9tats-Unis ont servi d'interm\xE9diaires.",
-        debat: "Kiev se dit pr\xEAt \xE0 prolonger la tr\xEAve, mais doute que Moscou accepte. La Russie promet de la respecter si l'Ukraine fait de m\xEAme. L'ONU demande un cessez-le-feu complet.",
-        mot: ["Tr\xEAve", "Une pause courte, avec une date de fin. Un cessez-le-feu arr\xEAte les combats sans limite fix\xE9e ; seul un trait\xE9 de paix met fin \xE0 la guerre."],
-        src: [["https://news.un.org/fr/story/2026/12/1160060", "ONU Info, 23 d\xE9c."], ["https://www.france24.com/fr/europe/20261222-en-direct-ukraine-russie-tirs-missiles-balistiques-russes-kiev-frappes-meurtrieres-zaporijjia", "France 24"], ["https://ouest-france.fr/europe/ukraine/guerre-en-ukraine-debut-de-la-treve-de-noel-macron-denonce-le-cynisme-russe-apres-des-bombardements-le-point-sur-la-nuit-95260408-ff18-11f1-941a-fad2d65d6924", "Ouest-France, 24 d\xE9c."]]
+        t: "En Ukraine, la tr\xEAve de No\xEBl est finie",
+        s: "Les frappes russes sur Kiev ont repris environ une heure apr\xE8s la fin des 48 heures.",
+        quoi: "La pause s'est termin\xE9e le 25 d\xE9cembre au soir. Moscou a refus\xE9 de la prolonger. Deux autres tr\xEAves restent pr\xE9vues, au Nouvel An et pour le No\xEBl orthodoxe, le 7 janvier.",
+        pourquoi: "Une tr\xEAve respect\xE9e aurait pu ouvrir la voie \xE0 un accord plus large. Sa fin montre que les deux camps en sont encore loin.",
+        debat: "Les Europ\xE9ens voyaient dans une pause plus longue une occasion \xE0 saisir. La Russie, elle, affirme qu'elle est en train de gagner la guerre.",
+        mot: ["No\xEBl orthodoxe", "Une partie des \xC9glises orthodoxes suit l'ancien calendrier julien, qui a 13 jours de retard : No\xEBl y tombe le 7 janvier."],
+        src: [["https://lanouvelletribune.info/2026/12/ukraine-la-russie-frappe-kiev-une-heure-apres-la-fin-de-la-treve-de-noel/", "La Nouvelle Tribune"], ["https://www.cp24.com/news/world/2026/12/25/russian-missiles-target-kyiv-after-christmas-truce-ends/", "CP24, 25 d\xE9c., en anglais"], ["https://aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning", "Al Jazeera, 25 d\xE9c., en anglais"]]
       },
       {
         tone: "indigo",
-        pays: ["CU", "US"],
-        k: "\xC9nergie",
-        t: "Cuba, presque un an sans p\xE9trole",
-        s: "Depuis janvier, les \xC9tats-Unis bloquent les livraisons de p\xE9trole vers l'\xEEle.",
-        quoi: "Dans certaines r\xE9gions, le courant a \xE9t\xE9 coup\xE9 jusqu'\xE0 20 heures par jour. Washington vient d'ajouter des sanctions, dont deux contre des entreprises solaires li\xE9es \xE0 la Chine.",
-        pourquoi: "L'\xEEle est \xE0 environ 150 km de la Floride, et la Chine promet de d\xE9fendre ses int\xE9r\xEAts. Une crise locale devient un bras de fer entre deux grandes puissances.",
-        debat: "Washington dit viser le pouvoir cubain, pas la population. L'ONU, elle, alerte sur le manque d'eau et de m\xE9dicaments pour les habitants.",
-        mot: ["Blocus", "Emp\xEAcher les livraisons d'arriver. Un embargo, lui, interdit le commerce : celui des \xC9tats-Unis contre Cuba date de 1962."],
-        src: [["https://www.aljazeera.com/news/2026/12/22/china-warns-the-us-over-threats-to-cuba-what-can-it-do", "Al Jazeera, 22 d\xE9c., en anglais"], ["https://www.franceinfo.fr/monde/cuba/il-faut-qu-on-resiste-c-est-tout-cuba-un-pays-asphyxie-par-la-crise_8336844.html", "franceinfo"], ["https://en.wikipedia.org/wiki/2026_Cuban_crisis", "Wikip\xE9dia, en anglais"]]
+        pays: ["US", "CN"],
+        k: "Technologie",
+        t: "Puces : Washington serre la vis \xE0 la Chine",
+        s: "Le Congr\xE8s a vot\xE9 \xE0 l'unanimit\xE9 une loi qui limite encore les ventes de puces \xE9lectroniques.",
+        quoi: "Le texte vise les puces d'intelligence artificielle et les machines qui servent \xE0 les fabriquer. Il lui manque la signature de Donald Trump. P\xE9kin promet de riposter.",
+        pourquoi: "La Chine domine le march\xE9 des terres rares, utiles aux voitures, aux t\xE9l\xE9phones et aux armes. Si elle en bloque la vente, les prix peuvent monter partout.",
+        debat: "\xC0 Washington, on veut emp\xEAcher la Chine de rattraper son retard dans l'IA. \xC0 P\xE9kin, on d\xE9nonce la mesure ; des analystes pensent que la riposte pourrait attendre.",
+        mot: ["Terres rares", "Dix-sept m\xE9taux indispensables aux aimants, aux batteries et aux \xE9crans. Ils ne sont pas si rares, mais difficiles \xE0 extraire proprement."],
+        src: [["https://www.axios.com/2026/12/25/china-us-chips-rare-earths", "Axios, 25 d\xE9c., en anglais"], ["https://www.washingtontimes.com/news/2026/dec/22/china-vows-retaliation-new-us-curbs-exports-advanced-computer-chips/", "Washington Times, 22 d\xE9c., en anglais"], ["https://asianews.network/china-threatens-countermeasures-over-us-chip-bill-but-analysts-say-beijing-may-bide-its-time/", "Asia News Network, en anglais"]]
       },
       {
         tone: "jade",
         pays: ["US"],
         k: "Sciences",
-        t: "Cancer du pancr\xE9as : un vrai progr\xE8s",
-        s: "Un nouveau comprim\xE9 a presque doubl\xE9 la dur\xE9e de survie dans un grand essai.",
-        quoi: "Avec le daraxonrasib, la moiti\xE9 des patients ont v\xE9cu plus de 13 mois, contre moins de 7 avec la chimioth\xE9rapie. Leur cancer \xE9tait avanc\xE9 et d\xE9j\xE0 trait\xE9 une premi\xE8re fois.",
-        pourquoi: "C'est l'un des cancers les plus difficiles \xE0 soigner. La revue Nature a plac\xE9 le m\xE9decin qui a men\xE9 l'essai parmi les dix personnes de l'ann\xE9e en sciences.",
-        debat: "Ce n'est pas une gu\xE9rison : le traitement fait gagner du temps. Un autre essai teste s'il est utile d\xE8s le premier traitement, avec des r\xE9sultats attendus en 2028.",
-        mot: ["M\xE9diane", "La valeur du milieu : une moiti\xE9 des patients est au-dessus, l'autre en dessous."],
-        src: [["https://www.vidal.fr/actualites/37861-a-l-asco-2026-un-accueil-tres-enthousiaste-des-resultats-positifs-du-daraxonrasib-dans-le-cancer-du-pancreas.html", "Vidal"], ["https://ascopost.com/articles/2026/06-june/daraxonrasib-nearly-doubles-survival-in-previously-treated-metastatic-pancreatic-cancer/", "ASCO Post, en anglais"], ["https://www.nature.com/immersive/d41586-026-03739-z/index.html", "Nature, en anglais"]]
+        t: "L'IA se met aux math\xE9matiques",
+        s: "La revue Science en fait la perc\xE9e scientifique de l'ann\xE9e 2026.",
+        quoi: "Des programmes d'intelligence artificielle proposent d\xE9sormais des d\xE9monstrations de probl\xE8mes anciens. En novembre, l'un d'eux a servi \xE0 annoncer une preuve de l'hypoth\xE8se de Riemann, ouverte depuis 1859.",
+        pourquoi: "Cette hypoth\xE8se porte sur la r\xE9partition des nombres premiers, qui servent \xE0 prot\xE9ger nos donn\xE9es. Beaucoup la tiennent pour le plus grand probl\xE8me ouvert des math\xE9matiques.",
+        debat: "La preuve n'a pas encore \xE9t\xE9 relue par des experts ind\xE9pendants. Et des r\xE9sultats annonc\xE9s par des entreprises d'IA ont d\xE9j\xE0 d\xFB \xEAtre retir\xE9s.",
+        mot: ["Relecture par les pairs", "Avant publication, d'autres sp\xE9cialistes cherchent les erreurs. Une annonce sans cette \xE9tape reste \xE0 confirmer."],
+        src: [["https://www.science.org/content/article/breakthrough-2026", "Science, 17 d\xE9c., en anglais"], ["https://en.people.cn/n3/2026/1218/c90000-20530738.html", "People's Daily, 18 d\xE9c., en anglais"]]
       }
     ],
     // Une question sur le mot de la semaine : [réponse, retour, juste ?]. Les pièges existent vraiment, dans un autre cas.
     quiz: {
-      q: "Le 49.3, c'est\u2026",
+      q: "Promulguer une loi, c'est\u2026",
       r: [
-        ["une loi vot\xE9e en urgence, en une seule lecture.", "\xC7a existe aussi : c'est la proc\xE9dure acc\xE9l\xE9r\xE9e. Mais le Parlement y vote, alors que le 49.3 se passe de vote.", false],
-        ["un texte adopt\xE9 sans vote, sauf si le gouvernement est renvers\xE9.", "Oui. C'est ce qui vient de se passer pour le budget.", true],
-        ["une question pos\xE9e directement aux Fran\xE7ais.", "\xC7a existe aussi : c'est le r\xE9f\xE9rendum. Le 49.3 se joue entre le gouvernement et les d\xE9put\xE9s.", false]
+        ["la voter \xE0 l'Assembl\xE9e et au S\xE9nat.", "\xC7a vient avant : c'est l'adoption. Une loi vot\xE9e n'est pas encore promulgu\xE9e.", false],
+        ["la signer pour qu'elle puisse s'appliquer.", "Oui. En France, c'est le pr\xE9sident de la R\xE9publique qui signe.", true],
+        ["v\xE9rifier qu'elle respecte la Constitution.", "\xC7a existe aussi : c'est le r\xF4le du Conseil constitutionnel, qui examine en ce moment le budget.", false]
       ]
     }
   };
@@ -3436,25 +3459,25 @@
 
   // js/conversation.js
   var MOMENT = {
-    date: "19 d\xE9cembre 2026",
+    date: "27 d\xE9cembre 2026",
     sujets: [
       {
-        t: "Le baseball \xE0 l'arr\xEAt",
-        fr: "Depuis le 2 d\xE9cembre, les propri\xE9taires des \xE9quipes ont ferm\xE9 la porte aux joueurs (\xAB\xA0lockout\xA0\xBB)\xA0: ils veulent un plafond de salaires, les joueurs refusent. Le d\xE9but de saison du 24 mars 2027 est menac\xE9. Les fans des Yankees et des Mets en parlent beaucoup.",
-        en: "Do you think there'll even be baseball next spring?",
-        src: [["https://www.opb.org/article/2026/12/02/mlb-locks-out-its-players-in-salary-cap-fight-that-risks-2027-season/", "AP via OPB, 2 d\xE9c. 2026"]]
+        t: "Knicks contre Spurs, le match de No\xEBl",
+        fr: "Les Knicks, champions en juin pour la premi\xE8re fois depuis 1973, ont perdu 93 \xE0 91 le 25 d\xE9cembre au Madison Square Garden, contre l'\xE9quipe battue en finale. Le Fran\xE7ais Victor Wembanyama a marqu\xE9 41 points : un sujet tout trouv\xE9 quand on parle fran\xE7ais.",
+        en: "Did you watch the Christmas game? Wembanyama was unreal.",
+        src: [["https://bleacherreport.com/articles/25548929-spurs-beat-knicks-nba-finals-rematch-box-score-player-stats-highlights-christmas-day-2026", "Bleacher Report, 25 d\xE9c. 2026"], ["https://www.dhnet.be/sports/basket/2026/12/25/nba-les-spurs-de-wembanyama-auteur-de-41-points-soffrent-les-knicks-UH6PGEVBDBGLBHHXU43JDDQ3HY/", "DH, en fran\xE7ais"]]
       },
       {
-        t: "Le ticket de m\xE9tro va encore augmenter",
-        fr: "Le trajet est pass\xE9 \xE0 3 $ en janvier 2026, et le budget de la MTA vot\xE9 le 16 d\xE9cembre pr\xE9voit une nouvelle hausse en avril 2027. Se plaindre du m\xE9tro est le premier sport new-yorkais\xA0: c'est un sujet qui rapproche.",
-        en: "Did you hear the fare's going up again in April?",
-        src: [["https://ny1.com/nyc/all-boroughs/traffic_and_transit/2026/12/16/some-mta-board-members-question-fare-increase-amid-affordability-concerns", "NY1, 16 d\xE9c. 2026"], ["https://www.amny.com/news/mta-board-approves-budget-concerns-fare-hike/", "amNY"]]
+        t: "Le r\xE9veillon de Times Square",
+        fr: "Une boule lumineuse descend \xE0 minuit depuis 1907. Cette ann\xE9e, on annonce Fitz & The Tantrums, Ashe et Jessica Vosk. Beaucoup de New-Yorkais n'y sont jamais all\xE9s, et le disent avec fiert\xE9 : demander pourquoi suffit \xE0 lancer la conversation.",
+        en: "Have you ever actually done Times Square on New Year's Eve?",
+        src: [["https://www.timessquarenyc.org/news-and-press-releases/nye-2027-artist-release", "Times Square Alliance, 22 d\xE9c. 2026"]]
       },
       {
-        t: "Les Golden Globes",
-        fr: "Les nominations sont sorties le 7 d\xE9cembre\xA0: \xAB\xA0The Odyssey\xA0\xBB de Christopher Nolan en t\xEAte au cin\xE9ma (9), la s\xE9rie \xAB\xA0Beef\xA0\xBB en t\xEAte \xE0 la t\xE9l\xE9vision (5). C\xE9r\xE9monie le 10 janvier. Parfait pour demander ce que l'autre a vu.",
-        en: "Have you seen The Odyssey yet? Is it worth the hype?",
-        src: [["https://www.kuow.org/npr-news/2026-12-07/2027-golden-globe-nominations-the-full-list", "NPR, 7 d\xE9c. 2026"]]
+        t: "Un No\xEBl sans neige",
+        fr: "Pas de No\xEBl blanc cette ann\xE9e, apr\xE8s le mois de novembre le plus chaud jamais mesur\xE9 \xE0 Central Park. Les habitu\xE9s rappellent l'hiver 2015-2016 : doux en d\xE9cembre, puis une \xE9norme temp\xEAte fin janvier.",
+        en: "Do you think we'll get any real snow this winter?",
+        src: [["https://www.foxweather.com/weather-news/snow-new-york-city-month-kalshi", "Fox Weather, d\xE9c. 2026"], ["https://secretnyc.co/meteorologists-predict-snow-free-december-nyc-2026/", "Secret NYC, 7 d\xE9c. 2026"]]
       }
     ]
   };
@@ -6273,10 +6296,10 @@
   ];
   var CONVERSATION = conversationParts({ cartes, LEGENDE, sites, intro, rub, PUB, esc });
   var GUIDES = { dormir: DORMIR, lire: LIRE, boussole: BOUSSOLE_TOP, travail: TRAVAIL, conversation: CONVERSATION };
-  var current = {};
+  var current2 = {};
   function openPart(ref2) {
     const [g, p, s] = ref2.split(":");
-    current[g] = p;
+    current2[g] = p;
     if (s) setActuPart(s);
   }
   function renderGuide(id) {
@@ -6300,7 +6323,7 @@
     })()}
     </div>`;
     if (id === "dormir") return `<div class="gbody" id="gbody">${DORMIR[0].html()}</div>`;
-    const cur = parts.find((p) => p.id === current[id]) || parts[0];
+    const cur = parts.find((p) => p.id === current2[id]) || parts[0];
     return `
     <nav class="gtabs" aria-label="Sous-parties">
       ${parts.map((p) => `<button class="chip gtabs__chip" data-gpart="${p.id}" aria-pressed="${p.id === cur.id}">${p.label}</button>`).join("")}
@@ -6376,7 +6399,7 @@
       const b = e.target.closest("[data-gpart]");
       if (!b || !GUIDES[active]) return;
       const id2 = active;
-      current[id2] = b.dataset.gpart;
+      current2[id2] = b.dataset.gpart;
       const part2 = GUIDES[id2].find((p) => p.id === b.dataset.gpart);
       root.querySelector("#gbody").innerHTML = part2.html();
       if (id2 === "boussole") fillBoard(root);
@@ -6415,17 +6438,17 @@
   var PRICES2 = ["\u{1F193}", "$", "$$", "$$$", "$$$$"];
   var GF_CHOICES = [["na", "Sans objet"], ["100", "100 % GF"], ["options", "Options GF s\xFBres"], ["confirmer", "\xC0 confirmer"], ["peu", "Peu d'options GF"]];
   var OTHER = "__autre";
-  var options2 = (list2, current3) => list2.map((v) => {
+  var options2 = (list2, current4) => list2.map((v) => {
     const [value, label] = Array.isArray(v) ? v : [v, v];
-    return `<option value="${esc(value)}" ${value === current3 ? "selected" : ""}>${esc(label)}</option>`;
+    return `<option value="${esc(value)}" ${value === current4 ? "selected" : ""}>${esc(label)}</option>`;
   }).join("");
-  function selectOther(name, label, list2, current3) {
+  function selectOther(name, label, list2, current4) {
     const values = list2.map((v) => Array.isArray(v) ? v[0] : v);
-    const isOther = Boolean(current3) && !values.includes(current3);
+    const isOther = Boolean(current4) && !values.includes(current4);
     return `<div class="field-other">
-    <label>${esc(label)} <select name="${name}" data-other="${name}">${options2(list2, isOther ? "" : current3)}
+    <label>${esc(label)} <select name="${name}" data-other="${name}">${options2(list2, isOther ? "" : current4)}
       <option value="${OTHER}" ${isOther ? "selected" : ""}>Autre\u2026</option></select></label>
-    <label class="field-other__free" ${isOther ? "" : "hidden"}>Pr\xE9cise <input type="text" name="${name}Other" maxlength="80" value="${esc(isOther ? current3 : "")}"></label>
+    <label class="field-other__free" ${isOther ? "" : "hidden"}>Pr\xE9cise <input type="text" name="${name}Other" maxlength="80" value="${esc(isOther ? current4 : "")}"></label>
   </div>`;
   }
   function readOther(fd, name) {
@@ -6433,9 +6456,9 @@
     return v === OTHER ? (fd.get(name + "Other") || "").trim() : v;
   }
   var distinct = (key) => [...new Set(ref.places.map((p) => p[key]).filter(Boolean))].sort((a, b) => a.localeCompare(b, "fr"));
-  function priceChoices(current3) {
+  function priceChoices(current4) {
     const list2 = ["", ...PRICES2];
-    if (current3 && !list2.includes(current3)) list2.splice(1, 0, current3);
+    if (current4 && !list2.includes(current4)) list2.splice(1, 0, current4);
     return list2.map((v) => [v, v || "Non pr\xE9cis\xE9"]);
   }
   function openForm(place, onChange3) {
@@ -18540,7 +18563,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
     if (VG.night && it.day) return false;
     return true;
   }
-  var chipRow = (key, label, opts) => `<div class="vf__row"><span class="vf__label">${label}</span><div class="chips">${opts.map(([val, l]) => `<button class="chip" data-vg="${key}" data-val="${esc(val)}" aria-pressed="${String(VG[key]) === val}">${esc(l)}</button>`).join("")}</div></div>`;
+  var chipRow = (key, label, opts) => `<div class="vf__row"><span class="vf__label">${label}</span><div class="chips chips--wrap">${opts.map(([val, l]) => `<button class="chip" data-vg="${key}" data-val="${esc(val)}" aria-pressed="${String(VG[key]) === val}">${esc(l)}</button>`).join("")}</div></div>`;
   function vgFilters() {
     const items = vgItems().filter((x) => x.tab === VG.tab);
     const types = [...new Set(items.map((x) => x.type))].sort((a, b) => a.localeCompare(b, "fr"));
@@ -18549,7 +18572,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
     const sel = `<div class="vf__row"><span class="vf__label">Quartier</span><select class="vg-hood" data-vg-select aria-label="Quartier">
     <option value="all">Partout</option>${boros.map((b) => `<optgroup label="${esc(b)}"><option value="b:${esc(b)}"${VG.hood === `b:${b}` ? " selected" : ""}>Tout ${esc(b)}</option>${hoodsBy[b].map((h) => `<option value="h:${esc(h)}"${VG.hood === `h:${h}` ? " selected" : ""}>${esc(h)}</option>`).join("")}</optgroup>`).join("")}</select></div>`;
     const q2 = (a, l, on2, c = "") => `<button class="chip${c}" ${a} aria-pressed="${on2}">${esc(l)}</button>`;
-    return `${VG.tab !== "inc" ? "" : `<div class="row quickrow" role="group" aria-label="Raccourcis">
+    return `${VG.tab !== "inc" ? "" : `<div class="row row--wrap quickrow" role="group" aria-label="Raccourcis">
     ${recosShown() ? q2(`data-vg-q="reco"`, "\u2605 Recos", VG.reco, " chip--home") : ""}${q2(`data-vg-q="fav"`, "\u2665 Favoris", VG.fav, " chip--fav")}${q2(`data-vg-s="done"`, "\u2713 J'y suis all\xE9e", VG.status === "done")}${q2(`data-vg-s="todo"`, "Jamais test\xE9", VG.status === "todo")}
   </div>`}
   <div class="vf">
@@ -18742,7 +18765,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
   var VF = { kind: "all", borough: "all", dur: "all" };
   function vfBar(v) {
     const boroughs = [...new Set(v.quartiers.map((q2) => q2.borough))];
-    const row2 = (key, label, opts) => `<div class="vf__row"><span class="vf__label">${label}</span><div class="chips">${opts.map(([val, l]) => `<button class="chip" data-vf="${key}" data-val="${esc(val)}" aria-pressed="${VF[key] === val}">${esc(l)}</button>`).join("")}</div></div>`;
+    const row2 = (key, label, opts) => `<div class="vf__row"><span class="vf__label">${label}</span><div class="chips chips--wrap">${opts.map(([val, l]) => `<button class="chip" data-vf="${key}" data-val="${esc(val)}" aria-pressed="${VF[key] === val}">${esc(l)}</button>`).join("")}</div></div>`;
     return `<div class="vf" aria-label="Filtrer les quartiers et les balades">
     ${row2("kind", "Quoi ?", [["all", "Tout"], ["quartier", "Quartiers"], ["balade", "Balades"]])}
     ${row2("borough", "O\xF9 ?", [["all", "Partout"], ...boroughs.map((b) => [b, b])])}
@@ -19639,7 +19662,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
   var PARENT2 = { agenda: "accueil", yoga: "accueil" };
   var OLD = { explorer: "accueil", theatre: "r-spectacles", balades: "r-balades", local: "r-quartier", "r-cuisiner": "accueil", boussole: "r-boussole", "r-yoga": "yoga" };
   var filters = {};
-  var current2 = "accueil";
+  var current3 = "accueil";
   var cfg = null;
   var main = document.getElementById("main");
   var filtersOf = (route) => filters[route] ||= route === "carte" ? { ...initialFilters(), view: "map" } : initialFilters();
@@ -19649,8 +19672,8 @@ Ce qui n'y figure pas sera perdu.`)) return;
     for (const a of el.attributes) if (a.name.startsWith("data-") || a.name === "id") return `[${a.name}="${CSS.escape(a.value)}"]`;
     return null;
   }
-  function render(route = current2) {
-    const same = (OLD[route] || route) === current2;
+  function render(route = current3) {
+    const same = (OLD[route] || route) === current3;
     const y = window.scrollY, key = same ? focusKey(document.activeElement) : null;
     renderPage(route);
     if (!same) return;
@@ -19660,7 +19683,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
       if (key) main.querySelector(key)?.focus({ preventScroll: true });
     });
   }
-  function renderPage(route = current2) {
+  function renderPage(route = current3) {
     setBackTarget(backEntry());
     drawPage(route);
     const r = OLD[route] || route;
@@ -19686,7 +19709,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
       history.replaceState(history.state, "", `#${route}`);
     }
     if (!TABS.includes(route) && !PARENT2[route] && !(route.startsWith("r-") && rubrique(route.slice(2)))) route = "accueil";
-    current2 = route;
+    current3 = route;
     const tab = TABS.includes(route) ? route : route.startsWith("r-") ? "accueil" : PARENT2[route] || route;
     document.querySelectorAll(".tabbar__item").forEach((b) => {
       if (b.dataset.tab === tab) b.setAttribute("aria-current", "page");
@@ -19789,10 +19812,10 @@ Ce qui n'y figure pas sera perdu.`)) return;
   }
   function renderResults() {
     if (!cfg?.match) return;
-    const f = filtersOf(current2);
+    const f = filtersOf(current3);
     const allPlacesHere = applyFilters(tabPlaces(cfg), f);
-    const ex = current2 === "chercher" ? extrasFor(f) : { walks: [], events: [] };
-    const counts = current2 === "chercher" ? { places: allPlacesHere.length, walks: ex.walks.length, events: ex.events.length } : null;
+    const ex = current3 === "chercher" ? extrasFor(f) : { walks: [], events: [] };
+    const counts = current3 === "chercher" ? { places: allPlacesHere.length, walks: ex.walks.length, events: ex.events.length } : null;
     if (counts) counts.all = counts.places + counts.walks + counts.events;
     const k = f.kind || "all";
     let list2 = k === "all" || k === "places" ? allPlacesHere : [];
@@ -19851,7 +19874,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
       results2.innerHTML = `<div class="bigmap" id="bigmap"></div>`;
       renderMapView(document.getElementById("bigmap"), list2, (id) => openDetail(id, onChange2), {
         // Carte, ou Chercher sans aucun filtre : on cadre sur le quartier, pas sur toute la ville.
-        aroundHome: (current2 === "chercher" || current2 === "carte") && !f.fav && !f.wish && (cfg.mapOnly || list2.length === tabPlaces(cfg).length)
+        aroundHome: (current3 === "chercher" || current3 === "carte") && !f.fav && !f.wish && (cfg.mapOnly || list2.length === tabPlaces(cfg).length)
       });
       if (cfg.mapOnly) {
         const n = list2.length, s = n > 1 ? "s" : "";
@@ -19877,7 +19900,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
     const typeHit = f.q && f.q.trim() && list2.length && relevance(list2[0], norm(f.q).split(/\s+/).filter(Boolean)) === 0;
     if (typeHit) results2.insertAdjacentHTML("beforeend", exHtml(evs.map((e) => eventCard(e, f.day))));
     else results2.insertAdjacentHTML("afterbegin", exHtml(evs.map((e) => eventCard(e, f.day))));
-    if (current2 === "chercher" && (f.whats || []).includes("cinema")) results2.insertAdjacentHTML("afterbegin", renderFilmSites(true));
+    if (current3 === "chercher" && (f.whats || []).includes("cinema")) results2.insertAdjacentHTML("afterbegin", renderFilmSites(true));
     hydrateThumbs(results2);
   }
   var norm6 = (s) => String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
@@ -19885,9 +19908,9 @@ Ce qui n'y figure pas sera perdu.`)) return;
     const box = document.getElementById("extra");
     if (!box) return;
     const words = norm6(q2).split(/\s+/).filter(Boolean);
-    const f = filtersOf(current2);
+    const f = filtersOf(current3);
     const day3 = f.day && f.day !== "all";
-    if (current2 !== "chercher" || !words.length) {
+    if (current3 !== "chercher" || !words.length) {
       box.innerHTML = "";
       return;
     }
@@ -19900,11 +19923,11 @@ Ce qui n'y figure pas sera perdu.`)) return;
   }
   function refreshFilters() {
     const zone = document.getElementById("filter-zone");
-    if (zone) zone.innerHTML = renderFilters(filtersOf(current2), cfg.groups, tabPlaces(cfg));
+    if (zone) zone.innerHTML = renderFilters(filtersOf(current3), cfg.groups, tabPlaces(cfg));
     renderResults();
   }
   function onChange2() {
-    if (current2 === "carnet") return render("carnet");
+    if (current3 === "carnet") return render("carnet");
     if (!cfg?.match) return;
     const y = window.scrollY;
     renderResults();
@@ -20042,7 +20065,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
     if (e.target.closest("[data-goback]")) return goBack();
     const mf = e.target.closest("[data-more-filters]");
     if (mf && cfg?.match) {
-      filtersOf(current2).moreOpen = !mf.parentElement.open;
+      filtersOf(current3).moreOpen = !mf.parentElement.open;
       return;
     }
     const t = e.target.closest("button");
@@ -20054,7 +20077,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
       return go("r-anglais");
     }
     if (t.dataset.walkOpen) return openWalk(t.dataset.walkOpen, (id) => openDetail(id, onChange2));
-    if (t.dataset.event && (current2 === "chercher" || cfg?.visite)) return openEvent(t.dataset.event);
+    if (t.dataset.event && (current3 === "chercher" || cfg?.visite)) return openEvent(t.dataset.event);
     if (t.dataset.action === "add-place") return openForm(null, (id) => {
       onChange2();
       if (id) openDetail(id, onChange2);
@@ -20063,7 +20086,7 @@ Ce qui n'y figure pas sera perdu.`)) return;
       document.getElementById("walks-zone").innerHTML = renderWalks();
     }, (id) => openDetail(id, onChange2))) return;
     if (!cfg?.match) return;
-    const f = filtersOf(current2);
+    const f = filtersOf(current3);
     if (t.dataset.filter) {
       const g = t.dataset.filter, v = t.dataset.value;
       f[g] = f[g] === v && v !== "all" ? t.dataset.off || "all" : v;
@@ -20156,13 +20179,13 @@ Ce qui n'y figure pas sera perdu.`)) return;
   });
   main.addEventListener("change", (e) => {
     if (e.target.matches("[data-unsure]") && cfg?.match) {
-      filtersOf(current2).unsure = e.target.checked;
+      filtersOf(current3).unsure = e.target.checked;
       refreshFilters();
     }
   });
   main.addEventListener("input", (e) => {
     if (e.target.id === "search" && cfg?.match) {
-      filtersOf(current2).q = e.target.value;
+      filtersOf(current3).q = e.target.value;
       renderResults();
     }
   });

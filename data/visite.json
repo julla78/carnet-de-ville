@@ -946,7 +946,8 @@
      "places": [
       "r722"
      ],
-     "walks": []
+     "walks": [],
+     "until": "2027-01-15"
     },
     {
      "text": "Les vitrines de Noël de la 5e Avenue et de Macy's, à voir tôt le matin en semaine",
@@ -954,7 +955,8 @@
      "places": [
       "r736"
      ],
-     "walks": []
+     "walks": [],
+     "until": "2027-01-03"
     },
     {
      "text": "Les marchés de Noël (Bryant Park, Union Square, Columbus Circle, Grand Central) et la patinoire gratuite de Bryant Park",
@@ -964,7 +966,17 @@
      "places": [
       "r497"
      ],
-     "walks": []
+     "walks": [],
+     "until": "2027-01-03"
+    },
+    {
+     "text": "Patiner gratuitement à Bryant Park, avec ses patins",
+     "events": [],
+     "places": [
+      "r497"
+     ],
+     "walks": [],
+     "until": "2027-02-28"
     },
     {
      "text": "Les maisons illuminées de Dyker Heights",
@@ -974,7 +986,8 @@
      "places": [],
      "walks": [
       "w44"
-     ]
+     ],
+     "until": "2026-12-31"
     },
     {
      "text": "Le train miniature du jardin botanique et Lightscape à Brooklyn",
@@ -985,7 +998,8 @@
      "places": [
       "r735"
      ],
-     "walks": []
+     "walks": [],
+     "until": "2027-01-10"
     },
     {
      "text": "Le Nouvel An : la boule de Times Square (foule extrême) ou les feux de Central Park",
@@ -994,7 +1008,8 @@
       "e005"
      ],
      "places": [],
-     "walks": []
+     "walks": [],
+     "until": "2026-12-31"
     },
     {
      "text": "Le Nouvel An lunaire à Chinatown",
@@ -1002,7 +1017,8 @@
       "e010"
      ],
      "places": [],
-     "walks": []
+     "walks": [],
+     "until": "2027-02-21"
     },
     {
      "text": "Restaurant Week et Broadway Week : les bonnes tables et les spectacles à prix doux",
@@ -1011,7 +1027,8 @@
       "e111"
      ],
      "places": [],
-     "walks": []
+     "walks": [],
+     "until": "2027-02-11"
     },
     {
      "text": "Le Christmas Spectacular des Rockettes à Radio City (jusqu'au 4 janvier)",
@@ -1019,7 +1036,8 @@
      "places": [
       "r732"
      ],
-     "walks": []
+     "walks": [],
+     "until": "2027-01-04"
     },
     {
      "text": "Holiday Lights, les soirées illuminées du Bronx Zoo (certains soirs, sur réservation)",
@@ -1027,7 +1045,8 @@
      "places": [
       "r739"
      ],
-     "walks": []
+     "walks": [],
+     "until": "2027-01-03"
     }
    ]
   },

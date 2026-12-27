@@ -152,7 +152,7 @@
    "seasons": [],
    "url": "https://bargoyana.com",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
-   "toConfirm": true,
+   "toConfirm": false,
    "auditNote": "Même adresse que Girasole : confirmé, les deux lieux appartiennent aux mêmes propriétaires (site de Girasole). Le téléphone partagé est donc normal ; horaires propres au bar non confirmés.",
    "cuisine": "Brésilienne",
    "placeType": "Bar à cocktails",
@@ -238,7 +238,7 @@
    "seasons": [],
    "url": "https://girasoletrattoria.com",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
-   "toConfirm": true,
+   "toConfirm": false,
    "auditNote": "Vérifié sur girasoletrattoria.com : même adresse et même téléphone que Bar Goyana (lieux jumeaux) ; horaires officiels confirmés. Aucune mention sans gluten sur le site.",
    "cuisine": "Italienne",
    "placeType": "Restaurant",
@@ -370,7 +370,7 @@
    "seasons": [],
    "url": "https://bangklyn.com",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
-   "toConfirm": true,
+   "toConfirm": false,
    "auditNote": "",
    "cuisine": "Thaïe",
    "placeType": "Restaurant",
@@ -463,7 +463,7 @@
    "seasons": [],
    "url": "https://perchbarnyc.com",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
-   "toConfirm": true,
+   "toConfirm": false,
    "auditNote": "",
    "cuisine": "Américaine",
    "placeType": "Bar à cocktails",
@@ -744,7 +744,7 @@
    "seasons": [],
    "url": "https://publicmarkets.nyc/la-marqueta",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
-   "toConfirm": true,
+   "toConfirm": false,
    "auditNote": "",
    "cuisine": "Latino-caribéenne",
    "placeType": "Marché & épicerie",
@@ -1367,7 +1367,7 @@
    "seasons": [],
    "url": "https://earlsbeerandcheese.com",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
-   "toConfirm": true,
+   "toConfirm": false,
    "auditNote": "",
    "cuisine": "Américaine",
    "placeType": "Bar",
@@ -2057,7 +2057,7 @@
    "seasons": [],
    "url": "https://www.friedmansrestaurant.com/",
    "verification": "Vérifié web déc. 2026",
-   "toConfirm": true,
+   "toConfirm": false,
    "auditNote": "",
    "cuisine": "Américaine",
    "placeType": "Restaurant",
@@ -4360,7 +4360,7 @@
    "gfLabel": "Sans objet",
    "gfNote": "Pistes cyclables et piétonnes continues au bord de l'eau, sans voitures.",
    "booking": "Sans réservation.",
-   "hours": "Accès libre jour et nuit ; East River Esplanade : tronçon 70th-78th St fermé pour travaux depuis 2022, réouverture par phases annoncée à partir de mars 2026 (CBS New York, juil. 2025)",
+   "hours": "Accès libre jour et nuit ; East River Esplanade : entre la 70th et la 78th St, travaux depuis 2022 et réouverture par phases, suivre la déviation sur place",
    "about": "Côté est, l'Esplanade longe l'East River pour courir ou marcher ; côté ouest, la piste de l'Hudson au coucher du soleil.",
    "tags": [
     "Vélo",
@@ -5010,12 +5010,12 @@
     "min": 2,
     "max": 2
    },
-   "priceNote": "SpeakItaly : cours privés, en groupe et thématiques, sans session ouverte affichée en déc. 2026 ; à titre de comparaison, débutant total en italien chez ABC Languages (26 Broadway) : 480 $ les 8 séances de 1 h 30 (CourseHorse)",
+   "priceNote": "SpeakItaly : cours privés, en groupe et thématiques ; à titre de comparaison, débutant total en italien chez ABC Languages (26 Broadway) : 480 $ les 8 séances de 1 h 30 (CourseHorse)",
    "gf": "na",
    "gfLabel": "Sans objet",
    "gfNote": "SpeakItaly NYC (fondé par des enseignantes italiennes) et BrazilAhead (spécialisé en portugais brésilien).",
    "booking": "Inscription et modalités d'évaluation de niveau via speakitalynyc.com.",
-   "hours": "SpeakItaly : aucune session de groupe programmée en déc. 2026 (CourseHorse) ; ABC Languages : mardi 19h-20h30 dès le 19 janv. 2027 ou mercredi 17h30-19h dès le 10 févr. 2027",
+   "hours": "SpeakItaly : prochains groupes annoncés sur speakitalynyc.com ; ABC Languages : mardi 19h-20h30 dès le 19 janv. 2027 ou mercredi 17h30-19h dès le 10 févr. 2027",
    "about": "Deux écoles à taille humaine très chaleureuses, idéales pour progresser en italien ou portugais du Brésil.",
    "tags": [
     "Italien",
@@ -5529,7 +5529,7 @@
    "seasons": [],
    "url": "https://www.nycgo.com",
    "verification": "Vérifié le 10 déc. 2026 (NYC Tourism)",
-   "toConfirm": true,
+   "toConfirm": false,
    "auditNote": "Statut GF valable pour les adresses citées (restaurants du parcours), pas pour l'ensemble de la zone.",
    "cuisine": "Ouest-africaine",
    "placeType": "Marché & épicerie",
@@ -5575,7 +5575,7 @@
    "seasons": [],
    "url": "https://foodsofnations.com",
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note",
-   "toConfirm": true,
+   "toConfirm": false,
    "auditNote": "",
    "cuisine": "Épices du monde",
    "placeType": "Épicerie fine",
@@ -10985,6 +10985,14 @@
    "mapsQuery": "Wave Hill (jardins sur l'Hudson, Bronx), 4900 Independence Ave, Bronx, NY 10471",
    "auditNote": "",
    "crowd": "Le jeudi gratuit attire du monde l'après-midi ; le matin en semaine, les jardins sont presque vides.",
+   "later": [
+    {
+     "on": "2027-01-01",
+     "set": {
+      "hours": "Mar-dim 10h-16h30, fermé le lundi"
+     }
+    }
+   ],
    "cuisine": null,
    "placeType": "Pique-nique",
    "country": null,
@@ -17709,7 +17717,7 @@
    "gfLabel": "Sans objet",
    "gfNote": "",
    "booking": "Entrée libre.",
-   "hours": "Sam-dim 10h-17h, d'avril à fin décembre (dernier marché 2026 : 20 déc.)",
+   "hours": "Fermé l'hiver ; retour au printemps 2027 (en général début avril)",
    "about": "Accès : ligne 6 jusqu'à Bleecker St, F jusqu'à York St, puis 3 min à pied (40 min environ).",
    "tags": [
     "Marché aux puces",
@@ -17730,6 +17738,14 @@
    "url": "https://www.brooklynflea.com",
    "mapsQuery": "Brooklyn Flea (Dumbo, sous le pont de Manhattan), Dumbo Archway, 80 Pearl St, Brooklyn, NY 11201",
    "auditNote": "",
+   "later": [
+    {
+     "on": "2027-04-03",
+     "set": {
+      "hours": "Sam-dim 10h-17h, d'avril à fin décembre"
+     }
+    }
+   ],
    "cuisine": null,
    "placeType": "Marché aux puces",
    "country": null,
@@ -17741,7 +17757,7 @@
    ],
    "walk103": null,
    "shelter": "mixte",
-   "desc": "Le grand marché aux puces de Brooklyn, sous l'arche du pont de Manhattan : vêtements vintage, bijoux, meubles, objets anciens et créations d'artistes. La saison 2026 se termine le 20 décembre ; il revient au printemps."
+   "desc": "Le grand marché aux puces de Brooklyn, sous l'arche du pont de Manhattan : vêtements vintage, bijoux, meubles, objets anciens et créations d'artistes. Il ferme l'hiver et revient au printemps."
   },
   {
    "id": "r639",
@@ -17977,6 +17993,14 @@
    "mapsQuery": "American Museum of Natural History : prix libre pour les New-Yorkais, 200 Central Park West, New York, NY 10024",
    "auditNote": "",
    "crowd": "Vacances scolaires et week-end : familles et groupes dès 10h. Venir en semaine après 15h, ou entrer par la 81st St (station du métro B/C) pour éviter la file de Central Park West.",
+   "later": [
+    {
+     "on": "2027-02-01",
+     "set": {
+      "hours": "Tous les jours 10h-17h30"
+     }
+    }
+   ],
    "cuisine": null,
    "placeType": "Musée & galerie",
    "country": null,
@@ -19133,6 +19157,36 @@
    "mapsQuery": "Bryant Park Winter Village : patiner gratuitement, Bryant Park, 6th Ave & W 42nd St, New York, NY 10018",
    "auditNote": "",
    "crowd": "En soirée et le week-end de décembre, les créneaux partent dès leur mise en ligne : réserver une semaine avant, ou patiner tôt le matin en semaine.",
+   "later": [
+    {
+     "on": "2027-01-04",
+     "set": {
+      "hours": "Patinoire tous les jours 8h-22h jusqu'au 28 fév. 2027 ; autos tamponneuses sur glace du 9 janv. au 27 fév.",
+      "about": "La seule patinoire de Manhattan gratuite, au milieu des gratte-ciel.",
+      "tags": [
+       "Gratuit",
+       "Patin à glace",
+       "Hiver",
+       "Bon plan new-yorkais",
+       "Incontournable"
+      ]
+     }
+    },
+    {
+     "on": "2027-03-01",
+     "set": {
+      "hours": "Fermé jusqu'à l'automne : la patinoire rouvre en général fin octobre",
+      "about": "La seule patinoire de Manhattan gratuite, au milieu des gratte-ciel.",
+      "tags": [
+       "Gratuit",
+       "Patin à glace",
+       "Hiver",
+       "Bon plan new-yorkais",
+       "Incontournable"
+      ]
+     }
+    }
+   ],
    "cuisine": null,
    "placeType": "Activité en plein air",
    "country": null,
@@ -19588,7 +19642,7 @@
    "gfLabel": "Peu d'options GF",
    "seasons": [],
    "verification": "Vérifié sur Google Maps le 10 déc. 2026 : ouvert, note et horaires",
-   "toConfirm": true,
+   "toConfirm": false,
    "priceNote": "",
    "mapsQuery": "Food Bazaar (grand supermarché du monde, 125th St), 201 E 125th St",
    "priceFlags": {
@@ -21146,6 +21200,14 @@
    "toConfirm": false,
    "mapsQuery": "FIT HIT : self-défense pour femmes en 6 semaines (Chelsea), 122 W 27th St",
    "auditNote": "",
+   "later": [
+    {
+     "on": "2027-01-08",
+     "set": {
+      "hours": "Lundi, mardi ou jeudi 19h30-20h30, ou jeudi 13h-14h ; prochaines sessions sur fithit.com"
+     }
+    }
+   ],
    "cuisine": null,
    "placeType": "Self-défense",
    "country": null,
@@ -21287,7 +21349,7 @@
    "format": "Deux formats pour débutantes : un atelier d'initiation de 3 heures, ou le stage « Basics » de 16 heures sur deux week-ends. Mixte (toutes identités de genre), à partir de 16 ans.",
    "trip": "≈ 30 min : ligne 6 jusqu'à 23 St, puis 10 min à pied vers l'ouest",
    "booking": "Inscription et paiement sur prepareinc.com/register (PayPal ou paiement hors ligne par téléphone).",
-   "hours": "Initiation : dimanche 13 décembre 2026, 15h-18h ; Basics : 30-31 janvier et 6-7 février 2027, 12h-16h",
+   "hours": "Basics (16 h) : 30-31 janvier et 6-7 février 2027, 12h-16h ; prochaines initiations de 3 h sur prepareinc.com",
    "about": "La méthode IMPACT : on rejoue des agressions réalistes face à un instructeur protégé, et on frappe pour de vrai.",
    "tags": [
     "Cours",
@@ -21309,6 +21371,14 @@
    "toConfirm": false,
    "mapsQuery": "Prepare Inc. (IMPACT) : self-défense « empowerment » avec mises en situation, 147 W 25th St, 8e étage",
    "auditNote": "",
+   "later": [
+    {
+     "on": "2027-02-08",
+     "set": {
+      "hours": "Prochaines dates sur prepareinc.com"
+     }
+    }
+   ],
    "cuisine": null,
    "placeType": "Self-défense",
    "country": null,
@@ -21776,7 +21846,7 @@
     "max": 3
    },
    "priceNote": "6 semaines de 3 h : 495 $ ; cuisson en plus (un mug ≈ 3 $)",
-   "format": "Cours en session de plusieurs semaines, une séance de 3 h par semaine, tous niveaux : tour électrique, modelage à la demande, décor et émaillage. Inscriptions de l'hiver 2027 ouvertes le 21 décembre à midi.",
+   "format": "Cours en session de plusieurs semaines, une séance de 3 h par semaine, tous niveaux : tour électrique, modelage à la demande, décor et émaillage. Inscriptions de l'hiver 2027 ouvertes depuis le 21 décembre.",
    "trip": "Ou ligne 6 jusqu'à 86 St, puis 10 min à pied vers l'est",
    "booking": "Inscription en ligne sur earthworksnyc.com/classes dès l'ouverture (les places partent vite) ; groupes privés de 5 à 9 personnes le week-end en soirée.",
    "hours": "Selon la session (une séance de 3 h par semaine)",
@@ -21800,6 +21870,14 @@
    "toConfirm": false,
    "mapsQuery": "Earthworks Pottery (Yorkville), 1705 1st Ave",
    "auditNote": "",
+   "later": [
+    {
+     "on": "2027-03-01",
+     "set": {
+      "format": "Cours en session de plusieurs semaines, une séance de 3 h par semaine, tous niveaux : tour électrique, modelage à la demande, décor et émaillage."
+     }
+    }
+   ],
    "cuisine": null,
    "placeType": "Poterie & céramique",
    "country": null,
@@ -21880,7 +21958,7 @@
    "format": "Séance de dessin d'après modèle vivant, à la soirée, tous niveaux ; une semaine sur deux, modèle costumé. Pas de cours magistral : on dessine, entourée d'illustrateurs.",
    "trip": "≈ 15 min : ligne 6 jusqu'à 68 St-Hunter College, puis 6 min à pied",
    "booking": "Billet en ligne sur societyillustrators.org (souvent complet : réserver quelques jours avant ; non remboursable).",
-   "hours": "Mercredi 18h30-20h30 (portes à 18h) ; prochaines dates : 23 et 30 décembre, 6, 13 et 20 janvier",
+   "hours": "Mercredi 18h30-20h30 (portes à 18h) ; prochaines dates : 30 décembre, 6, 13 et 20 janvier",
    "about": "Dessiner un modèle, cocktail à la main, dans la maison des illustrateurs américains.",
    "tags": [
     "Cours",
@@ -21903,6 +21981,20 @@
    "toConfirm": false,
    "mapsQuery": "Society of Illustrators : Sketch Night du mercredi, 128 E 63rd St",
    "auditNote": "",
+   "later": [
+    {
+     "on": "2026-12-31",
+     "set": {
+      "hours": "Mercredi 18h30-20h30 (portes à 18h) ; prochaines dates : 6, 13 et 20 janvier"
+     }
+    },
+    {
+     "on": "2027-01-21",
+     "set": {
+      "hours": "Mercredi 18h30-20h30 (portes à 18h) ; dates sur societyillustrators.org"
+     }
+    }
+   ],
    "cuisine": null,
    "placeType": "Dessin & peinture",
    "country": null,
@@ -22005,6 +22097,14 @@
    "toConfirm": false,
    "mapsQuery": "New York School of the Arts : initiation à la sculpture (Upper East Side), 315 E 62nd St",
    "auditNote": "",
+   "later": [
+    {
+     "on": "2027-01-31",
+     "set": {
+      "hours": "Initiation : mercredi 13h-16h dès le 31 mars 2027 ; portrait : prochaines dates sur CourseHorse"
+     }
+    }
+   ],
    "cuisine": null,
    "placeType": "Sculpture",
    "country": null,
@@ -22031,7 +22131,7 @@
     "max": 3
    },
    "priceNote": "4 séances de 3 h : 375 $ (pierre ou bois), heures d'atelier libre comprises",
-   "format": "Atelier de 4 matinées, tous niveaux : on apprend à tailler, affiner et polir la pierre (ou le bois) avec les outils traditionnels, puis on avance à son rythme pendant les heures d'atelier libre. Aussi : atelier de moulage sur le vif « Life Casting » (alginate et silicone, 5 h, 295 $), où l'on moule sa propre main ; complet le 10 déc. 2026, nouvelles dates à guetter sur CourseHorse.",
+   "format": "Atelier de 4 matinées, tous niveaux : on apprend à tailler, affiner et polir la pierre (ou le bois) avec les outils traditionnels, puis on avance à son rythme pendant les heures d'atelier libre. Aussi : atelier de moulage sur le vif « Life Casting » (alginate et silicone, 5 h, 295 $), où l'on moule sa propre main ; nouvelles dates à guetter sur CourseHorse.",
    "trip": "≈ 30 min : ligne 6 jusqu'à 23 St, puis 10 min à pied vers le sud-ouest",
    "booking": "Réserver sur CourseHorse (« Stone Carving with Alex Khalifa ») ; 5 à 10 places par session.",
    "hours": "Samedi 10h-13h, sessions à partir du 9 janvier et du 6 février 2027",
@@ -22057,6 +22157,14 @@
    "toConfirm": false,
    "mapsQuery": "The Compleat Sculptor : taille de pierre et de bois (Chelsea), 110 W 19th St",
    "auditNote": "",
+   "later": [
+    {
+     "on": "2027-02-07",
+     "set": {
+      "hours": "Samedi 10h-13h, prochaines sessions sur CourseHorse"
+     }
+    }
+   ],
    "cuisine": null,
    "placeType": "Sculpture",
    "country": null,
@@ -22109,6 +22217,14 @@
    "toConfirm": false,
    "mapsQuery": "New York School of Burlesque : Essential Burlesque, 440 Lafayette St, 4e étage, salle 4C",
    "auditNote": "",
+   "later": [
+    {
+     "on": "2027-02-01",
+     "set": {
+      "hours": "Dimanche 13h-14h45 ; prochaines séries sur schoolofburlesque.com"
+     }
+    }
+   ],
    "cuisine": null,
    "placeType": "Burlesque & pole dance",
    "country": null,
@@ -22496,7 +22612,7 @@
    "format": "Atelier d'un samedi (11h-14h), débutantes complètes : on apprend la scie à onglet, la scie à ruban et la perceuse, puis on repart avec l'objet fabriqué. Ouvert à toutes et à tous, animé par des femmes.",
    "trip": "≈ 1 h 10 : ligne 6 jusqu'à 86 St, 4 jusqu'à Atlantic Av, R jusqu'à 59 St, puis 12 min à pied ; ou NYC Ferry (ligne South Brooklyn) depuis Wall St-Pier 11",
    "booking": "Réserver sur dykeswithdrills.com (page de chaque atelier, bouton « Sign Up ») ; petits groupes.",
-   "hours": "Samedis 11h-14h : porte-bouteilles suspendu le 19 déc. 2026, support à vinyles le 9 janv. 2027, rangement d'entrée le 23 janv., outils à main le 7 févr. et le 21 mars, tabouret-marchepied le 21 févr., étagère à plantes le 14 mars",
+   "hours": "Samedis 11h-14h : support à vinyles le 9 janv. 2027, rangement d'entrée le 23 janv., outils à main le 7 févr. et le 21 mars, tabouret-marchepied le 21 févr., étagère à plantes le 14 mars",
    "about": "Un collectif né pour rendre les outils aux femmes : chaque mois, un vrai meuble à fabriquer de ses mains.",
    "tags": [
     "Cours",
@@ -22519,6 +22635,20 @@
    "toConfirm": false,
    "mapsQuery": "Dykes With Drills : ateliers de bricolage et menuiserie (Brooklyn Army Terminal), Futureworks NYC Makerspace, Brooklyn Army Terminal, 140 58th St, Brooklyn, NY 11220",
    "auditNote": "",
+   "later": [
+    {
+     "on": "2027-02-01",
+     "set": {
+      "hours": "Prochains ateliers, 11h-14h : outils à main le 7 févr. et le 21 mars 2027, tabouret-marchepied le 21 févr., étagère à plantes le 14 mars"
+     }
+    },
+    {
+     "on": "2027-03-22",
+     "set": {
+      "hours": "Un atelier 11h-14h, dates sur dykeswithdrills.com"
+     }
+    }
+   ],
    "cuisine": null,
    "placeType": "Bricolage & menuiserie",
    "country": null,
@@ -22778,6 +22908,14 @@
    "toConfirm": false,
    "mapsQuery": "Mémorial et musée du 11 Septembre, 180 Greenwich St, New York, NY 10007",
    "auditNote": "",
+   "later": [
+    {
+     "on": "2027-01-01",
+     "set": {
+      "hours": "Mémorial : tous les jours 8h-20h. Musée : mer-lun 9h-19h, fermé le mardi"
+     }
+    }
+   ],
    "cuisine": null,
    "placeType": "Monument",
    "country": null,
@@ -23665,7 +23803,7 @@
     "max": 2
    },
    "priceNote": "86e étage à partir de 46 $ ; 86e et 102e étages à partir de 81 $ (esbnyc.com, déc. 2026)",
-   "hours": "Tous les jours, ouverture 9h ou 10h selon les jours, fermeture 22h en décembre 2026 (horaires du jour sur esbnyc.com)",
+   "hours": "Tous les jours, ouverture 9h ou 10h ; horaires du jour sur esbnyc.com",
    "booking": "Billet daté en ligne sur esbnyc.com ; l'option « Express » évite les files les jours d'affluence.",
    "crowd": "Files les plus longues de 16 h à 21 h (coucher du soleil) et le week-end : venir à l'ouverture ou après 21 h. La terrasse du 86e est en plein air, magique de nuit.",
    "about": "Le gratte-ciel Art déco de 1931 et ses terrasses des 86e et 102e étages.",
@@ -24810,6 +24948,7 @@
    "toConfirm": false,
    "mapsQuery": "SIX (Lena Horne Theatre), Lena Horne Theatre, 256 W 47th St, New York, NY 10036",
    "auditNote": "",
+   "until": "2027-01-03",
    "cuisine": null,
    "placeType": "Comédie musicale",
    "country": "GB",
@@ -25011,6 +25150,7 @@
    "toConfirm": false,
    "mapsQuery": "& Juliet (Stephen Sondheim Theatre), Stephen Sondheim Theatre, 124 W 43rd St, New York, NY 10036",
    "auditNote": "",
+   "until": "2027-01-03",
    "cuisine": null,
    "placeType": "Comédie musicale",
    "country": "GB",
@@ -26980,6 +27120,22 @@
    "toConfirm": false,
    "mapsQuery": "Radio City Music Hall et les Rockettes, 1260 6th Ave, New York, NY 10020",
    "auditNote": "",
+   "later": [
+    {
+     "on": "2027-01-05",
+     "set": {
+      "hours": "Concerts et visites guidées d'environ 1 h selon le calendrier de msg.com",
+      "booking": "Visite : billets en ligne (Ticketmaster). Christmas Spectacular : retour en novembre, billets sur rockettes.com.",
+      "priceNote": "Visite guidée : 44 à 46 $ adulte, 39 à 41 $ enfant et senior, plus 5 $ de frais en ligne (msg.com)",
+      "tags": [
+       "Incontournable",
+       "Architecture",
+       "Amis en visite"
+      ],
+      "seasons": []
+     }
+    }
+   ],
    "cuisine": null,
    "placeType": "Monument",
    "country": null,
@@ -27147,6 +27303,15 @@
    "toConfirm": false,
    "mapsQuery": "Brooklyn Botanic Garden (jardin botanique de Brooklyn), 150 Eastern Pkwy, Brooklyn, NY 11225",
    "auditNote": "",
+   "later": [
+    {
+     "on": "2027-01-16",
+     "set": {
+      "hours": "Fermé le lundi ; horaires du jour sur bbg.org",
+      "priceNote": "22 $ adulte au guichet (23,67 $ en ligne), 16 $ étudiant et senior, gratuit avant 12 ans ; prix libre en semaine l'hiver (nov.-févr., mar-ven) (bbg.org)"
+     }
+    }
+   ],
    "cuisine": null,
    "placeType": "Parc & jardin",
    "country": null,
@@ -27199,6 +27364,7 @@
    "toConfirm": false,
    "mapsQuery": "Vitrines de Noël et spectacle lumineux de Saks Fifth Avenue, 611 5th Ave",
    "auditNote": "",
+   "until": "2027-01-05",
    "cuisine": null,
    "placeType": "Quartier & rue",
    "country": null,
@@ -27362,6 +27528,21 @@
    "mapsQuery": "Bronx Zoo, 2300 Southern Blvd, Bronx, NY 10460",
    "auditNote": "",
    "access": "Venir par le métro 2 ou 5 à E 180 St (Boston Road), puis 18 min à pied par Boston Road ; ne pas venir à pied depuis le métro 2 ou 5 à West Farms Sq-E Tremont Av (Boston Road) : le plus court chemin traverse un secteur à éviter le soir (West Farms (autour de Boston Road))",
+   "later": [
+    {
+     "on": "2027-01-04",
+     "set": {
+      "booking": "Billet en ligne ; le mercredi gratuit se réserve sur bronxzoo.com/wednesday-tickets."
+     }
+    },
+    {
+     "on": "2027-03-26",
+     "set": {
+      "hours": "10h-17h en semaine, 10h-17h30 le week-end jusqu'à fin octobre",
+      "priceNote": "Tarifs de saison sur bronxzoo.com ; entrée gratuite le mercredi, sur réservation"
+     }
+    }
+   ],
    "cuisine": null,
    "placeType": "Parc & jardin",
    "country": null,
@@ -31294,7 +31475,7 @@
    },
    "priceNote": "Cours d'essai 25 $ ; série de 11 à 13 cours 245-282 $ (sessions de 12 semaines)",
    "format": "Cours d'une heure en série : salsa débutante (samedi 15h), salsa niveau 2 (jeudi 19h30), tango sans partenaire (mardi 19h30), hip-hop (mardi 19h15), flamenco, jazz, claquettes.",
-   "hours": "Session d'automne 2026 : du 14 sept. au 12 déc. ; la suivante démarre en janvier",
+   "hours": "Session d'hiver à partir de janvier 2027 ; dates et niveaux sur la page Mindbody de l'école",
    "booking": "Inscription et cours d'essai sur la page Mindbody de l'école (212-362-6710).",
    "about": "L'école de la grande compagnie de danse latino de New York : on y apprend la salsa et le tango en groupe, sans partenaire, avec le même groupe chaque semaine.",
    "tags": [
@@ -31589,6 +31770,20 @@
    "toConfirm": false,
    "mapsQuery": "Gotham Writers : Write-In NYC (soirée d'écriture), Gotham Writers, 555 8th Ave",
    "auditNote": "",
+   "later": [
+    {
+     "on": "2027-02-13",
+     "set": {
+      "hours": "Jeudi 12 mars 2027, 18h30-20h30"
+     }
+    },
+    {
+     "on": "2027-03-13",
+     "set": {
+      "hours": "Certains jeudis 18h30-20h30 ; dates sur writingclasses.com"
+     }
+    }
+   ],
    "cuisine": null,
    "placeType": "Écriture",
    "country": null,
@@ -31691,6 +31886,14 @@
    "auditNote": "",
    "trip": "≈ 11 min : ligne 6 jusqu'à 96th St, puis 4 min à pied",
    "access": "Venir par le métro 6 à 96th St (Lexington Ave), puis 4 min à pied par Lexington Ave ; ne pas venir à pied depuis 103rd St (ligne 6) : le chemin traverse un secteur à éviter le soir (E 102nd St, de Lexington à 1st Ave)",
+   "later": [
+    {
+     "on": "2027-03-12",
+     "set": {
+      "hours": "Une soirée de 18h à 21h ; prochaines dates sur 92ny.org"
+     }
+    }
+   ],
    "cuisine": null,
    "placeType": "Dessin & peinture",
    "country": null,
@@ -31953,7 +32156,7 @@
     "max": 1
    },
    "priceNote": "Gratuit ; boisson facultative mais conseillée (bar payant)",
-   "hours": "Un mercredi sur deux à 17h30 (prochains : 23 déc. 2026, 6 et 20 janv. 2027)",
+   "hours": "Un mercredi sur deux à 17h30 (prochains : 6 et 20 janv. 2027)",
    "booking": "S'inscrire sur Meetup (groupe « Italian Chat », plus de 5 000 membres) ; tous niveaux.",
    "about": "Apéritif en italien entre passionnés et apprenants : on vient seule, on repart avec des contacts.",
    "tags": [
@@ -31977,6 +32180,14 @@
    "toConfirm": false,
    "mapsQuery": "Italian Chat : « Aperitivo con Amici » (conversation en italien, Chelsea), Lulla, 113 W 24th St",
    "auditNote": "",
+   "later": [
+    {
+     "on": "2027-01-21",
+     "set": {
+      "hours": "Un mercredi sur deux à 17h30 ; dates sur Meetup"
+     }
+    }
+   ],
    "cuisine": "Italienne",
    "placeType": "Rencontres & amitiés",
    "country": "IT",
@@ -42551,7 +42762,7 @@
    "category": "Restaurants & Cafés",
    "zone": "Downtown",
    "address": "630 Hudson St (entre Jane St et W 12th St), West Village, New York, NY 10014",
-   "hours": "Lun 16h-23h, mar-ven 12h-23h, sam 12h-1h, dim 12h-22h (Google Maps, relevé le 20 déc. 2026 ; vendredi déduit des jours voisins (semaine de Noël))",
+   "hours": "Lun-jeu 16h-23h, ven-sam 12h-1h, dim 12h-22h (site officiel, 27 déc. 2026)",
    "price": "$$$",
    "priceFlags": {
     "free": false,
@@ -42605,26 +42816,26 @@
     ],
     "1": [
      [
-      720,
+      960,
       1380
      ]
     ],
     "2": [
      [
-      720,
+      960,
       1380
      ]
     ],
     "3": [
      [
-      720,
+      960,
       1380
      ]
     ],
     "4": [
      [
       720,
-      1380
+      1500
      ]
     ],
     "5": [
@@ -42651,7 +42862,7 @@
    "category": "Restaurants & Cafés",
    "zone": "Downtown",
    "address": "129 MacDougal St (entre W 3rd St et W 4th St), Greenwich Village, New York, NY 10012",
-   "hours": "Lun-ven et dim 10h-1h, sam 10h-2h (Google Maps, relevé le 20 déc. 2026 ; jeudi et vendredi déduits des jours voisins (semaine de Noël))",
+   "hours": "Dim-jeu 10h-1h, ven-sam 10h-2h (site officiel, 27 déc. 2026)",
    "price": "$$",
    "priceFlags": {
     "free": false,
@@ -42698,6 +42909,12 @@
    "walk103": null,
    "shelter": "abri",
    "openHours": {
+    "6": [
+     [
+      600,
+      1500
+     ]
+    ],
     "0": [
      [
       600,
@@ -42725,13 +42942,7 @@
     "4": [
      [
       600,
-      1500
-     ]
-    ],
-    "6": [
-     [
-      600,
-      1500
+      1560
      ]
     ],
     "5": [
@@ -43333,7 +43544,7 @@
    "category": "Restaurants & Cafés",
    "zone": "Midtown",
    "address": "210 W 50th St, dans l'entrée sud de la station 50 St (ligne 1), New York, NY 10019",
-   "hours": "Lun-ven 7h-18h, sam et dim 9h-17h (Google Maps, relevé le 20 déc. 2026 ; jeudi et vendredi déduits des jours voisins (semaine de Noël))",
+   "hours": "Lun-ven 7h-18h, sam-dim 9h-17h (site officiel, 27 déc. 2026 ; dimanche relevé sur Google Maps)",
    "price": "$",
    "priceFlags": {
     "free": false,
@@ -43429,7 +43640,7 @@
    "category": "Restaurants & Cafés",
    "zone": "Midtown",
    "address": "875 3rd Ave, niveau inférieur (accès par l'entrée du métro, angle E 53rd St), New York, NY 10022",
-   "hours": "Lun 8h-15h30, mar-ven 8h-16h, fermé sam et dim (Google Maps, relevé le 20 déc. 2026 ; vendredi déduit des jours voisins (semaine de Noël))",
+   "hours": "Lun et ven 8h-15h30, mar-jeu 8h-16h, fermé sam et dim (site officiel, 27 déc. 2026)",
    "price": "$",
    "priceFlags": {
     "free": false,
@@ -43478,6 +43689,12 @@
       930
      ]
     ],
+    "4": [
+     [
+      480,
+      930
+     ]
+    ],
     "1": [
      [
       480,
@@ -43495,12 +43712,6 @@
       480,
       960
      ]
-    ],
-    "4": [
-     [
-      480,
-      960
-     ]
     ]
    },
    "desc": "Au sous-sol, près de l'entrée du métro Lexington Av/53 St : un petit comptoir tenu par une famille éthiopienne, café torréfié et préparé comme à Addis-Abeba, sandwichs et pâtisseries. Ouvert en semaine, jusqu'en milieu d'après-midi.",
@@ -43514,7 +43725,7 @@
    "category": "Danse & Musique",
    "zone": "Midtown",
    "address": "45 W 45th St (entre 5th Ave et 6th Ave), Midtown, New York, NY 10036",
-   "hours": "Lun 17h-minuit, mar-sam 17h-2h, fermé dim (Google Maps, relevé le 20 déc. 2026 ; jeudi et vendredi déduits des jours voisins (semaine de Noël))",
+   "hours": "Lun-sam 17h-2h, fermé dim (site officiel, 27 déc. 2026)",
    "price": "$$$",
    "priceFlags": {
     "free": false,
@@ -43562,7 +43773,7 @@
     "0": [
      [
       1020,
-      1440
+      1560
      ]
     ],
     "1": [
@@ -43824,7 +44035,7 @@
    "category": "Librairies, Papeterie & Cadeaux",
    "zone": "Harlem & Bronx",
    "address": "803 W 187th St (angle Fort Washington Ave), Washington Heights, New York, NY 10033",
-   "hours": "Tous les jours 10h-20h (Google Maps, relevé le 20 déc. 2026 ; jeudi et vendredi déduits des jours voisins (semaine de Noël))",
+   "hours": "Tous les jours 10h-20h (site officiel, 27 déc. 2026)",
    "price": "$",
    "priceFlags": {
     "free": false,
@@ -44169,7 +44380,7 @@
    "category": "Cinéma",
    "zone": "Brooklyn",
    "address": "40 Bogart St (angle Thames St), Bushwick, Brooklyn, NY 11206",
-   "hours": "Lun-ven 17h-minuit, sam et dim 15h-minuit (Google Maps, relevé le 20 déc. 2026 ; jeudi, vendredi et samedi déduits des jours voisins (semaine de Noël))",
+   "hours": "Lun-jeu 17h-minuit, ven 17h-2h, sam 15h-2h, dim 15h-minuit (site officiel, 27 déc. 2026)",
    "price": "$",
    "priceFlags": {
     "free": false,
@@ -44241,13 +44452,13 @@
     "4": [
      [
       1020,
-      1440
+      1560
      ]
     ],
     "5": [
      [
       900,
-      1440
+      1560
      ]
     ],
     "6": [
@@ -44360,7 +44571,7 @@
    "category": "Restaurants & Cafés",
    "zone": "Brooklyn",
    "address": "165 Tompkins Ave (angle Willoughby Ave), Bedford-Stuyvesant, Brooklyn, NY 11206",
-   "hours": "Mar-ven 16h-22h, sam 11h30-23h, dim 11h30-22h, fermé lun (Google Maps, relevé le 20 déc. 2026 ; vendredi déduit des jours voisins (semaine de Noël))",
+   "hours": "Mar-jeu 16h-22h, ven 16h-23h, sam 11h30-15h30 et 16h-23h, dim 11h30-15h30 et 16h-22h, fermé lun (site officiel, 27 déc. 2026)",
    "price": "$$",
    "priceFlags": {
     "free": false,
@@ -44427,18 +44638,26 @@
     "4": [
      [
       960,
-      1320
+      1380
      ]
     ],
     "5": [
      [
       690,
+      930
+     ],
+     [
+      960,
       1380
      ]
     ],
     "6": [
      [
       690,
+      930
+     ],
+     [
+      960,
       1320
      ]
     ]
@@ -44454,7 +44673,7 @@
    "category": "Restaurants & Cafés",
    "zone": "Brooklyn",
    "address": "211 Nassau Ave (angle Russell St), Greenpoint, Brooklyn, NY 11222",
-   "hours": "Mar-ven 15h-22h, sam et dim 13h-23h, fermé lun (Google Maps, relevé le 20 déc. 2026 ; jeudi et vendredi déduits des jours voisins (semaine de Noël))",
+   "hours": "Mar-jeu 15h-22h, ven 15h-23h, sam 13h-23h, dim 13h-22h, fermé lun (site officiel, 27 déc. 2026)",
    "price": "$$",
    "priceFlags": {
     "free": false,
@@ -44519,7 +44738,7 @@
     "4": [
      [
       900,
-      1320
+      1380
      ]
     ],
     "5": [
@@ -44531,7 +44750,7 @@
     "6": [
      [
       780,
-      1380
+      1320
      ]
     ]
    },
@@ -45139,7 +45358,7 @@
    "category": "Restaurants & Cafés",
    "zone": "Brooklyn",
    "address": "148 Meserole St (entre Graham Ave et Humboldt St), East Williamsburg, Brooklyn, NY 11206",
-   "hours": "Lun-mer 17h-22h, jeu et ven 17h30-23h, sam 11h-16h et 17h30-23h, dim 11h-16h et 17h-22h (Google Maps, relevé le 20 déc. 2026 ; mardi déduit des jours voisins (semaine de Noël))",
+   "hours": "Lun-mer 17h-22h, jeu 17h30-23h, ven 17h30-minuit, sam 11h-minuit, dim 11h-22h (site officiel, 27 déc. 2026)",
    "price": "$$",
    "priceFlags": {
     "free": false,
@@ -45212,26 +45431,18 @@
     "4": [
      [
       1050,
-      1380
+      1440
      ]
     ],
     "5": [
      [
       660,
-      960
-     ],
-     [
-      1050,
-      1380
+      1440
      ]
     ],
     "6": [
      [
       660,
-      960
-     ],
-     [
-      1020,
       1320
      ]
     ]
@@ -45247,7 +45458,7 @@
    "category": "Restaurants & Cafés",
    "zone": "Brooklyn",
    "address": "5 Front St (angle Old Fulton St), Dumbo, Brooklyn, NY 11201",
-   "hours": "Mar-ven 17h-22h, sam et dim 11h-15h et 17h-22h, fermé lun (Google Maps, relevé le 20 déc. 2026 ; jeudi et vendredi déduits des jours voisins (semaine de Noël))",
+   "hours": "Mar-ven 17h-22h, sam-dim 11h-15h et 17h-22h, fermé lun (site officiel, 27 déc. 2026)",
    "price": "$$",
    "priceFlags": {
     "free": false,
@@ -45540,7 +45751,7 @@
    "category": "Restaurants & Cafés",
    "zone": "Brooklyn",
    "address": "543 3rd Ave (dans le bar Lowlands, entre 13th St et 14th St), Gowanus, Brooklyn, NY 11215",
-   "hours": "Lun-ven 7h30-16h, sam et dim 8h-15h (Google Maps, relevé le 20 déc. 2026 ; jeudi et vendredi déduits des jours voisins (semaine de Noël))",
+   "hours": "Lun-jeu 7h30-16h, ven 7h30-15h, sam-dim 8h-15h (site officiel, 27 déc. 2026)",
    "price": "$",
    "priceFlags": {
     "free": false,
@@ -45612,7 +45823,7 @@
     "4": [
      [
       450,
-      960
+      900
      ]
     ],
     "5": [
@@ -45639,7 +45850,7 @@
    "category": "Cours & Ateliers",
    "zone": "Brooklyn",
    "address": "142 13th St (entre 2nd Ave et 3rd Ave), Gowanus, Brooklyn, NY 11215",
-   "hours": "Tous les jours 10h-18h (Google Maps, relevé le 20 déc. 2026 ; samedi déduit des jours voisins (semaine de Noël))",
+   "hours": "Tous les jours 10h-18h (site officiel, 27 déc. 2026)",
    "price": "$$$",
    "priceFlags": {
     "free": false,
@@ -45733,7 +45944,7 @@
    "category": "Restaurants & Cafés",
    "zone": "Brooklyn",
    "address": "652 5th Ave (angle 19th St), Sunset Park, Brooklyn, NY 11215",
-   "hours": "Lun-sam 7h-21h, dim 7h-19h (Google Maps, relevé le 20 déc. 2026 ; jeudi et vendredi déduits des jours voisins (semaine de Noël))",
+   "hours": "Lun-sam 7h-21h, dim 7h-19h (site officiel, 27 déc. 2026)",
    "price": "$",
    "priceFlags": {
     "free": false,
@@ -46032,7 +46243,7 @@
    "category": "Restaurants & Cafés",
    "zone": "Brooklyn",
    "address": "701 Flatbush Ave (angle Winthrop St), Prospect Lefferts Gardens, Brooklyn, NY 11225",
-   "hours": "Tous les jours 11h-15h et 17h-22h (Google Maps, relevé le 20 déc. 2026 ; jeudi et vendredi déduits des jours voisins (semaine de Noël))",
+   "hours": "Tous les jours 11h-15h et 17h-22h (site officiel, 27 déc. 2026)",
    "price": "$",
    "priceFlags": {
     "free": false,
@@ -46259,7 +46470,7 @@
    "category": "Restaurants & Cafés",
    "zone": "Queens & Îles",
    "address": "41-15 31st Ave (entre 41st St et 42nd St), Astoria, NY 11103",
-   "hours": "Lun-ven 17h-minuit, sam 17h-1h, dim 16h-23h (Google Maps, relevé le 20 déc. 2026 ; jeudi et vendredi déduits des jours voisins (semaine de Noël))",
+   "hours": "Lun-mer 17h-minuit, jeu-sam 17h-1h, dim 16h-23h (site officiel, 27 déc. 2026)",
    "price": "$$",
    "priceFlags": {
     "free": false,
@@ -46326,13 +46537,13 @@
     "3": [
      [
       1020,
-      1440
+      1500
      ]
     ],
     "4": [
      [
       1020,
-      1440
+      1500
      ]
     ],
     "5": [
@@ -46844,7 +47055,7 @@
    "category": "Restaurants & Cafés",
    "zone": "Queens & Îles",
    "address": "35-20 Leavitt St (entre 35th Ave et 37th Ave), Flushing, NY 11354",
-   "hours": "Tous les jours 7h-18h (Google Maps, relevé le 20 déc. 2026 ; jeudi et vendredi déduits des jours voisins (semaine de Noël))",
+   "hours": "Tous les jours 8h-18h (site officiel, 27 déc. 2026)",
    "price": "$",
    "priceFlags": {
     "free": false,
@@ -46892,43 +47103,43 @@
    "openHours": {
     "0": [
      [
-      420,
+      480,
       1080
      ]
     ],
     "1": [
      [
-      420,
+      480,
       1080
      ]
     ],
     "2": [
      [
-      420,
+      480,
       1080
      ]
     ],
     "3": [
      [
-      420,
+      480,
       1080
      ]
     ],
     "4": [
      [
-      420,
+      480,
       1080
      ]
     ],
     "5": [
      [
-      420,
+      480,
       1080
      ]
     ],
     "6": [
      [
-      420,
+      480,
       1080
      ]
     ]
@@ -47337,6 +47548,7 @@
    ],
    "trip": "Station High St (A, C), 370 m à pied",
    "mapsQuery": "Em Vietnamese Bistro (bistrot vietnamien, DUMBO), 57 Front St, DUMBO, Brooklyn, NY",
+   "gfNote": "Rien d'indiqué sans gluten sur la carte ; le restaurant demande de parler de ses allergies au serveur avant de commander.",
    "cuisine": "Vietnamienne",
    "placeType": "Restaurant",
    "country": "VN",
@@ -47441,6 +47653,7 @@
    ],
    "trip": "Station Clark St (2, 3), 340 m à pied",
    "mapsQuery": "Khaosan (cuisine de rue thaïe, Brooklyn Heights), 128 Montague St, Brooklyn Heights, Brooklyn, NY",
+   "gfNote": "Indiqués sans gluten par le restaurant : pad thaï, curry massaman, curry vert, phở au poulet ou au bœuf, tom yum, salade de papaye verte, branzino croustillant.",
    "cuisine": "Thaïe",
    "placeType": "Restaurant",
    "country": "TH",
@@ -47563,6 +47776,7 @@
    ],
    "trip": "Station Borough Hall (2, 3, 4, 5), 470 m à pied",
    "mapsQuery": "al Badawi (palestinien, Atlantic Avenue), 151 Atlantic Ave, Brooklyn Heights, Brooklyn, NY",
+   "gfNote": "Demander ce qui est sans gluten avant de commander.",
    "cuisine": "Palestinienne",
    "placeType": "Restaurant",
    "country": "PS",
@@ -47751,6 +47965,7 @@
    ],
    "trip": "Station Borough Hall (2, 3, 4, 5), 590 m à pied",
    "mapsQuery": "Hibino (japonais de Kyoto, Cobble Hill), 333 Henry St, Cobble Hill, Brooklyn, NY",
+   "gfNote": "Demander ce qui est sans gluten avant de commander.",
    "cuisine": "Japonaise",
    "placeType": "Restaurant",
    "country": "JP",
@@ -48355,6 +48570,7 @@
    "outdoor": "terrasse",
    "outdoorSource": "sujet d'avis Google « outdoor seating » (9 avis positifs) (relevé le 20 déc. 2026)",
    "mapsQuery": "Ozakaya (izakaya, Prospect Heights), 635 Vanderbilt Ave, Prospect Heights, Brooklyn, NY",
+   "gfNote": "Demander ce qui est sans gluten avant de commander.",
    "cuisine": "Japonaise",
    "placeType": "Restaurant",
    "country": "JP",
@@ -48472,6 +48688,7 @@
    "outdoor": "terrasse",
    "outdoorSource": "Google Maps : type de places « Outdoor patio / terrace » (relevé le 20 déc. 2026)",
    "mapsQuery": "Chavela's (mexicain festif, Crown Heights), 736 Franklin Ave, Crown Heights, Brooklyn, NY",
+   "gfNote": "Rien d'indiqué sans gluten sur la carte. Plusieurs plats viennent avec des tortillas de maïs (carnitas en molcajete, pastel azteca, chuleta en salsa verde) : le préciser en commandant.",
    "cuisine": "Mexicaine",
    "placeType": "Restaurant",
    "country": "MX",
@@ -48675,6 +48892,7 @@
    "outdoor": "terrasse",
    "outdoorSource": "Google Maps : type de places « Outdoor patio / terrace » (relevé le 20 déc. 2026)",
    "mapsQuery": "Colina Cuervo (café vénézuélien, Crown Heights), 759 Nostrand Ave, Crown Heights, Brooklyn, NY",
+   "gfNote": "Demander ce qui est sans gluten avant de commander.",
    "cuisine": "Vénézuélienne",
    "placeType": "Café",
    "country": "VE",
@@ -49031,6 +49249,7 @@
    ],
    "trip": "Station Prospect Park (B, Q, S), 100 m à pied",
    "mapsQuery": "Ix Restaurant (cuisine guatémaltèque, Prospect Lefferts), 43 Lincoln Rd, Prospect Lefferts Gardens, Brooklyn, NY",
+   "gfNote": "Demander ce qui est sans gluten avant de commander.",
    "cuisine": "Guatémaltèque",
    "placeType": "Restaurant",
    "country": "GT",
@@ -49097,8 +49316,8 @@
    "toConfirm": false,
    "auditNote": "",
    "booking": "Sans réservation.",
-   "gf": "options",
-   "gfLabel": "Options GF",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
    "price": "$$$",
    "priceFlags": {
     "free": false,
@@ -49125,6 +49344,7 @@
    ],
    "trip": "Station Winthrop St (2, 5), 230 m à pied",
    "mapsQuery": "La Cachette du Coin (cuisine haïtienne, Prospect Lefferts), 625 Rogers Ave, Prospect Lefferts Gardens, Brooklyn, NY",
+   "gfNote": "Rien d'indiqué sans gluten sur la carte : demander avant de commander.",
    "cuisine": "Haïtienne",
    "placeType": "Restaurant",
    "country": "HT",
@@ -50041,6 +50261,7 @@
    ],
    "trip": "Station 45 St (R), 260 m à pied",
    "mapsQuery": "The King of Fish (fruits de mer mexicains, Sunset Park), 4515 5th Ave, Sunset Park, Brooklyn, NY",
+   "gfNote": "Rien d'indiqué sans gluten sur la carte. Les tostadas sont 100 % maïs ; demander pour les sauces et la friture.",
    "cuisine": "Mexicaine",
    "placeType": "Restaurant",
    "country": "MX",
@@ -50125,6 +50346,7 @@
    "outdoor": "terrasse",
    "outdoorSource": "Google Maps : type de places « Outdoor patio / terrace » (relevé le 20 déc. 2026)",
    "mapsQuery": "LORE (indien moderne, South Slope), 441 7th Ave, South Slope, Brooklyn, NY",
+   "gfNote": "Demander ce qui est sans gluten avant de commander.",
    "cuisine": "Indienne",
    "placeType": "Restaurant",
    "country": "IN",
@@ -50321,6 +50543,7 @@
    "outdoor": "terrasse",
    "outdoorSource": "sujet d'avis Google « outdoor seating » (26 avis positifs) (relevé le 20 déc. 2026)",
    "mapsQuery": "Hometown Bar-B-Que (barbecue texan, Red Hook), 454 Van Brunt St, Red Hook, Brooklyn, NY",
+   "gfNote": "Rien d'indiqué sans gluten sur la carte. Les tacos sont aux tortillas de maïs maison ; demander pour les marinades et les sauces.",
    "cuisine": "Barbecue",
    "placeType": "Restaurant",
    "country": "US",
@@ -51422,8 +51645,8 @@
    "toConfirm": false,
    "auditNote": "",
    "booking": "Réservation conseillée le soir.",
-   "gf": "options",
-   "gfLabel": "Options GF",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
    "price": "$$$",
    "priceFlags": {
     "free": false,
@@ -51453,6 +51676,7 @@
    "outdoor": "terrasse",
    "outdoorSource": "sujet d'avis Google « outdoor seating » (13 avis positifs) (relevé le 20 déc. 2026)",
    "mapsQuery": "Palo Santo (latino dans un brownstone, Park Slope), 652 Union St, Park Slope, Brooklyn, NY",
+   "gfNote": "Rien d'indiqué sans gluten sur la carte : demander avant de commander.",
    "cuisine": "Latino-américaine",
    "placeType": "Restaurant",
    "country": "INTL",
@@ -51644,6 +51868,7 @@
    ],
    "trip": "Station 77 St (R), 230 m à pied",
    "mapsQuery": "Tanoreen (palestinien de Rawia Bishara, Bay Ridge), 7523 3rd Ave, Bay Ridge, Brooklyn, NY",
+   "gfNote": "Rien d'indiqué plat par plat ; la maison dit savoir cuisiner sans gluten sur demande (service traiteur) : prévenir en réservant.",
    "cuisine": "Palestinienne",
    "placeType": "Restaurant",
    "country": "PS",
@@ -51734,6 +51959,7 @@
    "outdoor": "terrasse",
    "outdoorSource": "Google Maps : type de places « Outdoor patio / terrace » (relevé le 20 déc. 2026)",
    "mapsQuery": "Taverna Kyclades (taverne grecque de la mer, Astoria), 36-01 Ditmars Blvd, Astoria, Queens, NY",
+   "gfNote": "Demander ce qui est sans gluten avant de commander.",
    "cuisine": "Grecque",
    "placeType": "Restaurant",
    "country": "GR",
@@ -51830,6 +52056,7 @@
    "outdoor": "terrasse",
    "outdoorSource": "sujet d'avis Google « outdoor seating » (5 avis positifs) (relevé le 20 déc. 2026)",
    "mapsQuery": "Loukoumi Taverna (taverne grecque avec patio, Astoria), 45-07 Ditmars Blvd, Astoria, Queens, NY",
+   "gfNote": "Demander ce qui est sans gluten avant de commander.",
    "cuisine": "Grecque",
    "placeType": "Restaurant",
    "country": "GR",
@@ -52239,6 +52466,7 @@
    "outdoor": "terrasse",
    "outdoorSource": "sujet d'avis Google « outdoor seating » (16 avis positifs) (relevé le 20 déc. 2026)",
    "mapsQuery": "Casa Enrique (mexicain du Chiapas, Long Island City), 5-48 49th Ave, Long Island City, Queens, NY",
+   "gfNote": "Demander ce qui est sans gluten avant de commander.",
    "cuisine": "Mexicaine",
    "placeType": "Restaurant",
    "country": "MX",
@@ -52336,6 +52564,7 @@
    "outdoor": "terrasse",
    "outdoorSource": "Google Maps : type de places « Outdoor patio / terrace » (relevé le 20 déc. 2026)",
    "mapsQuery": "Jora (péruvien, Long Island City), 47-46 11th St, Long Island City, Queens, NY",
+   "gfNote": "Demander ce qui est sans gluten avant de commander.",
    "cuisine": "Péruvienne",
    "placeType": "Restaurant",
    "country": "PE",
@@ -52520,6 +52749,7 @@
    ],
    "trip": "Station 46 St-Bliss St, 350 m à pied",
    "mapsQuery": "I Love Paraguay (cuisine paraguayenne, Sunnyside), 43-16 Greenpoint Ave, Sunnyside, Queens, NY",
+   "gfNote": "Demander ce qui est sans gluten avant de commander.",
    "cuisine": "Paraguayenne",
    "placeType": "Restaurant",
    "country": "PY",
@@ -52708,6 +52938,7 @@
    ],
    "trip": "Station 52 St, 190 m à pied",
    "mapsQuery": "Prung Asian Cuisine (thaï, Sunnyside), 51-20 Skillman Ave, Sunnyside, Queens, NY",
+   "gfNote": "Demander ce qui est sans gluten avant de commander.",
    "cuisine": "Thaïe",
    "placeType": "Restaurant",
    "country": "TH",
@@ -52832,6 +53063,7 @@
    "outdoor": "terrasse",
    "outdoorSource": "sujet d'avis Google « outdoor seating » (34 avis positifs) (relevé le 20 déc. 2026)",
    "mapsQuery": "SriPraPhai (la grande table thaïe, Woodside), 64-13 39th Ave, Woodside, Queens, NY",
+   "gfNote": "Demander ce qui est sans gluten avant de commander.",
    "cuisine": "Thaïe",
    "placeType": "Restaurant",
    "country": "TH",
@@ -53009,6 +53241,7 @@
    ],
    "trip": "Station Roosevelt Av / 74 St-Broadway, 320 m à pied",
    "mapsQuery": "Red Chilli (indien moderne, Jackson Heights), 76-05 37th Ave, Jackson Heights, Queens, NY",
+   "gfNote": "Demander ce qui est sans gluten avant de commander.",
    "cuisine": "Indienne",
    "placeType": "Restaurant",
    "country": "IN",
@@ -53102,6 +53335,7 @@
    ],
    "trip": "Station Elmhurst Av, 160 m à pied",
    "mapsQuery": "Saranrom Thai (thaï, Elmhurst), 81-10 Broadway, Elmhurst, Queens, NY",
+   "gfNote": "Demander ce qui est sans gluten avant de commander.",
    "cuisine": "Thaïe",
    "placeType": "Restaurant",
    "country": "TH",
@@ -53196,6 +53430,7 @@
    ],
    "trip": "Station Elmhurst Av, 310 m à pied",
    "mapsQuery": "Sumatera (indonésien, Elmhurst), 86-20 Whitney Ave, Elmhurst, Queens, NY",
+   "gfNote": "Demander ce qui est sans gluten avant de commander.",
    "cuisine": "Indonésienne",
    "placeType": "Restaurant",
    "country": "ID",
@@ -53290,6 +53525,7 @@
    ],
    "trip": "Station 103 St-Corona Plaza, 860 m à pied",
    "mapsQuery": "Paraiso Colombiano (colombien, Corona), 106-20 Corona Ave, Corona, Queens, NY",
+   "gfNote": "Demander ce qui est sans gluten avant de commander.",
    "cuisine": "Colombienne",
    "placeType": "Restaurant",
    "country": "CO",
@@ -53664,6 +53900,7 @@
    ],
    "trip": "Station Kew Gardens-Union Tpke, 640 m à pied",
    "mapsQuery": "Nabhya Indian (indien, Kew Gardens), 120-35 83rd Ave, Kew Gardens, Queens, NY",
+   "gfNote": "Le restaurant annonce des plats sans gluten ; demander lesquels en commandant.",
    "cuisine": "Indienne",
    "placeType": "Restaurant",
    "country": "IN",
@@ -54116,6 +54353,7 @@
    "outdoor": "terrasse",
    "outdoorSource": "Google Maps : type de places « Outdoor patio / terrace » (relevé le 20 déc. 2026)",
    "mapsQuery": "Similan on the Bay (thaï au bord de la baie, Rockaway), 3-75 Beach 92nd St, Rockaway Beach, Queens, NY",
+   "gfNote": "Marqués GF sur la carte : tom kha, tom yum, curry panang, curry de crabe, salades de papaye, de pomelo ou de mangoustan, bar entier à la vapeur, crevettes et calamars grillés.",
    "cuisine": "Thaïe",
    "placeType": "Restaurant",
    "country": "TH",
@@ -54394,6 +54632,7 @@
    ],
    "trip": "Station 121 St, 390 m à pied",
    "mapsQuery": "Spicy Lanka (sri-lankais, Richmond Hill), 117-03 Hillside Ave, Richmond Hill, Queens, NY",
+   "gfNote": "Demander ce qui est sans gluten avant de commander.",
    "cuisine": "Sri-lankaise",
    "placeType": "Restaurant",
    "country": "LK",
@@ -54481,6 +54720,7 @@
    ],
    "trip": "Station Sutphin Blvd-Archer Av-JFK Airport, 690 m à pied",
    "mapsQuery": "O Lavrador (portugais, Jamaica), 138-40 101st Ave, Jamaica, Queens, NY",
+   "gfNote": "Demander ce qui est sans gluten avant de commander.",
    "cuisine": "Portugaise",
    "placeType": "Restaurant",
    "country": "PT",
@@ -55651,7 +55891,7 @@
    "category": "Restaurants & Cafés",
    "zone": "Downtown",
    "address": "325 Greenwich St, TriBeCa, New York, NY",
-   "hours": "Fermé du 24 au 30 déc. 2026 (Google Maps, relevé le 24 déc. 2026) ; horaires habituels non affichés, appeler le 347-599-9900 avant d'y aller",
+   "hours": "Fermé pour les fêtes, réouverture le 31 déc. 2026 (Google Maps)",
    "about": "Soupes du jour, sandwichs chauds, salades et biscuits.",
    "price": "$",
    "priceFlags": {
@@ -55681,6 +55921,14 @@
    "auditNote": "",
    "gfNote": "Pain sans gluten cité dans un avis Google.",
    "mapsQuery": "Cafe Clementine (soupes et sandwichs du midi, TriBeCa), 325 Greenwich St, TriBeCa, New York, NY",
+   "later": [
+    {
+     "on": "2026-12-31",
+     "set": {
+      "hours": "Horaires non publiés : appeler le 347-599-9900 avant d'y aller"
+     }
+    }
+   ],
    "cuisine": "Américaine",
    "placeType": "Café",
    "country": "US",
@@ -57087,7 +57335,7 @@
    "category": "Restaurants & Cafés",
    "zone": "Brooklyn",
    "address": "206 Garfield Pl, Park Slope, Brooklyn, NY",
-   "hours": "Mer-ven 8h-17h, sam 9h-19h, dim 9h-17h, fermé lun et mar (Google Maps, horaires habituels relevés le 24 déc. 2026 ; jeudi et vendredi déduits du mercredi (semaine de Noël))",
+   "hours": "Mer-ven 8h-17h, sam-dim 9h-17h, fermé lun et mar (site officiel, 27 déc. 2026)",
    "about": "Focaccias, pâtes fraîches, vin et terrasse.",
    "price": "$$",
    "priceFlags": {
@@ -57115,7 +57363,7 @@
    "seasons": [],
    "toConfirm": false,
    "auditNote": "",
-   "gfNote": "Torta caprese (chocolat-amande) marquée sans gluten au menu.",
+   "gfNote": "Torta Caprese (chocolat et amande) indiquée sans gluten sur la carte ; les sandwichs sont au pain.",
    "outdoor": "terrasse",
    "outdoorSource": "Google Maps : places dehors (relevé le 24 déc. 2026)",
    "mapsQuery": "Un Posto Italiano (café-épicerie italien, Park Slope), 206 Garfield Pl, Park Slope, Brooklyn, NY",
@@ -57152,7 +57400,7 @@
     "5": [
      [
       540,
-      1140
+      1020
      ]
     ],
     "6": [
@@ -60030,7 +60278,7 @@
    "category": "Cours & Ateliers",
    "zone": "Brooklyn",
    "address": "505 Carroll St, Gowanus, Brooklyn, NY",
-   "hours": "Lun-jeu, sam et dim 11h-17h, fermé ven (Google Maps, horaires habituels relevés le 24 déc. 2026)",
+   "hours": "Fermé pour les fêtes, réouverture le 4 janvier 2027",
    "about": "Cours de textile et de teinture.",
    "price": "$$$",
    "priceFlags": {
@@ -60041,7 +60289,7 @@
    "priceNote": "Prix affiché pour chaque cours sur le site",
    "gf": "na",
    "gfLabel": "",
-   "booking": "Réservation obligatoire (site). Fermé jusqu'au 3 janvier 2027.",
+   "booking": "Réservation obligatoire (site).",
    "tags": [
     "Textile",
     "Teinture",
@@ -60060,6 +60308,53 @@
    "toConfirm": false,
    "auditNote": "",
    "mapsQuery": "Textile Arts Center (batik, teinture et tissage, Gowanus), 505 Carroll St, Gowanus, Brooklyn, NY",
+   "later": [
+    {
+     "on": "2027-01-04",
+     "set": {
+      "hours": "Lun-jeu, sam et dim 11h-17h, fermé ven (Google Maps, 24 déc. 2026)",
+      "openHours": {
+       "0": [
+        [
+         660,
+         1020
+        ]
+       ],
+       "1": [
+        [
+         660,
+         1020
+        ]
+       ],
+       "2": [
+        [
+         660,
+         1020
+        ]
+       ],
+       "3": [
+        [
+         660,
+         1020
+        ]
+       ],
+       "5": [
+        [
+         660,
+         1020
+        ]
+       ],
+       "6": [
+        [
+         660,
+         1020
+        ]
+       ]
+      },
+      "booking": "Réservation obligatoire (site)."
+     }
+    }
+   ],
    "cuisine": null,
    "placeType": "Atelier & cours",
    "country": null,
@@ -60071,44 +60366,6 @@
    ],
    "walk103": null,
    "shelter": "abri",
-   "openHours": {
-    "0": [
-     [
-      660,
-      1020
-     ]
-    ],
-    "1": [
-     [
-      660,
-      1020
-     ]
-    ],
-    "2": [
-     [
-      660,
-      1020
-     ]
-    ],
-    "3": [
-     [
-      660,
-      1020
-     ]
-    ],
-    "5": [
-     [
-      660,
-      1020
-     ]
-    ],
-    "6": [
-     [
-      660,
-      1020
-     ]
-    ]
-   },
    "desc": "Vrais cours de textile, sur un jour ou plusieurs semaines : batik, teinture naturelle, vannerie, tissage."
   },
   {

@@ -12,25 +12,25 @@
 
 import { actuTab } from "./actu.js";
 export const MOMENT = {
-  date: "19 décembre 2026",
+  date: "27 décembre 2026",
   sujets: [
     {
-      t: "Le baseball à l'arrêt",
-      fr: "Depuis le 2 décembre, les propriétaires des équipes ont fermé la porte aux joueurs (« lockout ») : ils veulent un plafond de salaires, les joueurs refusent. Le début de saison du 24 mars 2027 est menacé. Les fans des Yankees et des Mets en parlent beaucoup.",
-      en: "Do you think there'll even be baseball next spring?",
-      src: [["https://www.opb.org/article/2026/12/02/mlb-locks-out-its-players-in-salary-cap-fight-that-risks-2027-season/", "AP via OPB, 2 déc. 2026"]],
+      t: "Knicks contre Spurs, le match de Noël",
+      fr: "Les Knicks, champions en juin pour la première fois depuis 1973, ont perdu 93 à 91 le 25 décembre au Madison Square Garden, contre l'équipe battue en finale. Le Français Victor Wembanyama a marqué 41 points : un sujet tout trouvé quand on parle français.",
+      en: "Did you watch the Christmas game? Wembanyama was unreal.",
+      src: [["https://bleacherreport.com/articles/25548929-spurs-beat-knicks-nba-finals-rematch-box-score-player-stats-highlights-christmas-day-2026", "Bleacher Report, 25 déc. 2026"], ["https://www.dhnet.be/sports/basket/2026/12/25/nba-les-spurs-de-wembanyama-auteur-de-41-points-soffrent-les-knicks-UH6PGEVBDBGLBHHXU43JDDQ3HY/", "DH, en français"]],
     },
     {
-      t: "Le ticket de métro va encore augmenter",
-      fr: "Le trajet est passé à 3 $ en janvier 2026, et le budget de la MTA voté le 16 décembre prévoit une nouvelle hausse en avril 2027. Se plaindre du métro est le premier sport new-yorkais : c'est un sujet qui rapproche.",
-      en: "Did you hear the fare's going up again in April?",
-      src: [["https://ny1.com/nyc/all-boroughs/traffic_and_transit/2026/12/16/some-mta-board-members-question-fare-increase-amid-affordability-concerns", "NY1, 16 déc. 2026"], ["https://www.amny.com/news/mta-board-approves-budget-concerns-fare-hike/", "amNY"]],
+      t: "Le réveillon de Times Square",
+      fr: "Une boule lumineuse descend à minuit depuis 1907. Cette année, on annonce Fitz & The Tantrums, Ashe et Jessica Vosk. Beaucoup de New-Yorkais n'y sont jamais allés, et le disent avec fierté : demander pourquoi suffit à lancer la conversation.",
+      en: "Have you ever actually done Times Square on New Year's Eve?",
+      src: [["https://www.timessquarenyc.org/news-and-press-releases/nye-2027-artist-release", "Times Square Alliance, 22 déc. 2026"]],
     },
     {
-      t: "Les Golden Globes",
-      fr: "Les nominations sont sorties le 7 décembre : « The Odyssey » de Christopher Nolan en tête au cinéma (9), la série « Beef » en tête à la télévision (5). Cérémonie le 10 janvier. Parfait pour demander ce que l'autre a vu.",
-      en: "Have you seen The Odyssey yet? Is it worth the hype?",
-      src: [["https://www.kuow.org/npr-news/2026-12-07/2027-golden-globe-nominations-the-full-list", "NPR, 7 déc. 2026"]],
+      t: "Un Noël sans neige",
+      fr: "Pas de Noël blanc cette année, après le mois de novembre le plus chaud jamais mesuré à Central Park. Les habitués rappellent l'hiver 2015-2016 : doux en décembre, puis une énorme tempête fin janvier.",
+      en: "Do you think we'll get any real snow this winter?",
+      src: [["https://www.foxweather.com/weather-news/snow-new-york-city-month-kalshi", "Fox Weather, déc. 2026"], ["https://secretnyc.co/meteorologists-predict-snow-free-december-nyc-2026/", "Secret NYC, 7 déc. 2026"]],
     },
   ],
 };

@@ -5,6 +5,25 @@ import { carnet, peek } from "./store.js";
 
 export const ref = { hoods: null, places: [], quotes: [], moods: [], walks: [], events: [], rituals: [], english: [], visite: null };
 
+/** Date du jour à New York, « 2026-12-27 ». */
+function nyDate(d = new Date()) {
+  try { return new Intl.DateTimeFormat("en-CA", { timeZone: "America/New_York", year: "numeric", month: "2-digit", day: "2-digit" }).format(d); } catch {
+    return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+  }
+}
+/* Dates qui se mettent à jour seules :
+   - `until` : dernier jour utile ; ensuite la fiche (ou le conseil de saison) disparaît,
+     sauf si elle est dans le carnet ;
+   - `later: [{ on, set }]` : à partir de `on`, les champs de `set` remplacent ceux de la fiche. */
+const current = (x, now) => !x.until || now <= x.until;
+export function atDate(list, now = nyDate()) {
+  return list.filter((p) => current(p, now) || peek(p.id)).map((p) => {
+    if (!p.later) return p;
+    const { later, ...rest } = p;
+    return later.filter((l) => now >= l.on).reduce((acc, l) => ({ ...acc, ...l.set }), rest);
+  });
+}
+
 /**
  * Les données sont chargées par des <script src="data/*.js"> classiques
  * (window.ILNY_DATA), ce qui fonctionne aussi en ouvrant index.html en local.
@@ -18,7 +37,7 @@ export async function loadReference() {
       return r.json();
     });
   const [places, quotes, moods, walks, events, rituals, english, visite, hoods] = await Promise.all([get("places"), get("quotes"), get("moods"), get("walks").catch(() => ({ walks: [] })), get("events").catch(() => ({ events: [] })), get("rituals").catch(() => ({ rituals: [] })), get("english").catch(() => ({ english: [] })), get("visite").catch(() => null), get("hoods").catch(() => null)]);
-  ref.places = places.places;
+  ref.places = atDate(places.places);
   ref.quotes = quotes.quotes;
   ref.moods = moods.moods;
   ref.yoga = moods.yoga || null;
@@ -26,7 +45,8 @@ export async function loadReference() {
   ref.events = events.events;
   ref.rituals = rituals.rituals;
   ref.english = english.english;
-  ref.visite = visite;
+  const now = nyDate();
+  ref.visite = visite && { ...visite, saisons: visite.saisons.map((x) => ({ ...x, items: x.items.filter((it) => current(it, now)) })) };
   ref.hoods = hoods;
 }
 
