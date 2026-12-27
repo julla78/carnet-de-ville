@@ -60,13 +60,14 @@ function options(g, places) {
     // Une fiche à plusieurs pays compte pour chacun ; les pays sans drapeau affiché (US) restent filtrables.
     const counts = new Map(), names = new Map();
     for (const p of places) for (const [c, n] of filterCountries(p.country)) { counts.set(c, (counts.get(c) || 0) + 1); names.set(c, n); }
-    const sorted = [...counts].sort((a, b) => b[1] - a[1] || names.get(a[0]).localeCompare(names.get(b[0]), "fr"));
+    const sorted = [...counts].sort((a, b) => (counts.size > 12 ? 0 : b[1] - a[1]) || names.get(a[0]).localeCompare(names.get(b[0]), "fr"));
     return [["all", "Tous"], ...sorted.map(([c]) => [c, names.get(c), c === "INTL" ? null : c])];
   }
   const counts = new Map();
   for (const p of places) if (p[def.dynamic]) counts.set(p[def.dynamic], (counts.get(p[def.dynamic]) || 0) + 1);
   const flagOf = new Map(ref.places.filter((p) => p.country && p.cuisine).map((p) => [p.cuisine, p.country]));
-  const sorted = [...counts].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], "fr"));
+  // Une longue liste se lit par ordre alphabétique : on y cherche un nom connu.
+  const sorted = [...counts].sort((a, b) => (counts.size > 12 ? 0 : b[1] - a[1]) || a[0].localeCompare(b[0], "fr"));
   return [["all", "Tous"], ...sorted.map(([v]) => [v, v, def.dynamic === "cuisine" ? flagOf.get(v) : null])];
 }
 
@@ -130,8 +131,8 @@ export function applyFilters(places, f) {
 
 /* ---------- Barre de recherche (v2.26 : tout sur une seule page) ----------
    Retour sur la v2.25 : plus de panneaux à ouvrir, tout sur la page,
-   et « Tout effacer » facile à trouver, en haut. Revue design : chaque groupe
-   tient sur une ou deux lignes qui défilent de côté (la page reste courte),
+   et « Tout effacer » facile à trouver, en haut. v2.116 : tous les choix se
+   voient d'un coup d'œil, sans défiler de côté (sauf les jours),
    les filtres secondaires sont repliés sous « Plus de filtres (n) », et une
    barre collée en haut résume « N résultats ↓ · Tout effacer (n) ». */
 const PRACTICAL = [
@@ -145,6 +146,9 @@ const chip = (attrs, label, on) => `<button class="chip" ${attrs} aria-pressed="
 const labelOf = (g, v, places) => (options(g, places).find(([x]) => x === v) || [v, v])[1];
 const practicalFor = (groups) => PRACTICAL.filter(([k]) => (k !== "canEat" || groups.includes("gf")) && (k !== "free" || !groups.includes("price")));
 const SECONDARY = (groups) => groups.filter((g) => GROUPS[g] && !(g in PAIRS) && g !== "zone" && g !== "price");
+
+/** Ce qu'on trouve sous « Plus de filtres », les plus demandés d'abord. */
+const HINT = { placeType: "type de lieu", cuisine: "cuisine", country: "pays", season: "saison", trip: "trajet" };
 
 /** Libellés courts des pastilles des filtres secondaires. */
 const PILL = {
@@ -169,7 +173,7 @@ const inQuick = (g, f) => (g === "walk" && f.walk === "15") || (g === "status" &
 const quickCount = (f) => SHORTCUTS.filter(([, , on]) => on(f)).length;
 const shortcuts = () => SHORTCUTS.filter(([a]) => a !== `data-quick="reco"` || recosShown());
 /** Rangée de raccourcis, exportée pour l'onglet Carte et le guide des visiteurs (v2.94). */
-export const quickRow = (f, only = null) => `<div class="row quickrow" role="group" aria-label="Raccourcis">
+export const quickRow = (f, only = null) => `<div class="row row--wrap quickrow" role="group" aria-label="Raccourcis">
       ${shortcuts().filter(([a]) => !only || only.some((k) => a.includes(k))).map(([a, l, on, c]) => `<button class="chip${c ? ` ${c}` : ""}" ${a} aria-pressed="${on(f)}">${esc(l)}</button>`).join("")}
     </div>${f.openNow ? `<p class="hint quickrow__hint">Maintenant : ouvert à ${nyClock()}, heure de New York</p>` : ""}${f.walk !== "all" && (!only || only.includes("walk")) ? `<p class="hint quickrow__hint">${ownStart()
       ? `À pied depuis chez toi · <button type="button" class="linklike" data-start="reset">Oublier ce point</button>`
@@ -223,14 +227,14 @@ export function renderFilters(f, groups, places = []) {
 
     ${hasWhat ? `<section class="sect">
       ${title("Quoi ?", (f.whats || []).length || "")} <span class="hint sect__hint">plusieurs possibles</span>
-      <div class="row row--two">${WHATS.map(([k, l]) => chip(`data-multi="${esc(k)}"`, l, (f.whats || []).includes(k))).join("")}</div>
+      <div class="row row--wrap">${WHATS.map(([k, l]) => chip(`data-multi="${esc(k)}"`, l, (f.whats || []).includes(k))).join("")}</div>
     </section>` : ""}
 
     ${groups.includes("zone") ? whereHtml(f, places, title) : ""}
 
     ${groups.includes("price") ? `<section class="sect">
       ${title("Prix ?", ((f.prices || []).length + (f.free ? 1 : 0)) || "")}
-      <div class="row">
+      <div class="row row--wrap">
         ${chip(`data-quick="free"`, "Gratuit", f.free)}
         ${[1, 2, 3, 4, 5].map((n) => chip(`data-price="${n}"${n === 5 ? ' title="Très, très cher : perle d\'exception, plus de 150 $ par personne"' : ""}`, "$".repeat(n), (f.prices || []).includes(n))).join("")}
       </div>
@@ -238,14 +242,14 @@ export function renderFilters(f, groups, places = []) {
 
     <section class="sect">
       ${title("Pratique", (practicalFor(groups).filter(([k]) => f[k]).length + Object.keys(PAIRS).filter((g) => groups.includes(g) && f[g] !== "all").length) || "")}
-      <div class="row">
+      <div class="row row--wrap">
         ${practicalFor(groups).map(([k, l]) => chip(`data-quick="${k}"`, l, f[k])).join("")}
         ${Object.entries(PAIRS).filter(([g]) => groups.includes(g)).map(([g, opts]) => `<span class="pair">${opts.map(([v, l]) => chip(`data-filter="${g}" data-value="${v}"`, l, f[g] === v)).join("")}</span>`).join("")}
       </div>
     </section>
 
     <details class="more-filters" ${f.moreOpen ? "open" : ""}>
-      <summary data-more-filters><span class="more-filters__l">Plus de filtres${n2 ? ` <span class="more-filters__n">${n2}</span>` : ""}</span> <span class="more-filters__h">trajet, cuisine, pays…</span><span class="more-filters__c" aria-hidden="true">▾</span></summary>
+      <summary data-more-filters><span class="more-filters__l">Plus de filtres${n2 ? ` <span class="more-filters__n">${n2}</span>` : ""}</span> <span class="more-filters__h">${[...new Set(SECONDARY(groups).map((g) => HINT[g]).filter(Boolean))].slice(0, 3).join(", ")}…</span><span class="more-filters__c" aria-hidden="true">▾</span></summary>
       ${groupsHtml(f, SECONDARY(groups), places)}
     </details>
     ${secondaryPills(f, groups, places)}`;
@@ -263,7 +267,7 @@ function whereHtml(f, places, title) {
   const hoods = B ? [...B.hoods].sort((a, b) => a[0].localeCompare(b[0], "fr")) : [];
   return `<section class="sect">
       ${title("Où ?", v !== "all" ? "1" : "")} <span class="hint sect__hint">${B ? "choisis un quartier" : "un borough, puis un quartier"}</span>
-      <div class="row">
+      <div class="row row--wrap">
         ${btn("all", "Partout", null, v === "all" && f.walk === "all")}
         ${BOROS.filter((b) => boros.get(b).n).map((b) => btn(`b:${b}`, b, boros.get(b).n, boroOn === b)).join("")}
         ${outside ? btn("x", OUTSIDE, outside, v === "x") : ""}

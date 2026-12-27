@@ -284,9 +284,14 @@
      "label": "Édition 2026 : parade le 1er mars"
     },
     {
+     "start": "2027-02-06",
+     "end": "2027-02-06",
+     "label": "Pétards du Nouvel An : sam. 6 févr. 2027, 11h – 15h30"
+    },
+    {
      "start": "2027-02-21",
      "end": "2027-02-21",
-     "label": "Édition 2027 : parade le 21 févr."
+     "label": "Parade : dim. 21 févr. 2027, 13h, départ Mott et Canal St"
     }
    ],
    "free": true,
@@ -400,6 +405,11 @@
      "start": "2026-04-21",
      "end": "2026-04-24",
      "label": "Édition 2026 : 21 – 24 avr., 17h – 20h30"
+    },
+    {
+     "start": "2027-04-20",
+     "end": "2027-04-23",
+     "label": "20 – 23 avr. 2027, 17h – 20h30"
     }
    ],
    "free": false,
@@ -558,6 +568,11 @@
      "start": "2026-05-16",
      "end": "2026-05-17",
      "label": "Édition 2026 : 16 – 17 mai"
+    },
+    {
+     "start": "2027-05-15",
+     "end": "2027-05-16",
+     "label": "15 – 16 mai 2027, 10h – 18h"
     }
    ],
    "free": true,
@@ -584,6 +599,11 @@
      "start": "2026-05-17",
      "end": "2026-05-17",
      "label": "Édition 2026 : 17 mai"
+    },
+    {
+     "start": "2027-05-15",
+     "end": "2027-05-15",
+     "label": "Sam. 15 mai 2027, départ 12h ; festival 14h – 19h à Tompkins Square Park"
     }
    ],
    "free": true,
@@ -592,7 +612,7 @@
    "gfNote": "",
    "desc": "Une parade où l'on danse au lieu de marcher : plus de 100 groupes de styles différents (samba, forró, salsa, bhangra, swing, voguing, hip-hop) descendent Broadway, puis grand festival de danse dans Tompkins Square Park où chacun peut s'essayer.",
    "tip": "Les écoles de samba et de forró y défilent : on peut rejoindre un groupe en s'inscrivant à l'avance.",
-   "url": "https://secretnyc.co/nyc-street-fairs-festivals-2026-schedule/"
+   "url": "https://danceparade.org"
   },
   {
    "id": "e021",
@@ -616,6 +636,16 @@
      "start": "2026-07-11",
      "end": "2026-07-12",
      "label": "et 11 – 12 juil., vers 20h20"
+    },
+    {
+     "start": "2027-05-29",
+     "end": "2027-05-30",
+     "label": "29 – 30 mai 2027, vers 20h15 (calcul astronomique, à un jour près)"
+    },
+    {
+     "start": "2027-07-12",
+     "end": "2027-07-13",
+     "label": "et 12 – 13 juil. 2027, vers 20h20 (à un jour près)"
     }
    ],
    "free": true,
@@ -1169,6 +1199,11 @@
      "start": "2026-10-31",
      "end": "2026-10-31",
      "label": "31 oct."
+    },
+    {
+     "start": "2027-10-31",
+     "end": "2027-10-31",
+     "label": "Dim. 31 oct. 2027"
     }
    ],
    "free": true,
@@ -1248,6 +1283,11 @@
      "start": "2026-10-31",
      "end": "2026-10-31",
      "label": "31 oct. (inscriptions début oct.)"
+    },
+    {
+     "start": "2027-10-31",
+     "end": "2027-10-31",
+     "label": "Dim. 31 oct. 2027 (inscriptions début oct.)"
     }
    ],
    "free": false,
@@ -1274,6 +1314,11 @@
      "start": "2026-11-26",
      "end": "2026-11-26",
      "label": "26 nov. 2026"
+    },
+    {
+     "start": "2027-11-25",
+     "end": "2027-11-25",
+     "label": "Jeu. 25 nov. 2027"
     }
    ],
    "free": true,
@@ -1300,6 +1345,11 @@
      "start": "2026-11-26",
      "end": "2026-11-26",
      "label": "26 nov. 2026, 8h15"
+    },
+    {
+     "start": "2027-11-25",
+     "end": "2027-11-25",
+     "label": "Jeu. 25 nov. 2027"
     }
    ],
    "free": false,
@@ -1326,6 +1376,11 @@
      "start": "2026-11-01",
      "end": "2026-11-01",
      "label": "1er nov. 2026"
+    },
+    {
+     "start": "2027-11-07",
+     "end": "2027-11-07",
+     "label": "Dim. 7 nov. 2027"
     }
    ],
    "free": true,
@@ -1352,6 +1407,11 @@
      "start": "2026-06-28",
      "end": "2026-06-28",
      "label": "28 juin 2026"
+    },
+    {
+     "start": "2027-06-27",
+     "end": "2027-06-27",
+     "label": "Dim. 27 juin 2027"
     }
    ],
    "free": true,
@@ -1378,6 +1438,11 @@
      "start": "2026-09-07",
      "end": "2026-09-07",
      "label": "7 sept. 2026"
+    },
+    {
+     "start": "2027-09-06",
+     "end": "2027-09-06",
+     "label": "Lun. 6 sept. 2027 (Labor Day)"
     }
    ],
    "free": true,
@@ -1484,6 +1549,11 @@
      "start": "2026-10-31",
      "end": "2026-10-31",
      "label": "31 oct., 18h-20h"
+    },
+    {
+     "start": "2027-10-31",
+     "end": "2027-10-31",
+     "label": "Dim. 31 oct. 2027"
     }
    ],
    "free": true,
@@ -1558,6 +1628,84 @@
    "desc": "Le petit frère de Broadway Week : les théâtres Off-Broadway (plus petits, plus audacieux) proposent des places à 2 pour 1. L'occasion de découvrir des spectacles immersifs, des pièces d'auteurs et des comédies musicales cultes pour 40-60 $ les deux places.",
    "tip": "Regarder la liste dès l'ouverture et choisir un spectacle qu'on ne verrait pas autrement.",
    "url": "https://www.nyctourism.com/off-broadway-week/"
+  },
+  {
+   "id": "e113",
+   "name": "Under the Radar (festival de théâtre)",
+   "kind": "Culture",
+   "zone": "Downtown",
+   "where": "Dans tout New York : Joe's Pub, La MaMa, NYU Skirball, Japan Society, Lincoln Center…",
+   "address": "Joe's Pub, 425 Lafayette St, New York, NY 10003",
+   "months": [
+    1
+   ],
+   "pattern": "Chaque année en janvier, pendant trois semaines.",
+   "dates": [
+    {
+     "start": "2027-01-06",
+     "end": "2027-01-24",
+     "label": "6 – 24 janv. 2027"
+    }
+   ],
+   "free": false,
+   "price": "Billet par spectacle, prix sur utrfest.org",
+   "gf": "na",
+   "gfNote": "",
+   "desc": "Plus de 40 spectacles venus de New York et du monde entier, dans les petites salles les plus vivantes de la ville : théâtre, musique, performances. Des formats souvent courts, et des artistes que l'on croise après la pièce.",
+   "tip": "Les petites salles se remplissent vite : réserver tôt, et regarder d'abord la durée et la langue du spectacle.",
+   "url": "https://utrfest.org/"
+  },
+  {
+   "id": "e114",
+   "name": "globalFEST (musiques du monde en une soirée)",
+   "kind": "Musique & danse",
+   "zone": "Midtown",
+   "where": "David Geffen Hall, Lincoln Center",
+   "address": "David Geffen Hall, 10 Lincoln Center Plaza, New York, NY 10023",
+   "months": [
+    1
+   ],
+   "pattern": "Chaque année, un dimanche de janvier.",
+   "dates": [
+    {
+     "start": "2027-01-17",
+     "end": "2027-01-17",
+     "label": "Dim. 17 janv. 2027, 19h"
+    }
+   ],
+   "free": false,
+   "price": "Tu choisis le prix de ton billet",
+   "gf": "na",
+   "gfNote": "",
+   "desc": "Une seule soirée, plusieurs scènes ouvertes en même temps et des groupes venus de plusieurs continents. On passe d'une salle à l'autre, on danse, on découvre.",
+   "tip": "Venir dès l'ouverture : on change de scène librement, mais les plus petites se remplissent.",
+   "url": "https://www.lincolncenter.org/globalFEST"
+  },
+  {
+   "id": "e115",
+   "name": "Mulchfest (les sapins de Noël deviennent du paillis)",
+   "kind": "Insolite",
+   "zone": "Partout",
+   "where": "Dans des dizaines de parcs des cinq boroughs (carte sur le site de NYC Parks)",
+   "address": "Washington Square Park, New York, NY 10012",
+   "months": [
+    1
+   ],
+   "pattern": "Chaque année, début janvier ; broyage en public le deuxième week-end.",
+   "dates": [
+    {
+     "start": "2027-01-09",
+     "end": "2027-01-10",
+     "label": "Sam. 9 et dim. 10 janv. 2027 (broyage en public)"
+    }
+   ],
+   "free": true,
+   "price": "Gratuit",
+   "gf": "na",
+   "gfNote": "",
+   "desc": "Les New-Yorkais traînent leur sapin jusqu'au parc, la broyeuse l'avale devant tout le monde et le paillis nourrit les arbres de la ville. Ça sent la forêt en plein Manhattan, et chacun peut repartir avec son sac.",
+   "tip": "Retirer lumières, décorations et pied avant de venir. Même sans sapin, on peut demander un sac de paillis pour ses plantes.",
+   "url": "https://www.nycgovparks.org/highlights/festivals/mulchfest"
   },
   {
    "id": "e201",
@@ -1659,6 +1807,11 @@
      "start": "2026-07-04",
      "end": "2026-07-04",
      "label": "4 juil. 2026, 21h25"
+    },
+    {
+     "start": "2027-07-04",
+     "end": "2027-07-04",
+     "label": "Dim. 4 juil. 2027"
     }
    ],
    "free": true,
@@ -1726,7 +1879,7 @@
     {
      "start": "2026-11-29",
      "end": "2026-11-29",
-     "label": "Soul line dance, sam. 29 nov. 2026, 18h"
+     "label": "Soul line dance, dim. 29 nov. 2026, 18h"
     }
    ],
    "free": false,
@@ -1825,6 +1978,11 @@
      "start": "2026-08-01",
      "end": "2026-08-01",
      "label": "sam. 1er août 2026"
+    },
+    {
+     "start": "2027-02-06",
+     "end": "2027-02-06",
+     "label": "Sam. 6 févr. 2027 (pas d'édition en janvier)"
     }
    ],
    "free": true,
