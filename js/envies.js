@@ -54,7 +54,7 @@ function seeded(list, seed) {
 }
 function weekPicks() {
   const s = currentSeason();
-  const base = allPlaces().filter((p) => !p.isMine && !SKIP.has(p.placeType) && !done(p) && !tagged(p, "Pour les amis") &&
+  const base = allPlaces().filter((p) => !p.isMine && !p.ended && !SKIP.has(p.placeType) && !done(p) && !tagged(p, "Pour les amis") &&
     !tagged(p, "Incontournable") && p.placeType !== "Comédie musicale" && (!p.seasons?.length || p.seasons.includes(s)));
   const learn = base.filter((p) => p.category === "Cours & Ateliers");
   const seed = weekNumber() * 7 + weekShift;
