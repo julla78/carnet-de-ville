@@ -1173,7 +1173,10 @@
     "e028",
     "e040",
     "e023",
-    "e202"
+    "e202",
+    "r1111",
+    "r1418",
+    "r1419"
   ]);
   var isRecoOff = (id) => (carnet.recosOff || []).includes(id);
   var recosShown = () => carnet.recosHidden !== true;
