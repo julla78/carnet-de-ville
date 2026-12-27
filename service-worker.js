@@ -1,16 +1,20 @@
 /* ==========================================================================
    Service worker : fonctionnement hors ligne et mises à jour.
-   - Pages, styles, scripts et données : réseau d'abord (délai court), cache
-     en secours. Une nouvelle version arrive donc dès qu'il y a du réseau,
-     et l'application reste utilisable sans réseau.
-   - Images, polices et icônes : cache d'abord (elles changent rarement).
+   - Chaque version a son cache complet (iloveny-vX). Un petit repère
+     (cache « carnet-version ») dit laquelle est affichée.
+   - Une nouvelle version se télécharge en arrière-plan, mais l'affichage ne
+     change que sur demande de la page (message « mettre-a-jour »), même si
+     l'appli a été fermée entre-temps. Sans réponse, rien ne change.
+   - Tout se lit d'abord dans le cache de la version affichée, le réseau sert
+     pour ce qui n'y est pas : l'appli reste utilisable sans réseau.
    - Seules les réponses valides du site lui-même sont mises en cache.
    Le carnet personnel (localStorage / IndexedDB) n'est jamais touché ici.
-   Incrémenter VERSION à chaque publication.
+   Incrémenter VERSION à chaque publication, et ajouter à SHELL tout nouveau
+   script, style ou fichier de données.
    ========================================================================== */
-const VERSION = "v2.116.1";
+const VERSION = "v2.117.0";
 const CACHE = `iloveny-${VERSION}`;
-const NETWORK_TIMEOUT_MS = 3500;
+const MARK = "carnet-version"; // sans le préfixe iloveny- : jamais effacé par le ménage
 
 const SHELL = [
   "./", "index.html", "manifest.json", "css/styles.css",
@@ -24,67 +28,83 @@ const SHELL = [
   "img/yoga/yoga-maison.webp", "img/yoga/yoga-vinyasa.webp", "img/yoga/yoga-visage.webp",
 ];
 
+// ?v= et cache: "reload" : ni le cache HTTP ni celui de l'hébergeur ne peuvent glisser un ancien fichier.
+async function download(url) {
+  const res = await fetch(`${url}?v=${VERSION}`, { cache: "reload" });
+  if (!res.ok) throw new Error(`${url} : ${res.status}`);
+  // Réponse recréée : elle ne garde pas l'adresse en ?v=.
+  return new Response(await res.blob(), { headers: { "Content-Type": res.headers.get("Content-Type") || "" } });
+}
+
+/* ---------- Version affichée ---------- */
+let shown = null; // promesse du nom de cache affiché, lue une fois par réveil
+async function readShown() {
+  const hit = await caches.open(MARK).then((c) => c.match("version"));
+  const name = hit && await hit.text();
+  return name && await caches.has(name) ? name : null;
+}
+const shownCache = () => (shown ||= readShown().catch(() => null).then((name) => name || CACHE));
+async function show(name) {
+  await caches.open(MARK).then((c) => c.put("version", new Response(name)));
+  shown = Promise.resolve(name);
+}
+async function cleanUp() {
+  const keep = [await shownCache(), CACHE];
+  const keys = await caches.keys();
+  await Promise.all(keys.filter((k) => k.startsWith("iloveny-") && !keep.includes(k)).map((k) => caches.delete(k)));
+}
+const label = (name) => name.replace("iloveny-", "");
+
 self.addEventListener("install", (event) => {
-  // cache: "reload" : on contourne le cache HTTP pour installer les vrais nouveaux fichiers.
-  event.waitUntil(
-    caches.open(CACHE)
-      .then((c) => c.addAll(SHELL.map((u) => new Request(u, { cache: "reload" }))))
-      .then(() => self.skipWaiting())
-  );
+  // Un seul fichier manquant fait échouer l'installation : la version affichée reste, nouvel essai plus tard.
+  event.waitUntil((async () => {
+    const cache = await caches.open(CACHE);
+    await Promise.all(SHELL.map(async (u) => cache.put(u, await download(u))));
+    await self.skipWaiting(); // sans effet sur l'affichage, qui suit le repère
+  })());
 });
 
 self.addEventListener("activate", (event) => {
-  event.waitUntil(
-    caches.keys()
-      .then((keys) => Promise.all(keys.filter((k) => k.startsWith("iloveny-") && k !== CACHE).map((k) => caches.delete(k))))
-      .then(() => self.clients.claim())
-  );
+  event.waitUntil((async () => {
+    shown = null;
+    if (!(await readShown())) await show(CACHE); // première installation
+    await cleanUp();
+    await self.clients.claim();
+  })());
 });
 
-// La page peut demander le numéro de version (affiché dans le mode d'emploi).
+/* Messages de la page (réponse par le port joint) :
+   « version » : version affichée ; « etat » : versions affichée et prête ; « mettre-a-jour » : afficher la version prête. */
 self.addEventListener("message", (event) => {
-  if (event.data === "version" && event.ports[0]) event.ports[0].postMessage(VERSION);
+  const port = event.ports[0];
+  if (!port) return;
+  event.waitUntil((async () => {
+    if (event.data === "version") port.postMessage(label(await shownCache()));
+    if (event.data === "etat") port.postMessage({ shown: label(await shownCache()), ready: VERSION });
+    if (event.data === "mettre-a-jour") {
+      await show(CACHE);
+      port.postMessage(VERSION);
+      await cleanUp();
+    }
+  })());
 });
 
-const isStatic = (path) => /\.(png|webp|jpe?g|svg|woff2?)$/i.test(path) || path.endsWith("/fonts.css") || path.endsWith("/leaflet.css");
-
-function store(request, response) {
-  if (response && response.ok && response.type === "basic") {
-    const copy = response.clone();
-    caches.open(CACHE).then((c) => c.put(request, copy));
+async function respond(request) {
+  const cache = await caches.open(await shownCache());
+  const hit = await cache.match(request, { ignoreSearch: true });
+  if (hit) return hit;
+  try {
+    const res = await fetch(request);
+    if (res.ok && res.type === "basic") cache.put(request, res.clone()).catch(() => {});
+    return res;
+  } catch {
+    return (request.mode === "navigate" && await cache.match("index.html")) || Response.error();
   }
-  return response;
-}
-
-function networkFirst(request) {
-  const fromCache = () => caches.match(request, { ignoreSearch: true })
-    .then((hit) => hit || (request.mode === "navigate" ? caches.match("index.html") : undefined));
-  return new Promise((resolve) => {
-    let settled = false;
-    const timer = setTimeout(() => {
-      fromCache().then((hit) => { if (hit && !settled) { settled = true; resolve(hit); } });
-    }, NETWORK_TIMEOUT_MS);
-    // no-cache : on revalide auprès du serveur, sinon le cache HTTP (10 min sur GitHub Pages) resservait l'ancienne version.
-    fetch(request, { cache: "no-cache" })
-      .then((res) => { clearTimeout(timer); store(request, res); if (!settled) { settled = true; resolve(res); } })
-      .catch(() => {
-        clearTimeout(timer);
-        fromCache().then((hit) => { if (!settled) { settled = true; resolve(hit || Response.error()); } });
-      });
-  });
 }
 
 self.addEventListener("fetch", (event) => {
   const url = new URL(event.request.url);
   // On ne gère que les requêtes GET du site lui-même (liens externes et tuiles de carte ignorés).
   if (event.request.method !== "GET" || url.origin !== self.location.origin) return;
-
-  if (isStatic(url.pathname)) {
-    event.respondWith(
-      caches.match(event.request, { ignoreSearch: true })
-        .then((hit) => hit || fetch(event.request).then((res) => store(event.request, res)))
-    );
-    return;
-  }
-  event.respondWith(networkFirst(event.request));
+  event.respondWith(respond(event.request));
 });

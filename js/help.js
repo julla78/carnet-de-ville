@@ -6,7 +6,7 @@
    si l'ancienne page d'accueil est encore en cache.
    ========================================================================== */
 import { exportBackup } from "./carnet.js";
-import { lastBackup } from "./store.js";
+import { carnet, lastBackup } from "./store.js";
 import { toast } from "./util.js";
 import { legendHTML } from "./zone-layer.js";
 
@@ -99,7 +99,7 @@ const HELP = `
     ${q("🌤️|Ce qui ne se voit pas dans Ma boussole ?",
       `<ul><li>Un moment (Ce matin, Ce midi, Ce soir) se replie tout seul quand tout y est noté ; touche son titre pour le rouvrir.</li><li>Les heures reprennent celles de la veille : touche l'heure pour la garder telle quelle, − et + changent de 15 minutes.</li><li>Un oubli ? Touche le jour dans « 📈 Mes heures » ou « 🗓️ Mon mois » pour le compléter après coup.</li></ul>`)}
     ${q("🔄|Avoir la dernière version ?", `
-      <p>Rien à faire : quand « Nouvelle version prête » apparaît, touche « Afficher ». Le carnet n'est jamais touché.</p>
+      <p>Rien à faire : quand « Nouvelle version prête » apparaît, touche le bouton. « Plus tard » (×) ne change rien. Le carnet n'est jamais touché.</p>
       <p class="hint">Version installée : <span data-help="version">…</span></p>
       <div class="btn-row"><button class="btn btn--ghost btn--small" data-help="check">Vérifier maintenant</button></div>`)}
     ${q("🔒|Mes données partent-elles quelque part ?",
@@ -162,16 +162,18 @@ export function mountHelpButton() {
 }
 
 /* ---------- Version et mises à jour ---------- */
-function swVersion() {
+/** Question au service worker ; null s'il n'y en a pas ou s'il ne répond pas. */
+function askWorker(message, wait = 1500) {
   const sw = navigator.serviceWorker?.controller;
-  if (!sw) return Promise.resolve("");
+  if (!sw) return Promise.resolve(null);
   return new Promise((resolve) => {
     const ch = new MessageChannel();
-    const t = setTimeout(() => resolve(""), 1500);
-    ch.port1.onmessage = (e) => { clearTimeout(t); resolve(typeof e.data === "string" ? e.data : ""); };
-    sw.postMessage("version", [ch.port2]);
+    const t = setTimeout(() => resolve(null), wait);
+    ch.port1.onmessage = (e) => { clearTimeout(t); resolve(e.data); };
+    sw.postMessage(message, [ch.port2]);
   });
 }
+const swVersion = () => askWorker("version").then((v) => (typeof v === "string" ? v : ""));
 
 let registration = null;
 let lastCheck = Date.now();
@@ -185,8 +187,27 @@ async function checkForUpdate(manual = false) {
   } catch { if (manual) toast("Pas de réseau : nouvel essai plus tard."); }
 }
 
+const LATER_MS = 12 * 3600 * 1000;
+let laterUntil = 0; // « Plus tard » : le bandeau revient à la prochaine ouverture, ou après 12 h
+
+/** Un bandeau de mise à jour est affiché : le rappel de sauvegarde de l'accueil se tait. */
+export const updateOffered = () => Boolean(document.querySelector(".update-banner"));
+
+async function offerUpdate() {
+  if (updateOffered() || Date.now() < laterUntil) return;
+  const state = await askWorker("etat");
+  if (state?.ready && state.ready !== state.shown && !updateOffered()) showUpdateBanner();
+}
+
+/** Carnet modifié depuis la dernière sauvegarde (ou jamais sauvegardé). */
+function needsBackup() {
+  if (!carnet.updatedAt) return false;
+  const last = lastBackup();
+  return !last || last < new Date(carnet.updatedAt);
+}
+
 function showUpdateBanner() {
-  if (document.querySelector(".update-banner")) return;
+  document.querySelector('.tip[data-tip="backup"]')?.remove();
   const bar = document.createElement("div");
   bar.className = "update-banner";
   bar.setAttribute("role", "status");
@@ -194,33 +215,40 @@ function showUpdateBanner() {
   text.textContent = "Nouvelle version prête.";
   const go = document.createElement("button");
   go.className = "btn btn--primary btn--small";
-  go.textContent = "Afficher";
-  go.onclick = () => location.reload();
+  go.textContent = needsBackup() ? "Sauvegarder et mettre à jour" : "Mettre à jour";
+  let busy = false;
+  go.onclick = async () => {
+    if (busy) return;
+    busy = true;
+    // Sauvegarde annulée ou impossible : on met quand même à jour, le carnet n'est pas concerné.
+    if (needsBackup()) {
+      try { await exportBackup(); } catch { /* la mise à jour ne dépend pas de la sauvegarde */ }
+      await new Promise((r) => setTimeout(r, 600)); // laisse partir le téléchargement
+    }
+    if (await askWorker("mettre-a-jour", 5000)) location.reload();
+    else { busy = false; toast("Pas cette fois : réessaie dans un instant."); }
+  };
   const later = document.createElement("button");
   later.className = "update-banner__close";
   later.setAttribute("aria-label", "Plus tard");
   later.textContent = "×";
-  later.onclick = () => bar.remove();
+  later.onclick = () => { laterUntil = Date.now() + LATER_MS; bar.remove(); };
   bar.append(text, go, later);
   document.body.append(bar);
 }
 
-/** Enregistre le service worker, signale une nouvelle version et revérifie au retour dans l'appli. */
+/** Enregistre le service worker, propose une nouvelle version et revérifie au retour dans l'appli. */
 export function setupUpdates() {
   if (!("serviceWorker" in navigator) || !location.protocol.startsWith("http")) return;
-  const hadController = Boolean(navigator.serviceWorker.controller);
   navigator.serviceWorker.register("service-worker.js", { updateViaCache: "none" })
     .then((reg) => { registration = reg; })
     .catch(() => {});
-  const openedAt = Date.now();
-  navigator.serviceWorker.addEventListener("controllerchange", () => {
-    if (!hadController) return;
-    // Juste après l'ouverture (ou appli en arrière-plan) : on recharge tout de suite, rien n'est en cours.
-    if (Date.now() - openedAt < 15000 || document.visibilityState === "hidden") location.reload();
-    else showUpdateBanner();
-  });
+  offerUpdate(); // version téléchargée lors d'une ouverture précédente
+  navigator.serviceWorker.addEventListener("controllerchange", offerUpdate); // version téléchargée à l'instant
   // Une appli installée reste souvent ouverte en arrière-plan : on revérifie au retour (au plus une fois par minute).
   document.addEventListener("visibilitychange", () => {
-    if (document.visibilityState === "visible" && Date.now() - lastCheck > 60 * 1000) checkForUpdate();
+    if (document.visibilityState !== "visible") return;
+    offerUpdate();
+    if (Date.now() - lastCheck > 60 * 1000) checkForUpdate();
   });
 }

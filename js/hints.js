@@ -9,7 +9,7 @@
    ========================================================================== */
 import { carnet, lastBackup } from "./store.js";
 import { exportBackup } from "./carnet.js";
-import { isInstalled } from "./help.js";
+import { isInstalled, updateOffered } from "./help.js";
 
 /* ---------- 1. Rangées qui défilent ---------- */
 const ROWS = ".row, .chips, .strip, .rubstrip__row, .extra__row";
@@ -49,7 +49,7 @@ const isIOS = () => /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.p
 function whichTip() {
   const last = lastBackup();
   const hasData = Boolean(carnet.updatedAt);
-  if (hasData && (!last || Date.now() - last.getTime() > WEEK) && !snoozed("backup")) return "backup";
+  if (hasData && (!last || Date.now() - last.getTime() > WEEK) && !snoozed("backup") && !updateOffered()) return "backup";
   if (isIOS() && !isInstalled() && !snoozed("install")) return "install";
   return null;
 }
