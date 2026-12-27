@@ -1,6 +1,6 @@
 {
  "source": "xlsx",
- "count": 792,
+ "count": 796,
  "places": [
   {
    "id": "r001",
@@ -38542,21 +38542,21 @@
    "gfLabel": "Sans objet",
    "gfNote": "Sans objet.",
    "booking": "Sans rendez-vous.",
-   "hours": "Lun-ven 7h30-18h, sam 8h-16h, fermé dim (Google Maps, relevé le 19 déc. 2026)",
+   "hours": "Lun-ven 7h30-18h, fermé sam et dim (Google Maps, relevé le 27 déc. 2026)",
    "about": "Pressing et retouches avec ramassage et livraison gratuits.",
    "tags": [
     "Quotidien"
    ],
    "url": "",
-   "rating": "4,8/5 sur Google (25 avis), relevé le 19 déc. 2026",
+   "rating": "4,8/5 sur Google (25 avis), relevé le 27 déc. 2026",
    "category": "Pratique",
    "seasons": [],
-   "verification": "Vérifié le 19 déc. 2026 sur Google Maps et Bing (jours de Noël) : ouvert, horaires de la semaine ; à 15 min au plus à pied de 103 St",
+   "verification": "Vérifié le 27 déc. 2026 sur Google Maps : ouvert, horaires de la semaine",
    "toConfirm": false,
    "priceNote": "",
    "auditNote": "",
    "sources": [
-    "Google Maps et Bing (jours de Noël) (19 déc. 2026)"
+    "Google Maps (27 déc. 2026)"
    ],
    "mapsQuery": "East Town 110 Cleaners : pressing, retouches, livraison, 177 E 110th St",
    "priceFlags": {
@@ -38605,15 +38605,9 @@
       450,
       1080
      ]
-    ],
-    "5": [
-     [
-      480,
-      960
-     ]
     ]
    },
-   "desc": "Pressing et retouches avec ramassage et livraison gratuits. Ouvre tôt (7 h 30) en semaine, pratique avant le travail."
+   "desc": "Pressing et retouches avec ramassage et livraison gratuits, qui reprise aussi les vêtements abîmés. Ouvre tôt (7 h 30) en semaine, pratique avant le travail. Fais-toi confirmer le prix total avant de laisser plusieurs pièces."
   },
   {
    "id": "r1110",
@@ -38625,21 +38619,21 @@
    "gfLabel": "Sans objet",
    "gfNote": "Sans objet.",
    "booking": "Sans rendez-vous.",
-   "hours": "Lun-ven 10h-18h30, fermé sam et dim (Google Maps, relevé le 19 déc. 2026)",
+   "hours": "Lun-ven 10h-18h30, fermé sam et dim (Google Maps, relevé le 27 déc. 2026)",
    "about": "Couturier-retoucheur de quartier.",
    "tags": [
     "Quotidien"
    ],
    "url": "",
-   "rating": "4,4/5 sur Google (37 avis), relevé le 19 déc. 2026",
+   "rating": "4,4/5 sur Google (37 avis), relevé le 27 déc. 2026",
    "category": "Pratique",
    "seasons": [],
-   "verification": "Vérifié le 19 déc. 2026 sur Google Maps : ouvert, horaires de la semaine ; à 15 min au plus à pied de 103 St",
+   "verification": "Vérifié le 27 déc. 2026 sur Google Maps : ouvert, horaires de la semaine",
    "toConfirm": false,
    "priceNote": "",
    "auditNote": "",
    "sources": [
-    "Google Maps (19 déc. 2026)"
+    "Google Maps (27 déc. 2026)"
    ],
    "mapsQuery": "97 Tailor & Cleaner (Park Ave) : retouches, 1257 Park Ave",
    "priceFlags": {
@@ -38690,7 +38684,7 @@
      ]
     ]
    },
-   "desc": "Couturier-retoucheur de quartier : ourlets, fermetures éclair, ajustements, et pressing. Du lundi au vendredi."
+   "desc": "Couturière de quartier très appréciée : ourlets, fermetures éclair, ajustements, et pressing. Du lundi au vendredi. Pour un ourlet, demande une couture solide : un avis en signale un qui s'est défait."
   },
   {
    "id": "r1111",
@@ -38702,21 +38696,21 @@
    "gfLabel": "Sans objet",
    "gfNote": "Sans objet.",
    "booking": "Sans rendez-vous.",
-   "hours": "Lun-ven 8h-18h, sam 9h-17h, fermé dim (Google Maps, relevé le 19 déc. 2026)",
+   "hours": "Lun-ven 8h-18h, sam 9h-17h, fermé dim (Google Maps, relevé le 27 déc. 2026)",
    "about": "Cordonnier très bien noté.",
    "tags": [
     "Quotidien"
    ],
    "url": "https://www.yanzleatherservices.com/",
-   "rating": "4,8/5 sur Google (103 avis), relevé le 19 déc. 2026",
+   "rating": "4,8/5 sur Google (106 avis), relevé le 27 déc. 2026",
    "category": "Pratique",
    "seasons": [],
-   "verification": "Vérifié le 19 déc. 2026 sur Google Maps : ouvert, horaires de la semaine ; à 15 min au plus à pied de 103 St",
+   "verification": "Vérifié le 27 déc. 2026 sur Google Maps : ouvert, horaires de la semaine",
    "toConfirm": false,
    "priceNote": "",
    "auditNote": "",
    "sources": [
-    "Google Maps (19 déc. 2026)",
+    "Google Maps (27 déc. 2026)",
     "https://www.yanzleatherservices.com/"
    ],
    "mapsQuery": "Yanz Leather Services : cordonnier et maroquinerie, 1427 Lexington Ave",
@@ -38774,7 +38768,7 @@
      ]
     ]
    },
-   "desc": "Cordonnier très bien noté : talons, semelles, ressemelage, cirage, réparation de sacs et de cuir."
+   "desc": "Cordonnier très bien noté : talons, semelles, ressemelage, cirage, réparation de sacs et de cuir. Les avis citent des bottes en daim tachées et des sacs vintage sauvés."
   },
   {
    "id": "r1112",
@@ -60436,6 +60430,333 @@
     ]
    },
    "desc": "Librairie en espagnol et en anglais, avec rencontres et cours de langues : on y échange facilement."
+  },
+  {
+   "id": "r1418",
+   "name": "Trafalgar Cleaners (Lexington Ave) : pressing et retouches",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "1352 Lexington Ave (angle 90th St), New York, NY 10128",
+   "price": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Sans rendez-vous.",
+   "hours": "Lun-ven 7h-19h, sam 8h-18h, fermé dim (Google Maps, relevé le 27 déc. 2026)",
+   "about": "Le pressing à qui confier un beau manteau.",
+   "tags": [
+    "Quotidien"
+   ],
+   "url": "https://www.trafalgarcleanersnyc.com/",
+   "rating": "4,7/5 sur Google (88 avis), relevé le 27 déc. 2026",
+   "category": "Pratique",
+   "seasons": [],
+   "verification": "Vérifié le 27 déc. 2026 sur Google Maps : ouvert, horaires de la semaine",
+   "toConfirm": false,
+   "priceNote": "",
+   "auditNote": "",
+   "sources": [
+    "Google Maps (27 déc. 2026)",
+    "https://www.trafalgarcleanersnyc.com/"
+   ],
+   "mapsQuery": "Trafalgar Cleaners (Lexington Ave) : pressing et retouches, 1352 Lexington Ave",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "cuisine": null,
+   "placeType": "Pressing & retouches",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.78187,
+     "lng": -73.95417
+    }
+   ],
+   "walk103": 14,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      420,
+      1140
+     ]
+    ],
+    "1": [
+     [
+      420,
+      1140
+     ]
+    ],
+    "2": [
+     [
+      420,
+      1140
+     ]
+    ],
+    "3": [
+     [
+      420,
+      1140
+     ]
+    ],
+    "4": [
+     [
+      420,
+      1140
+     ]
+    ],
+    "5": [
+     [
+      480,
+      1080
+     ]
+    ]
+   },
+   "desc": "Le pressing à qui confier un beau manteau : maison familiale ouverte en 1963, appréciée pour les taches difficiles, les délais courts et l'accueil. Fait aussi les retouches, jusqu'aux robes de mariée ; un avis signale un pantalon mal ajusté, alors essaie avant de repartir."
+  },
+  {
+   "id": "r1419",
+   "name": "Fine Cleaners (2nd Ave) : reprises, retouches et pressing",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "1736 2nd Ave (angle 90th St), New York, NY 10128",
+   "price": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Sans rendez-vous.",
+   "hours": "Lun-ven 8h-18h, fermé sam et dim (Google Maps, relevé le 27 déc. 2026)",
+   "about": "L'adresse pour repriser un pantalon.",
+   "tags": [
+    "Quotidien"
+   ],
+   "url": "",
+   "rating": "4,5/5 sur Google (29 avis), relevé le 27 déc. 2026",
+   "category": "Pratique",
+   "seasons": [],
+   "verification": "Vérifié le 27 déc. 2026 sur Google Maps : ouvert, horaires de la semaine",
+   "toConfirm": false,
+   "priceNote": "",
+   "auditNote": "",
+   "sources": [
+    "Google Maps (27 déc. 2026)"
+   ],
+   "mapsQuery": "Fine Cleaners (2nd Ave) : reprises, retouches et pressing, 1736 2nd Ave",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "cuisine": null,
+   "placeType": "Pressing & retouches",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.78056,
+     "lng": -73.94946
+    }
+   ],
+   "walk103": 18,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      480,
+      1080
+     ]
+    ],
+    "1": [
+     [
+      480,
+      1080
+     ]
+    ],
+    "2": [
+     [
+      480,
+      1080
+     ]
+    ],
+    "3": [
+     [
+      480,
+      1080
+     ]
+    ],
+    "4": [
+     [
+      480,
+      1080
+     ]
+    ]
+   },
+   "desc": "L'adresse pour repriser un pantalon : des clients y ont fait réparer un manteau et un costume déchirés. Prix jugés raisonnables, travail rapide. Pour une déchirure ou un trou, demande « Can you mend this? ». Le cordonnier Albert's est à la même adresse."
+  },
+  {
+   "id": "r1420",
+   "name": "Albert's Shoe Repair (2nd Ave) : cordonnier",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "1736 2nd Ave (angle 90th St), New York, NY 10128",
+   "price": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Sans rendez-vous.",
+   "hours": "Lun-ven 9h-18h, dim 10h-16h, fermé sam (Google Maps, relevé le 27 déc. 2026)",
+   "about": "Un cordonnier ouvert le dimanche.",
+   "tags": [
+    "Quotidien"
+   ],
+   "url": "",
+   "rating": "4,6/5 sur Google (46 avis), relevé le 27 déc. 2026",
+   "category": "Pratique",
+   "seasons": [],
+   "verification": "Vérifié le 27 déc. 2026 sur Google Maps : ouvert, horaires de la semaine",
+   "toConfirm": false,
+   "priceNote": "",
+   "auditNote": "",
+   "sources": [
+    "Google Maps (27 déc. 2026)"
+   ],
+   "mapsQuery": "Albert's Shoe Repair (2nd Ave) : cordonnier, 1736 2nd Ave",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "cuisine": null,
+   "placeType": "Cordonnier & clés",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.78056,
+     "lng": -73.94946
+    }
+   ],
+   "walk103": 18,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      540,
+      1080
+     ]
+    ],
+    "1": [
+     [
+      540,
+      1080
+     ]
+    ],
+    "2": [
+     [
+      540,
+      1080
+     ]
+    ],
+    "3": [
+     [
+      540,
+      1080
+     ]
+    ],
+    "4": [
+     [
+      540,
+      1080
+     ]
+    ],
+    "6": [
+     [
+      600,
+      960
+     ]
+    ]
+   },
+   "desc": "Un cordonnier ouvert le dimanche. Les avis racontent des chaussures italiennes remises à neuf, des semelles posées avec soin et des prix corrects. À la même adresse que Fine Cleaners : du lundi au vendredi, tu peux déposer chaussures et vêtements en un seul trajet."
+  },
+  {
+   "id": "r1421",
+   "name": "Pavlos Shoe Repair (88th St) : cordonnier",
+   "zone": "East Harlem & UES (103 St)",
+   "address": "125 E 88th St #1 (entre Park et Lexington Ave), New York, NY 10128",
+   "price": "",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "Sans objet.",
+   "booking": "Sans rendez-vous.",
+   "hours": "Lun-ven 7h30-18h, sam 8h-17h, fermé dim (Google Maps, relevé le 27 déc. 2026)",
+   "about": "Un cordonnier très bien noté pour les belles chaussures.",
+   "tags": [
+    "Quotidien"
+   ],
+   "url": "",
+   "rating": "4,8/5 sur Google (124 avis), relevé le 27 déc. 2026",
+   "category": "Pratique",
+   "seasons": [],
+   "verification": "Vérifié le 27 déc. 2026 sur Google Maps : ouvert, horaires de la semaine",
+   "toConfirm": false,
+   "priceNote": "",
+   "auditNote": "",
+   "sources": [
+    "Google Maps (27 déc. 2026)"
+   ],
+   "mapsQuery": "Pavlos Shoe Repair (88th St) : cordonnier, 125 E 88th St #1",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 1
+   },
+   "cuisine": null,
+   "placeType": "Cordonnier & clés",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.781,
+     "lng": -73.95487
+    }
+   ],
+   "walk103": 16,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      450,
+      1080
+     ]
+    ],
+    "1": [
+     [
+      450,
+      1080
+     ]
+    ],
+    "2": [
+     [
+      450,
+      1080
+     ]
+    ],
+    "3": [
+     [
+      450,
+      1080
+     ]
+    ],
+    "4": [
+     [
+      450,
+      1080
+     ]
+    ],
+    "5": [
+     [
+      480,
+      1020
+     ]
+    ]
+   },
+   "desc": "Un cordonnier très bien noté pour les belles chaussures : talons, satin taché, chaussures de danse, et même une fermeture éclair de sac à dos. Il y a souvent du monde : dépose tes chaussures tôt le matin."
   }
  ]
 }
