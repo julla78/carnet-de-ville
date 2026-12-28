@@ -497,7 +497,7 @@
     9,
     10
    ],
-   "pattern": "Chaque semaine d'avril à fin octobre, en plein air.",
+   "pattern": "Chaque semaine d'avril à fin octobre, en plein air ; retour annoncé en avril 2027.",
    "dates": [
     {
      "start": "2026-04-05",
@@ -1147,6 +1147,11 @@
      "start": "2026-10-16",
      "end": "2026-10-18",
      "label": "Édition 2026 : 16 – 18 oct."
+    },
+    {
+     "start": "2027-10-15",
+     "end": "2027-10-17",
+     "label": "Édition 2027 : 15 – 17 oct."
     }
    ],
    "free": true,
@@ -2050,6 +2055,70 @@
    "desc": "Deux rendez-vous pour voir les meilleurs danseurs de rue de New York. Motion/Matter : battle tous styles (locking, popping, breaking) dans la salle du Perelman Performing Arts Center, jury et prix. Street Dance Takeover : une journée gratuite au Lincoln Center, battle tous styles, spectacle, histoire des danses hip-hop et atelier de danse africaine de rue où l'on danse aussi.",
    "tip": "Motion/Matter : billets sur pacnyc.org ou via TDF (moins cher). Street Dance Takeover : arriver tôt ou réserver la « Fast Track » le lundi d'avant à midi. Métro 1 à 66 St-Lincoln Center ; R/W à Cortlandt St pour PAC NYC.",
    "url": "https://lincolncenter.org/series/summer-for-the-city/street-dance-takeover-beats-battles-and-breaking"
+  },
+  {
+   "id": "e116",
+   "name": "Concerts gratuits et soirées salsa à l'Atrium du Lincoln Center",
+   "kind": "Musique & danse",
+   "zone": "Midtown",
+   "where": "David Rubenstein Atrium, entre 62nd et 63rd St",
+   "address": "David Rubenstein Atrium, 1887 Broadway, New York, NY 10023",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "pattern": "Presque chaque semaine, surtout les jeudis et vendredis à 19h30 ; les soirées « ¡VAYA! » sont faites pour danser.",
+   "dates": [
+    {
+     "start": "2027-01-22",
+     "end": "2027-01-22",
+     "label": "Ven. 22 janv. 2027, 19h30 : ¡VAYA! avec Joe Bataan"
+    }
+   ],
+   "free": true,
+   "price": "Gratuit",
+   "gf": "na",
+   "gfNote": "",
+   "desc": "Un grand hall vitré aux murs de plantes, un orchestre et une piste. Le 22 janvier, Joe Bataan, voix de la soul latine new-yorkaise, mène une soirée salsa de trois heures. D'autres soirs : folk, jazz, théâtre, musiques du monde.",
+   "tip": "Arriver une heure avant, l'entrée se fait dans l'ordre d'arrivée. Des places « Fast Track » gratuites ouvrent le lundi à midi.",
+   "url": "https://www.lincolncenter.org/series/lincoln-center-presents/joe-bataan-2-590"
+  },
+  {
+   "id": "e117",
+   "name": "NYC Must-See Week (musées et visites à 2 pour 1)",
+   "kind": "Culture",
+   "zone": "Partout",
+   "where": "Musées, visites guidées et salles de spectacle des cinq boroughs",
+   "address": "",
+   "months": [
+    1,
+    2
+   ],
+   "pattern": "Chaque hiver, de mi-janvier à mi-février, en même temps que Broadway Week et Restaurant Week.",
+   "dates": [
+    {
+     "start": "2027-01-19",
+     "end": "2027-02-11",
+     "label": "19 janv. – 11 févr. 2027 (réservations dès le 6 janv.)"
+    }
+   ],
+   "free": false,
+   "price": "Deux entrées pour le prix d'une",
+   "gf": "na",
+   "gfNote": "",
+   "desc": "Deux entrées pour le prix d'une dans des musées, des visites et des salles de spectacle : le bon moment pour une sortie à deux qu'on remet depuis des mois.",
+   "tip": "La liste des lieux sort le 6 janvier à 10h : réserver dans la foulée pour les week-ends.",
+   "url": "https://www.nyctourism.com/must-see-week/"
   }
  ]
 }

@@ -3190,13 +3190,13 @@
         tone: "indigo",
         pays: ["FR"],
         k: "\xC9conomie",
-        t: "\xC0 Paris, le BHV ferme ses portes",
-        s: "Le grand magasin du Marais, ouvert en 1856, a pr\xE9vu son dernier jour le 27 d\xE9cembre.",
-        quoi: "Environ 650 emplois sont concern\xE9s, avec le magasin de Parly 2. Le BHV avait des dettes et un loyer tr\xE8s \xE9lev\xE9. Le tribunal doit rendre sa d\xE9cision le 11 janvier.",
+        t: "\xC0 Paris, le BHV a ferm\xE9 ses portes",
+        s: "Le grand magasin du Marais, ouvert en 1856, a baiss\xE9 le rideau pour de bon le 27 d\xE9cembre.",
+        quoi: "Environ 650 emplois sont concern\xE9s, avec le magasin de Parly 2. L'argent manquait pour tenir au-del\xE0 de d\xE9cembre. Le tribunal doit d\xE9cider de la liquidation le 11 janvier.",
         pourquoi: "C'est un lieu que beaucoup de Parisiens connaissent depuis l'enfance. Sa fin montre aussi la fragilit\xE9 des grands magasins face \xE0 la vente en ligne.",
         debat: "Pour certains, l'arriv\xE9e de la marque Shein, en 2025, a fait fuir des marques et des clients. Pour d'autres, le loyer et les dettes condamnaient d\xE9j\xE0 le magasin.",
         mot: ["Liquidation judiciaire", "Un tribunal arr\xEAte l'activit\xE9 et fait vendre ce qui reste pour payer les dettes. Le redressement, lui, laisse une chance de continuer."],
-        src: [["https://lexpress-franchise.com/actualites/bhv-marais-fermeture-definitive-27-decembre-2026/", "L'Express Franchise"], ["https://www.mysweetimmo.com/2026/12/26/fermeture-bhv-paris-loyer-brookfield/", "MySweetImmo, 26 d\xE9c."]]
+        src: [["https://www.economiematin.fr/fermeture-bhv-marais-liquidation-tresorerie", "\xC9conomie Matin, 28 d\xE9c."], ["https://www.mysweetimmo.com/2026/12/26/fermeture-bhv-paris-loyer-brookfield/", "MySweetImmo, 26 d\xE9c."]]
       },
       {
         tone: "jade",
@@ -3217,24 +3217,24 @@
         pays: ["UA", "RU"],
         k: "Guerre",
         t: "En Ukraine, la tr\xEAve de No\xEBl est finie",
-        s: "Les frappes russes sur Kiev ont repris environ une heure apr\xE8s la fin des 48 heures.",
-        quoi: "La pause s'est termin\xE9e le 25 d\xE9cembre au soir. Moscou a refus\xE9 de la prolonger. Deux autres tr\xEAves restent pr\xE9vues, au Nouvel An et pour le No\xEBl orthodoxe, le 7 janvier.",
-        pourquoi: "Une tr\xEAve respect\xE9e aurait pu ouvrir la voie \xE0 un accord plus large. Sa fin montre que les deux camps en sont encore loin.",
+        s: "Les frappes russes sur Kiev ont repris aussit\xF4t, mais une nouvelle pause est pr\xE9vue au Nouvel An.",
+        quoi: "La pause s'est termin\xE9e le 25 d\xE9cembre au soir, et chaque camp accuse l'autre de l'avoir viol\xE9e. Deux autres sont pr\xE9vues : les 31 d\xE9cembre et 1er janvier, puis les 6 et 7 janvier.",
+        pourquoi: "Une tr\xEAve respect\xE9e peut ouvrir la voie \xE0 un accord plus large. Le 28 d\xE9cembre, Moscou a dit pr\xE9parer celle du Nouvel An.",
         debat: "Les Europ\xE9ens voyaient dans une pause plus longue une occasion \xE0 saisir. La Russie, elle, affirme qu'elle est en train de gagner la guerre.",
         mot: ["No\xEBl orthodoxe", "Une partie des \xC9glises orthodoxes suit l'ancien calendrier julien, qui a 13 jours de retard : No\xEBl y tombe le 7 janvier."],
-        src: [["https://lanouvelletribune.info/2026/12/ukraine-la-russie-frappe-kiev-une-heure-apres-la-fin-de-la-treve-de-noel/", "La Nouvelle Tribune"], ["https://www.cp24.com/news/world/2026/12/25/russian-missiles-target-kyiv-after-christmas-truce-ends/", "CP24, 25 d\xE9c., en anglais"], ["https://aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning", "Al Jazeera, 25 d\xE9c., en anglais"]]
+        src: [["https://lanouvelletribune.info/2026/12/ukraine-la-russie-frappe-kiev-une-heure-apres-la-fin-de-la-treve-de-noel/", "La Nouvelle Tribune"], ["https://www.archyde.com/russia-december-28-hold-year-ceasefire/", "Archyde, 28 d\xE9c., en anglais"], ["https://aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning", "Al Jazeera, 25 d\xE9c., en anglais"]]
       },
       {
         tone: "indigo",
         pays: ["US", "CN"],
         k: "Technologie",
         t: "Puces : Washington serre la vis \xE0 la Chine",
-        s: "Le Congr\xE8s a vot\xE9 \xE0 l'unanimit\xE9 une loi qui limite encore les ventes de puces \xE9lectroniques.",
-        quoi: "Le texte vise les puces d'intelligence artificielle et les machines qui servent \xE0 les fabriquer. Il lui manque la signature de Donald Trump. P\xE9kin promet de riposter.",
+        s: "Donald Trump ne signera pas la loi vot\xE9e par le Congr\xE8s, mais il la laisse entrer en vigueur.",
+        quoi: "Le texte, vot\xE9 \xE0 l'unanimit\xE9, interdit de vendre \xE0 la Chine les puces d'intelligence artificielle les plus puissantes. Donald Trump a annonc\xE9 sa d\xE9cision le 27 d\xE9cembre. P\xE9kin promet de riposter.",
         pourquoi: "La Chine domine le march\xE9 des terres rares, utiles aux voitures, aux t\xE9l\xE9phones et aux armes. Si elle en bloque la vente, les prix peuvent monter partout.",
-        debat: "\xC0 Washington, on veut emp\xEAcher la Chine de rattraper son retard dans l'IA. \xC0 P\xE9kin, on d\xE9nonce la mesure ; des analystes pensent que la riposte pourrait attendre.",
+        debat: "Le Congr\xE8s veut emp\xEAcher la Chine de rattraper son retard dans l'IA. Donald Trump juge que la loi ab\xEEme les relations avec P\xE9kin et poussera la Chine \xE0 fabriquer ses propres puces.",
         mot: ["Terres rares", "Dix-sept m\xE9taux indispensables aux aimants, aux batteries et aux \xE9crans. Ils ne sont pas si rares, mais difficiles \xE0 extraire proprement."],
-        src: [["https://www.axios.com/2026/12/25/china-us-chips-rare-earths", "Axios, 25 d\xE9c., en anglais"], ["https://www.washingtontimes.com/news/2026/dec/22/china-vows-retaliation-new-us-curbs-exports-advanced-computer-chips/", "Washington Times, 22 d\xE9c., en anglais"], ["https://asianews.network/china-threatens-countermeasures-over-us-chip-bill-but-analysts-say-beijing-may-bide-its-time/", "Asia News Network, en anglais"]]
+        src: [["https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507", "ABC News, 27 d\xE9c., en anglais"], ["https://www.axios.com/2026/12/27/trump-chip-exports-china-bill", "Axios, 27 d\xE9c., en anglais"], ["https://www.washingtontimes.com/news/2026/dec/22/china-vows-retaliation-new-us-curbs-exports-advanced-computer-chips/", "Washington Times, 22 d\xE9c., en anglais"]]
       },
       {
         tone: "jade",
@@ -3463,7 +3463,7 @@
 
   // js/conversation.js
   var MOMENT = {
-    date: "27 d\xE9cembre 2026",
+    date: "28 d\xE9cembre 2026",
     sujets: [
       {
         t: "Knicks contre Spurs, le match de No\xEBl",
@@ -3473,15 +3473,15 @@
       },
       {
         t: "Le r\xE9veillon de Times Square",
-        fr: "Une boule lumineuse descend \xE0 minuit depuis 1907. Cette ann\xE9e, on annonce Fitz & The Tantrums, Ashe et Jessica Vosk. Beaucoup de New-Yorkais n'y sont jamais all\xE9s, et le disent avec fiert\xE9 : demander pourquoi suffit \xE0 lancer la conversation.",
+        fr: "Une boule lumineuse descend \xE0 minuit depuis 1907. Cette ann\xE9e, on annonce Fitz & The Tantrums, Ashe et Jessica Vosk, et un temps sec, autour de 2 \xB0C. Beaucoup de New-Yorkais n'y sont jamais all\xE9s, et le disent avec fiert\xE9 : demander pourquoi suffit \xE0 lancer la conversation.",
         en: "Have you ever actually done Times Square on New Year's Eve?",
-        src: [["https://www.timessquarenyc.org/news-and-press-releases/nye-2027-artist-release", "Times Square Alliance, 22 d\xE9c. 2026"]]
+        src: [["https://www.timessquarenyc.org/news-and-press-releases/nye-2027-artist-release", "Times Square Alliance, 22 d\xE9c. 2026"], ["https://www.accuweather.com/en/weather-news/new-years-eve-forecast-west-faces-stormiest-weather-to-end-2026/1980552", "AccuWeather, pr\xE9visions"]]
       },
       {
-        t: "Un No\xEBl sans neige",
-        fr: "Pas de No\xEBl blanc cette ann\xE9e, apr\xE8s le mois de novembre le plus chaud jamais mesur\xE9 \xE0 Central Park. Les habitu\xE9s rappellent l'hiver 2015-2016 : doux en d\xE9cembre, puis une \xE9norme temp\xEAte fin janvier.",
-        en: "Do you think we'll get any real snow this winter?",
-        src: [["https://www.foxweather.com/weather-news/snow-new-york-city-month-kalshi", "Fox Weather, d\xE9c. 2026"], ["https://secretnyc.co/meteorologists-predict-snow-free-december-nyc-2026/", "Secret NYC, 7 d\xE9c. 2026"]]
+        t: "De la pluie, toujours pas de neige",
+        fr: "Central Park a re\xE7u 77 mm d'eau le 24 d\xE9cembre : autant que le jour de d\xE9cembre le plus arros\xE9, en 1909. Une deuxi\xE8me temp\xEAte est annonc\xE9e ce lundi 28, avec de fortes rafales. Et toujours pas de No\xEBl blanc.",
+        en: "Did you get soaked on Christmas Eve?",
+        src: [["https://www.ecoticias.com/en/central-park-december-rain-record-tied-1909-christmas-eve-nws/54965/", "Ecoticias, d'apr\xE8s le National Weather Service"], ["https://www.express-gazette.com/climate-environment/nor-easter-returns-to-batter-new-york-city-with-wind-and-heavy-rain-331372", "Express Gazette, 27 d\xE9c. 2026"]]
       }
     ]
   };

@@ -1,6 +1,6 @@
 {
  "source": "xlsx",
- "count": 797,
+ "count": 798,
  "places": [
   {
    "id": "r001",
@@ -45618,7 +45618,7 @@
    "category": "Restaurants & Cafés",
    "zone": "Brooklyn",
    "address": "248 5th Ave (angle Carroll St), Park Slope, Brooklyn, NY 11215",
-   "hours": "Lun-ven 17h-21h30, sam 17h-22h, fermé dim (Google Maps, relevé le 20 déc. 2026 ; jeudi et vendredi déduits des jours voisins (semaine de Noël))",
+   "hours": "Lun-jeu 17h-21h30, ven-sam 17h-22h, fermé dim (site officiel, 28 déc. 2026)",
    "price": "$$",
    "priceFlags": {
     "free": false,
@@ -45637,7 +45637,7 @@
    ],
    "url": "http://www.aldilatrattoria.com/",
    "rating": "4,5/5 sur Google (1115 avis), relevé le 20 déc. 2026",
-   "verification": "Vérifié le 20 déc. 2026 sur Google Maps : ouvert, note, horaires ; trajet à pied depuis le métro contrôlé contre les zones à éviter",
+   "verification": "Vérifié le 20 déc. 2026 sur Google Maps (ouvert, note) ; horaires relus le 28 déc. 2026 sur le site officiel ; trajet à pied depuis le métro contrôlé contre les zones à éviter",
    "sources": [
     "https://www.google.com/maps/search/?api=1&query=al%20di%20l%C3%A0%20Trattoria%2C%20248%205th%20Ave%20%28angle%20Carroll%20St%29%2C%20Park%20Slope%2C%20Brooklyn%2C%20NY%2011215",
     "https://blog.resy.com/2025/10/cozy-restaurants-nyc/"
@@ -45690,7 +45690,7 @@
     "4": [
      [
       1020,
-      1290
+      1320
      ]
     ],
     "5": [
@@ -46817,7 +46817,7 @@
    "category": "Restaurants & Cafés",
    "zone": "Queens & Îles",
    "address": "8-53 Onderdonk Ave (angle Woodward Ave), Ridgewood, NY 11385",
-   "hours": "Lun-ven 17h-22h, sam 11h-15h et 17h-23h, dim 11h-15h et 17h-22h (Google Maps, relevé le 20 déc. 2026 ; jeudi et vendredi déduits des jours voisins (semaine de Noël))",
+   "hours": "Lun-jeu 17h-22h, ven 17h-23h, sam 11h-15h et 17h-23h, dim 11h-15h et 17h-22h (site officiel, 28 déc. 2026)",
    "price": "$$",
    "priceFlags": {
     "free": false,
@@ -46836,7 +46836,7 @@
    ],
    "url": "http://www.rolosnyc.com/",
    "rating": "4,5/5 sur Google (2012 avis), relevé le 20 déc. 2026",
-   "verification": "Vérifié le 20 déc. 2026 sur Google Maps : ouvert, note, horaires ; trajet à pied depuis le métro contrôlé contre les zones à éviter",
+   "verification": "Vérifié le 20 déc. 2026 sur Google Maps (ouvert, note) ; horaires relus le 28 déc. 2026 sur le site officiel ; trajet à pied depuis le métro contrôlé contre les zones à éviter",
    "sources": [
     "https://www.google.com/maps/search/?api=1&query=Rolo%27s%2C%208-53%20Onderdonk%20Ave%20%28angle%20Woodward%20Ave%29%2C%20Ridgewood%2C%20NY%2011385",
     "https://blog.resy.com/2025/10/cozy-restaurants-nyc/"
@@ -46889,7 +46889,7 @@
     "4": [
      [
       1020,
-      1320
+      1380
      ]
     ],
     "5": [
@@ -47738,7 +47738,7 @@
    ],
    "trip": "Station Borough Hall (2, 3, 4, 5), 470 m à pied",
    "mapsQuery": "al Badawi (palestinien, Atlantic Avenue), 151 Atlantic Ave, Brooklyn Heights, Brooklyn, NY",
-   "gfNote": "Demander ce qui est sans gluten avant de commander.",
+   "gfNote": "Un avis de personne cœliaque recommande l'adresse : l'équipe vérifie les plats à la demande (Atly). Le dire en commandant.",
    "cuisine": "Palestinienne",
    "placeType": "Restaurant",
    "country": "PS",
@@ -48501,8 +48501,8 @@
    "toConfirm": false,
    "auditNote": "",
    "booking": "Réservation conseillée le soir.",
-   "gf": "options",
-   "gfLabel": "Options GF",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
    "price": "$$$",
    "priceFlags": {
     "free": false,
@@ -48532,7 +48532,7 @@
    "outdoor": "terrasse",
    "outdoorSource": "sujet d'avis Google « outdoor seating » (9 avis positifs) (relevé le 20 déc. 2026)",
    "mapsQuery": "Ozakaya (izakaya, Prospect Heights), 635 Vanderbilt Ave, Prospect Heights, Brooklyn, NY",
-   "gfNote": "Demander ce qui est sans gluten avant de commander.",
+   "gfNote": "Rien d'indiqué sans gluten sur la carte. L'équipe sait dire ce qui l'est, mais le choix est court (avis Atly).",
    "cuisine": "Japonaise",
    "placeType": "Restaurant",
    "country": "JP",
@@ -53025,7 +53025,7 @@
    "outdoor": "terrasse",
    "outdoorSource": "sujet d'avis Google « outdoor seating » (34 avis positifs) (relevé le 20 déc. 2026)",
    "mapsQuery": "SriPraPhai (la grande table thaïe, Woodside), 64-13 39th Ave, Woodside, Queens, NY",
-   "gfNote": "Demander ce qui est sans gluten avant de commander.",
+   "gfNote": "Selon des avis (Atly), les plats sans gluten sont signalés sur la carte et une sauce soja sans gluten est utilisée. Le redemander en commandant.",
    "cuisine": "Thaïe",
    "placeType": "Restaurant",
    "country": "TH",
@@ -54655,8 +54655,8 @@
    "toConfirm": false,
    "auditNote": "",
    "booking": "Sans réservation.",
-   "gf": "options",
-   "gfLabel": "Options GF",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
    "price": "$$$",
    "priceFlags": {
     "free": false,
@@ -54682,7 +54682,7 @@
    ],
    "trip": "Station Sutphin Blvd-Archer Av-JFK Airport, 690 m à pied",
    "mapsQuery": "O Lavrador (portugais, Jamaica), 138-40 101st Ave, Jamaica, Queens, NY",
-   "gfNote": "Demander ce qui est sans gluten avant de commander.",
+   "gfNote": "Rien d'indiqué sans gluten sur la carte. Pistes à confirmer : morue, saumon ou vivaneau grillés, poulet churrasco, crème brûlée.",
    "cuisine": "Portugaise",
    "placeType": "Restaurant",
    "country": "PT",
@@ -61072,6 +61072,58 @@
    "services": [
     "Resto"
    ]
+  },
+  {
+   "id": "r1423",
+   "name": "Buena Vista Social Club (Gerald Schoenfeld Theatre)",
+   "category": "Théâtre & Spectacles",
+   "zone": "Midtown",
+   "address": "Gerald Schoenfeld Theatre, 236 W 45th St, New York, NY 10036",
+   "price": "$$$",
+   "priceFlags": {
+    "free": false,
+    "min": 3,
+    "max": 3
+   },
+   "priceNote": "À partir d'environ 91 $ selon la date ; 45 $ au guichet le jour même, 49 $ par loterie",
+   "hours": "Mar-dim, en soirée et en matinée le week-end (horaires sur le site du spectacle) ; dernière représentation le 17 janvier 2027",
+   "booking": "Places à 45 $ au guichet dès l'ouverture (10h, dimanche midi), deux par personne. Loterie à 49 $ sur rush.telecharge.com, ouverte la veille à minuit.",
+   "crowd": "Dernières semaines : réserver tôt pour le week-end.",
+   "about": "L'histoire des musiciens cubains de l'album, avec un orchestre sur scène.",
+   "tags": [
+    "Broadway",
+    "Comédie musicale",
+    "Amis en visite",
+    "Musique cubaine"
+   ],
+   "rating": "4,8/5 sur Broadway.com (1 236 avis), relevé le 28 déc. 2026",
+   "verification": "Vérifié le 28 déc. 2026 : dernière le 17 janvier 2027 (Broadway.com, Box Office Ticket Sales) ; loterie et places du jour (BroadwayWorld)",
+   "sources": [
+    "https://www.broadway.com/shows/buena-vista-social-club/",
+    "https://www.broadwayworld.com/standing-room-only-lotto-rush.php",
+    "https://www.boxofficeticketsales.com/blog/broadway-shows-closing-soon/"
+   ],
+   "url": "https://www.broadway.com/shows/buena-vista-social-club/",
+   "gf": "na",
+   "gfLabel": "Sans objet",
+   "gfNote": "",
+   "seasons": [],
+   "toConfirm": false,
+   "until": "2027-01-17",
+   "mapsQuery": "Buena Vista Social Club (Gerald Schoenfeld Theatre), Gerald Schoenfeld Theatre, 236 W 45th St, New York, NY 10036",
+   "auditNote": "",
+   "cuisine": null,
+   "placeType": "Comédie musicale",
+   "country": "CU",
+   "pins": [
+    {
+     "lat": 40.7584,
+     "lng": -73.9877
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "desc": "La Havane, ses clubs et la chanteuse Omara Portuondo, racontés avec les chansons de l'album. Onze musiciens jouent sur scène du début à la fin : chansons en espagnol, dialogues en anglais, et beaucoup de danse."
   }
  ]
 }
