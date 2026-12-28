@@ -12,7 +12,7 @@
    Incrémenter VERSION à chaque publication, et ajouter à SHELL tout nouveau
    script, style ou fichier de données.
    ========================================================================== */
-const VERSION = "v2.117.2";
+const VERSION = "v2.118.0";
 const CACHE = `iloveny-${VERSION}`;
 const MARK = "carnet-version"; // sans le préfixe iloveny- : jamais effacé par le ménage
 

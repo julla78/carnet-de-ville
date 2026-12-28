@@ -12,7 +12,7 @@
 
 import { actuTab } from "./actu.js";
 export const MOMENT = {
-  date: "27 décembre 2026",
+  date: "28 décembre 2026",
   sujets: [
     {
       t: "Knicks contre Spurs, le match de Noël",
@@ -22,15 +22,15 @@ export const MOMENT = {
     },
     {
       t: "Le réveillon de Times Square",
-      fr: "Une boule lumineuse descend à minuit depuis 1907. Cette année, on annonce Fitz & The Tantrums, Ashe et Jessica Vosk. Beaucoup de New-Yorkais n'y sont jamais allés, et le disent avec fierté : demander pourquoi suffit à lancer la conversation.",
+      fr: "Une boule lumineuse descend à minuit depuis 1907. Cette année, on annonce Fitz & The Tantrums, Ashe et Jessica Vosk, et un temps sec, autour de 2 °C. Beaucoup de New-Yorkais n'y sont jamais allés, et le disent avec fierté : demander pourquoi suffit à lancer la conversation.",
       en: "Have you ever actually done Times Square on New Year's Eve?",
-      src: [["https://www.timessquarenyc.org/news-and-press-releases/nye-2027-artist-release", "Times Square Alliance, 22 déc. 2026"]],
+      src: [["https://www.timessquarenyc.org/news-and-press-releases/nye-2027-artist-release", "Times Square Alliance, 22 déc. 2026"], ["https://www.accuweather.com/en/weather-news/new-years-eve-forecast-west-faces-stormiest-weather-to-end-2026/1980552", "AccuWeather, prévisions"]],
     },
     {
-      t: "Un Noël sans neige",
-      fr: "Pas de Noël blanc cette année, après le mois de novembre le plus chaud jamais mesuré à Central Park. Les habitués rappellent l'hiver 2015-2016 : doux en décembre, puis une énorme tempête fin janvier.",
-      en: "Do you think we'll get any real snow this winter?",
-      src: [["https://www.foxweather.com/weather-news/snow-new-york-city-month-kalshi", "Fox Weather, déc. 2026"], ["https://secretnyc.co/meteorologists-predict-snow-free-december-nyc-2026/", "Secret NYC, 7 déc. 2026"]],
+      t: "De la pluie, toujours pas de neige",
+      fr: "Central Park a reçu 77 mm d'eau le 24 décembre : autant que le jour de décembre le plus arrosé, en 1909. Une deuxième tempête est annoncée ce lundi 28, avec de fortes rafales. Et toujours pas de Noël blanc.",
+      en: "Did you get soaked on Christmas Eve?",
+      src: [["https://www.ecoticias.com/en/central-park-december-rain-record-tied-1909-christmas-eve-nws/54965/", "Ecoticias, d'après le National Weather Service"], ["https://www.express-gazette.com/climate-environment/nor-easter-returns-to-batter-new-york-city-with-wind-and-heavy-rain-331372", "Express Gazette, 27 déc. 2026"]],
     },
   ],
 };
