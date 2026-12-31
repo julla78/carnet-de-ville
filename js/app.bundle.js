@@ -3172,69 +3172,69 @@
 
   // js/actu.js
   var EDITION = {
-    titre: "Semaine du 28 d\xE9cembre 2026",
+    titre: "\xC9dition du 31 d\xE9cembre 2026",
     france: [
       {
         tone: "hibiscus",
+        pays: ["FR"],
+        k: "Politique",
+        t: "Les budgets 2027 passent le dernier contr\xF4le",
+        s: "Le Conseil constitutionnel valide presque tout, deux jours avant le Nouvel An.",
+        quoi: "Il avait re\xE7u onze recours contre les budgets de l'\xC9tat et de la S\xE9curit\xE9 sociale. Dans sa d\xE9cision du 30 d\xE9cembre, il retire quelques mesures, dont la \xAB taxe lapin \xBB, une p\xE9nalit\xE9 pour les rendez-vous m\xE9dicaux manqu\xE9s.",
+        pourquoi: "Sans budget vot\xE9 \xE0 temps, l'\xC9tat tourne au ralenti avec une loi provisoire. Le Premier ministre, S\xE9bastien Lecornu, souligne que c'est la premi\xE8re fois depuis la dissolution de 2024 que les deux textes sont pr\xEAts au 1er janvier.",
+        debat: "Les textes ont \xE9t\xE9 adopt\xE9s avec le 49.3, sans vote final des d\xE9put\xE9s. Le gouvernement met en avant la stabilit\xE9 ; ses opposants contestent toujours des mesures valid\xE9es, comme celle sur les indemnit\xE9s de licenciement.",
+        mot: ["Promulguer", "Signer une loi d\xE9j\xE0 vot\xE9e pour qu'elle puisse s'appliquer. C'est le pr\xE9sident de la R\xE9publique qui le fait."],
+        src: [["https://www.france24.com/fr/france/20261230-l-essentiel-du-budget-de-l-%C3%A9tat-pour-2027-valid%C3%A9-par-le-conseil-constitutionnel", "France 24, 30 d\xE9c."], ["https://fr.news.yahoo.com/france-conseil-constitutionnel-valide-lessentiel-220106702.html", "Yahoo Actualit\xE9s, 30 d\xE9c."], ["https://www.politiquematin.fr/budget-2027-conseil-constitutionnel-decision-censure-919", "Politique Matin, 30 d\xE9c."]]
+      },
+      {
+        tone: "indigo",
         pays: ["FR"],
         k: "Vie quotidienne",
         t: "Ce qui change le 1er janvier",
         s: "Le timbre, le gaz, la voiture : plusieurs r\xE8gles et tarifs bougent en m\xEAme temps.",
         quoi: "La lettre verte passe de 1,52 \xE0 1,67 \u20AC, et le prix rep\xE8re du gaz monte de 3,9 %. Se garer \xE0 moins de 5 m\xE8tres avant un passage pi\xE9ton co\xFBtera 135 \u20AC.",
         pourquoi: "Ce sont de petites sommes, mais elles tombent toutes en m\xEAme temps. Le Smic, lui, n'augmente pas en janvier : sa hausse a \xE9t\xE9 avanc\xE9e au 1er d\xE9cembre.",
-        debat: "Plusieurs mesures du budget attendent l'avis du Conseil constitutionnel, au plus tard le 21 janvier. L'une permet de donner jusqu'\xE0 70 000 \u20AC \xE0 un proche sans imp\xF4t : elle est contest\xE9e, et les d\xE9put\xE9s n'ont pas pu voter dessus.",
+        debat: "Les aides au logement et la prime d'activit\xE9 sont gel\xE9es. C'est une \xE9conomie pour l'\xC9tat, et un peu de pouvoir d'achat en moins pour les m\xE9nages qui les touchent.",
         mot: ["Prix rep\xE8re", "Un prix moyen publi\xE9 chaque mois par l'\xC9tat pour comparer les offres de gaz. Chaque fournisseur reste libre du sien."],
-        src: [["https://nosparlementaires.fr/actualites/ce-qui-change-1er-janvier-2027-qui-a-vote", "NosParlementaires"], ["https://reussir.fr/articles/ce-qui-change-au-1er-janvier-2027", "R\xE9ussir"], ["https://www.laposte.fr/tarifs-postaux-courrier-lettres-timbres-2027", "La Poste, tarifs 2027"]]
-      },
-      {
-        tone: "indigo",
-        pays: ["FR"],
-        k: "\xC9conomie",
-        t: "\xC0 Paris, le BHV a ferm\xE9 ses portes",
-        s: "Le grand magasin du Marais, ouvert en 1856, a baiss\xE9 le rideau pour de bon le 27 d\xE9cembre.",
-        quoi: "Environ 650 emplois sont concern\xE9s, avec le magasin de Parly 2. L'argent manquait pour tenir au-del\xE0 de d\xE9cembre. Le tribunal doit d\xE9cider de la liquidation le 11 janvier.",
-        pourquoi: "C'est un lieu que beaucoup de Parisiens connaissent depuis l'enfance. Sa fin montre aussi la fragilit\xE9 des grands magasins face \xE0 la vente en ligne.",
-        debat: "Pour certains, l'arriv\xE9e de la marque Shein, en 2025, a fait fuir des marques et des clients. Pour d'autres, le loyer et les dettes condamnaient d\xE9j\xE0 le magasin.",
-        mot: ["Liquidation judiciaire", "Un tribunal arr\xEAte l'activit\xE9 et fait vendre ce qui reste pour payer les dettes. Le redressement, lui, laisse une chance de continuer."],
-        src: [["https://www.economiematin.fr/fermeture-bhv-marais-liquidation-tresorerie", "\xC9conomie Matin, 28 d\xE9c."], ["https://www.mysweetimmo.com/2026/12/26/fermeture-bhv-paris-loyer-brookfield/", "MySweetImmo, 26 d\xE9c."]]
+        src: [["https://nosparlementaires.fr/actualites/ce-qui-change-1er-janvier-2027-qui-a-vote", "NosParlementaires"], ["https://reussir.fr/articles/ce-qui-change-au-1er-janvier-2027", "R\xE9ussir"], ["https://www.laposte.fr/tarifs-postaux-courrier-lettres-timbres-2027", "La Poste, tarifs 2027"], ["https://orne.cerfrance.fr/actualites/loi-de-finances-2027-les-mesures-pour-les-particuliers", "Cerfrance"]]
       },
       {
         tone: "jade",
         pays: ["FR"],
-        k: "Justice",
-        t: "Un avocat pour chaque enfant prot\xE9g\xE9",
-        s: "D\xE8s le 6 janvier, tout enfant suivi par un juge des enfants aura son propre avocat.",
-        quoi: "La loi concerne l'assistance \xE9ducative : les cas o\xF9 un juge intervient parce qu'un enfant est en danger. Les d\xE9put\xE9s l'ont vot\xE9e \xE0 l'unanimit\xE9 le 1er juillet, \xE0 292 voix.",
-        pourquoi: "Le juge peut d\xE9cider d'un placement hors de la famille. L'enfant aura quelqu'un pour porter sa parole, \xE0 c\xF4t\xE9 de celle des parents et des services sociaux.",
-        debat: "Personne n'a vot\xE9 contre. Le doute porte sur les moyens : le barreau de Paris demande que l'intervention de ces avocats soit vraiment financ\xE9e.",
-        mot: ["Promulguer", "Signer une loi d\xE9j\xE0 vot\xE9e pour qu'elle puisse s'appliquer. C'est le pr\xE9sident de la R\xE9publique qui le fait."],
-        src: [["https://www.service-public.gouv.fr/particuliers/actualites/A19005", "Service-Public"], ["https://www.vie-publique.fr/loi/301315-droit-de-lenfant-etre-assiste-dun-avocat-proposition-de-loi", "Vie publique"], ["https://www.avocatparis.org/garantir-le-financement-de-lintervention-de-lavocat-de-lenfant-en-matiere-dassistance-educative", "Barreau de Paris"]]
+        k: "\xC9conomie",
+        t: "\xC0 Paris, le BHV a ferm\xE9 ses portes",
+        s: "Le grand magasin du Marais, ouvert en 1856, a baiss\xE9 le rideau pour de bon le 27 d\xE9cembre.",
+        quoi: "Environ 650 emplois sont concern\xE9s, avec le magasin de Parly 2. Les BHV des autres villes restent ouverts. Le tribunal doit d\xE9cider de la liquidation le 11 janvier.",
+        pourquoi: "C'est un lieu que beaucoup de Parisiens connaissent depuis l'enfance. Sa fin montre aussi la fragilit\xE9 des grands magasins face \xE0 la vente en ligne.",
+        debat: "Pour certains, l'arriv\xE9e de la marque Shein, en 2025, a fait fuir des marques et des clients. Pour d'autres, le loyer et les dettes condamnaient d\xE9j\xE0 le magasin.",
+        mot: ["Liquidation judiciaire", "Un tribunal arr\xEAte l'activit\xE9 et fait vendre ce qui reste pour payer les dettes. Le redressement, lui, laisse une chance de continuer."],
+        src: [["https://fashionunited.fr/actualite/business/apres-170-ans-le-bhv-ferme-definitivement-ses-portes/2026122943944", "FashionUnited, 29 d\xE9c."], ["https://www.economiematin.fr/fermeture-bhv-marais-liquidation-tresorerie", "\xC9conomie Matin, 28 d\xE9c."]]
       }
     ],
     monde: [
       {
         tone: "hibiscus",
-        pays: ["UA", "RU"],
-        k: "Guerre",
-        t: "En Ukraine, la tr\xEAve de No\xEBl est finie",
-        s: "Les frappes russes sur Kiev ont repris aussit\xF4t, mais une nouvelle pause est pr\xE9vue au Nouvel An.",
-        quoi: "La pause s'est termin\xE9e le 25 d\xE9cembre au soir, et chaque camp accuse l'autre de l'avoir viol\xE9e. Deux autres sont pr\xE9vues : les 31 d\xE9cembre et 1er janvier, puis les 6 et 7 janvier.",
-        pourquoi: "Une tr\xEAve respect\xE9e peut ouvrir la voie \xE0 un accord plus large. Le 28 d\xE9cembre, Moscou a dit pr\xE9parer celle du Nouvel An.",
-        debat: "Les Europ\xE9ens voyaient dans une pause plus longue une occasion \xE0 saisir. La Russie, elle, affirme qu'elle est en train de gagner la guerre.",
-        mot: ["No\xEBl orthodoxe", "Une partie des \xC9glises orthodoxes suit l'ancien calendrier julien, qui a 13 jours de retard : No\xEBl y tombe le 7 janvier."],
-        src: [["https://lanouvelletribune.info/2026/12/ukraine-la-russie-frappe-kiev-une-heure-apres-la-fin-de-la-treve-de-noel/", "La Nouvelle Tribune"], ["https://www.archyde.com/russia-december-28-hold-year-ceasefire/", "Archyde, 28 d\xE9c., en anglais"], ["https://aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning", "Al Jazeera, 25 d\xE9c., en anglais"]]
+        pays: ["US", "CU"],
+        k: "Conflit",
+        t: "Les \xC9tats-Unis ont frapp\xE9 La Havane",
+        s: "C'est la premi\xE8re attaque militaire am\xE9ricaine contre Cuba depuis 1961.",
+        quoi: "Le 28 d\xE9cembre \xE0 l'aube, l'arm\xE9e am\xE9ricaine a vis\xE9 un chantier naval et des sites militaires. Donald Trump dit avoir d\xE9truit des drones qui mena\xE7aient son pays ; Cuba r\xE9pond qu'elle n'a pas ce type d'armes.",
+        pourquoi: "Cuba est \xE0 150 km de la Floride, et vit d\xE9j\xE0 avec de longues coupures de courant. La France d\xE9conseille d\xE9sormais tout voyage sur l'\xEEle.",
+        debat: "La France, la Chine et le Br\xE9sil condamnent une attaque contraire au droit international ; plusieurs pays d'Am\xE9rique latine soutiennent Washington. Donald Trump parle de \xAB tr\xE8s bonnes \xBB discussions, Cuba r\xE9pond qu'il n'y a aucune n\xE9gociation.",
+        mot: ["Droit de veto", "Au Conseil de s\xE9curit\xE9 de l'ONU, cinq pays, dont les \xC9tats-Unis, peuvent bloquer une d\xE9cision \xE0 eux seuls. La r\xE9union du 29 d\xE9cembre n'a donc rien d\xE9cid\xE9."],
+        src: [["https://www.lavenir.net/actu/2026/12/30/les-etats-unis-en-pourparlers-avec-cuba-apres-les-frappes-donald-trump-VFCV4LQSBJFZFB4L7FQ3EODESI/", "L'Avenir avec l'AFP, 30 d\xE9c."], ["https://www.pbs.org/newshour/world/the-latest-on-u-s-strikes-on-cuba", "PBS, 30 d\xE9c., en anglais"], ["https://www.business-standard.com/world-news/cuba-denies-talks-with-us-contradicts-trump-s-claims-of-ongoing-dialogue-126123100068_1.html", "Business Standard, 31 d\xE9c., en anglais"]]
       },
       {
         tone: "indigo",
-        pays: ["US", "CN"],
-        k: "Technologie",
-        t: "Puces : Washington serre la vis \xE0 la Chine",
-        s: "Donald Trump ne signera pas la loi vot\xE9e par le Congr\xE8s, mais il la laisse entrer en vigueur.",
-        quoi: "Le texte, vot\xE9 \xE0 l'unanimit\xE9, interdit de vendre \xE0 la Chine les puces d'intelligence artificielle les plus puissantes. Donald Trump a annonc\xE9 sa d\xE9cision le 27 d\xE9cembre. P\xE9kin promet de riposter.",
-        pourquoi: "La Chine domine le march\xE9 des terres rares, utiles aux voitures, aux t\xE9l\xE9phones et aux armes. Si elle en bloque la vente, les prix peuvent monter partout.",
-        debat: "Le Congr\xE8s veut emp\xEAcher la Chine de rattraper son retard dans l'IA. Donald Trump juge que la loi ab\xEEme les relations avec P\xE9kin et poussera la Chine \xE0 fabriquer ses propres puces.",
-        mot: ["Terres rares", "Dix-sept m\xE9taux indispensables aux aimants, aux batteries et aux \xE9crans. Ils ne sont pas si rares, mais difficiles \xE0 extraire proprement."],
-        src: [["https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507", "ABC News, 27 d\xE9c., en anglais"], ["https://www.axios.com/2026/12/27/trump-chip-exports-china-bill", "Axios, 27 d\xE9c., en anglais"], ["https://www.washingtontimes.com/news/2026/dec/22/china-vows-retaliation-new-us-curbs-exports-advanced-computer-chips/", "Washington Times, 22 d\xE9c., en anglais"]]
+        pays: ["UA", "RU"],
+        k: "Guerre",
+        t: "Une tr\xEAve de deux jours en Ukraine",
+        s: "Les armes doivent se taire le 31 d\xE9cembre et le 1er janvier.",
+        quoi: "La Russie a annonc\xE9 l'arr\xEAt de ses tirs jusqu'au 2 janvier, \xE0 minuit une, heure de Moscou. Une autre pause est pr\xE9vue les 6 et 7 janvier, pour le No\xEBl orthodoxe.",
+        pourquoi: "Une tr\xEAve respect\xE9e peut ouvrir la voie \xE0 un accord plus large. Celle de No\xEBl s'est termin\xE9e le 25 d\xE9cembre au soir, et les frappes ont repris aussit\xF4t.",
+        debat: "L'Ukraine demandait une seule pause sans coupure, du 24 d\xE9cembre au 8 janvier. La Russie a pr\xE9f\xE9r\xE9 des tr\xEAves courtes, et promet de r\xE9pondre \xE0 toute violation.",
+        mot: ["No\xEBl orthodoxe", "Une partie des \xC9glises orthodoxes suit l'ancien calendrier julien, qui a 13 jours de retard : No\xEBl y tombe le 7 janvier."],
+        src: [["https://ma.lapresse.it/etranger/2026/12/31/ukraine-debut-de-la-treve-du-nouvel-an-cessez-le-feu-jusquau-2-janvier/", "LaPresse, 31 d\xE9c."], ["https://www.vanguardngr.com/2026/12/russia-ukraine-new-year-ceasefire-begins-after-deadly-strikes/", "Vanguard, 31 d\xE9c., en anglais"], ["https://newsukraine.rbc.ua/news/ukraine-backs-16-day-holiday-ceasefire-but-1797610115.html", "RBC-Ukraine, en anglais"]]
       },
       {
         tone: "jade",
@@ -3255,7 +3255,7 @@
       r: [
         ["la voter \xE0 l'Assembl\xE9e et au S\xE9nat.", "\xC7a vient avant : c'est l'adoption. Une loi vot\xE9e n'est pas encore promulgu\xE9e.", false],
         ["la signer pour qu'elle puisse s'appliquer.", "Oui. En France, c'est le pr\xE9sident de la R\xE9publique qui signe.", true],
-        ["v\xE9rifier qu'elle respecte la Constitution.", "\xC7a existe aussi : c'est le r\xF4le du Conseil constitutionnel, qui examine en ce moment le budget.", false]
+        ["v\xE9rifier qu'elle respecte la Constitution.", "\xC7a existe aussi : c'est le r\xF4le du Conseil constitutionnel, qui vient de le faire pour les budgets.", false]
       ]
     }
   };
@@ -3463,25 +3463,25 @@
 
   // js/conversation.js
   var MOMENT = {
-    date: "28 d\xE9cembre 2026",
+    date: "31 d\xE9cembre 2026",
     sujets: [
       {
-        t: "Knicks contre Spurs, le match de No\xEBl",
-        fr: "Les Knicks, champions en juin pour la premi\xE8re fois depuis 1973, ont perdu 93 \xE0 91 le 25 d\xE9cembre au Madison Square Garden, contre l'\xE9quipe battue en finale. Le Fran\xE7ais Victor Wembanyama a marqu\xE9 41 points : un sujet tout trouv\xE9 quand on parle fran\xE7ais.",
-        en: "Did you watch the Christmas game? Wembanyama was unreal.",
-        src: [["https://bleacherreport.com/articles/25548929-spurs-beat-knicks-nba-finals-rematch-box-score-player-stats-highlights-christmas-day-2026", "Bleacher Report, 25 d\xE9c. 2026"], ["https://www.dhnet.be/sports/basket/2026/12/25/nba-les-spurs-de-wembanyama-auteur-de-41-points-soffrent-les-knicks-UH6PGEVBDBGLBHHXU43JDDQ3HY/", "DH, en fran\xE7ais"]]
+        t: "Un nouveau train entre Brooklyn et Queens",
+        fr: "L'Interborough Express relierait Sunset Park \xE0 Jackson Heights en 32 minutes, sans passer par Manhattan : 18 stations, 17 lignes de m\xE9tro crois\xE9es. L'\xE9tude officielle est sortie le 30 d\xE9cembre et vise 2035. Chacun a son avis, surtout ceux qui font ce trajet en bus.",
+        en: "Do you think the Interborough Express will ever actually open?",
+        src: [["https://nyc.streetsblog.org/2026/12/30/ibx-eight-years-five-minutes", "Streetsblog NYC, 30 d\xE9c. 2026"], ["https://secretnyc.co/interborough-express-ibx-connecting-brooklyn-queens-targets-2035-opening-date/", "Secret NYC, 30 d\xE9c. 2026"]]
       },
       {
-        t: "Le r\xE9veillon de Times Square",
-        fr: "Une boule lumineuse descend \xE0 minuit depuis 1907. Cette ann\xE9e, on annonce Fitz & The Tantrums, Ashe et Jessica Vosk, et un temps sec, autour de 2 \xB0C. Beaucoup de New-Yorkais n'y sont jamais all\xE9s, et le disent avec fiert\xE9 : demander pourquoi suffit \xE0 lancer la conversation.",
-        en: "Have you ever actually done Times Square on New Year's Eve?",
-        src: [["https://www.timessquarenyc.org/news-and-press-releases/nye-2027-artist-release", "Times Square Alliance, 22 d\xE9c. 2026"], ["https://www.accuweather.com/en/weather-news/new-years-eve-forecast-west-faces-stormiest-weather-to-end-2026/1980552", "AccuWeather, pr\xE9visions"]]
+        t: "Trois flocons, et c'est tout",
+        fr: "La neige est tomb\xE9e \xE0 l'aube du 30 d\xE9cembre, trop peu pour \xEAtre mesur\xE9e \xE0 Central Park. Elle a blanchi quelques voitures, puis fondu. Un m\xE9lange de pluie et de neige est possible samedi 2 janvier.",
+        en: "Did you see the snow, or did you blink and miss it?",
+        src: [["https://www.newyorknews.app/news/nyc-first-snow-forecast-tuesday-night-wednesday-december-29-30-2026-12-29", "NewYorkNews.app, 30 d\xE9c. 2026"], ["https://latintimes.com/long-island-snow-lirr-new-years-eve-trains-603730", "Latin Times, sur Long Island"]]
       },
       {
-        t: "De la pluie, toujours pas de neige",
-        fr: "Central Park a re\xE7u 77 mm d'eau le 24 d\xE9cembre : autant que le jour de d\xE9cembre le plus arros\xE9, en 1909. Une deuxi\xE8me temp\xEAte est annonc\xE9e ce lundi 28, avec de fortes rafales. Et toujours pas de No\xEBl blanc.",
-        en: "Did you get soaked on Christmas Eve?",
-        src: [["https://www.ecoticias.com/en/central-park-december-rain-record-tied-1909-christmas-eve-nws/54965/", "Ecoticias, d'apr\xE8s le National Weather Service"], ["https://www.express-gazette.com/climate-environment/nor-easter-returns-to-batter-new-york-city-with-wind-and-heavy-rain-331372", "Express Gazette, 27 d\xE9c. 2026"]]
+        t: "Les Knicks, champions en dents de scie",
+        fr: "Champions en juin, les Knicks n'ont gagn\xE9 que 17 matchs sur 33 cette saison. Le 30 d\xE9cembre, ils ont battu Utah 115 \xE0 111 apr\xE8s avoir perdu vingt points d'avance, et leur entra\xEEneur s'est fait expulser. De quoi faire parler n'importe quel supporter.",
+        en: "Are you worried about the Knicks, or is it just a slow start?",
+        src: [["https://www.razonysaber.com/en/2026/nba/knicks-jazz-match-report-december-30-2026/", "Raz\xF3n y Saber, 30 d\xE9c. 2026"], ["https://www.vavel.com/en-us/nba/2026/12/30/1285567-knicks-vs-jazz-live-score-updates-stats-and-nba-play-by-play.html", "VAVEL, 30 d\xE9c. 2026"]]
       }
     ]
   };

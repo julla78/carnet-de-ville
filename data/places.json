@@ -1,6 +1,6 @@
 {
  "source": "xlsx",
- "count": 798,
+ "count": 799,
  "places": [
   {
    "id": "r001",
@@ -4432,7 +4432,7 @@
     }
    ],
    "walk103": null,
-   "desc": "La balade coup de cœur à pied : Little Italy et ses enseignes, les immeubles en fonte de SoHo, les boutiques indépendantes de Nolita, puis les rues arborées de Greenwich Village. Pauses possibles chez Rubirosa, Porto Rico Importing Co. ou Hudson Clearwater. Compter une demi-journée tranquille.",
+   "desc": "La balade coup de cœur à pied : Little Italy et ses enseignes, les immeubles en fonte de SoHo, les boutiques indépendantes de Nolita, puis les rues arborées de Greenwich Village. Pauses possibles chez Rubirosa, Porto Rico Importing Co. ou Hudson Clearwater, dont les pancakes du brunch sont sans gluten d'après les avis. Compter une demi-journée tranquille.",
    "aVerifier": [],
    "shelter": "dehors"
   },
@@ -41969,8 +41969,8 @@
    "toConfirm": false,
    "auditNote": "",
    "booking": "Sans réservation.",
-   "gf": "peu",
-   "gfLabel": "Peu d'options GF",
+   "gf": "options",
+   "gfLabel": "Options GF",
    "price": "$$",
    "priceFlags": {
     "free": false,
@@ -41998,6 +41998,7 @@
    ],
    "trip": "Métro 1 jusqu'à Franklin St, puis 1 min à pied",
    "mapsQuery": "Gotan (café-cantine lumineux, TriBeCa), 130 Franklin St",
+   "gfNote": "Pain sans gluten disponible pour les sandwichs. Trois biscuits signalés sans gluten sur la carte : carré avoine-datte, cookie amande-coco, crinkle à la pistache.",
    "cuisine": "Américaine",
    "placeType": "Café",
    "country": "US",
@@ -47833,6 +47834,7 @@
    ],
    "trip": "Station Atlantic Av-Barclays Ctr, 200 m à pied",
    "mapsQuery": "Ramen Thukpa (ramen et thukpa himalayen, Boerum Hill), 535 Atlantic Ave, Boerum Hill, Brooklyn, NY",
+   "gfNote": "Rien d'indiqué sans gluten sur la carte : demander avant de commander.",
    "cuisine": "Japonaise et himalayenne",
    "placeType": "Restaurant",
    "country": "JP",
@@ -48002,8 +48004,8 @@
    "toConfirm": false,
    "auditNote": "",
    "booking": "Sans réservation.",
-   "gf": "peu",
-   "gfLabel": "Peu d'options GF",
+   "gf": "options",
+   "gfLabel": "Options GF",
    "price": "$$",
    "priceFlags": {
     "free": false,
@@ -48033,6 +48035,7 @@
    "outdoor": "terrasse",
    "outdoorSource": "Google Maps : type de places « Outdoor patio / terrace » (relevé le 20 déc. 2026)",
    "mapsQuery": "Olea (méditerranéen et brunch, Fort Greene), 171 Lafayette Ave, Fort Greene, Brooklyn, NY",
+   "gfNote": "Signalés sans gluten sur la carte : omble chevalier, paella végane et paella aux fruits de mer. La friteuse sert aussi à des plats avec gluten : éviter les fritures.",
    "cuisine": "Méditerranéenne",
    "placeType": "Restaurant",
    "country": "INTL",
@@ -48221,8 +48224,8 @@
    "toConfirm": false,
    "auditNote": "",
    "booking": "Réservation conseillée le soir.",
-   "gf": "peu",
-   "gfLabel": "Peu d'options GF",
+   "gf": "options",
+   "gfLabel": "Options GF",
    "price": "$$$",
    "priceFlags": {
     "free": false,
@@ -48251,6 +48254,7 @@
    "outdoor": "terrasse",
    "outdoorSource": "sujet d'avis Google « outdoor seating » (15 avis positifs) (relevé le 20 déc. 2026)",
    "mapsQuery": "Locanda Vini & Olii (trattoria dans une pharmacie de 1900, Clinton Hill), 129 Gates Ave, Clinton Hill, Brooklyn, NY",
+   "gfNote": "Signalés sans gluten sur la carte : tripes à la florentine, branzino, et le biscuit « brutti ma buoni ». Aucune pâte sans gluten indiquée.",
    "cuisine": "Italienne",
    "placeType": "Restaurant",
    "country": "IT",
@@ -48441,6 +48445,7 @@
    "outdoor": "terrasse",
    "outdoorSource": "sujet d'avis Google « outdoor seating » (6 avis positifs) (relevé le 20 déc. 2026)",
    "mapsQuery": "Lowerline (cuisine de La Nouvelle-Orléans, Prospect Heights), 794 Washington Ave, Prospect Heights, Brooklyn, NY",
+   "gfNote": "Rien d'indiqué sans gluten sur la carte. Piste sûre : les huîtres nature. Demander pour les haricots rouges au riz.",
    "cuisine": "Créole",
    "placeType": "Restaurant",
    "country": "US",
@@ -48745,6 +48750,7 @@
    ],
    "trip": "Station Franklin Av (2, 3, 4, 5), 100 m à pied",
    "mapsQuery": "Briscola Trattoria (trattoria de Franklin Ave, Crown Heights), 798a Franklin Ave, Crown Heights, Brooklyn, NY",
+   "gfNote": "Rien d'indiqué sans gluten sur la carte, ni pâtes ni pizza. Piste à confirmer : le bar en papillote, fenouil et olives.",
    "cuisine": "Italienne",
    "placeType": "Restaurant",
    "country": "IT",
@@ -49355,8 +49361,8 @@
    "toConfirm": false,
    "auditNote": "",
    "booking": "Sans réservation.",
-   "gf": "peu",
-   "gfLabel": "Peu d'options GF",
+   "gf": "options",
+   "gfLabel": "Options GF",
    "price": "$$",
    "priceFlags": {
     "free": false,
@@ -49386,6 +49392,7 @@
    "outdoor": "terrasse",
    "outdoorSource": "Google Maps : type de places « Outdoor patio / terrace » (relevé le 20 déc. 2026)",
    "mapsQuery": "Werkstatt (brasserie autrichienne, Ditmas Park), 509 Coney Island Ave, Flatbush, Brooklyn, NY",
+   "gfNote": "Signalés sans gluten sur la carte : calamars à la kielbasa, choux de Bruxelles poêlés, kielbasa fumée avec choucroute et pommes de terre, saumon, moules.",
    "cuisine": "Autrichienne",
    "placeType": "Restaurant",
    "country": "AT",
@@ -49946,6 +49953,7 @@
    ],
    "trip": "Station Avenue M (B, Q), 580 m à pied",
    "mapsQuery": "Moldova Restaurant (cuisine moldave, Midwood), 1827 Coney Island Ave, Midwood, Brooklyn, NY",
+   "gfNote": "Rien d'indiqué sans gluten sur la carte. Piste à confirmer : la mamaliga (polenta de maïs), servie avec feta et crème, ou avec un ragoût de porc.",
    "cuisine": "Moldave",
    "placeType": "Restaurant",
    "country": "MD",
@@ -50596,6 +50604,7 @@
    "outdoor": "terrasse",
    "outdoorSource": "Google Maps : type de places « Outdoor patio / terrace » (relevé le 20 déc. 2026)",
    "mapsQuery": "Bar Mario (italien avec jardin, Red Hook), 365 Van Brunt St, Red Hook, Brooklyn, NY",
+   "gfNote": "Rien d'indiqué sans gluten sur la carte. Pistes à confirmer : côtelettes d'agneau, entrecôte grillée.",
    "cuisine": "Italienne",
    "placeType": "Restaurant",
    "country": "IT",
@@ -50845,8 +50854,8 @@
    "toConfirm": false,
    "auditNote": "",
    "booking": "Sans réservation.",
-   "gf": "peu",
-   "gfLabel": "Peu d'options GF",
+   "gf": "options",
+   "gfLabel": "Options GF",
    "price": "$$$",
    "priceFlags": {
     "free": false,
@@ -50876,6 +50885,7 @@
    "outdoor": "terrasse",
    "outdoorSource": "Google Maps : type de places « Outdoor patio / terrace » (relevé le 20 déc. 2026)",
    "mapsQuery": "The Bay Café (café au bord de la baie, Sheepshead Bay), 2 Neptune Ave, Brighton Beach, Brooklyn, NY",
+   "gfNote": "Signalés sans gluten sur la carte : pão de queijo (petits pains au fromage brésiliens), courge spaghetti, risotto aux champignons, crème brûlée.",
    "cuisine": "Américaine",
    "placeType": "Café",
    "country": "US",
@@ -50963,6 +50973,7 @@
    ],
    "trip": "Station Coney Island-Stillwell Av, 210 m à pied",
    "mapsQuery": "Teura Italian Restaurant (trattoria familiale, Coney Island), 1215 Surf Ave, Coney Island, Brooklyn, NY",
+   "gfNote": "Rien d'indiqué sans gluten sur la carte, ni pizza ni pâtes : demander avant de commander.",
    "cuisine": "Italienne",
    "placeType": "Restaurant",
    "country": "IT",
@@ -53116,6 +53127,7 @@
    "outdoor": "terrasse",
    "outdoorSource": "sujet d'avis Google « outdoor seating » (7 avis positifs) (relevé le 20 déc. 2026)",
    "mapsQuery": "dawa's (cuisine himalayenne et brunch, Sunnyside), 51-18 Skillman Ave, Sunnyside, Queens, NY",
+   "gfNote": "Rien d'indiqué sans gluten sur la carte. Les momos et le thenthuk contiennent du gluten.",
    "cuisine": "Himalayenne",
    "placeType": "Restaurant",
    "country": "NP",
@@ -53923,8 +53935,8 @@
    "toConfirm": false,
    "auditNote": "",
    "booking": "Sans réservation.",
-   "gf": "peu",
-   "gfLabel": "Peu d'options GF",
+   "gf": "options",
+   "gfLabel": "Options GF",
    "price": "$$$",
    "priceFlags": {
     "free": false,
@@ -53951,6 +53963,7 @@
    ],
    "trip": "Station 63 Dr-Rego Park, 210 m à pied",
    "mapsQuery": "Marani (géorgien casher, Rego Park), 97-26 63rd Rd, Rego Park, Queens, NY",
+   "gfNote": "Une grande partie de la carte est signalée sans gluten : mchadi (pain de maïs), lobio, poulet tabaka, chanakhi, feuilles de vigne, pkhali, la plupart des grillades. Demander le chashushuli sans pain. Les khinkali et les khachapuri contiennent du gluten.",
    "cuisine": "Géorgienne",
    "placeType": "Restaurant",
    "country": "GE",
@@ -54218,6 +54231,7 @@
    "outdoor": "terrasse",
    "outdoorSource": "sujet d'avis Google « outdoor seating » (11 avis positifs) (relevé le 20 déc. 2026)",
    "mapsQuery": "While in Kathmandu (népalais, Ridgewood), 7-58 Seneca Ave, Ridgewood, Queens, NY",
+   "gfNote": "Un seul plat signalé sans gluten sur la carte : le plateau Chicken Khaja. Les momos contiennent du gluten.",
    "cuisine": "Népalaise",
    "placeType": "Restaurant",
    "country": "NP",
@@ -54500,6 +54514,7 @@
    ],
    "trip": "Beach 90 St (A, S), 270 m ; ou ferry de Rockaway",
    "mapsQuery": "Uma's (ouzbek, Rockaway), 92-07 Rockaway Beach Blvd, Rockaway Beach, Queens, NY",
+   "gfNote": "Rien d'indiqué sans gluten sur la carte. Pistes à confirmer : plov (riz), brochettes, sarrasin.",
    "cuisine": "Ouzbèke",
    "placeType": "Restaurant",
    "country": "UZ",
@@ -61124,6 +61139,121 @@
    "walk103": null,
    "shelter": "abri",
    "desc": "La Havane, ses clubs et la chanteuse Omara Portuondo, racontés avec les chansons de l'album. Onze musiciens jouent sur scène du début à la fin : chansons en espagnol, dialogues en anglais, et beaucoup de danse."
+  },
+  {
+   "id": "r1424",
+   "name": "The Center for Fiction (librairie, café et rencontres d'auteurs, Fort Greene)",
+   "category": "Librairies, Papeterie & Cadeaux",
+   "zone": "Brooklyn",
+   "address": "15 Lafayette Ave, Fort Greene, Brooklyn, NY 11217",
+   "hours": "Tous les jours 9h-20h (site officiel, 31 déc. 2026)",
+   "price": "$$",
+   "priceFlags": {
+    "free": false,
+    "min": 1,
+    "max": 2
+   },
+   "priceNote": "Entrée libre dans la librairie et le café ; rencontres et groupes de lecture sur billet",
+   "gf": "peu",
+   "gfLabel": "Peu d'options GF",
+   "gfNote": "Café et pâtisseries, rien d'indiqué sans gluten : demander au comptoir.",
+   "about": "La maison new-yorkaise du roman : librairie, café-bar, rencontres d'auteurs et groupes de lecture.",
+   "tags": [
+    "Librairie",
+    "Café cozy",
+    "Rencontres",
+    "Lecture"
+   ],
+   "url": "https://centerforfiction.org/",
+   "booking": "Rencontres à 19h, à réserver sur le site : Elif Shafak le 13 janv., Daphne Palasi Andreades le 20, Catherine Lacey le 26.",
+   "later": [
+    {
+     "on": "2027-01-14",
+     "set": {
+      "booking": "Rencontres à 19h, à réserver sur le site : Daphne Palasi Andreades le 20 janv., Catherine Lacey le 26, Leslie Jamison le 8 févr."
+     }
+    },
+    {
+     "on": "2027-01-27",
+     "set": {
+      "booking": "Rencontres à 19h, à réserver sur le site : Leslie Jamison le 8 févr., Andrew Lewis Conn le 10, Elvia Wilk le 16, Johannes Lichtman le 24."
+     }
+    },
+    {
+     "on": "2027-02-25",
+     "set": {
+      "booking": "Rencontres à 19h, programme et billets sur centerforfiction.org."
+     }
+    }
+   ],
+   "rating": "4,3/5 (199 avis, Karpo), relevé le 31 déc. 2026",
+   "verification": "Vérifié le 31 déc. 2026 sur le site officiel : ouvert, horaires, programme ; trajet à pied depuis le métro contrôlé contre les zones à éviter",
+   "sources": [
+    "https://centerforfiction.org/",
+    "https://centerforfiction.org/events/",
+    "https://karpo.ai/explore/experience/the-center-for-fiction"
+   ],
+   "trip": "Métro 2, 3, 4 ou 5 jusqu'à Nevins St, puis 4 min à pied",
+   "seasons": [],
+   "toConfirm": false,
+   "auditNote": "",
+   "mapsQuery": "The Center for Fiction (librairie, café et rencontres d'auteurs, Fort Greene), 15 Lafayette Ave, Fort Greene, Brooklyn, NY 11217",
+   "cuisine": null,
+   "placeType": "Librairie",
+   "country": null,
+   "pins": [
+    {
+     "lat": 40.687,
+     "lng": -73.9788
+    }
+   ],
+   "walk103": null,
+   "shelter": "abri",
+   "openHours": {
+    "0": [
+     [
+      540,
+      1200
+     ]
+    ],
+    "1": [
+     [
+      540,
+      1200
+     ]
+    ],
+    "2": [
+     [
+      540,
+      1200
+     ]
+    ],
+    "3": [
+     [
+      540,
+      1200
+     ]
+    ],
+    "4": [
+     [
+      540,
+      1200
+     ]
+    ],
+    "5": [
+     [
+      540,
+      1200
+     ]
+    ],
+    "6": [
+     [
+      540,
+      1200
+     ]
+    ]
+   },
+   "desc": "Un mur de livres du sol au plafond, un café-bar où l'on peut rester lire ou travailler, et des romanciers qui viennent parler de leur livre le soir. Les groupes de lecture durent quelques semaines : une façon simple de retrouver les mêmes personnes autour d'un roman."
   }
  ]
 }
