@@ -1653,7 +1653,7 @@
     }
    ],
    "free": false,
-   "price": "Billet par spectacle, prix sur utrfest.org",
+   "price": "Billet par spectacle, prix sur utrfest.org ; prix libre au Lincoln Center",
    "gf": "na",
    "gfNote": "",
    "desc": "Plus de 40 spectacles venus de New York et du monde entier, dans les petites salles les plus vivantes de la ville : théâtre, musique, performances. Des formats souvent courts, et des artistes que l'on croise après la pièce.",
@@ -1728,8 +1728,8 @@
    "dates": [
     {
      "start": "2026-12-02",
-     "end": "2027-01-15",
-     "label": "Illumination le 2 déc. 2026 ; sapin en place jusqu'à mi-janvier (date exacte à vérifier)"
+     "end": "2027-01-09",
+     "label": "Illumination le 2 déc. 2026 ; sapin en place jusqu'au 9 janv. 2027"
     }
    ],
    "free": true,
@@ -2083,6 +2083,16 @@
      "start": "2027-01-22",
      "end": "2027-01-22",
      "label": "Ven. 22 janv. 2027, 19h30 : ¡VAYA! avec Joe Bataan"
+    },
+    {
+     "start": "2027-02-10",
+     "end": "2027-02-10",
+     "label": "Mer. 10 févr. 2027, 18h30 : Come & Sing, on chante tous ensemble (pop punk)"
+    },
+    {
+     "start": "2027-02-19",
+     "end": "2027-02-19",
+     "label": "Ven. 19 févr. 2027, 19h30 : ¡VAYA! avec Luisito Quintero"
     }
    ],
    "free": true,
@@ -2119,6 +2129,122 @@
    "desc": "Deux entrées pour le prix d'une dans des musées, des visites et des salles de spectacle : le bon moment pour une sortie à deux qu'on remet depuis des mois.",
    "tip": "La liste des lieux sort le 6 janvier à 10h : réserver dans la foulée pour les week-ends.",
    "url": "https://www.nyctourism.com/must-see-week/"
+  },
+  {
+   "id": "e118",
+   "name": "Bal contra de Brooklyn (danse folk en groupe, orchestre)",
+   "kind": "Musique & danse",
+   "zone": "Brooklyn",
+   "where": "Camp Friendship, Park Slope",
+   "address": "339 8th St, Brooklyn, NY 11215",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    9,
+    10,
+    11,
+    12
+   ],
+   "pattern": "Deux bals par mois environ, le samedi soir (leçon à 19h30, bal à 20h) ou le dimanche après-midi (leçon à 16h30).",
+   "dates": [
+    {
+     "start": "2027-01-09",
+     "end": "2027-01-09",
+     "label": "Sam. 9 janv. 2027, 19h30 : bal spécial nouveaux venus"
+    },
+    {
+     "start": "2027-01-24",
+     "end": "2027-01-24",
+     "label": "Dim. 24 janv. 2027, 16h30 – 19h30"
+    },
+    {
+     "start": "2027-02-20",
+     "end": "2027-02-20",
+     "label": "Sam. 20 févr. 2027, 19h30 – 23h"
+    },
+    {
+     "start": "2027-03-07",
+     "end": "2027-03-07",
+     "label": "Dim. 7 mars 2027, 16h30 – 20h"
+    },
+    {
+     "start": "2027-03-20",
+     "end": "2027-03-20",
+     "label": "Sam. 20 mars 2027, 19h30 – 23h"
+    },
+    {
+     "start": "2027-04-04",
+     "end": "2027-04-04",
+     "label": "Dim. 4 avr. 2027, 16h30 – 20h"
+    },
+    {
+     "start": "2027-04-17",
+     "end": "2027-04-17",
+     "label": "Sam. 17 avr. 2027, 19h30 – 23h"
+    },
+    {
+     "start": "2027-05-01",
+     "end": "2027-05-01",
+     "label": "Sam. 1er mai 2027, 18h30 – 23h : bal de mai"
+    },
+    {
+     "start": "2027-05-16",
+     "end": "2027-05-16",
+     "label": "Dim. 16 mai 2027, 16h30 – 20h"
+    },
+    {
+     "start": "2027-06-05",
+     "end": "2027-06-05",
+     "label": "Sam. 5 juin 2027, 19h30 – 23h"
+    },
+    {
+     "start": "2027-06-26",
+     "end": "2027-06-26",
+     "label": "Sam. 26 juin 2027, 19h30 – 23h"
+    }
+   ],
+   "free": false,
+   "price": "15 $ (9 $ étudiant)",
+   "gf": "na",
+   "gfNote": "",
+   "desc": "Une danse folk américaine en longues lignes, où une voix annonce chaque pas. On change de partenaire à chaque danse : à la fin de la soirée, on a dansé avec presque toute la salle. Une demi-heure de leçon ouvre chaque bal.",
+   "tip": "Pas besoin de venir à deux ni de savoir danser. Prévoir des chaussures plates et arriver pour la leçon. Métro F, G ou R jusqu'à 4 Av-9 St.",
+   "url": "https://www.brooklyncontra.org/events"
+  },
+  {
+   "id": "e119",
+   "name": "Dessiner un modèle costumé au Salmagundi Club",
+   "kind": "Culture",
+   "zone": "Downtown",
+   "where": "Salmagundi Club, 5e Avenue et 12th St",
+   "address": "47 Fifth Ave, New York, NY 10003",
+   "months": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "pattern": "Le 4e mardi du mois, 18h30 – 21h30.",
+   "dates": [],
+   "free": false,
+   "price": "20 $",
+   "gf": "na",
+   "gfNote": "",
+   "desc": "Un club d'artistes fondé en 1871, installé dans une maison de maître de la 5e Avenue. Trois heures pour dessiner ou peindre un modèle en costume, dans la galerie et le bar du club, à 25 personnes au plus.",
+   "tip": "Ouvert à tous, sur réservation : info@salmagundi.org ou (212) 255-7740. Demander la date du mois, elle bouge parfois. Apporter son matériel.",
+   "url": "https://salmagundi.org/the-clothed-model-drawing-and-painting-sessions/"
   }
  ]
 }

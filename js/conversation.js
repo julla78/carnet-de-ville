@@ -12,25 +12,25 @@
 
 import { actuTab } from "./actu.js";
 export const MOMENT = {
-  date: "28 décembre 2026",
+  date: "31 décembre 2026",
   sujets: [
     {
-      t: "Knicks contre Spurs, le match de Noël",
-      fr: "Les Knicks, champions en juin pour la première fois depuis 1973, ont perdu 93 à 91 le 25 décembre au Madison Square Garden, contre l'équipe battue en finale. Le Français Victor Wembanyama a marqué 41 points : un sujet tout trouvé quand on parle français.",
-      en: "Did you watch the Christmas game? Wembanyama was unreal.",
-      src: [["https://bleacherreport.com/articles/25548929-spurs-beat-knicks-nba-finals-rematch-box-score-player-stats-highlights-christmas-day-2026", "Bleacher Report, 25 déc. 2026"], ["https://www.dhnet.be/sports/basket/2026/12/25/nba-les-spurs-de-wembanyama-auteur-de-41-points-soffrent-les-knicks-UH6PGEVBDBGLBHHXU43JDDQ3HY/", "DH, en français"]],
+      t: "Un nouveau train entre Brooklyn et Queens",
+      fr: "L'Interborough Express relierait Sunset Park à Jackson Heights en 32 minutes, sans passer par Manhattan : 18 stations, 17 lignes de métro croisées. L'étude officielle est sortie le 30 décembre et vise 2035. Chacun a son avis, surtout ceux qui font ce trajet en bus.",
+      en: "Do you think the Interborough Express will ever actually open?",
+      src: [["https://nyc.streetsblog.org/2026/12/30/ibx-eight-years-five-minutes", "Streetsblog NYC, 30 déc. 2026"], ["https://secretnyc.co/interborough-express-ibx-connecting-brooklyn-queens-targets-2035-opening-date/", "Secret NYC, 30 déc. 2026"]],
     },
     {
-      t: "Le réveillon de Times Square",
-      fr: "Une boule lumineuse descend à minuit depuis 1907. Cette année, on annonce Fitz & The Tantrums, Ashe et Jessica Vosk, et un temps sec, autour de 2 °C. Beaucoup de New-Yorkais n'y sont jamais allés, et le disent avec fierté : demander pourquoi suffit à lancer la conversation.",
-      en: "Have you ever actually done Times Square on New Year's Eve?",
-      src: [["https://www.timessquarenyc.org/news-and-press-releases/nye-2027-artist-release", "Times Square Alliance, 22 déc. 2026"], ["https://www.accuweather.com/en/weather-news/new-years-eve-forecast-west-faces-stormiest-weather-to-end-2026/1980552", "AccuWeather, prévisions"]],
+      t: "Trois flocons, et c'est tout",
+      fr: "La neige est tombée à l'aube du 30 décembre, trop peu pour être mesurée à Central Park. Elle a blanchi quelques voitures, puis fondu. Un mélange de pluie et de neige est possible samedi 2 janvier.",
+      en: "Did you see the snow, or did you blink and miss it?",
+      src: [["https://www.newyorknews.app/news/nyc-first-snow-forecast-tuesday-night-wednesday-december-29-30-2026-12-29", "NewYorkNews.app, 30 déc. 2026"], ["https://latintimes.com/long-island-snow-lirr-new-years-eve-trains-603730", "Latin Times, sur Long Island"]],
     },
     {
-      t: "De la pluie, toujours pas de neige",
-      fr: "Central Park a reçu 77 mm d'eau le 24 décembre : autant que le jour de décembre le plus arrosé, en 1909. Une deuxième tempête est annoncée ce lundi 28, avec de fortes rafales. Et toujours pas de Noël blanc.",
-      en: "Did you get soaked on Christmas Eve?",
-      src: [["https://www.ecoticias.com/en/central-park-december-rain-record-tied-1909-christmas-eve-nws/54965/", "Ecoticias, d'après le National Weather Service"], ["https://www.express-gazette.com/climate-environment/nor-easter-returns-to-batter-new-york-city-with-wind-and-heavy-rain-331372", "Express Gazette, 27 déc. 2026"]],
+      t: "Les Knicks, champions en dents de scie",
+      fr: "Champions en juin, les Knicks n'ont gagné que 17 matchs sur 33 cette saison. Le 30 décembre, ils ont battu Utah 115 à 111 après avoir perdu vingt points d'avance, et leur entraîneur s'est fait expulser. De quoi faire parler n'importe quel supporter.",
+      en: "Are you worried about the Knicks, or is it just a slow start?",
+      src: [["https://www.razonysaber.com/en/2026/nba/knicks-jazz-match-report-december-30-2026/", "Razón y Saber, 30 déc. 2026"], ["https://www.vavel.com/en-us/nba/2026/12/30/1285567-knicks-vs-jazz-live-score-updates-stats-and-nba-play-by-play.html", "VAVEL, 30 déc. 2026"]],
     },
   ],
 };
